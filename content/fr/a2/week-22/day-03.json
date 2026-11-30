@@ -1,0 +1,927 @@
+{
+  "id": "fr-a2-w22-d03",
+  "language": "fr",
+  "level": "a2",
+  "week": 22,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "recevrez and énergie annotated in the horoscope; un grand service (service untaught) rephrased; stem fragments in explanations replaced with full forms; a bare '___ .' frame removed; answer positions rebalanced from 62%. Zodiac date ranges checked (Poissons 19/2–20/3, Bélier 21/3–19/4, Taureau 20/4–20/5)."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "The stars and the city: reading the future",
+    "vi": "Những vì sao và thành phố: đọc về tương lai"
+  },
+  "prerequisites": [
+    "fr-a2-w22-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-read-horoscope",
+      "en": "Read a horoscope: predictions with the futur simple, in love, work and health.",
+      "vi": "Đọc tử vi: các dự đoán với futur simple, về tình yêu, công việc và sức khỏe."
+    },
+    {
+      "id": "o-read-city",
+      "en": "Read a short article about city plans for the future.",
+      "vi": "Đọc một bài báo ngắn về kế hoạch tương lai của thành phố."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-etoile",
+      "fr": "étoile",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "étoiles",
+      "ipa": "e.twal",
+      "en": "star",
+      "vi": "ngôi sao",
+      "ex": {
+        "fr": "Ce soir, on verra les étoiles.",
+        "en": "Tonight we will see the stars.",
+        "vi": "Tối nay sẽ thấy sao."
+      },
+      "note": null
+    },
+    {
+      "id": "v-signe",
+      "fr": "signe",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "signes",
+      "ipa": "siɲ",
+      "en": "sign (also of the zodiac)",
+      "vi": "dấu hiệu; cung (hoàng đạo)",
+      "ex": {
+        "fr": "Quel est ton signe ? — Poissons !",
+        "en": "What’s your sign? — Pisces!",
+        "vi": "Cung của cậu là gì? — Song Ngư!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-amour",
+      "fr": "amour",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "amours",
+      "ipa": "a.muʁ",
+      "en": "love",
+      "vi": "tình yêu",
+      "ex": {
+        "fr": "Côté amour, la semaine sera belle !",
+        "en": "On the love side, the week will be lovely!",
+        "vi": "Về đường tình duyên, tuần này sẽ đẹp!"
+      },
+      "note": {
+        "en": "From aimer (week 4). Côté amour… = as for love… (horoscope style).",
+        "vi": "Từ aimer (tuần 4). Côté amour… = về chuyện tình cảm… (văn phong tử vi)."
+      }
+    },
+    {
+      "id": "v-argent",
+      "fr": "argent",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "argents",
+      "ipa": "aʁ.ʒɑ̃",
+      "en": "money; silver",
+      "vi": "tiền; bạc",
+      "ex": {
+        "fr": "L’argent ne fait pas le bonheur… mais il aide !",
+        "en": "Money doesn’t buy happiness… but it helps!",
+        "vi": "Tiền không mua được hạnh phúc… nhưng nó giúp ích!"
+      },
+      "note": {
+        "en": "la monnaie (week 19) is only the coins you get back.",
+        "vi": "la monnaie (tuần 19) chỉ là tiền lẻ được trả lại."
+      }
+    },
+    {
+      "id": "v-rencontre",
+      "fr": "rencontre",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "rencontres",
+      "ipa": "ʁɑ̃.kɔ̃tʁ",
+      "en": "encounter, meeting",
+      "vi": "cuộc gặp gỡ",
+      "ex": {
+        "fr": "Vous ferez une belle rencontre jeudi.",
+        "en": "You will have a lovely encounter on Thursday.",
+        "vi": "Thứ năm bạn sẽ có một cuộc gặp gỡ thú vị."
+      },
+      "note": {
+        "en": "From rencontrer (week 13). faire une rencontre = to meet someone new.",
+        "vi": "Từ rencontrer (tuần 13). faire une rencontre = gặp một người mới."
+      }
+    },
+    {
+      "id": "v-arbre",
+      "fr": "arbre",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "arbres",
+      "ipa": "aʁbʁ",
+      "en": "tree",
+      "vi": "cái cây",
+      "ex": {
+        "fr": "La ville plantera mille arbres.",
+        "en": "The city will plant a thousand trees.",
+        "vi": "Thành phố sẽ trồng một nghìn cây xanh."
+      },
+      "note": {
+        "en": "You climbed them in week 15: grimper aux arbres !",
+        "vi": "Bạn đã trèo lên chúng ở tuần 15: grimper aux arbres !"
+      }
+    },
+    {
+      "id": "v-planter",
+      "fr": "planter",
+      "pos": "verb",
+      "ipa": "plɑ̃.te",
+      "en": "to plant",
+      "vi": "trồng",
+      "ex": {
+        "fr": "On plantera des arbres dans chaque rue.",
+        "en": "Trees will be planted in every street.",
+        "vi": "Người ta sẽ trồng cây trên mỗi con phố."
+      },
+      "note": null
+    },
+    {
+      "id": "v-electrique",
+      "fr": "électrique",
+      "pos": "adjective",
+      "ipa": "e.lɛk.tʁik",
+      "en": "electric",
+      "vi": "chạy điện",
+      "ex": {
+        "fr": "Les bus de la ville seront électriques.",
+        "en": "The city’s buses will be electric.",
+        "vi": "Xe buýt của thành phố sẽ chạy điện."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w22d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-read-horoscope"
+      ],
+      "title": {
+        "en": "New words: stars and streets",
+        "vi": "Từ mới: những vì sao và những con phố"
+      },
+      "words": [
+        "v-etoile",
+        "v-signe",
+        "v-amour",
+        "v-argent",
+        "v-rencontre",
+        "v-arbre",
+        "v-planter",
+        "v-electrique"
+      ],
+      "steps": [
+        {
+          "id": "w22d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "future",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "l’étoile",
+                {
+                  "en": "the star",
+                  "vi": "ngôi sao"
+                }
+              ],
+              [
+                "l’amour",
+                {
+                  "en": "love",
+                  "vi": "tình yêu"
+                }
+              ],
+              [
+                "l’argent",
+                {
+                  "en": "money",
+                  "vi": "tiền"
+                }
+              ],
+              [
+                "la rencontre",
+                {
+                  "en": "the encounter",
+                  "vi": "cuộc gặp gỡ"
+                }
+              ],
+              [
+                "l’arbre",
+                {
+                  "en": "the tree",
+                  "vi": "cái cây"
+                }
+              ],
+              [
+                "électrique",
+                {
+                  "en": "electric",
+                  "vi": "chạy điện"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w22d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "future",
+            "prompt": {
+              "en": "argent ou monnaie ? « Je n’ai pas assez d’… pour ce voyage. »",
+              "vi": "argent hay monnaie? « Je n’ai pas assez d’… pour ce voyage. »"
+            },
+            "options": [
+              "argent",
+              "monnaie"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Money in general: l’argent.",
+              "vi": "Tiền nói chung: l’argent."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w22d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-read-horoscope"
+      ],
+      "title": {
+        "en": "Grammar: the language of predictions",
+        "vi": "Ngữ pháp: ngôn ngữ của lời tiên đoán"
+      },
+      "grammarTopic": {
+        "id": "g-predictions",
+        "level": "a2",
+        "title": {
+          "en": "Predictions: the futur simple in horoscopes and news",
+          "vi": "Dự đoán: futur simple trong tử vi và tin tức"
+        }
+      },
+      "steps": [
+        {
+          "id": "w22d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Who speaks in the future tense?",
+            "vi": "Ai nói bằng thì tương lai?"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Two kinds of texts live in the futur simple: predictions (the horoscope, the forecast) and official plans (the city, the school): Vous ferez une belle rencontre. La ville plantera mille arbres. Spot the endings (plantera, ferez, seront) to know you are reading about the future.",
+                "vi": "Hai loại văn bản sống bằng futur simple: lời tiên đoán (tử vi, dự báo) và kế hoạch chính thức (thành phố, nhà trường): Vous ferez une belle rencontre. La ville plantera mille arbres. Nhận ra các đuôi tương lai (plantera, ferez, seront) là biết bạn đang đọc về tương lai."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Horoscopes speak to vous and love three topics: l’amour, le travail, la santé — and a mysterious belle rencontre.",
+                "vi": "Tử vi nói với vous và mê ba chủ đề: l’amour, le travail, la santé — và một cuộc gặp gỡ bí ẩn belle rencontre."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w22d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "Horoscope : « Vous … une semaine formidable ! » (avoir)",
+              "vi": "Tử vi: « Vous … une semaine formidable ! » (avoir)"
+            },
+            "options": [
+              "avez",
+              "aurez",
+              "auriez"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "avoir → vous aurez.",
+              "vi": "avoir → vous aurez."
+            }
+          }
+        },
+        {
+          "id": "w22d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "Complete with faire: Jeudi, vous ___ une belle rencontre.",
+              "vi": "Hoàn thành với faire: Jeudi, vous ___ une belle rencontre."
+            },
+            "accepted": [
+              "ferez"
+            ],
+            "explanation": {
+              "en": "faire → ferez.",
+              "vi": "faire → ferez."
+            },
+            "frame": "Jeudi, vous ___ une belle rencontre."
+          }
+        },
+        {
+          "id": "w22d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "La ville … mille arbres en 2030. (planter)",
+              "vi": "La ville … mille arbres en 2030. (planter)"
+            },
+            "options": [
+              "plante",
+              "plantera",
+              "planteront"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "la ville (singular) → plantera.",
+              "vi": "la ville (số ít) → plantera."
+            }
+          }
+        },
+        {
+          "id": "w22d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "Complete with être: Les nouveaux bus ___ électriques.",
+              "vi": "Hoàn thành với être: Les nouveaux bus ___ électriques."
+            },
+            "accepted": [
+              "seront"
+            ],
+            "explanation": {
+              "en": "être → ils seront.",
+              "vi": "être → ils seront."
+            },
+            "frame": "Les nouveaux bus ___ électriques."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w22d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 18,
+        "60": 24
+      },
+      "outcomes": [
+        "o-read-horoscope",
+        "o-read-city"
+      ],
+      "title": {
+        "en": "Reading: your week, your city",
+        "vi": "Đọc: tuần của bạn, thành phố của bạn"
+      },
+      "steps": [
+        {
+          "id": "w22d03-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "Votre horoscope de la semaine",
+            "vi": "Votre horoscope de la semaine"
+          },
+          "words": 90,
+          "origin": "original",
+          "intro": {
+            "en": "From the last page of a (fictional) free magazine — to read with a smile.",
+            "vi": "Từ trang cuối của một tạp chí miễn phí (hư cấu) — đọc cho vui."
+          },
+          "paras": [
+            "{{Poissons|a-poissons}} (19 février – 20 mars) — Côté amour, la semaine sera belle : vous ferez une rencontre importante près d’un café. Travail : vous finirez enfin ce grand projet. Santé : dormez plus !",
+            "{{Bélier|a-belier}} (21 mars – 19 avril) — Vous aurez de l’{{énergie|a-energie}} pour trois ! Mais attention à l’argent : vous ne devrez pas tout acheter cette semaine. Un ami vous téléphonera pour demander quelque chose — vous direz oui.",
+            "{{Taureau|a-taureau}} (20 avril – 20 mai) — Les étoiles seront avec vous. Vous {{recevrez|a-recevrez}} une bonne nouvelle par téléphone, et le week-end sera parfait pour un pique-nique. Verrez-vous un vieil ami ? Sûrement !"
+          ],
+          "annotations": {
+            "a-poissons": {
+              "fr": "Poissons",
+              "en": "Pisces",
+              "vi": "cung Song Ngư",
+              "note": null
+            },
+            "a-belier": {
+              "fr": "Bélier",
+              "en": "Aries",
+              "vi": "cung Bạch Dương",
+              "note": null
+            },
+            "a-taureau": {
+              "fr": "Taureau",
+              "en": "Taurus",
+              "vi": "cung Kim Ngưu",
+              "note": null
+            },
+            "a-recevrez": {
+              "fr": "recevoir (vous recevrez)",
+              "en": "to receive (you will receive)",
+              "vi": "nhận (bạn sẽ nhận)",
+              "note": null
+            },
+            "a-energie": {
+              "fr": "l’énergie",
+              "en": "energy",
+              "vi": "năng lượng",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w22d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "future",
+            "prompt": {
+              "en": "For Pisces, what will happen near a café?",
+              "vi": "Với Song Ngư, điều gì sẽ xảy ra gần một quán cà phê?"
+            },
+            "options": [
+              "A storm",
+              "An important encounter",
+              "A money problem"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "vous ferez une rencontre importante près d’un café.",
+              "vi": "vous ferez une rencontre importante près d’un café."
+            },
+            "optionsVi": [
+              "Một cơn dông",
+              "Một cuộc gặp gỡ quan trọng",
+              "Một vấn đề tiền bạc"
+            ]
+          }
+        },
+        {
+          "id": "w22d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "future",
+            "prompt": {
+              "en": "What must Aries be careful about?",
+              "vi": "Bạch Dương phải cẩn thận điều gì?"
+            },
+            "options": [
+              "Money",
+              "Health",
+              "Work"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "attention à l’argent.",
+              "vi": "attention à l’argent."
+            },
+            "optionsVi": [
+              "Tiền bạc",
+              "Sức khỏe",
+              "Công việc"
+            ]
+          }
+        },
+        {
+          "id": "w22d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "future",
+            "prompt": {
+              "en": "« Vous recevrez une bonne nouvelle » — how?",
+              "vi": "« Vous recevrez une bonne nouvelle » — bằng cách nào?"
+            },
+            "options": [
+              "By letter",
+              "In a dream",
+              "By telephone"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "par téléphone.",
+              "vi": "par téléphone."
+            },
+            "optionsVi": [
+              "Qua thư",
+              "Trong giấc mơ",
+              "Qua điện thoại"
+            ]
+          }
+        },
+        {
+          "id": "w22d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "future",
+            "prompt": {
+              "en": "Which ending shows these are predictions?",
+              "vi": "Đuôi nào cho thấy đây là lời tiên đoán?"
+            },
+            "options": [
+              "-ais, -ait",
+              "-rez, -ra",
+              "-é, -ée"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The futur simple endings.",
+              "vi": "Các đuôi của futur simple."
+            },
+            "optionsVi": [
+              "-ais, -ait",
+              "-rez, -ra",
+              "-é, -ée"
+            ]
+          }
+        },
+        {
+          "id": "w22d03-r-text2",
+          "kind": "reading",
+          "heading": {
+            "en": "Notre ville en 2030",
+            "vi": "Notre ville en 2030"
+          },
+          "words": 96,
+          "origin": "original",
+          "intro": {
+            "en": "From the (fictional) city magazine of a French town.",
+            "vi": "Từ tạp chí (hư cấu) của một thành phố Pháp."
+          },
+          "paras": [
+            "À quoi ressemblera notre ville dans cinq ans ? Voici trois grands projets.",
+            "Les transports : en 2030, tous les bus seront électriques, et une nouvelle ligne de tram ira du centre-ville jusqu’à l’hôpital. Le trajet durera douze minutes.",
+            "La nature : la ville plantera mille arbres et ouvrira deux nouveaux parcs. Il y aura des jardins sur les toits de trois écoles !",
+            "Le vélo : vous pourrez traverser la ville du nord au sud sur des pistes réservées. Et les vélos électriques coûteront moins cher pour les étudiants.",
+            "La ville de demain sera plus verte — et plus tranquille."
+          ],
+          "annotations": {
+            "a-ressemblera": {
+              "fr": "ressembler à",
+              "en": "to look like",
+              "vi": "trông giống",
+              "note": null
+            },
+            "a-piste": {
+              "fr": "une piste réservée",
+              "en": "a dedicated (bike) lane",
+              "vi": "làn đường riêng (cho xe đạp)",
+              "note": null
+            },
+            "a-toits": {
+              "fr": "le toit",
+              "en": "the roof",
+              "vi": "mái nhà",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w22d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "future",
+            "prompt": {
+              "en": "How long will the new tram journey take?",
+              "vi": "Chặng tram mới sẽ mất bao lâu?"
+            },
+            "options": [
+              "Twelve minutes",
+              "Twenty minutes",
+              "Five minutes"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Le trajet durera douze minutes.",
+              "vi": "Le trajet durera douze minutes."
+            },
+            "optionsVi": [
+              "Mười hai phút",
+              "Hai mươi phút",
+              "Năm phút"
+            ]
+          }
+        },
+        {
+          "id": "w22d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "future",
+            "prompt": {
+              "en": "Where will there be gardens?",
+              "vi": "Vườn cây sẽ ở đâu?"
+            },
+            "options": [
+              "In the hospital",
+              "At the station",
+              "On the roofs of three schools"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "des jardins sur les toits de trois écoles.",
+              "vi": "des jardins sur les toits de trois écoles."
+            },
+            "optionsVi": [
+              "Trong bệnh viện",
+              "Ở nhà ga",
+              "Trên mái của ba trường học"
+            ]
+          }
+        },
+        {
+          "id": "w22d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "future",
+            "prompt": {
+              "en": "What will cost less for students?",
+              "vi": "Cái gì sẽ rẻ hơn cho sinh viên?"
+            },
+            "options": [
+              "The tram",
+              "The buses",
+              "Electric bikes"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "les vélos électriques coûteront moins cher pour les étudiants.",
+              "vi": "les vélos électriques coûteront moins cher pour les étudiants."
+            },
+            "optionsVi": [
+              "Tram",
+              "Xe buýt",
+              "Xe đạp điện"
+            ]
+          }
+        },
+        {
+          "id": "w22d03-r-q8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "future",
+            "prompt": {
+              "en": "« La ville de demain sera plus verte » means the city will be…",
+              "vi": "« La ville de demain sera plus verte » nghĩa là thành phố sẽ…"
+            },
+            "options": [
+              "greener",
+              "bigger",
+              "richer"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "vert(e) = green (week 10): more trees, more parks.",
+              "vi": "vert(e) = xanh lá (tuần 10): nhiều cây, nhiều công viên hơn."
+            },
+            "optionsVi": [
+              "xanh hơn",
+              "lớn hơn",
+              "giàu hơn"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w22d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-read-horoscope"
+      ],
+      "title": {
+        "en": "Writing: a horoscope for a friend",
+        "vi": "Viết: lá số tử vi cho một người bạn"
+      },
+      "steps": [
+        {
+          "id": "w22d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write a funny horoscope for a friend (4 sentences, vous form): love, work or studies, one warning (attention à…), and one belle rencontre.",
+            "vi": "Viết một lá số tử vi vui cho một người bạn (4 câu, dùng vous): tình yêu, công việc hoặc học hành, một lời cảnh báo (attention à…), và một belle rencontre."
+          },
+          "model": "Cette semaine, les étoiles seront avec vous ! Côté travail, vous finirez tout avant vendredi — incroyable. Attention à l’argent : vous ne devrez pas acheter un troisième café par jour. Et samedi, vous ferez une belle rencontre… près d’une boulangerie.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])vous [a-zéèêâîôç]+r(ez|a)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A vous future.",
+                "vi": "Đã có tương lai với vous."
+              },
+              "miss": {
+                "en": "Predict with vous: vous ferez, vous aurez…",
+                "vi": "Tiên đoán với vous: vous ferez, vous aurez…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])[Aa]ttention à(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A warning.",
+                "vi": "Đã có lời cảnh báo."
+              },
+              "miss": {
+                "en": "Warn: attention à…",
+                "vi": "Cảnh báo: attention à…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])rencontre(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A rencontre.",
+                "vi": "Đã có cuộc gặp gỡ."
+              },
+              "miss": {
+                "en": "Promise a belle rencontre !",
+                "vi": "Hứa hẹn một belle rencontre !"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Futur simple throughout; horoscopes use vous.",
+              "vi": "Futur simple xuyên suốt; tử vi dùng vous."
+            },
+            {
+              "en": "Irregular stems (serez, aurez, ferez…): check your list.",
+              "vi": "Gốc bất quy tắc (serez, aurez, ferez…): hãy kiểm tra danh sách của bạn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w22d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-read-city"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w22d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "En 2030, vous … traverser la ville à vélo. (pouvoir)",
+              "vi": "En 2030, vous … traverser la ville à vélo. (pouvoir)"
+            },
+            "options": [
+              "pouvez",
+              "pourrez",
+              "pourront"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "pouvoir → vous pourrez.",
+              "vi": "pouvoir → vous pourrez."
+            }
+          }
+        },
+        {
+          "id": "w22d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "Complete with coûter: Les vélos ___ moins cher.",
+              "vi": "Hoàn thành với coûter: Les vélos ___ moins cher."
+            },
+            "accepted": [
+              "coûteront"
+            ],
+            "explanation": {
+              "en": "coûter + -ont: ils coûteront.",
+              "vi": "coûter + -ont: ils coûteront."
+            },
+            "frame": "Les vélos ___ moins cher."
+          }
+        },
+        {
+          "id": "w22d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Review from week 18: La ville de demain sera … verte que la ville d’aujourd’hui. (+)",
+              "vi": "Ôn tuần 18: La ville de demain sera … verte que la ville d’aujourd’hui. (+)"
+            },
+            "options": [
+              "aussi",
+              "moins",
+              "plus"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "plus verte que.",
+              "vi": "plus verte que."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

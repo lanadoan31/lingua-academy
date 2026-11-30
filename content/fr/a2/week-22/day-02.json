@@ -1,0 +1,1051 @@
+{
+  "id": "fr-a2-w22-d02",
+  "language": "fr",
+  "level": "a2",
+  "week": 22,
+  "day": 2,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Stem fragments (ser-, aur-, viendr-…) in explanations replaced with full conjugated forms; ferai transcribed [fə.ʁe] in the pronunciation note; a pouvoir gap-fill where the present was also correct re-anchored with L'année prochaine; joke options replaced with real forms; 'degrees' options rewritten in French."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "It will be sunny: the irregular stems",
+    "vi": "Trời sẽ nắng: các gốc bất quy tắc"
+  },
+  "prerequisites": [
+    "fr-a2-w22-d01"
+  ],
+  "outcomes": [
+    {
+      "id": "o-futur-irregular",
+      "en": "Use the common irregular futures: je serai, j’aurai, j’irai, je ferai, je viendrai, je verrai, je pourrai, je devrai.",
+      "vi": "Dùng các dạng tương lai bất quy tắc thông dụng: je serai, j’aurai, j’irai, je ferai, je viendrai, je verrai, je pourrai, je devrai."
+    },
+    {
+      "id": "o-hear-forecast",
+      "en": "Understand a weather forecast: regions, weather, temperatures.",
+      "vi": "Hiểu bản tin dự báo thời tiết: vùng miền, thời tiết, nhiệt độ."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-nuage",
+      "fr": "nuage",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "nuages",
+      "ipa": "nɥaʒ",
+      "en": "cloud",
+      "vi": "đám mây",
+      "ex": {
+        "fr": "Le matin, il y aura des nuages.",
+        "en": "In the morning there will be clouds.",
+        "vi": "Buổi sáng sẽ có mây."
+      },
+      "note": null
+    },
+    {
+      "id": "v-nuageux",
+      "fr": "nuageux / nuageuse",
+      "pos": "adjective",
+      "ipa": "nɥa.ʒø",
+      "en": "cloudy",
+      "vi": "nhiều mây",
+      "ex": {
+        "fr": "Le ciel sera nuageux demain matin.",
+        "en": "The sky will be cloudy tomorrow morning.",
+        "vi": "Sáng mai trời sẽ nhiều mây."
+      },
+      "note": {
+        "en": "le ciel = the sky.",
+        "vi": "le ciel = bầu trời."
+      }
+    },
+    {
+      "id": "v-vent",
+      "fr": "vent",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "vents",
+      "ipa": "vɑ̃",
+      "en": "wind",
+      "vi": "gió",
+      "ex": {
+        "fr": "Il y aura du vent sur les collines.",
+        "en": "It will be windy on the hills.",
+        "vi": "Trên các ngọn đồi sẽ có gió."
+      },
+      "note": {
+        "en": "il y a du vent = it is windy.",
+        "vi": "il y a du vent = trời có gió."
+      }
+    },
+    {
+      "id": "v-degre",
+      "fr": "degré",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "degrés",
+      "ipa": "də.gʁe",
+      "en": "degree",
+      "vi": "độ",
+      "ex": {
+        "fr": "Il fera dix-huit degrés samedi.",
+        "en": "It will be eighteen degrees on Saturday.",
+        "vi": "Thứ bảy trời sẽ 18 độ."
+      },
+      "note": null
+    },
+    {
+      "id": "v-orage",
+      "fr": "orage",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "orages",
+      "ipa": "ɔ.ʁaʒ",
+      "en": "thunderstorm",
+      "vi": "cơn dông",
+      "ex": {
+        "fr": "Attention, il y aura des orages ce soir !",
+        "en": "Careful, there will be thunderstorms this evening!",
+        "vi": "Cẩn thận, tối nay sẽ có dông!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-ensoleille",
+      "fr": "ensoleillé / ensoleillée",
+      "pos": "adjective",
+      "ipa": "ɑ̃.sɔ.le.je",
+      "en": "sunny",
+      "vi": "nắng, nhiều nắng",
+      "ex": {
+        "fr": "Un week-end ensoleillé — enfin !",
+        "en": "A sunny weekend — at last!",
+        "vi": "Một cuối tuần đầy nắng — cuối cùng thì!"
+      },
+      "note": {
+        "en": "From le soleil (week 11).",
+        "vi": "Từ le soleil (tuần 11)."
+      }
+    },
+    {
+      "id": "v-nord",
+      "fr": "nord",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "nords",
+      "ipa": "nɔʁ",
+      "en": "north",
+      "vi": "phía bắc",
+      "ex": {
+        "fr": "Dans le nord, il pleuvra.",
+        "en": "In the north it will rain.",
+        "vi": "Ở phía bắc trời sẽ mưa."
+      },
+      "note": null
+    },
+    {
+      "id": "v-sud",
+      "fr": "sud",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "suds",
+      "ipa": "syd",
+      "en": "south",
+      "vi": "phía nam",
+      "ex": {
+        "fr": "Dans le sud, il fera très beau.",
+        "en": "In the south the weather will be lovely.",
+        "vi": "Ở phía nam trời sẽ rất đẹp."
+      },
+      "note": {
+        "en": "Also l’est (east) and l’ouest (west).",
+        "vi": "Còn có l’est (phía đông) và l’ouest (phía tây)."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w22d02-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-hear-forecast"
+      ],
+      "title": {
+        "en": "New words: the sky tomorrow",
+        "vi": "Từ mới: bầu trời ngày mai"
+      },
+      "words": [
+        "v-nuage",
+        "v-nuageux",
+        "v-vent",
+        "v-degre",
+        "v-orage",
+        "v-ensoleille",
+        "v-nord",
+        "v-sud"
+      ],
+      "steps": [
+        {
+          "id": "w22d02-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "weather",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le nuage",
+                {
+                  "en": "the cloud",
+                  "vi": "đám mây"
+                }
+              ],
+              [
+                "le vent",
+                {
+                  "en": "the wind",
+                  "vi": "gió"
+                }
+              ],
+              [
+                "le degré",
+                {
+                  "en": "the degree",
+                  "vi": "độ"
+                }
+              ],
+              [
+                "l’orage",
+                {
+                  "en": "the thunderstorm",
+                  "vi": "cơn dông"
+                }
+              ],
+              [
+                "ensoleillé",
+                {
+                  "en": "sunny",
+                  "vi": "nhiều nắng"
+                }
+              ],
+              [
+                "le nord",
+                {
+                  "en": "the north",
+                  "vi": "phía bắc"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w22d02-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "weather",
+            "prompt": {
+              "en": "Beaucoup de nuages : le ciel est…",
+              "vi": "Nhiều mây: bầu trời…"
+            },
+            "options": [
+              "ensoleillé",
+              "nuageux",
+              "nord"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "nuageux = cloudy.",
+              "vi": "nuageux = nhiều mây."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w22d02-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-futur-irregular"
+      ],
+      "title": {
+        "en": "Grammar: eight stems to learn by heart",
+        "vi": "Ngữ pháp: tám gốc từ cần thuộc lòng"
+      },
+      "grammarTopic": {
+        "id": "g-futur-irregular",
+        "level": "a2",
+        "title": {
+          "en": "Irregular futures: être, avoir, aller, faire, venir, voir, pouvoir, devoir",
+          "vi": "Tương lai bất quy tắc: être, avoir, aller, faire, venir, voir, pouvoir, devoir"
+        }
+      },
+      "steps": [
+        {
+          "id": "w22d02-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "New stems, same endings",
+            "vi": "Gốc mới, đuôi cũ"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "The endings never change; only the stem does: être → je serai · avoir → j’aurai · aller → j’irai · faire → je ferai · venir → je viendrai · voir → je verrai · pouvoir → je pourrai · devoir → je devrai. The forecast loves them: il fera beau, il y aura du vent, vous pourrez sortir !",
+                "vi": "Đuôi không bao giờ đổi; chỉ gốc đổi: être → je serai · avoir → j’aurai · aller → j’irai · faire → je ferai · venir → je viendrai · voir → je verrai · pouvoir → je pourrai · devoir → je devrai. Bản tin thời tiết mê chúng: il fera beau, il y aura du vent, vous pourrez sortir !"
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "il y a → il y aura; il pleut → il pleuvra; il faut → il faudra. Three impersonal futures in one breath!",
+                "vi": "il y a → il y aura; il pleut → il pleuvra; il faut → il faudra. Ba dạng tương lai “vô nhân xưng” trong một hơi!"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w22d02-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "Demain, il … beau dans le sud. (faire)",
+              "vi": "Demain, il … beau dans le sud. (faire)"
+            },
+            "options": [
+              "fera",
+              "ferait",
+              "fait"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "faire → je ferai: il fera.",
+              "vi": "faire → je ferai: il fera."
+            }
+          }
+        },
+        {
+          "id": "w22d02-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "Complete with être: Nous ___ à Grenoble cet été.",
+              "vi": "Hoàn thành với être: Nous ___ à Grenoble cet été."
+            },
+            "accepted": [
+              "serons"
+            ],
+            "explanation": {
+              "en": "être → je serai, nous serons.",
+              "vi": "être → je serai, nous serons."
+            },
+            "frame": "Nous ___ à Grenoble cet été."
+          }
+        },
+        {
+          "id": "w22d02-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "Il y … des orages ce soir. (avoir)",
+              "vi": "Il y … des orages ce soir. (avoir)"
+            },
+            "options": [
+              "aura",
+              "sera",
+              "ira"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "il y a → il y aura.",
+              "vi": "il y a → il y aura."
+            }
+          }
+        },
+        {
+          "id": "w22d02-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "Complete with aller: Un jour, j’___ au Japon.",
+              "vi": "Hoàn thành với aller: Un jour, j’___ au Japon."
+            },
+            "accepted": [
+              "irai"
+            ],
+            "explanation": {
+              "en": "aller → j’irai.",
+              "vi": "aller → j’irai."
+            },
+            "frame": "Un jour, j’___ au Japon."
+          }
+        },
+        {
+          "id": "w22d02-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "L’année prochaine, tu … venir avec nous au Vietnam ? (pouvoir)",
+              "vi": "L’année prochaine, tu … venir avec nous au Vietnam ? (pouvoir)"
+            },
+            "options": [
+              "peux",
+              "pourras",
+              "pourra"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "pouvoir → je pourrai: tu pourras.",
+              "vi": "pouvoir → je pourrai: tu pourras."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w22d02-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 15,
+        "60": 20
+      },
+      "outcomes": [
+        "o-hear-forecast",
+        "o-futur-irregular"
+      ],
+      "title": {
+        "en": "Listening: the forecast and the picnic",
+        "vi": "Nghe: dự báo thời tiết và buổi dã ngoại"
+      },
+      "steps": [
+        {
+          "id": "w22d02-l-a1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "weather",
+            "prompt": {
+              "en": "Forecast 1. Tomorrow morning in the north?",
+              "vi": "Bản tin 1. Sáng mai ở phía bắc?"
+            },
+            "options": [
+              "Sun",
+              "Snow",
+              "Rain"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "il pleuvra dans le nord.",
+              "vi": "il pleuvra dans le nord."
+            },
+            "audio": "Demain matin, il pleuvra dans le nord.",
+            "optionsVi": [
+              "Nắng",
+              "Tuyết",
+              "Mưa"
+            ]
+          }
+        },
+        {
+          "id": "w22d02-l-a2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "weather",
+            "prompt": {
+              "en": "Forecast 2. The temperature in the south?",
+              "vi": "Bản tin 2. Nhiệt độ ở phía nam?"
+            },
+            "options": [
+              "8 degrés",
+              "18 degrés",
+              "28 degrés"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "dix-huit degrés.",
+              "vi": "dix-huit degrés."
+            },
+            "audio": "Dans le sud, il fera beau : dix-huit degrés à Marseille."
+          }
+        },
+        {
+          "id": "w22d02-l-a3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "weather",
+            "prompt": {
+              "en": "Forecast 3. What about the evening?",
+              "vi": "Bản tin 3. Buổi tối thế nào?"
+            },
+            "options": [
+              "Wind",
+              "Clouds only",
+              "Thunderstorms"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "il y aura des orages.",
+              "vi": "il y aura des orages."
+            },
+            "audio": "Attention : le soir, il y aura des orages sur les montagnes.",
+            "optionsVi": [
+              "Gió",
+              "Chỉ có mây",
+              "Dông"
+            ]
+          }
+        },
+        {
+          "id": "w22d02-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Le pique-nique de dimanche",
+            "vi": "Le pique-nique de dimanche"
+          },
+          "context": {
+            "en": "Thursday evening. The friends plan Sunday’s picnic at the Tête d’Or — if the sky agrees.",
+            "vi": "Tối thứ năm. Hội bạn lên kế hoạch dã ngoại chủ nhật ở Tête d’Or — nếu ông trời đồng ý."
+          },
+          "lines": [
+            {
+              "sp": "Léa",
+              "fr": "Alors, la météo de dimanche ? Quelqu’un l’a regardée ?",
+              "en": "So, Sunday’s forecast? Has anyone looked at it?",
+              "vi": "Nào, dự báo chủ nhật thế nào? Có ai xem chưa?"
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Oui ! Le matin, le ciel sera nuageux, mais l’après-midi, il fera beau : vingt degrés, pas de vent.",
+              "en": "Yes! In the morning the sky will be cloudy, but in the afternoon it will be lovely: twenty degrees, no wind.",
+              "vi": "Rồi! Buổi sáng trời sẽ nhiều mây, nhưng chiều sẽ đẹp: hai mươi độ, không gió."
+            },
+            {
+              "sp": "Mei",
+              "fr": "Parfait ! Yuki viendra avec nous — elle verra enfin le grand parc.",
+              "en": "Perfect! Yuki will come with us — she will finally see the big park.",
+              "vi": "Tuyệt! Yuki sẽ đi cùng — cuối cùng cô ấy sẽ được thấy công viên lớn."
+            },
+            {
+              "sp": "Minh",
+              "fr": "J’apporterai la musique, et Léa fera son gâteau — tu le feras, Léa ?",
+              "en": "I’ll bring the music, and Léa will make her cake — you’ll make it, Léa?",
+              "vi": "Tớ sẽ mang nhạc, còn Léa sẽ làm bánh — cậu làm chứ, Léa?"
+            },
+            {
+              "sp": "Léa",
+              "fr": "Je le ferai ! Et s’il pleut, on ira chez moi : il y aura de la place pour tout le monde.",
+              "en": "I’ll make it! And if it rains, we’ll go to my place: there will be room for everyone.",
+              "vi": "Làm chứ! Và nếu trời mưa, cả hội sẽ về nhà tớ: sẽ đủ chỗ cho tất cả."
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Il ne pleuvra pas. Mais le soir, il y aura peut-être un orage — nous devrons partir avant 19 h.",
+              "en": "It won’t rain. But in the evening there may be a thunderstorm — we will have to leave before 7.",
+              "vi": "Không mưa đâu. Nhưng tối có thể có dông — mình sẽ phải về trước 19 giờ."
+            }
+          ],
+          "glossary": [
+            [
+              "le pique-nique",
+              {
+                "en": "the picnic",
+                "vi": "buổi dã ngoại"
+              }
+            ],
+            [
+              "la place",
+              {
+                "en": "room, space (week 9)",
+                "vi": "chỗ (tuần 9)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w22d02-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "weather",
+            "prompt": {
+              "en": "Sunday afternoon will be…",
+              "vi": "Chiều chủ nhật trời sẽ…"
+            },
+            "options": [
+              "Cloudy and windy",
+              "Stormy",
+              "Lovely, twenty degrees"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "il fera beau : vingt degrés, pas de vent.",
+              "vi": "il fera beau : vingt degrés, pas de vent."
+            },
+            "optionsVi": [
+              "Nhiều mây và gió",
+              "Có dông",
+              "Đẹp, hai mươi độ"
+            ]
+          }
+        },
+        {
+          "id": "w22d02-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "future",
+            "prompt": {
+              "en": "« Elle verra enfin le grand parc » — verra comes from…",
+              "vi": "« Elle verra enfin le grand parc » — verra là của động từ…"
+            },
+            "options": [
+              "venir",
+              "vouloir",
+              "voir"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "voir → je verrai: elle verra.",
+              "vi": "voir → je verrai: elle verra."
+            }
+          }
+        },
+        {
+          "id": "w22d02-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "future",
+            "prompt": {
+              "en": "What is plan B if it rains?",
+              "vi": "Kế hoạch B nếu trời mưa là gì?"
+            },
+            "options": [
+              "Léa’s place",
+              "The café",
+              "Another Sunday"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "on ira chez moi.",
+              "vi": "on ira chez moi."
+            },
+            "optionsVi": [
+              "Nhà Léa",
+              "Quán cà phê",
+              "Chủ nhật khác"
+            ]
+          }
+        },
+        {
+          "id": "w22d02-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "future",
+            "prompt": {
+              "en": "Why will they have to leave before 7?",
+              "vi": "Vì sao họ sẽ phải về trước 19 giờ?"
+            },
+            "options": [
+              "The park closes",
+              "A possible evening thunderstorm",
+              "Yuki works"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le soir, il y aura peut-être un orage.",
+              "vi": "le soir, il y aura peut-être un orage."
+            },
+            "optionsVi": [
+              "Công viên đóng cửa",
+              "Tối có thể có dông",
+              "Yuki đi làm"
+            ]
+          }
+        },
+        {
+          "id": "w22d02-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Demain, il fera beau et il y aura du soleil."
+            ],
+            "explanation": {
+              "en": "fera (faire) + il y aura (avoir).",
+              "vi": "fera (faire) + il y aura (avoir)."
+            },
+            "audio": "Demain, il fera beau et il y aura du soleil.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w22d02-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-futur-irregular"
+      ],
+      "title": {
+        "en": "Pronunciation: the double r of the future",
+        "vi": "Phát âm: âm r đôi của thì tương lai"
+      },
+      "steps": [
+        {
+          "id": "w22d02-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "verra, pourra: hold the r",
+            "vi": "verra, pourra: giữ âm r"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "voir and pouvoir double the r in the future: je verrai [vɛ.ʁe], je pourrai [pu.ʁe]. Don’t confuse je verrai (will see) with le verre (the glass)! And hear the pair: je ferai [fə.ʁe] (future) vs je fais [fɛ] (present).",
+                "vi": "voir và pouvoir gấp đôi r ở tương lai: je verrai [vɛ.ʁe], je pourrai [pu.ʁe]. Đừng nhầm je verrai (sẽ thấy) với verre (cái ly)! Và nghe cặp: je ferai [fə.ʁe] (tương lai) và je fais [fɛ] (hiện tại)."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Say the ladder aloud: je serai · j’aurai · j’irai · je ferai · je viendrai · je verrai · je pourrai · je devrai.",
+                "vi": "Hãy đọc to chuỗi: je serai · j’aurai · j’irai · je ferai · je viendrai · je verrai · je pourrai · je devrai."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w22d02-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "future",
+            "prompt": {
+              "en": "Listen. Present or future?",
+              "vi": "Nghe. Hiện tại hay tương lai?"
+            },
+            "options": [
+              "je fais (present)",
+              "je ferai (future)"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[fə.ʁe]: the future.",
+              "vi": "[fə.ʁe]: thì tương lai."
+            },
+            "audio": "Je ferai le gâteau dimanche.",
+            "optionsVi": [
+              "je fais (hiện tại)",
+              "je ferai (tương lai)"
+            ]
+          }
+        },
+        {
+          "id": "w22d02-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "future",
+            "prompt": {
+              "en": "Listen. voir or venir?",
+              "vi": "Nghe. voir hay venir?"
+            },
+            "options": [
+              "elle verra (voir)",
+              "elle viendra (venir)"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[vjɛ̃.dʁa]: viendra.",
+              "vi": "[vjɛ̃.dʁa]: viendra."
+            },
+            "audio": "Yuki viendra avec nous dimanche."
+          }
+        },
+        {
+          "id": "w22d02-p-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "future",
+            "prompt": {
+              "en": "Listen. Which future?",
+              "vi": "Nghe. Dạng tương lai nào?"
+            },
+            "options": [
+              "il y aura",
+              "il ira",
+              "il sera"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[i.li.jo.ʁa]: il y aura.",
+              "vi": "[i.li.jo.ʁa]: il y aura."
+            },
+            "audio": "Ce soir, il y aura du vent."
+          }
+        },
+        {
+          "id": "w22d02-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Nous pourrons sortir, mais nous devrons partir tôt."
+            ],
+            "explanation": {
+              "en": "nous pourrons, nous devrons: double r, then d-v-r.",
+              "vi": "nous pourrons, nous devrons: r đôi, rồi d-v-r."
+            },
+            "audio": "Nous pourrons sortir, mais nous devrons partir tôt.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w22d02-produce",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-hear-forecast"
+      ],
+      "title": {
+        "en": "Speaking and writing: your forecast",
+        "vi": "Nói và viết: bản tin của bạn"
+      },
+      "steps": [
+        {
+          "id": "w22d02-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Give tomorrow’s forecast for your region like a presenter: morning, afternoon, temperature, one warning.",
+            "vi": "Hãy đọc bản tin thời tiết ngày mai cho vùng của bạn như một phát thanh viên: sáng, chiều, nhiệt độ, một cảnh báo."
+          },
+          "question": "Et maintenant, la météo de demain !",
+          "reference": "Bonjour ! Demain matin, le ciel sera nuageux et il y aura du vent. L’après-midi, il fera beau : vingt-deux degrés. Mais attention : le soir, il y aura des orages dans le nord !"
+        },
+        {
+          "id": "w22d02-w1",
+          "kind": "write",
+          "skill": "writing",
+          "optional45": true,
+          "prompt": {
+            "en": "Write two sentences to a friend about Sunday: the forecast, and your plan B with si + present.",
+            "vi": "Viết hai câu cho một người bạn về chủ nhật: dự báo, và kế hoạch B với si + hiện tại."
+          },
+          "model": "Dimanche, il fera beau et nous pourrons manger au parc. S’il pleut, on ira chez moi !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(fera|sera|aura|pleuvra|pourrons|irons|ira)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "An irregular future.",
+                "vi": "Đã có tương lai bất quy tắc."
+              },
+              "miss": {
+                "en": "Use il fera, il y aura…",
+                "vi": "Dùng il fera, il y aura…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])[Ss]['’]il (pleut|fait)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "si + present.",
+                "vi": "Đã có si + hiện tại."
+              },
+              "miss": {
+                "en": "A plan B: s’il pleut, on ira…",
+                "vi": "Kế hoạch B: s’il pleut, on ira…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "si + present, then the future.",
+              "vi": "si + hiện tại, rồi đến tương lai."
+            },
+            {
+              "en": "si + il → s’il.",
+              "vi": "si + il → s’il."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w22d02-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-futur-irregular"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w22d02-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "L’été prochain, Bastien nous … chez sa grand-mère. (inviter)",
+              "vi": "Hè tới, Bastien sẽ … chúng ta đến nhà bà cậu ấy. (inviter)"
+            },
+            "options": [
+              "invitera",
+              "viendra",
+              "ira"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "inviter → invitera.",
+              "vi": "inviter → invitera."
+            }
+          }
+        },
+        {
+          "id": "w22d02-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "Complete with devoir: Nous ___ partir avant l’orage.",
+              "vi": "Hoàn thành với devoir: Nous ___ partir avant l’orage."
+            },
+            "accepted": [
+              "devrons"
+            ],
+            "explanation": {
+              "en": "devoir → je devrai: nous devrons.",
+              "vi": "devoir → je devrai: nous devrons."
+            },
+            "frame": "Nous ___ partir avant l’orage."
+          }
+        },
+        {
+          "id": "w22d02-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "weather",
+            "prompt": {
+              "en": "Review from week 11: Aujourd’hui, il … beau. (present!)",
+              "vi": "Ôn tuần 11: Aujourd’hui, il … beau. (hiện tại!)"
+            },
+            "options": [
+              "fait",
+              "fera",
+              "faisait"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Today, now: il fait beau.",
+              "vi": "Hôm nay, bây giờ: il fait beau."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

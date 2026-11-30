@@ -1,0 +1,975 @@
+{
+  "id": "fr-a2-w22-d04",
+  "language": "fr",
+  "level": "a2",
+  "week": 22,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "A '___ .' frame (space before the full stop) rewritten; a fer-… self-correction in an explanation cleaned. Linh's model checked against her file: 29 in ten years, IT, Hanoi grandmother — consistent."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "When I’m thirty: quand and si",
+    "vi": "Khi tôi ba mươi tuổi: quand và si"
+  },
+  "prerequisites": [
+    "fr-a2-w22-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-quand-futur",
+      "en": "Use the future after quand when talking about the future: Quand je serai grand, je serai architecte.",
+      "vi": "Dùng thì tương lai sau quand khi nói về tương lai: Quand je serai grand, je serai architecte."
+    },
+    {
+      "id": "o-si-present",
+      "en": "Build conditions with si + present → future: Si je gagne assez d’argent, je déménagerai.",
+      "vi": "Đặt điều kiện với si + hiện tại → tương lai: Si je gagne assez d’argent, je déménagerai."
+    },
+    {
+      "id": "o-write-future",
+      "en": "Write a short text about your life in ten years in the futur simple.",
+      "vi": "Viết một đoạn văn ngắn về cuộc sống của bạn mười năm nữa bằng futur simple."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-metier",
+      "fr": "métier",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "métiers",
+      "ipa": "me.tje",
+      "en": "job, trade",
+      "vi": "nghề",
+      "ex": {
+        "fr": "Quel métier ferez-vous dans dix ans ?",
+        "en": "What job will you do in ten years?",
+        "vi": "Mười năm nữa bạn sẽ làm nghề gì?"
+      },
+      "note": {
+        "en": "faire un métier; un beau métier = a fine job.",
+        "vi": "faire un métier; un beau métier = một nghề hay."
+      }
+    },
+    {
+      "id": "v-se-marier",
+      "fr": "se marier (avec)",
+      "pos": "verb",
+      "ipa": "sə ma.ʁje",
+      "en": "to get married (to)",
+      "vi": "kết hôn (với)",
+      "ex": {
+        "fr": "Ils se marieront en juin.",
+        "en": "They will get married in June.",
+        "vi": "Họ sẽ kết hôn vào tháng sáu."
+      },
+      "note": {
+        "en": "Reflexive, like se lever (week 17): je me marierai.",
+        "vi": "Phản thân, như se lever (tuần 17): je me marierai."
+      }
+    },
+    {
+      "id": "v-demenager",
+      "fr": "déménager",
+      "pos": "verb",
+      "ipa": "de.me.na.ʒe",
+      "en": "to move house",
+      "vi": "chuyển nhà",
+      "ex": {
+        "fr": "Nous déménagerons dans une maison avec un jardin.",
+        "en": "We will move to a house with a garden.",
+        "vi": "Chúng tôi sẽ chuyển đến một ngôi nhà có vườn."
+      },
+      "note": {
+        "en": "-ger like manger: nous déménageons.",
+        "vi": "-ger như manger: nous déménageons."
+      }
+    },
+    {
+      "id": "v-entreprise",
+      "fr": "entreprise",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "entreprises",
+      "ipa": "ɑ̃.tʁə.pʁiz",
+      "en": "company, business",
+      "vi": "công ty, doanh nghiệp",
+      "ex": {
+        "fr": "Plus tard, Linh travaillera dans une grande entreprise.",
+        "en": "Later, Linh will work in a big company.",
+        "vi": "Sau này, Linh sẽ làm việc trong một công ty lớn."
+      },
+      "note": null
+    },
+    {
+      "id": "v-decider",
+      "fr": "décider (de)",
+      "pos": "verb",
+      "ipa": "de.si.de",
+      "en": "to decide (to)",
+      "vi": "quyết định",
+      "ex": {
+        "fr": "Lyon ou Hanoï ? Nous déciderons ensemble.",
+        "en": "Lyon or Hanoi? We will decide together.",
+        "vi": "Lyon hay Hà Nội? Chúng tôi sẽ quyết định cùng nhau."
+      },
+      "note": {
+        "en": "décider de + infinitive: elle a décidé de rester.",
+        "vi": "décider de + nguyên mẫu: elle a décidé de rester."
+      }
+    },
+    {
+      "id": "v-jardin",
+      "fr": "jardin",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "jardins",
+      "ipa": "ʒaʁ.dɛ̃",
+      "en": "garden",
+      "vi": "khu vườn",
+      "ex": {
+        "fr": "Dans dix ans, nous aurons un jardin et deux chats.",
+        "en": "In ten years, we will have a garden and two cats.",
+        "vi": "Mười năm nữa, chúng tôi sẽ có một khu vườn và hai con mèo."
+      },
+      "note": {
+        "en": "You read des jardins sur les toits in yesterday’s article.",
+        "vi": "Bạn đã đọc des jardins sur les toits trong bài báo hôm qua."
+      }
+    },
+    {
+      "id": "v-adulte",
+      "fr": "adulte",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "adultes",
+      "ipa": "a.dylt",
+      "en": "adult",
+      "vi": "người lớn, người trưởng thành",
+      "ex": {
+        "fr": "Les enfants d’aujourd’hui seront les adultes de 2040.",
+        "en": "Today’s children will be the adults of 2040.",
+        "vi": "Trẻ em hôm nay sẽ là người lớn của năm 2040."
+      },
+      "note": {
+        "en": "un / une adulte — the same word for both; also an adjective.",
+        "vi": "un / une adulte — một từ cho cả hai giống; cũng là tính từ."
+      }
+    },
+    {
+      "id": "v-propre",
+      "fr": "propre",
+      "pos": "adjective",
+      "ipa": "pʁɔpʁ",
+      "en": "own (before the noun); clean (after)",
+      "vi": "riêng (trước danh từ); sạch (sau danh từ)",
+      "ex": {
+        "fr": "Minh aura son propre café.",
+        "en": "Minh will have his own café.",
+        "vi": "Minh sẽ có quán cà phê của riêng mình."
+      },
+      "note": {
+        "en": "ma propre chambre = my own room; ma chambre propre = my clean room.",
+        "vi": "ma propre chambre = phòng của riêng tôi; ma chambre propre = phòng sạch của tôi."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w22d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-write-future"
+      ],
+      "title": {
+        "en": "New words: the life you will build",
+        "vi": "Từ mới: cuộc sống bạn sẽ xây"
+      },
+      "words": [
+        "v-metier",
+        "v-se-marier",
+        "v-demenager",
+        "v-entreprise",
+        "v-decider",
+        "v-jardin",
+        "v-adulte",
+        "v-propre"
+      ],
+      "steps": [
+        {
+          "id": "w22d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "future",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le métier",
+                {
+                  "en": "the job, the trade",
+                  "vi": "nghề"
+                }
+              ],
+              [
+                "se marier",
+                {
+                  "en": "to get married",
+                  "vi": "kết hôn"
+                }
+              ],
+              [
+                "déménager",
+                {
+                  "en": "to move house",
+                  "vi": "chuyển nhà"
+                }
+              ],
+              [
+                "l’entreprise",
+                {
+                  "en": "the company",
+                  "vi": "công ty"
+                }
+              ],
+              [
+                "décider",
+                {
+                  "en": "to decide",
+                  "vi": "quyết định"
+                }
+              ],
+              [
+                "le jardin",
+                {
+                  "en": "the garden",
+                  "vi": "khu vườn"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w22d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "future",
+            "prompt": {
+              "en": "“My own café”:",
+              "vi": "“Quán cà phê của riêng tôi”:"
+            },
+            "options": [
+              "mon propre café",
+              "mon café propre"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Before the noun, propre = own; after, it means clean.",
+              "vi": "Trước danh từ, propre = riêng; sau danh từ, nghĩa là sạch."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w22d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 13,
+        "60": 17
+      },
+      "outcomes": [
+        "o-quand-futur",
+        "o-si-present"
+      ],
+      "title": {
+        "en": "Grammar: quand + future, si + present",
+        "vi": "Ngữ pháp: quand + tương lai, si + hiện tại"
+      },
+      "grammarTopic": {
+        "id": "g-quand-si-futur",
+        "level": "a2",
+        "title": {
+          "en": "quand + futur; si + présent → futur",
+          "vi": "quand + futur; si + présent → futur"
+        }
+      },
+      "steps": [
+        {
+          "id": "w22d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Two little words, two rules",
+            "vi": "Hai từ nhỏ, hai quy tắc"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can build full sentences about your future: when something happens, and on what condition.",
+                "vi": "Cuối bài, bạn có thể đặt câu hoàn chỉnh về tương lai của mình: khi nào điều gì xảy ra, và với điều kiện gì."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Pattern",
+                  "vi": "Mẫu câu"
+                },
+                {
+                  "en": "Rule",
+                  "vi": "Quy tắc"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  "quand + futur, futur",
+                  {
+                    "en": "Both verbs in the future. English says “when I AM thirty”; French says “when I WILL BE thirty”.",
+                    "vi": "Cả hai động từ ở tương lai. Tiếng Anh nói “when I AM thirty”; tiếng Pháp nói “when I WILL BE thirty”."
+                  },
+                  "Quand j’aurai trente ans, j’habiterai près de la mer."
+                ],
+                [
+                  "si + présent, futur",
+                  {
+                    "en": "The condition stays in the present; only the result is in the future. Never si + futur.",
+                    "vi": "Vế điều kiện giữ thì hiện tại; chỉ kết quả ở tương lai. Không bao giờ si + futur."
+                  },
+                  "Si je gagne assez d’argent, j’achèterai un appartement."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "si + il → s’il: S’il pleut, nous resterons chez Léa. (si + elle does not change: si elle vient…) The two halves can swap: Nous resterons chez Léa s’il pleut.",
+                "vi": "si + il → s’il: S’il pleut, nous resterons chez Léa. (si + elle không thay đổi: si elle vient…) Hai vế có thể đổi chỗ: Nous resterons chez Léa s’il pleut."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Quand Yuki parlera bien français, elle cherchera un travail à Lyon.",
+                  {
+                    "en": "When Yuki speaks French well, she will look for a job in Lyon.",
+                    "vi": "Khi Yuki nói tiếng Pháp giỏi, cô ấy sẽ tìm việc ở Lyon."
+                  }
+                ],
+                [
+                  "Si tu viens au Vietnam, ma famille sera très contente.",
+                  {
+                    "en": "If you come to Vietnam, my family will be very happy.",
+                    "vi": "Nếu bạn đến Việt Nam, gia đình tôi sẽ rất vui."
+                  }
+                ],
+                [
+                  "Quand nous aurons un jardin, nous planterons un arbre.",
+                  {
+                    "en": "When we have a garden, we will plant a tree.",
+                    "vi": "Khi chúng tôi có vườn, chúng tôi sẽ trồng một cái cây."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Quand je suis grand, je serai architecte.",
+                  "Quand je serai grand, je serai architecte.",
+                  {
+                    "en": "Future after quand when the sentence is about the future.",
+                    "vi": "Dùng tương lai sau quand khi câu nói về tương lai."
+                  }
+                ],
+                [
+                  "Si j’aurai le temps, je viendrai.",
+                  "Si j’ai le temps, je viendrai.",
+                  {
+                    "en": "si + present, never si + future.",
+                    "vi": "si + hiện tại, không bao giờ si + tương lai."
+                  }
+                ],
+                [
+                  "Si il pleut, nous resterons ici.",
+                  "S’il pleut, nous resterons ici.",
+                  {
+                    "en": "si + il → s’il.",
+                    "vi": "si + il → s’il."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w22d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "Quand je … adulte, je me marierai… peut-être ! (être)",
+              "vi": "Quand je … adulte, je me marierai… peut-être ! (être)"
+            },
+            "options": [
+              "suis",
+              "serai",
+              "étais"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The sentence is about the future → quand je serai.",
+              "vi": "Câu nói về tương lai → quand je serai."
+            }
+          }
+        },
+        {
+          "id": "w22d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "Si Minh … assez d’argent, il ouvrira son propre café. (gagner)",
+              "vi": "Si Minh … assez d’argent, il ouvrira son propre café. (gagner)"
+            },
+            "options": [
+              "gagne",
+              "gagnera",
+              "a gagné"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "si + present: si Minh gagne.",
+              "vi": "si + hiện tại: si Minh gagne."
+            }
+          }
+        },
+        {
+          "id": "w22d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "Complete with déménager: Quand nous aurons plus d’argent, nous ___",
+              "vi": "Hoàn thành với déménager: Quand nous aurons plus d’argent, nous ___"
+            },
+            "accepted": [
+              "déménagerons"
+            ],
+            "explanation": {
+              "en": "quand + future in both halves: nous déménagerons.",
+              "vi": "quand + tương lai ở cả hai vế: nous déménagerons."
+            },
+            "frame": "Quand nous aurons plus d’argent, nous ___"
+          }
+        },
+        {
+          "id": "w22d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "Put the words in order: “If it rains, we will stay at Léa’s.”",
+              "vi": "Sắp xếp các từ: “Nếu trời mưa, chúng ta sẽ ở nhà Léa.”"
+            },
+            "tokens": [
+              "nous",
+              "pleut",
+              "chez",
+              "S’il",
+              "Léa",
+              "resterons"
+            ],
+            "answer": [
+              "S’il",
+              "pleut",
+              "nous",
+              "resterons",
+              "chez",
+              "Léa"
+            ],
+            "explanation": {
+              "en": "S’il pleut, nous resterons chez Léa.",
+              "vi": "S’il pleut, nous resterons chez Léa."
+            }
+          }
+        },
+        {
+          "id": "w22d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "Choose the correct sentence:",
+              "vi": "Chọn câu đúng:"
+            },
+            "options": [
+              "Si j’aurai le temps, je viendrai.",
+              "Si j’ai le temps, je viendrai."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The condition stays in the present: si j’ai.",
+              "vi": "Vế điều kiện giữ thì hiện tại: si j’ai."
+            }
+          }
+        },
+        {
+          "id": "w22d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "Complete with se marier: Mes cousins ___ l’été prochain.",
+              "vi": "Hoàn thành với se marier: Mes cousins ___ l’été prochain."
+            },
+            "accepted": [
+              "se marieront"
+            ],
+            "explanation": {
+              "en": "Reflexive future: ils se marieront.",
+              "vi": "Phản thân ở tương lai: ils se marieront."
+            },
+            "frame": "Mes cousins ___ l’été prochain."
+          }
+        },
+        {
+          "id": "w22d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "Quand Yuki … bien français, elle cherchera un travail à Lyon. (parler)",
+              "vi": "Quand Yuki … bien français, elle cherchera un travail à Lyon. (parler)"
+            },
+            "options": [
+              "parle",
+              "a parlé",
+              "parlera"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "quand + future: parlera (si would take the present).",
+              "vi": "quand + tương lai: parlera (với si thì dùng hiện tại)."
+            }
+          }
+        },
+        {
+          "id": "w22d04-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "Complete with déménager: Si je ne trouve pas de travail ici, je ___ à Paris.",
+              "vi": "Hoàn thành với déménager: Si je ne trouve pas de travail ici, je ___ à Paris."
+            },
+            "accepted": [
+              "déménagerai"
+            ],
+            "explanation": {
+              "en": "The result is in the future: je déménagerai.",
+              "vi": "Kết quả ở thì tương lai: je déménagerai."
+            },
+            "frame": "Si je ne trouve pas de travail ici, je ___ à Paris."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w22d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-write-future"
+      ],
+      "title": {
+        "en": "A model text: Minh in ten years",
+        "vi": "Bài mẫu: Minh mười năm nữa"
+      },
+      "steps": [
+        {
+          "id": "w22d04-r-model",
+          "kind": "reading",
+          "heading": {
+            "en": "Ma vie dans dix ans (par Minh)",
+            "vi": "Ma vie dans dix ans (của Minh)"
+          },
+          "words": 84,
+          "origin": "original",
+          "intro": {
+            "en": "Minh’s homework for Mme Dubois’s class blog — read it before writing yours.",
+            "vi": "Bài tập về nhà của Minh cho blog lớp cô Dubois — hãy đọc trước khi viết bài của bạn."
+          },
+          "paras": [
+            "Dans dix ans, j’aurai trente ans et j’habiterai près de la mer, au Vietnam ou en France. Lyon ou Hué ? Je déciderai plus tard !",
+            "J’aurai mon propre café. Le matin, je ferai des gâteaux ; le soir, je fermerai tôt pour regarder la mer. Ma sœur Hoa travaillera peut-être avec moi — elle décidera.",
+            "Si je gagne assez d’argent, mes parents viendront chaque été. Et quand mes amis de Lyon visiteront le Vietnam, le café sera ouvert pour eux, jour et nuit !"
+          ],
+          "annotations": {
+            "a-ouvert": {
+              "fr": "ouvert / ouverte",
+              "en": "open",
+              "vi": "mở cửa",
+              "note": {
+                "en": "From ouvrir (week 16).",
+                "vi": "Từ ouvrir (tuần 16)."
+              }
+            }
+          }
+        },
+        {
+          "id": "w22d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "future",
+            "prompt": {
+              "en": "Where will Minh’s café be?",
+              "vi": "Quán cà phê của Minh sẽ ở đâu?"
+            },
+            "options": [
+              "Near the sea",
+              "In Lyon",
+              "In Paris"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "j’habiterai près de la mer — au Vietnam ou en France.",
+              "vi": "j’habiterai près de la mer — ở Việt Nam hoặc Pháp."
+            },
+            "optionsVi": [
+              "Gần biển",
+              "Ở Lyon",
+              "Ở Paris"
+            ]
+          }
+        },
+        {
+          "id": "w22d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "future",
+            "prompt": {
+              "en": "Who will perhaps work with him?",
+              "vi": "Ai có thể sẽ làm việc cùng cậu ấy?"
+            },
+            "options": [
+              "Linh",
+              "Hugo",
+              "His sister Hoa"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Ma sœur Hoa travaillera peut-être avec moi.",
+              "vi": "Ma sœur Hoa travaillera peut-être avec moi."
+            },
+            "optionsVi": [
+              "Linh",
+              "Hugo",
+              "Hoa, em gái cậu ấy"
+            ]
+          }
+        },
+        {
+          "id": "w22d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "future",
+            "prompt": {
+              "en": "« Si je gagne assez d’argent… » — gagne is in the…",
+              "vi": "« Si je gagne assez d’argent… » — gagne ở thì…"
+            },
+            "options": [
+              "présent",
+              "futur simple",
+              "passé composé"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "si + present; the future (viendront) carries the result.",
+              "vi": "si + hiện tại; thì tương lai (viendront) nằm ở vế kết quả."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w22d04-write",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-write-future",
+        "o-si-present"
+      ],
+      "title": {
+        "en": "Writing: your life in ten years",
+        "vi": "Viết: cuộc sống của bạn mười năm nữa"
+      },
+      "steps": [
+        {
+          "id": "w22d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan your text",
+            "vi": "Lên dàn ý"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Part",
+                  "vi": "Phần"
+                },
+                {
+                  "en": "Useful French",
+                  "vi": "Tiếng Pháp hữu ích"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "Where?",
+                    "vi": "Ở đâu?"
+                  },
+                  "Dans dix ans, j’habiterai à… / près de…"
+                ],
+                [
+                  {
+                    "en": "Work",
+                    "vi": "Công việc"
+                  },
+                  "Je serai… / Je travaillerai dans une entreprise…"
+                ],
+                [
+                  {
+                    "en": "Family and friends",
+                    "vi": "Gia đình và bạn bè"
+                  },
+                  "Je me marierai (ou pas !) / Nous aurons…"
+                ],
+                [
+                  {
+                    "en": "One condition",
+                    "vi": "Một điều kiện"
+                  },
+                  "Si je…, je… / S’il…, nous…"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w22d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write « Ma vie dans dix ans » (60–80 words): where you will live, your job, family or friends — all in the futur simple — and at least one condition with si + present.",
+            "vi": "Viết « Ma vie dans dix ans » (60–80 từ): bạn sẽ sống ở đâu, nghề nghiệp, gia đình hoặc bạn bè — tất cả ở futur simple — và ít nhất một điều kiện với si + hiện tại."
+          },
+          "model": "Dans dix ans, j’aurai vingt-neuf ans. J’habiterai peut-être à Lyon, peut-être à Hanoï — mes deux villes. Je serai ingénieure en informatique et je travaillerai dans une grande entreprise. Je me marierai… ou pas ! Mais j’aurai un appartement avec une grande fenêtre et deux chats. Si mon entreprise ouvre un bureau au Vietnam, je déménagerai à Hanoï. Et quand ma grand-mère fera son phở, je serai là.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(je |j['’])[a-zà-ÿœ]+rai(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A je-future.",
+                "vi": "Đã có thì tương lai với je."
+              },
+              "miss": {
+                "en": "Use je + futur simple: j’habiterai, je serai…",
+                "vi": "Dùng je + futur simple: j’habiterai, je serai…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(si |s['’]il)",
+              "label": {
+                "en": "A condition with si.",
+                "vi": "Đã có điều kiện với si."
+              },
+              "miss": {
+                "en": "Add a condition: si + present, result in the future.",
+                "vi": "Thêm một điều kiện: si + hiện tại, kết quả ở tương lai."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])dans (deux|trois|cinq|dix|vingt) ans(?![a-zà-ÿœ])|(?<![a-zà-ÿœ])en 20[2-9][0-9](?![0-9])",
+              "label": {
+                "en": "A time phrase.",
+                "vi": "Đã có cụm từ chỉ thời gian."
+              },
+              "miss": {
+                "en": "Say when: dans dix ans, en 2037…",
+                "vi": "Nói rõ khi nào: dans dix ans, en 2037…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "After quand, both verbs in the future.",
+              "vi": "Sau quand, cả hai động từ ở tương lai."
+            },
+            {
+              "en": "After si, the present — never si + futur.",
+              "vi": "Sau si, thì hiện tại — không bao giờ si + futur."
+            },
+            {
+              "en": "60 to 80 words.",
+              "vi": "Từ 60 đến 80 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w22d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 9
+      },
+      "outcomes": [
+        "o-quand-futur"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w22d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "Review from day 2: Demain, il … beau, dit la météo. (faire)",
+              "vi": "Ôn ngày 2: Demain, il … beau, dit la météo. (faire)"
+            },
+            "options": [
+              "fait",
+              "fera",
+              "faisait"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "faire → il fera.",
+              "vi": "faire → il fera."
+            }
+          }
+        },
+        {
+          "id": "w22d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "Complete with avoir: Dans dix ans, Minh ___ trente ans.",
+              "vi": "Hoàn thành với avoir: Dans dix ans, Minh ___ trente ans."
+            },
+            "accepted": [
+              "aura"
+            ],
+            "explanation": {
+              "en": "avoir → il aura.",
+              "vi": "avoir → il aura."
+            },
+            "frame": "Dans dix ans, Minh ___ trente ans."
+          }
+        },
+        {
+          "id": "w22d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Review from week 17: Dimanche prochain, nous … tard. (se lever)",
+              "vi": "Ôn tuần 17: Dimanche prochain, nous … tard. (se lever)"
+            },
+            "options": [
+              "nous levons",
+              "nous lèverons",
+              "nous sommes levés"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Reflexive in the future: nous nous lèverons.",
+              "vi": "Phản thân ở tương lai: nous nous lèverons."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

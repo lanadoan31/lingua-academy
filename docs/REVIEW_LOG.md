@@ -320,3 +320,16 @@ Rules checked and found accurate: imparfait from the nous stem with -ais, -ais, 
 | 6 Week 21 review and check | 26 | A hint regex failed its own model (missing space); en souriant (gerund) removed; answers rebalanced (70%). The grandmother’s fluent French matches her 1975 arrival. |
 
 **Recurring risk:** hint regexes that fail their own model (two this month) — every write task is now spot-checked by QA’s model-passes-hints rule, but alternations need a trailing space or boundary on each branch.
+
+## Week 22 — Future plans: the futur simple (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 Regular futur simple; proche vs simple | 19 | **Answer-key grammar fix:** « mes parents visiteront en France » was ungrammatical (visiter is transitive) — the item now reads … la France, with three real forms. A joke distractor, a j’en suis self-correction (en is B1) and a mettre reference (untaught) removed; the -ons/-ont mistakes row rebuilt around ils parlerons. un jour kept although vocabcheck flags jour (week 6): the set phrase “someday” is a distinct lexical item. |
+| 2 Irregular stems; the forecast | 18 | Stem fragments (ser-, aur-…) in explanations replaced with full forms (the EN/VI spellcheckers flag fragments); ferai transcribed [fə.ʁe]; a pouvoir gap-fill where the present also fit re-anchored with L’année prochaine; joke options replaced. |
+| 3 Horoscope and city plans | 17 | recevrez and énergie annotated; service (untaught) rephrased away; answer positions rebalanced from 62%. Zodiac date ranges verified (Poissons 19/2–20/3, Bélier 21/3–19/4, Taureau 20/4–20/5). |
+| 4 quand + futur; si + présent; « Ma vie dans dix ans » | 16 | A « ___ . » frame (typography) rewritten; a fer-… self-correction cleaned. Linh at 29 and Minh at 30 in 2037 both match their files; Hoa working in Minh’s café is her first future fact (no contradiction). |
+| 5 Summer plans and promises | 16 | dehors, sérieusement, une semaine entière, s’inquiéter and a mettre comparison (all untaught) replaced; answers rebalanced from 64%. The parlais/parlerai ear-training relies on the extra syllable and the r, which TTS renders reliably. |
+| 6 Week 22 review and check | 26 | **Continuity fix:** Carmen is Sofia’s sister, not her friend, and the day-1 dream was to visit Japan, not live there — the blog text now says « Sofia visitera le Japon avec sa sœur Carmen ». Invented distractors allera / voirai replaced with real forms. Sunday 28 March 2027 verified as a Sunday; the picnic matches day 2 in every detail (20°, evening storm, leave before 19 h, plan B chez Léa, Yuki with Mei). |
+
+**Recurring risks:** (1) marked answers can be ungrammatical in ways the answer-key grader cannot see (visiter + en France this week) — reread every mcq answer in its full sentence; (2) morphology talk (stems, endings) must use whole words in EN/VI explanation text, or the spellcheckers flag the fragments — write “plantera, ferez, seront” rather than “-ra / -rez”.
