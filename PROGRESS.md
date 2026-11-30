@@ -3,12 +3,20 @@
 ## Current status (2026-11-30)
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (323 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (1574 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–10 authored and AI-reviewed — 60 of 312 sessions, 1254 graded exercises, 449 words, 60 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-11-30, after Week 10):** unit 22/22; content QA 60 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 60 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 11 (plans and simple instructions: futur proche, faire and the weather, the imperative, venir and invitations, making arrangements).
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (334 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (1703 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–11 authored and AI-reviewed — 66 of 312 sessions, 1366 graded exercises, 489 words, 66 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-11-30, after Week 11):** unit 22/22; content QA 66 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 66 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 12 (A1 milestone: integration review of Weeks 1–11 and a four-skill A1 assessment on day 6).
 
 ## History (newest first)
+
+## 2026-11-30 — Week 11 complete (Plans and simple instructions)
+
+Done
+- Six sessions on plans and instructions: the near future (aller + infinitive) with time expressions; faire, the weather and the nasal vowels; the imperative with signs and a concert flyer; venir, chez and invitations with the writing task “answer an invitation”; making arrangements (place, time, changes, being late); weekly review and check. faire and venir are conjugated for the first time. 112 exercises.
+- AI review pass with corrections in `docs/REVIEW_LOG.md`; each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated.
+
+Tests actually run: `npm run build` (0 errors; QA 66 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 66 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-11-30 — Week 10 complete (Shopping and preferences)
 

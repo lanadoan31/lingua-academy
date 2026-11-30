@@ -1,0 +1,1134 @@
+{
+  "id": "fr-a1-w11-d01",
+  "language": "fr",
+  "level": "a1",
+  "week": 11,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Two items used verbs not yet taught (partir in a match, venir in a review item); replaced. A distractor (“la prochaine semaine dernière”) was not a real phrase; replaced. A checklist line that the spell-checker could not read rewritten. Checked: aller + infinitive, ne… pas around aller, je vais aller, present vs near future; Monday 4 January 2027 is a Monday."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "What are you going to do? The near future",
+    "vi": "Bạn sẽ làm gì? Tương lai gần"
+  },
+  "prerequisites": [
+    "fr-a1-w10-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-futur-proche",
+      "en": "Talk about plans with aller + infinitive (le futur proche).",
+      "vi": "Nói về dự định với aller + động từ nguyên mẫu (thì tương lai gần)."
+    },
+    {
+      "id": "o-time-future",
+      "en": "Use time expressions: demain, ce soir, la semaine prochaine, bientôt.",
+      "vi": "Dùng các cụm chỉ thời gian: demain, ce soir, la semaine prochaine, bientôt."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-demain",
+      "fr": "demain",
+      "pos": "adverb",
+      "ipa": "də.mɛ̃",
+      "en": "tomorrow",
+      "vi": "ngày mai",
+      "ex": {
+        "fr": "Demain, je vais travailler.",
+        "en": "Tomorrow I’m going to work.",
+        "vi": "Ngày mai tôi sẽ đi làm."
+      },
+      "note": {
+        "en": "À demain ! = See you tomorrow! (week 1)",
+        "vi": "À demain ! = Hẹn gặp ngày mai! (tuần 1)"
+      }
+    },
+    {
+      "id": "v-apresdemain",
+      "fr": "après-demain",
+      "pos": "adverb",
+      "ipa": "a.pʁɛ də.mɛ̃",
+      "en": "the day after tomorrow",
+      "vi": "ngày kia",
+      "ex": {
+        "fr": "Après-demain, c’est samedi.",
+        "en": "The day after tomorrow is Saturday.",
+        "vi": "Ngày kia là thứ bảy."
+      },
+      "note": null
+    },
+    {
+      "id": "v-cesoir",
+      "fr": "ce soir",
+      "pos": "expression",
+      "ipa": "sə swaʁ",
+      "en": "this evening, tonight",
+      "vi": "tối nay",
+      "ex": {
+        "fr": "Ce soir, on va regarder un film.",
+        "en": "This evening we’re going to watch a film.",
+        "vi": "Tối nay chúng mình sẽ xem phim."
+      },
+      "note": {
+        "en": "Also: ce matin, cet après-midi (cet before a vowel!).",
+        "vi": "Cũng vậy: ce matin, cet après-midi (cet trước nguyên âm!)."
+      }
+    },
+    {
+      "id": "v-prochain",
+      "fr": "prochain / prochaine",
+      "pos": "adjective",
+      "ipa": "pʁɔ.ʃɛ̃, pʁɔ.ʃɛn",
+      "en": "next",
+      "vi": "tới, sau",
+      "ex": {
+        "fr": "la semaine prochaine, le mois prochain",
+        "en": "next week, next month",
+        "vi": "tuần tới, tháng tới"
+      },
+      "note": {
+        "en": "After the noun for time: la semaine prochaine. No article in English (“next week”), but one in French.",
+        "vi": "Đứng sau danh từ chỉ thời gian: la semaine prochaine. Tiếng Anh không có mạo từ (“next week”), nhưng tiếng Pháp thì có."
+      }
+    },
+    {
+      "id": "v-bientot",
+      "fr": "bientôt",
+      "pos": "adverb",
+      "ipa": "bjɛ̃.to",
+      "en": "soon",
+      "vi": "sắp, sớm",
+      "ex": {
+        "fr": "Les vacances vont bientôt commencer.",
+        "en": "The holidays are going to start soon.",
+        "vi": "Kỳ nghỉ sắp bắt đầu."
+      },
+      "note": {
+        "en": "À bientôt ! = See you soon! (week 1)",
+        "vi": "À bientôt ! = Hẹn sớm gặp lại! (tuần 1)"
+      }
+    },
+    {
+      "id": "v-vacances",
+      "fr": "vacances",
+      "pos": "noun",
+      "gender": "f",
+      "article": "les",
+      "plural": "vacances",
+      "ipa": "va.kɑ̃s",
+      "en": "holidays, vacation",
+      "vi": "kỳ nghỉ",
+      "ex": {
+        "fr": "Bonnes vacances !",
+        "en": "Have a good holiday!",
+        "vi": "Chúc kỳ nghỉ vui vẻ!"
+      },
+      "note": {
+        "en": "Always plural: les vacances, en vacances (on holiday).",
+        "vi": "Luôn ở số nhiều: les vacances, en vacances (đang nghỉ)."
+      }
+    },
+    {
+      "id": "v-projet",
+      "fr": "projet",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "projets",
+      "ipa": "pʁɔ.ʒɛ",
+      "en": "plan, project",
+      "vi": "dự định, dự án",
+      "ex": {
+        "fr": "Tu as des projets pour le week-end ?",
+        "en": "Do you have any plans for the weekend?",
+        "vi": "Bạn có dự định gì cho cuối tuần không?"
+      },
+      "note": null
+    },
+    {
+      "id": "v-nouvelan",
+      "fr": "Nouvel An",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "—",
+      "ipa": "nu.vɛ.l‿ɑ̃",
+      "en": "New Year",
+      "vi": "năm mới (dương lịch)",
+      "ex": {
+        "fr": "Bonne année ! Le Nouvel An, c’est le 1er janvier.",
+        "en": "Happy New Year! New Year’s Day is the 1st of January.",
+        "vi": "Chúc mừng năm mới! Năm mới là ngày 1 tháng một."
+      },
+      "note": {
+        "en": "Bonne année ! = Happy New Year! The evening of 31 December = le réveillon.",
+        "vi": "Bonne année ! = Chúc mừng năm mới! Tối 31 tháng mười hai = le réveillon."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w11d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-time-future"
+      ],
+      "title": {
+        "en": "New words: soon, tomorrow, next week",
+        "vi": "Từ mới: sắp tới, ngày mai, tuần tới"
+      },
+      "words": [
+        "v-demain",
+        "v-apresdemain",
+        "v-cesoir",
+        "v-prochain",
+        "v-bientot",
+        "v-vacances",
+        "v-projet",
+        "v-nouvelan"
+      ],
+      "steps": [
+        {
+          "id": "w11d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "plans",
+            "prompt": {
+              "en": "Match each expression with its meaning.",
+              "vi": "Nối mỗi cụm từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "demain",
+                {
+                  "en": "tomorrow",
+                  "vi": "ngày mai"
+                }
+              ],
+              [
+                "après-demain",
+                {
+                  "en": "the day after tomorrow",
+                  "vi": "ngày kia"
+                }
+              ],
+              [
+                "ce soir",
+                {
+                  "en": "this evening",
+                  "vi": "tối nay"
+                }
+              ],
+              [
+                "bientôt",
+                {
+                  "en": "soon",
+                  "vi": "sắp, sớm"
+                }
+              ],
+              [
+                "les vacances",
+                {
+                  "en": "the holidays",
+                  "vi": "kỳ nghỉ"
+                }
+              ],
+              [
+                "le projet",
+                {
+                  "en": "the plan",
+                  "vi": "dự định"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w11d01-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "plans",
+            "prompt": {
+              "en": "“Next week” is…",
+              "vi": "“Tuần tới” là…"
+            },
+            "options": [
+              "la semaine prochaine",
+              "ce soir",
+              "après-demain"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "la semaine prochaine (prochaine after the noun).",
+              "vi": "la semaine prochaine (prochaine đứng sau danh từ)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w11d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 15,
+        "60": 19
+      },
+      "outcomes": [
+        "o-futur-proche"
+      ],
+      "title": {
+        "en": "Grammar: aller + infinitive",
+        "vi": "Ngữ pháp: aller + động từ nguyên mẫu"
+      },
+      "grammarTopic": {
+        "id": "g-futur-proche",
+        "level": "a1",
+        "title": {
+          "en": "Le futur proche: aller + infinitive",
+          "vi": "Thì tương lai gần: aller + động từ nguyên mẫu"
+        }
+      },
+      "steps": [
+        {
+          "id": "w11d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Going to…",
+            "vi": "Sẽ…, sắp…"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can talk about your plans for tonight, the weekend and the holidays.",
+                "vi": "Cuối bài, bạn có thể nói về dự định tối nay, cuối tuần và kỳ nghỉ."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "To talk about the future, French often uses aller (week 9) + an infinitive, like English “going to”.",
+                "vi": "Để nói về tương lai, tiếng Pháp thường dùng aller (tuần 9) + động từ nguyên mẫu, giống “going to” trong tiếng Anh."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "aller",
+                  "vi": "aller"
+                },
+                {
+                  "en": "+ infinitive",
+                  "vi": "+ nguyên mẫu"
+                },
+                {
+                  "en": "Meaning",
+                  "vi": "Nghĩa"
+                }
+              ],
+              "rows": [
+                [
+                  "je vais",
+                  "travailler",
+                  {
+                    "en": "I’m going to work",
+                    "vi": "tôi sẽ làm việc"
+                  }
+                ],
+                [
+                  "tu vas",
+                  "manger",
+                  {
+                    "en": "you’re going to eat",
+                    "vi": "bạn sẽ ăn"
+                  }
+                ],
+                [
+                  "il / elle / on va",
+                  "regarder un film",
+                  {
+                    "en": "he / she / we’re going to watch a film",
+                    "vi": "anh ấy / cô ấy / chúng ta sẽ xem phim"
+                  }
+                ],
+                [
+                  "nous allons",
+                  "voyager",
+                  {
+                    "en": "we’re going to travel",
+                    "vi": "chúng tôi sẽ đi du lịch"
+                  }
+                ],
+                [
+                  "vous allez",
+                  "rester",
+                  {
+                    "en": "you’re going to stay",
+                    "vi": "các bạn sẽ ở lại"
+                  }
+                ],
+                [
+                  "ils / elles vont",
+                  "arriver",
+                  {
+                    "en": "they’re going to arrive",
+                    "vi": "họ sẽ đến"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Negative: ne… pas goes around aller, not around the infinitive: Je ne vais pas travailler.",
+                "vi": "Phủ định: ne… pas bao quanh aller, không bao quanh động từ nguyên mẫu: Je ne vais pas travailler."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Qu’est-ce que tu vas faire ce week-end ?",
+                  {
+                    "en": "What are you going to do this weekend?",
+                    "vi": "Cuối tuần này bạn sẽ làm gì?"
+                  }
+                ],
+                [
+                  "Demain, nous allons visiter le musée.",
+                  {
+                    "en": "Tomorrow we’re going to visit the museum.",
+                    "vi": "Ngày mai chúng tôi sẽ đi thăm bảo tàng."
+                  }
+                ],
+                [
+                  "Il va pleuvoir.",
+                  {
+                    "en": "It’s going to rain.",
+                    "vi": "Trời sắp mưa."
+                  }
+                ],
+                [
+                  "Je ne vais pas sortir ce soir.",
+                  {
+                    "en": "I’m not going to go out tonight.",
+                    "vi": "Tối nay tôi sẽ không đi chơi."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Je vais aller à Madrid (I’m going to go to Madrid) is correct and common: aller + aller.",
+                "vi": "Je vais aller à Madrid (tôi sẽ đi Madrid) đúng và phổ biến: aller + aller."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Je vais travaille.",
+                  "Je vais travailler.",
+                  {
+                    "en": "The second verb stays in the infinitive.",
+                    "vi": "Động từ thứ hai giữ nguyên mẫu."
+                  }
+                ],
+                [
+                  "Je vais ne pas travailler.",
+                  "Je ne vais pas travailler.",
+                  {
+                    "en": "ne… pas around aller.",
+                    "vi": "ne… pas bao quanh aller."
+                  }
+                ],
+                [
+                  "Nous allons à voyager.",
+                  "Nous allons voyager.",
+                  {
+                    "en": "No à before the infinitive.",
+                    "vi": "Không có à trước động từ nguyên mẫu."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w11d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "futur-proche",
+            "prompt": {
+              "en": "Ce soir, je … regarder un film.",
+              "vi": "Ce soir, je … regarder un film."
+            },
+            "options": [
+              "vais",
+              "va",
+              "vont"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "je vais + infinitive.",
+              "vi": "je vais + động từ nguyên mẫu."
+            }
+          }
+        },
+        {
+          "id": "w11d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "futur-proche",
+            "prompt": {
+              "en": "Complete: Nous ___ voyager en juillet. (aller)",
+              "vi": "Hoàn thành: Nous ___ voyager en juillet. (aller)"
+            },
+            "accepted": [
+              "allons"
+            ],
+            "explanation": {
+              "en": "nous allons + infinitive.",
+              "vi": "nous allons + động từ nguyên mẫu."
+            },
+            "frame": "Nous ___ voyager en juillet."
+          }
+        },
+        {
+          "id": "w11d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "futur-proche",
+            "prompt": {
+              "en": "Elle va … ses parents.",
+              "vi": "Elle va … ses parents."
+            },
+            "options": [
+              "téléphone à",
+              "téléphoner à",
+              "téléphonent à"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "aller + infinitive: téléphoner.",
+              "vi": "aller + động từ nguyên mẫu: téléphoner."
+            }
+          }
+        },
+        {
+          "id": "w11d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "futur-proche",
+            "prompt": {
+              "en": "Make it negative: Je vais travailler demain.",
+              "vi": "Chuyển sang phủ định: Je vais travailler demain."
+            },
+            "accepted": [
+              "Je ne vais pas travailler demain."
+            ],
+            "explanation": {
+              "en": "ne… pas around vais.",
+              "vi": "ne… pas bao quanh vais."
+            }
+          }
+        },
+        {
+          "id": "w11d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "futur-proche",
+            "prompt": {
+              "en": "Put in the near future: Ils mangent au restaurant. → Ils ___ au restaurant.",
+              "vi": "Chuyển sang tương lai gần: Ils mangent au restaurant. → Ils ___ au restaurant."
+            },
+            "accepted": [
+              "vont manger"
+            ],
+            "explanation": {
+              "en": "ils vont manger.",
+              "vi": "ils vont manger."
+            },
+            "frame": "Ils ___ au restaurant."
+          }
+        },
+        {
+          "id": "w11d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "futur-proche",
+            "prompt": {
+              "en": "Which sentence is about the future?",
+              "vi": "Câu nào nói về tương lai?"
+            },
+            "options": [
+              "Je vais au cinéma.",
+              "Je vais aller au cinéma.",
+              "Je suis au cinéma."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "vais + aller (infinitive) = future. “Je vais au cinéma” is the present (I’m going / I go).",
+              "vi": "vais + aller (nguyên mẫu) = tương lai. “Je vais au cinéma” là hiện tại (tôi đang đi / tôi đi)."
+            }
+          }
+        },
+        {
+          "id": "w11d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "futur-proche",
+            "prompt": {
+              "en": "Translate: “What are you going to do tomorrow?” (tu)",
+              "vi": "Dịch: “Ngày mai bạn sẽ làm gì?” (tu)"
+            },
+            "accepted": [
+              "Qu’est-ce que tu vas faire demain ?",
+              "Tu vas faire quoi demain ?",
+              "Demain, qu’est-ce que tu vas faire ?",
+              "Que vas-tu faire demain ?"
+            ],
+            "explanation": {
+              "en": "Qu’est-ce que tu vas faire demain ?",
+              "vi": "Qu’est-ce que tu vas faire demain ?"
+            }
+          }
+        },
+        {
+          "id": "w11d01-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "futur-proche",
+            "prompt": {
+              "en": "Put the words in order: “We are not going to stay in Lyon.”",
+              "vi": "Sắp xếp các từ: “Chúng tôi sẽ không ở lại Lyon.”"
+            },
+            "tokens": [
+              "rester",
+              "pas",
+              "Lyon",
+              "Nous",
+              "à",
+              "n’allons"
+            ],
+            "answer": [
+              "Nous",
+              "n’allons",
+              "pas",
+              "rester",
+              "à",
+              "Lyon"
+            ],
+            "explanation": {
+              "en": "Nous n’allons pas rester à Lyon.",
+              "vi": "Nous n’allons pas rester à Lyon."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w11d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-futur-proche",
+        "o-time-future"
+      ],
+      "title": {
+        "en": "Listening: holiday plans",
+        "vi": "Nghe: dự định nghỉ lễ"
+      },
+      "steps": [
+        {
+          "id": "w11d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "After the last class of the year",
+            "vi": "Sau buổi học cuối năm"
+          },
+          "context": {
+            "en": "Wednesday evening, after Mme Dubois’s class. The Christmas holidays are coming.",
+            "vi": "Tối thứ tư, sau buổi học của cô Dubois. Kỳ nghỉ Giáng sinh sắp đến."
+          },
+          "lines": [
+            {
+              "sp": "Mme Dubois",
+              "fr": "Alors, qu’est-ce que vous allez faire pendant les vacances ?",
+              "en": "So, what are you going to do during the holidays?",
+              "vi": "Nào, trong kỳ nghỉ các em sẽ làm gì?"
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Moi, je vais aller à Madrid. Je vais passer Noël avec ma sœur et sa famille.",
+              "en": "I’m going to go to Madrid. I’m going to spend Christmas with my sister and her family.",
+              "vi": "Em sẽ đi Madrid. Em sẽ đón Giáng sinh với chị gái và gia đình chị ấy."
+            },
+            {
+              "sp": "Minh",
+              "fr": "Moi, je ne vais pas voyager. Je vais rester à Lyon et travailler un peu.",
+              "en": "I’m not going to travel. I’m going to stay in Lyon and work a bit.",
+              "vi": "Em sẽ không đi đâu. Em sẽ ở lại Lyon và làm việc một chút."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Moi aussi, je vais rester ici. Le 25, je vais téléphoner à ma famille à Hanoï.",
+              "en": "Me too, I’m going to stay here. On the 25th I’m going to call my family in Hanoi.",
+              "vi": "Em cũng ở lại đây. Ngày 25, em sẽ gọi điện cho gia đình ở Hà Nội."
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Très bien. Et le cours recommence le lundi 4 janvier. Bonnes vacances à tous !",
+              "en": "Very good. And class starts again on Monday 4 January. Have a good holiday, everyone!",
+              "vi": "Tốt lắm. Lớp học lại vào thứ hai ngày 4 tháng một. Chúc cả lớp kỳ nghỉ vui vẻ!"
+            }
+          ],
+          "glossary": [
+            [
+              "passer Noël",
+              {
+                "en": "to spend Christmas",
+                "vi": "đón Giáng sinh"
+              }
+            ],
+            [
+              "recommencer",
+              {
+                "en": "to start again",
+                "vi": "bắt đầu lại"
+              }
+            ],
+            [
+              "à tous",
+              {
+                "en": "to everyone",
+                "vi": "cả lớp, mọi người"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w11d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "futur-proche",
+            "prompt": {
+              "en": "What is Sofia going to do?",
+              "vi": "Sofia sẽ làm gì?"
+            },
+            "options": [
+              "Stay in Lyon",
+              "Go to Madrid to see her sister",
+              "Work at the hospital"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "je vais aller à Madrid… avec ma sœur.",
+              "vi": "je vais aller à Madrid… avec ma sœur."
+            },
+            "optionsVi": [
+              "Ở lại Lyon",
+              "Đi Madrid thăm chị gái",
+              "Làm việc ở bệnh viện"
+            ]
+          }
+        },
+        {
+          "id": "w11d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "futur-proche",
+            "prompt": {
+              "en": "Is Minh going to travel?",
+              "vi": "Minh có đi du lịch không?"
+            },
+            "options": [
+              "Yes, to Hue",
+              "No, he’s going to stay in Lyon and work",
+              "Yes, to Madrid"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "je ne vais pas voyager… rester à Lyon et travailler.",
+              "vi": "je ne vais pas voyager… rester à Lyon et travailler."
+            },
+            "optionsVi": [
+              "Có, về Huế",
+              "Không, anh ấy sẽ ở lại Lyon và làm việc",
+              "Có, đi Madrid"
+            ]
+          }
+        },
+        {
+          "id": "w11d01-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "futur-proche",
+            "prompt": {
+              "en": "What is Linh going to do on the 25th?",
+              "vi": "Linh sẽ làm gì vào ngày 25?"
+            },
+            "options": [
+              "Phone her family in Hanoi",
+              "Go to Hanoi",
+              "Work"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "je vais téléphoner à ma famille à Hanoï.",
+              "vi": "je vais téléphoner à ma famille à Hanoï."
+            },
+            "optionsVi": [
+              "Gọi điện cho gia đình ở Hà Nội",
+              "Về Hà Nội",
+              "Làm việc"
+            ]
+          }
+        },
+        {
+          "id": "w11d01-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "dates",
+            "prompt": {
+              "en": "When does the class start again?",
+              "vi": "Khi nào lớp học lại?"
+            },
+            "options": [
+              "Monday 4 January",
+              "Wednesday 6 January",
+              "Monday 14 January"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le lundi 4 janvier.",
+              "vi": "le lundi 4 janvier."
+            },
+            "optionsVi": [
+              "Thứ hai 4 tháng một",
+              "Thứ tư 6 tháng một",
+              "Thứ hai 14 tháng một"
+            ]
+          }
+        },
+        {
+          "id": "w11d01-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "futur-proche",
+            "prompt": {
+              "en": "Listen. Present or near future?",
+              "vi": "Nghe. Hiện tại hay tương lai gần?"
+            },
+            "options": [
+              "present",
+              "near future"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "vais + manger: near future.",
+              "vi": "vais + manger: tương lai gần."
+            },
+            "audio": "Je vais manger au restaurant.",
+            "optionsVi": [
+              "hiện tại",
+              "tương lai gần"
+            ]
+          }
+        },
+        {
+          "id": "w11d01-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "futur-proche",
+            "prompt": {
+              "en": "Listen. Present or near future?",
+              "vi": "Nghe. Hiện tại hay tương lai gần?"
+            },
+            "options": [
+              "present",
+              "near future"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Only one verb: je mange (present).",
+              "vi": "Chỉ có một động từ: je mange (hiện tại)."
+            },
+            "audio": "Je mange au restaurant.",
+            "optionsVi": [
+              "hiện tại",
+              "tương lai gần"
+            ]
+          }
+        },
+        {
+          "id": "w11d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Demain, nous allons visiter le musée."
+            ],
+            "explanation": {
+              "en": "allons with two l; visiter in the infinitive (-er).",
+              "vi": "allons có hai chữ l; visiter ở dạng nguyên mẫu (-er)."
+            },
+            "audio": "Demain, nous allons visiter le musée.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w11d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-futur-proche",
+        "o-time-future"
+      ],
+      "title": {
+        "en": "Writing and speaking: your plans",
+        "vi": "Viết và nói: dự định của bạn"
+      },
+      "steps": [
+        {
+          "id": "w11d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write 3 sentences about your plans: this evening, this weekend, and the next holidays (one sentence negative).",
+            "vi": "Viết 3 câu về dự định của bạn: tối nay, cuối tuần này, và kỳ nghỉ tới (một câu ở dạng phủ định)."
+          },
+          "model": "Ce soir, je vais cuisiner avec ma sœur. Ce week-end, je ne vais pas travailler : je vais aller au cinéma. Pendant les vacances, nous allons visiter Paris.",
+          "hints": [
+            {
+              "re": "\\b(vais|vas|va|allons|allez|vont) (ne |n[’'])?[a-zéèêâîôç]+(er|ir|re)\\b",
+              "label": {
+                "en": "aller + infinitive.",
+                "vi": "Đã có aller + động từ nguyên mẫu."
+              },
+              "miss": {
+                "en": "Use aller + infinitive: je vais visiter…",
+                "vi": "Dùng aller + động từ nguyên mẫu: je vais visiter…"
+              }
+            },
+            {
+              "re": "\\b(ne|n['’])\\s?(vais|vas|va|allons|allez|vont)\\s+pas\\b",
+              "label": {
+                "en": "A negative.",
+                "vi": "Đã có câu phủ định."
+              },
+              "miss": {
+                "en": "Add a negative: je ne vais pas travailler.",
+                "vi": "Thêm câu phủ định: je ne vais pas travailler."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "aller in the present + an infinitive (visiter, faire, prendre).",
+              "vi": "aller ở hiện tại + động từ nguyên mẫu (visiter, faire, prendre)."
+            },
+            {
+              "en": "ne… pas around aller.",
+              "vi": "ne… pas bao quanh aller."
+            }
+          ]
+        },
+        {
+          "id": "w11d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "A friend asks about your weekend plans. Answer with two plans.",
+            "vi": "Một người bạn hỏi dự định cuối tuần của bạn. Trả lời với hai dự định."
+          },
+          "question": "Qu’est-ce que tu vas faire ce week-end ?",
+          "reference": "Samedi, je vais faire du sport, et dimanche, je vais cuisiner avec des amis."
+        }
+      ]
+    },
+    {
+      "id": "w11d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-futur-proche"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w11d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "futur-proche",
+            "prompt": {
+              "en": "Match each subject with the right form of aller.",
+              "vi": "Nối mỗi chủ ngữ với dạng đúng của aller."
+            },
+            "pairs": [
+              [
+                "je",
+                {
+                  "en": "vais manger",
+                  "vi": "vais manger"
+                }
+              ],
+              [
+                "tu",
+                {
+                  "en": "vas manger",
+                  "vi": "vas manger"
+                }
+              ],
+              [
+                "nous",
+                {
+                  "en": "allons manger",
+                  "vi": "allons manger"
+                }
+              ],
+              [
+                "ils",
+                {
+                  "en": "vont manger",
+                  "vi": "vont manger"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Only aller changes; the infinitive stays.",
+              "vi": "Chỉ aller thay đổi; động từ nguyên mẫu giữ nguyên."
+            }
+          }
+        },
+        {
+          "id": "w11d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "plans",
+            "prompt": {
+              "en": "“The day after tomorrow” is…",
+              "vi": "“Ngày kia” là…"
+            },
+            "options": [
+              "après-demain",
+              "demain",
+              "ce soir"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "après-demain.",
+              "vi": "après-demain."
+            }
+          }
+        },
+        {
+          "id": "w11d01-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "vouloir-pouvoir",
+            "prompt": {
+              "en": "Review from week 10: Tu … payer par carte ? (pouvoir)",
+              "vi": "Ôn tuần 10: Tu … payer par carte ? (pouvoir)"
+            },
+            "options": [
+              "peut",
+              "peux",
+              "pouvez"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "tu peux.",
+              "vi": "tu peux."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

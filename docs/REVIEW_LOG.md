@@ -155,3 +155,20 @@ Rules checked and found accurate: aller forms; à / de + article contractions; n
 Facts checked: French sales twice a year (winter in January, summer in June or July), dates set by the State, four weeks; Lyon as a silk city; Olympique Lyonnais (OL). The Boutique Lila and its 30-day exchange policy are fictional (a shop policy, not a legal right).
 
 Rules checked and found accurate: ce / cet / cette / ces; colour agreement and invariable marron / orange; [ø] at the end of a syllable vs [œ] before a pronounced consonant, -euse [øz]; préférer é → è; coûte / coûtent; vouloir and pouvoir forms; je voudrais as the polite form; faire du + size; payer + direct object.
+
+## Week 11 — Plans and simple instructions (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 Near future (aller + infinitive); time expressions | 20 | Items using partir and venir (not yet taught) replaced. A distractor that was not a real phrase replaced. |
+| 2 faire; the weather; nasal vowels | 20 | A non-word distractor (faisez) replaced. Table labels made bilingual. Note added that un is now usually [ɛ̃]. |
+| 3 The imperative; signs and a concert flyer | 18 | Answers rebalanced (64% in one slot). Word counts corrected. The entrer note rewritten. |
+| 4 venir; chez; invitations; writing a reply | 16 | A hint with `\b` next to é (désolé) fixed. “Je t’invite” explained on its own bilingual line. A distractor replaced. |
+| 5 Making arrangements (speaking) | 16 | A reflexive verb (je me lève) removed from an example. |
+| 6 Week 11 review and check | 22 | A distractor replaced. “premier étage” explained in both languages (UK, US and Vietnamese floor numbering differ). |
+
+**Gap closed:** faire and venir had never been conjugated in Weeks 1–10 (only fixed phrases); they are now taught in W11 D2 and D4.
+
+Facts checked: 18 December 2026 is a Friday, 31 December 2026 a Thursday, 4 January 2027 a Monday; Parc de la Tête d’Or is in Lyon; Debussy and Satie are French composers. The médiathèque, the radio forecast and Léa’s parents in Annecy are fictional.
+
+Rules checked and found accurate: futur proche and its negative; faire forms (faisons [fə.zɔ̃], faites, font); weather with il fait / il pleut / il neige; avoir froid / chaud for people; nasal vowels [ɑ̃] [ɔ̃] [ɛ̃]; imperative formation including Va ! and the kept -s of Prends / Fais; venir forms; chez; dans + duration from now; en retard vs tard.

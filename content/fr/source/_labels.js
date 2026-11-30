@@ -65,6 +65,13 @@ module.exports = {
     shopping: L('Shopping', 'Mua sắm'),
     'vouloir-pouvoir': L('Vouloir and pouvoir', 'Vouloir và pouvoir'),
     preferences: L('Preferences', 'Sở thích, lựa chọn'),
+    plans: L('Plans and time expressions', 'Dự định và cụm từ chỉ thời gian'),
+    'futur-proche': L('The near future (aller + infinitive)', 'Tương lai gần (aller + nguyên mẫu)'),
+    faire: L('faire', 'faire'),
+    weather: L('Weather', 'Thời tiết'),
+    imperative: L('The imperative', 'Câu mệnh lệnh'),
+    venir: L('venir', 'venir'),
+    invitations: L('Invitations', 'Lời mời'),
   },
   pos: {
     determiner: L('determiner', 'từ hạn định'), verb: L('verb', 'động từ'), pronoun: L('pronoun', 'đại từ'),
