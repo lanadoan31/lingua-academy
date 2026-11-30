@@ -407,7 +407,8 @@
     let html;
     if (!S().prefs) html = onboardingView();
     else if (A.P) html = A.renderPlayer();
-    else html = shell(viewFor(A.route));
+    else html = shell((A.loading ? `<div class="notice plain" role="status" style="margin-bottom:1rem">${t('load.lesson')}</div>` : '') +
+      (A.loadError ? `<div class="notice" role="alert" style="margin-bottom:1rem">${t('load.failed')} <button class="btn small" data-act="dismissLoadError">${t('load.dismiss')}</button></div>` : '') + viewFor(A.route));
     app.innerHTML = html;
     for (const id in keep) { const el = document.getElementById(id); if (el && !el.readOnly && el.tagName !== 'TEXTAREA' && el.type !== 'search') el.value = keep[id]; }
     if (fid) { const el = document.getElementById(fid); if (el) { el.focus(); try { if (ss != null) el.setSelectionRange(ss, se); } catch (e) { /* ignore */ } } }

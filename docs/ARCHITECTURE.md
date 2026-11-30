@@ -2,12 +2,13 @@
 
 ## Overview
 
-A single-page app in plain JavaScript with no framework, no dependencies and no server. A build step inlines everything into one file, `dist/index.html`, which runs from disk or any static host. Learning content is authored separately, validated, and bundled as data.
+A single-page app in plain JavaScript with no framework, no dependencies and no server. A build step writes `dist/index.html` (the app plus an outline of the course) and one lesson file per week in `dist/content/`, loaded on demand; it also writes `dist/lingua-academy-single.html`, the same app with every week inlined. Both run from disk or any static host. Learning content is authored separately, validated, and bundled as data.
 
 ```
-content/fr/source/wNNdNN.js ──build-content──▶ content/fr/<level>/week-NN/day-NN.json ──▶ src/content.bundle.js ─┐
+content/fr/source/wNNdNN.js ──build-content──▶ content/fr/<level>/week-NN/day-NN.json ──▶ src/content.bundle.js (outline) ─┐
+                                                                                   └──▶ src/content-weeks/week-NN.js (lessons) ─┤
 scripts/build-manifest.js ───────────────────▶ content/fr/curriculum.json ───────────────────────────────────┤
-src/i18n.js, engine.js, app.js, player.js, views.js, actions.js, styles.css, index.template.html ──build-app──┴▶ dist/index.html
+src/i18n.js, engine.js, app.js, player.js, views.js, actions.js, styles.css, index.template.html ──build-app──┴▶ dist/index.html + dist/content/week-NN.js; dist/lingua-academy-single.html
 ```
 
 ## Application modules (`src/`)
@@ -17,7 +18,7 @@ Scripts load in this order (see `src/index.template.html`):
 | Order | File | Role |
 |---|---|---|
 | 1 | `i18n.js` | `window.LINGUA_I18N = { en: {...}, vi: {...} }` interface strings. |
-| 2 | `content.bundle.js` | Generated. `window.LINGUA_CONTENT = { manifest, days }`, then merges content labels (topics, parts of speech) into the strings. |
+| 2 | `content.bundle.js` | Generated. `window.LINGUA_CONTENT = { manifest, days, weeks, vocabWeek, weekData }` where `days` holds an outline of each authored day (title, activities with type, minutes and titles; no steps or vocabulary). Defines `window.LINGUA_WEEK(n, days)`, which week files call. Merges content labels (topics, parts of speech) into the strings. In the single-file build the week files are appended here. |
 | 3 | `engine.js` | `window.LinguaEngine` (or `module.exports` in Node). Pure functions, no DOM. |
 | 4 | `app.js` | Builds lookup maps (`DAYS`, `ACT`, `STEP`, `VOCAB`), state and persistence, string helpers, icons, audio, recording, study-time tracking, planning helpers, player core (`startPlayer`, `nextStep`, `submit`, `recordAttempt`). Exposes `window.__LA`. |
 | 5 | `player.js` | `__LA.renderPlayer()` — every lesson step type. |
@@ -25,6 +26,14 @@ Scripts load in this order (see `src/index.template.html`):
 | 7 | `actions.js` | One delegated click/input/keydown handler; `data-act="name"` attributes map to handlers; hash routing; first render. |
 
 Rendering is string templates: each state change calls `render()`, which rebuilds `#app` and restores focus and input values. Routes are plain hashes: `#today`, `#journey`, `#study`, `#practice`, `#grammar`, `#vocabulary`, `#pronunciation`, `#reading`, `#listening`, `#writing`, `#speaking`, `#mistakes`, `#progress`, `#delf`, `#preferences`, `#profile`.
+
+## Content loading
+
+`app.js` starts with the outline of every authored day in `DAYS` and `ACT`; the planner, Journey, module lists, Progress and the engine need nothing more. Full lessons (steps and vocabulary) are registered per week by `registerWeek(n)`, which fills `DAYS`, `ACT`, `STEP` and `VOCAB` in place (the other modules hold references to these same objects).
+
+- At startup, `ensureWeeks()` loads the weeks the saved state needs: the learner’s current position, the weeks of their flashcards (`vocabWeek`), of their mistakes (from the step ID prefix `wNN`) and of an unfinished lesson. The first render waits for this (a short “Loading your course…” message).
+- `startPlayer()` loads any other week it needs before starting, showing “Loading the lesson…”; if a file is missing it shows an error notice and does not start.
+- Week files are plain scripts (`content/week-NN.js` calling `LINGUA_WEEK`) added with a `<script>` tag, so loading works from `file://`. In the single-file build all weeks are registered before the app starts and nothing is requested.
 
 ## Saved state
 
@@ -82,14 +91,16 @@ Consolidation activities automatically include up to 6 of the learner’s open m
 | `export-content-docs.js` | Writes `docs/content/week-NN.md`, `VOCABULARY_INDEX.md`, `GRAMMAR_INDEX.md`. |
 | `qa-content.js` | Automated content QA (see `CLAUDE.md`), writes `docs/QA_REPORT.md`. |
 | `check-i18n.js` | Every interface key used in code exists in both languages. |
-| `build-app.js` | Inlines everything into `dist/index.html`. |
+| `build-app.js` | Writes `dist/index.html` (everything inlined except week lessons), copies `src/content-weeks/` to `dist/content/`, and writes `dist/lingua-academy-single.html` with all weeks inlined. |
 
 ## Tests
 
 - `tests/engine.test.js` (Node test runner): 15 tests of grading, FSRS, time zones, planner budget and deferral, position, replanning, competency evidence, DELF readiness, content sanity.
-- `tests/e2e/flow.py` (Playwright): onboarding → full Day 1 → reload and resume → completion → mistakes, journey, language switch, every module page; at 1280×860 and 390×844.
+- `tests/content-split.test.js`: the outline and week files agree (same days, activities, minutes); step IDs start with their week; every word maps to its week.
+- `tests/e2e/loading.py` (Playwright): only needed weeks load; other weeks load on demand; saved mistakes preload their week after a reload; a missing week file shows a message instead of breaking; the single-file build requests no files.
+- `tests/e2e/flow.py` (Playwright): onboarding → full Day 1 → reload and resume → completion → mistakes, journey, language switch, every module page; at 1280×860 and 390×844. Run on the split build and, with `LA_HTML=lingua-academy-single.html`, on the single-file build.
 - `tests/e2e/week.py` (Playwright): plays every authored day using the content’s own answer keys; fails on any wrongly graded keyed answer, unfinishable day, page error or untranslated label.
 
 ## Published version
 
-The same `dist/index.html` was published as a claude.ai artifact. Published artifacts allow scripts only from a few CDNs and Google Fonts; this app needs none except the fonts, which fall back to system fonts.
+Until 2026-11-29 the single-file `dist/index.html` was published as a claude.ai artifact; publish `dist/lingua-academy-single.html` the same way, or publish `dist/index.html` with the `content/` files as a multi-file page. Published artifacts allow scripts only from a few CDNs and Google Fonts; this app needs none except the fonts, which fall back to system fonts.

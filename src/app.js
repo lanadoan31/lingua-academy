@@ -4,10 +4,45 @@
   const KEY = 'lingua-academy-fr-v1';
   const M = C.manifest, DAYS = C.days;
   const STEP = {}, ACT = {}, VOCAB = {};
-  Object.values(DAYS).forEach(d => {
-    d.vocabulary.forEach(v => { VOCAB[v.id] = Object.assign({ dayId: d.id }, v); });
-    d.activities.forEach(a => { ACT[a.id] = { act: a, day: d }; a.steps.forEach(s => { STEP[s.id] = { step: s, dayId: d.id, actId: a.id }; }); });
-  });
+
+  // ---------------- Content loading ----------------
+  // DAYS starts with an outline of every authored day (titles, activities, minutes). Full steps and vocabulary
+  // arrive one week at a time: inline in the single-file build, or from content/week-NN.js loaded by a <script> tag.
+  const LOADED = new Set(), PENDING = {};
+  const WEEKS = new Set(C.weeks || []);
+  Object.values(DAYS).forEach(d => d.activities.forEach(a => { ACT[a.id] = { act: a, day: d }; }));
+  function registerWeek(n) {
+    n = +n; const days = C.weekData[n];
+    if (!days || LOADED.has(n)) return;
+    Object.values(days).forEach(d => {
+      DAYS[d.id] = d;
+      d.vocabulary.forEach(v => { VOCAB[v.id] = Object.assign({ dayId: d.id }, v); });
+      d.activities.forEach(a => { ACT[a.id] = { act: a, day: d }; a.steps.forEach(s => { STEP[s.id] = { step: s, dayId: d.id, actId: a.id }; }); });
+    });
+    LOADED.add(n);
+  }
+  Object.keys(C.weekData || {}).forEach(registerWeek);
+  C.onWeek = registerWeek;
+  function loadWeek(n) {
+    if (LOADED.has(n) || !WEEKS.has(n)) return Promise.resolve();
+    if (!PENDING[n]) PENDING[n] = new Promise((resolve, reject) => {
+      const s = document.createElement('script');
+      s.src = 'content/week-' + String(n).padStart(2, '0') + '.js';
+      s.onload = () => { registerWeek(n); LOADED.has(n) ? resolve() : reject(new Error('week ' + n)); };
+      s.onerror = () => { delete PENDING[n]; s.remove(); reject(new Error('week ' + n)); };
+      document.head.appendChild(s);
+    });
+    return PENDING[n];
+  }
+  const ensureWeeks = list => Promise.all([...new Set(list.filter(Boolean).map(Number))].map(loadWeek));
+  const weekOfDay = id => (DAYS[id] && DAYS[id].week) || +(/-w(\d+)-/.exec(id || '') || [])[1] || null;
+  const weekOfStep = id => +(/^w(\d+)d/.exec(id || '') || [])[1] || null;
+  const weekOfCard = k => C.vocabWeek && C.vocabWeek[k] || null;
+  function weeksForItems(queue) {
+    return queue.flatMap(it => it.kind === 'lesson' ? [weekOfDay(it.dayId)]
+      : it.kind === 'mistakes' ? openMistakes().map(m => weekOfStep(m.id))
+      : it.kind === 'review' || it.kind === 'difficult' ? Object.keys(S.cards).map(weekOfCard) : []);
+  }
   const TOTAL_SESSIONS = M.weeks.length * 6;
   const LEVELS = ['pre-a1', 'a1', 'a2', 'b1', 'b2'];
   const LEVEL_LABEL = { 'pre-a1': 'Pre-A1', a1: 'A1', a2: 'A2', b1: 'B1', b2: 'B2' };
@@ -142,10 +177,18 @@
     if (a.type === 'consolidation') st.push({ t: 'summary', dayId: item.dayId });
     return st;
   }
+  let loading = false, loadError = false;
   function startPlayer(mode, queue) {
     queue = queue.filter(Boolean);
     if (!queue.length) return;
-    P = { mode, queue, qi: 0, si: 0, steps: null, ans: {}, startedAt: now(), date: today(), finished: false };
+    const need = weeksForItems(queue).filter(n => n && WEEKS.has(n) && !LOADED.has(n));
+    if (need.length) {
+      loading = true; loadError = false; render();
+      ensureWeeks(need).then(() => { loading = false; startPlayer(mode, queue); }, () => { loading = false; loadError = true; render(); });
+      return;
+    }
+    loadError = false;
+    P ={ mode, queue, qi: 0, si: 0, steps: null, ans: {}, startedAt: now(), date: today(), finished: false };
     P.steps = buildSteps(P.queue[0]);
     while (!P.steps.length && P.qi < P.queue.length - 1) { P.qi++; P.steps = buildSteps(P.queue[P.qi]); }
     if (!P.steps.length) { P = null; return; }
@@ -207,8 +250,20 @@
     requestAnimationFrame(() => { const f = document.querySelector('.fb'); if (f) f.focus(); });
   }
 
+  // Weeks the saved state needs at startup: the current lesson, flashcards, mistakes and any unfinished session.
+  function startupWeeks() {
+    const w = [];
+    if (S.prefs) { const p = position(); if (p) w.push(p.week); }
+    Object.keys(S.cards).forEach(k => w.push(weekOfCard(k)));
+    Object.keys(S.mistakes).forEach(k => w.push(weekOfStep(k)));
+    if (S.active && S.active.queue) w.push(...weeksForItems(S.active.queue));
+    return w;
+  }
+  const ready = ensureWeeks(startupWeeks()).catch(() => { loadError = true; });
+
   // ---------------- Exports for the view module ----------------
   window.__LA = {
+    get loading() { return loading; }, get loadError() { return loadError; }, set loadError(v) { loadError = v; }, ready, ensureWeeks, LOADED, WEEKS,
     get S() { return S; }, set S(v) { S = v; }, get P() { return P; }, set P(v) { P = v; }, get onb() { return onb; }, set onb(v) { onb = v; },
     get route() { return route; }, set route(v) { route = v; }, ui$, C, E, M, DAYS, STEP, ACT, VOCAB, LEVELS, LEVEL_LABEL, TOTAL_SESSIONS, AU, REC,
     get storageOK() { return storageOK; }, save, blank, uid, logEvent, t, tu, tx, h, frt, now, today, fmtMin, fmtDate, fmtDue, icon, audioBtns, audioRef, speak, pickVoice,

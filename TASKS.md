@@ -6,7 +6,6 @@ Legend: **[ ]** not started · **[~]** partly done · **[x]** done · *(owner)* 
 
 ## 1. Next up
 
-- [ ] **Per-week content loading** (before about Week 15). The single bundle is 695 KB at 24 sessions and would pass the 16 MB limit of a published page near the end of the year. Keep `dist/index.html` working from disk: e.g. build the shell with the manifest only, plus one `dist/content/week-NN.js` per week loaded on demand by a `<script>` tag, with a combined single-file build kept as an option. Player, Journey, Vocabulary, Mistakes and the planner all read `DAYS`/`STEP`/`VOCAB` maps built at startup in `src/app.js`; they must handle weeks not yet loaded.
 - [ ] **Progress export and import.** Progress lives only in `localStorage`. Add “Download my progress” (JSON file) and “Restore from file” in Preferences → Your data, with schema check and a confirmation before overwriting. Also lets learners move from the published artifact to a local copy.
 
 ## 2. Content batches (Weeks 5–52)
@@ -22,7 +21,7 @@ Author in order, one week per batch, with the review pass. Focus per week is in 
 - [ ] Weeks 41–48 (B2): complex argument, subjonctif vs indicatif, conditionnel passé, complex sentences (checkpoint 44), formal French, critical reading, persuasion, **B2 milestone (48)**.
 - [ ] Weeks 49–52: DELF B2 preparation (reading, listening, writing and speaking exam practice, full mock exam). Verify every DELF fact on france-education-international.fr first.
 
-From about Week 20 on, reading and listening texts get longer; keep each session within the 45/60-minute budgets and the size budget.
+From about Week 20 on, reading and listening texts get longer; keep each session within the 45/60-minute budgets. The single-file build grows with the whole course; check its size near the end of B1 (published pages are limited to 16 MB) and drop it if needed, since the split build has no such limit.
 
 ## 3. Features not built yet
 
@@ -60,3 +59,4 @@ From about Week 20 on, reading and listening texts get longer; keep each session
 - [x] Content Weeks 1–4 (24 sessions, 536 graded exercises), AI-reviewed; Week 4 includes the four-week checkpoint (as a self-check; scored assessments are still a separate feature).
 - [x] Content pipeline: validation, automated QA, readable exports, review log, character list.
 - [x] Browser tests covering every authored day.
+- [x] Per-week content loading: outline in the page, one lesson file per week loaded on demand (works from disk), single-file build kept as `dist/lingua-academy-single.html`.

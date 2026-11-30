@@ -6,13 +6,13 @@ Persistent instructions for every Claude Code session. Read this file, then `PRO
 
 A free, ad-free, local-first web course in French from absolute beginner (Pre-A1) to DELF B2 readiness, for English- and Vietnamese-speaking adults. 52 core weeks × 6 sessions = 312 sessions of 45 or 60 minutes. The owner is an absolute beginner in French: they cannot check French themselves, so **you are responsible for linguistic accuracy**, and you must never overstate how well content has been checked.
 
-Current state: MVP Alpha. The app is complete and working as a single self-contained HTML file built from `src/`. Content exists for Weeks 1–3 (18 sessions). The main work remaining is content for Weeks 4–52, plus the features listed in `TASKS.md`.
+Current state: MVP Alpha. The app is complete and working, built from `src/` into `dist/index.html` (which loads each week’s lessons on demand from `dist/content/`) and a single-file version `dist/lingua-academy-single.html`. Content exists for Weeks 1–4 (24 sessions). The main work remaining is content for Weeks 5–52, plus the features listed in `TASKS.md`.
 
 ## Ground rules
 
 1. **Do not redesign the app.** Keep the existing UI, visual design (forest green / ivory / sage / champagne gold, Lora + Inter, light and dark), screens, navigation and behaviour. Fix bugs and add planned features in the same style. Porting to another stack is a planned option in `TASKS.md` that needs the owner’s explicit go-ahead.
 2. **Never discard or rewrite completed lessons** except to fix a verified error. Log every content correction in `docs/REVIEW_LOG.md`. Keep all IDs stable: learner progress, flashcards and mistakes are keyed by them.
-3. **Keep application logic and learning content separate.** `src/` holds no lesson content; `content/` holds no application code. The bridge is the generated `src/content.bundle.js`.
+3. **Keep application logic and learning content separate.** `src/` holds no lesson content; `content/` holds no application code. The bridge is generated: `src/content.bundle.js` (roadmap and day outlines) and `src/content-weeks/week-NN.js` (full lessons).
 4. **Honesty rules (non-negotiable, from the product spec):**
    - Never present unfinished content as available. Unauthored days show “Not yet available”.
    - Never fabricate progress, pronunciation scores, writing evaluations or readiness. Lesson completion ≠ demonstrated competency ≠ self-assessment ≠ independent assessment ≠ official certification; keep them separate in the UI.
@@ -28,10 +28,10 @@ Current state: MVP Alpha. The app is complete and working as a single self-conta
 
 | Command | What it does |
 |---|---|
-| `npm run build` | Regenerates the roadmap, validates content, writes JSON packages and readable docs, runs content QA, checks interface strings, builds `dist/index.html`. Must finish with 0 errors. |
+| `npm run build` | Regenerates the roadmap, validates content, writes JSON packages and readable docs, runs content QA, checks interface strings, builds `dist/index.html` + `dist/content/` and `dist/lingua-academy-single.html`. Must finish with 0 errors. |
 | `npm run qa` | Content QA only (spelling in fr/en/vi via Hunspell, French typography, answer keys graded by the app’s own grader, noun gender, hint/model consistency, labels, answer-position balance). Writes `docs/QA_REPORT.md`. Pass a day ID prefix to check one day: `node scripts/qa-content.js fr-a1-w04-d01`. |
-| `npm test` | Engine unit tests. |
-| `npm run test:e2e` | Playwright: the full Day 1 flow (both viewports), then every authored day played with its own answer key. 0 wrong answers and 0 page errors required. |
+| `npm test` | Engine unit tests and content-split consistency tests. |
+| `npm run test:e2e` | Playwright: the full Day 1 flow (both viewports, split and single-file builds), every authored day played with its own answer key, and per-week loading (on demand, preload, missing file). 0 wrong answers and 0 page errors required. Needs the Python `playwright` package; set `CHROMIUM_PATH` to use an existing Chromium. |
 | `npm run serve` | Serves `dist/` on port 8080. |
 
 ## Definition of done
@@ -54,12 +54,13 @@ Re-read every day as a demanding French teacher: grammar, spelling and accents, 
 
 ## Architecture constraints
 
-- Vanilla JavaScript, no framework, no npm dependencies, no bundler. `scripts/build-app.js` inlines CSS, strings, content and scripts into `dist/index.html`. Keep it working as a single file opened from disk.
+- Vanilla JavaScript, no framework, no npm dependencies, no bundler. `scripts/build-app.js` inlines CSS, strings, the content outline and scripts into `dist/index.html` and copies one lesson file per week to `dist/content/`; it also writes `dist/lingua-academy-single.html` with every week inlined. Keep both working when opened from disk (week files load through plain `<script>` tags, not fetch).
 - Script load order: i18n → content bundle → engine → app → player → views → actions. Modules share state through `window.__LA` (see `docs/ARCHITECTURE.md`).
 - `src/engine.js` must stay pure (no DOM) and unit-tested.
 - Saved state: `localStorage['lingua-academy-fr-v1']`, `schema: 1`. Any change to its shape needs a migration in `load()` that keeps existing progress.
 - New interface text goes in `src/i18n.js` in both languages; `npm run check` enforces it. Topic and part-of-speech labels for content go in `content/fr/source/_labels.js`.
-- **Size:** the bundle grows about 30–50 KB per session (574 KB at 18 sessions). Before about Week 15, implement per-week content loading (see `TASKS.md`), keeping the single-file option working.
+- **Content loading:** views, the planner and the engine work from day outlines only. Code that needs steps or vocabulary (player, flashcards, mistake notebook) must only run after `ensureWeeks()` has loaded the right week; `startPlayer` does this itself. Step IDs must start with `wNNdNN` (the loader finds a mistake’s week from it), and `tests/content-split.test.js` checks this.
+- **Size:** lessons add about 20–50 KB per session to their week file. The split page stays small (244 KB at 24 sessions); the single-file build grows with the course and may need to be dropped near the 16 MB page limit.
 
 ## When to stop and ask the owner
 

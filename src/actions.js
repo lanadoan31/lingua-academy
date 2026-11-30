@@ -11,6 +11,7 @@
   const act = {
     // ---------- Navigation & sessions ----------
     resume() { A.P = S().active; A.P.finished = false; render(); A.focusMain(); },
+    dismissLoadError() { A.loadError = false; render(); },
     startPlan() {
       const plan = A.getPlan();
       const q = plan.tasks.filter(x => !x.done && !x.deferred && x.kind !== 'unavailable').map(x => ({ kind: x.kind, dayId: x.dayId, actId: x.actId, taskKey: x.key }));
@@ -153,6 +154,7 @@
         time: o.time, tz: o.tz, examDate: o.examDate, theme: 'system', font: 1, voice: null, createdAt: Date.now() };
       A.logEvent('onboarded', { start: o.startLevel, target: o.target });
       A.save(); A.onb = null; A.route = 'today'; location.hash = 'today'; render(); A.focusMain();
+      const pos = A.position(); if (pos) A.ensureWeeks([pos.week]).catch(() => {});
     },
   };
 
@@ -196,5 +198,6 @@
   }
   addEventListener('hashchange', () => { const before = A.route; fromHash(); if (A.route !== before || !A.P) { render(); if (location.hash !== '#main') A.focusMain(); } });
   fromHash();
-  render();
+  document.getElementById('app').innerHTML = `<p class="muted" role="status" style="padding:2rem">${A.t('load.content')}</p>`;
+  A.ready.then(render);
 })();

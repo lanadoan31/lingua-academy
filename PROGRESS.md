@@ -3,12 +3,27 @@
 ## Current status (2026-11-30)
 
 - **Phase:** MVP Alpha, developed in Claude Code.
-- **App:** complete and working (`dist/index.html`, 695 KB); see `docs/FEATURES.md`.
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (244 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (737 KB) is the self-contained single-file version.
 - **Content:** Weeks 1–4 authored and AI-reviewed — 24 of 312 sessions, 536 graded exercises, 198 words, 24 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-11-30):** engine 15/15; content QA 24 days, 0 errors, 0 warnings (Hunspell spelling active); `tests/e2e/flow.py` passed at 1280×860 and 390×844; `tests/e2e/week.py` played all 24 days with their answer keys, 0 wrong grades, 0 page errors.
-- **Next:** per-week content loading, then progress export/import, then Week 5. See `TASKS.md`.
+- **Tests (last run 2026-11-30):** unit 19/19 (engine 15, content split 4); content QA 24 days, 0 errors, 0 warnings (Hunspell spelling active); `tests/e2e/flow.py` passed at 1280×860 and 390×844 on both builds; `tests/e2e/week.py` played all 24 days with their answer keys, 0 wrong grades, 0 page errors; `tests/e2e/loading.py` passed.
+- **Next:** progress export/import, then Week 5. See `TASKS.md`.
 
 ## History (newest first)
+
+## 2026-11-30 — Per-week content loading
+
+Done
+- The content bundle now holds only the roadmap and an outline of each authored day (titles, activities, minutes, review status). Full lessons are generated as one file per week (`src/content-weeks/week-NN.js`, copied to `dist/content/`).
+- `src/app.js` registers weeks as they arrive and loads them with plain `<script>` tags, so it works from `file://`. At startup it loads only the weeks the saved state needs (current position, flashcards, mistakes, an unfinished lesson); `startPlayer` loads any other week before starting, with a “Loading the lesson…” notice and an error notice if a file is missing. Views, planner and engine work unchanged from the outlines.
+- `npm run build` now writes `dist/index.html` (244 KB) + 4 week files (493 KB) and the single-file option `dist/lingua-academy-single.html` (737 KB).
+- New strings `load.*` in English and Vietnamese. No change to saved state (schema 1), IDs or the UI design.
+- Tests: new `tests/content-split.test.js` (outline and week files agree; step IDs start with their week; every word maps to its week) and `tests/e2e/loading.py`; `flow.py` and `week.py` can target either build (`LA_HTML`) and wait for the player when a lesson loads asynchronously.
+- Docs: README, CLAUDE.md, ARCHITECTURE.md describe both builds and the loading rules.
+
+Tests actually run
+- `npm run build`: 0 errors; QA 24 days, 0 errors, 0 warnings.
+- `npm test`: 19 passed.
+- `npm run test:e2e`: flow.py passed on the split build and the single-file build at both viewports; week.py completed all 24 days with 0 wrong grades and 0 page errors; loading.py passed (after onboarding only Week 1 is loaded; opening a Week 3 day loads Week 3 alone; after a reload exactly Weeks 1 and 3 load because of a saved Week 3 mistake; a deleted week file shows the error notice and no page error; the single-file build requests no files).
 
 ## 2026-11-30 — Week 4 complete (four-week checkpoint)
 

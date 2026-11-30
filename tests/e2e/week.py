@@ -3,7 +3,8 @@ Fails if the app grades any keyed answer as wrong, if a day cannot be finished, 
 import sys, json
 from playwright.sync_api import sync_playwright
 import os, pathlib
-URL = (pathlib.Path(__file__).resolve().parents[2] / 'dist' / 'index.html').as_uri()
+# LA_HTML picks the build to test (default: the split build dist/index.html; also dist/lingua-academy-single.html).
+URL = (pathlib.Path(__file__).resolve().parents[2] / 'dist' / os.environ.get('LA_HTML', 'index.html')).as_uri()
 # Uses Playwright's bundled Chromium unless CHROMIUM_PATH points at another browser.
 LAUNCH = {'executable_path': os.environ['CHROMIUM_PATH']} if os.environ.get('CHROMIUM_PATH') else {}
 errors, wrong = [], []
@@ -23,6 +24,7 @@ with sync_playwright() as p:
         pg.goto(URL + '#journey'); pg.wait_for_timeout(50)
         pg.evaluate("id => { document.querySelectorAll('details').forEach(d => d.open = true); }", day)
         pg.click(f'[data-act="openDay"][data-id="{day}"]')
+        pg.wait_for_function('() => window.__LA.P && window.__LA.P.steps')
         guard = 0
         while guard < 400:
             guard += 1
