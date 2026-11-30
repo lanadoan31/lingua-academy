@@ -34,6 +34,8 @@ Current state: MVP Alpha. The app is complete and working, built from `src/` int
 | `npm run test:e2e` | Playwright: the full Day 1 flow (both viewports, split and single-file builds), every authored day played with its own answer key, and per-week loading (on demand, preload, missing file). 0 wrong answers and 0 page errors required. Needs the Python `playwright` package; set `CHROMIUM_PATH` to use an existing Chromium. |
 | `npm run serve` | Serves `dist/` on port 8080. |
 
+**Publishing:** the public site https://lanadoan31.github.io/lingua-academy/ is the committed `dist/`, copied to the `gh-pages` branch by `.github/workflows/pages.yml` on every push to `main` or `claude/stoic-sagan-ffbqb6` that changes `dist/`. So always commit a fresh, tested build. If content moves to a new branch, add it to the workflow’s branch list.
+
 ## Definition of done
 
 For any change: `npm run build` (0 errors, 0 warnings left unexplained), `npm test` and `npm run test:e2e` all pass; `PROGRESS.md` updated with what changed and **which tests were actually run**; `TASKS.md` updated. Never claim a test passed that you did not run.

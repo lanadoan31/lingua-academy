@@ -10,6 +10,15 @@
 
 ## History (newest first)
 
+## 2026-11-30 — Public site on GitHub Pages (set-up)
+
+Done
+- New workflow `.github/workflows/pages.yml`: on every push to `main` or `claude/stoic-sagan-ffbqb6` that changes `dist/` (or on demand), it checks the build is complete and force-pushes `dist/` (with `.nojekyll`) to the `gh-pages` branch. The `gh-pages` branch was created now from the Week 12 build.
+- The GitHub Pages setting itself could not be changed from this session (the API path is blocked here); the owner switches it on once: Settings → Pages → Deploy from a branch → `gh-pages`, `/ (root)`. Expected address: https://lanadoan31.github.io/lingua-academy/ .
+- README and CLAUDE.md explain the publishing path; TASKS has the open item.
+
+Tests actually run: none new (no app code changed). The workflow run itself is checked after the push (see below in this entry if it ran).
+
 ## 2026-11-30 — Week 12 complete (A1 integration and milestone)
 
 Done
