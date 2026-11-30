@@ -130,7 +130,7 @@ const day = {
           prompt: L('Write 3 negative sentences about yourself: something you don’t have, something you don’t like, something you don’t do.', 'Viết 3 câu phủ định về bản thân: một thứ bạn không có, một điều bạn không thích, một việc bạn không làm.'),
           model: 'Je n’ai pas de voiture. Je n’aime pas du tout le football. Je ne travaille pas le dimanche.',
           hints: [
-            { re: "\\b(ne|n['’])\\s?[a-zéèêâîôç]+\\s+pas\\b", label: L('ne… pas around a verb.', 'Đã có ne… pas bao quanh động từ.'), miss: L('Put ne before the verb and pas after it.', 'Đặt ne trước động từ và pas sau động từ.') },
+            { re: "\\b(ne|n['’])\\s?(y a|[a-zéèêâîôç]+)\\s+pas\\b", label: L('ne… pas around a verb.', 'Đã có ne… pas bao quanh động từ.'), miss: L('Put ne before the verb and pas after it.', 'Đặt ne trước động từ và pas sau động từ.') },
             { re: '\\bpas d(e|[’\'])', label: L('pas de / pas d’.', 'Đã có pas de / pas d’.'), miss: L('Say what you don’t have: je n’ai pas de…', 'Nói thứ bạn không có: je n’ai pas de…') }],
           checklist: [L('n’ before a vowel: je n’aime, je n’ai.', 'n’ trước nguyên âm: je n’aime, je n’ai.'), L('pas de, not pas un / une / des (except after être).', 'pas de, không dùng pas un / une / des (trừ sau être).')] },
         { id: 'w07d01-s1', kind: 'speak', skill: 'speaking', optional45: true,

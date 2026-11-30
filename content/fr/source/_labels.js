@@ -49,6 +49,10 @@ module.exports = {
     negation: L('Negation (ne… pas)', 'Câu phủ định (ne… pas)'),
     questions: L('Asking questions', 'Đặt câu hỏi'),
     'question-words': L('Question words', 'Từ để hỏi'),
+    food: L('Food and drink', 'Đồ ăn và thức uống'),
+    partitive: L('Partitive articles (du, de la)', 'Mạo từ bộ phận (du, de la)'),
+    quantities: L('Quantities', 'Số lượng'),
+    restaurant: L('At the restaurant', 'Ở nhà hàng'),
   },
   pos: {
     determiner: L('determiner', 'từ hạn định'), verb: L('verb', 'động từ'), pronoun: L('pronoun', 'đại từ'),

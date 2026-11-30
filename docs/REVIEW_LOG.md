@@ -106,3 +106,18 @@ App fixes found during this week: the vocabulary notebook and flashcards decided
 | 6 Review and check | 25 | Two exercises used structures not yet taught (venir; avoir faim) and were replaced. Unannotated entretien and imperative écrivez annotated. Answers rebalanced (63%). Continuity with week 3 checked (rent 450 €, cats welcome). |
 
 Rules checked and found accurate: si contradicts a negative question; spoken French often drops ne but written French keeps it; quoi at the end / qu’est-ce que at the start; où vs ou; quels for masculine plural nouns (tarifs, horaires); Belgium’s official languages (Dutch, French, German).
+
+## Week 8 — Food and restaurants, four-week checkpoint (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 Partitive articles; boire | 22 | A comma token in a word-order exercise produced “l’eau , s’il”; removed. An exercise used frigo (not taught). Answers rebalanced. |
+| 2 At the market; nasal rule | 21 | A tip used italien / italienne (not taught); replaced with vietnamien / vietnamienne. Checked the nasal rule, prices with cents, and the cultural details (Croix-Rousse market, Martinique bananas). |
+| 3 Quantities; recipe and flyer | 19 | Eggs and butter appeared before being taught; annotated. Word counts corrected. |
+| 4 Choosing the article; acheter | 17 | No language corrections. |
+| 5 Ordering; prendre | 16 | The vocabulary note on dessert said “one s” (wrong: two) and the Vietnamese note was garbled; rewritten. Answers rebalanced (75% in one slot). |
+| 6 Four-week checkpoint (weeks 5–8) | 29 | Removed two later structures (je t’invite; an imperative with a pronoun). Answers rebalanced. |
+
+**Hint bug in earlier weeks (verified, fixed):** the negation hint `\b(ne|n’)\s?[letters]+\s+pas\b` expects exactly one word between n’ and pas, so “il n’y a pas de…” was reported as missing a negative. Fixed in W7 D1, W7 D6 and W8 D6 by also accepting “n’y a pas”. No lesson text or ID changed.
+
+Rules checked and found accurate: du = de + le; de l’ before a vowel; definite article for general likes; de after a negative and after a quantity; boire, prendre, acheter forms; nasal vs non-nasal spelling rule; un œuf [œf] / des œufs [ø]; entrée = starter in France; service compris.

@@ -3,12 +3,20 @@
 ## Current status (2026-11-30)
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (292 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (1189 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–7 authored and AI-reviewed — 42 of 312 sessions, 903 graded exercises, 325 words, 42 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-11-30, after Week 7):** unit 22/22; content QA 42 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 42 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 8 (food and partitive articles — four-week checkpoint).
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (302 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (1319 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–8 authored and AI-reviewed — 48 of 312 sessions, 1027 graded exercises, 367 words, 48 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-11-30, after Week 8):** unit 22/22; content QA 48 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 48 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 9 (places and directions: prepositions of place, il y a, aller).
 
 ## History (newest first)
+
+## 2026-11-30 — Week 8 complete (food and restaurants, four-week checkpoint)
+
+Done
+- Authored Week 8: partitive articles du / de la / de l’ / des and boire; at the market and bakery (nasal-vowel rule, prices with cents); quantities with de, with a reading day (crêpe recipe, supermarket flyer); choosing le / un / du / de and acheter, with a written text about meals; ordering at a restaurant with prendre; day 6 is the four-week checkpoint for weeks 5–8 (12-item self-check, three per week). The negation writing hint now also accepts “il n’y a pas de…” (fixed in W7 D1, W7 D6, W8 D6). 124 exercises.
+- AI review pass with corrections in `docs/REVIEW_LOG.md`; each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated.
+
+Tests actually run: `npm run build` (0 errors; QA 48 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 48 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-11-30 — Week 7 complete (questions and negation)
 

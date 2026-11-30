@@ -1,0 +1,1128 @@
+{
+  "id": "fr-a1-w08-d03",
+  "language": "fr",
+  "level": "a1",
+  "week": 8,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Eggs and butter appeared in the recipe before being taught; annotated. Reading word counts corrected (64 → 55, 40 → 25). Checked: quantity + de with no article; la Chandeleur on 2 February."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "How much? Reading a recipe",
+    "vi": "Bao nhiêu? Đọc một công thức nấu ăn"
+  },
+  "prerequisites": [
+    "fr-a1-w08-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-quantity-de",
+      "en": "Use a quantity + de: un kilo de pommes, beaucoup de pain.",
+      "vi": "Dùng lượng từ + de: un kilo de pommes, beaucoup de pain."
+    },
+    {
+      "id": "o-read-recipe",
+      "en": "Understand a simple recipe and a shop flyer.",
+      "vi": "Hiểu một công thức nấu ăn đơn giản và một tờ quảng cáo cửa hàng."
+    },
+    {
+      "id": "o-calc-price",
+      "en": "Work out prices and quantities from a text.",
+      "vi": "Tính giá và số lượng từ một bài đọc."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-kilo",
+      "fr": "kilo",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "kilos",
+      "ipa": "ki.lo",
+      "en": "kilo",
+      "vi": "cân, ki-lô-gam",
+      "ex": {
+        "fr": "Un kilo de pommes, s’il vous plaît.",
+        "en": "A kilo of apples, please.",
+        "vi": "Làm ơn cho một cân táo."
+      },
+      "note": {
+        "en": "Short for kilogramme.",
+        "vi": "Viết tắt của kilogramme."
+      }
+    },
+    {
+      "id": "v-gramme",
+      "fr": "gramme",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "grammes",
+      "ipa": "ɡʁam",
+      "en": "gram",
+      "vi": "gam",
+      "ex": {
+        "fr": "200 grammes de fromage.",
+        "en": "200 grams of cheese.",
+        "vi": "200 gam phô mai."
+      },
+      "note": {
+        "en": "Written g: 200 g.",
+        "vi": "Viết tắt là g: 200 g."
+      }
+    },
+    {
+      "id": "v-litre",
+      "fr": "litre",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "litres",
+      "ipa": "litʁ",
+      "en": "litre",
+      "vi": "lít",
+      "ex": {
+        "fr": "Un litre de lait.",
+        "en": "A litre of milk.",
+        "vi": "Một lít sữa."
+      },
+      "note": {
+        "en": "un demi-litre = half a litre.",
+        "vi": "un demi-litre = nửa lít."
+      }
+    },
+    {
+      "id": "v-paquet",
+      "fr": "paquet",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "paquets",
+      "ipa": "pa.kɛ",
+      "en": "packet, pack",
+      "vi": "gói",
+      "ex": {
+        "fr": "Un paquet de riz.",
+        "en": "A packet of rice.",
+        "vi": "Một gói gạo."
+      },
+      "note": null
+    },
+    {
+      "id": "v-morceau",
+      "fr": "morceau",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "morceaux",
+      "ipa": "mɔʁ.so",
+      "en": "piece",
+      "vi": "miếng, mẩu",
+      "ex": {
+        "fr": "Un morceau de pain et un morceau de fromage.",
+        "en": "A piece of bread and a piece of cheese.",
+        "vi": "Một mẩu bánh mì và một miếng phô mai."
+      },
+      "note": {
+        "en": "Plural: morceaux.",
+        "vi": "Số nhiều: morceaux."
+      }
+    },
+    {
+      "id": "v-unpeude",
+      "fr": "un peu de",
+      "pos": "expression",
+      "ipa": "ɛ̃ pø də",
+      "en": "a little (of), a bit of",
+      "vi": "một ít, một chút",
+      "ex": {
+        "fr": "Un peu de sucre ?",
+        "en": "A little sugar?",
+        "vi": "Thêm một chút đường nhé?"
+      },
+      "note": {
+        "en": "You know un peu (a little).",
+        "vi": "Bạn đã biết un peu (một chút)."
+      }
+    },
+    {
+      "id": "v-assez",
+      "fr": "assez",
+      "pos": "adverb",
+      "ipa": "a.se",
+      "en": "enough; quite",
+      "vi": "đủ; khá",
+      "ex": {
+        "fr": "Il y a assez de pain pour ce soir.",
+        "en": "There’s enough bread for tonight.",
+        "vi": "Có đủ bánh mì cho tối nay."
+      },
+      "note": {
+        "en": "assez de + noun = enough.",
+        "vi": "assez de + danh từ = đủ."
+      }
+    },
+    {
+      "id": "v-trop",
+      "fr": "trop",
+      "pos": "adverb",
+      "ipa": "tʁo",
+      "en": "too; too much, too many",
+      "vi": "quá; quá nhiều",
+      "ex": {
+        "fr": "Il y a trop de sel !",
+        "en": "There’s too much salt!",
+        "vi": "Nhiều muối quá!"
+      },
+      "note": {
+        "en": "trop de + noun = too much / too many.",
+        "vi": "trop de + danh từ = quá nhiều."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w08d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-quantity-de"
+      ],
+      "title": {
+        "en": "New words: quantities",
+        "vi": "Từ mới: lượng từ"
+      },
+      "words": [
+        "v-kilo",
+        "v-gramme",
+        "v-litre",
+        "v-paquet",
+        "v-morceau",
+        "v-unpeude",
+        "v-assez",
+        "v-trop"
+      ],
+      "steps": [
+        {
+          "id": "w08d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "quantities",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "un kilo",
+                {
+                  "en": "a kilo",
+                  "vi": "một cân"
+                }
+              ],
+              [
+                "un litre",
+                {
+                  "en": "a litre",
+                  "vi": "một lít"
+                }
+              ],
+              [
+                "un paquet",
+                {
+                  "en": "a packet",
+                  "vi": "một gói"
+                }
+              ],
+              [
+                "un morceau",
+                {
+                  "en": "a piece",
+                  "vi": "một miếng"
+                }
+              ],
+              [
+                "assez",
+                {
+                  "en": "enough",
+                  "vi": "đủ"
+                }
+              ],
+              [
+                "trop",
+                {
+                  "en": "too much",
+                  "vi": "quá nhiều"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w08d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "quantities",
+            "prompt": {
+              "en": "What do you buy by the litre?",
+              "vi": "Bạn mua thứ gì theo lít?"
+            },
+            "options": [
+              "du lait",
+              "du pain",
+              "des pommes"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "un litre de lait.",
+              "vi": "un litre de lait."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w08d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-quantity-de"
+      ],
+      "title": {
+        "en": "Grammar: quantity + de",
+        "vi": "Ngữ pháp: lượng từ + de"
+      },
+      "grammarTopic": {
+        "id": "g-quantities",
+        "level": "a1",
+        "title": {
+          "en": "Quantities: un kilo de, beaucoup de, un peu de, assez de, trop de",
+          "vi": "Lượng từ: un kilo de, beaucoup de, un peu de, assez de, trop de"
+        }
+      },
+      "steps": [
+        {
+          "id": "w08d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "After a quantity: just de",
+            "vi": "Sau lượng từ: chỉ dùng de"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can ask for exact amounts and understand them in a recipe.",
+                "vi": "Cuối bài, bạn có thể yêu cầu số lượng chính xác và hiểu chúng trong công thức nấu ăn."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "After a word of quantity, use de (d’ before a vowel) with no article — du, de la and des disappear.",
+                "vi": "Sau một từ chỉ lượng, dùng de (d’ trước nguyên âm) mà không có mạo từ — du, de la và des biến mất."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Without a quantity",
+                  "vi": "Không có lượng từ"
+                },
+                {
+                  "en": "With a quantity",
+                  "vi": "Có lượng từ"
+                }
+              ],
+              "rows": [
+                [
+                  "du fromage",
+                  "200 grammes de fromage"
+                ],
+                [
+                  "des pommes",
+                  "un kilo de pommes"
+                ],
+                [
+                  "de l’eau",
+                  "une bouteille d’eau"
+                ],
+                [
+                  "du pain",
+                  "un morceau de pain"
+                ],
+                [
+                  "du sucre",
+                  "un peu de sucre"
+                ],
+                [
+                  "des amis",
+                  "beaucoup d’amis"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "beaucoup de, un peu de, assez de, trop de work the same way: beaucoup de légumes, trop de sel.",
+                "vi": "beaucoup de, un peu de, assez de, trop de cũng vậy: beaucoup de légumes, trop de sel."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w08d03-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "Common mistakes",
+            "vi": "Lỗi thường gặp"
+          },
+          "blocks": [
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "un kilo des pommes",
+                  "un kilo de pommes",
+                  {
+                    "en": "No article after a quantity.",
+                    "vi": "Không có mạo từ sau lượng từ."
+                  }
+                ],
+                [
+                  "beaucoup des amis",
+                  "beaucoup d’amis",
+                  {
+                    "en": "beaucoup de → d’ before a vowel.",
+                    "vi": "beaucoup de → d’ trước nguyên âm."
+                  }
+                ],
+                [
+                  "un peu du sucre",
+                  "un peu de sucre",
+                  {
+                    "en": "un peu de, not un peu du.",
+                    "vi": "un peu de, không phải un peu du."
+                  }
+                ],
+                [
+                  "une bouteille de l’eau",
+                  "une bouteille d’eau",
+                  {
+                    "en": "d’eau, no l’.",
+                    "vi": "d’eau, không có l’."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "compare",
+              "text": {
+                "en": "Vietnamese also puts the measure word before the noun (một cân táo, một gói gạo); French adds de between them: un kilo de pommes.",
+                "vi": "Tiếng Việt cũng đặt lượng từ trước danh từ (một cân táo, một gói gạo); tiếng Pháp thêm de ở giữa: un kilo de pommes."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w08d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "quantities",
+            "prompt": {
+              "en": "Un kilo … tomates, s’il vous plaît.",
+              "vi": "Un kilo … tomates, s’il vous plaît."
+            },
+            "options": [
+              "des",
+              "de",
+              "du"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "After a quantity: de.",
+              "vi": "Sau lượng từ: de."
+            }
+          }
+        },
+        {
+          "id": "w08d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "quantities",
+            "prompt": {
+              "en": "Une bouteille … eau.",
+              "vi": "Une bouteille … eau."
+            },
+            "options": [
+              "de l’",
+              "de",
+              "d’"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "d’ before a vowel: une bouteille d’eau.",
+              "vi": "d’ trước nguyên âm: une bouteille d’eau."
+            }
+          }
+        },
+        {
+          "id": "w08d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "quantities",
+            "prompt": {
+              "en": "Complete: un paquet ___ riz",
+              "vi": "Hoàn thành: un paquet ___ riz"
+            },
+            "accepted": [
+              "de"
+            ],
+            "explanation": {
+              "en": "un paquet de riz.",
+              "vi": "un paquet de riz."
+            },
+            "frame": "un paquet ___ riz"
+          }
+        },
+        {
+          "id": "w08d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "quantities",
+            "prompt": {
+              "en": "Complete: Il a beaucoup ___ amis.",
+              "vi": "Hoàn thành: Il a beaucoup ___ amis."
+            },
+            "accepted": [
+              "d’"
+            ],
+            "explanation": {
+              "en": "beaucoup d’amis.",
+              "vi": "beaucoup d’amis."
+            },
+            "frame": "Il a beaucoup ___ amis."
+          }
+        },
+        {
+          "id": "w08d03-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "quantities",
+            "prompt": {
+              "en": "Choose the correct phrase.",
+              "vi": "Chọn cụm từ đúng."
+            },
+            "options": [
+              "un peu du lait",
+              "un peu de lait"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "un peu de lait.",
+              "vi": "un peu de lait."
+            }
+          }
+        },
+        {
+          "id": "w08d03-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "quantities",
+            "prompt": {
+              "en": "Translate: “a piece of cheese”",
+              "vi": "Dịch: “một miếng phô mai”"
+            },
+            "accepted": [
+              "un morceau de fromage"
+            ],
+            "explanation": {
+              "en": "un morceau de fromage.",
+              "vi": "un morceau de fromage."
+            }
+          }
+        },
+        {
+          "id": "w08d03-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "quantities",
+            "prompt": {
+              "en": "Translate: “There’s too much sugar!”",
+              "vi": "Dịch: “Nhiều đường quá!”"
+            },
+            "accepted": [
+              "Il y a trop de sucre !",
+              "Il y a trop de sucre",
+              "C’est trop sucré !"
+            ],
+            "explanation": {
+              "en": "trop de sucre.",
+              "vi": "trop de sucre."
+            }
+          }
+        },
+        {
+          "id": "w08d03-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "quantities",
+            "prompt": {
+              "en": "Put the words in order: “200 grams of cheese, please.”",
+              "vi": "Sắp xếp các từ: “Làm ơn cho 200 gam phô mai.”"
+            },
+            "tokens": [
+              "fromage",
+              "plaît",
+              "de",
+              "Deux",
+              "vous",
+              "grammes",
+              "s’il",
+              "cents"
+            ],
+            "answer": [
+              "Deux",
+              "cents",
+              "grammes",
+              "de",
+              "fromage",
+              "s’il",
+              "vous",
+              "plaît"
+            ],
+            "explanation": {
+              "en": "Deux cents grammes de fromage, s’il vous plaît.",
+              "vi": "Deux cents grammes de fromage, s’il vous plaît."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w08d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 17,
+        "60": 22
+      },
+      "outcomes": [
+        "o-read-recipe",
+        "o-calc-price"
+      ],
+      "title": {
+        "en": "Reading: a recipe and a flyer",
+        "vi": "Đọc: một công thức và một tờ quảng cáo"
+      },
+      "steps": [
+        {
+          "id": "w08d03-r-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Reading strategy: lists and numbers",
+            "vi": "Chiến lược đọc: danh sách và con số"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Recipes and flyers are mostly lists: a quantity, de, a product. Find the number first, then the unit (g, kilo, litre), then the product.",
+                "vi": "Công thức và tờ quảng cáo phần lớn là danh sách: một lượng, de, một sản phẩm. Tìm con số trước, rồi đơn vị (g, kilo, litre), rồi sản phẩm."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "French recipes often give instructions with the infinitive: Mélanger, Ajouter, Cuire. Read them as “mix”, “add”, “cook”.",
+                "vi": "Công thức nấu ăn tiếng Pháp thường dùng động từ nguyên mẫu để hướng dẫn: Mélanger, Ajouter, Cuire. Hãy hiểu là “trộn”, “thêm”, “nấu”."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w08d03-r-t1",
+          "kind": "reading",
+          "heading": {
+            "en": "Les crêpes de Léa (pour 4 personnes)",
+            "vi": "Les crêpes de Léa (pour 4 personnes)"
+          },
+          "words": 55,
+          "origin": "original",
+          "paras": [
+            "Ingrédients : 250 grammes de {{farine|a-farine}}, 4 {{œufs|a-oeufs}}, un demi-litre de lait, 50 grammes de {{beurre|a-beurre}}, un peu de sucre et une {{pincée de sel|a-sel}}.",
+            "1. {{Mélanger|a-melanger}} la farine, le sucre et le sel. 2. {{Ajouter|a-ajouter}} les œufs, puis le lait. 3. Cuire les crêpes dans une {{poêle|a-poele}} chaude.",
+            "Bon appétit ! En France, on mange des crêpes pour la {{Chandeleur|a-chandeleur}}, le 2 février."
+          ],
+          "annotations": {
+            "a-farine": {
+              "fr": "la farine",
+              "en": "flour",
+              "vi": "bột mì",
+              "note": null
+            },
+            "a-oeufs": {
+              "fr": "un œuf, des œufs",
+              "en": "an egg, eggs",
+              "vi": "một quả trứng, những quả trứng",
+              "note": {
+                "en": "un œuf [œf], but des œufs [ø]: the f is silent in the plural.",
+                "vi": "un œuf [œf], nhưng des œufs [ø]: chữ f không đọc ở số nhiều."
+              }
+            },
+            "a-beurre": {
+              "fr": "le beurre",
+              "en": "butter",
+              "vi": "bơ",
+              "note": null
+            },
+            "a-sel": {
+              "fr": "une pincée de sel",
+              "en": "a pinch of salt",
+              "vi": "một nhúm muối",
+              "note": null
+            },
+            "a-melanger": {
+              "fr": "mélanger",
+              "en": "to mix",
+              "vi": "trộn",
+              "note": null
+            },
+            "a-ajouter": {
+              "fr": "ajouter",
+              "en": "to add",
+              "vi": "thêm vào",
+              "note": {
+                "en": "puis = then.",
+                "vi": "puis = rồi, sau đó."
+              }
+            },
+            "a-poele": {
+              "fr": "une poêle (chaude)",
+              "en": "a (hot) frying pan",
+              "vi": "chảo (nóng)",
+              "note": {
+                "en": "Cuire = to cook (an irregular verb).",
+                "vi": "Cuire = nấu, chiên (động từ bất quy tắc)."
+              }
+            },
+            "a-chandeleur": {
+              "fr": "la Chandeleur",
+              "en": "Candlemas, the French “crêpe day”",
+              "vi": "lễ Nến, “ngày bánh crêpe” ở Pháp",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w08d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "quantities",
+            "prompt": {
+              "en": "How much flour do you need?",
+              "vi": "Cần bao nhiêu bột mì?"
+            },
+            "options": [
+              "50 g",
+              "250 g",
+              "500 g"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "250 grammes de farine.",
+              "vi": "250 grammes de farine."
+            }
+          }
+        },
+        {
+          "id": "w08d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "quantities",
+            "prompt": {
+              "en": "How much milk?",
+              "vi": "Bao nhiêu sữa?"
+            },
+            "options": [
+              "Half a litre",
+              "One litre",
+              "A little"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "un demi-litre de lait.",
+              "vi": "un demi-litre de lait."
+            },
+            "optionsVi": [
+              "Nửa lít",
+              "Một lít",
+              "Một chút"
+            ]
+          }
+        },
+        {
+          "id": "w08d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "dates",
+            "prompt": {
+              "en": "When do French people traditionally eat crêpes?",
+              "vi": "Theo truyền thống, người Pháp ăn bánh crêpe vào khi nào?"
+            },
+            "options": [
+              "On 14 July",
+              "On 25 December",
+              "On 2 February, for la Chandeleur"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "pour la Chandeleur, le 2 février.",
+              "vi": "pour la Chandeleur, le 2 février."
+            },
+            "optionsVi": [
+              "Ngày 14 tháng 7",
+              "Ngày 25 tháng 12",
+              "Ngày 2 tháng 2, lễ Chandeleur"
+            ]
+          }
+        },
+        {
+          "id": "w08d03-r-t2",
+          "kind": "reading",
+          "heading": {
+            "en": "Supermarché : les promotions de la semaine",
+            "vi": "Supermarché : les promotions de la semaine"
+          },
+          "words": 25,
+          "origin": "original",
+          "paras": [
+            "Pommes : 1,99 € le kilo.",
+            "Riz : 2,50 € le paquet d’un kilo.",
+            "Eau minérale : 3 € les six bouteilles.",
+            "Fromage (comté) : 4,50 € les 200 grammes.",
+            "Café : deux paquets achetés, le troisième {{offert|a-offert}} !"
+          ],
+          "annotations": {
+            "a-offert": {
+              "fr": "offert / offerte",
+              "en": "free (given as a gift)",
+              "vi": "tặng kèm, miễn phí",
+              "note": {
+                "en": "deux paquets achetés = two packets bought.",
+                "vi": "deux paquets achetés = mua hai gói."
+              }
+            }
+          }
+        },
+        {
+          "id": "w08d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "numbers",
+            "prompt": {
+              "en": "How much do 2 kilos of apples cost?",
+              "vi": "2 cân táo giá bao nhiêu?"
+            },
+            "options": [
+              "1,99 €",
+              "3,98 €",
+              "2,50 €"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "1,99 € le kilo × 2 = 3,98 €.",
+              "vi": "1,99 € một cân × 2 = 3,98 €."
+            }
+          }
+        },
+        {
+          "id": "w08d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "quantities",
+            "prompt": {
+              "en": "How much water do you get for 3 €?",
+              "vi": "Với 3 €, bạn được bao nhiêu nước?"
+            },
+            "options": [
+              "One bottle",
+              "Six bottles",
+              "Three bottles"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "3 € les six bouteilles.",
+              "vi": "3 € les six bouteilles."
+            },
+            "optionsVi": [
+              "Một chai",
+              "Sáu chai",
+              "Ba chai"
+            ]
+          }
+        },
+        {
+          "id": "w08d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "quantities",
+            "prompt": {
+              "en": "What is the coffee offer?",
+              "vi": "Ưu đãi cà phê là gì?"
+            },
+            "options": [
+              "Buy two packets, get the third free",
+              "Half price",
+              "One free packet for everyone"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "deux paquets achetés, le troisième offert.",
+              "vi": "deux paquets achetés, le troisième offert."
+            },
+            "optionsVi": [
+              "Mua hai gói, tặng gói thứ ba",
+              "Giảm nửa giá",
+              "Mỗi người được một gói miễn phí"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w08d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-quantity-de"
+      ],
+      "title": {
+        "en": "Writing and speaking: your shopping list",
+        "vi": "Viết và nói: danh sách đi chợ của bạn"
+      },
+      "steps": [
+        {
+          "id": "w08d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "You are making Léa’s crêpes for 8 people. Write the shopping list with quantities (at least four items).",
+            "vi": "Bạn làm bánh crêpe của Léa cho 8 người. Viết danh sách đi chợ có số lượng (ít nhất bốn món)."
+          },
+          "model": "500 grammes de farine, 8 œufs, un litre de lait, 100 grammes de beurre, un paquet de sucre.",
+          "hints": [
+            {
+              "re": "\\b(grammes?|kilos?|litres?|paquets?|morceaux?|bouteilles?|g) d(e|['’])",
+              "label": {
+                "en": "A quantity + de.",
+                "vi": "Đã có lượng từ + de."
+              },
+              "miss": {
+                "en": "Write a quantity + de: 500 grammes de farine…",
+                "vi": "Viết lượng từ + de: 500 grammes de farine…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "No du / de la / des after a quantity.",
+              "vi": "Không dùng du / de la / des sau lượng từ."
+            },
+            {
+              "en": "d’ before a vowel: une bouteille d’eau.",
+              "vi": "d’ trước nguyên âm: une bouteille d’eau."
+            },
+            {
+              "en": "Double everything for 8 people!",
+              "vi": "Nhân đôi mọi thứ cho 8 người!"
+            }
+          ]
+        },
+        {
+          "id": "w08d03-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "At the cheese counter, ask for 300 grams of cheese.",
+            "vi": "Ở quầy phô mai, hỏi mua 300 gam phô mai."
+          },
+          "question": "Bonjour ! Et pour vous ?",
+          "reference": "Bonjour ! Trois cents grammes de comté, s’il vous plaît."
+        }
+      ]
+    },
+    {
+      "id": "w08d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-quantity-de"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w08d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "quantities",
+            "prompt": {
+              "en": "Match each quantity with a product.",
+              "vi": "Nối mỗi lượng từ với một sản phẩm."
+            },
+            "pairs": [
+              [
+                "un litre",
+                {
+                  "en": "de lait",
+                  "vi": "de lait"
+                }
+              ],
+              [
+                "un paquet",
+                {
+                  "en": "de riz",
+                  "vi": "de riz"
+                }
+              ],
+              [
+                "une bouteille",
+                {
+                  "en": "d’eau",
+                  "vi": "d’eau"
+                }
+              ],
+              [
+                "un morceau",
+                {
+                  "en": "de pain",
+                  "vi": "de pain"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Quantity + de / d’ + noun.",
+              "vi": "Lượng từ + de / d’ + danh từ."
+            }
+          }
+        },
+        {
+          "id": "w08d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "quantities",
+            "prompt": {
+              "en": "Il y a assez … pain ?",
+              "vi": "Il y a assez … pain ?"
+            },
+            "options": [
+              "du",
+              "de",
+              "le"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "assez de.",
+              "vi": "assez de."
+            }
+          }
+        },
+        {
+          "id": "w08d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Review from day 2: 3,20 € is…",
+              "vi": "Ôn ngày 2: 3,20 € là…"
+            },
+            "options": [
+              "trois euros vingt",
+              "trente-deux euros",
+              "trois euros deux"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "trois euros vingt.",
+              "vi": "trois euros vingt."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

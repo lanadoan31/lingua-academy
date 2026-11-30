@@ -1,0 +1,1162 @@
+{
+  "id": "fr-a1-w08-d02",
+  "language": "fr",
+  "level": "a1",
+  "week": 8,
+  "day": 2,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "A tip compared with italien / italienne (not taught); now vietnamien / vietnamienne. Checked the nasal rule (vowel + n/m nasal at the end or before a consonant, not before a vowel or doubled), prices with cents, the Croix-Rousse market and Martinique bananas."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "At the market: listening and nasal sounds",
+    "vi": "Ở chợ: nghe và âm mũi"
+  },
+  "prerequisites": [
+    "fr-a1-w08-d01"
+  ],
+  "outcomes": [
+    {
+      "id": "o-market",
+      "en": "Buy fruit, vegetables and bread with polite phrases.",
+      "vi": "Mua trái cây, rau củ và bánh mì với các câu lịch sự."
+    },
+    {
+      "id": "o-nasal-rule",
+      "en": "Know when a vowel + n / m is nasal (pain) and when it isn’t (pomme).",
+      "vi": "Biết khi nào nguyên âm + n / m là âm mũi (pain) và khi nào không (pomme)."
+    },
+    {
+      "id": "o-prices-cents",
+      "en": "Understand prices with cents: trois euros vingt.",
+      "vi": "Hiểu giá có xu: trois euros vingt."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-legume",
+      "fr": "légume",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "légumes",
+      "ipa": "le.ɡym",
+      "en": "vegetable",
+      "vi": "rau củ",
+      "ex": {
+        "fr": "Paul mange beaucoup de légumes.",
+        "en": "Paul eats lots of vegetables.",
+        "vi": "Paul ăn rất nhiều rau củ."
+      },
+      "note": {
+        "en": "Masculine, although it ends in -e.",
+        "vi": "Giống đực, dù kết thúc bằng -e."
+      }
+    },
+    {
+      "id": "v-fruit",
+      "fr": "fruit",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "fruits",
+      "ipa": "fʁɥi",
+      "en": "fruit",
+      "vi": "trái cây, hoa quả",
+      "ex": {
+        "fr": "Le matin, je mange un fruit.",
+        "en": "In the morning, I eat a piece of fruit.",
+        "vi": "Buổi sáng, tôi ăn một quả trái cây."
+      },
+      "note": {
+        "en": "Countable in French: un fruit, des fruits.",
+        "vi": "Trong tiếng Pháp là danh từ đếm được: un fruit, des fruits."
+      }
+    },
+    {
+      "id": "v-pomme",
+      "fr": "pomme",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "pommes",
+      "ipa": "pɔm",
+      "en": "apple",
+      "vi": "quả táo",
+      "ex": {
+        "fr": "Un kilo de pommes, s’il vous plaît.",
+        "en": "A kilo of apples, please.",
+        "vi": "Làm ơn cho một cân táo."
+      },
+      "note": {
+        "en": "Not nasal: pomme [pɔm].",
+        "vi": "Không phải âm mũi: pomme [pɔm]."
+      }
+    },
+    {
+      "id": "v-tomate",
+      "fr": "tomate",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "tomates",
+      "ipa": "tɔ.mat",
+      "en": "tomato",
+      "vi": "cà chua",
+      "ex": {
+        "fr": "Les tomates sont très bonnes en été.",
+        "en": "Tomatoes are very good in summer.",
+        "vi": "Cà chua rất ngon vào mùa hè."
+      },
+      "note": null
+    },
+    {
+      "id": "v-carotte",
+      "fr": "carotte",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "carottes",
+      "ipa": "ka.ʁɔt",
+      "en": "carrot",
+      "vi": "cà rốt",
+      "ex": {
+        "fr": "Je voudrais des carottes.",
+        "en": "I would like some carrots.",
+        "vi": "Tôi muốn mua ít cà rốt."
+      },
+      "note": null
+    },
+    {
+      "id": "v-pommedeterre",
+      "fr": "pomme de terre",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "pommes de terre",
+      "ipa": "pɔm də tɛʁ",
+      "en": "potato",
+      "vi": "khoai tây",
+      "ex": {
+        "fr": "Des pommes de terre avec du poisson.",
+        "en": "Potatoes with fish.",
+        "vi": "Khoai tây ăn với cá."
+      },
+      "note": {
+        "en": "Literally “apple of the earth”. Only pomme takes the plural -s.",
+        "vi": "Nghĩa đen là “táo của đất”. Chỉ pomme thêm -s số nhiều."
+      }
+    },
+    {
+      "id": "v-banane",
+      "fr": "banane",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "bananes",
+      "ipa": "ba.nan",
+      "en": "banana",
+      "vi": "quả chuối",
+      "ex": {
+        "fr": "Les bananes viennent de Martinique.",
+        "en": "The bananas come from Martinique.",
+        "vi": "Chuối này đến từ Martinique."
+      },
+      "note": {
+        "en": "No nasal vowels: [ba.nan].",
+        "vi": "Không có nguyên âm mũi: [ba.nan]."
+      }
+    },
+    {
+      "id": "v-oignon",
+      "fr": "oignon",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "oignons",
+      "ipa": "ɔ.ɲɔ̃",
+      "en": "onion",
+      "vi": "hành tây",
+      "ex": {
+        "fr": "Un oignon et deux tomates, s’il vous plaît.",
+        "en": "One onion and two tomatoes, please.",
+        "vi": "Làm ơn cho một củ hành tây và hai quả cà chua."
+      },
+      "note": {
+        "en": "The i is silent: [ɔ.ɲɔ̃]. The 1990 spelling ognon is also correct.",
+        "vi": "Chữ i không đọc: [ɔ.ɲɔ̃]. Cách viết ognon (cải cách 1990) cũng đúng."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w08d02-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-market"
+      ],
+      "title": {
+        "en": "New words: fruit and vegetables",
+        "vi": "Từ mới: trái cây và rau củ"
+      },
+      "words": [
+        "v-legume",
+        "v-fruit",
+        "v-pomme",
+        "v-tomate",
+        "v-carotte",
+        "v-pommedeterre",
+        "v-banane",
+        "v-oignon"
+      ],
+      "steps": [
+        {
+          "id": "w08d02-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "food",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "la pomme",
+                {
+                  "en": "apple",
+                  "vi": "táo"
+                }
+              ],
+              [
+                "la tomate",
+                {
+                  "en": "tomato",
+                  "vi": "cà chua"
+                }
+              ],
+              [
+                "la carotte",
+                {
+                  "en": "carrot",
+                  "vi": "cà rốt"
+                }
+              ],
+              [
+                "la pomme de terre",
+                {
+                  "en": "potato",
+                  "vi": "khoai tây"
+                }
+              ],
+              [
+                "la banane",
+                {
+                  "en": "banana",
+                  "vi": "chuối"
+                }
+              ],
+              [
+                "l’oignon",
+                {
+                  "en": "onion",
+                  "vi": "hành tây"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w08d02-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "food",
+            "prompt": {
+              "en": "Which one is a fruit?",
+              "vi": "Cái nào là trái cây?"
+            },
+            "options": [
+              "la carotte",
+              "l’oignon",
+              "la banane"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "la banane — banana.",
+              "vi": "la banane — chuối."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w08d02-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 12,
+        "60": 15
+      },
+      "outcomes": [
+        "o-market",
+        "o-nasal-rule",
+        "o-prices-cents"
+      ],
+      "title": {
+        "en": "Shopping phrases and the nasal rule",
+        "vi": "Câu mua sắm và quy tắc âm mũi"
+      },
+      "grammarTopic": {
+        "id": "g-market",
+        "level": "a1",
+        "title": {
+          "en": "Buying food: des + countable nouns; prices with cents; nasal or not",
+          "vi": "Mua thực phẩm: des + danh từ đếm được; giá có xu; âm mũi hay không"
+        }
+      },
+      "steps": [
+        {
+          "id": "w08d02-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "At the market",
+            "vi": "Ở chợ"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can understand a market seller and buy what you need.",
+                "vi": "Cuối bài, bạn có thể hiểu người bán hàng ở chợ và mua thứ mình cần."
+              }
+            },
+            {
+              "t": "patterns",
+              "rows": [
+                [
+                  "Bonjour ! Je voudrais des tomates, s’il vous plaît.",
+                  {
+                    "en": "countable, plural: des",
+                    "vi": "đếm được, số nhiều: des"
+                  },
+                  {
+                    "en": "I’d like some tomatoes, please.",
+                    "vi": "Cho tôi ít cà chua."
+                  }
+                ],
+                [
+                  "Vous avez du pain ?",
+                  {
+                    "en": "uncountable: du",
+                    "vi": "không đếm được: du"
+                  },
+                  {
+                    "en": "Do you have bread?",
+                    "vi": "Anh/chị có bánh mì không?"
+                  }
+                ],
+                [
+                  "Et avec ça ? — C’est tout, merci.",
+                  {
+                    "en": "the seller / you",
+                    "vi": "người bán / bạn"
+                  },
+                  {
+                    "en": "Anything else? — That’s all, thanks.",
+                    "vi": "Còn gì nữa không? — Thế thôi, cảm ơn."
+                  }
+                ],
+                [
+                  "Ça fait combien ? — Trois euros vingt.",
+                  {
+                    "en": "the total",
+                    "vi": "tổng tiền"
+                  },
+                  {
+                    "en": "How much is that? — 3.20 €.",
+                    "vi": "Hết bao nhiêu? — 3,20 €."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Prices: euros first, then the cents without the word centimes: 3,20 € = trois euros vingt. French writes a comma, not a point.",
+                "vi": "Giá tiền: nói euro trước, rồi đến xu mà không cần nói centimes: 3,20 € = trois euros vingt. Tiếng Pháp dùng dấu phẩy, không dùng dấu chấm."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w08d02-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "Nasal or not?",
+            "vi": "Âm mũi hay không?"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "A vowel + n or m is nasal when the n / m ends the word or comes before another consonant: pain, viande, bon. It is NOT nasal when a vowel follows, or when the n / m is doubled: banane, pomme, bonne.",
+                "vi": "Nguyên âm + n hoặc m là âm mũi khi n / m đứng cuối từ hoặc trước một phụ âm khác: pain, viande, bon. KHÔNG phải âm mũi khi có nguyên âm theo sau, hoặc khi n / m được gấp đôi: banane, pomme, bonne."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Nasal",
+                  "vi": "Âm mũi"
+                },
+                {
+                  "en": "Not nasal",
+                  "vi": "Không phải âm mũi"
+                }
+              ],
+              "rows": [
+                [
+                  "bon [bɔ̃]",
+                  "bonne [bɔn]"
+                ],
+                [
+                  "un [ɛ̃]",
+                  "une [yn]"
+                ],
+                [
+                  "pain [pɛ̃]",
+                  "pomme [pɔm]"
+                ],
+                [
+                  "viande [vjɑ̃d]",
+                  "banane [ba.nan]"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "You already met this pattern with brun / brune (week 5) and vietnamien / vietnamienne (week 2).",
+                "vi": "Bạn đã gặp quy luật này với brun / brune (tuần 5) và vietnamien / vietnamienne (tuần 2)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w08d02-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "partitive",
+            "prompt": {
+              "en": "Je voudrais … pommes, s’il vous plaît.",
+              "vi": "Je voudrais … pommes, s’il vous plaît."
+            },
+            "options": [
+              "du",
+              "des",
+              "de la"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Countable, plural: des pommes.",
+              "vi": "Đếm được, số nhiều: des pommes."
+            }
+          }
+        },
+        {
+          "id": "w08d02-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "partitive",
+            "prompt": {
+              "en": "Vous avez … pain ?",
+              "vi": "Vous avez … pain ?"
+            },
+            "options": [
+              "du",
+              "des",
+              "de la"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "pain (m), uncountable here: du pain.",
+              "vi": "pain (đ), ở đây không đếm được: du pain."
+            }
+          }
+        },
+        {
+          "id": "w08d02-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "food",
+            "prompt": {
+              "en": "Which word has a nasal vowel?",
+              "vi": "Từ nào có nguyên âm mũi?"
+            },
+            "options": [
+              "pomme",
+              "banane",
+              "pain"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "pain [pɛ̃]: n at the end of the word.",
+              "vi": "pain [pɛ̃]: n ở cuối từ."
+            }
+          }
+        },
+        {
+          "id": "w08d02-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "food",
+            "prompt": {
+              "en": "Which word has NO nasal vowel?",
+              "vi": "Từ nào KHÔNG có nguyên âm mũi?"
+            },
+            "options": [
+              "bonne",
+              "bon",
+              "viande"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "bonne [bɔn]: double n + e → not nasal.",
+              "vi": "bonne [bɔn]: hai chữ n + e → không phải âm mũi."
+            }
+          }
+        },
+        {
+          "id": "w08d02-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Write the price 4,50 € in words: quatre euros ___",
+              "vi": "Viết giá 4,50 € bằng chữ: quatre euros ___"
+            },
+            "accepted": [
+              "cinquante"
+            ],
+            "explanation": {
+              "en": "quatre euros cinquante.",
+              "vi": "quatre euros cinquante."
+            },
+            "frame": "quatre euros ___"
+          }
+        },
+        {
+          "id": "w08d02-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "restaurant",
+            "prompt": {
+              "en": "The seller asks “Et avec ça ?” Answer: “That’s all, thank you.”",
+              "vi": "Người bán hỏi “Et avec ça ?” Trả lời: “Thế thôi, cảm ơn.”"
+            },
+            "accepted": [
+              "C’est tout, merci.",
+              "C’est tout, merci",
+              "Ce sera tout, merci."
+            ],
+            "explanation": {
+              "en": "C’est tout, merci.",
+              "vi": "C’est tout, merci."
+            }
+          }
+        },
+        {
+          "id": "w08d02-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "partitive",
+            "prompt": {
+              "en": "Put the words in order: “Do you have tomatoes?”",
+              "vi": "Sắp xếp các từ: “Anh/chị có cà chua không?”"
+            },
+            "tokens": [
+              "tomates",
+              "?",
+              "avez",
+              "Vous",
+              "des"
+            ],
+            "answer": [
+              "Vous",
+              "avez",
+              "des",
+              "tomates",
+              "?"
+            ],
+            "explanation": {
+              "en": "Vous avez des tomates ?",
+              "vi": "Vous avez des tomates ?"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w08d02-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 17,
+        "60": 22
+      },
+      "outcomes": [
+        "o-market",
+        "o-prices-cents",
+        "o-nasal-rule"
+      ],
+      "title": {
+        "en": "Listening: shopping for food",
+        "vi": "Nghe: đi mua thực phẩm"
+      },
+      "steps": [
+        {
+          "id": "w08d02-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "food",
+            "prompt": {
+              "en": "Listen. Which word do you hear?",
+              "vi": "Nghe. Bạn nghe thấy từ nào?"
+            },
+            "options": [
+              "bon",
+              "bonne"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[bɔn]: bonne, not nasal.",
+              "vi": "[bɔn]: bonne, không phải âm mũi."
+            },
+            "audio": "C’est une bonne idée."
+          }
+        },
+        {
+          "id": "w08d02-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Listen. How much is it?",
+              "vi": "Nghe. Giá bao nhiêu?"
+            },
+            "options": [
+              "2,80 €",
+              "2,18 €",
+              "12,80 €"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "deux euros quatre-vingts = 2,80 €.",
+              "vi": "deux euros quatre-vingts = 2,80 €."
+            },
+            "audio": "Ça fait deux euros quatre-vingts."
+          }
+        },
+        {
+          "id": "w08d02-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "food",
+            "prompt": {
+              "en": "Listen. What does the customer want?",
+              "vi": "Nghe. Khách hàng muốn mua gì?"
+            },
+            "options": [
+              "bread",
+              "apples",
+              "potatoes"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "des pommes de terre — potatoes, not apples.",
+              "vi": "des pommes de terre — khoai tây, không phải táo."
+            },
+            "audio": "Je voudrais des pommes de terre, s’il vous plaît.",
+            "optionsVi": [
+              "bánh mì",
+              "táo",
+              "khoai tây"
+            ]
+          }
+        },
+        {
+          "id": "w08d02-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "At the Croix-Rousse market",
+            "vi": "Ở chợ Croix-Rousse"
+          },
+          "context": {
+            "en": "On Saturday morning, Sofia buys vegetables at a market stall.",
+            "vi": "Sáng thứ Bảy, Sofia mua rau ở một sạp chợ."
+          },
+          "lines": [
+            {
+              "sp": "Marchand",
+              "fr": "Bonjour, madame ! Qu’est-ce que je vous mets ?",
+              "en": "Hello, madam! What can I get you?",
+              "vi": "Chào chị! Chị lấy gì ạ?"
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Bonjour ! Je voudrais des tomates et des carottes, s’il vous plaît.",
+              "en": "Hello! I’d like some tomatoes and carrots, please.",
+              "vi": "Chào anh! Cho tôi ít cà chua và cà rốt."
+            },
+            {
+              "sp": "Marchand",
+              "fr": "Voilà. Et avec ça ?",
+              "en": "Here you are. Anything else?",
+              "vi": "Đây ạ. Chị lấy thêm gì nữa không?"
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Vous avez des oignons ?",
+              "en": "Do you have onions?",
+              "vi": "Anh có hành tây không?"
+            },
+            {
+              "sp": "Marchand",
+              "fr": "Non, désolé, pas d’oignons aujourd’hui. Mais j’ai des pommes de terre.",
+              "en": "No, sorry, no onions today. But I have potatoes.",
+              "vi": "Không, xin lỗi chị, hôm nay không có hành tây. Nhưng tôi có khoai tây."
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Non merci, c’est tout. Ça fait combien ?",
+              "en": "No thanks, that’s all. How much is that?",
+              "vi": "Thôi cảm ơn, thế thôi. Hết bao nhiêu ạ?"
+            },
+            {
+              "sp": "Marchand",
+              "fr": "Six euros quarante, s’il vous plaît.",
+              "en": "Six euros forty, please.",
+              "vi": "Sáu euro bốn mươi ạ."
+            }
+          ],
+          "glossary": [
+            [
+              "Qu’est-ce que je vous mets ?",
+              {
+                "en": "What can I get you? (literally: what do I put for you?)",
+                "vi": "Chị lấy gì ạ? (nghĩa đen: tôi bỏ cho chị cái gì?)"
+              }
+            ],
+            [
+              "un marchand / une marchande",
+              {
+                "en": "a stallholder, seller",
+                "vi": "người bán hàng (ở chợ)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w08d02-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "food",
+            "prompt": {
+              "en": "What does Sofia buy?",
+              "vi": "Sofia mua gì?"
+            },
+            "options": [
+              "Tomatoes and carrots",
+              "Onions and potatoes",
+              "Apples and bananas"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "des tomates et des carottes.",
+              "vi": "des tomates et des carottes."
+            },
+            "optionsVi": [
+              "Cà chua và cà rốt",
+              "Hành tây và khoai tây",
+              "Táo và chuối"
+            ]
+          }
+        },
+        {
+          "id": "w08d02-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "negation",
+            "prompt": {
+              "en": "Why doesn’t she buy onions?",
+              "vi": "Tại sao cô ấy không mua hành tây?"
+            },
+            "options": [
+              "They’re too expensive",
+              "There are none today",
+              "She doesn’t like them"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "pas d’oignons aujourd’hui.",
+              "vi": "pas d’oignons aujourd’hui."
+            },
+            "optionsVi": [
+              "Quá đắt",
+              "Hôm nay không có",
+              "Cô ấy không thích"
+            ]
+          }
+        },
+        {
+          "id": "w08d02-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "numbers",
+            "prompt": {
+              "en": "How much does she pay?",
+              "vi": "Cô ấy trả bao nhiêu?"
+            },
+            "options": [
+              "6,14 €",
+              "16,40 €",
+              "6,40 €"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Six euros quarante = 6,40 €.",
+              "vi": "Six euros quarante = 6,40 €."
+            }
+          }
+        },
+        {
+          "id": "w08d02-l-d2",
+          "kind": "dialogue",
+          "heading": {
+            "en": "At the bakery",
+            "vi": "Ở tiệm bánh"
+          },
+          "context": {
+            "en": "Linh goes to the Garnier bakery before work.",
+            "vi": "Linh ghé tiệm bánh Garnier trước giờ làm."
+          },
+          "lines": [
+            {
+              "sp": "Boulangère",
+              "fr": "Bonjour, mademoiselle !",
+              "en": "Good morning!",
+              "vi": "Chào cháu!"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Bonjour, madame. Une baguette et deux croissants, s’il vous plaît.",
+              "en": "Good morning. A baguette and two croissants, please.",
+              "vi": "Cháu chào bác. Cho cháu một ổ bánh mì dài và hai bánh sừng bò ạ."
+            },
+            {
+              "sp": "Boulangère",
+              "fr": "Voilà. Trois euros vingt.",
+              "en": "Here you are. Three euros twenty.",
+              "vi": "Đây cháu. Ba euro hai mươi."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Voilà cinq euros.",
+              "en": "Here’s five euros.",
+              "vi": "Cháu gửi bác năm euro."
+            },
+            {
+              "sp": "Boulangère",
+              "fr": "Et un euro quatre-vingts. Merci, bonne journée !",
+              "en": "And one euro eighty (change). Thank you, have a nice day!",
+              "vi": "Đây một euro tám mươi tiền thừa. Cảm ơn cháu, chúc ngày tốt lành!"
+            }
+          ],
+          "glossary": [
+            [
+              "une baguette",
+              {
+                "en": "a baguette (long French loaf)",
+                "vi": "bánh mì dài kiểu Pháp"
+              }
+            ],
+            [
+              "mademoiselle",
+              {
+                "en": "miss (to a young woman; less used today)",
+                "vi": "cô (gọi phụ nữ trẻ; ngày nay ít dùng)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w08d02-l-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "numbers",
+            "prompt": {
+              "en": "How much change does Linh get?",
+              "vi": "Linh được thối lại bao nhiêu?"
+            },
+            "options": [
+              "1,80 €",
+              "3,20 €",
+              "2,80 €"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "5 € − 3,20 € = 1,80 € (un euro quatre-vingts).",
+              "vi": "5 € − 3,20 € = 1,80 € (un euro quatre-vingts)."
+            }
+          }
+        },
+        {
+          "id": "w08d02-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Je voudrais des tomates, s’il vous plaît."
+            ],
+            "explanation": {
+              "en": "des tomates: countable, plural.",
+              "vi": "des tomates: đếm được, số nhiều."
+            },
+            "audio": "Je voudrais des tomates, s’il vous plaît.",
+            "dictation": true
+          }
+        },
+        {
+          "id": "w08d02-l-dict2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Une baguette et deux croissants."
+            ],
+            "explanation": {
+              "en": "deux croissants with a plural -s.",
+              "vi": "deux croissants có -s số nhiều."
+            },
+            "audio": "Une baguette et deux croissants.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w08d02-produce",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-market"
+      ],
+      "title": {
+        "en": "Speaking and writing: at the market",
+        "vi": "Nói và viết: ở chợ"
+      },
+      "steps": [
+        {
+          "id": "w08d02-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "You are at a market stall. Greet the seller and ask for two kinds of fruit or vegetables.",
+            "vi": "Bạn đang ở một sạp chợ. Chào người bán và hỏi mua hai loại trái cây hoặc rau củ."
+          },
+          "question": "Bonjour ! Qu’est-ce que je vous mets ?",
+          "reference": "Bonjour, monsieur ! Je voudrais des pommes et des carottes, s’il vous plaît."
+        },
+        {
+          "id": "w08d02-w1",
+          "kind": "write",
+          "skill": "writing",
+          "optional45": true,
+          "prompt": {
+            "en": "Write a short shopping list in French with articles (4–5 items).",
+            "vi": "Viết một danh sách đi chợ ngắn bằng tiếng Pháp có mạo từ (4–5 món)."
+          },
+          "model": "du pain, du fromage, des tomates, des pommes, de l’eau",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(du|de la|de l['’]|des) [a-zéèêâîôç]+",
+              "label": {
+                "en": "Partitive articles.",
+                "vi": "Đã có mạo từ bộ phận."
+              },
+              "miss": {
+                "en": "Write du, de la, de l’ or des before each item.",
+                "vi": "Viết du, de la, de l’ hoặc des trước mỗi món."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "des before plural countable items (des pommes).",
+              "vi": "des trước danh từ đếm được số nhiều (des pommes)."
+            },
+            {
+              "en": "du / de la / de l’ before uncountable items.",
+              "vi": "du / de la / de l’ trước danh từ không đếm được."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w08d02-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-nasal-rule",
+        "o-prices-cents"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w08d02-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "food",
+            "prompt": {
+              "en": "Is the vowel nasal in banane?",
+              "vi": "Nguyên âm trong banane có phải âm mũi không?"
+            },
+            "options": [
+              "yes",
+              "no"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "banane [ba.nan]: a vowel follows the n → not nasal.",
+              "vi": "banane [ba.nan]: có nguyên âm sau n → không phải âm mũi."
+            },
+            "optionsVi": [
+              "có",
+              "không"
+            ]
+          }
+        },
+        {
+          "id": "w08d02-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Write the price 2,90 € in words: deux euros ___",
+              "vi": "Viết giá 2,90 € bằng chữ: deux euros ___"
+            },
+            "accepted": [
+              "quatre-vingt-dix"
+            ],
+            "explanation": {
+              "en": "deux euros quatre-vingt-dix.",
+              "vi": "deux euros quatre-vingt-dix."
+            },
+            "frame": "deux euros ___"
+          }
+        },
+        {
+          "id": "w08d02-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "partitive",
+            "prompt": {
+              "en": "Review from day 1: Paul ne mange pas … viande.",
+              "vi": "Ôn ngày 1: Paul ne mange pas … viande."
+            },
+            "options": [
+              "de la",
+              "de",
+              "la"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "After a negative: de.",
+              "vi": "Sau phủ định: de."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

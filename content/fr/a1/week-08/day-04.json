@@ -1,0 +1,1120 @@
+{
+  "id": "fr-a1-w08-d04",
+  "language": "fr",
+  "level": "a1",
+  "week": 8,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "No language corrections. Checked the five-question decision chart (le / un / du / de after negation / de after a quantity) and acheter (è when the ending is silent)."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Meals: le, un, du or de?",
+    "vi": "Bữa ăn: le, un, du hay de?"
+  },
+  "prerequisites": [
+    "fr-a1-w08-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-choose-article",
+      "en": "Choose between le, un, du and de for food in any sentence.",
+      "vi": "Chọn giữa le, un, du và de cho đồ ăn trong mọi câu."
+    },
+    {
+      "id": "o-acheter",
+      "en": "Conjugate acheter (j’achète, nous achetons).",
+      "vi": "Chia động từ acheter (j’achète, nous achetons)."
+    },
+    {
+      "id": "o-meals-text",
+      "en": "Write a short text about the meals in your country or family.",
+      "vi": "Viết một đoạn ngắn về các bữa ăn ở đất nước hoặc gia đình bạn."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-repas",
+      "fr": "repas",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "repas",
+      "ipa": "ʁə.pa",
+      "en": "meal",
+      "vi": "bữa ăn",
+      "ex": {
+        "fr": "Le dîner est le repas du soir.",
+        "en": "Dinner is the evening meal.",
+        "vi": "Bữa tối là bữa ăn buổi tối."
+      },
+      "note": {
+        "en": "Same form in the plural.",
+        "vi": "Số nhiều giữ nguyên."
+      }
+    },
+    {
+      "id": "v-petitdejeuner",
+      "fr": "petit-déjeuner",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "petits-déjeuners",
+      "ipa": "pə.ti.de.ʒœ.ne",
+      "en": "breakfast",
+      "vi": "bữa sáng",
+      "ex": {
+        "fr": "Au petit-déjeuner, je bois du thé.",
+        "en": "At breakfast, I drink tea.",
+        "vi": "Vào bữa sáng, tôi uống trà."
+      },
+      "note": {
+        "en": "Also written petit déjeuner (no hyphen).",
+        "vi": "Cũng viết là petit déjeuner (không có gạch nối)."
+      }
+    },
+    {
+      "id": "v-acheter",
+      "fr": "acheter",
+      "pos": "verb",
+      "ipa": "aʃ.te",
+      "en": "to buy",
+      "vi": "mua",
+      "ex": {
+        "fr": "J’achète du pain à la boulangerie.",
+        "en": "I buy bread at the bakery.",
+        "vi": "Tôi mua bánh mì ở tiệm bánh."
+      },
+      "conj": {
+        "en": "j’achète, tu achètes, il/elle/on achète, nous achetons, vous achetez, ils/elles achètent",
+        "vi": "j’achète, tu achètes, il/elle/on achète, nous achetons, vous achetez, ils/elles achètent"
+      },
+      "note": {
+        "en": "è when the ending is silent (j’achète); e with nous and vous (achetons, achetez).",
+        "vi": "Có è khi đuôi không đọc (j’achète); e với nous và vous (achetons, achetez)."
+      }
+    },
+    {
+      "id": "v-oeuf",
+      "fr": "œuf",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "œufs",
+      "ipa": "œf",
+      "en": "egg",
+      "vi": "quả trứng",
+      "ex": {
+        "fr": "Je mange deux œufs le matin.",
+        "en": "I eat two eggs in the morning.",
+        "vi": "Buổi sáng tôi ăn hai quả trứng."
+      },
+      "note": {
+        "en": "un œuf [œf], des œufs [ø]: the f is silent in the plural.",
+        "vi": "un œuf [œf], des œufs [ø]: chữ f không đọc ở số nhiều."
+      }
+    },
+    {
+      "id": "v-beurre",
+      "fr": "beurre",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "beurres",
+      "ipa": "bœʁ",
+      "en": "butter",
+      "vi": "bơ",
+      "ex": {
+        "fr": "Du pain avec du beurre.",
+        "en": "Bread with butter.",
+        "vi": "Bánh mì phết bơ."
+      },
+      "note": null
+    },
+    {
+      "id": "v-confiture",
+      "fr": "confiture",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "confitures",
+      "ipa": "kɔ̃.fi.tyʁ",
+      "en": "jam",
+      "vi": "mứt",
+      "ex": {
+        "fr": "Un pot de confiture d’abricots.",
+        "en": "A jar of apricot jam.",
+        "vi": "Một hũ mứt mơ."
+      },
+      "note": null
+    },
+    {
+      "id": "v-jus",
+      "fr": "jus",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "jus",
+      "ipa": "ʒy",
+      "en": "juice",
+      "vi": "nước ép",
+      "ex": {
+        "fr": "Un jus d’orange, s’il vous plaît.",
+        "en": "An orange juice, please.",
+        "vi": "Làm ơn cho một ly nước cam."
+      },
+      "note": {
+        "en": "The s is silent. un jus d’orange = an orange juice.",
+        "vi": "Chữ s không đọc. un jus d’orange = một ly nước cam."
+      }
+    },
+    {
+      "id": "v-soupe",
+      "fr": "soupe",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "soupes",
+      "ipa": "sup",
+      "en": "soup",
+      "vi": "súp, canh",
+      "ex": {
+        "fr": "Le phở est une soupe vietnamienne.",
+        "en": "Pho is a Vietnamese soup.",
+        "vi": "Phở là một món nước của Việt Nam."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w08d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-meals-text"
+      ],
+      "title": {
+        "en": "New words: breakfast and meals",
+        "vi": "Từ mới: bữa sáng và các bữa ăn"
+      },
+      "words": [
+        "v-repas",
+        "v-petitdejeuner",
+        "v-acheter",
+        "v-oeuf",
+        "v-beurre",
+        "v-confiture",
+        "v-jus",
+        "v-soupe"
+      ],
+      "steps": [
+        {
+          "id": "w08d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "food",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le repas",
+                {
+                  "en": "the meal",
+                  "vi": "bữa ăn"
+                }
+              ],
+              [
+                "le petit-déjeuner",
+                {
+                  "en": "breakfast",
+                  "vi": "bữa sáng"
+                }
+              ],
+              [
+                "l’œuf",
+                {
+                  "en": "the egg",
+                  "vi": "quả trứng"
+                }
+              ],
+              [
+                "le beurre",
+                {
+                  "en": "butter",
+                  "vi": "bơ"
+                }
+              ],
+              [
+                "la confiture",
+                {
+                  "en": "jam",
+                  "vi": "mứt"
+                }
+              ],
+              [
+                "le jus",
+                {
+                  "en": "juice",
+                  "vi": "nước ép"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w08d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "food",
+            "prompt": {
+              "en": "Which is the first meal of the day?",
+              "vi": "Bữa nào là bữa đầu tiên trong ngày?"
+            },
+            "options": [
+              "le dîner",
+              "le déjeuner",
+              "le petit-déjeuner"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "le petit-déjeuner — breakfast.",
+              "vi": "le petit-déjeuner — bữa sáng."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w08d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 12,
+        "60": 15
+      },
+      "outcomes": [
+        "o-choose-article",
+        "o-acheter"
+      ],
+      "title": {
+        "en": "Grammar: which article for food?",
+        "vi": "Ngữ pháp: dùng mạo từ nào cho đồ ăn?"
+      },
+      "grammarTopic": {
+        "id": "g-articles-food",
+        "level": "a1",
+        "title": {
+          "en": "Choosing articles: le / un / du / de; acheter",
+          "vi": "Chọn mạo từ: le / un / du / de; acheter"
+        }
+      },
+      "steps": [
+        {
+          "id": "w08d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Five questions to choose the article",
+            "vi": "Năm câu hỏi để chọn mạo từ"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can choose the right article for food and describe your meals.",
+                "vi": "Cuối bài, bạn có thể chọn đúng mạo từ cho đồ ăn và miêu tả các bữa ăn của mình."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Situation",
+                  "vi": "Tình huống"
+                },
+                {
+                  "en": "Article",
+                  "vi": "Mạo từ"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "Liking, hating, in general",
+                    "vi": "Thích, ghét, nói chung"
+                  },
+                  "le / la / les",
+                  "J’adore le fromage. Le café est bon."
+                ],
+                [
+                  {
+                    "en": "One or more you can count",
+                    "vi": "Một hoặc nhiều thứ đếm được"
+                  },
+                  "un / une / des",
+                  "un œuf, une pomme, des œufs"
+                ],
+                [
+                  {
+                    "en": "An amount you don’t count",
+                    "vi": "Một lượng không đếm"
+                  },
+                  "du / de la / de l’",
+                  "du beurre, de la confiture, de l’eau"
+                ],
+                [
+                  {
+                    "en": "After a negative verb",
+                    "vi": "Sau động từ phủ định"
+                  },
+                  "de / d’",
+                  "Je ne mange pas de beurre."
+                ],
+                [
+                  {
+                    "en": "After a quantity",
+                    "vi": "Sau lượng từ"
+                  },
+                  "de / d’",
+                  "un pot de confiture, beaucoup d’œufs"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Ask yourself: Am I talking about it in general? Can I count it? Is the verb negative? Is there a quantity?",
+                "vi": "Hãy tự hỏi: Mình nói về nó một cách chung chung? Có đếm được không? Động từ có phủ định không? Có lượng từ không?"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w08d04-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "acheter: è or e?",
+            "vi": "acheter: è hay e?"
+          },
+          "blocks": [
+            {
+              "t": "conj",
+              "verb": "acheter",
+              "rows": [
+                [
+                  "j’achète",
+                  "ʒa.ʃɛt",
+                  {
+                    "en": "I buy",
+                    "vi": "tôi mua"
+                  }
+                ],
+                [
+                  "tu achètes",
+                  "ty a.ʃɛt",
+                  {
+                    "en": "you buy",
+                    "vi": "bạn mua"
+                  }
+                ],
+                [
+                  "il / elle / on achète",
+                  "i.l‿a.ʃɛt",
+                  {
+                    "en": "he / she buys",
+                    "vi": "anh ấy / cô ấy mua"
+                  }
+                ],
+                [
+                  "nous achetons",
+                  "nu.z‿aʃ.tɔ̃",
+                  {
+                    "en": "we buy",
+                    "vi": "chúng tôi mua"
+                  }
+                ],
+                [
+                  "vous achetez",
+                  "vu.z‿aʃ.te",
+                  {
+                    "en": "you buy",
+                    "vi": "các bạn mua"
+                  }
+                ],
+                [
+                  "ils / elles achètent",
+                  "il.z‿a.ʃɛt",
+                  {
+                    "en": "they buy",
+                    "vi": "họ mua"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "The endings are regular (-e, -es, -e, -ons, -ez, -ent). Only the accent changes: è [ɛ] when the ending is silent, plain e (often silent) with nous and vous.",
+                "vi": "Đuôi động từ có quy tắc (-e, -es, -e, -ons, -ez, -ent). Chỉ dấu thay đổi: è [ɛ] khi đuôi không đọc, e không dấu (thường không đọc) với nous và vous."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "J’aime du fromage.",
+                  "J’aime le fromage.",
+                  {
+                    "en": "Liking in general: le.",
+                    "vi": "Thích nói chung: le."
+                  }
+                ],
+                [
+                  "Je mange le pain le matin.",
+                  "Je mange du pain le matin.",
+                  {
+                    "en": "An amount: du.",
+                    "vi": "Một lượng: du."
+                  }
+                ],
+                [
+                  "Nous achètons du lait.",
+                  "Nous achetons du lait.",
+                  {
+                    "en": "No accent with nous.",
+                    "vi": "Không có dấu với nous."
+                  }
+                ],
+                [
+                  "J’achete des œufs.",
+                  "J’achète des œufs.",
+                  {
+                    "en": "è with je.",
+                    "vi": "è với je."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w08d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "partitive",
+            "prompt": {
+              "en": "J’adore … chocolat !",
+              "vi": "J’adore … chocolat !"
+            },
+            "options": [
+              "du",
+              "le",
+              "un"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Liking in general: le chocolat.",
+              "vi": "Thích nói chung: le chocolat."
+            }
+          }
+        },
+        {
+          "id": "w08d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "partitive",
+            "prompt": {
+              "en": "Le matin, je mange … pain avec … beurre.",
+              "vi": "Le matin, je mange … pain avec … beurre."
+            },
+            "options": [
+              "le / le",
+              "un / un",
+              "du / du"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Amounts: du pain, du beurre.",
+              "vi": "Một lượng: du pain, du beurre."
+            }
+          }
+        },
+        {
+          "id": "w08d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "partitive",
+            "prompt": {
+              "en": "Je voudrais … œuf, s’il vous plaît.",
+              "vi": "Je voudrais … œuf, s’il vous plaît."
+            },
+            "options": [
+              "un",
+              "de l’",
+              "l’"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "One egg, countable: un œuf.",
+              "vi": "Một quả trứng, đếm được: un œuf."
+            }
+          }
+        },
+        {
+          "id": "w08d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "partitive",
+            "prompt": {
+              "en": "Je ne mange pas … confiture.",
+              "vi": "Je ne mange pas … confiture."
+            },
+            "options": [
+              "la",
+              "de la",
+              "de"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "After a negative: de.",
+              "vi": "Sau phủ định: de."
+            }
+          }
+        },
+        {
+          "id": "w08d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "quantities",
+            "prompt": {
+              "en": "Un pot … confiture.",
+              "vi": "Un pot … confiture."
+            },
+            "options": [
+              "de",
+              "de la",
+              "la"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "After a quantity: de.",
+              "vi": "Sau lượng từ: de."
+            }
+          }
+        },
+        {
+          "id": "w08d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Complete with acheter: J’___ du lait.",
+              "vi": "Hoàn thành với acheter: J’___ du lait."
+            },
+            "accepted": [
+              "achète"
+            ],
+            "explanation": {
+              "en": "j’achète — with è.",
+              "vi": "j’achète — có è."
+            },
+            "frame": "J’___ du lait."
+          }
+        },
+        {
+          "id": "w08d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Complete with acheter: Nous ___ des pommes.",
+              "vi": "Hoàn thành với acheter: Nous ___ des pommes."
+            },
+            "accepted": [
+              "achetons"
+            ],
+            "explanation": {
+              "en": "nous achetons — no accent.",
+              "vi": "nous achetons — không có dấu."
+            },
+            "frame": "Nous ___ des pommes."
+          }
+        },
+        {
+          "id": "w08d04-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "partitive",
+            "prompt": {
+              "en": "Translate: “I like tea, but I drink coffee.”",
+              "vi": "Dịch: “Tôi thích trà, nhưng tôi uống cà phê.”"
+            },
+            "accepted": [
+              "J’aime le thé, mais je bois du café.",
+              "J’aime le thé mais je bois du café.",
+              "J’aime bien le thé, mais je bois du café."
+            ],
+            "explanation": {
+              "en": "le thé (liking in general), du café (an amount).",
+              "vi": "le thé (thích nói chung), du café (một lượng)."
+            }
+          }
+        },
+        {
+          "id": "w08d04-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "partitive",
+            "prompt": {
+              "en": "Put the words in order: “They buy eggs at the market.”",
+              "vi": "Sắp xếp các từ: “Họ mua trứng ở chợ.”"
+            },
+            "tokens": [
+              "marché",
+              "œufs",
+              "Ils",
+              "au",
+              "des",
+              "achètent"
+            ],
+            "answer": [
+              "Ils",
+              "achètent",
+              "des",
+              "œufs",
+              "au",
+              "marché"
+            ],
+            "explanation": {
+              "en": "Ils achètent des œufs au marché.",
+              "vi": "Ils achètent des œufs au marché."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w08d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-meals-text"
+      ],
+      "title": {
+        "en": "Reading: a model text",
+        "vi": "Đọc: một bài mẫu"
+      },
+      "steps": [
+        {
+          "id": "w08d04-r-text",
+          "kind": "reading",
+          "heading": {
+            "en": "Le petit-déjeuner, ici et là-bas, par Linh",
+            "vi": "Le petit-déjeuner, ici et là-bas, par Linh"
+          },
+          "words": 76,
+          "origin": "original",
+          "paras": [
+            "En France, le petit-déjeuner est simple : du pain avec du beurre et de la confiture, ou des céréales, et un café ou un jus d’orange.",
+            "Les Français ne mangent pas de soupe le matin ! Au Vietnam, on mange souvent un {{bol|a-bol}} de phở ou du {{riz gluant|a-xoi}}.",
+            "Moi, à Lyon, j’achète une baguette à la boulangerie Garnier et je bois du thé vert. Mais le dimanche, je cuisine une soupe vietnamienne. J’adore le phở !"
+          ],
+          "annotations": {
+            "a-bol": {
+              "fr": "un bol",
+              "en": "a bowl",
+              "vi": "một cái bát, tô",
+              "note": null
+            },
+            "a-xoi": {
+              "fr": "le riz gluant",
+              "en": "sticky rice",
+              "vi": "xôi",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w08d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "food",
+            "prompt": {
+              "en": "What is a typical French breakfast, according to Linh?",
+              "vi": "Theo Linh, bữa sáng điển hình của Pháp là gì?"
+            },
+            "options": [
+              "Soup and rice",
+              "Bread, butter and jam with coffee or juice",
+              "Eggs and meat"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "du pain avec du beurre et de la confiture… un café ou un jus d’orange.",
+              "vi": "du pain avec du beurre et de la confiture… un café ou un jus d’orange."
+            },
+            "optionsVi": [
+              "Súp và cơm",
+              "Bánh mì, bơ và mứt với cà phê hoặc nước ép",
+              "Trứng và thịt"
+            ]
+          }
+        },
+        {
+          "id": "w08d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "negation",
+            "prompt": {
+              "en": "What don’t French people eat in the morning?",
+              "vi": "Người Pháp không ăn gì vào buổi sáng?"
+            },
+            "options": [
+              "Bread",
+              "Cereal",
+              "Soup"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Les Français ne mangent pas de soupe le matin !",
+              "vi": "Les Français ne mangent pas de soupe le matin !"
+            },
+            "optionsVi": [
+              "Bánh mì",
+              "Ngũ cốc",
+              "Súp"
+            ]
+          }
+        },
+        {
+          "id": "w08d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "partitive",
+            "prompt": {
+              "en": "Why does Linh write “le phở” in “J’adore le phở”?",
+              "vi": "Tại sao Linh viết “le phở” trong “J’adore le phở”?"
+            },
+            "options": [
+              "Liking in general takes le",
+              "phở is plural",
+              "It’s an amount"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "adorer + le: liking in general.",
+              "vi": "adorer + le: thích nói chung."
+            },
+            "optionsVi": [
+              "Thích nói chung dùng le",
+              "phở ở số nhiều",
+              "Đó là một lượng"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w08d04-write",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 15,
+        "60": 20
+      },
+      "outcomes": [
+        "o-meals-text",
+        "o-choose-article"
+      ],
+      "title": {
+        "en": "Writing: the meals in my family",
+        "vi": "Viết: các bữa ăn trong gia đình tôi"
+      },
+      "steps": [
+        {
+          "id": "w08d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan your text",
+            "vi": "Lên ý cho bài viết"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Meal",
+                  "vi": "Bữa"
+                },
+                {
+                  "en": "Useful French",
+                  "vi": "Tiếng Pháp hữu ích"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "Breakfast",
+                    "vi": "Bữa sáng"
+                  },
+                  "Au petit-déjeuner, je mange du / de la… Je bois du…"
+                ],
+                [
+                  {
+                    "en": "Lunch",
+                    "vi": "Bữa trưa"
+                  },
+                  "À midi, je mange…"
+                ],
+                [
+                  {
+                    "en": "Dinner",
+                    "vi": "Bữa tối"
+                  },
+                  "Le soir, nous mangeons… vers … heures."
+                ],
+                [
+                  {
+                    "en": "Likes / dislikes",
+                    "vi": "Thích / không thích"
+                  },
+                  "J’adore le… Je n’aime pas la… Je ne mange pas de…"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "For each food, ask the five questions: in general? countable? an amount? negative? a quantity?",
+                "vi": "Với mỗi món, hãy tự hỏi năm câu: nói chung? đếm được? một lượng? phủ định? có lượng từ?"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w08d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write about the meals in your family or your country (about 60 words): what you eat and drink at each meal, and what you like or don’t eat.",
+            "vi": "Viết về các bữa ăn trong gia đình hoặc đất nước bạn (khoảng 60 từ): bạn ăn, uống gì vào mỗi bữa, và bạn thích gì hoặc không ăn gì."
+          },
+          "model": "Dans ma famille, au petit-déjeuner, nous mangeons du riz ou une soupe, et nous buvons du thé. À midi, je mange à l’université : du poisson avec des légumes. Le soir, nous dînons vers sept heures. J’adore le poisson, mais je ne mange pas de fromage.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(du|de la|de l['’]) [a-zéèêâîôç]+",
+              "label": {
+                "en": "du / de la / de l’ for an amount.",
+                "vi": "Đã có du / de la / de l’ cho một lượng."
+              },
+              "miss": {
+                "en": "Use du, de la or de l’: du riz, de la soupe…",
+                "vi": "Dùng du, de la hoặc de l’: du riz, de la soupe…"
+              }
+            },
+            {
+              "re": "\\b(j[’']aime|j[’']adore|je déteste|nous aimons) (le|la|les|l[’'])",
+              "label": {
+                "en": "A like with le / la / les.",
+                "vi": "Đã có sở thích với le / la / les."
+              },
+              "miss": {
+                "en": "Say what you like with le / la / les: J’adore le poisson.",
+                "vi": "Nói bạn thích gì với le / la / les: J’adore le poisson."
+              }
+            },
+            {
+              "re": "\\bpas d(e|['’])",
+              "label": {
+                "en": "pas de after a negative.",
+                "vi": "Đã có pas de sau phủ định."
+              },
+              "miss": {
+                "en": "Add something you don’t eat: je ne mange pas de…",
+                "vi": "Thêm thứ bạn không ăn: je ne mange pas de…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "le / la / les for likes; du / de la / de l’ for amounts; un / une for one item.",
+              "vi": "le / la / les cho sở thích; du / de la / de l’ cho một lượng; un / une cho một món."
+            },
+            {
+              "en": "de after a negative verb and after a quantity.",
+              "vi": "de sau động từ phủ định và sau lượng từ."
+            },
+            {
+              "en": "Verb endings: nous mangeons, nous buvons.",
+              "vi": "Đuôi động từ: nous mangeons, nous buvons."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w08d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 9
+      },
+      "outcomes": [
+        "o-choose-article"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w08d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "partitive",
+            "prompt": {
+              "en": "Match each sentence start with the right article.",
+              "vi": "Nối mỗi đầu câu với mạo từ đúng."
+            },
+            "pairs": [
+              [
+                "J’aime…",
+                {
+                  "en": "le café",
+                  "vi": "le café"
+                }
+              ],
+              [
+                "Je bois…",
+                {
+                  "en": "du café",
+                  "vi": "du café"
+                }
+              ],
+              [
+                "Je ne bois pas…",
+                {
+                  "en": "de café",
+                  "vi": "de café"
+                }
+              ],
+              [
+                "Une tasse…",
+                {
+                  "en": "de café",
+                  "vi": "de café"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "le (in general), du (amount), de (negative, quantity).",
+              "vi": "le (nói chung), du (một lượng), de (phủ định, lượng từ)."
+            }
+          }
+        },
+        {
+          "id": "w08d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Complete with acheter: Ils ___ du pain.",
+              "vi": "Hoàn thành với acheter: Ils ___ du pain."
+            },
+            "accepted": [
+              "achètent"
+            ],
+            "explanation": {
+              "en": "ils achètent — è.",
+              "vi": "ils achètent — è."
+            },
+            "frame": "Ils ___ du pain."
+          }
+        },
+        {
+          "id": "w08d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "quantities",
+            "prompt": {
+              "en": "Review from day 3: beaucoup … légumes",
+              "vi": "Ôn ngày 3: beaucoup … légumes"
+            },
+            "options": [
+              "des",
+              "de",
+              "les"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "beaucoup de.",
+              "vi": "beaucoup de."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
