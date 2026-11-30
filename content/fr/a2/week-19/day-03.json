@@ -1,0 +1,922 @@
+{
+  "id": "fr-a2-w19-d03",
+  "language": "fr",
+  "level": "a2",
+  "week": 19,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Real-world facts corrected: since the 2024 extension, Olympiades is no longer the terminus of Paris line 14 (Aéroport d'Orly is), and gare de Lyon to Olympiades is four stops, not five. arrêt and perdu proposed as new but taught in week 9; replaced with terminus and chemin. Untaught words in Thu's message (coucou, envie de te voir, conducteur) removed or annotated."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Line 14, direction Olympiades: reading directions",
+    "vi": "Tuyến 14, hướng Olympiades: đọc chỉ dẫn đường đi"
+  },
+  "prerequisites": [
+    "fr-a2-w19-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-read-directions",
+      "en": "Follow written metro and street directions (ligne, direction, sortie, au coin de).",
+      "vi": "Hiểu chỉ dẫn đi tàu điện ngầm và đường phố bằng văn viết (ligne, direction, sortie, au coin de)."
+    },
+    {
+      "id": "o-read-board",
+      "en": "Read a departures board: times, platforms, delays, prices.",
+      "vi": "Đọc bảng giờ tàu: giờ, đường tàu, chậm trễ, giá vé."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-direction-terminus",
+      "fr": "direction",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "directions",
+      "ipa": "di.ʁɛk.sjɔ̃",
+      "en": "direction (the end station of a line)",
+      "vi": "hướng (ga cuối của tuyến)",
+      "ex": {
+        "fr": "Prenez la ligne 14, direction Aéroport d’Orly.",
+        "en": "Take line 14, direction Orly Airport.",
+        "vi": "Đi tuyến 14, hướng sân bay Orly."
+      },
+      "note": {
+        "en": "In the metro, the direction is the name of the last station.",
+        "vi": "Trong tàu điện ngầm, direction là tên ga cuối của tuyến."
+      }
+    },
+    {
+      "id": "v-sortie",
+      "fr": "sortie",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "sorties",
+      "ipa": "sɔʁ.ti",
+      "en": "exit",
+      "vi": "lối ra",
+      "ex": {
+        "fr": "Prends la sortie 3, « Rue de Tolbiac ».",
+        "en": "Take exit 3, “Rue de Tolbiac”.",
+        "vi": "Ra lối số 3, « Rue de Tolbiac »."
+      },
+      "note": {
+        "en": "From sortir (week 14). The opposite of l’entrée (week 8).",
+        "vi": "Từ sortir (tuần 14). Trái nghĩa với l’entrée (tuần 8)."
+      }
+    },
+    {
+      "id": "v-suivre",
+      "fr": "suivre",
+      "pos": "verb",
+      "ipa": "sɥivʁ",
+      "en": "to follow",
+      "vi": "đi theo",
+      "ex": {
+        "fr": "Suivez la direction « Sortie » jusqu’à la rue.",
+        "en": "Follow the “Exit” signs as far as the street.",
+        "vi": "Đi theo biển « Sortie » đến tận ngoài đường."
+      },
+      "note": {
+        "en": "je suis, tu suis, il suit, nous suivons — yes, je suis looks like être!",
+        "vi": "je suis, tu suis, il suit, nous suivons — đúng vậy, je suis giống hệt động từ être!"
+      }
+    },
+    {
+      "id": "v-coin",
+      "fr": "coin",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "coins",
+      "ipa": "kwɛ̃",
+      "en": "corner",
+      "vi": "góc (phố)",
+      "ex": {
+        "fr": "La boulangerie est au coin de la rue.",
+        "en": "The bakery is on the corner of the street.",
+        "vi": "Tiệm bánh ở góc phố."
+      },
+      "note": null
+    },
+    {
+      "id": "v-aubout",
+      "fr": "au bout de",
+      "pos": "phrase",
+      "ipa": "o bu də",
+      "en": "at the end of",
+      "vi": "ở cuối",
+      "ex": {
+        "fr": "Mon immeuble est au bout de la rue.",
+        "en": "My building is at the end of the street.",
+        "vi": "Tòa nhà của tôi ở cuối phố."
+      },
+      "note": {
+        "en": "You heard jusqu’au bout (right to the end) at the station.",
+        "vi": "Bạn đã nghe jusqu’au bout (đến tận cuối) ở nhà ga."
+      }
+    },
+    {
+      "id": "v-setrouver",
+      "fr": "se trouver",
+      "pos": "verb",
+      "ipa": "sə tʁu.ve",
+      "en": "to be (located)",
+      "vi": "nằm ở",
+      "ex": {
+        "fr": "La station se trouve en face du parc.",
+        "en": "The station is opposite the park.",
+        "vi": "Nhà ga nằm đối diện công viên."
+      },
+      "note": {
+        "en": "A reflexive from week 17’s family: où se trouve… ? = where is… ?",
+        "vi": "Một động từ phản thân như ở tuần 17: où se trouve… ? = … nằm ở đâu?"
+      }
+    },
+    {
+      "id": "v-terminus",
+      "fr": "terminus",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "terminus",
+      "ipa": "tɛʁ.mi.nys",
+      "en": "last stop, terminus",
+      "vi": "ga cuối, bến cuối",
+      "ex": {
+        "fr": "« Aéroport d’Orly », c’est le terminus de la ligne 14.",
+        "en": "“Aéroport d’Orly” is the last stop of line 14.",
+        "vi": "« Aéroport d’Orly » là ga cuối của tuyến 14."
+      },
+      "note": {
+        "en": "The final s is pronounced: [tɛʁ.mi.nys].",
+        "vi": "Âm s cuối được đọc: [tɛʁ.mi.nys]."
+      }
+    },
+    {
+      "id": "v-chemin",
+      "fr": "chemin",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "chemins",
+      "ipa": "ʃə.mɛ̃",
+      "en": "way, route; path",
+      "vi": "đường đi, lối đi",
+      "ex": {
+        "fr": "Tu peux demander ton chemin à un passager.",
+        "en": "You can ask a passenger the way.",
+        "vi": "Bạn có thể hỏi đường một hành khách."
+      },
+      "note": {
+        "en": "demander son chemin = to ask the way.",
+        "vi": "demander son chemin = hỏi đường."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w19d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-read-directions"
+      ],
+      "title": {
+        "en": "New words: finding the way",
+        "vi": "Từ mới: tìm đường"
+      },
+      "words": [
+        "v-direction-terminus",
+        "v-sortie",
+        "v-suivre",
+        "v-coin",
+        "v-aubout",
+        "v-setrouver",
+        "v-terminus",
+        "v-chemin"
+      ],
+      "steps": [
+        {
+          "id": "w19d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "travel",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "la sortie",
+                {
+                  "en": "the exit",
+                  "vi": "lối ra"
+                }
+              ],
+              [
+                "suivre",
+                {
+                  "en": "to follow",
+                  "vi": "đi theo"
+                }
+              ],
+              [
+                "le coin",
+                {
+                  "en": "the corner",
+                  "vi": "góc phố"
+                }
+              ],
+              [
+                "au bout de",
+                {
+                  "en": "at the end of",
+                  "vi": "ở cuối"
+                }
+              ],
+              [
+                "le terminus",
+                {
+                  "en": "the last stop",
+                  "vi": "ga cuối"
+                }
+              ],
+              [
+                "le chemin",
+                {
+                  "en": "the way, the route",
+                  "vi": "đường đi"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w19d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "travel",
+            "prompt": {
+              "en": "In the metro, « direction Aéroport d’Orly » is…",
+              "vi": "Trong tàu điện ngầm, « direction Aéroport d’Orly » là…"
+            },
+            "options": [
+              "the last station of the line",
+              "the next station",
+              "the exit"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The direction names the end of the line.",
+              "vi": "Direction là tên ga cuối của tuyến."
+            },
+            "optionsVi": [
+              "ga cuối của tuyến",
+              "ga tiếp theo",
+              "lối ra"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w19d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-read-directions"
+      ],
+      "title": {
+        "en": "Grammar: instructions to a friend",
+        "vi": "Ngữ pháp: chỉ dẫn cho một người bạn"
+      },
+      "grammarTopic": {
+        "id": "g-directions-tu",
+        "level": "a2",
+        "title": {
+          "en": "Directions with tu imperatives; où se trouve… ?",
+          "vi": "Chỉ đường bằng mệnh lệnh với tu; où se trouve… ?"
+        }
+      },
+      "steps": [
+        {
+          "id": "w19d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "prends, descends, suis",
+            "vi": "prends, descends, suis"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Between friends, directions use tu imperatives (week 11): Prends la ligne 14. Descends à Olympiades. Suis la sortie 3. Tourne à gauche. Compare the polite version from week 9: Prenez… descendez… tournez…",
+                "vi": "Giữa bạn bè, chỉ đường dùng mệnh lệnh với tu (tuần 11): Prends la ligne 14. Descends à Olympiades. Suis la sortie 3. Tourne à gauche. So sánh với dạng lịch sự ở tuần 9: Prenez… descendez… tournez…"
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "To say where something is, French loves se trouver (a week-17 reflexive): La station se trouve en face du parc. Où se trouve la sortie ?",
+                "vi": "Để nói một nơi nằm ở đâu, tiếng Pháp hay dùng se trouver (động từ phản thân như tuần 17): La station se trouve en face du parc. Où se trouve la sortie ?"
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Street maths: la deuxième rue à droite (ordinals, week 9), au coin de la rue, au bout de la rue.",
+                "vi": "Toán đường phố: la deuxième rue à droite (số thứ tự, tuần 9), au coin de la rue, au bout de la rue."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w19d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "travel",
+            "prompt": {
+              "en": "To a friend: « … la ligne B jusqu’à la gare. »",
+              "vi": "Nói với bạn: « … la ligne B jusqu’à la gare. »"
+            },
+            "options": [
+              "Prenez",
+              "Prends",
+              "Prend"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "tu imperative: prends.",
+              "vi": "Mệnh lệnh với tu: prends."
+            }
+          }
+        },
+        {
+          "id": "w19d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "travel",
+            "prompt": {
+              "en": "Complete with descendre (tu imperative): ___ à la station Olympiades.",
+              "vi": "Hoàn thành với descendre (mệnh lệnh với tu): ___ à la station Olympiades."
+            },
+            "accepted": [
+              "Descends"
+            ],
+            "explanation": {
+              "en": "Descends à…",
+              "vi": "Descends à…"
+            },
+            "frame": "___ à la station Olympiades."
+          }
+        },
+        {
+          "id": "w19d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "travel",
+            "prompt": {
+              "en": "Où … la sortie 3 ?",
+              "vi": "Où … la sortie 3 ?"
+            },
+            "options": [
+              "se trouve",
+              "trouve",
+              "se trouvent"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "la sortie (singular): se trouve.",
+              "vi": "la sortie (số ít): se trouve."
+            }
+          }
+        },
+        {
+          "id": "w19d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "travel",
+            "prompt": {
+              "en": "Complete: Mon café préféré est au ___ de la rue. (corner)",
+              "vi": "Hoàn thành: Mon café préféré est au ___ de la rue. (góc phố)"
+            },
+            "accepted": [
+              "coin"
+            ],
+            "explanation": {
+              "en": "au coin de la rue.",
+              "vi": "au coin de la rue."
+            },
+            "frame": "Mon café préféré est au ___ de la rue."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w19d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 18,
+        "60": 24
+      },
+      "outcomes": [
+        "o-read-directions",
+        "o-read-board"
+      ],
+      "title": {
+        "en": "Reading: Thu’s message and the big board",
+        "vi": "Đọc: tin nhắn của Thu và bảng giờ tàu"
+      },
+      "steps": [
+        {
+          "id": "w19d03-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "Le message de Thu",
+            "vi": "Le message de Thu"
+          },
+          "words": 110,
+          "origin": "original",
+          "intro": {
+            "en": "Friday evening. Thu sends Linh the way from the station to her flat in the 13th arrondissement of Paris.",
+            "vi": "Tối thứ sáu. Thu nhắn cho Linh đường đi từ nhà ga đến căn hộ của cô ấy ở quận 13 của Paris."
+          },
+          "paras": [
+            "Salut Linh ! Voici le chemin pour samedi.",
+            "Ton train arrive à la gare de Lyon — oui, à Paris, la gare s’appelle « gare de Lyon », c’est drôle, non ?",
+            "Dans la gare, suis les panneaux « Métro ». Prends la ligne 14, direction Aéroport d’Orly. C’est un métro {{automatique|a-auto}} — il n’y a pas de conducteur !",
+            "Descends à Olympiades — quatre stations. Prends la sortie 2, « Rue de Tolbiac ».",
+            "Dans la rue, tourne à droite et marche jusqu’au bout de la rue. Mon immeuble se trouve au coin, en face de la pharmacie. C’est le numéro 15, troisième étage.",
+            "Le trajet dure vingt minutes. Si tu es perdue, téléphone ! À samedi, cousine !"
+          ],
+          "annotations": {
+            "a-auto": {
+              "fr": "automatique",
+              "en": "automatic, driverless",
+              "vi": "tự động, không người lái",
+              "note": {
+                "en": "un conducteur = a driver.",
+                "vi": "un conducteur = người lái."
+              }
+            }
+          }
+        },
+        {
+          "id": "w19d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "travel",
+            "prompt": {
+              "en": "Which metro line does Linh take, and in which direction?",
+              "vi": "Linh đi tuyến tàu điện ngầm nào, hướng nào?"
+            },
+            "options": [
+              "Line 14, direction Aéroport d’Orly",
+              "Line 4, direction Olympiades",
+              "Line 14, direction Gare de Lyon"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Prends la ligne 14, direction Aéroport d’Orly.",
+              "vi": "Prends la ligne 14, direction Aéroport d’Orly."
+            },
+            "optionsVi": [
+              "Tuyến 14, hướng Aéroport d’Orly",
+              "Tuyến 4, hướng Olympiades",
+              "Tuyến 14, hướng Gare de Lyon"
+            ]
+          }
+        },
+        {
+          "id": "w19d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "travel",
+            "prompt": {
+              "en": "Where does Linh get off?",
+              "vi": "Linh xuống ở đâu?"
+            },
+            "options": [
+              "Rue de Tolbiac",
+              "Gare de Lyon",
+              "Olympiades"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Descends à Olympiades.",
+              "vi": "Descends à Olympiades."
+            },
+            "optionsVi": [
+              "Rue de Tolbiac",
+              "Gare de Lyon",
+              "Olympiades"
+            ]
+          }
+        },
+        {
+          "id": "w19d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "travel",
+            "prompt": {
+              "en": "Where exactly is Thu’s building?",
+              "vi": "Tòa nhà của Thu nằm chính xác ở đâu?"
+            },
+            "options": [
+              "Opposite the station",
+              "At the corner, opposite the chemist’s",
+              "Next to the bakery"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "au coin, en face de la pharmacie.",
+              "vi": "au coin, en face de la pharmacie."
+            },
+            "optionsVi": [
+              "Đối diện nhà ga",
+              "Ở góc phố, đối diện hiệu thuốc",
+              "Cạnh tiệm bánh"
+            ]
+          }
+        },
+        {
+          "id": "w19d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "travel",
+            "prompt": {
+              "en": "What is funny about the Paris station?",
+              "vi": "Nhà ga ở Paris có gì buồn cười?"
+            },
+            "options": [
+              "It has no trains",
+              "It is called « gare de Lyon »",
+              "It is tiny"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "à Paris, la gare s’appelle « gare de Lyon ».",
+              "vi": "à Paris, la gare s’appelle « gare de Lyon »."
+            },
+            "optionsVi": [
+              "Không có tàu",
+              "Nó tên là « gare de Lyon »",
+              "Nó bé xíu"
+            ]
+          }
+        },
+        {
+          "id": "w19d03-r-text2",
+          "kind": "reading",
+          "heading": {
+            "en": "Le tableau des départs",
+            "vi": "Le tableau des départs"
+          },
+          "words": 48,
+          "origin": "original",
+          "intro": {
+            "en": "Sunday evening, gare de Lyon (Paris). Linh reads the departures board for her return.",
+            "vi": "Tối chủ nhật, ga Lyon (Paris). Linh đọc bảng giờ tàu cho chuyến về."
+          },
+          "paras": [
+            "DÉPARTS — 18 h 20",
+            "TGV 6623 · Lyon Part-Dieu · départ 18 h 56 · voie 9 · à l’heure",
+            "TGV 6625 · Lyon Part-Dieu · départ 19 h 56 · voie 11 · retard 10 min",
+            "TER · Dijon · départ 18 h 40 · voie 17 · à l’heure",
+            "TGV 6781 · Marseille (correspondance à Lyon) · départ 19 h 04 · voie 7 · à l’heure",
+            "Information : les billets se trouvent sur votre application. Bon voyage !"
+          ],
+          "annotations": {
+            "a-alheure": {
+              "fr": "à l’heure",
+              "en": "on time",
+              "vi": "đúng giờ",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w19d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "travel",
+            "prompt": {
+              "en": "Linh’s train is TGV 6623. Which platform?",
+              "vi": "Tàu của Linh là TGV 6623. Đường tàu nào?"
+            },
+            "options": [
+              "Voie 7",
+              "Voie 11",
+              "Voie 9"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "TGV 6623… voie 9.",
+              "vi": "TGV 6623… voie 9."
+            },
+            "optionsVi": [
+              "Đường 7",
+              "Đường 11",
+              "Đường 9"
+            ]
+          }
+        },
+        {
+          "id": "w19d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "travel",
+            "prompt": {
+              "en": "Which train has a delay?",
+              "vi": "Chuyến nào bị chậm?"
+            },
+            "options": [
+              "TGV 6625",
+              "TGV 6623",
+              "The TER to Dijon"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "TGV 6625… retard 10 min.",
+              "vi": "TGV 6625… retard 10 min."
+            },
+            "optionsVi": [
+              "TGV 6625",
+              "TGV 6623",
+              "TER đi Dijon"
+            ]
+          }
+        },
+        {
+          "id": "w19d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "travel",
+            "prompt": {
+              "en": "What is special about the 19:04 to Marseille?",
+              "vi": "Chuyến 19 giờ 04 đi Marseille có gì đặc biệt?"
+            },
+            "options": [
+              "It is cancelled",
+              "It has a connection in Lyon",
+              "It leaves from platform 17"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Marseille (correspondance à Lyon).",
+              "vi": "Marseille (correspondance à Lyon)."
+            },
+            "optionsVi": [
+              "Bị bỏ chuyến",
+              "Phải đổi tàu ở Lyon",
+              "Khởi hành đường 17"
+            ]
+          }
+        },
+        {
+          "id": "w19d03-r-q8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "travel",
+            "prompt": {
+              "en": "« À l’heure » means…",
+              "vi": "« À l’heure » nghĩa là…"
+            },
+            "options": [
+              "on time",
+              "delayed",
+              "every hour"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "à l’heure = on time.",
+              "vi": "à l’heure = đúng giờ."
+            },
+            "optionsVi": [
+              "đúng giờ",
+              "bị chậm",
+              "mỗi giờ một chuyến"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w19d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-read-directions"
+      ],
+      "title": {
+        "en": "Writing: directions to your place",
+        "vi": "Viết: chỉ đường đến nhà bạn"
+      },
+      "steps": [
+        {
+          "id": "w19d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "A friend visits you for the first time. Write the way from the station or bus stop to your home (4 sentences, tu imperatives): the line or bus, where to get off, the street directions, and where your door is.",
+            "vi": "Một người bạn đến nhà bạn lần đầu. Hãy viết đường đi từ nhà ga hoặc bến xe buýt đến nhà bạn (4 câu, mệnh lệnh với tu): tuyến tàu hoặc xe buýt, xuống ở đâu, chỉ dẫn trên phố, và cửa nhà bạn ở đâu."
+          },
+          "model": "Prends le bus 27 jusqu’à l’arrêt « Mairie ». Descends là, puis tourne à gauche au coin de la boulangerie. Marche jusqu’au bout de la rue : mon immeuble se trouve en face du petit parc. C’est le numéro 8, deuxième étage !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(Prends|Descends|Tourne|Suis|Marche|Continue)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A tu imperative.",
+                "vi": "Đã có mệnh lệnh với tu."
+              },
+              "miss": {
+                "en": "Use Prends…, Descends…, Tourne…",
+                "vi": "Dùng Prends…, Descends…, Tourne…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(au coin|au bout|en face|à gauche|à droite)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A position in the street.",
+                "vi": "Đã có vị trí trên phố."
+              },
+              "miss": {
+                "en": "Place things: au coin de…, en face de…",
+                "vi": "Định vị: au coin de…, en face de…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])se trouve(?![a-zà-ÿœ])",
+              "label": {
+                "en": "se trouver.",
+                "vi": "Đã có se trouver."
+              },
+              "miss": {
+                "en": "Say where it is: mon immeuble se trouve…",
+                "vi": "Nói nó nằm ở đâu: mon immeuble se trouve…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "tu imperatives: prends, descends, tourne.",
+              "vi": "Mệnh lệnh với tu: prends, descends, tourne."
+            },
+            {
+              "en": "jusqu’à / jusqu’au for “as far as”.",
+              "vi": "jusqu’à / jusqu’au cho “đến tận”."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w19d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-read-board"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w19d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "travel",
+            "prompt": {
+              "en": "Le train part à 18 h 56 et il est 18 h 50 : le train est…",
+              "vi": "Tàu chạy lúc 18 giờ 56 và bây giờ là 18 giờ 50: tàu…"
+            },
+            "options": [
+              "en retard",
+              "à l’heure",
+              "supprimé"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "à l’heure = on time.",
+              "vi": "à l’heure = đúng giờ."
+            },
+            "optionsVi": [
+              "bị chậm",
+              "đúng giờ",
+              "bị bỏ chuyến"
+            ]
+          }
+        },
+        {
+          "id": "w19d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "travel",
+            "prompt": {
+              "en": "Complete with suivre (vous imperative): ___ les panneaux « Sortie ».",
+              "vi": "Hoàn thành với suivre (mệnh lệnh với vous): ___ les panneaux « Sortie »."
+            },
+            "accepted": [
+              "Suivez"
+            ],
+            "explanation": {
+              "en": "Suivez les panneaux.",
+              "vi": "Suivez les panneaux."
+            },
+            "frame": "___ les panneaux « Sortie »."
+          }
+        },
+        {
+          "id": "w19d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Review from week 17: La pharmacie … au coin de la rue.",
+              "vi": "Ôn tuần 17: La pharmacie … au coin de la rue."
+            },
+            "options": [
+              "se trouve",
+              "trouve",
+              "se trouvent"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "se trouver: elle se trouve.",
+              "vi": "se trouver: elle se trouve."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

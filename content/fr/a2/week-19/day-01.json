@@ -1,0 +1,1112 @@
+{
+  "id": "fr-a2-w19-d01",
+  "language": "fr",
+  "level": "a2",
+  "week": 19,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "aller simple proposed as new but taught in week 12; replaced with contrôleur. A ?! and a space-before-comma fixed; an English fragment in a French table cell made bilingual. Checked: Lyon–Paris TGV about two hours, arrival at the Paris gare de Lyon, en/à transport split, durer with no preposition."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "From Lyon to Paris: planning a trip",
+    "vi": "Từ Lyon đến Paris: lên kế hoạch cho chuyến đi"
+  },
+  "prerequisites": [
+    "fr-a2-w18-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-itinerary",
+      "en": "Describe an itinerary: de … à, jusqu’à, direct or with a connection, how long it lasts.",
+      "vi": "Miêu tả hành trình: de … à, jusqu’à, đi thẳng hay phải đổi tàu, mất bao lâu."
+    },
+    {
+      "id": "o-book-trip",
+      "en": "Book a simple trip: one-way or return, departure and return times.",
+      "vi": "Đặt một chuyến đi đơn giản: một chiều hay khứ hồi, giờ đi và giờ về."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-trajet",
+      "fr": "trajet",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "trajets",
+      "ipa": "tʁa.ʒɛ",
+      "en": "journey, trip (from A to B)",
+      "vi": "chặng đường, hành trình",
+      "ex": {
+        "fr": "Le trajet Lyon–Paris dure deux heures.",
+        "en": "The Lyon–Paris journey takes two hours.",
+        "vi": "Chặng Lyon–Paris mất hai tiếng."
+      },
+      "note": {
+        "en": "The A-to-B ride; the whole holiday is un voyage (week 14).",
+        "vi": "Chặng đi từ A đến B; cả chuyến đi chơi là un voyage (tuần 14)."
+      }
+    },
+    {
+      "id": "v-direct",
+      "fr": "direct / directe",
+      "pos": "adjective",
+      "ipa": "di.ʁɛkt",
+      "en": "direct, non-stop",
+      "vi": "thẳng, trực tiếp",
+      "ex": {
+        "fr": "C’est un train direct, sans changement.",
+        "en": "It’s a direct train, no changes.",
+        "vi": "Đó là tàu chạy thẳng, không phải đổi tàu."
+      },
+      "note": null
+    },
+    {
+      "id": "v-correspondance",
+      "fr": "correspondance",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "correspondances",
+      "ipa": "kɔ.ʁɛs.pɔ̃.dɑ̃s",
+      "en": "connection, change (of train, metro)",
+      "vi": "chuyến nối, việc đổi tàu",
+      "ex": {
+        "fr": "Il y a une correspondance à Marseille.",
+        "en": "There is a connection in Marseille.",
+        "vi": "Phải đổi tàu ở Marseille."
+      },
+      "note": null
+    },
+    {
+      "id": "v-durer",
+      "fr": "durer",
+      "pos": "verb",
+      "ipa": "dy.ʁe",
+      "en": "to last, to take (time)",
+      "vi": "kéo dài, mất (thời gian)",
+      "ex": {
+        "fr": "Le film dure deux heures dix.",
+        "en": "The film lasts two hours ten.",
+        "vi": "Bộ phim dài hai tiếng mười phút."
+      },
+      "note": null
+    },
+    {
+      "id": "v-controleur",
+      "fr": "contrôleur / contrôleuse",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "contrôleurs",
+      "ipa": "kɔ̃.tʁo.lœʁ",
+      "en": "ticket inspector",
+      "vi": "nhân viên soát vé",
+      "ex": {
+        "fr": "Le contrôleur regarde les billets dans le train.",
+        "en": "The inspector checks the tickets on the train.",
+        "vi": "Nhân viên soát vé kiểm tra vé trên tàu."
+      },
+      "note": null
+    },
+    {
+      "id": "v-retour",
+      "fr": "retour",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "retours",
+      "ipa": "ʁə.tuʁ",
+      "en": "return, way back",
+      "vi": "chuyến về, lượt về",
+      "ex": {
+        "fr": "Le retour est dimanche soir, à 18 h 56.",
+        "en": "The return is on Sunday evening, at 6:56 p.m.",
+        "vi": "Chuyến về là tối chủ nhật, lúc 18 giờ 56."
+      },
+      "note": {
+        "en": "From retourner (week 14).",
+        "vi": "Từ retourner (tuần 14)."
+      }
+    },
+    {
+      "id": "v-ligne",
+      "fr": "ligne",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "lignes",
+      "ipa": "liɲ",
+      "en": "line (metro, bus)",
+      "vi": "tuyến (tàu điện, xe buýt)",
+      "ex": {
+        "fr": "Prenez la ligne D jusqu’à Saxe-Gambetta.",
+        "en": "Take line D as far as Saxe-Gambetta.",
+        "vi": "Hãy đi tuyến D đến Saxe-Gambetta."
+      },
+      "note": null
+    },
+    {
+      "id": "v-station",
+      "fr": "station",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "stations",
+      "ipa": "sta.sjɔ̃",
+      "en": "station, stop (metro)",
+      "vi": "ga, bến (tàu điện ngầm)",
+      "ex": {
+        "fr": "C’est à trois stations d’ici.",
+        "en": "It’s three stops from here.",
+        "vi": "Cách đây ba bến."
+      },
+      "note": {
+        "en": "Metro: la station; trains: la gare (week 9).",
+        "vi": "Tàu điện ngầm: la station; tàu hỏa: la gare (tuần 9)."
+      }
+    },
+    {
+      "id": "v-appli",
+      "fr": "application",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "applications",
+      "ipa": "a.pli.ka.sjɔ̃",
+      "en": "app",
+      "vi": "ứng dụng",
+      "ex": {
+        "fr": "J’ai réservé mon billet sur l’application.",
+        "en": "I booked my ticket on the app.",
+        "vi": "Tôi đã đặt vé trên ứng dụng."
+      },
+      "note": {
+        "en": "In speech, often l’appli.",
+        "vi": "Khi nói, thường rút gọn là l’appli."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w19d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-itinerary"
+      ],
+      "title": {
+        "en": "New words: the journey",
+        "vi": "Từ mới: hành trình"
+      },
+      "words": [
+        "v-trajet",
+        "v-direct",
+        "v-correspondance",
+        "v-durer",
+        "v-controleur",
+        "v-retour",
+        "v-ligne",
+        "v-station",
+        "v-appli"
+      ],
+      "steps": [
+        {
+          "id": "w19d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "travel",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le trajet",
+                {
+                  "en": "the journey (A to B)",
+                  "vi": "chặng đường"
+                }
+              ],
+              [
+                "direct",
+                {
+                  "en": "direct, non-stop",
+                  "vi": "chạy thẳng"
+                }
+              ],
+              [
+                "la correspondance",
+                {
+                  "en": "the connection",
+                  "vi": "chuyến nối, đổi tàu"
+                }
+              ],
+              [
+                "durer",
+                {
+                  "en": "to last",
+                  "vi": "kéo dài"
+                }
+              ],
+              [
+                "le contrôleur",
+                {
+                  "en": "the ticket inspector",
+                  "vi": "nhân viên soát vé"
+                }
+              ],
+              [
+                "le retour",
+                {
+                  "en": "the return",
+                  "vi": "chuyến về"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w19d01-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "travel",
+            "prompt": {
+              "en": "You go to Paris and come back: you buy…",
+              "vi": "Bạn đi Paris rồi quay về: bạn mua…"
+            },
+            "options": [
+              "un aller simple",
+              "un aller-retour",
+              "une correspondance"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "There and back: un aller-retour (week 12).",
+              "vi": "Đi và về: un aller-retour (tuần 12)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w19d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 15,
+        "60": 19
+      },
+      "outcomes": [
+        "o-itinerary"
+      ],
+      "title": {
+        "en": "Grammar: from A to B",
+        "vi": "Ngữ pháp: từ A đến B"
+      },
+      "grammarTopic": {
+        "id": "g-itinerary",
+        "level": "a2",
+        "title": {
+          "en": "Itineraries: de … à, jusqu’à, en / à + transport, durer",
+          "vi": "Hành trình: de … à, jusqu’à, en / à + phương tiện, durer"
+        }
+      },
+      "steps": [
+        {
+          "id": "w19d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "The itinerary sentence",
+            "vi": "Câu miêu tả hành trình"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can explain a whole trip: Je vais de Lyon à Paris en train ; le trajet dure deux heures.",
+                "vi": "Cuối bài, bạn có thể giải thích cả một chuyến đi: Je vais de Lyon à Paris en train ; le trajet dure deux heures."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "To say…",
+                  "vi": "Để nói…"
+                },
+                {
+                  "en": "Pattern",
+                  "vi": "Mẫu câu"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "from … to",
+                    "vi": "từ … đến"
+                  },
+                  "de … à",
+                  "le train de Lyon à Paris"
+                ],
+                [
+                  {
+                    "en": "as far as, until",
+                    "vi": "đến tận, cho đến"
+                  },
+                  "jusqu’à",
+                  "Prenez la ligne D jusqu’à Saxe-Gambetta."
+                ],
+                [
+                  {
+                    "en": "by + transport",
+                    "vi": "bằng + phương tiện"
+                  },
+                  {
+                    "en": "en (inside) / à (on)",
+                    "vi": "en (ngồi trong) / à (ở trên)"
+                  },
+                  "en train, en bus, en voiture, en avion · à pied, à vélo, à moto"
+                ],
+                [
+                  {
+                    "en": "how long",
+                    "vi": "mất bao lâu"
+                  },
+                  {
+                    "en": "durer + a length of time",
+                    "vi": "durer + khoảng thời gian"
+                  },
+                  "Le trajet dure deux heures."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "jusqu’à contracts like à (week 9): jusqu’au bout de la rue, jusqu’aux collines. Before a vowel: jusqu’à l’aéroport.",
+                "vi": "jusqu’à rút gọn như à (tuần 9): jusqu’au bout de la rue, jusqu’aux collines. Trước nguyên âm: jusqu’à l’aéroport."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Asking about a journey: Le train est direct ? — Non, il y a une correspondance à Marseille. Combien de temps dure le trajet ? — Deux heures.",
+                "vi": "Hỏi về hành trình: Le train est direct ? — Non, il y a une correspondance à Marseille. Combien de temps dure le trajet ? — Deux heures."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Je vais de Lyon à Paris en train.",
+                  {
+                    "en": "I’m going from Lyon to Paris by train.",
+                    "vi": "Tôi đi từ Lyon đến Paris bằng tàu hỏa."
+                  }
+                ],
+                [
+                  "Le bus va jusqu’à la gare, puis je continue à pied.",
+                  {
+                    "en": "The bus goes as far as the station, then I continue on foot.",
+                    "vi": "Xe buýt đi đến tận nhà ga, rồi tôi đi bộ tiếp."
+                  }
+                ],
+                [
+                  "Le trajet dure deux heures et le retour est dimanche soir.",
+                  {
+                    "en": "The journey takes two hours and the return is Sunday evening.",
+                    "vi": "Chặng đường mất hai tiếng và chuyến về là tối chủ nhật."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Je voyage avec le train.",
+                  "Je voyage en train.",
+                  {
+                    "en": "Transport you sit inside: en train.",
+                    "vi": "Phương tiện ngồi bên trong: en train."
+                  }
+                ],
+                [
+                  "Je vais à Paris en pied.",
+                  "Je vais à Paris à pied.",
+                  {
+                    "en": "On foot: à pied (week 9).",
+                    "vi": "Đi bộ: à pied (tuần 9)."
+                  }
+                ],
+                [
+                  "Le trajet dure depuis deux heures.",
+                  "Le trajet dure deux heures.",
+                  {
+                    "en": "durer + the length, no preposition.",
+                    "vi": "durer + khoảng thời gian, không có giới từ."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w19d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "travel",
+            "prompt": {
+              "en": "Je vais … Lyon … Paris en train.",
+              "vi": "Je vais … Lyon … Paris en train."
+            },
+            "options": [
+              "de / à",
+              "à / de",
+              "de / en"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "from … to: de … à.",
+              "vi": "từ … đến: de … à."
+            }
+          }
+        },
+        {
+          "id": "w19d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "travel",
+            "prompt": {
+              "en": "Complete: Prenez la ligne B ___ la gare de la Part-Dieu. (as far as)",
+              "vi": "Hoàn thành: Prenez la ligne B ___ la gare de la Part-Dieu. (đến tận)"
+            },
+            "accepted": [
+              "jusqu’à"
+            ],
+            "explanation": {
+              "en": "jusqu’à + la gare.",
+              "vi": "jusqu’à + la gare."
+            },
+            "frame": "Prenez la ligne B ___ la gare de la Part-Dieu."
+          }
+        },
+        {
+          "id": "w19d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "travel",
+            "prompt": {
+              "en": "Nous voyageons … avion, puis … pied.",
+              "vi": "Nous voyageons … avion, puis … pied."
+            },
+            "options": [
+              "en / à",
+              "à / en",
+              "en / en"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "en avion (inside), à pied (not inside).",
+              "vi": "en avion (ngồi trong), à pied (không ngồi trong)."
+            }
+          }
+        },
+        {
+          "id": "w19d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "travel",
+            "prompt": {
+              "en": "Complete with durer: Le trajet ___ deux heures.",
+              "vi": "Hoàn thành với durer: Le trajet ___ deux heures."
+            },
+            "accepted": [
+              "dure"
+            ],
+            "explanation": {
+              "en": "le trajet dure…",
+              "vi": "le trajet dure…"
+            },
+            "frame": "Le trajet ___ deux heures."
+          }
+        },
+        {
+          "id": "w19d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "travel",
+            "prompt": {
+              "en": "Le train n’est pas direct : il y a une … à Marseille.",
+              "vi": "Le train n’est pas direct : il y a une … à Marseille."
+            },
+            "options": [
+              "ligne",
+              "correspondance",
+              "station"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A change of train: une correspondance.",
+              "vi": "Đổi tàu: une correspondance."
+            }
+          }
+        },
+        {
+          "id": "w19d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "travel",
+            "prompt": {
+              "en": "Le bus va … centre-ville. (jusqu’à + le)",
+              "vi": "Le bus va … centre-ville. (jusqu’à + le)"
+            },
+            "options": [
+              "jusqu’à le",
+              "jusqu’au",
+              "jusqu’aux"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "jusqu’à + le → jusqu’au.",
+              "vi": "jusqu’à + le → jusqu’au."
+            }
+          }
+        },
+        {
+          "id": "w19d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "travel",
+            "prompt": {
+              "en": "Ask how long it takes: ___ de temps dure le trajet ?",
+              "vi": "Hỏi mất bao lâu: ___ de temps dure le trajet ?"
+            },
+            "accepted": [
+              "Combien"
+            ],
+            "explanation": {
+              "en": "Combien de temps… ? (week 7).",
+              "vi": "Combien de temps… ? (tuần 7)."
+            },
+            "frame": "___ de temps dure le trajet ?"
+          }
+        },
+        {
+          "id": "w19d01-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "travel",
+            "prompt": {
+              "en": "Which is correct?",
+              "vi": "Câu nào đúng?"
+            },
+            "options": [
+              "Je vais au travail à voiture.",
+              "Je vais au travail en voiture.",
+              "Je vais au travail avec voiture."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "en voiture.",
+              "vi": "en voiture."
+            }
+          }
+        },
+        {
+          "id": "w19d01-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "travel",
+            "prompt": {
+              "en": "Put the words in order: “The journey from Lyon to Paris takes two hours.”",
+              "vi": "Sắp xếp các từ: “Chặng Lyon–Paris mất hai tiếng.”"
+            },
+            "tokens": [
+              "dure",
+              "à",
+              "Le",
+              "deux",
+              "Lyon",
+              "trajet",
+              "heures",
+              "Paris",
+              "de"
+            ],
+            "answer": [
+              "Le",
+              "trajet",
+              "de",
+              "Lyon",
+              "à",
+              "Paris",
+              "dure",
+              "deux",
+              "heures"
+            ],
+            "explanation": {
+              "en": "de … à + durer.",
+              "vi": "de … à + durer."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w19d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-book-trip"
+      ],
+      "title": {
+        "en": "Listening: Linh books her trip",
+        "vi": "Nghe: Linh đặt vé cho chuyến đi"
+      },
+      "steps": [
+        {
+          "id": "w19d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Un week-end à Paris",
+            "vi": "Un week-end à Paris"
+          },
+          "context": {
+            "en": "Monday 22 February, after class. Linh wants to visit her cousin Thu in Paris this weekend; Minh helps her look on the app.",
+            "vi": "Thứ hai, ngày 22 tháng hai, sau giờ học. Linh muốn đi Paris cuối tuần này thăm chị họ Thu; Minh giúp cô tìm trên ứng dụng."
+          },
+          "lines": [
+            {
+              "sp": "Linh",
+              "fr": "Je veux aller à Paris samedi, pour voir ma cousine Thu. Regarde sur l’application : il y a un train direct ?",
+              "en": "I want to go to Paris on Saturday, to see my cousin Thu. Look on the app: is there a direct train?",
+              "vi": "Tớ muốn đi Paris thứ bảy để thăm chị họ Thu. Xem trên ứng dụng đi: có tàu chạy thẳng không?"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Oui ! Départ 8 h 04, arrivée 10 h 04 : le trajet dure deux heures, sans correspondance.",
+              "en": "Yes! Departure 8:04, arrival 10:04: the journey takes two hours, no connection.",
+              "vi": "Có! Đi lúc 8 giờ 04, đến lúc 10 giờ 04: chặng đường mất hai tiếng, không phải đổi tàu."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Parfait. Et le retour dimanche soir ?",
+              "en": "Perfect. And the return on Sunday evening?",
+              "vi": "Tuyệt. Thế chuyến về tối chủ nhật?"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Il y a un train à 18 h 56. L’aller-retour coûte 78 €… ou 58 € avec le départ de 6 h 30 !",
+              "en": "There’s a train at 6:56 p.m. The return ticket costs 78 €… or 58 € with the 6:30 a.m. departure!",
+              "vi": "Có tàu lúc 18 giờ 56. Vé khứ hồi giá 78 €… hoặc 58 € nếu đi chuyến 6 giờ 30 sáng!"
+            },
+            {
+              "sp": "Linh",
+              "fr": "À 6 h 30 ? Non merci. Je ne me lève pas plus tôt que le soleil. Je prends le train de 8 h 04 !",
+              "en": "At 6:30? No thanks. I don’t get up earlier than the sun. I’ll take the 8:04 train!",
+              "vi": "Lúc 6 giờ 30 á? Thôi xin. Tớ không dậy sớm hơn mặt trời đâu. Tớ lấy chuyến 8 giờ 04!"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Bon choix. Et voilà : billet réservé sur l’application. Bon voyage !",
+              "en": "Good choice. There you go: ticket booked on the app. Have a good trip!",
+              "vi": "Lựa chọn tốt đấy. Xong rồi nhé: vé đã đặt trên ứng dụng. Chúc chuyến đi vui vẻ!"
+            }
+          ],
+          "glossary": [
+            [
+              "sans",
+              {
+                "en": "without (week 8)",
+                "vi": "không có (tuần 8)"
+              }
+            ],
+            [
+              "Bon voyage !",
+              {
+                "en": "Have a good trip!",
+                "vi": "Chúc chuyến đi vui vẻ!"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w19d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "travel",
+            "prompt": {
+              "en": "Why is Linh going to Paris?",
+              "vi": "Vì sao Linh đi Paris?"
+            },
+            "options": [
+              "For work",
+              "To see her cousin Thu",
+              "For a concert"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "pour voir ma cousine Thu.",
+              "vi": "pour voir ma cousine Thu."
+            },
+            "optionsVi": [
+              "Vì công việc",
+              "Để thăm chị họ Thu",
+              "Để xem hòa nhạc"
+            ]
+          }
+        },
+        {
+          "id": "w19d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "travel",
+            "prompt": {
+              "en": "How long does the direct train take?",
+              "vi": "Tàu chạy thẳng mất bao lâu?"
+            },
+            "options": [
+              "Two hours",
+              "Three hours",
+              "Ninety minutes"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le trajet dure deux heures.",
+              "vi": "le trajet dure deux heures."
+            },
+            "optionsVi": [
+              "Hai tiếng",
+              "Ba tiếng",
+              "Chín mươi phút"
+            ]
+          }
+        },
+        {
+          "id": "w19d01-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "travel",
+            "prompt": {
+              "en": "Why does Linh refuse the 58 € ticket?",
+              "vi": "Vì sao Linh từ chối vé 58 €?"
+            },
+            "options": [
+              "It is not direct",
+              "The departure is at 6:30 a.m.",
+              "It is one-way only"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le départ de 6 h 30… Je ne me lève pas plus tôt que le soleil !",
+              "vi": "le départ de 6 h 30… Je ne me lève pas plus tôt que le soleil !"
+            },
+            "optionsVi": [
+              "Không phải tàu chạy thẳng",
+              "Giờ đi là 6 giờ 30 sáng",
+              "Chỉ là vé một chiều"
+            ]
+          }
+        },
+        {
+          "id": "w19d01-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "travel",
+            "prompt": {
+              "en": "Listen. Direct or with a connection?",
+              "vi": "Nghe. Chạy thẳng hay phải đổi tàu?"
+            },
+            "options": [
+              "Direct",
+              "With a connection"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "une correspondance à Marseille.",
+              "vi": "une correspondance à Marseille."
+            },
+            "audio": "Ce train n’est pas direct : il y a une correspondance à Marseille.",
+            "optionsVi": [
+              "Chạy thẳng",
+              "Phải đổi tàu"
+            ]
+          }
+        },
+        {
+          "id": "w19d01-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "time",
+            "prompt": {
+              "en": "Listen. When does the return train leave?",
+              "vi": "Nghe. Tàu về khởi hành lúc nào?"
+            },
+            "options": [
+              "18 h 56",
+              "16 h 56",
+              "18 h 46"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "dix-huit heures cinquante-six.",
+              "vi": "dix-huit heures cinquante-six."
+            },
+            "audio": "Le retour est à dix-huit heures cinquante-six."
+          }
+        },
+        {
+          "id": "w19d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Le trajet dure deux heures, sans correspondance."
+            ],
+            "explanation": {
+              "en": "dure (durer); mind the spelling of correspondance.",
+              "vi": "dure (durer); chú ý chính tả của correspondance."
+            },
+            "audio": "Le trajet dure deux heures, sans correspondance.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w19d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-itinerary"
+      ],
+      "title": {
+        "en": "Writing and speaking: your itinerary",
+        "vi": "Viết và nói: hành trình của bạn"
+      },
+      "steps": [
+        {
+          "id": "w19d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Describe a trip you would like to make (4 sentences): from where to where, how (en / à), direct or with a connection, and how long it takes.",
+            "vi": "Miêu tả một chuyến đi bạn muốn thực hiện (4 câu): từ đâu đến đâu, bằng gì (en / à), đi thẳng hay đổi tàu xe, và mất bao lâu."
+          },
+          "model": "Je veux aller de Hanoï à Huế en train. Le trajet dure treize heures ! Le train est direct, sans correspondance. À Huế, je continue à vélo jusqu’à la rivière.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])de [A-ZÀ-Ý][a-zà-ÿœë]+ à [A-ZÀ-Ý]",
+              "label": {
+                "en": "de + city à + city.",
+                "vi": "Đã có de + thành phố à + thành phố."
+              },
+              "miss": {
+                "en": "Say from where to where: de Lyon à Paris…",
+                "vi": "Nói từ đâu đến đâu: de Lyon à Paris…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(en (train|bus|voiture|avion|tram)|à (pied|vélo|moto))(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A transport with en or à.",
+                "vi": "Đã có phương tiện với en hoặc à."
+              },
+              "miss": {
+                "en": "Add the transport: en train, à vélo…",
+                "vi": "Thêm phương tiện: en train, à vélo…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])dure(nt)?(?![a-zà-ÿœ])",
+              "label": {
+                "en": "durer.",
+                "vi": "Đã có durer."
+              },
+              "miss": {
+                "en": "Say how long: le trajet dure…",
+                "vi": "Nói mất bao lâu: le trajet dure…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "de … à for the route; jusqu’à for “as far as”.",
+              "vi": "de … à cho tuyến đường; jusqu’à cho “đến tận”."
+            },
+            {
+              "en": "en for transport you sit inside; à for the rest.",
+              "vi": "en cho phương tiện ngồi trong; à cho phần còn lại."
+            }
+          ]
+        },
+        {
+          "id": "w19d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "A friend asks how you get to class (or work). Answer with the transport and the time it takes.",
+            "vi": "Một người bạn hỏi bạn đến lớp (hoặc chỗ làm) bằng gì. Trả lời với phương tiện và thời gian."
+          },
+          "question": "Tu viens en cours comment ?",
+          "reference": "Je prends le métro jusqu’à la Part-Dieu, puis je continue à pied. Le trajet dure vingt-cinq minutes."
+        }
+      ]
+    },
+    {
+      "id": "w19d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-itinerary"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w19d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "travel",
+            "prompt": {
+              "en": "Le métro ne va pas … l’aéroport.",
+              "vi": "Le métro ne va pas … l’aéroport."
+            },
+            "options": [
+              "jusqu’à",
+              "jusqu’au",
+              "de"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Before a vowel: jusqu’à l’aéroport.",
+              "vi": "Trước nguyên âm: jusqu’à l’aéroport."
+            }
+          }
+        },
+        {
+          "id": "w19d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "travel",
+            "prompt": {
+              "en": "Review from week 12: Je ne reviens pas, alors un aller ___, s’il vous plaît.",
+              "vi": "Ôn tuần 12: Je ne reviens pas, alors un aller ___, s’il vous plaît."
+            },
+            "accepted": [
+              "simple"
+            ],
+            "explanation": {
+              "en": "No return: un aller simple.",
+              "vi": "Không về: un aller simple."
+            },
+            "frame": "Un aller ___, s’il vous plaît."
+          }
+        },
+        {
+          "id": "w19d01-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Review from week 18: Le train de 6 h 30 coûte 20 € … que le train de 8 h.",
+              "vi": "Ôn tuần 18: Le train de 6 h 30 coûte 20 € … que le train de 8 h."
+            },
+            "options": [
+              "de moins",
+              "moins",
+              "de plus"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "20 € de moins que.",
+              "vi": "20 € de moins que."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

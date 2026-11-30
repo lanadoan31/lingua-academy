@@ -4,12 +4,20 @@
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (393 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (2494 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–18 authored and AI-reviewed (A1 complete, A2 in progress) — 108 of 312 sessions, 2181 graded exercises, 779 words, 108 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-11-30, after Week 18):** unit 22/22; content QA 108 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 108 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 19 (travel and transport: prepositions, transport expressions, bookings).
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (403 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (2616 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–19 authored and AI-reviewed (A1 complete, A2 in progress) — 114 of 312 sessions, 2298 graded exercises, 820 words, 114 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-11-30, after Week 19):** unit 22/22; content QA 114 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 114 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 20 (health and everyday problems: modal expressions, advice, obligation; four-week checkpoint for weeks 17–20).
 
 ## History (newest first)
+
+## 2026-11-30 — Week 19 complete (Travel and transport)
+
+Done
+- Six sessions around Linh’s weekend in Paris at her cousin Thu’s: itineraries (de … à, jusqu’à, en / à + transport, durer, direct vs correspondance) and booking on the app; station announcements (train + where + time + platform; supprimé, changement de voie) with a platform-change departure scene and number/letter listening; reading Thu’s metro directions (line 14 — post-2024 facts: terminus Aéroport d’Orly) and the departures board, with plus the tu-imperative direction toolkit and se trouver; planning the stay (dans / il y a / pour / rester, visiter vs rendre visite à) and a confirmation email; at the counter (je voudrais / je peux / j’ai besoin de, échanger, rembourser, le suivant) with Bastien missing his Grenoble train; weekly review (Linh’s trip told in past tenses) and 10-item check. 41 new words, 117 exercises.
+- AI review pass with corrections in `docs/REVIEW_LOG.md` (five station words already taught in week 12 caught and replaced; a real-world fact fix — Olympiades is no longer line 14’s terminus since the 2024 Orly extension; a hint regex that failed its own model; a model letter greeting Léa though she lives in Lyon); each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated (new row for cousin Thu).
+
+Tests actually run: `npm run build` (0 errors; QA 114 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 114 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-11-30 — Week 18 complete (People and comparisons)
 

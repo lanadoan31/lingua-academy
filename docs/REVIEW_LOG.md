@@ -281,3 +281,16 @@ Rules checked and found accurate: imparfait from the nous stem with -ais, -ais, 
 | 6 Week 18 review and check | 26 | Summary-table rules were spell-checked as French; made bilingual. hésiter removed from the model. Yuki’s room placed in another street so it cannot be read as Mei’s full flat-share. |
 
 **Recurring risks:** (1) again, “new” words already taught (moto, tranquille, moi non plus) — now checked against VOCABULARY_INDEX.md before drafting each day; (2) comparison items where a second option is also grammatical — every degree item now carries a (+) / (−) / (=) cue or a numeric context.
+
+## Week 19 — Travel and transport (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 Itineraries: de…à, jusqu’à, en/à, durer | 21 | aller simple proposed as new but taught in week 12; replaced with contrôleur. ?! and spacing errors fixed; an English table fragment made bilingual. |
+| 2 Station announcements | 20 | à destination de and en provenance de proposed as new but taught in week 12; replaced with supprimé and tableau. The SNCF announcement order (train + where + time + platform) verified; hủy replaced with bỏ for the Vietnamese dictionary. |
+| 3 Reading: Thu’s directions; the board | 18 | **Fact fix:** since the 2024 extension, Olympiades is no longer the terminus of Paris line 14 (Aéroport d’Orly is) and gare de Lyon → Olympiades is four stops, not five. arrêt and perdu were taught in week 9; replaced with terminus and chemin. coucou, envie de te voir, conducteur removed or annotated. Answers rebalanced. |
+| 4 Planning the stay; visiter vs rendre visite à | 16 | gratuit and parapluie taught in weeks 12 and 3; replaced with passeport and pluie. A hint regex failed its own model (j’arrive samedi matin à…); widened. The model greeted Léa although the task says another city and Léa lives in Lyon; renamed. |
+| 5 At the counter: problems and solutions | 16 | Object pronouns kept out — the tip openly defers je peux l’échanger to week 21. Bastien’s missed train matches his established lateness and his Grenoble grandparents. Answers rebalanced; spacing fixed. |
+| 6 Week 19 review and check | 26 | Linh’s story self-corrects j’ai couru (untaught) into je suis partie très vite. The refund FAQ keeps figures vague and the company fictional. Place names (Hội An, Vaulx-en-Velin, Tolbiac) added to the allow list. |
+
+**Recurring risk (now structural):** week 12’s ticket-buying day already taught much of the station register (aller simple, à destination de, en provenance de, guichet, voie…). Five duplicates were caught this week by checking VOCABULARY_INDEX.md and vocabcheck.js — for later travel-adjacent weeks (20 health, 24 milestone), re-read week 12 and 19 word lists before drafting.
