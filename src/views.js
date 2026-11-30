@@ -323,10 +323,25 @@
     out += `<div class="card section"><h3>${t('pref.reminders')}</h3><p class="muted">${t('pref.remindersBody')}</p></div>`;
     out += `<div class="card section"><h3>${t('pref.data')}</h3><p class="muted">${A.storageOK ? t('pref.dataBody') : t('storage.off')}</p>
       <p class="small muted">${t('pref.reports', { n: S().reports.length })}</p>
+      <button class="btn" data-act="exportProgress">${t('pref.export')}</button><p class="small muted">${t('pref.exportBody')}</p>
+      ${importBlock(t)}<hr style="border:0;border-top:1px solid var(--line);margin:1rem 0">
       ${A.ui$.confirmReset ? `<p role="alert">${t('pref.resetConfirmText')}</p><div class="row"><button class="btn primary" data-act="doReset">${t('pref.resetConfirm')}</button><button class="btn" data-act="cancelReset">${t('common.cancel')}</button></div>` : `<button class="btn" data-act="askReset">${t('pref.reset')}</button>`}</div>`;
     out += `<div class="card section"><h3>${t('pref.about')}</h3><p class="small muted">${t('pref.aboutBody')}</p></div>`;
     return out;
   }
+  // Restore from a progress file. tt is t (one language) or tb (English and Vietnamese, for the landing page).
+  function importBlock(tt) {
+    const r = A.ui$.importing, msg = A.ui$.importMsg;
+    if (r) {
+      const n = r.summary, date = n.exportedAt ? A.fmtDate(n.exportedAt, { year: 'numeric' }) : '—';
+      return `<div class="notice" role="alert" style="margin-top:.6rem"><p style="margin:0 0 .6rem">${tt('pref.importConfirmText', { sessions: n.sessions, words: n.words, mistakes: n.mistakes, date })}</p>
+        <div class="row"><button class="btn primary" data-act="doImport">${tt('pref.importConfirm')}</button><button class="btn" data-act="cancelImport">${tt('common.cancel')}</button></div></div>`;
+    }
+    return (msg ? `<p class="small" role="${msg === 'pref.importDone' ? 'status' : 'alert'}">${tt(msg)}</p>` : '') +
+      `<label class="field" style="margin-top:.6rem"><span>${tt('pref.import')}</span><input type="file" accept=".json,application/json" data-import></label>`;
+  }
+  const tl = (lang, k, v) => { const T = window.LINGUA_I18N; let s = (T[lang] && T[lang][k]) || T.en[k] || k; if (v) for (const x in v) s = s.split('{' + x + '}').join(v[x]); return s; };
+  const tb = (k, v) => `${tl('en', k, v)}<br><span lang="vi">${tl('vi', k, v)}</span>`;
   function viewProfile() {
     return pageHead(t('nav.profile'), '') + `<div class="grid g2">${['delf', 'mistakes', 'preferences', 'study'].map(m => `<a class="card" href="#${m}" style="text-decoration:none;color:inherit"><div class="row">${icon(m)}<h3 style="margin:0">${t('nav.' + m)}</h3></div><p class="small muted" style="margin:.5rem 0 0">${t('mod.' + m)}</p></a>`).join('')}</div>`;
   }
@@ -344,7 +359,8 @@
         <p class="tagline">From your first bonjour to confident French.<br><span lang="vi">Từ tiếng bonjour đầu tiên đến tiếng Pháp tự tin.</span></p>
         <p style="max-width:58ch">A structured French course from absolute beginner towards DELF B2, with explicit grammar, vocabulary with spaced repetition, pronunciation, reading, listening, writing and speaking. Free, no account needed — your progress stays on this device.</p>
         <p class="notice small" style="max-width:58ch">Preview: the full 52-week roadmap is planned; ${availableDays()} of ${TOTAL_SESSIONS} study sessions are available now. Lesson content is AI-authored and not yet reviewed by a qualified teacher.</p>
-        <button class="btn primary" data-act="onbNext" style="margin-top:1rem">Begin · Bắt đầu</button></main>`;
+        <button class="btn primary" data-act="onbNext" style="margin-top:1rem">Begin · Bắt đầu</button>
+        <details class="small" style="margin-top:1.6rem;max-width:58ch" ${A.ui$.importing || A.ui$.importMsg ? 'open' : ''}><summary>${tb('onb.restore')}</summary>${importBlock(tb)}</details></main>`;
     }
     const total = 8;
     let body = '';
@@ -407,7 +423,8 @@
     let html;
     if (!S().prefs) html = onboardingView();
     else if (A.P) html = A.renderPlayer();
-    else html = shell(viewFor(A.route));
+    else html = shell((A.loading ? `<div class="notice plain" role="status" style="margin-bottom:1rem">${t('load.lesson')}</div>` : '') +
+      (A.loadError ? `<div class="notice" role="alert" style="margin-bottom:1rem">${t('load.failed')} <button class="btn small" data-act="dismissLoadError">${t('load.dismiss')}</button></div>` : '') + viewFor(A.route));
     app.innerHTML = html;
     for (const id in keep) { const el = document.getElementById(id); if (el && !el.readOnly && el.tagName !== 'TEXTAREA' && el.type !== 'search') el.value = keep[id]; }
     if (fid) { const el = document.getElementById(fid); if (el) { el.focus(); try { if (ss != null) el.setSelectionRange(ss, se); } catch (e) { /* ignore */ } } }

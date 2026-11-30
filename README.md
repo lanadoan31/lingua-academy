@@ -11,13 +11,13 @@ A free, local-first web course that takes an adult learner from absolute beginne
 Requirements: Node.js 18+ (tested on 22). The content spell-checks and browser tests also need Python 3, Hunspell dictionaries and Playwright (see below).
 
 ```bash
-npm run build          # rebuild content, run QA, check strings, write dist/index.html
+npm run build          # rebuild content, run QA, check strings, write dist/
 open dist/index.html   # or: npm run serve, then visit http://localhost:8080
 npm test               # engine unit tests (15)
 npm run test:e2e       # browser tests: full Day 1 flow + every authored day with its answer key
 ```
 
-The app is a single self-contained file, `dist/index.html`, with no server and no account. Progress is saved in the browser’s `localStorage` under the key `lingua-academy-fr-v1`.
+The app needs no server and no account. `dist/index.html` is the page; it loads each week’s lessons from `dist/content/week-NN.js` when needed, so keep the `content` folder next to it. `dist/lingua-academy-single.html` is the same app as one self-contained file with every week inlined, for sharing or publishing as a single page. Progress is saved in the browser’s `localStorage` under the key `lingua-academy-fr-v1`.
 
 ### Optional tooling
 
@@ -40,7 +40,8 @@ src/                   Application code (no learning content)
   i18n.js              Interface strings, English and Vietnamese
   styles.css           Design system (light and dark)
   index.template.html  Page shell the build inlines everything into
-  content.bundle.js    GENERATED from content/ by the build — do not edit
+  content.bundle.js    GENERATED from content/ by the build — do not edit (roadmap + outline of each authored day)
+  content-weeks/       GENERATED full lessons, one file per week — do not edit
 content/fr/            Learning content (no application code)
   curriculum.json      GENERATED 52-week roadmap (source: scripts/build-manifest.js)
   source/              Lesson sources, one file per session (w01d01.js …), plus helpers and labels
@@ -49,7 +50,7 @@ content/fr/            Learning content (no application code)
 scripts/               Build and quality tooling
 tests/                 Engine unit tests and Playwright browser tests
 docs/                  Requirements, rules, architecture, curriculum, readable content, review logs
-dist/index.html        GENERATED app
+dist/                  GENERATED app: index.html + content/week-NN.js, and lingua-academy-single.html
 ```
 
 ## Key documents
@@ -71,7 +72,7 @@ dist/index.html        GENERATED app
 
 ## Migrated from Claude Artifacts
 
-This project was built in claude.ai and published as an artifact. This folder is the complete source; `dist/index.html` is the same build as the last published page. Learner progress saved while using the published artifact lives in that browser’s storage for the artifact’s site and does **not** carry over to a locally opened file (there is no export feature yet; see `TASKS.md`).
+This project was built in claude.ai and published as an artifact. This folder is the complete source; `dist/index.html` is the same build as the last published page. Learner progress saved while using the published artifact lives in that browser’s storage for the artifact’s site and does **not** carry over automatically to a locally opened file: once the published page is updated to a build from 2026-11-30 or later, use Preferences → Download my progress there, then Restore from file (also on the first screen) in the local copy. The page published on 2026-11-29 has no download button.
 
 ## Continuing with Claude Code
 

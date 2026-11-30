@@ -17,12 +17,13 @@ State as of 2026-11-29 (MVP Alpha, Weeks 1–3 content). “Partial” means it 
 | Mistake Notebook | Every wrong answer with the learner’s answer, correct answer and explanation; targeted retry of up to 8; resolved tracking. | `views.viewMistakes` |
 | Progress | Study time, days studied, sessions; 28-day calendar; evidence layers (completed, self-assessed, independent, official); per-skill accuracy with provisional/developing/secure status. | `views.viewProgress` |
 | DELF B2 | Exam structure and pass rules (marked unverified), 7-step readiness ladder, internal targets, official links, entry of outside scores. | `views.viewDelf` |
-| Preferences | Interface and explanation language, theme (system/light/dark), French voice, text size, starting and target level, session length, study days, time, time zone, exam date, data and reset, about. | `views.viewPreferences` |
+| Preferences | Interface and explanation language, theme (system/light/dark), French voice, text size, starting and target level, session length, study days, time, time zone, exam date, data (download my progress as a JSON file, restore from file with a check and confirmation) and reset, about. Restoring is also offered on the first screen, before onboarding. | `views.viewPreferences`, `engine.exportState` / `readProgressFile` |
 | Audio | Web Speech API with automatic French voice selection, normal and slow playback; clear messages when no French voice exists. | `app.js` audio section |
 | Recording | MediaRecorder recording and playback in the browser; nothing uploaded; permission errors explained. | `app.js` recording section |
 | Languages | Full English and Vietnamese interface (481 strings) and bilingual lesson content. | `src/i18n.js`, content |
 | Persistence | Everything saved in `localStorage`; warning when storage is blocked. | `app.js` |
 | Engine | Grading normaliser, FSRS-4.5, planner with deferral, replan merge, curriculum position, competency evidence, DELF readiness, time-zone-safe dates. 15 unit tests. | `src/engine.js`, `tests/engine.test.js` |
+| Content loading | `dist/index.html` loads each week’s lessons on demand from `dist/content/` (works from disk); `dist/lingua-academy-single.html` is the self-contained version. | `app.ensureWeeks`, `scripts/build-app.js` |
 | Content pipeline | Roadmap generation, validation, JSON packages, automated QA with spell-checking, readable lesson exports, coverage report, review log. | `scripts/` |
 | Content | Weeks 1–3: 18 sessions, 411 graded exercises, 155 words, 18 grammar topics, all AI-reviewed. | `content/fr/` |
 
@@ -33,7 +34,7 @@ State as of 2026-11-29 (MVP Alpha, Weeks 1–3 content). “Partial” means it 
 | Assessments | Weekly checks exist as day-6 lesson exercises; no scored checkpoint/milestone tests, no Assessment Center; the Today “Next assessment” card is a placeholder. |
 | Placement | “Not sure” starts at week 1; no placement test. |
 | Reminders | Only an explanation and the learner’s chosen study time; no notifications or calendar export. |
-| Problem reports | Saved on the device only; no way to send or export them. |
+| Problem reports | Saved on the device; included in the progress file (Preferences → Download my progress), but there is no way to send them to the owner. |
 | Progression thresholds | Coverage (90%) and minimum skill (75%) are defined but unused until scored assessments exist. |
 | Accessibility | Built with focus styles, labels, reduced motion, contrast in both themes; no formal WCAG audit yet. |
 | DELF facts | Summarised and flagged as unverified; not yet checked against the official site with a date. |
@@ -41,4 +42,4 @@ State as of 2026-11-29 (MVP Alpha, Weeks 1–3 content). “Partial” means it 
 
 ## Planned (not started)
 
-Per-week content loading; progress export/import; placement test; scored assessments and Assessment Center; extension weeks; DELF mock exams; daily Reading Library article (B1–B2); offline/PWA; reminders via calendar file; accessibility audit; real-device audio tests; human teacher review workflow; optional port to the target stack and optional accounts (owner approval). See `TASKS.md`.
+Placement test; scored assessments and Assessment Center; extension weeks; DELF mock exams; daily Reading Library article (B1–B2); offline/PWA; reminders via calendar file; accessibility audit; real-device audio tests; human teacher review workflow; optional port to the target stack and optional accounts (owner approval). See `TASKS.md`.

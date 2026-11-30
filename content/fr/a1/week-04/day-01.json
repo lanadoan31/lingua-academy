@@ -1,0 +1,1370 @@
+{
+  "id": "fr-a1-w04-d01",
+  "language": "fr",
+  "level": "a1",
+  "week": 4,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Vietnamese register in the Mme Petit dialogue (cô/tôi → cháu/bà, matching Linh’s cháu/bà); “no article after parler” softened to “usually”, and le vietnamien accepted; listening question no longer relies on facts outside the dialogue; distractor manger (not yet taught) replaced; ID clash v-travailler (W2 expression) avoided with v-travailler-verbe; la radio added to vocabulary because exercises use it."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Regular -er verbs: what people do",
+    "vi": "Động từ nhóm -er: mọi người làm gì"
+  },
+  "prerequisites": [
+    "fr-a1-w03-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-er-conj",
+      "en": "Conjugate regular -er verbs in the present for every subject.",
+      "vi": "Chia động từ nhóm -er ở thì hiện tại với mọi chủ ngữ."
+    },
+    {
+      "id": "o-er-known",
+      "en": "Recognise the phrases you already know (j’habite, je parle…) as forms of -er verbs.",
+      "vi": "Nhận ra các mẫu câu đã biết (j’habite, je parle…) là các dạng của động từ nhóm -er."
+    },
+    {
+      "id": "o-er-silent",
+      "en": "Know which endings are silent and which are pronounced.",
+      "vi": "Biết đuôi nào không đọc và đuôi nào được đọc."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-parler",
+      "fr": "parler",
+      "pos": "verb",
+      "ipa": "paʁ.le",
+      "en": "to speak, to talk",
+      "vi": "nói, nói chuyện",
+      "ex": {
+        "fr": "Nous parlons anglais et français.",
+        "en": "We speak English and French.",
+        "vi": "Chúng tôi nói tiếng Anh và tiếng Pháp."
+      },
+      "conj": {
+        "en": "je parle, tu parles, il/elle/on parle, nous parlons, vous parlez, ils/elles parlent",
+        "vi": "je parle, tu parles, il/elle/on parle, nous parlons, vous parlez, ils/elles parlent"
+      },
+      "note": {
+        "en": "You have used je parle since week 2 — this is its dictionary form.",
+        "vi": "Bạn đã dùng je parle từ tuần 2 — đây là dạng nguyên mẫu của nó."
+      }
+    },
+    {
+      "id": "v-habiter",
+      "fr": "habiter",
+      "pos": "verb",
+      "ipa": "a.bi.te",
+      "en": "to live (somewhere)",
+      "vi": "sống, cư trú (ở đâu đó)",
+      "ex": {
+        "fr": "Vous habitez où ?",
+        "en": "Where do you live?",
+        "vi": "Ông/bà sống ở đâu?"
+      },
+      "note": {
+        "en": "The h is silent, so je becomes j’: j’habite.",
+        "vi": "Chữ h không đọc, nên je thành j’: j’habite."
+      }
+    },
+    {
+      "id": "v-travailler-verbe",
+      "fr": "travailler",
+      "pos": "verb",
+      "ipa": "tʁa.va.je",
+      "en": "to work",
+      "vi": "làm việc",
+      "ex": {
+        "fr": "Karim travaille dans un café.",
+        "en": "Karim works in a café.",
+        "vi": "Karim làm việc trong một quán cà phê."
+      },
+      "note": null
+    },
+    {
+      "id": "v-etudier",
+      "fr": "étudier",
+      "pos": "verb",
+      "ipa": "e.ty.dje",
+      "en": "to study",
+      "vi": "học",
+      "ex": {
+        "fr": "Linh étudie le français.",
+        "en": "Linh studies French.",
+        "vi": "Linh học tiếng Pháp."
+      },
+      "note": {
+        "en": "The language takes le: j’étudie le français. But after parler there is usually no article: je parle français.",
+        "vi": "Tên ngôn ngữ đi với le: j’étudie le français. Nhưng sau parler thường không có mạo từ: je parle français."
+      }
+    },
+    {
+      "id": "v-ecouter",
+      "fr": "écouter",
+      "pos": "verb",
+      "ipa": "e.ku.te",
+      "en": "to listen (to)",
+      "vi": "nghe",
+      "ex": {
+        "fr": "J’écoute la radio.",
+        "en": "I listen to the radio.",
+        "vi": "Tôi nghe đài."
+      },
+      "note": {
+        "en": "No preposition in French: écouter la radio, not “écouter à”.",
+        "vi": "Tiếng Pháp không cần giới từ: écouter la radio, không nói “écouter à”."
+      }
+    },
+    {
+      "id": "v-regarder",
+      "fr": "regarder",
+      "pos": "verb",
+      "ipa": "ʁə.ɡaʁ.de",
+      "en": "to watch, to look at",
+      "vi": "xem, nhìn",
+      "ex": {
+        "fr": "Tu regardes un film ?",
+        "en": "Are you watching a film?",
+        "vi": "Bạn đang xem phim à?"
+      },
+      "note": null
+    },
+    {
+      "id": "v-aimer",
+      "fr": "aimer",
+      "pos": "verb",
+      "ipa": "e.me",
+      "en": "to like, to love",
+      "vi": "thích, yêu",
+      "ex": {
+        "fr": "J’aime la musique.",
+        "en": "I like music.",
+        "vi": "Tôi thích âm nhạc."
+      },
+      "note": {
+        "en": "With a noun, use le / la / les for general likes: J’aime le sport.",
+        "vi": "Với danh từ, dùng le / la / les khi nói thích chung chung: J’aime le sport."
+      }
+    },
+    {
+      "id": "v-musique",
+      "fr": "musique",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "musiques",
+      "ipa": "my.zik",
+      "en": "music",
+      "vi": "âm nhạc, nhạc",
+      "ex": {
+        "fr": "Vous aimez la musique ?",
+        "en": "Do you like music?",
+        "vi": "Ông/bà có thích âm nhạc không?"
+      },
+      "note": null
+    },
+    {
+      "id": "v-television",
+      "fr": "télévision",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "télévisions",
+      "ipa": "te.le.vi.zjɔ̃",
+      "en": "television, TV",
+      "vi": "ti vi, truyền hình",
+      "ex": {
+        "fr": "Nous regardons la télévision.",
+        "en": "We watch television.",
+        "vi": "Chúng tôi xem ti vi."
+      },
+      "note": {
+        "en": "Everyday short form: la télé.",
+        "vi": "Dạng rút gọn thường dùng: la télé."
+      }
+    },
+    {
+      "id": "v-film",
+      "fr": "film",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "films",
+      "ipa": "film",
+      "en": "film, movie",
+      "vi": "bộ phim",
+      "ex": {
+        "fr": "Nous regardons un film.",
+        "en": "We are watching a film.",
+        "vi": "Chúng tôi đang xem một bộ phim."
+      },
+      "note": null
+    },
+    {
+      "id": "v-radio",
+      "fr": "radio",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "radios",
+      "ipa": "ʁa.djo",
+      "en": "radio",
+      "vi": "đài, ra-đi-ô",
+      "ex": {
+        "fr": "Nous écoutons la radio dans la cuisine.",
+        "en": "We listen to the radio in the kitchen.",
+        "vi": "Chúng tôi nghe đài trong bếp."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w04d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-er-known"
+      ],
+      "title": {
+        "en": "New words: everyday actions",
+        "vi": "Từ mới: hành động hằng ngày"
+      },
+      "words": [
+        "v-parler",
+        "v-habiter",
+        "v-travailler-verbe",
+        "v-etudier",
+        "v-ecouter",
+        "v-regarder",
+        "v-aimer",
+        "v-musique",
+        "v-television",
+        "v-film",
+        "v-radio"
+      ],
+      "steps": [
+        {
+          "id": "w04d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "activities",
+            "prompt": {
+              "en": "Match each verb with its meaning.",
+              "vi": "Nối mỗi động từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "parler",
+                {
+                  "en": "to speak",
+                  "vi": "nói"
+                }
+              ],
+              [
+                "travailler",
+                {
+                  "en": "to work",
+                  "vi": "làm việc"
+                }
+              ],
+              [
+                "écouter",
+                {
+                  "en": "to listen",
+                  "vi": "nghe"
+                }
+              ],
+              [
+                "regarder",
+                {
+                  "en": "to watch",
+                  "vi": "xem"
+                }
+              ],
+              [
+                "habiter",
+                {
+                  "en": "to live somewhere",
+                  "vi": "sống ở đâu đó"
+                }
+              ],
+              [
+                "aimer",
+                {
+                  "en": "to like",
+                  "vi": "thích"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w04d01-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "activities",
+            "prompt": {
+              "en": "Which verb goes with la radio?",
+              "vi": "Động từ nào đi với la radio?"
+            },
+            "options": [
+              "écouter",
+              "habiter",
+              "travailler"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "écouter la radio — to listen to the radio.",
+              "vi": "écouter la radio — nghe đài."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w04d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 15,
+        "60": 19
+      },
+      "outcomes": [
+        "o-er-conj",
+        "o-er-known"
+      ],
+      "title": {
+        "en": "Grammar: -er verbs in the present",
+        "vi": "Ngữ pháp: động từ nhóm -er ở thì hiện tại"
+      },
+      "grammarTopic": {
+        "id": "g-er-verbs",
+        "level": "a1",
+        "title": {
+          "en": "Regular -er verbs in the present",
+          "vi": "Động từ nhóm -er ở thì hiện tại"
+        }
+      },
+      "steps": [
+        {
+          "id": "w04d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "One pattern, hundreds of verbs",
+            "vi": "Một khuôn mẫu, hàng trăm động từ"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can conjugate any regular -er verb for any subject.",
+                "vi": "Cuối bài, bạn có thể chia bất kỳ động từ nhóm -er có quy tắc nào với mọi chủ ngữ."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Most French verbs end in -er in the dictionary form (the infinitive): parler, habiter, regarder… Almost all of them follow one pattern: remove -er, then add an ending for each subject.",
+                "vi": "Phần lớn động từ tiếng Pháp kết thúc bằng -er ở dạng nguyên mẫu (dạng trong từ điển): parler, habiter, regarder… Hầu hết đều theo một khuôn mẫu: bỏ -er, rồi thêm đuôi tương ứng với chủ ngữ."
+              }
+            },
+            {
+              "t": "conj",
+              "verb": "parler",
+              "rows": [
+                [
+                  "je parle",
+                  "ʒə paʁl",
+                  {
+                    "en": "I speak",
+                    "vi": "tôi nói"
+                  }
+                ],
+                [
+                  "tu parles",
+                  "ty paʁl",
+                  {
+                    "en": "you speak (informal)",
+                    "vi": "bạn nói (thân mật)"
+                  }
+                ],
+                [
+                  "il / elle / on parle",
+                  "il paʁl",
+                  {
+                    "en": "he / she speaks; we speak",
+                    "vi": "anh ấy / cô ấy nói; chúng ta nói"
+                  }
+                ],
+                [
+                  "nous parlons",
+                  "nu paʁ.lɔ̃",
+                  {
+                    "en": "we speak",
+                    "vi": "chúng tôi nói"
+                  }
+                ],
+                [
+                  "vous parlez",
+                  "vu paʁ.le",
+                  {
+                    "en": "you speak (polite / plural)",
+                    "vi": "ông/bà/các bạn nói"
+                  }
+                ],
+                [
+                  "ils / elles parlent",
+                  "il paʁl",
+                  {
+                    "en": "they speak",
+                    "vi": "họ nói"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "The endings -e, -es and -ent are silent: je parle, tu parles, il parle and ils parlent all sound exactly the same, [paʁl]. Only -ons and -ez are pronounced.",
+                "vi": "Các đuôi -e, -es và -ent không đọc: je parle, tu parles, il parle và ils parlent nghe hoàn toàn giống nhau, [paʁl]. Chỉ -ons và -ez được đọc."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w04d01-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "You already know these verbs",
+            "vi": "Bạn đã biết những động từ này"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Since week 1 you have used j’habite, je parle, je travaille and je cherche as fixed phrases. They are all regular -er verbs: habiter, parler, travailler, chercher. Now you have the whole system.",
+                "vi": "Từ tuần 1, bạn đã dùng j’habite, je parle, je travaille và je cherche như những mẫu câu cố định. Tất cả đều là động từ nhóm -er có quy tắc: habiter, parler, travailler, chercher. Giờ bạn đã có cả hệ thống."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Tu habites à Lyon ?",
+                  {
+                    "en": "Do you live in Lyon?",
+                    "vi": "Bạn sống ở Lyon à?"
+                  }
+                ],
+                [
+                  "Nous travaillons ici.",
+                  {
+                    "en": "We work here.",
+                    "vi": "Chúng tôi làm việc ở đây."
+                  }
+                ],
+                [
+                  "Elle cherche la salle 104.",
+                  {
+                    "en": "She is looking for room 104.",
+                    "vi": "Cô ấy đang tìm phòng 104."
+                  }
+                ],
+                [
+                  "Ils regardent la télévision.",
+                  {
+                    "en": "They are watching television.",
+                    "vi": "Họ đang xem ti vi."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "je becomes j’ before a vowel sound: j’aime, j’écoute, j’étudie — and j’habite, because the h of habiter is silent.",
+                "vi": "je thành j’ trước âm nguyên âm: j’aime, j’écoute, j’étudie — và j’habite, vì chữ h trong habiter không đọc."
+              }
+            },
+            {
+              "t": "compare",
+              "text": {
+                "en": "French has one present tense where English has two: je parle means both “I speak” and “I am speaking”.",
+                "vi": "Tiếng Pháp chỉ có một thì hiện tại trong khi tiếng Anh có hai: je parle vừa là “I speak” vừa là “I am speaking”."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w04d01-g-i3",
+          "kind": "info",
+          "heading": {
+            "en": "Common mistakes",
+            "vi": "Lỗi thường gặp"
+          },
+          "blocks": [
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Je parles français.",
+                  "Je parle français.",
+                  {
+                    "en": "After je the ending is -e, with no s.",
+                    "vi": "Sau je, đuôi là -e, không có s."
+                  }
+                ],
+                [
+                  "Je habite à Lyon.",
+                  "J’habite à Lyon.",
+                  {
+                    "en": "je → j’ before a vowel sound (silent h).",
+                    "vi": "je → j’ trước âm nguyên âm (h câm)."
+                  }
+                ],
+                [
+                  "Nous parlent anglais.",
+                  "Nous parlons anglais.",
+                  {
+                    "en": "nous → -ons; ils/elles → -ent.",
+                    "vi": "nous → -ons; ils/elles → -ent."
+                  }
+                ],
+                [
+                  "Vous parler anglais ?",
+                  "Vous parlez anglais ?",
+                  {
+                    "en": "With vous, write -ez. The infinitive parler sounds the same but is the dictionary form.",
+                    "vi": "Với vous, viết -ez. Nguyên mẫu parler nghe giống hệt nhưng là dạng từ điển."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w04d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Complete with parler: Tu ___ anglais ?",
+              "vi": "Hoàn thành với parler: Tu ___ anglais ?"
+            },
+            "accepted": [
+              "parles"
+            ],
+            "explanation": {
+              "en": "tu parles — with a silent s.",
+              "vi": "tu parles — có s không đọc."
+            },
+            "frame": "Tu ___ anglais ?"
+          }
+        },
+        {
+          "id": "w04d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Complete with habiter: Nous ___ à Lyon.",
+              "vi": "Hoàn thành với habiter: Nous ___ à Lyon."
+            },
+            "accepted": [
+              "habitons"
+            ],
+            "explanation": {
+              "en": "nous habitons.",
+              "vi": "nous habitons."
+            },
+            "frame": "Nous ___ à Lyon."
+          }
+        },
+        {
+          "id": "w04d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Complete with travailler: Elle ___ dans un bureau.",
+              "vi": "Hoàn thành với travailler: Elle ___ dans un bureau."
+            },
+            "accepted": [
+              "travaille"
+            ],
+            "explanation": {
+              "en": "elle travaille — the -e is silent.",
+              "vi": "elle travaille — đuôi -e không đọc."
+            },
+            "frame": "Elle ___ dans un bureau."
+          }
+        },
+        {
+          "id": "w04d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Complete with écouter: Vous ___ la radio ?",
+              "vi": "Hoàn thành với écouter: Vous ___ la radio ?"
+            },
+            "accepted": [
+              "écoutez"
+            ],
+            "explanation": {
+              "en": "vous écoutez.",
+              "vi": "vous écoutez."
+            },
+            "frame": "Vous ___ la radio ?"
+          }
+        },
+        {
+          "id": "w04d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Complete with regarder: Ils ___ un film.",
+              "vi": "Hoàn thành với regarder: Ils ___ un film."
+            },
+            "accepted": [
+              "regardent"
+            ],
+            "explanation": {
+              "en": "ils regardent — the -ent is silent.",
+              "vi": "ils regardent — đuôi -ent không đọc."
+            },
+            "frame": "Ils ___ un film."
+          }
+        },
+        {
+          "id": "w04d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Complete with étudier: J’___ le français.",
+              "vi": "Hoàn thành với étudier: J’___ le français."
+            },
+            "accepted": [
+              "étudie"
+            ],
+            "explanation": {
+              "en": "j’étudie — étudier keeps its é, then the ending -e.",
+              "vi": "j’étudie — étudier giữ chữ é, rồi thêm đuôi -e."
+            },
+            "frame": "J’___ le français."
+          }
+        },
+        {
+          "id": "w04d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Choose the correct sentence.",
+              "vi": "Chọn câu đúng."
+            },
+            "options": [
+              "Je parles français.",
+              "Je parle français."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "je parle — no s after je.",
+              "vi": "je parle — không có s sau je."
+            }
+          }
+        },
+        {
+          "id": "w04d01-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "On ___ la télévision.",
+              "vi": "On ___ la télévision."
+            },
+            "options": [
+              "regarde",
+              "regardons",
+              "regardent"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "on takes the same form as il / elle: on regarde.",
+              "vi": "on dùng cùng dạng với il / elle: on regarde."
+            }
+          }
+        },
+        {
+          "id": "w04d01-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Put the words in order: “Where do you (vous) work?”",
+              "vi": "Sắp xếp các từ: “Ông/bà làm việc ở đâu?”"
+            },
+            "tokens": [
+              "où",
+              "travaillez",
+              "?",
+              "Vous"
+            ],
+            "answer": [
+              "Vous",
+              "travaillez",
+              "où",
+              "?"
+            ],
+            "explanation": {
+              "en": "Vous travaillez où ? — the question word can come last in spoken French.",
+              "vi": "Vous travaillez où ? — trong văn nói, từ để hỏi có thể đứng cuối."
+            }
+          }
+        },
+        {
+          "id": "w04d01-g-e10",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Translate: “We speak Vietnamese.”",
+              "vi": "Dịch: “Chúng tôi nói tiếng Việt.”"
+            },
+            "accepted": [
+              "Nous parlons vietnamien.",
+              "On parle vietnamien.",
+              "Nous parlons le vietnamien.",
+              "On parle le vietnamien."
+            ],
+            "explanation": {
+              "en": "Nous parlons vietnamien. — after parler, the language usually has no article (le vietnamien is also correct).",
+              "vi": "Nous parlons vietnamien. — sau parler, tên ngôn ngữ thường không có mạo từ (le vietnamien cũng đúng)."
+            }
+          }
+        },
+        {
+          "id": "w04d01-g-e11",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Listen. Which form do you hear?",
+              "vi": "Nghe. Bạn nghe thấy dạng nào?"
+            },
+            "options": [
+              "écoutez",
+              "écoutons",
+              "écoute"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "You heard [e.ku.tɔ̃]: nous écoutons.",
+              "vi": "Bạn nghe [e.ku.tɔ̃]: nous écoutons."
+            },
+            "audio": "Nous écoutons la radio."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w04d01-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-er-silent"
+      ],
+      "title": {
+        "en": "Pronunciation: silent endings",
+        "vi": "Phát âm: các đuôi không đọc"
+      },
+      "steps": [
+        {
+          "id": "w04d01-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Four forms, one sound",
+            "vi": "Bốn dạng, một âm"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In -er verbs, four of the six forms sound identical. You hear who does the action in the pronoun, not in the verb: il parle and ils parlent sound the same.",
+                "vi": "Ở động từ nhóm -er, bốn trong sáu dạng nghe giống hệt nhau. Bạn nhận ra ai làm hành động nhờ đại từ, không phải nhờ động từ: il parle và ils parlent nghe như nhau."
+              }
+            },
+            {
+              "t": "say",
+              "items": [
+                [
+                  "je parle",
+                  "ʒə paʁl"
+                ],
+                [
+                  "tu parles",
+                  "ty paʁl"
+                ],
+                [
+                  "ils parlent",
+                  "il paʁl"
+                ],
+                [
+                  "nous parlons",
+                  "nu paʁ.lɔ̃"
+                ],
+                [
+                  "vous parlez",
+                  "vu paʁ.le"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "-er (the infinitive) and -ez (the vous form) both sound [e]: parler and parlez are twins to the ear. Spelling tells them apart.",
+                "vi": "-er (nguyên mẫu) và -ez (dạng vous) đều đọc là [e]: parler và parlez nghe giống hệt nhau. Chỉ chính tả mới phân biệt được."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w04d01-p-rep",
+          "kind": "repeat",
+          "heading": {
+            "en": "Listen and repeat",
+            "vi": "Nghe và nhắc lại"
+          },
+          "items": [
+            {
+              "fr": "Je parle, tu parles, il parle.",
+              "ipa": "ʒə paʁl ty paʁl il paʁl"
+            },
+            {
+              "fr": "Nous parlons français.",
+              "ipa": "nu paʁ.lɔ̃ fʁɑ̃.sɛ"
+            },
+            {
+              "fr": "Vous travaillez ici ?",
+              "ipa": "vu tʁa.va.je i.si"
+            },
+            {
+              "fr": "J’habite à Lyon.",
+              "ipa": "ʒa.bi.t‿a ljɔ̃"
+            },
+            {
+              "fr": "Elle écoute la radio.",
+              "ipa": "ɛ.l‿e.kut la ʁa.djo"
+            }
+          ]
+        },
+        {
+          "id": "w04d01-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "How is ils regardent pronounced?",
+              "vi": "ils regardent được đọc thế nào?"
+            },
+            "options": [
+              "[il ʁə.ɡaʁ.dɑ̃]",
+              "[il ʁə.ɡaʁd]",
+              "[il ʁə.ɡaʁ.de]"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "-ent is completely silent: [il ʁə.ɡaʁd].",
+              "vi": "-ent hoàn toàn không đọc: [il ʁə.ɡaʁd]."
+            }
+          }
+        },
+        {
+          "id": "w04d01-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Which form sounds different from the others?",
+              "vi": "Dạng nào nghe khác các dạng còn lại?"
+            },
+            "options": [
+              "je parle",
+              "tu parles",
+              "vous parlez",
+              "elle parle"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "vous parlez ends in [e]; the others all sound [paʁl].",
+              "vi": "vous parlez kết thúc bằng [e]; các dạng kia đều đọc là [paʁl]."
+            }
+          }
+        },
+        {
+          "id": "w04d01-p-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Listen. Which do you hear?",
+              "vi": "Nghe. Bạn nghe thấy gì?"
+            },
+            "options": [
+              "Nous regardons",
+              "Vous regardez"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "You heard [ʁə.ɡaʁ.de]: vous regardez.",
+              "vi": "Bạn nghe [ʁə.ɡaʁ.de]: vous regardez."
+            },
+            "audio": "Vous regardez la télévision ?"
+          }
+        },
+        {
+          "id": "w04d01-p-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Spelling: vous ___ (habiter)",
+              "vi": "Chính tả: vous ___ (habiter)"
+            },
+            "accepted": [
+              "habitez"
+            ],
+            "explanation": {
+              "en": "vous habitez — -ez, not -er.",
+              "vi": "vous habitez — đuôi -ez, không phải -er."
+            },
+            "frame": "vous ___"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w04d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-er-conj"
+      ],
+      "title": {
+        "en": "Listening: at the office",
+        "vi": "Nghe: ở văn phòng"
+      },
+      "steps": [
+        {
+          "id": "w04d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "A chat with Mme Petit",
+            "vi": "Trò chuyện với bà Petit"
+          },
+          "context": {
+            "en": "Linh talks with her supervisor during a break.",
+            "vi": "Linh trò chuyện với người phụ trách của mình trong giờ nghỉ."
+          },
+          "lines": [
+            {
+              "sp": "Mme Petit",
+              "fr": "Vous étudiez le français, Linh ?",
+              "en": "Are you studying French, Linh?",
+              "vi": "Cháu đang học tiếng Pháp à, Linh?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Oui, madame. J’étudie le français et j’aime beaucoup la langue !",
+              "en": "Yes, madam. I’m studying French and I really like the language!",
+              "vi": "Vâng, thưa bà. Cháu đang học tiếng Pháp và rất thích ngôn ngữ này!"
+            },
+            {
+              "sp": "Mme Petit",
+              "fr": "Vous parlez très bien. Vous habitez où ?",
+              "en": "You speak very well. Where do you live?",
+              "vi": "Cháu nói giỏi lắm. Cháu sống ở đâu?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "J’habite à Lyon. Et vous ?",
+              "en": "I live in Lyon. And you?",
+              "vi": "Cháu sống ở Lyon. Còn bà?"
+            },
+            {
+              "sp": "Mme Petit",
+              "fr": "Moi aussi. Thomas et moi, nous travaillons dans le bureau 12.",
+              "en": "Me too. Thomas and I work in office 12.",
+              "vi": "Bà cũng vậy. Thomas và bà làm việc ở phòng số 12."
+            }
+          ],
+          "glossary": [
+            [
+              "beaucoup",
+              {
+                "en": "a lot, very much",
+                "vi": "nhiều, rất"
+              }
+            ],
+            [
+              "Thomas et moi, nous…",
+              {
+                "en": "Thomas and I, we… (the pronoun repeats the subject)",
+                "vi": "Thomas và tôi, chúng tôi… (đại từ nhắc lại chủ ngữ)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w04d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "activities",
+            "prompt": {
+              "en": "What does Linh do?",
+              "vi": "Linh làm gì?"
+            },
+            "options": [
+              "She works in a café",
+              "She watches French films",
+              "She studies French"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "J’étudie le français.",
+              "vi": "J’étudie le français."
+            },
+            "optionsVi": [
+              "Cô ấy làm việc ở quán cà phê",
+              "Cô ấy xem phim Pháp",
+              "Cô ấy học tiếng Pháp"
+            ]
+          }
+        },
+        {
+          "id": "w04d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "activities",
+            "prompt": {
+              "en": "Where does Mme Petit live?",
+              "vi": "Bà Petit sống ở đâu?"
+            },
+            "options": [
+              "In Paris",
+              "In Lyon",
+              "In Marseille"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Linh says she lives in Lyon and Mme Petit answers Moi aussi.",
+              "vi": "Linh nói cô ấy sống ở Lyon và bà Petit đáp Moi aussi."
+            },
+            "optionsVi": [
+              "Ở Paris",
+              "Ở Lyon",
+              "Ở Marseille"
+            ]
+          }
+        },
+        {
+          "id": "w04d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Nous travaillons ici."
+            ],
+            "explanation": {
+              "en": "nous travaillons — the ending -ons is pronounced [ɔ̃].",
+              "vi": "nous travaillons — đuôi -ons đọc là [ɔ̃]."
+            },
+            "audio": "Nous travaillons ici.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w04d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 4,
+        "60": 6
+      },
+      "outcomes": [
+        "o-er-conj",
+        "o-er-known"
+      ],
+      "title": {
+        "en": "Writing and speaking: your everyday life",
+        "vi": "Viết và nói: cuộc sống hằng ngày của bạn"
+      },
+      "steps": [
+        {
+          "id": "w04d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write 3 sentences about yourself with -er verbs: where you live, what you do (work or study), and one more activity.",
+            "vi": "Viết 3 câu về bản thân với động từ nhóm -er: bạn sống ở đâu, bạn làm gì (làm việc hay đi học), và một hoạt động nữa."
+          },
+          "model": "J’habite à Lyon. Je travaille dans un bureau et j’étudie le français. J’aime la musique et je regarde la télévision.",
+          "hints": [
+            {
+              "re": "j[’']habite à",
+              "label": {
+                "en": "Where you live with j’habite à…",
+                "vi": "Đã nói nơi sống với j’habite à…"
+              },
+              "miss": {
+                "en": "Say where you live: J’habite à…",
+                "vi": "Nói nơi bạn sống: J’habite à…"
+              }
+            },
+            {
+              "re": "(je travaille|j[’']étudie)",
+              "label": {
+                "en": "Work or study mentioned.",
+                "vi": "Đã nói về công việc hoặc học tập."
+              },
+              "miss": {
+                "en": "Say what you do: je travaille… or j’étudie…",
+                "vi": "Nói bạn làm gì: je travaille… hoặc j’étudie…"
+              }
+            },
+            {
+              "re": "(j[’']aime|je regarde|j[’']écoute|je parle)",
+              "label": {
+                "en": "One more activity with an -er verb.",
+                "vi": "Đã có thêm một hoạt động với động từ nhóm -er."
+              },
+              "miss": {
+                "en": "Add one more activity: j’aime…, je regarde…, j’écoute…",
+                "vi": "Thêm một hoạt động nữa: j’aime…, je regarde…, j’écoute…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Every verb ending matches its subject (je -e, nous -ons, vous -ez).",
+              "vi": "Mỗi đuôi động từ khớp với chủ ngữ (je -e, nous -ons, vous -ez)."
+            },
+            {
+              "en": "j’ before a vowel or silent h: j’aime, j’habite.",
+              "vi": "j’ trước nguyên âm hoặc h câm: j’aime, j’habite."
+            },
+            {
+              "en": "No -s after je: je parle.",
+              "vi": "Không có -s sau je: je parle."
+            }
+          ]
+        },
+        {
+          "id": "w04d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Answer the question about where you live and what you do.",
+            "vi": "Trả lời câu hỏi về nơi bạn sống và việc bạn làm."
+          },
+          "question": "Vous habitez où ?",
+          "reference": "J’habite à Lyon. Je travaille dans un bureau et j’étudie le français."
+        }
+      ]
+    },
+    {
+      "id": "w04d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-er-conj"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w04d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Match each pronoun with its form of travailler.",
+              "vi": "Nối mỗi đại từ với dạng của travailler."
+            },
+            "pairs": [
+              [
+                "je",
+                {
+                  "en": "travaille",
+                  "vi": "travaille"
+                }
+              ],
+              [
+                "tu",
+                {
+                  "en": "travailles",
+                  "vi": "travailles"
+                }
+              ],
+              [
+                "nous",
+                {
+                  "en": "travaillons",
+                  "vi": "travaillons"
+                }
+              ],
+              [
+                "vous",
+                {
+                  "en": "travaillez",
+                  "vi": "travaillez"
+                }
+              ],
+              [
+                "elles",
+                {
+                  "en": "travaillent",
+                  "vi": "travaillent"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "je travaille, tu travailles, nous travaillons, vous travaillez, elles travaillent.",
+              "vi": "je travaille, tu travailles, nous travaillons, vous travaillez, elles travaillent."
+            }
+          }
+        },
+        {
+          "id": "w04d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "avoir",
+            "prompt": {
+              "en": "Review from week 2: Elles ___ vingt ans.",
+              "vi": "Ôn tuần 2: Elles ___ vingt ans."
+            },
+            "options": [
+              "ont",
+              "sont",
+              "parlent"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Age takes avoir: elles ont vingt ans.",
+              "vi": "Tuổi dùng avoir: elles ont vingt ans."
+            }
+          }
+        },
+        {
+          "id": "w04d01-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "articles",
+            "prompt": {
+              "en": "Review from week 3: write “the music” with its article.",
+              "vi": "Ôn tuần 3: viết “âm nhạc” với mạo từ xác định."
+            },
+            "accepted": [
+              "la musique"
+            ],
+            "explanation": {
+              "en": "la musique (f).",
+              "vi": "la musique (c)."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

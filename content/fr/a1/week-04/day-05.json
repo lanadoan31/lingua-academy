@@ -1,0 +1,1007 @@
+{
+  "id": "fr-a1-w04-d05",
+  "language": "fr",
+  "level": "a1",
+  "week": 4,
+  "day": 5,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Answer positions rebalanced (60% → 50%); tùy (modern tone placement, as elsewhere in the course) added to the spell-check allow list. No language corrections needed."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Free time: asking, suggesting, accepting",
+    "vi": "Thời gian rảnh: hỏi, rủ, nhận lời"
+  },
+  "prerequisites": [
+    "fr-a1-w04-d04"
+  ],
+  "outcomes": [
+    {
+      "id": "o-ask-likes",
+      "en": "Ask someone what they like doing, with tu or vous.",
+      "vi": "Hỏi ai đó thích làm gì, với tu hoặc vous."
+    },
+    {
+      "id": "o-suggest",
+      "en": "Suggest an activity with on + verb and accept a suggestion.",
+      "vi": "Rủ làm một hoạt động với on + động từ và nhận lời."
+    },
+    {
+      "id": "o-chat-free",
+      "en": "Hold a short conversation about free time.",
+      "vi": "Trò chuyện ngắn về thời gian rảnh."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-aimesfaire",
+      "fr": "Qu’est-ce que tu aimes faire ?",
+      "pos": "expression",
+      "ipa": "kɛs.kə ty ɛm fɛʁ",
+      "en": "What do you like doing? (informal)",
+      "vi": "Bạn thích làm gì? (thân mật)",
+      "ex": {
+        "fr": "— Qu’est-ce que tu aimes faire ? — J’aime danser.",
+        "en": "— What do you like doing? — I like dancing.",
+        "vi": "— Bạn thích làm gì? — Mình thích nhảy."
+      },
+      "note": {
+        "en": "Polite: Qu’est-ce que vous aimez faire ? faire (to do) is irregular; learn this phrase as a whole for now.",
+        "vi": "Lịch sự: Qu’est-ce que vous aimez faire ? faire (làm) là động từ bất quy tắc; tạm thời hãy học cả cụm này."
+      }
+    },
+    {
+      "id": "v-daccord",
+      "fr": "d’accord",
+      "pos": "expression",
+      "ipa": "da.kɔʁ",
+      "en": "OK, all right; agreed",
+      "vi": "được, đồng ý",
+      "ex": {
+        "fr": "— On mange ensemble ? — D’accord !",
+        "en": "— Shall we eat together? — OK!",
+        "vi": "— Mình ăn cùng nhau nhé? — Được!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-bonneidee",
+      "fr": "Bonne idée !",
+      "pos": "expression",
+      "ipa": "bɔ.n‿i.de",
+      "en": "Good idea!",
+      "vi": "Ý hay đấy!",
+      "ex": {
+        "fr": "— On regarde un film ? — Bonne idée !",
+        "en": "— Shall we watch a film? — Good idea!",
+        "vi": "— Mình xem phim nhé? — Ý hay đấy!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-avecplaisir",
+      "fr": "Avec plaisir !",
+      "pos": "expression",
+      "ipa": "a.vɛk plɛ.ziʁ",
+      "en": "With pleasure! I’d love to!",
+      "vi": "Rất sẵn lòng!",
+      "ex": {
+        "fr": "— On danse ? — Avec plaisir !",
+        "en": "— Shall we dance? — I’d love to!",
+        "vi": "— Mình nhảy nhé? — Rất sẵn lòng!"
+      },
+      "note": {
+        "en": "Warm and polite; fine with friends and with people you call vous.",
+        "vi": "Ấm áp và lịch sự; dùng được với bạn bè và cả với người mình gọi là vous."
+      }
+    },
+    {
+      "id": "v-pourquoipas",
+      "fr": "Pourquoi pas ?",
+      "pos": "expression",
+      "ipa": "puʁ.kwa pa",
+      "en": "Why not?",
+      "vi": "Sao lại không?",
+      "ex": {
+        "fr": "— On joue au football ? — Pourquoi pas ?",
+        "en": "— Shall we play football? — Why not?",
+        "vi": "— Mình chơi bóng đá nhé? — Sao lại không?"
+      },
+      "note": {
+        "en": "A relaxed yes, a little less enthusiastic than Bonne idée !",
+        "vi": "Một cách đồng ý thoải mái, kém hào hứng hơn Bonne idée ! một chút."
+      }
+    },
+    {
+      "id": "v-cadepend",
+      "fr": "Ça dépend.",
+      "pos": "expression",
+      "ipa": "sa de.pɑ̃",
+      "en": "It depends.",
+      "vi": "Còn tùy.",
+      "ex": {
+        "fr": "— Tu aimes le sport ? — Ça dépend.",
+        "en": "— Do you like sport? — It depends.",
+        "vi": "— Bạn có thích thể thao không? — Còn tùy."
+      },
+      "note": null
+    },
+    {
+      "id": "v-parc",
+      "fr": "parc",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "parcs",
+      "ipa": "paʁk",
+      "en": "park",
+      "vi": "công viên",
+      "ex": {
+        "fr": "On mange dans le parc ?",
+        "en": "Shall we eat in the park?",
+        "vi": "Mình ăn trong công viên nhé?"
+      },
+      "note": {
+        "en": "The c is pronounced: [paʁk].",
+        "vi": "Chữ c được đọc: [paʁk]."
+      }
+    },
+    {
+      "id": "v-inviter",
+      "fr": "inviter",
+      "pos": "verb",
+      "ipa": "ɛ̃.vi.te",
+      "en": "to invite",
+      "vi": "mời",
+      "ex": {
+        "fr": "Bastien invite Linh au cinéma.",
+        "en": "Bastien invites Linh to the cinema.",
+        "vi": "Bastien mời Linh đi xem phim."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w04d05-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-suggest"
+      ],
+      "title": {
+        "en": "New words: saying yes",
+        "vi": "Từ mới: nói đồng ý"
+      },
+      "words": [
+        "v-aimesfaire",
+        "v-daccord",
+        "v-bonneidee",
+        "v-avecplaisir",
+        "v-pourquoipas",
+        "v-cadepend",
+        "v-parc",
+        "v-inviter"
+      ],
+      "steps": [
+        {
+          "id": "w04d05-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "hobbies",
+            "prompt": {
+              "en": "Match each phrase with its meaning.",
+              "vi": "Nối mỗi cụm từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "D’accord !",
+                {
+                  "en": "OK!",
+                  "vi": "Được!"
+                }
+              ],
+              [
+                "Bonne idée !",
+                {
+                  "en": "Good idea!",
+                  "vi": "Ý hay đấy!"
+                }
+              ],
+              [
+                "Avec plaisir !",
+                {
+                  "en": "With pleasure!",
+                  "vi": "Rất sẵn lòng!"
+                }
+              ],
+              [
+                "Pourquoi pas ?",
+                {
+                  "en": "Why not?",
+                  "vi": "Sao lại không?"
+                }
+              ],
+              [
+                "Ça dépend.",
+                {
+                  "en": "It depends.",
+                  "vi": "Còn tùy."
+                }
+              ],
+              [
+                "le parc",
+                {
+                  "en": "the park",
+                  "vi": "công viên"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w04d05-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "hobbies",
+            "prompt": {
+              "en": "A friend asks: “Tu aimes le sport ?” You like some sports, not others. You say:",
+              "vi": "Một người bạn hỏi: “Tu aimes le sport ?” Bạn thích vài môn, không thích vài môn. Bạn nói:"
+            },
+            "options": [
+              "Avec plaisir !",
+              "Bonne idée !",
+              "Ça dépend."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Ça dépend. — it depends.",
+              "vi": "Ça dépend. — còn tùy."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w04d05-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-ask-likes",
+        "o-suggest"
+      ],
+      "title": {
+        "en": "Grammar: asking and suggesting",
+        "vi": "Ngữ pháp: hỏi và rủ"
+      },
+      "grammarTopic": {
+        "id": "g-on-suggestions",
+        "level": "a1",
+        "title": {
+          "en": "Asking about likes; suggestions with on + verb",
+          "vi": "Hỏi về sở thích; rủ rê với on + động từ"
+        }
+      },
+      "steps": [
+        {
+          "id": "w04d05-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Asking about likes",
+            "vi": "Hỏi về sở thích"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can ask someone about their free time and invite them to do something.",
+                "vi": "Cuối bài, bạn có thể hỏi ai đó về thời gian rảnh và rủ họ làm gì đó."
+              }
+            },
+            {
+              "t": "patterns",
+              "rows": [
+                [
+                  "Tu aimes le cinéma ?",
+                  {
+                    "en": "to a friend: tu + -es",
+                    "vi": "với bạn bè: tu + -es"
+                  },
+                  {
+                    "en": "Do you like the cinema?",
+                    "vi": "Bạn có thích điện ảnh không?"
+                  }
+                ],
+                [
+                  "Vous aimez la musique ?",
+                  {
+                    "en": "polite: vous + -ez",
+                    "vi": "lịch sự: vous + -ez"
+                  },
+                  {
+                    "en": "Do you like music?",
+                    "vi": "Ông/bà có thích âm nhạc không?"
+                  }
+                ],
+                [
+                  "Qu’est-ce que tu aimes faire ?",
+                  {
+                    "en": "an open question",
+                    "vi": "câu hỏi mở"
+                  },
+                  {
+                    "en": "What do you like doing?",
+                    "vi": "Bạn thích làm gì?"
+                  }
+                ],
+                [
+                  "Oui, beaucoup ! / Oui, j’adore ! / Ça dépend.",
+                  {
+                    "en": "answers",
+                    "vi": "câu trả lời"
+                  },
+                  {
+                    "en": "Yes, a lot! / Yes, I love it! / It depends.",
+                    "vi": "Có, rất thích! / Có, mê lắm! / Còn tùy."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "A yes/no question can be a statement with a rising voice at the end: Tu aimes le cinéma ?",
+                "vi": "Câu hỏi có/không có thể là một câu kể với giọng lên cao ở cuối: Tu aimes le cinéma ?"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w04d05-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "Suggestions with on",
+            "vi": "Rủ rê với on"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In everyday French, on + verb with a rising voice is the easiest way to suggest something: On regarde un film ? = Shall we watch a film? The verb takes the il / elle form.",
+                "vi": "Trong tiếng Pháp hằng ngày, on + động từ với giọng lên cao là cách đơn giản nhất để rủ ai đó: On regarde un film ? = Mình xem phim nhé? Động từ chia như với il / elle."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "On mange ensemble ?",
+                  {
+                    "en": "Shall we eat together?",
+                    "vi": "Mình ăn cùng nhau nhé?"
+                  }
+                ],
+                [
+                  "On danse ?",
+                  {
+                    "en": "Shall we dance?",
+                    "vi": "Mình nhảy nhé?"
+                  }
+                ],
+                [
+                  "On joue au football dans le parc ?",
+                  {
+                    "en": "Shall we play football in the park?",
+                    "vi": "Mình chơi bóng đá trong công viên nhé?"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "To say yes: D’accord ! — Bonne idée ! — Avec plaisir ! — Pourquoi pas ? To say no politely for now: Désolé(e), je travaille. (You will learn negation in week 7.)",
+                "vi": "Để nhận lời: D’accord ! — Bonne idée ! — Avec plaisir ! — Pourquoi pas ? Để từ chối lịch sự lúc này: Désolé(e), je travaille. (Bạn sẽ học câu phủ định ở tuần 7.)"
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "On regardons un film ?",
+                  "On regarde un film ?",
+                  {
+                    "en": "on takes the il / elle form, not the nous form.",
+                    "vi": "on chia như il / elle, không chia như nous."
+                  }
+                ],
+                [
+                  "Tu aimez le cinéma ?",
+                  "Tu aimes le cinéma ?",
+                  {
+                    "en": "tu → -es; vous → -ez.",
+                    "vi": "tu → -es; vous → -ez."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w04d05-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "hobbies",
+            "prompt": {
+              "en": "Your friend says: “On regarde un film ?” You agree:",
+              "vi": "Bạn của bạn nói: “On regarde un film ?” Bạn đồng ý:"
+            },
+            "options": [
+              "Enchanté !",
+              "Bonne idée !",
+              "Pardon ?"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Bonne idée ! accepts a suggestion.",
+              "vi": "Bonne idée ! là cách nhận lời rủ."
+            }
+          }
+        },
+        {
+          "id": "w04d05-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "tu-vous",
+            "prompt": {
+              "en": "You ask your teacher, Mme Dubois:",
+              "vi": "Bạn hỏi cô giáo của bạn, bà Dubois:"
+            },
+            "options": [
+              "Vous aimez le cinéma ?",
+              "Tu aimes le cinéma ?"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "With a teacher, use vous: Vous aimez… ?",
+              "vi": "Với giáo viên, dùng vous: Vous aimez… ?"
+            }
+          }
+        },
+        {
+          "id": "w04d05-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "On ___ au football ?",
+              "vi": "On ___ au football ?"
+            },
+            "options": [
+              "jouons",
+              "joue",
+              "jouent"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "on joue — the il / elle form.",
+              "vi": "on joue — dạng của il / elle."
+            }
+          }
+        },
+        {
+          "id": "w04d05-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Translate: “Shall we eat together?”",
+              "vi": "Dịch: “Mình ăn cùng nhau nhé?”"
+            },
+            "accepted": [
+              "On mange ensemble ?"
+            ],
+            "explanation": {
+              "en": "On mange ensemble ? — on + il form, rising voice.",
+              "vi": "On mange ensemble ? — on + dạng của il, giọng lên cao."
+            }
+          }
+        },
+        {
+          "id": "w04d05-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "hobbies",
+            "prompt": {
+              "en": "Put the words in order: “What do you like doing?”",
+              "vi": "Sắp xếp các từ: “Bạn thích làm gì?”"
+            },
+            "tokens": [
+              "faire",
+              "tu",
+              "?",
+              "Qu’est-ce",
+              "aimes",
+              "que"
+            ],
+            "answer": [
+              "Qu’est-ce",
+              "que",
+              "tu",
+              "aimes",
+              "faire",
+              "?"
+            ],
+            "explanation": {
+              "en": "Qu’est-ce que tu aimes faire ?",
+              "vi": "Qu’est-ce que tu aimes faire ?"
+            }
+          }
+        },
+        {
+          "id": "w04d05-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Complete with aimer (polite): Vous ___ danser ?",
+              "vi": "Hoàn thành với aimer (lịch sự): Vous ___ danser ?"
+            },
+            "accepted": [
+              "aimez"
+            ],
+            "explanation": {
+              "en": "vous aimez.",
+              "vi": "vous aimez."
+            },
+            "frame": "Vous ___ danser ?"
+          }
+        },
+        {
+          "id": "w04d05-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "liaison",
+            "prompt": {
+              "en": "Listen. Which do you hear?",
+              "vi": "Nghe. Bạn nghe thấy gì?"
+            },
+            "options": [
+              "Vous avez",
+              "Vous aimez"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[vu.z‿e.me]: vous aimez. Vous avez is [vu.z‿a.ve].",
+              "vi": "[vu.z‿e.me]: vous aimez. Vous avez là [vu.z‿a.ve]."
+            },
+            "audio": "Vous aimez danser ?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w04d05-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-chat-free",
+        "o-suggest"
+      ],
+      "title": {
+        "en": "Listening: a language exchange",
+        "vi": "Nghe: buổi trao đổi ngôn ngữ"
+      },
+      "steps": [
+        {
+          "id": "w04d05-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Linh and Bastien",
+            "vi": "Linh và Bastien"
+          },
+          "context": {
+            "en": "Linh meets Bastien, her language-exchange partner, in a café.",
+            "vi": "Linh gặp Bastien, bạn trao đổi ngôn ngữ của cô, ở một quán cà phê."
+          },
+          "lines": [
+            {
+              "sp": "Bastien",
+              "fr": "Alors, Linh, qu’est-ce que tu aimes faire ?",
+              "en": "So, Linh, what do you like doing?",
+              "vi": "Thế, Linh thích làm gì?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "J’aime beaucoup le cinéma et la musique. Et toi ?",
+              "en": "I really like the cinema and music. And you?",
+              "vi": "Mình rất thích điện ảnh và âm nhạc. Còn bạn?"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "Moi, j’adore cuisiner. Tu aimes la cuisine française ?",
+              "en": "Me, I love cooking. Do you like French food?",
+              "vi": "Mình thì mê nấu ăn. Bạn có thích món Pháp không?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Ça dépend… Mais j’adore le fromage !",
+              "en": "It depends… But I love cheese!",
+              "vi": "Còn tùy… Nhưng mình mê phô mai!"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "On regarde un film français ce week-end ?",
+              "en": "Shall we watch a French film this weekend?",
+              "vi": "Cuối tuần này mình xem một bộ phim Pháp nhé?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Bonne idée ! Et après, on mange au restaurant ?",
+              "en": "Good idea! And afterwards, shall we eat at a restaurant?",
+              "vi": "Ý hay đấy! Rồi sau đó mình đi ăn nhà hàng nhé?"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "Avec plaisir !",
+              "en": "I’d love to!",
+              "vi": "Rất sẵn lòng!"
+            }
+          ],
+          "glossary": [
+            [
+              "le fromage",
+              {
+                "en": "cheese",
+                "vi": "phô mai"
+              }
+            ],
+            [
+              "ce week-end",
+              {
+                "en": "this weekend",
+                "vi": "cuối tuần này"
+              }
+            ],
+            [
+              "après",
+              {
+                "en": "after, afterwards",
+                "vi": "sau, sau đó"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w04d05-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "likes",
+            "prompt": {
+              "en": "What does Linh really like?",
+              "vi": "Linh rất thích gì?"
+            },
+            "options": [
+              "Cooking and sport",
+              "The cinema and music",
+              "Football"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "J’aime beaucoup le cinéma et la musique.",
+              "vi": "J’aime beaucoup le cinéma et la musique."
+            },
+            "optionsVi": [
+              "Nấu ăn và thể thao",
+              "Điện ảnh và âm nhạc",
+              "Bóng đá"
+            ]
+          }
+        },
+        {
+          "id": "w04d05-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "hobbies",
+            "prompt": {
+              "en": "What does Bastien suggest?",
+              "vi": "Bastien rủ gì?"
+            },
+            "options": [
+              "Watching a French film this weekend",
+              "Cooking together tonight",
+              "Dancing in the park"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "On regarde un film français ce week-end ?",
+              "vi": "On regarde un film français ce week-end ?"
+            },
+            "optionsVi": [
+              "Xem một bộ phim Pháp cuối tuần này",
+              "Cùng nấu ăn tối nay",
+              "Nhảy trong công viên"
+            ]
+          }
+        },
+        {
+          "id": "w04d05-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "likes",
+            "prompt": {
+              "en": "Does Linh like French food?",
+              "vi": "Linh có thích món Pháp không?"
+            },
+            "options": [
+              "Yes, everything",
+              "She hates it",
+              "It depends, but she loves cheese"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Ça dépend… Mais j’adore le fromage !",
+              "vi": "Ça dépend… Mais j’adore le fromage !"
+            },
+            "optionsVi": [
+              "Có, thích tất cả",
+              "Cô ấy ghét",
+              "Còn tùy, nhưng cô ấy mê phô mai"
+            ]
+          }
+        },
+        {
+          "id": "w04d05-l-rep",
+          "kind": "repeat",
+          "heading": {
+            "en": "Listen and repeat: questions and answers",
+            "vi": "Nghe và nhắc lại: câu hỏi và câu trả lời"
+          },
+          "items": [
+            {
+              "fr": "Tu aimes le cinéma ?",
+              "ipa": "ty ɛm lə si.ne.ma"
+            },
+            {
+              "fr": "Qu’est-ce que tu aimes faire ?",
+              "ipa": "kɛs.kə ty ɛm fɛʁ"
+            },
+            {
+              "fr": "On regarde un film ?",
+              "ipa": "ɔ̃ ʁə.ɡaʁ.d‿ɛ̃ film"
+            },
+            {
+              "fr": "Bonne idée !",
+              "ipa": "bɔ.n‿i.de"
+            },
+            {
+              "fr": "Avec plaisir !",
+              "ipa": "a.vɛk plɛ.ziʁ"
+            }
+          ]
+        },
+        {
+          "id": "w04d05-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "On regarde un film ?"
+            ],
+            "explanation": {
+              "en": "on + regarde (il form). The question mark has a space before it in French.",
+              "vi": "on + regarde (dạng của il). Trong tiếng Pháp, trước dấu chấm hỏi có khoảng trắng."
+            },
+            "audio": "On regarde un film ?",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w04d05-speak",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-chat-free",
+        "o-ask-likes",
+        "o-suggest"
+      ],
+      "title": {
+        "en": "Speaking: role-plays",
+        "vi": "Nói: đóng vai"
+      },
+      "steps": [
+        {
+          "id": "w04d05-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "A classmate tells you what they like. Say what you like, then ask what they like doing at the weekend.",
+            "vi": "Một bạn cùng lớp nói họ thích gì. Hãy nói bạn thích gì, rồi hỏi họ thích làm gì vào cuối tuần."
+          },
+          "question": "Moi, j’adore le sport. Et toi ?",
+          "reference": "Moi, j’aime beaucoup la musique. Qu’est-ce que tu aimes faire le week-end ?"
+        },
+        {
+          "id": "w04d05-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Your friend is staying at home this evening. Suggest watching a film together.",
+            "vi": "Bạn của bạn ở nhà tối nay. Hãy rủ cùng xem phim."
+          },
+          "question": "Je reste à la maison ce soir.",
+          "reference": "On regarde un film ensemble ?"
+        },
+        {
+          "id": "w04d05-s3",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "A friend invites you to a Vietnamese restaurant. Accept warmly.",
+            "vi": "Một người bạn mời bạn đến nhà hàng Việt. Hãy nhận lời một cách nhiệt tình."
+          },
+          "question": "On mange au restaurant vietnamien ?",
+          "reference": "Bonne idée ! Avec plaisir !"
+        },
+        {
+          "id": "w04d05-s4",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "In class, Mme Dubois asks if you have a question. Ask her politely if she likes French cinema.",
+            "vi": "Trong lớp, bà Dubois hỏi bạn có câu hỏi nào không. Hãy hỏi lịch sự xem bà có thích điện ảnh Pháp không."
+          },
+          "question": "Vous avez une question ?",
+          "reference": "Oui, madame. Vous aimez le cinéma français ?"
+        }
+      ]
+    },
+    {
+      "id": "w04d05-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-suggest",
+        "o-ask-likes"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w04d05-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Which sentence is a suggestion (“Shall we…?”)?",
+              "vi": "Câu nào là lời rủ (“Mình… nhé?”)?"
+            },
+            "options": [
+              "Nous dansons.",
+              "On danse ?",
+              "Ils dansent."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "On danse ? — on + verb with a rising voice.",
+              "vi": "On danse ? — on + động từ với giọng lên cao."
+            }
+          }
+        },
+        {
+          "id": "w04d05-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "likes",
+            "prompt": {
+              "en": "Translate: “Do you (tu) like the cinema?”",
+              "vi": "Dịch: “Bạn có thích điện ảnh không?” (tu)"
+            },
+            "accepted": [
+              "Tu aimes le cinéma ?",
+              "Est-ce que tu aimes le cinéma ?"
+            ],
+            "explanation": {
+              "en": "Tu aimes le cinéma ?",
+              "vi": "Tu aimes le cinéma ?"
+            }
+          }
+        },
+        {
+          "id": "w04d05-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "word-order",
+            "prompt": {
+              "en": "Review from day 4: choose the correct sentence.",
+              "vi": "Ôn ngày 4: chọn câu đúng."
+            },
+            "options": [
+              "Nous jouons souvent au football.",
+              "Nous souvent jouons au football."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "souvent after the verb.",
+              "vi": "souvent sau động từ."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1087 @@
+{
+  "id": "fr-a1-w04-d04",
+  "language": "fr",
+  "level": "a1",
+  "week": 4,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Reading word count corrected (78 → 66); answer positions rebalanced (56% → 44%). No language corrections needed."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Building sentences: my week",
+    "vi": "Xây dựng câu: tuần của tôi"
+  },
+  "prerequisites": [
+    "fr-a1-w04-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-svo",
+      "en": "Build sentences in the order subject + verb + rest, always with a subject.",
+      "vi": "Đặt câu theo thứ tự chủ ngữ + động từ + phần còn lại, luôn có chủ ngữ."
+    },
+    {
+      "id": "o-adverbs",
+      "en": "Place beaucoup, souvent and aussi after the verb, and time words at the start or end.",
+      "vi": "Đặt beaucoup, souvent và aussi sau động từ, và từ chỉ thời gian ở đầu hoặc cuối câu."
+    },
+    {
+      "id": "o-week-text",
+      "en": "Write a short text about your week with linking words.",
+      "vi": "Viết một đoạn văn ngắn về tuần của bạn với các từ nối."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-beaucoup",
+      "fr": "beaucoup",
+      "pos": "adverb",
+      "ipa": "bo.ku",
+      "en": "a lot, very much",
+      "vi": "nhiều, rất",
+      "ex": {
+        "fr": "Tu travailles beaucoup !",
+        "en": "You work a lot!",
+        "vi": "Bạn làm việc nhiều quá!"
+      },
+      "note": {
+        "en": "Put it right after the verb: J’aime beaucoup la musique.",
+        "vi": "Đặt ngay sau động từ: J’aime beaucoup la musique."
+      }
+    },
+    {
+      "id": "v-souvent",
+      "fr": "souvent",
+      "pos": "adverb",
+      "ipa": "su.vɑ̃",
+      "en": "often",
+      "vi": "thường, hay",
+      "ex": {
+        "fr": "Nous mangeons souvent au restaurant.",
+        "en": "We often eat at the restaurant.",
+        "vi": "Chúng tôi hay ăn ở nhà hàng."
+      },
+      "note": null
+    },
+    {
+      "id": "v-ensemble",
+      "fr": "ensemble",
+      "pos": "adverb",
+      "ipa": "ɑ̃.sɑ̃bl",
+      "en": "together",
+      "vi": "cùng nhau",
+      "ex": {
+        "fr": "Le week-end, nous cuisinons ensemble.",
+        "en": "At the weekend, we cook together.",
+        "vi": "Cuối tuần, chúng tôi cùng nhau nấu ăn."
+      },
+      "note": null
+    },
+    {
+      "id": "v-matin",
+      "fr": "matin",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "matins",
+      "ipa": "ma.tɛ̃",
+      "en": "morning",
+      "vi": "buổi sáng",
+      "ex": {
+        "fr": "Le matin, j’écoute la radio.",
+        "en": "In the morning, I listen to the radio.",
+        "vi": "Buổi sáng, tôi nghe đài."
+      },
+      "note": {
+        "en": "le matin with no preposition means “in the morning” or “every morning”.",
+        "vi": "le matin không cần giới từ, nghĩa là “vào buổi sáng” hoặc “mỗi sáng”."
+      }
+    },
+    {
+      "id": "v-soir",
+      "fr": "soir",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "soirs",
+      "ipa": "swaʁ",
+      "en": "evening",
+      "vi": "buổi tối",
+      "ex": {
+        "fr": "Le soir, nous regardons un film.",
+        "en": "In the evening, we watch a film.",
+        "vi": "Buổi tối, chúng tôi xem phim."
+      },
+      "note": {
+        "en": "You know it from bonsoir (good evening).",
+        "vi": "Bạn đã biết từ này qua bonsoir (chào buổi tối)."
+      }
+    },
+    {
+      "id": "v-semaine",
+      "fr": "semaine",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "semaines",
+      "ipa": "sə.mɛn",
+      "en": "week",
+      "vi": "tuần",
+      "ex": {
+        "fr": "La semaine, je travaille beaucoup.",
+        "en": "During the week, I work a lot.",
+        "vi": "Trong tuần, tôi làm việc nhiều."
+      },
+      "note": {
+        "en": "la semaine can also mean “on weekdays”, as opposed to le week-end.",
+        "vi": "la semaine cũng có thể nghĩa là “các ngày trong tuần”, đối lập với le week-end."
+      }
+    },
+    {
+      "id": "v-preparer",
+      "fr": "préparer",
+      "pos": "verb",
+      "ipa": "pʁe.pa.ʁe",
+      "en": "to prepare, to make (food, a drink)",
+      "vi": "chuẩn bị, pha, làm (món ăn, đồ uống)",
+      "ex": {
+        "fr": "Je prépare un café.",
+        "en": "I’m making a coffee.",
+        "vi": "Tôi đang pha một tách cà phê."
+      },
+      "note": null
+    },
+    {
+      "id": "v-rester",
+      "fr": "rester",
+      "pos": "verb",
+      "ipa": "ʁɛs.te",
+      "en": "to stay",
+      "vi": "ở lại",
+      "ex": {
+        "fr": "Le soir, je reste à la maison.",
+        "en": "In the evening, I stay at home.",
+        "vi": "Buổi tối, tôi ở nhà."
+      },
+      "note": {
+        "en": "Not “to rest”! rester means to stay. à la maison = at home.",
+        "vi": "Không phải “nghỉ ngơi”! rester nghĩa là ở lại. à la maison = ở nhà."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w04d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-adverbs"
+      ],
+      "title": {
+        "en": "New words: when and how often",
+        "vi": "Từ mới: khi nào và bao lâu một lần"
+      },
+      "words": [
+        "v-beaucoup",
+        "v-souvent",
+        "v-ensemble",
+        "v-matin",
+        "v-soir",
+        "v-semaine",
+        "v-preparer",
+        "v-rester"
+      ],
+      "steps": [
+        {
+          "id": "w04d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "activities",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "souvent",
+                {
+                  "en": "often",
+                  "vi": "thường, hay"
+                }
+              ],
+              [
+                "beaucoup",
+                {
+                  "en": "a lot",
+                  "vi": "nhiều"
+                }
+              ],
+              [
+                "ensemble",
+                {
+                  "en": "together",
+                  "vi": "cùng nhau"
+                }
+              ],
+              [
+                "le matin",
+                {
+                  "en": "in the morning",
+                  "vi": "buổi sáng"
+                }
+              ],
+              [
+                "le soir",
+                {
+                  "en": "in the evening",
+                  "vi": "buổi tối"
+                }
+              ],
+              [
+                "rester",
+                {
+                  "en": "to stay",
+                  "vi": "ở lại"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w04d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "activities",
+            "prompt": {
+              "en": "What does Je reste à la maison mean?",
+              "vi": "Je reste à la maison nghĩa là gì?"
+            },
+            "options": [
+              "I’m resting in the house",
+              "I’m staying at home",
+              "I’m looking for a house"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "rester = to stay (a false friend: not “to rest”).",
+              "vi": "rester = ở lại (từ dễ nhầm: không phải “nghỉ ngơi”)."
+            },
+            "optionsVi": [
+              "Tôi đang nghỉ ngơi trong nhà",
+              "Tôi ở nhà",
+              "Tôi đang tìm nhà"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w04d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 12,
+        "60": 15
+      },
+      "outcomes": [
+        "o-svo",
+        "o-adverbs"
+      ],
+      "title": {
+        "en": "Grammar: the order of words in a sentence",
+        "vi": "Ngữ pháp: trật tự từ trong câu"
+      },
+      "grammarTopic": {
+        "id": "g-sentence-structure",
+        "level": "a1",
+        "title": {
+          "en": "Basic sentence structure; adverbs and time expressions",
+          "vi": "Cấu trúc câu cơ bản; trạng từ và từ chỉ thời gian"
+        }
+      },
+      "steps": [
+        {
+          "id": "w04d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Subject + verb + the rest",
+            "vi": "Chủ ngữ + động từ + phần còn lại"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can build clear sentences about what you do and when.",
+                "vi": "Cuối bài, bạn có thể đặt câu rõ ràng về việc bạn làm và khi nào."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Subject",
+                  "vi": "Chủ ngữ"
+                },
+                {
+                  "en": "Verb",
+                  "vi": "Động từ"
+                },
+                {
+                  "en": "The rest",
+                  "vi": "Phần còn lại"
+                }
+              ],
+              "rows": [
+                [
+                  "Linh",
+                  "étudie",
+                  "le français."
+                ],
+                [
+                  "Nous",
+                  "mangeons",
+                  "au restaurant."
+                ],
+                [
+                  "Kenji",
+                  "joue",
+                  "du piano."
+                ]
+              ]
+            },
+            {
+              "t": "compare",
+              "text": {
+                "en": "Like English, French always needs a subject: “Travaille ici” is not a sentence — say Je travaille ici. Vietnamese often leaves the subject out (“Làm ở đây”); French doesn’t.",
+                "vi": "Giống tiếng Anh, tiếng Pháp luôn cần chủ ngữ: “Travaille ici” không phải là một câu — phải nói Je travaille ici. Tiếng Việt thường lược chủ ngữ (“Làm ở đây”); tiếng Pháp thì không."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w04d04-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "Where do beaucoup, souvent and aussi go?",
+            "vi": "beaucoup, souvent và aussi đặt ở đâu?"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Short adverbs go right after the conjugated verb — not before it as in English (“I often eat”).",
+                "vi": "Trạng từ ngắn đặt ngay sau động từ đã chia — không đặt trước như tiếng Anh (“I often eat”)."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Je travaille beaucoup.",
+                  {
+                    "en": "I work a lot.",
+                    "vi": "Tôi làm việc nhiều."
+                  }
+                ],
+                [
+                  "Nous mangeons souvent ensemble.",
+                  {
+                    "en": "We often eat together.",
+                    "vi": "Chúng tôi hay ăn cùng nhau."
+                  }
+                ],
+                [
+                  "J’aime beaucoup la musique.",
+                  {
+                    "en": "I really like music.",
+                    "vi": "Tôi rất thích âm nhạc."
+                  }
+                ],
+                [
+                  "Elle aime aussi danser.",
+                  {
+                    "en": "She also likes dancing.",
+                    "vi": "Cô ấy cũng thích nhảy."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Time expressions — le matin, le soir, la semaine, le week-end — go at the start (often with a comma) or at the end: Le soir, je regarde un film. = Je regarde un film le soir.",
+                "vi": "Từ chỉ thời gian — le matin, le soir, la semaine, le week-end — đặt ở đầu câu (thường có dấu phẩy) hoặc cuối câu: Le soir, je regarde un film. = Je regarde un film le soir."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Link ideas with et (and), mais (but) and alors (so): Je travaille le soir, alors je reste à la maison le week-end.",
+                "vi": "Nối ý với et (và), mais (nhưng) và alors (vì vậy): Je travaille le soir, alors je reste à la maison le week-end."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Je souvent mange au restaurant.",
+                  "Je mange souvent au restaurant.",
+                  {
+                    "en": "souvent after the verb.",
+                    "vi": "souvent đứng sau động từ."
+                  }
+                ],
+                [
+                  "J’aime la musique beaucoup.",
+                  "J’aime beaucoup la musique.",
+                  {
+                    "en": "beaucoup right after aime.",
+                    "vi": "beaucoup ngay sau aime."
+                  }
+                ],
+                [
+                  "Travaille dans un bureau.",
+                  "Je travaille dans un bureau.",
+                  {
+                    "en": "Always say the subject.",
+                    "vi": "Luôn nói chủ ngữ."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w04d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "word-order",
+            "prompt": {
+              "en": "Put the words in order: “I work a lot.”",
+              "vi": "Sắp xếp các từ: “Tôi làm việc nhiều.”"
+            },
+            "tokens": [
+              "beaucoup",
+              "Je",
+              "travaille"
+            ],
+            "answer": [
+              "Je",
+              "travaille",
+              "beaucoup"
+            ],
+            "explanation": {
+              "en": "Je travaille beaucoup. — beaucoup after the verb.",
+              "vi": "Je travaille beaucoup. — beaucoup sau động từ."
+            }
+          }
+        },
+        {
+          "id": "w04d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "word-order",
+            "prompt": {
+              "en": "Put the words in order: “We often eat at the restaurant.”",
+              "vi": "Sắp xếp các từ: “Chúng tôi hay ăn ở nhà hàng.”"
+            },
+            "tokens": [
+              "souvent",
+              "restaurant",
+              "Nous",
+              "au",
+              "mangeons"
+            ],
+            "answer": [
+              "Nous",
+              "mangeons",
+              "souvent",
+              "au",
+              "restaurant"
+            ],
+            "explanation": {
+              "en": "Nous mangeons souvent au restaurant.",
+              "vi": "Nous mangeons souvent au restaurant."
+            }
+          }
+        },
+        {
+          "id": "w04d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "word-order",
+            "prompt": {
+              "en": "Put the words in order: “She listens to the radio in the morning.”",
+              "vi": "Sắp xếp các từ: “Cô ấy nghe đài vào buổi sáng.”"
+            },
+            "tokens": [
+              "matin",
+              "radio",
+              "le",
+              "écoute",
+              "la",
+              "Elle"
+            ],
+            "answer": [
+              "Elle",
+              "écoute",
+              "la",
+              "radio",
+              "le",
+              "matin"
+            ],
+            "explanation": {
+              "en": "Elle écoute la radio le matin. (Le matin, elle écoute la radio is also correct.)",
+              "vi": "Elle écoute la radio le matin. (Le matin, elle écoute la radio cũng đúng.)"
+            }
+          }
+        },
+        {
+          "id": "w04d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "word-order",
+            "prompt": {
+              "en": "Choose the correct sentence.",
+              "vi": "Chọn câu đúng."
+            },
+            "options": [
+              "Je souvent cuisine.",
+              "Cuisine souvent je.",
+              "Je cuisine souvent."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "subject + verb + souvent.",
+              "vi": "chủ ngữ + động từ + souvent."
+            }
+          }
+        },
+        {
+          "id": "w04d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "word-order",
+            "prompt": {
+              "en": "Choose the natural sentence.",
+              "vi": "Chọn câu tự nhiên."
+            },
+            "options": [
+              "J’aime beaucoup la musique.",
+              "J’aime la musique beaucoup.",
+              "Beaucoup j’aime la musique."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "beaucoup goes right after aime.",
+              "vi": "beaucoup đứng ngay sau aime."
+            }
+          }
+        },
+        {
+          "id": "w04d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "word-order",
+            "prompt": {
+              "en": "Which one is a complete French sentence?",
+              "vi": "Câu nào là một câu tiếng Pháp hoàn chỉnh?"
+            },
+            "options": [
+              "Travaille dans un café.",
+              "Karim travaille dans un café."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "French needs a subject: Karim travaille…",
+              "vi": "Tiếng Pháp cần chủ ngữ: Karim travaille…"
+            }
+          }
+        },
+        {
+          "id": "w04d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Complete with rester: Le soir, je ___ à la maison.",
+              "vi": "Hoàn thành với rester: Le soir, je ___ à la maison."
+            },
+            "accepted": [
+              "reste"
+            ],
+            "explanation": {
+              "en": "je reste.",
+              "vi": "je reste."
+            },
+            "frame": "Le soir, je ___ à la maison."
+          }
+        },
+        {
+          "id": "w04d04-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Complete with préparer: Vous ___ un café ?",
+              "vi": "Hoàn thành với préparer: Vous ___ un café ?"
+            },
+            "accepted": [
+              "préparez"
+            ],
+            "explanation": {
+              "en": "vous préparez — keep the accent on é.",
+              "vi": "vous préparez — giữ dấu sắc trên é."
+            },
+            "frame": "Vous ___ un café ?"
+          }
+        },
+        {
+          "id": "w04d04-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "word-order",
+            "prompt": {
+              "en": "Translate: “We often eat together.”",
+              "vi": "Dịch: “Chúng tôi hay ăn cùng nhau.”"
+            },
+            "accepted": [
+              "Nous mangeons souvent ensemble.",
+              "On mange souvent ensemble."
+            ],
+            "explanation": {
+              "en": "Nous mangeons souvent ensemble. — souvent after the verb.",
+              "vi": "Nous mangeons souvent ensemble. — souvent sau động từ."
+            }
+          }
+        },
+        {
+          "id": "w04d04-g-e10",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "word-order",
+            "prompt": {
+              "en": "Translate: “In the morning, I listen to the radio.”",
+              "vi": "Dịch: “Buổi sáng, tôi nghe đài.”"
+            },
+            "accepted": [
+              "Le matin, j’écoute la radio.",
+              "J’écoute la radio le matin."
+            ],
+            "explanation": {
+              "en": "Le matin, j’écoute la radio. — or with le matin at the end.",
+              "vi": "Le matin, j’écoute la radio. — hoặc đặt le matin ở cuối."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w04d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-week-text"
+      ],
+      "title": {
+        "en": "Reading: a model text",
+        "vi": "Đọc: một bài mẫu"
+      },
+      "steps": [
+        {
+          "id": "w04d04-r-text",
+          "kind": "reading",
+          "heading": {
+            "en": "Ma semaine, par Linh",
+            "vi": "Ma semaine, par Linh"
+          },
+          "words": 66,
+          "origin": "original",
+          "paras": [
+            "La semaine, je suis très {{occupée|a-occupee}}.",
+            "Le matin, je travaille au bureau avec Mme Petit et Thomas. L’{{après-midi|a-aprem}}, j’étudie l’informatique à l’université.",
+            "Le soir, j’étudie le français avec Mme Dubois. Nous parlons beaucoup !",
+            "Le week-end, je reste souvent à la maison : je cuisine, j’écoute la radio et je regarde un film. {{Parfois|a-parfois}}, je mange au restaurant avec Minh et Léa."
+          ],
+          "annotations": {
+            "a-occupee": {
+              "fr": "occupé / occupée",
+              "en": "busy",
+              "vi": "bận",
+              "note": {
+                "en": "Linh is a woman, so occupée with -e.",
+                "vi": "Linh là nữ, nên occupée có -e."
+              }
+            },
+            "a-aprem": {
+              "fr": "l’après-midi (m)",
+              "en": "the afternoon; in the afternoon",
+              "vi": "buổi chiều",
+              "note": null
+            },
+            "a-parfois": {
+              "fr": "parfois",
+              "en": "sometimes",
+              "vi": "thỉnh thoảng",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w04d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "activities",
+            "prompt": {
+              "en": "What does Linh do in the morning?",
+              "vi": "Linh làm gì vào buổi sáng?"
+            },
+            "options": [
+              "She studies computer science",
+              "She works at the office",
+              "She stays at home"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Le matin, je travaille au bureau.",
+              "vi": "Le matin, je travaille au bureau."
+            },
+            "optionsVi": [
+              "Cô ấy học tin học",
+              "Cô ấy làm việc ở văn phòng",
+              "Cô ấy ở nhà"
+            ]
+          }
+        },
+        {
+          "id": "w04d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "activities",
+            "prompt": {
+              "en": "When does Linh study French?",
+              "vi": "Linh học tiếng Pháp khi nào?"
+            },
+            "options": [
+              "In the evening",
+              "In the afternoon",
+              "At the weekend"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Le soir, j’étudie le français.",
+              "vi": "Le soir, j’étudie le français."
+            },
+            "optionsVi": [
+              "Buổi tối",
+              "Buổi chiều",
+              "Cuối tuần"
+            ]
+          }
+        },
+        {
+          "id": "w04d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "word-order",
+            "prompt": {
+              "en": "In “je reste souvent à la maison”, where is souvent?",
+              "vi": "Trong “je reste souvent à la maison”, souvent đứng ở đâu?"
+            },
+            "options": [
+              "Before the subject",
+              "Right after the verb",
+              "At the end"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Short adverbs go right after the verb.",
+              "vi": "Trạng từ ngắn đứng ngay sau động từ."
+            },
+            "optionsVi": [
+              "Trước chủ ngữ",
+              "Ngay sau động từ",
+              "Ở cuối câu"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w04d04-write",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 15,
+        "60": 20
+      },
+      "outcomes": [
+        "o-week-text",
+        "o-svo",
+        "o-adverbs"
+      ],
+      "title": {
+        "en": "Writing: my week",
+        "vi": "Viết: tuần của tôi"
+      },
+      "steps": [
+        {
+          "id": "w04d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan your text",
+            "vi": "Lên ý cho bài viết"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Part",
+                  "vi": "Phần"
+                },
+                {
+                  "en": "Useful French",
+                  "vi": "Tiếng Pháp hữu ích"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "During the week",
+                    "vi": "Trong tuần"
+                  },
+                  "La semaine, je travaille / j’étudie…"
+                ],
+                [
+                  {
+                    "en": "Morning and evening",
+                    "vi": "Sáng và tối"
+                  },
+                  "Le matin, je… Le soir, je…"
+                ],
+                [
+                  {
+                    "en": "The weekend",
+                    "vi": "Cuối tuần"
+                  },
+                  "Le week-end, je reste à la maison / je cuisine / je danse…"
+                ],
+                [
+                  {
+                    "en": "Linking words",
+                    "vi": "Từ nối"
+                  },
+                  "et, mais, alors, aussi"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Check each verb: does its ending match its subject? Then check that souvent, beaucoup and aussi come after the verb.",
+                "vi": "Kiểm tra từng động từ: đuôi có khớp với chủ ngữ không? Rồi kiểm tra souvent, beaucoup và aussi có đứng sau động từ không."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w04d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write about 50 words about your week: what you do during the week, in the morning or evening, and at the weekend. Use at least one adverb and one linking word.",
+            "vi": "Viết khoảng 50 từ về tuần của bạn: bạn làm gì trong tuần, buổi sáng hoặc buổi tối, và cuối tuần. Dùng ít nhất một trạng từ và một từ nối."
+          },
+          "model": "La semaine, je travaille beaucoup. Le matin, j’étudie à l’université et le soir, je travaille dans un café. Le week-end, je reste souvent à la maison, mais j’aime aussi danser avec mes amis. Je cuisine et je regarde un film.",
+          "hints": [
+            {
+              "re": "\\b(le matin|le soir|le week-end|la semaine)\\b",
+              "label": {
+                "en": "A time expression.",
+                "vi": "Đã có từ chỉ thời gian."
+              },
+              "miss": {
+                "en": "Say when: le matin, le soir, le week-end…",
+                "vi": "Nói khi nào: le matin, le soir, le week-end…"
+              }
+            },
+            {
+              "re": "\\b(beaucoup|souvent|aussi|ensemble)\\b",
+              "label": {
+                "en": "An adverb.",
+                "vi": "Đã có trạng từ."
+              },
+              "miss": {
+                "en": "Add beaucoup, souvent, aussi or ensemble after a verb.",
+                "vi": "Thêm beaucoup, souvent, aussi hoặc ensemble sau một động từ."
+              }
+            },
+            {
+              "re": "\\b(et|mais|alors)\\b",
+              "label": {
+                "en": "A linking word.",
+                "vi": "Đã có từ nối."
+              },
+              "miss": {
+                "en": "Link two ideas with et, mais or alors.",
+                "vi": "Nối hai ý với et, mais hoặc alors."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Every sentence has a subject and a conjugated verb.",
+              "vi": "Mỗi câu có chủ ngữ và động từ đã chia."
+            },
+            {
+              "en": "Adverbs come right after the verb.",
+              "vi": "Trạng từ đứng ngay sau động từ."
+            },
+            {
+              "en": "After aimer, a second verb stays in the infinitive.",
+              "vi": "Sau aimer, động từ thứ hai giữ nguyên mẫu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w04d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 9
+      },
+      "outcomes": [
+        "o-svo",
+        "o-adverbs"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w04d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Which subject goes with … habitez à Lyon ?",
+              "vi": "Chủ ngữ nào đi với … habitez à Lyon ?"
+            },
+            "options": [
+              "Tu",
+              "Nous",
+              "Vous"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "-ez goes with vous.",
+              "vi": "-ez đi với vous."
+            }
+          }
+        },
+        {
+          "id": "w04d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "likes",
+            "prompt": {
+              "en": "Translate: “He likes dancing.”",
+              "vi": "Dịch: “Anh ấy thích nhảy.”"
+            },
+            "accepted": [
+              "Il aime danser."
+            ],
+            "explanation": {
+              "en": "Il aime danser. — infinitive after aimer.",
+              "vi": "Il aime danser. — nguyên mẫu sau aimer."
+            }
+          }
+        },
+        {
+          "id": "w04d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "avoir",
+            "prompt": {
+              "en": "Review from week 2: Nous … un chat.",
+              "vi": "Ôn tuần 2: Nous … un chat."
+            },
+            "options": [
+              "avons",
+              "sommes",
+              "aimons"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "avoir: nous avons.",
+              "vi": "avoir: nous avons."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

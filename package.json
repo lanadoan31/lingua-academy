@@ -8,8 +8,8 @@
     "qa": "node scripts/qa-content.js",
     "check": "node scripts/check-i18n.js",
     "build": "npm run content && npm run qa && npm run check && node scripts/build-app.js",
-    "test": "node --test tests/engine.test.js",
-    "test:e2e": "python3 tests/e2e/flow.py && python3 tests/e2e/week.py",
+    "test": "node --test tests/engine.test.js tests/content-split.test.js",
+    "test:e2e": "python3 tests/e2e/flow.py && LA_HTML=lingua-academy-single.html python3 tests/e2e/flow.py && python3 tests/e2e/week.py && python3 tests/e2e/loading.py && python3 tests/e2e/data.py",
     "serve": "python3 -m http.server 8080 --directory dist"
   },
   "engines": {

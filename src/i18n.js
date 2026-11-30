@@ -1,6 +1,7 @@
 window.LINGUA_I18N = {
   en: {
     'brand.edition': 'French Edition', 'nav.label': 'Main navigation', 'nav.skip': 'Skip to content',
+    'load.content': 'Loading your course…', 'load.lesson': 'Loading the lesson…', 'load.failed': 'This lesson could not be loaded. If you opened the app from a file, keep the content folder next to index.html, then try again.', 'load.dismiss': 'Close',
     'navg.learn': 'Learn', 'navg.practice': 'Practise', 'navg.review': 'Review', 'navg.exam': 'Exam', 'navg.account': 'You',
     'nav.today': 'Overview', 'nav.journey': 'My Journey', 'nav.study': 'Daily Study', 'nav.practice': 'Practice', 'nav.grammar': 'Grammar', 'nav.vocabulary': 'Vocabulary',
     'nav.pronunciation': 'Pronunciation', 'nav.reading': 'Reading', 'nav.listening': 'Listening', 'nav.writing': 'Writing', 'nav.speaking': 'Speaking',
@@ -106,7 +107,11 @@ window.LINGUA_I18N = {
     'pref.voice': 'French voice', 'pref.font': 'Reading text size', 'pref.start': 'Starting level', 'pref.startNote': 'Changing it moves where your next lesson comes from; completed work is kept.',
     'pref.target': 'Target level', 'pref.minutes': 'Daily study time', 'pref.days': 'Study days', 'pref.time': 'Preferred study time', 'pref.tz': 'Time zone', 'pref.exam': 'Target exam date (optional)',
     'pref.reminders': 'Reminders', 'pref.remindersBody': 'Push reminders need the installable app with a small server, which is the next build step. Until then, this preview has no reminders.',
-    'pref.data': 'Your data', 'pref.dataBody': 'Everything is stored only in this browser on this device. Clearing your browser data or using another device starts fresh. Account sync comes with the full build.',
+    'pref.data': 'Your data', 'pref.dataBody': 'Everything is stored only in this browser on this device. Clearing your browser data, or using another device or browser, starts fresh — unless you restore a progress file.',
+    'pref.export': 'Download my progress', 'pref.exportBody': 'Saves a file with your progress, words, mistakes, writing, settings and problem reports. Keep it as a backup, or use it to continue on another device or browser. The file stays with you; nothing is sent anywhere.',
+    'pref.import': 'Restore from file', 'pref.importInvalid': 'This is not a Lingua Academy progress file, or it is damaged. Nothing was changed.', 'pref.importNewer': 'This file comes from a newer version of the app. Nothing was changed.',
+    'pref.importConfirmText': 'This file has {sessions} completed sessions, {words} words and {mistakes} open mistakes (saved on {date}). Restoring replaces all progress and settings on this device, and cannot be undone. Download your current progress first if you want to keep it.',
+    'pref.importConfirm': 'Replace my progress', 'pref.importDone': 'Your progress was restored.', 'onb.restore': 'Already studying? Restore your progress from a file.',
     'pref.reports': 'Content problems you reported: {n}.', 'pref.reset': 'Reset all learning data', 'pref.resetConfirmText': 'This deletes all progress, words, mistakes and preferences on this device. It cannot be undone.', 'pref.resetConfirm': 'Delete everything',
     'pref.about': 'About this content', 'pref.aboutBody': 'Lessons are original, AI-authored practice material. They have been checked for structure but not yet reviewed by a qualified French teacher. Use “Report a problem” in any lesson if something looks wrong.',
 
@@ -169,6 +174,7 @@ window.LINGUA_I18N = {
   },
   vi: {
     'brand.edition': 'Phiên bản tiếng Pháp', 'nav.label': 'Điều hướng chính', 'nav.skip': 'Chuyển đến nội dung',
+    'load.content': 'Đang tải khóa học…', 'load.lesson': 'Đang tải bài học…', 'load.failed': 'Không tải được bài học này. Nếu bạn mở ứng dụng từ tệp trên máy, hãy để thư mục content cạnh tệp index.html, rồi thử lại.', 'load.dismiss': 'Đóng',
     'navg.learn': 'Học', 'navg.practice': 'Luyện tập', 'navg.review': 'Ôn tập', 'navg.exam': 'Kỳ thi', 'navg.account': 'Cá nhân',
     'nav.today': 'Tổng quan', 'nav.journey': 'Lộ trình của tôi', 'nav.study': 'Bài học hôm nay', 'nav.practice': 'Luyện tập', 'nav.grammar': 'Ngữ pháp', 'nav.vocabulary': 'Từ vựng',
     'nav.pronunciation': 'Phát âm', 'nav.reading': 'Đọc', 'nav.listening': 'Nghe', 'nav.writing': 'Viết', 'nav.speaking': 'Nói',
@@ -274,7 +280,11 @@ window.LINGUA_I18N = {
     'pref.voice': 'Giọng đọc tiếng Pháp', 'pref.font': 'Cỡ chữ bài đọc', 'pref.start': 'Trình độ bắt đầu', 'pref.startNote': 'Thay đổi sẽ đổi nơi lấy bài học tiếp theo; bài đã làm vẫn được giữ.',
     'pref.target': 'Trình độ mục tiêu', 'pref.minutes': 'Thời gian học mỗi ngày', 'pref.days': 'Ngày học', 'pref.time': 'Giờ học mong muốn', 'pref.tz': 'Múi giờ', 'pref.exam': 'Ngày thi dự kiến (không bắt buộc)',
     'pref.reminders': 'Nhắc nhở', 'pref.remindersBody': 'Thông báo nhắc học cần ứng dụng cài đặt được và một máy chủ nhỏ — đây là bước xây dựng tiếp theo. Bản xem trước này chưa có nhắc nhở.',
-    'pref.data': 'Dữ liệu của bạn', 'pref.dataBody': 'Mọi thứ chỉ được lưu trong trình duyệt trên thiết bị này. Xóa dữ liệu trình duyệt hoặc dùng thiết bị khác sẽ bắt đầu lại từ đầu. Đồng bộ tài khoản sẽ có trong bản đầy đủ.',
+    'pref.data': 'Dữ liệu của bạn', 'pref.dataBody': 'Mọi thứ chỉ được lưu trong trình duyệt trên thiết bị này. Xóa dữ liệu trình duyệt, hoặc dùng thiết bị hay trình duyệt khác, sẽ bắt đầu lại từ đầu — trừ khi bạn khôi phục từ tệp tiến độ.',
+    'pref.export': 'Tải xuống tiến độ của tôi', 'pref.exportBody': 'Lưu một tệp chứa tiến độ, từ vựng, lỗi sai, bài viết, cài đặt và các báo cáo lỗi của bạn. Hãy giữ tệp để dự phòng, hoặc dùng để học tiếp trên thiết bị hay trình duyệt khác. Tệp ở lại với bạn; không có gì được gửi đi.',
+    'pref.import': 'Khôi phục từ tệp', 'pref.importInvalid': 'Đây không phải tệp tiến độ của Lingua Academy, hoặc tệp bị hỏng. Không có gì thay đổi.', 'pref.importNewer': 'Tệp này đến từ phiên bản mới hơn của ứng dụng. Không có gì thay đổi.',
+    'pref.importConfirmText': 'Tệp này có {sessions} buổi học đã hoàn thành, {words} từ và {mistakes} lỗi chưa sửa (lưu ngày {date}). Khôi phục sẽ thay thế toàn bộ tiến độ và cài đặt trên thiết bị này, và không thể hoàn tác. Hãy tải xuống tiến độ hiện tại trước nếu bạn muốn giữ lại.',
+    'pref.importConfirm': 'Thay thế tiến độ của tôi', 'pref.importDone': 'Đã khôi phục tiến độ của bạn.', 'onb.restore': 'Đã học rồi? Khôi phục tiến độ từ tệp.',
     'pref.reports': 'Số lỗi nội dung bạn đã báo: {n}.', 'pref.reset': 'Xóa toàn bộ dữ liệu học tập', 'pref.resetConfirmText': 'Thao tác này xóa toàn bộ tiến độ, từ vựng, lỗi sai và tùy chọn trên thiết bị này. Không thể hoàn tác.', 'pref.resetConfirm': 'Xóa tất cả',
     'pref.about': 'Về nội dung', 'pref.aboutBody': 'Bài học là tài liệu luyện tập nguyên bản do AI biên soạn. Chúng đã được kiểm tra cấu trúc nhưng chưa được giáo viên tiếng Pháp có chuyên môn duyệt. Hãy dùng “Báo lỗi” trong bài học nếu thấy có gì sai.',
 

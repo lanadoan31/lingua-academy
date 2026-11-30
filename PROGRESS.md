@@ -1,14 +1,65 @@
 # Progress
 
-## Current status (2026-11-29)
+## Current status (2026-11-30)
 
-- **Phase:** MVP Alpha, migrated from Claude Artifacts to this repository for Claude Code.
-- **App:** complete and working (`dist/index.html`); see `docs/FEATURES.md`.
-- **Content:** Weeks 1–3 authored and AI-reviewed — 18 of 312 sessions, 411 graded exercises, 155 words, 18 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-11-29):** engine 15/15; content QA 18 days, 0 errors, 0 warnings; `tests/e2e/flow.py` passed at 1280×860 and 390×844; `tests/e2e/week.py` played all 18 days with their answer keys, 0 wrong grades, 0 page errors.
-- **Next:** Week 4 (checkpoint), per-week content loading, progress export/import. See `TASKS.md`.
+- **Phase:** MVP Alpha, developed in Claude Code.
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (252 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (745 KB) is the self-contained single-file version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–4 authored and AI-reviewed — 24 of 312 sessions, 536 graded exercises, 198 words, 24 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-11-30):** unit 22/22 (engine 18, content split 4); content QA 24 days, 0 errors, 0 warnings (Hunspell spelling active); `tests/e2e/flow.py` passed at 1280×860 and 390×844 on both builds; `tests/e2e/week.py` played all 24 days with their answer keys, 0 wrong grades, 0 page errors; `tests/e2e/loading.py` and `tests/e2e/data.py` passed.
+- **Next:** Week 5 (family and people), then Weeks 6–8. See `TASKS.md`.
 
 ## History (newest first)
+
+## 2026-11-30 — Progress export and import
+
+Done
+- Preferences → Your data: “Download my progress” saves `lingua-academy-progress-YYYY-MM-DD.json` (all saved data including writing, settings and problem reports; an unfinished lesson is left out). “Restore from file” checks the file first (`engine.readProgressFile`: format, schema version, field types; refuses files from a newer version), shows what it contains (completed sessions, words, open mistakes, date) and replaces progress only after “Replace my progress”. Nothing is uploaded.
+- The same restore is offered on the first screen (bilingual), so a learner on a new device or a fresh local copy can restore without going through onboarding.
+- After a restore the app loads the lesson weeks the restored progress needs.
+- The “Your data” text no longer promises account sync (accounts need the owner’s approval); it now mentions restoring from a file. README explains how to move from the published page to a local copy (needs the page republished with this build).
+- The browser’s file-picker button is styled like the app’s buttons. New interface strings in English and Vietnamese.
+- No change to the saved-state shape (schema 1).
+
+Tests actually run
+- `npm run build`: 0 errors; QA 24 days, 0 errors, 0 warnings.
+- `npm test`: 22 passed (3 new: round trip; rejection of foreign, damaged, newer and empty files; raw saved state accepted).
+- `npm run test:e2e`: flow.py on both builds, week.py (24 days, 0 wrong grades, 0 page errors), loading.py, and new data.py (download; restore in a fresh browser from the first screen at phone size; damaged and newer files refused with nothing changed; cancel; restore over changed settings from Preferences) — all passed.
+- Screenshots of the first screen (390 px) and the Your data card checked by eye.
+
+## 2026-11-30 — Per-week content loading
+
+Done
+- The content bundle now holds only the roadmap and an outline of each authored day (titles, activities, minutes, review status). Full lessons are generated as one file per week (`src/content-weeks/week-NN.js`, copied to `dist/content/`).
+- `src/app.js` registers weeks as they arrive and loads them with plain `<script>` tags, so it works from `file://`. At startup it loads only the weeks the saved state needs (current position, flashcards, mistakes, an unfinished lesson); `startPlayer` loads any other week before starting, with a “Loading the lesson…” notice and an error notice if a file is missing. Views, planner and engine work unchanged from the outlines.
+- `npm run build` now writes `dist/index.html` (244 KB) + 4 week files (493 KB) and the single-file option `dist/lingua-academy-single.html` (737 KB).
+- New strings `load.*` in English and Vietnamese. No change to saved state (schema 1), IDs or the UI design.
+- Tests: new `tests/content-split.test.js` (outline and week files agree; step IDs start with their week; every word maps to its week) and `tests/e2e/loading.py`; `flow.py` and `week.py` can target either build (`LA_HTML`) and wait for the player when a lesson loads asynchronously.
+- Docs: README, CLAUDE.md, ARCHITECTURE.md describe both builds and the loading rules.
+
+Tests actually run
+- `npm run build`: 0 errors; QA 24 days, 0 errors, 0 warnings.
+- `npm test`: 19 passed.
+- `npm run test:e2e`: flow.py passed on the split build and the single-file build at both viewports; week.py completed all 24 days with 0 wrong grades and 0 page errors; loading.py passed (after onboarding only Week 1 is loaded; opening a Week 3 day loads Week 3 alone; after a reload exactly Weeks 1 and 3 load because of a saved Week 3 mistake; a deleted week file shows the error notice and no page error; the single-file build requests no files).
+
+## 2026-11-30 — Week 4 complete (four-week checkpoint)
+
+Setup on the new machine (cloud container)
+- Hunspell and the fr, en_GB, en_US and vi_VN dictionaries were missing, so spelling checks had been skipped; installed with `apt-get update && apt-get install -y hunspell hunspell-fr hunspell-en-gb hunspell-en-us hunspell-vi`. With spelling active, Weeks 1–3 still give 0 errors and 0 warnings.
+- The browser tests need the Python Playwright package (`pip install playwright`). Here they ran against the pre-installed Chromium with `CHROMIUM_PATH=/opt/pw-browsers/chromium npm run test:e2e`.
+
+Done
+- Authored Week 4 (everyday activities): regular -er verbs and silent endings; hearing singular/plural through liaison (music, sport, cinema); likes and dislikes with aimer / adorer / détester + le / la / les or + infinitive, reading a tandem profile and a flat-share message; sentence structure, adverb and time-expression placement, writing “my week”; speaking about free time and suggestions with on; day 6 is the four-week checkpoint (grammar summary of weeks 1–4, listening, reading, writing and speaking checks, 12-item self-check with three items per week). 125 exercises, 43 new words, 6 grammar topics.
+- AI review pass, corrections in `docs/REVIEW_LOG.md` (Vietnamese register in one dialogue, two over-absolute rules, Bastien continuity, a non-word distractor, word counts). Each day stamped `published-ai-reviewed`; creation date set to 2026-11-30.
+- New topic labels (er-verbs, activities, places, hobbies, likes, word-order). Vocabulary ID `v-travailler-verbe` because `v-travailler` was already the W2 expression “je travaille…”.
+- `docs/CHARACTERS.md` updated (routines and likes for Linh, Bastien, Chloé, Sofia and her flatmates; Minh met Mei).
+
+Tests actually run
+- `npm run build`: 0 errors; QA 24 days, 0 errors, 0 warnings.
+- `npm test`: 15 passed.
+- `npm run test:e2e`: flow.py passed at both viewports; week.py completed all 24 days, 0 wrongly graded keyed answers, 0 page errors.
+
+Next
+- Per-week content loading (bundle 695 KB at 24 sessions, about 20 KB per session this week), then progress export/import, then Week 5.
 
 ## 2026-11-29 — Migration package for Claude Code
 

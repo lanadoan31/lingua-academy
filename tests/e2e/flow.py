@@ -2,7 +2,8 @@
 import sys, json
 from playwright.sync_api import sync_playwright
 import os, pathlib
-URL = (pathlib.Path(__file__).resolve().parents[2] / 'dist' / 'index.html').as_uri()
+# LA_HTML picks the build to test (default: the split build dist/index.html; also dist/lingua-academy-single.html).
+URL = (pathlib.Path(__file__).resolve().parents[2] / 'dist' / os.environ.get('LA_HTML', 'index.html')).as_uri()
 # Uses Playwright's bundled Chromium unless CHROMIUM_PATH points at another browser.
 LAUNCH = {'executable_path': os.environ['CHROMIUM_PATH']} if os.environ.get('CHROMIUM_PATH') else {}
 errors = []
@@ -21,6 +22,7 @@ def run(width, height, shots):
         assert 'Bonjour.' in pg.inner_text('main')
         if shots: pg.screenshot(path=f'/tmp/shot-today-{width}.png', full_page=True)
         pg.click('[data-act="startPlan"]')
+        pg.wait_for_function('() => window.__LA.P && window.__LA.P.steps')
         steps = 0; seen = set(); reloaded = False
         while steps < 200:
             steps += 1

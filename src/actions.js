@@ -11,6 +11,23 @@
   const act = {
     // ---------- Navigation & sessions ----------
     resume() { A.P = S().active; A.P.finished = false; render(); A.focusMain(); },
+    dismissLoadError() { A.loadError = false; render(); },
+    exportProgress() {
+      const json = JSON.stringify(A.E.exportState(S(), Date.now()), null, 2);
+      const url = URL.createObjectURL(new Blob([json], { type: 'application/json' }));
+      const link = document.createElement('a'); link.href = url; link.download = 'lingua-academy-progress-' + A.today() + '.json';
+      document.body.appendChild(link); link.click(); link.remove(); setTimeout(() => URL.revokeObjectURL(url), 2000);
+    },
+    cancelImport() { A.ui$.importing = null; A.ui$.importMsg = null; render(); },
+    doImport() {
+      const r = A.ui$.importing; if (!r) return;
+      const fromLanding = !S().prefs;
+      A.ui$.importing = null; A.ui$.importMsg = fromLanding ? null : 'pref.importDone';
+      A.replaceState(r.state).then(() => {
+        if (fromLanding) { A.route = 'today'; location.hash = 'today'; }
+        render(); A.focusMain();
+      });
+    },
     startPlan() {
       const plan = A.getPlan();
       const q = plan.tasks.filter(x => !x.done && !x.deferred && x.kind !== 'unavailable').map(x => ({ kind: x.kind, dayId: x.dayId, actId: x.actId, taskKey: x.key }));
@@ -153,6 +170,7 @@
         time: o.time, tz: o.tz, examDate: o.examDate, theme: 'system', font: 1, voice: null, createdAt: Date.now() };
       A.logEvent('onboarded', { start: o.startLevel, target: o.target });
       A.save(); A.onb = null; A.route = 'today'; location.hash = 'today'; render(); A.focusMain();
+      const pos = A.position(); if (pos) A.ensureWeeks([pos.week]).catch(() => {});
     },
   };
 
@@ -163,8 +181,20 @@
     if (name.indexOf('onbSet-') === 0) { const f = name.slice(7); A.onb[f] = f === 'minutes' ? +el.dataset.v : el.dataset.v; render(); return; }
     if (act[name]) { if (el.tagName === 'A') e.preventDefault(); act[name](el, e); }
   });
+  function readImport(file) {
+    const fr = new FileReader();
+    fr.onload = () => {
+      let obj = null; try { obj = JSON.parse(fr.result); } catch (err) { /* not JSON */ }
+      const r = A.E.readProgressFile(obj);
+      A.ui$.importing = r.ok ? r : null; A.ui$.importMsg = r.ok ? null : r.error === 'newer' ? 'pref.importNewer' : 'pref.importInvalid';
+      render();
+    };
+    fr.onerror = () => { A.ui$.importing = null; A.ui$.importMsg = 'pref.importInvalid'; render(); };
+    fr.readAsText(file);
+  }
   document.addEventListener('change', e => {
     const el = e.target;
+    if (el.hasAttribute && el.hasAttribute('data-import')) { if (el.files && el.files[0]) readImport(el.files[0]); return; }
     if (el.dataset.pref) {
       const p = S().prefs, k = el.dataset.pref; let v = el.value;
       if (k === 'minutes') v = +v; if (k === 'font') v = +v;
@@ -196,5 +226,6 @@
   }
   addEventListener('hashchange', () => { const before = A.route; fromHash(); if (A.route !== before || !A.P) { render(); if (location.hash !== '#main') A.focusMain(); } });
   fromHash();
-  render();
+  document.getElementById('app').innerHTML = `<p class="muted" role="status" style="padding:2rem">${A.t('load.content')}</p>`;
+  A.ready.then(render);
 })();

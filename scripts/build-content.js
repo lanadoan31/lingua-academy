@@ -108,10 +108,26 @@ ${rows.join('\n')}
 const titled = JSON.parse(JSON.stringify(manifest));
 const byId = Object.fromEntries(packages.map(p => [p.id, p]));
 titled.weeks.forEach(w => w.days.forEach(d => { if (byId[d.id]) d.title = byId[d.id].title; }));
-const bundle = { manifest: titled, days: byId };
+// The bundle carries only an outline of each authored day (enough for the planner, roadmap and module lists).
+// Full steps and vocabulary go into one file per week, loaded on demand by the app (src/content-weeks/week-NN.js).
+const outline = d => ({ id: d.id, language: d.language, level: d.level, week: d.week, day: d.day, version: d.version, reviewStatus: d.reviewStatus,
+  title: d.title, outline: true,
+  activities: d.activities.map(a => ({ id: a.id, type: a.type, skill: a.skill, minutes: a.minutes, outcomes: a.outcomes, title: a.title, grammarTopic: a.grammarTopic })) });
+const vocabWeek = {};
+packages.forEach(p => p.vocabulary.forEach(v => { vocabWeek[v.id] = p.week; }));
+const weeks = [...new Set(packages.map(p => p.week))].sort((a, b) => a - b);
+const bundle = { manifest: titled, days: Object.fromEntries(packages.map(p => [p.id, outline(p)])), weeks, vocabWeek, weekData: {} };
 const labels = require('../content/fr/source/_labels.js');
 const extraStrings = { en: {}, vi: {} };
 for (const [group, map] of Object.entries(labels)) for (const [k, v] of Object.entries(map)) { extraStrings.en[group + '.' + k] = v.en; extraStrings.vi[group + '.' + k] = v.vi; }
 fs.writeFileSync(path.join(root, 'src/content.bundle.js'), 'window.LINGUA_CONTENT = ' + JSON.stringify(bundle) + ';\n' +
+  'window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekData[n] = days; if (C.onWeek) C.onWeek(n); };\n' +
   '(function (x, T) { if (!T) return; for (var l in x) { T[l] = T[l] || {}; for (var k in x[l]) if (!T[l][k]) T[l][k] = x[l][k]; } })(' + JSON.stringify(extraStrings) + ', window.LINGUA_I18N);\n');
-console.log(`OK — ${available.size}/${total} sessions available. Bundle written.`);
+const weekDir = path.join(root, 'src/content-weeks');
+fs.rmSync(weekDir, { recursive: true, force: true });
+fs.mkdirSync(weekDir, { recursive: true });
+for (const w of weeks) {
+  const days = Object.fromEntries(packages.filter(p => p.week === w).map(p => [p.id, p]));
+  fs.writeFileSync(path.join(weekDir, `week-${String(w).padStart(2, '0')}.js`), `window.LINGUA_WEEK(${w}, ${JSON.stringify(days)});\n`);
+}
+console.log(`OK — ${available.size}/${total} sessions available. Bundle and ${weeks.length} week files written.`);

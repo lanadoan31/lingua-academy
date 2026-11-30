@@ -176,7 +176,41 @@
     return hasW && hasS ? 7 : 6;
   }
 
+  // ---------- Progress files (export / import) ----------
+  const PROGRESS_FORMAT = 'lingua-academy-fr-progress', STATE_SCHEMA = 1;
+  const OBJECT_FIELDS = ['progress', 'cards', 'stats', 'mistakes', 'plans', 'log', 'completedDays'];
+  const LIST_FIELDS = ['writing', 'speaking', 'external', 'reports', 'events'];
+  const isObj = x => !!x && typeof x === 'object' && !Array.isArray(x);
+  /** The whole saved state as a downloadable file. An unfinished lesson (active) is left out. */
+  function exportState(state, nowMs) {
+    const data = Object.assign({}, state); delete data.active;
+    return { format: PROGRESS_FORMAT, schema: STATE_SCHEMA, exportedAt: new Date(nowMs).toISOString(), data };
+  }
+  /**
+   * Checks a parsed progress file. Accepts the exported format, or a raw saved state copied from storage.
+   * Returns { ok: true, state, summary } or { ok: false, error: 'invalid' | 'newer' }. Never trusts the file's shape.
+   */
+  function readProgressFile(obj) {
+    const bad = { ok: false, error: 'invalid' };
+    if (!isObj(obj)) return bad;
+    let data = obj;
+    if (obj.format !== undefined) { if (obj.format !== PROGRESS_FORMAT) return bad; data = obj.data; }
+    if (typeof obj.schema !== 'number') return bad;
+    if (obj.schema > STATE_SCHEMA) return { ok: false, error: 'newer' };
+    if (!isObj(data) || !isObj(data.prefs) || [45, 60].indexOf(data.prefs.minutes) === -1) return bad;
+    if (OBJECT_FIELDS.some(f => data[f] !== undefined && !isObj(data[f]))) return bad;
+    if (LIST_FIELDS.some(f => data[f] !== undefined && !Array.isArray(data[f]))) return bad;
+    const state = Object.assign({}, data, { schema: STATE_SCHEMA, active: null });
+    const t = Date.parse(obj.exportedAt);
+    return { ok: true, state, summary: {
+      sessions: Object.keys(state.completedDays || {}).length,
+      words: Object.values(state.cards || {}).filter(c => isObj(c) && (c.reps || c.data)).length,
+      mistakes: Object.values(state.mistakes || {}).filter(m => isObj(m) && !m.resolved).length,
+      exportedAt: isNaN(t) ? null : t } };
+  }
+
   const api = { normalize, stripAccents, gradeText, gradeOrder, fsrsReview, previewIntervals, cardState, retention, intervalDays,
-    localDateKey, LEVEL_START_WEEK, currentPosition, dayComplete, buildPlan, mergePlan, THRESHOLDS, competencySummary, DELF_TARGET, delfReadiness, DAY };
+    localDateKey, LEVEL_START_WEEK, currentPosition, dayComplete, buildPlan, mergePlan, THRESHOLDS, competencySummary, DELF_TARGET, delfReadiness, DAY,
+    PROGRESS_FORMAT, exportState, readProgressFile };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.LinguaEngine = api;
 })(this);

@@ -6,9 +6,7 @@ Legend: **[ ]** not started · **[~]** partly done · **[x]** done · *(owner)* 
 
 ## 1. Next up
 
-- [ ] **Week 4 — Everyday activities (checkpoint week).** Regular -er verbs in the present (parler, habiter, travailler, aimer, regarder, écouter, manger…), common actions, basic word order (subject–verb–object). Day 6 is the **four-week checkpoint**: a fuller assessment of Weeks 1–4 across all four skills (not only Week 4). Several -er forms (j’habite, je parle, je travaille, je cherche) were taught as fixed phrases in Weeks 1–3; Week 4 should name and systematise them.
-- [ ] **Per-week content loading** (before about Week 15). The single bundle is 574 KB at 18 sessions and would pass the 16 MB limit of a published page near the end of the year. Keep `dist/index.html` working from disk: e.g. build the shell with the manifest only, plus one `dist/content/week-NN.js` per week loaded on demand by a `<script>` tag, with a combined single-file build kept as an option. Player, Journey, Vocabulary, Mistakes and the planner all read `DAYS`/`STEP`/`VOCAB` maps built at startup in `src/app.js`; they must handle weeks not yet loaded.
-- [ ] **Progress export and import.** Progress lives only in `localStorage`. Add “Download my progress” (JSON file) and “Restore from file” in Preferences → Your data, with schema check and a confirmation before overwriting. Also lets learners move from the published artifact to a local copy.
+- [ ] **Week 5 onwards** — continue the content batches in section 2, starting with Week 5.
 
 ## 2. Content batches (Weeks 5–52)
 
@@ -23,7 +21,7 @@ Author in order, one week per batch, with the review pass. Focus per week is in 
 - [ ] Weeks 41–48 (B2): complex argument, subjonctif vs indicatif, conditionnel passé, complex sentences (checkpoint 44), formal French, critical reading, persuasion, **B2 milestone (48)**.
 - [ ] Weeks 49–52: DELF B2 preparation (reading, listening, writing and speaking exam practice, full mock exam). Verify every DELF fact on france-education-international.fr first.
 
-From about Week 20 on, reading and listening texts get longer; keep each session within the 45/60-minute budgets and the size budget.
+From about Week 20 on, reading and listening texts get longer; keep each session within the 45/60-minute budgets. The single-file build grows with the whole course; check its size near the end of B1 (published pages are limited to 16 MB) and drop it if needed, since the split build has no such limit.
 
 ## 3. Features not built yet
 
@@ -34,13 +32,13 @@ From about Week 20 on, reading and listening texts get longer; keep each session
 - [ ] **Reading Library daily article** at B1–B2 level (the Reading module lists it as planned).
 - [ ] **Offline / PWA**: web app manifest and a service worker so the app installs and works offline (only where served over HTTP; keep the file:// build working).
 - [ ] **Reminders** without a server: e.g. download an `.ics` calendar file of the study schedule from Preferences. Push reminders would need a server *(owner)*.
-- [ ] **Problem reports**: currently saved locally only (`S.reports`). Add export (part of progress export) so the owner can collect them.
+- [~] **Problem reports**: saved locally (`S.reports`) and included in the progress file since 2026-11-30. There is still no way to send them to the owner (that would need a server or an e-mail link; ask the owner).
 - [ ] **Accessibility audit** with axe-core (WCAG 2.2 AA target) and fixes; keyboard-only and screen-reader pass of the lesson player.
 - [ ] **Real-device test** of speech synthesis voices and microphone recording on iOS Safari, Android Chrome, desktop Chrome/Firefox/Safari.
 
 ## 4. Quality and review
 
-- [ ] **Human teacher review** of Weeks 1–3 (and each later batch). Give the reviewer `docs/content/week-NN.md`; record sign-off in each day’s `provenance.humanReview` (name, date, scope) — only from a real reviewer. Add a “Teacher-reviewed” column to the coverage report (it already exists, at 0).
+- [ ] **Human teacher review** of Weeks 1–4 (and each later batch). Give the reviewer `docs/content/week-NN.md`; record sign-off in each day’s `provenance.humanReview` (name, date, scope) — only from a real reviewer. Add a “Teacher-reviewed” column to the coverage report (it already exists, at 0).
 - [ ] **Recover the original specification** (three parts) from the owner and save it in `docs/spec/`; reconcile `docs/PRODUCT_REQUIREMENTS.md` and acceptance criteria AC-01…AC-23 with it.
 - [ ] Verify DELF B2 figures (sections, timings, pass marks) against the official site and record the source URL and date in the app’s DELF strings.
 - [ ] Topic label `topic.names` in `src/i18n.js` reads “Comprehension” — rename the content topic or the label so they match.
@@ -58,6 +56,8 @@ From about Week 20 on, reading and listening texts get longer; keep each session
 - [x] 52-week curriculum roadmap (outline for all 312 sessions).
 - [x] App MVP: onboarding, Today, Daily Study, Journey, all practice modules, Mistake Notebook, Progress, DELF page, Preferences, lesson player, EN/VI, light/dark.
 - [x] Learning engine: grading, FSRS scheduling, planner with deferral, progression, competency evidence, DELF readiness.
-- [x] Content Weeks 1–3 (18 sessions, 411 graded exercises), AI-reviewed.
+- [x] Content Weeks 1–4 (24 sessions, 536 graded exercises), AI-reviewed; Week 4 includes the four-week checkpoint (as a self-check; scored assessments are still a separate feature).
 - [x] Content pipeline: validation, automated QA, readable exports, review log, character list.
 - [x] Browser tests covering every authored day.
+- [x] Progress export and import (Preferences and first screen), with file checks and confirmation.
+- [x] Per-week content loading: outline in the page, one lesson file per week loaded on demand (works from disk), single-file build kept as `dist/lingua-academy-single.html`.
