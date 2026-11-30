@@ -136,3 +136,22 @@ Rules checked and found accurate: du = de + le; de l’ before a vowel; definite
 Facts checked: Place Bellecour (Louis XIV statue), Presqu’île between Rhône and Saône, Vieux-Lyon across the Saône below Fourvière, funicular, metro lines A–D (C serves Croix-Rousse, A and C meet at Hôtel de Ville), the Croix-Rousse boulevard market (Tuesday–Sunday mornings), traboules. The rue des Tisserands, Le Café des Langues and the flat’s address are fictional.
 
 Rules checked and found accurate: aller forms; à / de + article contractions; no de after devant, derrière, entre; ordinals (premier / première, -ième, quatrième); droit [dʁwa] vs droite [dʁwat]; il y a vs c’est; en + vehicle, à pied / à vélo; prendre le métro; un arrêt de bus, une station de métro.
+
+## Week 10 — Shopping and preferences (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 Clothes; ce / cet / cette / ces | 20 | An item used connaître (not taught); rewritten. The veste false-friend note now covers UK and US “vest”. |
+| 2 Colours and agreement; [ø] / [œ] | 20 | Non-word / doubtful distractors (blance, marronnes) replaced. An object pronoun in a dialogue (Vous l’avez en rouge ?) replaced by “Elle existe en rouge ?”. The couleur note wrongly implied most -eur nouns are masculine. Answers rebalanced. |
+| 3 préférer, coûter; reading on the sales | 18 | The préférer conjugation line was a plain string, so the app would have shown “undefined”; made bilingual. A non-word distractor (préfére) replaced. “plus calme” annotated. Word counts corrected. |
+| 4 vouloir, pouvoir, je voudrais; writing | 15 | Same conjugation-line bug for vouloir and pouvoir; fixed. venir (later) removed from the plan table. A confusing mistakes row replaced. |
+| 5 In a clothes shop (speaking) | 15 | A confusing mistakes row simplified. Answers rebalanced (78% in one slot). |
+| 6 Week 10 review and check | 23 | A si-clause removed from the writing model. A size hint matched any one-letter word; tightened. |
+
+**Repeated words:** three vocabulary entries (prix, cadeau, sac) repeated words taught in Week 3, where entries use a different helper; the build’s duplicate-ID check caught them. Replaced by étiquette, en ligne and caisse; the Week 3 entries are unchanged.
+
+**Build check added (verified bug class):** `scripts/build-content.js` now requires a vocabulary entry’s `conj` line to have English and Vietnamese, like notes. The two Week 10 days were the only affected entries; no earlier lesson used a plain-string `conj`.
+
+Facts checked: French sales twice a year (winter in January, summer in June or July), dates set by the State, four weeks; Lyon as a silk city; Olympique Lyonnais (OL). The Boutique Lila and its 30-day exchange policy are fictional (a shop policy, not a legal right).
+
+Rules checked and found accurate: ce / cet / cette / ces; colour agreement and invariable marron / orange; [ø] at the end of a syllable vs [œ] before a pronounced consonant, -euse [øz]; préférer é → è; coûte / coûtent; vouloir and pouvoir forms; je voudrais as the polite form; faire du + size; payer + direct object.

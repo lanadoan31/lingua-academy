@@ -5,7 +5,7 @@ How lessons for Weeks 1–3 were written, checked and reviewed. Follow the same 
 ## 1. Before writing a week
 
 1. Read the week’s line in `docs/FRENCH_CURRICULUM.md` and the previous week’s `docs/content/week-NN.md`.
-2. Check `docs/content/GRAMMAR_INDEX.md` and `VOCABULARY_INDEX.md`: what learners already know. Don’t re-teach a word with a different meaning; do recycle known words.
+2. Check `docs/content/GRAMMAR_INDEX.md` and `VOCABULARY_INDEX.md`: what learners already know. Don’t re-teach a word with a different meaning; do recycle known words. Vocabulary IDs must be unique across the whole course: Weeks 1–3 define words with short helpers (`n('v-…', …)`), so search for `'v-word'`, not only `id: 'v-word'`; the build stops on a duplicate ID.
 3. Check `docs/CHARACTERS.md` for the recurring people and their facts.
 4. Plan six days following the weekly cycle:
 

@@ -30,6 +30,7 @@ for (const day of packages) {
     if (v.pos === 'noun' && (!v.gender || !v.article || !v.plural)) errors.push(`${v.id}: noun needs gender, article and plural`);
     if (!v.ex || !v.ex.fr || !v.ex.en || !v.ex.vi) errors.push(`${v.id}: example needs fr/en/vi`);
     if (v.note) bi(v.note, v.id + '.note');
+    if (v.conj) bi(v.conj, v.id + '.conj');
   }
   let mins45 = 0, mins60 = 0, exCount = 0;
   for (const a of day.activities) {

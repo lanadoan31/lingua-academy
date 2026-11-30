@@ -6,7 +6,7 @@ Legend: **[ ]** not started · **[~]** partly done · **[x]** done · *(owner)* 
 
 ## 1. Next up
 
-- [ ] **Week 10 onwards** — continue the content batches in section 2, starting with Week 10.
+- [ ] **Week 11 onwards** — continue the content batches in section 2, starting with Week 11.
 
 ## 2. Content batches (Weeks 5–52)
 
@@ -15,7 +15,8 @@ Author in order, one week per batch, with the review pass. Focus per week is in 
 - [x] Weeks 5–7: family and adjective agreement; numbers 70–1000, dates and time; questions and negation (ne…pas, est-ce que, question words). Week 6 completes numbers (70–99 were deferred from Week 2).
 - [x] Week 8: food and partitive articles — **checkpoint**.
 - [x] Week 9: places and directions (aller, au / à la / aux, prepositions of place, il y a vs c’est, transport).
-- [ ] Weeks 10–11: shopping, demonstratives, vouloir/pouvoir; futur proche, imperative, invitations.
+- [x] Week 10: shopping and preferences (clothes, ce/cet/cette/ces, colours, préférer, vouloir/pouvoir, in a shop).
+- [ ] Week 11: futur proche, imperative, invitations; also faire and venir (not yet conjugated anywhere).
 - [ ] Week 12: **A1 milestone assessment** (four skills, all of A1).
 - [ ] Weeks 13–24 (A2): passé composé with avoir and être, imparfait, passé composé vs imparfait (checkpoint 16), reflexives, comparisons, travel, health and obligation (checkpoint 20), object pronouns, futur simple, relative pronouns, **A2 milestone (24)**.
 - [ ] Weeks 25–40 (B1): opinions, past narratives and plus-que-parfait, conditionnel, si clauses (checkpoint 28), y/en, indirect speech, subjonctif intro, media (checkpoint 32), dont, register, cause/consequence, passive (checkpoint 36), culture, argument, independent expression, **B1 milestone (40)**.
@@ -39,7 +40,7 @@ From about Week 20 on, reading and listening texts get longer; keep each session
 
 ## 4. Quality and review
 
-- [ ] **Human teacher review** of Weeks 1–9 (and each later batch). Give the reviewer `docs/content/week-NN.md`; record sign-off in each day’s `provenance.humanReview` (name, date, scope) — only from a real reviewer. Add a “Teacher-reviewed” column to the coverage report (it already exists, at 0).
+- [ ] **Human teacher review** of Weeks 1–10 (and each later batch). Give the reviewer `docs/content/week-NN.md`; record sign-off in each day’s `provenance.humanReview` (name, date, scope) — only from a real reviewer. Add a “Teacher-reviewed” column to the coverage report (it already exists, at 0).
 - [ ] **Recover the original specification** (three parts) from the owner and save it in `docs/spec/`; reconcile `docs/PRODUCT_REQUIREMENTS.md` and acceptance criteria AC-01…AC-23 with it.
 - [ ] Verify DELF B2 figures (sections, timings, pass marks) against the official site and record the source URL and date in the app’s DELF strings.
 - [ ] Topic label `topic.names` in `src/i18n.js` reads “Comprehension” — rename the content topic or the label so they match.
@@ -57,7 +58,7 @@ From about Week 20 on, reading and listening texts get longer; keep each session
 - [x] 52-week curriculum roadmap (outline for all 312 sessions).
 - [x] App MVP: onboarding, Today, Daily Study, Journey, all practice modules, Mistake Notebook, Progress, DELF page, Preferences, lesson player, EN/VI, light/dark.
 - [x] Learning engine: grading, FSRS scheduling, planner with deferral, progression, competency evidence, DELF readiness.
-- [x] Content Weeks 1–9 (54 sessions, 1143 graded exercises), AI-reviewed; Week 4 includes the four-week checkpoint (as a self-check; scored assessments are still a separate feature).
+- [x] Content Weeks 1–10 (60 sessions, 1254 graded exercises), AI-reviewed; Week 4 includes the four-week checkpoint (as a self-check; scored assessments are still a separate feature).
 - [x] Content pipeline: validation, automated QA, readable exports, review log, character list.
 - [x] Browser tests covering every authored day.
 - [x] Progress export and import (Preferences and first screen), with file checks and confirmation.

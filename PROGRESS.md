@@ -3,12 +3,20 @@
 ## Current status (2026-11-30)
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (313 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (1451 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–9 authored and AI-reviewed — 54 of 312 sessions, 1143 graded exercises, 409 words, 54 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-11-30, after Week 9):** unit 22/22; content QA 54 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 54 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 10 (shopping and preferences: clothes, demonstratives ce/cet/cette/ces, colours, préférer, vouloir and pouvoir).
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (323 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (1574 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–10 authored and AI-reviewed — 60 of 312 sessions, 1254 graded exercises, 449 words, 60 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-11-30, after Week 10):** unit 22/22; content QA 60 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 60 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 11 (plans and simple instructions: futur proche, faire and the weather, the imperative, venir and invitations, making arrangements).
 
 ## History (newest first)
+
+## 2026-11-30 — Week 10 complete (Shopping and preferences)
+
+Done
+- Six sessions on shopping: clothes and the demonstratives ce / cet / cette / ces; colours and their agreement with the sounds [ø] / [œ]; préférer, coûter and a reading on the French sales and an online price list; vouloir, pouvoir and the polite je voudrais with the writing task “a shopping plan”; speaking in a clothes shop (sizes, trying on, paying); weekly review and check. Build check added: vocabulary conj lines must be bilingual. 111 exercises.
+- AI review pass with corrections in `docs/REVIEW_LOG.md`; each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated.
+
+Tests actually run: `npm run build` (0 errors; QA 60 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 60 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-11-30 — Week 9 complete (Places and directions)
 

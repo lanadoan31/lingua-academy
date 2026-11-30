@@ -1,0 +1,1166 @@
+{
+  "id": "fr-a1-w10-d03",
+  "language": "fr",
+  "level": "a1",
+  "week": 10,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "The conjugation line for préférer was a plain string (the app would have shown “undefined”); made bilingual, and the build now rejects this. A non-word distractor (préfére) replaced. “plus calme” annotated (comparatives come in week 18). Word counts corrected. Two vocabulary entries (prix, cadeau) repeated Week 3 words; replaced by étiquette and en ligne. Checked: préférer é → è; coûte / coûtent; French sales twice a year, dates set by the State, four weeks; price and percentage typography."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "I prefer the blue one: prices, sales and preferences",
+    "vi": "Tôi thích cái màu xanh hơn: giá cả, giảm giá và sở thích"
+  },
+  "prerequisites": [
+    "fr-a1-w10-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-preferer",
+      "en": "Say what you prefer with préférer.",
+      "vi": "Nói bạn thích gì hơn với préférer."
+    },
+    {
+      "id": "o-prices",
+      "en": "Ask and say what things cost (coûter, cher, bon marché).",
+      "vi": "Hỏi và nói giá cả (coûter, cher, bon marché)."
+    },
+    {
+      "id": "o-read-shop",
+      "en": "Understand a short text about the sales and an online price list.",
+      "vi": "Hiểu một đoạn văn ngắn về mùa giảm giá và một bảng giá trên mạng."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-preferer",
+      "fr": "préférer",
+      "pos": "verb",
+      "ipa": "pʁe.fe.ʁe",
+      "en": "to prefer",
+      "vi": "thích hơn",
+      "ex": {
+        "fr": "Je préfère le bleu.",
+        "en": "I prefer blue.",
+        "vi": "Tôi thích màu xanh dương hơn."
+      },
+      "note": {
+        "en": "é → è when the ending is silent: je préfère, ils préfèrent.",
+        "vi": "é → è khi đuôi câm: je préfère, ils préfèrent."
+      },
+      "conj": {
+        "en": "je préfère, tu préfères, il/elle/on préfère, nous préférons, vous préférez, ils/elles préfèrent",
+        "vi": "je préfère, tu préfères, il/elle/on préfère, nous préférons, vous préférez, ils/elles préfèrent"
+      }
+    },
+    {
+      "id": "v-cher",
+      "fr": "cher / chère",
+      "pos": "adjective",
+      "ipa": "ʃɛʁ",
+      "en": "expensive; dear",
+      "vi": "đắt; thân mến",
+      "ex": {
+        "fr": "Cette veste est chère.",
+        "en": "This jacket is expensive.",
+        "vi": "Cái áo khoác này đắt."
+      },
+      "note": {
+        "en": "cher and chère sound the same. In a letter: Chère Linh = Dear Linh.",
+        "vi": "cher và chère đọc giống nhau. Trong thư: Chère Linh = Linh thân mến."
+      }
+    },
+    {
+      "id": "v-bonmarche",
+      "fr": "bon marché",
+      "pos": "expression",
+      "ipa": "bɔ̃ maʁ.ʃe",
+      "en": "cheap, inexpensive",
+      "vi": "rẻ",
+      "ex": {
+        "fr": "Ces tee-shirts sont bon marché.",
+        "en": "These T-shirts are cheap.",
+        "vi": "Những cái áo phông này rẻ."
+      },
+      "note": {
+        "en": "Never changes. In everyday speech people often say pas cher: C’est pas cher !",
+        "vi": "Không bao giờ thay đổi. Trong văn nói, người ta hay nói pas cher: C’est pas cher !"
+      }
+    },
+    {
+      "id": "v-etiquette",
+      "fr": "étiquette",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "étiquettes",
+      "ipa": "e.ti.kɛt",
+      "en": "label, price tag",
+      "vi": "nhãn, nhãn giá",
+      "ex": {
+        "fr": "Le prix est sur l’étiquette.",
+        "en": "The price is on the label.",
+        "vi": "Giá ghi trên nhãn."
+      },
+      "note": {
+        "en": "Review from week 3: le prix (plural: les prix).",
+        "vi": "Ôn tuần 3: le prix (số nhiều: les prix)."
+      }
+    },
+    {
+      "id": "v-couter",
+      "fr": "coûter",
+      "pos": "verb",
+      "ipa": "ku.te",
+      "en": "to cost",
+      "vi": "có giá, tốn",
+      "ex": {
+        "fr": "Combien coûte ce pull ?",
+        "en": "How much does this jumper cost?",
+        "vi": "Cái áo len này giá bao nhiêu?"
+      },
+      "note": {
+        "en": "Mostly il / elle coûte and ils / elles coûtent.",
+        "vi": "Chủ yếu dùng il / elle coûte và ils / elles coûtent."
+      }
+    },
+    {
+      "id": "v-soldes",
+      "fr": "soldes",
+      "pos": "noun",
+      "gender": "m",
+      "article": "les",
+      "plural": "soldes",
+      "ipa": "sɔld",
+      "en": "the sales",
+      "vi": "mùa giảm giá",
+      "ex": {
+        "fr": "Les soldes commencent en janvier.",
+        "en": "The sales start in January.",
+        "vi": "Mùa giảm giá bắt đầu vào tháng một."
+      },
+      "note": {
+        "en": "Masculine plural: les soldes, en soldes (on sale).",
+        "vi": "Giống đực số nhiều: les soldes, en soldes (đang giảm giá)."
+      }
+    },
+    {
+      "id": "v-reduction",
+      "fr": "réduction",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "réductions",
+      "ipa": "ʁe.dyk.sjɔ̃",
+      "en": "discount, reduction",
+      "vi": "sự giảm giá",
+      "ex": {
+        "fr": "Il y a une réduction de 30 %.",
+        "en": "There is a 30% discount.",
+        "vi": "Được giảm giá 30 %."
+      },
+      "note": {
+        "en": "-tion nouns are feminine. 30 % = trente pour cent.",
+        "vi": "Danh từ đuôi -tion là giống cái. 30 % = trente pour cent."
+      }
+    },
+    {
+      "id": "v-enligne",
+      "fr": "en ligne",
+      "pos": "expression",
+      "ipa": "ɑ̃ liɲ",
+      "en": "online",
+      "vi": "trên mạng, trực tuyến",
+      "ex": {
+        "fr": "J’achète souvent mes vêtements en ligne.",
+        "en": "I often buy my clothes online.",
+        "vi": "Tôi thường mua quần áo trên mạng."
+      },
+      "note": {
+        "en": "une boutique en ligne = an online shop.",
+        "vi": "une boutique en ligne = cửa hàng trực tuyến."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w10d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-prices"
+      ],
+      "title": {
+        "en": "New words: prices and preferences",
+        "vi": "Từ mới: giá cả và sở thích"
+      },
+      "words": [
+        "v-preferer",
+        "v-cher",
+        "v-bonmarche",
+        "v-etiquette",
+        "v-couter",
+        "v-soldes",
+        "v-reduction",
+        "v-enligne"
+      ],
+      "steps": [
+        {
+          "id": "w10d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "shopping",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "préférer",
+                {
+                  "en": "to prefer",
+                  "vi": "thích hơn"
+                }
+              ],
+              [
+                "cher",
+                {
+                  "en": "expensive",
+                  "vi": "đắt"
+                }
+              ],
+              [
+                "bon marché",
+                {
+                  "en": "cheap",
+                  "vi": "rẻ"
+                }
+              ],
+              [
+                "l’étiquette",
+                {
+                  "en": "the price tag",
+                  "vi": "nhãn giá"
+                }
+              ],
+              [
+                "les soldes",
+                {
+                  "en": "the sales",
+                  "vi": "mùa giảm giá"
+                }
+              ],
+              [
+                "en ligne",
+                {
+                  "en": "online",
+                  "vi": "trên mạng"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w10d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "shopping",
+            "prompt": {
+              "en": "The opposite of “cher” is…",
+              "vi": "Từ trái nghĩa với “cher” là…"
+            },
+            "options": [
+              "bon marché",
+              "chère",
+              "grand"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "cher ≠ bon marché (pas cher).",
+              "vi": "cher ≠ bon marché (pas cher)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w10d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-preferer",
+        "o-prices"
+      ],
+      "title": {
+        "en": "Grammar: préférer and coûter",
+        "vi": "Ngữ pháp: préférer và coûter"
+      },
+      "grammarTopic": {
+        "id": "g-preferer-couter",
+        "level": "a1",
+        "title": {
+          "en": "préférer (é → è); coûter and asking prices",
+          "vi": "préférer (é → è); coûter và hỏi giá"
+        }
+      },
+      "steps": [
+        {
+          "id": "w10d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "préférer",
+            "vi": "préférer"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can say what you prefer and ask what things cost.",
+                "vi": "Cuối bài, bạn có thể nói bạn thích gì hơn và hỏi giá đồ vật."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Pronoun",
+                  "vi": "Đại từ"
+                },
+                {
+                  "en": "préférer",
+                  "vi": "préférer"
+                },
+                {
+                  "en": "Sound",
+                  "vi": "Cách đọc"
+                }
+              ],
+              "rows": [
+                [
+                  "je",
+                  "préfère",
+                  "[pʁe.fɛʁ]"
+                ],
+                [
+                  "tu",
+                  "préfères",
+                  "[pʁe.fɛʁ]"
+                ],
+                [
+                  "il / elle / on",
+                  "préfère",
+                  "[pʁe.fɛʁ]"
+                ],
+                [
+                  "nous",
+                  "préférons",
+                  "[pʁe.fe.ʁɔ̃]"
+                ],
+                [
+                  "vous",
+                  "préférez",
+                  "[pʁe.fe.ʁe]"
+                ],
+                [
+                  "ils / elles",
+                  "préfèrent",
+                  "[pʁe.fɛʁ]"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Like acheter (week 8): the second é becomes è when the ending is silent (je, tu, il, ils). With nous and vous, it stays é.",
+                "vi": "Giống acheter (tuần 8): chữ é thứ hai thành è khi đuôi câm (je, tu, il, ils). Với nous và vous, giữ nguyên é."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Tu préfères le bleu ou le vert ?",
+                  {
+                    "en": "Do you prefer blue or green?",
+                    "vi": "Bạn thích màu xanh dương hay xanh lá hơn?"
+                  }
+                ],
+                [
+                  "Je préfère cette robe.",
+                  {
+                    "en": "I prefer this dress.",
+                    "vi": "Tôi thích chiếc váy này hơn."
+                  }
+                ],
+                [
+                  "Nous préférons acheter en ligne.",
+                  {
+                    "en": "We prefer to buy online.",
+                    "vi": "Chúng tôi thích mua trên mạng hơn."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Like aimer (week 4): préférer + le / la / les (in general) or + infinitive.",
+                "vi": "Giống aimer (tuần 4): préférer + le / la / les (nói chung) hoặc + động từ nguyên mẫu."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w10d03-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "Asking prices",
+            "vi": "Hỏi giá"
+          },
+          "blocks": [
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "C’est combien ? (week 3)",
+                  {
+                    "en": "How much is it? (everyday)",
+                    "vi": "Bao nhiêu tiền? (thông dụng)"
+                  }
+                ],
+                [
+                  "Combien coûte ce pull ?",
+                  {
+                    "en": "How much does this jumper cost?",
+                    "vi": "Cái áo len này giá bao nhiêu?"
+                  }
+                ],
+                [
+                  "Combien coûtent ces chaussures ?",
+                  {
+                    "en": "How much do these shoes cost?",
+                    "vi": "Đôi giày này giá bao nhiêu?"
+                  }
+                ],
+                [
+                  "Il coûte trente euros. Elles coûtent soixante euros.",
+                  {
+                    "en": "It costs thirty euros. They cost sixty euros.",
+                    "vi": "Nó giá ba mươi euro. Chúng giá sáu mươi euro."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "je préfére",
+                  "je préfère",
+                  {
+                    "en": "Silent ending → è.",
+                    "vi": "Đuôi câm → è."
+                  }
+                ],
+                [
+                  "nous préfèrons",
+                  "nous préférons",
+                  {
+                    "en": "nous: é stays.",
+                    "vi": "nous: giữ nguyên é."
+                  }
+                ],
+                [
+                  "Combien coûte ces chaussures ?",
+                  "Combien coûtent ces chaussures ?",
+                  {
+                    "en": "Plural subject → coûtent.",
+                    "vi": "Chủ ngữ số nhiều → coûtent."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w10d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "preferences",
+            "prompt": {
+              "en": "Je … le thé.",
+              "vi": "Je … le thé."
+            },
+            "options": [
+              "préfère",
+              "préférez",
+              "préférons"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "je préfère — è.",
+              "vi": "je préfère — è."
+            }
+          }
+        },
+        {
+          "id": "w10d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "preferences",
+            "prompt": {
+              "en": "Complete with préférer: Nous ___ le train.",
+              "vi": "Hoàn thành với préférer: Nous ___ le train."
+            },
+            "accepted": [
+              "préférons"
+            ],
+            "explanation": {
+              "en": "nous préférons — é stays.",
+              "vi": "nous préférons — giữ nguyên é."
+            },
+            "frame": "Nous ___ le train."
+          }
+        },
+        {
+          "id": "w10d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "preferences",
+            "prompt": {
+              "en": "Complete with préférer: Ils ___ le café.",
+              "vi": "Hoàn thành với préférer: Ils ___ le café."
+            },
+            "accepted": [
+              "préfèrent"
+            ],
+            "explanation": {
+              "en": "ils préfèrent — è.",
+              "vi": "ils préfèrent — è."
+            },
+            "frame": "Ils ___ le café."
+          }
+        },
+        {
+          "id": "w10d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "shopping",
+            "prompt": {
+              "en": "Combien … ces chaussures ?",
+              "vi": "Combien … ces chaussures ?"
+            },
+            "options": [
+              "coûte",
+              "coûtent",
+              "coûtez"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "ces chaussures (plural): coûtent.",
+              "vi": "ces chaussures (số nhiều): coûtent."
+            }
+          }
+        },
+        {
+          "id": "w10d03-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "shopping",
+            "prompt": {
+              "en": "Translate: “How much does this jacket cost?”",
+              "vi": "Dịch: “Cái áo khoác này giá bao nhiêu?”"
+            },
+            "accepted": [
+              "Combien coûte cette veste ?",
+              "Cette veste coûte combien ?",
+              "Cette veste, c’est combien ?",
+              "C’est combien, cette veste ?"
+            ],
+            "explanation": {
+              "en": "Combien coûte cette veste ?",
+              "vi": "Combien coûte cette veste ?"
+            }
+          }
+        },
+        {
+          "id": "w10d03-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "preferences",
+            "prompt": {
+              "en": "Put the words in order: “Do you prefer the red or the black?” (tu)",
+              "vi": "Sắp xếp các từ: “Bạn thích màu đỏ hay màu đen hơn?” (tu)"
+            },
+            "tokens": [
+              "noir",
+              "le",
+              "ou",
+              "Tu",
+              "rouge",
+              "préfères",
+              "le"
+            ],
+            "answer": [
+              "Tu",
+              "préfères",
+              "le",
+              "rouge",
+              "ou",
+              "le",
+              "noir"
+            ],
+            "explanation": {
+              "en": "Tu préfères le rouge ou le noir ?",
+              "vi": "Tu préfères le rouge ou le noir ?"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w10d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 17,
+        "60": 22
+      },
+      "outcomes": [
+        "o-read-shop",
+        "o-prices"
+      ],
+      "title": {
+        "en": "Reading: the sales",
+        "vi": "Đọc: mùa giảm giá"
+      },
+      "steps": [
+        {
+          "id": "w10d03-r-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Reading strategy: numbers and symbols",
+            "vi": "Chiến lược đọc: con số và ký hiệu"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Shop texts are full of numbers. French writes prices with a comma and the € after: 24,50 €. A discount is written -30 % (moins trente pour cent), with a space before %.",
+                "vi": "Văn bản cửa hàng có rất nhiều con số. Tiếng Pháp viết giá bằng dấu phẩy và € đứng sau: 24,50 €. Giảm giá viết là -30 % (moins trente pour cent), có khoảng trắng trước %."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w10d03-r-t1",
+          "kind": "reading",
+          "heading": {
+            "en": "Le blog de Chloé : les soldes",
+            "vi": "Le blog de Chloé : les soldes"
+          },
+          "words": 70,
+          "origin": "original",
+          "paras": [
+            "En France, il y a des soldes deux fois par an : en hiver, en janvier, et en été, en juin ou en juillet. Les dates sont {{fixées par l’État|a-fixees}}.",
+            "Pendant quatre semaines, les prix {{baissent|a-baisser}} : -20 %, -30 %, parfois -50 % !",
+            "Dans mon magasin, le premier jour, il y a {{beaucoup de monde|a-monde}}. Moi, je préfère la deuxième semaine : c’est {{plus calme|a-pluscalme}}.",
+            "Mon conseil : regardez bien les prix et {{n’achetez pas trop|a-nachetez}} !"
+          ],
+          "annotations": {
+            "a-fixees": {
+              "fr": "fixé par l’État",
+              "en": "set by the State (the government)",
+              "vi": "do Nhà nước ấn định",
+              "note": null
+            },
+            "a-baisser": {
+              "fr": "baisser",
+              "en": "to go down, to fall",
+              "vi": "giảm xuống",
+              "note": null
+            },
+            "a-monde": {
+              "fr": "beaucoup de monde",
+              "en": "a lot of people, crowded",
+              "vi": "rất đông người",
+              "note": {
+                "en": "Here monde = people, not “world”.",
+                "vi": "Ở đây monde = người, không phải “thế giới”."
+              }
+            },
+            "a-pluscalme": {
+              "fr": "plus calme",
+              "en": "quieter, calmer",
+              "vi": "yên tĩnh hơn",
+              "note": {
+                "en": "plus + adjective = more …: comparisons come in week 18.",
+                "vi": "plus + tính từ = … hơn: so sánh sẽ học ở tuần 18."
+              }
+            },
+            "a-nachetez": {
+              "fr": "n’achetez pas trop",
+              "en": "don’t buy too much (an instruction: week 11)",
+              "vi": "đừng mua quá nhiều (câu mệnh lệnh: tuần 11)",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w10d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "shopping",
+            "prompt": {
+              "en": "How many sale periods are there in France each year?",
+              "vi": "Ở Pháp mỗi năm có mấy đợt giảm giá?"
+            },
+            "options": [
+              "One",
+              "Two",
+              "Four"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "deux fois par an.",
+              "vi": "deux fois par an."
+            },
+            "optionsVi": [
+              "Một",
+              "Hai",
+              "Bốn"
+            ]
+          }
+        },
+        {
+          "id": "w10d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "dates",
+            "prompt": {
+              "en": "When are the winter sales?",
+              "vi": "Đợt giảm giá mùa đông vào lúc nào?"
+            },
+            "options": [
+              "In December",
+              "In January",
+              "In March"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "en hiver, en janvier.",
+              "vi": "en hiver, en janvier."
+            },
+            "optionsVi": [
+              "Tháng mười hai",
+              "Tháng một",
+              "Tháng ba"
+            ]
+          }
+        },
+        {
+          "id": "w10d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "shopping",
+            "prompt": {
+              "en": "How long do the sales last?",
+              "vi": "Mùa giảm giá kéo dài bao lâu?"
+            },
+            "options": [
+              "Four weeks",
+              "Two weeks",
+              "One month and a half"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Pendant quatre semaines.",
+              "vi": "Pendant quatre semaines."
+            },
+            "optionsVi": [
+              "Bốn tuần",
+              "Hai tuần",
+              "Một tháng rưỡi"
+            ]
+          }
+        },
+        {
+          "id": "w10d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "preferences",
+            "prompt": {
+              "en": "Which week does Chloé prefer, and why?",
+              "vi": "Chloé thích tuần nào hơn, và tại sao?"
+            },
+            "options": [
+              "The first: lots of people",
+              "The second: it’s quieter",
+              "The last: the prices are lower"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "je préfère la deuxième semaine : c’est plus calme.",
+              "vi": "je préfère la deuxième semaine : c’est plus calme."
+            },
+            "optionsVi": [
+              "Tuần đầu: rất đông người",
+              "Tuần thứ hai: yên tĩnh hơn",
+              "Tuần cuối: giá thấp hơn"
+            ]
+          }
+        },
+        {
+          "id": "w10d03-r-t2",
+          "kind": "reading",
+          "heading": {
+            "en": "Boutique en ligne : les soldes d’hiver",
+            "vi": "Boutique en ligne : les soldes d’hiver"
+          },
+          "words": 21,
+          "origin": "original",
+          "paras": [
+            "Pull en {{laine|a-laine}}, gris ou bleu : 40 € → 28 € (-30 %)",
+            "Chemise blanche en {{coton|a-coton}} : 35 € → 24,50 € (-30 %)",
+            "Chaussures de sport noires : 80 € → 40 € (-50 %)",
+            "Robe rouge : 60 € → 48 € (-20 %)",
+            "{{Livraison gratuite|a-livraison}} {{à partir de|a-apartir}} 50 €."
+          ],
+          "annotations": {
+            "a-laine": {
+              "fr": "la laine",
+              "en": "wool",
+              "vi": "len",
+              "note": {
+                "en": "en laine = made of wool.",
+                "vi": "en laine = làm bằng len."
+              }
+            },
+            "a-coton": {
+              "fr": "le coton",
+              "en": "cotton",
+              "vi": "vải bông, cotton",
+              "note": null
+            },
+            "a-livraison": {
+              "fr": "la livraison gratuite",
+              "en": "free delivery",
+              "vi": "giao hàng miễn phí",
+              "note": {
+                "en": "gratuit / gratuite = free (no money).",
+                "vi": "gratuit / gratuite = miễn phí."
+              }
+            },
+            "a-apartir": {
+              "fr": "à partir de",
+              "en": "from (a minimum)",
+              "vi": "từ … trở lên",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w10d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "numbers",
+            "prompt": {
+              "en": "How much is the wool jumper in the sales?",
+              "vi": "Áo len trong đợt giảm giá giá bao nhiêu?"
+            },
+            "options": [
+              "40 €",
+              "28 €",
+              "24,50 €"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "40 € → 28 €.",
+              "vi": "40 € → 28 €."
+            }
+          }
+        },
+        {
+          "id": "w10d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "shopping",
+            "prompt": {
+              "en": "Which item has the biggest discount?",
+              "vi": "Món nào được giảm giá nhiều nhất?"
+            },
+            "options": [
+              "The shirt",
+              "The dress",
+              "The sports shoes"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Chaussures de sport : -50 %.",
+              "vi": "Chaussures de sport : -50 %."
+            },
+            "optionsVi": [
+              "Áo sơ mi",
+              "Chiếc váy",
+              "Giày thể thao"
+            ]
+          }
+        },
+        {
+          "id": "w10d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "shopping",
+            "prompt": {
+              "en": "You buy the shirt only (24,50 €). Is delivery free?",
+              "vi": "Bạn chỉ mua áo sơ mi (24,50 €). Có được giao hàng miễn phí không?"
+            },
+            "options": [
+              "Yes",
+              "No: it’s free from 50 €"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Livraison gratuite à partir de 50 €.",
+              "vi": "Livraison gratuite à partir de 50 €."
+            },
+            "optionsVi": [
+              "Có",
+              "Không: miễn phí từ 50 € trở lên"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w10d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-preferer",
+        "o-prices"
+      ],
+      "title": {
+        "en": "Writing and speaking: your preferences",
+        "vi": "Viết và nói: sở thích của bạn"
+      },
+      "steps": [
+        {
+          "id": "w10d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write 3 sentences about your shopping preferences: colours, clothes, shops or online, the sales.",
+            "vi": "Viết 3 câu về sở thích mua sắm của bạn: màu sắc, quần áo, cửa hàng hay trên mạng, mùa giảm giá."
+          },
+          "model": "Je préfère le bleu et le noir. J’aime les pulls, mais je préfère les tee-shirts en été. Je n’aime pas les soldes : il y a beaucoup de monde !",
+          "hints": [
+            {
+              "re": "\\b(préf[èe]re|préfères|préférons|préférez|préfèrent)\\b",
+              "label": {
+                "en": "préférer.",
+                "vi": "Đã có préférer."
+              },
+              "miss": {
+                "en": "Use préférer: je préfère…",
+                "vi": "Dùng préférer: je préfère…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "je préfère with è.",
+              "vi": "je préfère có è."
+            },
+            {
+              "en": "préférer + le / la / les for things in general.",
+              "vi": "préférer + le / la / les cho sự vật nói chung."
+            }
+          ]
+        },
+        {
+          "id": "w10d03-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "A friend shows you two jumpers, a red one and a grey one. Say which one you prefer and ask how much it costs.",
+            "vi": "Một người bạn cho bạn xem hai cái áo len, một cái đỏ và một cái xám. Nói bạn thích cái nào hơn và hỏi giá."
+          },
+          "question": "Tu préfères le pull rouge ou le pull gris ?",
+          "reference": "Je préfère le pull gris. Il coûte combien ?"
+        }
+      ]
+    },
+    {
+      "id": "w10d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-preferer"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w10d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "preferences",
+            "prompt": {
+              "en": "Match each pronoun with its form of préférer.",
+              "vi": "Nối mỗi đại từ với dạng của préférer."
+            },
+            "pairs": [
+              [
+                "je",
+                {
+                  "en": "préfère",
+                  "vi": "préfère"
+                }
+              ],
+              [
+                "nous",
+                {
+                  "en": "préférons",
+                  "vi": "préférons"
+                }
+              ],
+              [
+                "vous",
+                {
+                  "en": "préférez",
+                  "vi": "préférez"
+                }
+              ],
+              [
+                "ils",
+                {
+                  "en": "préfèrent",
+                  "vi": "préfèrent"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "è with silent endings; é with nous and vous.",
+              "vi": "è khi đuôi câm; é với nous và vous."
+            }
+          }
+        },
+        {
+          "id": "w10d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "colours",
+            "prompt": {
+              "en": "Review from day 2: une robe ___ (white)",
+              "vi": "Ôn ngày 2: une robe ___ (trắng)"
+            },
+            "accepted": [
+              "blanche"
+            ],
+            "explanation": {
+              "en": "blanc → blanche.",
+              "vi": "blanc → blanche."
+            },
+            "frame": "une robe ___"
+          }
+        },
+        {
+          "id": "w10d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "shopping",
+            "prompt": {
+              "en": "“Les soldes” are…",
+              "vi": "“Les soldes” là…"
+            },
+            "options": [
+              "the sales",
+              "the shoes",
+              "the prices"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "les soldes = the sales.",
+              "vi": "les soldes = mùa giảm giá."
+            },
+            "optionsVi": [
+              "mùa giảm giá",
+              "giày",
+              "giá cả"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
