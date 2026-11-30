@@ -1,0 +1,924 @@
+{
+  "id": "fr-a2-w18-d03",
+  "language": "fr",
+  "level": "a2",
+  "week": 18,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "moto and tranquille proposed as new but taught in weeks 15 and 9; replaced with vivant and monde. elles me manquent (untaught indirect pronoun), je vis (vivre), une belle découverte and huit millions handled by rewriting or annotation. The plus de pronunciation tip rewritten around the real minimal pair: j'ai plus de temps [plys] vs je n'ai plus de temps [ply]. The Croix-Rousse ad was made clearly distinct from Mei's full flat-share (another street)."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Two cities, two flats: reading comparisons",
+    "vi": "Hai thành phố, hai căn hộ: đọc các bài so sánh"
+  },
+  "prerequisites": [
+    "fr-a2-w18-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-read-compare",
+      "en": "Follow a written comparison: cities, climates, homes.",
+      "vi": "Hiểu một bài so sánh bằng văn viết: thành phố, khí hậu, nhà ở."
+    },
+    {
+      "id": "o-read-ads",
+      "en": "Read housing small ads and compare them (rent, size, location).",
+      "vi": "Đọc tin rao vặt nhà ở và so sánh (giá thuê, diện tích, vị trí)."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-loyer",
+      "fr": "loyer",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "loyers",
+      "ipa": "lwa.je",
+      "en": "rent",
+      "vi": "tiền thuê nhà",
+      "ex": {
+        "fr": "Le loyer est de 450 € par mois.",
+        "en": "The rent is 450 € a month.",
+        "vi": "Tiền thuê nhà là 450 € một tháng."
+      },
+      "note": {
+        "en": "par mois = per month.",
+        "vi": "par mois = mỗi tháng."
+      }
+    },
+    {
+      "id": "v-avantage",
+      "fr": "avantage",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "avantages",
+      "ipa": "a.vɑ̃.taʒ",
+      "en": "advantage",
+      "vi": "điểm mạnh, lợi thế",
+      "ex": {
+        "fr": "Chaque ville a ses avantages.",
+        "en": "Each city has its advantages.",
+        "vi": "Mỗi thành phố có điểm mạnh riêng."
+      },
+      "note": {
+        "en": "chaque = each.",
+        "vi": "chaque = mỗi."
+      }
+    },
+    {
+      "id": "v-humide",
+      "fr": "humide",
+      "pos": "adjective",
+      "ipa": "y.mid",
+      "en": "humid, damp",
+      "vi": "ẩm, ẩm ướt",
+      "ex": {
+        "fr": "L’été à Hanoï est très chaud et humide.",
+        "en": "Summer in Hanoi is very hot and humid.",
+        "vi": "Mùa hè ở Hà Nội rất nóng và ẩm."
+      },
+      "note": null
+    },
+    {
+      "id": "v-circulation",
+      "fr": "circulation",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "circulations",
+      "ipa": "siʁ.ky.la.sjɔ̃",
+      "en": "traffic",
+      "vi": "giao thông, xe cộ",
+      "ex": {
+        "fr": "La circulation est difficile le matin.",
+        "en": "The traffic is bad in the morning.",
+        "vi": "Buổi sáng xe cộ đông đúc, đi lại khó khăn."
+      },
+      "note": null
+    },
+    {
+      "id": "v-meuble",
+      "fr": "meublé / meublée",
+      "pos": "adjective",
+      "ipa": "mœ.ble",
+      "en": "furnished",
+      "vi": "có sẵn đồ đạc",
+      "ex": {
+        "fr": "Un studio meublé, c’est plus pratique pour un étudiant.",
+        "en": "A furnished studio is more practical for a student.",
+        "vi": "Một studio có sẵn đồ đạc thì tiện hơn cho sinh viên."
+      },
+      "note": {
+        "en": "From un meuble, a piece of furniture.",
+        "vi": "Từ un meuble, một món đồ nội thất."
+      }
+    },
+    {
+      "id": "v-climat",
+      "fr": "climat",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "climats",
+      "ipa": "kli.ma",
+      "en": "climate",
+      "vi": "khí hậu",
+      "ex": {
+        "fr": "Le climat de Hanoï est différent du climat de Lyon.",
+        "en": "Hanoi’s climate is different from Lyon’s.",
+        "vi": "Khí hậu Hà Nội khác khí hậu Lyon."
+      },
+      "note": {
+        "en": "différent de = different from.",
+        "vi": "différent de = khác với."
+      }
+    },
+    {
+      "id": "v-vivant",
+      "fr": "vivant / vivante",
+      "pos": "adjective",
+      "ipa": "vi.vɑ̃",
+      "en": "lively",
+      "vi": "nhộn nhịp, sôi động",
+      "ex": {
+        "fr": "La Croix-Rousse est un quartier très vivant.",
+        "en": "The Croix-Rousse is a very lively neighbourhood.",
+        "vi": "Croix-Rousse là một khu phố rất nhộn nhịp."
+      },
+      "note": {
+        "en": "From vivre, to live.",
+        "vi": "Từ vivre, sống."
+      }
+    },
+    {
+      "id": "v-monde",
+      "fr": "monde",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "mondes",
+      "ipa": "mɔ̃d",
+      "en": "world; people, crowd",
+      "vi": "thế giới; người, đám đông",
+      "ex": {
+        "fr": "Le soir, il y a du monde dans les rues.",
+        "en": "In the evening there are lots of people in the streets.",
+        "vi": "Buổi tối, ngoài đường có đông người."
+      },
+      "note": {
+        "en": "du monde / beaucoup de monde = a crowd; tout le monde = everyone (week 17).",
+        "vi": "du monde / beaucoup de monde = đông người; tout le monde = mọi người (tuần 17)."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w18d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-read-compare"
+      ],
+      "title": {
+        "en": "New words: city life",
+        "vi": "Từ mới: cuộc sống thành phố"
+      },
+      "words": [
+        "v-loyer",
+        "v-avantage",
+        "v-humide",
+        "v-circulation",
+        "v-meuble",
+        "v-climat",
+        "v-vivant",
+        "v-monde"
+      ],
+      "steps": [
+        {
+          "id": "w18d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le loyer",
+                {
+                  "en": "the rent",
+                  "vi": "tiền thuê nhà"
+                }
+              ],
+              [
+                "l’avantage",
+                {
+                  "en": "the advantage",
+                  "vi": "điểm mạnh"
+                }
+              ],
+              [
+                "humide",
+                {
+                  "en": "humid",
+                  "vi": "ẩm"
+                }
+              ],
+              [
+                "la circulation",
+                {
+                  "en": "the traffic",
+                  "vi": "giao thông, xe cộ"
+                }
+              ],
+              [
+                "meublé",
+                {
+                  "en": "furnished",
+                  "vi": "có sẵn đồ đạc"
+                }
+              ],
+              [
+                "vivant",
+                {
+                  "en": "lively",
+                  "vi": "nhộn nhịp"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w18d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Le contraire de bruyant :",
+              "vi": "Từ trái nghĩa với bruyant:"
+            },
+            "options": [
+              "humide",
+              "tranquille",
+              "meublé"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "bruyant ↔ tranquille / calme.",
+              "vi": "bruyant ↔ tranquille / calme."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w18d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-read-compare"
+      ],
+      "title": {
+        "en": "Grammar: comparing with nouns — plus de, moins de",
+        "vi": "Ngữ pháp: so sánh với danh từ — plus de, moins de"
+      },
+      "grammarTopic": {
+        "id": "g-compare-nouns",
+        "level": "a2",
+        "title": {
+          "en": "plus de / moins de / autant de + noun",
+          "vi": "plus de / moins de / autant de + danh từ"
+        }
+      },
+      "steps": [
+        {
+          "id": "w18d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "More noise, fewer cars",
+            "vi": "Nhiều tiếng ồn hơn, ít ô tô hơn"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "To compare quantities (nouns, not adjectives), use de: Il y a plus de motos à Hanoï. Il y a moins de circulation le dimanche. For “as much / as many”, use autant de: autant de cafés qu’à Lyon.",
+                "vi": "Để so sánh số lượng (danh từ, không phải tính từ), dùng de: Il y a plus de motos à Hanoï. Il y a moins de circulation le dimanche. Để nói “nhiều bằng”, dùng autant de: autant de cafés qu’à Lyon."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "With adjectives (day 1)",
+                  "vi": "Với tính từ (ngày 1)"
+                },
+                {
+                  "en": "With nouns",
+                  "vi": "Với danh từ"
+                }
+              ],
+              "rows": [
+                [
+                  "plus grand que",
+                  "plus de bruit que"
+                ],
+                [
+                  "moins cher que",
+                  "moins de circulation que"
+                ],
+                [
+                  "aussi calme que",
+                  "autant de cafés que"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Say the quantity plus de with [plys]: il y a plus de bruit [plys]. That is how French ears hear the difference from ne… plus de [ply] (no more): J’ai plus de temps [plys] = more time; Je n’ai plus de temps [ply] = no more time!",
+                "vi": "Hãy đọc plus de chỉ số lượng là [plys]: il y a plus de bruit [plys]. Nhờ vậy người Pháp phân biệt được với ne… plus de [ply] (không còn): J’ai plus de temps [plys] = nhiều thời gian hơn; Je n’ai plus de temps [ply] = không còn thời gian!"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w18d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "À Hanoï, il y a plus … motos qu’à Lyon.",
+              "vi": "À Hanoï, il y a plus … motos qu’à Lyon."
+            },
+            "options": [
+              "de",
+              "que",
+              "des"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "plus de + noun.",
+              "vi": "plus de + danh từ."
+            }
+          }
+        },
+        {
+          "id": "w18d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Complete: Le dimanche, il y a ___ de circulation. (−)",
+              "vi": "Hoàn thành: Le dimanche, il y a ___ de circulation. (−)"
+            },
+            "accepted": [
+              "moins"
+            ],
+            "explanation": {
+              "en": "moins de circulation.",
+              "vi": "moins de circulation."
+            },
+            "frame": "Le dimanche, il y a ___ de circulation."
+          }
+        },
+        {
+          "id": "w18d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Il y a … de cafés à la Croix-Rousse qu’au centre-ville. (=)",
+              "vi": "Il y a … de cafés à la Croix-Rousse qu’au centre-ville. (=)"
+            },
+            "options": [
+              "aussi",
+              "autant",
+              "plus"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "With nouns, “as many” is autant de.",
+              "vi": "Với danh từ, “nhiều bằng” là autant de."
+            }
+          }
+        },
+        {
+          "id": "w18d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Adjective or noun? « La rue est plus … » needs…",
+              "vi": "Tính từ hay danh từ? « La rue est plus … » cần…"
+            },
+            "options": [
+              "an adjective (bruyante)",
+              "de + a noun (de bruit)"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "After est plus: an adjective.",
+              "vi": "Sau est plus: một tính từ."
+            },
+            "optionsVi": [
+              "một tính từ (bruyante)",
+              "de + danh từ (de bruit)"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w18d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 18,
+        "60": 24
+      },
+      "outcomes": [
+        "o-read-compare",
+        "o-read-ads"
+      ],
+      "title": {
+        "en": "Reading: a blog and two small ads",
+        "vi": "Đọc: một bài blog và hai tin rao vặt"
+      },
+      "steps": [
+        {
+          "id": "w18d03-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "Hanoï et Lyon, mes deux villes (Linh, class blog)",
+            "vi": "Hanoï et Lyon, mes deux villes (Linh, blog của lớp)"
+          },
+          "words": 121,
+          "origin": "original",
+          "intro": {
+            "en": "For the class blog, Linh compares her two home cities.",
+            "vi": "Trên blog của lớp, Linh so sánh hai thành phố quê hương của mình."
+          },
+          "paras": [
+            "Hanoï est beaucoup plus grande que Lyon : {{huit millions|a-millions}} de personnes ! Il y a plus de bruit, plus de circulation… et beaucoup plus de motos. À Hanoï, j’avais une moto ; à Lyon, j’ai un vélo.",
+            "Le climat est très différent. L’été à Hanoï est plus chaud et plus humide qu’à Lyon. Mais l’hiver à Lyon est plus froid !",
+            "La cuisine ? Les deux sont bonnes. Le phở de ma grand-mère est meilleur que tout, mais le fromage de Lyon est une bonne surprise.",
+            "Et la vie ? À Hanoï, il y a plus de monde dans les rues le soir. À Lyon, les dimanches sont plus tranquilles. Chaque ville a ses avantages — et j’aime mes deux villes !"
+          ],
+          "annotations": {
+            "a-millions": {
+              "fr": "huit millions",
+              "en": "eight million",
+              "vi": "tám triệu",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w18d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Which city is bigger?",
+              "vi": "Thành phố nào lớn hơn?"
+            },
+            "options": [
+              "Lyon",
+              "They are the same size",
+              "Hanoi"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Hanoï est beaucoup plus grande que Lyon.",
+              "vi": "Hanoï est beaucoup plus grande que Lyon."
+            },
+            "optionsVi": [
+              "Lyon",
+              "Hai thành phố lớn bằng nhau",
+              "Hà Nội"
+            ]
+          }
+        },
+        {
+          "id": "w18d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "What does Linh say about summer in Hanoi?",
+              "vi": "Linh nói gì về mùa hè ở Hà Nội?"
+            },
+            "options": [
+              "It is hotter and more humid than in Lyon",
+              "It is colder than in Lyon",
+              "It is as hot as in Lyon"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "plus chaud et plus humide qu’à Lyon.",
+              "vi": "plus chaud et plus humide qu’à Lyon."
+            },
+            "optionsVi": [
+              "Nóng hơn và ẩm hơn ở Lyon",
+              "Lạnh hơn ở Lyon",
+              "Nóng như ở Lyon"
+            ]
+          }
+        },
+        {
+          "id": "w18d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "What is better than everything, for Linh?",
+              "vi": "Với Linh, món gì ngon hơn tất cả?"
+            },
+            "options": [
+              "Lyon cheese",
+              "The crêpes",
+              "Her grandmother’s phở"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Le phở de ma grand-mère est meilleur que tout.",
+              "vi": "Le phở de ma grand-mère est meilleur que tout."
+            },
+            "optionsVi": [
+              "Phô mai Lyon",
+              "Bánh crêpe",
+              "Phở của bà cô ấy"
+            ]
+          }
+        },
+        {
+          "id": "w18d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "« Il y a plus de motos » compares…",
+              "vi": "« Il y a plus de motos » so sánh…"
+            },
+            "options": [
+              "an adjective",
+              "a quantity (noun)",
+              "two verbs"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "plus de + noun: a quantity.",
+              "vi": "plus de + danh từ: số lượng."
+            },
+            "optionsVi": [
+              "một tính từ",
+              "một số lượng (danh từ)",
+              "hai động từ"
+            ]
+          }
+        },
+        {
+          "id": "w18d03-r-text2",
+          "kind": "reading",
+          "heading": {
+            "en": "Deux annonces",
+            "vi": "Deux annonces"
+          },
+          "words": 71,
+          "origin": "original",
+          "intro": {
+            "en": "Mei’s friend Yuki arrives in Lyon in March and compares two ads.",
+            "vi": "Yuki, bạn của Mei, tháng ba sẽ đến Lyon và đang so sánh hai tin rao vặt."
+          },
+          "paras": [
+            "Annonce A — Studio meublé, Part-Dieu. 5e étage, {{immeuble|a-immeuble}} moderne, près de la gare et des magasins. Cuisine moderne. Loyer : 650 € par mois.",
+            "Annonce B — Chambre dans un appartement ancien, Croix-Rousse. 2e étage, avec trois colocataires sympas. Grande cuisine, rue calme, marché le samedi. Loyer : 450 € par mois.",
+            "Yuki pense : « Le studio est plus moderne et plus près de la gare. Mais la chambre coûte 200 € de moins, et une {{colocation|a-coloc2}}, c’est moins seul ! »"
+          ],
+          "annotations": {
+            "a-immeuble": {
+              "fr": "un immeuble",
+              "en": "a building (block of flats)",
+              "vi": "tòa nhà",
+              "note": null
+            },
+            "a-coloc2": {
+              "fr": "une colocation",
+              "en": "a flat-share",
+              "vi": "việc ở ghép",
+              "note": {
+                "en": "un / une colocataire = a flatmate (week 17).",
+                "vi": "un / une colocataire = bạn cùng nhà (tuần 17)."
+              }
+            }
+          }
+        },
+        {
+          "id": "w18d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Which is true?",
+              "vi": "Câu nào đúng?"
+            },
+            "options": [
+              "The room costs 200 € less than the studio",
+              "The studio is cheaper",
+              "The rents are the same"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "650 − 450: la chambre coûte 200 € de moins.",
+              "vi": "650 − 450: la chambre coûte 200 € de moins."
+            },
+            "optionsVi": [
+              "Phòng rẻ hơn studio 200 €",
+              "Studio rẻ hơn",
+              "Giá thuê bằng nhau"
+            ]
+          }
+        },
+        {
+          "id": "w18d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "What is an advantage of ad B?",
+              "vi": "Điểm mạnh của tin B là gì?"
+            },
+            "options": [
+              "A modern building",
+              "Near the station",
+              "Friendly flatmates and a quiet street"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "trois colocataires sympas… rue calme.",
+              "vi": "trois colocataires sympas… rue calme."
+            },
+            "optionsVi": [
+              "Tòa nhà hiện đại",
+              "Gần nhà ga",
+              "Bạn cùng nhà thân thiện và phố yên tĩnh"
+            ]
+          }
+        },
+        {
+          "id": "w18d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "« Une colocation, c’est moins seul » means a flat-share is…",
+              "vi": "« Une colocation, c’est moins seul » nghĩa là ở ghép…"
+            },
+            "options": [
+              "lonelier",
+              "less lonely",
+              "cheaper"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "moins seul = less alone.",
+              "vi": "moins seul = đỡ cô đơn hơn."
+            },
+            "optionsVi": [
+              "cô đơn hơn",
+              "đỡ cô đơn hơn",
+              "rẻ hơn"
+            ]
+          }
+        },
+        {
+          "id": "w18d03-r-q8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Where is there a market on Saturdays?",
+              "vi": "Ở đâu có chợ vào thứ bảy?"
+            },
+            "options": [
+              "Near the studio",
+              "Near the room in the Croix-Rousse",
+              "At the station"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Croix-Rousse… marché le samedi.",
+              "vi": "Croix-Rousse… marché le samedi."
+            },
+            "optionsVi": [
+              "Gần studio",
+              "Gần căn phòng ở Croix-Rousse",
+              "Ở nhà ga"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w18d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-read-compare"
+      ],
+      "title": {
+        "en": "Writing: your two cities",
+        "vi": "Viết: hai thành phố của bạn"
+      },
+      "steps": [
+        {
+          "id": "w18d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Like Linh, compare two places you know (4 sentences): size or noise, climate, food, and one plus de / moins de + noun.",
+            "vi": "Như Linh, hãy so sánh hai nơi bạn biết (4 câu): độ lớn hoặc tiếng ồn, khí hậu, đồ ăn, và một câu plus de / moins de + danh từ."
+          },
+          "model": "Ma ville est plus petite que Hanoï, et les rues sont plus tranquilles. Le climat est moins humide. Il y a moins de restaurants, mais le marché est très bon. Et il y a plus de jardins !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(plus|moins|aussi) [a-zéèêâîôç]+(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A comparison with an adjective.",
+                "vi": "Đã có so sánh với tính từ."
+              },
+              "miss": {
+                "en": "Compare: plus tranquille, moins humide…",
+                "vi": "So sánh: plus tranquille, moins humide…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(plus|moins|autant) de [a-zéèêâîôç]+",
+              "label": {
+                "en": "plus de / moins de + noun.",
+                "vi": "Đã có plus de / moins de + danh từ."
+              },
+              "miss": {
+                "en": "Add a quantity: il y a plus de…, moins de…",
+                "vi": "Thêm số lượng: il y a plus de…, moins de…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Adjectives agree; de before the noun.",
+              "vi": "Tính từ hòa hợp; de đứng trước danh từ."
+            },
+            {
+              "en": "bon → meilleur.",
+              "vi": "bon → meilleur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w18d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-read-compare"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w18d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Il y a … de bruit la nuit à la campagne.",
+              "vi": "Il y a … de bruit la nuit à la campagne."
+            },
+            "options": [
+              "moins",
+              "aussi",
+              "autant que"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "moins de bruit.",
+              "vi": "moins de bruit."
+            }
+          }
+        },
+        {
+          "id": "w18d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Complete: Il y a ___ de cafés ici qu’au centre-ville. (=)",
+              "vi": "Hoàn thành: Il y a ___ de cafés ici qu’au centre-ville. (=)"
+            },
+            "accepted": [
+              "autant"
+            ],
+            "explanation": {
+              "en": "autant de + noun.",
+              "vi": "autant de + danh từ."
+            },
+            "frame": "Il y a ___ de cafés ici qu’au centre-ville."
+          }
+        },
+        {
+          "id": "w18d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Review from week 16: À Hanoï, Linh … une moto.",
+              "vi": "Ôn tuần 16: À Hanoï, Linh … une moto."
+            },
+            "options": [
+              "avait",
+              "a eu",
+              "a"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A state in the past: elle avait une moto.",
+              "vi": "Trạng thái trong quá khứ: elle avait une moto."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,961 @@
+{
+  "id": "fr-a2-w18-d04",
+  "language": "fr",
+  "level": "a2",
+  "week": 18,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "The grand/haut item was ambiguous (une grande tour is correct French); now tests people (grand, never haut). connaître (untaught) replaced with chanter; j'y vais and il n'y a personne (untaught pronouns) removed from models; problème → question. Facts checked: Tête d'Or is Lyon's biggest park, the Rhône is a fleuve and the Saône a rivière, Fourvière and Croix-Rousse are the two hills."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "The best of all: superlatives",
+    "vi": "Nhất trong tất cả: so sánh nhất"
+  },
+  "prerequisites": [
+    "fr-a2-w18-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-superlative",
+      "en": "Use superlatives: le plus grand, la moins chère, le meilleur… de la ville.",
+      "vi": "Dùng so sánh nhất: le plus grand, la moins chère, le meilleur… de la ville."
+    },
+    {
+      "id": "o-mieux-meilleur",
+      "en": "Choose between meilleur (adjective) and mieux (adverb).",
+      "vi": "Phân biệt meilleur (tính từ) và mieux (trạng từ)."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-endroit",
+      "fr": "endroit",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "endroits",
+      "ipa": "ɑ̃.dʁwa",
+      "en": "place, spot",
+      "vi": "nơi, địa điểm",
+      "ex": {
+        "fr": "C’est mon endroit préféré de la ville.",
+        "en": "It’s my favourite spot in the city.",
+        "vi": "Đó là nơi tôi thích nhất trong thành phố."
+      },
+      "note": {
+        "en": "préféré = favourite, from préférer (week 10).",
+        "vi": "préféré = ưa thích nhất, từ préférer (tuần 10)."
+      }
+    },
+    {
+      "id": "v-monument",
+      "fr": "monument",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "monuments",
+      "ipa": "mɔ.ny.mɑ̃",
+      "en": "monument, landmark",
+      "vi": "công trình, di tích",
+      "ex": {
+        "fr": "La basilique de Fourvière est le monument le plus célèbre de Lyon.",
+        "en": "The Fourvière basilica is Lyon’s most famous landmark.",
+        "vi": "Nhà thờ Fourvière là công trình nổi tiếng nhất của Lyon."
+      },
+      "note": null
+    },
+    {
+      "id": "v-region",
+      "fr": "région",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "régions",
+      "ipa": "ʁe.ʒjɔ̃",
+      "en": "region",
+      "vi": "vùng, miền",
+      "ex": {
+        "fr": "Ma région est célèbre pour sa cuisine.",
+        "en": "My region is famous for its cooking.",
+        "vi": "Vùng quê tôi nổi tiếng về ẩm thực."
+      },
+      "note": null
+    },
+    {
+      "id": "v-fleuve",
+      "fr": "fleuve",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "fleuves",
+      "ipa": "flœv",
+      "en": "river (flowing to the sea)",
+      "vi": "sông (lớn, đổ ra biển)",
+      "ex": {
+        "fr": "Le Rhône est un fleuve ; la Saône est une rivière.",
+        "en": "The Rhône is a fleuve; the Saône is a rivière.",
+        "vi": "Sông Rhône là fleuve; sông Saône là rivière."
+      },
+      "note": {
+        "en": "French has two words: un fleuve flows to the sea, une rivière flows into another river.",
+        "vi": "Tiếng Pháp có hai từ: fleuve đổ ra biển, rivière đổ vào một con sông khác."
+      }
+    },
+    {
+      "id": "v-colline",
+      "fr": "colline",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "collines",
+      "ipa": "kɔ.lin",
+      "en": "hill",
+      "vi": "ngọn đồi",
+      "ex": {
+        "fr": "Lyon a deux collines : Fourvière et la Croix-Rousse.",
+        "en": "Lyon has two hills: Fourvière and the Croix-Rousse.",
+        "vi": "Lyon có hai ngọn đồi: Fourvière và Croix-Rousse."
+      },
+      "note": null
+    },
+    {
+      "id": "v-haut",
+      "fr": "haut / haute",
+      "pos": "adjective",
+      "ipa": "o",
+      "en": "high, tall (things)",
+      "vi": "cao (đồ vật, công trình)",
+      "ex": {
+        "fr": "C’est la plus haute tour de la ville.",
+        "en": "It’s the tallest tower in the city.",
+        "vi": "Đó là tòa tháp cao nhất thành phố."
+      },
+      "note": {
+        "en": "For people, use grand (week 5). une tour = a tower.",
+        "vi": "Với người, dùng grand (tuần 5). une tour = tòa tháp."
+      }
+    },
+    {
+      "id": "v-pont",
+      "fr": "pont",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "ponts",
+      "ipa": "pɔ̃",
+      "en": "bridge",
+      "vi": "cây cầu",
+      "ex": {
+        "fr": "Nous avons traversé le pont à pied.",
+        "en": "We crossed the bridge on foot.",
+        "vi": "Chúng tôi đi bộ qua cầu."
+      },
+      "note": {
+        "en": "traverser = to cross (week 9).",
+        "vi": "traverser = băng qua (tuần 9)."
+      }
+    },
+    {
+      "id": "v-mieux",
+      "fr": "mieux",
+      "pos": "adverb",
+      "ipa": "mjø",
+      "en": "better (doing something)",
+      "vi": "tốt hơn, giỏi hơn (khi làm gì)",
+      "ex": {
+        "fr": "Kenji joue du piano mieux que moi.",
+        "en": "Kenji plays the piano better than me.",
+        "vi": "Kenji chơi piano giỏi hơn tôi."
+      },
+      "note": {
+        "en": "The comparative of bien. Things are meilleurs; people do things mieux.",
+        "vi": "Dạng so sánh của bien. Đồ vật thì meilleur; con người làm việc gì đó thì mieux."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w18d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-superlative"
+      ],
+      "title": {
+        "en": "New words: the city and its records",
+        "vi": "Từ mới: thành phố và những cái nhất"
+      },
+      "words": [
+        "v-endroit",
+        "v-monument",
+        "v-region",
+        "v-fleuve",
+        "v-colline",
+        "v-haut",
+        "v-pont",
+        "v-mieux"
+      ],
+      "steps": [
+        {
+          "id": "w18d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "l’endroit",
+                {
+                  "en": "the place, the spot",
+                  "vi": "nơi, địa điểm"
+                }
+              ],
+              [
+                "le monument",
+                {
+                  "en": "the landmark",
+                  "vi": "công trình, di tích"
+                }
+              ],
+              [
+                "le fleuve",
+                {
+                  "en": "the river",
+                  "vi": "sông lớn"
+                }
+              ],
+              [
+                "la colline",
+                {
+                  "en": "the hill",
+                  "vi": "ngọn đồi"
+                }
+              ],
+              [
+                "haut",
+                {
+                  "en": "high, tall",
+                  "vi": "cao"
+                }
+              ],
+              [
+                "le pont",
+                {
+                  "en": "the bridge",
+                  "vi": "cây cầu"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w18d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "grand ou haut ? « Mon frère est très … » (tall)",
+              "vi": "grand hay haut? « Mon frère est très … » (cao)"
+            },
+            "options": [
+              "grand",
+              "haut"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "People are grand, never haut; haut is for things (une haute tour).",
+              "vi": "Người thì dùng grand, không bao giờ dùng haut; haut dành cho vật (une haute tour)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w18d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 13,
+        "60": 17
+      },
+      "outcomes": [
+        "o-superlative",
+        "o-mieux-meilleur"
+      ],
+      "title": {
+        "en": "Grammar: le plus… de",
+        "vi": "Ngữ pháp: le plus… de"
+      },
+      "grammarTopic": {
+        "id": "g-superlative",
+        "level": "a2",
+        "title": {
+          "en": "The superlative; meilleur vs mieux",
+          "vi": "So sánh nhất; meilleur và mieux"
+        }
+      },
+      "steps": [
+        {
+          "id": "w18d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "From “more” to “the most”",
+            "vi": "Từ “hơn” đến “nhất”"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can name champions: le quartier le plus vivant, la meilleure boulangerie de la ville.",
+                "vi": "Cuối bài, bạn có thể gọi tên những “quán quân”: le quartier le plus vivant, la meilleure boulangerie de la ville."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Add le / la / les before plus or moins: C’est la colline la plus célèbre. The group you compare inside comes with de: le plus grand parc de Lyon, la rue la moins bruyante du quartier.",
+                "vi": "Thêm le / la / les trước plus hoặc moins: C’est la colline la plus célèbre. Nhóm được so sánh đi với de: le plus grand parc de Lyon, la rue la moins bruyante du quartier."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Adjectives that follow the noun repeat the article: le monument le plus célèbre. Short adjectives that come before the noun (grand, petit, beau, vieux…) keep one article: le plus grand parc.",
+                "vi": "Tính từ đứng sau danh từ thì lặp lại mạo từ: le monument le plus célèbre. Tính từ ngắn đứng trước danh từ (grand, petit, beau, vieux…) chỉ cần một mạo từ: le plus grand parc."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "bon and bien again: the best (thing) = le meilleur / la meilleure; doing something best or better = (le) mieux. Ce café est meilleur. Kenji joue mieux que moi. C’est Léa qui chante le mieux.",
+                "vi": "Lại là bon và bien: cái tốt nhất = le meilleur / la meilleure; làm việc gì giỏi hơn / giỏi nhất = (le) mieux. Ce café est meilleur. Kenji joue mieux que moi. C’est Léa qui chante le mieux."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Le parc de la Tête d’Or est le plus grand parc de Lyon.",
+                  {
+                    "en": "The Tête d’Or park is the biggest park in Lyon.",
+                    "vi": "Công viên Tête d’Or là công viên lớn nhất Lyon."
+                  }
+                ],
+                [
+                  "C’est la meilleure boulangerie du quartier.",
+                  {
+                    "en": "It’s the best bakery in the neighbourhood.",
+                    "vi": "Đó là tiệm bánh ngon nhất khu phố."
+                  }
+                ],
+                [
+                  "Décembre est le mois le moins ensoleillé.",
+                  {
+                    "en": "December is the least sunny month.",
+                    "vi": "Tháng mười hai là tháng ít nắng nhất."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "C’est le plus bon restaurant.",
+                  "C’est le meilleur restaurant.",
+                  {
+                    "en": "bon → meilleur, also in the superlative.",
+                    "vi": "bon → meilleur, cả ở so sánh nhất."
+                  }
+                ],
+                [
+                  "la plus célèbre monument",
+                  "le monument le plus célèbre",
+                  {
+                    "en": "monument is masculine, and célèbre follows the noun.",
+                    "vi": "monument là giống đực, và célèbre đứng sau danh từ."
+                  }
+                ],
+                [
+                  "Elle chante meilleur que moi.",
+                  "Elle chante mieux que moi.",
+                  {
+                    "en": "With a verb: mieux.",
+                    "vi": "Với động từ: mieux."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w18d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Le parc de la Tête d’Or est … grand parc de Lyon.",
+              "vi": "Le parc de la Tête d’Or est … grand parc de Lyon."
+            },
+            "options": [
+              "le plus",
+              "plus",
+              "le moins"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The superlative: le plus grand.",
+              "vi": "So sánh nhất: le plus grand."
+            }
+          }
+        },
+        {
+          "id": "w18d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Complete: C’est la boulangerie ___ chère du quartier. (−)",
+              "vi": "Hoàn thành: C’est la boulangerie ___ chère du quartier. (−)"
+            },
+            "accepted": [
+              "la moins"
+            ],
+            "explanation": {
+              "en": "The least expensive: la moins chère.",
+              "vi": "Rẻ nhất: la moins chère."
+            },
+            "frame": "C’est la boulangerie ___ chère du quartier."
+          }
+        },
+        {
+          "id": "w18d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "C’est le … restaurant de la ville. (bon)",
+              "vi": "C’est le … restaurant de la ville. (bon)"
+            },
+            "options": [
+              "meilleur",
+              "plus bon",
+              "mieux"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le meilleur restaurant.",
+              "vi": "le meilleur restaurant."
+            }
+          }
+        },
+        {
+          "id": "w18d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Kenji joue du piano … que moi.",
+              "vi": "Kenji joue du piano … que moi."
+            },
+            "options": [
+              "meilleur",
+              "mieux",
+              "bien"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "With a verb: mieux.",
+              "vi": "Với động từ: mieux."
+            }
+          }
+        },
+        {
+          "id": "w18d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Complete: Fourvière est la colline ___ célèbre de Lyon. (+)",
+              "vi": "Hoàn thành: Fourvière est la colline ___ célèbre de Lyon. (+)"
+            },
+            "accepted": [
+              "la plus"
+            ],
+            "explanation": {
+              "en": "Repeat the article: la colline la plus célèbre.",
+              "vi": "Lặp lại mạo từ: la colline la plus célèbre."
+            },
+            "frame": "Fourvière est la colline ___ célèbre de Lyon."
+          }
+        },
+        {
+          "id": "w18d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Les crêpes de Mme Dubois sont … de la classe !",
+              "vi": "Les crêpes de Mme Dubois sont … de la classe !"
+            },
+            "options": [
+              "les mieux",
+              "les meilleures",
+              "les plus bonnes"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "les meilleures (feminine plural).",
+              "vi": "les meilleures (giống cái số nhiều)."
+            }
+          }
+        },
+        {
+          "id": "w18d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Je dors … le week-end. (bien +)",
+              "vi": "Je dors … le week-end. (bien +)"
+            },
+            "options": [
+              "meilleur",
+              "plus bien",
+              "mieux"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "dormir is a verb: mieux.",
+              "vi": "dormir là động từ: mieux."
+            }
+          }
+        },
+        {
+          "id": "w18d04-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Put the words in order: “It is the most famous landmark in the city.”",
+              "vi": "Sắp xếp các từ: “Đó là công trình nổi tiếng nhất thành phố.”"
+            },
+            "tokens": [
+              "célèbre",
+              "le",
+              "C’est",
+              "de",
+              "monument",
+              "la",
+              "plus",
+              "ville",
+              "le"
+            ],
+            "answer": [
+              "C’est",
+              "le",
+              "monument",
+              "le",
+              "plus",
+              "célèbre",
+              "de",
+              "la",
+              "ville"
+            ],
+            "explanation": {
+              "en": "The article repeats after the noun: le monument le plus célèbre.",
+              "vi": "Mạo từ lặp lại sau danh từ: le monument le plus célèbre."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w18d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-superlative"
+      ],
+      "title": {
+        "en": "A model text: Lyon in superlatives",
+        "vi": "Bài mẫu: Lyon qua các so sánh nhất"
+      },
+      "steps": [
+        {
+          "id": "w18d04-r-model",
+          "kind": "reading",
+          "heading": {
+            "en": "Ma ville en trois records",
+            "vi": "Ma ville en trois records"
+          },
+          "words": 100,
+          "origin": "original",
+          "intro": {
+            "en": "Hugo’s post for the class blog (Mme Dubois invited friends of the class to write too).",
+            "vi": "Bài của Hugo trên blog của lớp (cô Dubois mời cả bạn bè của lớp cùng viết)."
+          },
+          "paras": [
+            "Mon premier record : le parc de la Tête d’Or, le plus grand parc de la ville. Le dimanche, je vais là-bas avec Léa et Max.",
+            "Mon deuxième record : la colline de Fourvière, l’endroit le plus célèbre de Lyon. De la basilique, on a la plus belle {{vue|a-vue}} de la région.",
+            "Mon troisième record : le Vieux-Lyon, un des plus vieux quartiers d’Europe. Ses petites rues sont les plus belles — et ses restaurants sont les meilleurs !",
+            "Et le record de la ville ? Deux collines, un fleuve (le Rhône), une rivière (la Saône)… et une seule question : quel pont choisir ?"
+          ],
+          "annotations": {
+            "a-vue": {
+              "fr": "la vue",
+              "en": "the view",
+              "vi": "tầm nhìn, khung cảnh",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w18d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "What is the Tête d’Or park, for Hugo?",
+              "vi": "Với Hugo, công viên Tête d’Or là gì?"
+            },
+            "options": [
+              "The biggest park in the city",
+              "The most famous spot",
+              "The oldest district"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le plus grand parc de la ville.",
+              "vi": "le plus grand parc de la ville."
+            },
+            "optionsVi": [
+              "Công viên lớn nhất thành phố",
+              "Nơi nổi tiếng nhất",
+              "Khu phố cổ nhất"
+            ]
+          }
+        },
+        {
+          "id": "w18d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "What do you see from the basilica?",
+              "vi": "Từ nhà thờ lớn, bạn thấy gì?"
+            },
+            "options": [
+              "The best restaurants",
+              "The most beautiful view of the region",
+              "The biggest bridge"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "la plus belle vue de la région.",
+              "vi": "la plus belle vue de la région."
+            },
+            "optionsVi": [
+              "Những nhà hàng ngon nhất",
+              "Khung cảnh đẹp nhất của vùng",
+              "Cây cầu lớn nhất"
+            ]
+          }
+        },
+        {
+          "id": "w18d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "The Rhône and the Saône are…",
+              "vi": "Sông Rhône và sông Saône là…"
+            },
+            "options": [
+              "two fleuves",
+              "two rivières",
+              "a fleuve and a rivière"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "un fleuve (le Rhône), une rivière (la Saône).",
+              "vi": "un fleuve (le Rhône), une rivière (la Saône)."
+            },
+            "optionsVi": [
+              "hai fleuve",
+              "hai rivière",
+              "một fleuve và một rivière"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w18d04-write",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-superlative",
+        "o-mieux-meilleur"
+      ],
+      "title": {
+        "en": "Writing: your three records",
+        "vi": "Viết: ba cái nhất của bạn"
+      },
+      "steps": [
+        {
+          "id": "w18d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan your text",
+            "vi": "Lên dàn ý cho bài viết"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Part",
+                  "vi": "Phần"
+                },
+                {
+                  "en": "Useful French",
+                  "vi": "Tiếng Pháp hữu ích"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "A place",
+                    "vi": "Một địa điểm"
+                  },
+                  "le plus bel endroit de…, le quartier le plus vivant de…"
+                ],
+                [
+                  {
+                    "en": "Food",
+                    "vi": "Đồ ăn"
+                  },
+                  "le meilleur restaurant…, la meilleure cuisine…"
+                ],
+                [
+                  {
+                    "en": "A person",
+                    "vi": "Một người"
+                  },
+                  "la personne la plus drôle de…, c’est … qui chante le mieux"
+                ],
+                [
+                  {
+                    "en": "Why",
+                    "vi": "Vì sao"
+                  },
+                  "parce que…, pour moi…"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w18d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write “your three records” (60–80 words): the most beautiful place you know, the best food, and the person who does something best (le mieux) in your family or class. Give one reason.",
+            "vi": "Viết “ba cái nhất của bạn” (60–80 từ): nơi đẹp nhất bạn biết, món ăn ngon nhất, và người làm việc gì đó giỏi nhất (le mieux) trong gia đình hoặc lớp bạn. Nêu một lý do."
+          },
+          "model": "Le plus bel endroit de ma région, c’est la petite plage derrière le port : le matin, c’est l’endroit le plus tranquille du monde. Le meilleur plat du monde, c’est la soupe de ma grand-mère — meilleure que tous les restaurants ! Et dans ma famille, c’est mon père qui cuisine le mieux… après ma grand-mère, bien sûr. Pour moi, les endroits les plus simples sont les plus beaux.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(le|la|les) (plus|moins) [a-zéèêâîôç]+",
+              "label": {
+                "en": "A superlative.",
+                "vi": "Đã có so sánh nhất."
+              },
+              "miss": {
+                "en": "Use le / la plus + adjective.",
+                "vi": "Dùng le / la plus + tính từ."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(le |la |les )?meilleure?s?(?![a-zà-ÿœ])",
+              "label": {
+                "en": "meilleur(e).",
+                "vi": "Đã có meilleur(e)."
+              },
+              "miss": {
+                "en": "Name the best: le meilleur plat…",
+                "vi": "Gọi tên cái ngon nhất: le meilleur plat…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(le )?mieux(?![a-zà-ÿœ])",
+              "label": {
+                "en": "mieux.",
+                "vi": "Đã có mieux."
+              },
+              "miss": {
+                "en": "Who does it best? … le mieux.",
+                "vi": "Ai làm giỏi nhất? … le mieux."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "le / la / les + plus / moins + adjective; de + group.",
+              "vi": "le / la / les + plus / moins + tính từ; de + nhóm."
+            },
+            {
+              "en": "Things: meilleur. Actions: mieux.",
+              "vi": "Đồ vật: meilleur. Hành động: mieux."
+            },
+            {
+              "en": "60 to 80 words.",
+              "vi": "Từ 60 đến 80 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w18d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 9
+      },
+      "outcomes": [
+        "o-superlative"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w18d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "C’est Léa qui chante … de la classe.",
+              "vi": "C’est Léa qui chante … de la classe."
+            },
+            "options": [
+              "le mieux",
+              "le meilleur",
+              "meilleur"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "chanter is a verb: le mieux.",
+              "vi": "chanter là động từ: le mieux."
+            }
+          }
+        },
+        {
+          "id": "w18d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Complete: Août est le mois ___ chaud de l’année. (+)",
+              "vi": "Hoàn thành: Août est le mois ___ chaud de l’année. (+)"
+            },
+            "accepted": [
+              "le plus"
+            ],
+            "explanation": {
+              "en": "le mois le plus chaud.",
+              "vi": "le mois le plus chaud."
+            },
+            "frame": "Août est le mois ___ chaud de l’année."
+          }
+        },
+        {
+          "id": "w18d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Review from day 1: Le vélo est … rapide que la moto. (−)",
+              "vi": "Ôn ngày 1: Le vélo est … rapide que la moto. (−)"
+            },
+            "options": [
+              "moins",
+              "aussi",
+              "plus"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "moins rapide que.",
+              "vi": "moins rapide que."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

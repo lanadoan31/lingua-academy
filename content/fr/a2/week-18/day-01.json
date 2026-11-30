@@ -1,0 +1,1107 @@
+{
+  "id": "fr-a2-w18-d01",
+  "language": "fr",
+  "level": "a2",
+  "week": 18,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "An item where aussi was also correct (mon vélo est … pratique que le bus) was given the (+) cue every other tense/degree item carries. agréable was used before it was taught; added as a ninth word. A spacing error before a period fixed. Family facts verified: Hoa 16 and tall, Nam 15 and sporty, Carmen 32, Théo 24, Jules 14."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Faster, easier, better: comparing",
+    "vi": "Nhanh hơn, dễ hơn, tốt hơn: so sánh"
+  },
+  "prerequisites": [
+    "fr-a2-w17-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-comparative",
+      "en": "Compare people and things: plus / moins / aussi + adjective + que; bon → meilleur.",
+      "vi": "So sánh người và vật: plus / moins / aussi + tính từ + que; bon → meilleur."
+    },
+    {
+      "id": "o-compare-people",
+      "en": "Describe and compare two people (age, size, personality).",
+      "vi": "Miêu tả và so sánh hai người (tuổi, vóc dáng, tính cách)."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-vieux",
+      "fr": "vieux / vieil / vieille",
+      "pos": "adjective",
+      "ipa": "vjø",
+      "en": "old",
+      "vi": "già; cũ",
+      "ex": {
+        "fr": "Mon vélo est vieux, mais il marche très bien.",
+        "en": "My bike is old, but it works very well.",
+        "vi": "Xe đạp của tôi cũ rồi, nhưng vẫn chạy rất tốt."
+      },
+      "note": {
+        "en": "vieil before a vowel: un vieil ami. For people, âgé (week 5) is more polite.",
+        "vi": "vieil trước nguyên âm: un vieil ami. Với người, âgé (tuần 5) lịch sự hơn."
+      }
+    },
+    {
+      "id": "v-rapide",
+      "fr": "rapide",
+      "pos": "adjective",
+      "ipa": "ʁa.pid",
+      "en": "fast",
+      "vi": "nhanh",
+      "ex": {
+        "fr": "Le métro est plus rapide que le bus.",
+        "en": "The metro is faster than the bus.",
+        "vi": "Tàu điện ngầm nhanh hơn xe buýt."
+      },
+      "note": {
+        "en": "The adverb is vite (week 16): il marche vite.",
+        "vi": "Trạng từ là vite (tuần 16): il marche vite."
+      }
+    },
+    {
+      "id": "v-lent",
+      "fr": "lent / lente",
+      "pos": "adjective",
+      "ipa": "lɑ̃",
+      "en": "slow",
+      "vi": "chậm",
+      "ex": {
+        "fr": "Le week-end, les matins sont lents et agréables.",
+        "en": "At the weekend, mornings are slow and pleasant.",
+        "vi": "Cuối tuần, buổi sáng chậm rãi và dễ chịu."
+      },
+      "note": {
+        "en": "Feminine lente [lɑ̃t].",
+        "vi": "Giống cái lente [lɑ̃t]."
+      }
+    },
+    {
+      "id": "v-facile",
+      "fr": "facile",
+      "pos": "adjective",
+      "ipa": "fa.sil",
+      "en": "easy",
+      "vi": "dễ",
+      "ex": {
+        "fr": "Cet exercice est facile !",
+        "en": "This exercise is easy!",
+        "vi": "Bài tập này dễ mà!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-difficile",
+      "fr": "difficile",
+      "pos": "adjective",
+      "ipa": "di.fi.sil",
+      "en": "difficult, hard",
+      "vi": "khó",
+      "ex": {
+        "fr": "Le français est moins difficile qu’avant !",
+        "en": "French is less difficult than before!",
+        "vi": "Tiếng Pháp giờ đỡ khó hơn trước rồi!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-fort",
+      "fr": "fort / forte",
+      "pos": "adjective",
+      "ipa": "fɔʁ",
+      "en": "strong; good (at something)",
+      "vi": "khỏe, mạnh; giỏi",
+      "ex": {
+        "fr": "Hoa est forte en maths.",
+        "en": "Hoa is good at maths.",
+        "vi": "Hoa giỏi toán."
+      },
+      "note": {
+        "en": "fort en + subject = good at it.",
+        "vi": "fort en + môn học = giỏi môn đó."
+      }
+    },
+    {
+      "id": "v-pratique",
+      "fr": "pratique",
+      "pos": "adjective",
+      "ipa": "pʁa.tik",
+      "en": "practical, handy",
+      "vi": "tiện, tiện lợi",
+      "ex": {
+        "fr": "Le vélo, c’est pratique en ville.",
+        "en": "A bike is handy in town.",
+        "vi": "Xe đạp rất tiện trong thành phố."
+      },
+      "note": null
+    },
+    {
+      "id": "v-confortable",
+      "fr": "confortable",
+      "pos": "adjective",
+      "ipa": "kɔ̃.fɔʁ.tabl",
+      "en": "comfortable",
+      "vi": "thoải mái, êm",
+      "ex": {
+        "fr": "Le bus est moins confortable que le train.",
+        "en": "The bus is less comfortable than the train.",
+        "vi": "Xe buýt kém thoải mái hơn tàu hỏa."
+      },
+      "note": null
+    },
+    {
+      "id": "v-agreable",
+      "fr": "agréable",
+      "pos": "adjective",
+      "ipa": "a.gʁe.abl",
+      "en": "pleasant, nice",
+      "vi": "dễ chịu, thú vị",
+      "ex": {
+        "fr": "Les matins de week-end sont très agréables.",
+        "en": "Weekend mornings are very pleasant.",
+        "vi": "Buổi sáng cuối tuần rất dễ chịu."
+      },
+      "note": null
+    },
+    {
+      "id": "v-meilleur",
+      "fr": "meilleur / meilleure",
+      "pos": "adjective",
+      "ipa": "mɛ.jœʁ",
+      "en": "better",
+      "vi": "tốt hơn, ngon hơn",
+      "ex": {
+        "fr": "Le café de Karim est meilleur que mon café !",
+        "en": "Karim’s coffee is better than my coffee!",
+        "vi": "Cà phê của Karim ngon hơn cà phê của tôi!"
+      },
+      "note": {
+        "en": "The comparative of bon — never plus bon.",
+        "vi": "Dạng so sánh của bon — không bao giờ nói plus bon."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w18d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-comparative"
+      ],
+      "title": {
+        "en": "New words: adjectives for comparing",
+        "vi": "Từ mới: tính từ để so sánh"
+      },
+      "words": [
+        "v-vieux",
+        "v-rapide",
+        "v-lent",
+        "v-facile",
+        "v-difficile",
+        "v-fort",
+        "v-pratique",
+        "v-confortable",
+        "v-agreable",
+        "v-meilleur"
+      ],
+      "steps": [
+        {
+          "id": "w18d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Match each adjective with its opposite or meaning.",
+              "vi": "Nối mỗi tính từ với từ trái nghĩa hoặc nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "rapide",
+                {
+                  "en": "fast",
+                  "vi": "nhanh"
+                }
+              ],
+              [
+                "lent",
+                {
+                  "en": "slow",
+                  "vi": "chậm"
+                }
+              ],
+              [
+                "facile",
+                {
+                  "en": "easy",
+                  "vi": "dễ"
+                }
+              ],
+              [
+                "difficile",
+                {
+                  "en": "difficult",
+                  "vi": "khó"
+                }
+              ],
+              [
+                "pratique",
+                {
+                  "en": "handy",
+                  "vi": "tiện lợi"
+                }
+              ],
+              [
+                "confortable",
+                {
+                  "en": "comfortable",
+                  "vi": "thoải mái"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w18d01-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "vieux, vieil ou vieille ? « un … ami »",
+              "vi": "vieux, vieil hay vieille? « un … ami »"
+            },
+            "options": [
+              "vieux",
+              "vieil",
+              "vieille"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Before a vowel: un vieil ami.",
+              "vi": "Trước nguyên âm: un vieil ami."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w18d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 15,
+        "60": 19
+      },
+      "outcomes": [
+        "o-comparative",
+        "o-compare-people"
+      ],
+      "title": {
+        "en": "Grammar: plus… que, moins… que, aussi… que",
+        "vi": "Ngữ pháp: plus… que, moins… que, aussi… que"
+      },
+      "grammarTopic": {
+        "id": "g-comparative",
+        "level": "a2",
+        "title": {
+          "en": "The comparative of adjectives; meilleur",
+          "vi": "So sánh hơn kém của tính từ; meilleur"
+        }
+      },
+      "steps": [
+        {
+          "id": "w18d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Three little words before the adjective",
+            "vi": "Ba từ nhỏ trước tính từ"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can compare two people or things: Le métro est plus rapide que le bus.",
+                "vi": "Cuối bài, bạn có thể so sánh hai người hoặc hai vật: Le métro est plus rapide que le bus."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "To say…",
+                  "vi": "Để nói…"
+                },
+                {
+                  "en": "Pattern",
+                  "vi": "Mẫu câu"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "more … than",
+                    "vi": "hơn"
+                  },
+                  "plus + adjective + que",
+                  "Théo est plus grand que Jules."
+                ],
+                [
+                  {
+                    "en": "less … than",
+                    "vi": "kém hơn"
+                  },
+                  "moins + adjective + que",
+                  "Le bus est moins rapide que le métro."
+                ],
+                [
+                  {
+                    "en": "as … as",
+                    "vi": "bằng, ngang nhau"
+                  },
+                  "aussi + adjective + que",
+                  "Nadia est aussi grande que Samia."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "The adjective still agrees with the first noun (week 5): Hoa est plus grande que Minh. Mes sœurs sont plus jeunes que moi. After que, use a name or moi, toi, lui, elle, nous, vous, eux, elles.",
+                "vi": "Tính từ vẫn hòa hợp với danh từ thứ nhất (tuần 5): Hoa est plus grande que Minh. Mes sœurs sont plus jeunes que moi. Sau que, dùng tên riêng hoặc moi, toi, lui, elle, nous, vous, eux, elles."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "One exception: bon. “Better” is meilleur(e), never plus bon: Ce café est meilleur que l’autre. But “worse” can stay regular: plus mauvais (or pire — later).",
+                "vi": "Một ngoại lệ: bon. “Tốt hơn” là meilleur(e), không bao giờ nói plus bon: Ce café est meilleur que l’autre. Còn “tệ hơn” có thể nói bình thường: plus mauvais (hoặc pire — học sau)."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Nam est plus jeune que Linh.",
+                  {
+                    "en": "Nam is younger than Linh.",
+                    "vi": "Nam trẻ hơn Linh."
+                  }
+                ],
+                [
+                  "Le français est moins difficile qu’avant.",
+                  {
+                    "en": "French is less difficult than before.",
+                    "vi": "Tiếng Pháp đỡ khó hơn trước."
+                  }
+                ],
+                [
+                  "Les crêpes de Mme Dubois sont meilleures que mes crêpes !",
+                  {
+                    "en": "Mme Dubois’s crêpes are better than my crêpes!",
+                    "vi": "Bánh crêpe của cô Dubois ngon hơn bánh của tôi!"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "compare",
+              "text": {
+                "en": "English adds -er or “more”; French always uses plus before the adjective. Vietnamese puts hơn after: cao hơn = plus grand.",
+                "vi": "Tiếng Anh thêm -er hoặc “more”; tiếng Pháp luôn dùng plus trước tính từ. Tiếng Việt đặt hơn ở sau: cao hơn = plus grand."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Ce thé est plus bon que le café.",
+                  "Ce thé est meilleur que le café.",
+                  {
+                    "en": "bon → meilleur.",
+                    "vi": "bon → meilleur."
+                  }
+                ],
+                [
+                  "Hoa est plus grand que Minh.",
+                  "Hoa est plus grande que Minh.",
+                  {
+                    "en": "Hoa is a woman: grande.",
+                    "vi": "Hoa là nữ: grande."
+                  }
+                ],
+                [
+                  "Il est plus jeune que je.",
+                  "Il est plus jeune que moi.",
+                  {
+                    "en": "After que: moi, toi, lui…",
+                    "vi": "Sau que: moi, toi, lui…"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w18d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Le métro est … rapide que le bus. (+)",
+              "vi": "Le métro est … rapide que le bus. (+)"
+            },
+            "options": [
+              "plus",
+              "moins",
+              "aussi"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "More: plus … que.",
+              "vi": "Hơn: plus … que."
+            }
+          }
+        },
+        {
+          "id": "w18d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Complete: Jules (14 ans) est ___ jeune que Théo (24 ans).",
+              "vi": "Hoàn thành: Jules (14 tuổi) ___ jeune que Théo (24 tuổi)."
+            },
+            "accepted": [
+              "plus"
+            ],
+            "explanation": {
+              "en": "14 < 24: plus jeune.",
+              "vi": "14 < 24: plus jeune."
+            },
+            "frame": "Jules est ___ jeune que Théo."
+          }
+        },
+        {
+          "id": "w18d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Nadia et Samia ont 18 ans toutes les deux. Nadia est … âgée que Samia.",
+              "vi": "Nadia và Samia đều 18 tuổi. Nadia … âgée que Samia."
+            },
+            "options": [
+              "plus",
+              "aussi",
+              "moins"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Twins, same age: aussi … que.",
+              "vi": "Sinh đôi, cùng tuổi: aussi … que."
+            }
+          }
+        },
+        {
+          "id": "w18d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Ce restaurant est … que l’autre. (bon +)",
+              "vi": "Ce restaurant est … que l’autre. (bon +)"
+            },
+            "options": [
+              "plus bon",
+              "mieux",
+              "meilleur"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "bon → meilleur (plus bon does not exist).",
+              "vi": "bon → meilleur (không có plus bon)."
+            }
+          }
+        },
+        {
+          "id": "w18d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Complete with grand (agreeing): Hoa est plus ___ que son frère.",
+              "vi": "Hoàn thành với grand (hòa hợp): Hoa est plus ___ que son frère."
+            },
+            "accepted": [
+              "grande"
+            ],
+            "explanation": {
+              "en": "Hoa → grande.",
+              "vi": "Hoa → grande."
+            },
+            "frame": "Hoa est plus ___ que son frère."
+          }
+        },
+        {
+          "id": "w18d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Mon vélo est vieux, mais il est … pratique que le bus. (+)",
+              "vi": "Mon vélo est vieux, mais il est … pratique que le bus. (+)"
+            },
+            "options": [
+              "aussi",
+              "plus",
+              "que"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "More practical: plus pratique que.",
+              "vi": "Tiện hơn: plus pratique que."
+            }
+          }
+        },
+        {
+          "id": "w18d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Complete: Il est plus fort que ___. (= than me)",
+              "vi": "Hoàn thành: Il est plus fort que ___. (= hơn tôi)"
+            },
+            "accepted": [
+              "moi"
+            ],
+            "explanation": {
+              "en": "After que: moi.",
+              "vi": "Sau que: moi."
+            },
+            "frame": "Il est plus fort que ___."
+          }
+        },
+        {
+          "id": "w18d01-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Les crêpes de la boulangerie sont … que mes crêpes. (bon +)",
+              "vi": "Les crêpes de la boulangerie sont … que mes crêpes. (bon +)"
+            },
+            "options": [
+              "meilleurs",
+              "meilleures",
+              "meilleur"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "les crêpes (f pl) → meilleures.",
+              "vi": "les crêpes (giống cái, số nhiều) → meilleures."
+            }
+          }
+        },
+        {
+          "id": "w18d01-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Put the words in order: “The train is more comfortable than the bus.”",
+              "vi": "Sắp xếp các từ: “Tàu hỏa thoải mái hơn xe buýt.”"
+            },
+            "tokens": [
+              "que",
+              "confortable",
+              "Le",
+              "bus",
+              "est",
+              "le",
+              "plus",
+              "train"
+            ],
+            "answer": [
+              "Le",
+              "train",
+              "est",
+              "plus",
+              "confortable",
+              "que",
+              "le",
+              "bus"
+            ],
+            "explanation": {
+              "en": "plus + adjective + que.",
+              "vi": "plus + tính từ + que."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w18d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-compare-people"
+      ],
+      "title": {
+        "en": "Listening: brothers and sisters",
+        "vi": "Nghe: anh chị em"
+      },
+      "steps": [
+        {
+          "id": "w18d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Plus grand, plus jeune…",
+            "vi": "Plus grand, plus jeune…"
+          },
+          "context": {
+            "en": "Monday 15 February. Mme Dubois starts the comparison chapter with the students’ families.",
+            "vi": "Thứ hai, ngày 15 tháng hai. Cô Dubois mở đầu chương so sánh bằng gia đình của học viên."
+          },
+          "lines": [
+            {
+              "sp": "Mme Dubois",
+              "fr": "Aujourd’hui, on compare ! Minh, votre sœur Hoa et vous, qui est plus grand ?",
+              "en": "Today we’re comparing! Minh, your sister Hoa and you — who is taller?",
+              "vi": "Hôm nay chúng ta so sánh! Minh, em gái Hoa và em, ai cao hơn?"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Hoa est plus grande que moi — et elle a seize ans ! Elle est aussi plus forte en maths.",
+              "en": "Hoa is taller than me — and she’s sixteen! She’s also better at maths.",
+              "vi": "Hoa cao hơn em — mà con bé mới mười sáu tuổi! Nó còn giỏi toán hơn em nữa."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Mon frère Nam est plus jeune que moi, mais il est plus sportif : il joue au football tous les jours.",
+              "en": "My brother Nam is younger than me, but he’s sportier: he plays football every day.",
+              "vi": "Em trai Nam nhỏ tuổi hơn em, nhưng nó thể thao hơn: ngày nào nó cũng đá bóng."
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Ma sœur Carmen est plus âgée que moi : elle a trente-deux ans. Mais je suis aussi grande qu’elle maintenant !",
+              "en": "My sister Carmen is older than me: she’s thirty-two. But I’m as tall as her now!",
+              "vi": "Chị Carmen lớn hơn em: chị ấy ba mươi hai tuổi. Nhưng giờ em cao bằng chị ấy rồi!"
+            },
+            {
+              "sp": "Anna",
+              "fr": "Moi, je suis moins bavarde que ma mère… Tout le monde est moins bavard que ma mère !",
+              "en": "Me, I’m less chatty than my mother… Everyone is less chatty than my mother!",
+              "vi": "Em thì ít nói hơn mẹ em… Mà ai cũng ít nói hơn mẹ em!"
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Ha ha ! Plus grand que, moins bavard que, aussi grande que… Vous comparez déjà très bien !",
+              "en": "Ha ha! Taller than, less chatty than, as tall as… You’re already comparing very well!",
+              "vi": "Ha ha! Cao hơn, ít nói hơn, cao bằng… Các em so sánh giỏi lắm rồi đấy!"
+            }
+          ],
+          "glossary": [
+            [
+              "sportif / sportive",
+              {
+                "en": "sporty (week 5)",
+                "vi": "thể thao, năng vận động (tuần 5)"
+              }
+            ],
+            [
+              "bavard / bavarde",
+              {
+                "en": "chatty (week 5)",
+                "vi": "nói nhiều (tuần 5)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w18d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Who is taller, Minh or Hoa?",
+              "vi": "Ai cao hơn, Minh hay Hoa?"
+            },
+            "options": [
+              "Minh",
+              "Hoa",
+              "They are the same height"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Hoa est plus grande que moi.",
+              "vi": "Hoa est plus grande que moi."
+            },
+            "optionsVi": [
+              "Minh",
+              "Hoa",
+              "Hai người cao bằng nhau"
+            ]
+          }
+        },
+        {
+          "id": "w18d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "What does Linh say about Nam?",
+              "vi": "Linh nói gì về Nam?"
+            },
+            "options": [
+              "He is older and sportier",
+              "He is younger but sportier",
+              "He is as sporty as her"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "plus jeune que moi, mais il est plus sportif.",
+              "vi": "plus jeune que moi, mais il est plus sportif."
+            },
+            "optionsVi": [
+              "Cậu ấy lớn hơn và thể thao hơn",
+              "Cậu ấy nhỏ hơn nhưng thể thao hơn",
+              "Cậu ấy thể thao ngang cô ấy"
+            ]
+          }
+        },
+        {
+          "id": "w18d01-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "« Je suis aussi grande qu’elle » — Sofia and Carmen are…",
+              "vi": "« Je suis aussi grande qu’elle » — Sofia và Carmen…"
+            },
+            "options": [
+              "the same height",
+              "different heights",
+              "the same age"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "aussi grande que = as tall as.",
+              "vi": "aussi grande que = cao bằng."
+            },
+            "optionsVi": [
+              "cao bằng nhau",
+              "cao khác nhau",
+              "bằng tuổi nhau"
+            ]
+          }
+        },
+        {
+          "id": "w18d01-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Listen. Is the metro faster or slower than the bus?",
+              "vi": "Nghe. Tàu điện ngầm nhanh hơn hay chậm hơn xe buýt?"
+            },
+            "options": [
+              "Faster",
+              "Slower",
+              "The same"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "plus rapide que le bus.",
+              "vi": "plus rapide que le bus."
+            },
+            "audio": "Le métro est plus rapide que le bus.",
+            "optionsVi": [
+              "Nhanh hơn",
+              "Chậm hơn",
+              "Như nhau"
+            ]
+          }
+        },
+        {
+          "id": "w18d01-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Listen. plus, moins or aussi?",
+              "vi": "Nghe. plus, moins hay aussi?"
+            },
+            "options": [
+              "plus",
+              "moins",
+              "aussi"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "aussi facile que: as easy as.",
+              "vi": "aussi facile que: dễ như nhau."
+            },
+            "audio": "Cet exercice est aussi facile que le premier."
+          }
+        },
+        {
+          "id": "w18d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Ma sœur est plus jeune que moi."
+            ],
+            "explanation": {
+              "en": "plus … que; moi after que.",
+              "vi": "plus … que; moi sau que."
+            },
+            "audio": "Ma sœur est plus jeune que moi.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w18d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-compare-people"
+      ],
+      "title": {
+        "en": "Writing and speaking: two people you know",
+        "vi": "Viết và nói: hai người bạn biết"
+      },
+      "steps": [
+        {
+          "id": "w18d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Compare two people you know (4 sentences): one plus… que, one moins… que, one aussi… que, and one meilleur(e).",
+            "vi": "So sánh hai người bạn biết (4 câu): một câu plus… que, một câu moins… que, một câu aussi… que, và một câu meilleur(e)."
+          },
+          "model": "Mon père est plus calme que ma mère. Ma mère est moins grande que lui, mais elle est aussi sportive que mon père. Et sa cuisine est meilleure — désolé, papa !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])plus [a-zéèêâîôç]+ qu",
+              "label": {
+                "en": "plus … que.",
+                "vi": "Đã có plus … que."
+              },
+              "miss": {
+                "en": "Add plus + adjective + que…",
+                "vi": "Thêm plus + tính từ + que…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(moins|aussi) [a-zéèêâîôç]+ qu",
+              "label": {
+                "en": "moins or aussi … que.",
+                "vi": "Đã có moins hoặc aussi … que."
+              },
+              "miss": {
+                "en": "Add moins … que or aussi … que.",
+                "vi": "Thêm moins … que hoặc aussi … que."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])meilleure?s?(?![a-zà-ÿœ])",
+              "label": {
+                "en": "meilleur(e).",
+                "vi": "Đã có meilleur(e)."
+              },
+              "miss": {
+                "en": "Use meilleur(e) for bon.",
+                "vi": "Dùng meilleur(e) cho bon."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "The adjective agrees with the first person.",
+              "vi": "Tính từ hòa hợp với người thứ nhất."
+            },
+            {
+              "en": "After que: moi, toi, lui, elle…",
+              "vi": "Sau que: moi, toi, lui, elle…"
+            },
+            {
+              "en": "bon → meilleur.",
+              "vi": "bon → meilleur."
+            }
+          ]
+        },
+        {
+          "id": "w18d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "A friend asks about you and your best friend. Compare yourselves in two sentences.",
+            "vi": "Một người bạn hỏi về bạn và bạn thân của bạn. Hãy so sánh hai người trong hai câu."
+          },
+          "question": "Ton meilleur ami et toi, vous êtes comment ?",
+          "reference": "Il est plus drôle que moi, mais je suis plus calme que lui. Et nous sommes aussi paresseux le dimanche !"
+        }
+      ]
+    },
+    {
+      "id": "w18d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-comparative"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w18d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Le train est … cher que le bus. (−)",
+              "vi": "Le train est … cher que le bus. (−)"
+            },
+            "options": [
+              "aussi",
+              "moins",
+              "plus"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Less: moins … que.",
+              "vi": "Kém hơn: moins … que."
+            }
+          }
+        },
+        {
+          "id": "w18d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Complete: Ce café est ___ que l’autre. (bon +)",
+              "vi": "Hoàn thành: Ce café est ___ que l’autre. (bon +)"
+            },
+            "accepted": [
+              "meilleur"
+            ],
+            "explanation": {
+              "en": "bon → meilleur.",
+              "vi": "bon → meilleur."
+            },
+            "frame": "Ce café est ___ que l’autre."
+          }
+        },
+        {
+          "id": "w18d01-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Review from week 17: Le dimanche, je … tard.",
+              "vi": "Ôn tuần 17: Le dimanche, je … tard."
+            },
+            "options": [
+              "me lève",
+              "lève",
+              "se lève"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "je me lève.",
+              "vi": "je me lève."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

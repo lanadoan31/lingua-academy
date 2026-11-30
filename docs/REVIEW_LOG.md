@@ -268,3 +268,16 @@ Rules checked and found accurate: imparfait from the nous stem with -ais, -ais, 
 | 6 Week 17 review and check | 26 | Un réveil à quatre pieds corrected to à quatre pattes (animals have pattes) with a gloss; Je sais (savoir untaught) annotated; answers rebalanced (60% in one slot); a reading question mislabelled as listening fixed; word count corrected. |
 
 **Recurring risk:** proposing “new” vocabulary that an earlier week already taught under another guise (d’habitude W6, rater W13, en avance W14) — the duplicate-ID check catches identical IDs, but only a search of VOCABULARY_INDEX.md catches the word itself; three slipped through drafting this week before the check.
+
+## Week 18 — People and comparisons: comparatives and superlatives (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 plus / moins / aussi … que; meilleur | 20 | agréable used before being taught; added as a word. An item where aussi was also a correct answer given the (+) cue. Family facts verified (Hoa, Nam, Carmen, Théo, Jules). |
+| 2 The three sounds of plus; two debates | 18 | A question/options mismatch fixed (why → what prices). The ne… plus example reused fumer, removed in week 15; replaced. The January match score (Lyon 2–1) matches week 13. |
+| 3 Reading: Hanoï–Lyon; two housing ads | 17 | moto and tranquille were already taught (weeks 15 and 9); replaced with vivant and monde. Untaught structures (elles me manquent, je vis) rewritten; huit millions annotated. The plus de tip rebuilt around the real [plys]/[ply] minimal pair. The ad made clearly distinct from Mei’s full flat-share. |
+| 4 Superlatives; meilleur vs mieux | 16 | The grand/haut item was ambiguous (une grande tour is correct); now tests people. connaître, j’y vais, il n’y a personne, problème, terrasse removed from models (untaught). Lyon facts verified (two hills; the Rhône a fleuve, the Saône a rivière). Answers rebalanced. |
+| 5 Opinions: agreeing and disagreeing | 15 | moi non plus already taught in week 7; replaced with nager. la mer de Đà Nẵng → la plage de Đà Nẵng. Register note: Devine-style informality kept between friends; polite forms offered. |
+| 6 Week 18 review and check | 26 | Summary-table rules were spell-checked as French; made bilingual. hésiter removed from the model. Yuki’s room placed in another street so it cannot be read as Mei’s full flat-share. |
+
+**Recurring risks:** (1) again, “new” words already taught (moto, tranquille, moi non plus) — now checked against VOCABULARY_INDEX.md before drafting each day; (2) comparison items where a second option is also grammatical — every degree item now carries a (+) / (−) / (=) cue or a numeric context.

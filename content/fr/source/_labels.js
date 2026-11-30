@@ -97,6 +97,8 @@ module.exports = {
     narration: L('Telling a story', 'Kể chuyện'),
     anecdotes: L('Anecdotes and reactions', 'Giai thoại và lời đáp'),
     reflexives: L('Reflexive verbs', 'Động từ phản thân'),
+    comparisons: L('Comparing', 'So sánh'),
+    opinions: L('Giving an opinion', 'Nêu ý kiến'),
   },
   pos: {
     determiner: L('determiner', 'từ hạn định'), verb: L('verb', 'động từ'), pronoun: L('pronoun', 'đại từ'),

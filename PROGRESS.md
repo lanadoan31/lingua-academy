@@ -4,12 +4,20 @@
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (383 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (2374 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–17 authored and AI-reviewed (A1 complete, A2 in progress) — 102 of 312 sessions, 2069 graded exercises, 737 words, 102 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-11-30, after Week 17):** unit 22/22; content QA 102 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 102 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 18 (people and comparisons: comparatives, superlatives, descriptive language).
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (393 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (2494 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–18 authored and AI-reviewed (A1 complete, A2 in progress) — 108 of 312 sessions, 2181 graded exercises, 779 words, 108 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-11-30, after Week 18):** unit 22/22; content QA 108 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 108 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 19 (travel and transport: prepositions, transport expressions, bookings).
 
 ## History (newest first)
+
+## 2026-11-30 — Week 18 complete (People and comparisons)
+
+Done
+- Six sessions on comparing: plus / moins / aussi + adjective + que and meilleur, with the class comparing siblings; the three sounds of plus ([ply] / [plyz] / [plys]) through the Lyon–Marseille café debate and a phone-shop scene, plus de plus / de moins with numbers; reading comparisons (Linh’s “Hanoï et Lyon” blog text, two housing ads compared by Mei’s friend Yuki — a new recurring character arriving 3 March) and plus de / moins de / autant de + noun; superlatives and meilleur vs mieux with Hugo’s “Lyon in three records” model (the Rhône a fleuve, the Saône a rivière) and the writing task “your three records”; opinions (à mon avis, tu as raison, être d’accord, moi aussi / moi non plus) in a sea-vs-mountains debate; weekly review and 10-item check. 42 new words, 112 exercises. New topic labels (comparisons, opinions).
+- AI review pass with corrections in `docs/REVIEW_LOG.md` (three already-taught words proposed as new, ambiguous degree items now carry (+)/(−)/(=) cues, the grand/haut item made unambiguous, untaught pronouns removed from models, the plus de pronunciation tip rebuilt around the [plys]/[ply] minimal pair); each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated (10 characters + new row for Yuki).
+
+Tests actually run: `npm run build` (0 errors; QA 108 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 108 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-11-30 — Week 17 complete (Daily responsibilities: reflexive verbs)
 

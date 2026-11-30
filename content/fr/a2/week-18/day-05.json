@@ -1,0 +1,873 @@
+{
+  "id": "fr-a2-w18-d05",
+  "language": "fr",
+  "level": "a2",
+  "week": 18,
+  "day": 5,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "moi non plus proposed as new but taught in week 7; replaced with nager. la mer de Đà Nẵng rephrased as la plage de Đà Nẵng. Register check: friendly debate stays in tu between friends; Tu as tort offered only with a softer alternative. Answer positions rebalanced."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "In my opinion: friendly debates",
+    "vi": "Theo tôi: tranh luận thân thiện"
+  },
+  "prerequisites": [
+    "fr-a2-w18-d04"
+  ],
+  "outcomes": [
+    {
+      "id": "o-give-opinion",
+      "en": "Give an opinion with a comparison: à mon avis, la mer est plus belle que la montagne.",
+      "vi": "Nêu ý kiến kèm so sánh: à mon avis, la mer est plus belle que la montagne."
+    },
+    {
+      "id": "o-agree-disagree",
+      "en": "Agree and disagree politely: tu as raison, je ne suis pas d’accord, moi aussi / moi non plus.",
+      "vi": "Đồng ý và không đồng ý một cách lịch sự: tu as raison, je ne suis pas d’accord, moi aussi / moi non plus."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-amonavis",
+      "fr": "à mon avis",
+      "pos": "phrase",
+      "ipa": "a mɔ̃.n‿a.vi",
+      "en": "in my opinion",
+      "vi": "theo tôi, theo ý tôi",
+      "ex": {
+        "fr": "À mon avis, le printemps est la plus belle saison.",
+        "en": "In my opinion, spring is the most beautiful season.",
+        "vi": "Theo tôi, mùa xuân là mùa đẹp nhất."
+      },
+      "note": {
+        "en": "un avis = an opinion (week 13). À ton avis ? = what do you think?",
+        "vi": "un avis = ý kiến (tuần 13). À ton avis ? = cậu thấy sao?"
+      }
+    },
+    {
+      "id": "v-etredaccord",
+      "fr": "être d’accord (avec)",
+      "pos": "phrase",
+      "ipa": "ɛtʁ da.kɔʁ",
+      "en": "to agree (with)",
+      "vi": "đồng ý (với)",
+      "ex": {
+        "fr": "Je suis d’accord avec toi.",
+        "en": "I agree with you.",
+        "vi": "Tôi đồng ý với cậu."
+      },
+      "note": {
+        "en": "You know D’accord ! (OK, week 11) — here it is a full verb phrase.",
+        "vi": "Bạn đã biết D’accord ! (OK, tuần 11) — ở đây là cả một cụm động từ."
+      }
+    },
+    {
+      "id": "v-avoirraison",
+      "fr": "avoir raison",
+      "pos": "phrase",
+      "ipa": "a.vwaʁ ʁɛ.zɔ̃",
+      "en": "to be right",
+      "vi": "nói đúng, có lý",
+      "ex": {
+        "fr": "Tu as raison : le train est plus pratique.",
+        "en": "You’re right: the train is more practical.",
+        "vi": "Cậu nói đúng: tàu hỏa tiện hơn."
+      },
+      "note": {
+        "en": "With avoir, like avoir faim.",
+        "vi": "Dùng với avoir, như avoir faim."
+      }
+    },
+    {
+      "id": "v-avoirtort",
+      "fr": "avoir tort",
+      "pos": "phrase",
+      "ipa": "a.vwaʁ tɔʁ",
+      "en": "to be wrong",
+      "vi": "sai, nhầm",
+      "ex": {
+        "fr": "Désolé, mais tu as tort !",
+        "en": "Sorry, but you’re wrong!",
+        "vi": "Xin lỗi, nhưng cậu sai rồi!"
+      },
+      "note": {
+        "en": "Softer: Je ne suis pas d’accord.",
+        "vi": "Nhẹ nhàng hơn: Je ne suis pas d’accord."
+      }
+    },
+    {
+      "id": "v-prefere",
+      "fr": "préféré / préférée",
+      "pos": "adjective",
+      "ipa": "pʁe.fe.ʁe",
+      "en": "favourite",
+      "vi": "ưa thích nhất",
+      "ex": {
+        "fr": "C’est ma saison préférée.",
+        "en": "It’s my favourite season.",
+        "vi": "Đó là mùa tôi thích nhất."
+      },
+      "note": {
+        "en": "From préférer (week 10).",
+        "vi": "Từ préférer (tuần 10)."
+      }
+    },
+    {
+      "id": "v-nager",
+      "fr": "nager",
+      "pos": "verb",
+      "ipa": "na.ʒe",
+      "en": "to swim",
+      "vi": "bơi",
+      "ex": {
+        "fr": "À la mer, on nage tous les matins.",
+        "en": "At the seaside we swim every morning.",
+        "vi": "Ở biển, sáng nào chúng tôi cũng bơi."
+      },
+      "note": {
+        "en": "Spelling like manger: nous nageons, je nageais.",
+        "vi": "Chính tả như manger: nous nageons, je nageais."
+      }
+    },
+    {
+      "id": "v-parexemple",
+      "fr": "par exemple",
+      "pos": "phrase",
+      "ipa": "paʁ ɛg.zɑ̃pl",
+      "en": "for example",
+      "vi": "ví dụ",
+      "ex": {
+        "fr": "La montagne est plus calme : par exemple, pas de circulation !",
+        "en": "The mountains are calmer: for example, no traffic!",
+        "vi": "Vùng núi yên tĩnh hơn: ví dụ, không có xe cộ!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-avoirlair",
+      "fr": "avoir l’air (+ adjectif)",
+      "pos": "phrase",
+      "ipa": "a.vwaʁ lɛʁ",
+      "en": "to look, to seem",
+      "vi": "trông có vẻ",
+      "ex": {
+        "fr": "Tu as l’air fatigué aujourd’hui.",
+        "en": "You look tired today.",
+        "vi": "Hôm nay trông cậu có vẻ mệt."
+      },
+      "note": {
+        "en": "You heard it in week 17: Tu as l’air fatigué.",
+        "vi": "Bạn đã nghe nó ở tuần 17: Tu as l’air fatigué."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w18d05-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-agree-disagree"
+      ],
+      "title": {
+        "en": "New words: opinions",
+        "vi": "Từ mới: ý kiến"
+      },
+      "words": [
+        "v-amonavis",
+        "v-etredaccord",
+        "v-avoirraison",
+        "v-avoirtort",
+        "v-prefere",
+        "v-nager",
+        "v-parexemple",
+        "v-avoirlair"
+      ],
+      "steps": [
+        {
+          "id": "w18d05-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Match each expression with its meaning.",
+              "vi": "Nối mỗi cách nói với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "à mon avis",
+                {
+                  "en": "in my opinion",
+                  "vi": "theo tôi"
+                }
+              ],
+              [
+                "être d’accord",
+                {
+                  "en": "to agree",
+                  "vi": "đồng ý"
+                }
+              ],
+              [
+                "avoir raison",
+                {
+                  "en": "to be right",
+                  "vi": "nói đúng"
+                }
+              ],
+              [
+                "avoir tort",
+                {
+                  "en": "to be wrong",
+                  "vi": "sai"
+                }
+              ],
+              [
+                "par exemple",
+                {
+                  "en": "for example",
+                  "vi": "ví dụ"
+                }
+              ],
+              [
+                "avoir l’air",
+                {
+                  "en": "to look, to seem",
+                  "vi": "trông có vẻ"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w18d05-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "opinions",
+            "prompt": {
+              "en": "« Je n’aime pas le froid. » You agree:",
+              "vi": "« Je n’aime pas le froid. » Bạn đồng tình:"
+            },
+            "options": [
+              "Moi aussi !",
+              "Moi non plus !",
+              "Tu as tort !"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "After a negative: moi non plus.",
+              "vi": "Sau câu phủ định: moi non plus."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w18d05-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-agree-disagree"
+      ],
+      "title": {
+        "en": "Grammar: agreeing without fighting",
+        "vi": "Ngữ pháp: đồng ý mà không cãi nhau"
+      },
+      "grammarTopic": {
+        "id": "g-opinions",
+        "level": "a2",
+        "title": {
+          "en": "Giving opinions; agreeing and disagreeing",
+          "vi": "Nêu ý kiến; đồng ý và không đồng ý"
+        }
+      },
+      "steps": [
+        {
+          "id": "w18d05-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "The debate toolbox",
+            "vi": "Hộp công cụ tranh luận"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Open with your opinion: À mon avis… · Moi, je préfère… · Pour moi… Then compare (weeks 18!): …est plus calme que… Agree: Tu as raison. / Je suis d’accord (avec toi). / C’est vrai. Disagree politely: Je ne suis pas d’accord. / C’est vrai, mais… Echo: Moi aussi (after a positive), Moi non plus (after a negative).",
+                "vi": "Mở đầu bằng ý kiến của bạn: À mon avis… · Moi, je préfère… · Pour moi… Rồi so sánh (tuần 18!): …est plus calme que… Đồng ý: Tu as raison. / Je suis d’accord (avec toi). / C’est vrai. Không đồng ý lịch sự: Je ne suis pas d’accord. / C’est vrai, mais… Hưởng ứng: Moi aussi (sau câu khẳng định), Moi non plus (sau câu phủ định)."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Soften a disagreement with a concession: C’est vrai, la mer est belle, mais la montagne est plus tranquille.",
+                "vi": "Làm mềm sự phản đối bằng một nhượng bộ: C’est vrai, la mer est belle, mais la montagne est plus tranquille."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "À mon avis, le vélo est plus pratique que la voiture en ville.",
+                  {
+                    "en": "In my opinion, a bike is more practical than a car in town.",
+                    "vi": "Theo tôi, ở thành phố xe đạp tiện hơn ô tô."
+                  }
+                ],
+                [
+                  "Tu as raison, mais le bus est moins fatigant !",
+                  {
+                    "en": "You’re right, but the bus is less tiring!",
+                    "vi": "Cậu nói đúng, nhưng xe buýt đỡ mệt hơn!"
+                  }
+                ],
+                [
+                  "J’adore l’été. — Moi aussi !",
+                  {
+                    "en": "I love summer. — Me too!",
+                    "vi": "Tôi mê mùa hè. — Tôi cũng vậy!"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w18d05-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "opinions",
+            "prompt": {
+              "en": "« L’hiver est la meilleure saison ! » You disagree politely:",
+              "vi": "« L’hiver est la meilleure saison ! » Bạn phản đối lịch sự:"
+            },
+            "options": [
+              "Tu as tort !",
+              "Je ne suis pas d’accord : à mon avis, l’été est mieux… euh, meilleur !",
+              "Non."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Je ne suis pas d’accord + your opinion.",
+              "vi": "Je ne suis pas d’accord + ý kiến của bạn."
+            }
+          }
+        },
+        {
+          "id": "w18d05-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "opinions",
+            "prompt": {
+              "en": "« Je ne me lève jamais avant 10 h le dimanche. » Same for you:",
+              "vi": "« Je ne me lève jamais avant 10 h le dimanche. » Bạn cũng vậy:"
+            },
+            "options": [
+              "Moi non plus.",
+              "Moi aussi.",
+              "J’ai raison."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A negative sentence → moi non plus (week 7).",
+              "vi": "Câu phủ định → moi non plus (tuần 7)."
+            }
+          }
+        },
+        {
+          "id": "w18d05-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Complete: Tu as ___ : le métro est plus rapide.",
+              "vi": "Hoàn thành: Tu as ___ : le métro est plus rapide."
+            },
+            "accepted": [
+              "raison"
+            ],
+            "explanation": {
+              "en": "avoir raison = to be right.",
+              "vi": "avoir raison = nói đúng."
+            },
+            "frame": "Tu as ___ : le métro est plus rapide."
+          }
+        },
+        {
+          "id": "w18d05-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Start a concession:",
+              "vi": "Mở đầu một nhượng bộ:"
+            },
+            "options": [
+              "C’est vrai, mais…",
+              "Moi non plus…",
+              "Par exemple…"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "C’est vrai, mais… = true, but…",
+              "vi": "C’est vrai, mais… = đúng, nhưng…"
+            }
+          }
+        },
+        {
+          "id": "w18d05-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Complete: À mon ___, la montagne est plus belle en hiver.",
+              "vi": "Hoàn thành: À mon ___, la montagne est plus belle en hiver."
+            },
+            "accepted": [
+              "avis"
+            ],
+            "explanation": {
+              "en": "à mon avis.",
+              "vi": "à mon avis."
+            },
+            "frame": "À mon ___, la montagne est plus belle en hiver."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w18d05-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-give-opinion"
+      ],
+      "title": {
+        "en": "Pronunciation: Moi, je…",
+        "vi": "Phát âm: Moi, je…"
+      },
+      "steps": [
+        {
+          "id": "w18d05-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Stress your opinion",
+            "vi": "Nhấn mạnh ý kiến của bạn"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "French puts the speaker in front with a strong moi [mwa] and a little pause: Moi, je préfère la mer. Toi, tu préfères la montagne. Listen for the liaison in vous avez raison [vu.za.ve] and à mon avis [a mɔ̃.na.vi].",
+                "vi": "Tiếng Pháp đưa người nói lên trước bằng moi [mwa] nhấn mạnh và một quãng ngắt nhỏ: Moi, je préfère la mer. Toi, tu préfères la montagne. Hãy nghe nối âm trong vous avez raison [vu.za.ve] và à mon avis [a mɔ̃.na.vi]."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Say the ladder: d’accord [da.kɔʁ] · pas d’accord · je ne suis pas d’accord — the key word is the last one.",
+                "vi": "Hãy đọc chuỗi: d’accord [da.kɔʁ] · pas d’accord · je ne suis pas d’accord — từ khóa nằm ở cuối."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w18d05-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Listen. Does she agree?",
+              "vi": "Nghe. Cô ấy có đồng ý không?"
+            },
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Je ne suis pas d’accord: no.",
+              "vi": "Je ne suis pas d’accord: không."
+            },
+            "audio": "Je ne suis pas d’accord avec toi.",
+            "optionsVi": [
+              "Có",
+              "Không"
+            ]
+          }
+        },
+        {
+          "id": "w18d05-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Listen. Moi aussi or moi non plus?",
+              "vi": "Nghe. Moi aussi hay moi non plus?"
+            },
+            "options": [
+              "Moi aussi",
+              "Moi non plus"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "You hear non plus at the end.",
+              "vi": "Bạn nghe thấy non plus ở cuối."
+            },
+            "audio": "Moi non plus, je n’aime pas le froid."
+          }
+        },
+        {
+          "id": "w18d05-p-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Listen. Where is the liaison?",
+              "vi": "Nghe. Nối âm ở đâu?"
+            },
+            "options": [
+              "vous avez [z]",
+              "pas d’accord [z]"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "vous avez: [vu.za.ve].",
+              "vi": "vous avez: [vu.za.ve]."
+            },
+            "audio": "Vous avez raison, madame."
+          }
+        },
+        {
+          "id": "w18d05-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "À mon avis, tu as raison."
+            ],
+            "explanation": {
+              "en": "à mon avis; tu as raison.",
+              "vi": "à mon avis; tu as raison."
+            },
+            "audio": "À mon avis, tu as raison.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w18d05-speak",
+      "type": "speaking",
+      "skill": "speaking",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-give-opinion",
+        "o-agree-disagree"
+      ],
+      "title": {
+        "en": "Speaking: sea or mountains?",
+        "vi": "Nói: biển hay núi?"
+      },
+      "steps": [
+        {
+          "id": "w18d05-s-model",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Mer ou montagne ?",
+            "vi": "Mer ou montagne ?"
+          },
+          "context": {
+            "en": "Thursday exchange at the café. Linh and Bastien plan an imaginary holiday — and disagree.",
+            "vi": "Buổi trao đổi thứ năm ở quán cà phê. Linh và Bastien lên kế hoạch cho một kỳ nghỉ tưởng tượng — và bất đồng."
+          },
+          "lines": [
+            {
+              "sp": "Bastien",
+              "fr": "Pour les vacances idéales : la montagne ! C’est plus tranquille que la mer, et l’air est meilleur.",
+              "en": "For the ideal holiday: the mountains! It’s quieter than the sea, and the air is better.",
+              "vi": "Kỳ nghỉ lý tưởng à: vùng núi! Yên tĩnh hơn biển, không khí lại trong lành hơn."
+            },
+            {
+              "sp": "Linh",
+              "fr": "C’est vrai, mais la mer est plus belle, à mon avis. Et on fait plus de choses : on nage, on se promène…",
+              "en": "True, but the sea is more beautiful, in my opinion. And you do more things: you swim, you walk…",
+              "vi": "Đúng thế, nhưng theo em biển đẹp hơn. Và làm được nhiều thứ hơn: bơi này, đi dạo này…"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "On se promène aussi bien à la montagne ! Et il y a moins de monde.",
+              "en": "You can walk just as well in the mountains! And there are fewer people.",
+              "vi": "Ở núi cũng đi dạo được vậy! Mà lại ít người hơn."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Tu as raison pour le monde… Mais moi, je viens de Hanoï : la plage de Đà Nẵng est l’endroit le plus beau du monde !",
+              "en": "You’re right about the crowds… But I’m from Hanoi: the beach at Da Nang is the most beautiful place in the world!",
+              "vi": "Về khoản đông người thì anh nói đúng… Nhưng em là người Hà Nội: bãi biển Đà Nẵng là nơi đẹp nhất thế giới!"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "D’accord, d’accord ! Alors : une semaine à la mer, une semaine à la montagne. Tout le monde a raison !",
+              "en": "OK, OK! So: one week at the sea, one week in the mountains. Everyone is right!",
+              "vi": "Được rồi, được rồi! Vậy thì: một tuần ở biển, một tuần ở núi. Ai cũng đúng!"
+            }
+          ],
+          "glossary": [
+            [
+              "nager",
+              {
+                "en": "to swim",
+                "vi": "bơi"
+              }
+            ],
+            [
+              "l’air",
+              {
+                "en": "the air",
+                "vi": "không khí"
+              }
+            ],
+            [
+              "idéal / idéale",
+              {
+                "en": "ideal",
+                "vi": "lý tưởng"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w18d05-s-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Why does Bastien prefer the mountains?",
+              "vi": "Vì sao Bastien thích vùng núi hơn?"
+            },
+            "options": [
+              "Quieter and better air",
+              "More beautiful",
+              "More things to do"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "plus tranquille… l’air est meilleur.",
+              "vi": "plus tranquille… l’air est meilleur."
+            },
+            "optionsVi": [
+              "Yên tĩnh hơn và không khí tốt hơn",
+              "Đẹp hơn",
+              "Nhiều hoạt động hơn"
+            ]
+          }
+        },
+        {
+          "id": "w18d05-s-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "opinions",
+            "prompt": {
+              "en": "How does Linh soften her disagreement?",
+              "vi": "Linh làm mềm sự phản đối thế nào?"
+            },
+            "options": [
+              "Tu as tort !",
+              "C’est vrai, mais…",
+              "Non, non, non."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "C’est vrai, mais… then her opinion.",
+              "vi": "C’est vrai, mais… rồi nêu ý kiến."
+            },
+            "optionsVi": [
+              "Tu as tort !",
+              "C’est vrai, mais…",
+              "Non, non, non."
+            ]
+          }
+        },
+        {
+          "id": "w18d05-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Your friend says the city is better than the countryside. Disagree politely with one concession and one comparison.",
+            "vi": "Bạn của bạn nói thành phố tốt hơn nông thôn. Hãy phản đối lịch sự với một nhượng bộ và một so sánh."
+          },
+          "question": "La ville, c’est mieux que la campagne, non ?",
+          "reference": "C’est vrai, il y a plus de choses en ville. Mais à mon avis, la campagne est plus tranquille, et l’air est meilleur. Et le week-end, on se repose mieux !"
+        },
+        {
+          "id": "w18d05-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Agree with your friend and add an example.",
+            "vi": "Đồng tình với bạn của bạn và thêm một ví dụ."
+          },
+          "question": "Le train est plus agréable que l’avion, à mon avis.",
+          "reference": "Je suis d’accord avec toi ! Par exemple, dans le train, on peut se promener, et les gares sont au centre-ville. Tu as raison."
+        },
+        {
+          "id": "w18d05-s3",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Give your favourite season and compare it with another, in three sentences.",
+            "vi": "Nêu mùa bạn thích nhất và so sánh với một mùa khác, trong ba câu."
+          },
+          "question": "C’est quoi, ta saison préférée ?",
+          "reference": "Ma saison préférée, c’est l’automne. Il fait moins chaud qu’en été, et les parcs sont les plus beaux. Et à mon avis, c’est la meilleure saison pour lire !"
+        }
+      ]
+    },
+    {
+      "id": "w18d05-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-agree-disagree"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w18d05-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "opinions",
+            "prompt": {
+              "en": "« J’adore les crêpes ! » — Same for you:",
+              "vi": "« J’adore les crêpes ! » — Bạn cũng vậy:"
+            },
+            "options": [
+              "Moi non plus !",
+              "Tu as tort !",
+              "Moi aussi !"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "A positive sentence → moi aussi.",
+              "vi": "Câu khẳng định → moi aussi."
+            }
+          }
+        },
+        {
+          "id": "w18d05-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Complete: Je suis ___ avec vous, madame.",
+              "vi": "Hoàn thành: Je suis ___ avec vous, madame."
+            },
+            "accepted": [
+              "d’accord"
+            ],
+            "explanation": {
+              "en": "être d’accord avec.",
+              "vi": "être d’accord avec."
+            },
+            "frame": "Je suis ___ avec vous, madame."
+          }
+        },
+        {
+          "id": "w18d05-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Review from day 4: C’est … boulangerie du quartier. (bon, superlative)",
+              "vi": "Ôn ngày 4: C’est … boulangerie du quartier. (bon, so sánh nhất)"
+            },
+            "options": [
+              "la meilleure",
+              "la mieux",
+              "la plus bonne"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "la meilleure boulangerie.",
+              "vi": "la meilleure boulangerie."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
