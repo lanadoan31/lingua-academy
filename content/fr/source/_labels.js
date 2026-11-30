@@ -72,6 +72,13 @@ module.exports = {
     imperative: L('The imperative', 'Câu mệnh lệnh'),
     venir: L('venir', 'venir'),
     invitations: L('Invitations', 'Lời mời'),
+    'present-tense': L('The present tense: key verbs', 'Thì hiện tại: các động từ chính'),
+    depuis: L('depuis + present', 'depuis + thì hiện tại'),
+    announcements: L('Announcements and messages', 'Thông báo và tin nhắn'),
+    sounds: L('The sounds of French', 'Các âm tiếng Pháp'),
+    documents: L('Everyday documents', 'Văn bản hằng ngày'),
+    traditions: L('French traditions', 'Truyền thống Pháp'),
+    'a1-review': L('A1 review', 'Ôn tập A1'),
   },
   pos: {
     determiner: L('determiner', 'từ hạn định'), verb: L('verb', 'động từ'), pronoun: L('pronoun', 'đại từ'),

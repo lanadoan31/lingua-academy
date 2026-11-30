@@ -1,0 +1,1348 @@
+{
+  "id": "fr-a1-w12-d02",
+  "language": "fr",
+  "level": "a1",
+  "week": 12,
+  "day": 2,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Over-absolute rule (“words in -age are masculine”) corrected with exceptions (la page, la plage, l’image). An example used partir (not taught); replaced. A gap-fill used an object pronoun (Je vous rappelle) before week 21; simplified. “À tout à l’heure” (not taught) replaced by “À bientôt”. Answers rebalanced. Checked: 3, 7 and 8 January 2027 dates, rappeler spelling (ll), phone numbers read in pairs, the five sound contrasts."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Listen carefully: announcements, messages and the sounds of A1",
+    "vi": "Nghe kỹ: thông báo, lời nhắn và các âm của A1"
+  },
+  "prerequisites": [
+    "fr-a1-w12-d01"
+  ],
+  "outcomes": [
+    {
+      "id": "o-w12-announce",
+      "en": "Understand the key information in station announcements and phone messages: times, places, changes.",
+      "vi": "Hiểu thông tin chính trong thông báo ở nhà ga và lời nhắn điện thoại: giờ, địa điểm, thay đổi."
+    },
+    {
+      "id": "o-w12-sounds",
+      "en": "Hear and say the sounds of A1: u / ou, nasal vowels, le / les, silent endings and liaison.",
+      "vi": "Nghe và nói các âm của A1: u / ou, nguyên âm mũi, le / les, đuôi câm và nối âm."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-train",
+      "fr": "train",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "trains",
+      "ipa": "tʁɛ̃",
+      "en": "train",
+      "vi": "tàu hỏa",
+      "ex": {
+        "fr": "Je prends le train pour Annecy.",
+        "en": "I’m taking the train to Annecy.",
+        "vi": "Tôi đi tàu đến Annecy."
+      },
+      "note": {
+        "en": "en train = by train (like en bus, week 9).",
+        "vi": "en train = bằng tàu hỏa (giống en bus, tuần 9)."
+      }
+    },
+    {
+      "id": "v-voie",
+      "fr": "voie",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "voies",
+      "ipa": "vwa",
+      "en": "track, platform (number or letter)",
+      "vi": "đường ray, sân ga (số hoặc chữ)",
+      "ex": {
+        "fr": "Le train pour Paris ? Voie B.",
+        "en": "The train to Paris? Platform B.",
+        "vi": "Chuyến tàu đi Paris à? Đường ray B."
+      },
+      "note": {
+        "en": "Station boards and announcements give the voie: voie 3, voie B.",
+        "vi": "Bảng giờ tàu và thông báo ở ga cho biết voie: voie 3, voie B."
+      }
+    },
+    {
+      "id": "v-retard",
+      "fr": "retard",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "retards",
+      "ipa": "ʁə.taʁ",
+      "en": "delay",
+      "vi": "sự chậm trễ",
+      "ex": {
+        "fr": "Le train a vingt minutes de retard.",
+        "en": "The train is twenty minutes late.",
+        "vi": "Tàu bị chậm hai mươi phút."
+      },
+      "note": {
+        "en": "avoir … minutes de retard = to be … minutes late. You know être en retard (week 11).",
+        "vi": "avoir … minutes de retard = bị chậm … phút. Bạn đã biết être en retard (tuần 11)."
+      }
+    },
+    {
+      "id": "v-annule",
+      "fr": "annulé / annulée",
+      "pos": "adjective",
+      "ipa": "a.ny.le",
+      "en": "cancelled",
+      "vi": "bị huỷ",
+      "ex": {
+        "fr": "Le cours de jeudi est annulé.",
+        "en": "Thursday’s class is cancelled.",
+        "vi": "Buổi học thứ năm bị huỷ."
+      },
+      "note": {
+        "en": "Agrees like an adjective: le train est annulé, la réunion est annulée.",
+        "vi": "Hòa hợp như tính từ: le train est annulé, la réunion est annulée."
+      }
+    },
+    {
+      "id": "v-annonce",
+      "fr": "annonce",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "annonces",
+      "ipa": "a.nɔ̃s",
+      "en": "announcement; advertisement",
+      "vi": "thông báo; quảng cáo",
+      "ex": {
+        "fr": "Écoutez l’annonce !",
+        "en": "Listen to the announcement!",
+        "vi": "Hãy nghe thông báo!"
+      },
+      "note": {
+        "en": "une petite annonce = a small ad (day 3).",
+        "vi": "une petite annonce = rao vặt (ngày 3)."
+      }
+    },
+    {
+      "id": "v-message",
+      "fr": "message",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "messages",
+      "ipa": "me.saʒ",
+      "en": "message",
+      "vi": "tin nhắn, lời nhắn",
+      "ex": {
+        "fr": "J’ai un message de Léa.",
+        "en": "I have a message from Léa.",
+        "vi": "Tôi có một tin nhắn của Léa."
+      },
+      "note": {
+        "en": "Masculine, although it ends in -e: most words in -age are masculine (le fromage, le voyage), but a few are feminine (la page, la plage, l’image).",
+        "vi": "Giống đực dù kết thúc bằng -e: phần lớn từ có đuôi -age là giống đực (le fromage, le voyage), nhưng vài từ là giống cái (la page, la plage, l’image)."
+      }
+    },
+    {
+      "id": "v-rappeler",
+      "fr": "rappeler",
+      "pos": "verb",
+      "ipa": "ʁa.ple",
+      "en": "to call back",
+      "vi": "gọi lại",
+      "conj": {
+        "en": "je rappelle, tu rappelles, il/elle/on rappelle, nous rappelons, vous rappelez, ils/elles rappellent",
+        "vi": "je rappelle, tu rappelles, il/elle/on rappelle, nous rappelons, vous rappelez, ils/elles rappellent"
+      },
+      "ex": {
+        "fr": "Merci de rappeler le cabinet.",
+        "en": "Please call the surgery back.",
+        "vi": "Vui lòng gọi lại cho phòng khám."
+      },
+      "note": {
+        "en": "Like appeler: ll when the ending is silent (je rappelle), one l in nous and vous.",
+        "vi": "Giống appeler: ll khi đuôi câm (je rappelle), một chữ l với nous và vous."
+      }
+    },
+    {
+      "id": "v-provenance",
+      "fr": "en provenance de",
+      "pos": "expression",
+      "ipa": "ɑ̃ pʁɔv.nɑ̃s də",
+      "en": "coming from (trains, planes)",
+      "vi": "đến từ (tàu, máy bay)",
+      "ex": {
+        "fr": "le train en provenance d’Annecy",
+        "en": "the train from Annecy",
+        "vi": "chuyến tàu từ Annecy đến"
+      },
+      "note": {
+        "en": "Formal: you hear it in stations and airports.",
+        "vi": "Trang trọng: bạn nghe ở nhà ga và sân bay."
+      }
+    },
+    {
+      "id": "v-destination",
+      "fr": "à destination de",
+      "pos": "expression",
+      "ipa": "a dɛs.ti.na.sjɔ̃ də",
+      "en": "going to (trains, planes)",
+      "vi": "đi đến (tàu, máy bay)",
+      "ex": {
+        "fr": "le train à destination de Paris",
+        "en": "the train to Paris",
+        "vi": "chuyến tàu đi Paris"
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w12d02-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-w12-announce"
+      ],
+      "title": {
+        "en": "New words: trains and messages",
+        "vi": "Từ mới: tàu hỏa và lời nhắn"
+      },
+      "words": [
+        "v-train",
+        "v-voie",
+        "v-retard",
+        "v-annule",
+        "v-annonce",
+        "v-message",
+        "v-rappeler",
+        "v-provenance",
+        "v-destination"
+      ],
+      "steps": [
+        {
+          "id": "w12d02-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "announcements",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le retard",
+                {
+                  "en": "the delay",
+                  "vi": "sự chậm trễ"
+                }
+              ],
+              [
+                "la voie",
+                {
+                  "en": "the platform",
+                  "vi": "đường ray"
+                }
+              ],
+              [
+                "annulé",
+                {
+                  "en": "cancelled",
+                  "vi": "bị huỷ"
+                }
+              ],
+              [
+                "rappeler",
+                {
+                  "en": "to call back",
+                  "vi": "gọi lại"
+                }
+              ],
+              [
+                "l’annonce",
+                {
+                  "en": "the announcement",
+                  "vi": "thông báo"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w12d02-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "announcements",
+            "prompt": {
+              "en": "“The train from Annecy” is…",
+              "vi": "“Chuyến tàu từ Annecy đến” là…"
+            },
+            "options": [
+              "le train à destination d’Annecy",
+              "le train de la voie Annecy",
+              "le train en provenance d’Annecy"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "en provenance de = coming from; à destination de = going to.",
+              "vi": "en provenance de = đến từ; à destination de = đi đến."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w12d02-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-w12-announce"
+      ],
+      "title": {
+        "en": "How announcements and messages work",
+        "vi": "Cách thông báo và lời nhắn được nói"
+      },
+      "grammarTopic": {
+        "id": "g-announcements",
+        "level": "a1",
+        "title": {
+          "en": "Announcements and phone messages: key structures",
+          "vi": "Thông báo và lời nhắn điện thoại: các cấu trúc chính"
+        }
+      },
+      "steps": [
+        {
+          "id": "w12d02-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Listen for four things",
+            "vi": "Nghe bốn điều"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can catch the time, the place and the change in a short announcement or message, even if you don’t understand every word.",
+                "vi": "Cuối bài, bạn có thể nắm được giờ, địa điểm và sự thay đổi trong một thông báo hay lời nhắn ngắn, dù không hiểu hết từng từ."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Announcements and phone messages follow a pattern. Before you listen, ask: Who? What? When (time, day)? Where (place, platform)? Then listen for those words only.",
+                "vi": "Thông báo và lời nhắn điện thoại theo một khuôn mẫu. Trước khi nghe, hãy hỏi: Ai? Cái gì? Khi nào (giờ, ngày)? Ở đâu (địa điểm, đường ray)? Sau đó chỉ nghe những từ đó."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "You hear",
+                  "vi": "Bạn nghe"
+                },
+                {
+                  "en": "It means",
+                  "vi": "Nghĩa là"
+                }
+              ],
+              "rows": [
+                [
+                  "Ici le cabinet du docteur Morel.",
+                  {
+                    "en": "This is Dr Morel’s surgery. (who is calling)",
+                    "vi": "Đây là phòng khám của bác sĩ Morel. (ai gọi)"
+                  }
+                ],
+                [
+                  "C’est Léa.",
+                  {
+                    "en": "It’s Léa. (a friend calling)",
+                    "vi": "Léa đây. (một người bạn gọi)"
+                  }
+                ],
+                [
+                  "Le train a vingt minutes de retard.",
+                  {
+                    "en": "The train is twenty minutes late.",
+                    "vi": "Tàu bị chậm hai mươi phút."
+                  }
+                ],
+                [
+                  "Le rendez-vous est annulé.",
+                  {
+                    "en": "The appointment is cancelled.",
+                    "vi": "Cuộc hẹn bị huỷ."
+                  }
+                ],
+                [
+                  "Merci de rappeler le 04 78 29 15 63.",
+                  {
+                    "en": "Please call back on 04 78 29 15 63.",
+                    "vi": "Vui lòng gọi lại số 04 78 29 15 63."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Merci de + infinitive (week 11, on signs) is a polite instruction: Merci de rappeler = Please call back.",
+                "vi": "Merci de + nguyên mẫu (tuần 11, trên biển báo) là lời yêu cầu lịch sự: Merci de rappeler = Vui lòng gọi lại."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "French phone numbers are read in pairs: 04 78 29 15 63 = zéro quatre, soixante-dix-huit, vingt-neuf, quinze, soixante-trois.",
+                "vi": "Số điện thoại Pháp được đọc theo cặp: 04 78 29 15 63 = zéro quatre, soixante-dix-huit, vingt-neuf, quinze, soixante-trois."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w12d02-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "announcements",
+            "prompt": {
+              "en": "Le train … quinze minutes de retard.",
+              "vi": "Le train … quinze minutes de retard."
+            },
+            "options": [
+              "est",
+              "fait",
+              "a"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "avoir … minutes de retard.",
+              "vi": "avoir … minutes de retard."
+            }
+          }
+        },
+        {
+          "id": "w12d02-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "announcements",
+            "prompt": {
+              "en": "Complete (agreement): La réunion est ___. (annulé)",
+              "vi": "Hoàn thành (hòa hợp): La réunion est ___. (annulé)"
+            },
+            "accepted": [
+              "annulée"
+            ],
+            "explanation": {
+              "en": "réunion is feminine: annulée.",
+              "vi": "réunion là giống cái: annulée."
+            },
+            "frame": "La réunion est ___."
+          }
+        },
+        {
+          "id": "w12d02-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "announcements",
+            "prompt": {
+              "en": "A polite written instruction: “Please call back.”",
+              "vi": "Lời yêu cầu lịch sự: “Vui lòng gọi lại.”"
+            },
+            "options": [
+              "Merci de rappeler.",
+              "Merci rappeler.",
+              "Merci à rappeler."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Merci de + infinitive.",
+              "vi": "Merci de + nguyên mẫu."
+            }
+          }
+        },
+        {
+          "id": "w12d02-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "announcements",
+            "prompt": {
+              "en": "Complete with rappeler: Je ___ demain matin.",
+              "vi": "Hoàn thành với rappeler: Je ___ demain matin."
+            },
+            "accepted": [
+              "rappelle"
+            ],
+            "explanation": {
+              "en": "je rappelle — ll, the -e is silent.",
+              "vi": "je rappelle — ll, đuôi -e câm."
+            },
+            "frame": "Je ___ demain matin."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w12d02-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 15,
+        "60": 20
+      },
+      "outcomes": [
+        "o-w12-announce"
+      ],
+      "title": {
+        "en": "Listening: at the station and on the phone",
+        "vi": "Nghe: ở nhà ga và qua điện thoại"
+      },
+      "steps": [
+        {
+          "id": "w12d02-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Gare de la Part-Dieu",
+            "vi": "Gare de la Part-Dieu"
+          },
+          "context": {
+            "en": "Sunday evening, 3 January. Hugo is better and is waiting for Léa, who is coming back from her parents’ home in Annecy. First an announcement, then a voice message from Léa.",
+            "vi": "Tối chủ nhật, ngày 3 tháng một. Hugo đã khỏe và đang đợi Léa, người đang trở về từ nhà bố mẹ ở Annecy. Đầu tiên là một thông báo, sau đó là lời nhắn thoại của Léa."
+          },
+          "lines": [
+            {
+              "sp": "Annonce",
+              "fr": "Mesdames et messieurs, le train en provenance d’Annecy, prévu à 18 h 12, a environ vingt minutes de retard. Merci de votre compréhension.",
+              "en": "Ladies and gentlemen, the train from Annecy, due at 18:12, is about twenty minutes late. Thank you for your understanding.",
+              "vi": "Thưa quý khách, chuyến tàu từ Annecy, dự kiến đến lúc 18 giờ 12, bị chậm khoảng hai mươi phút. Cảm ơn quý khách đã thông cảm."
+            },
+            {
+              "sp": "Léa",
+              "fr": "Salut Hugo, c’est Léa. Le train a du retard, je suis désolée ! J’arrive vers 18 h 35. On se retrouve devant la sortie, d’accord ? Bisous !",
+              "en": "Hi Hugo, it’s Léa. The train is late, I’m sorry! I’ll be there around 18:35. Let’s meet in front of the exit, OK? Love!",
+              "vi": "Chào Hugo, Léa đây. Tàu bị chậm, mình xin lỗi nhé! Mình đến khoảng 18 giờ 35. Mình gặp nhau trước cửa ra nhé? Hôn cậu!"
+            }
+          ],
+          "glossary": [
+            [
+              "Mesdames et messieurs",
+              {
+                "en": "Ladies and gentlemen",
+                "vi": "Thưa quý ông quý bà"
+              }
+            ],
+            [
+              "prévu à",
+              {
+                "en": "due at, planned for",
+                "vi": "dự kiến lúc"
+              }
+            ],
+            [
+              "environ",
+              {
+                "en": "about, approximately",
+                "vi": "khoảng"
+              }
+            ],
+            [
+              "vers 18 h 35",
+              {
+                "en": "at around 18:35",
+                "vi": "vào khoảng 18 giờ 35"
+              }
+            ],
+            [
+              "la sortie",
+              {
+                "en": "the exit",
+                "vi": "cửa ra"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w12d02-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "announcements",
+            "prompt": {
+              "en": "Where is the train coming from?",
+              "vi": "Chuyến tàu đến từ đâu?"
+            },
+            "options": [
+              "Paris",
+              "Annecy",
+              "Grenoble"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le train en provenance d’Annecy.",
+              "vi": "le train en provenance d’Annecy."
+            }
+          }
+        },
+        {
+          "id": "w12d02-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "time",
+            "prompt": {
+              "en": "How late is the train?",
+              "vi": "Tàu bị chậm bao lâu?"
+            },
+            "options": [
+              "About 20 minutes",
+              "About 12 minutes",
+              "About 35 minutes"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "environ vingt minutes de retard.",
+              "vi": "environ vingt minutes de retard."
+            },
+            "optionsVi": [
+              "Khoảng 20 phút",
+              "Khoảng 12 phút",
+              "Khoảng 35 phút"
+            ]
+          }
+        },
+        {
+          "id": "w12d02-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "announcements",
+            "prompt": {
+              "en": "Where does Léa want to meet Hugo?",
+              "vi": "Léa muốn gặp Hugo ở đâu?"
+            },
+            "options": [
+              "On the platform",
+              "At the café",
+              "In front of the exit"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "devant la sortie.",
+              "vi": "devant la sortie."
+            },
+            "optionsVi": [
+              "Trên sân ga",
+              "Ở quán cà phê",
+              "Trước cửa ra"
+            ]
+          }
+        },
+        {
+          "id": "w12d02-l-d2",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Un message pour Minh",
+            "vi": "Un message pour Minh"
+          },
+          "context": {
+            "en": "Monday 4 January. Minh listens to his voicemail.",
+            "vi": "Thứ hai, ngày 4 tháng một. Minh nghe hộp thư thoại."
+          },
+          "lines": [
+            {
+              "sp": "Secrétaire",
+              "fr": "Bonjour monsieur Tran, ici le cabinet du docteur Morel. Votre rendez-vous du jeudi 7 janvier à 10 h est annulé : le docteur est malade.",
+              "en": "Hello Mr Tran, this is Dr Morel’s surgery. Your appointment on Thursday 7 January at 10:00 is cancelled: the doctor is ill.",
+              "vi": "Chào anh Tran, đây là phòng khám của bác sĩ Morel. Cuộc hẹn của anh vào thứ năm ngày 7 tháng một lúc 10 giờ bị huỷ: bác sĩ bị ốm."
+            },
+            {
+              "sp": "Secrétaire",
+              "fr": "Le docteur peut vous voir le vendredi 8 janvier à 16 h 30. Merci de rappeler le 04 78 29 15 63. Bonne journée !",
+              "en": "The doctor can see you on Friday 8 January at 16:30. Please call back on 04 78 29 15 63. Have a nice day!",
+              "vi": "Bác sĩ có thể khám cho anh vào thứ sáu ngày 8 tháng một lúc 16 giờ 30. Vui lòng gọi lại số 04 78 29 15 63. Chúc anh một ngày tốt lành!"
+            }
+          ],
+          "glossary": [
+            [
+              "le cabinet",
+              {
+                "en": "the (doctor’s) surgery, practice",
+                "vi": "phòng khám"
+              }
+            ],
+            [
+              "malade",
+              {
+                "en": "ill, sick",
+                "vi": "ốm, bệnh"
+              }
+            ],
+            [
+              "vous voir",
+              {
+                "en": "see you",
+                "vi": "gặp anh/chị"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w12d02-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "announcements",
+            "prompt": {
+              "en": "Why is Minh’s appointment cancelled?",
+              "vi": "Tại sao cuộc hẹn của Minh bị huỷ?"
+            },
+            "options": [
+              "The doctor is ill",
+              "The doctor is on holiday",
+              "Minh is late"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le docteur est malade.",
+              "vi": "le docteur est malade."
+            },
+            "optionsVi": [
+              "Bác sĩ bị ốm",
+              "Bác sĩ đi nghỉ",
+              "Minh đến muộn"
+            ]
+          }
+        },
+        {
+          "id": "w12d02-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "dates",
+            "prompt": {
+              "en": "What is the new appointment?",
+              "vi": "Cuộc hẹn mới là khi nào?"
+            },
+            "options": [
+              "Thursday 7 January, 10:00",
+              "Friday 8 January, 10:30",
+              "Friday 8 January, 16:30"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "le vendredi 8 janvier à 16 h 30.",
+              "vi": "le vendredi 8 janvier à 16 h 30."
+            },
+            "optionsVi": [
+              "Thứ năm 7 tháng một, 10 giờ",
+              "Thứ sáu 8 tháng một, 10 giờ 30",
+              "Thứ sáu 8 tháng một, 16 giờ 30"
+            ]
+          }
+        },
+        {
+          "id": "w12d02-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Which number must Minh call?",
+              "vi": "Minh phải gọi số nào?"
+            },
+            "options": [
+              "04 78 29 15 63",
+              "04 68 29 15 73",
+              "04 78 39 15 63"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "zéro quatre, soixante-dix-huit, vingt-neuf, quinze, soixante-trois.",
+              "vi": "zéro quatre, soixante-dix-huit, vingt-neuf, quinze, soixante-trois."
+            }
+          }
+        },
+        {
+          "id": "w12d02-l-d3",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Le message de Mme Dubois",
+            "vi": "Le message de Mme Dubois"
+          },
+          "context": {
+            "en": "Tuesday evening. Mme Dubois leaves a voice message for her class.",
+            "vi": "Tối thứ ba. Cô Dubois để lại lời nhắn thoại cho lớp."
+          },
+          "lines": [
+            {
+              "sp": "Mme Dubois",
+              "fr": "Bonsoir à tous, c’est Claire Dubois. Demain, mercredi, c’est le petit test, en salle 12, à 18 h 30. Apportez un stylo et votre cahier. Le test dure une heure. Et n’oubliez pas : pas de téléphone pendant le test ! À demain !",
+              "en": "Good evening everyone, it’s Claire Dubois. Tomorrow, Wednesday, is the little test, in room 12, at 18:30. Bring a pen and your exercise book. The test lasts an hour. And don’t forget: no phones during the test! See you tomorrow!",
+              "vi": "Chào cả lớp, cô Claire Dubois đây. Ngày mai, thứ tư, là bài kiểm tra nhỏ, ở phòng 12, lúc 18 giờ 30. Các em mang theo bút và vở nhé. Bài kiểm tra kéo dài một tiếng. Và đừng quên: không dùng điện thoại trong giờ kiểm tra! Hẹn gặp ngày mai!"
+            }
+          ],
+          "glossary": [
+            [
+              "dure",
+              {
+                "en": "lasts (durer)",
+                "vi": "kéo dài (durer)"
+              }
+            ],
+            [
+              "pendant le test",
+              {
+                "en": "during the test",
+                "vi": "trong giờ kiểm tra"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w12d02-l-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "announcements",
+            "prompt": {
+              "en": "What must the students bring?",
+              "vi": "Học viên phải mang theo gì?"
+            },
+            "options": [
+              "A pen and their phone",
+              "A pen and their exercise book",
+              "A book and a dictionary"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Apportez un stylo et votre cahier.",
+              "vi": "Apportez un stylo et votre cahier."
+            },
+            "optionsVi": [
+              "Bút và điện thoại",
+              "Bút và vở",
+              "Sách và từ điển"
+            ]
+          }
+        },
+        {
+          "id": "w12d02-l-q8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "time",
+            "prompt": {
+              "en": "How long is the test?",
+              "vi": "Bài kiểm tra kéo dài bao lâu?"
+            },
+            "options": [
+              "30 minutes",
+              "One hour",
+              "Until 18:30"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Le test dure une heure.",
+              "vi": "Le test dure une heure."
+            },
+            "optionsVi": [
+              "30 phút",
+              "Một tiếng",
+              "Đến 18 giờ 30"
+            ]
+          }
+        },
+        {
+          "id": "w12d02-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Le train a vingt minutes de retard."
+            ],
+            "explanation": {
+              "en": "vingt: silent g and t; minutes with -s; de retard.",
+              "vi": "vingt: g và t câm; minutes có -s; de retard."
+            },
+            "audio": "Le train a vingt minutes de retard.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w12d02-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-w12-sounds"
+      ],
+      "title": {
+        "en": "Pronunciation: the sounds of A1",
+        "vi": "Phát âm: các âm của A1"
+      },
+      "steps": [
+        {
+          "id": "w12d02-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Five sound contrasts to master",
+            "vi": "Năm cặp âm cần nắm vững"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Contrast",
+                  "vi": "Đối lập"
+                },
+                {
+                  "en": "Examples",
+                  "vi": "Ví dụ"
+                },
+                {
+                  "en": "Tip",
+                  "vi": "Mẹo"
+                }
+              ],
+              "rows": [
+                [
+                  "[y] / [u]",
+                  "la rue / la roue, tu / tout",
+                  {
+                    "en": "[y]: say [i] with round lips; [u] like Vietnamese u.",
+                    "vi": "[y]: nói [i] với môi tròn; [u] giống u trong tiếng Việt."
+                  }
+                ],
+                [
+                  "[ə] / [e]",
+                  "le livre / les livres",
+                  {
+                    "en": "The article tells you singular or plural.",
+                    "vi": "Mạo từ cho biết số ít hay số nhiều."
+                  }
+                ],
+                [
+                  "[ɔ̃] / [ɔn]",
+                  "bon / bonne",
+                  {
+                    "en": "A pronounced n after the vowel: no nasal.",
+                    "vi": "Có âm n được đọc sau nguyên âm: không đọc mũi."
+                  }
+                ],
+                [
+                  {
+                    "en": "silent endings",
+                    "vi": "đuôi câm"
+                  },
+                  "il parle / ils parlent",
+                  {
+                    "en": "Same sound: listen to the rest of the sentence.",
+                    "vi": "Cùng âm: hãy nghe phần còn lại của câu."
+                  }
+                ],
+                [
+                  {
+                    "en": "liaison",
+                    "vi": "nối âm"
+                  },
+                  "ils ont [z] / ils sont [s]",
+                  {
+                    "en": "The [z] links ils to a vowel.",
+                    "vi": "Âm [z] nối ils với nguyên âm."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "say",
+              "items": [
+                [
+                  "la rue",
+                  "la ʁy"
+                ],
+                [
+                  "tout",
+                  "tu"
+                ],
+                [
+                  "les livres",
+                  "le livʁ"
+                ],
+                [
+                  "bonne",
+                  "bɔn"
+                ],
+                [
+                  "ils ont",
+                  "il.z‿ɔ̃"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w12d02-p-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "sounds",
+            "prompt": {
+              "en": "Listen. Which word do you hear?",
+              "vi": "Nghe. Bạn nghe thấy từ nào?"
+            },
+            "options": [
+              "la rue (the street)",
+              "la roue (the wheel)"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[y], round lips with the tongue forward: la rue.",
+              "vi": "[y], môi tròn, lưỡi đưa ra trước: la rue."
+            },
+            "audio": "la rue",
+            "optionsVi": [
+              "la rue (con phố)",
+              "la roue (bánh xe)"
+            ]
+          }
+        },
+        {
+          "id": "w12d02-p-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "sounds",
+            "prompt": {
+              "en": "Listen. One book or several?",
+              "vi": "Nghe. Một cuốn sách hay nhiều cuốn?"
+            },
+            "options": [
+              "one book",
+              "several books"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[le] = les: plural.",
+              "vi": "[le] = les: số nhiều."
+            },
+            "audio": "les livres",
+            "optionsVi": [
+              "một cuốn",
+              "nhiều cuốn"
+            ]
+          }
+        },
+        {
+          "id": "w12d02-p-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "sounds",
+            "prompt": {
+              "en": "Listen. Which do you hear?",
+              "vi": "Nghe. Bạn nghe thấy từ nào?"
+            },
+            "options": [
+              "bon",
+              "bonne"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[bɔn]: the n is pronounced, so no nasal vowel: bonne.",
+              "vi": "[bɔn]: chữ n được đọc nên không có nguyên âm mũi: bonne."
+            },
+            "audio": "Bonne idée !"
+          }
+        },
+        {
+          "id": "w12d02-p-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "sounds",
+            "prompt": {
+              "en": "Listen: “Il parle français.” Can you hear if it is il or ils?",
+              "vi": "Nghe: “Il parle français.” Bạn có nghe ra là il hay ils không?"
+            },
+            "options": [
+              "Yes, il",
+              "Yes, ils",
+              "No, il parle and ils parlent sound the same"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Silent -ent: il parle and ils parlent are both [il paʁl].",
+              "vi": "-ent câm: il parle và ils parlent đều đọc [il paʁl]."
+            },
+            "audio": "Il parle français.",
+            "optionsVi": [
+              "Có, il",
+              "Có, ils",
+              "Không, il parle và ils parlent đọc giống nhau"
+            ]
+          }
+        },
+        {
+          "id": "w12d02-p-rep",
+          "kind": "repeat",
+          "heading": {
+            "en": "Listen and repeat",
+            "vi": "Nghe và nhắc lại"
+          },
+          "items": [
+            {
+              "fr": "Tu habites dans quelle rue ?",
+              "ipa": "ty a.bit dɑ̃ kɛl ʁy"
+            },
+            {
+              "fr": "Ils ont un train à vingt heures.",
+              "ipa": "il.z‿ɔ̃ ɛ̃ tʁɛ̃ a vɛ̃.t‿œʁ"
+            },
+            {
+              "fr": "Bonne année à tous !",
+              "ipa": "bɔ.n‿a.ne a tus"
+            },
+            {
+              "fr": "Le train a du retard.",
+              "ipa": "lə tʁɛ̃ a dy ʁə.taʁ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w12d02-produce",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-w12-announce"
+      ],
+      "title": {
+        "en": "Speaking and writing: leave a message",
+        "vi": "Nói và viết: để lại lời nhắn"
+      },
+      "steps": [
+        {
+          "id": "w12d02-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Your train is 30 minutes late. Leave a voice message for a friend who is waiting for you: who you are, the problem, your new time, where to meet.",
+            "vi": "Tàu của bạn bị chậm 30 phút. Để lại lời nhắn thoại cho người bạn đang đợi: bạn là ai, vấn đề, giờ đến mới, chỗ gặp."
+          },
+          "question": "Bonjour, vous êtes sur la messagerie de Léa. Laissez un message !",
+          "reference": "Salut Léa, c’est Linh. Mon train a trente minutes de retard. J’arrive vers 19 h. On se retrouve devant la gare ? À bientôt !"
+        },
+        {
+          "id": "w12d02-w1",
+          "kind": "write",
+          "skill": "writing",
+          "optional45": true,
+          "prompt": {
+            "en": "Write a text message to your teacher: you are ill and you can’t come to class tomorrow (polite, with vous).",
+            "vi": "Viết tin nhắn cho giáo viên: bạn bị ốm và không thể đến lớp ngày mai (lịch sự, dùng vous)."
+          },
+          "model": "Bonsoir madame, je suis malade et je ne peux pas venir au cours demain. Je suis désolé. Bonne soirée, Minh",
+          "hints": [
+            {
+              "re": "\\b(ne|n['’])\\s?(peux|vais)\\s+pas\\b",
+              "label": {
+                "en": "A negative.",
+                "vi": "Đã có câu phủ định."
+              },
+              "miss": {
+                "en": "Say what you can’t do: je ne peux pas venir…",
+                "vi": "Nói điều bạn không thể làm: je ne peux pas venir…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(madame|monsieur)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A polite greeting.",
+                "vi": "Đã có lời chào lịch sự."
+              },
+              "miss": {
+                "en": "Start politely: Bonsoir madame / monsieur,",
+                "vi": "Mở đầu lịch sự: Bonsoir madame / monsieur,"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "vous register: Bonsoir madame, not Salut.",
+              "vi": "Ngữ vực vous: Bonsoir madame, không dùng Salut."
+            },
+            {
+              "en": "pouvoir + infinitive: je ne peux pas venir.",
+              "vi": "pouvoir + nguyên mẫu: je ne peux pas venir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w12d02-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-w12-announce",
+        "o-w12-sounds"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w12d02-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "announcements",
+            "prompt": {
+              "en": "“Le train à destination de Paris” is the train…",
+              "vi": "“Le train à destination de Paris” là chuyến tàu…"
+            },
+            "options": [
+              "coming from Paris",
+              "going to Paris",
+              "cancelled in Paris"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "à destination de = going to.",
+              "vi": "à destination de = đi đến."
+            },
+            "optionsVi": [
+              "từ Paris đến",
+              "đi Paris",
+              "bị huỷ ở Paris"
+            ]
+          }
+        },
+        {
+          "id": "w12d02-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "announcements",
+            "prompt": {
+              "en": "Translate: “The class is cancelled.”",
+              "vi": "Dịch: “Buổi học bị huỷ.”"
+            },
+            "accepted": [
+              "Le cours est annulé."
+            ],
+            "explanation": {
+              "en": "le cours (m) → annulé.",
+              "vi": "le cours (đ) → annulé."
+            }
+          }
+        },
+        {
+          "id": "w12d02-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "announcements",
+            "prompt": {
+              "en": "Put the words in order: “The train is ten minutes late.”",
+              "vi": "Sắp xếp các từ: “Tàu bị chậm mười phút.”"
+            },
+            "tokens": [
+              "retard",
+              "a",
+              "minutes",
+              "Le",
+              "de",
+              "dix",
+              "train"
+            ],
+            "answer": [
+              "Le",
+              "train",
+              "a",
+              "dix",
+              "minutes",
+              "de",
+              "retard"
+            ],
+            "explanation": {
+              "en": "Le train a dix minutes de retard.",
+              "vi": "Le train a dix minutes de retard."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

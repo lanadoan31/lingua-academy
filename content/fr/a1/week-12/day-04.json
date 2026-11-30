@@ -1,0 +1,1050 @@
+{
+  "id": "fr-a1-w12-d04",
+  "language": "fr",
+  "level": "a1",
+  "week": 12,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Writing model rewritten: it gave Linh a sister she does not have and used untaught words (plage, vieille, glaces); now Sofia writing from Madrid, consistent with her Christmas there. A plural item no longer depends on des → de before an adjective (not taught). A demonstrative item used an untaught word (hôtel); replaced. Two exercise topics relabelled. Checked: beau / bel / belle, mon amie, adjective position."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Getting the small words right: the noun group and a postcard",
+    "vi": "Dùng đúng những từ nhỏ: cụm danh từ và bưu thiếp"
+  },
+  "prerequisites": [
+    "fr-a1-w12-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-w12-noun-group",
+      "en": "Build correct noun groups: article, noun and adjective agreeing in gender and number; possessives and demonstratives.",
+      "vi": "Tạo cụm danh từ đúng: mạo từ, danh từ và tính từ hòa hợp về giống và số; tính từ sở hữu và chỉ định."
+    },
+    {
+      "id": "o-w12-postcard",
+      "en": "Write a postcard to a friend (40–60 words): place, weather, activities, a plan.",
+      "vi": "Viết bưu thiếp cho bạn bè (40–60 từ): nơi chốn, thời tiết, hoạt động, dự định."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-beau",
+      "fr": "beau / bel / belle",
+      "pos": "adjective",
+      "ipa": "bo, bɛl, bɛl",
+      "en": "beautiful, handsome, fine",
+      "vi": "đẹp",
+      "ex": {
+        "fr": "Annecy est une belle ville.",
+        "en": "Annecy is a beautiful town.",
+        "vi": "Annecy là một thành phố đẹp."
+      },
+      "note": {
+        "en": "Before the noun. bel before a masculine noun starting with a vowel: un bel appartement. Plural: beaux, belles.",
+        "vi": "Đứng trước danh từ. bel trước danh từ giống đực bắt đầu bằng nguyên âm: un bel appartement. Số nhiều: beaux, belles."
+      }
+    },
+    {
+      "id": "v-montagne",
+      "fr": "montagne",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "montagnes",
+      "ipa": "mɔ̃.taɲ",
+      "en": "mountain; the mountains",
+      "vi": "núi; vùng núi",
+      "ex": {
+        "fr": "En hiver, on va à la montagne.",
+        "en": "In winter, we go to the mountains.",
+        "vi": "Mùa đông, chúng tôi đi lên núi."
+      },
+      "note": {
+        "en": "à la montagne = in / to the mountains.",
+        "vi": "à la montagne = ở / lên vùng núi."
+      }
+    },
+    {
+      "id": "v-lac",
+      "fr": "lac",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "lacs",
+      "ipa": "lak",
+      "en": "lake",
+      "vi": "hồ",
+      "ex": {
+        "fr": "Le lac d’Annecy est très beau.",
+        "en": "Lake Annecy is very beautiful.",
+        "vi": "Hồ Annecy rất đẹp."
+      },
+      "note": null
+    },
+    {
+      "id": "v-mer",
+      "fr": "mer",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "mers",
+      "ipa": "mɛʁ",
+      "en": "sea; the seaside",
+      "vi": "biển",
+      "ex": {
+        "fr": "Karim adore la mer.",
+        "en": "Karim loves the sea.",
+        "vi": "Karim rất thích biển."
+      },
+      "note": {
+        "en": "à la mer = at / to the seaside. Same sound as la mère (mother).",
+        "vi": "à la mer = ở / ra biển. Đọc giống la mère (mẹ)."
+      }
+    },
+    {
+      "id": "v-neige",
+      "fr": "neige",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "neiges",
+      "ipa": "nɛʒ",
+      "en": "snow",
+      "vi": "tuyết",
+      "ex": {
+        "fr": "Il y a de la neige sur les montagnes.",
+        "en": "There is snow on the mountains.",
+        "vi": "Có tuyết trên núi."
+      },
+      "note": {
+        "en": "The verb: il neige (week 11).",
+        "vi": "Động từ: il neige (tuần 11)."
+      }
+    },
+    {
+      "id": "v-ski",
+      "fr": "ski",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "skis",
+      "ipa": "ski",
+      "en": "skiing; ski",
+      "vi": "trượt tuyết; ván trượt",
+      "ex": {
+        "fr": "Demain, nous allons faire du ski.",
+        "en": "Tomorrow we are going skiing.",
+        "vi": "Ngày mai chúng tôi sẽ đi trượt tuyết."
+      },
+      "note": {
+        "en": "faire du ski, like faire du sport (week 11).",
+        "vi": "faire du ski, giống faire du sport (tuần 11)."
+      }
+    },
+    {
+      "id": "v-cartepostale",
+      "fr": "carte postale",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "cartes postales",
+      "ipa": "kaʁt pɔs.tal",
+      "en": "postcard",
+      "vi": "bưu thiếp",
+      "ex": {
+        "fr": "J’envoie une carte postale à Linh.",
+        "en": "I’m sending a postcard to Linh.",
+        "vi": "Tôi gửi một tấm bưu thiếp cho Linh."
+      },
+      "note": {
+        "en": "envoyer = to send.",
+        "vi": "envoyer = gửi."
+      }
+    },
+    {
+      "id": "v-bises",
+      "fr": "Bises !",
+      "pos": "expression",
+      "ipa": "biz",
+      "en": "Love! (ending a message to a friend)",
+      "vi": "Thân! (kết thư cho bạn bè)",
+      "ex": {
+        "fr": "À bientôt ! Grosses bises, Léa",
+        "en": "See you soon! Lots of love, Léa",
+        "vi": "Hẹn sớm gặp lại! Thân thương, Léa"
+      },
+      "note": {
+        "en": "Also Bisous ! (very friendly). Never to a teacher or in a formal email: use Cordialement (week 7).",
+        "vi": "Cũng nói Bisous ! (rất thân mật). Không bao giờ dùng với giáo viên hoặc email trang trọng: dùng Cordialement (tuần 7)."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w12d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-w12-postcard"
+      ],
+      "title": {
+        "en": "New words: holidays and postcards",
+        "vi": "Từ mới: kỳ nghỉ và bưu thiếp"
+      },
+      "words": [
+        "v-beau",
+        "v-montagne",
+        "v-lac",
+        "v-mer",
+        "v-neige",
+        "v-ski",
+        "v-cartepostale",
+        "v-bises"
+      ],
+      "steps": [
+        {
+          "id": "w12d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "places",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "la montagne",
+                {
+                  "en": "the mountains",
+                  "vi": "vùng núi"
+                }
+              ],
+              [
+                "le lac",
+                {
+                  "en": "the lake",
+                  "vi": "hồ"
+                }
+              ],
+              [
+                "la mer",
+                {
+                  "en": "the sea",
+                  "vi": "biển"
+                }
+              ],
+              [
+                "la neige",
+                {
+                  "en": "the snow",
+                  "vi": "tuyết"
+                }
+              ],
+              [
+                "la carte postale",
+                {
+                  "en": "the postcard",
+                  "vi": "bưu thiếp"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w12d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "polite-phrases",
+            "prompt": {
+              "en": "How do you end a postcard to a close friend?",
+              "vi": "Bạn kết thúc bưu thiếp gửi bạn thân thế nào?"
+            },
+            "options": [
+              "Cordialement",
+              "Bises !",
+              "Madame, Monsieur,"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Bises ! is friendly; Cordialement is for formal emails.",
+              "vi": "Bises ! thân mật; Cordialement dùng cho email trang trọng."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w12d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-w12-noun-group"
+      ],
+      "title": {
+        "en": "Grammar: the noun group from A to Z",
+        "vi": "Ngữ pháp: cụm danh từ từ A đến Z"
+      },
+      "grammarTopic": {
+        "id": "g-noun-group",
+        "level": "a1",
+        "title": {
+          "en": "The noun group: articles, agreement, position, possessives, demonstratives",
+          "vi": "Cụm danh từ: mạo từ, sự hòa hợp, vị trí, tính từ sở hữu, tính từ chỉ định"
+        }
+      },
+      "steps": [
+        {
+          "id": "w12d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Every small word agrees",
+            "vi": "Mọi từ nhỏ đều hòa hợp"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can check every noun group in your writing: the right article, the right ending, the right place.",
+                "vi": "Cuối bài, bạn có thể kiểm tra mọi cụm danh từ trong bài viết: đúng mạo từ, đúng đuôi, đúng vị trí."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "In French the noun decides everything around it. Find its gender and number first, then make the article, the possessive or demonstrative and the adjective agree.",
+                "vi": "Trong tiếng Pháp, danh từ quyết định mọi thứ xung quanh nó. Hãy xác định giống và số của nó trước, rồi cho mạo từ, tính từ sở hữu hoặc chỉ định và tính từ hòa hợp theo."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Word",
+                  "vi": "Từ"
+                },
+                {
+                  "en": "masc. sing.",
+                  "vi": "đực số ít"
+                },
+                {
+                  "en": "fem. sing.",
+                  "vi": "cái số ít"
+                },
+                {
+                  "en": "plural",
+                  "vi": "số nhiều"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "the (week 3)",
+                    "vi": "mạo từ xác định (tuần 3)"
+                  },
+                  "le / l’",
+                  "la / l’",
+                  "les"
+                ],
+                [
+                  {
+                    "en": "a, some (weeks 3, 8)",
+                    "vi": "một, vài, một ít (tuần 3, 8)"
+                  },
+                  "un / du",
+                  "une / de la",
+                  "des"
+                ],
+                [
+                  {
+                    "en": "my (week 5)",
+                    "vi": "của tôi (tuần 5)"
+                  },
+                  "mon",
+                  {
+                    "en": "ma (mon before a vowel)",
+                    "vi": "ma (mon trước nguyên âm)"
+                  },
+                  "mes"
+                ],
+                [
+                  {
+                    "en": "this (week 10)",
+                    "vi": "này (tuần 10)"
+                  },
+                  {
+                    "en": "ce (cet before a vowel)",
+                    "vi": "ce (cet trước nguyên âm)"
+                  },
+                  "cette",
+                  "ces"
+                ],
+                [
+                  {
+                    "en": "beautiful (new)",
+                    "vi": "đẹp (mới)"
+                  },
+                  {
+                    "en": "beau (bel before a vowel)",
+                    "vi": "beau (bel trước nguyên âm)"
+                  },
+                  "belle",
+                  "beaux / belles"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Most adjectives go after the noun: une ville calme, un pull noir. A few short, common ones go before: un beau lac, une petite maison, un grand appartement, une jeune femme.",
+                "vi": "Phần lớn tính từ đứng sau danh từ: une ville calme, un pull noir. Một số tính từ ngắn, thông dụng đứng trước: un beau lac, une petite maison, un grand appartement, une jeune femme."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "ma amie",
+                  "mon amie",
+                  {
+                    "en": "Before a vowel, mon even for a feminine noun.",
+                    "vi": "Trước nguyên âm, dùng mon kể cả với danh từ giống cái."
+                  }
+                ],
+                [
+                  "un beau appartement",
+                  "un bel appartement",
+                  {
+                    "en": "bel before a masculine vowel, like cet.",
+                    "vi": "bel trước danh từ giống đực bắt đầu bằng nguyên âm, giống cet."
+                  }
+                ],
+                [
+                  "Je n’ai pas une voiture.",
+                  "Je n’ai pas de voiture.",
+                  {
+                    "en": "un / une / du / des → de after a negative.",
+                    "vi": "un / une / du / des → de sau phủ định."
+                  }
+                ],
+                [
+                  "une ville belle",
+                  "une belle ville",
+                  {
+                    "en": "beau / belle goes before the noun.",
+                    "vi": "beau / belle đứng trước danh từ."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w12d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Annecy est une … ville.",
+              "vi": "Annecy est une … ville."
+            },
+            "options": [
+              "beau",
+              "bel",
+              "belle"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "ville is feminine: une belle ville.",
+              "vi": "ville là giống cái: une belle ville."
+            }
+          }
+        },
+        {
+          "id": "w12d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Ils habitent dans un … appartement.",
+              "vi": "Ils habitent dans un … appartement."
+            },
+            "options": [
+              "bel",
+              "beau",
+              "belle"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Masculine + vowel: bel appartement.",
+              "vi": "Giống đực + nguyên âm: bel appartement."
+            }
+          }
+        },
+        {
+          "id": "w12d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Complete with “my”: Je te présente ___ amie Chloé.",
+              "vi": "Hoàn thành với “của tôi”: Je te présente ___ amie Chloé."
+            },
+            "accepted": [
+              "mon"
+            ],
+            "explanation": {
+              "en": "amie starts with a vowel: mon amie.",
+              "vi": "amie bắt đầu bằng nguyên âm: mon amie."
+            },
+            "frame": "Je te présente ___ amie Chloé."
+          }
+        },
+        {
+          "id": "w12d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "demonstratives",
+            "prompt": {
+              "en": "Tu aimes … chaussures ?",
+              "vi": "Tu aimes … chaussures ?"
+            },
+            "options": [
+              "ce",
+              "cette",
+              "ces"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Plural: ces chaussures.",
+              "vi": "Số nhiều: ces chaussures."
+            }
+          }
+        },
+        {
+          "id": "w12d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "partitive",
+            "prompt": {
+              "en": "Il y a … neige sur les montagnes.",
+              "vi": "Il y a … neige sur les montagnes."
+            },
+            "options": [
+              "du",
+              "de la",
+              "des"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "neige is feminine and uncountable: de la neige.",
+              "vi": "neige là giống cái và không đếm được: de la neige."
+            }
+          }
+        },
+        {
+          "id": "w12d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Make it plural: une petite maison blanche → deux ___",
+              "vi": "Chuyển sang số nhiều: une petite maison blanche → deux ___"
+            },
+            "accepted": [
+              "petites maisons blanches"
+            ],
+            "explanation": {
+              "en": "Every word takes -s: deux petites maisons blanches.",
+              "vi": "Mọi từ đều thêm -s: deux petites maisons blanches."
+            },
+            "frame": "deux ___"
+          }
+        },
+        {
+          "id": "w12d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "Make it negative: J’ai un vélo. → Je ___ vélo.",
+              "vi": "Chuyển sang phủ định: J’ai un vélo. → Je ___ vélo."
+            },
+            "accepted": [
+              "n’ai pas de"
+            ],
+            "explanation": {
+              "en": "un → de after pas.",
+              "vi": "un → de sau pas."
+            },
+            "frame": "Je ___ vélo."
+          }
+        },
+        {
+          "id": "w12d04-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Put the words in order: “a beautiful blue lake”",
+              "vi": "Sắp xếp các từ: “một hồ nước xanh đẹp”"
+            },
+            "tokens": [
+              "bleu",
+              "lac",
+              "un",
+              "beau"
+            ],
+            "answer": [
+              "un",
+              "beau",
+              "lac",
+              "bleu"
+            ],
+            "explanation": {
+              "en": "beau before the noun, bleu after it.",
+              "vi": "beau trước danh từ, bleu sau danh từ."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w12d04-model",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-w12-postcard"
+      ],
+      "title": {
+        "en": "Model text: Léa’s postcard",
+        "vi": "Bài mẫu: bưu thiếp của Léa"
+      },
+      "steps": [
+        {
+          "id": "w12d04-r-text",
+          "kind": "reading",
+          "heading": {
+            "en": "Une carte postale d’Annecy",
+            "vi": "Une carte postale d’Annecy"
+          },
+          "words": 57,
+          "origin": "original",
+          "paras": [
+            "Chère Linh,",
+            "Je suis à Annecy chez mes parents. Il fait très froid, mais il fait beau ! La ville est belle, avec son lac bleu et ses montagnes blanches.",
+            "Mon petit frère Jules est là aussi, et notre chien Max adore la neige. Demain, nous allons faire du ski. Je rentre à Lyon dimanche.",
+            "Grosses bises,",
+            "Léa"
+          ],
+          "annotations": {}
+        },
+        {
+          "id": "w12d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "weather",
+            "prompt": {
+              "en": "What is the weather like in Annecy?",
+              "vi": "Thời tiết ở Annecy thế nào?"
+            },
+            "options": [
+              "Cold and sunny",
+              "Hot and sunny",
+              "Cold and rainy"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Il fait très froid, mais il fait beau.",
+              "vi": "Il fait très froid, mais il fait beau."
+            },
+            "optionsVi": [
+              "Lạnh và nắng đẹp",
+              "Nóng và nắng",
+              "Lạnh và mưa"
+            ]
+          }
+        },
+        {
+          "id": "w12d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "possessives",
+            "prompt": {
+              "en": "In “son lac” and “ses montagnes”, whose lake and mountains?",
+              "vi": "Trong “son lac” và “ses montagnes”, hồ và núi của ai?"
+            },
+            "options": [
+              "Léa’s",
+              "The town’s (Annecy’s)",
+              "Her parents’"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "La ville est belle, avec son lac: the town’s lake.",
+              "vi": "La ville est belle, avec son lac: hồ của thành phố."
+            },
+            "optionsVi": [
+              "Của Léa",
+              "Của thành phố (Annecy)",
+              "Của bố mẹ cô ấy"
+            ]
+          }
+        },
+        {
+          "id": "w12d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "futur-proche",
+            "prompt": {
+              "en": "What are they going to do tomorrow?",
+              "vi": "Ngày mai họ sẽ làm gì?"
+            },
+            "options": [
+              "Go back to Lyon",
+              "Walk the dog",
+              "Go skiing"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Demain, nous allons faire du ski.",
+              "vi": "Demain, nous allons faire du ski."
+            },
+            "optionsVi": [
+              "Về Lyon",
+              "Dắt chó đi dạo",
+              "Đi trượt tuyết"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w12d04-write",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 13,
+        "60": 17
+      },
+      "outcomes": [
+        "o-w12-postcard",
+        "o-w12-noun-group"
+      ],
+      "title": {
+        "en": "Writing: your postcard",
+        "vi": "Viết: bưu thiếp của bạn"
+      },
+      "steps": [
+        {
+          "id": "w12d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan your postcard",
+            "vi": "Lên dàn ý cho bưu thiếp"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Part",
+                  "vi": "Phần"
+                },
+                {
+                  "en": "Useful French",
+                  "vi": "Tiếng Pháp hữu ích"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "Greeting",
+                    "vi": "Lời chào"
+                  },
+                  "Cher Minh, / Chère Linh, / Salut Hugo !"
+                ],
+                [
+                  {
+                    "en": "Where you are",
+                    "vi": "Bạn đang ở đâu"
+                  },
+                  "Je suis à… chez… / Je suis à la montagne / à la mer."
+                ],
+                [
+                  {
+                    "en": "Weather",
+                    "vi": "Thời tiết"
+                  },
+                  "Il fait beau / froid / chaud. Il pleut. Il y a de la neige."
+                ],
+                [
+                  {
+                    "en": "Describe (adjectives)",
+                    "vi": "Miêu tả (tính từ)"
+                  },
+                  "C’est une belle ville. La maison est petite mais très calme."
+                ],
+                [
+                  {
+                    "en": "What you do",
+                    "vi": "Bạn làm gì"
+                  },
+                  "Je mange…, je visite…, je fais du ski…"
+                ],
+                [
+                  {
+                    "en": "A plan",
+                    "vi": "Một dự định"
+                  },
+                  "Demain, je vais… / Je rentre lundi."
+                ],
+                [
+                  {
+                    "en": "Ending",
+                    "vi": "Lời kết"
+                  },
+                  "Bises ! / Grosses bises, / À bientôt !"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w12d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "You are on holiday (in the mountains, at the seaside or in a town). Write a postcard to a French friend (40–60 words): where you are and with whom, the weather, a description with two adjectives, what you do, and a plan for tomorrow.",
+            "vi": "Bạn đang đi nghỉ (ở vùng núi, biển hoặc một thành phố). Viết bưu thiếp cho một người bạn Pháp (40–60 từ): bạn ở đâu và với ai, thời tiết, một đoạn miêu tả có hai tính từ, bạn làm gì, và dự định cho ngày mai."
+          },
+          "model": "Chère Linh, je suis à Madrid chez ma sœur Carmen. Il fait froid, mais il fait beau ! C’est une belle ville, avec un grand parc et des musées intéressants. Le matin, je joue avec ma nièce Lucía, et l’après-midi, nous visitons la ville. Demain, nous allons dîner chez les parents de Diego. Je rentre à Lyon vendredi. Bises, Sofia",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(il fait|il pleut|il neige|il y a du soleil|il y a de la neige)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "The weather.",
+                "vi": "Đã có thời tiết."
+              },
+              "miss": {
+                "en": "Say the weather: il fait beau…",
+                "vi": "Nói về thời tiết: il fait beau…"
+              }
+            },
+            {
+              "re": "\\b(vais|vas|va|allons|allez|vont) [a-zéèêâîôç]+(er|ir|re)\\b",
+              "label": {
+                "en": "A plan with aller + infinitive.",
+                "vi": "Đã có dự định với aller + nguyên mẫu."
+              },
+              "miss": {
+                "en": "Add a plan: Demain, je vais…",
+                "vi": "Thêm một dự định: Demain, je vais…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(cher|chère|salut)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A greeting.",
+                "vi": "Đã có lời chào."
+              },
+              "miss": {
+                "en": "Start with Cher… / Chère… / Salut…",
+                "vi": "Bắt đầu bằng Cher… / Chère… / Salut…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(bises|bisous|à bientôt)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A friendly ending.",
+                "vi": "Đã có lời kết thân mật."
+              },
+              "miss": {
+                "en": "End with Bises ! or À bientôt !",
+                "vi": "Kết thúc bằng Bises ! hoặc À bientôt !"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Each adjective agrees with its noun (une mer bleue, des montagnes blanches).",
+              "vi": "Mỗi tính từ hòa hợp với danh từ của nó (une mer bleue, des montagnes blanches)."
+            },
+            {
+              "en": "beau / belle / petit / grand before the noun; colours after it.",
+              "vi": "beau / belle / petit / grand trước danh từ; màu sắc sau danh từ."
+            },
+            {
+              "en": "Cher for a man, Chère for a woman.",
+              "vi": "Cher cho nam, Chère cho nữ."
+            },
+            {
+              "en": "Count your words: 40 to 60.",
+              "vi": "Đếm số từ: từ 40 đến 60."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w12d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 9
+      },
+      "outcomes": [
+        "o-w12-noun-group"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w12d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Match each noun with the right form of beau.",
+              "vi": "Nối mỗi danh từ với dạng đúng của beau."
+            },
+            "pairs": [
+              [
+                "un … lac",
+                {
+                  "en": "beau",
+                  "vi": "beau"
+                }
+              ],
+              [
+                "une … ville",
+                {
+                  "en": "belle",
+                  "vi": "belle"
+                }
+              ],
+              [
+                "un … appartement",
+                {
+                  "en": "bel",
+                  "vi": "bel"
+                }
+              ],
+              [
+                "de … montagnes",
+                {
+                  "en": "belles",
+                  "vi": "belles"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "beau, bel (masculine + vowel), belle, beaux, belles.",
+              "vi": "beau, bel (giống đực + nguyên âm), belle, beaux, belles."
+            }
+          }
+        },
+        {
+          "id": "w12d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Feminine: un pull blanc → une robe ___",
+              "vi": "Giống cái: un pull blanc → une robe ___"
+            },
+            "accepted": [
+              "blanche"
+            ],
+            "explanation": {
+              "en": "blanc → blanche.",
+              "vi": "blanc → blanche."
+            },
+            "frame": "une robe ___"
+          }
+        },
+        {
+          "id": "w12d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "demonstratives",
+            "prompt": {
+              "en": "… appartement est très calme.",
+              "vi": "… appartement est très calme."
+            },
+            "options": [
+              "Ce",
+              "Cet",
+              "Cette"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "appartement is masculine and starts with a vowel: cet appartement.",
+              "vi": "appartement là giống đực và bắt đầu bằng nguyên âm: cet appartement."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -172,3 +172,20 @@ Rules checked and found accurate: ce / cet / cette / ces; colour agreement and i
 Facts checked: 18 December 2026 is a Friday, 31 December 2026 a Thursday, 4 January 2027 a Monday; Parc de la Tête d’Or is in Lyon; Debussy and Satie are French composers. The médiathèque, the radio forecast and Léa’s parents in Annecy are fictional.
 
 Rules checked and found accurate: futur proche and its negative; faire forms (faisons [fə.zɔ̃], faites, font); weather with il fait / il pleut / il neige; avoir froid / chaud for people; nasal vowels [ɑ̃] [ɔ̃] [ɛ̃]; imperative formation including Va ! and the kept -s of Prends / Fais; venir forms; chez; dans + duration from now; en retard vs tard.
+
+## Week 12 — A1 integration and milestone (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 Key verbs in the present; depuis + present; a library form | 21 | A rule gave -er verbs as weeks 4–5 (week 4 only). “pour trois semaines” → the more natural “pendant trois semaines”. dire (not taught) removed from a mistakes row. A distractor that was not a plausible address replaced. |
+| 2 Announcements and phone messages; the sounds of A1 | 22 | Over-absolute rule “words in -age are masculine” corrected (la page, la plage, l’image). partir and an object pronoun (Je vous rappelle) removed from items. “À tout à l’heure” (not taught) replaced. Answers rebalanced. |
+| 3 Reading everyday documents; la galette des rois | 17 | Epiphany note made accurate (in France, the Sunday between 2 and 8 January). IPA of “en bon état” corrected to [ɑ̃ bɔ.n‿e.ta] (liaison denasalises bon). A model ad signed by Linh (who is not moving) re-signed. Word counts corrected. |
+| 4 The noun group; beau / bel / belle; writing a postcard | 16 | Writing model gave Linh a sister she does not have and used untaught words; rewritten as Sofia writing from Madrid. A plural item no longer depends on des → de before an adjective (not taught). hôtel (not taught) replaced. |
+| 5 Speaking at A1: interview, questions, ticket office | 15 | partir and Parlez-moi (pronoun with imperative) removed. Vietnamese options added to a price question. |
+| 6 A1 milestone: four-skill review and 24-item self-check | 39 | An object pronoun (l’essayer) removed from a speaking reference. Word count corrected. |
+
+**Milestone design:** day 6 reviews all of A1 (grammar summary with the week of each point), checks listening, reading, writing and speaking, and ends with a 24-item self-check (two items per week, weeks 1–12, aim 18). It states that it is a practice self-check, not a scored test, an official certificate or a DELF result. The speaking tasks use a generic three-part shape (interview, asking questions from cue words, a role-play); no DELF format facts are stated, since none were verified this week.
+
+Facts checked: Epiphany in France (Sunday between 2 and 8 January) and the galette des rois customs (fève, paper crown, frangipane); la Chandeleur on 2 February with crêpes; 69004 is the Croix-Rousse postcode; French phone numbers read in pairs; Lyon Part-Dieu platforms are lettered; Annecy lake and mountains; 3 January 2027 a Sunday, 4 a Monday, 6 a Wednesday, 7–8 Thursday–Friday, 9 a Saturday, 11 a Monday, 13 a Wednesday, 16 a Saturday, 17 a Sunday, 2 February a Tuesday. The médiathèque programme, train times and prices, the doctor’s phone number and the door code are fictional.
+
+Rules checked and found accurate: the je / nous / ils forms of être, avoir, aller, faire, venir, prendre, vouloir, pouvoir; depuis + present for something still true; avoir … minutes de retard; Merci de + infinitive; rappeler (ll before a silent ending); à + infinitive on notices (à vendre, à louer); beau / bel / belle / beaux / belles and position; mon before a feminine noun starting with a vowel; quelle voie; billet vs ticket; je voudrais as the polite request.

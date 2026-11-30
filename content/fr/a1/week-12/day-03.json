@@ -1,0 +1,1054 @@
+{
+  "id": "fr-a1-w12-d03",
+  "language": "fr",
+  "level": "a1",
+  "week": 12,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "The Epiphany note now says it is celebrated in France on the Sunday between 2 and 8 January. IPA of “en bon état” corrected to [ɑ̃ bɔ.n‿e.ta] (liaison denasalises bon). A writing model signed by Linh, who is not moving, now signed by a one-off name. Two vocabulary examples rewritten (a passive and “Vive la reine”). Word counts corrected. Checked: fève, couronne, frangipane, 13 and 16 January 2027 are a Wednesday and a Saturday."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Reading everyday documents: an email, small ads and a programme",
+    "vi": "Đọc văn bản hằng ngày: email, tin rao vặt và chương trình"
+  },
+  "prerequisites": [
+    "fr-a1-w12-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-w12-read",
+      "en": "Find the key information in short everyday documents: who, what, when, where, how much.",
+      "vi": "Tìm thông tin chính trong văn bản ngắn hằng ngày: ai, cái gì, khi nào, ở đâu, bao nhiêu."
+    },
+    {
+      "id": "o-w12-ad",
+      "en": "Write a small ad to sell an object.",
+      "vi": "Viết một tin rao vặt để bán đồ."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-galette",
+      "fr": "galette des rois",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "galettes des rois",
+      "ipa": "ga.lɛt de ʁwa",
+      "en": "kings’ cake (eaten in January)",
+      "vi": "bánh vua (ăn vào tháng một)",
+      "ex": {
+        "fr": "En janvier, on mange la galette des rois.",
+        "en": "In January people eat the kings’ cake.",
+        "vi": "Vào tháng một, người ta ăn bánh vua."
+      },
+      "note": {
+        "en": "For Epiphany (6 January; in France it is celebrated on the Sunday between 2 and 8 January); bakeries sell it all through January.",
+        "vi": "Dịp lễ Hiển Linh (6 tháng một; ở Pháp lễ được tổ chức vào ngày chủ nhật trong khoảng từ 2 đến 8 tháng một); các tiệm bánh bán suốt tháng một."
+      }
+    },
+    {
+      "id": "v-feve",
+      "fr": "fève",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "fèves",
+      "ipa": "fɛv",
+      "en": "small charm hidden in the kings’ cake; broad bean",
+      "vi": "tượng nhỏ giấu trong bánh vua; đậu tằm",
+      "ex": {
+        "fr": "Qui a la fève ?",
+        "en": "Who has the charm?",
+        "vi": "Ai có tượng nhỏ?"
+      },
+      "note": {
+        "en": "Once a real bean; today usually a little porcelain figure.",
+        "vi": "Ngày xưa là một hạt đậu thật; ngày nay thường là một tượng sứ nhỏ."
+      }
+    },
+    {
+      "id": "v-couronne",
+      "fr": "couronne",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "couronnes",
+      "ipa": "ku.ʁɔn",
+      "en": "crown",
+      "vi": "vương miện",
+      "ex": {
+        "fr": "Avec la galette, il y a une couronne en papier.",
+        "en": "With the cake there is a paper crown.",
+        "vi": "Kèm theo bánh có một vương miện bằng giấy."
+      },
+      "note": null
+    },
+    {
+      "id": "v-roi",
+      "fr": "roi",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "rois",
+      "ipa": "ʁwa",
+      "en": "king",
+      "vi": "vua",
+      "ex": {
+        "fr": "Tu as la fève ? Tu es le roi !",
+        "en": "You’ve got the charm? You’re the king!",
+        "vi": "Bạn có tượng nhỏ à? Bạn là vua!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-reine",
+      "fr": "reine",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "reines",
+      "ipa": "ʁɛn",
+      "en": "queen",
+      "vi": "nữ hoàng",
+      "ex": {
+        "fr": "Tu as la fève : tu es la reine !",
+        "en": "You have the charm: you’re the queen!",
+        "vi": "Bạn có tượng nhỏ: bạn là nữ hoàng!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-petiteannonce",
+      "fr": "petite annonce",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "petites annonces",
+      "ipa": "pə.ti.t‿a.nɔ̃s",
+      "en": "small ad, classified ad",
+      "vi": "tin rao vặt",
+      "ex": {
+        "fr": "Je lis les petites annonces.",
+        "en": "I’m reading the small ads.",
+        "vi": "Tôi đọc tin rao vặt."
+      },
+      "note": null
+    },
+    {
+      "id": "v-avendre",
+      "fr": "à vendre",
+      "pos": "expression",
+      "ipa": "a vɑ̃dʁ",
+      "en": "for sale",
+      "vi": "cần bán",
+      "ex": {
+        "fr": "Vélo à vendre : 80 €.",
+        "en": "Bike for sale: €80.",
+        "vi": "Cần bán xe đạp: 80 €."
+      },
+      "note": {
+        "en": "à + infinitive on a notice: à vendre (for sale), à louer (to let, for rent).",
+        "vi": "à + nguyên mẫu trên thông báo: à vendre (cần bán), à louer (cho thuê)."
+      }
+    },
+    {
+      "id": "v-bonetat",
+      "fr": "en bon état",
+      "pos": "expression",
+      "ipa": "ɑ̃ bɔ.n‿e.ta",
+      "en": "in good condition",
+      "vi": "còn tốt",
+      "ex": {
+        "fr": "Le vélo est vieux, mais en bon état.",
+        "en": "The bike is old but in good condition.",
+        "vi": "Xe đạp cũ, nhưng còn tốt."
+      },
+      "note": {
+        "en": "Also: en très bon état, comme neuf (as good as new).",
+        "vi": "Cũng nói: en très bon état (còn rất tốt), comme neuf (như mới)."
+      }
+    },
+    {
+      "id": "v-gratuit",
+      "fr": "gratuit / gratuite",
+      "pos": "adjective",
+      "ipa": "gʁa.tɥi, gʁa.tɥit",
+      "en": "free (no cost)",
+      "vi": "miễn phí",
+      "ex": {
+        "fr": "L’atelier est gratuit.",
+        "en": "The workshop is free.",
+        "vi": "Buổi hội thảo miễn phí."
+      },
+      "note": {
+        "en": "libre (week 6) = free, available; gratuit = free of charge.",
+        "vi": "libre (tuần 6) = rảnh, còn trống; gratuit = không mất tiền."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w12d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-w12-read"
+      ],
+      "title": {
+        "en": "New words: the kings’ cake and small ads",
+        "vi": "Từ mới: bánh vua và tin rao vặt"
+      },
+      "words": [
+        "v-galette",
+        "v-feve",
+        "v-couronne",
+        "v-roi",
+        "v-reine",
+        "v-petiteannonce",
+        "v-avendre",
+        "v-bonetat",
+        "v-gratuit"
+      ],
+      "steps": [
+        {
+          "id": "w12d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "traditions",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "la couronne",
+                {
+                  "en": "the crown",
+                  "vi": "vương miện"
+                }
+              ],
+              [
+                "le roi",
+                {
+                  "en": "the king",
+                  "vi": "vua"
+                }
+              ],
+              [
+                "la reine",
+                {
+                  "en": "the queen",
+                  "vi": "nữ hoàng"
+                }
+              ],
+              [
+                "à vendre",
+                {
+                  "en": "for sale",
+                  "vi": "cần bán"
+                }
+              ],
+              [
+                "gratuit",
+                {
+                  "en": "free of charge",
+                  "vi": "miễn phí"
+                }
+              ],
+              [
+                "en bon état",
+                {
+                  "en": "in good condition",
+                  "vi": "còn tốt"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w12d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "documents",
+            "prompt": {
+              "en": "The concert is free: you don’t pay. The concert is…",
+              "vi": "Buổi hòa nhạc miễn phí: bạn không phải trả tiền. Buổi hòa nhạc…"
+            },
+            "options": [
+              "libre",
+              "gratuit",
+              "cher"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "gratuit = free of charge; libre = free, available.",
+              "vi": "gratuit = không mất tiền; libre = rảnh, còn trống."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w12d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-w12-read"
+      ],
+      "title": {
+        "en": "Grammar for reading: short forms on notices",
+        "vi": "Ngữ pháp để đọc: cách viết tắt trên thông báo"
+      },
+      "grammarTopic": {
+        "id": "g-documents",
+        "level": "a1",
+        "title": {
+          "en": "Reading notices: à + infinitive, abbreviations, instructions",
+          "vi": "Đọc thông báo: à + nguyên mẫu, chữ viết tắt, lời hướng dẫn"
+        }
+      },
+      "steps": [
+        {
+          "id": "w12d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Notices use short forms",
+            "vi": "Thông báo dùng cách viết ngắn gọn"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can read an email, a small ad and a programme and find what you need quickly.",
+                "vi": "Cuối bài, bạn có thể đọc email, tin rao vặt và chương trình hoạt động, và tìm nhanh điều mình cần."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "On the notice",
+                  "vi": "Trên thông báo"
+                },
+                {
+                  "en": "Meaning",
+                  "vi": "Nghĩa"
+                }
+              ],
+              "rows": [
+                [
+                  "à vendre, à louer",
+                  {
+                    "en": "for sale, to let (à + infinitive)",
+                    "vi": "cần bán, cho thuê (à + nguyên mẫu)"
+                  }
+                ],
+                [
+                  "Tél. : 06 12 47 83 50",
+                  {
+                    "en": "Tél. = téléphone",
+                    "vi": "Tél. = điện thoại"
+                  }
+                ],
+                [
+                  "10 h – 18 h",
+                  {
+                    "en": "from 10:00 to 18:00",
+                    "vi": "từ 10 giờ đến 18 giờ"
+                  }
+                ],
+                [
+                  "du mardi au samedi",
+                  {
+                    "en": "from Tuesday to Saturday",
+                    "vi": "từ thứ ba đến thứ bảy"
+                  }
+                ],
+                [
+                  "Inscription à l’accueil",
+                  {
+                    "en": "Sign up at the reception desk (a noun instead of a verb)",
+                    "vi": "Đăng ký ở quầy tiếp đón (dùng danh từ thay động từ)"
+                  }
+                ],
+                [
+                  "Appelez / Venez / Ne pas…",
+                  {
+                    "en": "instructions: imperative or infinitive (week 11)",
+                    "vi": "lời hướng dẫn: mệnh lệnh hoặc nguyên mẫu (tuần 11)"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Notices often drop the verb and the article: “Vélo à vendre” = Un vélo est à vendre.",
+                "vi": "Thông báo thường bỏ động từ và mạo từ: “Vélo à vendre” = Un vélo est à vendre."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w12d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "documents",
+            "prompt": {
+              "en": "An ad says “Appartement à louer”. The flat is…",
+              "vi": "Một tin rao ghi “Appartement à louer”. Căn hộ này…"
+            },
+            "options": [
+              "for sale",
+              "for rent",
+              "free"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "à louer = to let, for rent.",
+              "vi": "à louer = cho thuê."
+            },
+            "optionsVi": [
+              "cần bán",
+              "cho thuê",
+              "miễn phí"
+            ]
+          }
+        },
+        {
+          "id": "w12d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "documents",
+            "prompt": {
+              "en": "Write the notice “Bike for sale” in French.",
+              "vi": "Viết thông báo “Cần bán xe đạp” bằng tiếng Pháp."
+            },
+            "accepted": [
+              "Vélo à vendre",
+              "Vélo à vendre.",
+              "À vendre : vélo",
+              "À vendre : vélo.",
+              "À vendre : un vélo",
+              "Un vélo à vendre"
+            ],
+            "explanation": {
+              "en": "Vélo à vendre (à + infinitive).",
+              "vi": "Vélo à vendre (à + nguyên mẫu)."
+            }
+          }
+        },
+        {
+          "id": "w12d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "documents",
+            "prompt": {
+              "en": "“Ouvert du mardi au samedi.” Is it open on Monday?",
+              "vi": "“Ouvert du mardi au samedi.” Thứ hai có mở cửa không?"
+            },
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "du mardi au samedi: Tuesday to Saturday only.",
+              "vi": "du mardi au samedi: chỉ từ thứ ba đến thứ bảy."
+            },
+            "optionsVi": [
+              "Có",
+              "Không"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w12d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 20,
+        "60": 26
+      },
+      "outcomes": [
+        "o-w12-read"
+      ],
+      "title": {
+        "en": "Reading: three documents",
+        "vi": "Đọc: ba văn bản"
+      },
+      "steps": [
+        {
+          "id": "w12d03-r-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Reading strategy: the document first",
+            "vi": "Chiến lược đọc: nhìn loại văn bản trước"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Before reading, look at the shape: an email (Salut… / Bises), an ad (price, phone number), a programme (dates, times). The shape tells you what information to look for. Then read the questions, and look for the answers.",
+                "vi": "Trước khi đọc, hãy nhìn hình thức: email (Salut… / Bises), tin rao (giá, số điện thoại), chương trình (ngày, giờ). Hình thức cho bạn biết cần tìm thông tin gì. Sau đó đọc câu hỏi và tìm câu trả lời."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w12d03-r-t1",
+          "kind": "reading",
+          "heading": {
+            "en": "E-mail : la galette !",
+            "vi": "E-mail : la galette !"
+          },
+          "words": 84,
+          "origin": "original",
+          "paras": [
+            "Salut tout le monde !",
+            "Samedi 9 janvier, à 16 h, on fait la galette des rois à l’appartement. J’achète deux galettes à la boulangerie en face : une à la {{frangipane|a-frangipane}} et une au chocolat.",
+            "Paul, tu fais un jus de pommes ? Sofia rentre de Madrid vendredi soir : elle apporte du {{turrón|a-turron}} ! Mei, tu peux inviter Linh et Minh.",
+            "Il y a une fève dans chaque galette. Tu trouves la fève ? Tu es le roi ou la reine, et tu portes la couronne !",
+            "Bises,",
+            "Kenji"
+          ],
+          "annotations": {
+            "a-frangipane": {
+              "fr": "la frangipane",
+              "en": "almond cream (the classic filling)",
+              "vi": "kem hạnh nhân (nhân truyền thống)",
+              "note": null
+            },
+            "a-turron": {
+              "fr": "le turrón (mot espagnol)",
+              "en": "a Spanish Christmas sweet with almonds and honey",
+              "vi": "kẹo Giáng sinh Tây Ban Nha làm từ hạnh nhân và mật ong",
+              "note": {
+                "en": "chaque = each, every (singular).",
+                "vi": "chaque = mỗi (số ít)."
+              }
+            }
+          }
+        },
+        {
+          "id": "w12d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "documents",
+            "prompt": {
+              "en": "When is the kings’ cake party?",
+              "vi": "Khi nào có buổi ăn bánh vua?"
+            },
+            "options": [
+              "Friday 8 January, 4 p.m.",
+              "Saturday 9 January, 4 p.m.",
+              "Saturday 9 January, 6 p.m."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Samedi 9 janvier, à 16 h.",
+              "vi": "Samedi 9 janvier, à 16 h."
+            },
+            "optionsVi": [
+              "Thứ sáu 8 tháng một, 16 giờ",
+              "Thứ bảy 9 tháng một, 16 giờ",
+              "Thứ bảy 9 tháng một, 18 giờ"
+            ]
+          }
+        },
+        {
+          "id": "w12d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "traditions",
+            "prompt": {
+              "en": "Where does Kenji buy the cakes?",
+              "vi": "Kenji mua bánh ở đâu?"
+            },
+            "options": [
+              "At the supermarket",
+              "At the market",
+              "At the bakery opposite"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "à la boulangerie en face.",
+              "vi": "à la boulangerie en face."
+            },
+            "optionsVi": [
+              "Ở siêu thị",
+              "Ở chợ",
+              "Ở tiệm bánh đối diện"
+            ]
+          }
+        },
+        {
+          "id": "w12d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "documents",
+            "prompt": {
+              "en": "What does Kenji ask Paul to do?",
+              "vi": "Kenji nhờ Paul làm gì?"
+            },
+            "options": [
+              "Make apple juice",
+              "Buy a cake",
+              "Invite Linh"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Paul, tu fais un jus de pommes ?",
+              "vi": "Paul, tu fais un jus de pommes ?"
+            },
+            "optionsVi": [
+              "Làm nước ép táo",
+              "Mua bánh",
+              "Mời Linh"
+            ]
+          }
+        },
+        {
+          "id": "w12d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "traditions",
+            "prompt": {
+              "en": "Who wears the crown?",
+              "vi": "Ai đội vương miện?"
+            },
+            "options": [
+              "The youngest person",
+              "Kenji",
+              "The person who finds the charm"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Tu trouves la fève ? Tu es le roi ou la reine.",
+              "vi": "Tu trouves la fève ? Tu es le roi ou la reine."
+            },
+            "optionsVi": [
+              "Người nhỏ tuổi nhất",
+              "Kenji",
+              "Người tìm được tượng nhỏ"
+            ]
+          }
+        },
+        {
+          "id": "w12d03-r-t2",
+          "kind": "reading",
+          "heading": {
+            "en": "Petites annonces",
+            "vi": "Petites annonces"
+          },
+          "words": 37,
+          "origin": "original",
+          "paras": [
+            "À vendre : vélo de ville, bleu, en bon état. 80 €. Tél. : 06 12 47 83 50 (Julien).",
+            "Cours de piano pour débutants, adultes et enfants. 20 € l’heure. Étudiant au Conservatoire. Appelez le 07 61 38 22 94.",
+            "{{À donner|a-donner}} : deux chatons noirs et blancs, très gentils. Gratuit ! Tél. : 06 55 19 70 08."
+          ],
+          "annotations": {
+            "a-donner": {
+              "fr": "à donner",
+              "en": "free to a good home (literally: to give)",
+              "vi": "tặng miễn phí (nghĩa đen: để cho)",
+              "note": {
+                "en": "un chaton = a kitten (un chat + -on, small).",
+                "vi": "un chaton = mèo con (un chat + -on, nhỏ)."
+              }
+            }
+          }
+        },
+        {
+          "id": "w12d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "documents",
+            "prompt": {
+              "en": "How much is the bike?",
+              "vi": "Xe đạp giá bao nhiêu?"
+            },
+            "options": [
+              "€20",
+              "€80",
+              "It’s free"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "80 €.",
+              "vi": "80 €."
+            },
+            "optionsVi": [
+              "20 €",
+              "80 €",
+              "Miễn phí"
+            ]
+          }
+        },
+        {
+          "id": "w12d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "documents",
+            "prompt": {
+              "en": "Who are the piano lessons for?",
+              "vi": "Lớp piano dành cho ai?"
+            },
+            "options": [
+              "Beginners: adults and children",
+              "Children only",
+              "Students at the Conservatoire"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "pour débutants, adultes et enfants.",
+              "vi": "pour débutants, adultes et enfants."
+            },
+            "optionsVi": [
+              "Người mới học: người lớn và trẻ em",
+              "Chỉ trẻ em",
+              "Sinh viên Nhạc viện"
+            ]
+          }
+        },
+        {
+          "id": "w12d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "documents",
+            "prompt": {
+              "en": "How much do the kittens cost?",
+              "vi": "Mèo con giá bao nhiêu?"
+            },
+            "options": [
+              "Nothing",
+              "€20",
+              "The ad doesn’t say"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Gratuit !",
+              "vi": "Gratuit !"
+            },
+            "optionsVi": [
+              "Không mất tiền",
+              "20 €",
+              "Tin rao không nói"
+            ]
+          }
+        },
+        {
+          "id": "w12d03-r-t3",
+          "kind": "reading",
+          "heading": {
+            "en": "Janvier à la médiathèque",
+            "vi": "Janvier à la médiathèque"
+          },
+          "words": 44,
+          "origin": "original",
+          "paras": [
+            "Mercredi 13 janvier, 15 h : {{l’heure du conte|a-conte}} pour les enfants de 3 à 6 ans.",
+            "Samedi 16 janvier, 10 h 30 : atelier « Écrire en français » pour les adultes débutants. Gratuit. Inscription à l’accueil.",
+            "Horaires : du mardi au samedi, de 10 h à 18 h. Fermé le dimanche et le lundi."
+          ],
+          "annotations": {
+            "a-conte": {
+              "fr": "l’heure du conte",
+              "en": "story time",
+              "vi": "giờ kể chuyện",
+              "note": {
+                "en": "un atelier = a workshop; l’accueil = the reception desk.",
+                "vi": "un atelier = buổi thực hành, hội thảo; l’accueil = quầy tiếp đón."
+              }
+            }
+          }
+        },
+        {
+          "id": "w12d03-r-q8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "documents",
+            "prompt": {
+              "en": "Mei wants to go to the writing workshop. What must she do?",
+              "vi": "Mei muốn tham gia buổi thực hành viết. Cô ấy phải làm gì?"
+            },
+            "options": [
+              "Sign up at the reception desk",
+              "Pay at the reception desk",
+              "Phone the library"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Gratuit. Inscription à l’accueil.",
+              "vi": "Gratuit. Inscription à l’accueil."
+            },
+            "optionsVi": [
+              "Đăng ký ở quầy tiếp đón",
+              "Trả tiền ở quầy tiếp đón",
+              "Gọi điện cho thư viện"
+            ]
+          }
+        },
+        {
+          "id": "w12d03-r-q9",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "days",
+            "prompt": {
+              "en": "Can Mei go to the médiathèque on Monday?",
+              "vi": "Mei có thể đến thư viện vào thứ hai không?"
+            },
+            "options": [
+              "Yes, from 10:00",
+              "No, it is closed",
+              "Only in the afternoon"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Fermé le dimanche et le lundi.",
+              "vi": "Fermé le dimanche et le lundi."
+            },
+            "optionsVi": [
+              "Có, từ 10 giờ",
+              "Không, thư viện đóng cửa",
+              "Chỉ buổi chiều"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w12d03-write",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-w12-ad"
+      ],
+      "title": {
+        "en": "Writing: a small ad",
+        "vi": "Viết: một tin rao vặt"
+      },
+      "steps": [
+        {
+          "id": "w12d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "You are leaving your flat and you want to sell something (a lamp, a desk, a bike…). Write a small ad for the médiathèque notice board (20–30 words): what, colour, condition, price, phone number.",
+            "vi": "Bạn sắp chuyển nhà và muốn bán một món đồ (đèn, bàn làm việc, xe đạp…). Viết một tin rao vặt cho bảng thông báo của thư viện (20–30 từ): món gì, màu gì, tình trạng, giá, số điện thoại."
+          },
+          "model": "À vendre : grande lampe de bureau, blanche, en très bon état. 15 €. Et une table noire avec quatre chaises : 60 €. Tél. : 06 23 81 47 59 (Camille).",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])à vendre(?![a-zà-ÿœ])",
+              "label": {
+                "en": "à vendre.",
+                "vi": "Đã có à vendre."
+              },
+              "miss": {
+                "en": "Start with À vendre :",
+                "vi": "Bắt đầu bằng À vendre :"
+              }
+            },
+            {
+              "re": "[0-9]+ ?€|euros?",
+              "label": {
+                "en": "A price.",
+                "vi": "Đã có giá."
+              },
+              "miss": {
+                "en": "Give a price: 15 €.",
+                "vi": "Cho biết giá: 15 €."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(blanc|blanche|noir|noire|bleu|bleue|rouge|vert|verte|gris|grise|jaune|rose|marron|orange)s?(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A colour.",
+                "vi": "Đã có màu sắc."
+              },
+              "miss": {
+                "en": "Say the colour: blanc / blanche…",
+                "vi": "Nói màu sắc: blanc / blanche…"
+              }
+            },
+            {
+              "re": "[0-9]{2} ?[0-9]{2} ?[0-9]{2}",
+              "label": {
+                "en": "A phone number.",
+                "vi": "Đã có số điện thoại."
+              },
+              "miss": {
+                "en": "Add a phone number: Tél. : 06…",
+                "vi": "Thêm số điện thoại: Tél. : 06…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Colours agree with the noun: une lampe blanche.",
+              "vi": "Màu sắc hòa hợp với danh từ: une lampe blanche."
+            },
+            {
+              "en": "Space before the colon in French: À vendre :",
+              "vi": "Có khoảng trắng trước dấu hai chấm trong tiếng Pháp: À vendre :"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w12d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-w12-read"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w12d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "traditions",
+            "prompt": {
+              "en": "In the kings’ cake, the person who finds … is the king or queen.",
+              "vi": "Trong bánh vua, người tìm được … là vua hoặc nữ hoàng."
+            },
+            "options": [
+              "la couronne",
+              "la fève",
+              "la frangipane"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "la fève.",
+              "vi": "la fève."
+            }
+          }
+        },
+        {
+          "id": "w12d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "documents",
+            "prompt": {
+              "en": "Feminine form: un atelier gratuit, une visite ___",
+              "vi": "Dạng giống cái: un atelier gratuit, une visite ___"
+            },
+            "accepted": [
+              "gratuite"
+            ],
+            "explanation": {
+              "en": "gratuit → gratuite (the t is now pronounced).",
+              "vi": "gratuit → gratuite (chữ t giờ được đọc)."
+            },
+            "frame": "une visite ___"
+          }
+        },
+        {
+          "id": "w12d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "documents",
+            "prompt": {
+              "en": "Put the words in order: “Closed on Sundays and Mondays.”",
+              "vi": "Sắp xếp các từ: “Đóng cửa vào chủ nhật và thứ hai.”"
+            },
+            "tokens": [
+              "lundi",
+              "et",
+              "Fermé",
+              "le",
+              "dimanche",
+              "le"
+            ],
+            "answer": [
+              "Fermé",
+              "le",
+              "dimanche",
+              "et",
+              "le",
+              "lundi"
+            ],
+            "explanation": {
+              "en": "Fermé le dimanche et le lundi. (le + day = every…)",
+              "vi": "Fermé le dimanche et le lundi. (le + thứ = mọi…)"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

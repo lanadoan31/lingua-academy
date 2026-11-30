@@ -1,0 +1,1037 @@
+{
+  "id": "fr-a1-w12-d05",
+  "language": "fr",
+  "level": "a1",
+  "week": 12,
+  "day": 5,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "partir (not taught) removed from a mistakes row and a speaking prompt; an imperative with a pronoun (Parlez-moi) replaced. Vietnamese options added to a price question. Checked: billet vs ticket, aller simple / aller-retour, 17 January 2027 is a Sunday, a plausible Lyon–Grenoble time and price."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Speaking at A1: answer, ask, solve a situation",
+    "vi": "Nói ở trình độ A1: trả lời, đặt câu hỏi, xử lý tình huống"
+  },
+  "prerequisites": [
+    "fr-a1-w12-d04"
+  ],
+  "outcomes": [
+    {
+      "id": "o-w12-interview",
+      "en": "Answer simple personal questions and ask your own questions.",
+      "vi": "Trả lời câu hỏi cá nhân đơn giản và tự đặt câu hỏi."
+    },
+    {
+      "id": "o-w12-ticket",
+      "en": "Buy a train ticket: destination, day, time, single or return, price.",
+      "vi": "Mua vé tàu: nơi đến, ngày, giờ, một chiều hay khứ hồi, giá."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-billet",
+      "fr": "billet",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "billets",
+      "ipa": "bi.jɛ",
+      "en": "ticket (train, plane, concert); banknote",
+      "vi": "vé (tàu, máy bay, hòa nhạc); tờ tiền",
+      "ex": {
+        "fr": "Un billet pour Grenoble, s’il vous plaît.",
+        "en": "A ticket to Grenoble, please.",
+        "vi": "Cho tôi một vé đi Grenoble."
+      },
+      "note": {
+        "en": "un ticket (week 9) is for the bus or metro; un billet for a train, a plane or a show.",
+        "vi": "un ticket (tuần 9) dùng cho xe buýt hoặc tàu điện ngầm; un billet cho tàu hỏa, máy bay hoặc buổi biểu diễn."
+      }
+    },
+    {
+      "id": "v-allersimple",
+      "fr": "aller simple",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "allers simples",
+      "ipa": "a.le sɛ̃pl",
+      "en": "single (one-way) ticket",
+      "vi": "vé một chiều",
+      "ex": {
+        "fr": "Un aller simple pour Paris, s’il vous plaît.",
+        "en": "A single to Paris, please.",
+        "vi": "Cho tôi một vé một chiều đi Paris."
+      },
+      "note": null
+    },
+    {
+      "id": "v-allerretour",
+      "fr": "aller-retour",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "allers-retours",
+      "ipa": "a.le ʁə.tuʁ",
+      "en": "return (round-trip) ticket",
+      "vi": "vé khứ hồi",
+      "ex": {
+        "fr": "Un aller-retour coûte 42 euros.",
+        "en": "A return ticket costs 42 euros.",
+        "vi": "Một vé khứ hồi giá 42 euro."
+      },
+      "note": {
+        "en": "le retour = the return (journey).",
+        "vi": "le retour = chuyến về."
+      }
+    },
+    {
+      "id": "v-guichet",
+      "fr": "guichet",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "guichets",
+      "ipa": "gi.ʃɛ",
+      "en": "ticket office, counter",
+      "vi": "quầy bán vé, quầy giao dịch",
+      "ex": {
+        "fr": "Les guichets sont à gauche.",
+        "en": "The ticket office is on the left.",
+        "vi": "Quầy bán vé ở bên trái."
+      },
+      "note": {
+        "en": "gu before i or e: the u is silent, the g is hard [g].",
+        "vi": "gu trước i hoặc e: chữ u câm, chữ g đọc là [g]."
+      }
+    },
+    {
+      "id": "v-reserver",
+      "fr": "réserver",
+      "pos": "verb",
+      "ipa": "ʁe.zɛʁ.ve",
+      "en": "to book, to reserve",
+      "vi": "đặt trước",
+      "ex": {
+        "fr": "Je voudrais réserver une table pour deux.",
+        "en": "I’d like to book a table for two.",
+        "vi": "Tôi muốn đặt một bàn cho hai người."
+      },
+      "note": {
+        "en": "A regular -er verb.",
+        "vi": "Động từ -er có quy tắc."
+      }
+    },
+    {
+      "id": "v-depart",
+      "fr": "départ",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "départs",
+      "ipa": "de.paʁ",
+      "en": "departure",
+      "vi": "giờ đi, sự khởi hành",
+      "ex": {
+        "fr": "Départ à 9 h 15, voie C.",
+        "en": "Departure at 9:15, platform C.",
+        "vi": "Khởi hành lúc 9 giờ 15, đường ray C."
+      },
+      "note": null
+    },
+    {
+      "id": "v-arrivee",
+      "fr": "arrivée",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "arrivées",
+      "ipa": "a.ʁi.ve",
+      "en": "arrival",
+      "vi": "giờ đến, sự đến nơi",
+      "ex": {
+        "fr": "Arrivée à Grenoble à 10 h 37.",
+        "en": "Arrival in Grenoble at 10:37.",
+        "vi": "Đến Grenoble lúc 10 giờ 37."
+      },
+      "note": {
+        "en": "From arriver (week 6).",
+        "vi": "Từ động từ arriver (tuần 6)."
+      }
+    },
+    {
+      "id": "v-poserquestion",
+      "fr": "poser une question",
+      "pos": "expression",
+      "ipa": "po.ze yn kɛs.tjɔ̃",
+      "en": "to ask a question",
+      "vi": "đặt câu hỏi",
+      "ex": {
+        "fr": "Je peux poser une question ?",
+        "en": "Can I ask a question?",
+        "vi": "Tôi có thể hỏi một câu được không?"
+      },
+      "note": {
+        "en": "Not demander une question.",
+        "vi": "Không nói demander une question."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w12d05-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-w12-ticket"
+      ],
+      "title": {
+        "en": "New words: at the ticket office",
+        "vi": "Từ mới: ở quầy bán vé"
+      },
+      "words": [
+        "v-billet",
+        "v-allersimple",
+        "v-allerretour",
+        "v-guichet",
+        "v-reserver",
+        "v-depart",
+        "v-arrivee",
+        "v-poserquestion"
+      ],
+      "steps": [
+        {
+          "id": "w12d05-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "transport",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "un aller simple",
+                {
+                  "en": "a single ticket",
+                  "vi": "vé một chiều"
+                }
+              ],
+              [
+                "un aller-retour",
+                {
+                  "en": "a return ticket",
+                  "vi": "vé khứ hồi"
+                }
+              ],
+              [
+                "le guichet",
+                {
+                  "en": "the ticket office",
+                  "vi": "quầy bán vé"
+                }
+              ],
+              [
+                "le départ",
+                {
+                  "en": "the departure",
+                  "vi": "giờ đi"
+                }
+              ],
+              [
+                "l’arrivée",
+                {
+                  "en": "the arrival",
+                  "vi": "giờ đến"
+                }
+              ],
+              [
+                "réserver",
+                {
+                  "en": "to book",
+                  "vi": "đặt trước"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w12d05-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "transport",
+            "prompt": {
+              "en": "For the train to Grenoble you buy…",
+              "vi": "Để đi tàu đến Grenoble, bạn mua…"
+            },
+            "options": [
+              "un ticket",
+              "un billet",
+              "une carte"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "un billet for a train; un ticket for the bus or metro.",
+              "vi": "un billet cho tàu hỏa; un ticket cho xe buýt hoặc tàu điện ngầm."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w12d05-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-w12-interview",
+        "o-w12-ticket"
+      ],
+      "title": {
+        "en": "Grammar for speaking: asking for things and asking questions",
+        "vi": "Ngữ pháp để nói: yêu cầu và đặt câu hỏi"
+      },
+      "grammarTopic": {
+        "id": "g-a1-interaction",
+        "level": "a1",
+        "title": {
+          "en": "A1 interaction: polite requests and question patterns",
+          "vi": "Giao tiếp A1: yêu cầu lịch sự và các mẫu câu hỏi"
+        }
+      },
+      "steps": [
+        {
+          "id": "w12d05-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Your A1 toolkit for speaking",
+            "vi": "Bộ công cụ nói của bạn ở A1"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can talk about yourself, ask someone questions and get what you need at a counter.",
+                "vi": "Cuối bài, bạn có thể nói về bản thân, hỏi người khác và có được điều mình cần ở quầy giao dịch."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "To…",
+                  "vi": "Để…"
+                },
+                {
+                  "en": "Say",
+                  "vi": "Nói"
+                },
+                {
+                  "en": "Week",
+                  "vi": "Tuần"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "ask for something",
+                    "vi": "yêu cầu điều gì"
+                  },
+                  "Je voudrais un billet. / Un billet, s’il vous plaît.",
+                  {
+                    "en": "10",
+                    "vi": "10"
+                  }
+                ],
+                [
+                  {
+                    "en": "ask if you can",
+                    "vi": "hỏi xem mình có được làm không"
+                  },
+                  "Est-ce que je peux payer par carte ?",
+                  {
+                    "en": "7, 10",
+                    "vi": "7, 10"
+                  }
+                ],
+                [
+                  {
+                    "en": "ask if there is",
+                    "vi": "hỏi xem có… không"
+                  },
+                  "Est-ce qu’il y a un train à 9 h ?",
+                  {
+                    "en": "7, 9",
+                    "vi": "7, 9"
+                  }
+                ],
+                [
+                  {
+                    "en": "ask when / how much / where",
+                    "vi": "hỏi khi nào / bao nhiêu / ở đâu"
+                  },
+                  "À quelle heure… ? Ça coûte combien ? C’est où ?",
+                  {
+                    "en": "6, 7, 10",
+                    "vi": "6, 7, 10"
+                  }
+                ],
+                [
+                  {
+                    "en": "ask which",
+                    "vi": "hỏi cái nào"
+                  },
+                  "Quel train ? Quelle voie ?",
+                  {
+                    "en": "2",
+                    "vi": "2"
+                  }
+                ],
+                [
+                  {
+                    "en": "ask someone to repeat",
+                    "vi": "nhờ nhắc lại"
+                  },
+                  "Pardon ? Vous pouvez répéter, s’il vous plaît ?",
+                  {
+                    "en": "1, 10",
+                    "vi": "1, 10"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "In a speaking test, it is fine to ask the examiner to repeat or to speak more slowly. Saying “Plus lentement, s’il vous plaît” is better than silence.",
+                "vi": "Trong bài thi nói, bạn hoàn toàn có thể nhờ giám khảo nhắc lại hoặc nói chậm hơn. Nói “Plus lentement, s’il vous plaît” tốt hơn là im lặng."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Je veux un billet.",
+                  "Je voudrais un billet.",
+                  {
+                    "en": "Je veux sounds rude to staff; use je voudrais.",
+                    "vi": "Je veux nghe thiếu lịch sự với nhân viên; hãy dùng je voudrais."
+                  }
+                ],
+                [
+                  "Quelle heure le train ?",
+                  "Le train est à quelle heure ?",
+                  {
+                    "en": "A question needs a verb.",
+                    "vi": "Câu hỏi cần có động từ."
+                  }
+                ],
+                [
+                  "Je peux demander une question ?",
+                  "Je peux poser une question ?",
+                  {
+                    "en": "poser une question.",
+                    "vi": "poser une question."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w12d05-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "At the ticket office, politely:",
+              "vi": "Ở quầy bán vé, một cách lịch sự:"
+            },
+            "options": [
+              "Je veux un aller-retour.",
+              "Je voudrais un aller-retour, s’il vous plaît.",
+              "Donne un aller-retour."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Je voudrais… s’il vous plaît.",
+              "vi": "Je voudrais… s’il vous plaît."
+            }
+          }
+        },
+        {
+          "id": "w12d05-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "Complete: ___ qu’il y a un train le matin ?",
+              "vi": "Hoàn thành: ___ qu’il y a un train le matin ?"
+            },
+            "accepted": [
+              "Est-ce"
+            ],
+            "explanation": {
+              "en": "Est-ce qu’il y a… ?",
+              "vi": "Est-ce qu’il y a… ?"
+            },
+            "frame": "___ qu’il y a un train le matin ?"
+          }
+        },
+        {
+          "id": "w12d05-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "question-words",
+            "prompt": {
+              "en": "… voie, s’il vous plaît ?",
+              "vi": "… voie, s’il vous plaît ?"
+            },
+            "options": [
+              "Quel",
+              "Quelle",
+              "Quels"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "voie is feminine: quelle voie.",
+              "vi": "voie là giống cái: quelle voie."
+            }
+          }
+        },
+        {
+          "id": "w12d05-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "Translate: “Can I pay by card?” (je, with est-ce que)",
+              "vi": "Dịch: “Tôi có thể trả bằng thẻ không?” (je, dùng est-ce que)"
+            },
+            "accepted": [
+              "Est-ce que je peux payer par carte ?"
+            ],
+            "explanation": {
+              "en": "Est-ce que je peux + infinitive ?",
+              "vi": "Est-ce que je peux + nguyên mẫu ?"
+            }
+          }
+        },
+        {
+          "id": "w12d05-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "question-words",
+            "prompt": {
+              "en": "The answer is “Le samedi, je fais du sport.” What was the question?",
+              "vi": "Câu trả lời là “Le samedi, je fais du sport.” Câu hỏi là gì?"
+            },
+            "options": [
+              "Qu’est-ce que vous faites le samedi ?",
+              "Où est-ce que vous habitez ?",
+              "Vous faites du sport depuis quand ?"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Qu’est-ce que… faites → je fais…",
+              "vi": "Qu’est-ce que… faites → je fais…"
+            }
+          }
+        },
+        {
+          "id": "w12d05-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "Put the words in order: “Can I ask a question?”",
+              "vi": "Sắp xếp các từ: “Tôi có thể hỏi một câu được không?”"
+            },
+            "tokens": [
+              "question",
+              "poser",
+              "Je",
+              "une",
+              "peux"
+            ],
+            "answer": [
+              "Je",
+              "peux",
+              "poser",
+              "une",
+              "question"
+            ],
+            "explanation": {
+              "en": "Je peux poser une question ?",
+              "vi": "Je peux poser une question ?"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w12d05-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-w12-ticket"
+      ],
+      "title": {
+        "en": "Listening: a ticket to Grenoble",
+        "vi": "Nghe: vé đi Grenoble"
+      },
+      "steps": [
+        {
+          "id": "w12d05-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Au guichet",
+            "vi": "Au guichet"
+          },
+          "context": {
+            "en": "Bastien invites Linh to visit his grandparents in Grenoble. Linh buys her ticket at Lyon Part-Dieu station.",
+            "vi": "Bastien mời Linh đến thăm ông bà của anh ở Grenoble. Linh mua vé ở ga Lyon Part-Dieu."
+          },
+          "lines": [
+            {
+              "sp": "Agent",
+              "fr": "Bonjour madame !",
+              "en": "Hello!",
+              "vi": "Chào chị!"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Bonjour monsieur. Je voudrais un billet pour Grenoble, pour dimanche 17 janvier, s’il vous plaît.",
+              "en": "Hello. I’d like a ticket to Grenoble for Sunday 17 January, please.",
+              "vi": "Chào anh. Tôi muốn mua một vé đi Grenoble, cho chủ nhật ngày 17 tháng một."
+            },
+            {
+              "sp": "Agent",
+              "fr": "Un aller simple ou un aller-retour ?",
+              "en": "A single or a return?",
+              "vi": "Một chiều hay khứ hồi?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Un aller-retour. Est-ce qu’il y a un train le matin ?",
+              "en": "A return. Is there a train in the morning?",
+              "vi": "Khứ hồi. Có chuyến tàu nào buổi sáng không?"
+            },
+            {
+              "sp": "Agent",
+              "fr": "Oui, départ à 9 h 15, arrivée à Grenoble à 10 h 37. Et pour le retour ?",
+              "en": "Yes, departure at 9:15, arrival in Grenoble at 10:37. And for the return?",
+              "vi": "Có, khởi hành lúc 9 giờ 15, đến Grenoble lúc 10 giờ 37. Còn chuyến về?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Le soir, vers 18 h, c’est possible ?",
+              "en": "In the evening, around 18:00, is that possible?",
+              "vi": "Buổi tối, khoảng 18 giờ, được không anh?"
+            },
+            {
+              "sp": "Agent",
+              "fr": "Il y a un train à 18 h 20. Ça fait 42 euros, s’il vous plaît.",
+              "en": "There’s a train at 18:20. That’s 42 euros, please.",
+              "vi": "Có một chuyến lúc 18 giờ 20. Tổng cộng 42 euro."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Est-ce que je peux payer par carte ?",
+              "en": "Can I pay by card?",
+              "vi": "Tôi trả bằng thẻ được không?"
+            },
+            {
+              "sp": "Agent",
+              "fr": "Bien sûr. Voilà votre billet. Bon voyage !",
+              "en": "Of course. Here is your ticket. Have a good trip!",
+              "vi": "Tất nhiên. Vé của chị đây. Chúc chị thượng lộ bình an!"
+            }
+          ],
+          "glossary": [
+            [
+              "l’agent",
+              {
+                "en": "the (station) employee",
+                "vi": "nhân viên (nhà ga)"
+              }
+            ],
+            [
+              "c’est possible ?",
+              {
+                "en": "is it possible?",
+                "vi": "có được không?"
+              }
+            ],
+            [
+              "Ça fait 42 euros.",
+              {
+                "en": "That comes to 42 euros.",
+                "vi": "Tổng cộng 42 euro."
+              }
+            ],
+            [
+              "Bon voyage !",
+              {
+                "en": "Have a good trip!",
+                "vi": "Chúc đi đường bình an!"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w12d05-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "transport",
+            "prompt": {
+              "en": "What kind of ticket does Linh buy?",
+              "vi": "Linh mua loại vé nào?"
+            },
+            "options": [
+              "A single",
+              "A return",
+              "Two singles"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Un aller-retour.",
+              "vi": "Un aller-retour."
+            },
+            "optionsVi": [
+              "Một chiều",
+              "Khứ hồi",
+              "Hai vé một chiều"
+            ]
+          }
+        },
+        {
+          "id": "w12d05-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "time",
+            "prompt": {
+              "en": "When does the morning train arrive in Grenoble?",
+              "vi": "Chuyến tàu buổi sáng đến Grenoble lúc mấy giờ?"
+            },
+            "options": [
+              "9 h 15",
+              "10 h 37",
+              "10 h 17"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "arrivée à Grenoble à 10 h 37 (dix heures trente-sept).",
+              "vi": "arrivée à Grenoble à 10 h 37 (dix heures trente-sept)."
+            }
+          }
+        },
+        {
+          "id": "w12d05-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "numbers",
+            "prompt": {
+              "en": "How much is the ticket?",
+              "vi": "Vé giá bao nhiêu?"
+            },
+            "options": [
+              "€42",
+              "€52",
+              "€18.20"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Ça fait 42 euros.",
+              "vi": "Ça fait 42 euros."
+            },
+            "optionsVi": [
+              "42 €",
+              "52 €",
+              "18,20 €"
+            ]
+          }
+        },
+        {
+          "id": "w12d05-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "intonation",
+            "prompt": {
+              "en": "Listen. Is it a question or a statement?",
+              "vi": "Nghe. Đây là câu hỏi hay câu kể?"
+            },
+            "options": [
+              "a question",
+              "a statement"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Est-ce que… = always a question.",
+              "vi": "Est-ce que… = luôn là câu hỏi."
+            },
+            "audio": "Est-ce qu’il y a un train le matin ?",
+            "optionsVi": [
+              "câu hỏi",
+              "câu kể"
+            ]
+          }
+        },
+        {
+          "id": "w12d05-l-rep",
+          "kind": "repeat",
+          "heading": {
+            "en": "Listen and repeat",
+            "vi": "Nghe và nhắc lại"
+          },
+          "items": [
+            {
+              "fr": "Je voudrais un aller-retour, s’il vous plaît.",
+              "ipa": "ʒə vu.dʁɛ ɛ̃.n‿a.le ʁə.tuʁ sil vu plɛ"
+            },
+            {
+              "fr": "Est-ce qu’il y a un train le matin ?",
+              "ipa": "ɛs kil ja ɛ̃ tʁɛ̃ lə ma.tɛ̃"
+            },
+            {
+              "fr": "Vous pouvez répéter, s’il vous plaît ?",
+              "ipa": "vu pu.ve ʁe.pe.te sil vu plɛ"
+            },
+            {
+              "fr": "Je peux poser une question ?",
+              "ipa": "ʒə pø po.ze yn kɛs.tjɔ̃"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w12d05-speak",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-w12-interview",
+        "o-w12-ticket"
+      ],
+      "title": {
+        "en": "Speaking: three kinds of task",
+        "vi": "Nói: ba dạng bài"
+      },
+      "steps": [
+        {
+          "id": "w12d05-s-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Three kinds of speaking task",
+            "vi": "Ba dạng bài nói"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "A1 speaking practice usually has three parts: (1) answer questions about yourself; (2) ask someone questions using cue words; (3) act out an everyday situation (buying, booking, asking). Speak in full sentences, and keep going even with mistakes.",
+                "vi": "Luyện nói ở A1 thường có ba phần: (1) trả lời câu hỏi về bản thân; (2) đặt câu hỏi cho người khác dựa trên từ gợi ý; (3) đóng vai một tình huống hằng ngày (mua, đặt chỗ, hỏi). Hãy nói thành câu đầy đủ, và cứ tiếp tục nói dù có lỗi."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w12d05-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Part 1. The examiner asks about you. Answer in two or three sentences.",
+            "vi": "Phần 1. Giám khảo hỏi về bạn. Trả lời bằng hai hoặc ba câu."
+          },
+          "question": "Bonjour. Vous pouvez vous présenter ? Comment vous vous appelez, vous habitez où, et depuis quand ?",
+          "reference": "Je m’appelle Linh Nguyen. Je suis vietnamienne et j’habite à Lyon depuis octobre. Je suis étudiante en informatique."
+        },
+        {
+          "id": "w12d05-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Part 1. Talk about your family and your free time.",
+            "vi": "Phần 1. Nói về gia đình và thời gian rảnh của bạn."
+          },
+          "question": "Et votre famille ? Vous avez des frères et sœurs ? Et qu’est-ce que vous aimez faire le week-end ?",
+          "reference": "Ma famille habite à Hanoï. J’ai un petit frère, Nam ; il a quinze ans. Le week-end, j’aime cuisiner et regarder des films."
+        },
+        {
+          "id": "w12d05-s3",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Part 2. Ask the examiner two questions with the cue cards “travail ?” and “vacances ?”.",
+            "vi": "Phần 2. Đặt cho giám khảo hai câu hỏi với thẻ gợi ý “travail ?” và “vacances ?”."
+          },
+          "question": "À vous de poser des questions. Vous avez deux cartes : « travail ? » et « vacances ? ».",
+          "reference": "Qu’est-ce que vous faites dans la vie ? Et qu’est-ce que vous allez faire pendant les vacances ?"
+        },
+        {
+          "id": "w12d05-s4",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Part 3. At the ticket office: buy a single ticket to Paris for Friday morning and ask the price.",
+            "vi": "Phần 3. Ở quầy bán vé: mua vé một chiều đi Paris cho sáng thứ sáu và hỏi giá."
+          },
+          "question": "Bonjour ! Je peux vous aider ?",
+          "reference": "Bonjour monsieur. Je voudrais un aller simple pour Paris, vendredi matin, s’il vous plaît. Ça coûte combien ?"
+        },
+        {
+          "id": "w12d05-s5",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Part 3. You don’t understand the time the agent says. Ask him to repeat.",
+            "vi": "Phần 3. Bạn không hiểu giờ nhân viên vừa nói. Nhờ anh ấy nhắc lại."
+          },
+          "question": "Départ à neuf heures quarante-sept, voie D.",
+          "reference": "Pardon, vous pouvez répéter, s’il vous plaît ? Plus lentement ?"
+        }
+      ]
+    },
+    {
+      "id": "w12d05-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-w12-interview",
+        "o-w12-ticket"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w12d05-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "transport",
+            "prompt": {
+              "en": "You go to Grenoble and come back the same day. You buy…",
+              "vi": "Bạn đi Grenoble và về trong ngày. Bạn mua…"
+            },
+            "options": [
+              "un aller simple",
+              "deux billets de bus",
+              "un aller-retour"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "aller-retour = there and back.",
+              "vi": "aller-retour = đi và về."
+            }
+          }
+        },
+        {
+          "id": "w12d05-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "Ask politely for “a table for two” (je voudrais réserver…).",
+              "vi": "Hỏi lịch sự để đặt “một bàn cho hai người” (je voudrais réserver…)."
+            },
+            "accepted": [
+              "Je voudrais réserver une table pour deux, s’il vous plaît.",
+              "Je voudrais réserver une table pour deux.",
+              "Je voudrais réserver une table pour deux personnes, s’il vous plaît.",
+              "Je voudrais réserver une table pour deux personnes."
+            ],
+            "explanation": {
+              "en": "Je voudrais réserver une table pour deux (personnes), s’il vous plaît.",
+              "vi": "Je voudrais réserver une table pour deux (personnes), s’il vous plaît."
+            }
+          }
+        },
+        {
+          "id": "w12d05-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "You didn’t understand. You say:",
+              "vi": "Bạn không hiểu. Bạn nói:"
+            },
+            "options": [
+              "Vous pouvez répéter, s’il vous plaît ?",
+              "Je ne sais pas.",
+              "Pas de problème."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Ask for a repeat: Vous pouvez répéter ?",
+              "vi": "Nhờ nhắc lại: Vous pouvez répéter ?"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

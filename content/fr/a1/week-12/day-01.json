@@ -1,0 +1,1287 @@
+{
+  "id": "fr-a1-w12-d01",
+  "language": "fr",
+  "level": "a1",
+  "week": 12,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "A rule said -er verbs were taught in weeks 4–5 (week 4 only); fixed. “emprunter dix livres pour trois semaines” changed to the more natural “pendant trois semaines”. “vous dites” removed from a mistakes row (dire not taught). A distractor that was not a real address replaced. Answer added with the figure 3. Checked: the eight irregular verbs, depuis + present, the 69004 postcode for the Croix-Rousse, @ = arobase."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Who are you? The present tense and depuis",
+    "vi": "Bạn là ai? Thì hiện tại và depuis"
+  },
+  "prerequisites": [
+    "fr-a1-w11-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-w12-present",
+      "en": "Use the present tense of the key verbs of A1 (être, avoir, aller, faire, venir, prendre, vouloir, pouvoir, -er verbs).",
+      "vi": "Dùng thì hiện tại của các động từ chính ở trình độ A1 (être, avoir, aller, faire, venir, prendre, vouloir, pouvoir, động từ -er)."
+    },
+    {
+      "id": "o-w12-depuis",
+      "en": "Say how long or since when with depuis + present.",
+      "vi": "Nói bao lâu hoặc từ khi nào với depuis + thì hiện tại."
+    },
+    {
+      "id": "o-w12-form",
+      "en": "Give personal information to fill in a form.",
+      "vi": "Cung cấp thông tin cá nhân để điền vào mẫu đơn."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-depuis",
+      "fr": "depuis",
+      "pos": "preposition",
+      "ipa": "də.pɥi",
+      "en": "since; for (a time that is still going on)",
+      "vi": "từ (khi); được (bao lâu, đến giờ vẫn còn)",
+      "ex": {
+        "fr": "J’habite à Lyon depuis octobre.",
+        "en": "I have lived in Lyon since October.",
+        "vi": "Tôi sống ở Lyon từ tháng mười (đến giờ)."
+      },
+      "note": {
+        "en": "French uses the present tense with depuis: the action is still going on.",
+        "vi": "Tiếng Pháp dùng thì hiện tại với depuis: hành động vẫn đang tiếp diễn."
+      }
+    },
+    {
+      "id": "v-mediatheque",
+      "fr": "médiathèque",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "médiathèques",
+      "ipa": "me.dja.tɛk",
+      "en": "public library (books, films, music)",
+      "vi": "thư viện công cộng (sách, phim, nhạc)",
+      "ex": {
+        "fr": "La médiathèque est fermée le lundi.",
+        "en": "The library is closed on Mondays.",
+        "vi": "Thư viện đóng cửa vào thứ hai."
+      },
+      "note": {
+        "en": "A modern public library; la bibliothèque (week 9) is the general word.",
+        "vi": "Thư viện công cộng hiện đại; la bibliothèque (tuần 9) là từ chung."
+      }
+    },
+    {
+      "id": "v-emprunter",
+      "fr": "emprunter",
+      "pos": "verb",
+      "ipa": "ɑ̃.pʁœ̃.te",
+      "en": "to borrow",
+      "vi": "mượn",
+      "ex": {
+        "fr": "J’emprunte trois livres.",
+        "en": "I’m borrowing three books.",
+        "vi": "Tôi mượn ba cuốn sách."
+      },
+      "note": {
+        "en": "A regular -er verb.",
+        "vi": "Động từ -er có quy tắc."
+      }
+    },
+    {
+      "id": "v-remplir",
+      "fr": "remplir",
+      "pos": "verb",
+      "ipa": "ʁɑ̃.pliʁ",
+      "en": "to fill in (a form); to fill",
+      "vi": "điền (vào mẫu đơn); làm đầy",
+      "ex": {
+        "fr": "Vous pouvez remplir ce formulaire ?",
+        "en": "Can you fill in this form?",
+        "vi": "Anh/chị có thể điền vào mẫu đơn này không?"
+      },
+      "note": {
+        "en": "An -ir verb (its forms come later). On forms you read: Remplissez… = Fill in…",
+        "vi": "Động từ -ir (các dạng chia sẽ học sau). Trên mẫu đơn bạn đọc: Remplissez… = Hãy điền…"
+      }
+    },
+    {
+      "id": "v-signer",
+      "fr": "signer",
+      "pos": "verb",
+      "ipa": "si.ɲe",
+      "en": "to sign",
+      "vi": "ký (tên)",
+      "ex": {
+        "fr": "Signez ici, s’il vous plaît.",
+        "en": "Sign here, please.",
+        "vi": "Xin hãy ký vào đây."
+      },
+      "note": {
+        "en": "gn sounds like Vietnamese nh: [ɲ].",
+        "vi": "gn đọc giống nh trong tiếng Việt: [ɲ]."
+      }
+    },
+    {
+      "id": "v-datenaissance",
+      "fr": "date de naissance",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "dates de naissance",
+      "ipa": "dat də nɛ.sɑ̃s",
+      "en": "date of birth",
+      "vi": "ngày sinh",
+      "ex": {
+        "fr": "Date de naissance : 15/03/2005",
+        "en": "Date of birth: 15/03/2005",
+        "vi": "Ngày sinh: 15/03/2005"
+      },
+      "note": {
+        "en": "French writes the day first: 15/03 = 15 March.",
+        "vi": "Tiếng Pháp viết ngày trước: 15/03 = ngày 15 tháng ba."
+      }
+    },
+    {
+      "id": "v-pays",
+      "fr": "pays",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "pays",
+      "ipa": "pe.i",
+      "en": "country",
+      "vi": "đất nước, quốc gia",
+      "ex": {
+        "fr": "Le Vietnam est un beau pays.",
+        "en": "Vietnam is a beautiful country.",
+        "vi": "Việt Nam là một đất nước đẹp."
+      },
+      "note": {
+        "en": "Same form in the plural: un pays, des pays.",
+        "vi": "Số nhiều giữ nguyên: un pays, des pays."
+      }
+    },
+    {
+      "id": "v-codepostal",
+      "fr": "code postal",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "codes postaux",
+      "ipa": "kɔd pɔs.tal",
+      "en": "postcode, ZIP code",
+      "vi": "mã bưu chính",
+      "ex": {
+        "fr": "Le code postal de la Croix-Rousse, c’est 69004.",
+        "en": "The postcode of the Croix-Rousse is 69004.",
+        "vi": "Mã bưu chính của khu Croix-Rousse là 69004."
+      },
+      "note": {
+        "en": "Five figures; it comes before the town: 69004 Lyon.",
+        "vi": "Năm chữ số; đứng trước tên thành phố: 69004 Lyon."
+      }
+    },
+    {
+      "id": "v-email",
+      "fr": "e-mail",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "e-mails",
+      "ipa": "i.mɛl",
+      "en": "email (message or address)",
+      "vi": "thư điện tử, email",
+      "ex": {
+        "fr": "Votre adresse e-mail, s’il vous plaît ?",
+        "en": "Your email address, please?",
+        "vi": "Xin cho biết địa chỉ email của anh/chị?"
+      },
+      "note": {
+        "en": "Also un mail (everyday) and un courriel (official). Say @ as arobase and the dot as point.",
+        "vi": "Cũng nói un mail (hằng ngày) và un courriel (văn bản chính thức). Ký hiệu @ đọc là arobase, dấu chấm đọc là point."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w12d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-w12-form"
+      ],
+      "title": {
+        "en": "New words: forms and the library",
+        "vi": "Từ mới: mẫu đơn và thư viện"
+      },
+      "words": [
+        "v-depuis",
+        "v-mediatheque",
+        "v-emprunter",
+        "v-remplir",
+        "v-signer",
+        "v-datenaissance",
+        "v-pays",
+        "v-codepostal",
+        "v-email"
+      ],
+      "steps": [
+        {
+          "id": "w12d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "personal-info",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "la date de naissance",
+                {
+                  "en": "date of birth",
+                  "vi": "ngày sinh"
+                }
+              ],
+              [
+                "le code postal",
+                {
+                  "en": "postcode",
+                  "vi": "mã bưu chính"
+                }
+              ],
+              [
+                "le pays",
+                {
+                  "en": "country",
+                  "vi": "đất nước"
+                }
+              ],
+              [
+                "signer",
+                {
+                  "en": "to sign",
+                  "vi": "ký tên"
+                }
+              ],
+              [
+                "emprunter",
+                {
+                  "en": "to borrow",
+                  "vi": "mượn"
+                }
+              ],
+              [
+                "remplir",
+                {
+                  "en": "to fill in",
+                  "vi": "điền vào"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w12d01-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "personal-info",
+            "prompt": {
+              "en": "How do you say @ in an email address?",
+              "vi": "Ký hiệu @ trong địa chỉ email đọc là gì?"
+            },
+            "options": [
+              "point",
+              "arobase",
+              "tiret"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "@ = arobase; the dot = point.",
+              "vi": "@ = arobase; dấu chấm = point."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w12d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 15,
+        "60": 19
+      },
+      "outcomes": [
+        "o-w12-present",
+        "o-w12-depuis"
+      ],
+      "title": {
+        "en": "Grammar: the key verbs; depuis + present",
+        "vi": "Ngữ pháp: các động từ chính; depuis + hiện tại"
+      },
+      "grammarTopic": {
+        "id": "g-present-depuis",
+        "level": "a1",
+        "title": {
+          "en": "The present tense of the key A1 verbs; depuis + present",
+          "vi": "Thì hiện tại của các động từ chính A1; depuis + hiện tại"
+        }
+      },
+      "steps": [
+        {
+          "id": "w12d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Eight verbs that do most of the work",
+            "vi": "Tám động từ làm phần lớn công việc"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "This is milestone week: you bring all of A1 together. By the end of today you can use the key verbs without hesitating and say since when you do something.",
+                "vi": "Đây là tuần mốc: bạn tổng hợp toàn bộ A1. Cuối bài hôm nay, bạn có thể dùng các động từ chính không do dự và nói bạn làm việc gì đó từ khi nào."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Regular -er verbs (week 4) all follow one pattern: je parle, nous parlons, ils parlent. The eight irregular verbs below must be learnt by heart. The je, nous and ils forms are the ones that surprise.",
+                "vi": "Động từ -er có quy tắc (tuần 4) đều theo một mẫu: je parle, nous parlons, ils parlent. Tám động từ bất quy tắc dưới đây phải học thuộc. Dạng je, nous và ils là những dạng dễ gây bất ngờ."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Verb",
+                  "vi": "Động từ"
+                },
+                "je",
+                "nous",
+                "ils / elles"
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "être (to be)",
+                    "vi": "être (là, thì)"
+                  },
+                  "je suis",
+                  "nous sommes",
+                  "ils sont"
+                ],
+                [
+                  {
+                    "en": "avoir (to have)",
+                    "vi": "avoir (có)"
+                  },
+                  "j’ai",
+                  "nous avons",
+                  "ils ont"
+                ],
+                [
+                  {
+                    "en": "aller (to go)",
+                    "vi": "aller (đi)"
+                  },
+                  "je vais",
+                  "nous allons",
+                  "ils vont"
+                ],
+                [
+                  {
+                    "en": "faire (to do, make)",
+                    "vi": "faire (làm)"
+                  },
+                  "je fais",
+                  "nous faisons",
+                  "ils font"
+                ],
+                [
+                  {
+                    "en": "venir (to come)",
+                    "vi": "venir (đến)"
+                  },
+                  "je viens",
+                  "nous venons",
+                  "ils viennent"
+                ],
+                [
+                  {
+                    "en": "prendre (to take)",
+                    "vi": "prendre (lấy, dùng)"
+                  },
+                  "je prends",
+                  "nous prenons",
+                  "ils prennent"
+                ],
+                [
+                  {
+                    "en": "vouloir (to want)",
+                    "vi": "vouloir (muốn)"
+                  },
+                  "je veux",
+                  "nous voulons",
+                  "ils veulent"
+                ],
+                [
+                  {
+                    "en": "pouvoir (can)",
+                    "vi": "pouvoir (có thể)"
+                  },
+                  "je peux",
+                  "nous pouvons",
+                  "ils peuvent"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Four of them end in -ont with ils: ils sont, ils ont, ils vont, ils font. Careful: ils sont [sɔ̃] and ils ont [ilz‿ɔ̃] differ only by the [z] of the liaison.",
+                "vi": "Bốn động từ kết thúc bằng -ont với ils: ils sont, ils ont, ils vont, ils font. Cẩn thận: ils sont [sɔ̃] và ils ont [ilz‿ɔ̃] chỉ khác nhau ở âm [z] của nối âm."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Vous faisez.",
+                  "Vous faites.",
+                  {
+                    "en": "Like vous êtes: -tes.",
+                    "vi": "Giống vous êtes: -tes."
+                  }
+                ],
+                [
+                  "Ils prenent.",
+                  "Ils prennent.",
+                  {
+                    "en": "Two n’s with ils (but nous prenons with one).",
+                    "vi": "Hai chữ n với ils (nhưng nous prenons chỉ một)."
+                  }
+                ],
+                [
+                  "Je suis 20 ans.",
+                  "J’ai 20 ans.",
+                  {
+                    "en": "Age uses avoir.",
+                    "vi": "Tuổi dùng avoir."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w12d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "present-tense",
+            "prompt": {
+              "en": "Le samedi, nous … du sport.",
+              "vi": "Le samedi, nous … du sport."
+            },
+            "options": [
+              "faisons",
+              "faites",
+              "font"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "nous faisons [fə.zɔ̃].",
+              "vi": "nous faisons [fə.zɔ̃]."
+            }
+          }
+        },
+        {
+          "id": "w12d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "present-tense",
+            "prompt": {
+              "en": "Complete with prendre: Ils ___ le métro.",
+              "vi": "Hoàn thành với prendre: Ils ___ le métro."
+            },
+            "accepted": [
+              "prennent"
+            ],
+            "explanation": {
+              "en": "ils prennent — two n’s.",
+              "vi": "ils prennent — hai chữ n."
+            },
+            "frame": "Ils ___ le métro."
+          }
+        },
+        {
+          "id": "w12d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "present-tense",
+            "prompt": {
+              "en": "Tu … avec nous au cinéma ?",
+              "vi": "Tu … avec nous au cinéma ?"
+            },
+            "options": [
+              "vient",
+              "venez",
+              "viens"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "tu viens.",
+              "vi": "tu viens."
+            }
+          }
+        },
+        {
+          "id": "w12d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "present-tense",
+            "prompt": {
+              "en": "Complete with pouvoir: Je ne ___ pas venir ce soir.",
+              "vi": "Hoàn thành với pouvoir: Je ne ___ pas venir ce soir."
+            },
+            "accepted": [
+              "peux"
+            ],
+            "explanation": {
+              "en": "je peux (with an x).",
+              "vi": "je peux (có chữ x)."
+            },
+            "frame": "Je ne ___ pas venir ce soir."
+          }
+        },
+        {
+          "id": "w12d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "present-tense",
+            "prompt": {
+              "en": "Mes amis … vietnamiens.",
+              "vi": "Mes amis … vietnamiens."
+            },
+            "options": [
+              "ont",
+              "sont",
+              "font"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Nationality: être → ils sont.",
+              "vi": "Quốc tịch: être → ils sont."
+            }
+          }
+        },
+        {
+          "id": "w12d01-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "depuis + present: since, for",
+            "vi": "depuis + hiện tại: từ khi, được (bao lâu)"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "When something started in the past and is still true now, French uses depuis + the present tense. English uses “have been / have lived”.",
+                "vi": "Khi việc gì đó bắt đầu trong quá khứ và bây giờ vẫn còn đúng, tiếng Pháp dùng depuis + thì hiện tại. Tiếng Anh dùng “have been / have lived”."
+              }
+            },
+            {
+              "t": "patterns",
+              "rows": [
+                [
+                  "J’habite à Lyon depuis octobre.",
+                  {
+                    "en": "depuis + a starting point",
+                    "vi": "depuis + mốc bắt đầu"
+                  },
+                  {
+                    "en": "I have lived in Lyon since October.",
+                    "vi": "Tôi sống ở Lyon từ tháng mười."
+                  }
+                ],
+                [
+                  "J’étudie le français depuis trois mois.",
+                  {
+                    "en": "depuis + a length of time",
+                    "vi": "depuis + khoảng thời gian"
+                  },
+                  {
+                    "en": "I have been studying French for three months.",
+                    "vi": "Tôi học tiếng Pháp được ba tháng rồi."
+                  }
+                ],
+                [
+                  "Vous habitez ici depuis quand ?",
+                  {
+                    "en": "question: since when?",
+                    "vi": "câu hỏi: từ khi nào?"
+                  },
+                  {
+                    "en": "Since when have you lived here?",
+                    "vi": "Anh/chị sống ở đây từ khi nào?"
+                  }
+                ],
+                [
+                  "Depuis combien de temps ?",
+                  {
+                    "en": "question: for how long?",
+                    "vi": "câu hỏi: được bao lâu?"
+                  },
+                  {
+                    "en": "For how long?",
+                    "vi": "Được bao lâu rồi?"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "compare",
+              "text": {
+                "en": "Vietnamese also keeps the verb simple: Tôi sống ở Lyon từ tháng mười. Do the same in French: present tense, no past.",
+                "vi": "Tiếng Việt cũng giữ động từ đơn giản: Tôi sống ở Lyon từ tháng mười. Tiếng Pháp cũng vậy: thì hiện tại, không dùng quá khứ."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "depuis is for something still going on. For a finished action you will need a past tense (from week 13).",
+                "vi": "depuis dùng cho việc vẫn đang tiếp diễn. Với việc đã kết thúc, bạn sẽ cần thì quá khứ (từ tuần 13)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w12d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "depuis",
+            "prompt": {
+              "en": "Complete: Linh habite à Lyon ___ octobre.",
+              "vi": "Hoàn thành: Linh habite à Lyon ___ octobre."
+            },
+            "accepted": [
+              "depuis"
+            ],
+            "explanation": {
+              "en": "depuis + a starting point.",
+              "vi": "depuis + mốc bắt đầu."
+            },
+            "frame": "Linh habite à Lyon ___ octobre."
+          }
+        },
+        {
+          "id": "w12d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "depuis",
+            "prompt": {
+              "en": "“Sofia travaille à l’hôpital depuis deux ans.” This means:",
+              "vi": "“Sofia travaille à l’hôpital depuis deux ans.” Câu này nghĩa là:"
+            },
+            "options": [
+              "She worked at the hospital two years ago.",
+              "She has worked at the hospital for two years and still does.",
+              "She is going to work at the hospital for two years."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "depuis + present = it started two years ago and is still true.",
+              "vi": "depuis + hiện tại = bắt đầu từ hai năm trước và bây giờ vẫn đúng."
+            },
+            "optionsVi": [
+              "Cô ấy làm ở bệnh viện cách đây hai năm.",
+              "Cô ấy làm ở bệnh viện được hai năm và vẫn đang làm.",
+              "Cô ấy sẽ làm ở bệnh viện trong hai năm."
+            ]
+          }
+        },
+        {
+          "id": "w12d01-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "depuis",
+            "prompt": {
+              "en": "Translate: “I have been studying French for three months.” (étudier)",
+              "vi": "Dịch: “Tôi học tiếng Pháp được ba tháng rồi.” (étudier)"
+            },
+            "accepted": [
+              "J’étudie le français depuis trois mois.",
+              "Depuis trois mois, j’étudie le français.",
+              "J’étudie le français depuis 3 mois."
+            ],
+            "explanation": {
+              "en": "Present tense + depuis: J’étudie le français depuis trois mois.",
+              "vi": "Thì hiện tại + depuis: J’étudie le français depuis trois mois."
+            }
+          }
+        },
+        {
+          "id": "w12d01-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "depuis",
+            "prompt": {
+              "en": "Put the words in order: “Since when have you lived here?” (vous)",
+              "vi": "Sắp xếp các từ: “Anh/chị sống ở đây từ khi nào?” (vous)"
+            },
+            "tokens": [
+              "quand",
+              "ici",
+              "Vous",
+              "depuis",
+              "habitez"
+            ],
+            "answer": [
+              "Vous",
+              "habitez",
+              "ici",
+              "depuis",
+              "quand"
+            ],
+            "explanation": {
+              "en": "Vous habitez ici depuis quand ?",
+              "vi": "Vous habitez ici depuis quand ?"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w12d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-w12-form",
+        "o-w12-depuis"
+      ],
+      "title": {
+        "en": "Listening: a library card",
+        "vi": "Nghe: làm thẻ thư viện"
+      },
+      "steps": [
+        {
+          "id": "w12d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "À la médiathèque",
+            "vi": "À la médiathèque"
+          },
+          "context": {
+            "en": "Mei goes to the médiathèque of her neighbourhood, where Kenji gave his concert in December.",
+            "vi": "Mei đến thư viện của khu phố, nơi Kenji biểu diễn hòa nhạc hồi tháng mười hai."
+          },
+          "lines": [
+            {
+              "sp": "Bibliothécaire",
+              "fr": "Bonjour madame. Je peux vous aider ?",
+              "en": "Hello. Can I help you?",
+              "vi": "Chào chị. Tôi có thể giúp gì cho chị?"
+            },
+            {
+              "sp": "Mei",
+              "fr": "Bonjour. Je voudrais une carte pour emprunter des livres, s’il vous plaît.",
+              "en": "Hello. I’d like a card to borrow books, please.",
+              "vi": "Chào anh. Tôi muốn làm một thẻ để mượn sách."
+            },
+            {
+              "sp": "Bibliothécaire",
+              "fr": "Bien sûr. Vous habitez dans le quartier ?",
+              "en": "Of course. Do you live in the neighbourhood?",
+              "vi": "Tất nhiên rồi. Chị sống ở khu này à?"
+            },
+            {
+              "sp": "Mei",
+              "fr": "Oui, au 8 rue des Tisserands. J’habite là depuis un mois.",
+              "en": "Yes, at 8 rue des Tisserands. I’ve lived there for a month.",
+              "vi": "Vâng, ở số 8 phố Tisserands. Tôi sống ở đó được một tháng rồi."
+            },
+            {
+              "sp": "Bibliothécaire",
+              "fr": "Très bien. Alors, remplissez ce formulaire : nom, prénom, date de naissance, adresse et e-mail.",
+              "en": "Very good. So, fill in this form: surname, first name, date of birth, address and email.",
+              "vi": "Tốt lắm. Vậy chị điền vào mẫu đơn này: họ, tên, ngày sinh, địa chỉ và email."
+            },
+            {
+              "sp": "Mei",
+              "fr": "D’accord. Mon e-mail, c’est Mei, point, Chen, arobase, exemple, point, com.",
+              "en": "OK. My email is mei.chen@exemple.com.",
+              "vi": "Vâng. Email của tôi là mei.chen@exemple.com."
+            },
+            {
+              "sp": "Bibliothécaire",
+              "fr": "Parfait. Signez ici, s’il vous plaît. La carte est gratuite. Vous pouvez emprunter dix livres pendant trois semaines.",
+              "en": "Perfect. Sign here, please. The card is free. You can borrow ten books for three weeks.",
+              "vi": "Hoàn hảo. Chị ký vào đây. Thẻ miễn phí. Chị có thể mượn mười cuốn sách trong ba tuần."
+            },
+            {
+              "sp": "Mei",
+              "fr": "Super ! Merci beaucoup.",
+              "en": "Great! Thank you very much.",
+              "vi": "Tuyệt quá! Cảm ơn anh nhiều."
+            }
+          ],
+          "glossary": [
+            [
+              "le / la bibliothécaire",
+              {
+                "en": "the librarian",
+                "vi": "thủ thư"
+              }
+            ],
+            [
+              "remplissez",
+              {
+                "en": "fill in (an instruction)",
+                "vi": "hãy điền (câu mệnh lệnh)"
+              }
+            ],
+            [
+              "gratuit / gratuite",
+              {
+                "en": "free (no cost)",
+                "vi": "miễn phí"
+              }
+            ],
+            [
+              "pendant trois semaines",
+              {
+                "en": "for three weeks",
+                "vi": "trong ba tuần"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w12d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "depuis",
+            "prompt": {
+              "en": "How long has Mei lived in the rue des Tisserands?",
+              "vi": "Mei sống ở phố Tisserands được bao lâu rồi?"
+            },
+            "options": [
+              "A week",
+              "A year",
+              "A month"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "J’habite là depuis un mois.",
+              "vi": "J’habite là depuis un mois."
+            },
+            "optionsVi": [
+              "Một tuần",
+              "Một năm",
+              "Một tháng"
+            ]
+          }
+        },
+        {
+          "id": "w12d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "personal-info",
+            "prompt": {
+              "en": "What is NOT on the form?",
+              "vi": "Thông tin nào KHÔNG có trong mẫu đơn?"
+            },
+            "options": [
+              "Date of birth",
+              "Email",
+              "Phone number"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "nom, prénom, date de naissance, adresse et e-mail — no phone number.",
+              "vi": "nom, prénom, date de naissance, adresse et e-mail — không có số điện thoại."
+            },
+            "optionsVi": [
+              "Ngày sinh",
+              "Email",
+              "Số điện thoại"
+            ]
+          }
+        },
+        {
+          "id": "w12d01-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "personal-info",
+            "prompt": {
+              "en": "What is Mei’s email address?",
+              "vi": "Địa chỉ email của Mei là gì?"
+            },
+            "options": [
+              "chen.mei@exemple.fr",
+              "mei.chen@exemple.com",
+              "chen.mei@exemple.com"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Mei, point, Chen, arobase, exemple, point, com: Mei comes first and it ends in .com.",
+              "vi": "Mei, point, Chen, arobase, exemple, point, com: Mei đứng trước và kết thúc bằng .com."
+            }
+          }
+        },
+        {
+          "id": "w12d01-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "numbers",
+            "prompt": {
+              "en": "How much does the card cost, and how many books can she borrow?",
+              "vi": "Thẻ giá bao nhiêu, và cô ấy được mượn bao nhiêu cuốn sách?"
+            },
+            "options": [
+              "It’s free; ten books",
+              "It’s 10 €; three books",
+              "It’s free; three books"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "La carte est gratuite… dix livres pendant trois semaines.",
+              "vi": "La carte est gratuite… dix livres pendant trois semaines."
+            },
+            "optionsVi": [
+              "Miễn phí; mười cuốn",
+              "10 €; ba cuốn",
+              "Miễn phí; ba cuốn"
+            ]
+          }
+        },
+        {
+          "id": "w12d01-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "present-tense",
+            "prompt": {
+              "en": "Listen. Which verb do you hear?",
+              "vi": "Nghe. Bạn nghe thấy động từ nào?"
+            },
+            "options": [
+              "ils sont",
+              "ils ont"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[ilz‿ɔ̃]: the liaison [z] means ils ont.",
+              "vi": "[ilz‿ɔ̃]: âm nối [z] cho biết đây là ils ont."
+            },
+            "audio": "Ils ont deux enfants."
+          }
+        },
+        {
+          "id": "w12d01-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "present-tense",
+            "prompt": {
+              "en": "Listen. Which verb do you hear?",
+              "vi": "Nghe. Bạn nghe thấy động từ nào?"
+            },
+            "options": [
+              "ils sont",
+              "ils ont"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[il sɔ̃]: no liaison, a clear [s]: ils sont.",
+              "vi": "[il sɔ̃]: không nối âm, âm [s] rõ: ils sont."
+            },
+            "audio": "Ils sont à la médiathèque."
+          }
+        },
+        {
+          "id": "w12d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "J’habite à Lyon depuis trois mois."
+            ],
+            "explanation": {
+              "en": "J’habite with an apostrophe; depuis ends in -s; mois ends in -s.",
+              "vi": "J’habite có dấu lược; depuis kết thúc bằng -s; mois kết thúc bằng -s."
+            },
+            "audio": "J’habite à Lyon depuis trois mois.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w12d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-w12-present",
+        "o-w12-depuis"
+      ],
+      "title": {
+        "en": "Writing and speaking: introduce yourself again",
+        "vi": "Viết và nói: giới thiệu lại bản thân"
+      },
+      "steps": [
+        {
+          "id": "w12d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Mme Dubois asks each student to introduce themselves on the class blog for the new year. Write 5 sentences: name and nationality, where you live and since when, what you do, what you like, and one plan for this year.",
+            "vi": "Cô Dubois yêu cầu mỗi học viên tự giới thiệu trên blog của lớp nhân dịp năm mới. Viết 5 câu: tên và quốc tịch, bạn sống ở đâu và từ khi nào, bạn làm gì, bạn thích gì, và một dự định cho năm nay."
+          },
+          "model": "Je m’appelle Linh. Je suis vietnamienne, de Hanoï. J’habite à Lyon depuis octobre. Je suis étudiante en informatique et je travaille dans un bureau le matin. J’aime le cinéma et la musique. Cette année, je vais visiter Paris.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])depuis(?![a-zà-ÿœ])",
+              "label": {
+                "en": "depuis + present.",
+                "vi": "Đã có depuis + hiện tại."
+              },
+              "miss": {
+                "en": "Say since when: J’habite à… depuis…",
+                "vi": "Nói từ khi nào: J’habite à… depuis…"
+              }
+            },
+            {
+              "re": "\\b(vais|vas|va|allons|allez|vont) [a-zéèêâîôç]+(er|ir|re)\\b",
+              "label": {
+                "en": "A plan with aller + infinitive.",
+                "vi": "Đã có dự định với aller + nguyên mẫu."
+              },
+              "miss": {
+                "en": "Add a plan: Cette année, je vais…",
+                "vi": "Thêm một dự định: Cette année, je vais…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(j['’]aime|j['’]adore|je préfère)",
+              "label": {
+                "en": "Something you like.",
+                "vi": "Đã có điều bạn thích."
+              },
+              "miss": {
+                "en": "Say what you like: J’aime…",
+                "vi": "Nói điều bạn thích: J’aime…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Nationality agrees with you: vietnamien / vietnamienne.",
+              "vi": "Quốc tịch hòa hợp với bạn: vietnamien / vietnamienne."
+            },
+            {
+              "en": "depuis + present tense (not a past tense).",
+              "vi": "depuis + thì hiện tại (không dùng quá khứ)."
+            },
+            {
+              "en": "à + town: à Lyon, à Hanoï.",
+              "vi": "à + thành phố: à Lyon, à Hanoï."
+            }
+          ]
+        },
+        {
+          "id": "w12d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "The librarian asks how long you have lived in the neighbourhood. Answer with depuis.",
+            "vi": "Thủ thư hỏi bạn sống ở khu này được bao lâu rồi. Trả lời với depuis."
+          },
+          "question": "Vous habitez dans le quartier depuis quand ?",
+          "reference": "J’habite dans le quartier depuis deux ans."
+        }
+      ]
+    },
+    {
+      "id": "w12d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-w12-present"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w12d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "present-tense",
+            "prompt": {
+              "en": "Match each infinitive with its ils form.",
+              "vi": "Nối mỗi động từ nguyên mẫu với dạng ils của nó."
+            },
+            "pairs": [
+              [
+                "faire",
+                {
+                  "en": "ils font",
+                  "vi": "ils font"
+                }
+              ],
+              [
+                "aller",
+                {
+                  "en": "ils vont",
+                  "vi": "ils vont"
+                }
+              ],
+              [
+                "avoir",
+                {
+                  "en": "ils ont",
+                  "vi": "ils ont"
+                }
+              ],
+              [
+                "venir",
+                {
+                  "en": "ils viennent",
+                  "vi": "ils viennent"
+                }
+              ],
+              [
+                "vouloir",
+                {
+                  "en": "ils veulent",
+                  "vi": "ils veulent"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Learn these by heart: they come back every day.",
+              "vi": "Hãy học thuộc: chúng xuất hiện hằng ngày."
+            }
+          }
+        },
+        {
+          "id": "w12d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "present-tense",
+            "prompt": {
+              "en": "Complete with faire: Vous ___ quoi ce week-end ?",
+              "vi": "Hoàn thành với faire: Vous ___ quoi ce week-end ?"
+            },
+            "accepted": [
+              "faites"
+            ],
+            "explanation": {
+              "en": "vous faites.",
+              "vi": "vous faites."
+            },
+            "frame": "Vous ___ quoi ce week-end ?"
+          }
+        },
+        {
+          "id": "w12d01-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "depuis",
+            "prompt": {
+              "en": "Tu étudies le français … combien de temps ?",
+              "vi": "Tu étudies le français … combien de temps ?"
+            },
+            "options": [
+              "pour",
+              "depuis",
+              "dans"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Depuis combien de temps… ? = For how long (until now)?",
+              "vi": "Depuis combien de temps… ? = Được bao lâu rồi?"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

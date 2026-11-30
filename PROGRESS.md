@@ -3,12 +3,20 @@
 ## Current status (2026-11-30)
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (334 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (1703 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–11 authored and AI-reviewed — 66 of 312 sessions, 1366 graded exercises, 489 words, 66 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-11-30, after Week 11):** unit 22/22; content QA 66 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 66 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 12 (A1 milestone: integration review of Weeks 1–11 and a four-skill A1 assessment on day 6).
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (333 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (1738 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–12 (all of A1) authored and AI-reviewed — 72 of 312 sessions, 1496 graded exercises, 532 words, 72 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-11-30, after Week 12):** unit 22/22; content QA 72 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 72 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 13 (A2 begins: passé composé with avoir).
 
 ## History (newest first)
+
+## 2026-11-30 — Week 12 complete (A1 integration and milestone)
+
+Done
+- Six sessions bringing A1 together: the key irregular verbs in the present and depuis + present, with a library registration form; listening to station announcements and phone messages, plus a review of the A1 sound contrasts; reading everyday documents (an email about the galette des rois, small ads, a library programme) and writing a small ad; the noun group (articles, agreement, possessives, demonstratives, beau / bel / belle) with a postcard writing task; speaking in three task types (interview, questions from cue words, buying a train ticket); day 6 is the A1 milestone: grammar summary of weeks 1–12, listening, reading, writing and speaking checks, and a 24-item self-check (two per week), clearly labelled as practice, not a scored test, certificate or DELF result. 43 new words, 130 exercises. New topic labels (present-tense, depuis, announcements, sounds, documents, traditions, a1-review).
+- AI review pass with corrections in `docs/REVIEW_LOG.md`; each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated.
+
+Tests actually run: `npm run build` (0 errors; QA 72 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 72 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-11-30 — Week 11 complete (Plans and simple instructions)
 
