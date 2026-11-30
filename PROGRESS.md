@@ -4,12 +4,20 @@
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (353 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (1992 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–14 authored and AI-reviewed (A1 complete, A2 in progress) — 84 of 312 sessions, 1721 graded exercises, 613 words, 84 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-11-30, after Week 14):** unit 22/22; content QA 84 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 84 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 15 (habits and childhood: introduction to the imparfait).
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (363 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (2118 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–15 authored and AI-reviewed (A1 complete, A2 in progress) — 90 of 312 sessions, 1834 graded exercises, 653 words, 90 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-11-30, after Week 15):** unit 22/22; content QA 90 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 90 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 16 (narrating events: passé composé vs imparfait; four-week checkpoint for weeks 13–16).
 
 ## History (newest first)
+
+## 2026-11-30 — Week 15 complete (Habits and childhood: the imparfait)
+
+Done
+- Six sessions: imparfait formation and past habits (the class talks about their childhoods); hearing je parle / je parlais / j’ai parlé (a baker’s school memories, Bastien’s grandmother); describing the past with c’était, il y avait, il faisait, ça sentait (Karim in Marseille, Linh in Hanoi); spelling (mangeais, commençais), seasons, then and now, writing “Mon enfance”; ne… plus, toujours / encore and childhood dreams (speaking); weekly review and check. 40 new words, 113 exercises. New topic labels (imparfait, childhood, then-now).
+- AI review pass with corrections in `docs/REVIEW_LOG.md`; each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated.
+
+Tests actually run: `npm run build` (0 errors; QA 90 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 90 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-11-30 — Week 14 complete (Movement and personal events: passé composé with être)
 

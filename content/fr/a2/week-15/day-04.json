@@ -1,0 +1,1013 @@
+{
+  "id": "fr-a2-w15-d04",
+  "language": "fr",
+  "level": "a2",
+  "week": 15,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Two non-word distractors (commencait, commenceait) replaced; the item now has a past context. The plural of printemps was generated as “printempss”; fixed. Three untaught words annotated in the model. One exercise added (14 → 15). Checked: je mangeais / nous mangions, je commençais / vous commenciez, en été / en automne / en hiver / au printemps, collège as a false friend, French summer holidays."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "My childhood: writing about the past",
+    "vi": "Tuổi thơ của tôi: viết về quá khứ"
+  },
+  "prerequisites": [
+    "fr-a2-w15-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-imparfait-detail",
+      "en": "Spell the imparfait correctly (je mangeais, je commençais) and ask questions with it (Tu habitais où ?).",
+      "vi": "Viết đúng chính tả thì imparfait (je mangeais, je commençais) và đặt câu hỏi với nó (Tu habitais où ?)."
+    },
+    {
+      "id": "o-write-childhood",
+      "en": "Write a short text about your childhood: places, people, habits, seasons, then and now.",
+      "vi": "Viết một đoạn văn ngắn về tuổi thơ: nơi chốn, con người, thói quen, các mùa, xưa và nay."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-ete",
+      "fr": "été",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "étés",
+      "ipa": "e.te",
+      "en": "summer",
+      "vi": "mùa hè",
+      "ex": {
+        "fr": "En été, nous allions à la plage.",
+        "en": "In summer we used to go to the beach.",
+        "vi": "Mùa hè, chúng tôi hay đi biển."
+      },
+      "note": {
+        "en": "en été. Same spelling as the participle of être (week 13): context tells you.",
+        "vi": "en été. Viết giống phân từ của être (tuần 13): ngữ cảnh cho bạn biết."
+      }
+    },
+    {
+      "id": "v-hiver",
+      "fr": "hiver",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "hivers",
+      "ipa": "i.vɛʁ",
+      "en": "winter",
+      "vi": "mùa đông",
+      "ex": {
+        "fr": "En hiver, il faisait froid.",
+        "en": "In winter it was cold.",
+        "vi": "Mùa đông, trời lạnh."
+      },
+      "note": {
+        "en": "en hiver.",
+        "vi": "en hiver."
+      }
+    },
+    {
+      "id": "v-printemps",
+      "fr": "printemps",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "printemps",
+      "ipa": "pʁɛ̃.tɑ̃",
+      "en": "spring",
+      "vi": "mùa xuân",
+      "ex": {
+        "fr": "Au printemps, il y avait des fleurs partout.",
+        "en": "In spring there were flowers everywhere.",
+        "vi": "Mùa xuân, khắp nơi có hoa."
+      },
+      "note": {
+        "en": "au printemps (the only one with au). Same form in the plural.",
+        "vi": "au printemps (mùa duy nhất dùng au). Số nhiều giữ nguyên."
+      }
+    },
+    {
+      "id": "v-automne",
+      "fr": "automne",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "automnes",
+      "ipa": "o.tɔn",
+      "en": "autumn, fall",
+      "vi": "mùa thu",
+      "ex": {
+        "fr": "En automne, l’école recommençait.",
+        "en": "In autumn school started again.",
+        "vi": "Mùa thu, trường học bắt đầu lại."
+      },
+      "note": {
+        "en": "en automne; the m is silent: [o.tɔn].",
+        "vi": "en automne; chữ m câm: [o.tɔn]."
+      }
+    },
+    {
+      "id": "v-chaque",
+      "fr": "chaque",
+      "pos": "determiner",
+      "ipa": "ʃak",
+      "en": "each, every",
+      "vi": "mỗi",
+      "ex": {
+        "fr": "Chaque été, nous allions chez ma grand-mère.",
+        "en": "Every summer we went to my grandmother’s.",
+        "vi": "Mỗi mùa hè, chúng tôi đến nhà bà."
+      },
+      "note": {
+        "en": "Always singular: chaque jour = tous les jours.",
+        "vi": "Luôn ở số ít: chaque jour = tous les jours."
+      }
+    },
+    {
+      "id": "v-poupee",
+      "fr": "poupée",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "poupées",
+      "ipa": "pu.pe",
+      "en": "doll",
+      "vi": "búp bê",
+      "ex": {
+        "fr": "Je jouais à l’infirmière avec mes poupées.",
+        "en": "I played nurses with my dolls.",
+        "vi": "Tôi chơi trò y tá với búp bê."
+      },
+      "note": {
+        "en": "jouer à + a role or a game: jouer à l’infirmière, jouer au football.",
+        "vi": "jouer à + vai trò hoặc trò chơi: jouer à l’infirmière, jouer au football."
+      }
+    },
+    {
+      "id": "v-grandesvacances",
+      "fr": "grandes vacances",
+      "pos": "noun",
+      "gender": "f",
+      "article": "les",
+      "plural": "grandes vacances",
+      "ipa": "gʁɑ̃d va.kɑ̃s",
+      "en": "summer holidays (from school)",
+      "vi": "kỳ nghỉ hè",
+      "ex": {
+        "fr": "Pendant les grandes vacances, je lisais beaucoup.",
+        "en": "During the summer holidays I read a lot.",
+        "vi": "Trong kỳ nghỉ hè, tôi đọc rất nhiều."
+      },
+      "note": {
+        "en": "In France, about two months: July and August.",
+        "vi": "Ở Pháp, khoảng hai tháng: tháng bảy và tháng tám."
+      }
+    },
+    {
+      "id": "v-college",
+      "fr": "collège",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "collèges",
+      "ipa": "kɔ.lɛʒ",
+      "en": "secondary school (ages 11–15)",
+      "vi": "trường trung học cơ sở",
+      "ex": {
+        "fr": "Au collège, j’étais timide.",
+        "en": "At secondary school I was shy.",
+        "vi": "Hồi học cấp hai, tôi nhút nhát."
+      },
+      "note": {
+        "en": "False friend: a “college” (university) is une université or une école supérieure.",
+        "vi": "Từ dễ nhầm: “college” (đại học) là une université hoặc une école supérieure."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w15d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-write-childhood"
+      ],
+      "title": {
+        "en": "New words: seasons and school years",
+        "vi": "Từ mới: các mùa và những năm đi học"
+      },
+      "words": [
+        "v-ete",
+        "v-hiver",
+        "v-printemps",
+        "v-automne",
+        "v-chaque",
+        "v-poupee",
+        "v-grandesvacances",
+        "v-college"
+      ],
+      "steps": [
+        {
+          "id": "w15d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "childhood",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "l’été",
+                {
+                  "en": "summer",
+                  "vi": "mùa hè"
+                }
+              ],
+              [
+                "l’hiver",
+                {
+                  "en": "winter",
+                  "vi": "mùa đông"
+                }
+              ],
+              [
+                "le printemps",
+                {
+                  "en": "spring",
+                  "vi": "mùa xuân"
+                }
+              ],
+              [
+                "l’automne",
+                {
+                  "en": "autumn",
+                  "vi": "mùa thu"
+                }
+              ],
+              [
+                "chaque",
+                {
+                  "en": "each, every",
+                  "vi": "mỗi"
+                }
+              ],
+              [
+                "la poupée",
+                {
+                  "en": "the doll",
+                  "vi": "búp bê"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w15d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "childhood",
+            "prompt": {
+              "en": "Which season takes au?",
+              "vi": "Mùa nào đi với au?"
+            },
+            "options": [
+              "été",
+              "hiver",
+              "printemps"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "au printemps; en été, en automne, en hiver.",
+              "vi": "au printemps; en été, en automne, en hiver."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w15d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 13,
+        "60": 17
+      },
+      "outcomes": [
+        "o-imparfait-detail"
+      ],
+      "title": {
+        "en": "Grammar: spelling, questions, then and now",
+        "vi": "Ngữ pháp: chính tả, câu hỏi, xưa và nay"
+      },
+      "grammarTopic": {
+        "id": "g-imparfait-detail",
+        "level": "a2",
+        "title": {
+          "en": "The imparfait: -ger / -cer spelling, questions, avant / maintenant",
+          "vi": "Imparfait: chính tả -ger / -cer, câu hỏi, avant / maintenant"
+        }
+      },
+      "steps": [
+        {
+          "id": "w15d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Small spelling rules, big confidence",
+            "vi": "Quy tắc chính tả nhỏ, tự tin lớn"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can write a correct paragraph about your childhood and ask others about theirs.",
+                "vi": "Cuối bài, bạn có thể viết một đoạn văn đúng về tuổi thơ và hỏi người khác về tuổi thơ của họ."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Verb",
+                  "vi": "Động từ"
+                },
+                {
+                  "en": "nous (present)",
+                  "vi": "nous (hiện tại)"
+                },
+                {
+                  "en": "imparfait",
+                  "vi": "imparfait"
+                },
+                {
+                  "en": "Why",
+                  "vi": "Tại sao"
+                }
+              ],
+              "rows": [
+                [
+                  "manger",
+                  "nous mangeons",
+                  "je mangeais, ils mangeaient (but nous mangions)",
+                  {
+                    "en": "g + e before a keeps the soft [ʒ]",
+                    "vi": "g + e trước a để giữ âm [ʒ] mềm"
+                  }
+                ],
+                [
+                  "commencer",
+                  "nous commençons",
+                  "je commençais, il commençait (but vous commenciez)",
+                  {
+                    "en": "ç before a keeps the [s]",
+                    "vi": "ç trước a để giữ âm [s]"
+                  }
+                ],
+                [
+                  "être",
+                  {
+                    "en": "(exception)",
+                    "vi": "(ngoại lệ)"
+                  },
+                  "j’étais, nous étions",
+                  {
+                    "en": "the only irregular stem",
+                    "vi": "gốc bất quy tắc duy nhất"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Questions work as usual (week 7): Tu habitais où ? Qu’est-ce que tu faisais le dimanche ? Est-ce que vous aviez un chien ?",
+                "vi": "Câu hỏi vẫn như thường lệ (tuần 7): Tu habitais où ? Qu’est-ce que tu faisais le dimanche ? Est-ce que vous aviez un chien ?"
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Then and now: avant + imparfait, maintenant + present. Avant, j’habitais à Madrid ; maintenant, j’habite à Lyon.",
+                "vi": "Xưa và nay: avant + imparfait, maintenant + hiện tại. Avant, j’habitais à Madrid ; maintenant, j’habite à Lyon."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "je mangais",
+                  "je mangeais",
+                  {
+                    "en": "Keep the e before a.",
+                    "vi": "Giữ chữ e trước a."
+                  }
+                ],
+                [
+                  "il commencait",
+                  "il commençait",
+                  {
+                    "en": "ç before a.",
+                    "vi": "ç trước a."
+                  }
+                ],
+                [
+                  "Au été",
+                  "En été",
+                  {
+                    "en": "en été, en automne, en hiver; only au printemps.",
+                    "vi": "en été, en automne, en hiver; chỉ au printemps."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w15d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Complete with manger: Nous ___ souvent des crêpes. Mes cousins ___ aussi avec nous. (write the two forms separated by “ / ”)",
+              "vi": "Hoàn thành với manger: Nous ___ souvent des crêpes. Mes cousins ___ aussi avec nous. (viết hai dạng, cách nhau bằng “ / ”)"
+            },
+            "accepted": [
+              "mangions / mangeaient",
+              "mangions/mangeaient"
+            ],
+            "explanation": {
+              "en": "nous mangions (no e before i); ils mangeaient (e before a).",
+              "vi": "nous mangions (không có e trước i); ils mangeaient (có e trước a)."
+            }
+          }
+        },
+        {
+          "id": "w15d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Quand j’étais au collège, l’école … à 8 h 30. (commencer)",
+              "vi": "Quand j’étais au collège, l’école … à 8 h 30. (commencer)"
+            },
+            "options": [
+              "commence",
+              "commençait",
+              "commençons"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A habit in the past: imparfait, with ç before a: commençait.",
+              "vi": "Thói quen trong quá khứ: imparfait, có ç trước a: commençait."
+            }
+          }
+        },
+        {
+          "id": "w15d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Ask (tu): “Where did you live when you were little?”",
+              "vi": "Hỏi (tu): “Hồi nhỏ bạn sống ở đâu?”"
+            },
+            "accepted": [
+              "Tu habitais où quand tu étais petit ?",
+              "Tu habitais où quand tu étais petite ?",
+              "Quand tu étais petit, tu habitais où ?",
+              "Quand tu étais petite, tu habitais où ?",
+              "Où est-ce que tu habitais quand tu étais petit ?",
+              "Où est-ce que tu habitais quand tu étais petite ?"
+            ],
+            "explanation": {
+              "en": "Tu habitais où quand tu étais petit(e) ?",
+              "vi": "Tu habitais où quand tu étais petit(e) ?"
+            }
+          }
+        },
+        {
+          "id": "w15d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "then-now",
+            "prompt": {
+              "en": "Avant, je … beaucoup de sport ; maintenant, je … du yoga.",
+              "vi": "Avant, je … beaucoup de sport ; maintenant, je … du yoga."
+            },
+            "options": [
+              "fais / faisais",
+              "faisais / fais",
+              "faisais / faisais"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "avant + imparfait; maintenant + present.",
+              "vi": "avant + imparfait; maintenant + hiện tại."
+            }
+          }
+        },
+        {
+          "id": "w15d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "childhood",
+            "prompt": {
+              "en": "Complete: ___ hiver, il neigeait beaucoup.",
+              "vi": "Hoàn thành: ___ hiver, il neigeait beaucoup."
+            },
+            "accepted": [
+              "En"
+            ],
+            "explanation": {
+              "en": "en hiver.",
+              "vi": "en hiver."
+            },
+            "frame": "___ hiver, il neigeait beaucoup."
+          }
+        },
+        {
+          "id": "w15d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Put the words in order: “Every summer, we went to the seaside.”",
+              "vi": "Sắp xếp các từ: “Mỗi mùa hè, chúng tôi đi biển.”"
+            },
+            "tokens": [
+              "mer",
+              "allions",
+              "Chaque",
+              "la",
+              "nous",
+              "à",
+              "été"
+            ],
+            "answer": [
+              "Chaque",
+              "été",
+              "nous",
+              "allions",
+              "à",
+              "la",
+              "mer"
+            ],
+            "explanation": {
+              "en": "Chaque été, nous allions à la mer.",
+              "vi": "Chaque été, nous allions à la mer."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w15d04-model",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-write-childhood"
+      ],
+      "title": {
+        "en": "Model text: Sofia’s childhood",
+        "vi": "Bài mẫu: tuổi thơ của Sofia"
+      },
+      "steps": [
+        {
+          "id": "w15d04-r-text",
+          "kind": "reading",
+          "heading": {
+            "en": "Mon enfance à Madrid",
+            "vi": "Mon enfance à Madrid"
+          },
+          "words": 96,
+          "origin": "original",
+          "paras": [
+            "Quand j’étais petite, j’habitais à Madrid avec mes parents et ma sœur Carmen. Notre appartement était petit, mais très lumineux.",
+            "Carmen avait {{six ans de plus que moi|a-plus}}, et je voulais tout faire comme elle ! Je jouais à l’infirmière avec mes poupées : déjà ! Chaque été, pendant les grandes vacances, nous allions chez ma grand-mère, {{au bord de la mer|a-bord}}. Il faisait très chaud et nous mangions {{des glaces|a-glaces}} tous les jours.",
+            "Au collège, j’étais timide et je ne parlais pas beaucoup. Maintenant, je suis infirmière à Lyon et je parle trois langues !"
+          ],
+          "annotations": {
+            "a-plus": {
+              "fr": "six ans de plus que moi",
+              "en": "six years older than me (comparisons: week 18)",
+              "vi": "hơn tôi sáu tuổi (so sánh: tuần 18)",
+              "note": {
+                "en": "lumineux = bright, full of light.",
+                "vi": "lumineux = sáng sủa."
+              }
+            },
+            "a-bord": {
+              "fr": "au bord de la mer",
+              "en": "by the sea, at the seaside",
+              "vi": "bên bờ biển",
+              "note": null
+            },
+            "a-glaces": {
+              "fr": "une glace",
+              "en": "an ice cream (also: a mirror)",
+              "vi": "kem (cũng có nghĩa: gương)",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w15d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "What did Sofia play as a child?",
+              "vi": "Hồi nhỏ Sofia chơi trò gì?"
+            },
+            "options": [
+              "Nurses, with her dolls",
+              "Football",
+              "Teachers"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Je jouais à l’infirmière avec mes poupées.",
+              "vi": "Je jouais à l’infirmière avec mes poupées."
+            },
+            "optionsVi": [
+              "Trò y tá, với búp bê",
+              "Bóng đá",
+              "Trò cô giáo"
+            ]
+          }
+        },
+        {
+          "id": "w15d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Where did the family go every summer?",
+              "vi": "Mỗi mùa hè gia đình đi đâu?"
+            },
+            "options": [
+              "To the mountains",
+              "To Lyon",
+              "To the grandmother’s, by the sea"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "chez ma grand-mère, au bord de la mer.",
+              "vi": "chez ma grand-mère, au bord de la mer."
+            },
+            "optionsVi": [
+              "Lên núi",
+              "Đến Lyon",
+              "Đến nhà bà, gần biển"
+            ]
+          }
+        },
+        {
+          "id": "w15d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "then-now",
+            "prompt": {
+              "en": "What has changed since secondary school?",
+              "vi": "Điều gì đã thay đổi từ hồi cấp hai?"
+            },
+            "options": [
+              "She was shy and quiet; now she speaks three languages",
+              "She was a nurse; now she is a student",
+              "Nothing"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Au collège, j’étais timide… Maintenant… je parle trois langues.",
+              "vi": "Au collège, j’étais timide… Maintenant… je parle trois langues."
+            },
+            "optionsVi": [
+              "Cô ấy từng nhút nhát và ít nói; bây giờ nói được ba thứ tiếng",
+              "Cô ấy từng là y tá; bây giờ là sinh viên",
+              "Không có gì"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w15d04-write",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-write-childhood"
+      ],
+      "title": {
+        "en": "Writing: my childhood",
+        "vi": "Viết: tuổi thơ của tôi"
+      },
+      "steps": [
+        {
+          "id": "w15d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan your text",
+            "vi": "Lên dàn ý cho bài viết"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Part",
+                  "vi": "Phần"
+                },
+                {
+                  "en": "Useful French",
+                  "vi": "Tiếng Pháp hữu ích"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "Where and with whom",
+                    "vi": "Ở đâu và với ai"
+                  },
+                  "Quand j’étais petit(e), j’habitais à… avec…"
+                ],
+                [
+                  {
+                    "en": "The place",
+                    "vi": "Nơi chốn"
+                  },
+                  "C’était… Il y avait… Ça sentait…"
+                ],
+                [
+                  {
+                    "en": "A person",
+                    "vi": "Một người"
+                  },
+                  "Ma grand-mère était… Elle avait…"
+                ],
+                [
+                  {
+                    "en": "Habits and seasons",
+                    "vi": "Thói quen và các mùa"
+                  },
+                  "Le dimanche… Chaque été… En hiver…"
+                ],
+                [
+                  {
+                    "en": "School",
+                    "vi": "Trường học"
+                  },
+                  "À l’école primaire / Au collège, j’étais… j’aimais…"
+                ],
+                [
+                  {
+                    "en": "Then and now",
+                    "vi": "Xưa và nay"
+                  },
+                  "Avant, je… ; maintenant, je…"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w15d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write about your childhood (70–90 words): where you lived, a person who was important, your habits (one season), school, and one difference between then and now. Use the imparfait, and the present for “now”.",
+            "vi": "Viết về tuổi thơ của bạn (70–90 từ): bạn sống ở đâu, một người quan trọng, thói quen của bạn (một mùa), trường học, và một điều khác biệt giữa xưa và nay. Dùng imparfait, và thì hiện tại cho “bây giờ”."
+          },
+          "model": "Quand j’étais petit, j’habitais à Hué avec mes parents et ma petite sœur Hoa. Notre maison était près de la rivière. Mon grand-père était très drôle : il racontait des histoires de fantômes ! Chaque été, nous allions à la plage, et le soir, nous mangions des fruits devant la maison. À l’école primaire, j’adorais le dessin, mais je n’aimais pas les maths. Avant, je jouais au football tous les jours ; maintenant, je préfère la musique.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(j[’']?étais|c[’']était|il y avait)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A description in the past.",
+                "vi": "Đã có miêu tả quá khứ."
+              },
+              "miss": {
+                "en": "Start with Quand j’étais petit(e)…",
+                "vi": "Bắt đầu bằng Quand j’étais petit(e)…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(chaque|en été|en hiver|en automne|au printemps|le dimanche|le samedi|tous les)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A habit word.",
+                "vi": "Đã có từ chỉ thói quen."
+              },
+              "miss": {
+                "en": "Add a habit: chaque été, le dimanche…",
+                "vi": "Thêm một thói quen: chaque été, le dimanche…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])maintenant(?![a-zà-ÿœ])",
+              "label": {
+                "en": "Then and now.",
+                "vi": "Đã có xưa và nay."
+              },
+              "miss": {
+                "en": "Compare: Avant, je… ; maintenant, je…",
+                "vi": "So sánh: Avant, je… ; maintenant, je…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "imparfait for the past (-ais, -ait, -ions, -iez, -aient); present after maintenant.",
+              "vi": "imparfait cho quá khứ (-ais, -ait, -ions, -iez, -aient); hiện tại sau maintenant."
+            },
+            {
+              "en": "je mangeais, je commençais (spelling).",
+              "vi": "je mangeais, je commençais (chính tả)."
+            },
+            {
+              "en": "70 to 90 words.",
+              "vi": "Từ 70 đến 90 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w15d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 9
+      },
+      "outcomes": [
+        "o-imparfait-detail"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w15d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "childhood",
+            "prompt": {
+              "en": "Match each season with its preposition.",
+              "vi": "Nối mỗi mùa với giới từ của nó."
+            },
+            "pairs": [
+              [
+                "été",
+                {
+                  "en": "en été",
+                  "vi": "en été"
+                }
+              ],
+              [
+                "hiver",
+                {
+                  "en": "en hiver",
+                  "vi": "en hiver"
+                }
+              ],
+              [
+                "automne",
+                {
+                  "en": "en automne",
+                  "vi": "en automne"
+                }
+              ],
+              [
+                "printemps",
+                {
+                  "en": "au printemps",
+                  "vi": "au printemps"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Only printemps takes au.",
+              "vi": "Chỉ printemps đi với au."
+            }
+          }
+        },
+        {
+          "id": "w15d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Complete with commencer: Les cours ___ à 8 h.",
+              "vi": "Hoàn thành với commencer: Les cours ___ à 8 h."
+            },
+            "accepted": [
+              "commençaient"
+            ],
+            "explanation": {
+              "en": "ç before a: commençaient.",
+              "vi": "ç trước a: commençaient."
+            },
+            "frame": "Les cours ___ à 8 h."
+          }
+        },
+        {
+          "id": "w15d04-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Translate: “In winter it was cold.”",
+              "vi": "Dịch: “Mùa đông trời lạnh.”"
+            },
+            "accepted": [
+              "En hiver, il faisait froid.",
+              "Il faisait froid en hiver."
+            ],
+            "explanation": {
+              "en": "en hiver + il faisait froid.",
+              "vi": "en hiver + il faisait froid."
+            }
+          }
+        },
+        {
+          "id": "w15d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "then-now",
+            "prompt": {
+              "en": "Avant, elle habitait à Madrid ; maintenant, elle … à Lyon.",
+              "vi": "Avant, elle habitait à Madrid ; maintenant, elle … à Lyon."
+            },
+            "options": [
+              "habitait",
+              "habite",
+              "a habité"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "maintenant + present.",
+              "vi": "maintenant + hiện tại."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -223,3 +223,22 @@ Rules checked and found accurate: passé composé with avoir (form, negative, qu
 Facts checked: Auguste Lumière (born 1862) and Louis Lumière (born 1864) in Besançon; the family in Lyon from 1870; the cinématographe in 1895; La Sortie de l’usine Lumière à Lyon; the first public screening in Paris on 28 December 1895; Louis died in 1948, Auguste in 1954; the Institut Lumière in Lyon. Antoine de Saint-Exupéry born in Lyon in 1900, pilot and writer, Le Petit Prince published in 1943, lost on a mission flight in July 1944, Lyon airport named Lyon-Saint-Exupéry in 2000. Grenoble’s Bastille and its cable car; the Rhônexpress tram between Lyon airport and Part-Dieu; the Fourvière funicular; Montmartre; Chamonix near Mont Blanc. Dates: 17 January 2027 a Sunday, 18 a Monday; 25 December 2026 a Friday. The flight delay, the twins’ visit, Mme Petit’s holiday, Sofia’s illness and Linh’s cousin are fictional.
 
 Rules checked and found accurate: the être verbs (movement or change of state) and their participles; agreement with the subject (mixed group masculine plural; on often agrees with the people meant); no agreement with avoir; ne… pas around être; liaisons [z] after suis and [t] after est / sont; décoller / atterrir with avoir; naître → né, mourir → mort (agreement audible), devenir → devenu with no article before a job; en + year; la veille / le lendemain in past narration; je suis resté une semaine (no pour).
+
+## Week 15 — Habits and childhood: the imparfait (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 Imparfait formation; past habits | 21 | A confusing mistakes row and an unclear note on -aient rewritten. A writing hint for imparfait endings also matched mais / jamais / français; excluded. |
+| 2 Hearing the imparfait; school memories | 20 | Answers rebalanced (64% in one slot). |
+| 3 Describing the past: c’était, il y avait, il faisait | 17 | A non-word distractor (est été) replaced; an object pronoun (je l’aidais) and chez eux replaced; seven words annotated; word counts corrected. |
+| 4 Spelling (mangeais, commençais), seasons, then and now; writing | 15 | Two non-word distractors (commencait, commenceait) replaced. A generated plural (printempss) fixed. One exercise added. |
+| 5 Then and now: ne… plus, still, childhood dreams (speaking) | 15 | fumer, Pose-moi and Qu’est-ce qui (all later) replaced; an overstated note on pareil reworded; one exercise added. |
+| 6 Week 15 review and check | 25 | Two non-word distractors (fait été, mangeions) replaced. Two items where the present was also correct got a past context. Object pronouns removed from the model. |
+
+**Recurring risk (again):** invented forms as distractors — six this week (est été, commencait, commenceait, fait été, mangeions, and one in week 13 style). A useful check before writing any multiple-choice item on verb forms: every option must be a form a French dictionary or conjugation table contains.
+
+**New check worth adding to QA (not done yet):** an item whose blank could also take the present tense when there is no past context. Two slipped into day 6; noted in `TASKS.md`.
+
+Facts checked: Wednesday became the school day off in France in 1972; the Vieux-Port fish market in Marseille; tube houses in Hanoi’s old quarter; Yokohama near Tokyo. M. Garnier’s school, the local radio programme, Hugo’s grandfather’s cinema and Bastien’s grandmother’s arrival in 1975 are fictional.
+
+Rules checked and found accurate: imparfait from the nous stem with -ais, -ais, -ait, -ions, -iez, -aient; être → ét-; je mangeais / nous mangions; je commençais / vous commenciez; nous riions; imparfait for habits, descriptions and age; il y avait / il faisait / c’était; avant + imparfait vs maintenant + present; ne… plus (de); toujours / encore = still; en été, en automne, en hiver, au printemps.

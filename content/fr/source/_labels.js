@@ -90,6 +90,9 @@ module.exports = {
     biography: L('Life stories', 'Tiểu sử'),
     travel: L('Travel', 'Du lịch'),
     'trip-questions': L('Asking about a trip', 'Hỏi về chuyến đi'),
+    imparfait: L('The imparfait', 'Thì imparfait'),
+    childhood: L('Childhood', 'Tuổi thơ'),
+    'then-now': L('Then and now', 'Xưa và nay'),
   },
   pos: {
     determiner: L('determiner', 'từ hạn định'), verb: L('verb', 'động từ'), pronoun: L('pronoun', 'đại từ'),

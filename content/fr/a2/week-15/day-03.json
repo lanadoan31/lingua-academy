@@ -1,0 +1,1033 @@
+{
+  "id": "fr-a2-w15-d03",
+  "language": "fr",
+  "level": "a2",
+  "week": 15,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "A non-word distractor combination (est été) replaced. An object pronoun (je l’aidais, week 21) and chez eux replaced. Seven words annotated. Word counts corrected; answers rebalanced. Checked: c’était / il y avait / il faisait / ça sentait / j’avais … ans, the Vieux-Port fish market, Hanoi’s narrow tall houses in the old quarter."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "How it was: describing the past",
+    "vi": "Ngày ấy thế nào: miêu tả quá khứ"
+  },
+  "prerequisites": [
+    "fr-a2-w15-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-describe-past",
+      "en": "Describe places and people in the past: c’était, il y avait, il faisait, ça sentait.",
+      "vi": "Miêu tả nơi chốn và con người trong quá khứ: c’était, il y avait, il faisait, ça sentait."
+    },
+    {
+      "id": "o-read-memories",
+      "en": "Read a personal text about childhood and find the descriptions and the habits.",
+      "vi": "Đọc một văn bản cá nhân về tuổi thơ và tìm các đoạn miêu tả và thói quen."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-port",
+      "fr": "port",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "ports",
+      "ipa": "pɔʁ",
+      "en": "harbour, port",
+      "vi": "cảng",
+      "ex": {
+        "fr": "Le Vieux-Port est au cœur de Marseille.",
+        "en": "The Old Port is at the heart of Marseille.",
+        "vi": "Cảng Cũ nằm ở trung tâm Marseille."
+      },
+      "note": {
+        "en": "The final t is silent: [pɔʁ].",
+        "vi": "Chữ t cuối câm: [pɔʁ]."
+      }
+    },
+    {
+      "id": "v-quai",
+      "fr": "quai",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "quais",
+      "ipa": "kɛ",
+      "en": "quay, waterfront; platform",
+      "vi": "bến, kè; sân ga",
+      "ex": {
+        "fr": "Les pêcheurs vendaient le poisson sur le quai.",
+        "en": "The fishermen sold fish on the quay.",
+        "vi": "Những người đánh cá bán cá trên bến."
+      },
+      "note": {
+        "en": "In a station, le quai is the platform you stand on; la voie (week 12) is the track.",
+        "vi": "Ở nhà ga, le quai là sân ga nơi bạn đứng; la voie (tuần 12) là đường ray."
+      }
+    },
+    {
+      "id": "v-moto",
+      "fr": "moto",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "motos",
+      "ipa": "mɔ.to",
+      "en": "motorbike",
+      "vi": "xe máy",
+      "ex": {
+        "fr": "À Hanoï, il y a beaucoup de motos.",
+        "en": "In Hanoi there are a lot of motorbikes.",
+        "vi": "Ở Hà Nội có rất nhiều xe máy."
+      },
+      "note": {
+        "en": "Short for motocyclette; feminine. à moto or en moto.",
+        "vi": "Dạng ngắn của motocyclette; giống cái. à moto hoặc en moto."
+      }
+    },
+    {
+      "id": "v-sentir",
+      "fr": "sentir",
+      "pos": "verb",
+      "ipa": "sɑ̃.tiʁ",
+      "en": "to smell; to feel",
+      "vi": "ngửi thấy; có mùi; cảm thấy",
+      "conj": {
+        "en": "je sens, tu sens, il/elle/on sent, nous sentons, vous sentez, ils/elles sentent — imparfait: ça sentait",
+        "vi": "je sens, tu sens, il/elle/on sent, nous sentons, vous sentez, ils/elles sentent — imparfait: ça sentait"
+      },
+      "ex": {
+        "fr": "Ça sentait la mer et le poisson.",
+        "en": "It smelled of the sea and fish.",
+        "vi": "Có mùi biển và mùi cá."
+      },
+      "note": {
+        "en": "ça sent bon = it smells good; ça sent + le / la… = it smells of…",
+        "vi": "ça sent bon = thơm; ça sent + le / la… = có mùi…"
+      }
+    },
+    {
+      "id": "v-odeur",
+      "fr": "odeur",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "odeurs",
+      "ipa": "ɔ.dœʁ",
+      "en": "smell",
+      "vi": "mùi",
+      "ex": {
+        "fr": "J’adore l’odeur du pain chaud.",
+        "en": "I love the smell of warm bread.",
+        "vi": "Tôi rất thích mùi bánh mì nóng."
+      },
+      "note": {
+        "en": "Feminine, although many nouns in -eur are masculine (le bonheur).",
+        "vi": "Giống cái, dù nhiều danh từ đuôi -eur là giống đực (le bonheur)."
+      }
+    },
+    {
+      "id": "v-bruit",
+      "fr": "bruit",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "bruits",
+      "ipa": "bʁɥi",
+      "en": "noise",
+      "vi": "tiếng ồn",
+      "ex": {
+        "fr": "Il y avait beaucoup de bruit dans la rue.",
+        "en": "There was a lot of noise in the street.",
+        "vi": "Ngoài đường rất ồn."
+      },
+      "note": {
+        "en": "The adjective: bruyant (week 9).",
+        "vi": "Tính từ: bruyant (tuần 9)."
+      }
+    },
+    {
+      "id": "v-audessus",
+      "fr": "au-dessus de",
+      "pos": "preposition",
+      "ipa": "o.d(ə).sy də",
+      "en": "above, over",
+      "vi": "phía trên",
+      "ex": {
+        "fr": "Nous habitions au-dessus du restaurant.",
+        "en": "We lived above the restaurant.",
+        "vi": "Chúng tôi sống ở tầng trên nhà hàng."
+      },
+      "note": {
+        "en": "The opposite: au-dessous de (below). de + le = du (week 9).",
+        "vi": "Ngược lại: au-dessous de (phía dưới). de + le = du (tuần 9)."
+      }
+    },
+    {
+      "id": "v-chaleur",
+      "fr": "chaleur",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "chaleurs",
+      "ipa": "ʃa.lœʁ",
+      "en": "heat",
+      "vi": "cái nóng",
+      "ex": {
+        "fr": "En été, la chaleur était terrible.",
+        "en": "In summer the heat was terrible.",
+        "vi": "Mùa hè, trời nóng khủng khiếp."
+      },
+      "note": {
+        "en": "From chaud (week 11): il fait chaud.",
+        "vi": "Từ chaud (tuần 11): il fait chaud."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w15d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-describe-past"
+      ],
+      "title": {
+        "en": "New words: places, smells and sounds",
+        "vi": "Từ mới: nơi chốn, mùi và âm thanh"
+      },
+      "words": [
+        "v-port",
+        "v-quai",
+        "v-moto",
+        "v-sentir",
+        "v-odeur",
+        "v-bruit",
+        "v-audessus",
+        "v-chaleur"
+      ],
+      "steps": [
+        {
+          "id": "w15d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "childhood",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le port",
+                {
+                  "en": "the harbour",
+                  "vi": "cảng"
+                }
+              ],
+              [
+                "la moto",
+                {
+                  "en": "the motorbike",
+                  "vi": "xe máy"
+                }
+              ],
+              [
+                "l’odeur",
+                {
+                  "en": "the smell",
+                  "vi": "mùi"
+                }
+              ],
+              [
+                "le bruit",
+                {
+                  "en": "the noise",
+                  "vi": "tiếng ồn"
+                }
+              ],
+              [
+                "la chaleur",
+                {
+                  "en": "the heat",
+                  "vi": "cái nóng"
+                }
+              ],
+              [
+                "au-dessus de",
+                {
+                  "en": "above",
+                  "vi": "phía trên"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w15d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "childhood",
+            "prompt": {
+              "en": "At the station, you wait for the train on…",
+              "vi": "Ở nhà ga, bạn đợi tàu trên…"
+            },
+            "options": [
+              "la voie",
+              "le quai",
+              "le port"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le quai = the platform; la voie = the track.",
+              "vi": "le quai = sân ga; la voie = đường ray."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w15d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-describe-past"
+      ],
+      "title": {
+        "en": "Grammar: the imparfait for descriptions",
+        "vi": "Ngữ pháp: imparfait để miêu tả"
+      },
+      "grammarTopic": {
+        "id": "g-imparfait-description",
+        "level": "a2",
+        "title": {
+          "en": "The imparfait for description: c’était, il y avait, il faisait",
+          "vi": "Imparfait để miêu tả: c’était, il y avait, il faisait"
+        }
+      },
+      "steps": [
+        {
+          "id": "w15d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Painting a picture of the past",
+            "vi": "Vẽ lại bức tranh quá khứ"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can describe a place you knew as a child: what it looked like, smelled like, sounded like.",
+                "vi": "Cuối bài, bạn có thể miêu tả một nơi bạn biết hồi nhỏ: trông thế nào, có mùi gì, có âm thanh gì."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Present (description)",
+                  "vi": "Hiện tại (miêu tả)"
+                },
+                {
+                  "en": "Imparfait",
+                  "vi": "Imparfait"
+                },
+                {
+                  "en": "Meaning",
+                  "vi": "Nghĩa"
+                }
+              ],
+              "rows": [
+                [
+                  "c’est",
+                  "c’était",
+                  {
+                    "en": "it was",
+                    "vi": "đó là, (nó) thì"
+                  }
+                ],
+                [
+                  "il y a",
+                  "il y avait",
+                  {
+                    "en": "there was / there were",
+                    "vi": "có"
+                  }
+                ],
+                [
+                  "il fait chaud",
+                  "il faisait chaud",
+                  {
+                    "en": "it was hot",
+                    "vi": "trời nóng"
+                  }
+                ],
+                [
+                  "ça sent bon",
+                  "ça sentait bon",
+                  {
+                    "en": "it smelled good",
+                    "vi": "thơm"
+                  }
+                ],
+                [
+                  "j’ai dix ans",
+                  "j’avais dix ans",
+                  {
+                    "en": "I was ten",
+                    "vi": "tôi mười tuổi"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "These five phrases do most of the work in any description of the past. Notice age: “I was ten” = j’avais dix ans (avoir, not être).",
+                "vi": "Năm cụm này đảm nhận phần lớn việc miêu tả quá khứ. Chú ý tuổi: “I was ten” = j’avais dix ans (avoir, không phải être)."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Il y a eu beaucoup de motos à Hanoï.",
+                  "Il y avait beaucoup de motos à Hanoï.",
+                  {
+                    "en": "A description of how it was: imparfait.",
+                    "vi": "Miêu tả ngày ấy như thế nào: imparfait."
+                  }
+                ],
+                [
+                  "J’étais dix ans.",
+                  "J’avais dix ans.",
+                  {
+                    "en": "Age: avoir.",
+                    "vi": "Tuổi: avoir."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w15d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Autrefois, … un cinéma dans notre rue.",
+              "vi": "Autrefois, … un cinéma dans notre rue."
+            },
+            "options": [
+              "il y avait",
+              "il y a eu",
+              "il y a"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Description of the past: il y avait.",
+              "vi": "Miêu tả quá khứ: il y avait."
+            }
+          }
+        },
+        {
+          "id": "w15d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Put in the past: Il fait très chaud. → Il ___ très chaud.",
+              "vi": "Chuyển sang quá khứ: Il fait très chaud. → Il ___ très chaud."
+            },
+            "accepted": [
+              "faisait"
+            ],
+            "explanation": {
+              "en": "faire → faisait.",
+              "vi": "faire → faisait."
+            },
+            "frame": "Il ___ très chaud."
+          }
+        },
+        {
+          "id": "w15d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Quand j’… dix ans, j’habitais à Hué.",
+              "vi": "Quand j’… dix ans, j’habitais à Hué."
+            },
+            "options": [
+              "étais",
+              "avais",
+              "ai eu"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Age: avoir → j’avais dix ans.",
+              "vi": "Tuổi: avoir → j’avais dix ans."
+            }
+          }
+        },
+        {
+          "id": "w15d03-g-e3b",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Translate: “It smelled of bread.”",
+              "vi": "Dịch: “Có mùi bánh mì.”"
+            },
+            "accepted": [
+              "Ça sentait le pain.",
+              "Ça sentait le pain"
+            ],
+            "explanation": {
+              "en": "ça sentait + le / la…",
+              "vi": "ça sentait + le / la…"
+            }
+          }
+        },
+        {
+          "id": "w15d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "C’… une petite maison, au-dessus du restaurant.",
+              "vi": "C’… une petite maison, au-dessus du restaurant."
+            },
+            "options": [
+              "est",
+              "a été",
+              "était"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Description: c’était.",
+              "vi": "Miêu tả: c’était."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w15d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 18,
+        "60": 24
+      },
+      "outcomes": [
+        "o-read-memories",
+        "o-describe-past"
+      ],
+      "title": {
+        "en": "Reading: two childhoods, two cities",
+        "vi": "Đọc: hai tuổi thơ, hai thành phố"
+      },
+      "steps": [
+        {
+          "id": "w15d03-r-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Reading strategy: sort the sentences",
+            "vi": "Chiến lược đọc: phân loại các câu"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In a memory text, sentences with c’était, il y avait, il faisait describe the scene; verbs with time words (le dimanche, le matin, tous les étés) give habits. Find both, and you have the picture.",
+                "vi": "Trong văn bản kể kỷ niệm, các câu có c’était, il y avait, il faisait miêu tả khung cảnh; động từ đi với từ chỉ thời gian (le dimanche, le matin, tous les étés) nói về thói quen. Tìm được cả hai, bạn sẽ có bức tranh toàn cảnh."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w15d03-r-t1",
+          "kind": "reading",
+          "heading": {
+            "en": "Le blog de Karim : mon Marseille",
+            "vi": "Le blog de Karim : mon Marseille"
+          },
+          "words": 87,
+          "origin": "original",
+          "paras": [
+            "Quand j’étais petit, nous habitions au-dessus du restaurant de mes parents, près du Vieux-Port. C’était un appartement bruyant, mais j’adorais ça.",
+            "Le matin, il y avait {{le marché aux poissons|a-marche}} sur le quai, et ça sentait la mer. Mon père cuisinait toute la journée, et ma mère parlait avec tous les clients.",
+            "Quand j’avais dix ans, mes sœurs étaient des bébés. Le dimanche, nous allions à la plage, et l’été, il faisait très chaud. Aujourd’hui, à Lyon, la mer me manque !"
+          ],
+          "annotations": {
+            "a-marche": {
+              "fr": "le marché aux poissons",
+              "en": "the fish market",
+              "vi": "chợ cá",
+              "note": {
+                "en": "bruyant = noisy (week 9).",
+                "vi": "bruyant = ồn ào (tuần 9)."
+              }
+            }
+          }
+        },
+        {
+          "id": "w15d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Where did Karim live as a child?",
+              "vi": "Hồi nhỏ Karim sống ở đâu?"
+            },
+            "options": [
+              "Above his parents’ restaurant",
+              "Near the beach, in a house",
+              "In Lyon"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "nous habitions au-dessus du restaurant de mes parents.",
+              "vi": "nous habitions au-dessus du restaurant de mes parents."
+            },
+            "optionsVi": [
+              "Ở tầng trên nhà hàng của bố mẹ",
+              "Gần bãi biển, trong một ngôi nhà",
+              "Ở Lyon"
+            ]
+          }
+        },
+        {
+          "id": "w15d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "What was there on the quay in the morning?",
+              "vi": "Buổi sáng trên bến có gì?"
+            },
+            "options": [
+              "A fish market",
+              "A train",
+              "A flower market"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "il y avait le marché aux poissons sur le quai.",
+              "vi": "il y avait le marché aux poissons sur le quai."
+            },
+            "optionsVi": [
+              "Một chợ cá",
+              "Một chuyến tàu",
+              "Một chợ hoa"
+            ]
+          }
+        },
+        {
+          "id": "w15d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "How old were his sisters when Karim was ten?",
+              "vi": "Khi Karim mười tuổi, các em gái anh ấy bao nhiêu tuổi?"
+            },
+            "options": [
+              "Ten",
+              "They were babies",
+              "Eighteen"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "mes sœurs étaient des bébés.",
+              "vi": "mes sœurs étaient des bébés."
+            },
+            "optionsVi": [
+              "Mười tuổi",
+              "Còn là em bé",
+              "Mười tám tuổi"
+            ]
+          }
+        },
+        {
+          "id": "w15d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "childhood",
+            "prompt": {
+              "en": "“La mer me manque” means…",
+              "vi": "“La mer me manque” nghĩa là…"
+            },
+            "options": [
+              "He misses the sea.",
+              "He doesn’t like the sea.",
+              "He is going to the sea."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "manquer à quelqu’un = to be missed by someone: la mer me manque = I miss the sea.",
+              "vi": "manquer à quelqu’un = ai đó nhớ (cái gì): la mer me manque = tôi nhớ biển."
+            },
+            "optionsVi": [
+              "Anh ấy nhớ biển.",
+              "Anh ấy không thích biển.",
+              "Anh ấy sắp đi biển."
+            ]
+          }
+        },
+        {
+          "id": "w15d03-r-t2",
+          "kind": "reading",
+          "heading": {
+            "en": "Hanoï, quand j’étais enfant",
+            "vi": "Hanoï, quand j’étais enfant"
+          },
+          "words": 80,
+          "origin": "original",
+          "paras": [
+            "Notre maison était {{étroite et haute|a-etroite}}, dans une petite rue du vieux quartier. Il y avait toujours du bruit : les motos, {{les marchands|a-marchands}}, les voisins.",
+            "En été, la chaleur était terrible, alors le soir, toute la famille mangeait devant la maison. Ma grand-mère préparait des nems et ça sentait bon dans toute la rue.",
+            "Mon petit frère Nam était un bébé. Je jouais avec lui tous les jours. Je ne regardais pas beaucoup la télévision : je lisais des {{bandes dessinées|a-bd}}."
+          ],
+          "annotations": {
+            "a-etroite": {
+              "fr": "étroit(e) et haut(e)",
+              "en": "narrow and tall",
+              "vi": "hẹp và cao",
+              "note": {
+                "en": "le vieux quartier = the old quarter (vieux = old).",
+                "vi": "le vieux quartier = khu phố cổ (vieux = cũ, cổ)."
+              }
+            },
+            "a-marchands": {
+              "fr": "un marchand / une marchande",
+              "en": "a street seller, a trader",
+              "vi": "người bán hàng",
+              "note": null
+            },
+            "a-bd": {
+              "fr": "une bande dessinée (une BD)",
+              "en": "a comic, a comic book",
+              "vi": "truyện tranh",
+              "note": {
+                "en": "avec lui = with him.",
+                "vi": "avec lui = với em ấy."
+              }
+            }
+          }
+        },
+        {
+          "id": "w15d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "What was Linh’s house like?",
+              "vi": "Nhà của Linh trông thế nào?"
+            },
+            "options": [
+              "Big and quiet",
+              "Narrow and tall",
+              "Small and modern"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Notre maison était étroite et haute.",
+              "vi": "Notre maison était étroite et haute."
+            },
+            "optionsVi": [
+              "To và yên tĩnh",
+              "Hẹp và cao",
+              "Nhỏ và hiện đại"
+            ]
+          }
+        },
+        {
+          "id": "w15d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Why did the family eat outside in summer?",
+              "vi": "Tại sao mùa hè cả nhà ăn ở ngoài?"
+            },
+            "options": [
+              "Because of the heat",
+              "Because the house was too small",
+              "Because of the noise"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "la chaleur était terrible, alors… toute la famille mangeait devant la maison.",
+              "vi": "la chaleur était terrible, alors… toute la famille mangeait devant la maison."
+            },
+            "optionsVi": [
+              "Vì trời nóng",
+              "Vì nhà quá nhỏ",
+              "Vì tiếng ồn"
+            ]
+          }
+        },
+        {
+          "id": "w15d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "What did Linh read as a child?",
+              "vi": "Hồi nhỏ Linh đọc gì?"
+            },
+            "options": [
+              "Novels",
+              "Comics",
+              "Newspapers"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "je lisais des bandes dessinées.",
+              "vi": "je lisais des bandes dessinées."
+            },
+            "optionsVi": [
+              "Tiểu thuyết",
+              "Truyện tranh",
+              "Báo"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w15d03-write",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-describe-past"
+      ],
+      "title": {
+        "en": "Writing: a place from your childhood",
+        "vi": "Viết: một nơi trong tuổi thơ của bạn"
+      },
+      "steps": [
+        {
+          "id": "w15d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Describe a place from your childhood (40–60 words): your house, your street, your school or your grandparents’ home. Say what it was like, what there was, the weather, a smell or a sound.",
+            "vi": "Miêu tả một nơi trong tuổi thơ của bạn (40–60 từ): ngôi nhà, con phố, trường học hoặc nhà ông bà. Nói nơi đó thế nào, có gì, thời tiết, một mùi hay một âm thanh."
+          },
+          "model": "Mes grands-parents habitaient à la campagne, dans un petit village près de Hué. C’était une vieille maison avec un grand jardin. Il y avait des poules et un chien. En été, il faisait très chaud, mais le soir, ça sentait les fleurs. J’adorais les vacances chez mes grands-parents !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(c[’']était|il y avait|il faisait)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A description phrase.",
+                "vi": "Đã có cụm miêu tả."
+              },
+              "miss": {
+                "en": "Use c’était, il y avait or il faisait.",
+                "vi": "Dùng c’était, il y avait hoặc il faisait."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(?!(mais|jamais|français|anglais|vrais|frais)(?![a-zà-ÿœ]))[a-zéèêâîôç]+(ais|ait|ions|iez|aient)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "The imparfait.",
+                "vi": "Đã có imparfait."
+              },
+              "miss": {
+                "en": "Use the imparfait throughout.",
+                "vi": "Dùng imparfait xuyên suốt."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Description in the imparfait (not the passé composé).",
+              "vi": "Miêu tả bằng imparfait (không dùng passé composé)."
+            },
+            {
+              "en": "Age: j’avais… ans.",
+              "vi": "Tuổi: j’avais… ans."
+            },
+            {
+              "en": "40 to 60 words.",
+              "vi": "Từ 40 đến 60 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w15d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-describe-past"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w15d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Match the present with the imparfait.",
+              "vi": "Nối thì hiện tại với imparfait."
+            },
+            "pairs": [
+              [
+                "c’est",
+                {
+                  "en": "c’était",
+                  "vi": "c’était"
+                }
+              ],
+              [
+                "il y a",
+                {
+                  "en": "il y avait",
+                  "vi": "il y avait"
+                }
+              ],
+              [
+                "il fait",
+                {
+                  "en": "il faisait",
+                  "vi": "il faisait"
+                }
+              ],
+              [
+                "ça sent",
+                {
+                  "en": "ça sentait",
+                  "vi": "ça sentait"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "These four describe a scene in the past.",
+              "vi": "Bốn cụm này miêu tả khung cảnh trong quá khứ."
+            }
+          }
+        },
+        {
+          "id": "w15d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Complete with avoir: Quand elle ___ cinq ans, elle habitait à Madrid.",
+              "vi": "Hoàn thành với avoir: Quand elle ___ cinq ans, elle habitait à Madrid."
+            },
+            "accepted": [
+              "avait"
+            ],
+            "explanation": {
+              "en": "Age: elle avait.",
+              "vi": "Tuổi: elle avait."
+            },
+            "frame": "Quand elle ___ cinq ans, elle habitait à Madrid."
+          }
+        },
+        {
+          "id": "w15d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "childhood",
+            "prompt": {
+              "en": "“Il y avait beaucoup de bruit” means…",
+              "vi": "“Il y avait beaucoup de bruit” nghĩa là…"
+            },
+            "options": [
+              "It was very noisy.",
+              "There were a lot of people.",
+              "It was very hot."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le bruit = noise.",
+              "vi": "le bruit = tiếng ồn."
+            },
+            "optionsVi": [
+              "Rất ồn ào.",
+              "Có rất nhiều người.",
+              "Trời rất nóng."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

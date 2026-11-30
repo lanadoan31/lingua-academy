@@ -1,0 +1,1200 @@
+{
+  "id": "fr-a2-w15-d02",
+  "language": "fr",
+  "level": "a2",
+  "week": 15,
+  "day": 2,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Answers rebalanced (64% in one slot). Checked: nous riions (double i), [ʒə]…[ɛ] vs [ʒe] for imparfait vs passé composé, the advice to rely on the auxiliary because many speakers merge [e] / [ɛ], Wednesday off school in France from 1972 (M. Garnier’s 1970s schooling), Bastien’s grandmother’s age (20 in 1975) fits “elderly, active”."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "School memories: hearing the imparfait",
+    "vi": "Kỷ niệm thời đi học: nghe thì imparfait"
+  },
+  "prerequisites": [
+    "fr-a2-w15-d01"
+  ],
+  "outcomes": [
+    {
+      "id": "o-hear-imparfait",
+      "en": "Hear the difference between je parle, je parlais and j’ai parlé.",
+      "vi": "Nghe phân biệt je parle, je parlais và j’ai parlé."
+    },
+    {
+      "id": "o-understand-memories",
+      "en": "Understand someone describing their childhood and school days.",
+      "vi": "Hiểu người khác kể về tuổi thơ và thời đi học."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-cour",
+      "fr": "cour",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "cours",
+      "ipa": "kuʁ",
+      "en": "courtyard; school playground",
+      "vi": "sân (trường)",
+      "ex": {
+        "fr": "Les enfants jouaient dans la cour.",
+        "en": "The children played in the playground.",
+        "vi": "Bọn trẻ chơi trong sân trường."
+      },
+      "note": {
+        "en": "Same sound as le cours (the class, week 7), but feminine.",
+        "vi": "Đọc giống le cours (buổi học, tuần 7), nhưng là giống cái."
+      }
+    },
+    {
+      "id": "v-recreation",
+      "fr": "récréation",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "récréations",
+      "ipa": "ʁe.kʁe.a.sjɔ̃",
+      "en": "break, playtime (at school)",
+      "vi": "giờ ra chơi",
+      "ex": {
+        "fr": "À la récréation, on jouait au ballon.",
+        "en": "At break time we played ball.",
+        "vi": "Giờ ra chơi, chúng tôi chơi bóng."
+      },
+      "note": {
+        "en": "Everyday short form: la récré.",
+        "vi": "Dạng ngắn hằng ngày: la récré."
+      }
+    },
+    {
+      "id": "v-maitre",
+      "fr": "maître / maîtresse",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "maîtres",
+      "ipa": "mɛtʁ, mɛ.tʁɛs",
+      "en": "primary-school teacher (as children say)",
+      "vi": "thầy / cô giáo tiểu học (cách trẻ em gọi)",
+      "ex": {
+        "fr": "La maîtresse était très gentille.",
+        "en": "The teacher was very kind.",
+        "vi": "Cô giáo rất hiền."
+      },
+      "note": {
+        "en": "The official word is professeur des écoles.",
+        "vi": "Từ chính thức là professeur des écoles."
+      }
+    },
+    {
+      "id": "v-cartable",
+      "fr": "cartable",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "cartables",
+      "ipa": "kaʁ.tabl",
+      "en": "school bag, satchel",
+      "vi": "cặp sách",
+      "ex": {
+        "fr": "Mon cartable était très lourd.",
+        "en": "My school bag was very heavy.",
+        "vi": "Cặp sách của tôi rất nặng."
+      },
+      "note": null
+    },
+    {
+      "id": "v-sage",
+      "fr": "sage",
+      "pos": "adjective",
+      "ipa": "saʒ",
+      "en": "well-behaved (child); wise",
+      "vi": "ngoan; khôn ngoan",
+      "ex": {
+        "fr": "Tu étais un enfant sage ?",
+        "en": "Were you a well-behaved child?",
+        "vi": "Hồi nhỏ bạn có ngoan không?"
+      },
+      "note": {
+        "en": "Sois sage ! = Be good! (to a child).",
+        "vi": "Sois sage ! = Ngoan nhé! (nói với trẻ con)."
+      }
+    },
+    {
+      "id": "v-dessin",
+      "fr": "dessin",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "dessins",
+      "ipa": "de.sɛ̃",
+      "en": "drawing",
+      "vi": "tranh vẽ, môn vẽ",
+      "ex": {
+        "fr": "J’adorais le dessin.",
+        "en": "I loved drawing.",
+        "vi": "Tôi rất thích vẽ."
+      },
+      "note": {
+        "en": "The verb: dessiner (week 13).",
+        "vi": "Động từ: dessiner (tuần 13)."
+      }
+    },
+    {
+      "id": "v-rire",
+      "fr": "rire",
+      "pos": "verb",
+      "ipa": "ʁiʁ",
+      "en": "to laugh",
+      "vi": "cười",
+      "conj": {
+        "en": "je ris, tu ris, il/elle/on rit, nous rions, vous riez, ils/elles rient — imparfait: je riais — passé composé: j’ai ri",
+        "vi": "je ris, tu ris, il/elle/on rit, nous rions, vous riez, ils/elles rient — imparfait: je riais — passé composé: j’ai ri"
+      },
+      "ex": {
+        "fr": "On riait beaucoup en classe.",
+        "en": "We used to laugh a lot in class.",
+        "vi": "Chúng tôi hay cười trong lớp."
+      },
+      "note": null
+    },
+    {
+      "id": "v-betise",
+      "fr": "bêtise",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "bêtises",
+      "ipa": "be.tiz",
+      "en": "silly thing, mischief",
+      "vi": "trò nghịch dại, điều ngớ ngẩn",
+      "ex": {
+        "fr": "Mon frère faisait toujours des bêtises.",
+        "en": "My brother was always up to mischief.",
+        "vi": "Em trai tôi lúc nào cũng nghịch ngợm."
+      },
+      "note": {
+        "en": "faire des bêtises = to be naughty, to do silly things.",
+        "vi": "faire des bêtises = nghịch ngợm, làm điều dại dột."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w15d02-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-understand-memories"
+      ],
+      "title": {
+        "en": "New words: at school",
+        "vi": "Từ mới: ở trường"
+      },
+      "words": [
+        "v-cour",
+        "v-recreation",
+        "v-maitre",
+        "v-cartable",
+        "v-sage",
+        "v-dessin",
+        "v-rire",
+        "v-betise"
+      ],
+      "steps": [
+        {
+          "id": "w15d02-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "childhood",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "la cour",
+                {
+                  "en": "the playground",
+                  "vi": "sân trường"
+                }
+              ],
+              [
+                "la récréation",
+                {
+                  "en": "break time",
+                  "vi": "giờ ra chơi"
+                }
+              ],
+              [
+                "le cartable",
+                {
+                  "en": "the school bag",
+                  "vi": "cặp sách"
+                }
+              ],
+              [
+                "sage",
+                {
+                  "en": "well-behaved",
+                  "vi": "ngoan"
+                }
+              ],
+              [
+                "le dessin",
+                {
+                  "en": "drawing",
+                  "vi": "môn vẽ"
+                }
+              ],
+              [
+                "rire",
+                {
+                  "en": "to laugh",
+                  "vi": "cười"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w15d02-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "childhood",
+            "prompt": {
+              "en": "A child who always does silly things “fait des…”",
+              "vi": "Một đứa trẻ lúc nào cũng nghịch dại thì “fait des…”"
+            },
+            "options": [
+              "bêtises",
+              "dessins",
+              "devoirs"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "faire des bêtises = to be naughty.",
+              "vi": "faire des bêtises = nghịch ngợm."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w15d02-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-hear-imparfait"
+      ],
+      "title": {
+        "en": "Grammar by ear: present, imparfait or passé composé?",
+        "vi": "Ngữ pháp qua tai nghe: hiện tại, imparfait hay passé composé?"
+      },
+      "grammarTopic": {
+        "id": "g-imparfait-hearing",
+        "level": "a2",
+        "title": {
+          "en": "Hearing the imparfait: je parle / je parlais / j’ai parlé",
+          "vi": "Nghe thì imparfait: je parle / je parlais / j’ai parlé"
+        }
+      },
+      "steps": [
+        {
+          "id": "w15d02-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Listen to the beginning and the end",
+            "vi": "Nghe phần đầu và phần cuối"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can tell which tense a speaker is using, even at normal speed.",
+                "vi": "Cuối bài, bạn có thể nhận ra người nói đang dùng thì nào, kể cả khi nói ở tốc độ bình thường."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Tense",
+                  "vi": "Thì"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                },
+                {
+                  "en": "Clue",
+                  "vi": "Dấu hiệu"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "present",
+                    "vi": "hiện tại"
+                  },
+                  "je parle [ʒə paʁl]",
+                  {
+                    "en": "[ʒə], no vowel at the end",
+                    "vi": "[ʒə], không có nguyên âm ở cuối"
+                  }
+                ],
+                [
+                  {
+                    "en": "imparfait",
+                    "vi": "imparfait"
+                  },
+                  "je parlais [ʒə paʁ.lɛ]",
+                  {
+                    "en": "[ʒə] at the start, [ɛ] at the end",
+                    "vi": "[ʒə] ở đầu, [ɛ] ở cuối"
+                  }
+                ],
+                [
+                  {
+                    "en": "passé composé",
+                    "vi": "passé composé"
+                  },
+                  "j’ai parlé [ʒe paʁ.le]",
+                  {
+                    "en": "[ʒe] at the start (avoir)",
+                    "vi": "[ʒe] ở đầu (avoir)"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Many speakers say the final [ɛ] of parlais and the [e] of parlé almost the same. So listen to the start: is there an auxiliary (j’ai, il a, ils ont)? Then it is the passé composé.",
+                "vi": "Nhiều người đọc [ɛ] cuối của parlais và [e] của parlé gần như giống nhau. Vì vậy hãy nghe phần đầu: có trợ động từ không (j’ai, il a, ils ont)? Nếu có thì đó là passé composé."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "nous and vous are easy: nous parlions [paʁ.ljɔ̃], vous parliez [paʁ.lje] — listen for the [j].",
+                "vi": "nous và vous thì dễ: nous parlions [paʁ.ljɔ̃], vous parliez [paʁ.lje] — hãy nghe âm [j]."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w15d02-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Which one is the imparfait?",
+              "vi": "Câu nào ở imparfait?"
+            },
+            "options": [
+              "il chante",
+              "il chantait",
+              "il a chanté"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "-ait: imparfait.",
+              "vi": "-ait: imparfait."
+            }
+          }
+        },
+        {
+          "id": "w15d02-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Complete with rire: À la récré, nous ___ beaucoup.",
+              "vi": "Hoàn thành với rire: À la récré, nous ___ beaucoup."
+            },
+            "accepted": [
+              "riions"
+            ],
+            "explanation": {
+              "en": "nous rions → ri- + -ions: nous riions (two i’s!).",
+              "vi": "nous rions → ri- + -ions: nous riions (hai chữ i!)."
+            },
+            "frame": "À la récré, nous ___ beaucoup."
+          }
+        },
+        {
+          "id": "w15d02-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Vous … à quelle école ? (aller)",
+              "vi": "Vous … à quelle école ? (aller)"
+            },
+            "options": [
+              "alliez",
+              "allez",
+              "êtes allé"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "vous all- + -iez: vous alliez.",
+              "vi": "vous all- + -iez: vous alliez."
+            }
+          }
+        },
+        {
+          "id": "w15d02-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Complete with être: Ma maîtresse ___ très gentille.",
+              "vi": "Hoàn thành với être: Ma maîtresse ___ très gentille."
+            },
+            "accepted": [
+              "était"
+            ],
+            "explanation": {
+              "en": "être → ét- + -ait.",
+              "vi": "être → ét- + -ait."
+            },
+            "frame": "Ma maîtresse ___ très gentille."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w15d02-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 15,
+        "60": 20
+      },
+      "outcomes": [
+        "o-understand-memories",
+        "o-hear-imparfait"
+      ],
+      "title": {
+        "en": "Listening: two childhoods",
+        "vi": "Nghe: hai tuổi thơ"
+      },
+      "steps": [
+        {
+          "id": "w15d02-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Radio : souvenirs d’école",
+            "vi": "Radio : souvenirs d’école"
+          },
+          "context": {
+            "en": "A local radio programme. The journalist interviews M. Garnier, the baker of the bakery where Linh buys her bread.",
+            "vi": "Một chương trình phát thanh địa phương. Nhà báo phỏng vấn ông Garnier, chủ tiệm bánh nơi Linh mua bánh mì."
+          },
+          "lines": [
+            {
+              "sp": "Journaliste",
+              "fr": "Monsieur Garnier, vous étiez à l’école primaire dans les années 70. Comment c’était ?",
+              "en": "Mr Garnier, you were at primary school in the 1970s. What was it like?",
+              "vi": "Ông Garnier, ông học tiểu học vào những năm 70. Hồi đó thế nào ạ?"
+            },
+            {
+              "sp": "M. Garnier",
+              "fr": "C’était une petite école de village. Nous étions vingt dans la classe. La maîtresse était sévère, mais très gentille.",
+              "en": "It was a small village school. There were twenty of us in the class. The teacher was strict but very kind.",
+              "vi": "Đó là một trường làng nhỏ. Lớp chúng tôi có hai mươi đứa. Cô giáo nghiêm khắc, nhưng rất hiền."
+            },
+            {
+              "sp": "Journaliste",
+              "fr": "Et à la récréation ?",
+              "en": "And at break time?",
+              "vi": "Còn giờ ra chơi thì sao ạ?"
+            },
+            {
+              "sp": "M. Garnier",
+              "fr": "On jouait aux billes dans la cour. Et le mercredi, il n’y avait pas d’école : j’aidais mon père à la boulangerie. Je commençais à cinq heures du matin !",
+              "en": "We played marbles in the playground. And on Wednesdays there was no school: I helped my father at the bakery. I started at five in the morning!",
+              "vi": "Chúng tôi chơi bi trong sân. Thứ tư thì không phải đi học: tôi giúp bố ở tiệm bánh. Tôi bắt đầu từ năm giờ sáng!"
+            },
+            {
+              "sp": "Journaliste",
+              "fr": "Vous étiez un enfant sage ?",
+              "en": "Were you a well-behaved child?",
+              "vi": "Hồi nhỏ ông có ngoan không ạ?"
+            },
+            {
+              "sp": "M. Garnier",
+              "fr": "Pas toujours ! Je faisais des bêtises avec mon frère, et on riait beaucoup.",
+              "en": "Not always! I got up to mischief with my brother, and we laughed a lot.",
+              "vi": "Không phải lúc nào cũng ngoan đâu! Tôi hay nghịch dại với anh trai, và chúng tôi cười rất nhiều."
+            }
+          ],
+          "glossary": [
+            [
+              "dans les années 70",
+              {
+                "en": "in the 1970s",
+                "vi": "vào những năm 70"
+              }
+            ],
+            [
+              "sévère",
+              {
+                "en": "strict",
+                "vi": "nghiêm khắc"
+              }
+            ],
+            [
+              "jouer aux billes",
+              {
+                "en": "to play marbles",
+                "vi": "chơi bi"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w15d02-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "How many pupils were in M. Garnier’s class?",
+              "vi": "Lớp của ông Garnier có bao nhiêu học sinh?"
+            },
+            "options": [
+              "Twenty",
+              "Twelve",
+              "Thirty"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Nous étions vingt dans la classe.",
+              "vi": "Nous étions vingt dans la classe."
+            },
+            "optionsVi": [
+              "Hai mươi",
+              "Mười hai",
+              "Ba mươi"
+            ]
+          }
+        },
+        {
+          "id": "w15d02-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "What did he do on Wednesdays?",
+              "vi": "Thứ tư ông ấy làm gì?"
+            },
+            "options": [
+              "He went to school",
+              "He helped his father at the bakery",
+              "He played marbles all day"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le mercredi… j’aidais mon père à la boulangerie.",
+              "vi": "le mercredi… j’aidais mon père à la boulangerie."
+            },
+            "optionsVi": [
+              "Ông đi học",
+              "Ông giúp bố ở tiệm bánh",
+              "Ông chơi bi cả ngày"
+            ]
+          }
+        },
+        {
+          "id": "w15d02-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "What time did he start work on those days?",
+              "vi": "Những ngày đó ông bắt đầu làm việc lúc mấy giờ?"
+            },
+            "options": [
+              "5 a.m.",
+              "7 a.m.",
+              "8 a.m."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Je commençais à cinq heures du matin !",
+              "vi": "Je commençais à cinq heures du matin !"
+            },
+            "optionsVi": [
+              "5 giờ sáng",
+              "7 giờ sáng",
+              "8 giờ sáng"
+            ]
+          }
+        },
+        {
+          "id": "w15d02-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "childhood",
+            "prompt": {
+              "en": "Was he always well-behaved?",
+              "vi": "Ông ấy có luôn ngoan không?"
+            },
+            "options": [
+              "Yes, always",
+              "He doesn’t remember",
+              "No: he did silly things with his brother"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Pas toujours ! Je faisais des bêtises avec mon frère.",
+              "vi": "Pas toujours ! Je faisais des bêtises avec mon frère."
+            },
+            "optionsVi": [
+              "Có, luôn luôn",
+              "Ông không nhớ",
+              "Không: ông nghịch dại với anh trai"
+            ]
+          }
+        },
+        {
+          "id": "w15d02-l-d2",
+          "kind": "dialogue",
+          "heading": {
+            "en": "La grand-mère de Bastien",
+            "vi": "La grand-mère de Bastien"
+          },
+          "context": {
+            "en": "Thursday, at the language exchange. Linh asks Bastien about his grandmother.",
+            "vi": "Thứ năm, ở buổi trao đổi ngôn ngữ. Linh hỏi Bastien về bà của anh."
+          },
+          "lines": [
+            {
+              "sp": "Linh",
+              "fr": "Ta grand-mère, elle habitait où, quand elle était petite ?",
+              "en": "Your grandmother, where did she live when she was little?",
+              "vi": "Bà của cậu, hồi nhỏ bà sống ở đâu?"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "Près de Saïgon. Elle n’allait pas à l’école le dimanche, bien sûr : elle aidait sa mère au marché. Elles vendaient des fruits et des fleurs.",
+              "en": "Near Saigon. She didn’t go to school on Sundays, of course: she helped her mother at the market. They sold fruit and flowers.",
+              "vi": "Gần Sài Gòn. Chủ nhật thì bà không đi học, tất nhiên rồi: bà giúp mẹ ở chợ. Hai mẹ con bán trái cây và hoa."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Et elle est arrivée en France quand ?",
+              "en": "And when did she arrive in France?",
+              "vi": "Thế bà đến Pháp khi nào?"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "En 1975. Elle avait vingt ans. Au début, elle ne parlait pas français, mais elle travaillait beaucoup !",
+              "en": "In 1975. She was twenty. At first she didn’t speak French, but she worked very hard!",
+              "vi": "Năm 1975. Lúc đó bà hai mươi tuổi. Ban đầu bà không nói được tiếng Pháp, nhưng bà làm việc rất chăm chỉ!"
+            }
+          ],
+          "glossary": [
+            [
+              "Saïgon",
+              {
+                "en": "the old name of Hô Chi Minh-Ville",
+                "vi": "tên cũ của Thành phố Hồ Chí Minh"
+              }
+            ],
+            [
+              "au début",
+              {
+                "en": "at first",
+                "vi": "ban đầu"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w15d02-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "What did Bastien’s grandmother do on Sundays as a child?",
+              "vi": "Hồi nhỏ, chủ nhật bà của Bastien làm gì?"
+            },
+            "options": [
+              "She went to school",
+              "She helped her mother at the market",
+              "She played in the street"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "elle aidait sa mère au marché.",
+              "vi": "elle aidait sa mère au marché."
+            },
+            "optionsVi": [
+              "Bà đi học",
+              "Bà giúp mẹ ở chợ",
+              "Bà chơi ngoài đường"
+            ]
+          }
+        },
+        {
+          "id": "w15d02-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "How old was she when she arrived in France?",
+              "vi": "Bà bao nhiêu tuổi khi đến Pháp?"
+            },
+            "options": [
+              "Fifteen",
+              "Twenty-five",
+              "Twenty"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Elle avait vingt ans (avoir in the imparfait for age in the past).",
+              "vi": "Elle avait vingt ans (avoir ở imparfait để nói tuổi trong quá khứ)."
+            },
+            "optionsVi": [
+              "Mười lăm",
+              "Hai mươi lăm",
+              "Hai mươi"
+            ]
+          }
+        },
+        {
+          "id": "w15d02-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Nous étions vingt dans la classe."
+            ],
+            "explanation": {
+              "en": "étions: ét- + -ions; vingt with a silent gt.",
+              "vi": "étions: ét- + -ions; vingt có gt câm."
+            },
+            "audio": "Nous étions vingt dans la classe.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w15d02-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-hear-imparfait"
+      ],
+      "title": {
+        "en": "Pronunciation: three tenses, three sounds",
+        "vi": "Phát âm: ba thì, ba âm"
+      },
+      "steps": [
+        {
+          "id": "w15d02-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "je parle, je parlais, j’ai parlé",
+            "vi": "je parle, je parlais, j’ai parlé"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Say them slowly, then faster. Open the mouth a little more for [ɛ] (parlais) than for [e] (parlé).",
+                "vi": "Đọc chậm, rồi nhanh dần. Mở miệng rộng hơn một chút cho [ɛ] (parlais) so với [e] (parlé)."
+              }
+            },
+            {
+              "t": "say",
+              "items": [
+                [
+                  "je parle",
+                  "ʒə paʁl"
+                ],
+                [
+                  "je parlais",
+                  "ʒə paʁ.lɛ"
+                ],
+                [
+                  "j’ai parlé",
+                  "ʒe paʁ.le"
+                ],
+                [
+                  "nous parlions",
+                  "nu paʁ.ljɔ̃"
+                ],
+                [
+                  "vous parliez",
+                  "vu paʁ.lje"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w15d02-p-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Listen. Which tense?",
+              "vi": "Nghe. Thì nào?"
+            },
+            "options": [
+              "present",
+              "imparfait",
+              "passé composé"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[ʒə]… [ɛ]: je jouais.",
+              "vi": "[ʒə]… [ɛ]: je jouais."
+            },
+            "audio": "Je jouais dans la cour.",
+            "optionsVi": [
+              "hiện tại",
+              "imparfait",
+              "passé composé"
+            ]
+          }
+        },
+        {
+          "id": "w15d02-p-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Listen. Which tense?",
+              "vi": "Nghe. Thì nào?"
+            },
+            "options": [
+              "present",
+              "imparfait",
+              "passé composé"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "[ʒe] at the start: j’ai joué.",
+              "vi": "[ʒe] ở đầu: j’ai joué."
+            },
+            "audio": "J’ai joué dans la cour.",
+            "optionsVi": [
+              "hiện tại",
+              "imparfait",
+              "passé composé"
+            ]
+          }
+        },
+        {
+          "id": "w15d02-p-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Listen. Which tense?",
+              "vi": "Nghe. Thì nào?"
+            },
+            "options": [
+              "present",
+              "imparfait",
+              "passé composé"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "No auxiliary, no final vowel: je joue.",
+              "vi": "Không có trợ động từ, không có nguyên âm cuối: je joue."
+            },
+            "audio": "Je joue dans la cour.",
+            "optionsVi": [
+              "hiện tại",
+              "imparfait",
+              "passé composé"
+            ]
+          }
+        },
+        {
+          "id": "w15d02-p-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Listen. nous jouons (present) or nous jouions (imparfait)?",
+              "vi": "Nghe. nous jouons (hiện tại) hay nous jouions (imparfait)?"
+            },
+            "options": [
+              "nous jouons",
+              "nous jouions"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[ʒu.jɔ̃]: the [j] = imparfait.",
+              "vi": "[ʒu.jɔ̃]: âm [j] = imparfait."
+            },
+            "audio": "Nous jouions au ballon."
+          }
+        },
+        {
+          "id": "w15d02-p-rep",
+          "kind": "repeat",
+          "heading": {
+            "en": "Listen and repeat",
+            "vi": "Nghe và nhắc lại"
+          },
+          "items": [
+            {
+              "fr": "Quand j’étais petite, je lisais beaucoup.",
+              "ipa": "kɑ̃ ʒe.tɛ pə.tit ʒə li.zɛ bo.ku"
+            },
+            {
+              "fr": "Nous jouions dans la cour.",
+              "ipa": "nu ʒu.jɔ̃ dɑ̃ la kuʁ"
+            },
+            {
+              "fr": "Vous étiez sage ?",
+              "ipa": "vu.z‿e.tje saʒ"
+            },
+            {
+              "fr": "Ils riaient tout le temps.",
+              "ipa": "il ʁi.jɛ tu l(ə) tɑ̃"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w15d02-produce",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-understand-memories"
+      ],
+      "title": {
+        "en": "Speaking and writing: your school days",
+        "vi": "Nói và viết: thời đi học của bạn"
+      },
+      "steps": [
+        {
+          "id": "w15d02-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "A journalist asks about your primary school. Describe it in two or three sentences (size, teacher, break time).",
+            "vi": "Một nhà báo hỏi về trường tiểu học của bạn. Miêu tả trong hai hoặc ba câu (lớn nhỏ, thầy cô, giờ ra chơi)."
+          },
+          "question": "Et vous, votre école primaire, comment c’était ?",
+          "reference": "C’était une grande école en ville. Nous étions quarante dans la classe ! À la récré, nous jouions au badminton."
+        },
+        {
+          "id": "w15d02-w1",
+          "kind": "write",
+          "skill": "writing",
+          "optional45": true,
+          "prompt": {
+            "en": "Write two sentences: were you a well-behaved child? What silly things did you do?",
+            "vi": "Viết hai câu: hồi nhỏ bạn có ngoan không? Bạn đã hay nghịch dại những gì?"
+          },
+          "model": "Je n’étais pas toujours sage. Je mangeais les bonbons de ma sœur et je dessinais sur les murs !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(?!(mais|jamais|français|anglais|vrais|frais)(?![a-zà-ÿœ]))[a-zéèêâîôç]+(ais|ait|ions|iez|aient)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "The imparfait.",
+                "vi": "Đã có imparfait."
+              },
+              "miss": {
+                "en": "Use the imparfait for habits: je faisais…",
+                "vi": "Dùng imparfait cho thói quen: je faisais…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Imparfait for habits and descriptions.",
+              "vi": "Imparfait cho thói quen và miêu tả."
+            },
+            {
+              "en": "sage agrees? No: sage is the same for a boy or a girl.",
+              "vi": "sage có hòa hợp không? Không: sage giống nhau cho nam và nữ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w15d02-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-hear-imparfait"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w15d02-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Listen. Which tense?",
+              "vi": "Nghe. Thì nào?"
+            },
+            "options": [
+              "imparfait",
+              "passé composé"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "il aidait: no auxiliary → imparfait.",
+              "vi": "il aidait: không có trợ động từ → imparfait."
+            },
+            "audio": "Il aidait son père.",
+            "optionsVi": [
+              "imparfait",
+              "passé composé"
+            ]
+          }
+        },
+        {
+          "id": "w15d02-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Translate: “She was twenty.” (in the past)",
+              "vi": "Dịch: “Lúc đó cô ấy hai mươi tuổi.”"
+            },
+            "accepted": [
+              "Elle avait vingt ans.",
+              "Elle avait 20 ans."
+            ],
+            "explanation": {
+              "en": "Age in the past: avoir in the imparfait.",
+              "vi": "Tuổi trong quá khứ: avoir ở imparfait."
+            }
+          }
+        },
+        {
+          "id": "w15d02-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Put the words in order: “We used to play marbles in the playground.”",
+              "vi": "Sắp xếp các từ: “Chúng tôi hay chơi bi trong sân.”"
+            },
+            "tokens": [
+              "cour",
+              "jouions",
+              "Nous",
+              "la",
+              "aux",
+              "dans",
+              "billes"
+            ],
+            "answer": [
+              "Nous",
+              "jouions",
+              "aux",
+              "billes",
+              "dans",
+              "la",
+              "cour"
+            ],
+            "explanation": {
+              "en": "Nous jouions aux billes dans la cour.",
+              "vi": "Nous jouions aux billes dans la cour."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

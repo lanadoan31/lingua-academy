@@ -1,0 +1,1180 @@
+{
+  "id": "fr-a2-w15-d01",
+  "language": "fr",
+  "level": "a2",
+  "week": 15,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "A mistakes row mixed two forms and an explanation of -aient was unclear; both rewritten. A writing hint for imparfait endings also matched mais / jamais / français; excluded. Checked: formation from the nous stem, être → ét-, -ais / -ait / -aient all [ɛ], je mangeais, habit vs single event, 25 January 2027 is a Monday."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "When I was little: the imparfait",
+    "vi": "Khi tôi còn nhỏ: thì imparfait"
+  },
+  "prerequisites": [
+    "fr-a2-w14-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-imparfait-form",
+      "en": "Form the imparfait from the nous form of the present (nous parlons → je parlais); être → j’étais.",
+      "vi": "Tạo thì imparfait từ dạng nous ở hiện tại (nous parlons → je parlais); être → j’étais."
+    },
+    {
+      "id": "o-past-habits",
+      "en": "Talk about past habits: Quand j’étais petit(e), je jouais… tous les dimanches.",
+      "vi": "Nói về thói quen trong quá khứ: Quand j’étais petit(e), je jouais… tous les dimanches."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-enfance",
+      "fr": "enfance",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "enfances",
+      "ipa": "ɑ̃.fɑ̃s",
+      "en": "childhood",
+      "vi": "tuổi thơ",
+      "ex": {
+        "fr": "J’ai passé mon enfance à Hanoï.",
+        "en": "I spent my childhood in Hanoi.",
+        "vi": "Tôi đã trải qua tuổi thơ ở Hà Nội."
+      },
+      "note": {
+        "en": "From enfant (week 2).",
+        "vi": "Từ enfant (tuần 2)."
+      }
+    },
+    {
+      "id": "v-autrefois",
+      "fr": "autrefois",
+      "pos": "adverb",
+      "ipa": "o.tʁə.fwa",
+      "en": "in the past, in the old days",
+      "vi": "ngày xưa",
+      "ex": {
+        "fr": "Autrefois, il n’y avait pas de métro ici.",
+        "en": "In the old days there was no metro here.",
+        "vi": "Ngày xưa ở đây không có tàu điện ngầm."
+      },
+      "note": null
+    },
+    {
+      "id": "v-avant",
+      "fr": "avant",
+      "pos": "adverb",
+      "ipa": "a.vɑ̃",
+      "en": "before; in the past",
+      "vi": "trước đây, trước",
+      "ex": {
+        "fr": "Avant, je jouais au football ; maintenant, je cours.",
+        "en": "I used to play football; now I run.",
+        "vi": "Trước đây tôi chơi bóng đá; bây giờ tôi chạy bộ."
+      },
+      "note": {
+        "en": "avant + noun = before: avant le dîner. The opposite of après (week 14).",
+        "vi": "avant + danh từ = trước: avant le dîner. Ngược với après (tuần 14)."
+      }
+    },
+    {
+      "id": "v-village",
+      "fr": "village",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "villages",
+      "ipa": "vi.laʒ",
+      "en": "village",
+      "vi": "làng",
+      "ex": {
+        "fr": "Mes grands-parents habitaient dans un petit village.",
+        "en": "My grandparents lived in a small village.",
+        "vi": "Ông bà tôi sống ở một ngôi làng nhỏ."
+      },
+      "note": null
+    },
+    {
+      "id": "v-jouet",
+      "fr": "jouet",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "jouets",
+      "ipa": "ʒwɛ",
+      "en": "toy",
+      "vi": "đồ chơi",
+      "ex": {
+        "fr": "Je n’avais pas beaucoup de jouets.",
+        "en": "I didn’t have many toys.",
+        "vi": "Tôi không có nhiều đồ chơi."
+      },
+      "note": {
+        "en": "From jouer (week 4).",
+        "vi": "Từ jouer (tuần 4)."
+      }
+    },
+    {
+      "id": "v-ecoleprimaire",
+      "fr": "école primaire",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "écoles primaires",
+      "ipa": "e.kɔl pʁi.mɛʁ",
+      "en": "primary school, elementary school",
+      "vi": "trường tiểu học",
+      "ex": {
+        "fr": "À l’école primaire, j’adorais le dessin.",
+        "en": "At primary school I loved drawing.",
+        "vi": "Ở trường tiểu học, tôi rất thích vẽ."
+      },
+      "note": {
+        "en": "Then le collège (11–15) and le lycée (15–18).",
+        "vi": "Sau đó là le collège (11–15 tuổi) và le lycée (15–18 tuổi)."
+      }
+    },
+    {
+      "id": "v-grimper",
+      "fr": "grimper",
+      "pos": "verb",
+      "ipa": "gʁɛ̃.pe",
+      "en": "to climb",
+      "vi": "leo, trèo",
+      "ex": {
+        "fr": "Nous grimpions aux arbres.",
+        "en": "We used to climb trees.",
+        "vi": "Chúng tôi hay trèo cây."
+      },
+      "note": {
+        "en": "un arbre = a tree.",
+        "vi": "un arbre = cái cây."
+      }
+    },
+    {
+      "id": "v-maintenant",
+      "fr": "maintenant",
+      "pos": "adverb",
+      "ipa": "mɛ̃t.nɑ̃",
+      "en": "now",
+      "vi": "bây giờ",
+      "ex": {
+        "fr": "Avant, j’habitais à Hué ; maintenant, j’habite à Lyon.",
+        "en": "I used to live in Hue; now I live in Lyon.",
+        "vi": "Trước đây tôi sống ở Huế; bây giờ tôi sống ở Lyon."
+      },
+      "note": {
+        "en": "Pairs well with avant to compare then and now.",
+        "vi": "Thường đi cùng avant để so sánh xưa và nay."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w15d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-past-habits"
+      ],
+      "title": {
+        "en": "New words: childhood",
+        "vi": "Từ mới: tuổi thơ"
+      },
+      "words": [
+        "v-enfance",
+        "v-autrefois",
+        "v-avant",
+        "v-village",
+        "v-jouet",
+        "v-ecoleprimaire",
+        "v-grimper",
+        "v-maintenant"
+      ],
+      "steps": [
+        {
+          "id": "w15d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "childhood",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "l’enfance",
+                {
+                  "en": "childhood",
+                  "vi": "tuổi thơ"
+                }
+              ],
+              [
+                "autrefois",
+                {
+                  "en": "in the old days",
+                  "vi": "ngày xưa"
+                }
+              ],
+              [
+                "le village",
+                {
+                  "en": "the village",
+                  "vi": "làng"
+                }
+              ],
+              [
+                "le jouet",
+                {
+                  "en": "the toy",
+                  "vi": "đồ chơi"
+                }
+              ],
+              [
+                "grimper",
+                {
+                  "en": "to climb",
+                  "vi": "trèo"
+                }
+              ],
+              [
+                "maintenant",
+                {
+                  "en": "now",
+                  "vi": "bây giờ"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w15d01-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "childhood",
+            "prompt": {
+              "en": "Children aged 6 to 11 in France go to…",
+              "vi": "Trẻ em từ 6 đến 11 tuổi ở Pháp học ở…"
+            },
+            "options": [
+              "le lycée",
+              "l’école primaire",
+              "l’université"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "école primaire (6–11), collège (11–15), lycée (15–18).",
+              "vi": "école primaire (6–11), collège (11–15), lycée (15–18)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w15d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 15,
+        "60": 19
+      },
+      "outcomes": [
+        "o-imparfait-form",
+        "o-past-habits"
+      ],
+      "title": {
+        "en": "Grammar: the imparfait",
+        "vi": "Ngữ pháp: thì imparfait"
+      },
+      "grammarTopic": {
+        "id": "g-imparfait-intro",
+        "level": "a2",
+        "title": {
+          "en": "The imparfait: formation; past habits",
+          "vi": "Thì imparfait: cách chia; thói quen trong quá khứ"
+        }
+      },
+      "steps": [
+        {
+          "id": "w15d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "A second past tense",
+            "vi": "Thì quá khứ thứ hai"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can say what you used to do when you were a child.",
+                "vi": "Cuối bài, bạn có thể nói những gì bạn thường làm khi còn nhỏ."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "The passé composé (weeks 13–14) tells what happened. The imparfait describes how things were and what used to happen again and again: habits, routines, descriptions.",
+                "vi": "Passé composé (tuần 13–14) kể điều gì đã xảy ra. Imparfait miêu tả mọi thứ đã như thế nào và những việc thường lặp đi lặp lại: thói quen, nếp sinh hoạt, miêu tả."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "How to form it: take the nous form of the present, remove -ons, add the endings. It works for almost every verb.",
+                "vi": "Cách chia: lấy dạng nous ở hiện tại, bỏ -ons, thêm đuôi. Cách này đúng với hầu hết mọi động từ."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Subject",
+                  "vi": "Chủ ngữ"
+                },
+                {
+                  "en": "Ending",
+                  "vi": "Đuôi"
+                },
+                "parler (nous parl-ons)",
+                "faire (nous fais-ons)"
+              ],
+              "rows": [
+                [
+                  "je",
+                  "-ais",
+                  "je parlais",
+                  "je faisais"
+                ],
+                [
+                  "tu",
+                  "-ais",
+                  "tu parlais",
+                  "tu faisais"
+                ],
+                [
+                  "il / elle / on",
+                  "-ait",
+                  "il parlait",
+                  "il faisait"
+                ],
+                [
+                  "nous",
+                  "-ions",
+                  "nous parlions",
+                  "nous faisions"
+                ],
+                [
+                  "vous",
+                  "-iez",
+                  "vous parliez",
+                  "vous faisiez"
+                ],
+                [
+                  "ils / elles",
+                  "-aient",
+                  "ils parlaient",
+                  "ils faisaient"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Five of the six forms sound the same [ɛ]: je parlais, tu parlais, il parlait, ils parlaient. Only nous [jɔ̃] and vous [je] sound different.",
+                "vi": "Năm trong sáu dạng đọc giống nhau [ɛ]: je parlais, tu parlais, il parlait, ils parlaient. Chỉ nous [jɔ̃] và vous [je] đọc khác."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "One exception: être → ét-: j’étais, tu étais, il était, nous étions, vous étiez, ils étaient. You already know c’était (week 13).",
+                "vi": "Một ngoại lệ: être → ét-: j’étais, tu étais, il était, nous étions, vous étiez, ils étaient. Bạn đã biết c’était (tuần 13)."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Quand j’étais petite, j’habitais à Hanoï.",
+                  {
+                    "en": "When I was little, I lived in Hanoi.",
+                    "vi": "Khi tôi còn nhỏ, tôi sống ở Hà Nội."
+                  }
+                ],
+                [
+                  "Le dimanche, nous mangions chez ma grand-mère.",
+                  {
+                    "en": "On Sundays we used to eat at my grandmother’s.",
+                    "vi": "Chủ nhật, chúng tôi thường ăn ở nhà bà."
+                  }
+                ],
+                [
+                  "Il ne regardait pas la télévision.",
+                  {
+                    "en": "He didn’t (use to) watch television.",
+                    "vi": "Anh ấy không (hay) xem ti vi."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "compare",
+              "text": {
+                "en": "English often uses “used to” or “would” for habits: I used to play / I would play. Vietnamese uses hồi đó, ngày xưa, hay, thường. French uses the imparfait.",
+                "vi": "Tiếng Anh thường dùng “used to” hoặc “would” cho thói quen. Tiếng Việt dùng hồi đó, ngày xưa, hay, thường. Tiếng Pháp dùng imparfait."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Quand j’ai été petit…",
+                  "Quand j’étais petit…",
+                  {
+                    "en": "Childhood description: imparfait.",
+                    "vi": "Miêu tả tuổi thơ: imparfait."
+                  }
+                ],
+                [
+                  "je mangais",
+                  "je mangeais",
+                  {
+                    "en": "Keep the e of nous mangeons: je mangeais, il mangeait.",
+                    "vi": "Giữ chữ e của nous mangeons: je mangeais, il mangeait."
+                  }
+                ],
+                [
+                  "ils jouaient [ʒu.ɛnt]",
+                  "ils jouaient [ʒu.ɛ]",
+                  {
+                    "en": "-aient is said [ɛ]: the -nt is silent.",
+                    "vi": "-aient đọc là [ɛ]: -nt câm."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w15d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Quand j’… petit, j’habitais à Hué.",
+              "vi": "Quand j’… petit, j’habitais à Hué."
+            },
+            "options": [
+              "étais",
+              "ai été",
+              "suis"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "être in the imparfait: j’étais.",
+              "vi": "être ở imparfait: j’étais."
+            }
+          }
+        },
+        {
+          "id": "w15d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Complete with jouer: Le samedi, nous ___ au football.",
+              "vi": "Hoàn thành với jouer: Le samedi, nous ___ au football."
+            },
+            "accepted": [
+              "jouions"
+            ],
+            "explanation": {
+              "en": "nous jou- + -ions.",
+              "vi": "nous jou- + -ions."
+            },
+            "frame": "Le samedi, nous ___ au football."
+          }
+        },
+        {
+          "id": "w15d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Ma grand-mère … très bien.",
+              "vi": "Ma grand-mère … très bien."
+            },
+            "options": [
+              "cuisinait",
+              "cuisinais",
+              "cuisinaient"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "elle → -ait: elle cuisinait.",
+              "vi": "elle → -ait: elle cuisinait."
+            }
+          }
+        },
+        {
+          "id": "w15d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Complete with faire: Mes parents ___ les courses le samedi.",
+              "vi": "Hoàn thành với faire: Mes parents ___ les courses le samedi."
+            },
+            "accepted": [
+              "faisaient"
+            ],
+            "explanation": {
+              "en": "nous faisons → fais- + -aient.",
+              "vi": "nous faisons → fais- + -aient."
+            },
+            "frame": "Mes parents ___ les courses le samedi."
+          }
+        },
+        {
+          "id": "w15d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Tu … beaucoup de jouets ? (avoir)",
+              "vi": "Tu … beaucoup de jouets ? (avoir)"
+            },
+            "options": [
+              "avait",
+              "avais",
+              "aviez"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "nous avons → av- + -ais: tu avais.",
+              "vi": "nous avons → av- + -ais: tu avais."
+            }
+          }
+        },
+        {
+          "id": "w15d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Complete with manger: Je ___ du riz tous les jours.",
+              "vi": "Hoàn thành với manger: Je ___ du riz tous les jours."
+            },
+            "accepted": [
+              "mangeais"
+            ],
+            "explanation": {
+              "en": "nous mangeons → mange- + -ais: je mangeais (keep the e).",
+              "vi": "nous mangeons → mange- + -ais: je mangeais (giữ chữ e)."
+            },
+            "frame": "Je ___ du riz tous les jours."
+          }
+        },
+        {
+          "id": "w15d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Which sentence describes a habit in the past?",
+              "vi": "Câu nào miêu tả một thói quen trong quá khứ?"
+            },
+            "options": [
+              "Samedi, j’ai joué au tennis.",
+              "Le samedi, je jouais au tennis.",
+              "Samedi, je vais jouer au tennis."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le samedi (every Saturday) + imparfait = a habit.",
+              "vi": "le samedi (mỗi thứ bảy) + imparfait = thói quen."
+            }
+          }
+        },
+        {
+          "id": "w15d01-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Make it negative: Il regardait la télévision. → Il ___ la télévision.",
+              "vi": "Chuyển sang phủ định: Il regardait la télévision. → Il ___ la télévision."
+            },
+            "accepted": [
+              "ne regardait pas"
+            ],
+            "explanation": {
+              "en": "ne… pas around the verb.",
+              "vi": "ne… pas bao quanh động từ."
+            },
+            "frame": "Il ___ la télévision."
+          }
+        },
+        {
+          "id": "w15d01-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Put the words in order: “When I was little, I lived in a village.”",
+              "vi": "Sắp xếp các từ: “Khi tôi còn nhỏ, tôi sống ở một ngôi làng.”"
+            },
+            "tokens": [
+              "village",
+              "j’habitais",
+              "Quand",
+              "un",
+              "petit",
+              "dans",
+              "j’étais"
+            ],
+            "answer": [
+              "Quand",
+              "j’étais",
+              "petit",
+              "j’habitais",
+              "dans",
+              "un",
+              "village"
+            ],
+            "explanation": {
+              "en": "Quand j’étais petit, j’habitais dans un village.",
+              "vi": "Quand j’étais petit, j’habitais dans un village."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w15d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-past-habits"
+      ],
+      "title": {
+        "en": "Listening: childhoods in class",
+        "vi": "Nghe: tuổi thơ trong lớp học"
+      },
+      "steps": [
+        {
+          "id": "w15d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Quand vous étiez petits…",
+            "vi": "Quand vous étiez petits…"
+          },
+          "context": {
+            "en": "Monday 25 January. Mme Dubois starts the lesson on the imparfait.",
+            "vi": "Thứ hai, ngày 25 tháng một. Cô Dubois bắt đầu bài về thì imparfait."
+          },
+          "lines": [
+            {
+              "sp": "Mme Dubois",
+              "fr": "Aujourd’hui, on parle de votre enfance. Linh, vous habitiez où, quand vous étiez petite ?",
+              "en": "Today we’re talking about your childhood. Linh, where did you live when you were little?",
+              "vi": "Hôm nay chúng ta nói về tuổi thơ. Linh, hồi nhỏ em sống ở đâu?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "J’habitais à Hanoï, avec mes parents, mon frère et ma grand-mère. Le matin, ma grand-mère préparait le petit-déjeuner, et le soir, elle racontait des histoires.",
+              "en": "I lived in Hanoi, with my parents, my brother and my grandmother. In the morning my grandmother made breakfast, and in the evening she told stories.",
+              "vi": "Em sống ở Hà Nội, với bố mẹ, em trai và bà. Buổi sáng, bà làm bữa sáng, còn buổi tối, bà kể chuyện."
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "C’est joli. Et vous, Minh ?",
+              "en": "That’s lovely. And you, Minh?",
+              "vi": "Hay quá. Còn em, Minh?"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Moi, à Hué, je jouais au football dans la rue avec mes copains. Ma sœur Hoa et moi, nous allions à l’école à vélo.",
+              "en": "Me, in Hue, I played football in the street with my friends. My sister Hoa and I went to school by bike.",
+              "vi": "Em thì ở Huế, em chơi bóng đá ngoài đường với bạn bè. Em gái Hoa và em đi học bằng xe đạp."
+            },
+            {
+              "sp": "Anna",
+              "fr": "Moi, je n’aimais pas l’école ! Je préférais grimper aux arbres dans le jardin.",
+              "en": "I didn’t like school! I preferred climbing trees in the garden.",
+              "vi": "Em thì không thích đi học! Em thích trèo cây trong vườn hơn."
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Ha ha ! Et moi, à Bordeaux, je lisais tout le temps. J’étais très sérieuse !",
+              "en": "Ha ha! And I, in Bordeaux, read all the time. I was very serious!",
+              "vi": "Ha ha! Còn cô, ở Bordeaux, cô đọc sách suốt. Cô rất nghiêm túc!"
+            }
+          ],
+          "glossary": [
+            [
+              "raconter des histoires",
+              {
+                "en": "to tell stories",
+                "vi": "kể chuyện"
+              }
+            ],
+            [
+              "les copains",
+              {
+                "en": "friends, mates (informal)",
+                "vi": "bạn bè (thân mật)"
+              }
+            ],
+            [
+              "tout le temps",
+              {
+                "en": "all the time",
+                "vi": "suốt, lúc nào cũng"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w15d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "What did Linh’s grandmother do in the evening?",
+              "vi": "Buổi tối bà của Linh làm gì?"
+            },
+            "options": [
+              "She cooked",
+              "She told stories",
+              "She watched TV"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le soir, elle racontait des histoires.",
+              "vi": "le soir, elle racontait des histoires."
+            },
+            "optionsVi": [
+              "Bà nấu ăn",
+              "Bà kể chuyện",
+              "Bà xem ti vi"
+            ]
+          }
+        },
+        {
+          "id": "w15d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "How did Minh and Hoa go to school?",
+              "vi": "Minh và Hoa đi học bằng gì?"
+            },
+            "options": [
+              "By bike",
+              "On foot",
+              "By bus"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "nous allions à l’école à vélo.",
+              "vi": "nous allions à l’école à vélo."
+            },
+            "optionsVi": [
+              "Bằng xe đạp",
+              "Đi bộ",
+              "Bằng xe buýt"
+            ]
+          }
+        },
+        {
+          "id": "w15d01-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "What did Anna prefer as a child?",
+              "vi": "Hồi nhỏ Anna thích gì hơn?"
+            },
+            "options": [
+              "Reading",
+              "Playing football",
+              "Climbing trees"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Je préférais grimper aux arbres.",
+              "vi": "Je préférais grimper aux arbres."
+            },
+            "optionsVi": [
+              "Đọc sách",
+              "Chơi bóng đá",
+              "Trèo cây"
+            ]
+          }
+        },
+        {
+          "id": "w15d01-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "How does Mme Dubois describe herself as a child?",
+              "vi": "Cô Dubois miêu tả mình hồi nhỏ thế nào?"
+            },
+            "options": [
+              "Very serious; she read all the time",
+              "Very sporty",
+              "Very shy"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "je lisais tout le temps. J’étais très sérieuse !",
+              "vi": "je lisais tout le temps. J’étais très sérieuse !"
+            },
+            "optionsVi": [
+              "Rất nghiêm túc; cô đọc sách suốt",
+              "Rất thích thể thao",
+              "Rất nhút nhát"
+            ]
+          }
+        },
+        {
+          "id": "w15d01-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Listen. Habit (imparfait) or one event (passé composé)?",
+              "vi": "Nghe. Thói quen (imparfait) hay một sự việc (passé composé)?"
+            },
+            "options": [
+              "habit (imparfait)",
+              "one event (passé composé)"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "je jouais [ʒu.ɛ] + tous les jours = a habit.",
+              "vi": "je jouais [ʒu.ɛ] + tous les jours = thói quen."
+            },
+            "audio": "Je jouais au tennis tous les jours.",
+            "optionsVi": [
+              "thói quen (imparfait)",
+              "một sự việc (passé composé)"
+            ]
+          }
+        },
+        {
+          "id": "w15d01-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Listen. Habit (imparfait) or one event (passé composé)?",
+              "vi": "Nghe. Thói quen (imparfait) hay một sự việc (passé composé)?"
+            },
+            "options": [
+              "habit (imparfait)",
+              "one event (passé composé)"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "j’ai joué + samedi dernier = one event.",
+              "vi": "j’ai joué + samedi dernier = một sự việc."
+            },
+            "audio": "J’ai joué au tennis samedi dernier.",
+            "optionsVi": [
+              "thói quen (imparfait)",
+              "một sự việc (passé composé)"
+            ]
+          }
+        },
+        {
+          "id": "w15d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Quand j’étais petit, je jouais dans la rue.",
+              "Quand j’étais petite, je jouais dans la rue."
+            ],
+            "explanation": {
+              "en": "j’étais and jouais: -ais.",
+              "vi": "j’étais và jouais: -ais."
+            },
+            "audio": "Quand j’étais petit, je jouais dans la rue.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w15d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-past-habits"
+      ],
+      "title": {
+        "en": "Writing and speaking: your childhood",
+        "vi": "Viết và nói: tuổi thơ của bạn"
+      },
+      "steps": [
+        {
+          "id": "w15d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write 4 sentences about your childhood: where you lived, what you did on Sundays, what you liked, and one thing you didn’t do.",
+            "vi": "Viết 4 câu về tuổi thơ của bạn: bạn sống ở đâu, chủ nhật bạn làm gì, bạn thích gì, và một việc bạn không làm."
+          },
+          "model": "Quand j’étais petit, j’habitais à Marseille, près du port. Le dimanche, je jouais au football avec mon père. J’adorais la mer. Je n’aimais pas beaucoup l’école !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(j[’']?étais|étions)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "être in the imparfait.",
+                "vi": "Đã có être ở imparfait."
+              },
+              "miss": {
+                "en": "Start with Quand j’étais petit(e)…",
+                "vi": "Bắt đầu bằng Quand j’étais petit(e)…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(?!(mais|jamais|français|anglais|vrais|frais)(?![a-zà-ÿœ]))[a-zéèêâîôç]+(ais|ait|ions|iez|aient)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A verb in the imparfait.",
+                "vi": "Đã có động từ ở imparfait."
+              },
+              "miss": {
+                "en": "Use the imparfait: je jouais, j’habitais…",
+                "vi": "Dùng imparfait: je jouais, j’habitais…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(ne|n['’])\\s?[a-zéèêâîôç]+(ais|ait|ions|iez|aient) pas(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A negative.",
+                "vi": "Đã có câu phủ định."
+              },
+              "miss": {
+                "en": "Add a negative: je n’aimais pas…",
+                "vi": "Thêm câu phủ định: je n’aimais pas…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Imparfait endings: -ais, -ais, -ait, -ions, -iez, -aient.",
+              "vi": "Đuôi imparfait: -ais, -ais, -ait, -ions, -iez, -aient."
+            },
+            {
+              "en": "être → j’étais.",
+              "vi": "être → j’étais."
+            },
+            {
+              "en": "manger → je mangeais (keep the e).",
+              "vi": "manger → je mangeais (giữ chữ e)."
+            }
+          ]
+        },
+        {
+          "id": "w15d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "A friend asks what you used to do on Sundays when you were a child. Answer with two habits.",
+            "vi": "Một người bạn hỏi hồi nhỏ chủ nhật bạn thường làm gì. Trả lời với hai thói quen."
+          },
+          "question": "Quand tu étais petit, qu’est-ce que tu faisais le dimanche ?",
+          "reference": "Le dimanche, je mangeais chez mes grands-parents, et l’après-midi, je jouais avec mes cousins."
+        }
+      ]
+    },
+    {
+      "id": "w15d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-imparfait-form"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w15d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Match each subject with the right form of habiter.",
+              "vi": "Nối mỗi chủ ngữ với dạng đúng của habiter."
+            },
+            "pairs": [
+              [
+                "j’",
+                {
+                  "en": "habitais",
+                  "vi": "habitais"
+                }
+              ],
+              [
+                "il",
+                {
+                  "en": "habitait",
+                  "vi": "habitait"
+                }
+              ],
+              [
+                "nous",
+                {
+                  "en": "habitions",
+                  "vi": "habitions"
+                }
+              ],
+              [
+                "vous",
+                {
+                  "en": "habitiez",
+                  "vi": "habitiez"
+                }
+              ],
+              [
+                "ils",
+                {
+                  "en": "habitaient",
+                  "vi": "habitaient"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Stem habit- + -ais, -ait, -ions, -iez, -aient.",
+              "vi": "Gốc habit- + -ais, -ait, -ions, -iez, -aient."
+            }
+          }
+        },
+        {
+          "id": "w15d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Complete with être: Nous ___ très contents.",
+              "vi": "Hoàn thành với être: Nous ___ très contents."
+            },
+            "accepted": [
+              "étions"
+            ],
+            "explanation": {
+              "en": "être → ét- + -ions.",
+              "vi": "être → ét- + -ions."
+            },
+            "frame": "Nous ___ très contents."
+          }
+        },
+        {
+          "id": "w15d01-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "passe-compose-etre",
+            "prompt": {
+              "en": "Review from week 14: Linh … partie à 9 h 15.",
+              "vi": "Ôn tuần 14: Linh … partie à 9 h 15."
+            },
+            "options": [
+              "a",
+              "était",
+              "est"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "partir: être (passé composé).",
+              "vi": "partir: être (passé composé)."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
