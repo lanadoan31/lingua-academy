@@ -1,0 +1,200 @@
+(function () {
+  'use strict';
+  const A = window.__LA;
+  const { E, STEP, ACT, dkey } = A;
+  const S = () => A.S;
+  const render = () => A.render();
+  const ans = desc => { const k = dkey(desc); return A.P.ans[k] || (A.P.ans[k] = {}); };
+  const cur = () => A.P.steps[A.P.si];
+  const curStep = () => STEP[cur().id].step;
+
+  const act = {
+    // ---------- Navigation & sessions ----------
+    resume() { A.P = S().active; A.P.finished = false; render(); A.focusMain(); },
+    startPlan() {
+      const plan = A.getPlan();
+      const q = plan.tasks.filter(x => !x.done && !x.deferred && x.kind !== 'unavailable').map(x => ({ kind: x.kind, dayId: x.dayId, actId: x.actId, taskKey: x.key }));
+      A.startPlayer('plan', q);
+    },
+    runTask(el) { const tk = A.getPlan().tasks.find(x => x.key === el.dataset.k); if (tk) A.startPlayer('plan', [{ kind: tk.kind, dayId: tk.dayId, actId: tk.actId, taskKey: tk.key }]); },
+    replan() { A.getPlan(true); render(); },
+    openDay(el) { A.startPlayer('practice', A.views.lessonQueue(el.dataset.id)); },
+    openAct(el) { const x = ACT[el.dataset.id]; A.startPlayer('practice', [{ kind: 'lesson', dayId: x.day.id, actId: x.act.id }]); },
+    startReview() { A.startPlayer('review', [{ kind: 'review', taskKey: 'review' }]); },
+    startDifficult() { A.startPlayer('review', [{ kind: 'difficult' }]); },
+    startMistakes() { A.startPlayer('mistakes', [{ kind: 'mistakes', taskKey: 'mistakes' }]); },
+    exitPlayer() { A.recStop(); if (window.speechSynthesis) speechSynthesis.cancel(); A.persistP(); A.P = null; render(); A.focusMain(); },
+    closePlayer(el) { A.P = null; S().active = null; A.save(); location.hash = el.dataset.to; A.route = el.dataset.to; render(); A.focusMain(); },
+    prevStep() { if (A.P.si > 0) { A.P.si--; A.persistP(); render(); A.focusMain(); } },
+    nextStep() { A.recStop(); if (window.speechSynthesis) speechSynthesis.cancel(); A.nextStep(); },
+    skipStep() { ans(cur()).skipped = true; A.nextStep(); },
+
+    // ---------- Audio & recording ----------
+    say(el) { const v = A.audioRef.get(el.dataset.a); if (v != null) A.speak(v, !!el.dataset.slow); },
+    recStart(el) { A.recStart(el.dataset.k); },
+    recStop() { A.recStop(); },
+
+    // ---------- Flashcards ----------
+    flip() { ans(cur()).flipped = true; A.persistP(); render(); },
+    rate(el) {
+      const d = cur(), g = +el.dataset.g, a = ans(d);
+      if (a.rated) return;
+      const prev = S().cards[d.card];
+      const next = E.fsrsReview(prev && prev.reps ? prev : null, g, Date.now());
+      if (prev && prev.data) next.data = prev.data;
+      S().cards[d.card] = next;
+      a.rated = g;
+      A.logEvent('review', { card: d.card, rating: g });
+      if (g === 1 && (d.n || 0) < 2) A.P.steps.push({ t: 'flash', card: d.card, learn: d.learn, n: (d.n || 0) + 1 });
+      A.nextStep();
+    },
+
+    // ---------- Exercises ----------
+    mcq(el) { const d = cur(); if (ans(d).final) return; A.submit(d, +el.dataset.i); },
+    checkText(el) {
+      const id = el.dataset.for || el.id, inp = document.getElementById(id);
+      if (inp) A.submit(cur(), inp.value);
+    },
+    ins(el) {
+      const inp = document.getElementById(el.dataset.for); if (!inp) return;
+      const s = inp.selectionStart != null ? inp.selectionStart : inp.value.length, e = inp.selectionEnd != null ? inp.selectionEnd : s;
+      inp.value = inp.value.slice(0, s) + el.dataset.c + inp.value.slice(e);
+      inp.focus(); inp.setSelectionRange(s + 1, s + 1);
+    },
+    pick(el) { const a = ans(cur()); (a.pick || (a.pick = [])).push(+el.dataset.ti); render(); },
+    unpick(el) { const a = ans(cur()); a.pick.splice(+el.dataset.j, 1); render(); },
+    checkOrder() { const ex = curStep().ex, a = ans(cur()); A.submit(cur(), (a.pick || []).map(i => ex.tokens[i])); },
+    mL(el) { const a = ans(cur()); if (a.final) return; a.sel = +el.dataset.i; a.lastWrong = false; render(); },
+    mR(el) {
+      const d = cur(), a = ans(d), ex = curStep().ex, r = +el.dataset.i;
+      if (a.final || a.sel == null) return;
+      a.done = a.done || []; a.wrong = a.wrong || [];
+      if (r === a.sel) { a.done.push(r); a.lastWrong = false; } else { a.wrong.push([a.sel, r]); a.lastWrong = true; }
+      a.sel = null;
+      if (a.done.length === ex.pairs.length) {
+        a.final = true; a.res = a.wrong.length ? 'incorrect' : 'correct';
+        A.recordAttempt(curStep(), !a.wrong.length, a.wrong.map(([l, rr]) => ex.pairs[l][0] + ' → ' + A.tx(ex.pairs[rr][1])).join('; '), d.t === 'redo');
+      }
+      A.persistP(); render();
+    },
+    toggle(el) { const a = ans(cur()); a[el.dataset.f] = !a[el.dataset.f]; render(); },
+
+    // ---------- Reading ----------
+    font(el) {
+      const steps = [0.9, 1, 1.15, 1.3], p = S().prefs, i = steps.indexOf(+p.font || 1);
+      p.font = steps[Math.min(steps.length - 1, Math.max(0, (i === -1 ? 1 : i) + (+el.dataset.d)))]; A.save(); render();
+    },
+    ann(el) { const a = ans(cur()); a.ann = a.ann === el.dataset.id ? null : el.dataset.id; render(); },
+    saveWord(el) {
+      const s = STEP[el.dataset.step].step, n = s.annotations[el.dataset.id], key = 'ann:' + el.dataset.id;
+      if (!S().cards[key]) { S().cards[key] = { reps: 0, lapses: 0, due: Date.now(), history: [], data: { fr: n.fr, en: n.en, vi: n.vi, note: n.note } }; A.logEvent('word_saved', { card: key }); A.save(); }
+      render();
+    },
+
+    // ---------- Writing & speaking ----------
+    hints() {
+      const d = cur(), s = curStep(), a = ans(d), text = a.text || '';
+      a.hints = s.hints.map(hn => new RegExp(hn.re, 'i').test(text));
+      render();
+    },
+    check(el) { const a = ans(cur()); a.checks = a.checks || []; a.checks[+el.dataset.i] = el.checked; },
+    saveWriting() {
+      const d = cur(), a = ans(d), text = (a.text || '').trim();
+      if ((text.match(/\S+/g) || []).length < 3) return;
+      a.final = true;
+      S().writing.push({ id: A.uid(), step: d.id, text, checks: a.checks || [], at: Date.now(), assessment: 'self' });
+      A.logEvent('writing_submitted', { step: d.id });
+      A.persistP(); render();
+    },
+    selfRate(el) {
+      const d = cur(), a = ans(d); if (a.final) return;
+      a.rating = el.dataset.r; a.final = true;
+      S().speaking.push({ id: A.uid(), step: d.id, rating: a.rating, recorded: !!A.REC.urls[d.id], at: Date.now(), assessment: 'self' });
+      A.persistP(); render();
+    },
+
+    // ---------- Reports ----------
+    reportOpen(el) { A.ui$[el.dataset.k] = true; render(); },
+    reportCancel(el) { A.ui$[el.dataset.k] = false; render(); },
+    reportSave(el) {
+      const ta = document.getElementById(el.dataset.k); const note = ta ? ta.value.trim() : '';
+      if (note) { S().reports.push({ id: A.uid(), ref: el.dataset.ref, note, at: Date.now() }); A.save(); }
+      A.ui$[el.dataset.k] = false; render();
+    },
+
+    // ---------- Pages ----------
+    gl(el) { A.ui$.gl = el.dataset.l; render(); },
+    mAll() { A.ui$.mAll = !A.ui$.mAll; render(); },
+    addExternal() {
+      const score = parseFloat(document.getElementById('ex-score').value), date = document.getElementById('ex-date').value, src = document.getElementById('ex-src').value.trim();
+      const msg = document.getElementById('ex-msg');
+      if (!(score >= 0 && score <= 25) || !date || !src) { msg.textContent = A.t('delf.addError'); return; }
+      S().external.push({ id: A.uid(), skill: document.getElementById('ex-skill').value, score, date: new Date(date + 'T12:00:00').getTime(), source: src, recordedAt: Date.now() });
+      A.save(); render();
+    },
+    prefDay(el) {
+      const d = +el.dataset.d, days = S().prefs.days, i = days.indexOf(d);
+      if (i === -1) days.push(d); else if (days.length > 1) days.splice(i, 1);
+      A.save(); render();
+    },
+    askReset() { A.ui$.confirmReset = true; render(); },
+    cancelReset() { A.ui$.confirmReset = false; render(); },
+    doReset() { A.ui$.confirmReset = false; A.S = A.blank(); A.P = null; A.onb = null; A.save(); location.hash = ''; A.route = 'today'; render(); },
+
+    // ---------- Onboarding ----------
+    onbNext() { A.onb.step++; render(); A.focusMain(); },
+    onbBack() { A.onb.step = Math.max(0, A.onb.step - 1); render(); A.focusMain(); },
+    onbLevel(el) { const v = el.dataset.v; if (v === 'unsure') { A.onb.notSure = true; A.onb.startLevel = 'pre-a1'; } else { A.onb.notSure = false; A.onb.startLevel = v; } render(); },
+    onbGoal(el) { const g = A.onb.goals, i = g.indexOf(el.dataset.v); if (i === -1) g.push(el.dataset.v); else g.splice(i, 1); render(); },
+    onbDay(el) { const d = +el.dataset.d, days = A.onb.days, i = days.indexOf(d); if (i === -1) days.push(d); else days.splice(i, 1); render(); },
+    onbFinish() {
+      const o = A.onb;
+      S().prefs = { ui: o.ui, expl: o.expl, startLevel: o.startLevel, placementRequested: o.notSure, goals: o.goals, target: o.target, minutes: o.minutes, days: o.days,
+        time: o.time, tz: o.tz, examDate: o.examDate, theme: 'system', font: 1, voice: null, createdAt: Date.now() };
+      A.logEvent('onboarded', { start: o.startLevel, target: o.target });
+      A.save(); A.onb = null; A.route = 'today'; location.hash = 'today'; render(); A.focusMain();
+    },
+  };
+
+  document.addEventListener('click', e => {
+    const el = e.target.closest('[data-act]');
+    if (!el || el.disabled || el.getAttribute('aria-disabled') === 'true') return;
+    const name = el.dataset.act;
+    if (name.indexOf('onbSet-') === 0) { const f = name.slice(7); A.onb[f] = f === 'minutes' ? +el.dataset.v : el.dataset.v; render(); return; }
+    if (act[name]) { if (el.tagName === 'A') e.preventDefault(); act[name](el, e); }
+  });
+  document.addEventListener('change', e => {
+    const el = e.target;
+    if (el.dataset.pref) {
+      const p = S().prefs, k = el.dataset.pref; let v = el.value;
+      if (k === 'minutes') v = +v; if (k === 'font') v = +v;
+      p[k] = v;
+      if (k === 'voice') A.pickVoice();
+      if (k === 'minutes' || k === 'startLevel' || k === 'tz') A.getPlan(true);
+      A.save(); render();
+    } else if (el.dataset.onb) { A.onb[el.dataset.onb] = el.value; }
+  });
+  document.addEventListener('input', e => {
+    const el = e.target;
+    if (el.dataset.bind && A.P) {
+      const a = A.P.ans[el.dataset.bind] || (A.P.ans[el.dataset.bind] = {});
+      a.text = el.value; A.persistP();
+      const n = (el.value.trim().match(/\S+/g) || []).length;
+      const c = document.getElementById(el.id + '-count'); if (c) c.textContent = A.t('write.words', { n });
+      const b = document.getElementById(el.id + '-save'); if (b) b.disabled = n < 3;
+    } else if (el.dataset.q) { A.ui$[el.dataset.q] = el.value; render(); }
+  });
+  document.addEventListener('keydown', e => {
+    const el = e.target;
+    if (e.key === 'Enter' && el.dataset && el.dataset.enter && act[el.dataset.enter]) { e.preventDefault(); act[el.dataset.enter](el); }
+  });
+
+  function fromHash() {
+    const r = (location.hash || '').replace('#', '');
+    if (r === 'main') return;
+    A.route = ['today', 'journey', 'study', 'practice', 'grammar', 'vocabulary', 'pronunciation', 'reading', 'listening', 'writing', 'speaking', 'mistakes', 'delf', 'progress', 'preferences', 'profile'].indexOf(r) !== -1 ? r : 'today';
+  }
+  addEventListener('hashchange', () => { const before = A.route; fromHash(); if (A.route !== before || !A.P) { render(); if (location.hash !== '#main') A.focusMain(); } });
+  fromHash();
+  render();
+})();

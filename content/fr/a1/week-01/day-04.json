@@ -1,0 +1,1549 @@
+{
+  "id": "fr-a1-w01-d04",
+  "language": "fr",
+  "level": "pre-a1",
+  "week": 1,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-29",
+    "aiReview": {
+      "date": "2026-11-29",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Checked; Linh made consistently from Hanoi (character continuity)."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Être and writing a short introduction",
+    "vi": "Être và viết một đoạn giới thiệu ngắn"
+  },
+  "prerequisites": [
+    "fr-a1-w01-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-etre",
+      "en": "Conjugate être in the present with all subject pronouns.",
+      "vi": "Chia động từ être ở thì hiện tại với mọi đại từ nhân xưng."
+    },
+    {
+      "id": "o-pron",
+      "en": "Choose the right subject pronoun, including on and ils / elles.",
+      "vi": "Chọn đúng đại từ nhân xưng, kể cả on và ils / elles."
+    },
+    {
+      "id": "o-intro",
+      "en": "Write a short introduction: name, where you are from, where you live and what you do.",
+      "vi": "Viết một đoạn giới thiệu ngắn: tên, quê, nơi sống và việc bạn làm."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-etudiant",
+      "fr": "étudiant",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "étudiants",
+      "ipa": "e.ty.djɑ̃",
+      "en": "student (male, university or adult learner)",
+      "vi": "sinh viên, học viên (nam)",
+      "ex": {
+        "fr": "Je suis étudiant.",
+        "en": "I am a student.",
+        "vi": "Tôi là sinh viên."
+      },
+      "note": {
+        "en": "After être, French uses no article for a job or status: je suis étudiant (not “un étudiant”).",
+        "vi": "Sau être, tiếng Pháp không dùng mạo từ trước nghề nghiệp hay tư cách: je suis étudiant (không nói “un étudiant”)."
+      }
+    },
+    {
+      "id": "v-etudiante",
+      "fr": "étudiante",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "étudiantes",
+      "ipa": "e.ty.djɑ̃t",
+      "en": "student (female)",
+      "vi": "sinh viên, học viên (nữ)",
+      "ex": {
+        "fr": "Linh est étudiante.",
+        "en": "Linh is a student.",
+        "vi": "Linh là sinh viên."
+      },
+      "note": {
+        "en": "The added -e makes the t pronounced: [e.ty.djɑ̃t].",
+        "vi": "Chữ -e thêm vào làm chữ t được đọc: [e.ty.djɑ̃t]."
+      }
+    },
+    {
+      "id": "v-ville",
+      "fr": "ville",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "villes",
+      "ipa": "vil",
+      "en": "town, city",
+      "vi": "thành phố, thị trấn",
+      "ex": {
+        "fr": "Lyon est une grande ville.",
+        "en": "Lyon is a big city.",
+        "vi": "Lyon là một thành phố lớn."
+      },
+      "note": {
+        "en": "ll is pronounced [l] here.",
+        "vi": "ll ở đây đọc là [l]."
+      }
+    },
+    {
+      "id": "v-jesuisde",
+      "fr": "je suis de…",
+      "pos": "expression",
+      "ipa": "ʒə sɥi də",
+      "en": "I’m from… (a town)",
+      "vi": "tôi đến từ… (một thành phố)",
+      "ex": {
+        "fr": "Je suis de Hanoï.",
+        "en": "I’m from Hanoi.",
+        "vi": "Tôi đến từ Hà Nội."
+      },
+      "note": {
+        "en": "de becomes d’ before a vowel: je suis d’Amiens.",
+        "vi": "de thành d’ trước nguyên âm: je suis d’Amiens."
+      }
+    },
+    {
+      "id": "v-jhabite",
+      "fr": "j’habite à…",
+      "pos": "expression",
+      "ipa": "ʒa.bit a",
+      "en": "I live in… (a town)",
+      "vi": "tôi sống ở… (một thành phố)",
+      "ex": {
+        "fr": "J’habite à Lyon.",
+        "en": "I live in Lyon.",
+        "vi": "Tôi sống ở Lyon."
+      },
+      "note": {
+        "en": "Use à before a town. The h is silent, so je becomes j’.",
+        "vi": "Dùng à trước tên thành phố. Chữ h không đọc, nên je thành j’."
+      }
+    },
+    {
+      "id": "v-ici",
+      "fr": "ici",
+      "pos": "adverb",
+      "ipa": "i.si",
+      "en": "here",
+      "vi": "ở đây",
+      "ex": {
+        "fr": "Nous sommes ici.",
+        "en": "We are here.",
+        "vi": "Chúng tôi ở đây."
+      },
+      "note": null
+    },
+    {
+      "id": "v-aussi",
+      "fr": "aussi",
+      "pos": "adverb",
+      "ipa": "o.si",
+      "en": "also, too",
+      "vi": "cũng",
+      "ex": {
+        "fr": "Elle est étudiante aussi.",
+        "en": "She is a student too.",
+        "vi": "Cô ấy cũng là sinh viên."
+      },
+      "note": null
+    },
+    {
+      "id": "v-et",
+      "fr": "et",
+      "pos": "conjunction",
+      "ipa": "e",
+      "en": "and",
+      "vi": "và",
+      "ex": {
+        "fr": "Paul et Léa sont à Paris.",
+        "en": "Paul and Léa are in Paris.",
+        "vi": "Paul và Léa đang ở Paris."
+      },
+      "note": {
+        "en": "The t is always silent, and there is never a liaison after et.",
+        "vi": "Chữ t luôn không đọc, và không bao giờ nối âm sau et."
+      }
+    },
+    {
+      "id": "v-mais",
+      "fr": "mais",
+      "pos": "conjunction",
+      "ipa": "mɛ",
+      "en": "but",
+      "vi": "nhưng",
+      "ex": {
+        "fr": "Je suis de Hué, mais j’habite à Paris.",
+        "en": "I’m from Hue, but I live in Paris.",
+        "vi": "Tôi đến từ Huế, nhưng tôi sống ở Paris."
+      },
+      "note": null
+    },
+    {
+      "id": "v-on",
+      "fr": "on",
+      "pos": "pronoun",
+      "ipa": "ɔ̃",
+      "en": "we (informal); people in general",
+      "vi": "chúng ta, chúng tôi (thân mật); người ta",
+      "ex": {
+        "fr": "On est à la maison.",
+        "en": "We’re at home.",
+        "vi": "Chúng tôi đang ở nhà."
+      },
+      "note": {
+        "en": "In speech, on usually replaces nous. It takes the il/elle form: on est.",
+        "vi": "Trong khẩu ngữ, on thường thay cho nous. Nó chia như il/elle: on est."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w01d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-intro"
+      ],
+      "title": {
+        "en": "New words: introducing yourself",
+        "vi": "Từ mới: tự giới thiệu"
+      },
+      "words": [
+        "v-etudiant",
+        "v-etudiante",
+        "v-ville",
+        "v-jesuisde",
+        "v-jhabite",
+        "v-ici",
+        "v-aussi",
+        "v-et",
+        "v-mais",
+        "v-on"
+      ],
+      "steps": [
+        {
+          "id": "w01d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "introductions",
+            "prompt": {
+              "en": "Match each French word with its meaning.",
+              "vi": "Nối mỗi từ tiếng Pháp với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "ici",
+                {
+                  "en": "here",
+                  "vi": "ở đây"
+                }
+              ],
+              [
+                "aussi",
+                {
+                  "en": "also, too",
+                  "vi": "cũng"
+                }
+              ],
+              [
+                "mais",
+                {
+                  "en": "but",
+                  "vi": "nhưng"
+                }
+              ],
+              [
+                "la ville",
+                {
+                  "en": "the town, the city",
+                  "vi": "thành phố"
+                }
+              ],
+              [
+                "j’habite à…",
+                {
+                  "en": "I live in…",
+                  "vi": "tôi sống ở…"
+                }
+              ],
+              [
+                "je suis de…",
+                {
+                  "en": "I’m from…",
+                  "vi": "tôi đến từ…"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w01d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "introductions",
+            "prompt": {
+              "en": "Linh is a woman at university. Complete: Linh est …",
+              "vi": "Linh là nữ và đang học đại học. Hoàn thành: Linh est …"
+            },
+            "options": [
+              "étudiant",
+              "étudiante",
+              "une étudiante"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A woman: étudiante. After être, no article: Linh est étudiante.",
+              "vi": "Người nữ: étudiante. Sau être, không có mạo từ: Linh est étudiante."
+            }
+          }
+        },
+        {
+          "id": "w01d04-v-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "introductions",
+            "prompt": {
+              "en": "Which sentence means “I live in Lyon”?",
+              "vi": "Câu nào nghĩa là “Tôi sống ở Lyon”?"
+            },
+            "options": [
+              "Je suis de Lyon.",
+              "J’habite à Lyon.",
+              "C’est Lyon."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "J’habite à Lyon = I live in Lyon. Je suis de Lyon = I’m from Lyon.",
+              "vi": "J’habite à Lyon = Tôi sống ở Lyon. Je suis de Lyon = Tôi đến từ Lyon."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w01d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-etre",
+        "o-pron"
+      ],
+      "title": {
+        "en": "Grammar: être and the subject pronouns",
+        "vi": "Ngữ pháp: être và đại từ nhân xưng"
+      },
+      "grammarTopic": {
+        "id": "g-etre-present",
+        "level": "pre-a1",
+        "title": {
+          "en": "Être in the present; subject pronouns",
+          "vi": "Être ở thì hiện tại; đại từ nhân xưng"
+        }
+      },
+      "steps": [
+        {
+          "id": "w01d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "The subject pronouns",
+            "vi": "Các đại từ nhân xưng"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can use every form of être and pick the right pronoun.",
+                "vi": "Cuối bài, bạn có thể dùng mọi dạng của être và chọn đúng đại từ."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Pronoun",
+                  "vi": "Đại từ"
+                },
+                {
+                  "en": "Meaning",
+                  "vi": "Nghĩa"
+                }
+              ],
+              "rows": [
+                [
+                  "je (j’)",
+                  {
+                    "en": "I",
+                    "vi": "tôi"
+                  }
+                ],
+                [
+                  "tu",
+                  {
+                    "en": "you, one person, informal",
+                    "vi": "bạn, một người, thân mật"
+                  }
+                ],
+                [
+                  "il / elle",
+                  {
+                    "en": "he / she (also “it” for things)",
+                    "vi": "anh ấy / cô ấy (cũng là “nó” cho đồ vật)"
+                  }
+                ],
+                [
+                  "on",
+                  {
+                    "en": "we (informal), people in general",
+                    "vi": "chúng ta (thân mật), người ta"
+                  }
+                ],
+                [
+                  "nous",
+                  {
+                    "en": "we",
+                    "vi": "chúng tôi, chúng ta"
+                  }
+                ],
+                [
+                  "vous",
+                  {
+                    "en": "you, polite or plural",
+                    "vi": "ông/bà, các bạn"
+                  }
+                ],
+                [
+                  "ils",
+                  {
+                    "en": "they (men, or a mixed group)",
+                    "vi": "họ (nam, hoặc nhóm có cả nam và nữ)"
+                  }
+                ],
+                [
+                  "elles",
+                  {
+                    "en": "they (only women)",
+                    "vi": "họ (toàn nữ)"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "A group of nine women and one man is ils. Elles is only for a group with no men at all.",
+                "vi": "Một nhóm chín nữ và một nam vẫn là ils. Elles chỉ dùng cho nhóm không có nam nào."
+              }
+            },
+            {
+              "t": "compare",
+              "text": {
+                "en": "Vietnamese chooses pronouns by age and relationship (anh, chị, em…). French il and elle only show grammatical gender, never age or respect.",
+                "vi": "Tiếng Việt chọn đại từ theo tuổi và quan hệ (anh, chị, em…). Il và elle trong tiếng Pháp chỉ cho biết giống, không cho biết tuổi tác hay sự kính trọng."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w01d04-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "Être: to be",
+            "vi": "Être: là, thì, ở"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Être is irregular: each form must be learned. It is the most frequent verb in French, so it pays to know it by heart.",
+                "vi": "Être là động từ bất quy tắc: phải học thuộc từng dạng. Đây là động từ thông dụng nhất trong tiếng Pháp, nên rất đáng học thuộc lòng."
+              }
+            },
+            {
+              "t": "conj",
+              "verb": "être",
+              "rows": [
+                [
+                  "je suis",
+                  "ʒə sɥi",
+                  {
+                    "en": "I am",
+                    "vi": "tôi là / tôi ở"
+                  }
+                ],
+                [
+                  "tu es",
+                  "ty ɛ",
+                  {
+                    "en": "you are (informal)",
+                    "vi": "bạn là (thân mật)"
+                  }
+                ],
+                [
+                  "il est",
+                  "i.l‿ɛ",
+                  {
+                    "en": "he is; it is",
+                    "vi": "anh ấy là; nó là"
+                  }
+                ],
+                [
+                  "elle est",
+                  "ɛ.l‿ɛ",
+                  {
+                    "en": "she is; it is",
+                    "vi": "cô ấy là; nó là"
+                  }
+                ],
+                [
+                  "on est",
+                  "ɔ̃.n‿ɛ",
+                  {
+                    "en": "we are (informal)",
+                    "vi": "chúng ta là (thân mật)"
+                  }
+                ],
+                [
+                  "nous sommes",
+                  "nu sɔm",
+                  {
+                    "en": "we are",
+                    "vi": "chúng tôi là"
+                  }
+                ],
+                [
+                  "vous êtes",
+                  "vu.z‿ɛt",
+                  {
+                    "en": "you are (polite / plural)",
+                    "vi": "ông/bà/các bạn là"
+                  }
+                ],
+                [
+                  "ils sont",
+                  "il sɔ̃",
+                  {
+                    "en": "they are (men or mixed)",
+                    "vi": "họ là (nam hoặc nhóm có nam)"
+                  }
+                ],
+                [
+                  "elles sont",
+                  "ɛl sɔ̃",
+                  {
+                    "en": "they are (only women)",
+                    "vi": "họ là (toàn nữ)"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Il, elle and on share one form: est. Ils and elles share another: sont. The s of ils and elles is silent before sont: [il sɔ̃].",
+                "vi": "Il, elle và on dùng chung một dạng: est. Ils và elles dùng chung dạng khác: sont. Chữ s của ils và elles không đọc trước sont: [il sɔ̃]."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Link the sounds: il‿est [ilɛ], elle‿est [ɛlɛ], vous‿êtes [vuzɛt]. French joins a final consonant to the next vowel.",
+                "vi": "Nối âm: il‿est [ilɛ], elle‿est [ɛlɛ], vous‿êtes [vuzɛt]. Tiếng Pháp nối phụ âm cuối với nguyên âm tiếp theo."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w01d04-g-i3",
+          "kind": "info",
+          "heading": {
+            "en": "What follows être",
+            "vi": "Những gì đi sau être"
+          },
+          "blocks": [
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Je suis étudiante.",
+                  {
+                    "en": "I am a student. (no article before a job or status)",
+                    "vi": "Tôi là sinh viên. (không có mạo từ trước nghề nghiệp, tư cách)"
+                  }
+                ],
+                [
+                  "Il est de Hué.",
+                  {
+                    "en": "He is from Hue. (être de + town)",
+                    "vi": "Anh ấy đến từ Huế. (être de + thành phố)"
+                  }
+                ],
+                [
+                  "Nous sommes à Paris.",
+                  {
+                    "en": "We are in Paris. (être à + town)",
+                    "vi": "Chúng tôi đang ở Paris. (être à + thành phố)"
+                  }
+                ],
+                [
+                  "Vous êtes ici ?",
+                  {
+                    "en": "Are you here?",
+                    "vi": "Ông/bà ở đây à?"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Je suis un étudiant.",
+                  "Je suis étudiant.",
+                  {
+                    "en": "No article after être for a job or status.",
+                    "vi": "Không dùng mạo từ sau être trước nghề nghiệp, tư cách."
+                  }
+                ],
+                [
+                  "Je suis habite à Lyon.",
+                  "J’habite à Lyon.",
+                  {
+                    "en": "habite is already a verb; don’t add suis.",
+                    "vi": "habite đã là động từ; không thêm suis."
+                  }
+                ],
+                [
+                  "Nous sont étudiants.",
+                  "Nous sommes étudiants.",
+                  {
+                    "en": "nous → sommes.",
+                    "vi": "nous → sommes."
+                  }
+                ],
+                [
+                  "On sommes ici.",
+                  "On est ici.",
+                  {
+                    "en": "on takes the il/elle form: on est.",
+                    "vi": "on chia như il/elle: on est."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w01d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "etre",
+            "prompt": {
+              "en": "Complete with être: Nous ___ étudiants.",
+              "vi": "Hoàn thành với être: Nous ___ étudiants."
+            },
+            "accepted": [
+              "sommes"
+            ],
+            "explanation": {
+              "en": "nous sommes",
+              "vi": "nous sommes"
+            },
+            "frame": "Nous ___ étudiants."
+          }
+        },
+        {
+          "id": "w01d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "etre",
+            "prompt": {
+              "en": "Complete with être: Elle ___ de Hanoï.",
+              "vi": "Hoàn thành với être: Elle ___ de Hanoï."
+            },
+            "accepted": [
+              "est"
+            ],
+            "explanation": {
+              "en": "elle est",
+              "vi": "elle est"
+            },
+            "frame": "Elle ___ de Hanoï."
+          }
+        },
+        {
+          "id": "w01d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "etre",
+            "prompt": {
+              "en": "Complete with être: Ils ___ à Lyon.",
+              "vi": "Hoàn thành với être: Ils ___ à Lyon."
+            },
+            "accepted": [
+              "sont"
+            ],
+            "explanation": {
+              "en": "ils sont",
+              "vi": "ils sont"
+            },
+            "frame": "Ils ___ à Lyon."
+          }
+        },
+        {
+          "id": "w01d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "etre",
+            "prompt": {
+              "en": "Complete with être: Tu ___ ici ?",
+              "vi": "Hoàn thành với être: Tu ___ ici ?"
+            },
+            "accepted": [
+              "es"
+            ],
+            "explanation": {
+              "en": "tu es — no t at the end (that is il est).",
+              "vi": "tu es — không có t ở cuối (đó là il est)."
+            },
+            "frame": "Tu ___ ici ?"
+          }
+        },
+        {
+          "id": "w01d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "etre",
+            "prompt": {
+              "en": "Complete with être: On ___ à Paris.",
+              "vi": "Hoàn thành với être: On ___ à Paris."
+            },
+            "accepted": [
+              "est"
+            ],
+            "explanation": {
+              "en": "on takes the il/elle form: on est.",
+              "vi": "on chia như il/elle: on est."
+            },
+            "frame": "On ___ à Paris."
+          }
+        },
+        {
+          "id": "w01d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "etre",
+            "prompt": {
+              "en": "Complete with être: Vous ___ madame Dubois ?",
+              "vi": "Hoàn thành với être: Vous ___ madame Dubois ?"
+            },
+            "accepted": [
+              "êtes"
+            ],
+            "explanation": {
+              "en": "vous êtes — remember the circumflex.",
+              "vi": "vous êtes — nhớ dấu mũ."
+            },
+            "frame": "Vous ___ madame Dubois ?"
+          }
+        },
+        {
+          "id": "w01d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "pronouns",
+            "prompt": {
+              "en": "Léa and Chloé are students. … sont étudiantes.",
+              "vi": "Léa và Chloé là sinh viên. … sont étudiantes."
+            },
+            "options": [
+              "Ils",
+              "Elles",
+              "Nous"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Two women only: elles.",
+              "vi": "Chỉ có hai nữ: elles."
+            }
+          }
+        },
+        {
+          "id": "w01d04-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "pronouns",
+            "prompt": {
+              "en": "Léa, Chloé and Paul are in Lyon. … sont à Lyon.",
+              "vi": "Léa, Chloé và Paul ở Lyon. … sont à Lyon."
+            },
+            "options": [
+              "Elles",
+              "Ils"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A mixed group takes ils, even with one man.",
+              "vi": "Nhóm có cả nam lẫn nữ dùng ils, dù chỉ có một nam."
+            }
+          }
+        },
+        {
+          "id": "w01d04-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "pronouns",
+            "prompt": {
+              "en": "In everyday speech, which pronoun often replaces nous?",
+              "vi": "Trong khẩu ngữ hằng ngày, đại từ nào thường thay cho nous?"
+            },
+            "options": [
+              "vous",
+              "ils",
+              "on"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "on is the everyday “we”: on est ici = nous sommes ici.",
+              "vi": "on là “chúng ta” hằng ngày: on est ici = nous sommes ici."
+            }
+          }
+        },
+        {
+          "id": "w01d04-g-e10",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "etre",
+            "prompt": {
+              "en": "Which sentence is correct?",
+              "vi": "Câu nào đúng?"
+            },
+            "options": [
+              "Je suis un étudiant.",
+              "Je suis étudiant.",
+              "Je étudiant."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "No article after être before a job or status: je suis étudiant.",
+              "vi": "Không dùng mạo từ sau être trước nghề nghiệp, tư cách: je suis étudiant."
+            }
+          }
+        },
+        {
+          "id": "w01d04-g-e11",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "etre",
+            "prompt": {
+              "en": "Put the words in order: “We are from Hue, but we live in Paris.”",
+              "vi": "Sắp xếp các từ: “Chúng tôi đến từ Huế, nhưng chúng tôi sống ở Paris.”"
+            },
+            "tokens": [
+              "habitons",
+              "Hué,",
+              "Nous",
+              "à",
+              "mais",
+              "sommes",
+              "Paris.",
+              "nous",
+              "de"
+            ],
+            "answer": [
+              "Nous",
+              "sommes",
+              "de",
+              "Hué,",
+              "mais",
+              "nous",
+              "habitons",
+              "à",
+              "Paris."
+            ],
+            "explanation": {
+              "en": "Nous sommes de Hué, mais nous habitons à Paris. (habitons: the nous form of habiter — you will see -er verbs in week 4.)",
+              "vi": "Nous sommes de Hué, mais nous habitons à Paris. (habitons: dạng nous của habiter — bạn sẽ học động từ -er ở tuần 4.)"
+            }
+          }
+        },
+        {
+          "id": "w01d04-g-e12",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "etre",
+            "prompt": {
+              "en": "Translate: “They are here.” (a group of women)",
+              "vi": "Dịch: “Họ ở đây.” (một nhóm toàn nữ)"
+            },
+            "accepted": [
+              "Elles sont ici."
+            ],
+            "explanation": {
+              "en": "Elles sont ici. — elles for women only.",
+              "vi": "Elles sont ici. — elles cho nhóm toàn nữ."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w01d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-intro",
+        "o-pron"
+      ],
+      "title": {
+        "en": "Reading: introductions on a class forum",
+        "vi": "Đọc: lời giới thiệu trên diễn đàn lớp học"
+      },
+      "steps": [
+        {
+          "id": "w01d04-r-text",
+          "kind": "reading",
+          "heading": {
+            "en": "Le forum de la classe",
+            "vi": "Le forum de la classe"
+          },
+          "words": 63,
+          "origin": "original",
+          "paras": [
+            "Minh : Bonjour à tous ! Je m’appelle Minh. Je suis de Hué, mais j’habite à Lyon. Je suis étudiant.",
+            "Sofia : Salut ! Moi, c’est Sofia. Je suis de Madrid. Je suis {{infirmière|a-inf}} à Lyon.",
+            "Anna et Paul : Bonjour ! Nous sommes de Lyon. Nous sommes étudiants aussi. On est {{dans|a-dans}} la classe de madame Dubois.",
+            "Mme Dubois : {{Bienvenue à tous|a-bienv}} !"
+          ],
+          "annotations": {
+            "a-inf": {
+              "fr": "infirmière",
+              "en": "nurse (woman)",
+              "vi": "y tá (nữ)",
+              "note": {
+                "en": "A man: infirmier.",
+                "vi": "Nam: infirmier."
+              }
+            },
+            "a-dans": {
+              "fr": "dans",
+              "en": "in",
+              "vi": "trong",
+              "note": null
+            },
+            "a-bienv": {
+              "fr": "Bienvenue à tous !",
+              "en": "Welcome, everyone!",
+              "vi": "Chào mừng tất cả mọi người!",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w01d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "introductions",
+            "prompt": {
+              "en": "Where does Minh live?",
+              "vi": "Minh sống ở đâu?"
+            },
+            "options": [
+              "Hué",
+              "Lyon",
+              "Madrid"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Je suis de Hué, mais j’habite à Lyon.",
+              "vi": "Je suis de Hué, mais j’habite à Lyon."
+            }
+          }
+        },
+        {
+          "id": "w01d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "introductions",
+            "prompt": {
+              "en": "What is Sofia’s job?",
+              "vi": "Sofia làm nghề gì?"
+            },
+            "options": [
+              "Student",
+              "Teacher",
+              "Nurse"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Je suis infirmière.",
+              "vi": "Je suis infirmière."
+            },
+            "optionsVi": [
+              "Sinh viên",
+              "Giáo viên",
+              "Y tá"
+            ]
+          }
+        },
+        {
+          "id": "w01d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "pronouns",
+            "prompt": {
+              "en": "Anna and Paul write On est dans la classe. What does on mean here?",
+              "vi": "Anna và Paul viết On est dans la classe. On ở đây nghĩa là gì?"
+            },
+            "options": [
+              "we",
+              "they",
+              "people in general"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "On = nous (we) in everyday French.",
+              "vi": "On = nous (chúng tôi) trong tiếng Pháp hằng ngày."
+            },
+            "optionsVi": [
+              "chúng tôi",
+              "họ",
+              "người ta nói chung"
+            ]
+          }
+        },
+        {
+          "id": "w01d04-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "introductions",
+            "prompt": {
+              "en": "Moi, c’est Sofia means…",
+              "vi": "Moi, c’est Sofia nghĩa là…"
+            },
+            "options": [
+              "I’m Sofia.",
+              "This is Sofia, a friend.",
+              "Who is Sofia?"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Moi, c’est + name is a friendly way to say your name.",
+              "vi": "Moi, c’est + tên là cách thân thiện để nói tên mình."
+            },
+            "optionsVi": [
+              "Tôi là Sofia.",
+              "Đây là Sofia, một người bạn.",
+              "Sofia là ai?"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w01d04-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-etre"
+      ],
+      "title": {
+        "en": "Listening: where are you from?",
+        "vi": "Nghe: bạn đến từ đâu?"
+      },
+      "steps": [
+        {
+          "id": "w01d04-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "First day of class",
+            "vi": "Ngày học đầu tiên"
+          },
+          "context": {
+            "en": "The teacher talks to a new student.",
+            "vi": "Cô giáo nói chuyện với một học viên mới."
+          },
+          "lines": [
+            {
+              "sp": "Mme Dubois",
+              "fr": "Bonjour ! Vous êtes Linh ?",
+              "en": "Hello! Are you Linh?",
+              "vi": "Chào em! Em là Linh phải không?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Oui, c’est moi. Bonjour, madame.",
+              "en": "Yes, that’s me. Hello, madam.",
+              "vi": "Vâng, là em ạ. Chào cô."
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Vous êtes d’où, Linh ?",
+              "en": "Where are you from, Linh?",
+              "vi": "Linh đến từ đâu?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Je suis de Hanoï, mais j’habite ici, à Lyon.",
+              "en": "I’m from Hanoi, but I live here, in Lyon.",
+              "vi": "Em đến từ Hà Nội, nhưng em sống ở đây, ở Lyon."
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Et vous êtes étudiante ?",
+              "en": "And are you a student?",
+              "vi": "Em là sinh viên à?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Oui, je suis étudiante.",
+              "en": "Yes, I’m a student.",
+              "vi": "Vâng, em là sinh viên."
+            }
+          ],
+          "glossary": [
+            [
+              "Vous êtes d’où ?",
+              {
+                "en": "Where are you from? (literally: you are from where?)",
+                "vi": "Bạn đến từ đâu? (nghĩa đen: bạn là từ đâu?)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w01d04-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "introductions",
+            "prompt": {
+              "en": "Where is Linh from?",
+              "vi": "Linh đến từ đâu?"
+            },
+            "options": [
+              "Ho Chi Minh City",
+              "Lyon",
+              "Hanoi"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Je suis de Hanoï. Lyon is where she lives now.",
+              "vi": "Je suis de Hanoï. Lyon là nơi cô ấy đang sống."
+            },
+            "optionsVi": [
+              "TP. Hồ Chí Minh",
+              "Lyon",
+              "Hà Nội"
+            ]
+          }
+        },
+        {
+          "id": "w01d04-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Nous sommes étudiants."
+            ],
+            "explanation": {
+              "en": "Nous sommes étudiants. — -s on étudiants because there are several.",
+              "vi": "Nous sommes étudiants. — có -s ở étudiants vì có nhiều người."
+            },
+            "audio": "Nous sommes étudiants.",
+            "dictation": true
+          }
+        },
+        {
+          "id": "w01d04-l-dict2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Vous êtes d’où ?"
+            ],
+            "explanation": {
+              "en": "Vous êtes d’où ? — ê in êtes, ù in où, apostrophe in d’.",
+              "vi": "Vous êtes d’où ? — ê trong êtes, ù trong où, dấu nháy trong d’."
+            },
+            "audio": "Vous êtes d’où ?",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w01d04-write",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 9,
+        "60": 11
+      },
+      "outcomes": [
+        "o-intro"
+      ],
+      "title": {
+        "en": "Writing: introduce yourself on the class forum",
+        "vi": "Viết: tự giới thiệu trên diễn đàn lớp"
+      },
+      "steps": [
+        {
+          "id": "w01d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan your introduction",
+            "vi": "Lên ý cho lời giới thiệu"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "A good short introduction has four parts. Use one sentence for each.",
+                "vi": "Một lời giới thiệu ngắn tốt gồm bốn phần. Mỗi phần một câu."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Part",
+                  "vi": "Phần"
+                },
+                {
+                  "en": "Pattern",
+                  "vi": "Mẫu câu"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "Greeting",
+                    "vi": "Lời chào"
+                  },
+                  "Bonjour à tous !"
+                ],
+                [
+                  {
+                    "en": "Name",
+                    "vi": "Tên"
+                  },
+                  "Je m’appelle… / Moi, c’est…"
+                ],
+                [
+                  {
+                    "en": "From / live",
+                    "vi": "Quê / nơi sống"
+                  },
+                  "Je suis de…, mais j’habite à…"
+                ],
+                [
+                  {
+                    "en": "Status",
+                    "vi": "Tư cách"
+                  },
+                  "Je suis étudiant / étudiante."
+                ],
+                [
+                  {
+                    "en": "Ending",
+                    "vi": "Kết thúc"
+                  },
+                  "À bientôt !"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w01d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write 4–5 sentences to introduce yourself on the class forum. Use the plan.",
+            "vi": "Viết 4–5 câu tự giới thiệu trên diễn đàn lớp. Dùng dàn ý ở trên."
+          },
+          "model": "Bonjour à tous ! Je m’appelle Linh. Je suis de Hanoï, mais j’habite à Lyon. Je suis étudiante. À bientôt !",
+          "hints": [
+            {
+              "re": "\\b(bonjour|salut)\\b",
+              "label": {
+                "en": "Greeting found.",
+                "vi": "Đã có lời chào."
+              },
+              "miss": {
+                "en": "Start with a greeting: Bonjour à tous !",
+                "vi": "Bắt đầu bằng lời chào: Bonjour à tous !"
+              }
+            },
+            {
+              "re": "(je m['’]appelle|c['’]est)",
+              "label": {
+                "en": "Your name is there.",
+                "vi": "Đã có tên của bạn."
+              },
+              "miss": {
+                "en": "Give your name: Je m’appelle…",
+                "vi": "Nói tên bạn: Je m’appelle…"
+              }
+            },
+            {
+              "re": "je suis d|j['’]habite",
+              "label": {
+                "en": "Where you are from or live.",
+                "vi": "Đã có quê hoặc nơi sống."
+              },
+              "miss": {
+                "en": "Say where you are from (je suis de…) or live (j’habite à…).",
+                "vi": "Nói quê bạn (je suis de…) hoặc nơi sống (j’habite à…)."
+              }
+            },
+            {
+              "re": "\\bje suis\\b",
+              "label": {
+                "en": "You used être.",
+                "vi": "Bạn đã dùng être."
+              },
+              "miss": {
+                "en": "Use je suis at least once.",
+                "vi": "Dùng je suis ít nhất một lần."
+              }
+            },
+            {
+              "re": "(à bientôt|à demain|au revoir)",
+              "label": {
+                "en": "Ending found.",
+                "vi": "Đã có lời kết."
+              },
+              "miss": {
+                "en": "End with À bientôt !",
+                "vi": "Kết thúc bằng À bientôt !"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "No article after je suis (je suis étudiant).",
+              "vi": "Không có mạo từ sau je suis (je suis étudiant)."
+            },
+            {
+              "en": "étudiante with -e if I am a woman.",
+              "vi": "étudiante có -e nếu tôi là nữ."
+            },
+            {
+              "en": "à before my town for j’habite.",
+              "vi": "à trước tên thành phố với j’habite."
+            },
+            {
+              "en": "Space before ! and ?.",
+              "vi": "Có khoảng trắng trước ! và ?."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w01d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 4,
+        "60": 6
+      },
+      "outcomes": [
+        "o-etre",
+        "o-pron"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w01d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "etre",
+            "prompt": {
+              "en": "Match each pronoun with its form of être.",
+              "vi": "Nối mỗi đại từ với dạng của être."
+            },
+            "pairs": [
+              [
+                "nous",
+                {
+                  "en": "sommes",
+                  "vi": "sommes"
+                }
+              ],
+              [
+                "vous",
+                {
+                  "en": "êtes",
+                  "vi": "êtes"
+                }
+              ],
+              [
+                "elles",
+                {
+                  "en": "sont",
+                  "vi": "sont"
+                }
+              ],
+              [
+                "tu",
+                {
+                  "en": "es",
+                  "vi": "es"
+                }
+              ],
+              [
+                "je",
+                {
+                  "en": "suis",
+                  "vi": "suis"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "je suis, tu es, nous sommes, vous êtes, elles sont.",
+              "vi": "je suis, tu es, nous sommes, vous êtes, elles sont."
+            }
+          }
+        },
+        {
+          "id": "w01d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "presenting",
+            "prompt": {
+              "en": "Review from day 3: how do you ask “Who is that?”",
+              "vi": "Ôn ngày 3: hỏi “Đó là ai?” thế nào?"
+            },
+            "options": [
+              "Qui est-ce ?",
+              "C’est qui est ?",
+              "Qui sont ?"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Qui est-ce ?",
+              "vi": "Qui est-ce ?"
+            }
+          }
+        },
+        {
+          "id": "w01d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "etre",
+            "prompt": {
+              "en": "Translate: “He is a student and he lives here.” Use il est and il habite.",
+              "vi": "Dịch: “Anh ấy là sinh viên và anh ấy sống ở đây.” Dùng il est và il habite."
+            },
+            "accepted": [
+              "Il est étudiant et il habite ici."
+            ],
+            "explanation": {
+              "en": "Il est étudiant et il habite ici. — no article before étudiant.",
+              "vi": "Il est étudiant et il habite ici. — không có mạo từ trước étudiant."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

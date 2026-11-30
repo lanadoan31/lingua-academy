@@ -1,0 +1,1090 @@
+{
+  "id": "fr-a1-w03-d03",
+  "language": "fr",
+  "level": "a1",
+  "week": 3,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-29",
+    "aiReview": {
+      "date": "2026-11-29",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "French typography (space before colon) in the gender-endings table; garbled spelling note on appartement rewritten; flat-share ad now lists four bedrooms (three flatmates + one free room); replaced la toilette with la fourchette as an -ette example; rebalanced answers (79% → 43%)."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Reading: a home",
+    "vi": "Đọc: một ngôi nhà"
+  },
+  "prerequisites": [
+    "fr-a1-w03-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-home",
+      "en": "Understand a short description of a home.",
+      "vi": "Hiểu một đoạn miêu tả ngắn về nơi ở."
+    },
+    {
+      "id": "o-cest",
+      "en": "Identify things with Qu’est-ce que c’est ?, c’est and ce sont.",
+      "vi": "Nhận diện đồ vật với Qu’est-ce que c’est ?, c’est và ce sont."
+    },
+    {
+      "id": "o-endings",
+      "en": "Use common noun endings to guess gender.",
+      "vi": "Dùng các đuôi danh từ thông dụng để đoán giống."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-maison",
+      "fr": "maison",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "maisons",
+      "ipa": "mɛ.zɔ̃",
+      "en": "house; home",
+      "vi": "ngôi nhà; nhà",
+      "ex": {
+        "fr": "C’est une grande maison.",
+        "en": "It’s a big house.",
+        "vi": "Đó là một ngôi nhà lớn."
+      },
+      "note": {
+        "en": "à la maison = at home.",
+        "vi": "à la maison = ở nhà."
+      }
+    },
+    {
+      "id": "v-appartement",
+      "fr": "appartement",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "appartements",
+      "ipa": "a.paʁ.tə.mɑ̃",
+      "en": "flat, apartment",
+      "vi": "căn hộ",
+      "ex": {
+        "fr": "L’appartement a trois pièces.",
+        "en": "The flat has three rooms.",
+        "vi": "Căn hộ có ba phòng."
+      },
+      "note": {
+        "en": "Two p’s and one t: appartement (English: apartment).",
+        "vi": "Hai chữ p và một chữ t: appartement (tiếng Anh: apartment)."
+      }
+    },
+    {
+      "id": "v-studio",
+      "fr": "studio",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "studios",
+      "ipa": "sty.djo",
+      "en": "studio flat",
+      "vi": "căn hộ một phòng",
+      "ex": {
+        "fr": "Linh habite dans un studio.",
+        "en": "Linh lives in a studio flat.",
+        "vi": "Linh sống trong một căn hộ một phòng."
+      },
+      "note": null
+    },
+    {
+      "id": "v-chambre",
+      "fr": "chambre",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "chambres",
+      "ipa": "ʃɑ̃bʁ",
+      "en": "bedroom",
+      "vi": "phòng ngủ",
+      "ex": {
+        "fr": "Ma chambre est petite.",
+        "en": "My bedroom is small.",
+        "vi": "Phòng ngủ của tôi nhỏ."
+      },
+      "note": null
+    },
+    {
+      "id": "v-cuisine",
+      "fr": "cuisine",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "cuisines",
+      "ipa": "kɥi.zin",
+      "en": "kitchen; cooking",
+      "vi": "nhà bếp; món ăn, việc nấu nướng",
+      "ex": {
+        "fr": "La cuisine est à gauche.",
+        "en": "The kitchen is on the left.",
+        "vi": "Nhà bếp ở bên trái."
+      },
+      "note": null
+    },
+    {
+      "id": "v-sdb",
+      "fr": "salle de bains",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "salles de bains",
+      "ipa": "sal də bɛ̃",
+      "en": "bathroom",
+      "vi": "phòng tắm",
+      "ex": {
+        "fr": "La salle de bains est petite.",
+        "en": "The bathroom is small.",
+        "vi": "Phòng tắm nhỏ."
+      },
+      "note": {
+        "en": "In the plural only salle changes: des salles de bains.",
+        "vi": "Ở số nhiều chỉ salle thay đổi: des salles de bains."
+      }
+    },
+    {
+      "id": "v-salon",
+      "fr": "salon",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "salons",
+      "ipa": "sa.lɔ̃",
+      "en": "living room",
+      "vi": "phòng khách",
+      "ex": {
+        "fr": "Le salon est grand et clair.",
+        "en": "The living room is big and bright.",
+        "vi": "Phòng khách rộng và sáng."
+      },
+      "note": null
+    },
+    {
+      "id": "v-lit",
+      "fr": "lit",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "lits",
+      "ipa": "li",
+      "en": "bed",
+      "vi": "cái giường",
+      "ex": {
+        "fr": "Il y a un lit et un bureau.",
+        "en": "There’s a bed and a desk.",
+        "vi": "Có một cái giường và một cái bàn làm việc."
+      },
+      "note": {
+        "en": "The t is silent: [li].",
+        "vi": "Chữ t không đọc: [li]."
+      }
+    },
+    {
+      "id": "v-bureau",
+      "fr": "bureau",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "bureaux",
+      "ipa": "by.ʁo",
+      "en": "desk; office",
+      "vi": "bàn làm việc; văn phòng",
+      "ex": {
+        "fr": "Les bureaux sont au deuxième étage.",
+        "en": "The offices are on the second floor.",
+        "vi": "Các văn phòng ở tầng ba."
+      },
+      "note": {
+        "en": "-eau → -eaux in the plural.",
+        "vi": "-eau → -eaux ở số nhiều."
+      }
+    },
+    {
+      "id": "v-lampe",
+      "fr": "lampe",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "lampes",
+      "ipa": "lɑ̃p",
+      "en": "lamp",
+      "vi": "cái đèn",
+      "ex": {
+        "fr": "La lampe est sur le bureau.",
+        "en": "The lamp is on the desk.",
+        "vi": "Cái đèn ở trên bàn."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w03d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-home"
+      ],
+      "title": {
+        "en": "New words: rooms and furniture",
+        "vi": "Từ mới: phòng và đồ đạc"
+      },
+      "words": [
+        "v-maison",
+        "v-appartement",
+        "v-studio",
+        "v-chambre",
+        "v-cuisine",
+        "v-sdb",
+        "v-salon",
+        "v-lit",
+        "v-bureau",
+        "v-lampe"
+      ],
+      "steps": [
+        {
+          "id": "w03d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "home",
+            "prompt": {
+              "en": "Match each room or object with its meaning.",
+              "vi": "Nối mỗi phòng hoặc đồ vật với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "la chambre",
+                {
+                  "en": "the bedroom",
+                  "vi": "phòng ngủ"
+                }
+              ],
+              [
+                "la cuisine",
+                {
+                  "en": "the kitchen",
+                  "vi": "nhà bếp"
+                }
+              ],
+              [
+                "le salon",
+                {
+                  "en": "the living room",
+                  "vi": "phòng khách"
+                }
+              ],
+              [
+                "la salle de bains",
+                {
+                  "en": "the bathroom",
+                  "vi": "phòng tắm"
+                }
+              ],
+              [
+                "le lit",
+                {
+                  "en": "the bed",
+                  "vi": "cái giường"
+                }
+              ],
+              [
+                "le bureau",
+                {
+                  "en": "the desk",
+                  "vi": "bàn làm việc"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w03d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-cest",
+        "o-endings"
+      ],
+      "title": {
+        "en": "Grammar: c’est / ce sont; gender clues",
+        "vi": "Ngữ pháp: c’est / ce sont; dấu hiệu nhận biết giống"
+      },
+      "grammarTopic": {
+        "id": "g-cest-cesont-endings",
+        "level": "a1",
+        "title": {
+          "en": "Qu’est-ce que c’est ? C’est / ce sont; gender from endings",
+          "vi": "Qu’est-ce que c’est ? C’est / ce sont; đoán giống qua đuôi từ"
+        }
+      },
+      "steps": [
+        {
+          "id": "w03d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "What is it?",
+            "vi": "Cái gì đây?"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can ask what something is and answer for one or several things.",
+                "vi": "Cuối bài, bạn có thể hỏi một vật là gì và trả lời cho một hoặc nhiều vật."
+              }
+            },
+            {
+              "t": "patterns",
+              "rows": [
+                [
+                  "Qu’est-ce que c’est ?",
+                  {
+                    "en": "question",
+                    "vi": "câu hỏi"
+                  },
+                  {
+                    "en": "What is it? What is that?",
+                    "vi": "Cái gì đây? Đó là cái gì?"
+                  }
+                ],
+                [
+                  "C’est une lampe.",
+                  {
+                    "en": "one thing",
+                    "vi": "một vật"
+                  },
+                  {
+                    "en": "It’s a lamp.",
+                    "vi": "Đó là một cái đèn."
+                  }
+                ],
+                [
+                  "Ce sont des livres.",
+                  {
+                    "en": "several things",
+                    "vi": "nhiều vật"
+                  },
+                  {
+                    "en": "They’re books.",
+                    "vi": "Đó là những quyển sách."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "In everyday speech many people say c’est des livres; in writing, use ce sont.",
+                "vi": "Trong khẩu ngữ, nhiều người nói c’est des livres; khi viết, hãy dùng ce sont."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w03d03-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "Endings that suggest the gender",
+            "vi": "Những đuôi từ gợi ý giống"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "There is no complete rule, but some endings are reliable most of the time.",
+                "vi": "Không có quy tắc hoàn chỉnh, nhưng một số đuôi từ thường đáng tin cậy."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Usually masculine",
+                  "vi": "Thường là giống đực"
+                },
+                {
+                  "en": "Usually feminine",
+                  "vi": "Thường là giống cái"
+                }
+              ],
+              "rows": [
+                [
+                  "-ment : l’appartement, le moment",
+                  "-tion / -sion : la nation, la télévision"
+                ],
+                [
+                  "-eau : le bureau, le gâteau",
+                  "-té : la liberté, la nationalité"
+                ],
+                [
+                  "-age : le fromage, le voyage",
+                  "-ette : la baguette, la fourchette"
+                ],
+                [
+                  "-isme : le tourisme",
+                  "-ure : la voiture, la culture"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Exceptions exist: la page, la plage, l’image (f), l’eau (f). The ending is a clue, the flashcard is the answer.",
+                "vi": "Có ngoại lệ: la page, la plage, l’image (c), l’eau (c). Đuôi từ là gợi ý, thẻ từ mới là đáp án."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Ce sont une lampe.",
+                  "C’est une lampe.",
+                  {
+                    "en": "One thing: c’est.",
+                    "vi": "Một vật: c’est."
+                  }
+                ],
+                [
+                  "C’est un salle de bains.",
+                  "C’est une salle de bains.",
+                  {
+                    "en": "salle is feminine.",
+                    "vi": "salle là giống cái."
+                  }
+                ],
+                [
+                  "des bureaus",
+                  "des bureaux",
+                  {
+                    "en": "-eau → -eaux.",
+                    "vi": "-eau → -eaux."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w03d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "cest-cesont",
+            "prompt": {
+              "en": "… des chaises.",
+              "vi": "… des chaises."
+            },
+            "options": [
+              "C’est",
+              "Ce sont"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Plural: ce sont.",
+              "vi": "Số nhiều: ce sont."
+            }
+          }
+        },
+        {
+          "id": "w03d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "cest-cesont",
+            "prompt": {
+              "en": "Write the question: “What is it?”",
+              "vi": "Viết câu hỏi: “Cái gì đây?”"
+            },
+            "accepted": [
+              "Qu’est-ce que c’est ?"
+            ],
+            "explanation": {
+              "en": "Qu’est-ce que c’est ?",
+              "vi": "Qu’est-ce que c’est ?"
+            }
+          }
+        },
+        {
+          "id": "w03d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "gender",
+            "prompt": {
+              "en": "Guess the gender: télévision",
+              "vi": "Đoán giống: télévision"
+            },
+            "options": [
+              "feminine",
+              "masculine"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "-sion is usually feminine: la télévision.",
+              "vi": "-sion thường là giống cái: la télévision."
+            },
+            "optionsVi": [
+              "giống cái",
+              "giống đực"
+            ]
+          }
+        },
+        {
+          "id": "w03d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "gender",
+            "prompt": {
+              "en": "Guess the gender: gâteau",
+              "vi": "Đoán giống: gâteau"
+            },
+            "options": [
+              "feminine",
+              "masculine"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "-eau is usually masculine: le gâteau.",
+              "vi": "-eau thường là giống đực: le gâteau."
+            },
+            "optionsVi": [
+              "giống cái",
+              "giống đực"
+            ]
+          }
+        },
+        {
+          "id": "w03d03-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "gender",
+            "prompt": {
+              "en": "Guess the gender: liberté",
+              "vi": "Đoán giống: liberté"
+            },
+            "options": [
+              "feminine",
+              "masculine"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "-té is usually feminine: la liberté.",
+              "vi": "-té thường là giống cái: la liberté."
+            },
+            "optionsVi": [
+              "giống cái",
+              "giống đực"
+            ]
+          }
+        },
+        {
+          "id": "w03d03-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "gender",
+            "prompt": {
+              "en": "Which one is an exception?",
+              "vi": "Từ nào là ngoại lệ?"
+            },
+            "options": [
+              "le voyage",
+              "le fromage",
+              "la plage"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "-age is usually masculine, but la plage is feminine.",
+              "vi": "-age thường là giống đực, nhưng la plage là giống cái."
+            }
+          }
+        },
+        {
+          "id": "w03d03-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "plural",
+            "prompt": {
+              "en": "Plural: le bureau → ___",
+              "vi": "Số nhiều: le bureau → ___"
+            },
+            "accepted": [
+              "les bureaux"
+            ],
+            "explanation": {
+              "en": "-eau → -eaux.",
+              "vi": "-eau → -eaux."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w03d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 17,
+        "60": 22
+      },
+      "outcomes": [
+        "o-home"
+      ],
+      "title": {
+        "en": "Reading: two homes",
+        "vi": "Đọc: hai nơi ở"
+      },
+      "steps": [
+        {
+          "id": "w03d03-r-t1",
+          "kind": "reading",
+          "heading": {
+            "en": "Le studio de Linh",
+            "vi": "Le studio de Linh"
+          },
+          "words": 74,
+          "origin": "original",
+          "paras": [
+            "J’habite dans un studio à Lyon, {{au troisième étage|a-etage}}. C’est petit, mais c’est {{joli|a-joli}}.",
+            "Il y a une pièce principale avec un lit, un bureau et une lampe. Sur le bureau, il y a mon ordinateur et des livres.",
+            "La cuisine est petite : il y a une table et deux chaises. La salle de bains est à côté.",
+            "La fenêtre donne sur un parc. J’adore !"
+          ],
+          "annotations": {
+            "a-etage": {
+              "fr": "au troisième étage",
+              "en": "on the third floor (fourth floor in US counting)",
+              "vi": "ở tầng ba (tức tầng bốn theo cách tính của Việt Nam)",
+              "note": {
+                "en": "In France the ground floor is le rez-de-chaussée; le premier étage is one floor up.",
+                "vi": "Ở Pháp tầng trệt là le rez-de-chaussée; le premier étage là tầng ngay trên đó."
+              }
+            },
+            "a-joli": {
+              "fr": "joli / jolie",
+              "en": "pretty, nice",
+              "vi": "xinh, đẹp",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w03d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "home",
+            "prompt": {
+              "en": "What kind of home does Linh have?",
+              "vi": "Linh sống ở loại nhà nào?"
+            },
+            "options": [
+              "A big house",
+              "A studio flat",
+              "A flat-share"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "J’habite dans un studio.",
+              "vi": "J’habite dans un studio."
+            },
+            "optionsVi": [
+              "Một ngôi nhà lớn",
+              "Một căn hộ một phòng",
+              "Một căn hộ ở ghép"
+            ]
+          }
+        },
+        {
+          "id": "w03d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "home",
+            "prompt": {
+              "en": "What is on the desk?",
+              "vi": "Trên bàn làm việc có gì?"
+            },
+            "options": [
+              "A lamp and a bed",
+              "Two chairs",
+              "Her computer and some books"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Sur le bureau, il y a mon ordinateur et des livres.",
+              "vi": "Sur le bureau, il y a mon ordinateur et des livres."
+            },
+            "optionsVi": [
+              "Một cái đèn và một cái giường",
+              "Hai cái ghế",
+              "Máy tính và vài quyển sách"
+            ]
+          }
+        },
+        {
+          "id": "w03d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "home",
+            "prompt": {
+              "en": "What can Linh see from the window?",
+              "vi": "Từ cửa sổ, Linh nhìn thấy gì?"
+            },
+            "options": [
+              "A street",
+              "A park",
+              "The kitchen"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "La fenêtre donne sur un parc.",
+              "vi": "La fenêtre donne sur un parc."
+            },
+            "optionsVi": [
+              "Một con phố",
+              "Một công viên",
+              "Nhà bếp"
+            ]
+          }
+        },
+        {
+          "id": "w03d03-r-t2",
+          "kind": "reading",
+          "heading": {
+            "en": "Annonce : colocation",
+            "vi": "Annonce : colocation"
+          },
+          "words": 46,
+          "origin": "original",
+          "paras": [
+            "Colocation à Lyon, quartier {{Croix-Rousse|a-croix}}. Grand appartement : quatre chambres, un salon, une cuisine équipée, deux salles de bains.",
+            "Une chambre {{libre|a-libre}} {{à partir du|a-partir}} 1er janvier. 450 € par mois.",
+            "Contact : Sofia, Kenji et Paul."
+          ],
+          "annotations": {
+            "a-croix": {
+              "fr": "la Croix-Rousse",
+              "en": "a neighbourhood of Lyon",
+              "vi": "một khu phố của Lyon",
+              "note": null
+            },
+            "a-libre": {
+              "fr": "libre",
+              "en": "free, available",
+              "vi": "trống, còn trống",
+              "note": null
+            },
+            "a-partir": {
+              "fr": "à partir du",
+              "en": "from, starting on",
+              "vi": "từ (ngày)",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w03d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "home",
+            "prompt": {
+              "en": "How many bathrooms are there?",
+              "vi": "Có bao nhiêu phòng tắm?"
+            },
+            "options": [
+              "One",
+              "Two",
+              "Three"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "deux salles de bains.",
+              "vi": "deux salles de bains."
+            },
+            "optionsVi": [
+              "Một",
+              "Hai",
+              "Ba"
+            ]
+          }
+        },
+        {
+          "id": "w03d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "home",
+            "prompt": {
+              "en": "What is available?",
+              "vi": "Cái gì còn trống?"
+            },
+            "options": [
+              "One bedroom",
+              "The whole flat",
+              "The living room"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Une chambre libre.",
+              "vi": "Une chambre libre."
+            },
+            "optionsVi": [
+              "Một phòng ngủ",
+              "Cả căn hộ",
+              "Phòng khách"
+            ]
+          }
+        },
+        {
+          "id": "w03d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "plural",
+            "prompt": {
+              "en": "Why is it salles de bains but not salles de bainss?",
+              "vi": "Tại sao viết salles de bains mà không phải salles de bainss?"
+            },
+            "options": [
+              "bains is already plural; only salle changes",
+              "It’s a mistake",
+              "salles is singular"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "In salle de bains, only the first noun takes the plural mark.",
+              "vi": "Trong salle de bains, chỉ danh từ đầu tiên thêm dấu số nhiều."
+            },
+            "optionsVi": [
+              "bains đã là số nhiều; chỉ salle thay đổi",
+              "Đó là lỗi",
+              "salles là số ít"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w03d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-home",
+        "o-cest"
+      ],
+      "title": {
+        "en": "Writing and speaking: your home",
+        "vi": "Viết và nói: nơi ở của bạn"
+      },
+      "steps": [
+        {
+          "id": "w03d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Describe your home or your room in 3–4 sentences. Use il y a, c’est and articles.",
+            "vi": "Miêu tả nhà hoặc phòng của bạn trong 3–4 câu. Dùng il y a, c’est và mạo từ."
+          },
+          "model": "J’habite dans un appartement à Hanoï. Il y a deux chambres, un salon et une cuisine. Ma chambre est petite. Il y a un lit, un bureau et une lampe.",
+          "hints": [
+            {
+              "re": "j['’]habite",
+              "label": {
+                "en": "j’habite found.",
+                "vi": "Đã có j’habite."
+              },
+              "miss": {
+                "en": "Start with j’habite dans un / une…",
+                "vi": "Bắt đầu bằng j’habite dans un / une…"
+              }
+            },
+            {
+              "re": "il y a",
+              "label": {
+                "en": "il y a found.",
+                "vi": "Đã có il y a."
+              },
+              "miss": {
+                "en": "List rooms or things with il y a.",
+                "vi": "Liệt kê phòng hoặc đồ đạc với il y a."
+              }
+            },
+            {
+              "re": "\\b(un|une|des)\\b",
+              "label": {
+                "en": "Articles found.",
+                "vi": "Đã có mạo từ."
+              },
+              "miss": {
+                "en": "Use un, une, des before nouns.",
+                "vi": "Dùng un, une, des trước danh từ."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Every noun has the right article (check genders).",
+              "vi": "Mỗi danh từ có đúng mạo từ (kiểm tra giống)."
+            },
+            {
+              "en": "Plural nouns end in -s or -x.",
+              "vi": "Danh từ số nhiều kết thúc bằng -s hoặc -x."
+            }
+          ]
+        },
+        {
+          "id": "w03d03-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Your friend points at a photo of your room. Answer.",
+            "vi": "Bạn của bạn chỉ vào ảnh phòng bạn. Trả lời."
+          },
+          "question": "Qu’est-ce que c’est ?",
+          "reference": "C’est ma chambre. Il y a un lit, un bureau et des livres."
+        }
+      ]
+    },
+    {
+      "id": "w03d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-cest",
+        "o-endings"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w03d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "cest-cesont",
+            "prompt": {
+              "en": "Which is correct for two lamps?",
+              "vi": "Câu nào đúng với hai cái đèn?"
+            },
+            "options": [
+              "C’est des lampe.",
+              "Ce sont des lampes.",
+              "Ce sont les lampe."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Ce sont des lampes.",
+              "vi": "Ce sont des lampes."
+            }
+          }
+        },
+        {
+          "id": "w03d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "gender",
+            "prompt": {
+              "en": "Guess the gender: situation",
+              "vi": "Đoán giống: situation"
+            },
+            "options": [
+              "feminine",
+              "masculine"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "-tion: la situation.",
+              "vi": "-tion: la situation."
+            },
+            "optionsVi": [
+              "giống cái",
+              "giống đực"
+            ]
+          }
+        },
+        {
+          "id": "w03d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "plural",
+            "prompt": {
+              "en": "Review from day 2: you count people with…",
+              "vi": "Ôn ngày 2: đếm người dùng…"
+            },
+            "options": [
+              "personnes",
+              "gens"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "trois personnes.",
+              "vi": "trois personnes."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1210 @@
+{
+  "id": "fr-a1-w01-d05",
+  "language": "fr",
+  "level": "pre-a1",
+  "week": 1,
+  "day": 5,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-29",
+    "aiReview": {
+      "date": "2026-11-29",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Register fix: Moi de même instead of Moi aussi in a professional meeting; French spellings Hué / Hanoï in options."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Speaking: meeting people",
+    "vi": "Nói: gặp gỡ mọi người"
+  },
+  "prerequisites": [
+    "fr-a1-w01-d04"
+  ],
+  "outcomes": [
+    {
+      "id": "o-introduce",
+      "en": "Introduce someone formally and informally.",
+      "vi": "Giới thiệu một người theo cách lịch sự và thân mật."
+    },
+    {
+      "id": "o-smalltalk",
+      "en": "Hold a short first conversation: names, where you are from, how you are.",
+      "vi": "Thực hiện một cuộc trò chuyện đầu tiên ngắn: tên, quê, sức khỏe."
+    },
+    {
+      "id": "o-intonation",
+      "en": "Ask a yes/no question with rising intonation.",
+      "vi": "Đặt câu hỏi có/không bằng ngữ điệu lên giọng."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-jetepresente",
+      "fr": "je te présente…",
+      "pos": "expression",
+      "ipa": "ʒə tə pʁe.zɑ̃t",
+      "en": "let me introduce… (to a friend, informal)",
+      "vi": "mình giới thiệu với bạn… (thân mật)",
+      "ex": {
+        "fr": "Léa, je te présente Karim.",
+        "en": "Léa, this is Karim.",
+        "vi": "Léa, mình giới thiệu với bạn, đây là Karim."
+      },
+      "note": null
+    },
+    {
+      "id": "v-jevouspresente",
+      "fr": "je vous présente…",
+      "pos": "expression",
+      "ipa": "ʒə vu pʁe.zɑ̃t",
+      "en": "may I introduce… (polite, or to several people)",
+      "vi": "xin giới thiệu với ông/bà/các bạn… (lịch sự, hoặc với nhiều người)",
+      "ex": {
+        "fr": "Madame Petit, je vous présente Linh.",
+        "en": "Mrs Petit, may I introduce Linh.",
+        "vi": "Thưa bà Petit, xin giới thiệu với bà, đây là Linh."
+      },
+      "note": null
+    },
+    {
+      "id": "v-ravi",
+      "fr": "ravi / ravie",
+      "pos": "adjective",
+      "ipa": "ʁa.vi",
+      "en": "delighted (to meet you)",
+      "vi": "rất vui (được gặp)",
+      "ex": {
+        "fr": "Ravie de vous rencontrer !",
+        "en": "Delighted to meet you! (said by a woman)",
+        "vi": "Rất vui được gặp ông/bà! (người nói là nữ)"
+      },
+      "note": {
+        "en": "Like enchanté: a woman writes ravie. Both sound the same.",
+        "vi": "Giống enchanté: phụ nữ viết ravie. Hai dạng đọc giống nhau."
+      }
+    },
+    {
+      "id": "v-tuesdou",
+      "fr": "Tu es d’où ?",
+      "pos": "expression",
+      "ipa": "ty ɛ du",
+      "en": "Where are you from? (informal)",
+      "vi": "Bạn đến từ đâu? (thân mật)",
+      "ex": {
+        "fr": "Tu es d’où, Karim ?",
+        "en": "Where are you from, Karim?",
+        "vi": "Karim đến từ đâu?"
+      },
+      "note": {
+        "en": "Polite form: Vous êtes d’où ?",
+        "vi": "Dạng lịch sự: Vous êtes d’où ?"
+      }
+    },
+    {
+      "id": "v-excusezmoi",
+      "fr": "excusez-moi",
+      "pos": "expression",
+      "ipa": "ɛk.sky.ze mwa",
+      "en": "excuse me (polite)",
+      "vi": "xin lỗi (lịch sự, để bắt chuyện hoặc xin phép)",
+      "ex": {
+        "fr": "Excusez-moi, vous êtes madame Petit ?",
+        "en": "Excuse me, are you Mrs Petit?",
+        "vi": "Xin lỗi, bà có phải là bà Petit không?"
+      },
+      "note": {
+        "en": "With tu: excuse-moi.",
+        "vi": "Với tu: excuse-moi."
+      }
+    },
+    {
+      "id": "v-desole",
+      "fr": "désolé / désolée",
+      "pos": "adjective",
+      "ipa": "de.zɔ.le",
+      "en": "sorry",
+      "vi": "xin lỗi, rất tiếc",
+      "ex": {
+        "fr": "Désolée, je ne comprends pas.",
+        "en": "Sorry, I don’t understand. (said by a woman)",
+        "vi": "Xin lỗi, tôi không hiểu. (người nói là nữ)"
+      },
+      "note": {
+        "en": "Désolé apologises; excusez-moi gets attention or asks permission.",
+        "vi": "Désolé là lời xin lỗi vì lỗi của mình; excusez-moi để gây chú ý hoặc xin phép."
+      }
+    },
+    {
+      "id": "v-biensur",
+      "fr": "bien sûr",
+      "pos": "expression",
+      "ipa": "bjɛ̃ syʁ",
+      "en": "of course",
+      "vi": "tất nhiên, dĩ nhiên",
+      "ex": {
+        "fr": "Oui, bien sûr !",
+        "en": "Yes, of course!",
+        "vi": "Vâng, tất nhiên rồi!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-bonnesoiree",
+      "fr": "Bonne soirée !",
+      "pos": "expression",
+      "ipa": "bɔn swa.ʁe",
+      "en": "Have a good evening!",
+      "vi": "Chúc buổi tối vui vẻ!",
+      "ex": {
+        "fr": "Merci, bonne soirée !",
+        "en": "Thanks, have a good evening!",
+        "vi": "Cảm ơn, chúc buổi tối vui vẻ!"
+      },
+      "note": {
+        "en": "Bonsoir greets; Bonne soirée ! is said when you leave.",
+        "vi": "Bonsoir để chào khi gặp; Bonne soirée ! nói khi chia tay."
+      }
+    },
+    {
+      "id": "v-bonweekend",
+      "fr": "Bon week-end !",
+      "pos": "expression",
+      "ipa": "bɔ̃ wi.kɛnd",
+      "en": "Have a good weekend!",
+      "vi": "Cuối tuần vui vẻ!",
+      "ex": {
+        "fr": "À lundi ! Bon week-end !",
+        "en": "See you Monday! Have a good weekend!",
+        "vi": "Hẹn thứ Hai nhé! Cuối tuần vui vẻ!"
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w01d05-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-introduce",
+        "o-smalltalk"
+      ],
+      "title": {
+        "en": "New words: introductions and polite phrases",
+        "vi": "Từ mới: giới thiệu và câu lịch sự"
+      },
+      "words": [
+        "v-jetepresente",
+        "v-jevouspresente",
+        "v-ravi",
+        "v-tuesdou",
+        "v-excusezmoi",
+        "v-desole",
+        "v-biensur",
+        "v-bonnesoiree",
+        "v-bonweekend"
+      ],
+      "steps": [
+        {
+          "id": "w01d05-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "polite-phrases",
+            "prompt": {
+              "en": "Match each French expression with its meaning.",
+              "vi": "Nối mỗi cách diễn đạt tiếng Pháp với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "bien sûr",
+                {
+                  "en": "of course",
+                  "vi": "tất nhiên"
+                }
+              ],
+              [
+                "excusez-moi",
+                {
+                  "en": "excuse me",
+                  "vi": "xin lỗi (bắt chuyện)"
+                }
+              ],
+              [
+                "désolé",
+                {
+                  "en": "sorry",
+                  "vi": "xin lỗi, rất tiếc"
+                }
+              ],
+              [
+                "Bonne soirée !",
+                {
+                  "en": "Have a good evening!",
+                  "vi": "Chúc buổi tối vui vẻ!"
+                }
+              ],
+              [
+                "Bon week-end !",
+                {
+                  "en": "Have a good weekend!",
+                  "vi": "Cuối tuần vui vẻ!"
+                }
+              ],
+              [
+                "ravie",
+                {
+                  "en": "delighted",
+                  "vi": "rất vui"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w01d05-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "polite-phrases",
+            "prompt": {
+              "en": "You want to ask a stranger in the street a question. How do you start?",
+              "vi": "Bạn muốn hỏi một người lạ ngoài phố. Bạn mở đầu thế nào?"
+            },
+            "options": [
+              "Désolé !",
+              "Excusez-moi, madame…",
+              "Bonne soirée !"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Excusez-moi gets someone’s attention politely. Désolé is an apology.",
+              "vi": "Excusez-moi để gây chú ý một cách lịch sự. Désolé là lời xin lỗi."
+            }
+          }
+        },
+        {
+          "id": "w01d05-v-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "greetings",
+            "prompt": {
+              "en": "You leave a friend’s dinner at 11 p.m. What do you say?",
+              "vi": "Bạn rời bữa tối nhà bạn lúc 11 giờ đêm. Bạn nói gì?"
+            },
+            "options": [
+              "Bonsoir !",
+              "Bonne journée !",
+              "Bonne soirée !"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Leaving in the evening: Bonne soirée ! (Bonsoir is for arriving.)",
+              "vi": "Chia tay buổi tối: Bonne soirée ! (Bonsoir dùng khi đến.)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w01d05-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-introduce",
+        "o-smalltalk"
+      ],
+      "title": {
+        "en": "Grammar: introducing people and asking where they are from",
+        "vi": "Ngữ pháp: giới thiệu người khác và hỏi quê quán"
+      },
+      "grammarTopic": {
+        "id": "g-presenter",
+        "level": "pre-a1",
+        "title": {
+          "en": "Je te / je vous présente; d’où",
+          "vi": "Je te / je vous présente; d’où"
+        }
+      },
+      "steps": [
+        {
+          "id": "w01d05-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Introducing someone",
+            "vi": "Giới thiệu một người"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can introduce two people to each other and keep a first conversation going.",
+                "vi": "Cuối bài, bạn có thể giới thiệu hai người với nhau và duy trì cuộc trò chuyện đầu tiên."
+              }
+            },
+            {
+              "t": "patterns",
+              "rows": [
+                [
+                  "Je te présente Karim.",
+                  {
+                    "en": "to one friend (tu)",
+                    "vi": "với một người bạn (tu)"
+                  },
+                  {
+                    "en": "This is Karim. / Let me introduce Karim.",
+                    "vi": "Đây là Karim. / Mình giới thiệu Karim."
+                  }
+                ],
+                [
+                  "Je vous présente Karim.",
+                  {
+                    "en": "politely, or to several people (vous)",
+                    "vi": "lịch sự, hoặc với nhiều người (vous)"
+                  },
+                  {
+                    "en": "May I introduce Karim.",
+                    "vi": "Xin giới thiệu Karim."
+                  }
+                ],
+                [
+                  "Voici Karim.",
+                  {
+                    "en": "neutral, any situation",
+                    "vi": "trung tính, mọi tình huống"
+                  },
+                  {
+                    "en": "This is Karim.",
+                    "vi": "Đây là Karim."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Te and vous here mean “to you”: they match the tu or vous you use with the listener.",
+                "vi": "Te và vous ở đây nghĩa là “với bạn”: chúng khớp với tu hoặc vous bạn dùng với người nghe."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "The answer is the same as when you meet someone: Enchanté(e) ! or, a little warmer, Ravi(e) de vous rencontrer ! With tu: Ravi(e) de te rencontrer !",
+                "vi": "Câu đáp giống như khi gặp ai đó lần đầu: Enchanté(e) ! hoặc ấm áp hơn: Ravi(e) de vous rencontrer ! Với tu: Ravi(e) de te rencontrer !"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w01d05-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "Asking where someone is from",
+            "vi": "Hỏi ai đó đến từ đâu"
+          },
+          "blocks": [
+            {
+              "t": "patterns",
+              "rows": [
+                [
+                  "Tu es d’où ?",
+                  {
+                    "en": "informal",
+                    "vi": "thân mật"
+                  },
+                  {
+                    "en": "Where are you from?",
+                    "vi": "Bạn đến từ đâu?"
+                  }
+                ],
+                [
+                  "Vous êtes d’où ?",
+                  {
+                    "en": "polite, everyday",
+                    "vi": "lịch sự, hằng ngày"
+                  },
+                  {
+                    "en": "Where are you from?",
+                    "vi": "Ông/bà đến từ đâu?"
+                  }
+                ],
+                [
+                  "Je suis de Hanoï. Et toi ? / Et vous ?",
+                  {
+                    "en": "answer, then ask back",
+                    "vi": "trả lời, rồi hỏi lại"
+                  },
+                  {
+                    "en": "I’m from Hanoi. And you?",
+                    "vi": "Tôi đến từ Hà Nội. Còn bạn?"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "d’où = de + où (where). Où has a grave accent; ou without an accent means “or”.",
+                "vi": "d’où = de + où (ở đâu). Où có dấu huyền; ou không dấu nghĩa là “hoặc”."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w01d05-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "presenting",
+            "prompt": {
+              "en": "You introduce your friend Karim to your boss. What do you say to your boss?",
+              "vi": "Bạn giới thiệu bạn mình là Karim với sếp. Bạn nói gì với sếp?"
+            },
+            "options": [
+              "Je te présente Karim.",
+              "Je vous présente Karim."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "You say vous to your boss: je vous présente.",
+              "vi": "Bạn dùng vous với sếp: je vous présente."
+            }
+          }
+        },
+        {
+          "id": "w01d05-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "presenting",
+            "prompt": {
+              "en": "You introduce Karim to your friend Léa. What do you say to Léa?",
+              "vi": "Bạn giới thiệu Karim với bạn mình là Léa. Bạn nói gì với Léa?"
+            },
+            "options": [
+              "Léa, je te présente Karim.",
+              "Léa, je vous présente Karim."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Léa is a friend (tu): je te présente.",
+              "vi": "Léa là bạn (tu): je te présente."
+            }
+          }
+        },
+        {
+          "id": "w01d05-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "presenting",
+            "prompt": {
+              "en": "Complete (polite): Madame Petit, je ___ présente Linh.",
+              "vi": "Hoàn thành (lịch sự): Madame Petit, je ___ présente Linh."
+            },
+            "accepted": [
+              "vous"
+            ],
+            "explanation": {
+              "en": "Polite: je vous présente.",
+              "vi": "Lịch sự: je vous présente."
+            },
+            "frame": "Madame Petit, je ___ présente Linh."
+          }
+        },
+        {
+          "id": "w01d05-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "introductions",
+            "prompt": {
+              "en": "Write the informal question: “Where are you from?”",
+              "vi": "Viết câu hỏi thân mật: “Bạn đến từ đâu?”"
+            },
+            "accepted": [
+              "Tu es d’où ?"
+            ],
+            "explanation": {
+              "en": "Tu es d’où ? — d’ with an apostrophe, où with a grave accent.",
+              "vi": "Tu es d’où ? — d’ có dấu nháy, où có dấu huyền."
+            }
+          }
+        },
+        {
+          "id": "w01d05-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "agreement",
+            "prompt": {
+              "en": "Linh (a woman) meets your boss. What does she say?",
+              "vi": "Linh (nữ) gặp sếp của bạn. Cô ấy nói gì?"
+            },
+            "options": [
+              "Ravi de vous rencontrer !",
+              "Ravie de vous rencontrer !",
+              "Ravie de te rencontrer !"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A woman: ravie. To a boss: vous.",
+              "vi": "Người nữ: ravie. Với sếp: vous."
+            }
+          }
+        },
+        {
+          "id": "w01d05-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "introductions",
+            "prompt": {
+              "en": "Put the words in order: “I’m from Hue. And you?” (polite)",
+              "vi": "Sắp xếp các từ: “Tôi đến từ Huế. Còn ông/bà?” (lịch sự)"
+            },
+            "tokens": [
+              "vous",
+              "Hué.",
+              "Je",
+              "?",
+              "de",
+              "Et",
+              "suis"
+            ],
+            "answer": [
+              "Je",
+              "suis",
+              "de",
+              "Hué.",
+              "Et",
+              "vous",
+              "?"
+            ],
+            "explanation": {
+              "en": "Je suis de Hué. Et vous ?",
+              "vi": "Je suis de Hué. Et vous ?"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w01d05-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-intonation"
+      ],
+      "title": {
+        "en": "Pronunciation: question intonation",
+        "vi": "Phát âm: ngữ điệu câu hỏi"
+      },
+      "steps": [
+        {
+          "id": "w01d05-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Asking with your voice",
+            "vi": "Hỏi bằng giọng"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In everyday French you can turn a statement into a yes/no question just by raising your voice at the end. The words stay the same.",
+                "vi": "Trong tiếng Pháp hằng ngày, bạn có thể biến một câu kể thành câu hỏi có/không chỉ bằng cách lên giọng ở cuối câu. Các từ vẫn giữ nguyên."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Vous êtes étudiante.",
+                  {
+                    "en": "You are a student. (voice falls)",
+                    "vi": "Chị là sinh viên. (giọng xuống)"
+                  }
+                ],
+                [
+                  "Vous êtes étudiante ?",
+                  {
+                    "en": "Are you a student? (voice rises)",
+                    "vi": "Chị là sinh viên à? (giọng lên)"
+                  }
+                ],
+                [
+                  "Tu es de Lyon ?",
+                  {
+                    "en": "Are you from Lyon? (voice rises)",
+                    "vi": "Bạn đến từ Lyon à? (giọng lên)"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "French stresses the last syllable of a group, not the first: é-tu-diANTE, Ly-ON. Keep the other syllables even.",
+                "vi": "Tiếng Pháp nhấn ở âm tiết cuối của cụm từ, không phải âm đầu: é-tu-diANTE, Ly-ON. Giữ các âm tiết còn lại đều nhau."
+              }
+            },
+            {
+              "t": "compare",
+              "text": {
+                "en": "Vietnamese uses tones on every syllable and question words like “không” or “à”. In French, the pitch movement is over the whole sentence and only the end goes up.",
+                "vi": "Tiếng Việt dùng thanh điệu cho từng âm tiết và từ để hỏi như “không” hay “à”. Trong tiếng Pháp, cao độ thay đổi trên cả câu và chỉ cuối câu lên giọng."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "The device voice does not always make the rise clear. Exaggerate it when you practise.",
+                "vi": "Giọng đọc của thiết bị không phải lúc nào cũng lên giọng rõ. Hãy cường điệu khi luyện tập."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w01d05-p-rep",
+          "kind": "repeat",
+          "heading": {
+            "en": "Listen and repeat: statement, then question",
+            "vi": "Nghe và nhắc lại: câu kể, rồi câu hỏi"
+          },
+          "items": [
+            {
+              "fr": "Tu es étudiant.",
+              "ipa": "ty ɛ e.ty.djɑ̃"
+            },
+            {
+              "fr": "Tu es étudiant ?",
+              "ipa": "ty ɛ e.ty.djɑ̃ ↗"
+            },
+            {
+              "fr": "Vous êtes de Paris.",
+              "ipa": "vu.z‿ɛt də pa.ʁi"
+            },
+            {
+              "fr": "Vous êtes de Paris ?",
+              "ipa": "vu.z‿ɛt də pa.ʁi ↗"
+            },
+            {
+              "fr": "Ça va.",
+              "ipa": "sa va ↘"
+            },
+            {
+              "fr": "Ça va ?",
+              "ipa": "sa va ↗"
+            }
+          ]
+        },
+        {
+          "id": "w01d05-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "intonation",
+            "prompt": {
+              "en": "Where does the voice rise in Vous êtes de Lyon ?",
+              "vi": "Trong Vous êtes de Lyon ?, giọng lên ở đâu?"
+            },
+            "options": [
+              "On Vous",
+              "On êtes",
+              "On the end: Lyon"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "In a yes/no question the voice rises at the end of the sentence.",
+              "vi": "Trong câu hỏi có/không, giọng lên ở cuối câu."
+            },
+            "optionsVi": [
+              "Ở Vous",
+              "Ở êtes",
+              "Ở cuối: Lyon"
+            ]
+          }
+        },
+        {
+          "id": "w01d05-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "intonation",
+            "prompt": {
+              "en": "Which syllable is stressed in étudiante?",
+              "vi": "Âm tiết nào được nhấn trong étudiante?"
+            },
+            "options": [
+              "é",
+              "tu",
+              "diante"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "French stresses the last pronounced syllable: é-tu-DIANTE.",
+              "vi": "Tiếng Pháp nhấn âm tiết cuối được đọc: é-tu-DIANTE."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w01d05-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-introduce",
+        "o-smalltalk"
+      ],
+      "title": {
+        "en": "Listening: two introductions",
+        "vi": "Nghe: hai lần giới thiệu"
+      },
+      "steps": [
+        {
+          "id": "w01d05-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Dialogue 1 — At a party",
+            "vi": "Hội thoại 1 — Ở bữa tiệc"
+          },
+          "context": {
+            "en": "Léa introduces her friend Karim to Minh.",
+            "vi": "Léa giới thiệu bạn mình là Karim với Minh."
+          },
+          "lines": [
+            {
+              "sp": "Léa",
+              "fr": "Minh, je te présente Karim, un ami.",
+              "en": "Minh, this is Karim, a friend.",
+              "vi": "Minh, giới thiệu với bạn, đây là Karim, một người bạn."
+            },
+            {
+              "sp": "Minh",
+              "fr": "Salut, Karim ! Enchanté.",
+              "en": "Hi, Karim! Nice to meet you.",
+              "vi": "Chào Karim! Rất vui được gặp bạn."
+            },
+            {
+              "sp": "Karim",
+              "fr": "Enchanté ! Tu es d’où, Minh ?",
+              "en": "Nice to meet you! Where are you from, Minh?",
+              "vi": "Rất vui được gặp bạn! Minh đến từ đâu?"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Je suis de Hué, au Vietnam. Et toi ?",
+              "en": "I’m from Hue, in Vietnam. And you?",
+              "vi": "Mình đến từ Huế, ở Việt Nam. Còn bạn?"
+            },
+            {
+              "sp": "Karim",
+              "fr": "Moi, je suis de Marseille.",
+              "en": "I’m from Marseille.",
+              "vi": "Mình đến từ Marseille."
+            }
+          ]
+        },
+        {
+          "id": "w01d05-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "introductions",
+            "prompt": {
+              "en": "Where is Karim from?",
+              "vi": "Karim đến từ đâu?"
+            },
+            "options": [
+              "Hué",
+              "Marseille",
+              "Paris"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Moi, je suis de Marseille.",
+              "vi": "Moi, je suis de Marseille."
+            }
+          }
+        },
+        {
+          "id": "w01d05-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "presenting",
+            "prompt": {
+              "en": "How does Léa introduce Karim?",
+              "vi": "Léa giới thiệu Karim thế nào?"
+            },
+            "options": [
+              "Je vous présente Karim.",
+              "Voici Karim, un collègue.",
+              "Je te présente Karim, un ami."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Minh is her friend, so she uses je te présente.",
+              "vi": "Minh là bạn của cô ấy, nên cô ấy dùng je te présente."
+            }
+          }
+        },
+        {
+          "id": "w01d05-l-d2",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Dialogue 2 — At a conference",
+            "vi": "Hội thoại 2 — Ở hội nghị"
+          },
+          "context": {
+            "en": "A woman introduces a new colleague to a client.",
+            "vi": "Một phụ nữ giới thiệu đồng nghiệp mới với khách hàng."
+          },
+          "lines": [
+            {
+              "sp": "Mme Petit",
+              "fr": "Monsieur Garnier, je vous présente Linh Nguyen, une nouvelle collègue.",
+              "en": "Mr Garnier, may I introduce Linh Nguyen, a new colleague.",
+              "vi": "Thưa ông Garnier, xin giới thiệu với ông, đây là Linh Nguyen, một đồng nghiệp mới."
+            },
+            {
+              "sp": "M. Garnier",
+              "fr": "Enchanté, madame. Vous êtes d’où ?",
+              "en": "Nice to meet you, madam. Where are you from?",
+              "vi": "Rất vui được gặp chị. Chị đến từ đâu?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Je suis de Hanoï, mais j’habite à Lyon. Ravie de vous rencontrer !",
+              "en": "I’m from Hanoi, but I live in Lyon. Delighted to meet you!",
+              "vi": "Tôi đến từ Hà Nội, nhưng tôi sống ở Lyon. Rất vui được gặp ông!"
+            },
+            {
+              "sp": "M. Garnier",
+              "fr": "Moi de même. Bienvenue !",
+              "en": "Likewise. Welcome!",
+              "vi": "Tôi cũng vậy. Chào mừng chị!"
+            }
+          ],
+          "glossary": [
+            [
+              "Moi de même.",
+              {
+                "en": "Likewise. (more formal than moi aussi)",
+                "vi": "Tôi cũng vậy. (trang trọng hơn moi aussi)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w01d05-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "tu-vous",
+            "prompt": {
+              "en": "Do Linh and M. Garnier use tu or vous?",
+              "vi": "Linh và ông Garnier dùng tu hay vous?"
+            },
+            "options": [
+              "tu",
+              "vous"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Je vous présente… Vous êtes d’où ? — a professional situation.",
+              "vi": "Je vous présente… Vous êtes d’où ? — tình huống công việc."
+            }
+          }
+        },
+        {
+          "id": "w01d05-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "introductions",
+            "prompt": {
+              "en": "Where does Linh live?",
+              "vi": "Linh sống ở đâu?"
+            },
+            "options": [
+              "Hanoï",
+              "Lyon",
+              "Marseille"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Je suis de Hanoï, mais j’habite à Lyon.",
+              "vi": "Je suis de Hanoï, mais j’habite à Lyon."
+            }
+          }
+        },
+        {
+          "id": "w01d05-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Je vous présente Linh."
+            ],
+            "explanation": {
+              "en": "Je vous présente Linh. — é in présente.",
+              "vi": "Je vous présente Linh. — é trong présente."
+            },
+            "audio": "Je vous présente Linh.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w01d05-speak",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 11,
+        "60": 15
+      },
+      "outcomes": [
+        "o-introduce",
+        "o-smalltalk",
+        "o-intonation"
+      ],
+      "title": {
+        "en": "Speaking: role-plays",
+        "vi": "Nói: đóng vai"
+      },
+      "steps": [
+        {
+          "id": "w01d05-s-how",
+          "kind": "info",
+          "heading": {
+            "en": "How to practise speaking here",
+            "vi": "Cách luyện nói ở đây"
+          },
+          "blocks": [
+            {
+              "t": "list",
+              "items": [
+                {
+                  "en": "Listen to the question twice.",
+                  "vi": "Nghe câu hỏi hai lần."
+                },
+                {
+                  "en": "Say your answer out loud before you record. Then record it.",
+                  "vi": "Nói to câu trả lời trước khi ghi âm. Rồi ghi âm."
+                },
+                {
+                  "en": "Open the model answer, compare, and rate yourself honestly. The app cannot score your pronunciation.",
+                  "vi": "Mở câu trả lời mẫu, so sánh và tự đánh giá thật lòng. Ứng dụng không chấm được phát âm của bạn."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w01d05-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "At a party, someone your age greets you. Answer: say hi, give your name and ask theirs.",
+            "vi": "Ở bữa tiệc, một người cùng tuổi chào bạn. Trả lời: chào lại, nói tên bạn và hỏi tên họ."
+          },
+          "question": "Salut ! Moi, c’est Hugo.",
+          "reference": "Salut, Hugo ! Moi, c’est Minh. Enchanté !"
+        },
+        {
+          "id": "w01d05-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "A new colleague asks where you are from. Answer politely and ask back.",
+            "vi": "Một đồng nghiệp mới hỏi bạn đến từ đâu. Trả lời lịch sự và hỏi lại."
+          },
+          "question": "Vous êtes d’où ?",
+          "reference": "Je suis de Hanoï, mais j’habite à Lyon. Et vous ?"
+        },
+        {
+          "id": "w01d05-s3",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Introduce your friend Léa to your teacher, Mme Dubois.",
+            "vi": "Giới thiệu bạn mình là Léa với cô giáo, bà Dubois."
+          },
+          "question": "Bonjour ! Qui est-ce ?",
+          "reference": "Madame Dubois, je vous présente Léa, une amie."
+        },
+        {
+          "id": "w01d05-s4",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Ask the question with rising intonation: “Are you a student?” (polite, to a woman)",
+            "vi": "Đặt câu hỏi bằng giọng lên: “Chị là sinh viên à?” (lịch sự, với nữ)"
+          },
+          "question": "Je m’appelle Sofia.",
+          "reference": "Enchanté, Sofia. Vous êtes étudiante ?"
+        }
+      ]
+    },
+    {
+      "id": "w01d05-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-introduce",
+        "o-smalltalk"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w01d05-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "polite-phrases",
+            "prompt": {
+              "en": "You bump into someone by accident. What do you say?",
+              "vi": "Bạn vô tình va vào ai đó. Bạn nói gì?"
+            },
+            "options": [
+              "Bien sûr !",
+              "Désolé !",
+              "Moi aussi !"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Désolé(e) ! apologises. (Pardon ! also works.)",
+              "vi": "Désolé(e) ! là lời xin lỗi. (Pardon ! cũng được.)"
+            }
+          }
+        },
+        {
+          "id": "w01d05-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "presenting",
+            "prompt": {
+              "en": "Translate (informal, to your friend Hugo): “Hugo, this is Léa.” Use je te présente.",
+              "vi": "Dịch (thân mật, với bạn Hugo): “Hugo, đây là Léa.” Dùng je te présente."
+            },
+            "accepted": [
+              "Hugo, je te présente Léa."
+            ],
+            "explanation": {
+              "en": "Hugo, je te présente Léa.",
+              "vi": "Hugo, je te présente Léa."
+            }
+          }
+        },
+        {
+          "id": "w01d05-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "etre",
+            "prompt": {
+              "en": "Review from day 4: Karim et Léa … de Marseille.",
+              "vi": "Ôn ngày 4: Karim et Léa … de Marseille."
+            },
+            "options": [
+              "est",
+              "sommes",
+              "sont"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Two people (ils): sont.",
+              "vi": "Hai người (ils): sont."
+            }
+          }
+        },
+        {
+          "id": "w01d05-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "greetings",
+            "prompt": {
+              "en": "It’s Friday afternoon. You leave work. What do you say to colleagues?",
+              "vi": "Chiều thứ Sáu, bạn tan làm. Bạn nói gì với đồng nghiệp?"
+            },
+            "options": [
+              "Bon week-end !",
+              "Bonsoir !",
+              "Enchanté !"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Bon week-end ! — have a good weekend.",
+              "vi": "Bon week-end ! — cuối tuần vui vẻ."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

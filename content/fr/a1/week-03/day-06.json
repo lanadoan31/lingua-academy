@@ -1,0 +1,1005 @@
+{
+  "id": "fr-a1-w03-d06",
+  "language": "fr",
+  "level": "a1",
+  "week": 3,
+  "day": 6,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-29",
+    "aiReview": {
+      "date": "2026-11-29",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Checked against docs/CHARACTERS.md; no corrections needed."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Week 3 review and check",
+    "vi": "Ôn tập và kiểm tra tuần 3"
+  },
+  "prerequisites": [
+    "fr-a1-w03-d05"
+  ],
+  "outcomes": [
+    {
+      "id": "o-w3-articles",
+      "en": "Choose un, une, des, le, la, l’, les correctly.",
+      "vi": "Chọn đúng un, une, des, le, la, l’, les."
+    },
+    {
+      "id": "o-w3-plural",
+      "en": "Write regular and irregular plurals, and hear the plural.",
+      "vi": "Viết số nhiều có quy tắc và bất quy tắc, và nghe ra số nhiều."
+    },
+    {
+      "id": "o-w3-describe",
+      "en": "Describe a room and the things in it.",
+      "vi": "Miêu tả một căn phòng và đồ vật trong đó."
+    }
+  ],
+  "vocabulary": [],
+  "activities": [
+    {
+      "id": "w03d06-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-w3-articles",
+        "o-w3-plural"
+      ],
+      "title": {
+        "en": "Review: articles and plurals",
+        "vi": "Ôn tập: mạo từ và số nhiều"
+      },
+      "grammarTopic": {
+        "id": "g-w03-review",
+        "level": "a1",
+        "title": {
+          "en": "Week 3 grammar review",
+          "vi": "Ôn tập ngữ pháp tuần 3"
+        }
+      },
+      "steps": [
+        {
+          "id": "w03d06-g-sum",
+          "kind": "info",
+          "heading": {
+            "en": "Week 3 at a glance",
+            "vi": "Tuần 3 tóm tắt"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Article",
+                  "vi": "Mạo từ"
+                },
+                {
+                  "en": "Masculine",
+                  "vi": "Giống đực"
+                },
+                {
+                  "en": "Feminine",
+                  "vi": "Giống cái"
+                },
+                {
+                  "en": "Plural",
+                  "vi": "Số nhiều"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "a / some",
+                    "vi": "một / vài"
+                  },
+                  "un sac",
+                  "une clé",
+                  "des sacs, des clés"
+                ],
+                [
+                  {
+                    "en": "the",
+                    "vi": "xác định"
+                  },
+                  "le sac / l’ami",
+                  "la clé / l’école",
+                  "les sacs, les écoles"
+                ]
+              ]
+            },
+            {
+              "t": "list",
+              "items": [
+                {
+                  "en": "Learn every noun with its article. Endings help: -tion, -té → feminine; -ment, -eau, -age → masculine (with exceptions).",
+                  "vi": "Học mọi danh từ kèm mạo từ. Đuôi từ giúp ích: -tion, -té → giống cái; -ment, -eau, -age → giống đực (có ngoại lệ)."
+                },
+                {
+                  "en": "Plural -s is silent; you hear the plural in les / des and in liaison.",
+                  "vi": "Chữ -s số nhiều không đọc; bạn nghe số nhiều qua les / des và qua nối âm."
+                },
+                {
+                  "en": "-eau, -eu → +x; -al → -aux; -s, -x, -z → no change.",
+                  "vi": "-eau, -eu → +x; -al → -aux; -s, -x, -z → không đổi."
+                },
+                {
+                  "en": "C’est + one thing; ce sont + several things.",
+                  "vi": "C’est + một vật; ce sont + nhiều vật."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w03d06-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "articles",
+            "prompt": {
+              "en": "… fenêtre est ouverte.",
+              "vi": "… fenêtre est ouverte."
+            },
+            "options": [
+              "Le",
+              "La",
+              "L’"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "la fenêtre (f).",
+              "vi": "la fenêtre (c)."
+            }
+          }
+        },
+        {
+          "id": "w03d06-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "articles",
+            "prompt": {
+              "en": "J’ai … ordinateur.",
+              "vi": "J’ai … ordinateur."
+            },
+            "options": [
+              "un",
+              "une",
+              "l’"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "ordinateur (m): un ordinateur.",
+              "vi": "ordinateur (đ): un ordinateur."
+            }
+          }
+        },
+        {
+          "id": "w03d06-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "articles",
+            "prompt": {
+              "en": "Write “the school”.",
+              "vi": "Viết “trường học” (xác định)."
+            },
+            "accepted": [
+              "l’école"
+            ],
+            "explanation": {
+              "en": "l’ before a vowel.",
+              "vi": "l’ trước nguyên âm."
+            }
+          }
+        },
+        {
+          "id": "w03d06-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "plural",
+            "prompt": {
+              "en": "Plural: un cadeau → des ___",
+              "vi": "Số nhiều: un cadeau → des ___"
+            },
+            "accepted": [
+              "cadeaux"
+            ],
+            "explanation": {
+              "en": "-eau → -eaux.",
+              "vi": "-eau → -eaux."
+            },
+            "frame": "des ___"
+          }
+        },
+        {
+          "id": "w03d06-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "plural",
+            "prompt": {
+              "en": "Plural: un animal → des ___",
+              "vi": "Số nhiều: un animal → des ___"
+            },
+            "accepted": [
+              "animaux"
+            ],
+            "explanation": {
+              "en": "-al → -aux.",
+              "vi": "-al → -aux."
+            },
+            "frame": "des ___"
+          }
+        },
+        {
+          "id": "w03d06-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "cest-cesont",
+            "prompt": {
+              "en": "… des lunettes.",
+              "vi": "… des lunettes."
+            },
+            "options": [
+              "Ce sont",
+              "C’est"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Plural: ce sont.",
+              "vi": "Số nhiều: ce sont."
+            }
+          }
+        },
+        {
+          "id": "w03d06-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "gender",
+            "prompt": {
+              "en": "Guess the gender: information",
+              "vi": "Đoán giống: information"
+            },
+            "options": [
+              "masculine",
+              "feminine"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "-tion: l’information (f).",
+              "vi": "-tion: l’information (c)."
+            },
+            "optionsVi": [
+              "giống đực",
+              "giống cái"
+            ]
+          }
+        },
+        {
+          "id": "w03d06-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "plural",
+            "prompt": {
+              "en": "How do you count people?",
+              "vi": "Đếm người thế nào?"
+            },
+            "options": [
+              "vingt gens",
+              "vingt personnes",
+              "vingt personne"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "vingt personnes.",
+              "vi": "vingt personnes."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w03d06-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 8,
+        "60": 11
+      },
+      "outcomes": [
+        "o-w3-plural",
+        "o-w3-describe"
+      ],
+      "title": {
+        "en": "Listening check",
+        "vi": "Kiểm tra nghe"
+      },
+      "steps": [
+        {
+          "id": "w03d06-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Visiting the flat-share",
+            "vi": "Đi xem căn hộ ở ghép"
+          },
+          "context": {
+            "en": "Sofia shows the free room to Mei.",
+            "vi": "Sofia cho Mei xem phòng còn trống."
+          },
+          "lines": [
+            {
+              "sp": "Sofia",
+              "fr": "Voilà la chambre. Il y a un lit, une armoire et un bureau.",
+              "en": "Here’s the room. There’s a bed, a wardrobe and a desk.",
+              "vi": "Phòng đây. Có một cái giường, một tủ quần áo và một bàn làm việc."
+            },
+            {
+              "sp": "Mei",
+              "fr": "Elle est grande ! Et la salle de bains ?",
+              "en": "It’s big! And the bathroom?",
+              "vi": "Rộng quá! Còn phòng tắm thì sao?"
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Il y a deux salles de bains. La cuisine est à côté du salon.",
+              "en": "There are two bathrooms. The kitchen is next to the living room.",
+              "vi": "Có hai phòng tắm. Nhà bếp ở cạnh phòng khách."
+            },
+            {
+              "sp": "Mei",
+              "fr": "Et les animaux ? J’ai un chat.",
+              "en": "And animals? I have a cat.",
+              "vi": "Còn thú nuôi thì sao? Mình có một con mèo."
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Pas de problème : Paul a un chat aussi, Moka !",
+              "en": "No problem: Paul has a cat too, Moka!",
+              "vi": "Không sao: Paul cũng có một con mèo, Moka!"
+            }
+          ],
+          "glossary": [
+            [
+              "une armoire",
+              {
+                "en": "a wardrobe",
+                "vi": "tủ quần áo"
+              }
+            ],
+            [
+              "à côté du",
+              {
+                "en": "next to the",
+                "vi": "bên cạnh"
+              }
+            ],
+            [
+              "Pas de problème",
+              {
+                "en": "No problem",
+                "vi": "Không sao"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w03d06-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "home",
+            "prompt": {
+              "en": "What is in the room?",
+              "vi": "Trong phòng có gì?"
+            },
+            "options": [
+              "A bed, a wardrobe and a desk",
+              "A bed, a table and two chairs",
+              "A desk and a lamp"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "un lit, une armoire et un bureau.",
+              "vi": "un lit, une armoire et un bureau."
+            },
+            "optionsVi": [
+              "Một giường, một tủ quần áo và một bàn làm việc",
+              "Một giường, một bàn và hai ghế",
+              "Một bàn làm việc và một đèn"
+            ]
+          }
+        },
+        {
+          "id": "w03d06-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "plural",
+            "prompt": {
+              "en": "How many bathrooms are there?",
+              "vi": "Có bao nhiêu phòng tắm?"
+            },
+            "options": [
+              "One",
+              "Three",
+              "Two"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "deux salles de bains.",
+              "vi": "deux salles de bains."
+            },
+            "optionsVi": [
+              "Một",
+              "Ba",
+              "Hai"
+            ]
+          }
+        },
+        {
+          "id": "w03d06-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "avoir",
+            "prompt": {
+              "en": "Who has a cat?",
+              "vi": "Ai có mèo?"
+            },
+            "options": [
+              "Only Mei",
+              "Mei and Paul",
+              "Sofia"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "J’ai un chat … Paul a un chat aussi.",
+              "vi": "J’ai un chat … Paul a un chat aussi."
+            },
+            "optionsVi": [
+              "Chỉ Mei",
+              "Mei và Paul",
+              "Sofia"
+            ]
+          }
+        },
+        {
+          "id": "w03d06-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Il y a deux salles de bains."
+            ],
+            "explanation": {
+              "en": "salles with -s; bains already ends in -s.",
+              "vi": "salles có -s; bains vốn đã có -s."
+            },
+            "audio": "Il y a deux salles de bains.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w03d06-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-w3-describe"
+      ],
+      "title": {
+        "en": "Reading check",
+        "vi": "Kiểm tra đọc"
+      },
+      "steps": [
+        {
+          "id": "w03d06-r-text",
+          "kind": "reading",
+          "heading": {
+            "en": "Objets trouvés",
+            "vi": "Objets trouvés"
+          },
+          "words": 56,
+          "origin": "original",
+          "paras": [
+            "Université Lyon 2 — {{Objets trouvés|a-objets}}, semaine du 12 au 18.",
+            "Salle 104 : un parapluie noir, des lunettes, deux cahiers.",
+            "Bibliothèque : un portefeuille (avec une carte d’étudiant), trois livres de français.",
+            "{{Cafétéria|a-cafet}} : une clé USB, des clés de voiture, un téléphone.",
+            "Contact : accueil, {{rez-de-chaussée|a-rdc}}."
+          ],
+          "annotations": {
+            "a-objets": {
+              "fr": "les objets trouvés",
+              "en": "lost property (literally: found objects)",
+              "vi": "đồ thất lạc (nghĩa đen: đồ tìm thấy)",
+              "note": null
+            },
+            "a-cafet": {
+              "fr": "la cafétéria",
+              "en": "the cafeteria",
+              "vi": "căng tin",
+              "note": null
+            },
+            "a-rdc": {
+              "fr": "le rez-de-chaussée",
+              "en": "the ground floor",
+              "vi": "tầng trệt",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w03d06-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "objects",
+            "prompt": {
+              "en": "Minh lost his wallet. Where can it be?",
+              "vi": "Minh làm mất ví. Ví có thể ở đâu?"
+            },
+            "options": [
+              "Room 104",
+              "The cafeteria",
+              "The library"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Bibliothèque : un portefeuille.",
+              "vi": "Bibliothèque : un portefeuille."
+            },
+            "optionsVi": [
+              "Phòng 104",
+              "Căng tin",
+              "Thư viện"
+            ]
+          }
+        },
+        {
+          "id": "w03d06-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "objects",
+            "prompt": {
+              "en": "What was found in the cafeteria?",
+              "vi": "Ở căng tin tìm thấy gì?"
+            },
+            "options": [
+              "An umbrella and glasses",
+              "A USB key, car keys and a phone",
+              "Three French books"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "une clé USB, des clés de voiture, un téléphone.",
+              "vi": "une clé USB, des clés de voiture, un téléphone."
+            },
+            "optionsVi": [
+              "Một cái ô và kính",
+              "Một USB, chìa khóa xe và một điện thoại",
+              "Ba quyển sách tiếng Pháp"
+            ]
+          }
+        },
+        {
+          "id": "w03d06-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "home",
+            "prompt": {
+              "en": "Where is the reception?",
+              "vi": "Quầy lễ tân ở đâu?"
+            },
+            "options": [
+              "On the ground floor",
+              "In room 104",
+              "In the library"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "accueil, rez-de-chaussée.",
+              "vi": "accueil, rez-de-chaussée."
+            },
+            "optionsVi": [
+              "Ở tầng trệt",
+              "Ở phòng 104",
+              "Ở thư viện"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w03d06-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 10,
+        "60": 14
+      },
+      "outcomes": [
+        "o-w3-describe"
+      ],
+      "title": {
+        "en": "Writing and speaking check",
+        "vi": "Kiểm tra viết và nói"
+      },
+      "steps": [
+        {
+          "id": "w03d06-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "You lost your bag. Write a message to lost property (3–4 sentences): what the bag is like and what is inside.",
+            "vi": "Bạn bị mất túi. Viết tin nhắn cho bộ phận đồ thất lạc (3–4 câu): túi như thế nào và trong túi có gì."
+          },
+          "model": "Bonjour, je cherche mon sac. C’est un sac noir. Dans le sac, il y a un ordinateur, des lunettes, deux cahiers et mon portefeuille. Merci beaucoup !",
+          "hints": [
+            {
+              "re": "\\bje cherche\\b",
+              "label": {
+                "en": "je cherche found.",
+                "vi": "Đã có je cherche."
+              },
+              "miss": {
+                "en": "Say what you are looking for: je cherche…",
+                "vi": "Nói bạn đang tìm gì: je cherche…"
+              }
+            },
+            {
+              "re": "(il y a|j['’]ai)",
+              "label": {
+                "en": "Contents listed.",
+                "vi": "Đã liệt kê đồ bên trong."
+              },
+              "miss": {
+                "en": "List what is inside: il y a…",
+                "vi": "Liệt kê đồ bên trong: il y a…"
+              }
+            },
+            {
+              "re": "\\bdes\\s+[a-zé]+(s|x)\\b",
+              "label": {
+                "en": "Plural with des found.",
+                "vi": "Đã có số nhiều với des."
+              },
+              "miss": {
+                "en": "Include a plural: des + noun + s/x.",
+                "vi": "Có một danh từ số nhiều: des + danh từ + s/x."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Polite greeting and thanks.",
+              "vi": "Có lời chào và cảm ơn lịch sự."
+            },
+            {
+              "en": "Correct articles and genders.",
+              "vi": "Mạo từ và giống đúng."
+            },
+            {
+              "en": "Plural spellings checked.",
+              "vi": "Đã kiểm tra cách viết số nhiều."
+            }
+          ]
+        },
+        {
+          "id": "w03d06-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Describe your room in 3–4 sentences: size, furniture, objects.",
+            "vi": "Miêu tả phòng của bạn trong 3–4 câu: kích thước, đồ đạc, đồ vật."
+          },
+          "question": "Ta chambre est comment ?",
+          "reference": "Ma chambre est petite, mais jolie. Il y a un lit, un bureau et une lampe. Sur le bureau, il y a des livres et mon ordinateur."
+        }
+      ]
+    },
+    {
+      "id": "w03d06-check",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-w3-articles",
+        "o-w3-plural"
+      ],
+      "title": {
+        "en": "Week 3 check",
+        "vi": "Kiểm tra tuần 3"
+      },
+      "steps": [
+        {
+          "id": "w03d06-c-intro",
+          "kind": "info",
+          "heading": {
+            "en": "Your week 3 check",
+            "vi": "Bài kiểm tra tuần 3"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Ten questions. Aim for at least seven correct. This is a self-check for practice, not an official test.",
+                "vi": "Mười câu hỏi. Hãy cố gắng đúng ít nhất bảy câu. Đây là bài tự kiểm tra để luyện tập, không phải bài thi chính thức."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w03d06-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "articles",
+            "prompt": {
+              "en": "… chaise",
+              "vi": "… chaise"
+            },
+            "options": [
+              "une",
+              "un"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "une chaise.",
+              "vi": "une chaise."
+            }
+          }
+        },
+        {
+          "id": "w03d06-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "articles",
+            "prompt": {
+              "en": "… homme",
+              "vi": "… homme"
+            },
+            "options": [
+              "le",
+              "la",
+              "l’"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Mute h: l’homme.",
+              "vi": "h câm: l’homme."
+            }
+          }
+        },
+        {
+          "id": "w03d06-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "plural",
+            "prompt": {
+              "en": "Plural: le jeu → les ___",
+              "vi": "Số nhiều: le jeu → les ___"
+            },
+            "accepted": [
+              "jeux"
+            ],
+            "explanation": {
+              "en": "-eu → -eux.",
+              "vi": "-eu → -eux."
+            },
+            "frame": "les ___"
+          }
+        },
+        {
+          "id": "w03d06-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "plural",
+            "prompt": {
+              "en": "Plural: la maison → les ___",
+              "vi": "Số nhiều: la maison → les ___"
+            },
+            "accepted": [
+              "maisons"
+            ],
+            "explanation": {
+              "en": "Regular: + s.",
+              "vi": "Có quy tắc: + s."
+            },
+            "frame": "les ___"
+          }
+        },
+        {
+          "id": "w03d06-c5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "plural",
+            "prompt": {
+              "en": "Listen. Singular or plural?",
+              "vi": "Nghe. Số ít hay số nhiều?"
+            },
+            "options": [
+              "singular",
+              "plural"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[le.za.ni.mo]: les animaux.",
+              "vi": "[le.za.ni.mo]: les animaux."
+            },
+            "audio": "les animaux",
+            "optionsVi": [
+              "số ít",
+              "số nhiều"
+            ]
+          }
+        },
+        {
+          "id": "w03d06-c6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "gender",
+            "prompt": {
+              "en": "Which word is feminine?",
+              "vi": "Từ nào là giống cái?"
+            },
+            "options": [
+              "le bureau",
+              "le moment",
+              "la nationalité"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "-té: feminine.",
+              "vi": "-té: giống cái."
+            }
+          }
+        },
+        {
+          "id": "w03d06-c7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "cest-cesont",
+            "prompt": {
+              "en": "Qu’est-ce que c’est ? — … des tasses.",
+              "vi": "Qu’est-ce que c’est ? — … des tasses."
+            },
+            "options": [
+              "C’est",
+              "Ce sont"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Plural: ce sont.",
+              "vi": "Số nhiều: ce sont."
+            }
+          }
+        },
+        {
+          "id": "w03d06-c8",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "articles",
+            "prompt": {
+              "en": "Translate: “I’m looking for a key.”",
+              "vi": "Dịch: “Tôi đang tìm một chìa khóa.”"
+            },
+            "accepted": [
+              "Je cherche une clé.",
+              "Je cherche une clef."
+            ],
+            "explanation": {
+              "en": "une clé (f).",
+              "vi": "une clé (c)."
+            }
+          }
+        },
+        {
+          "id": "w03d06-c9",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "gender",
+            "prompt": {
+              "en": "le livre or la livre: which means “the book”?",
+              "vi": "le livre hay la livre: cái nào nghĩa là “quyển sách”?"
+            },
+            "options": [
+              "la livre",
+              "le livre"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le livre = the book.",
+              "vi": "le livre = quyển sách."
+            }
+          }
+        },
+        {
+          "id": "w03d06-c10",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "avoir",
+            "prompt": {
+              "en": "Review from week 2: Les voisins … trois enfants.",
+              "vi": "Ôn tuần 2: Les voisins … trois enfants."
+            },
+            "options": [
+              "ont",
+              "sont",
+              "a"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "avoir: ils ont.",
+              "vi": "avoir: ils ont."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

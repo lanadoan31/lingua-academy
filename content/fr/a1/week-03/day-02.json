@@ -1,0 +1,1111 @@
+{
+  "id": "fr-a1-w03-d02",
+  "language": "fr",
+  "level": "a1",
+  "week": 3,
+  "day": 2,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-29",
+    "aiReview": {
+      "date": "2026-11-29",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Fixed an empty table header; checked liaison transcriptions and gens/personnes usage."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Listening: one or many? Plurals",
+    "vi": "Nghe: một hay nhiều? Số nhiều"
+  },
+  "prerequisites": [
+    "fr-a1-w03-d01"
+  ],
+  "outcomes": [
+    {
+      "id": "o-plural",
+      "en": "Make nouns plural and use les and des.",
+      "vi": "Chuyển danh từ sang số nhiều và dùng les và des."
+    },
+    {
+      "id": "o-hearplural",
+      "en": "Hear whether a noun is singular or plural from its article and liaison.",
+      "vi": "Nghe ra danh từ là số ít hay số nhiều nhờ mạo từ và nối âm."
+    },
+    {
+      "id": "o-people",
+      "en": "Talk about people: men, women, children, neighbours.",
+      "vi": "Nói về con người: đàn ông, phụ nữ, trẻ em, hàng xóm."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-homme",
+      "fr": "homme",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "hommes",
+      "ipa": "ɔm",
+      "en": "man",
+      "vi": "người đàn ông",
+      "ex": {
+        "fr": "C’est un homme sympa.",
+        "en": "He’s a nice man.",
+        "vi": "Đó là một người đàn ông dễ mến."
+      },
+      "note": {
+        "en": "The h is silent and allows elision: l’homme.",
+        "vi": "Chữ h không đọc và cho phép lược âm: l’homme."
+      }
+    },
+    {
+      "id": "v-femme",
+      "fr": "femme",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "femmes",
+      "ipa": "fam",
+      "en": "woman; wife",
+      "vi": "người phụ nữ; vợ",
+      "ex": {
+        "fr": "La femme de Paul est infirmière.",
+        "en": "Paul’s wife is a nurse.",
+        "vi": "Vợ của Paul là y tá."
+      },
+      "note": {
+        "en": "Spelled with e, pronounced [fam].",
+        "vi": "Viết với e, nhưng đọc là [fam]."
+      }
+    },
+    {
+      "id": "v-garcon",
+      "fr": "garçon",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "garçons",
+      "ipa": "ɡaʁ.sɔ̃",
+      "en": "boy",
+      "vi": "cậu bé, con trai",
+      "ex": {
+        "fr": "Ils ont un garçon et une fille.",
+        "en": "They have a boy and a girl.",
+        "vi": "Họ có một con trai và một con gái."
+      },
+      "note": null
+    },
+    {
+      "id": "v-fille",
+      "fr": "fille",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "filles",
+      "ipa": "fij",
+      "en": "girl; daughter",
+      "vi": "cô bé; con gái",
+      "ex": {
+        "fr": "Leur fille a six ans.",
+        "en": "Their daughter is six.",
+        "vi": "Con gái họ sáu tuổi."
+      },
+      "note": {
+        "en": "-ille sounds [ij]: [fij]. Compare ville [vil], an exception.",
+        "vi": "-ille đọc là [ij]: [fij]. So sánh ville [vil], một ngoại lệ."
+      }
+    },
+    {
+      "id": "v-personne",
+      "fr": "personne",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "personnes",
+      "ipa": "pɛʁ.sɔn",
+      "en": "person",
+      "vi": "người",
+      "ex": {
+        "fr": "Il y a dix personnes.",
+        "en": "There are ten people.",
+        "vi": "Có mười người."
+      },
+      "note": {
+        "en": "Always feminine, even for a man: une personne.",
+        "vi": "Luôn là giống cái, kể cả khi nói về nam giới: une personne."
+      }
+    },
+    {
+      "id": "v-gens",
+      "fr": "gens",
+      "pos": "noun",
+      "gender": "m",
+      "article": "les",
+      "plural": "gens",
+      "ipa": "ʒɑ̃",
+      "en": "people (in general)",
+      "vi": "người ta, mọi người",
+      "ex": {
+        "fr": "Les gens sont sympas ici.",
+        "en": "People are nice here.",
+        "vi": "Người ở đây dễ mến."
+      },
+      "note": {
+        "en": "Only plural: les gens. For a number, use personnes: trois personnes.",
+        "vi": "Chỉ có số nhiều: les gens. Khi đếm, dùng personnes: trois personnes."
+      }
+    },
+    {
+      "id": "v-voisin",
+      "fr": "voisin / voisine",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "voisins",
+      "ipa": "vwa.zɛ̃ / vwa.zin",
+      "en": "neighbour",
+      "vi": "hàng xóm",
+      "ex": {
+        "fr": "Les voisins sont étudiants.",
+        "en": "The neighbours are students.",
+        "vi": "Những người hàng xóm là sinh viên."
+      },
+      "note": null
+    },
+    {
+      "id": "v-bebe",
+      "fr": "bébé",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "bébés",
+      "ipa": "be.be",
+      "en": "baby",
+      "vi": "em bé",
+      "ex": {
+        "fr": "Le bébé a un an.",
+        "en": "The baby is one.",
+        "vi": "Em bé một tuổi."
+      },
+      "note": {
+        "en": "Always masculine, even for a girl.",
+        "vi": "Luôn là giống đực, kể cả bé gái."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w03d02-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-people"
+      ],
+      "title": {
+        "en": "New words: people",
+        "vi": "Từ mới: con người"
+      },
+      "words": [
+        "v-homme",
+        "v-femme",
+        "v-garcon",
+        "v-fille",
+        "v-personne",
+        "v-gens",
+        "v-voisin",
+        "v-bebe"
+      ],
+      "steps": [
+        {
+          "id": "w03d02-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "family",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "la femme",
+                {
+                  "en": "the woman",
+                  "vi": "người phụ nữ"
+                }
+              ],
+              [
+                "l’homme",
+                {
+                  "en": "the man",
+                  "vi": "người đàn ông"
+                }
+              ],
+              [
+                "la fille",
+                {
+                  "en": "the girl",
+                  "vi": "cô bé"
+                }
+              ],
+              [
+                "le garçon",
+                {
+                  "en": "the boy",
+                  "vi": "cậu bé"
+                }
+              ],
+              [
+                "les gens",
+                {
+                  "en": "people",
+                  "vi": "mọi người"
+                }
+              ],
+              [
+                "le bébé",
+                {
+                  "en": "the baby",
+                  "vi": "em bé"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Note: une personne is always feminine and un bébé always masculine.",
+              "vi": "Lưu ý: une personne luôn là giống cái và un bébé luôn là giống đực."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w03d02-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 12,
+        "60": 15
+      },
+      "outcomes": [
+        "o-plural",
+        "o-hearplural"
+      ],
+      "title": {
+        "en": "Grammar: plural nouns and articles",
+        "vi": "Ngữ pháp: danh từ và mạo từ số nhiều"
+      },
+      "grammarTopic": {
+        "id": "g-plural",
+        "level": "a1",
+        "title": {
+          "en": "Plural of nouns; les and des",
+          "vi": "Số nhiều của danh từ; les và des"
+        }
+      },
+      "steps": [
+        {
+          "id": "w03d02-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Making a noun plural",
+            "vi": "Chuyển danh từ sang số nhiều"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can tell “one” from “many” by ear.",
+                "vi": "Cuối bài, bạn có thể nghe phân biệt “một” với “nhiều”."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Most nouns add -s in the plural: un livre → des livres. But the -s is silent: livre and livres sound exactly the same, [livʁ].",
+                "vi": "Phần lớn danh từ thêm -s ở số nhiều: un livre → des livres. Nhưng chữ -s không đọc: livre và livres đọc giống hệt nhau, [livʁ]."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Number",
+                  "vi": "Số"
+                },
+                {
+                  "en": "a / some",
+                  "vi": "một / vài"
+                },
+                {
+                  "en": "the",
+                  "vi": "xác định"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "singular",
+                    "vi": "số ít"
+                  },
+                  "un livre, une table",
+                  "le livre, la table, l’école"
+                ],
+                [
+                  {
+                    "en": "plural",
+                    "vi": "số nhiều"
+                  },
+                  "des livres, des tables",
+                  "les livres, les tables, les écoles"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "There is only one plural article for both genders: des (some) and les (the).",
+                "vi": "Chỉ có một mạo từ số nhiều cho cả hai giống: des (vài, những) và les (những… xác định)."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Because the -s is silent, you hear the plural in the article: le [lə] / les [le]; un, une / des [de].",
+                "vi": "Vì chữ -s không đọc, bạn nghe số nhiều qua mạo từ: le [lə] / les [le]; un, une / des [de]."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w03d02-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "Liaison: the plural you can hear",
+            "vi": "Nối âm: số nhiều nghe được"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Before a vowel, the s of les and des is pronounced [z] and linked: les amis [le.za.mi], des enfants [de.zɑ̃.fɑ̃]. This [z] is a strong signal of the plural.",
+                "vi": "Trước nguyên âm, chữ s của les và des được đọc là [z] và nối: les amis [le.za.mi], des enfants [de.zɑ̃.fɑ̃]. Âm [z] này là dấu hiệu rõ của số nhiều."
+              }
+            },
+            {
+              "t": "say",
+              "items": [
+                [
+                  "l’ami",
+                  "la.mi"
+                ],
+                [
+                  "les amis",
+                  "le.z‿a.mi"
+                ],
+                [
+                  "un enfant",
+                  "ɛ̃.n‿ɑ̃.fɑ̃"
+                ],
+                [
+                  "des enfants",
+                  "de.z‿ɑ̃.fɑ̃"
+                ],
+                [
+                  "l’homme",
+                  "lɔm"
+                ],
+                [
+                  "les hommes",
+                  "le.z‿ɔm"
+                ]
+              ]
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "les livre",
+                  "les livres",
+                  {
+                    "en": "Write the -s, even though you don’t hear it.",
+                    "vi": "Viết chữ -s, dù không nghe thấy."
+                  }
+                ],
+                [
+                  "des gens (counting: trois gens)",
+                  "trois personnes",
+                  {
+                    "en": "Count with personnes.",
+                    "vi": "Khi đếm, dùng personnes."
+                  }
+                ],
+                [
+                  "[le a.mi]",
+                  "[le.za.mi]",
+                  {
+                    "en": "Make the liaison after les and des.",
+                    "vi": "Nối âm sau les và des."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w03d02-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "plural",
+            "prompt": {
+              "en": "Plural: un stylo → ___",
+              "vi": "Số nhiều: un stylo → ___"
+            },
+            "accepted": [
+              "des stylos"
+            ],
+            "explanation": {
+              "en": "des + noun + s.",
+              "vi": "des + danh từ + s."
+            }
+          }
+        },
+        {
+          "id": "w03d02-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "plural",
+            "prompt": {
+              "en": "Plural: la fenêtre → ___",
+              "vi": "Số nhiều: la fenêtre → ___"
+            },
+            "accepted": [
+              "les fenêtres"
+            ],
+            "explanation": {
+              "en": "les + noun + s.",
+              "vi": "les + danh từ + s."
+            }
+          }
+        },
+        {
+          "id": "w03d02-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "plural",
+            "prompt": {
+              "en": "Plural: l’enfant → ___",
+              "vi": "Số nhiều: l’enfant → ___"
+            },
+            "accepted": [
+              "les enfants"
+            ],
+            "explanation": {
+              "en": "les enfants [le.zɑ̃.fɑ̃].",
+              "vi": "les enfants [le.zɑ̃.fɑ̃]."
+            }
+          }
+        },
+        {
+          "id": "w03d02-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "articles",
+            "prompt": {
+              "en": "J’ai … amis à Lyon. (some friends)",
+              "vi": "J’ai … amis à Lyon. (vài người bạn)"
+            },
+            "options": [
+              "les",
+              "des",
+              "un"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Some, not specific: des.",
+              "vi": "Một vài, không xác định: des."
+            }
+          }
+        },
+        {
+          "id": "w03d02-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "articles",
+            "prompt": {
+              "en": "… voisins de Linh sont sympas. (Linh’s neighbours, specific)",
+              "vi": "… voisins de Linh sont sympas. (hàng xóm của Linh, xác định)"
+            },
+            "options": [
+              "Des",
+              "Les",
+              "Le"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Specific: les.",
+              "vi": "Xác định: les."
+            }
+          }
+        },
+        {
+          "id": "w03d02-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "plural",
+            "prompt": {
+              "en": "How do you count people?",
+              "vi": "Đếm người thế nào?"
+            },
+            "options": [
+              "cinq gens",
+              "cinq personnes"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "cinq personnes. gens is never counted.",
+              "vi": "cinq personnes. gens không dùng để đếm."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w03d02-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 17,
+        "60": 22
+      },
+      "outcomes": [
+        "o-hearplural",
+        "o-people"
+      ],
+      "title": {
+        "en": "Listening: one or many?",
+        "vi": "Nghe: một hay nhiều?"
+      },
+      "steps": [
+        {
+          "id": "w03d02-l1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "plural",
+            "prompt": {
+              "en": "Listen. Singular or plural?",
+              "vi": "Nghe. Số ít hay số nhiều?"
+            },
+            "options": [
+              "singular",
+              "plural"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[le livʁ]: les livres.",
+              "vi": "[le livʁ]: les livres."
+            },
+            "audio": "les livres",
+            "optionsVi": [
+              "số ít",
+              "số nhiều"
+            ]
+          }
+        },
+        {
+          "id": "w03d02-l2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "plural",
+            "prompt": {
+              "en": "Listen. Singular or plural?",
+              "vi": "Nghe. Số ít hay số nhiều?"
+            },
+            "options": [
+              "singular",
+              "plural"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[lə kaje]: le cahier.",
+              "vi": "[lə kaje]: le cahier."
+            },
+            "audio": "le cahier",
+            "optionsVi": [
+              "số ít",
+              "số nhiều"
+            ]
+          }
+        },
+        {
+          "id": "w03d02-l3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "plural",
+            "prompt": {
+              "en": "Listen. Singular or plural?",
+              "vi": "Nghe. Số ít hay số nhiều?"
+            },
+            "options": [
+              "singular",
+              "plural"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "You heard the liaison [z]: les enfants.",
+              "vi": "Bạn nghe âm nối [z]: les enfants."
+            },
+            "audio": "les enfants",
+            "optionsVi": [
+              "số ít",
+              "số nhiều"
+            ]
+          }
+        },
+        {
+          "id": "w03d02-l4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "plural",
+            "prompt": {
+              "en": "Listen. Singular or plural?",
+              "vi": "Nghe. Số ít hay số nhiều?"
+            },
+            "options": [
+              "singular",
+              "plural"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[yn fij]: une fille.",
+              "vi": "[yn fij]: une fille."
+            },
+            "audio": "une fille",
+            "optionsVi": [
+              "số ít",
+              "số nhiều"
+            ]
+          }
+        },
+        {
+          "id": "w03d02-l5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "plural",
+            "prompt": {
+              "en": "Listen. Which do you hear?",
+              "vi": "Nghe. Bạn nghe thấy gì?"
+            },
+            "options": [
+              "l’ami",
+              "les amis"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[le.za.mi]: les amis.",
+              "vi": "[le.za.mi]: les amis."
+            },
+            "audio": "les amis"
+          }
+        },
+        {
+          "id": "w03d02-l6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "plural",
+            "prompt": {
+              "en": "Listen. Which do you hear?",
+              "vi": "Nghe. Bạn nghe thấy gì?"
+            },
+            "options": [
+              "des hommes",
+              "un homme"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[de.zɔm]: des hommes.",
+              "vi": "[de.zɔm]: des hommes."
+            },
+            "audio": "des hommes"
+          }
+        },
+        {
+          "id": "w03d02-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Party preparations",
+            "vi": "Chuẩn bị bữa tiệc"
+          },
+          "context": {
+            "en": "Sofia and Kenji count the guests for Saturday.",
+            "vi": "Sofia và Kenji đếm khách cho thứ Bảy."
+          },
+          "lines": [
+            {
+              "sp": "Sofia",
+              "fr": "Alors, samedi, il y a combien de personnes ?",
+              "en": "So, how many people are there on Saturday?",
+              "vi": "Vậy thứ Bảy có bao nhiêu người?"
+            },
+            {
+              "sp": "Kenji",
+              "fr": "Les voisins, Léa et Hugo, Linh et Minh… Douze personnes.",
+              "en": "The neighbours, Léa and Hugo, Linh and Minh… Twelve people.",
+              "vi": "Hàng xóm, Léa và Hugo, Linh và Minh… Mười hai người."
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Et les enfants des voisins ?",
+              "en": "And the neighbours’ children?",
+              "vi": "Còn con của hàng xóm thì sao?"
+            },
+            {
+              "sp": "Kenji",
+              "fr": "Ah oui ! Un garçon et deux filles. Quinze personnes, alors.",
+              "en": "Oh yes! A boy and two girls. Fifteen people, then.",
+              "vi": "À đúng! Một cậu bé và hai cô bé. Vậy là mười lăm người."
+            },
+            {
+              "sp": "Sofia",
+              "fr": "On a assez de chaises ?",
+              "en": "Do we have enough chairs?",
+              "vi": "Mình có đủ ghế không?"
+            },
+            {
+              "sp": "Kenji",
+              "fr": "Non, on a huit chaises. Paul a des chaises dans la cave.",
+              "en": "No, we have eight chairs. Paul has some chairs in the cellar.",
+              "vi": "Không, mình có tám cái ghế. Paul có mấy cái ghế dưới tầng hầm."
+            }
+          ],
+          "glossary": [
+            [
+              "il y a",
+              {
+                "en": "there is / there are",
+                "vi": "có"
+              }
+            ],
+            [
+              "assez de",
+              {
+                "en": "enough",
+                "vi": "đủ"
+              }
+            ],
+            [
+              "la cave",
+              {
+                "en": "the cellar",
+                "vi": "tầng hầm"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w03d02-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "numbers",
+            "prompt": {
+              "en": "How many people in total?",
+              "vi": "Tổng cộng bao nhiêu người?"
+            },
+            "options": [
+              "12",
+              "15",
+              "8"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Quinze personnes, alors.",
+              "vi": "Quinze personnes, alors."
+            }
+          }
+        },
+        {
+          "id": "w03d02-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "family",
+            "prompt": {
+              "en": "Who are the three children?",
+              "vi": "Ba đứa trẻ là ai?"
+            },
+            "options": [
+              "The neighbours’ children",
+              "Léa’s brothers",
+              "Paul’s children"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "les enfants des voisins.",
+              "vi": "les enfants des voisins."
+            },
+            "optionsVi": [
+              "Con của hàng xóm",
+              "Anh em của Léa",
+              "Con của Paul"
+            ]
+          }
+        },
+        {
+          "id": "w03d02-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "objects",
+            "prompt": {
+              "en": "How many chairs do they have?",
+              "vi": "Họ có bao nhiêu cái ghế?"
+            },
+            "options": [
+              "8",
+              "15",
+              "12"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "on a huit chaises.",
+              "vi": "on a huit chaises."
+            }
+          }
+        },
+        {
+          "id": "w03d02-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Les enfants des voisins."
+            ],
+            "explanation": {
+              "en": "Both plural: les enfants, des voisins (= de + les).",
+              "vi": "Cả hai đều số nhiều: les enfants, des voisins (= de + les)."
+            },
+            "audio": "Les enfants des voisins.",
+            "dictation": true
+          }
+        },
+        {
+          "id": "w03d02-l-dict2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "On a huit chaises."
+            ],
+            "explanation": {
+              "en": "chaises with -s: you don’t hear it, but huit tells you it’s plural.",
+              "vi": "chaises có -s: bạn không nghe thấy, nhưng huit cho biết đó là số nhiều."
+            },
+            "audio": "On a huit chaises.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w03d02-produce",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-plural",
+        "o-people"
+      ],
+      "title": {
+        "en": "Speaking and writing: people around you",
+        "vi": "Nói và viết: những người quanh bạn"
+      },
+      "steps": [
+        {
+          "id": "w03d02-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Say how many people live in your home and who they are. Make the liaisons in les enfants, des amis.",
+            "vi": "Nói nhà bạn có bao nhiêu người và họ là ai. Nối âm trong les enfants, des amis."
+          },
+          "question": "Il y a combien de personnes chez toi ?",
+          "reference": "Il y a quatre personnes : mes parents, ma sœur et moi."
+        },
+        {
+          "id": "w03d02-w1",
+          "kind": "write",
+          "skill": "writing",
+          "optional45": true,
+          "prompt": {
+            "en": "Write 2 sentences about your neighbours or classmates. Use plurals.",
+            "vi": "Viết 2 câu về hàng xóm hoặc bạn cùng lớp. Dùng số nhiều."
+          },
+          "model": "Mes voisins sont sympas. Ils ont deux enfants, un garçon et une fille.",
+          "hints": [
+            {
+              "re": "\\b(les|des|mes)\\s+[a-zéè]+s\\b",
+              "label": {
+                "en": "Plural noun with -s found.",
+                "vi": "Đã có danh từ số nhiều có -s."
+              },
+              "miss": {
+                "en": "Use les / des + a noun with -s.",
+                "vi": "Dùng les / des + danh từ có -s."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Plural nouns end in -s.",
+              "vi": "Danh từ số nhiều kết thúc bằng -s."
+            },
+            {
+              "en": "ils / elles with sont or ont.",
+              "vi": "ils / elles với sont hoặc ont."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w03d02-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-plural"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w03d02-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "plural",
+            "prompt": {
+              "en": "Plural: une femme → ___",
+              "vi": "Số nhiều: une femme → ___"
+            },
+            "accepted": [
+              "des femmes"
+            ],
+            "explanation": {
+              "en": "des femmes",
+              "vi": "des femmes"
+            }
+          }
+        },
+        {
+          "id": "w03d02-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "liaison",
+            "prompt": {
+              "en": "In les hommes, the s of les sounds…",
+              "vi": "Trong les hommes, chữ s của les đọc là…"
+            },
+            "options": [
+              "silent",
+              "[s]",
+              "[z]"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Liaison: [le.zɔm].",
+              "vi": "Nối âm: [le.zɔm]."
+            },
+            "optionsVi": [
+              "không đọc",
+              "[s]",
+              "[z]"
+            ]
+          }
+        },
+        {
+          "id": "w03d02-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "articles",
+            "prompt": {
+              "en": "Review from day 1: … ordinateur",
+              "vi": "Ôn ngày 1: … ordinateur"
+            },
+            "options": [
+              "le",
+              "la",
+              "l’"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "l’ordinateur.",
+              "vi": "l’ordinateur."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1033 @@
+{
+  "id": "fr-a1-w03-d04",
+  "language": "fr",
+  "level": "a1",
+  "week": 3,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-29",
+    "aiReview": {
+      "date": "2026-11-29",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Realism: the model email was from Linh to her Vietnamese mother in French; now to her friend Chloé, ending with Bisous and a register note; rebalanced answers (86% → 43%)."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Irregular plurals and describing your things",
+    "vi": "Số nhiều bất quy tắc và miêu tả đồ đạc"
+  },
+  "prerequisites": [
+    "fr-a1-w03-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-irreg",
+      "en": "Form irregular plurals: -eau, -eu, -al, and nouns ending in -s, -x, -z.",
+      "vi": "Tạo số nhiều bất quy tắc: -eau, -eu, -al, và danh từ đuôi -s, -x, -z."
+    },
+    {
+      "id": "o-describe",
+      "en": "Write a short description of your things or your room.",
+      "vi": "Viết đoạn miêu tả ngắn về đồ đạc hoặc phòng của bạn."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-journal",
+      "fr": "journal",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "journaux",
+      "ipa": "ʒuʁ.nal",
+      "en": "newspaper",
+      "vi": "tờ báo",
+      "ex": {
+        "fr": "Il y a des journaux sur la table.",
+        "en": "There are newspapers on the table.",
+        "vi": "Có mấy tờ báo trên bàn."
+      },
+      "note": {
+        "en": "-al → -aux: un journal, des journaux [ʒuʁ.no].",
+        "vi": "-al → -aux: un journal, des journaux [ʒuʁ.no]."
+      }
+    },
+    {
+      "id": "v-animal",
+      "fr": "animal",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "animaux",
+      "ipa": "a.ni.mal",
+      "en": "animal",
+      "vi": "con vật",
+      "ex": {
+        "fr": "Tu as des animaux ?",
+        "en": "Do you have pets? (literally: animals)",
+        "vi": "Bạn có nuôi con vật nào không?"
+      },
+      "note": {
+        "en": "-al → -aux.",
+        "vi": "-al → -aux."
+      }
+    },
+    {
+      "id": "v-jeu",
+      "fr": "jeu",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "jeux",
+      "ipa": "ʒø",
+      "en": "game",
+      "vi": "trò chơi",
+      "ex": {
+        "fr": "J’ai des jeux vidéo.",
+        "en": "I have video games.",
+        "vi": "Tôi có trò chơi điện tử."
+      },
+      "note": {
+        "en": "-eu → -eux.",
+        "vi": "-eu → -eux."
+      }
+    },
+    {
+      "id": "v-cadeau",
+      "fr": "cadeau",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "cadeaux",
+      "ipa": "ka.do",
+      "en": "present, gift",
+      "vi": "món quà",
+      "ex": {
+        "fr": "C’est un cadeau pour toi.",
+        "en": "It’s a present for you.",
+        "vi": "Đây là quà cho bạn."
+      },
+      "note": {
+        "en": "-eau → -eaux.",
+        "vi": "-eau → -eaux."
+      }
+    },
+    {
+      "id": "v-prix",
+      "fr": "prix",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "prix",
+      "ipa": "pʁi",
+      "en": "price; prize",
+      "vi": "giá; giải thưởng",
+      "ex": {
+        "fr": "Les prix sont bas.",
+        "en": "The prices are low.",
+        "vi": "Giá cả thấp."
+      },
+      "note": {
+        "en": "Ends in -x already: no change in the plural.",
+        "vi": "Đã kết thúc bằng -x: không đổi ở số nhiều."
+      }
+    },
+    {
+      "id": "v-lunettes",
+      "fr": "lunettes",
+      "pos": "noun",
+      "gender": "f",
+      "article": "les",
+      "plural": "lunettes",
+      "ipa": "ly.nɛt",
+      "en": "glasses (spectacles)",
+      "vi": "kính đeo mắt",
+      "ex": {
+        "fr": "Où sont mes lunettes ?",
+        "en": "Where are my glasses?",
+        "vi": "Kính của tôi đâu?"
+      },
+      "note": {
+        "en": "Always plural, even for one pair: des lunettes.",
+        "vi": "Luôn ở số nhiều, kể cả một cặp kính: des lunettes."
+      }
+    },
+    {
+      "id": "v-portefeuille",
+      "fr": "portefeuille",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "portefeuilles",
+      "ipa": "pɔʁ.tə.fœj",
+      "en": "wallet",
+      "vi": "cái ví",
+      "ex": {
+        "fr": "Mon portefeuille est dans mon sac.",
+        "en": "My wallet is in my bag.",
+        "vi": "Ví của tôi ở trong túi."
+      },
+      "note": null
+    },
+    {
+      "id": "v-parapluie",
+      "fr": "parapluie",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "parapluies",
+      "ipa": "pa.ʁa.plɥi",
+      "en": "umbrella",
+      "vi": "cái ô, dù",
+      "ex": {
+        "fr": "Il pleut ! Tu as un parapluie ?",
+        "en": "It’s raining! Do you have an umbrella?",
+        "vi": "Trời mưa! Bạn có ô không?"
+      },
+      "note": null
+    },
+    {
+      "id": "v-carte",
+      "fr": "carte",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "cartes",
+      "ipa": "kaʁt",
+      "en": "card; map; menu",
+      "vi": "thẻ; bản đồ; thực đơn",
+      "ex": {
+        "fr": "J’ai une carte d’étudiant.",
+        "en": "I have a student card.",
+        "vi": "Tôi có thẻ sinh viên."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w03d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-irreg"
+      ],
+      "title": {
+        "en": "New words: personal things",
+        "vi": "Từ mới: đồ dùng cá nhân"
+      },
+      "words": [
+        "v-journal",
+        "v-animal",
+        "v-jeu",
+        "v-cadeau",
+        "v-prix",
+        "v-lunettes",
+        "v-portefeuille",
+        "v-parapluie",
+        "v-carte"
+      ],
+      "steps": [
+        {
+          "id": "w03d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "objects",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le portefeuille",
+                {
+                  "en": "the wallet",
+                  "vi": "cái ví"
+                }
+              ],
+              [
+                "les lunettes",
+                {
+                  "en": "the glasses",
+                  "vi": "kính"
+                }
+              ],
+              [
+                "le parapluie",
+                {
+                  "en": "the umbrella",
+                  "vi": "cái ô"
+                }
+              ],
+              [
+                "le cadeau",
+                {
+                  "en": "the present",
+                  "vi": "món quà"
+                }
+              ],
+              [
+                "le journal",
+                {
+                  "en": "the newspaper",
+                  "vi": "tờ báo"
+                }
+              ],
+              [
+                "la carte",
+                {
+                  "en": "the card",
+                  "vi": "cái thẻ"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w03d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 12,
+        "60": 15
+      },
+      "outcomes": [
+        "o-irreg"
+      ],
+      "title": {
+        "en": "Grammar: irregular plurals",
+        "vi": "Ngữ pháp: số nhiều bất quy tắc"
+      },
+      "grammarTopic": {
+        "id": "g-plural-irregular",
+        "level": "a1",
+        "title": {
+          "en": "Irregular plurals",
+          "vi": "Số nhiều bất quy tắc"
+        }
+      },
+      "steps": [
+        {
+          "id": "w03d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Plurals that don’t just add -s",
+            "vi": "Số nhiều không chỉ thêm -s"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can write the plural of most nouns you meet.",
+                "vi": "Cuối bài, bạn có thể viết số nhiều của phần lớn danh từ bạn gặp."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Singular ends in",
+                  "vi": "Số ít kết thúc bằng"
+                },
+                {
+                  "en": "Plural",
+                  "vi": "Số nhiều"
+                },
+                {
+                  "en": "Examples",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "-s, -x, -z",
+                    "vi": "-s, -x, -z"
+                  },
+                  {
+                    "en": "no change",
+                    "vi": "không đổi"
+                  },
+                  "un prix → des prix, un nez → des nez"
+                ],
+                [
+                  {
+                    "en": "-eau",
+                    "vi": "-eau"
+                  },
+                  {
+                    "en": "add -x",
+                    "vi": "thêm -x"
+                  },
+                  "un bureau → des bureaux, un cadeau → des cadeaux"
+                ],
+                [
+                  {
+                    "en": "-eu",
+                    "vi": "-eu"
+                  },
+                  {
+                    "en": "add -x",
+                    "vi": "thêm -x"
+                  },
+                  "un jeu → des jeux, un cheveu → des cheveux"
+                ],
+                [
+                  {
+                    "en": "-al",
+                    "vi": "-al"
+                  },
+                  {
+                    "en": "-aux",
+                    "vi": "-aux"
+                  },
+                  "un journal → des journaux, un animal → des animaux"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "-al → -aux changes the sound: [al] → [o]. You can hear this plural.",
+                "vi": "-al → -aux làm đổi âm: [al] → [o]. Số nhiều này nghe được."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "A few words exist only in the plural: les lunettes (glasses), les gens (people), les vacances (holidays).",
+                "vi": "Một số từ chỉ có số nhiều: les lunettes (kính), les gens (mọi người), les vacances (kỳ nghỉ)."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "des journals",
+                  "des journaux",
+                  {
+                    "en": "-al → -aux.",
+                    "vi": "-al → -aux."
+                  }
+                ],
+                [
+                  "des cadeaus",
+                  "des cadeaux",
+                  {
+                    "en": "-eau → -eaux.",
+                    "vi": "-eau → -eaux."
+                  }
+                ],
+                [
+                  "des prixs",
+                  "des prix",
+                  {
+                    "en": "No change after -x.",
+                    "vi": "Không đổi khi đã có -x."
+                  }
+                ],
+                [
+                  "une lunette (for glasses)",
+                  "des lunettes",
+                  {
+                    "en": "Glasses are always plural.",
+                    "vi": "Kính luôn ở số nhiều."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w03d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "plural",
+            "prompt": {
+              "en": "Plural: un animal → des ___",
+              "vi": "Số nhiều: un animal → des ___"
+            },
+            "accepted": [
+              "animaux"
+            ],
+            "explanation": {
+              "en": "-al → -aux.",
+              "vi": "-al → -aux."
+            },
+            "frame": "des ___"
+          }
+        },
+        {
+          "id": "w03d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "plural",
+            "prompt": {
+              "en": "Plural: un jeu → des ___",
+              "vi": "Số nhiều: un jeu → des ___"
+            },
+            "accepted": [
+              "jeux"
+            ],
+            "explanation": {
+              "en": "-eu → -eux.",
+              "vi": "-eu → -eux."
+            },
+            "frame": "des ___"
+          }
+        },
+        {
+          "id": "w03d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "plural",
+            "prompt": {
+              "en": "Plural: un cadeau → des ___",
+              "vi": "Số nhiều: un cadeau → des ___"
+            },
+            "accepted": [
+              "cadeaux"
+            ],
+            "explanation": {
+              "en": "-eau → -eaux.",
+              "vi": "-eau → -eaux."
+            },
+            "frame": "des ___"
+          }
+        },
+        {
+          "id": "w03d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "plural",
+            "prompt": {
+              "en": "Plural: un prix → des ___",
+              "vi": "Số nhiều: un prix → des ___"
+            },
+            "accepted": [
+              "prix"
+            ],
+            "explanation": {
+              "en": "Already ends in -x: no change.",
+              "vi": "Đã có -x: không đổi."
+            },
+            "frame": "des ___"
+          }
+        },
+        {
+          "id": "w03d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "plural",
+            "prompt": {
+              "en": "Plural: un journal → des ___",
+              "vi": "Số nhiều: un journal → des ___"
+            },
+            "accepted": [
+              "journaux"
+            ],
+            "explanation": {
+              "en": "-al → -aux.",
+              "vi": "-al → -aux."
+            },
+            "frame": "des ___"
+          }
+        },
+        {
+          "id": "w03d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "plural",
+            "prompt": {
+              "en": "Which plural is correct?",
+              "vi": "Số nhiều nào đúng?"
+            },
+            "options": [
+              "des bureaux",
+              "des bureaus",
+              "des bureauxs"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "des bureaux.",
+              "vi": "des bureaux."
+            }
+          }
+        },
+        {
+          "id": "w03d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "plural",
+            "prompt": {
+              "en": "How do you say “my glasses” (one pair)?",
+              "vi": "“Kính của tôi” (một cặp) nói thế nào?"
+            },
+            "options": [
+              "mes lunettes",
+              "ma lunette"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Always plural: mes lunettes.",
+              "vi": "Luôn số nhiều: mes lunettes."
+            }
+          }
+        },
+        {
+          "id": "w03d04-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "plural",
+            "prompt": {
+              "en": "Listen. Singular or plural?",
+              "vi": "Nghe. Số ít hay số nhiều?"
+            },
+            "options": [
+              "singular",
+              "plural"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[ʒuʁno]: des journaux — the -aux plural can be heard.",
+              "vi": "[ʒuʁno]: des journaux — số nhiều -aux nghe được."
+            },
+            "audio": "des journaux",
+            "optionsVi": [
+              "số ít",
+              "số nhiều"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w03d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-describe"
+      ],
+      "title": {
+        "en": "Reading: a model email",
+        "vi": "Đọc: một email mẫu"
+      },
+      "steps": [
+        {
+          "id": "w03d04-r-text",
+          "kind": "reading",
+          "heading": {
+            "en": "Un e-mail de Linh",
+            "vi": "Un e-mail de Linh"
+          },
+          "words": 72,
+          "origin": "original",
+          "paras": [
+            "Salut Chloé !",
+            "Tout va bien à Lyon ! Mon studio est petit, mais il est {{lumineux|a-lumineux}}. Il y a un lit, un bureau, deux chaises et des étagères pour mes livres.",
+            "Dans mon sac, j’ai toujours mon ordinateur, mes lunettes et un parapluie : il pleut souvent ici !",
+            "Merci pour les cadeaux. Les jeux sont super. {{Bisous|a-bisous}},",
+            "Linh"
+          ],
+          "annotations": {
+            "a-lumineux": {
+              "fr": "lumineux / lumineuse",
+              "en": "bright, full of light",
+              "vi": "sáng sủa, nhiều ánh sáng",
+              "note": null
+            },
+            "a-bisous": {
+              "fr": "Bisous",
+              "en": "Love, … (informal ending, literally “kisses”)",
+              "vi": "Thương… (lời kết thân mật, nghĩa đen là “hôn”)",
+              "note": {
+                "en": "Only for friends and family. With a teacher, end with Cordialement.",
+                "vi": "Chỉ dùng với bạn bè và gia đình. Với giáo viên, kết thúc bằng Cordialement."
+              }
+            }
+          }
+        },
+        {
+          "id": "w03d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "home",
+            "prompt": {
+              "en": "How is Linh’s studio?",
+              "vi": "Căn hộ của Linh thế nào?"
+            },
+            "options": [
+              "Big and dark",
+              "Big and bright",
+              "Small but bright"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "petit, mais il est lumineux.",
+              "vi": "petit, mais il est lumineux."
+            },
+            "optionsVi": [
+              "Rộng và tối",
+              "Rộng và sáng",
+              "Nhỏ nhưng sáng"
+            ]
+          }
+        },
+        {
+          "id": "w03d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "objects",
+            "prompt": {
+              "en": "Why does Linh always carry an umbrella?",
+              "vi": "Tại sao Linh luôn mang ô?"
+            },
+            "options": [
+              "It rains often in Lyon",
+              "It’s a present",
+              "For the sun"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "il pleut souvent ici.",
+              "vi": "il pleut souvent ici."
+            },
+            "optionsVi": [
+              "Ở Lyon trời hay mưa",
+              "Đó là một món quà",
+              "Để che nắng"
+            ]
+          }
+        },
+        {
+          "id": "w03d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "plural",
+            "prompt": {
+              "en": "Find the irregular plural in the email.",
+              "vi": "Tìm số nhiều bất quy tắc trong email."
+            },
+            "options": [
+              "les étagères",
+              "mes livres",
+              "les cadeaux"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "cadeau → cadeaux (-eau → -eaux). Les jeux is another.",
+              "vi": "cadeau → cadeaux (-eau → -eaux). Les jeux cũng là một ví dụ."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w03d04-write",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 15,
+        "60": 20
+      },
+      "outcomes": [
+        "o-describe"
+      ],
+      "title": {
+        "en": "Writing: describe your room and your bag",
+        "vi": "Viết: miêu tả phòng và túi của bạn"
+      },
+      "steps": [
+        {
+          "id": "w03d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan your email",
+            "vi": "Lên ý cho email"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Part",
+                  "vi": "Phần"
+                },
+                {
+                  "en": "Useful French",
+                  "vi": "Tiếng Pháp hữu ích"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "Greeting",
+                    "vi": "Lời chào"
+                  },
+                  "Salut Léa ! / Coucou !"
+                ],
+                [
+                  {
+                    "en": "Your room",
+                    "vi": "Phòng của bạn"
+                  },
+                  "Ma chambre est petite / grande. Il y a un lit, un bureau et des…"
+                ],
+                [
+                  {
+                    "en": "Your bag",
+                    "vi": "Túi của bạn"
+                  },
+                  "Dans mon sac, j’ai…"
+                ],
+                [
+                  {
+                    "en": "Ending",
+                    "vi": "Kết thúc"
+                  },
+                  "À bientôt ! / Bisous,"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Check every noun: article, gender, and plural spelling (-s, -x, -aux).",
+                "vi": "Kiểm tra mọi danh từ: mạo từ, giống, và cách viết số nhiều (-s, -x, -aux)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w03d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write an email of about 50 words to a friend: describe your room and what is in your bag. Use at least one irregular plural.",
+            "vi": "Viết một email khoảng 50 từ cho một người bạn: miêu tả phòng của bạn và những gì trong túi. Dùng ít nhất một danh từ số nhiều bất quy tắc."
+          },
+          "model": "Salut Léa ! Ma chambre est petite, mais elle est jolie. Il y a un lit, un bureau, une lampe et des livres. Dans mon sac, j’ai mon portefeuille, mes lunettes, des stylos et deux jeux vidéo pour toi ! À bientôt, Minh",
+          "hints": [
+            {
+              "re": "\\b(salut|bonjour|coucou)\\b",
+              "label": {
+                "en": "Greeting found.",
+                "vi": "Đã có lời chào."
+              },
+              "miss": {
+                "en": "Start with a greeting.",
+                "vi": "Bắt đầu bằng lời chào."
+              }
+            },
+            {
+              "re": "il y a",
+              "label": {
+                "en": "il y a found.",
+                "vi": "Đã có il y a."
+              },
+              "miss": {
+                "en": "Describe the room with il y a.",
+                "vi": "Miêu tả phòng với il y a."
+              }
+            },
+            {
+              "re": "(dans mon sac|j['’]ai)",
+              "label": {
+                "en": "Your things listed.",
+                "vi": "Đã liệt kê đồ đạc."
+              },
+              "miss": {
+                "en": "Say what you have: Dans mon sac, j’ai…",
+                "vi": "Nói bạn có gì: Dans mon sac, j’ai…"
+              }
+            },
+            {
+              "re": "[a-zé]+(aux|eaux|eux)\\b|\\blunettes\\b|\\bprix\\b",
+              "label": {
+                "en": "Irregular plural found.",
+                "vi": "Đã có số nhiều bất quy tắc."
+              },
+              "miss": {
+                "en": "Add an irregular plural: jeux, cadeaux, journaux, lunettes…",
+                "vi": "Thêm một số nhiều bất quy tắc: jeux, cadeaux, journaux, lunettes…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Each noun has an article that matches its gender.",
+              "vi": "Mỗi danh từ có mạo từ hợp giống."
+            },
+            {
+              "en": "Plurals: -s, -x or -aux.",
+              "vi": "Số nhiều: -s, -x hoặc -aux."
+            },
+            {
+              "en": "Greeting and ending fit a friend (informal).",
+              "vi": "Lời chào và lời kết hợp với bạn bè (thân mật)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w03d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 9
+      },
+      "outcomes": [
+        "o-irreg"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w03d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "plural",
+            "prompt": {
+              "en": "Match each singular with its plural.",
+              "vi": "Nối mỗi danh từ số ít với số nhiều của nó."
+            },
+            "pairs": [
+              [
+                "un animal",
+                {
+                  "en": "des animaux",
+                  "vi": "des animaux"
+                }
+              ],
+              [
+                "un jeu",
+                {
+                  "en": "des jeux",
+                  "vi": "des jeux"
+                }
+              ],
+              [
+                "un prix",
+                {
+                  "en": "des prix",
+                  "vi": "des prix"
+                }
+              ],
+              [
+                "un bureau",
+                {
+                  "en": "des bureaux",
+                  "vi": "des bureaux"
+                }
+              ],
+              [
+                "une table",
+                {
+                  "en": "des tables",
+                  "vi": "des tables"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "-al → -aux; -eu, -eau → +x; -x no change; most nouns +s.",
+              "vi": "-al → -aux; -eu, -eau → +x; -x không đổi; phần lớn danh từ +s."
+            }
+          }
+        },
+        {
+          "id": "w03d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "cest-cesont",
+            "prompt": {
+              "en": "Review from day 3: … des cadeaux pour toi.",
+              "vi": "Ôn ngày 3: … des cadeaux pour toi."
+            },
+            "options": [
+              "C’est",
+              "Ce sont"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Plural: ce sont.",
+              "vi": "Số nhiều: ce sont."
+            }
+          }
+        },
+        {
+          "id": "w03d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Où sont mes lunettes ?"
+            ],
+            "explanation": {
+              "en": "sont (plural verb) because lunettes is plural.",
+              "vi": "sont (động từ số nhiều) vì lunettes là số nhiều."
+            },
+            "audio": "Où sont mes lunettes ?",
+            "dictation": true
+          }
+        }
+      ]
+    }
+  ]
+}

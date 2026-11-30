@@ -1,0 +1,1261 @@
+{
+  "id": "fr-a1-w03-d01",
+  "language": "fr",
+  "level": "a1",
+  "week": 3,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-29",
+    "aiReview": {
+      "date": "2026-11-29",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Register continuity: Mme Dubois uses vous with adult students (as in week 1); fixed an empty table header and a mislabelled vocabulary ID."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Gender and articles: un, une, le, la",
+    "vi": "Giống và mạo từ: un, une, le, la"
+  },
+  "prerequisites": [
+    "fr-a1-w02-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-gender",
+      "en": "Know that every French noun is masculine or feminine, and learn nouns with their article.",
+      "vi": "Biết rằng mọi danh từ tiếng Pháp đều là giống đực hoặc giống cái, và học danh từ kèm mạo từ."
+    },
+    {
+      "id": "o-indef",
+      "en": "Use un and une (a, an).",
+      "vi": "Dùng un và une (một)."
+    },
+    {
+      "id": "o-def",
+      "en": "Use le, la and l’ (the).",
+      "vi": "Dùng le, la và l’ (cái, con… xác định)."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-livre",
+      "fr": "livre",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "livres",
+      "ipa": "livʁ",
+      "en": "book",
+      "vi": "quyển sách",
+      "ex": {
+        "fr": "C’est un livre de français.",
+        "en": "It’s a French book.",
+        "vi": "Đó là một quyển sách tiếng Pháp."
+      },
+      "note": {
+        "en": "la livre (feminine) is a pound (weight or money). Gender can change meaning.",
+        "vi": "la livre (giống cái) là đồng bảng hoặc pao. Giống có thể làm đổi nghĩa."
+      }
+    },
+    {
+      "id": "v-stylo",
+      "fr": "stylo",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "stylos",
+      "ipa": "sti.lo",
+      "en": "pen",
+      "vi": "cây bút",
+      "ex": {
+        "fr": "Tu as un stylo ?",
+        "en": "Do you have a pen?",
+        "vi": "Bạn có bút không?"
+      },
+      "note": null
+    },
+    {
+      "id": "v-cahier",
+      "fr": "cahier",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "cahiers",
+      "ipa": "ka.je",
+      "en": "notebook, exercise book",
+      "vi": "quyển vở",
+      "ex": {
+        "fr": "Le cahier de Linh est sur la table.",
+        "en": "Linh’s notebook is on the table.",
+        "vi": "Vở của Linh ở trên bàn."
+      },
+      "note": {
+        "en": "The h and the r are silent: [kaje].",
+        "vi": "Chữ h và r không đọc: [kaje]."
+      }
+    },
+    {
+      "id": "v-sac",
+      "fr": "sac",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "sacs",
+      "ipa": "sak",
+      "en": "bag",
+      "vi": "cái túi, cái cặp",
+      "ex": {
+        "fr": "J’ai un sac noir.",
+        "en": "I have a black bag.",
+        "vi": "Tôi có một cái túi màu đen."
+      },
+      "note": {
+        "en": "Final c is pronounced.",
+        "vi": "Chữ c cuối được đọc."
+      }
+    },
+    {
+      "id": "v-telephone",
+      "fr": "téléphone",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "téléphones",
+      "ipa": "te.le.fɔn",
+      "en": "telephone, phone",
+      "vi": "điện thoại",
+      "ex": {
+        "fr": "Où est mon téléphone ?",
+        "en": "Where is my phone?",
+        "vi": "Điện thoại của tôi đâu?"
+      },
+      "note": {
+        "en": "Masculine, although it ends in -e.",
+        "vi": "Giống đực, dù kết thúc bằng -e."
+      }
+    },
+    {
+      "id": "v-ordinateur",
+      "fr": "ordinateur",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "ordinateurs",
+      "ipa": "ɔʁ.di.na.tœʁ",
+      "en": "computer",
+      "vi": "máy tính",
+      "ex": {
+        "fr": "L’ordinateur est neuf.",
+        "en": "The computer is new.",
+        "vi": "Máy tính này mới."
+      },
+      "note": null
+    },
+    {
+      "id": "v-table",
+      "fr": "table",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "tables",
+      "ipa": "tabl",
+      "en": "table",
+      "vi": "cái bàn",
+      "ex": {
+        "fr": "La table est grande.",
+        "en": "The table is big.",
+        "vi": "Cái bàn lớn."
+      },
+      "note": null
+    },
+    {
+      "id": "v-chaise",
+      "fr": "chaise",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "chaises",
+      "ipa": "ʃɛz",
+      "en": "chair",
+      "vi": "cái ghế",
+      "ex": {
+        "fr": "Il y a une chaise ici.",
+        "en": "There’s a chair here.",
+        "vi": "Ở đây có một cái ghế."
+      },
+      "note": null
+    },
+    {
+      "id": "v-cle",
+      "fr": "clé",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "clés",
+      "ipa": "kle",
+      "en": "key",
+      "vi": "chìa khóa",
+      "ex": {
+        "fr": "Voici la clé de l’appartement.",
+        "en": "Here is the key to the flat.",
+        "vi": "Đây là chìa khóa căn hộ."
+      },
+      "note": {
+        "en": "Also spelled clef, same pronunciation.",
+        "vi": "Cũng viết là clef, đọc giống nhau."
+      }
+    },
+    {
+      "id": "v-fenetre",
+      "fr": "fenêtre",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "fenêtres",
+      "ipa": "fə.nɛtʁ",
+      "en": "window",
+      "vi": "cửa sổ",
+      "ex": {
+        "fr": "La fenêtre est ouverte.",
+        "en": "The window is open.",
+        "vi": "Cửa sổ đang mở."
+      },
+      "note": null
+    },
+    {
+      "id": "v-porte",
+      "fr": "porte",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "portes",
+      "ipa": "pɔʁt",
+      "en": "door",
+      "vi": "cửa ra vào",
+      "ex": {
+        "fr": "Fermez la porte, s’il vous plaît.",
+        "en": "Close the door, please.",
+        "vi": "Xin hãy đóng cửa lại."
+      },
+      "note": null
+    },
+    {
+      "id": "v-ecole",
+      "fr": "école",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "écoles",
+      "ipa": "e.kɔl",
+      "en": "school",
+      "vi": "trường học",
+      "ex": {
+        "fr": "L’école est près d’ici.",
+        "en": "The school is near here.",
+        "vi": "Trường học ở gần đây."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w03d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-gender"
+      ],
+      "title": {
+        "en": "New words: objects around you",
+        "vi": "Từ mới: đồ vật quanh bạn"
+      },
+      "words": [
+        "v-livre",
+        "v-stylo",
+        "v-cahier",
+        "v-sac",
+        "v-telephone",
+        "v-ordinateur",
+        "v-table",
+        "v-chaise",
+        "v-cle",
+        "v-fenetre",
+        "v-porte",
+        "v-ecole"
+      ],
+      "steps": [
+        {
+          "id": "w03d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "objects",
+            "prompt": {
+              "en": "Match each French noun with its meaning.",
+              "vi": "Nối mỗi danh từ tiếng Pháp với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le livre",
+                {
+                  "en": "the book",
+                  "vi": "quyển sách"
+                }
+              ],
+              [
+                "la chaise",
+                {
+                  "en": "the chair",
+                  "vi": "cái ghế"
+                }
+              ],
+              [
+                "la clé",
+                {
+                  "en": "the key",
+                  "vi": "chìa khóa"
+                }
+              ],
+              [
+                "le cahier",
+                {
+                  "en": "the notebook",
+                  "vi": "quyển vở"
+                }
+              ],
+              [
+                "la fenêtre",
+                {
+                  "en": "the window",
+                  "vi": "cửa sổ"
+                }
+              ],
+              [
+                "l’ordinateur",
+                {
+                  "en": "the computer",
+                  "vi": "máy tính"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Learn each noun together with its article: le livre, la chaise.",
+              "vi": "Học mỗi danh từ cùng với mạo từ: le livre, la chaise."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w03d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 15,
+        "60": 19
+      },
+      "outcomes": [
+        "o-gender",
+        "o-indef",
+        "o-def"
+      ],
+      "title": {
+        "en": "Grammar: gender and articles",
+        "vi": "Ngữ pháp: giống và mạo từ"
+      },
+      "grammarTopic": {
+        "id": "g-gender-articles",
+        "level": "a1",
+        "title": {
+          "en": "Noun gender; un / une; le / la / l’",
+          "vi": "Giống của danh từ; un / une; le / la / l’"
+        }
+      },
+      "steps": [
+        {
+          "id": "w03d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Every noun has a gender",
+            "vi": "Danh từ nào cũng có giống"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can say “a” and “the” with any noun you know.",
+                "vi": "Cuối bài, bạn có thể nói “một” và “cái… đó” với mọi danh từ bạn biết."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "In French every noun is masculine or feminine — even objects. A table is feminine (la table), a book is masculine (le livre). The gender is grammatical: a chair is not “female”.",
+                "vi": "Trong tiếng Pháp, mọi danh từ đều là giống đực hoặc giống cái — kể cả đồ vật. Cái bàn là giống cái (la table), quyển sách là giống đực (le livre). Đây là giống ngữ pháp: cái ghế không phải là “nữ”."
+              }
+            },
+            {
+              "t": "compare",
+              "text": {
+                "en": "English and Vietnamese have no grammatical gender, so this is new for you. The best habit: never learn livre alone, always le livre or un livre.",
+                "vi": "Tiếng Anh và tiếng Việt không có giống ngữ pháp, nên điều này là mới với bạn. Thói quen tốt nhất: đừng bao giờ học livre một mình, luôn học le livre hoặc un livre."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w03d01-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "The articles",
+            "vi": "Các mạo từ"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Meaning",
+                  "vi": "Nghĩa"
+                },
+                {
+                  "en": "Masculine",
+                  "vi": "Giống đực"
+                },
+                {
+                  "en": "Feminine",
+                  "vi": "Giống cái"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "a / an (indefinite)",
+                    "vi": "một (không xác định)"
+                  },
+                  "un livre [ɛ̃]",
+                  "une table [yn]"
+                ],
+                [
+                  {
+                    "en": "the (definite)",
+                    "vi": "xác định"
+                  },
+                  "le livre [lə]",
+                  "la table [la]"
+                ],
+                [
+                  {
+                    "en": "the, before a vowel or mute h",
+                    "vi": "xác định, trước nguyên âm hoặc h câm"
+                  },
+                  "l’ordinateur",
+                  "l’école"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Use un / une for something new or not specific: J’ai un stylo (a pen, any pen). Use le / la for something specific or already known: Le stylo de Minh est bleu (Minh’s pen).",
+                "vi": "Dùng un / une cho thứ mới nhắc đến hoặc không cụ thể: J’ai un stylo (một cây bút, bút nào cũng được). Dùng le / la cho thứ cụ thể hoặc đã biết: Le stylo de Minh est bleu (cây bút của Minh)."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "l’ hides the gender. When you meet a word with l’, check its gender in the flashcard: l’ordinateur (m), l’école (f).",
+                "vi": "l’ che mất giống. Khi gặp từ có l’, hãy xem giống trên thẻ từ: l’ordinateur (đ), l’école (c)."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "le ordinateur",
+                  "l’ordinateur",
+                  {
+                    "en": "le / la → l’ before a vowel.",
+                    "vi": "le / la → l’ trước nguyên âm."
+                  }
+                ],
+                [
+                  "un table",
+                  "une table",
+                  {
+                    "en": "table is feminine.",
+                    "vi": "table là giống cái."
+                  }
+                ],
+                [
+                  "la livre (meaning a book)",
+                  "le livre",
+                  {
+                    "en": "la livre is a pound.",
+                    "vi": "la livre là đồng bảng."
+                  }
+                ],
+                [
+                  "J’ai stylo.",
+                  "J’ai un stylo.",
+                  {
+                    "en": "French nouns almost always need an article.",
+                    "vi": "Danh từ tiếng Pháp hầu như luôn cần mạo từ."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w03d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "articles",
+            "prompt": {
+              "en": "… chaise",
+              "vi": "… chaise"
+            },
+            "options": [
+              "un",
+              "une"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "chaise is feminine: une chaise.",
+              "vi": "chaise là giống cái: une chaise."
+            }
+          }
+        },
+        {
+          "id": "w03d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "articles",
+            "prompt": {
+              "en": "… sac",
+              "vi": "… sac"
+            },
+            "options": [
+              "un",
+              "une"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "sac is masculine: un sac.",
+              "vi": "sac là giống đực: un sac."
+            }
+          }
+        },
+        {
+          "id": "w03d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "articles",
+            "prompt": {
+              "en": "… téléphone",
+              "vi": "… téléphone"
+            },
+            "options": [
+              "la",
+              "le",
+              "l’"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "téléphone is masculine (despite the -e): le téléphone.",
+              "vi": "téléphone là giống đực (dù có -e): le téléphone."
+            }
+          }
+        },
+        {
+          "id": "w03d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "articles",
+            "prompt": {
+              "en": "… école",
+              "vi": "… école"
+            },
+            "options": [
+              "le",
+              "la",
+              "l’"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Before a vowel: l’école.",
+              "vi": "Trước nguyên âm: l’école."
+            }
+          }
+        },
+        {
+          "id": "w03d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "articles",
+            "prompt": {
+              "en": "Write “the window” in French.",
+              "vi": "Viết “cái cửa sổ” bằng tiếng Pháp."
+            },
+            "accepted": [
+              "la fenêtre"
+            ],
+            "explanation": {
+              "en": "la fenêtre — feminine, with ê.",
+              "vi": "la fenêtre — giống cái, có ê."
+            }
+          }
+        },
+        {
+          "id": "w03d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "articles",
+            "prompt": {
+              "en": "Write “a computer” in French.",
+              "vi": "Viết “một cái máy tính” bằng tiếng Pháp."
+            },
+            "accepted": [
+              "un ordinateur"
+            ],
+            "explanation": {
+              "en": "un ordinateur, with liaison: [ɛ̃.nɔʁ.di.na.tœʁ].",
+              "vi": "un ordinateur, có nối âm: [ɛ̃.nɔʁ.di.na.tœʁ]."
+            }
+          }
+        },
+        {
+          "id": "w03d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "articles",
+            "prompt": {
+              "en": "Complete: J’ai ___ clé. (a key)",
+              "vi": "Hoàn thành: J’ai ___ clé. (một chìa khóa)"
+            },
+            "accepted": [
+              "une"
+            ],
+            "explanation": {
+              "en": "clé is feminine: une clé.",
+              "vi": "clé là giống cái: une clé."
+            },
+            "frame": "J’ai ___ clé."
+          }
+        },
+        {
+          "id": "w03d01-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "articles",
+            "prompt": {
+              "en": "You point at one specific door: “Close … door, please.”",
+              "vi": "Bạn chỉ vào một cánh cửa cụ thể: “Đóng … cửa lại.”"
+            },
+            "options": [
+              "une porte",
+              "la porte"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A specific, known door: la porte.",
+              "vi": "Một cánh cửa cụ thể, đã biết: la porte."
+            }
+          }
+        },
+        {
+          "id": "w03d01-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "gender",
+            "prompt": {
+              "en": "What does la livre mean?",
+              "vi": "la livre nghĩa là gì?"
+            },
+            "options": [
+              "the book",
+              "the pound",
+              "the notebook"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le livre = the book; la livre = the pound.",
+              "vi": "le livre = quyển sách; la livre = đồng bảng."
+            },
+            "optionsVi": [
+              "quyển sách",
+              "đồng bảng",
+              "quyển vở"
+            ]
+          }
+        },
+        {
+          "id": "w03d01-g-e10",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "articles",
+            "prompt": {
+              "en": "Correct the mistake: le ordinateur",
+              "vi": "Sửa lỗi: le ordinateur"
+            },
+            "accepted": [
+              "l’ordinateur"
+            ],
+            "explanation": {
+              "en": "Elision before a vowel: l’ordinateur.",
+              "vi": "Lược âm trước nguyên âm: l’ordinateur."
+            }
+          }
+        },
+        {
+          "id": "w03d01-g-l1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "articles",
+            "prompt": {
+              "en": "Listen. un or une?",
+              "vi": "Nghe. un hay une?"
+            },
+            "options": [
+              "un",
+              "une"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[yn]: une chaise.",
+              "vi": "[yn]: une chaise."
+            },
+            "audio": "une chaise"
+          }
+        },
+        {
+          "id": "w03d01-g-l2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "articles",
+            "prompt": {
+              "en": "Listen. le or la?",
+              "vi": "Nghe. le hay la?"
+            },
+            "options": [
+              "le",
+              "la"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[lə]: le cahier.",
+              "vi": "[lə]: le cahier."
+            },
+            "audio": "le cahier"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w03d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-indef",
+        "o-def"
+      ],
+      "title": {
+        "en": "Listening: in class",
+        "vi": "Nghe: trong lớp học"
+      },
+      "steps": [
+        {
+          "id": "w03d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Do you have a pen?",
+            "vi": "Bạn có bút không?"
+          },
+          "context": {
+            "en": "Minh and Sofia in Mme Dubois’s class.",
+            "vi": "Minh và Sofia trong lớp của cô Dubois."
+          },
+          "lines": [
+            {
+              "sp": "Minh",
+              "fr": "Sofia, tu as un stylo, s’il te plaît ?",
+              "en": "Sofia, do you have a pen, please?",
+              "vi": "Sofia, bạn có bút không?"
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Oui, voilà. Et tu as un cahier ?",
+              "en": "Yes, here you go. And do you have a notebook?",
+              "vi": "Có, đây. Bạn có vở không?"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Non… J’ai l’ordinateur, mais pas le cahier.",
+              "en": "No… I have the computer, but not the notebook.",
+              "vi": "Không… Mình có máy tính, nhưng không có vở."
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Minh, la fenêtre, s’il vous plaît. Il fait froid !",
+              "en": "Minh, the window, please. It’s cold!",
+              "vi": "Minh, đóng cửa sổ giúp cô. Lạnh quá!"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Oui, madame !",
+              "en": "Yes, madam!",
+              "vi": "Vâng, thưa cô!"
+            }
+          ],
+          "glossary": [
+            [
+              "voilà",
+              {
+                "en": "here you go; there it is",
+                "vi": "đây này; đó"
+              }
+            ],
+            [
+              "Il fait froid.",
+              {
+                "en": "It’s cold.",
+                "vi": "Trời lạnh."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w03d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "objects",
+            "prompt": {
+              "en": "What does Minh ask for?",
+              "vi": "Minh xin cái gì?"
+            },
+            "options": [
+              "A notebook",
+              "A pen",
+              "A key"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "tu as un stylo ?",
+              "vi": "tu as un stylo ?"
+            },
+            "optionsVi": [
+              "Một quyển vở",
+              "Một cây bút",
+              "Một chìa khóa"
+            ]
+          }
+        },
+        {
+          "id": "w03d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "objects",
+            "prompt": {
+              "en": "What does Mme Dubois want Minh to close?",
+              "vi": "Cô Dubois muốn Minh đóng cái gì?"
+            },
+            "options": [
+              "The door",
+              "The computer",
+              "The window"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "la fenêtre, s’il te plaît.",
+              "vi": "la fenêtre, s’il te plaît."
+            },
+            "optionsVi": [
+              "Cửa ra vào",
+              "Máy tính",
+              "Cửa sổ"
+            ]
+          }
+        },
+        {
+          "id": "w03d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Tu as un stylo ?"
+            ],
+            "explanation": {
+              "en": "un stylo — masculine.",
+              "vi": "un stylo — giống đực."
+            },
+            "audio": "Tu as un stylo ?",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w03d01-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-indef",
+        "o-def"
+      ],
+      "title": {
+        "en": "Reading: a note from a flatmate",
+        "vi": "Đọc: lời nhắn của bạn cùng nhà"
+      },
+      "steps": [
+        {
+          "id": "w03d01-r-text",
+          "kind": "reading",
+          "heading": {
+            "en": "Un message de Paul",
+            "vi": "Un message de Paul"
+          },
+          "words": 40,
+          "origin": "original",
+          "paras": [
+            "Sofia,",
+            "La clé de l’appartement est sur la table de la cuisine. Le livre de Kenji est {{dans|a-dans}} ton sac. Et ton téléphone ? Il est {{sous|a-sous}} la chaise ! À ce soir,",
+            "Paul"
+          ],
+          "annotations": {
+            "a-dans": {
+              "fr": "dans",
+              "en": "in, inside",
+              "vi": "trong",
+              "note": null
+            },
+            "a-sous": {
+              "fr": "sous",
+              "en": "under",
+              "vi": "dưới",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w03d01-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "objects",
+            "prompt": {
+              "en": "Where is the key?",
+              "vi": "Chìa khóa ở đâu?"
+            },
+            "options": [
+              "In Sofia’s bag",
+              "On the kitchen table",
+              "Under the chair"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "La clé … est sur la table de la cuisine.",
+              "vi": "La clé … est sur la table de la cuisine."
+            },
+            "optionsVi": [
+              "Trong túi của Sofia",
+              "Trên bàn bếp",
+              "Dưới ghế"
+            ]
+          }
+        },
+        {
+          "id": "w03d01-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "objects",
+            "prompt": {
+              "en": "Where is Sofia’s phone?",
+              "vi": "Điện thoại của Sofia ở đâu?"
+            },
+            "options": [
+              "Under the chair",
+              "On the table",
+              "In the bag"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Il est sous la chaise.",
+              "vi": "Il est sous la chaise."
+            },
+            "optionsVi": [
+              "Dưới ghế",
+              "Trên bàn",
+              "Trong túi"
+            ]
+          }
+        },
+        {
+          "id": "w03d01-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "gender",
+            "prompt": {
+              "en": "Paul writes Il est sous la chaise about the phone. Why il?",
+              "vi": "Paul viết Il est sous la chaise về cái điện thoại. Tại sao dùng il?"
+            },
+            "options": [
+              "Because téléphone is masculine",
+              "Because Paul is a man",
+              "Because Sofia is a woman"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "il / elle replace nouns by gender: le téléphone → il.",
+              "vi": "il / elle thay cho danh từ theo giống: le téléphone → il."
+            },
+            "optionsVi": [
+              "Vì téléphone là giống đực",
+              "Vì Paul là nam",
+              "Vì Sofia là nữ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w03d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-indef",
+        "o-def"
+      ],
+      "title": {
+        "en": "Writing and speaking: what’s in your bag?",
+        "vi": "Viết và nói: trong túi bạn có gì?"
+      },
+      "steps": [
+        {
+          "id": "w03d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write 2–3 sentences: what you have in your bag today. Use un / une.",
+            "vi": "Viết 2–3 câu: hôm nay trong túi bạn có gì. Dùng un / une."
+          },
+          "model": "Dans mon sac, j’ai un livre, un cahier et un stylo. J’ai aussi une clé et mon téléphone.",
+          "hints": [
+            {
+              "re": "j['’]ai",
+              "label": {
+                "en": "j’ai found.",
+                "vi": "Đã có j’ai."
+              },
+              "miss": {
+                "en": "Use j’ai.",
+                "vi": "Dùng j’ai."
+              }
+            },
+            {
+              "re": "\\bun [a-zéè]+",
+              "label": {
+                "en": "un + noun found.",
+                "vi": "Đã có un + danh từ."
+              },
+              "miss": {
+                "en": "Add a masculine noun with un.",
+                "vi": "Thêm một danh từ giống đực với un."
+              }
+            },
+            {
+              "re": "\\bune [a-zéè]+",
+              "label": {
+                "en": "une + noun found.",
+                "vi": "Đã có une + danh từ."
+              },
+              "miss": {
+                "en": "Add a feminine noun with une.",
+                "vi": "Thêm một danh từ giống cái với une."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Every noun has an article.",
+              "vi": "Mỗi danh từ đều có mạo từ."
+            },
+            {
+              "en": "I checked each gender on its flashcard.",
+              "vi": "Tôi đã kiểm tra giống của từng từ trên thẻ từ."
+            }
+          ]
+        },
+        {
+          "id": "w03d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "A classmate asks for something. Answer, then ask for something else.",
+            "vi": "Một bạn cùng lớp hỏi mượn đồ. Trả lời, rồi hỏi mượn thứ khác."
+          },
+          "question": "Tu as un stylo ?",
+          "reference": "Oui, voilà. Et toi, tu as une clé USB ?"
+        }
+      ]
+    },
+    {
+      "id": "w03d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-gender",
+        "o-def"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w03d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "articles",
+            "prompt": {
+              "en": "Match each noun with “the”.",
+              "vi": "Nối mỗi danh từ với mạo từ xác định."
+            },
+            "pairs": [
+              [
+                "porte",
+                {
+                  "en": "la",
+                  "vi": "la"
+                }
+              ],
+              [
+                "sac",
+                {
+                  "en": "le",
+                  "vi": "le"
+                }
+              ],
+              [
+                "école",
+                {
+                  "en": "l’",
+                  "vi": "l’"
+                }
+              ],
+              [
+                "table",
+                {
+                  "en": "la",
+                  "vi": "la"
+                }
+              ],
+              [
+                "stylo",
+                {
+                  "en": "le",
+                  "vi": "le"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "la porte, le sac, l’école, la table, le stylo.",
+              "vi": "la porte, le sac, l’école, la table, le stylo."
+            }
+          }
+        },
+        {
+          "id": "w03d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "professions",
+            "prompt": {
+              "en": "Review from week 2: Elle est … (a doctor).",
+              "vi": "Ôn tuần 2: Elle est … (bác sĩ)."
+            },
+            "options": [
+              "médecin",
+              "une médecin",
+              "la médecin"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "No article after être + job.",
+              "vi": "Không mạo từ sau être + nghề."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

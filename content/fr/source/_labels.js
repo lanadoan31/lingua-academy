@@ -1,0 +1,40 @@
+// Interface labels for content-defined keys (exercise topics, parts of speech).
+// Merged into the app's strings at build time; src/i18n.js wins if it defines the same key.
+const L = (en, vi) => ({ en, vi });
+module.exports = {
+  topic: {
+    classroom: L('Classroom phrases', 'Câu dùng trong lớp'),
+    spelling: L('Spelling aloud', 'Đánh vần'),
+    alphabet: L('The alphabet', 'Bảng chữ cái'),
+    'u-ou': L('The sounds u and ou', 'Âm u và ou'),
+    accents: L('Accents', 'Các dấu'),
+    presenting: L('Presenting people', 'Giới thiệu người khác'),
+    introductions: L('Introducing yourself', 'Tự giới thiệu'),
+    pronouns: L('Subject pronouns', 'Đại từ nhân xưng'),
+    'polite-phrases': L('Polite phrases', 'Câu lịch sự'),
+    intonation: L('Intonation and stress', 'Ngữ điệu và trọng âm'),
+    avoir: L('The verb avoir', 'Động từ avoir'),
+    age: L('Saying your age', 'Nói tuổi'),
+    numbers: L('Numbers', 'Số đếm'),
+    liaison: L('Liaison', 'Nối âm'),
+    nationalities: L('Nationalities', 'Quốc tịch'),
+    countries: L('Countries and prepositions', 'Quốc gia và giới từ'),
+    professions: L('Jobs and professions', 'Nghề nghiệp'),
+    languages: L('Languages', 'Ngôn ngữ'),
+    'questions-quel': L('Questions with quel / quelle', 'Câu hỏi với quel / quelle'),
+    'personal-info': L('Personal information', 'Thông tin cá nhân'),
+    family: L('Family', 'Gia đình'),
+    gender: L('Noun gender', 'Giống của danh từ'),
+    articles: L('Articles', 'Mạo từ'),
+    plural: L('Plurals', 'Số nhiều'),
+    objects: L('Everyday objects', 'Đồ vật hằng ngày'),
+    home: L('The home', 'Nhà cửa'),
+    'cest-cesont': L('C’est / ce sont', 'C’est / ce sont'),
+    'gender-people': L('Words for men and women', 'Từ chỉ nam và nữ'),
+  },
+  pos: {
+    determiner: L('determiner', 'từ hạn định'), verb: L('verb', 'động từ'), pronoun: L('pronoun', 'đại từ'),
+    preposition: L('preposition', 'giới từ'), conjunction: L('conjunction', 'liên từ'), article: L('article', 'mạo từ'),
+    number: L('number', 'số từ'), proper: L('proper noun', 'danh từ riêng'), phrase: L('phrase', 'cụm từ'),
+  },
+};

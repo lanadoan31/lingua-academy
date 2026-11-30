@@ -1,0 +1,418 @@
+(function () {
+  'use strict';
+  const A = window.__LA;
+  const { t, tu, tx, h, frt, icon, E, M, DAYS, ACT, STEP, VOCAB, LEVELS, LEVEL_LABEL, TOTAL_SESSIONS } = A;
+  const ROUTES = ['today', 'journey', 'study', 'practice', 'grammar', 'vocabulary', 'pronunciation', 'reading', 'listening', 'writing', 'speaking', 'mistakes', 'delf', 'progress', 'preferences', 'profile'];
+  const NAV = [['learn', ['today', 'journey', 'study']], ['practice', ['grammar', 'vocabulary', 'pronunciation', 'reading', 'listening', 'writing', 'speaking']], ['review', ['mistakes', 'progress']], ['exam', ['delf']], ['account', ['preferences']]];
+  const TABS = ['today', 'journey', 'practice', 'progress', 'profile'];
+  const TAB_OF = { study: 'today', grammar: 'practice', vocabulary: 'practice', pronunciation: 'practice', reading: 'practice', listening: 'practice', writing: 'practice', speaking: 'practice', mistakes: 'practice', delf: 'profile', preferences: 'profile' };
+  const DOW = [1, 2, 3, 4, 5, 6, 0];
+  const S = () => A.S;
+  const tz = () => (S().prefs && S().prefs.tz) || undefined;
+
+  // ---------------- Shell ----------------
+  function shell(content) {
+    const r = A.route, tab = TAB_OF[r] || r;
+    const side = `<aside class="side" aria-label="${h(t('nav.label'))}"><div class="brand">Lingua Academy<small>${t('brand.edition')}</small></div>
+      <nav class="nav">${NAV.map(([g, items]) => `<div class="nav-group"><span>${t('navg.' + g)}</span>${items.map(i => `<a href="#${i}" ${r === i ? 'aria-current="page"' : ''}>${icon(i)}<span>${t('nav.' + i)}</span></a>`).join('')}</div>`).join('')}</nav></aside>`;
+    const tabs = `<nav class="tabbar" aria-label="${h(t('nav.label'))}">${TABS.map(i => `<a href="#${i}" ${tab === i ? 'aria-current="page"' : ''}>${icon(i)}<span>${t('tab.' + i)}</span></a>`).join('')}</nav>`;
+    const warn = A.storageOK ? '' : `<p class="notice" role="alert">${t('storage.off')}</p>`;
+    return `<a class="sr" href="#main">${t('nav.skip')}</a><div class="shell">${side}<main id="main" class="main" tabindex="-1">${warn}${content}</main></div>${tabs}`;
+  }
+  const pageHead = (title, intro) => `<h1>${h(title)}</h1>${intro ? `<p class="muted" style="max-width:66ch">${intro}</p>` : ''}`;
+
+  // ---------------- Helpers ----------------
+  const levelOf = () => S().prefs.startLevel;
+  function availableDays() { return Object.keys(DAYS).length; }
+  function completedDays() { return Object.keys(S().completedDays).length; }
+  function dayStatus(id) {
+    const c = DAYS[id];
+    if (!c) return 'unavailable';
+    const pr = S().progress[id];
+    const open = A.openMistakes().filter(m => STEP[m.id] && STEP[m.id].dayId === id).length;
+    if (E.dayComplete(c, S().progress)) return open >= 3 ? 'revision' : 'completed';
+    if (pr && Object.keys(pr.done || {}).length) return 'inprogress';
+    return 'notstarted';
+  }
+  const statusTag = st => `<span class="tag ${st === 'completed' ? 'ok' : st === 'unavailable' ? 'off' : st === 'revision' ? 'warn' : st === 'inprogress' ? 'gold' : ''}">${t('status.' + st)}</span>`;
+  function weekTitle(w) { return tu(w.title); }
+  function lessonQueue(dayId) {
+    const d = DAYS[dayId], done = (S().progress[dayId] || {}).done || {};
+    const rest = d.activities.filter(a => !done[a.id]);
+    return (rest.length ? rest : d.activities).map(a => ({ kind: 'lesson', dayId, actId: a.id }));
+  }
+  function minutesOn(dateKey) { return (S().log[dateKey] || 0); }
+  function lastDays(n) {
+    const out = []; const base = Date.now();
+    for (let i = n - 1; i >= 0; i--) { const ms = base - i * 864e5; out.push({ key: E.localDateKey(ms, tz()), ms }); }
+    return out;
+  }
+  const totalMs = () => Object.values(S().log).reduce((a, b) => a + b, 0);
+  function readiness() { return E.delfReadiness({ level: levelOf(), b2MilestonePassed: false, mocks: [], external: S().external.map(e => ({ skill: e.skill, date: e.date })), now: Date.now() }); }
+
+  // ---------------- Today ----------------
+  function viewToday() {
+    const plan = A.getPlan(), pos = plan.position;
+    const fd = new Intl.DateTimeFormat('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: tz() }).format(new Date());
+    const p = S().prefs;
+    let out = `<section class="hero"><p class="hero-date" lang="fr">${h(fd)}</p><h1 lang="fr">Bonjour.</h1>
+      <p class="muted">${t('today.sub', { level: LEVEL_LABEL[p.startLevel], target: LEVEL_LABEL[p.target], week: pos ? pos.week : '—' })}</p></section>`;
+    if (S().active) {
+      const act = S().active, item = act.queue[act.qi];
+      out += `<div class="card" style="margin-top:1.4rem;border-color:var(--gold)"><div class="spread"><div><div class="label">${t('today.resumeLabel')}</div><h3 style="margin:.2rem 0 0">${h(A.taskTitle(item))}</h3><div class="small muted">${t('player.step', { a: act.si + 1, b: act.steps.length })}</div></div>
+        <button class="btn primary" data-act="resume">${t('today.resume')}</button></div></div>`;
+    }
+    out += `<div class="grid g2 section"><div class="card">${planCard(plan, true)}</div><div class="grid" style="align-content:start">
+      ${statCard(t('today.due'), A.cardsDue().length, A.cardsDue().length ? `<button class="btn small" data-act="startReview">${t('vocab.reviewNow')}</button>` : `<span class="small muted">${Object.keys(S().cards).length ? t('today.noDue') : t('today.noCards')}</span>`)}
+      ${statCard(t('today.time'), A.fmtMin(totalMs()), `<span class="small muted">${t('today.todayTime', { m: A.fmtMin(minutesOn(A.today())) })}</span>`)}
+    </div></div>`;
+    out += `<div class="grid g3 section">
+      <div class="card"><div class="label">${t('today.week')}</div>${weekBars()}</div>
+      <div class="card"><div class="label">${t('today.journey')}</div><div class="kpi">${completedDays()} <span class="small muted">/ ${TOTAL_SESSIONS}</span></div>
+        <div class="bar" style="margin:.6rem 0"><i style="width:${(completedDays() / TOTAL_SESSIONS * 100).toFixed(1)}%"></i></div><p class="small muted">${t('today.available', { n: availableDays() })}</p></div>
+      <div class="card"><div class="label">${t('today.exam')}</div><h3 style="margin:.3rem 0">${t('ready.' + readiness())}</h3><p class="small muted">${t('today.examNote')}</p><a href="#delf" class="small">${t('today.openDelf')}</a></div>
+      <div class="card"><div class="label">${t('today.revise')}</div>${reviseList()}</div>
+      <div class="card"><div class="label">${t('today.assessment')}</div><h3 style="margin:.3rem 0">${t('today.assessName')}</h3><p class="small muted">${t('status.unavailable')}</p></div>
+      ${p.examDate ? `<div class="card"><div class="label">${t('today.countdown')}</div><div class="kpi">${Math.max(0, Math.ceil((new Date(p.examDate) - Date.now()) / 864e5))}</div><p class="small muted">${t('today.daysLeft', { d: A.fmtDate(new Date(p.examDate).getTime(), { year: 'numeric' }) })}</p></div>` : ''}
+    </div>`;
+    return out;
+  }
+  function statCard(label, kpi, foot) { return `<div class="card"><div class="label">${h(label)}</div><div class="kpi">${h(kpi)}</div><div style="margin-top:.5rem">${foot}</div></div>`; }
+  function reviseList() {
+    const m = A.openMistakes();
+    if (!m.length) return `<p class="small muted" style="margin-top:.4rem">${t('today.reviseEmpty')}</p>`;
+    const topics = {}; m.forEach(x => { topics[x.topic] = (topics[x.topic] || 0) + x.count; });
+    return `<ul style="margin:.4rem 0 .6rem;padding-left:1.1rem">${Object.entries(topics).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([k, n]) => `<li>${h(t('topic.' + k))} <span class="small muted">(${n})</span></li>`).join('')}</ul><a href="#mistakes" class="small">${t('today.openMistakes')}</a>`;
+  }
+  function weekBars() {
+    const days = lastDays(7), max = Math.max(60 * 60000, ...days.map(d => minutesOn(d.key)));
+    const fmt = new Intl.DateTimeFormat(A.uiLang() === 'vi' ? 'vi-VN' : 'en-GB', { weekday: 'narrow', timeZone: tz() });
+    return `<div class="week-bars" role="img" aria-label="${h(t('today.weekAria', { list: days.map(d => fmt.format(new Date(d.ms)) + ' ' + Math.round(minutesOn(d.key) / 60000)).join(', ') }))}">${days.map(d => `<div><b style="height:${Math.round(minutesOn(d.key) / max * 80)}px"></b><span>${fmt.format(new Date(d.ms))}</span></div>`).join('')}</div>`;
+  }
+  function planCard(plan, compact) {
+    const tasks = plan.tasks;
+    const unavailable = tasks.find(x => x.kind === 'unavailable');
+    const startable = tasks.filter(x => !x.done && !x.deferred && x.kind !== 'unavailable');
+    let out = `<div class="spread"><h2 style="margin:0">${t('plan.title')}</h2><span class="tag">${t('plan.budget', { n: plan.budget })}</span></div>`;
+    if (plan.position) out += `<p class="small muted" style="margin:.3rem 0 .6rem">${t('plan.position', { w: plan.position.week, d: plan.position.day })}${plan.position.available ? ' · ' + h(tu(DAYS[plan.position.id].title)) : ''}</p>`;
+    if (unavailable) {
+      const p = unavailable.position;
+      out += `<div class="notice" style="margin:.6rem 0">${p ? t('plan.unavailable', { w: p.week, d: p.day }) : t('plan.allDone')}</div>`;
+    }
+    out += `<ol class="plan">${tasks.filter(x => x.kind !== 'unavailable').map((x, i) => `<li class="${x.done ? 'done' : ''}"><span class="n" aria-hidden="true">${x.done ? '✓' : i + 1}</span>
+      <div><div>${h(A.taskTitle(x))}</div><div class="small muted">${x.done ? t('plan.done') : x.deferred ? t('plan.deferred') : x.optional ? t('plan.optional') : t('plan.required')}</div></div>
+      <span class="small muted">${x.minutes ? t('fmt.min', { n: x.minutes }) : ''}</span>${!compact && x.deferred && !x.done ? `<span></span><span></span><button class="btn small" data-act="runTask" data-k="${h(x.key)}" style="grid-column:2">${t('plan.doAnyway')}</button>` : ''}</li>`).join('')}</ol>`;
+    out += `<p class="small muted">${t('plan.total', { n: plan.requiredMinutes, b: plan.budget })}</p>`;
+    if (startable.length) out += `<button class="btn primary" data-act="startPlan">${S().active ? t('plan.restart') : t('plan.start')}</button>`;
+    else if (!unavailable) out += `<p class="fb ok">${t('plan.complete')}</p>`;
+    else out += `<div class="row">${Object.keys(DAYS).map(id => `<button class="btn" data-act="openDay" data-id="${id}">${t('plan.revisit', { title: tu(DAYS[id].title) })}</button>`).join('')}</div>`;
+    return out;
+  }
+
+  // ---------------- Daily study ----------------
+  function viewStudy() {
+    const plan = A.getPlan();
+    return pageHead(t('nav.study'), t('study.intro')) + `<div class="card" style="max-width:760px">${planCard(plan, false)}</div>
+      <div class="row section"><button class="btn" data-act="replan">${t('study.replan')}</button></div>
+      <p class="small muted" style="max-width:66ch;margin-top:1rem">${t('study.note')}</p>`;
+  }
+
+  // ---------------- Journey ----------------
+  function viewJourney() {
+    const pos = A.position();
+    let out = pageHead(t('nav.journey'), t('journey.intro', { avail: availableDays(), total: TOTAL_SESSIONS }));
+    M.stages.forEach(st => {
+      const weeks = M.weeks.filter(w => w.stage === st.id);
+      const ids = weeks.flatMap(w => w.days.map(d => d.id));
+      const av = ids.filter(id => DAYS[id]).length, done = ids.filter(id => S().completedDays[id]).length;
+      const openStage = pos ? (pos.week >= st.from && pos.week <= st.to) : st.id === 'a1';
+      out += `<details class="stage" ${openStage ? 'open' : ''}><summary><h2>${h(tu(st))}</h2><span class="small muted">${t('journey.weeks', { a: st.from, b: st.to })} · ${t('journey.counts', { av, done, total: ids.length })}</span></summary><div class="weeks">`;
+      weeks.forEach(w => {
+        const sts = w.days.map(d => dayStatus(d.id));
+        const wst = sts.every(s => s === 'unavailable') ? 'unavailable' : sts.every(s => s === 'completed') ? 'completed' : sts.some(s => s === 'inprogress' || s === 'completed') ? 'inprogress' : 'notstarted';
+        out += `<details class="week" ${pos && pos.week === w.week ? 'open' : ''}><summary><span class="wk" aria-label="${h(t('journey.week', { n: w.week }))}">${w.week}</span>
+          <span><span style="font-weight:600">${h(weekTitle(w))}</span><br><span class="small muted">${h(tu(w.focus))}</span></span>${statusTag(wst)}</summary>
+          <div class="week-body">${w.tag ? `<span class="tag gold">${t('tag.' + w.tag)}</span>` : ''}<div class="days">${w.days.map(d => {
+            const st2 = dayStatus(d.id);
+            return `<div><span>${t('journey.day', { n: d.day })} · ${d.title ? h(tu(d.title)) : t('focus.' + d.focus)}</span><span class="row">${statusTag(st2)}${DAYS[d.id] ? `<button class="btn small" data-act="openDay" data-id="${d.id}">${st2 === 'completed' || st2 === 'revision' ? t('journey.revisit') : t('journey.open')}</button>` : ''}</span></div>`;
+          }).join('')}</div></div></details>`;
+      });
+      out += `</div></details>`;
+    });
+    out += `<details class="stage"><summary><h2>${t('journey.extension')}</h2><span class="small muted">${t('journey.extNone')}</span></summary><p class="muted" style="margin-top:.8rem;max-width:66ch">${t('journey.extBody')}</p></details>`;
+    return out;
+  }
+
+  // ---------------- Practice hub & modules ----------------
+  function actsOf(type) { return Object.values(ACT).filter(x => x.act.type === type); }
+  function viewPractice() {
+    const mods = ['grammar', 'vocabulary', 'pronunciation', 'reading', 'listening', 'writing', 'speaking', 'mistakes'];
+    return pageHead(t('nav.practice'), t('practice.intro')) + `<div class="grid g3">${mods.map(m => `<a class="card" href="#${m}" style="text-decoration:none;color:inherit"><div class="row">${icon(m)}<h3 style="margin:0">${t('nav.' + m)}</h3></div><p class="small muted" style="margin:.5rem 0 0">${t('mod.' + m)}</p></a>`).join('')}</div>`;
+  }
+  function actList(type, extraBtn) {
+    const list = actsOf(type);
+    if (!list.length) return `<div class="empty">${t('mod.noneYet')}</div>`;
+    return list.map(({ act, day }) => {
+      const done = ((S().progress[day.id] || {}).done || {})[act.id];
+      return `<div class="card"><div class="spread"><div><div class="small muted">${t('journey.week', { n: day.week })} · ${t('journey.day', { n: day.day })}</div><h3 style="margin:.2rem 0">${h(tu(act.title))}</h3>
+        <span class="small muted">${t('fmt.min', { n: act.minutes[S().prefs.minutes] })}</span> ${done ? statusTag('completed') : ''}</div>
+        <button class="btn" data-act="openAct" data-id="${act.id}">${done ? t('journey.revisit') : t('journey.open')}</button></div></div>`;
+    }).join('') + (extraBtn || '');
+  }
+  function plannedList(items) {
+    return `<h2 class="section">${t('mod.planned')}</h2><div class="scroll-x"><table><thead><tr><th>${t('mod.topic')}</th><th>${t('mod.availability')}</th></tr></thead><tbody>${items.map(([name, st]) => `<tr><td>${h(name)}</td><td>${statusTag(st)}</td></tr>`).join('')}</tbody></table></div>`;
+  }
+  function viewGrammar() {
+    const q = (A.ui$.gq || '').toLowerCase(), lv = A.ui$.gl || 'all';
+    const avail = actsOf('grammar');
+    const weeks = M.weeks.filter(w => (lv === 'all' || w.level === lv) && (!q || (w.focus.en + ' ' + w.focus.vi + ' ' + w.title.en + ' ' + w.title.vi).toLowerCase().indexOf(q) !== -1));
+    let out = pageHead(t('nav.grammar'), t('grammar.intro'));
+    out += `<div class="row" style="margin-bottom:1rem"><label class="sr" for="gq">${t('grammar.search')}</label><input type="search" id="gq" data-keep data-q="gq" placeholder="${h(t('grammar.search'))}" value="${h(A.ui$.gq || '')}" style="max-width:340px">
+      <span class="row" role="group" aria-label="${h(t('grammar.level'))}">${['all', 'a1', 'a2', 'b1', 'b2'].map(l => `<button class="btn small ${lv === l ? 'primary' : ''}" data-act="gl" data-l="${l}" aria-pressed="${lv === l}">${l === 'all' ? t('grammar.all') : LEVEL_LABEL[l]}</button>`).join('')}</span></div>`;
+    out += `<h2>${t('grammar.ready')}</h2>` + actList('grammar');
+    out += `<h2 class="section">${t('grammar.library')}</h2><div class="scroll-x"><table><thead><tr><th>${t('grammar.week')}</th><th>${t('mod.topic')}</th><th>${t('grammar.lvl')}</th><th>${t('mod.availability')}</th></tr></thead><tbody>
+      ${weeks.map(w => { const has = avail.some(x => x.day.week === w.week); return `<tr><td>${w.week}</td><td>${h(tu(w.focus))}</td><td>${LEVEL_LABEL[w.level]}</td><td>${statusTag(has ? 'partial' : 'unavailable')}</td></tr>`; }).join('') || `<tr><td colspan="4" class="muted">${t('grammar.noMatch')}</td></tr>`}</tbody></table></div>`;
+    return out;
+  }
+  function viewVocabulary() {
+    const n = Date.now(), cards = Object.entries(S().cards).filter(([, c]) => c.reps || c.data);
+    const counts = { new: 0, due: 0, learning: 0, review: 0, mastered: 0 };
+    cards.forEach(([, c]) => { const st = E.cardState(c, n); counts[st === 'new' ? 'due' : st]++; });
+    const difficult = cards.filter(([, c]) => c.lapses > 0 || c.d >= 7).length;
+    const q = (A.ui$.vq || '').toLowerCase();
+    let out = pageHead(t('nav.vocabulary'), t('vocab.intro'));
+    out += `<div class="grid g3">${['due', 'learning', 'review', 'mastered'].map(k => `<div class="card"><div class="label">${t('vstate.' + k)}</div><div class="kpi">${counts[k]}</div></div>`).join('')}</div>
+      <div class="row section"><button class="btn primary" data-act="startReview" ${counts.due ? '' : 'disabled'}>${t('vocab.reviewN', { n: counts.due })}</button>
+      <button class="btn" data-act="startDifficult" ${difficult ? '' : 'disabled'}>${t('vocab.difficult', { n: difficult })}</button></div>
+      <p class="small muted">${t('vocab.fsrs')}</p>`;
+    if (!cards.length) return out + `<div class="empty section">${t('vocab.empty')}</div>`;
+    const rows = cards.map(([k, c]) => { const v = VOCAB[k] || c.data || {}; return { k, c, v }; })
+      .filter(r => !q || (r.v.fr + ' ' + r.v.en + ' ' + r.v.vi).toLowerCase().indexOf(q) !== -1);
+    out += `<h2 class="section">${t('vocab.notebook')}</h2><label class="sr" for="vq">${t('vocab.search')}</label><input type="search" id="vq" data-keep data-q="vq" placeholder="${h(t('vocab.search'))}" value="${h(A.ui$.vq || '')}" style="max-width:340px;margin-bottom:.8rem">
+      <div class="scroll-x"><table><thead><tr><th>${t('vocab.word')}</th><th>${t('vocab.meaning')}</th><th>${t('vocab.state')}</th><th>${t('vocab.next')}</th><th>${t('vocab.source')}</th></tr></thead><tbody>
+      ${rows.map(r => `<tr><td lang="fr" class="fr-cell">${r.v.article ? (/^[aeiouyhé]/i.test(r.v.fr) ? 'l’' : r.v.article + ' ') : ''}${frt(r.v.fr)}${r.v.gender ? ` <span class="small muted">(${r.v.gender})</span>` : ''}</td><td>${h(A.exLang() === 'vi' ? r.v.vi : r.v.en)}</td>
+        <td>${t('vstate.' + E.cardState(r.c, n))}</td><td>${r.c.due <= n ? t('vocab.now') : A.fmtDate(r.c.due)}</td><td class="small muted">${r.k.startsWith('ann:') ? t('vocab.fromReading') : t('vocab.fromLesson')}</td></tr>`).join('')}</tbody></table></div>`;
+    return out;
+  }
+  const PRON_TOPICS = [['pron.alphabet', 'unavailable'], ['pron.oral', 'unavailable'], ['pron.nasal', 'partial'], ['pron.r', 'partial'], ['pron.yu', 'unavailable'], ['pron.openclosed', 'unavailable'],
+    ['pron.silent', 'partial'], ['pron.liaison', 'partial'], ['pron.elision', 'partial'], ['pron.enchainement', 'unavailable'], ['pron.rhythm', 'unavailable'], ['pron.intonation', 'unavailable'], ['pron.connected', 'unavailable']];
+  function viewModule(kind) {
+    let out = pageHead(t('nav.' + kind), t('modintro.' + kind));
+    if (kind === 'pronunciation') {
+      out += audioStatus() + actList('pronunciation') + plannedList(PRON_TOPICS.map(([k, s]) => [t(k), s]));
+    } else if (kind === 'reading') {
+      out += actList('reading');
+      const hist = Object.entries(S().progress).flatMap(([id, p]) => Object.entries(p.done || {}).filter(([a]) => ACT[a] && ACT[a].act.type === 'reading').map(([a, at]) => ({ a, at })));
+      out += `<h2 class="section">${t('read.history')}</h2>` + (hist.length ? `<ul>${hist.map(x => `<li>${h(tu(ACT[x.a].act.title))} — ${A.fmtDate(x.at)}</li>`).join('')}</ul>` : `<div class="empty">${t('read.noHistory')}</div>`);
+      out += plannedList([[t('levelplan.reading.a1'), 'partial'], [t('levelplan.reading.a2'), 'unavailable'], [t('levelplan.reading.b1'), 'unavailable']]);
+    } else if (kind === 'listening') {
+      out += audioStatus() + actList('listening') + plannedList([[t('levelplan.listen.1'), 'partial'], [t('levelplan.listen.2'), 'unavailable'], [t('levelplan.listen.3'), 'unavailable'], [t('levelplan.listen.4'), 'unavailable']]);
+    } else if (kind === 'writing') {
+      out += actList('production');
+      out += `<h2 class="section">${t('write.history')}</h2>` + (S().writing.length ? S().writing.slice().reverse().map(w => `<div class="card"><div class="small muted">${A.fmtDate(w.at, { hour: '2-digit', minute: '2-digit' })} · ${t('assess.self')}</div><p class="fr" lang="fr" style="margin:.4rem 0 0">${frt(w.text)}</p></div>`).join('') : `<div class="empty">${t('write.noHistory')}</div>`);
+      out += plannedList([[t('levelplan.write.a1'), 'partial'], [t('levelplan.write.a2'), 'unavailable'], [t('levelplan.write.b1'), 'unavailable'], [t('levelplan.write.b2'), 'unavailable']]);
+    } else if (kind === 'speaking') {
+      out += audioStatus() + actList('production');
+      out += `<h2 class="section">${t('speak.history')}</h2>` + (S().speaking.length ? `<ul>${S().speaking.slice().reverse().map(s => `<li>${A.fmtDate(s.at, { hour: '2-digit', minute: '2-digit' })} — ${t('speak.' + s.rating)} <span class="small muted">(${t('assess.self')})</span></li>`).join('')}</ul>` : `<div class="empty">${t('speak.noHistory')}</div>`);
+      out += plannedList([[t('levelplan.speak.a1'), 'partial'], [t('levelplan.speak.a2'), 'unavailable'], [t('levelplan.speak.b1'), 'unavailable'], [t('levelplan.speak.b2'), 'unavailable']]);
+    }
+    return out;
+  }
+  function audioStatus() {
+    const v = A.AU;
+    const voice = !v.ok ? t('audio.unsupported') : v.voice ? t('audio.using', { name: v.voice.name, lang: v.voice.lang }) : (v.checked ? t('audio.noFrench') : t('audio.loading'));
+    return `<div class="notice plain" style="margin-bottom:1rem"><b>${t('audio.status')}</b><br>${h(voice)}<br>${A.REC.ok ? t('rec.available') : t('rec.unsupported')}<br><span class="small">${t('rec.privacy')}</span></div>`;
+  }
+
+  // ---------------- Mistakes ----------------
+  function viewMistakes() {
+    const all = A.ui$.mAll, list = Object.values(S().mistakes).filter(m => all || !m.resolved).sort((a, b) => b.count - a.count || b.last - a.last);
+    let out = pageHead(t('nav.mistakes'), t('mist.intro'));
+    out += `<div class="row" style="margin-bottom:1rem"><button class="btn primary" data-act="startMistakes" ${A.openMistakes().length ? '' : 'disabled'}>${t('mist.review', { n: Math.min(8, A.openMistakes().length) })}</button>
+      <button class="btn small" data-act="mAll" aria-pressed="${!!all}">${all ? t('mist.openOnly') : t('mist.showAll')}</button></div>`;
+    if (!list.length) return out + `<div class="empty">${t('mist.empty')}</div>`;
+    return out + list.map(m => {
+      const ref = STEP[m.id]; if (!ref) return '';
+      const ex = ref.step.ex;
+      return `<div class="card"><div class="spread"><span class="tag">${h(t('topic.' + m.topic))}</span><span class="small muted">${t('mist.count', { n: m.count })} · ${A.fmtDate(m.last)} ${m.resolved ? '· ' + t('mist.resolved') : ''}</span></div>
+        <p style="margin:.6rem 0 .3rem">${h(tx(ex.prompt))}</p>
+        <p style="margin:0"><span class="small muted">${t('mist.yours')}:</span> <span class="wrong" lang="fr">${frt(m.given)}</span></p>
+        <p style="margin:0"><span class="small muted">${t('mist.correct')}:</span> <span class="right fr-cell" lang="fr">${frt(A.correctText(ex))}</span></p>
+        <p class="small" style="margin:.4rem 0 0">${h(tx(ex.explanation))}</p></div>`;
+    }).join('');
+  }
+
+  // ---------------- Progress ----------------
+  function viewProgress() {
+    const comps = ['vocabulary', 'grammar', 'listening', 'reading', 'pronunciation'];
+    const studied = Object.values(S().log).filter(v => v > 60000).length;
+    let out = pageHead(t('nav.progress'), t('prog.intro'));
+    out += `<div class="grid g3"><div class="card"><div class="label">${t('prog.time')}</div><div class="kpi">${A.fmtMin(totalMs())}</div></div>
+      <div class="card"><div class="label">${t('prog.days')}</div><div class="kpi">${studied}</div></div>
+      <div class="card"><div class="label">${t('prog.sessions')}</div><div class="kpi">${completedDays()} <span class="small muted">/ ${TOTAL_SESSIONS}</span></div><p class="small muted" style="margin:.3rem 0 0">${t('today.available', { n: availableDays() })}</p></div></div>`;
+    out += `<div class="grid g2 section"><div class="card"><h3>${t('prog.calendar')}</h3>${calendar()}</div><div class="card"><h3>${t('today.week')}</h3>${weekBars()}<p class="small muted" style="margin-top:.6rem">${t('prog.schedule', { days: S().prefs.days.map(d => dayName(d)).join(', '), time: S().prefs.time || '—' })}</p></div></div>`;
+    out += `<h2 class="section">${t('prog.layers')}</h2><div class="grid g2">
+      <div class="card"><h3>${t('prog.completion')}</h3><p>${t('prog.completionBody', { n: Object.values(S().progress).reduce((a, p) => a + Object.keys(p.done || {}).length, 0) })}</p></div>
+      <div class="card"><h3>${t('prog.selfAssessed')}</h3><p>${t('prog.selfBody', { w: S().writing.length, s: S().speaking.length })}</p></div>
+      <div class="card"><h3>${t('prog.independent')}</h3><p>${S().external.length ? t('prog.indepBody', { n: S().external.length }) : t('prog.indepNone')}</p></div>
+      <div class="card"><h3>${t('prog.official')}</h3><p>${t('prog.officialNone')}</p></div></div>`;
+    out += `<h2 class="section">${t('prog.competency')}</h2><p class="small muted" style="max-width:66ch">${t('prog.compNote', { items: E.THRESHOLDS.minItems, sessions: E.THRESHOLDS.minSessions })}</p>
+      <div class="scroll-x"><table><thead><tr><th>${t('prog.skill')}</th><th>${t('prog.accuracy')}</th><th>${t('prog.evidence')}</th><th>${t('prog.status')}</th></tr></thead><tbody>
+      ${comps.map(c => { const st = S().stats[c], sm = E.competencySummary(st); return `<tr><td>${t('comp.' + c)}</td><td>${sm.pct == null ? '—' : Math.round(sm.pct * 100) + '%'}</td><td>${st ? t('prog.evidenceVal', { a: st.a, s: st.sessions.length }) : '—'}</td><td>${t('cstat.' + sm.status)}</td></tr>`; }).join('')}
+      <tr><td>${t('comp.writing')}</td><td>—</td><td>${t('prog.evidenceSelf', { n: S().writing.length })}</td><td>${t('cstat.selfOnly')}</td></tr>
+      <tr><td>${t('comp.speaking')}</td><td>—</td><td>${t('prog.evidenceSelf', { n: S().speaking.length })}</td><td>${t('cstat.selfOnly')}</td></tr></tbody></table></div>
+      <p class="small muted" style="margin-top:1rem">${t('prog.remaining')}</p>`;
+    return out;
+  }
+  function dayName(d) { const base = new Date(Date.UTC(2026, 10, 1 + ((d + 7) % 7))); return new Intl.DateTimeFormat(A.uiLang() === 'vi' ? 'vi-VN' : 'en-GB', { weekday: 'short', timeZone: 'UTC' }).format(base); }
+  function calendar() {
+    const days = lastDays(28);
+    return `<div style="display:grid;grid-template-columns:repeat(7,1fr);gap:4px" role="img" aria-label="${h(t('prog.calAria'))}">${days.map(d => {
+      const m = minutesOn(d.key) / 60000, lvl = m === 0 ? 0 : m < 15 ? .3 : m < 40 ? .6 : 1;
+      return `<span title="${h(d.key)} · ${Math.round(m)} min" style="aspect-ratio:1;border-radius:4px;background:${lvl ? `color-mix(in srgb, var(--primary) ${lvl * 100}%, var(--sage))` : 'var(--sage)'}"></span>`;
+    }).join('')}</div><p class="small muted" style="margin-top:.5rem">${t('prog.calNote')}</p>`;
+  }
+
+  // ---------------- DELF ----------------
+  const DELF_LINKS = [['https://www.france-education-international.fr/en/diplome/delf-tout-public/niveau-b2', 'delf.link1'], ['https://www.france-education-international.fr/', 'delf.link2'], ['https://www.coe.int/en/web/common-european-framework-reference-languages', 'delf.link3']];
+  function viewDelf() {
+    const r = readiness();
+    let out = pageHead(t('nav.delf'), t('delf.intro'));
+    out += `<div class="grid g2"><div class="card"><h3>${t('delf.structure')}</h3><div class="scroll-x"><table><thead><tr><th>${t('delf.part')}</th><th>${t('delf.points')}</th></tr></thead><tbody>
+      ${['listening', 'reading', 'writing', 'speaking'].map(k => `<tr><td>${t('comp.' + k)}</td><td>25</td></tr>`).join('')}<tr><td><b>${t('delf.total')}</b></td><td><b>100</b></td></tr></tbody></table></div>
+      <p class="small" style="margin-top:.8rem">${t('delf.rules')}</p><p class="notice small">${t('delf.unverified')}</p></div>
+      <div class="card"><h3>${t('delf.readiness')}</h3><ol class="ladder">${[1, 2, 3, 4, 5, 6, 7].map(i => `<li class="${i === r ? 'on' : ''}" ${i === r ? 'aria-current="step"' : ''}>${t('ready.' + i)}</li>`).join('')}</ol>
+      <p class="small muted" style="margin-top:.8rem">${t('delf.targets', E.DELF_TARGET)}</p></div></div>`;
+    out += `<div class="grid g2 section"><div class="card"><h3>${t('delf.mocks')}</h3><p class="muted">${t('delf.mocksNone')}</p></div>
+      <div class="card"><h3>${t('delf.official')}</h3><ul>${DELF_LINKS.map(([u, k]) => `<li><a href="${u}" target="_blank" rel="noopener">${t(k)}</a></li>`).join('')}</ul><p class="small muted">${t('delf.linksNote')}</p></div></div>`;
+    out += `<div class="card section"><h3>${t('delf.external')}</h3><p class="small muted">${t('delf.externalNote')}</p>
+      <div class="grid g3"><label class="field"><span>${t('delf.skill')}</span><select id="ex-skill">${['writing', 'speaking', 'reading', 'listening'].map(k => `<option value="${k}">${t('comp.' + k)}</option>`).join('')}</select></label>
+      <label class="field"><span>${t('delf.score')}</span><input type="number" id="ex-score" min="0" max="25" step="0.5" inputmode="decimal"></label>
+      <label class="field"><span>${t('delf.date')}</span><input type="date" id="ex-date"></label></div>
+      <label class="field"><span>${t('delf.source')}</span><input type="text" id="ex-src" placeholder="${h(t('delf.sourcePh'))}"></label>
+      <button class="btn primary" data-act="addExternal">${t('delf.add')}</button><p id="ex-msg" class="small" role="status"></p>
+      ${S().external.length ? `<div class="scroll-x"><table><thead><tr><th>${t('delf.date')}</th><th>${t('delf.skill')}</th><th>${t('delf.score')}</th><th>${t('delf.source')}</th></tr></thead><tbody>${S().external.map(e => `<tr><td>${A.fmtDate(e.date, { year: 'numeric' })}</td><td>${t('comp.' + e.skill)}</td><td>${e.score}/25</td><td>${h(e.source)}</td></tr>`).join('')}</tbody></table></div>` : ''}</div>`;
+    return out;
+  }
+
+  // ---------------- Preferences & profile ----------------
+  function sel(name, val, opts) { return `<select data-pref="${name}" id="pf-${name}">${opts.map(([v, l]) => `<option value="${h(v)}" ${String(val) === String(v) ? 'selected' : ''}>${h(l)}</option>`).join('')}</select>`; }
+  function tzOptions(cur) {
+    let list = []; try { list = Intl.supportedValuesOf('timeZone'); } catch (e) { list = [cur]; }
+    if (list.indexOf(cur) === -1) list.unshift(cur);
+    return list.map(z => [z, z]);
+  }
+  function viewPreferences() {
+    const p = S().prefs;
+    let out = pageHead(t('nav.preferences'), t('pref.intro'));
+    out += `<div class="grid g2"><div class="card">
+      <label class="field"><span>${t('pref.ui')}</span>${sel('ui', p.ui, [['en', 'English'], ['vi', 'Tiếng Việt']])}</label>
+      <label class="field"><span>${t('pref.expl')}</span>${sel('expl', p.expl, [['en', 'English'], ['vi', 'Tiếng Việt']])}</label>
+      <label class="field"><span>${t('pref.theme')}</span>${sel('theme', p.theme, [['system', t('pref.system')], ['light', t('pref.light')], ['dark', t('pref.dark')]])}</label>
+      <label class="field"><span>${t('pref.voice')}</span>${A.AU.voices.length ? sel('voice', A.AU.voice ? A.AU.voice.name : '', A.AU.voices.map(v => [v.name, v.name + ' (' + v.lang + ')'])) : `<span class="small muted">${A.AU.ok ? t('audio.noFrench') : t('audio.unsupported')}</span>`}</label>
+      <label class="field"><span>${t('pref.font')}</span>${sel('font', p.font || 1, [[0.9, '90%'], [1, '100%'], [1.15, '115%'], [1.3, '130%']])}</label>
+      </div><div class="card">
+      <label class="field"><span>${t('pref.start')}</span>${sel('startLevel', p.startLevel, LEVELS.map(l => [l, l === 'pre-a1' ? t('onb.lvl.beginner') : LEVEL_LABEL[l]]))}<span class="small muted">${t('pref.startNote')}</span></label>
+      <label class="field"><span>${t('pref.target')}</span>${sel('target', p.target, ['a1', 'a2', 'b1', 'b2'].map(l => [l, LEVEL_LABEL[l]]))}</label>
+      <label class="field"><span>${t('pref.minutes')}</span>${sel('minutes', p.minutes, [[45, t('fmt.min', { n: 45 })], [60, t('fmt.min', { n: 60 })]])}</label>
+      <fieldset class="field" style="border:0;padding:0;margin:0 0 1rem"><legend style="font-weight:500;margin-bottom:.35rem">${t('pref.days')}</legend><div class="daypick">${DOW.map(d => `<button class="choice" data-act="prefDay" data-d="${d}" aria-pressed="${p.days.indexOf(d) !== -1}">${h(dayName(d))}</button>`).join('')}</div></fieldset>
+      <label class="field"><span>${t('pref.time')}</span><input type="time" data-pref="time" value="${h(p.time || '')}"></label>
+      <label class="field"><span>${t('pref.tz')}</span>${sel('tz', p.tz, tzOptions(p.tz))}</label>
+      <label class="field"><span>${t('pref.exam')}</span><input type="date" data-pref="examDate" value="${h(p.examDate || '')}"></label>
+      </div></div>`;
+    out += `<div class="card section"><h3>${t('pref.reminders')}</h3><p class="muted">${t('pref.remindersBody')}</p></div>`;
+    out += `<div class="card section"><h3>${t('pref.data')}</h3><p class="muted">${A.storageOK ? t('pref.dataBody') : t('storage.off')}</p>
+      <p class="small muted">${t('pref.reports', { n: S().reports.length })}</p>
+      ${A.ui$.confirmReset ? `<p role="alert">${t('pref.resetConfirmText')}</p><div class="row"><button class="btn primary" data-act="doReset">${t('pref.resetConfirm')}</button><button class="btn" data-act="cancelReset">${t('common.cancel')}</button></div>` : `<button class="btn" data-act="askReset">${t('pref.reset')}</button>`}</div>`;
+    out += `<div class="card section"><h3>${t('pref.about')}</h3><p class="small muted">${t('pref.aboutBody')}</p></div>`;
+    return out;
+  }
+  function viewProfile() {
+    return pageHead(t('nav.profile'), '') + `<div class="grid g2">${['delf', 'mistakes', 'preferences', 'study'].map(m => `<a class="card" href="#${m}" style="text-decoration:none;color:inherit"><div class="row">${icon(m)}<h3 style="margin:0">${t('nav.' + m)}</h3></div><p class="small muted" style="margin:.5rem 0 0">${t('mod.' + m)}</p></a>`).join('')}</div>`;
+  }
+
+  // ---------------- Onboarding ----------------
+  function newOnb() {
+    let zone = 'UTC'; try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC'; } catch (e) { /* default */ }
+    return { step: 0, ui: 'en', expl: 'en', startLevel: 'pre-a1', notSure: false, goals: ['everyday', 'delf'], target: 'b2', minutes: 60, days: [1, 2, 3, 4, 5, 6], time: '19:00', tz: zone, examDate: '' };
+  }
+  const choice = (act, val, on, label, sub) => `<button class="choice" data-act="${act}" data-v="${h(val)}" aria-pressed="${on}"><span><span style="font-weight:600">${h(label)}</span>${sub ? `<br><span class="small muted">${h(sub)}</span>` : ''}</span></button>`;
+  function onboardingView() {
+    const o = A.onb || (A.onb = newOnb());
+    if (o.step === 0) {
+      return `<main id="main" class="onb landing" tabindex="-1"><p class="hero-date">Lingua Academy</p><h1 lang="fr">Bonjour.</h1>
+        <p class="tagline">From your first bonjour to confident French.<br><span lang="vi">Từ tiếng bonjour đầu tiên đến tiếng Pháp tự tin.</span></p>
+        <p style="max-width:58ch">A structured French course from absolute beginner towards DELF B2, with explicit grammar, vocabulary with spaced repetition, pronunciation, reading, listening, writing and speaking. Free, no account needed — your progress stays on this device.</p>
+        <p class="notice small" style="max-width:58ch">Preview: the full 52-week roadmap is planned; ${availableDays()} of ${TOTAL_SESSIONS} study sessions are available now. Lesson content is AI-authored and not yet reviewed by a qualified teacher.</p>
+        <button class="btn primary" data-act="onbNext" style="margin-top:1rem">Begin · Bắt đầu</button></main>`;
+    }
+    const total = 8;
+    let body = '';
+    switch (o.step) {
+      case 1: body = `<h1>${t('onb.ui')}</h1><div class="choices">${choice('onbSet-ui', 'en', o.ui === 'en', 'English')}${choice('onbSet-ui', 'vi', o.ui === 'vi', 'Tiếng Việt')}</div>`; break;
+      case 2: body = `<h1>${t('onb.expl')}</h1><p class="muted">${t('onb.explNote')}</p><div class="choices">${choice('onbSet-expl', 'en', o.expl === 'en', 'English')}${choice('onbSet-expl', 'vi', o.expl === 'vi', 'Tiếng Việt')}</div>`; break;
+      case 3: body = `<h1>${t('onb.level')}</h1><div class="choices">${['pre-a1', 'a1', 'a2', 'b1', 'b2'].map(l => choice('onbLevel', l, !o.notSure && o.startLevel === l, l === 'pre-a1' ? t('onb.lvl.beginner') : LEVEL_LABEL[l], t('onb.lvlsub.' + l))).join('')}${choice('onbLevel', 'unsure', o.notSure, t('onb.lvl.unsure'), t('onb.lvlsub.unsure'))}</div>
+        ${o.notSure ? `<p class="notice" style="margin-top:1rem">${t('onb.placementNote')}</p>` : ''}${o.startLevel !== 'pre-a1' && !o.notSure ? `<p class="notice" style="margin-top:1rem">${t('onb.levelNote')}</p>` : ''}`; break;
+      case 4: body = `<h1>${t('onb.goals')}</h1><p class="muted">${t('onb.multi')}</p><div class="choices">${['everyday', 'travel', 'abroad', 'work', 'academic', 'delf'].map(g => choice('onbGoal', g, o.goals.indexOf(g) !== -1, t('goal.' + g))).join('')}</div>`; break;
+      case 5: body = `<h1>${t('onb.target')}</h1><div class="choices cols">${['a1', 'a2', 'b1', 'b2'].map(l => choice('onbSet-target', l, o.target === l, LEVEL_LABEL[l], l === 'b2' ? t('onb.targetB2') : '')).join('')}</div>
+        ${LEVELS.indexOf(o.target) < LEVELS.indexOf(o.startLevel) ? `<p class="notice" style="margin-top:1rem">${t('onb.targetBelow')}</p>` : ''}`; break;
+      case 6: body = `<h1>${t('onb.schedule')}</h1><h3>${t('pref.minutes')}</h3><div class="choices cols">${[60, 45].map(m => choice('onbSet-minutes', m, o.minutes === m, t('fmt.min', { n: m }), m === 60 ? t('onb.recommended') : '')).join('')}</div>
+        <h3 style="margin-top:1.4rem">${t('pref.days')}</h3><div class="daypick">${DOW.map(d => `<button class="choice" data-act="onbDay" data-d="${d}" aria-pressed="${o.days.indexOf(d) !== -1}">${h(dayName(d))}</button>`).join('')}</div>
+        <p class="small muted">${t('onb.daysNote')}</p>
+        <div class="grid g2" style="margin-top:1rem"><label class="field"><span>${t('pref.time')}</span><input type="time" data-onb="time" value="${h(o.time)}"></label>
+        <label class="field"><span>${t('pref.tz')}</span><select data-onb="tz">${tzOptions(o.tz).map(([v]) => `<option ${v === o.tz ? 'selected' : ''}>${h(v)}</option>`).join('')}</select></label></div>
+        <p class="notice small">${t('onb.remindersNote')}</p>`; break;
+      case 7: body = `<h1>${t('onb.exam')}</h1><p class="muted">${t('onb.examNote')}</p><label class="field"><span>${t('pref.exam')}</span><input type="date" data-onb="examDate" value="${h(o.examDate)}"></label>`; break;
+      case 8: {
+        const hours = Math.round(52 * o.days.length * o.minutes / 60);
+        const sw = E.LEVEL_START_WEEK[o.startLevel];
+        body = `<h1>${t('onb.roadmap')}</h1><p>${t('onb.roadmapStart', { w: sw, level: o.startLevel === 'pre-a1' ? 'Pre-A1' : LEVEL_LABEL[o.startLevel] })}</p>
+          <ol class="ladder">${M.stages.map(s => `<li class="${sw >= s.from && sw <= s.to ? 'on' : ''}">${h(tu(s))} <span class="small muted">· ${t('journey.weeks', { a: s.from, b: s.to })}</span></li>`).join('')}</ol>
+          <p style="margin-top:1rem">${t('onb.hours', { n: hours, d: o.days.length, m: o.minutes })}</p>
+          <p class="notice">${t('onb.honest', { avail: availableDays(), total: TOTAL_SESSIONS })}</p>`;
+      }
+    }
+    const last = o.step === total;
+    const canNext = o.step !== 6 || o.days.length > 0;
+    return `<main id="main" class="onb" tabindex="-1"><div class="steps" role="progressbar" aria-label="${h(t('onb.progress'))}" aria-valuemin="1" aria-valuemax="${total}" aria-valuenow="${o.step}">${Array.from({ length: total }, (_, i) => `<i class="${i < o.step ? 'on' : ''}"></i>`).join('')}</div>
+      <p class="small muted">${t('onb.stepOf', { a: o.step, b: total })}</p>${body}
+      <div class="row" style="margin-top:2rem;justify-content:space-between"><button class="btn" data-act="onbBack">${t('player.prev')}</button>
+      <button class="btn primary" data-act="${last ? 'onbFinish' : 'onbNext'}" ${canNext ? '' : 'disabled'}>${last ? t('onb.finish') : o.step === 7 && !o.examDate ? t('onb.skip') : t('player.next')}</button></div></main>`;
+  }
+
+  // ---------------- Render ----------------
+  function applyTheme() {
+    const th = S().prefs && S().prefs.theme;
+    if (th === 'light' || th === 'dark') document.documentElement.setAttribute('data-theme', th); else document.documentElement.removeAttribute('data-theme');
+    document.documentElement.style.setProperty('--read-scale', (S().prefs && S().prefs.font) || 1);
+    document.documentElement.lang = A.uiLang() === 'vi' ? 'vi' : 'en';
+  }
+  function viewFor(r) {
+    switch (r) {
+      case 'journey': return viewJourney(); case 'study': return viewStudy(); case 'practice': return viewPractice();
+      case 'grammar': return viewGrammar(); case 'vocabulary': return viewVocabulary(); case 'mistakes': return viewMistakes();
+      case 'progress': return viewProgress(); case 'delf': return viewDelf(); case 'preferences': return viewPreferences(); case 'profile': return viewProfile();
+      case 'pronunciation': case 'reading': case 'listening': case 'writing': case 'speaking': return viewModule(r);
+      default: return viewToday();
+    }
+  }
+  function render() {
+    const app = document.getElementById('app');
+    const keep = {}; let fid = null, ss = null, se = null;
+    document.querySelectorAll('[data-keep]').forEach(el => { if (el.id) keep[el.id] = el.value; });
+    const ae = document.activeElement;
+    if (ae && ae.id && ae.hasAttribute('data-keep')) { fid = ae.id; try { ss = ae.selectionStart; se = ae.selectionEnd; } catch (e) { /* not text */ } }
+    applyTheme();
+    A.audioRef.clear();
+    let html;
+    if (!S().prefs) html = onboardingView();
+    else if (A.P) html = A.renderPlayer();
+    else html = shell(viewFor(A.route));
+    app.innerHTML = html;
+    for (const id in keep) { const el = document.getElementById(id); if (el && !el.readOnly && el.tagName !== 'TEXTAREA' && el.type !== 'search') el.value = keep[id]; }
+    if (fid) { const el = document.getElementById(fid); if (el) { el.focus(); try { if (ss != null) el.setSelectionRange(ss, se); } catch (e) { /* ignore */ } } }
+    document.title = 'Lingua Academy — ' + (A.P ? t('player.lesson') : !S().prefs ? 'French Edition' : t('nav.' + A.route));
+  }
+  A.render = render;
+  A.views = { lessonQueue, newOnb, dayName, DOW };
+})();

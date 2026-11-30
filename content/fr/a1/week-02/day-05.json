@@ -1,0 +1,1081 @@
+{
+  "id": "fr-a1-w02-d05",
+  "language": "fr",
+  "level": "a1",
+  "week": 2,
+  "day": 5,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-29",
+    "aiReview": {
+      "date": "2026-11-29",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Cultural realism: rapid personal questions set in a form-filling context; continuity: tandem partner renamed Bastien."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Speaking: getting to know someone",
+    "vi": "Nói: làm quen với ai đó"
+  },
+  "prerequisites": [
+    "fr-a1-w02-d04"
+  ],
+  "outcomes": [
+    {
+      "id": "o-quel",
+      "en": "Ask for personal information with quel / quelle.",
+      "vi": "Hỏi thông tin cá nhân với quel / quelle."
+    },
+    {
+      "id": "o-converse",
+      "en": "Hold a short getting-to-know-you conversation and react to answers.",
+      "vi": "Thực hiện một cuộc trò chuyện làm quen ngắn và phản hồi câu trả lời."
+    },
+    {
+      "id": "o-langs",
+      "en": "Say which languages you speak and how well.",
+      "vi": "Nói bạn biết những thứ tiếng nào và giỏi đến đâu."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-quel",
+      "fr": "quel / quelle",
+      "pos": "determiner",
+      "ipa": "kɛl",
+      "en": "what, which (before a noun)",
+      "vi": "nào, gì (đứng trước danh từ)",
+      "ex": {
+        "fr": "Quelle est votre profession ?",
+        "en": "What is your job?",
+        "vi": "Nghề của ông/bà là gì?"
+      },
+      "note": {
+        "en": "Four spellings, one sound [kɛl]: quel, quelle, quels, quelles.",
+        "vi": "Bốn cách viết, một âm [kɛl]: quel, quelle, quels, quelles."
+      }
+    },
+    {
+      "id": "v-langue",
+      "fr": "langue",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "langues",
+      "ipa": "lɑ̃ɡ",
+      "en": "language; tongue",
+      "vi": "ngôn ngữ; cái lưỡi",
+      "ex": {
+        "fr": "Tu parles quelles langues ?",
+        "en": "Which languages do you speak?",
+        "vi": "Bạn nói những thứ tiếng nào?"
+      },
+      "note": {
+        "en": "The u is silent: [lɑ̃ɡ].",
+        "vi": "Chữ u không đọc: [lɑ̃ɡ]."
+      }
+    },
+    {
+      "id": "v-unpeu",
+      "fr": "un peu",
+      "pos": "expression",
+      "ipa": "ɛ̃ pø",
+      "en": "a little",
+      "vi": "một chút",
+      "ex": {
+        "fr": "Je parle un peu français.",
+        "en": "I speak a little French.",
+        "vi": "Tôi nói được một chút tiếng Pháp."
+      },
+      "note": null
+    },
+    {
+      "id": "v-couramment",
+      "fr": "couramment",
+      "pos": "adverb",
+      "ipa": "ku.ʁa.mɑ̃",
+      "en": "fluently",
+      "vi": "trôi chảy, thành thạo",
+      "ex": {
+        "fr": "Elle parle couramment anglais.",
+        "en": "She speaks English fluently.",
+        "vi": "Cô ấy nói tiếng Anh trôi chảy."
+      },
+      "note": {
+        "en": "-amment sounds [amɑ̃].",
+        "vi": "-amment đọc là [amɑ̃]."
+      }
+    },
+    {
+      "id": "v-vraiment",
+      "fr": "Vraiment ?",
+      "pos": "expression",
+      "ipa": "vʁɛ.mɑ̃",
+      "en": "Really?",
+      "vi": "Thật à?",
+      "ex": {
+        "fr": "— Je parle cinq langues. — Vraiment ?",
+        "en": "— I speak five languages. — Really?",
+        "vi": "— Tôi nói năm thứ tiếng. — Thật à?"
+      },
+      "note": null
+    },
+    {
+      "id": "v-interessant",
+      "fr": "C’est intéressant !",
+      "pos": "expression",
+      "ipa": "sɛ.t‿ɛ̃.te.ʁɛ.sɑ̃",
+      "en": "That’s interesting!",
+      "vi": "Thú vị quá!",
+      "ex": {
+        "fr": "Vous êtes architecte ? C’est intéressant !",
+        "en": "You’re an architect? That’s interesting!",
+        "vi": "Anh là kiến trúc sư à? Thú vị quá!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-tufaisquoi",
+      "fr": "Tu fais quoi ?",
+      "pos": "expression",
+      "ipa": "ty fɛ kwa",
+      "en": "What do you do? (informal)",
+      "vi": "Bạn làm gì? (thân mật)",
+      "ex": {
+        "fr": "Tu fais quoi dans la vie ?",
+        "en": "What do you do for a living?",
+        "vi": "Bạn làm nghề gì?"
+      },
+      "note": {
+        "en": "Very common in speech; avoid it in formal writing.",
+        "vi": "Rất phổ biến khi nói; tránh dùng trong văn viết trang trọng."
+      }
+    },
+    {
+      "id": "v-jenesaispas",
+      "fr": "Je ne sais pas.",
+      "pos": "expression",
+      "ipa": "ʒə nə sɛ pa",
+      "en": "I don’t know.",
+      "vi": "Tôi không biết.",
+      "ex": {
+        "fr": "Son âge ? Je ne sais pas.",
+        "en": "His age? I don’t know.",
+        "vi": "Tuổi anh ấy à? Tôi không biết."
+      },
+      "note": {
+        "en": "In fast speech: j’sais pas [ʃɛpa]. Write the full form.",
+        "vi": "Khi nói nhanh: j’sais pas [ʃɛpa]. Khi viết, dùng dạng đầy đủ."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w02d05-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-converse",
+        "o-langs"
+      ],
+      "title": {
+        "en": "New words: questions and reactions",
+        "vi": "Từ mới: câu hỏi và cách phản hồi"
+      },
+      "words": [
+        "v-quel",
+        "v-langue",
+        "v-unpeu",
+        "v-couramment",
+        "v-vraiment",
+        "v-interessant",
+        "v-tufaisquoi",
+        "v-jenesaispas"
+      ],
+      "steps": [
+        {
+          "id": "w02d05-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "languages",
+            "prompt": {
+              "en": "Match each expression with its meaning.",
+              "vi": "Nối mỗi cách diễn đạt với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "un peu",
+                {
+                  "en": "a little",
+                  "vi": "một chút"
+                }
+              ],
+              [
+                "couramment",
+                {
+                  "en": "fluently",
+                  "vi": "trôi chảy"
+                }
+              ],
+              [
+                "Vraiment ?",
+                {
+                  "en": "Really?",
+                  "vi": "Thật à?"
+                }
+              ],
+              [
+                "Je ne sais pas.",
+                {
+                  "en": "I don’t know.",
+                  "vi": "Tôi không biết."
+                }
+              ],
+              [
+                "la langue",
+                {
+                  "en": "the language",
+                  "vi": "ngôn ngữ"
+                }
+              ],
+              [
+                "C’est intéressant !",
+                {
+                  "en": "That’s interesting!",
+                  "vi": "Thú vị quá!"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Reactions like Vraiment ? and C’est intéressant ! keep a conversation alive.",
+              "vi": "Những câu phản hồi như Vraiment ? và C’est intéressant ! giúp cuộc trò chuyện tiếp diễn."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w02d05-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-quel"
+      ],
+      "title": {
+        "en": "Grammar: questions with quel",
+        "vi": "Ngữ pháp: câu hỏi với quel"
+      },
+      "grammarTopic": {
+        "id": "g-quel",
+        "level": "a1",
+        "title": {
+          "en": "Quel / quelle / quels / quelles",
+          "vi": "Quel / quelle / quels / quelles"
+        }
+      },
+      "steps": [
+        {
+          "id": "w02d05-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Quel agrees with the noun",
+            "vi": "Quel hòa hợp với danh từ"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can ask someone’s age, nationality, job, phone number and languages.",
+                "vi": "Cuối bài, bạn có thể hỏi tuổi, quốc tịch, nghề, số điện thoại và ngôn ngữ của người khác."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Form",
+                  "vi": "Dạng"
+                },
+                {
+                  "en": "Use",
+                  "vi": "Cách dùng"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  "quel",
+                  {
+                    "en": "masculine singular",
+                    "vi": "giống đực số ít"
+                  },
+                  "Quel âge avez-vous ?"
+                ],
+                [
+                  "quelle",
+                  {
+                    "en": "feminine singular",
+                    "vi": "giống cái số ít"
+                  },
+                  "Quelle est votre nationalité ?"
+                ],
+                [
+                  "quels",
+                  {
+                    "en": "masculine plural",
+                    "vi": "giống đực số nhiều"
+                  },
+                  "Quels sports aimez-vous ?"
+                ],
+                [
+                  "quelles",
+                  {
+                    "en": "feminine plural",
+                    "vi": "giống cái số nhiều"
+                  },
+                  "Quelles langues parlez-vous ?"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "All four sound the same: [kɛl]. In writing, look at the noun: âge is masculine → quel; nationalité is feminine → quelle.",
+                "vi": "Cả bốn dạng đọc giống nhau: [kɛl]. Khi viết, hãy nhìn danh từ: âge là giống đực → quel; nationalité là giống cái → quelle."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w02d05-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "Three ways to ask",
+            "vi": "Ba cách hỏi"
+          },
+          "blocks": [
+            {
+              "t": "patterns",
+              "rows": [
+                [
+                  "Vous avez quel âge ?",
+                  {
+                    "en": "everyday speech: question word at the end",
+                    "vi": "khẩu ngữ hằng ngày: từ để hỏi ở cuối"
+                  },
+                  {
+                    "en": "How old are you?",
+                    "vi": "Ông/bà bao nhiêu tuổi?"
+                  }
+                ],
+                [
+                  "Quel âge avez-vous ?",
+                  {
+                    "en": "careful speech and writing: verb before subject, hyphen",
+                    "vi": "lời nói cẩn trọng và văn viết: động từ trước chủ ngữ, có gạch nối"
+                  },
+                  {
+                    "en": "How old are you?",
+                    "vi": "Ông/bà bao nhiêu tuổi?"
+                  }
+                ],
+                [
+                  "Quelle est votre profession ?",
+                  {
+                    "en": "quel + être + noun",
+                    "vi": "quel + être + danh từ"
+                  },
+                  {
+                    "en": "What is your job?",
+                    "vi": "Nghề của ông/bà là gì?"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "With être, quel is separated from its noun but still agrees: Quelle est votre adresse ? (adresse is feminine).",
+                "vi": "Với être, quel tách khỏi danh từ nhưng vẫn hòa hợp: Quelle est votre adresse ? (adresse là giống cái)."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Quel est votre nationalité ?",
+                  "Quelle est votre nationalité ?",
+                  {
+                    "en": "nationalité is feminine.",
+                    "vi": "nationalité là giống cái."
+                  }
+                ],
+                [
+                  "Quel âge vous êtes ?",
+                  "Vous avez quel âge ?",
+                  {
+                    "en": "Age uses avoir.",
+                    "vi": "Tuổi dùng avoir."
+                  }
+                ],
+                [
+                  "Quelle langues parlez-vous ?",
+                  "Quelles langues parlez-vous ?",
+                  {
+                    "en": "Plural noun → quelles.",
+                    "vi": "Danh từ số nhiều → quelles."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w02d05-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "questions-quel",
+            "prompt": {
+              "en": "… est votre adresse ?",
+              "vi": "… est votre adresse ?"
+            },
+            "options": [
+              "Quel",
+              "Quelle",
+              "Quels"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "adresse is feminine: quelle.",
+              "vi": "adresse là giống cái: quelle."
+            }
+          }
+        },
+        {
+          "id": "w02d05-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "questions-quel",
+            "prompt": {
+              "en": "… est votre numéro de téléphone ?",
+              "vi": "… est votre numéro de téléphone ?"
+            },
+            "options": [
+              "Quel",
+              "Quelle",
+              "Quelles"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "numéro is masculine: quel.",
+              "vi": "numéro là giống đực: quel."
+            }
+          }
+        },
+        {
+          "id": "w02d05-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "questions-quel",
+            "prompt": {
+              "en": "Tu parles … langues ?",
+              "vi": "Tu parles … langues ?"
+            },
+            "options": [
+              "quel",
+              "quelle",
+              "quelles"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "langues: feminine plural → quelles.",
+              "vi": "langues: giống cái số nhiều → quelles."
+            }
+          }
+        },
+        {
+          "id": "w02d05-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "questions-quel",
+            "prompt": {
+              "en": "Complete: ___ est votre profession ?",
+              "vi": "Hoàn thành: ___ est votre profession ?"
+            },
+            "accepted": [
+              "Quelle"
+            ],
+            "explanation": {
+              "en": "profession is feminine: Quelle.",
+              "vi": "profession là giống cái: Quelle."
+            },
+            "frame": "___ est votre profession ?"
+          }
+        },
+        {
+          "id": "w02d05-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "questions-quel",
+            "prompt": {
+              "en": "Write the formal question: “How old are you?” (inversion)",
+              "vi": "Viết câu hỏi trang trọng: “Ông/bà bao nhiêu tuổi?” (đảo ngữ)"
+            },
+            "accepted": [
+              "Quel âge avez-vous ?"
+            ],
+            "explanation": {
+              "en": "Quel âge avez-vous ? — hyphen between verb and subject.",
+              "vi": "Quel âge avez-vous ? — gạch nối giữa động từ và chủ ngữ."
+            }
+          }
+        },
+        {
+          "id": "w02d05-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "questions-quel",
+            "prompt": {
+              "en": "Put the words in order: “What is your nationality?”",
+              "vi": "Sắp xếp các từ: “Quốc tịch của ông/bà là gì?”"
+            },
+            "tokens": [
+              "votre",
+              "?",
+              "est",
+              "nationalité",
+              "Quelle"
+            ],
+            "answer": [
+              "Quelle",
+              "est",
+              "votre",
+              "nationalité",
+              "?"
+            ],
+            "explanation": {
+              "en": "Quelle est votre nationalité ?",
+              "vi": "Quelle est votre nationalité ?"
+            }
+          }
+        },
+        {
+          "id": "w02d05-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "questions-quel",
+            "prompt": {
+              "en": "Correct the mistake: Quel âge vous êtes ?",
+              "vi": "Sửa lỗi: Quel âge vous êtes ?"
+            },
+            "accepted": [
+              "Vous avez quel âge ?",
+              "Quel âge avez-vous ?"
+            ],
+            "explanation": {
+              "en": "Age takes avoir.",
+              "vi": "Tuổi dùng avoir."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w02d05-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-quel"
+      ],
+      "title": {
+        "en": "Pronunciation: linking in questions",
+        "vi": "Phát âm: nối âm trong câu hỏi"
+      },
+      "steps": [
+        {
+          "id": "w02d05-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Linking sounds",
+            "vi": "Nối âm"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "French links words into one smooth group. In quel âge, the l of quel joins the next vowel: [kɛ.lɑʒ]. In vous avez and avez-vous, liaison adds a [z].",
+                "vi": "Tiếng Pháp nối các từ thành một cụm liền mạch. Trong quel âge, chữ l của quel nối với nguyên âm sau: [kɛ.lɑʒ]. Trong vous avez và avez-vous, nối âm thêm âm [z]."
+              }
+            },
+            {
+              "t": "say",
+              "items": [
+                [
+                  "Quel âge avez-vous ?",
+                  "kɛ.l‿ɑ.ʒ‿a.ve vu"
+                ],
+                [
+                  "Vous avez quel âge ?",
+                  "vu.z‿a.ve kɛ.l‿ɑʒ"
+                ],
+                [
+                  "Quelle est votre adresse ?",
+                  "kɛ.l‿ɛ vɔ.tʁ‿a.dʁɛs"
+                ],
+                [
+                  "Vous êtes ingénieur ?",
+                  "vu.z‿ɛt ɛ̃.ʒe.njœʁ ↗"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w02d05-p-rep",
+          "kind": "repeat",
+          "heading": {
+            "en": "Listen and repeat",
+            "vi": "Nghe và nhắc lại"
+          },
+          "items": [
+            {
+              "fr": "Quel âge avez-vous ?",
+              "ipa": "kɛ.l‿ɑ.ʒ‿a.ve vu"
+            },
+            {
+              "fr": "Quelle est votre profession ?",
+              "ipa": "kɛ.l‿ɛ vɔtʁ pʁɔ.fɛ.sjɔ̃"
+            },
+            {
+              "fr": "Vous parlez quelles langues ?",
+              "ipa": "vu paʁ.le kɛl lɑ̃ɡ"
+            }
+          ]
+        },
+        {
+          "id": "w02d05-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "liaison",
+            "prompt": {
+              "en": "In vous avez, what sound links the two words?",
+              "vi": "Trong vous avez, âm nào nối hai từ?"
+            },
+            "options": [
+              "[s]",
+              "[z]",
+              "none"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Liaison: [vuzave].",
+              "vi": "Nối âm: [vuzave]."
+            },
+            "optionsVi": [
+              "[s]",
+              "[z]",
+              "không có"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w02d05-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-converse",
+        "o-langs"
+      ],
+      "title": {
+        "en": "Listening: a language-exchange meeting",
+        "vi": "Nghe: buổi gặp trao đổi ngôn ngữ"
+      },
+      "steps": [
+        {
+          "id": "w02d05-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Tandem — first meeting",
+            "vi": "Tandem — buổi gặp đầu tiên"
+          },
+          "context": {
+            "en": "Linh meets Bastien, a French student who wants to learn Vietnamese.",
+            "vi": "Linh gặp Bastien, một sinh viên Pháp muốn học tiếng Việt."
+          },
+          "lines": [
+            {
+              "sp": "Bastien",
+              "fr": "Salut ! Tu es Linh ? Moi, c’est Bastien.",
+              "en": "Hi! Are you Linh? I’m Bastien.",
+              "vi": "Chào! Bạn là Linh à? Mình là Bastien."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Oui, enchantée ! Tu fais quoi dans la vie, Bastien ?",
+              "en": "Yes, nice to meet you! What do you do, Bastien?",
+              "vi": "Ừ, rất vui được gặp bạn! Bastien làm nghề gì?"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "Je suis étudiant en architecture. J’ai vingt-deux ans. Et toi ?",
+              "en": "I’m an architecture student. I’m twenty-two. And you?",
+              "vi": "Mình là sinh viên kiến trúc. Mình hai mươi hai tuổi. Còn bạn?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Je suis étudiante aussi, en informatique. Tu parles quelles langues ?",
+              "en": "I’m a student too, in computer science. Which languages do you speak?",
+              "vi": "Mình cũng là sinh viên, ngành công nghệ thông tin. Bạn nói những thứ tiếng nào?"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "Français, anglais couramment, et un peu vietnamien. Ma grand-mère est vietnamienne !",
+              "en": "French, fluent English, and a little Vietnamese. My grandmother is Vietnamese!",
+              "vi": "Tiếng Pháp, tiếng Anh trôi chảy, và một chút tiếng Việt. Bà mình là người Việt!"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Vraiment ? C’est intéressant !",
+              "en": "Really? That’s interesting!",
+              "vi": "Thật à? Thú vị quá!"
+            }
+          ],
+          "glossary": [
+            [
+              "en architecture / en informatique",
+              {
+                "en": "in architecture / in computer science (subject of study)",
+                "vi": "ngành kiến trúc / ngành công nghệ thông tin"
+              }
+            ],
+            [
+              "la grand-mère",
+              {
+                "en": "the grandmother",
+                "vi": "bà"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w02d05-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "professions",
+            "prompt": {
+              "en": "What does Bastien study?",
+              "vi": "Bastien học ngành gì?"
+            },
+            "options": [
+              "Computer science",
+              "Architecture",
+              "Medicine"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Je suis étudiant en architecture.",
+              "vi": "Je suis étudiant en architecture."
+            },
+            "optionsVi": [
+              "Công nghệ thông tin",
+              "Kiến trúc",
+              "Y khoa"
+            ]
+          }
+        },
+        {
+          "id": "w02d05-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "age",
+            "prompt": {
+              "en": "How old is Bastien?",
+              "vi": "Bastien bao nhiêu tuổi?"
+            },
+            "options": [
+              "22",
+              "32",
+              "20"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "J’ai vingt-deux ans.",
+              "vi": "J’ai vingt-deux ans."
+            }
+          }
+        },
+        {
+          "id": "w02d05-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "languages",
+            "prompt": {
+              "en": "Why does Bastien speak a little Vietnamese?",
+              "vi": "Tại sao Bastien nói được một chút tiếng Việt?"
+            },
+            "options": [
+              "He lives in Vietnam",
+              "His grandmother is Vietnamese",
+              "He studies it at university"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Ma grand-mère est vietnamienne.",
+              "vi": "Ma grand-mère est vietnamienne."
+            },
+            "optionsVi": [
+              "Anh ấy sống ở Việt Nam",
+              "Bà của anh ấy là người Việt",
+              "Anh ấy học tiếng Việt ở đại học"
+            ]
+          }
+        },
+        {
+          "id": "w02d05-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "questions-quel",
+            "prompt": {
+              "en": "How does Linh ask about languages?",
+              "vi": "Linh hỏi về ngôn ngữ thế nào?"
+            },
+            "options": [
+              "Quelle langue tu es ?",
+              "Tu parles quelles langues ?",
+              "Tu as quelles langues ?"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Tu parles quelles langues ?",
+              "vi": "Tu parles quelles langues ?"
+            }
+          }
+        },
+        {
+          "id": "w02d05-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Quelle est votre nationalité ?"
+            ],
+            "explanation": {
+              "en": "Quelle with -le because nationalité is feminine.",
+              "vi": "Quelle có -le vì nationalité là giống cái."
+            },
+            "audio": "Quelle est votre nationalité ?",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w02d05-speak",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-converse",
+        "o-quel",
+        "o-langs"
+      ],
+      "title": {
+        "en": "Speaking: role-plays",
+        "vi": "Nói: đóng vai"
+      },
+      "steps": [
+        {
+          "id": "w02d05-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "A language partner asks about your languages. Answer and say how well you speak each.",
+            "vi": "Một bạn trao đổi ngôn ngữ hỏi về các thứ tiếng bạn nói. Trả lời và nói bạn giỏi mỗi thứ tiếng đến đâu."
+          },
+          "question": "Tu parles quelles langues ?",
+          "reference": "Je parle vietnamien, anglais couramment et un peu français."
+        },
+        {
+          "id": "w02d05-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "At a job fair, a recruiter asks about your job or studies. Answer politely and ask back.",
+            "vi": "Ở hội chợ việc làm, nhà tuyển dụng hỏi về công việc hoặc việc học của bạn. Trả lời lịch sự và hỏi lại."
+          },
+          "question": "Quelle est votre profession ?",
+          "reference": "Je suis étudiante en informatique. Et vous, quelle est votre profession ?"
+        },
+        {
+          "id": "w02d05-s3",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "React to what your partner says, then ask their age (informal).",
+            "vi": "Phản hồi lời bạn mình nói, rồi hỏi tuổi họ (thân mật)."
+          },
+          "question": "Je parle cinq langues !",
+          "reference": "Vraiment ? C’est intéressant ! Tu as quel âge ?"
+        },
+        {
+          "id": "w02d05-s4",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "You are filling in a welcome form for a new colleague. Ask three polite questions: nationality, job, phone number. (Outside a form, asking all this at once would feel abrupt.)",
+            "vi": "Bạn đang điền phiếu chào đón cho một đồng nghiệp mới. Hỏi ba câu lịch sự: quốc tịch, nghề nghiệp, số điện thoại. (Ngoài việc điền phiếu, hỏi dồn như vậy sẽ hơi đường đột.)"
+          },
+          "question": "Bonjour, je suis la nouvelle collègue.",
+          "reference": "Enchanté ! Quelle est votre nationalité ? Quelle est votre profession ? Et quel est votre numéro de téléphone ?"
+        }
+      ]
+    },
+    {
+      "id": "w02d05-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-quel",
+        "o-converse"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w02d05-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "questions-quel",
+            "prompt": {
+              "en": "Which question is correct?",
+              "vi": "Câu hỏi nào đúng?"
+            },
+            "options": [
+              "Quel est votre adresse ?",
+              "Quelles est votre adresse ?",
+              "Quelle est votre adresse ?"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "adresse: feminine singular → quelle.",
+              "vi": "adresse: giống cái số ít → quelle."
+            }
+          }
+        },
+        {
+          "id": "w02d05-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "languages",
+            "prompt": {
+              "en": "Translate: “I speak a little French.”",
+              "vi": "Dịch: “Tôi nói được một chút tiếng Pháp.”"
+            },
+            "accepted": [
+              "Je parle un peu français.",
+              "Je parle un peu le français."
+            ],
+            "explanation": {
+              "en": "Je parle un peu français.",
+              "vi": "Je parle un peu français."
+            }
+          }
+        },
+        {
+          "id": "w02d05-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Review from day 4: quarante-six = ?",
+              "vi": "Ôn ngày 4: quarante-six = ?"
+            },
+            "options": [
+              "46",
+              "36",
+              "56"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "quarante (40) + six (6).",
+              "vi": "quarante (40) + six (6)."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

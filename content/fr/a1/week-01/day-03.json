@@ -1,0 +1,1377 @@
+{
+  "id": "fr-a1-w01-d03",
+  "language": "fr",
+  "level": "pre-a1",
+  "week": 1,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-29",
+    "aiReview": {
+      "date": "2026-11-29",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Corrected un/une explanation (grammatical gender, not sex), clarified voici, rebalanced answer positions."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Reading: first dialogues",
+    "vi": "Đọc: những đoạn hội thoại đầu tiên"
+  },
+  "prerequisites": [
+    "fr-a1-w01-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-read",
+      "en": "Understand short written greetings, messages and introductions.",
+      "vi": "Hiểu lời chào, tin nhắn và lời giới thiệu ngắn bằng chữ viết."
+    },
+    {
+      "id": "o-present",
+      "en": "Present someone with voici and c’est, and ask Qui est-ce ?",
+      "vi": "Giới thiệu ai đó với voici và c’est, và hỏi Qui est-ce ?"
+    },
+    {
+      "id": "o-reply",
+      "en": "Answer Ça va ? in several ways and take leave with à bientôt or à demain.",
+      "vi": "Trả lời Ça va ? theo nhiều cách và tạm biệt với à bientôt hoặc à demain."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-voici",
+      "fr": "voici",
+      "pos": "expression",
+      "ipa": "vwa.si",
+      "en": "here is, this is (to present someone or something)",
+      "vi": "đây là (để giới thiệu ai, cái gì)",
+      "ex": {
+        "fr": "Voici Paul, mon collègue.",
+        "en": "This is Paul, my colleague.",
+        "vi": "Đây là Paul, đồng nghiệp của tôi."
+      },
+      "note": null
+    },
+    {
+      "id": "v-cest",
+      "fr": "c’est…",
+      "pos": "expression",
+      "ipa": "sɛ",
+      "en": "it is…; this is… / that is…",
+      "vi": "đó là…; đây là…",
+      "ex": {
+        "fr": "C’est Léa. C’est mon amie.",
+        "en": "This is Léa. She’s my friend.",
+        "vi": "Đây là Léa. Cô ấy là bạn tôi."
+      },
+      "note": {
+        "en": "c’ = ce with elision before est. Use it with a name: C’est Hugo.",
+        "vi": "c’ = ce bị lược âm trước est. Dùng với tên riêng: C’est Hugo."
+      }
+    },
+    {
+      "id": "v-quiestce",
+      "fr": "Qui est-ce ?",
+      "pos": "expression",
+      "ipa": "ki ɛs",
+      "en": "Who is it? Who is that?",
+      "vi": "Ai đấy? Đó là ai?",
+      "ex": {
+        "fr": "— Qui est-ce ? — C’est Marie.",
+        "en": "— Who is that? — It’s Marie.",
+        "vi": "— Đó là ai? — Đó là Marie."
+      },
+      "note": null
+    },
+    {
+      "id": "v-ami",
+      "fr": "ami",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "amis",
+      "ipa": "a.mi",
+      "en": "friend (male)",
+      "vi": "bạn (nam)",
+      "ex": {
+        "fr": "Hugo est un ami.",
+        "en": "Hugo is a friend.",
+        "vi": "Hugo là một người bạn."
+      },
+      "note": {
+        "en": "A female friend is une amie. Both sound the same: [ami].",
+        "vi": "Bạn nữ là une amie. Hai từ đọc giống nhau: [ami]."
+      }
+    },
+    {
+      "id": "v-amie",
+      "fr": "amie",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "amies",
+      "ipa": "a.mi",
+      "en": "friend (female)",
+      "vi": "bạn (nữ)",
+      "ex": {
+        "fr": "Léa est une amie.",
+        "en": "Léa is a friend.",
+        "vi": "Léa là một người bạn."
+      },
+      "note": null
+    },
+    {
+      "id": "v-tresbien",
+      "fr": "très bien",
+      "pos": "expression",
+      "ipa": "tʁɛ bjɛ̃",
+      "en": "very well, very good",
+      "vi": "rất khỏe, rất tốt",
+      "ex": {
+        "fr": "Ça va très bien, merci.",
+        "en": "I’m very well, thank you.",
+        "vi": "Tôi rất khỏe, cảm ơn."
+      },
+      "note": null
+    },
+    {
+      "id": "v-pasmal",
+      "fr": "pas mal",
+      "pos": "expression",
+      "ipa": "pa mal",
+      "en": "not bad",
+      "vi": "không tệ, cũng được",
+      "ex": {
+        "fr": "— Ça va ? — Pas mal, et toi ?",
+        "en": "— How’s it going? — Not bad, and you?",
+        "vi": "— Khỏe không? — Cũng được, còn bạn?"
+      },
+      "note": {
+        "en": "Informal. It usually means things are fine.",
+        "vi": "Thân mật. Thường có nghĩa là mọi việc ổn."
+      }
+    },
+    {
+      "id": "v-moiaussi",
+      "fr": "moi aussi",
+      "pos": "expression",
+      "ipa": "mwa o.si",
+      "en": "me too",
+      "vi": "tôi cũng vậy",
+      "ex": {
+        "fr": "— Enchantée ! — Moi aussi !",
+        "en": "— Nice to meet you! — Me too!",
+        "vi": "— Rất vui được gặp! — Tôi cũng vậy!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-abientot",
+      "fr": "à bientôt",
+      "pos": "expression",
+      "ipa": "a bjɛ̃.to",
+      "en": "see you soon",
+      "vi": "hẹn sớm gặp lại",
+      "ex": {
+        "fr": "Merci, à bientôt !",
+        "en": "Thanks, see you soon!",
+        "vi": "Cảm ơn, hẹn sớm gặp lại!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-ademain",
+      "fr": "à demain",
+      "pos": "expression",
+      "ipa": "a də.mɛ̃",
+      "en": "see you tomorrow",
+      "vi": "hẹn gặp ngày mai",
+      "ex": {
+        "fr": "Bonne soirée, à demain !",
+        "en": "Have a good evening, see you tomorrow!",
+        "vi": "Chúc buổi tối vui vẻ, hẹn gặp ngày mai!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-collegue",
+      "fr": "collègue",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "collègues",
+      "ipa": "kɔ.lɛɡ",
+      "en": "colleague (le collègue, la collègue)",
+      "vi": "đồng nghiệp (le collègue, la collègue)",
+      "ex": {
+        "fr": "Voici Sophie, une collègue.",
+        "en": "This is Sophie, a colleague.",
+        "vi": "Đây là Sophie, một đồng nghiệp."
+      },
+      "note": {
+        "en": "Same form for a man and a woman; only the article changes: un collègue, une collègue.",
+        "vi": "Cùng một dạng cho nam và nữ; chỉ mạo từ thay đổi: un collègue, une collègue."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w01d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 7,
+        "60": 8
+      },
+      "outcomes": [
+        "o-present",
+        "o-reply"
+      ],
+      "title": {
+        "en": "New words: friends, replies and goodbyes",
+        "vi": "Từ mới: bạn bè, câu đáp và lời tạm biệt"
+      },
+      "words": [
+        "v-voici",
+        "v-cest",
+        "v-quiestce",
+        "v-ami",
+        "v-amie",
+        "v-tresbien",
+        "v-pasmal",
+        "v-moiaussi",
+        "v-abientot",
+        "v-ademain",
+        "v-collegue"
+      ],
+      "steps": [
+        {
+          "id": "w01d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "greetings",
+            "prompt": {
+              "en": "Match each French expression with its meaning.",
+              "vi": "Nối mỗi cách diễn đạt tiếng Pháp với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "à demain",
+                {
+                  "en": "see you tomorrow",
+                  "vi": "hẹn gặp ngày mai"
+                }
+              ],
+              [
+                "à bientôt",
+                {
+                  "en": "see you soon",
+                  "vi": "hẹn sớm gặp lại"
+                }
+              ],
+              [
+                "pas mal",
+                {
+                  "en": "not bad",
+                  "vi": "cũng được"
+                }
+              ],
+              [
+                "moi aussi",
+                {
+                  "en": "me too",
+                  "vi": "tôi cũng vậy"
+                }
+              ],
+              [
+                "voici",
+                {
+                  "en": "here is, this is",
+                  "vi": "đây là"
+                }
+              ],
+              [
+                "Qui est-ce ?",
+                {
+                  "en": "Who is that?",
+                  "vi": "Đó là ai?"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w01d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "greetings",
+            "prompt": {
+              "en": "Your colleague leaves the office at 6 p.m. You will see her tomorrow. What do you say?",
+              "vi": "Đồng nghiệp rời văn phòng lúc 6 giờ chiều. Ngày mai bạn sẽ gặp lại cô ấy. Bạn nói gì?"
+            },
+            "options": [
+              "À demain !",
+              "Enchantée !",
+              "Bonjour !"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "À demain ! = see you tomorrow.",
+              "vi": "À demain ! = hẹn gặp ngày mai."
+            }
+          }
+        },
+        {
+          "id": "w01d03-v-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "gender-people",
+            "prompt": {
+              "en": "Léa is a woman. Complete: Léa est une …",
+              "vi": "Léa là nữ. Hoàn thành: Léa est une …"
+            },
+            "options": [
+              "ami",
+              "amie"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "For a woman: une amie, with -e. It sounds the same as ami.",
+              "vi": "Với nữ: une amie, có -e. Đọc giống ami."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w01d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-present"
+      ],
+      "title": {
+        "en": "Grammar: presenting people with voici and c’est",
+        "vi": "Ngữ pháp: giới thiệu người khác với voici và c’est"
+      },
+      "grammarTopic": {
+        "id": "g-voici-cest",
+        "level": "pre-a1",
+        "title": {
+          "en": "Voici, c’est, qui est-ce ?",
+          "vi": "Voici, c’est, qui est-ce ?"
+        }
+      },
+      "steps": [
+        {
+          "id": "w01d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Presenting someone",
+            "vi": "Giới thiệu một người"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can present a friend or colleague and ask who someone is.",
+                "vi": "Cuối bài, bạn có thể giới thiệu một người bạn hoặc đồng nghiệp và hỏi ai đó là ai."
+              }
+            },
+            {
+              "t": "patterns",
+              "rows": [
+                [
+                  "Voici Paul.",
+                  {
+                    "en": "presenting, like pointing",
+                    "vi": "giới thiệu, như khi chỉ tay"
+                  },
+                  {
+                    "en": "This is Paul. / Here is Paul.",
+                    "vi": "Đây là Paul."
+                  }
+                ],
+                [
+                  "C’est Paul.",
+                  {
+                    "en": "identifying",
+                    "vi": "xác định danh tính"
+                  },
+                  {
+                    "en": "It’s Paul. / That’s Paul.",
+                    "vi": "Đó là Paul."
+                  }
+                ],
+                [
+                  "Qui est-ce ?",
+                  {
+                    "en": "asking",
+                    "vi": "hỏi"
+                  },
+                  {
+                    "en": "Who is that?",
+                    "vi": "Đó là ai?"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "C’est is ce + est (from être). Ce loses its e before a vowel, so you always write c’est with an apostrophe.",
+                "vi": "C’est là ce + est (từ être). Ce mất chữ e trước nguyên âm, nên luôn viết c’est có dấu nháy."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "To add who the person is to you, put a comma and un ami, une amie or un/une collègue: Voici Marc, un collègue.",
+                "vi": "Để nói người đó là ai đối với bạn, thêm dấu phẩy và un ami, une amie hoặc un/une collègue: Voici Marc, un collègue."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "For people, un usually goes with a man and une with a woman. In fact un/une follow the grammatical gender of the noun, which every French noun has, even things. You will learn this properly in week 3; for now, learn un ami and une amie as pairs.",
+                "vi": "Với người, un thường đi với nam và une với nữ. Thực ra un/une theo giống ngữ pháp của danh từ, mà danh từ nào trong tiếng Pháp cũng có, kể cả đồ vật. Bạn sẽ học kỹ ở tuần 3; bây giờ hãy học un ami và une amie theo cặp."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Ce est Paul.",
+                  "C’est Paul.",
+                  {
+                    "en": "ce becomes c’ before est.",
+                    "vi": "ce thành c’ trước est."
+                  }
+                ],
+                [
+                  "Voici est Paul.",
+                  "Voici Paul.",
+                  {
+                    "en": "voici works on its own, like “here is”; don’t add est.",
+                    "vi": "voici tự đứng một mình, như “đây là”; không thêm est."
+                  }
+                ],
+                [
+                  "Léa est un ami.",
+                  "Léa est une amie.",
+                  {
+                    "en": "A woman is une amie.",
+                    "vi": "Người nữ là une amie."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w01d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "presenting",
+            "prompt": {
+              "en": "You introduce your friend Hugo to your teacher. Choose the best sentence.",
+              "vi": "Bạn giới thiệu bạn mình là Hugo với cô giáo. Chọn câu đúng nhất."
+            },
+            "options": [
+              "Voici Hugo, un ami.",
+              "Voici est Hugo.",
+              "Hugo est une amie."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Voici + name, then the relationship: un ami for a man.",
+              "vi": "Voici + tên, rồi quan hệ: un ami cho nam."
+            }
+          }
+        },
+        {
+          "id": "w01d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "presenting",
+            "prompt": {
+              "en": "Complete: ___ Léa. (It’s Léa.)",
+              "vi": "Hoàn thành: ___ Léa. (Đó là Léa.)"
+            },
+            "accepted": [
+              "C’est"
+            ],
+            "explanation": {
+              "en": "C’est — with an apostrophe.",
+              "vi": "C’est — có dấu nháy."
+            },
+            "frame": "___ Léa."
+          }
+        },
+        {
+          "id": "w01d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "presenting",
+            "prompt": {
+              "en": "Write the question: “Who is that?”",
+              "vi": "Viết câu hỏi: “Đó là ai?”"
+            },
+            "accepted": [
+              "Qui est-ce ?"
+            ],
+            "explanation": {
+              "en": "Qui est-ce ? — with a hyphen between est and ce.",
+              "vi": "Qui est-ce ? — có gạch nối giữa est và ce."
+            }
+          }
+        },
+        {
+          "id": "w01d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "gender-people",
+            "prompt": {
+              "en": "Sophie is your colleague. Complete: Voici Sophie, … collègue.",
+              "vi": "Sophie là đồng nghiệp của bạn. Hoàn thành: Voici Sophie, … collègue."
+            },
+            "options": [
+              "un",
+              "une"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "collègue has one form; the article shows it is a woman: une collègue.",
+              "vi": "collègue chỉ có một dạng; mạo từ cho biết đó là nữ: une collègue."
+            }
+          }
+        },
+        {
+          "id": "w01d03-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "presenting",
+            "prompt": {
+              "en": "Put the words in order: “This is Marc, a friend.”",
+              "vi": "Sắp xếp các từ: “Đây là Marc, một người bạn.”"
+            },
+            "tokens": [
+              "ami.",
+              "Marc,",
+              "Voici",
+              "un"
+            ],
+            "answer": [
+              "Voici",
+              "Marc,",
+              "un",
+              "ami."
+            ],
+            "explanation": {
+              "en": "Voici + name + relationship.",
+              "vi": "Voici + tên + quan hệ."
+            }
+          }
+        },
+        {
+          "id": "w01d03-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "elision",
+            "prompt": {
+              "en": "Correct the mistake: Ce est Hugo.",
+              "vi": "Sửa lỗi: Ce est Hugo."
+            },
+            "accepted": [
+              "C’est Hugo."
+            ],
+            "explanation": {
+              "en": "Elision: ce + est → c’est.",
+              "vi": "Lược âm: ce + est → c’est."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w01d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 15,
+        "60": 20
+      },
+      "outcomes": [
+        "o-read",
+        "o-reply"
+      ],
+      "title": {
+        "en": "Reading: messages and short dialogues",
+        "vi": "Đọc: tin nhắn và hội thoại ngắn"
+      },
+      "steps": [
+        {
+          "id": "w01d03-r-strat",
+          "kind": "info",
+          "heading": {
+            "en": "How to read a text you don’t fully understand",
+            "vi": "Cách đọc một văn bản bạn chưa hiểu hết"
+          },
+          "blocks": [
+            {
+              "t": "list",
+              "items": [
+                {
+                  "en": "First look at the names, punctuation and the words you know. They tell you who is speaking and what is happening.",
+                  "vi": "Trước hết, nhìn vào tên riêng, dấu câu và những từ bạn đã biết. Chúng cho biết ai đang nói và chuyện gì đang diễn ra."
+                },
+                {
+                  "en": "Guess, then check: tap an underlined word only if you need it.",
+                  "vi": "Đoán trước, rồi kiểm tra: chỉ chạm vào từ gạch chân khi cần."
+                },
+                {
+                  "en": "Read the questions, then read the text a second time.",
+                  "vi": "Đọc câu hỏi, rồi đọc văn bản lần thứ hai."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w01d03-r-t1",
+          "kind": "reading",
+          "heading": {
+            "en": "Messages",
+            "vi": "Tin nhắn"
+          },
+          "words": 34,
+          "origin": "original",
+          "paras": [
+            "Léa : Salut Minh ! Ça va ?",
+            "Minh : Salut ! Très bien, merci. Et toi ?",
+            "Léa : Pas mal ! Ce soir, je suis {{au café|a-cafe}} avec Hugo, un ami. Tu {{viens|a-viens}} ?",
+            "Minh : Oui ! À ce soir !"
+          ],
+          "annotations": {
+            "a-cafe": {
+              "fr": "au café",
+              "en": "at the café",
+              "vi": "ở quán cà phê",
+              "note": {
+                "en": "au = à + le",
+                "vi": "au = à + le"
+              }
+            },
+            "a-viens": {
+              "fr": "tu viens",
+              "en": "are you coming / you come",
+              "vi": "bạn đến không / bạn đến",
+              "note": {
+                "en": "From venir (to come).",
+                "vi": "Từ động từ venir (đến)."
+              }
+            }
+          }
+        },
+        {
+          "id": "w01d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "greetings",
+            "prompt": {
+              "en": "How is Minh?",
+              "vi": "Minh thế nào?"
+            },
+            "options": [
+              "Not bad",
+              "Very well",
+              "Not well"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Minh writes: Très bien, merci.",
+              "vi": "Minh viết: Très bien, merci."
+            },
+            "optionsVi": [
+              "Cũng được",
+              "Rất khỏe",
+              "Không khỏe"
+            ]
+          }
+        },
+        {
+          "id": "w01d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "presenting",
+            "prompt": {
+              "en": "Who is Hugo?",
+              "vi": "Hugo là ai?"
+            },
+            "options": [
+              "Léa’s colleague",
+              "Minh’s teacher",
+              "Léa’s friend"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Léa writes: Hugo, un ami.",
+              "vi": "Léa viết: Hugo, un ami."
+            },
+            "optionsVi": [
+              "Đồng nghiệp của Léa",
+              "Thầy giáo của Minh",
+              "Bạn của Léa"
+            ]
+          }
+        },
+        {
+          "id": "w01d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "tu-vous",
+            "prompt": {
+              "en": "Why do Léa and Minh use tu and salut?",
+              "vi": "Tại sao Léa và Minh dùng tu và salut?"
+            },
+            "options": [
+              "They are friends",
+              "They are strangers",
+              "Minh is Léa’s boss"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Salut, Ça va ? and tu are informal: they are friends.",
+              "vi": "Salut, Ça va ? và tu là cách nói thân mật: họ là bạn bè."
+            },
+            "optionsVi": [
+              "Họ là bạn bè",
+              "Họ là người lạ",
+              "Minh là sếp của Léa"
+            ]
+          }
+        },
+        {
+          "id": "w01d03-r-t2",
+          "kind": "reading",
+          "heading": {
+            "en": "Au bureau",
+            "vi": "Au bureau"
+          },
+          "words": 52,
+          "origin": "original",
+          "paras": [
+            "— Bonjour, madame Petit ! Comment allez-vous ?",
+            "— Très bien, merci, Thomas. Et vous ?",
+            "— Bien, merci. Madame Petit, voici Linh Nguyen. C’est {{la nouvelle|a-nouvelle}} {{stagiaire|a-stagiaire}}.",
+            "— Enchantée, Linh. {{Bienvenue|a-bienvenue}} !",
+            "— Enchantée, madame. Merci !",
+            "— Bon, {{au travail|a-travail}} ! À bientôt, Linh."
+          ],
+          "annotations": {
+            "a-nouvelle": {
+              "fr": "la nouvelle",
+              "en": "the new (woman)",
+              "vi": "người mới (nữ)",
+              "note": {
+                "en": "Masculine: le nouveau.",
+                "vi": "Giống đực: le nouveau."
+              }
+            },
+            "a-stagiaire": {
+              "fr": "la stagiaire",
+              "en": "the intern",
+              "vi": "thực tập sinh",
+              "note": {
+                "en": "le stagiaire for a man.",
+                "vi": "le stagiaire cho nam."
+              }
+            },
+            "a-bienvenue": {
+              "fr": "bienvenue",
+              "en": "welcome",
+              "vi": "chào mừng",
+              "note": null
+            },
+            "a-travail": {
+              "fr": "au travail",
+              "en": "let’s get to work; at work",
+              "vi": "vào việc thôi; ở chỗ làm",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w01d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "tu-vous",
+            "prompt": {
+              "en": "Do Thomas and Mme Petit use tu or vous?",
+              "vi": "Thomas và bà Petit dùng tu hay vous?"
+            },
+            "options": [
+              "tu",
+              "vous"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Comment allez-vous ? … Et vous ? — polite, at work.",
+              "vi": "Comment allez-vous ? … Et vous ? — lịch sự, ở chỗ làm."
+            }
+          }
+        },
+        {
+          "id": "w01d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "presenting",
+            "prompt": {
+              "en": "Who is Linh?",
+              "vi": "Linh là ai?"
+            },
+            "options": [
+              "The new intern",
+              "Mme Petit’s friend",
+              "The new boss"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "C’est la nouvelle stagiaire — the new intern.",
+              "vi": "C’est la nouvelle stagiaire — thực tập sinh mới."
+            },
+            "optionsVi": [
+              "Thực tập sinh mới",
+              "Bạn của bà Petit",
+              "Sếp mới"
+            ]
+          }
+        },
+        {
+          "id": "w01d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "agreement",
+            "prompt": {
+              "en": "Why does Linh write Enchantée with -ée?",
+              "vi": "Tại sao Linh viết Enchantée với -ée?"
+            },
+            "options": [
+              "Because Linh is a woman",
+              "Because Mme Petit is a woman",
+              "Because it is polite"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The form depends on the speaker: Linh is a woman, so enchantée.",
+              "vi": "Dạng từ phụ thuộc vào người nói: Linh là nữ, nên viết enchantée."
+            },
+            "optionsVi": [
+              "Vì Linh là nữ",
+              "Vì bà Petit là nữ",
+              "Vì như vậy lịch sự hơn"
+            ]
+          }
+        },
+        {
+          "id": "w01d03-r-t3",
+          "kind": "reading",
+          "heading": {
+            "en": "Un mot sur la porte",
+            "vi": "Un mot sur la porte"
+          },
+          "words": 26,
+          "origin": "original",
+          "paras": [
+            "Bonjour à tous !",
+            "Je m’appelle Karim. Je suis {{le nouveau voisin|a-voisin}}, {{appartement|a-appart}} 4. Enchanté !",
+            "À bientôt,",
+            "Karim"
+          ],
+          "annotations": {
+            "a-voisin": {
+              "fr": "le nouveau voisin",
+              "en": "the new neighbour",
+              "vi": "người hàng xóm mới",
+              "note": {
+                "en": "A woman neighbour: la voisine.",
+                "vi": "Hàng xóm nữ: la voisine."
+              }
+            },
+            "a-appart": {
+              "fr": "l’appartement",
+              "en": "the flat, the apartment",
+              "vi": "căn hộ",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w01d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "presenting",
+            "prompt": {
+              "en": "What kind of text is this?",
+              "vi": "Đây là loại văn bản gì?"
+            },
+            "options": [
+              "A text from a friend",
+              "A form",
+              "A note from a new neighbour"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Karim introduces himself as le nouveau voisin: a note on the door.",
+              "vi": "Karim tự giới thiệu là le nouveau voisin: một mẩu giấy dán trên cửa."
+            },
+            "optionsVi": [
+              "Tin nhắn của một người bạn",
+              "Một biểu mẫu",
+              "Mẩu giấy của hàng xóm mới"
+            ]
+          }
+        },
+        {
+          "id": "w01d03-r-q8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "agreement",
+            "prompt": {
+              "en": "Is Karim a man or a woman? Which word tells you?",
+              "vi": "Karim là nam hay nữ? Từ nào cho bạn biết?"
+            },
+            "options": [
+              "A man: Enchanté",
+              "A woman: Bonjour",
+              "We can’t know"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Enchanté without -e, and le nouveau voisin: Karim is a man.",
+              "vi": "Enchanté không có -e, và le nouveau voisin: Karim là nam."
+            },
+            "optionsVi": [
+              "Nam: Enchanté",
+              "Nữ: Bonjour",
+              "Không biết được"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w01d03-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-reply"
+      ],
+      "title": {
+        "en": "Listening: replies to Ça va ?",
+        "vi": "Nghe: các câu đáp cho Ça va ?"
+      },
+      "steps": [
+        {
+          "id": "w01d03-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Three short exchanges",
+            "vi": "Ba đoạn trao đổi ngắn"
+          },
+          "context": {
+            "en": "Friends meet in the street.",
+            "vi": "Bạn bè gặp nhau ngoài phố."
+          },
+          "lines": [
+            {
+              "sp": "Hugo",
+              "fr": "Salut, Léa ! Ça va ?",
+              "en": "Hi, Léa! How’s it going?",
+              "vi": "Chào Léa! Khỏe không?"
+            },
+            {
+              "sp": "Léa",
+              "fr": "Très bien ! Et toi ?",
+              "en": "Very well! And you?",
+              "vi": "Rất khỏe! Còn bạn?"
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Pas mal. Voici Karim, un ami.",
+              "en": "Not bad. This is Karim, a friend.",
+              "vi": "Cũng được. Đây là Karim, một người bạn."
+            },
+            {
+              "sp": "Léa",
+              "fr": "Enchantée, Karim !",
+              "en": "Nice to meet you, Karim!",
+              "vi": "Rất vui được gặp, Karim!"
+            },
+            {
+              "sp": "Karim",
+              "fr": "Moi aussi ! À bientôt !",
+              "en": "Me too! See you soon!",
+              "vi": "Tôi cũng vậy! Hẹn sớm gặp lại!"
+            }
+          ]
+        },
+        {
+          "id": "w01d03-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "greetings",
+            "prompt": {
+              "en": "How is Hugo?",
+              "vi": "Hugo thế nào?"
+            },
+            "options": [
+              "Very well",
+              "Not bad",
+              "Tired"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Hugo says Pas mal — not bad.",
+              "vi": "Hugo nói Pas mal — cũng được."
+            },
+            "optionsVi": [
+              "Rất khỏe",
+              "Cũng được",
+              "Mệt"
+            ]
+          }
+        },
+        {
+          "id": "w01d03-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "presenting",
+            "prompt": {
+              "en": "How does Hugo present Karim?",
+              "vi": "Hugo giới thiệu Karim thế nào?"
+            },
+            "options": [
+              "C’est Karim, un collègue.",
+              "Voici Karim, un ami.",
+              "Qui est-ce ?"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Voici Karim, un ami.",
+              "vi": "Voici Karim, un ami."
+            }
+          }
+        },
+        {
+          "id": "w01d03-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Très bien, et toi ?",
+              "Très bien et toi ?"
+            ],
+            "explanation": {
+              "en": "Très bien, et toi ? — très has an accent grave.",
+              "vi": "Très bien, et toi ? — très có dấu huyền."
+            },
+            "audio": "Très bien, et toi ?",
+            "dictation": true
+          }
+        },
+        {
+          "id": "w01d03-l-dict2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "À bientôt !"
+            ],
+            "explanation": {
+              "en": "À bientôt ! — À with an accent grave, bientôt with a circumflex.",
+              "vi": "À bientôt ! — À có dấu huyền, bientôt có dấu mũ."
+            },
+            "audio": "À bientôt !",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w01d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-present",
+        "o-reply"
+      ],
+      "title": {
+        "en": "Writing and speaking: reply to a message",
+        "vi": "Viết và nói: trả lời tin nhắn"
+      },
+      "steps": [
+        {
+          "id": "w01d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Léa writes: “Salut ! Ça va ? Ce soir, je suis au café avec une amie. Tu viens ?” Reply in 2–3 sentences: say how you are, ask how she is, and say yes and see you this evening.",
+            "vi": "Léa viết: “Salut ! Ça va ? Ce soir, je suis au café avec une amie. Tu viens ?” Trả lời 2–3 câu: nói bạn thế nào, hỏi lại cô ấy, nhận lời và hẹn gặp tối nay."
+          },
+          "model": "Salut Léa ! Ça va très bien, merci. Et toi ? Oui, à ce soir !",
+          "hints": [
+            {
+              "re": "\\b(salut|coucou)\\b",
+              "label": {
+                "en": "Informal greeting found.",
+                "vi": "Đã có lời chào thân mật."
+              },
+              "miss": {
+                "en": "Start with Salut, as Léa did.",
+                "vi": "Bắt đầu bằng Salut như Léa."
+              }
+            },
+            {
+              "re": "(très bien|bien|pas mal|ça va)",
+              "label": {
+                "en": "You say how you are.",
+                "vi": "Bạn đã nói mình thế nào."
+              },
+              "miss": {
+                "en": "Say how you are: très bien, pas mal…",
+                "vi": "Nói bạn thế nào: très bien, pas mal…"
+              }
+            },
+            {
+              "re": "et toi",
+              "label": {
+                "en": "Et toi ? found.",
+                "vi": "Đã có Et toi ?"
+              },
+              "miss": {
+                "en": "Ask back with Et toi ?",
+                "vi": "Hỏi lại với Et toi ?"
+              }
+            },
+            {
+              "re": "(à ce soir|à bientôt|à tout à l)",
+              "label": {
+                "en": "Leave-taking found.",
+                "vi": "Đã có lời hẹn."
+              },
+              "miss": {
+                "en": "End with À ce soir !",
+                "vi": "Kết thúc bằng À ce soir !"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "I used tu, not vous: Léa is a friend.",
+              "vi": "Tôi dùng tu, không dùng vous: Léa là bạn."
+            },
+            {
+              "en": "I wrote a space before ? and ! in French.",
+              "vi": "Tôi để khoảng trắng trước ? và ! trong tiếng Pháp."
+            },
+            {
+              "en": "I checked the accents in très and à.",
+              "vi": "Tôi đã kiểm tra dấu trong très và à."
+            }
+          ]
+        },
+        {
+          "id": "w01d03-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "A friend points at someone. Answer the question: say it is Hugo, a friend.",
+            "vi": "Một người bạn chỉ vào ai đó. Trả lời câu hỏi: nói đó là Hugo, một người bạn."
+          },
+          "question": "Qui est-ce ?",
+          "reference": "C’est Hugo, un ami."
+        }
+      ]
+    },
+    {
+      "id": "w01d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-read",
+        "o-present",
+        "o-reply"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w01d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "greetings",
+            "prompt": {
+              "en": "Which reply to Ça va ? is the most positive?",
+              "vi": "Câu đáp nào cho Ça va ? tích cực nhất?"
+            },
+            "options": [
+              "Pas mal.",
+              "Ça va.",
+              "Très bien !"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Très bien ! is stronger than ça va or pas mal.",
+              "vi": "Très bien ! mạnh hơn ça va hay pas mal."
+            }
+          }
+        },
+        {
+          "id": "w01d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "presenting",
+            "prompt": {
+              "en": "Translate: “This is Sophie, a colleague.” (use voici)",
+              "vi": "Dịch: “Đây là Sophie, một đồng nghiệp.” (dùng voici)"
+            },
+            "accepted": [
+              "Voici Sophie, une collègue."
+            ],
+            "explanation": {
+              "en": "Voici Sophie, une collègue. — une because Sophie is a woman.",
+              "vi": "Voici Sophie, une collègue. — une vì Sophie là nữ."
+            }
+          }
+        },
+        {
+          "id": "w01d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "classroom",
+            "prompt": {
+              "en": "Review from day 2: how do you ask someone to spell a word?",
+              "vi": "Ôn ngày 2: hỏi cách viết một từ thế nào?"
+            },
+            "options": [
+              "Qui est-ce ?",
+              "Comment ça s’écrit ?",
+              "Ça va ?"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Comment ça s’écrit ?",
+              "vi": "Comment ça s’écrit ?"
+            }
+          }
+        },
+        {
+          "id": "w01d03-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "tu-vous",
+            "prompt": {
+              "en": "Review from day 1: you reply to your new boss. Which is right?",
+              "vi": "Ôn ngày 1: bạn trả lời sếp mới. Câu nào đúng?"
+            },
+            "options": [
+              "Bien, merci. Et toi ?",
+              "Bien, merci. Et vous ?"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "With a boss, use vous: Et vous ?",
+              "vi": "Với sếp, dùng vous: Et vous ?"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

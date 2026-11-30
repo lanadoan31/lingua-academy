@@ -1,0 +1,1181 @@
+{
+  "id": "fr-a1-w02-d03",
+  "language": "fr",
+  "level": "a1",
+  "week": 2,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-29",
+    "aiReview": {
+      "date": "2026-11-29",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Made the history of feminine job titles precise (government 1998, Académie française 2019)."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Reading: jobs and professions",
+    "vi": "Đọc: công việc và nghề nghiệp"
+  },
+  "prerequisites": [
+    "fr-a1-w02-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-jobs",
+      "en": "Name common jobs in their masculine and feminine forms.",
+      "vi": "Gọi tên các nghề thông dụng ở dạng giống đực và giống cái."
+    },
+    {
+      "id": "o-jobarticle",
+      "en": "Say what someone does with il est médecin and c’est un médecin.",
+      "vi": "Nói nghề của ai đó với il est médecin và c’est un médecin."
+    },
+    {
+      "id": "o-readprofile",
+      "en": "Read short professional profiles and find key information.",
+      "vi": "Đọc các hồ sơ nghề nghiệp ngắn và tìm thông tin chính."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-medecin",
+      "fr": "médecin",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "médecins",
+      "ipa": "med.sɛ̃",
+      "en": "doctor (le / la médecin)",
+      "vi": "bác sĩ",
+      "ex": {
+        "fr": "Ma mère est médecin.",
+        "en": "My mother is a doctor.",
+        "vi": "Mẹ tôi là bác sĩ."
+      },
+      "note": {
+        "en": "Same form for a woman: elle est médecin. The first e is usually silent: [medsɛ̃].",
+        "vi": "Dùng cùng dạng cho nữ: elle est médecin. Chữ e đầu thường không đọc: [medsɛ̃]."
+      }
+    },
+    {
+      "id": "v-infirmier",
+      "fr": "infirmier / infirmière",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "infirmiers",
+      "ipa": "ɛ̃.fiʁ.mje / ɛ̃.fiʁ.mjɛʁ",
+      "en": "nurse",
+      "vi": "y tá",
+      "ex": {
+        "fr": "Sofia est infirmière.",
+        "en": "Sofia is a nurse.",
+        "vi": "Sofia là y tá."
+      },
+      "note": {
+        "en": "-ier → -ière",
+        "vi": "-ier → -ière"
+      }
+    },
+    {
+      "id": "v-professeur",
+      "fr": "professeur / professeure",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "professeurs",
+      "ipa": "pʁɔ.fɛ.sœʁ",
+      "en": "teacher (secondary school or university)",
+      "vi": "giáo viên, giảng viên",
+      "ex": {
+        "fr": "Il est professeur de maths.",
+        "en": "He is a maths teacher.",
+        "vi": "Anh ấy là giáo viên toán."
+      },
+      "note": {
+        "en": "Both forms sound the same. In speech, people often say prof.",
+        "vi": "Hai dạng đọc giống nhau. Trong khẩu ngữ, người ta thường nói prof."
+      }
+    },
+    {
+      "id": "v-ingenieur",
+      "fr": "ingénieur / ingénieure",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "ingénieurs",
+      "ipa": "ɛ̃.ʒe.njœʁ",
+      "en": "engineer",
+      "vi": "kỹ sư",
+      "ex": {
+        "fr": "Linh veut être ingénieure.",
+        "en": "Linh wants to be an engineer.",
+        "vi": "Linh muốn làm kỹ sư."
+      },
+      "note": null
+    },
+    {
+      "id": "v-serveur",
+      "fr": "serveur / serveuse",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "serveurs",
+      "ipa": "sɛʁ.vœʁ / sɛʁ.vøz",
+      "en": "waiter / waitress",
+      "vi": "người phục vụ (bàn)",
+      "ex": {
+        "fr": "Karim est serveur dans un café.",
+        "en": "Karim is a waiter in a café.",
+        "vi": "Karim là phục vụ ở một quán cà phê."
+      },
+      "note": {
+        "en": "-eur → -euse",
+        "vi": "-eur → -euse"
+      }
+    },
+    {
+      "id": "v-vendeur",
+      "fr": "vendeur / vendeuse",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "vendeurs",
+      "ipa": "vɑ̃.dœʁ / vɑ̃.døz",
+      "en": "shop assistant, salesperson",
+      "vi": "nhân viên bán hàng",
+      "ex": {
+        "fr": "Chloé est vendeuse.",
+        "en": "Chloé is a shop assistant.",
+        "vi": "Chloé là nhân viên bán hàng."
+      },
+      "note": null
+    },
+    {
+      "id": "v-acteur",
+      "fr": "acteur / actrice",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "acteurs",
+      "ipa": "ak.tœʁ / ak.tʁis",
+      "en": "actor / actress",
+      "vi": "diễn viên",
+      "ex": {
+        "fr": "Juliette Binoche est actrice.",
+        "en": "Juliette Binoche is an actress.",
+        "vi": "Juliette Binoche là diễn viên."
+      },
+      "note": {
+        "en": "-teur → -trice",
+        "vi": "-teur → -trice"
+      }
+    },
+    {
+      "id": "v-avocat",
+      "fr": "avocat / avocate",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "avocats",
+      "ipa": "a.vɔ.ka / a.vɔ.kat",
+      "en": "lawyer",
+      "vi": "luật sư",
+      "ex": {
+        "fr": "Mon oncle est avocat.",
+        "en": "My uncle is a lawyer.",
+        "vi": "Chú tôi là luật sư."
+      },
+      "note": {
+        "en": "Careful: un avocat is also an avocado!",
+        "vi": "Chú ý: un avocat cũng có nghĩa là quả bơ!"
+      }
+    },
+    {
+      "id": "v-travailler",
+      "fr": "je travaille…",
+      "pos": "expression",
+      "ipa": "ʒə tʁa.vaj",
+      "en": "I work…",
+      "vi": "tôi làm việc…",
+      "ex": {
+        "fr": "Je travaille dans un hôpital.",
+        "en": "I work in a hospital.",
+        "vi": "Tôi làm việc ở một bệnh viện."
+      },
+      "note": {
+        "en": "From travailler. The -ille sounds [aj].",
+        "vi": "Từ travailler. -ille đọc là [aj]."
+      }
+    },
+    {
+      "id": "v-faitesvous",
+      "fr": "Qu’est-ce que vous faites dans la vie ?",
+      "pos": "expression",
+      "ipa": "kɛs kə vu fɛt dɑ̃ la vi",
+      "en": "What do you do (for a living)?",
+      "vi": "Ông/bà làm nghề gì?",
+      "ex": {
+        "fr": "— Qu’est-ce que vous faites dans la vie ? — Je suis avocate.",
+        "en": "— What do you do? — I’m a lawyer.",
+        "vi": "— Chị làm nghề gì? — Tôi là luật sư."
+      },
+      "note": {
+        "en": "Informal: Tu fais quoi dans la vie ?",
+        "vi": "Thân mật: Tu fais quoi dans la vie ?"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w02d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-jobs"
+      ],
+      "title": {
+        "en": "New words: jobs",
+        "vi": "Từ mới: nghề nghiệp"
+      },
+      "words": [
+        "v-medecin",
+        "v-infirmier",
+        "v-professeur",
+        "v-ingenieur",
+        "v-serveur",
+        "v-vendeur",
+        "v-acteur",
+        "v-avocat",
+        "v-travailler",
+        "v-faitesvous"
+      ],
+      "steps": [
+        {
+          "id": "w02d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "professions",
+            "prompt": {
+              "en": "Match each job with its meaning.",
+              "vi": "Nối mỗi nghề với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "médecin",
+                {
+                  "en": "doctor",
+                  "vi": "bác sĩ"
+                }
+              ],
+              [
+                "serveuse",
+                {
+                  "en": "waitress",
+                  "vi": "nữ phục vụ"
+                }
+              ],
+              [
+                "ingénieur",
+                {
+                  "en": "engineer",
+                  "vi": "kỹ sư"
+                }
+              ],
+              [
+                "avocate",
+                {
+                  "en": "lawyer (woman)",
+                  "vi": "luật sư (nữ)"
+                }
+              ],
+              [
+                "vendeur",
+                {
+                  "en": "shop assistant (man)",
+                  "vi": "nhân viên bán hàng (nam)"
+                }
+              ],
+              [
+                "actrice",
+                {
+                  "en": "actress",
+                  "vi": "nữ diễn viên"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Look at the endings: -euse, -ière, -trice and -e are feminine.",
+              "vi": "Chú ý đuôi: -euse, -ière, -trice và -e là giống cái."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w02d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 11,
+        "60": 14
+      },
+      "outcomes": [
+        "o-jobs",
+        "o-jobarticle"
+      ],
+      "title": {
+        "en": "Grammar: feminine jobs; il est vs c’est",
+        "vi": "Ngữ pháp: nghề giống cái; il est và c’est"
+      },
+      "grammarTopic": {
+        "id": "g-professions",
+        "level": "a1",
+        "title": {
+          "en": "Professions: feminine forms; il est / c’est un",
+          "vi": "Nghề nghiệp: dạng giống cái; il est / c’est un"
+        }
+      },
+      "steps": [
+        {
+          "id": "w02d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Feminine forms of jobs",
+            "vi": "Dạng giống cái của tên nghề"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can say what people do, for men and women.",
+                "vi": "Cuối bài, bạn có thể nói nghề của người khác, cả nam và nữ."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Ending",
+                  "vi": "Đuôi"
+                },
+                {
+                  "en": "Examples",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "add -e",
+                    "vi": "thêm -e"
+                  },
+                  "avocat → avocate, étudiant → étudiante, professeur → professeure"
+                ],
+                [
+                  {
+                    "en": "-ier → -ière",
+                    "vi": "-ier → -ière"
+                  },
+                  "infirmier → infirmière, cuisinier → cuisinière"
+                ],
+                [
+                  {
+                    "en": "-eur → -euse",
+                    "vi": "-eur → -euse"
+                  },
+                  "serveur → serveuse, vendeur → vendeuse"
+                ],
+                [
+                  {
+                    "en": "-teur → -trice",
+                    "vi": "-teur → -trice"
+                  },
+                  "acteur → actrice, directeur → directrice"
+                ],
+                [
+                  {
+                    "en": "no change",
+                    "vi": "không đổi"
+                  },
+                  "médecin, journaliste, architecte, dentiste"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Feminine forms for jobs that used to exist only in the masculine, such as professeure, ingénieure and autrice, have been recommended by the French government since 1998 and accepted by the Académie française since 2019. You will hear both une professeure and, more traditionally, un professeur for a woman.",
+                "vi": "Dạng giống cái cho những nghề trước đây chỉ có dạng giống đực, như professeure, ingénieure và autrice, được chính phủ Pháp khuyến nghị từ năm 1998 và được Viện Hàn lâm Pháp chấp nhận từ năm 2019. Bạn sẽ nghe cả une professeure và, theo cách truyền thống, un professeur cho phụ nữ."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w02d03-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "Il est médecin or c’est un médecin?",
+            "vi": "Il est médecin hay c’est un médecin?"
+          },
+          "blocks": [
+            {
+              "t": "patterns",
+              "rows": [
+                [
+                  "Il est médecin.",
+                  {
+                    "en": "il / elle + être + job, no article",
+                    "vi": "il / elle + être + nghề, không mạo từ"
+                  },
+                  {
+                    "en": "He is a doctor.",
+                    "vi": "Anh ấy là bác sĩ."
+                  }
+                ],
+                [
+                  "C’est un médecin.",
+                  {
+                    "en": "c’est + un / une + job",
+                    "vi": "c’est + un / une + nghề"
+                  },
+                  {
+                    "en": "He’s a doctor. / That’s a doctor.",
+                    "vi": "Đó là một bác sĩ."
+                  }
+                ],
+                [
+                  "C’est un bon médecin.",
+                  {
+                    "en": "with an adjective, always c’est un",
+                    "vi": "có tính từ, luôn dùng c’est un"
+                  },
+                  {
+                    "en": "He’s a good doctor.",
+                    "vi": "Anh ấy là một bác sĩ giỏi."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Il est un médecin.",
+                  "Il est médecin. / C’est un médecin.",
+                  {
+                    "en": "Don’t mix: il est without article, or c’est un.",
+                    "vi": "Đừng trộn: il est không có mạo từ, hoặc c’est un."
+                  }
+                ],
+                [
+                  "Elle est serveur.",
+                  "Elle est serveuse.",
+                  {
+                    "en": "A woman: feminine form.",
+                    "vi": "Người nữ: dạng giống cái."
+                  }
+                ],
+                [
+                  "C’est médecin.",
+                  "C’est un médecin.",
+                  {
+                    "en": "After c’est, use un / une.",
+                    "vi": "Sau c’est, dùng un / une."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w02d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "professions",
+            "prompt": {
+              "en": "Feminine: Il est serveur. Elle est ___.",
+              "vi": "Giống cái: Il est serveur. Elle est ___."
+            },
+            "accepted": [
+              "serveuse"
+            ],
+            "explanation": {
+              "en": "-eur → -euse.",
+              "vi": "-eur → -euse."
+            },
+            "frame": "Elle est ___."
+          }
+        },
+        {
+          "id": "w02d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "professions",
+            "prompt": {
+              "en": "Feminine: Il est infirmier. Elle est ___.",
+              "vi": "Giống cái: Il est infirmier. Elle est ___."
+            },
+            "accepted": [
+              "infirmière"
+            ],
+            "explanation": {
+              "en": "-ier → -ière, with è.",
+              "vi": "-ier → -ière, có è."
+            },
+            "frame": "Elle est ___."
+          }
+        },
+        {
+          "id": "w02d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "professions",
+            "prompt": {
+              "en": "Feminine: Il est acteur. Elle est ___.",
+              "vi": "Giống cái: Il est acteur. Elle est ___."
+            },
+            "accepted": [
+              "actrice"
+            ],
+            "explanation": {
+              "en": "-teur → -trice.",
+              "vi": "-teur → -trice."
+            },
+            "frame": "Elle est ___."
+          }
+        },
+        {
+          "id": "w02d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "professions",
+            "prompt": {
+              "en": "Which sentence is correct?",
+              "vi": "Câu nào đúng?"
+            },
+            "options": [
+              "Elle est une avocate.",
+              "Elle est avocate.",
+              "C’est avocate."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "il / elle est + job, no article.",
+              "vi": "il / elle est + nghề, không mạo từ."
+            }
+          }
+        },
+        {
+          "id": "w02d03-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "professions",
+            "prompt": {
+              "en": "Which sentence is correct?",
+              "vi": "Câu nào đúng?"
+            },
+            "options": [
+              "C’est un médecin.",
+              "C’est médecin.",
+              "Il est un médecin."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "c’est + un / une + job.",
+              "vi": "c’est + un / une + nghề."
+            }
+          }
+        },
+        {
+          "id": "w02d03-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "professions",
+            "prompt": {
+              "en": "Complete: C’est … très bon professeur.",
+              "vi": "Hoàn thành: C’est … très bon professeur."
+            },
+            "options": [
+              "—",
+              "le",
+              "un"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "With an adjective: c’est un très bon professeur.",
+              "vi": "Có tính từ: c’est un très bon professeur."
+            },
+            "optionsVi": [
+              "— (không có gì)",
+              "le",
+              "un"
+            ]
+          }
+        },
+        {
+          "id": "w02d03-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "professions",
+            "prompt": {
+              "en": "Translate: “She is a doctor.” (use elle)",
+              "vi": "Dịch: “Cô ấy là bác sĩ.” (dùng elle)"
+            },
+            "accepted": [
+              "Elle est médecin."
+            ],
+            "explanation": {
+              "en": "médecin has one form.",
+              "vi": "médecin chỉ có một dạng."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w02d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 17,
+        "60": 22
+      },
+      "outcomes": [
+        "o-readprofile",
+        "o-jobs"
+      ],
+      "title": {
+        "en": "Reading: professional profiles",
+        "vi": "Đọc: hồ sơ nghề nghiệp"
+      },
+      "steps": [
+        {
+          "id": "w02d03-r-strat",
+          "kind": "info",
+          "heading": {
+            "en": "Reading for specific information",
+            "vi": "Đọc để tìm thông tin cụ thể"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "You don’t need every word. Read the questions first, then scan the texts for names, numbers, places and job words.",
+                "vi": "Bạn không cần hiểu mọi từ. Đọc câu hỏi trước, rồi lướt văn bản tìm tên, số, địa điểm và từ chỉ nghề."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w02d03-r-t1",
+          "kind": "reading",
+          "heading": {
+            "en": "Profils — Réseau Pro Lyon",
+            "vi": "Profils — Réseau Pro Lyon"
+          },
+          "words": 92,
+          "origin": "original",
+          "paras": [
+            "Camille Martin, 34 ans. Je suis française. Je suis ingénieure chez {{Air Rhône|a-air}}. Je parle français, anglais et allemand.",
+            "Antoine Lefèvre, 41 ans. Je suis avocat. Je travaille dans {{un cabinet|a-cabinet}} à Lyon. Ma femme, Julie, est médecin.",
+            "Nguyen Van An, 28 ans. Je suis vietnamien. Je suis {{cuisinier|a-cuisinier}} dans un restaurant français, {{près de|a-pres}} la gare. Je cherche {{un poste|a-poste}} de chef.",
+            "Aïcha Benali, 25 ans. Je suis infirmière à l’{{hôpital|a-hopital}} Édouard-Herriot. Je parle français et arabe."
+          ],
+          "annotations": {
+            "a-air": {
+              "fr": "chez Air Rhône",
+              "en": "at Air Rhône (a company)",
+              "vi": "tại Air Rhône (một công ty)",
+              "note": {
+                "en": "chez + company or person = at.",
+                "vi": "chez + công ty hoặc người = ở, tại."
+              }
+            },
+            "a-cabinet": {
+              "fr": "un cabinet",
+              "en": "a (law) firm, a practice",
+              "vi": "văn phòng (luật sư, bác sĩ)",
+              "note": null
+            },
+            "a-cuisinier": {
+              "fr": "cuisinier / cuisinière",
+              "en": "cook",
+              "vi": "đầu bếp",
+              "note": null
+            },
+            "a-pres": {
+              "fr": "près de",
+              "en": "near",
+              "vi": "gần",
+              "note": null
+            },
+            "a-poste": {
+              "fr": "un poste",
+              "en": "a job, a position",
+              "vi": "một vị trí công việc",
+              "note": null
+            },
+            "a-hopital": {
+              "fr": "l’hôpital",
+              "en": "the hospital",
+              "vi": "bệnh viện",
+              "note": {
+                "en": "Masculine: un hôpital.",
+                "vi": "Giống đực: un hôpital."
+              }
+            }
+          }
+        },
+        {
+          "id": "w02d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "professions",
+            "prompt": {
+              "en": "What is Camille’s job?",
+              "vi": "Camille làm nghề gì?"
+            },
+            "options": [
+              "Lawyer",
+              "Engineer",
+              "Doctor"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Je suis ingénieure.",
+              "vi": "Je suis ingénieure."
+            },
+            "optionsVi": [
+              "Luật sư",
+              "Kỹ sư",
+              "Bác sĩ"
+            ]
+          }
+        },
+        {
+          "id": "w02d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "professions",
+            "prompt": {
+              "en": "Who is a doctor?",
+              "vi": "Ai là bác sĩ?"
+            },
+            "options": [
+              "Antoine",
+              "Aïcha",
+              "Julie, Antoine’s wife"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Ma femme, Julie, est médecin.",
+              "vi": "Ma femme, Julie, est médecin."
+            },
+            "optionsVi": [
+              "Antoine",
+              "Aïcha",
+              "Julie, vợ của Antoine"
+            ]
+          }
+        },
+        {
+          "id": "w02d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "professions",
+            "prompt": {
+              "en": "What is An looking for?",
+              "vi": "An đang tìm gì?"
+            },
+            "options": [
+              "A job as a chef",
+              "A restaurant near the station",
+              "A French teacher"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Je cherche un poste de chef.",
+              "vi": "Je cherche un poste de chef."
+            },
+            "optionsVi": [
+              "Một vị trí đầu bếp trưởng",
+              "Một nhà hàng gần ga",
+              "Một giáo viên tiếng Pháp"
+            ]
+          }
+        },
+        {
+          "id": "w02d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "languages",
+            "prompt": {
+              "en": "Who speaks Arabic?",
+              "vi": "Ai nói tiếng Ả Rập?"
+            },
+            "options": [
+              "Camille",
+              "An",
+              "Aïcha"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Aïcha: Je parle français et arabe.",
+              "vi": "Aïcha: Je parle français et arabe."
+            }
+          }
+        },
+        {
+          "id": "w02d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "age",
+            "prompt": {
+              "en": "Who is the oldest?",
+              "vi": "Ai lớn tuổi nhất?"
+            },
+            "options": [
+              "Antoine",
+              "Camille",
+              "An"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Antoine is 41 (quarante et un ans).",
+              "vi": "Antoine 41 tuổi (quarante et un ans)."
+            }
+          }
+        },
+        {
+          "id": "w02d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "professions",
+            "prompt": {
+              "en": "Why does Aïcha write infirmière and not infirmier?",
+              "vi": "Tại sao Aïcha viết infirmière mà không phải infirmier?"
+            },
+            "options": [
+              "Because she is a woman",
+              "Because she works at a hospital",
+              "Because it is plural"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Aïcha is a woman: feminine form -ière.",
+              "vi": "Aïcha là nữ: dạng giống cái -ière."
+            },
+            "optionsVi": [
+              "Vì cô ấy là nữ",
+              "Vì cô ấy làm ở bệnh viện",
+              "Vì đó là số nhiều"
+            ]
+          }
+        },
+        {
+          "id": "w02d03-r-t2",
+          "kind": "reading",
+          "heading": {
+            "en": "Petite annonce",
+            "vi": "Petite annonce"
+          },
+          "words": 33,
+          "origin": "original",
+          "paras": [
+            "Café du Parc {{cherche|a-cherche}} serveur ou serveuse.",
+            "Vous avez 18 ans ou plus ? Vous parlez français et anglais ?",
+            "{{Contactez|a-contact}} Mme Roux au 04 78 12 34 56."
+          ],
+          "annotations": {
+            "a-cherche": {
+              "fr": "chercher",
+              "en": "to look for",
+              "vi": "tìm",
+              "note": null
+            },
+            "a-contact": {
+              "fr": "contactez",
+              "en": "contact (polite instruction)",
+              "vi": "hãy liên hệ",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w02d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "professions",
+            "prompt": {
+              "en": "What kind of job is this?",
+              "vi": "Đây là công việc gì?"
+            },
+            "options": [
+              "Waiter or waitress",
+              "Shop assistant",
+              "Cook"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "serveur ou serveuse",
+              "vi": "serveur ou serveuse"
+            },
+            "optionsVi": [
+              "Phục vụ bàn",
+              "Nhân viên bán hàng",
+              "Đầu bếp"
+            ]
+          }
+        },
+        {
+          "id": "w02d03-r-q8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "age",
+            "prompt": {
+              "en": "What age do you need to be?",
+              "vi": "Cần bao nhiêu tuổi?"
+            },
+            "options": [
+              "16 or older",
+              "18 or older",
+              "20 or older"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "18 ans ou plus.",
+              "vi": "18 ans ou plus."
+            },
+            "optionsVi": [
+              "16 tuổi trở lên",
+              "18 tuổi trở lên",
+              "20 tuổi trở lên"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w02d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-jobs",
+        "o-jobarticle"
+      ],
+      "title": {
+        "en": "Writing and speaking: your profile",
+        "vi": "Viết và nói: hồ sơ của bạn"
+      },
+      "steps": [
+        {
+          "id": "w02d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write a profile like the ones you read: name, age, nationality, job or studies, languages.",
+            "vi": "Viết một hồ sơ giống những hồ sơ bạn vừa đọc: tên, tuổi, quốc tịch, nghề nghiệp hoặc việc học, ngôn ngữ."
+          },
+          "model": "Linh Nguyen, 19 ans. Je suis vietnamienne. Je suis étudiante à Lyon. Je parle vietnamien, anglais et un peu français.",
+          "hints": [
+            {
+              "re": "\\b(ans)\\b",
+              "label": {
+                "en": "Age found.",
+                "vi": "Đã có tuổi."
+              },
+              "miss": {
+                "en": "Give your age: … ans.",
+                "vi": "Nêu tuổi: … ans."
+              }
+            },
+            {
+              "re": "je suis [a-zéèê]+(ien|ienne|ais|aise|ain|aine|ois|oise|ol|ole|e)\\b",
+              "label": {
+                "en": "Nationality or job with je suis.",
+                "vi": "Đã có quốc tịch hoặc nghề với je suis."
+              },
+              "miss": {
+                "en": "Use je suis for your nationality and job.",
+                "vi": "Dùng je suis cho quốc tịch và nghề."
+              }
+            },
+            {
+              "re": "\\bparle",
+              "label": {
+                "en": "Languages found.",
+                "vi": "Đã có ngôn ngữ."
+              },
+              "miss": {
+                "en": "Add the languages you speak: je parle…",
+                "vi": "Thêm những thứ tiếng bạn nói: je parle…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "No article after je suis + job.",
+              "vi": "Không có mạo từ sau je suis + nghề."
+            },
+            {
+              "en": "Feminine forms if I am a woman.",
+              "vi": "Dạng giống cái nếu tôi là nữ."
+            },
+            {
+              "en": "Lowercase nationality and languages.",
+              "vi": "Quốc tịch và ngôn ngữ viết thường."
+            }
+          ]
+        },
+        {
+          "id": "w02d03-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Answer the question about your job or studies.",
+            "vi": "Trả lời câu hỏi về công việc hoặc việc học của bạn."
+          },
+          "question": "Qu’est-ce que vous faites dans la vie ?",
+          "reference": "Je suis étudiante. Et vous ?"
+        }
+      ]
+    },
+    {
+      "id": "w02d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-jobs",
+        "o-jobarticle"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w02d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "professions",
+            "prompt": {
+              "en": "Un avocat can also mean…",
+              "vi": "Un avocat còn có nghĩa là…"
+            },
+            "options": [
+              "an avocado",
+              "a lawyer’s office",
+              "a teacher"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "un avocat = a lawyer, or an avocado.",
+              "vi": "un avocat = luật sư, hoặc quả bơ."
+            },
+            "optionsVi": [
+              "quả bơ",
+              "văn phòng luật sư",
+              "giáo viên"
+            ]
+          }
+        },
+        {
+          "id": "w02d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "professions",
+            "prompt": {
+              "en": "Translate: “He is a waiter.” (use il)",
+              "vi": "Dịch: “Anh ấy là phục vụ.” (dùng il)"
+            },
+            "accepted": [
+              "Il est serveur."
+            ],
+            "explanation": {
+              "en": "Il est serveur. — no article.",
+              "vi": "Il est serveur. — không có mạo từ."
+            }
+          }
+        },
+        {
+          "id": "w02d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "countries",
+            "prompt": {
+              "en": "Review from day 2: Aïcha habite … France.",
+              "vi": "Ôn ngày 2: Aïcha habite … France."
+            },
+            "options": [
+              "au",
+              "en",
+              "à"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "en France.",
+              "vi": "en France."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

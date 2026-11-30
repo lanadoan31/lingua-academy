@@ -1,0 +1,182 @@
+/* Lingua Academy learning engine — pure, deterministic functions (no DOM). */
+(function (root) {
+  'use strict';
+
+  // ---------- French answer normalisation ----------
+  // Harmless differences (case, whitespace, typographic apostrophes, sentence punctuation) are ignored.
+  // Meaningful ones (accents, letters, hyphens, apostrophe presence) are kept.
+  function normalize(s) {
+    return String(s == null ? '' : s)
+      .normalize('NFC')
+      .replace(/[\u2019\u2018\u02BC`\u00B4]/g, "'")
+      .replace(/[\u00A0\u202F\u2007\u2009\u200A\u200B\t\r\n]/g, ' ')
+      .replace(/[.,!?;:\u00AB\u00BB"\u201C\u201D\u2026—–]/g, ' ')
+      .replace(/\s*'\s*/g, "'")
+      .replace(/\s+/g, ' ')
+      .trim()
+      .toLowerCase();
+  }
+  function stripAccents(s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC'); }
+
+  /** Returns 'correct' | 'accent' (right letters, wrong/missing accents) | 'incorrect' | 'empty'. */
+  function gradeText(given, accepted) {
+    const g = normalize(given);
+    if (!g) return 'empty';
+    const acc = accepted.map(normalize);
+    if (acc.indexOf(g) !== -1) return 'correct';
+    const ga = stripAccents(g);
+    if (acc.some(a => stripAccents(a) === ga)) return 'accent';
+    return 'incorrect';
+  }
+  function gradeOrder(given, answer) {
+    return given.length === answer.length && given.every((t, i) => t === answer[i]) ? 'correct' : 'incorrect';
+  }
+
+  // ---------- FSRS-4.5 (default parameters) ----------
+  // In-app implementation of the published FSRS-4.5 formulas. The production build should use ts-fsrs.
+  const W = [0.4872, 1.4003, 3.7145, 13.8206, 5.1618, 1.2298, 0.8975, 0.031, 1.6474, 0.1367, 1.0461, 2.1072, 0.0793, 0.3246, 1.587, 0.2272, 2.8755];
+  const DECAY = -0.5, FACTOR = 19 / 81, RETENTION = 0.9, DAY = 864e5, RELEARN_MS = 5 * 60e3;
+  const clampD = d => Math.min(10, Math.max(1, d));
+  const initDifficulty = g => clampD(W[4] - (g - 3) * W[5]);
+  const retrievability = (elapsedDays, s) => Math.pow(1 + FACTOR * elapsedDays / s, DECAY);
+  const intervalDays = s => Math.max(1, Math.round(s / FACTOR * (Math.pow(RETENTION, 1 / DECAY) - 1)));
+
+  /** rating: 1 Again, 2 Hard, 3 Good, 4 Easy. Returns a new card (input untouched). */
+  function fsrsReview(card, rating, now) {
+    const c = Object.assign({ reps: 0, lapses: 0, history: [] }, card);
+    c.history = (card && card.history ? card.history.slice(-30) : []);
+    if (!c.reps) {
+      c.d = initDifficulty(rating);
+      c.s = W[rating - 1];
+    } else {
+      const elapsed = Math.max(0, (now - c.last) / DAY);
+      const r = retrievability(elapsed, c.s);
+      c.d = clampD(W[7] * initDifficulty(4) + (1 - W[7]) * (c.d - W[6] * (rating - 3)));
+      if (rating === 1) {
+        c.s = Math.min(c.s, W[11] * Math.pow(c.d, -W[12]) * (Math.pow(c.s + 1, W[13]) - 1) * Math.exp(W[14] * (1 - r)));
+        c.lapses += 1;
+      } else {
+        const hard = rating === 2 ? W[15] : 1, easy = rating === 4 ? W[16] : 1;
+        c.s = c.s * (Math.exp(W[8]) * (11 - c.d) * Math.pow(c.s, -W[9]) * (Math.exp(W[10] * (1 - r)) - 1) * hard * easy + 1);
+      }
+    }
+    c.reps += 1;
+    c.last = now;
+    c.due = rating === 1 ? now + RELEARN_MS : now + intervalDays(c.s) * DAY;
+    c.history.push({ at: now, rating: rating, s: +c.s.toFixed(3), d: +c.d.toFixed(3) });
+    return c;
+  }
+  function previewIntervals(card, now) {
+    return [1, 2, 3, 4].map(g => { const n = fsrsReview(card, g, now); return n.due - now; });
+  }
+  function cardState(card, now) {
+    if (!card || !card.reps) return 'new';
+    if (card.s >= 21 && card.reps >= 3 && card.lapses <= 2) return 'mastered';
+    if (card.due <= now) return 'due';
+    return card.s < 7 ? 'learning' : 'review';
+  }
+  function retention(card, now) { return card && card.reps ? retrievability(Math.max(0, (now - card.last) / DAY), card.s) : null; }
+
+  // ---------- Time zones ----------
+  function localDateKey(ms, tz) {
+    try { return new Intl.DateTimeFormat('en-CA', { timeZone: tz || undefined, year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(ms)); }
+    catch (e) { return new Intl.DateTimeFormat('en-CA', { year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(ms)); }
+  }
+
+  // ---------- Curriculum position ----------
+  const LEVEL_START_WEEK = { 'pre-a1': 1, a1: 13, a2: 25, b1: 41, b2: 49 };
+  function orderedDays(manifest, startWeek) {
+    const out = [];
+    manifest.weeks.forEach(w => { if (w.week >= startWeek) w.days.forEach(d => out.push({ week: w.week, day: d.day, id: d.id })); });
+    return out;
+  }
+  function dayComplete(dayContent, progress) {
+    const p = progress[dayContent.id];
+    return !!(p && dayContent.activities.every(a => p.done && p.done[a.id]));
+  }
+  /** First curriculum day (from the learner's start) that is not complete. Never skips an unavailable day. */
+  function currentPosition(manifest, contentDays, progress, startWeek) {
+    const list = orderedDays(manifest, startWeek);
+    for (const d of list) {
+      const c = contentDays[d.id];
+      if (!c) return { id: d.id, week: d.week, day: d.day, available: false };
+      if (!dayComplete(c, progress)) return { id: d.id, week: d.week, day: d.day, available: true };
+    }
+    return null;
+  }
+
+  // ---------- Daily planner ----------
+  /**
+   * Deterministic plan for one local date.
+   * input: { budget, manifest, contentDays, progress, startWeek, dueCount, openMistakes, date }
+   */
+  function buildPlan(input) {
+    const budget = input.budget === 45 ? 45 : 60;
+    const tasks = [];
+    let used = 0;
+    if (input.dueCount > 0) {
+      const m = Math.min(budget === 60 ? 10 : 8, Math.max(2, Math.ceil(input.dueCount * 0.5)));
+      tasks.push({ key: 'review', kind: 'review', minutes: m, required: true });
+      used += m;
+    }
+    const pos = currentPosition(input.manifest, input.contentDays, input.progress, input.startWeek);
+    if (pos && pos.available) {
+      const day = input.contentDays[pos.id];
+      const done = (input.progress[pos.id] && input.progress[pos.id].done) || {};
+      for (const a of day.activities) {
+        if (done[a.id]) continue;
+        const m = a.minutes[budget];
+        const fits = used + m <= budget;
+        tasks.push({ key: 'lesson:' + a.id, kind: 'lesson', dayId: day.id, actId: a.id, minutes: m, required: fits, deferred: !fits });
+        if (fits) used += m;
+      }
+    } else {
+      tasks.push({ key: 'unavailable', kind: 'unavailable', position: pos, minutes: 0, required: false });
+    }
+    if (input.openMistakes > 0) {
+      const m = Math.min(5, Math.max(2, input.openMistakes));
+      const fits = used + m <= budget;
+      tasks.push({ key: 'mistakes', kind: 'mistakes', minutes: m, required: false, optional: true, deferred: !fits });
+    }
+    return { date: input.date, budget, tasks, requiredMinutes: used, position: pos };
+  }
+  /** Keep completed tasks from an older plan for the same date when replanning. */
+  function mergePlan(oldPlan, newPlan) {
+    if (!oldPlan || oldPlan.date !== newPlan.date) return newPlan;
+    const done = {};
+    oldPlan.tasks.forEach(t => { if (t.done) done[t.key] = t; });
+    const keys = new Set(newPlan.tasks.map(t => t.key));
+    const kept = Object.values(done).filter(t => !keys.has(t.key));
+    const tasks = kept.concat(newPlan.tasks.map(t => done[t.key] ? Object.assign({}, t, { done: true }) : t));
+    return Object.assign({}, newPlan, { tasks });
+  }
+
+  // ---------- Competency evidence ----------
+  const THRESHOLDS = { coverage: 0.9, mastery: 0.8, minSkill: 0.75, minItems: 20, minSessions: 3 };
+  function competencySummary(stat) {
+    if (!stat || !stat.a) return { pct: null, status: 'none' };
+    const pct = stat.c / stat.a;
+    const enough = stat.a >= THRESHOLDS.minItems && (stat.sessions || []).length >= THRESHOLDS.minSessions;
+    return { pct, status: enough ? (pct >= THRESHOLDS.mastery ? 'mastered' : 'developing') : 'provisional' };
+  }
+
+  // ---------- DELF B2 readiness (internal targets, not official requirements) ----------
+  const DELF_TARGET = { total: 70, perSkill: 15, mocksNeeded: 2, independentWithinDays: 120 };
+  function delfReadiness(o) {
+    const order = ['pre-a1', 'a1', 'a2', 'b1', 'b2'];
+    const lv = order.indexOf(o.level);
+    if (lv <= 1) return 1;
+    if (lv <= 3) return 2;
+    if (!o.b2MilestonePassed) return 3;
+    const mocks = o.mocks || [];
+    const good = mocks.filter(m => m.total >= DELF_TARGET.total && ['listening', 'reading', 'writing', 'speaking'].every(k => m[k] >= DELF_TARGET.perSkill));
+    if (good.length < DELF_TARGET.mocksNeeded) return mocks.length > good.length ? 4 : 5;
+    const recent = (o.external || []).filter(e => o.now - e.date <= DELF_TARGET.independentWithinDays * DAY);
+    const hasW = recent.some(e => e.skill === 'writing'), hasS = recent.some(e => e.skill === 'speaking');
+    return hasW && hasS ? 7 : 6;
+  }
+
+  const api = { normalize, stripAccents, gradeText, gradeOrder, fsrsReview, previewIntervals, cardState, retention, intervalDays,
+    localDateKey, LEVEL_START_WEEK, currentPosition, dayComplete, buildPlan, mergePlan, THRESHOLDS, competencySummary, DELF_TARGET, delfReadiness, DAY };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.LinguaEngine = api;
+})(this);

@@ -1,0 +1,219 @@
+(function () {
+  'use strict';
+  const C = window.LINGUA_CONTENT, E = window.LinguaEngine, T = window.LINGUA_I18N;
+  const KEY = 'lingua-academy-fr-v1';
+  const M = C.manifest, DAYS = C.days;
+  const STEP = {}, ACT = {}, VOCAB = {};
+  Object.values(DAYS).forEach(d => {
+    d.vocabulary.forEach(v => { VOCAB[v.id] = Object.assign({ dayId: d.id }, v); });
+    d.activities.forEach(a => { ACT[a.id] = { act: a, day: d }; a.steps.forEach(s => { STEP[s.id] = { step: s, dayId: d.id, actId: a.id }; }); });
+  });
+  const TOTAL_SESSIONS = M.weeks.length * 6;
+  const LEVELS = ['pre-a1', 'a1', 'a2', 'b1', 'b2'];
+  const LEVEL_LABEL = { 'pre-a1': 'Pre-A1', a1: 'A1', a2: 'A2', b1: 'B1', b2: 'B2' };
+
+  // ---------------- State & persistence ----------------
+  let storageOK = true;
+  function blank() { return { schema: 1, prefs: null, progress: {}, cards: {}, stats: {}, mistakes: {}, plans: {}, log: {}, completedDays: {}, writing: [], speaking: [], external: [], reports: [], events: [], active: null }; }
+  function load() { try { const r = localStorage.getItem(KEY); if (r) return Object.assign(blank(), JSON.parse(r)); } catch (e) { storageOK = false; } return blank(); }
+  let S = load();
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); storageOK = true; } catch (e) { storageOK = false; } }
+  const uid = () => (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : Date.now().toString(36) + Math.random().toString(36).slice(2);
+  function logEvent(type, data) { S.events.push(Object.assign({ id: uid(), type, at: Date.now() }, data)); if (S.events.length > 1500) S.events = S.events.slice(-1500); }
+
+  // ---------------- i18n helpers ----------------
+  let onb = null, route = 'today', P = null, ui$ = {};
+  const uiLang = () => (S.prefs ? S.prefs.ui : (onb && onb.ui)) || 'en';
+  const exLang = () => (S.prefs ? S.prefs.expl : (onb && onb.expl)) || 'en';
+  function t(k, v) { let s = (T[uiLang()] && T[uiLang()][k]) || T.en[k] || k; if (v) for (const x in v) s = s.split('{' + x + '}').join(v[x]); return s; }
+  const tu = o => o ? (o[uiLang()] || o.en) : '';
+  const tx = o => o ? (o[exLang()] || o.en) : '';
+  const h = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const frt = s => h(String(s).replace(/ ([!?;:»])/g, '\u202F$1').replace(/« /g, '«\u202F'));
+  const now = () => Date.now();
+  const today = () => E.localDateKey(now(), S.prefs && S.prefs.tz);
+  const fmtMin = ms => { const m = Math.round(ms / 60000); return m < 60 ? t('fmt.min', { n: m }) : t('fmt.hmin', { h: Math.floor(m / 60), m: m % 60 }); };
+  const fmtDate = (ms, opts) => new Intl.DateTimeFormat(uiLang() === 'vi' ? 'vi-VN' : 'en-GB', Object.assign({ day: 'numeric', month: 'short', timeZone: (S.prefs && S.prefs.tz) || undefined }, opts || {})).format(new Date(ms));
+  const fmtDue = ms => { const d = ms / 864e5; if (ms < 3600e3) return t('fmt.lt1h'); if (d < 1) return t('fmt.hours', { n: Math.round(ms / 3600e3) }); if (d < 31) return t('fmt.days', { n: Math.round(d) }); return t('fmt.months', { n: Math.round(d / 30) }); };
+
+  // ---------------- Icons ----------------
+  const ICON = {
+    today: 'M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z', journey: 'M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zm0 0v14m6-12v14',
+    study: 'M8 5v14l11-7z', practice: 'M4 4h7v7H4zm9 0h7v7h-7zM4 13h7v7H4zm9 0h7v7h-7z', grammar: 'M4 5h16M4 10h16M4 15h10M4 20h7',
+    vocabulary: 'M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zm0 13a3 3 0 0 1 3-3h11', pronunciation: 'M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0M12 18v3',
+    reading: 'M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zm20 0h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z', listening: 'M3 14v-2a9 9 0 0 1 18 0v2M3 14h3v6H3zm15 0h3v6h-3z',
+    writing: 'M4 20h4L19 9l-4-4L4 16zm9-13 4 4', speaking: 'M4 5h16v11H9l-5 4z', mistakes: 'M12 3 2 20h20zM12 10v4m0 3v.01',
+    delf: 'M12 3 4 7v5c0 5 3.5 8 8 9 4.5-1 8-4 8-9V7zm-3 9 2 2 4-4', progress: 'M4 20V10m6 10V4m6 16v-7m4 7H2', preferences: 'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM3 12h2m14 0h2M12 3v2m0 14v2',
+    profile: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm-8 9a8 8 0 0 1 16 0', play: 'M8 5v14l11-7z', slow: 'M8 5v14l11-7zM4 5v14', mic: 'M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0',
+  };
+  const icon = (n, label) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" ${label ? `role="img" aria-label="${h(label)}"` : 'aria-hidden="true"'}><path d="${ICON[n]}"/></svg>`;
+
+  // ---------------- Audio (Web Speech API) ----------------
+  const AU = { ok: 'speechSynthesis' in window, voices: [], voice: null, checked: false };
+  function pickVoice() {
+    if (!AU.ok) return;
+    AU.voices = speechSynthesis.getVoices().filter(v => /^fr([-_]|$)/i.test(v.lang));
+    const pref = S.prefs && S.prefs.voice;
+    AU.voice = AU.voices.find(v => v.name === pref) || AU.voices.find(v => /^fr[-_]FR/i.test(v.lang)) || AU.voices[0] || null;
+  }
+  if (AU.ok) {
+    pickVoice();
+    speechSynthesis.onvoiceschanged = () => { const had = !!AU.voice; pickVoice(); if (!had && AU.voice) render(); };
+    setTimeout(() => { AU.checked = true; pickVoice(); render(); }, 1800);
+  } else AU.checked = true;
+  function utter(text, slow) { const u = new SpeechSynthesisUtterance(String(text).replace(/^—\s*/, '')); u.voice = AU.voice; u.lang = AU.voice.lang; u.rate = slow ? 0.6 : 0.92; return u; }
+  function speak(list, slow) { if (!AU.voice) return; speechSynthesis.cancel(); [].concat(list).forEach(x => speechSynthesis.speak(utter(x, slow))); }
+  const audioRef = new Map(); let audioSeq = 0;
+  function audioBtns(text, opts) {
+    opts = opts || {};
+    if (!AU.voice) return `<span class="small muted">${AU.ok && !AU.checked ? '…' : t('audio.off')}</span>`;
+    const id = 'a' + (++audioSeq); audioRef.set(id, text);
+    const lbl = opts.label || t('audio.play');
+    return `<span class="row"><button class="btn small" data-act="say" data-a="${id}">${icon('play')}<span>${h(lbl)}</span></button>` +
+      (opts.noSlow ? '' : `<button class="btn small ghost" data-act="say" data-a="${id}" data-slow="1">${t('audio.slow')}</button>`) + `</span>`;
+  }
+
+  // ---------------- Recording (MediaRecorder) ----------------
+  const REC = { ok: !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder), active: null, rec: null, urls: {}, error: null };
+  async function recStart(key) {
+    try {
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      const r = new MediaRecorder(stream); const chunks = [];
+      r.ondataavailable = e => { if (e.data && e.data.size) chunks.push(e.data); };
+      r.onstop = () => { stream.getTracks().forEach(x => x.stop()); if (REC.urls[key]) URL.revokeObjectURL(REC.urls[key]); REC.urls[key] = URL.createObjectURL(new Blob(chunks, { type: r.mimeType || 'audio/webm' })); REC.active = null; render(); };
+      r.start(); REC.rec = r; REC.active = key; REC.error = null; render();
+    } catch (err) { REC.error = (err && err.name) || 'Error'; REC.active = null; render(); }
+  }
+  function recStop() { if (REC.rec && REC.rec.state !== 'inactive') REC.rec.stop(); }
+  function recUI(key) {
+    if (!REC.ok) return `<p class="small muted">${t('rec.unsupported')}</p>`;
+    let out = '<div class="rec">';
+    if (REC.active === key) out += `<button class="btn small primary" data-act="recStop">${t('rec.stop')}</button><span class="badge-rec" role="status">${t('rec.recording')}</span>`;
+    else out += `<button class="btn small" data-act="recStart" data-k="${h(key)}" ${REC.active ? 'disabled' : ''}>${icon('mic')}<span>${REC.urls[key] ? t('rec.again') : t('rec.record')}</span></button>`;
+    if (REC.urls[key]) out += `<audio controls src="${REC.urls[key]}" aria-label="${h(t('rec.mine'))}"></audio>`;
+    out += '</div>';
+    if (REC.error) out += `<p class="small muted">${REC.error === 'NotAllowedError' ? t('rec.denied') : t('rec.error')}</p>`;
+    return out;
+  }
+
+  // ---------------- Study-time tracking ----------------
+  let lastTick = now(), lastInput = now();
+  ['click', 'keydown', 'touchstart', 'input'].forEach(ev => addEventListener(ev, () => { lastInput = now(); }, { passive: true }));
+  setInterval(() => {
+    const n = now();
+    if (P && !P.finished && document.visibilityState === 'visible' && n - lastInput < 180000) {
+      const dt = Math.min(n - lastTick, 30000); const k = today();
+      S.log[k] = (S.log[k] || 0) + dt; save();
+    }
+    lastTick = n;
+  }, 15000);
+
+  // ---------------- Planning ----------------
+  const startWeek = () => E.LEVEL_START_WEEK[S.prefs.startLevel] || 1;
+  const cardsDue = () => Object.entries(S.cards).filter(([, c]) => (c.reps || c.data) && c.due <= now()).sort((a, b) => a[1].due - b[1].due);
+  const openMistakes = () => Object.values(S.mistakes).filter(m => !m.resolved).sort((a, b) => b.count - a.count || b.last - a.last);
+  function freshPlan() {
+    return E.buildPlan({ budget: S.prefs.minutes, manifest: M, contentDays: DAYS, progress: S.progress, startWeek: startWeek(),
+      dueCount: cardsDue().length, openMistakes: openMistakes().length, date: today() });
+  }
+  function getPlan(rebuild) {
+    const d = today();
+    if (!S.plans[d] || rebuild) { S.plans[d] = E.mergePlan(S.plans[d], freshPlan()); save(); }
+    return S.plans[d];
+  }
+  const position = () => E.currentPosition(M, DAYS, S.progress, startWeek());
+  function taskTitle(tk) {
+    if (tk.kind === 'review') return t('task.review');
+    if (tk.kind === 'mistakes') return t('task.mistakes');
+    if (tk.kind === 'lesson') return tu(ACT[tk.actId].act.title);
+    return t('task.unavailable');
+  }
+
+  // ---------------- Player ----------------
+  const dkey = d => d.t + ':' + (d.id || d.card || '') + (d.n ? ':' + d.n : '');
+  function buildSteps(item) {
+    if (item.kind === 'review') return cardsDue().slice(0, 20).map(([k]) => ({ t: 'flash', card: k }));
+    if (item.kind === 'difficult') return Object.entries(S.cards).filter(([, c]) => c.reps && (c.lapses > 0 || c.d >= 7)).slice(0, 20).map(([k]) => ({ t: 'flash', card: k }));
+    if (item.kind === 'mistakes') return openMistakes().filter(m => STEP[m.id]).slice(0, 8).map(m => ({ t: 'redo', id: m.id }));
+    const a = ACT[item.actId].act; let st = [];
+    if (a.words) st = a.words.map(w => ({ t: 'flash', card: w, learn: true }));
+    if (a.type === 'consolidation') st = st.concat(openMistakes().filter(m => STEP[m.id] && STEP[m.id].dayId === item.dayId).slice(0, 6).map(m => ({ t: 'redo', id: m.id })));
+    st = st.concat(a.steps.map(s => ({ t: 'step', id: s.id })));
+    if (a.type === 'consolidation') st.push({ t: 'summary', dayId: item.dayId });
+    return st;
+  }
+  function startPlayer(mode, queue) {
+    queue = queue.filter(Boolean);
+    if (!queue.length) return;
+    P = { mode, queue, qi: 0, si: 0, steps: null, ans: {}, startedAt: now(), date: today(), finished: false };
+    P.steps = buildSteps(P.queue[0]);
+    while (!P.steps.length && P.qi < P.queue.length - 1) { P.qi++; P.steps = buildSteps(P.queue[P.qi]); }
+    if (!P.steps.length) { P = null; return; }
+    persistP(); render(); focusMain();
+  }
+  function persistP() { S.active = P && !P.finished ? P : null; save(); }
+  function curItem() { return P.queue[P.qi]; }
+  function completeItem(item) {
+    if (item.kind === 'lesson') {
+      const pr = S.progress[item.dayId] || (S.progress[item.dayId] = { done: {}, started: now() });
+      pr.done[item.actId] = now();
+      if (E.dayComplete(DAYS[item.dayId], S.progress) && !S.completedDays[item.dayId]) { S.completedDays[item.dayId] = now(); logEvent('day_completed', { dayId: item.dayId }); }
+    }
+    const plan = S.plans[P.date];
+    if (plan && item.taskKey) { const tk = plan.tasks.find(x => x.key === item.taskKey); if (tk) tk.done = true; }
+    logEvent('activity_completed', { kind: item.kind, actId: item.actId || null });
+  }
+  function nextStep() {
+    if (P.si < P.steps.length - 1) { P.si++; }
+    else {
+      completeItem(curItem());
+      if (P.qi < P.queue.length - 1) {
+        P.qi++; P.si = 0; P.steps = buildSteps(curItem());
+        if (!P.steps.length) return nextStep();
+      } else { P.finished = true; }
+    }
+    persistP(); render(); focusMain();
+  }
+  function focusMain() { requestAnimationFrame(() => { const m = document.getElementById('main'); if (m) { m.focus({ preventScroll: true }); window.scrollTo(0, 0); } }); }
+
+  function recordAttempt(step, ok, givenText, isRedo) {
+    const ex = step.ex, comp = ex.competency;
+    const st = S.stats[comp] || (S.stats[comp] = { a: 0, c: 0, sessions: [] });
+    st.a++; if (ok) st.c++;
+    const d = today(); if (st.sessions.indexOf(d) === -1) st.sessions.push(d);
+    logEvent('attempt', { step: step.id, ok, given: givenText });
+    const m = S.mistakes[step.id];
+    if (!ok) S.mistakes[step.id] = { id: step.id, count: (m ? m.count : 0) + 1, last: now(), given: givenText, resolved: null, topic: ex.topic, comp };
+    else if (m && !m.resolved && isRedo) m.resolved = now();
+  }
+  function correctText(ex) {
+    if (ex.type === 'mcq') return optText(ex, ex.answer);
+    if (ex.type === 'text') return ex.accepted[0];
+    if (ex.type === 'order') return ex.answer.join(' ');
+    return '';
+  }
+  const optText = (ex, i) => (exLang() === 'vi' && ex.optionsVi ? ex.optionsVi[i] : ex.options[i]);
+  function submit(desc, given) {
+    const k = dkey(desc), step = STEP[desc.id].step, ex = step.ex;
+    if (P.ans[k] && P.ans[k].final) return;
+    let res, shown;
+    if (ex.type === 'mcq') { res = given === ex.answer ? 'correct' : 'incorrect'; shown = ex.options[given]; }
+    else if (ex.type === 'text') { res = E.gradeText(given, ex.accepted); shown = given; }
+    else if (ex.type === 'order') { res = E.gradeOrder(given, ex.answer); shown = given.join(' '); }
+    if (res === 'empty') return;
+    P.ans[k] = Object.assign(P.ans[k] || {}, { given, res, final: true });
+    recordAttempt(step, res === 'correct', shown, desc.t === 'redo');
+    persistP(); render();
+    requestAnimationFrame(() => { const f = document.querySelector('.fb'); if (f) f.focus(); });
+  }
+
+  // ---------------- Exports for the view module ----------------
+  window.__LA = {
+    get S() { return S; }, set S(v) { S = v; }, get P() { return P; }, set P(v) { P = v; }, get onb() { return onb; }, set onb(v) { onb = v; },
+    get route() { return route; }, set route(v) { route = v; }, ui$, C, E, M, DAYS, STEP, ACT, VOCAB, LEVELS, LEVEL_LABEL, TOTAL_SESSIONS, AU, REC,
+    get storageOK() { return storageOK; }, save, blank, uid, logEvent, t, tu, tx, h, frt, now, today, fmtMin, fmtDate, fmtDue, icon, audioBtns, audioRef, speak, pickVoice,
+    recStart, recStop, recUI, startWeek, cardsDue, openMistakes, getPlan, position, taskTitle, dkey, buildSteps, startPlayer, persistP, curItem,
+    nextStep, focusMain, recordAttempt, correctText, optText, submit, exLang, uiLang,
+  };
+  function render() { if (window.__LA.render) window.__LA.render(); }
+})();

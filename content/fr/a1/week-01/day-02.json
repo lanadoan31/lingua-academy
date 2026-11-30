@@ -1,0 +1,1711 @@
+{
+  "id": "fr-a1-w01-d02",
+  "language": "fr",
+  "level": "pre-a1",
+  "week": 1,
+  "day": 2,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-29",
+    "aiReview": {
+      "date": "2026-11-29",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Fixed circumflex rule (a, e, i, o, u, not “any vowel”), capital-letter wording (L majuscule), added ư warning for Vietnamese speakers, fixed a Vietnamese line, added topic labels."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Sounds of French: the alphabet",
+    "vi": "Âm tiếng Pháp: bảng chữ cái"
+  },
+  "prerequisites": [
+    "fr-a1-w01-d01"
+  ],
+  "outcomes": [
+    {
+      "id": "o-alpha",
+      "en": "Say the French alphabet and recognise letters when they are spelled aloud.",
+      "vi": "Đọc bảng chữ cái tiếng Pháp và nhận ra chữ cái khi được đánh vần."
+    },
+    {
+      "id": "o-spell",
+      "en": "Spell your name and ask someone how to spell a word.",
+      "vi": "Đánh vần tên mình và hỏi cách viết một từ."
+    },
+    {
+      "id": "o-accents",
+      "en": "Name the French accents: é, è, ê, ç, ë.",
+      "vi": "Gọi tên các dấu trong tiếng Pháp: é, è, ê, ç, ë."
+    },
+    {
+      "id": "o-repair",
+      "en": "Ask someone to repeat or slow down.",
+      "vi": "Đề nghị người khác nhắc lại hoặc nói chậm hơn."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-lettre",
+      "fr": "lettre",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "lettres",
+      "ipa": "lɛtʁ",
+      "en": "letter (of the alphabet; also a letter you post)",
+      "vi": "chữ cái; lá thư",
+      "ex": {
+        "fr": "La lettre H ne se prononce pas.",
+        "en": "The letter H is not pronounced.",
+        "vi": "Chữ H không được đọc."
+      },
+      "note": null
+    },
+    {
+      "id": "v-accent",
+      "fr": "accent",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "accents",
+      "ipa": "ak.sɑ̃",
+      "en": "accent (mark on a letter; also a way of speaking)",
+      "vi": "dấu (trên chữ cái); giọng nói",
+      "ex": {
+        "fr": "E accent aigu : é.",
+        "en": "E with an acute accent: é.",
+        "vi": "E có dấu sắc: é."
+      },
+      "note": {
+        "en": "Masculine: un accent. The article le becomes l’ before a vowel.",
+        "vi": "Giống đực: un accent. Mạo từ le thành l’ trước nguyên âm."
+      }
+    },
+    {
+      "id": "v-nom",
+      "fr": "nom",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "noms",
+      "ipa": "nɔ̃",
+      "en": "surname, family name; name",
+      "vi": "họ; tên gọi chung",
+      "ex": {
+        "fr": "Mon nom, c’est Nguyen.",
+        "en": "My surname is Nguyen.",
+        "vi": "Họ của tôi là Nguyen."
+      },
+      "note": {
+        "en": "On forms, nom = surname and prénom = first name.",
+        "vi": "Trên biểu mẫu, nom = họ, còn prénom = tên."
+      }
+    },
+    {
+      "id": "v-mot",
+      "fr": "mot",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "mots",
+      "ipa": "mo",
+      "en": "word",
+      "vi": "từ",
+      "ex": {
+        "fr": "Je ne comprends pas ce mot.",
+        "en": "I don’t understand this word.",
+        "vi": "Tôi không hiểu từ này."
+      },
+      "note": {
+        "en": "The final t is silent: [mo].",
+        "vi": "Chữ t cuối không đọc: [mo]."
+      }
+    },
+    {
+      "id": "v-votre",
+      "fr": "votre",
+      "pos": "determiner",
+      "ipa": "vɔtʁ",
+      "en": "your (polite, with vous)",
+      "vi": "của ông/bà/bạn (lịch sự, đi với vous)",
+      "ex": {
+        "fr": "Votre prénom, s’il vous plaît ?",
+        "en": "Your first name, please?",
+        "vi": "Xin cho biết tên của ông/bà?"
+      },
+      "note": {
+        "en": "Goes with vous. With tu you will later use ton / ta.",
+        "vi": "Đi với vous. Với tu, sau này bạn sẽ dùng ton / ta."
+      }
+    },
+    {
+      "id": "v-commentcasecrit",
+      "fr": "Comment ça s’écrit ?",
+      "pos": "expression",
+      "ipa": "kɔ.mɑ̃ sa se.kʁi",
+      "en": "How do you spell that? (literally: how is that written?)",
+      "vi": "Viết thế nào? (nghĩa đen: cái đó được viết thế nào?)",
+      "ex": {
+        "fr": "Nguyen ? Comment ça s’écrit ?",
+        "en": "Nguyen? How do you spell that?",
+        "vi": "Nguyen à? Viết thế nào?"
+      },
+      "note": null
+    },
+    {
+      "id": "v-casecrit",
+      "fr": "Ça s’écrit…",
+      "pos": "expression",
+      "ipa": "sa se.kʁi",
+      "en": "It’s spelled…",
+      "vi": "Viết là…",
+      "ex": {
+        "fr": "Ça s’écrit L, I, N, H.",
+        "en": "It’s spelled L, I, N, H.",
+        "vi": "Viết là L, I, N, H."
+      },
+      "note": null
+    },
+    {
+      "id": "v-epeler",
+      "fr": "Vous pouvez épeler ?",
+      "pos": "expression",
+      "ipa": "vu pu.ve.z‿e.pə.le",
+      "en": "Can you spell it? (polite)",
+      "vi": "Ông/bà đánh vần được không? (lịch sự)",
+      "ex": {
+        "fr": "Pardon, vous pouvez épeler, s’il vous plaît ?",
+        "en": "Sorry, can you spell it, please?",
+        "vi": "Xin lỗi, ông/bà đánh vần giúp được không?"
+      },
+      "note": {
+        "en": "épeler = to spell. Learn the whole sentence for now.",
+        "vi": "épeler = đánh vần. Hiện giờ hãy học cả câu."
+      }
+    },
+    {
+      "id": "v-pardon",
+      "fr": "pardon",
+      "pos": "interjection",
+      "ipa": "paʁ.dɔ̃",
+      "en": "sorry?; excuse me",
+      "vi": "xin lỗi; sao cơ?",
+      "ex": {
+        "fr": "Pardon ? Je ne comprends pas.",
+        "en": "Sorry? I don’t understand.",
+        "vi": "Sao cơ? Tôi không hiểu."
+      },
+      "note": {
+        "en": "With a rising voice, Pardon ? asks someone to repeat.",
+        "vi": "Khi lên giọng, Pardon ? là lời đề nghị nhắc lại."
+      }
+    },
+    {
+      "id": "v-repetez",
+      "fr": "Répétez, s’il vous plaît.",
+      "pos": "expression",
+      "ipa": "ʁe.pe.te sil vu plɛ",
+      "en": "Please repeat.",
+      "vi": "Xin nhắc lại.",
+      "ex": {
+        "fr": "Pardon ? Répétez, s’il vous plaît.",
+        "en": "Sorry? Please repeat.",
+        "vi": "Sao cơ? Xin nhắc lại giúp."
+      },
+      "note": null
+    },
+    {
+      "id": "v-comprendspas",
+      "fr": "Je ne comprends pas.",
+      "pos": "expression",
+      "ipa": "ʒə nə kɔ̃.pʁɑ̃ pa",
+      "en": "I don’t understand.",
+      "vi": "Tôi không hiểu.",
+      "ex": {
+        "fr": "Désolé, je ne comprends pas.",
+        "en": "Sorry, I don’t understand.",
+        "vi": "Xin lỗi, tôi không hiểu."
+      },
+      "note": {
+        "en": "ne … pas makes a sentence negative. You will study it properly in week 7.",
+        "vi": "ne … pas tạo câu phủ định. Bạn sẽ học kỹ ở tuần 7."
+      }
+    },
+    {
+      "id": "v-lentement",
+      "fr": "Plus lentement, s’il vous plaît.",
+      "pos": "expression",
+      "ipa": "ply lɑ̃t.mɑ̃ sil vu plɛ",
+      "en": "More slowly, please.",
+      "vi": "Xin nói chậm hơn.",
+      "ex": {
+        "fr": "Pardon, plus lentement, s’il vous plaît.",
+        "en": "Sorry, more slowly, please.",
+        "vi": "Xin lỗi, nói chậm hơn giúp tôi."
+      },
+      "note": {
+        "en": "The s of plus is silent here.",
+        "vi": "Chữ s của plus không đọc ở đây."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w01d02-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 7,
+        "60": 8
+      },
+      "outcomes": [
+        "o-spell",
+        "o-repair"
+      ],
+      "title": {
+        "en": "New words: spelling and asking for help",
+        "vi": "Từ mới: đánh vần và nhờ giúp đỡ"
+      },
+      "words": [
+        "v-lettre",
+        "v-accent",
+        "v-nom",
+        "v-mot",
+        "v-votre",
+        "v-commentcasecrit",
+        "v-casecrit",
+        "v-epeler",
+        "v-pardon",
+        "v-repetez",
+        "v-comprendspas",
+        "v-lentement"
+      ],
+      "steps": [
+        {
+          "id": "w01d02-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "classroom",
+            "prompt": {
+              "en": "Match each French expression with its meaning.",
+              "vi": "Nối mỗi cách diễn đạt tiếng Pháp với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "Pardon ?",
+                {
+                  "en": "Sorry? (please repeat)",
+                  "vi": "Sao cơ? (xin nhắc lại)"
+                }
+              ],
+              [
+                "Je ne comprends pas.",
+                {
+                  "en": "I don’t understand.",
+                  "vi": "Tôi không hiểu."
+                }
+              ],
+              [
+                "Comment ça s’écrit ?",
+                {
+                  "en": "How do you spell that?",
+                  "vi": "Viết thế nào?"
+                }
+              ],
+              [
+                "le mot",
+                {
+                  "en": "the word",
+                  "vi": "từ"
+                }
+              ],
+              [
+                "la lettre",
+                {
+                  "en": "the letter",
+                  "vi": "chữ cái"
+                }
+              ],
+              [
+                "Plus lentement, s’il vous plaît.",
+                {
+                  "en": "More slowly, please.",
+                  "vi": "Xin nói chậm hơn."
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w01d02-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "classroom",
+            "prompt": {
+              "en": "A receptionist says your surname too fast. What do you say?",
+              "vi": "Lễ tân nói họ của bạn quá nhanh. Bạn nói gì?"
+            },
+            "options": [
+              "Bonne journée !",
+              "Plus lentement, s’il vous plaît.",
+              "Enchanté !"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Plus lentement, s’il vous plaît asks someone to speak more slowly.",
+              "vi": "Plus lentement, s’il vous plaît là lời đề nghị nói chậm hơn."
+            }
+          }
+        },
+        {
+          "id": "w01d02-v-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "spelling",
+            "prompt": {
+              "en": "On a French form, what goes next to Nom ?",
+              "vi": "Trên biểu mẫu tiếng Pháp, ô Nom cần điền gì?"
+            },
+            "options": [
+              "Your surname",
+              "Your first name",
+              "Your nationality"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Nom = surname (family name). Prénom = first name.",
+              "vi": "Nom = họ. Prénom = tên."
+            },
+            "optionsVi": [
+              "Họ của bạn",
+              "Tên của bạn",
+              "Quốc tịch của bạn"
+            ]
+          }
+        },
+        {
+          "id": "w01d02-v-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "spelling",
+            "prompt": {
+              "en": "Which question asks how a word is spelled?",
+              "vi": "Câu hỏi nào hỏi cách viết một từ?"
+            },
+            "options": [
+              "Comment ça va ?",
+              "Comment tu t’appelles ?",
+              "Comment ça s’écrit ?"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Comment ça s’écrit ? — literally “how is that written?”",
+              "vi": "Comment ça s’écrit ? — nghĩa đen “cái đó được viết thế nào?”"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w01d02-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 13,
+        "60": 17
+      },
+      "outcomes": [
+        "o-alpha",
+        "o-accents"
+      ],
+      "title": {
+        "en": "Pronunciation: the alphabet and accents",
+        "vi": "Phát âm: bảng chữ cái và các dấu"
+      },
+      "grammarTopic": {
+        "id": "g-alphabet",
+        "level": "pre-a1",
+        "title": {
+          "en": "The alphabet, spelling and accents",
+          "vi": "Bảng chữ cái, đánh vần và các dấu"
+        }
+      },
+      "steps": [
+        {
+          "id": "w01d02-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "The French alphabet",
+            "vi": "Bảng chữ cái tiếng Pháp"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can spell your name aloud and understand a name spelled to you.",
+                "vi": "Cuối bài, bạn có thể đánh vần tên mình và hiểu một cái tên được đánh vần cho bạn."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "French uses the same 26 letters as English, but their names sound different. Learning them in groups that rhyme makes it easier.",
+                "vi": "Tiếng Pháp dùng 26 chữ cái giống tiếng Anh, nhưng tên gọi của chúng khác. Học theo nhóm có vần giống nhau sẽ dễ hơn."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Sound group",
+                  "vi": "Nhóm âm"
+                },
+                {
+                  "en": "Letters and how they sound",
+                  "vi": "Chữ cái và cách đọc"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "ending in [e]",
+                    "vi": "kết thúc bằng [e]"
+                  },
+                  {
+                    "en": "B [be], C [se], D [de], G [ʒe], P [pe], T [te], V [ve], W [du.blə.ve]",
+                    "vi": "B [be], C [se], D [de], G [ʒe], P [pe], T [te], V [ve], W [du.blə.ve]"
+                  }
+                ],
+                [
+                  {
+                    "en": "starting with [ɛ]",
+                    "vi": "bắt đầu bằng [ɛ]"
+                  },
+                  {
+                    "en": "F [ɛf], L [ɛl], M [ɛm], N [ɛn], R [ɛʁ], S [ɛs]",
+                    "vi": "F [ɛf], L [ɛl], M [ɛm], N [ɛn], R [ɛʁ], S [ɛs]"
+                  }
+                ],
+                [
+                  {
+                    "en": "ending in [a]",
+                    "vi": "kết thúc bằng [a]"
+                  },
+                  {
+                    "en": "A [a], H [aʃ], K [ka]",
+                    "vi": "A [a], H [aʃ], K [ka]"
+                  }
+                ],
+                [
+                  {
+                    "en": "ending in [i]",
+                    "vi": "kết thúc bằng [i]"
+                  },
+                  {
+                    "en": "I [i], J [ʒi], X [iks], Y [i.ɡʁɛk]",
+                    "vi": "I [i], J [ʒi], X [iks], Y [i.ɡʁɛk]"
+                  }
+                ],
+                [
+                  {
+                    "en": "ending in [y]",
+                    "vi": "kết thúc bằng [y]"
+                  },
+                  {
+                    "en": "Q [ky], U [y]",
+                    "vi": "Q [ky], U [y]"
+                  }
+                ],
+                [
+                  {
+                    "en": "the others",
+                    "vi": "các chữ còn lại"
+                  },
+                  {
+                    "en": "E [ə], O [o], Z [zɛd]",
+                    "vi": "E [ə], O [o], Z [zɛd]"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Three pairs cause most mistakes: E [ə] and I [i]; G [ʒe] and J [ʒi]; U [y] and the English letter “U”. Y is called i grec, “Greek i”.",
+                "vi": "Ba cặp gây nhầm lẫn nhiều nhất: E [ə] và I [i]; G [ʒe] và J [ʒi]; U [y] và chữ “U” tiếng Anh. Chữ Y được gọi là i grec, “chữ i Hy Lạp”."
+              }
+            },
+            {
+              "t": "compare",
+              "text": {
+                "en": "For Vietnamese speakers: the French E [ə] is close to the Vietnamese “ơ”, and the French I [i] is the Vietnamese “i”. The French U [y] does not exist in Vietnamese, and it is not “ư”: say “i” and round your lips tightly.",
+                "vi": "Với người Việt: chữ E [ə] tiếng Pháp gần với “ơ”, còn I [i] chính là “i” tiếng Việt. Âm U [y] tiếng Pháp không có trong tiếng Việt, và cũng không phải “ư”: hãy nói “i” và chu tròn môi thật chặt."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w01d02-p-i2",
+          "kind": "info",
+          "heading": {
+            "en": "The sound [y] in U",
+            "vi": "Âm [y] trong chữ U"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Put your tongue in position for [i], keep it there, and round your lips as if to whistle. That is [y], as in salut [saly] and the letter U.",
+                "vi": "Đặt lưỡi như khi nói [i], giữ nguyên, rồi chu tròn môi như khi huýt sáo. Đó là âm [y], như trong salut [saly] và chữ U."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Do not confuse it with the French spelling ou, which sounds [u] as in vous. U [y] and OU [u] change meaning: tu [ty] “you”, tout [tu] “all”.",
+                "vi": "Đừng nhầm với tổ hợp ou, đọc là [u] như trong vous. U [y] và OU [u] làm đổi nghĩa: tu [ty] “bạn”, tout [tu] “tất cả”."
+              }
+            },
+            {
+              "t": "say",
+              "items": [
+                [
+                  "tu",
+                  "ty"
+                ],
+                [
+                  "salut",
+                  "sa.ly"
+                ],
+                [
+                  "vous",
+                  "vu"
+                ],
+                [
+                  "U",
+                  "y"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w01d02-p-i3",
+          "kind": "info",
+          "heading": {
+            "en": "Accents and spelling aloud",
+            "vi": "Các dấu và cách đánh vần"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Accents are part of the spelling. A missing accent is a spelling mistake, and sometimes it changes the word: ou means “or”, où means “where”.",
+                "vi": "Dấu là một phần của chính tả. Thiếu dấu là lỗi chính tả, và đôi khi làm đổi nghĩa: ou nghĩa là “hoặc”, où nghĩa là “ở đâu”."
+              }
+            },
+            {
+              "t": "patterns",
+              "rows": [
+                [
+                  "é — accent aigu",
+                  {
+                    "en": "acute accent; only on e",
+                    "vi": "dấu sắc; chỉ có trên e"
+                  },
+                  {
+                    "en": "é sounds [e]: café, prénom",
+                    "vi": "é đọc là [e]: café, prénom"
+                  }
+                ],
+                [
+                  "è — accent grave",
+                  {
+                    "en": "grave accent; on e, a, u",
+                    "vi": "dấu huyền; trên e, a, u"
+                  },
+                  {
+                    "en": "è sounds [ɛ]: très, mère",
+                    "vi": "è đọc là [ɛ]: très, mère"
+                  }
+                ],
+                [
+                  "ê — accent circonflexe",
+                  {
+                    "en": "circumflex; on a, e, i, o, u",
+                    "vi": "dấu mũ; trên a, e, i, o, u"
+                  },
+                  {
+                    "en": "ê sounds [ɛ]: vous êtes",
+                    "vi": "ê đọc là [ɛ]: vous êtes"
+                  }
+                ],
+                [
+                  "ç — c cédille",
+                  {
+                    "en": "cedilla; only under c",
+                    "vi": "dấu móc; chỉ dưới chữ c"
+                  },
+                  {
+                    "en": "ç sounds [s]: ça, français",
+                    "vi": "ç đọc là [s]: ça, français"
+                  }
+                ],
+                [
+                  "ë — tréma",
+                  {
+                    "en": "diaeresis; two dots",
+                    "vi": "dấu hai chấm trên"
+                  },
+                  {
+                    "en": "the vowel is said separately: Noël",
+                    "vi": "nguyên âm được đọc tách riêng: Noël"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "To spell, say the letters one by one. Add the accent after the letter (E accent aigu) and say deux L for a double letter. For a capital, say the letter then majuscule: L majuscule.",
+                "vi": "Khi đánh vần, đọc từng chữ cái. Nói tên dấu sau chữ cái (E accent aigu) và nói deux L cho hai chữ l liền nhau. Với chữ in hoa, đọc chữ cái rồi nói majuscule: L majuscule."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Linh : L, I, N, H.",
+                  {
+                    "en": "Linh: L, I, N, H.",
+                    "vi": "Linh: L, I, N, H."
+                  }
+                ],
+                [
+                  "Léa : L, E accent aigu, A.",
+                  {
+                    "en": "Léa: L, E acute, A.",
+                    "vi": "Léa: L, E sắc, A."
+                  }
+                ],
+                [
+                  "Nguyen : N, G, U, Y, E, N.",
+                  {
+                    "en": "Nguyen: N, G, U, Y, E, N.",
+                    "vi": "Nguyen: N, G, U, Y, E, N."
+                  }
+                ],
+                [
+                  "Grall : G, R, A, deux L.",
+                  {
+                    "en": "Grall: G, R, A, double L.",
+                    "vi": "Grall: G, R, A, hai chữ L."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w01d02-p-rep",
+          "kind": "repeat",
+          "heading": {
+            "en": "Listen and repeat the alphabet",
+            "vi": "Nghe và nhắc lại bảng chữ cái"
+          },
+          "items": [
+            {
+              "fr": "A, B, C, D, E, F, G",
+              "ipa": "a be se de ə ɛf ʒe"
+            },
+            {
+              "fr": "H, I, J, K, L, M, N",
+              "ipa": "aʃ i ʒi ka ɛl ɛm ɛn"
+            },
+            {
+              "fr": "O, P, Q, R, S, T, U",
+              "ipa": "o pe ky ɛʁ ɛs te y"
+            },
+            {
+              "fr": "V, W, X, Y, Z",
+              "ipa": "ve du.blə.ve iks i.ɡʁɛk zɛd"
+            },
+            {
+              "fr": "E accent aigu",
+              "ipa": "ə ak.sɑ̃.t‿e.ɡy"
+            },
+            {
+              "fr": "C cédille",
+              "ipa": "se se.dij"
+            }
+          ]
+        },
+        {
+          "id": "w01d02-p-l1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "alphabet",
+            "prompt": {
+              "en": "Listen. Which letter do you hear?",
+              "vi": "Nghe. Bạn nghe thấy chữ cái nào?"
+            },
+            "options": [
+              "G",
+              "J",
+              "I"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "J is [ʒi]. G is [ʒe] and I is [i].",
+              "vi": "J đọc là [ʒi]. G đọc là [ʒe], còn I đọc là [i]."
+            },
+            "audio": "la lettre J"
+          }
+        },
+        {
+          "id": "w01d02-p-l2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "alphabet",
+            "prompt": {
+              "en": "Listen. Which letter do you hear?",
+              "vi": "Nghe. Bạn nghe thấy chữ cái nào?"
+            },
+            "options": [
+              "E",
+              "I",
+              "A"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "E is [ə], like Vietnamese “ơ”. I is [i].",
+              "vi": "E đọc là [ə], giống “ơ” trong tiếng Việt. I đọc là [i]."
+            },
+            "audio": "la lettre E"
+          }
+        },
+        {
+          "id": "w01d02-p-l3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "alphabet",
+            "prompt": {
+              "en": "Listen. Which letter do you hear?",
+              "vi": "Nghe. Bạn nghe thấy chữ cái nào?"
+            },
+            "options": [
+              "G",
+              "J",
+              "Q"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "G is [ʒe], in the [e] group with B, C, D.",
+              "vi": "G đọc là [ʒe], thuộc nhóm [e] cùng B, C, D."
+            },
+            "audio": "la lettre G"
+          }
+        },
+        {
+          "id": "w01d02-p-l4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "alphabet",
+            "prompt": {
+              "en": "Listen. Which letter do you hear?",
+              "vi": "Nghe. Bạn nghe thấy chữ cái nào?"
+            },
+            "options": [
+              "O",
+              "U",
+              "Q"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "U is [y]: tongue as for [i], lips rounded.",
+              "vi": "U đọc là [y]: lưỡi như khi nói [i], môi chu tròn."
+            },
+            "audio": "la lettre U"
+          }
+        },
+        {
+          "id": "w01d02-p-l5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "alphabet",
+            "prompt": {
+              "en": "Listen. Which letter do you hear?",
+              "vi": "Nghe. Bạn nghe thấy chữ cái nào?"
+            },
+            "options": [
+              "W",
+              "V",
+              "Y"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Y is called i grec [i.ɡʁɛk].",
+              "vi": "Chữ Y được gọi là i grec [i.ɡʁɛk]."
+            },
+            "audio": "la lettre Y"
+          }
+        },
+        {
+          "id": "w01d02-p-mp1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "u-ou",
+            "prompt": {
+              "en": "Minimal pair: which word do you hear?",
+              "vi": "Cặp tối thiểu: bạn nghe thấy từ nào?"
+            },
+            "options": [
+              "tu",
+              "tout"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "tu [ty] has the rounded [y]. tout [tu] has [u], like vous.",
+              "vi": "tu [ty] có âm [y] tròn môi. tout [tu] có âm [u], như vous."
+            },
+            "audio": "tu"
+          }
+        },
+        {
+          "id": "w01d02-p-mp2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "u-ou",
+            "prompt": {
+              "en": "Minimal pair: which word do you hear?",
+              "vi": "Cặp tối thiểu: bạn nghe thấy từ nào?"
+            },
+            "options": [
+              "dessus",
+              "dessous"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "dessous [də.su] ends in [u]. dessus [də.sy] ends in [y].",
+              "vi": "dessous [də.su] kết thúc bằng [u]. dessus [də.sy] kết thúc bằng [y]."
+            },
+            "audio": "dessous"
+          }
+        },
+        {
+          "id": "w01d02-p-a1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "accents",
+            "prompt": {
+              "en": "What is the accent on é called?",
+              "vi": "Dấu trên chữ é tên là gì?"
+            },
+            "options": [
+              "accent grave",
+              "accent aigu",
+              "cédille"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "é has an accent aigu (acute accent), the most frequent accent in French.",
+              "vi": "é có accent aigu (dấu sắc), dấu thường gặp nhất trong tiếng Pháp."
+            }
+          }
+        },
+        {
+          "id": "w01d02-p-a2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "accents",
+            "prompt": {
+              "en": "Why does ça have a cedilla (ç)?",
+              "vi": "Tại sao ça có dấu móc (ç)?"
+            },
+            "options": [
+              "To make the c sound [s] before a",
+              "To make the c silent",
+              "To show the word is feminine"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Before a, o, u, c sounds [k]. The cedilla changes it to [s]: ça [sa], français [fʁɑ̃.sɛ].",
+              "vi": "Trước a, o, u, chữ c đọc là [k]. Dấu móc đổi thành [s]: ça [sa], français [fʁɑ̃.sɛ]."
+            },
+            "optionsVi": [
+              "Để chữ c đọc là [s] trước a",
+              "Để chữ c không được đọc",
+              "Để cho biết từ là giống cái"
+            ]
+          }
+        },
+        {
+          "id": "w01d02-p-a3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "pronunciation",
+            "topic": "accents",
+            "prompt": {
+              "en": "Write the word with its accent: “you are” (polite) is vous …tes.",
+              "vi": "Viết từ có dấu: “ông/bà là” (lịch sự) là vous …tes."
+            },
+            "accepted": [
+              "êtes"
+            ],
+            "explanation": {
+              "en": "êtes takes a circumflex: ê.",
+              "vi": "êtes có dấu mũ: ê."
+            },
+            "frame": "vous ___"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w01d02-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 11,
+        "60": 15
+      },
+      "outcomes": [
+        "o-spell",
+        "o-repair"
+      ],
+      "title": {
+        "en": "Listening: spelling names",
+        "vi": "Nghe: đánh vần tên"
+      },
+      "steps": [
+        {
+          "id": "w01d02-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Dialogue 1 — At the language school",
+            "vi": "Hội thoại 1 — Ở trường ngôn ngữ"
+          },
+          "context": {
+            "en": "A secretary registers a new student.",
+            "vi": "Thư ký ghi danh một học viên mới."
+          },
+          "lines": [
+            {
+              "sp": "Secrétaire",
+              "fr": "Bonjour, madame. Votre nom, s’il vous plaît ?",
+              "en": "Hello, madam. Your surname, please?",
+              "vi": "Chào chị. Xin cho biết họ của chị?"
+            },
+            {
+              "sp": "Mme Nguyen",
+              "fr": "Nguyen.",
+              "en": "Nguyen.",
+              "vi": "Nguyen."
+            },
+            {
+              "sp": "Secrétaire",
+              "fr": "Pardon ? Comment ça s’écrit ?",
+              "en": "Sorry? How do you spell that?",
+              "vi": "Sao cơ? Viết thế nào ạ?"
+            },
+            {
+              "sp": "Mme Nguyen",
+              "fr": "N, G, U, Y, E, N.",
+              "en": "N, G, U, Y, E, N.",
+              "vi": "N, G, U, Y, E, N."
+            },
+            {
+              "sp": "Secrétaire",
+              "fr": "Merci. Et votre prénom ?",
+              "en": "Thank you. And your first name?",
+              "vi": "Cảm ơn chị. Còn tên của chị?"
+            },
+            {
+              "sp": "Mme Nguyen",
+              "fr": "Linh. Ça s’écrit L, I, N, H.",
+              "en": "Linh. It’s spelled L, I, N, H.",
+              "vi": "Linh. Viết là L, I, N, H."
+            },
+            {
+              "sp": "Secrétaire",
+              "fr": "Parfait. Bienvenue, madame Nguyen !",
+              "en": "Perfect. Welcome, Mrs Nguyen!",
+              "vi": "Tốt lắm. Chào mừng chị Nguyen!"
+            }
+          ],
+          "glossary": [
+            [
+              "parfait",
+              {
+                "en": "perfect",
+                "vi": "hoàn hảo, tốt lắm"
+              }
+            ],
+            [
+              "bienvenue",
+              {
+                "en": "welcome",
+                "vi": "chào mừng"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w01d02-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "spelling",
+            "prompt": {
+              "en": "What does the secretary ask first?",
+              "vi": "Thư ký hỏi gì trước tiên?"
+            },
+            "options": [
+              "Her first name",
+              "Her surname",
+              "Her nationality"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Votre nom, s’il vous plaît ? — nom is the surname.",
+              "vi": "Votre nom, s’il vous plaît ? — nom là họ."
+            },
+            "optionsVi": [
+              "Tên của cô ấy",
+              "Họ của cô ấy",
+              "Quốc tịch của cô ấy"
+            ]
+          }
+        },
+        {
+          "id": "w01d02-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "classroom",
+            "prompt": {
+              "en": "Why does the secretary say Pardon ?",
+              "vi": "Tại sao thư ký nói Pardon ?"
+            },
+            "options": [
+              "To apologise for being late",
+              "To ask her to repeat or explain",
+              "To say goodbye"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Pardon ? with a rising voice asks for repetition, followed here by Comment ça s’écrit ?",
+              "vi": "Pardon ? lên giọng là đề nghị nhắc lại, ở đây kèm theo Comment ça s’écrit ?"
+            },
+            "optionsVi": [
+              "Để xin lỗi vì đến muộn",
+              "Để nhờ cô ấy nhắc lại hoặc giải thích",
+              "Để chào tạm biệt"
+            ]
+          }
+        },
+        {
+          "id": "w01d02-l-d2",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Dialogue 2 — On the phone",
+            "vi": "Hội thoại 2 — Qua điện thoại"
+          },
+          "context": {
+            "en": "A man books a table at a restaurant.",
+            "vi": "Một người đàn ông đặt bàn ở nhà hàng."
+          },
+          "lines": [
+            {
+              "sp": "Restaurant",
+              "fr": "Votre nom, s’il vous plaît ?",
+              "en": "Your name, please?",
+              "vi": "Xin cho biết tên của anh?"
+            },
+            {
+              "sp": "M. Morel",
+              "fr": "Morel. M, O, R, E, L.",
+              "en": "Morel. M, O, R, E, L.",
+              "vi": "Morel. M, O, R, E, L."
+            },
+            {
+              "sp": "Restaurant",
+              "fr": "Pardon, plus lentement, s’il vous plaît.",
+              "en": "Sorry, more slowly, please.",
+              "vi": "Xin lỗi, anh nói chậm hơn giúp tôi."
+            },
+            {
+              "sp": "M. Morel",
+              "fr": "M… O… R… E… L.",
+              "en": "M… O… R… E… L.",
+              "vi": "M… O… R… E… L."
+            },
+            {
+              "sp": "Restaurant",
+              "fr": "Merci, monsieur Morel. À ce soir !",
+              "en": "Thank you, Mr Morel. See you this evening!",
+              "vi": "Cảm ơn anh Morel. Hẹn gặp anh tối nay!"
+            }
+          ],
+          "glossary": [
+            [
+              "À ce soir !",
+              {
+                "en": "See you this evening!",
+                "vi": "Hẹn gặp tối nay!"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w01d02-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "spelling",
+            "prompt": {
+              "en": "How is the man’s name spelled?",
+              "vi": "Tên người đàn ông được viết thế nào?"
+            },
+            "options": [
+              "Maurel",
+              "Morelle",
+              "Morel"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "He spells M, O, R, E, L: Morel.",
+              "vi": "Anh ấy đánh vần M, O, R, E, L: Morel."
+            }
+          }
+        },
+        {
+          "id": "w01d02-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "classroom",
+            "prompt": {
+              "en": "What does the restaurant ask him to do?",
+              "vi": "Nhà hàng đề nghị anh ấy làm gì?"
+            },
+            "options": [
+              "Speak more slowly",
+              "Call back later",
+              "Spell his first name"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Plus lentement, s’il vous plaît = more slowly, please.",
+              "vi": "Plus lentement, s’il vous plaît = xin nói chậm hơn."
+            },
+            "optionsVi": [
+              "Nói chậm hơn",
+              "Gọi lại sau",
+              "Đánh vần tên"
+            ]
+          }
+        },
+        {
+          "id": "w01d02-l-sp1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "spelling",
+            "prompt": {
+              "en": "Listen to the spelling and write the name.",
+              "vi": "Nghe đánh vần và viết lại cái tên."
+            },
+            "accepted": [
+              "Dupont"
+            ],
+            "explanation": {
+              "en": "D, U, P, O, N, T spells Dupont, a common French surname. The final t is silent.",
+              "vi": "D, U, P, O, N, T là Dupont, một họ phổ biến ở Pháp. Chữ t cuối không đọc."
+            },
+            "audio": "D, U, P, O, N, T"
+          }
+        },
+        {
+          "id": "w01d02-l-sp2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "spelling",
+            "prompt": {
+              "en": "Listen to the spelling and write the name.",
+              "vi": "Nghe đánh vần và viết lại cái tên."
+            },
+            "accepted": [
+              "Julie"
+            ],
+            "explanation": {
+              "en": "J [ʒi], U [y], L, I [i], E [ə]: Julie.",
+              "vi": "J [ʒi], U [y], L, I [i], E [ə]: Julie."
+            },
+            "audio": "J, U, L, I, E"
+          }
+        },
+        {
+          "id": "w01d02-l-sp3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "spelling",
+            "prompt": {
+              "en": "Listen to the spelling and write the name, with its accent.",
+              "vi": "Nghe đánh vần và viết lại cái tên, có dấu."
+            },
+            "accepted": [
+              "Hélène"
+            ],
+            "explanation": {
+              "en": "H, E accent aigu, L, E accent grave, N, E: Hélène. The H is silent.",
+              "vi": "H, E sắc, L, E huyền, N, E: Hélène. Chữ H không đọc."
+            },
+            "audio": "H, E accent aigu, L, E accent grave, N, E"
+          }
+        },
+        {
+          "id": "w01d02-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Comment ça s’écrit ?"
+            ],
+            "explanation": {
+              "en": "Comment ça s’écrit ? — ç with a cedilla, s’ with an apostrophe, and a space before the question mark in French.",
+              "vi": "Comment ça s’écrit ? — ç có dấu móc, s’ có dấu nháy, và có khoảng trắng trước dấu hỏi trong tiếng Pháp."
+            },
+            "audio": "Comment ça s’écrit ?",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w01d02-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 4,
+        "60": 6
+      },
+      "outcomes": [
+        "o-spell"
+      ],
+      "title": {
+        "en": "Reading: a registration card",
+        "vi": "Đọc: phiếu ghi danh"
+      },
+      "steps": [
+        {
+          "id": "w01d02-r-text",
+          "kind": "reading",
+          "heading": {
+            "en": "Fiche d’inscription",
+            "vi": "Fiche d’inscription"
+          },
+          "words": 38,
+          "origin": "original",
+          "paras": [
+            "{{École de langues Horizon|a-ecole}} — {{Fiche d’inscription|a-fiche}}",
+            "Nom : Tran. Prénom : Minh. Cours : français, {{niveau|a-niveau}} A1.",
+            "Nom : Lefèvre. Prénom : Chloé. Cours : anglais, niveau B1.",
+            "{{Attention|a-attention}} : Lefèvre s’écrit avec un E accent grave. Chloé s’écrit avec un E accent aigu."
+          ],
+          "annotations": {
+            "a-ecole": {
+              "fr": "l’école de langues",
+              "en": "the language school",
+              "vi": "trường ngôn ngữ",
+              "note": {
+                "en": "école is feminine: une école.",
+                "vi": "école là giống cái: une école."
+              }
+            },
+            "a-fiche": {
+              "fr": "la fiche d’inscription",
+              "en": "the registration card",
+              "vi": "phiếu ghi danh",
+              "note": null
+            },
+            "a-niveau": {
+              "fr": "le niveau",
+              "en": "the level",
+              "vi": "trình độ",
+              "note": null
+            },
+            "a-attention": {
+              "fr": "attention",
+              "en": "note; be careful",
+              "vi": "lưu ý; chú ý",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w01d02-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "spelling",
+            "prompt": {
+              "en": "What is Minh’s surname?",
+              "vi": "Họ của Minh là gì?"
+            },
+            "options": [
+              "Minh",
+              "Tran",
+              "Lefèvre"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Nom : Tran. Prénom : Minh.",
+              "vi": "Nom : Tran. Prénom : Minh."
+            }
+          }
+        },
+        {
+          "id": "w01d02-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "accents",
+            "prompt": {
+              "en": "Which accent is in Lefèvre?",
+              "vi": "Lefèvre có dấu nào?"
+            },
+            "options": [
+              "accent aigu",
+              "accent grave",
+              "cédille"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The card says: Lefèvre s’écrit avec un E accent grave (è).",
+              "vi": "Phiếu ghi: Lefèvre s’écrit avec un E accent grave (è)."
+            }
+          }
+        },
+        {
+          "id": "w01d02-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "spelling",
+            "prompt": {
+              "en": "Which course does Chloé take?",
+              "vi": "Chloé học khóa nào?"
+            },
+            "options": [
+              "French A1",
+              "English B1",
+              "French B1"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Cours : anglais, niveau B1 — anglais means English.",
+              "vi": "Cours : anglais, niveau B1 — anglais là tiếng Anh."
+            },
+            "optionsVi": [
+              "Tiếng Pháp A1",
+              "Tiếng Anh B1",
+              "Tiếng Pháp B1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w01d02-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-spell",
+        "o-repair"
+      ],
+      "title": {
+        "en": "Writing and speaking: spell your name",
+        "vi": "Viết và nói: đánh vần tên bạn"
+      },
+      "steps": [
+        {
+          "id": "w01d02-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write a short exchange with a receptionist: greet, say your surname, then spell it letter by letter.",
+            "vi": "Viết một đoạn trao đổi ngắn với lễ tân: chào, nói họ của bạn, rồi đánh vần từng chữ cái."
+          },
+          "model": "Bonjour, monsieur. Je m’appelle Linh Nguyen. Nguyen, ça s’écrit N, G, U, Y, E, N. Merci !",
+          "hints": [
+            {
+              "re": "\\b(bonjour|bonsoir)\\b",
+              "label": {
+                "en": "Greeting found.",
+                "vi": "Đã có lời chào."
+              },
+              "miss": {
+                "en": "Start with Bonjour or Bonsoir.",
+                "vi": "Bắt đầu bằng Bonjour hoặc Bonsoir."
+              }
+            },
+            {
+              "re": "je m['’]appelle",
+              "label": {
+                "en": "je m’appelle found.",
+                "vi": "Đã có je m’appelle."
+              },
+              "miss": {
+                "en": "Give your name with je m’appelle.",
+                "vi": "Nói tên với je m’appelle."
+              }
+            },
+            {
+              "re": "s['’]écrit",
+              "label": {
+                "en": "ça s’écrit found.",
+                "vi": "Đã có ça s’écrit."
+              },
+              "miss": {
+                "en": "Introduce the spelling with ça s’écrit.",
+                "vi": "Giới thiệu phần đánh vần bằng ça s’écrit."
+              }
+            },
+            {
+              "re": "([a-z],\\s*){2,}",
+              "label": {
+                "en": "Letters spelled out.",
+                "vi": "Đã đánh vần từng chữ."
+              },
+              "miss": {
+                "en": "Spell your surname with letters separated by commas: N, G, U…",
+                "vi": "Đánh vần họ của bạn, các chữ cách nhau bằng dấu phẩy: N, G, U…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "I used ça s’écrit with an apostrophe and ç.",
+              "vi": "Tôi viết ça s’écrit có dấu nháy và chữ ç."
+            },
+            {
+              "en": "I named any accent in my name (accent aigu, grave…).",
+              "vi": "Tôi đã gọi tên dấu trong tên mình (accent aigu, grave…)."
+            },
+            {
+              "en": "I said monsieur or madame to be polite.",
+              "vi": "Tôi dùng monsieur hoặc madame cho lịch sự."
+            }
+          ]
+        },
+        {
+          "id": "w01d02-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Listen to the question and record your answer: say your surname and spell it.",
+            "vi": "Nghe câu hỏi và ghi âm câu trả lời: nói họ của bạn và đánh vần."
+          },
+          "question": "Votre nom, s’il vous plaît ? Comment ça s’écrit ?",
+          "reference": "Nguyen. Ça s’écrit N, G, U, Y, E, N."
+        }
+      ]
+    },
+    {
+      "id": "w01d02-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 6
+      },
+      "outcomes": [
+        "o-alpha",
+        "o-spell",
+        "o-repair"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w01d02-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "classroom",
+            "prompt": {
+              "en": "You didn’t hear what the teacher said. What do you say?",
+              "vi": "Bạn không nghe rõ cô giáo nói gì. Bạn nói gì?"
+            },
+            "options": [
+              "Pardon ? Répétez, s’il vous plaît.",
+              "Au revoir, madame.",
+              "Je m’appelle Linh."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Pardon ? Répétez, s’il vous plaît. — polite and clear.",
+              "vi": "Pardon ? Répétez, s’il vous plaît. — lịch sự và rõ ràng."
+            }
+          }
+        },
+        {
+          "id": "w01d02-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "spelling",
+            "prompt": {
+              "en": "Put the words in order: “How do you spell that?”",
+              "vi": "Sắp xếp các từ: “Viết thế nào?”"
+            },
+            "tokens": [
+              "s’écrit",
+              "?",
+              "Comment",
+              "ça"
+            ],
+            "answer": [
+              "Comment",
+              "ça",
+              "s’écrit",
+              "?"
+            ],
+            "explanation": {
+              "en": "Comment ça s’écrit ? — question word first.",
+              "vi": "Comment ça s’écrit ? — từ để hỏi đứng đầu."
+            }
+          }
+        },
+        {
+          "id": "w01d02-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "classroom",
+            "prompt": {
+              "en": "Translate: “I don’t understand.”",
+              "vi": "Dịch: “Tôi không hiểu.”"
+            },
+            "accepted": [
+              "Je ne comprends pas."
+            ],
+            "explanation": {
+              "en": "Je ne comprends pas. — ne … pas around the verb.",
+              "vi": "Je ne comprends pas. — ne … pas bao quanh động từ."
+            }
+          }
+        },
+        {
+          "id": "w01d02-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "alphabet",
+            "prompt": {
+              "en": "Which letter is pronounced [ʒe]?",
+              "vi": "Chữ cái nào đọc là [ʒe]?"
+            },
+            "options": [
+              "J",
+              "G",
+              "E"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "G = [ʒe]; J = [ʒi].",
+              "vi": "G = [ʒe]; J = [ʒi]."
+            }
+          }
+        },
+        {
+          "id": "w01d02-c5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "greetings",
+            "prompt": {
+              "en": "Review from day 1: you leave a shop in the morning. What do you say?",
+              "vi": "Ôn ngày 1: bạn rời cửa hàng vào buổi sáng. Bạn nói gì?"
+            },
+            "options": [
+              "Bonsoir !",
+              "Merci, bonne journée !",
+              "Salut !"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Merci, bonne journée ! is polite and fits the daytime.",
+              "vi": "Merci, bonne journée ! lịch sự và hợp với ban ngày."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
