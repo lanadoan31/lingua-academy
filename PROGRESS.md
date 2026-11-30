@@ -3,6 +3,7 @@
 ## Current status (2026-11-30)
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
+- **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
 - **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (333 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (1738 KB) is the self-contained version. Learners can download and restore their progress as a file.
 - **Content:** Weeks 1–12 (all of A1) authored and AI-reviewed — 72 of 312 sessions, 1496 graded exercises, 532 words, 72 grammar topics. Teacher-reviewed: 0.
 - **Tests (last run 2026-11-30, after Week 12):** unit 22/22; content QA 72 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 72 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
@@ -14,10 +15,11 @@
 
 Done
 - New workflow `.github/workflows/pages.yml`: on every push to `main` or `claude/stoic-sagan-ffbqb6` that changes `dist/` (or on demand), it checks the build is complete and force-pushes `dist/` (with `.nojekyll`) to the `gh-pages` branch. The `gh-pages` branch was created now from the Week 12 build.
-- The GitHub Pages setting itself could not be changed from this session (the API path is blocked here); the owner switches it on once: Settings → Pages → Deploy from a branch → `gh-pages`, `/ (root)`. Expected address: https://lanadoan31.github.io/lingua-academy/ .
+- GitHub switched Pages on automatically when `gh-pages` was first pushed; no owner action was needed. The deployment record reports success at https://lanadoan31.github.io/lingua-academy/ (this container cannot open github.io itself, so the page was not loaded from here).
+- Tooling fix found while preparing Week 13: `meta()` in `content/fr/source/_lib.js` always produced `fr-a1-…` day IDs; it now follows the roadmap stage (`fr-a2-w13-d01` from Week 13; Weeks 1–12 unchanged). `scripts/qa-content.js` parsed the week and day from the ID assuming `fr-a1-`; now parses any stage.
 - README and CLAUDE.md explain the publishing path; TASKS has the open item.
 
-Tests actually run: none new (no app code changed). The workflow run itself is checked after the push (see below in this entry if it ran).
+Tests actually run: GitHub Actions “Publish site” and “pages build and deployment” both succeeded; after the ID fix, `node scripts/build-content.js` and `npm run qa` (72 days, 0 errors, 0 warnings) and `npm test` (22 passed).
 
 ## 2026-11-30 — Week 12 complete (A1 integration and milestone)
 

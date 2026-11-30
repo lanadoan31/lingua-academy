@@ -137,7 +137,8 @@ for (const day of days) {
   const mcqAnswers = [];
   let exN = 0;
   for (const a of day.activities) for (const s of a.steps) {
-    if (!s.id.startsWith(d.replace('fr-a1-', '').replace('-', '').replace('-', '')) && !s.id.startsWith(`w${d.slice(8, 10)}d${d.slice(12, 14)}`)) err(d, `${s.id}: step id should start with w${d.slice(8, 10)}d${d.slice(12, 14)}`);
+    const [, wk, dy] = d.match(/-w(\d\d)-d(\d\d)$/);
+    if (!s.id.startsWith(`w${wk}d${dy}`)) err(d, `${s.id}: step id should start with w${wk}d${dy}`);
     if (s.kind !== 'ex') continue;
     exN++;
     const e = s.ex;

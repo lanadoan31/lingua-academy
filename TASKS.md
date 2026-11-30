@@ -32,7 +32,6 @@ From about Week 20 on, reading and listening texts get longer; keep each session
 - [ ] **Extension weeks**: generate review weeks per learner from assessment gaps, without changing the core roadmap (Journey already shows an “Beyond B2 / extension” section with nothing in it).
 - [ ] **DELF mock exams** (weeks 49–52 content plus scoring UI; the DELF page already lists mock exams as “not available yet” and records independent scores).
 - [ ] **Reading Library daily article** at B1–B2 level (the Reading module lists it as planned).
-- [~] **Public site** on GitHub Pages (https://lanadoan31.github.io/lingua-academy/): workflow and `gh-pages` branch done 2026-11-30; the owner must switch Pages on once (Settings → Pages → Deploy from a branch → `gh-pages`, `/ (root)`). Tick when the link works.
 - [ ] **Offline / PWA**: web app manifest and a service worker so the app installs and works offline (only where served over HTTP; keep the file:// build working).
 - [ ] **Reminders** without a server: e.g. download an `.ics` calendar file of the study schedule from Preferences. Push reminders would need a server *(owner)*.
 - [~] **Problem reports**: saved locally (`S.reports`) and included in the progress file since 2026-11-30. There is still no way to send them to the owner (that would need a server or an e-mail link; ask the owner).
@@ -63,4 +62,5 @@ From about Week 20 on, reading and listening texts get longer; keep each session
 - [x] Content pipeline: validation, automated QA, readable exports, review log, character list.
 - [x] Browser tests covering every authored day.
 - [x] Progress export and import (Preferences and first screen), with file checks and confirmation.
+- [x] Public site on GitHub Pages (https://lanadoan31.github.io/lingua-academy/), updated automatically from the committed `dist/` by `.github/workflows/pages.yml`.
 - [x] Per-week content loading: outline in the page, one lesson file per week loaded on demand (works from disk), single-file build kept as `dist/lingua-academy-single.html`.
