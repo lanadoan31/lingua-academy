@@ -4,12 +4,20 @@
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (413 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (2735 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–20 authored and AI-reviewed (A1 complete, A2 in progress) — 120 of 312 sessions, 2415 graded exercises, 863 words, 120 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-11-30, after Week 20):** unit 22/22; content QA 120 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 120 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 21 (object pronouns).
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (422 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (2855 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–21 authored and AI-reviewed (A1 complete, A2 in progress) — 126 of 312 sessions, 2533 graded exercises, 904 words, 126 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-11-30, after Week 21):** unit 22/22; content QA 126 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 126 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 22 (future plans: futur simple, common irregular forms).
 
 ## History (newest first)
+
+## 2026-11-30 — Week 21 complete (Objects and recipients: object pronouns)
+
+Done
+- Six sessions built around Bastien’s surprise 23rd-birthday party (Saturday 20 March, at Karim’s café): direct object pronouns le / la / l’ / les and me / te / nous / vous, position with negation and infinitives, through the flat-share “where are my things?” scene; hearing article vs pronoun (je fais le gâteau / je le fais) and the je l’aime / je les aime liaison in the party-planning dialogue; lui and leur after à-verbs with Linh’s blog text about staying close to Hanoi (and manquer’s reversed logic); the le/la/les-vs-lui/leur choice and pronouns in the passé composé (agreement recognised, not produced), with the group birthday card as model and writing task; the party itself (Tiens, c’est pour toi !, je vous remercie, à ta santé, faire un vœu); weekly review (Bastien’s thank-you call and group message) and 10-item check. 41 new words, 118 exercises. New topic label (object-pronouns). Double pronouns stay out of scope — the dialogues even joke about it.
+- AI review pass with corrections in `docs/REVIEW_LOG.md` (three already-taught words, a hint regex that failed its own model, untaught plaire/espérer/gerund removed, boisson finally taught); each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated (9 characters; Mme Petit gains a daughter in Canada).
+
+Tests actually run: `npm run build` (0 errors; QA 126 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 126 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-11-30 — Week 20 complete (Health and everyday problems; four-week checkpoint)
 

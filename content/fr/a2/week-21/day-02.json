@@ -1,0 +1,1045 @@
+{
+  "id": "fr-a2-w21-d02",
+  "language": "fr",
+  "level": "a2",
+  "week": 21,
+  "day": 2,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "A confusing explanation about les and elision rewritten; ne la sait pas (odd with savoir) replaced; boisson was being used without ever having been taught — added as a word. The article-vs-pronoun contrast (je fais le gâteau / je le fais) is the day's listening backbone; all audio contrasts are segmental (the liaison z), never intonation."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "The surprise: who does what?",
+    "vi": "Bất ngờ: ai làm gì?"
+  },
+  "prerequisites": [
+    "fr-a2-w21-d01"
+  ],
+  "outcomes": [
+    {
+      "id": "o-hear-cod",
+      "en": "Hear the object pronouns in fast speech: je le fais, on la cache, je les apporte, je t’invite.",
+      "vi": "Nghe ra đại từ tân ngữ trong lời nói nhanh: je le fais, on la cache, je les apporte, je t’invite."
+    },
+    {
+      "id": "o-plan-party",
+      "en": "Follow a group plan: who makes, brings, hides and signs what.",
+      "vi": "Theo dõi một kế hoạch nhóm: ai làm, mang, giấu và ký cái gì."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-anniversaire",
+      "fr": "anniversaire",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "anniversaires",
+      "ipa": "a.ni.vɛʁ.sɛʁ",
+      "en": "birthday",
+      "vi": "sinh nhật",
+      "ex": {
+        "fr": "Samedi, c’est l’anniversaire de Bastien !",
+        "en": "Saturday is Bastien’s birthday!",
+        "vi": "Thứ bảy là sinh nhật Bastien!"
+      },
+      "note": {
+        "en": "Bon anniversaire ! or Joyeux anniversaire ! = happy birthday!",
+        "vi": "Bon anniversaire ! hoặc Joyeux anniversaire ! = chúc mừng sinh nhật!"
+      }
+    },
+    {
+      "id": "v-gateau",
+      "fr": "gâteau",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "gâteaux",
+      "ipa": "ga.to",
+      "en": "cake",
+      "vi": "bánh ngọt, bánh kem",
+      "ex": {
+        "fr": "Léa fait le gâteau — au chocolat !",
+        "en": "Léa is making the cake — chocolate!",
+        "vi": "Léa làm bánh — vị sô-cô-la!"
+      },
+      "note": {
+        "en": "Plural in -x: des gâteaux.",
+        "vi": "Số nhiều với -x: des gâteaux."
+      }
+    },
+    {
+      "id": "v-surprise",
+      "fr": "surprise",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "surprises",
+      "ipa": "syʁ.pʁiz",
+      "en": "surprise",
+      "vi": "điều bất ngờ",
+      "ex": {
+        "fr": "C’est une surprise : ne dis rien !",
+        "en": "It’s a surprise: don’t say anything!",
+        "vi": "Là bất ngờ đấy: đừng nói gì nhé!"
+      },
+      "note": {
+        "en": "You know the adjective surpris(e) (week 16).",
+        "vi": "Bạn đã biết tính từ surpris(e) (tuần 16)."
+      }
+    },
+    {
+      "id": "v-bougie",
+      "fr": "bougie",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "bougies",
+      "ipa": "bu.ʒi",
+      "en": "candle",
+      "vi": "cây nến",
+      "ex": {
+        "fr": "Vingt-trois bougies sur le gâteau !",
+        "en": "Twenty-three candles on the cake!",
+        "vi": "Hai mươi ba cây nến trên bánh!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-ballon",
+      "fr": "ballon",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "ballons",
+      "ipa": "ba.lɔ̃",
+      "en": "balloon; ball",
+      "vi": "bóng bay; quả bóng",
+      "ex": {
+        "fr": "On décore le café avec des ballons.",
+        "en": "We’re decorating the café with balloons.",
+        "vi": "Chúng tôi trang trí quán cà phê bằng bóng bay."
+      },
+      "note": {
+        "en": "Also the football — Nam’s favourite ballon!",
+        "vi": "Cũng là quả bóng đá — ballon yêu thích của Nam!"
+      }
+    },
+    {
+      "id": "v-decorer",
+      "fr": "décorer",
+      "pos": "verb",
+      "ipa": "de.kɔ.ʁe",
+      "en": "to decorate",
+      "vi": "trang trí",
+      "ex": {
+        "fr": "Qui décore la salle ? — Hugo la décore.",
+        "en": "Who’s decorating the room? — Hugo is.",
+        "vi": "Ai trang trí phòng? — Hugo trang trí."
+      },
+      "note": null
+    },
+    {
+      "id": "v-cacher",
+      "fr": "cacher",
+      "pos": "verb",
+      "ipa": "ka.ʃe",
+      "en": "to hide",
+      "vi": "giấu",
+      "ex": {
+        "fr": "Le gâteau ? On le cache dans la cuisine.",
+        "en": "The cake? We’re hiding it in the kitchen.",
+        "vi": "Cái bánh á? Bọn tớ giấu trong bếp."
+      },
+      "note": null
+    },
+    {
+      "id": "v-boisson",
+      "fr": "boisson",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "boissons",
+      "ipa": "bwa.sɔ̃",
+      "en": "drink",
+      "vi": "đồ uống",
+      "ex": {
+        "fr": "Minh apporte les boissons.",
+        "en": "Minh is bringing the drinks.",
+        "vi": "Minh mang đồ uống."
+      },
+      "note": {
+        "en": "From boire (week 8).",
+        "vi": "Từ boire (tuần 8)."
+      }
+    },
+    {
+      "id": "v-souffler",
+      "fr": "souffler",
+      "pos": "verb",
+      "ipa": "su.fle",
+      "en": "to blow (out)",
+      "vi": "thổi (tắt)",
+      "ex": {
+        "fr": "Bastien souffle les bougies… et rate la moitié !",
+        "en": "Bastien blows out the candles… and misses half!",
+        "vi": "Bastien thổi nến… và trượt mất một nửa!"
+      },
+      "note": {
+        "en": "la moitié = half.",
+        "vi": "la moitié = một nửa."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w21d02-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-plan-party"
+      ],
+      "title": {
+        "en": "New words: the party kit",
+        "vi": "Từ mới: bộ đồ nghề tiệc tùng"
+      },
+      "words": [
+        "v-anniversaire",
+        "v-gateau",
+        "v-surprise",
+        "v-bougie",
+        "v-ballon",
+        "v-decorer",
+        "v-cacher",
+        "v-boisson",
+        "v-souffler"
+      ],
+      "steps": [
+        {
+          "id": "w21d02-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "l’anniversaire",
+                {
+                  "en": "the birthday",
+                  "vi": "sinh nhật"
+                }
+              ],
+              [
+                "le gâteau",
+                {
+                  "en": "the cake",
+                  "vi": "bánh ngọt"
+                }
+              ],
+              [
+                "la bougie",
+                {
+                  "en": "the candle",
+                  "vi": "cây nến"
+                }
+              ],
+              [
+                "le ballon",
+                {
+                  "en": "the balloon",
+                  "vi": "bóng bay"
+                }
+              ],
+              [
+                "décorer",
+                {
+                  "en": "to decorate",
+                  "vi": "trang trí"
+                }
+              ],
+              [
+                "cacher",
+                {
+                  "en": "to hide",
+                  "vi": "giấu"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w21d02-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Sur le gâteau, on met des…",
+              "vi": "Trên bánh, người ta cắm…"
+            },
+            "options": [
+              "bougies",
+              "ballons",
+              "cartes"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "les bougies — one per year!",
+              "vi": "les bougies — mỗi tuổi một cây!"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w21d02-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-hear-cod"
+      ],
+      "title": {
+        "en": "Grammar: hearing le, la, les before the verb",
+        "vi": "Ngữ pháp: nghe le, la, les trước động từ"
+      },
+      "grammarTopic": {
+        "id": "g-cod-hearing",
+        "level": "a2",
+        "title": {
+          "en": "Pronoun or article? Hearing the difference",
+          "vi": "Đại từ hay mạo từ? Nghe ra sự khác biệt"
+        }
+      },
+      "steps": [
+        {
+          "id": "w21d02-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Same words, new position",
+            "vi": "Từ cũ, vị trí mới"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "le, la, les before a NOUN are articles (week 3): je fais le gâteau. Before a VERB, they are pronouns (day 1): je le fais. Your ear decides by what follows!",
+                "vi": "le, la, les đứng trước DANH TỪ là mạo từ (tuần 3): je fais le gâteau. Đứng trước ĐỘNG TỪ là đại từ (ngày 1): je le fais. Tai bạn phân biệt bằng từ đứng sau!"
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Fast speech glues them: je le fais [ʒəl.fɛ], on la cache [ɔ̃.la.kaʃ], je t’invite [ʒə.tɛ̃.vit]. And the famous pair: je l’aime [ʒə.lɛm] / je les aime [ʒə.le.zɛm] — the liaison z marks the plural!",
+                "vi": "Nói nhanh thì dính liền: je le fais [ʒəl.fɛ], on la cache [ɔ̃.la.kaʃ], je t’invite [ʒə.tɛ̃.vit]. Và cặp nổi tiếng: je l’aime [ʒə.lɛm] / je les aime [ʒə.le.zɛm] — nối âm z đánh dấu số nhiều!"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w21d02-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "« Je le fais » — le is…",
+              "vi": "« Je le fais » — le là…"
+            },
+            "options": [
+              "an article",
+              "a pronoun",
+              "a mistake"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Before the verb fais: a pronoun.",
+              "vi": "Trước động từ fais: đại từ."
+            },
+            "optionsVi": [
+              "mạo từ",
+              "đại từ",
+              "một lỗi sai"
+            ]
+          }
+        },
+        {
+          "id": "w21d02-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "« Je fais le gâteau » — le is…",
+              "vi": "« Je fais le gâteau » — le là…"
+            },
+            "options": [
+              "an article",
+              "a pronoun",
+              "a mistake"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Before the noun gâteau: an article.",
+              "vi": "Trước danh từ gâteau: mạo từ."
+            },
+            "optionsVi": [
+              "mạo từ",
+              "đại từ",
+              "một lỗi sai"
+            ]
+          }
+        },
+        {
+          "id": "w21d02-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Answer with a pronoun: Qui apporte les boissons ? — Minh ___ apporte.",
+              "vi": "Trả lời với đại từ: Qui apporte les boissons ? — Minh ___ apporte."
+            },
+            "accepted": [
+              "les"
+            ],
+            "explanation": {
+              "en": "les boissons → les.",
+              "vi": "les boissons → les."
+            },
+            "frame": "Minh ___ apporte."
+          }
+        },
+        {
+          "id": "w21d02-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Listen with your eyes: « je les aime » sounds different from « je l’aime » because of…",
+              "vi": "Nghe bằng mắt: « je les aime » khác « je l’aime » nhờ…"
+            },
+            "options": [
+              "the liaison [z]",
+              "the accent",
+              "nothing"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[ʒə.le.zɛm]: the z marks les.",
+              "vi": "[ʒə.le.zɛm]: âm z đánh dấu les."
+            },
+            "optionsVi": [
+              "nối âm [z]",
+              "trọng âm",
+              "không gì cả"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w21d02-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 15,
+        "60": 20
+      },
+      "outcomes": [
+        "o-plan-party",
+        "o-hear-cod"
+      ],
+      "title": {
+        "en": "Listening: operation Bastien",
+        "vi": "Nghe: chiến dịch Bastien"
+      },
+      "steps": [
+        {
+          "id": "w21d02-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Samedi, 18 h, chez Karim",
+            "vi": "Samedi, 18 h, chez Karim"
+          },
+          "context": {
+            "en": "Tuesday 16 March. Linh, Léa, Minh and Hugo plan a surprise for Bastien’s birthday on Saturday the 20th — at Karim’s café.",
+            "vi": "Thứ ba, ngày 16 tháng ba. Linh, Léa, Minh và Hugo lên kế hoạch bất ngờ cho sinh nhật Bastien thứ bảy ngày 20 — ở quán cà phê của Karim."
+          },
+          "lines": [
+            {
+              "sp": "Linh",
+              "fr": "Samedi, c’est l’anniversaire de Bastien : vingt-trois ans ! On organise une surprise au café ?",
+              "en": "Saturday is Bastien’s birthday: twenty-three! Shall we organise a surprise at the café?",
+              "vi": "Thứ bảy là sinh nhật Bastien: hai mươi ba tuổi! Mình làm một màn bất ngờ ở quán cà phê nhé?"
+            },
+            {
+              "sp": "Léa",
+              "fr": "Oui ! Le gâteau, je le fais — au chocolat, évidemment.",
+              "en": "Yes! The cake, I’ll make it — chocolate, obviously.",
+              "vi": "Nhất trí! Bánh thì để tớ làm — sô-cô-la, đương nhiên rồi."
+            },
+            {
+              "sp": "Minh",
+              "fr": "Les boissons, je les apporte. Et les ballons ? Qui les achète ?",
+              "en": "The drinks, I’ll bring them. And the balloons? Who’s buying them?",
+              "vi": "Đồ uống tớ mang. Thế bóng bay? Ai mua?"
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Moi. Et je décore la salle avec Karim samedi après-midi — il ferme le café à 17 h pour nous !",
+              "en": "Me. And I’ll decorate the room with Karim on Saturday afternoon — he’s closing the café at 5 p.m. for us!",
+              "vi": "Tớ. Và tớ với Karim trang trí phòng chiều thứ bảy — anh ấy đóng quán lúc 17 giờ vì bọn mình đấy!"
+            },
+            {
+              "sp": "Léa",
+              "fr": "Et la carte ? Tout le monde la signe avant samedi. Je l’apporte en cours mercredi.",
+              "en": "And the card? Everyone signs it before Saturday. I’ll bring it to class on Wednesday.",
+              "vi": "Còn tấm thiệp? Mọi người ký trước thứ bảy nhé. Thứ tư tớ mang đến lớp."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Et Bastien ? Je l’invite pour « un café tranquille » à 18 h… Il ne sait rien !",
+              "en": "And Bastien? I’m inviting him for “a quiet coffee” at 6 p.m.… He knows nothing!",
+              "vi": "Còn Bastien? Tớ mời cậu ấy đi “uống cà phê yên tĩnh” lúc 18 giờ… Cậu ấy không biết gì đâu!"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Et le gâteau, on le cache où ? — Dans la cuisine de Karim. Chut !",
+              "en": "And the cake, where do we hide it? — In Karim’s kitchen. Quiet!",
+              "vi": "Thế cái bánh giấu ở đâu? — Trong bếp của Karim. Suỵt!"
+            }
+          ],
+          "glossary": [
+            [
+              "évidemment",
+              {
+                "en": "obviously",
+                "vi": "đương nhiên"
+              }
+            ],
+            [
+              "Il ne sait rien !",
+              {
+                "en": "He knows nothing!",
+                "vi": "Cậu ấy không biết gì đâu!"
+              }
+            ],
+            [
+              "organiser",
+              {
+                "en": "to organise",
+                "vi": "tổ chức"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w21d02-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "« Je le fais » (Léa) — what is she making?",
+              "vi": "« Je le fais » (Léa) — cô ấy làm gì?"
+            },
+            "options": [
+              "The cake",
+              "The card",
+              "The balloons"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le gâteau → le.",
+              "vi": "le gâteau → le."
+            },
+            "optionsVi": [
+              "Cái bánh",
+              "Tấm thiệp",
+              "Bóng bay"
+            ]
+          }
+        },
+        {
+          "id": "w21d02-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "« Je les apporte » (Minh) — what is he bringing?",
+              "vi": "« Je les apporte » (Minh) — cậu ấy mang gì?"
+            },
+            "options": [
+              "The candles",
+              "The drinks",
+              "The glasses"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "les boissons → les.",
+              "vi": "les boissons → les."
+            },
+            "optionsVi": [
+              "Nến",
+              "Đồ uống",
+              "Ly cốc"
+            ]
+          }
+        },
+        {
+          "id": "w21d02-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "« Tout le monde la signe » — what do they sign?",
+              "vi": "« Tout le monde la signe » — họ ký cái gì?"
+            },
+            "options": [
+              "The cake",
+              "The bill",
+              "The card"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "la carte → la.",
+              "vi": "la carte → la."
+            },
+            "optionsVi": [
+              "Cái bánh",
+              "Hóa đơn",
+              "Tấm thiệp"
+            ]
+          }
+        },
+        {
+          "id": "w21d02-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "« Je l’invite à 18 h » — whom does Linh invite?",
+              "vi": "« Je l’invite à 18 h » — Linh mời ai?"
+            },
+            "options": [
+              "Karim",
+              "Bastien",
+              "Hugo"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Bastien → l’.",
+              "vi": "Bastien → l’."
+            },
+            "optionsVi": [
+              "Karim",
+              "Bastien",
+              "Hugo"
+            ]
+          }
+        },
+        {
+          "id": "w21d02-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Where do they hide the cake?",
+              "vi": "Họ giấu bánh ở đâu?"
+            },
+            "options": [
+              "In Karim’s kitchen",
+              "At Léa’s place",
+              "Under the table"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "on le cache dans la cuisine de Karim.",
+              "vi": "on le cache dans la cuisine de Karim."
+            },
+            "optionsVi": [
+              "Trong bếp của Karim",
+              "Ở nhà Léa",
+              "Dưới gầm bàn"
+            ]
+          }
+        },
+        {
+          "id": "w21d02-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Listen. One cat or several?",
+              "vi": "Nghe. Một con mèo hay nhiều con?"
+            },
+            "options": [
+              "One — je l’aime",
+              "Several — je les aime"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[le.zɛm]: the z liaison = les.",
+              "vi": "[le.zɛm]: nối âm z = les."
+            },
+            "audio": "Les chats de la rue ? Je les aime beaucoup.",
+            "optionsVi": [
+              "Một — je l’aime",
+              "Nhiều — je les aime"
+            ]
+          }
+        },
+        {
+          "id": "w21d02-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Le gâteau, je le fais, et la carte, tu la signes."
+            ],
+            "explanation": {
+              "en": "Pronoun before each verb.",
+              "vi": "Đại từ trước mỗi động từ."
+            },
+            "audio": "Le gâteau, je le fais, et la carte, tu la signes.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w21d02-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-hear-cod"
+      ],
+      "title": {
+        "en": "Pronunciation: glued pronouns",
+        "vi": "Phát âm: đại từ dính liền"
+      },
+      "steps": [
+        {
+          "id": "w21d02-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Small, fast, glued",
+            "vi": "Nhỏ, nhanh, dính liền"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In real speech the pronoun glues to the verb: je le fais [ʒəl.fɛ] — the e of le almost disappears. je t’invite [ʒə.tɛ̃.vit]; on l’a [ɔ̃.la]. Practise the ladder: fais · le fais · je le fais !",
+                "vi": "Khi nói thật, đại từ dính vào động từ: je le fais [ʒəl.fɛ] — âm e của le gần như biến mất. je t’invite [ʒə.tɛ̃.vit]; on l’a [ɔ̃.la]. Luyện chuỗi: fais · le fais · je le fais !"
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "je l’aime [lɛm] vs je les aime [le.zɛm]: the [z] is your plural detector.",
+                "vi": "je l’aime [lɛm] và je les aime [le.zɛm]: âm [z] là máy dò số nhiều của bạn."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w21d02-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Listen. Which do you hear?",
+              "vi": "Nghe. Bạn nghe thấy câu nào?"
+            },
+            "options": [
+              "Je l’attends.",
+              "Je les attends."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[le.za.tɑ̃]: the z = les.",
+              "vi": "[le.za.tɑ̃]: âm z = les."
+            },
+            "audio": "Je les attends devant le café."
+          }
+        },
+        {
+          "id": "w21d02-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Listen. Which do you hear?",
+              "vi": "Nghe. Bạn nghe thấy câu nào?"
+            },
+            "options": [
+              "Je l’invite.",
+              "Je les invite."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[lɛ̃.vit], no z: l’.",
+              "vi": "[lɛ̃.vit], không có z: l’."
+            },
+            "audio": "C’est son anniversaire : je l’invite au café."
+          }
+        },
+        {
+          "id": "w21d02-p-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Listen. Article or pronoun?",
+              "vi": "Nghe. Mạo từ hay đại từ?"
+            },
+            "options": [
+              "Article — je fais le gâteau",
+              "Pronoun — je le fais"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le before the verb fais: pronoun.",
+              "vi": "le trước động từ fais: đại từ."
+            },
+            "audio": "Ne cherche pas le gâteau : je le fais ce soir.",
+            "optionsVi": [
+              "Mạo từ — je fais le gâteau",
+              "Đại từ — je le fais"
+            ]
+          }
+        },
+        {
+          "id": "w21d02-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Je t’invite samedi pour ton anniversaire."
+            ],
+            "explanation": {
+              "en": "t’invite: te + invite.",
+              "vi": "t’invite: te + invite."
+            },
+            "audio": "Je t’invite samedi pour ton anniversaire.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w21d02-produce",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-plan-party"
+      ],
+      "title": {
+        "en": "Speaking and writing: divide the jobs",
+        "vi": "Nói và viết: chia việc"
+      },
+      "steps": [
+        {
+          "id": "w21d02-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "You organise a small party. Assign four jobs aloud with pronouns: the cake, the drinks, the music, the photos.",
+            "vi": "Bạn tổ chức một bữa tiệc nhỏ. Phân bốn việc thành tiếng với đại từ: bánh, đồ uống, nhạc, ảnh."
+          },
+          "question": "Alors, on organise ça comment ?",
+          "reference": "Le gâteau, je le fais. Les boissons, tu les apportes ? La musique, Kenji la choisit — et les photos, Sofia les prend, comme toujours !"
+        },
+        {
+          "id": "w21d02-w1",
+          "kind": "write",
+          "skill": "writing",
+          "optional45": true,
+          "prompt": {
+            "en": "Write the secret group message for a surprise: what you hide, whom you invite, what everyone signs — with pronouns.",
+            "vi": "Viết tin nhắn bí mật của nhóm cho màn bất ngờ: giấu gì, mời ai, mọi người ký gì — dùng đại từ."
+          },
+          "model": "Opération surprise ! Le gâteau : on le cache chez Karim. Bastien : Linh l’invite à 18 h. La carte : tout le monde la signe mercredi. Chut — il ne sait rien !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(le|la|les|l['’])\\s?[a-zéèêâîôç]+e(nt)?s?(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A pronoun before a verb.",
+                "vi": "Đã có đại từ trước động từ."
+              },
+              "miss": {
+                "en": "Use pronouns: on le cache, elle la signe…",
+                "vi": "Dùng đại từ: on le cache, elle la signe…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "The pronoun matches gender and number.",
+              "vi": "Đại từ hòa hợp giống và số."
+            },
+            {
+              "en": "One pronoun per verb this week!",
+              "vi": "Tuần này, mỗi động từ một đại từ thôi!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w21d02-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-hear-cod"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w21d02-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Les ballons ? Hugo … achète demain.",
+              "vi": "Bóng bay á? Hugo … achète demain."
+            },
+            "options": [
+              "l’",
+              "les",
+              "la"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "les ballons (plural) → les; les never becomes l’.",
+              "vi": "les ballons (số nhiều) → les; les không bao giờ rút gọn thành l’."
+            }
+          }
+        },
+        {
+          "id": "w21d02-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Complete: La carte ? Bastien ne ___ voit pas avant samedi !",
+              "vi": "Hoàn thành: La carte ? Bastien ne ___ voit pas avant samedi !"
+            },
+            "accepted": [
+              "la"
+            ],
+            "explanation": {
+              "en": "la carte → la.",
+              "vi": "la carte → la."
+            },
+            "frame": "La carte ? Bastien ne ___ voit pas avant samedi !"
+          }
+        },
+        {
+          "id": "w21d02-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Review from week 17: Avant la fête, nous … préparons tous ensemble.",
+              "vi": "Ôn tuần 17: Avant la fête, nous … préparons tous ensemble."
+            },
+            "options": [
+              "se",
+              "nous",
+              "vous"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "nous nous préparons.",
+              "vi": "nous nous préparons."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1078 @@
+{
+  "id": "fr-a2-w21-d06",
+  "language": "fr",
+  "level": "a2",
+  "week": 21,
+  "day": 6,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "A hint regex failed its own model (missing space after vous); fixed. en souriant (gerund, untaught) removed; savoir + la with surprise replaced by la date. Bastien's grandmother's French matches her story (in France since 1975). Answers rebalanced (70% in one slot)."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Week 21 review: thank them all",
+    "vi": "Ôn tập tuần 21: cảm ơn tất cả"
+  },
+  "prerequisites": [
+    "fr-a2-w21-d05"
+  ],
+  "outcomes": [
+    {
+      "id": "o-w21-grammar",
+      "en": "Choose and place object pronouns: le, la, l’, les, lui, leur, me, te, nous, vous.",
+      "vi": "Chọn và đặt đúng đại từ tân ngữ: le, la, l’, les, lui, leur, me, te, nous, vous."
+    },
+    {
+      "id": "o-w21-skills",
+      "en": "Understand and produce conversations and messages full of pronouns.",
+      "vi": "Hiểu và tạo ra hội thoại, tin nhắn đầy đại từ."
+    }
+  ],
+  "vocabulary": [],
+  "activities": [
+    {
+      "id": "w21d06-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-w21-grammar"
+      ],
+      "title": {
+        "en": "Review: the pronoun map",
+        "vi": "Ôn tập: bản đồ đại từ"
+      },
+      "grammarTopic": {
+        "id": "g-w21-review",
+        "level": "a2",
+        "title": {
+          "en": "Week 21 grammar review",
+          "vi": "Ôn tập ngữ pháp tuần 21"
+        }
+      },
+      "steps": [
+        {
+          "id": "w21d06-g-sum",
+          "kind": "info",
+          "heading": {
+            "en": "One table to rule them all",
+            "vi": "Một bảng cho tất cả"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "Today you review the whole pronoun system — and this week’s words.",
+                "vi": "Hôm nay bạn ôn lại cả hệ thống đại từ — cùng từ vựng tuần này."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "The verb works…",
+                  "vi": "Động từ hoạt động…"
+                },
+                {
+                  "en": "Pronouns",
+                  "vi": "Đại từ"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "directly (no à): voir, inviter, remercier, aimer",
+                    "vi": "trực tiếp (không có à): voir, inviter, remercier, aimer"
+                  },
+                  "le · la · l’ · les",
+                  "Je l’invite. Je les remercie."
+                ],
+                [
+                  {
+                    "en": "through à: téléphoner, écrire, donner, offrir, dire, souhaiter",
+                    "vi": "qua à: téléphoner, écrire, donner, offrir, dire, souhaiter"
+                  },
+                  "lui · leur",
+                  "Je lui écris. Je leur offre un café."
+                ],
+                [
+                  {
+                    "en": "towards me / you / us",
+                    "vi": "hướng về tôi / bạn / chúng ta"
+                  },
+                  "me · te · nous · vous",
+                  "Tu m’aides ? Je vous remercie !"
+                ],
+                [
+                  {
+                    "en": "position",
+                    "vi": "vị trí"
+                  },
+                  {
+                    "en": "before the verb (or the infinitive); before avoir in the passé composé",
+                    "vi": "trước động từ (hoặc nguyên mẫu); trước avoir ở passé composé"
+                  },
+                  "Je ne le vois pas. Je vais lui dire. Je l’ai invité."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w21d06-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Ce gâteau est super : je … adore !",
+              "vi": "Cái bánh này tuyệt quá: je … adore !"
+            },
+            "options": [
+              "l’",
+              "lui",
+              "le"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le gâteau → l’ before adore.",
+              "vi": "le gâteau → l’ trước adore."
+            }
+          }
+        },
+        {
+          "id": "w21d06-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Mes parents ? Je … téléphone le dimanche.",
+              "vi": "Bố mẹ tôi á? Je … téléphone le dimanche."
+            },
+            "options": [
+              "les",
+              "leur",
+              "lui"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "téléphoner à + them → leur.",
+              "vi": "téléphoner à + họ → leur."
+            }
+          }
+        },
+        {
+          "id": "w21d06-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Replace: Linh a invité Bastien. → Linh ___ a invité.",
+              "vi": "Thay thế: Linh a invité Bastien. → Linh ___ a invité."
+            },
+            "accepted": [
+              "l’"
+            ],
+            "explanation": {
+              "en": "inviter (no à) → l’ before a.",
+              "vi": "inviter (không có à) → l’ trước a."
+            },
+            "frame": "Linh ___ a invité."
+          }
+        },
+        {
+          "id": "w21d06-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "La carte ? Je ne … ai pas encore signée.",
+              "vi": "Tấm thiệp á? Je ne … ai pas encore signée."
+            },
+            "options": [
+              "lui",
+              "lu",
+              "l’"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "la carte → l’, before ai.",
+              "vi": "la carte → l’, trước ai."
+            }
+          }
+        },
+        {
+          "id": "w21d06-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Complete: Ma grand-mère ? Je vais ___ envoyer un colis.",
+              "vi": "Hoàn thành: Bà tôi á? Je vais ___ envoyer un colis."
+            },
+            "accepted": [
+              "lui"
+            ],
+            "explanation": {
+              "en": "envoyer à + her → lui, before the infinitive.",
+              "vi": "envoyer à + bà → lui, trước động từ nguyên mẫu."
+            },
+            "frame": "Je vais ___ envoyer un colis."
+          }
+        },
+        {
+          "id": "w21d06-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Tu … aides avec la valise ? (me)",
+              "vi": "Tu … aides avec la valise ? (giúp tôi)"
+            },
+            "options": [
+              "me",
+              "m’",
+              "moi"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "me + aides → m’aides.",
+              "vi": "me + aides → m’aides."
+            }
+          }
+        },
+        {
+          "id": "w21d06-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Put the words in order: “I thanked them yesterday.”",
+              "vi": "Sắp xếp các từ: “Hôm qua tôi đã cảm ơn họ.”"
+            },
+            "tokens": [
+              "remerciés",
+              "ai",
+              "Je",
+              "hier",
+              "les"
+            ],
+            "answer": [
+              "Je",
+              "les",
+              "ai",
+              "remerciés",
+              "hier"
+            ],
+            "explanation": {
+              "en": "remercier (no à) → les, before ai.",
+              "vi": "remercier (không có à) → les, trước ai."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w21d06-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-w21-skills"
+      ],
+      "title": {
+        "en": "Listening check",
+        "vi": "Kiểm tra nghe"
+      },
+      "steps": [
+        {
+          "id": "w21d06-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Allô, grand-mère ?",
+            "vi": "Allô, grand-mère ?"
+          },
+          "context": {
+            "en": "Sunday 21 March. Bastien phones his grandmother in Grenoble to tell her about the party.",
+            "vi": "Chủ nhật, ngày 21 tháng ba. Bastien gọi cho bà ở Grenoble để kể về bữa tiệc."
+          },
+          "lines": [
+            {
+              "sp": "La grand-mère",
+              "fr": "Alors, cet anniversaire ? Raconte !",
+              "en": "So, that birthday? Tell me!",
+              "vi": "Nào, sinh nhật thế nào? Kể bà nghe!"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "Une surprise au café ! Linh m’a invité pour « un café tranquille »… et tous mes amis étaient cachés. Je ne le sais toujours pas, comment ils ont gardé le secret !",
+              "en": "A surprise at the café! Linh invited me for “a quiet coffee”… and all my friends were hidden. I still don’t know how they kept the secret!",
+              "vi": "Một màn bất ngờ ở quán cà phê! Linh mời cháu đi “uống cà phê yên tĩnh”… và tất cả bạn bè nấp sẵn. Đến giờ cháu vẫn không hiểu họ giữ bí mật kiểu gì!"
+            },
+            {
+              "sp": "La grand-mère",
+              "fr": "Et le cadeau ?",
+              "en": "And the present?",
+              "vi": "Thế quà thì sao?"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "Un livre sur l’architecture de Lyon — je l’adore, je le lis déjà ! Et une carte : tout le monde l’a signée.",
+              "en": "A book on Lyon’s architecture — I love it, I’m already reading it! And a card: everyone signed it.",
+              "vi": "Một quyển sách về kiến trúc Lyon — cháu mê lắm, đang đọc luôn rồi! Và một tấm thiệp: ai cũng ký."
+            },
+            {
+              "sp": "La grand-mère",
+              "fr": "Tu les as remerciés, au moins ?",
+              "en": "You thanked them, at least?",
+              "vi": "Cháu đã cảm ơn mọi người chưa đấy?"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "Oui ! Et aujourd’hui, je leur écris un message — je veux les inviter tous chez vous cet été, pour un phở !",
+              "en": "Yes! And today I’m writing them a message — I want to invite them all to your place this summer, for a phở!",
+              "vi": "Rồi ạ! Hôm nay cháu còn nhắn cho mọi người — cháu muốn mời cả nhóm đến nhà bà hè này, ăn phở!"
+            },
+            {
+              "sp": "La grand-mère",
+              "fr": "Alors je leur prépare le meilleur phở de Grenoble. Et toi — tu m’appelles plus souvent !",
+              "en": "Then I’ll make them the best phở in Grenoble. And you — call me more often!",
+              "vi": "Vậy bà sẽ nấu cho các cháu nồi phở ngon nhất Grenoble. Còn cháu — gọi cho bà thường xuyên hơn đấy nhé!"
+            }
+          ],
+          "glossary": [
+            [
+              "le secret",
+              {
+                "en": "the secret",
+                "vi": "bí mật"
+              }
+            ],
+            [
+              "au moins",
+              {
+                "en": "at least",
+                "vi": "ít nhất thì"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w21d06-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "« Linh m’a invité » — whom did Linh invite?",
+              "vi": "« Linh m’a invité » — Linh đã mời ai?"
+            },
+            "options": [
+              "Bastien (the speaker)",
+              "The grandmother",
+              "Karim"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "m’ = me = Bastien speaking.",
+              "vi": "m’ = me = Bastien đang nói."
+            },
+            "optionsVi": [
+              "Bastien (người đang nói)",
+              "Bà",
+              "Karim"
+            ]
+          }
+        },
+        {
+          "id": "w21d06-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "« Je le lis déjà » — what is he reading?",
+              "vi": "« Je le lis déjà » — cậu ấy đang đọc gì?"
+            },
+            "options": [
+              "The book",
+              "The card",
+              "The message"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le livre → le.",
+              "vi": "le livre → le."
+            },
+            "optionsVi": [
+              "Quyển sách",
+              "Tấm thiệp",
+              "Tin nhắn"
+            ]
+          }
+        },
+        {
+          "id": "w21d06-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "« Je leur écris un message » — to whom?",
+              "vi": "« Je leur écris un message » — viết cho ai?"
+            },
+            "options": [
+              "To his grandmother",
+              "To his friends",
+              "To Linh only"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "leur = to them, his friends.",
+              "vi": "leur = cho họ, các bạn của cậu ấy."
+            },
+            "optionsVi": [
+              "Cho bà",
+              "Cho các bạn",
+              "Chỉ cho Linh"
+            ]
+          }
+        },
+        {
+          "id": "w21d06-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "What does the grandmother ask at the end?",
+              "vi": "Cuối cùng bà yêu cầu gì?"
+            },
+            "options": [
+              "A photo of the party",
+              "More phone calls from Bastien",
+              "A book"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "tu m’appelles plus souvent !",
+              "vi": "tu m’appelles plus souvent !"
+            },
+            "optionsVi": [
+              "Một tấm ảnh bữa tiệc",
+              "Bastien gọi điện thường xuyên hơn",
+              "Một quyển sách"
+            ]
+          }
+        },
+        {
+          "id": "w21d06-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Je les ai remerciés et je leur écris un message."
+            ],
+            "explanation": {
+              "en": "les before ai; leur before écris.",
+              "vi": "les trước ai; leur trước écris."
+            },
+            "audio": "Je les ai remerciés et je leur écris un message.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w21d06-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-w21-skills"
+      ],
+      "title": {
+        "en": "Reading check",
+        "vi": "Kiểm tra đọc"
+      },
+      "steps": [
+        {
+          "id": "w21d06-r-text",
+          "kind": "reading",
+          "heading": {
+            "en": "Bastien’s message in the group chat",
+            "vi": "Tin nhắn của Bastien trong nhóm chat"
+          },
+          "words": 105,
+          "origin": "original",
+          "intro": {
+            "en": "Sunday evening, in the friends’ group chat.",
+            "vi": "Tối chủ nhật, trong nhóm chat của hội bạn."
+          },
+          "paras": [
+            "Mes amis,",
+            "Hier soir… je ne trouve pas les mots. Alors je vous écris simplement : merci.",
+            "Le gâteau de Léa ? Je le mange encore ce matin ! Le livre : je l’ai commencé cette nuit — il est formidable. La carte, je la garde dans mon sac, et je la montre à tout le monde.",
+            "Karim, tu nous as donné ton café pour la soirée : je te remercie mille fois. Linh, tu m’as menti pour la bonne cause — « un café tranquille » !",
+            "Cet été, je vous invite tous à Grenoble. Ma grand-mère vous prépare déjà son phở.",
+            "Je vous embrasse. Bastien (à l’heure, pour une fois)"
+          ],
+          "annotations": {
+            "a-mentir": {
+              "fr": "mentir (menti)",
+              "en": "to lie (lied)",
+              "vi": "nói dối (đã nói dối)",
+              "note": {
+                "en": "Like dormir: je mens, tu mens.",
+                "vi": "Chia như dormir: je mens, tu mens."
+              }
+            },
+            "a-cause": {
+              "fr": "pour la bonne cause",
+              "en": "for a good cause",
+              "vi": "vì mục đích tốt",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w21d06-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "« Je la garde dans mon sac » — what does he keep?",
+              "vi": "« Je la garde dans mon sac » — cậu ấy giữ gì?"
+            },
+            "options": [
+              "The cake",
+              "The photo",
+              "The card"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "la carte → la.",
+              "vi": "la carte → la."
+            },
+            "optionsVi": [
+              "Cái bánh",
+              "Tấm ảnh",
+              "Tấm thiệp"
+            ]
+          }
+        },
+        {
+          "id": "w21d06-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "« Tu nous as donné ton café » — who is tu?",
+              "vi": "« Tu nous as donné ton café » — tu là ai?"
+            },
+            "options": [
+              "Karim",
+              "Léa",
+              "Linh"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Karim lent the café for the evening.",
+              "vi": "Karim đã cho mượn quán cho buổi tối."
+            },
+            "optionsVi": [
+              "Karim",
+              "Léa",
+              "Linh"
+            ]
+          }
+        },
+        {
+          "id": "w21d06-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "« Tu m’as menti pour la bonne cause » — who lied, and to whom?",
+              "vi": "« Tu m’as menti pour la bonne cause » — ai nói dối, với ai?"
+            },
+            "options": [
+              "Bastien to Linh",
+              "Linh to Bastien",
+              "Karim to everyone"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "tu = Linh; m’ = Bastien.",
+              "vi": "tu = Linh; m’ = Bastien."
+            },
+            "optionsVi": [
+              "Bastien với Linh",
+              "Linh với Bastien",
+              "Karim với mọi người"
+            ]
+          }
+        },
+        {
+          "id": "w21d06-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "What does Bastien propose for the summer?",
+              "vi": "Bastien đề xuất gì cho mùa hè?"
+            },
+            "options": [
+              "Inviting everyone to Grenoble for phở",
+              "A party at the café",
+              "A trip to Paris"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "je vous invite tous à Grenoble… son phở.",
+              "vi": "je vous invite tous à Grenoble… son phở."
+            },
+            "optionsVi": [
+              "Mời cả nhóm đến Grenoble ăn phở",
+              "Một bữa tiệc ở quán",
+              "Một chuyến đi Paris"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w21d06-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 10,
+        "60": 14
+      },
+      "outcomes": [
+        "o-w21-skills"
+      ],
+      "title": {
+        "en": "Writing and speaking check",
+        "vi": "Kiểm tra viết và nói"
+      },
+      "steps": [
+        {
+          "id": "w21d06-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write a thank-you message (50–70 words) after an evening with friends: thank them (je vous remercie), name two things with le / la / les (the meal, the photos…), one person with lui or leur, and invite them back.",
+            "vi": "Viết tin nhắn cảm ơn (50–70 từ) sau một buổi tối với bạn bè: cảm ơn họ (je vous remercie), nhắc hai thứ với le / la / les (bữa ăn, những tấm ảnh…), một người với lui hoặc leur, và mời lại họ."
+          },
+          "model": "Merci pour hier soir, je vous remercie tous ! Le dîner ? Je ne l’oublie pas — surtout le gâteau. Les photos, je les regarde encore ce matin. Dites merci à votre mère : je lui envoie une carte cette semaine. Le mois prochain, je vous invite chez moi !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(vous|te) remercie(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A thank-you.",
+                "vi": "Đã có lời cảm ơn."
+              },
+              "miss": {
+                "en": "Thank them: je vous remercie…",
+                "vi": "Cảm ơn họ: je vous remercie…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(le|la|les|l['’])\\s?[a-zéèêâîôç]+",
+              "label": {
+                "en": "le / la / les.",
+                "vi": "Đã có le / la / les."
+              },
+              "miss": {
+                "en": "Replace a thing: je les regarde…",
+                "vi": "Thay một món đồ: je les regarde…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(lui|leur) [a-zéèêâîôç]+",
+              "label": {
+                "en": "lui or leur.",
+                "vi": "Đã có lui hoặc leur."
+              },
+              "miss": {
+                "en": "A person with an à-verb: je lui envoie…",
+                "vi": "Một người với động từ có à: je lui envoie…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(vous |t['’]|te )invite(?![a-zà-ÿœ])",
+              "label": {
+                "en": "An invitation back.",
+                "vi": "Đã có lời mời lại."
+              },
+              "miss": {
+                "en": "Invite them: je vous invite…",
+                "vi": "Mời họ: je vous invite…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Direct verbs → le/la/les; à-verbs → lui/leur.",
+              "vi": "Động từ trực tiếp → le/la/les; động từ có à → lui/leur."
+            },
+            {
+              "en": "Pronoun before the verb, and before avoir in the past.",
+              "vi": "Đại từ trước động từ, và trước avoir ở quá khứ."
+            },
+            {
+              "en": "50 to 70 words.",
+              "vi": "Từ 50 đến 70 từ."
+            }
+          ]
+        },
+        {
+          "id": "w21d06-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Answer aloud with pronouns: How often do you phone your parents? Do you send them photos? And your best friend — when do you see him or her?",
+            "vi": "Trả lời thành tiếng với đại từ: Bạn gọi cho bố mẹ bao lâu một lần? Bạn có gửi ảnh cho họ không? Còn bạn thân — bạn gặp cậu ấy / cô ấy khi nào?"
+          },
+          "question": "Tu téléphones souvent à tes parents ?",
+          "reference": "Je leur téléphone le week-end, et je leur envoie des photos de ma semaine. Ma meilleure amie ? Je la vois le jeudi — et je lui raconte tout !"
+        },
+        {
+          "id": "w21d06-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "A friend gives you a present. React with three pronoun sentences.",
+            "vi": "Một người bạn tặng quà cho bạn. Hãy phản ứng bằng ba câu có đại từ."
+          },
+          "question": "Tiens, c’est pour toi !",
+          "reference": "Pour moi ? Merci ! Je l’ouvre maintenant ?… Je l’adore ! Je te remercie — tu me connais bien… euh, tu penses à tout !"
+        }
+      ]
+    },
+    {
+      "id": "w21d06-check",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 8,
+        "60": 11
+      },
+      "outcomes": [
+        "o-w21-grammar",
+        "o-w21-skills"
+      ],
+      "title": {
+        "en": "Weekly check",
+        "vi": "Kiểm tra tuần"
+      },
+      "steps": [
+        {
+          "id": "w21d06-c-intro",
+          "kind": "info",
+          "heading": {
+            "en": "Your week 21 self-check",
+            "vi": "Tự kiểm tra tuần 21"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Ten questions on this week. Aim for at least eight correct. This is a self-check for practice, not an official or scored test; review any lesson where you miss more than one question.",
+                "vi": "Mười câu hỏi về tuần này. Hãy cố gắng đúng ít nhất tám câu. Đây là bài tự kiểm tra để luyện tập, không phải bài thi chính thức hay có chấm điểm; hãy ôn lại bài học nào bạn sai nhiều hơn một câu."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w21d06-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Le film ? Je … regarde ce soir.",
+              "vi": "Bộ phim á? Je … regarde ce soir."
+            },
+            "options": [
+              "le",
+              "lui",
+              "la"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le film → le.",
+              "vi": "le film → le."
+            }
+          }
+        },
+        {
+          "id": "w21d06-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Ma sœur ? Je … téléphone demain.",
+              "vi": "Chị tôi á? Je … téléphone demain."
+            },
+            "options": [
+              "lui",
+              "la",
+              "leur"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "téléphoner à + her → lui.",
+              "vi": "téléphoner à + chị ấy → lui."
+            }
+          }
+        },
+        {
+          "id": "w21d06-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Complete: Tes photos ? Je ___ adore !",
+              "vi": "Hoàn thành: Ảnh của cậu á? Je ___ adore !"
+            },
+            "accepted": [
+              "les"
+            ],
+            "explanation": {
+              "en": "les photos → les.",
+              "vi": "les photos → les."
+            },
+            "frame": "Tes photos ? Je ___ adore !"
+          }
+        },
+        {
+          "id": "w21d06-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Mes grands-parents ? Je … envoie un colis.",
+              "vi": "Ông bà tôi á? Je … envoie un colis."
+            },
+            "options": [
+              "leur",
+              "les",
+              "lui"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "envoyer à + them → leur.",
+              "vi": "envoyer à + họ → leur."
+            }
+          }
+        },
+        {
+          "id": "w21d06-c5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Hier, je … ai invitée au cinéma. (Léa)",
+              "vi": "Hier, je … ai invitée au cinéma. (Léa)"
+            },
+            "options": [
+              "lui",
+              "l’",
+              "la"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "inviter (no à) → la → l’ before ai.",
+              "vi": "inviter (không có à) → la → l’ trước ai."
+            }
+          }
+        },
+        {
+          "id": "w21d06-c6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Listen. One friend or several?",
+              "vi": "Nghe. Một người bạn hay nhiều người?"
+            },
+            "options": [
+              "One — je l’attends",
+              "Several — je les attends"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[la.tɑ̃], no z: l’.",
+              "vi": "[la.tɑ̃], không có z: l’."
+            },
+            "audio": "Mon ami arrive : je l’attends devant le cinéma.",
+            "optionsVi": [
+              "Một — je l’attends",
+              "Nhiều — je les attends"
+            ]
+          }
+        },
+        {
+          "id": "w21d06-c7",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Complete: Je ne ___ ai pas encore répondu. (to them)",
+              "vi": "Hoàn thành: Je ne ___ ai pas encore répondu. (cho họ)"
+            },
+            "accepted": [
+              "leur"
+            ],
+            "explanation": {
+              "en": "répondre à + them → leur.",
+              "vi": "répondre à + họ → leur."
+            },
+            "frame": "Je ne ___ ai pas encore répondu."
+          }
+        },
+        {
+          "id": "w21d06-c8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Tiens, c’est pour … ! (you, friendly)",
+              "vi": "Tiens, c’est pour … ! (cậu)"
+            },
+            "options": [
+              "te",
+              "tu",
+              "toi"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "After pour: toi.",
+              "vi": "Sau pour: toi."
+            }
+          }
+        },
+        {
+          "id": "w21d06-c9",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Listen. Whom does she thank?",
+              "vi": "Nghe. Cô ấy cảm ơn ai?"
+            },
+            "options": [
+              "One person (te)",
+              "Several people (vous)"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "je vous remercie tous.",
+              "vi": "je vous remercie tous."
+            },
+            "audio": "Je vous remercie tous pour cette soirée !",
+            "optionsVi": [
+              "Một người (te)",
+              "Nhiều người (vous)"
+            ]
+          }
+        },
+        {
+          "id": "w21d06-c10",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "La date de la fête ? Bastien ne … savait pas !",
+              "vi": "Ngày của bữa tiệc á? Bastien ne … savait pas !"
+            },
+            "options": [
+              "le",
+              "la",
+              "lui"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "la date → la.",
+              "vi": "la date → la."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,939 @@
+{
+  "id": "fr-a2-w21-d03",
+  "language": "fr",
+  "level": "a2",
+  "week": 21,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "lui explicitly taught as both to him and to her; the le/la vs lui/leur choice always framed as a question to the verb (à or no à). manquer's reversed logic flagged with its own card and two exercises. Mme Petit gains a daughter studying in Canada (new fact, no contradiction). Answers rebalanced twice."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "I phone him on Sundays: lui and leur",
+    "vi": "Chủ nhật tôi gọi cho cậu ấy: lui và leur"
+  },
+  "prerequisites": [
+    "fr-a2-w21-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-coi",
+      "en": "Use lui and leur for people after verbs with à: je lui téléphone, je leur envoie des photos.",
+      "vi": "Dùng lui và leur cho người sau các động từ đi với à: je lui téléphone, je leur envoie des photos."
+    },
+    {
+      "id": "o-read-contact",
+      "en": "Read texts about staying in touch with people far away.",
+      "vi": "Đọc các bài viết về việc giữ liên lạc với người ở xa."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-envoyer",
+      "fr": "envoyer",
+      "pos": "verb",
+      "ipa": "ɑ̃.vwa.je",
+      "en": "to send",
+      "vi": "gửi",
+      "ex": {
+        "fr": "J’envoie des photos à mes parents.",
+        "en": "I send photos to my parents.",
+        "vi": "Tôi gửi ảnh cho bố mẹ."
+      },
+      "note": {
+        "en": "envoyer quelque chose à quelqu’un.",
+        "vi": "envoyer cái gì à cho ai."
+      }
+    },
+    {
+      "id": "v-offrir",
+      "fr": "offrir",
+      "pos": "verb",
+      "ipa": "ɔ.fʁiʁ",
+      "en": "to give (as a present)",
+      "vi": "tặng",
+      "ex": {
+        "fr": "On offre un cadeau à Bastien samedi.",
+        "en": "We’re giving Bastien a present on Saturday.",
+        "vi": "Thứ bảy chúng tôi tặng quà cho Bastien."
+      },
+      "note": {
+        "en": "Past participle offert, like ouvert (week 16).",
+        "vi": "Quá khứ phân từ offert, như ouvert (tuần 16)."
+      }
+    },
+    {
+      "id": "v-colis",
+      "fr": "colis",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "colis",
+      "ipa": "kɔ.li",
+      "en": "parcel, package",
+      "vi": "bưu kiện, gói hàng",
+      "ex": {
+        "fr": "Ma mère m’envoie un colis de Hanoï !",
+        "en": "My mother is sending me a parcel from Hanoi!",
+        "vi": "Mẹ tôi gửi cho tôi một bưu kiện từ Hà Nội!"
+      },
+      "note": {
+        "en": "Same spelling in the plural: des colis.",
+        "vi": "Số nhiều viết y hệt: des colis."
+      }
+    },
+    {
+      "id": "v-nouvelle",
+      "fr": "nouvelle",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "nouvelles",
+      "ipa": "nu.vɛl",
+      "en": "piece of news",
+      "vi": "tin, tin tức",
+      "ex": {
+        "fr": "Donne-moi de tes nouvelles !",
+        "en": "Let me hear from you! (Give me your news!)",
+        "vi": "Nhớ báo tin cho mình nhé!"
+      },
+      "note": {
+        "en": "les nouvelles = the news from someone.",
+        "vi": "les nouvelles = tin tức về ai đó."
+      }
+    },
+    {
+      "id": "v-souhaiter",
+      "fr": "souhaiter",
+      "pos": "verb",
+      "ipa": "swɛ.te",
+      "en": "to wish (someone something)",
+      "vi": "chúc",
+      "ex": {
+        "fr": "On lui souhaite un bon anniversaire !",
+        "en": "We wish him a happy birthday!",
+        "vi": "Chúng tôi chúc cậu ấy sinh nhật vui vẻ!"
+      },
+      "note": {
+        "en": "souhaiter quelque chose à quelqu’un.",
+        "vi": "souhaiter điều gì à cho ai."
+      }
+    },
+    {
+      "id": "v-proche",
+      "fr": "proche (de)",
+      "pos": "adjective",
+      "ipa": "pʁɔʃ",
+      "en": "close (to)",
+      "vi": "gần gũi, thân thiết; gần",
+      "ex": {
+        "fr": "Je suis très proche de ma grand-mère.",
+        "en": "I am very close to my grandmother.",
+        "vi": "Tôi rất thân với bà."
+      },
+      "note": {
+        "en": "Close in the heart or on the map.",
+        "vi": "Gần trong lòng hoặc trên bản đồ."
+      }
+    },
+    {
+      "id": "v-appel",
+      "fr": "appel",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "appels",
+      "ipa": "a.pɛl",
+      "en": "call",
+      "vi": "cuộc gọi",
+      "ex": {
+        "fr": "Un appel vidéo le dimanche, c’est notre tradition.",
+        "en": "A video call on Sundays is our tradition.",
+        "vi": "Gọi video vào chủ nhật là truyền thống của nhà tôi."
+      },
+      "note": {
+        "en": "From appeler (week 11).",
+        "vi": "Từ appeler (tuần 11)."
+      }
+    },
+    {
+      "id": "v-manquer",
+      "fr": "manquer (à)",
+      "pos": "verb",
+      "ipa": "mɑ̃.ke",
+      "en": "to be missed (by someone)",
+      "vi": "làm ai đó nhớ",
+      "ex": {
+        "fr": "Ma famille me manque.",
+        "en": "I miss my family.",
+        "vi": "Tôi nhớ gia đình."
+      },
+      "note": {
+        "en": "Careful, it works backwards: Ma famille me manque = I miss my family (literally “my family is missing to me”).",
+        "vi": "Cẩn thận, nghĩa “ngược chiều”: Ma famille me manque = tôi nhớ gia đình (nghĩa đen “gia đình thiếu vắng đối với tôi”)."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w21d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-read-contact"
+      ],
+      "title": {
+        "en": "New words: across the distance",
+        "vi": "Từ mới: vượt khoảng cách"
+      },
+      "words": [
+        "v-envoyer",
+        "v-offrir",
+        "v-colis",
+        "v-nouvelle",
+        "v-souhaiter",
+        "v-proche",
+        "v-appel",
+        "v-manquer"
+      ],
+      "steps": [
+        {
+          "id": "w21d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "envoyer",
+                {
+                  "en": "to send",
+                  "vi": "gửi"
+                }
+              ],
+              [
+                "offrir",
+                {
+                  "en": "to give (a present)",
+                  "vi": "tặng"
+                }
+              ],
+              [
+                "le colis",
+                {
+                  "en": "the parcel",
+                  "vi": "bưu kiện"
+                }
+              ],
+              [
+                "la nouvelle",
+                {
+                  "en": "the piece of news",
+                  "vi": "tin tức"
+                }
+              ],
+              [
+                "souhaiter",
+                {
+                  "en": "to wish",
+                  "vi": "chúc"
+                }
+              ],
+              [
+                "l’appel",
+                {
+                  "en": "the call",
+                  "vi": "cuộc gọi"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w21d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "« Ma famille me manque » means…",
+              "vi": "« Ma famille me manque » nghĩa là…"
+            },
+            "options": [
+              "My family misses me",
+              "I miss my family",
+              "My family is small"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "manquer works backwards!",
+              "vi": "manquer có nghĩa “ngược chiều”!"
+            },
+            "optionsVi": [
+              "Gia đình nhớ tôi",
+              "Tôi nhớ gia đình",
+              "Gia đình tôi ít người"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w21d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-coi"
+      ],
+      "title": {
+        "en": "Grammar: lui, leur — to him, to her, to them",
+        "vi": "Ngữ pháp: lui, leur — cho anh ấy, cho cô ấy, cho họ"
+      },
+      "grammarTopic": {
+        "id": "g-coi-pronouns",
+        "level": "a2",
+        "title": {
+          "en": "Indirect object pronouns lui and leur",
+          "vi": "Đại từ tân ngữ gián tiếp lui và leur"
+        }
+      },
+      "steps": [
+        {
+          "id": "w21d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "The à family",
+            "vi": "Gia đình à"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Some verbs reach people through à: téléphoner à, parler à, écrire à, répondre à, donner à, envoyer à, offrir à, dire à, souhaiter à. For these, the person becomes lui (to him OR to her) or leur (to them): Je téléphone à Nam → Je lui téléphone. J’écris à mes parents → Je leur écris.",
+                "vi": "Một số động từ “chạm tới” người khác qua à: téléphoner à, parler à, écrire à, répondre à, donner à, envoyer à, offrir à, dire à, souhaiter à. Với chúng, người đó trở thành lui (cho anh ấy HOẶC cô ấy) hay leur (cho họ): Je téléphone à Nam → Je lui téléphone. J’écris à mes parents → Je leur écris."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Same position as le / la / les (day 1): before the verb, after ne: Je ne lui réponds pas. Je vais leur envoyer un colis. Careful: lui is both “to him” and “to her”!",
+                "vi": "Vị trí như le / la / les (ngày 1): trước động từ, sau ne: Je ne lui réponds pas. Je vais leur envoyer un colis. Cẩn thận: lui vừa là “cho anh ấy” vừa là “cho cô ấy”!"
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Choose the pronoun by the verb: regarder quelqu’un → je le regarde (no à); téléphoner à quelqu’un → je lui téléphone. When in doubt, ask the verb: à or not à?",
+                "vi": "Chọn đại từ theo động từ: regarder quelqu’un → je le regarde (không có à); téléphoner à quelqu’un → je lui téléphone. Khi phân vân, hãy hỏi động từ: có à hay không?"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w21d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Je téléphone à Nam le dimanche. → Je … téléphone le dimanche.",
+              "vi": "Je téléphone à Nam le dimanche. → Je … téléphone le dimanche."
+            },
+            "options": [
+              "lui",
+              "le",
+              "leur"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "téléphoner à + one person → lui.",
+              "vi": "téléphoner à + một người → lui."
+            }
+          }
+        },
+        {
+          "id": "w21d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Replace: J’écris à mes parents. → Je ___ écris.",
+              "vi": "Thay thế: J’écris à mes parents. → Je ___ écris."
+            },
+            "accepted": [
+              "leur"
+            ],
+            "explanation": {
+              "en": "à mes parents (plural) → leur.",
+              "vi": "à mes parents (số nhiều) → leur."
+            },
+            "frame": "Je ___ écris."
+          }
+        },
+        {
+          "id": "w21d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Ma grand-mère ? Je … envoie une carte pour sa fête.",
+              "vi": "Bà tôi á? Je … envoie une carte pour sa fête."
+            },
+            "options": [
+              "la",
+              "leur",
+              "lui"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "envoyer à + her → lui (yes, lui for a woman too!).",
+              "vi": "envoyer à + bà → lui (đúng vậy, lui dùng cho cả phụ nữ!)."
+            }
+          }
+        },
+        {
+          "id": "w21d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "le or lui? « Minh ? Je … vois demain et je … donne la carte. »",
+              "vi": "le hay lui? « Minh ? Je … vois demain et je … donne la carte. »"
+            },
+            "options": [
+              "lui / le",
+              "le / lui",
+              "le / le"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "voir quelqu’un → le; donner à quelqu’un → lui: le / lui.",
+              "vi": "voir quelqu’un → le; donner à quelqu’un → lui: le / lui."
+            }
+          }
+        },
+        {
+          "id": "w21d03-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Make it negative: Je lui réponds. → Je ___ réponds pas.",
+              "vi": "Chuyển sang phủ định: Je lui réponds. → Je ___ réponds pas."
+            },
+            "accepted": [
+              "ne lui"
+            ],
+            "explanation": {
+              "en": "ne + lui + verb + pas.",
+              "vi": "ne + lui + động từ + pas."
+            },
+            "frame": "Je ___ réponds pas."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w21d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 18,
+        "60": 24
+      },
+      "outcomes": [
+        "o-read-contact",
+        "o-coi"
+      ],
+      "title": {
+        "en": "Reading: eight thousand kilometres",
+        "vi": "Đọc: tám nghìn cây số"
+      },
+      "steps": [
+        {
+          "id": "w21d03-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "Loin des yeux, près du cœur (Linh, class blog)",
+            "vi": "Loin des yeux, près du cœur (Linh, blog của lớp)"
+          },
+          "words": 120,
+          "origin": "original",
+          "intro": {
+            "en": "Mme Dubois asked the class to write about the people they love far away.",
+            "vi": "Cô Dubois đề nghị cả lớp viết về những người thân yêu ở xa."
+          },
+          "paras": [
+            "Ma famille habite à huit mille kilomètres, mais nous sommes très proches.",
+            "Mon frère Nam ? Je lui téléphone tous les dimanches — un appel vidéo, c’est notre tradition. Il me montre ses matchs de football, et je lui montre Lyon par la fenêtre.",
+            "Mes parents ? Je leur envoie des photos de ma semaine, et ils me répondent toujours avec dix questions !",
+            "Ma grand-mère n’aime pas le téléphone. Alors je lui écris de vraies cartes postales, une par mois. Elle les garde toutes dans une boîte.",
+            "En avril, je vais leur envoyer un grand colis : du fromage pour ma mère, un livre de cuisine française pour ma grand-mère. Ils me manquent, bien sûr — mais le dimanche, Hanoï est tout près."
+          ],
+          "annotations": {
+            "a-coeur": {
+              "fr": "le cœur",
+              "en": "the heart",
+              "vi": "trái tim",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w21d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "« Je lui téléphone tous les dimanches » — to whom?",
+              "vi": "« Je lui téléphone tous les dimanches » — gọi cho ai?"
+            },
+            "options": [
+              "Nam",
+              "Her parents",
+              "Her grandmother"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Mon frère Nam ? Je lui téléphone.",
+              "vi": "Mon frère Nam ? Je lui téléphone."
+            },
+            "optionsVi": [
+              "Nam",
+              "Bố mẹ cô ấy",
+              "Bà cô ấy"
+            ]
+          }
+        },
+        {
+          "id": "w21d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "« Je leur envoie des photos » — to whom?",
+              "vi": "« Je leur envoie des photos » — gửi cho ai?"
+            },
+            "options": [
+              "To her parents",
+              "To Nam",
+              "To her grandmother"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "leur = to them: her parents.",
+              "vi": "leur = cho họ: bố mẹ cô ấy."
+            },
+            "optionsVi": [
+              "Cho bố mẹ",
+              "Cho Nam",
+              "Cho bà"
+            ]
+          }
+        },
+        {
+          "id": "w21d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Why does Linh write real postcards to her grandmother?",
+              "vi": "Vì sao Linh viết bưu thiếp thật cho bà?"
+            },
+            "options": [
+              "Her grandmother doesn’t like the phone",
+              "Stamps are cheap",
+              "She has no internet"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Ma grand-mère n’aime pas le téléphone.",
+              "vi": "Ma grand-mère n’aime pas le téléphone."
+            },
+            "optionsVi": [
+              "Bà không thích điện thoại",
+              "Tem rẻ",
+              "Cô ấy không có internet"
+            ]
+          }
+        },
+        {
+          "id": "w21d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "« Elle les garde toutes » — what does she keep?",
+              "vi": "« Elle les garde toutes » — bà giữ gì?"
+            },
+            "options": [
+              "The photos",
+              "The parcels",
+              "The postcards"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "les cartes postales → les.",
+              "vi": "les cartes postales → les."
+            },
+            "optionsVi": [
+              "Những tấm ảnh",
+              "Những bưu kiện",
+              "Những tấm bưu thiếp"
+            ]
+          }
+        },
+        {
+          "id": "w21d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "« Ils me manquent » means…",
+              "vi": "« Ils me manquent » nghĩa là…"
+            },
+            "options": [
+              "They miss her",
+              "She misses them",
+              "They are missing"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "manquer works backwards: she misses them.",
+              "vi": "manquer nghĩa “ngược chiều”: cô ấy nhớ họ."
+            },
+            "optionsVi": [
+              "Họ nhớ cô ấy",
+              "Cô ấy nhớ họ",
+              "Họ mất tích"
+            ]
+          }
+        },
+        {
+          "id": "w21d03-r-text2",
+          "kind": "reading",
+          "heading": {
+            "en": "Trois lecteurs répondent : « À qui écrivez-vous ? »",
+            "vi": "Ba độc giả trả lời: « À qui écrivez-vous ? »"
+          },
+          "words": 88,
+          "origin": "original",
+          "intro": {
+            "en": "A magazine asked its readers how they stay in touch.",
+            "vi": "Một tạp chí hỏi độc giả cách họ giữ liên lạc."
+          },
+          "paras": [
+            "Tuan, 29 ans, Nantes : « Mes parents sont à Đà Nẵng. Je leur téléphone le samedi, et ma mère me raconte le quartier. Je ne leur écris pas — ils préfèrent ma voix ! »",
+            "Chloé, Lyon : « Mon père habite à Paris. Je lui envoie un message par jour, souvent une photo de mes chats. Il leur répond ! Enfin… il me répond, avec des questions sur les chats. »",
+            "Mme Petit : « Ma fille étudie au Canada. Je lui offre un billet d’avion chaque année — le meilleur cadeau, c’est elle à la maison. »"
+          ],
+          "annotations": {
+            "a-voix": {
+              "fr": "la voix",
+              "en": "the voice",
+              "vi": "giọng nói",
+              "note": null
+            },
+            "a-lecteur": {
+              "fr": "un lecteur / une lectrice",
+              "en": "a reader",
+              "vi": "độc giả",
+              "note": {
+                "en": "From lire (week 13).",
+                "vi": "Từ lire (tuần 13)."
+              }
+            }
+          }
+        },
+        {
+          "id": "w21d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Why doesn’t Tuan write to his parents?",
+              "vi": "Vì sao Tuan không viết cho bố mẹ?"
+            },
+            "options": [
+              "They have no address",
+              "He has no time",
+              "They prefer his voice"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "ils préfèrent ma voix !",
+              "vi": "ils préfèrent ma voix !"
+            },
+            "optionsVi": [
+              "Họ không có địa chỉ",
+              "Anh ấy không có thời gian",
+              "Họ thích nghe giọng anh ấy hơn"
+            ]
+          }
+        },
+        {
+          "id": "w21d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Chloé jokes « il leur répond » — to whom, in the joke?",
+              "vi": "Chloé đùa « il leur répond » — trả lời ai, trong câu đùa?"
+            },
+            "options": [
+              "Her father",
+              "The cats",
+              "The readers"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "leur = to the cats — then she corrects: il me répond.",
+              "vi": "leur = cho các con mèo — rồi cô ấy chữa lại: il me répond."
+            },
+            "optionsVi": [
+              "Bố cô ấy",
+              "Các con mèo",
+              "Độc giả"
+            ]
+          }
+        },
+        {
+          "id": "w21d03-r-q8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "What does Mme Petit give her daughter every year?",
+              "vi": "Mỗi năm bà Petit tặng con gái gì?"
+            },
+            "options": [
+              "A plane ticket",
+              "A parcel",
+              "A book"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Je lui offre un billet d’avion chaque année.",
+              "vi": "Je lui offre un billet d’avion chaque année."
+            },
+            "optionsVi": [
+              "Một vé máy bay",
+              "Một bưu kiện",
+              "Một quyển sách"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w21d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-coi"
+      ],
+      "title": {
+        "en": "Writing: your people far away",
+        "vi": "Viết: những người thân ở xa của bạn"
+      },
+      "steps": [
+        {
+          "id": "w21d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Like Linh, write 4 sentences about two people you love far away: what you send, tell or give them — with lui and leur, and one les or le.",
+            "vi": "Như Linh, viết 4 câu về hai người thân ở xa: bạn gửi, kể hay tặng họ gì — dùng lui và leur, và một câu với les hoặc le."
+          },
+          "model": "Ma mère habite loin, mais je lui téléphone tous les soirs et je lui raconte ma journée. Mes amis d’école ? Je leur envoie des photos, et je les vois chaque été. Ils me manquent — surtout en hiver.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])lui [a-zéèêâîôç]+",
+              "label": {
+                "en": "lui + verb.",
+                "vi": "Đã có lui + động từ."
+              },
+              "miss": {
+                "en": "Use lui: je lui téléphone…",
+                "vi": "Dùng lui: je lui téléphone…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])leur [a-zéèêâîôç]+",
+              "label": {
+                "en": "leur + verb.",
+                "vi": "Đã có leur + động từ."
+              },
+              "miss": {
+                "en": "Use leur: je leur envoie…",
+                "vi": "Dùng leur: je leur envoie…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(le|la|les|l['’])\\s?[a-zéèêâîôç]+",
+              "label": {
+                "en": "A direct pronoun too.",
+                "vi": "Đã có cả đại từ trực tiếp."
+              },
+              "miss": {
+                "en": "Add le / la / les: je les vois…",
+                "vi": "Thêm le / la / les: je les vois…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "à-verbs take lui / leur; the others take le / la / les.",
+              "vi": "Động từ đi với à dùng lui / leur; còn lại dùng le / la / les."
+            },
+            {
+              "en": "lui = to him or to her!",
+              "vi": "lui = cho anh ấy hoặc cô ấy!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w21d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-coi"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w21d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Mes cousins ? Je … réponds toujours vite.",
+              "vi": "Các anh chị em họ của tôi á? Je … réponds toujours vite."
+            },
+            "options": [
+              "les",
+              "leur",
+              "lui"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "répondre à + them → leur.",
+              "vi": "répondre à + họ → leur."
+            }
+          }
+        },
+        {
+          "id": "w21d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Complete: Samedi, on ___ souhaite un bon anniversaire ! (to Bastien)",
+              "vi": "Hoàn thành: Samedi, on ___ souhaite un bon anniversaire ! (cho Bastien)"
+            },
+            "accepted": [
+              "lui"
+            ],
+            "explanation": {
+              "en": "souhaiter à + him → lui.",
+              "vi": "souhaiter à + cậu ấy → lui."
+            },
+            "frame": "Samedi, on ___ souhaite un bon anniversaire !"
+          }
+        },
+        {
+          "id": "w21d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Review from day 1: Ce cadeau, on … cache chez Karim.",
+              "vi": "Ôn ngày 1: Ce cadeau, on … cache chez Karim."
+            },
+            "options": [
+              "le",
+              "lui",
+              "leur"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "cacher quelque chose (no à) → le.",
+              "vi": "cacher cái gì (không có à) → le."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

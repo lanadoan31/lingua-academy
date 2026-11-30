@@ -1,0 +1,870 @@
+{
+  "id": "fr-a2-w21-d05",
+  "language": "fr",
+  "level": "a2",
+  "week": 21,
+  "day": 5,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Two mid-sentence self-corrections cleaned out of tips; il te plaît (plaire untaught) and on l'espère (espérer untaught) replaced. ?! typography fixed. The party pays off the week-16 Devine quoi register and Bastien's lateness arc — he arrives on time for once."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Surprise! The party",
+    "vi": "Bất ngờ chưa! Bữa tiệc"
+  },
+  "prerequisites": [
+    "fr-a2-w21-d04"
+  ],
+  "outcomes": [
+    {
+      "id": "o-party-talk",
+      "en": "Give, thank and toast at a party: Tiens, c’est pour toi ! Je vous remercie ! À ta santé !",
+      "vi": "Tặng quà, cảm ơn và nâng ly trong bữa tiệc: Tiens, c’est pour toi ! Je vous remercie ! À ta santé !"
+    },
+    {
+      "id": "o-pronouns-speech",
+      "en": "Keep using pronouns in fast, warm conversation: on l’a choisi ensemble, je vous adore.",
+      "vi": "Tiếp tục dùng đại từ trong hội thoại nhanh, thân mật: on l’a choisi ensemble, je vous adore."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-tiens",
+      "fr": "Tiens !",
+      "pos": "expression",
+      "ipa": "tjɛ̃",
+      "en": "Here you are! (handing something)",
+      "vi": "Này, cầm lấy!",
+      "ex": {
+        "fr": "Tiens, c’est pour toi !",
+        "en": "Here, it’s for you!",
+        "vi": "Này, quà cho cậu đây!"
+      },
+      "note": {
+        "en": "From tenir. To several people or with vous: Tenez !",
+        "vi": "Từ tenir. Với nhiều người hoặc với vous: Tenez !"
+      }
+    },
+    {
+      "id": "v-content",
+      "fr": "content / contente",
+      "pos": "adjective",
+      "ipa": "kɔ̃.tɑ̃",
+      "en": "glad, pleased",
+      "vi": "vui, hài lòng",
+      "ex": {
+        "fr": "Je suis si content de vous voir !",
+        "en": "I’m so glad to see you!",
+        "vi": "Gặp mọi người tớ vui quá!"
+      },
+      "note": {
+        "en": "content de + infinitive: contente de venir.",
+        "vi": "content de + động từ nguyên mẫu: contente de venir."
+      }
+    },
+    {
+      "id": "v-formidable",
+      "fr": "formidable",
+      "pos": "adjective",
+      "ipa": "fɔʁ.mi.dabl",
+      "en": "wonderful, great",
+      "vi": "tuyệt vời",
+      "ex": {
+        "fr": "Cette soirée est formidable !",
+        "en": "This evening is wonderful!",
+        "vi": "Buổi tối nay tuyệt quá!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-discours",
+      "fr": "discours",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "discours",
+      "ipa": "dis.kuʁ",
+      "en": "speech",
+      "vi": "bài phát biểu",
+      "ex": {
+        "fr": "Un discours ! Un discours !",
+        "en": "Speech! Speech!",
+        "vi": "Phát biểu đi! Phát biểu đi!"
+      },
+      "note": {
+        "en": "Same spelling in the plural.",
+        "vi": "Số nhiều viết y hệt."
+      }
+    },
+    {
+      "id": "v-applaudir",
+      "fr": "applaudir",
+      "pos": "verb",
+      "ipa": "a.plo.diʁ",
+      "en": "to applaud, to clap",
+      "vi": "vỗ tay",
+      "ex": {
+        "fr": "Tout le monde applaudit !",
+        "en": "Everyone claps!",
+        "vi": "Mọi người vỗ tay!"
+      },
+      "note": {
+        "en": "Like finir: nous applaudissons.",
+        "vi": "Chia như finir: nous applaudissons."
+      }
+    },
+    {
+      "id": "v-voeu",
+      "fr": "vœu",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "vœux",
+      "ipa": "vø",
+      "en": "wish",
+      "vi": "điều ước",
+      "ex": {
+        "fr": "Fais un vœu avant de souffler les bougies !",
+        "en": "Make a wish before blowing out the candles!",
+        "vi": "Ước một điều trước khi thổi nến đi!"
+      },
+      "note": {
+        "en": "Plural in -x: tous mes vœux ! (= best wishes).",
+        "vi": "Số nhiều với -x: tous mes vœux ! (= những lời chúc tốt đẹp nhất)."
+      }
+    },
+    {
+      "id": "v-atasante",
+      "fr": "À ta santé !",
+      "pos": "expression",
+      "ipa": "a ta sɑ̃.te",
+      "en": "Cheers! (to your health)",
+      "vi": "Cạn ly! (chúc sức khỏe)",
+      "ex": {
+        "fr": "On lève nos verres : à ta santé, Bastien !",
+        "en": "We raise our glasses: to your health, Bastien!",
+        "vi": "Nâng ly nào: chúc sức khỏe Bastien!"
+      },
+      "note": {
+        "en": "With vous: à votre santé ! Short: Santé ! (week 20).",
+        "vi": "Với vous: à votre santé ! Ngắn gọn: Santé ! (tuần 20)."
+      }
+    },
+    {
+      "id": "v-leverleverre",
+      "fr": "lever son verre",
+      "pos": "phrase",
+      "ipa": "lə.ve sɔ̃ vɛʁ",
+      "en": "to raise one’s glass",
+      "vi": "nâng ly",
+      "ex": {
+        "fr": "Levons nos verres aux vingt-trois ans de Bastien !",
+        "en": "Let’s raise our glasses to Bastien’s twenty-three years!",
+        "vi": "Nâng ly mừng tuổi hai mươi ba của Bastien nào!"
+      },
+      "note": {
+        "en": "lever like se lever (week 17), without the reflexive pronoun here.",
+        "vi": "lever như se lever (tuần 17), ở đây không có đại từ phản thân."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w21d05-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-party-talk"
+      ],
+      "title": {
+        "en": "New words: party language",
+        "vi": "Từ mới: ngôn ngữ tiệc tùng"
+      },
+      "words": [
+        "v-tiens",
+        "v-content",
+        "v-formidable",
+        "v-discours",
+        "v-applaudir",
+        "v-voeu",
+        "v-atasante",
+        "v-leverleverre"
+      ],
+      "steps": [
+        {
+          "id": "w21d05-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Match each expression with its meaning.",
+              "vi": "Nối mỗi cách nói với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "Tiens !",
+                {
+                  "en": "Here you are!",
+                  "vi": "Này, cầm lấy!"
+                }
+              ],
+              [
+                "content",
+                {
+                  "en": "glad",
+                  "vi": "vui, hài lòng"
+                }
+              ],
+              [
+                "formidable",
+                {
+                  "en": "wonderful",
+                  "vi": "tuyệt vời"
+                }
+              ],
+              [
+                "applaudir",
+                {
+                  "en": "to clap",
+                  "vi": "vỗ tay"
+                }
+              ],
+              [
+                "le vœu",
+                {
+                  "en": "the wish",
+                  "vi": "điều ước"
+                }
+              ],
+              [
+                "À ta santé !",
+                {
+                  "en": "Cheers!",
+                  "vi": "Cạn ly!"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w21d05-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Avant de souffler les bougies, on fait un…",
+              "vi": "Trước khi thổi nến, người ta ước một…"
+            },
+            "options": [
+              "vœu",
+              "discours",
+              "verre"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "faire un vœu = to make a wish.",
+              "vi": "faire un vœu = ước một điều ước."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w21d05-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-pronouns-speech"
+      ],
+      "title": {
+        "en": "Grammar: warm sentences with pronouns",
+        "vi": "Ngữ pháp: những câu ấm áp với đại từ"
+      },
+      "grammarTopic": {
+        "id": "g-party-pronouns",
+        "level": "a2",
+        "title": {
+          "en": "Giving and thanking with pronouns; c’est pour toi",
+          "vi": "Tặng và cảm ơn với đại từ; c’est pour toi"
+        }
+      },
+      "steps": [
+        {
+          "id": "w21d05-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "The three party sentences",
+            "vi": "Ba câu nói của bữa tiệc"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Giving: Tiens, c’est pour toi — on l’a choisi ensemble. (After pour: moi, toi, lui, elle, nous, vous, eux — week 18’s strong pronouns.) Thanking: Je te remercie ! Je vous remercie tous ! Merci, je l’adore ! Toasting: On lève nos verres — à ta santé !",
+                "vi": "Tặng: Tiens, c’est pour toi — on l’a choisi ensemble. (Sau pour: moi, toi, lui, elle, nous, vous, eux — đại từ mạnh của tuần 18.) Cảm ơn: Je te remercie ! Je vous remercie tous ! Merci, je l’adore ! Nâng ly: On lève nos verres — à ta santé !"
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "React to a present with a pronoun: Je l’adore ! (the present) · Je les aime beaucoup ! (the flowers) · Vous me connaissez bien… wait — connaître arrives soon; say: Vous pensez à tout !",
+                "vi": "Phản ứng khi nhận quà bằng đại từ: Je l’adore ! (món quà) · Je les aime beaucoup ! (những bông hoa) · Vous pensez à tout ! (các cậu chu đáo thật!)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w21d05-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Tiens, c’est pour … ! (for you)",
+              "vi": "Tiens, c’est pour … ! (cho cậu)"
+            },
+            "options": [
+              "te",
+              "toi",
+              "tu"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "After pour: the strong pronoun toi.",
+              "vi": "Sau pour: đại từ mạnh toi."
+            }
+          }
+        },
+        {
+          "id": "w21d05-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "React to the present (le cadeau): Merci, je ___ adore !",
+              "vi": "Phản ứng với món quà (le cadeau): Merci, je ___ adore !"
+            },
+            "accepted": [
+              "l’"
+            ],
+            "explanation": {
+              "en": "le cadeau → l’ before adore.",
+              "vi": "le cadeau → l’ trước adore."
+            },
+            "frame": "Merci, je ___ adore !"
+          }
+        },
+        {
+          "id": "w21d05-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Bastien à ses amis : « Je … remercie tous ! »",
+              "vi": "Bastien nói với các bạn: « Je … remercie tous ! »"
+            },
+            "options": [
+              "les",
+              "vous",
+              "leur"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Speaking to them: je vous remercie.",
+              "vi": "Nói trực tiếp với họ: je vous remercie."
+            }
+          }
+        },
+        {
+          "id": "w21d05-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Complete: On … a choisi ensemble, ce cadeau !",
+              "vi": "Hoàn thành: On … a choisi ensemble, ce cadeau !"
+            },
+            "accepted": [
+              "l’"
+            ],
+            "explanation": {
+              "en": "ce cadeau → l’ before a.",
+              "vi": "ce cadeau → l’ trước a."
+            },
+            "frame": "On ___ a choisi ensemble, ce cadeau !"
+          }
+        },
+        {
+          "id": "w21d05-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Avec vous, on dit : « À … santé ! »",
+              "vi": "Với vous, ta nói: « À … santé ! »"
+            },
+            "options": [
+              "ta",
+              "votre",
+              "sa"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "vous → à votre santé !",
+              "vi": "vous → à votre santé !"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w21d05-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-party-talk"
+      ],
+      "title": {
+        "en": "Pronunciation: liaisons in celebration",
+        "vi": "Phát âm: nối âm trong lễ mừng"
+      },
+      "steps": [
+        {
+          "id": "w21d05-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "The z of joy",
+            "vi": "Âm z của niềm vui"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Celebrations are full of liaisons: Joyeux‿anniversaire [ʒwa.jø.za.ni.vɛʁ.sɛʁ], vingt-trois‿ans [vɛ̃t.tʁwa.zɑ̃], mes‿amis [me.za.mi].",
+                "vi": "Lễ mừng đầy những nối âm: Joyeux‿anniversaire [ʒwa.jø.za.ni.vɛʁ.sɛʁ], vingt-trois‿ans [vɛ̃t.tʁwa.zɑ̃], và mes‿amis [me.za.mi]."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Say the ladder: anniversaire · joyeux anniversaire · joyeux anniversaire, Bastien ! — keep the z gliding.",
+                "vi": "Hãy đọc chuỗi: anniversaire · joyeux anniversaire · joyeux anniversaire, Bastien ! — giữ âm z lướt mượt."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w21d05-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "liaison",
+            "prompt": {
+              "en": "Listen. Do you hear the liaison in « joyeux anniversaire »?",
+              "vi": "Nghe. Bạn có nghe thấy nối âm trong « joyeux anniversaire » không?"
+            },
+            "options": [
+              "Yes — [zø.za]",
+              "No"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "joyeux‿anniversaire: the z glides.",
+              "vi": "joyeux‿anniversaire: âm z lướt."
+            },
+            "audio": "Joyeux anniversaire, Bastien !",
+            "optionsVi": [
+              "Có — [zø.za]",
+              "Không"
+            ]
+          }
+        },
+        {
+          "id": "w21d05-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "liaison",
+            "prompt": {
+              "en": "Listen. How old is he?",
+              "vi": "Nghe. Cậu ấy bao nhiêu tuổi?"
+            },
+            "options": [
+              "23",
+              "33",
+              "13"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "vingt-trois ans [tʁwa.zɑ̃].",
+              "vi": "vingt-trois ans [tʁwa.zɑ̃]."
+            },
+            "audio": "Il a vingt-trois ans aujourd’hui."
+          }
+        },
+        {
+          "id": "w21d05-p-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Listen. One present or several?",
+              "vi": "Nghe. Một món quà hay nhiều món?"
+            },
+            "options": [
+              "One — je l’adore",
+              "Several — je les adore"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[le.za.dɔʁ]: the z = les.",
+              "vi": "[le.za.dɔʁ]: âm z = les."
+            },
+            "audio": "Vos cadeaux sont super : je les adore !",
+            "optionsVi": [
+              "Một — je l’adore",
+              "Nhiều — je les adore"
+            ]
+          }
+        },
+        {
+          "id": "w21d05-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Tiens, c’est pour toi : on l’a choisi ensemble."
+            ],
+            "explanation": {
+              "en": "pour toi; on l’a choisi.",
+              "vi": "pour toi; on l’a choisi."
+            },
+            "audio": "Tiens, c’est pour toi : on l’a choisi ensemble.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w21d05-speak",
+      "type": "speaking",
+      "skill": "speaking",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-party-talk",
+        "o-pronouns-speech"
+      ],
+      "title": {
+        "en": "Speaking: 18 h 05, lights on!",
+        "vi": "Nói: 18 giờ 05, bật đèn lên!"
+      },
+      "steps": [
+        {
+          "id": "w21d05-s-model",
+          "kind": "dialogue",
+          "heading": {
+            "en": "SURPRISE !",
+            "vi": "SURPRISE !"
+          },
+          "context": {
+            "en": "Saturday 20 March, 6:05 p.m. Linh brings Bastien into the “closed” café…",
+            "vi": "Thứ bảy, ngày 20 tháng ba, 18 giờ 05. Linh dẫn Bastien vào quán cà phê “đã đóng cửa”…"
+          },
+          "lines": [
+            {
+              "sp": "Bastien",
+              "fr": "C’est bizarre, le café est tout noir… Karim ferme à 17 h maintenant ?",
+              "en": "Strange, the café is all dark… Does Karim close at 5 now?",
+              "vi": "Lạ nhỉ, quán tối om… Giờ Karim đóng cửa lúc 17 giờ à?"
+            },
+            {
+              "sp": "Tous",
+              "fr": "SURPRISE ! Joyeux anniversaire, Bastien !",
+              "en": "SURPRISE! Happy birthday, Bastien!",
+              "vi": "BẤT NGỜ CHƯA! Chúc mừng sinh nhật, Bastien!"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "Non ? Vous… je… Vous êtes formidables ! Et moi, pour une fois, je suis arrivé à l’heure !",
+              "en": "No? You… I… You’re wonderful! And me, for once, I arrived on time!",
+              "vi": "Không thể nào? Mọi người… tớ… Mọi người tuyệt quá! Mà tớ, lần đầu tiên trong đời, lại đến đúng giờ!"
+            },
+            {
+              "sp": "Léa",
+              "fr": "Le gâteau ! Fais un vœu et souffle les bougies… Bravo ! Tout le monde applaudit !",
+              "en": "The cake! Make a wish and blow out the candles… Bravo! Everyone claps!",
+              "vi": "Bánh đây! Ước một điều rồi thổi nến đi… Hoan hô! Mọi người vỗ tay!"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Tiens, c’est pour toi. On l’a choisi ensemble : un livre sur l’architecture de Lyon !",
+              "en": "Here, this is for you. We chose it together: a book on Lyon’s architecture!",
+              "vi": "Này, quà cho cậu. Cả nhóm cùng chọn đấy: một quyển sách về kiến trúc Lyon!"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "Je l’adore ! Et la carte… vous l’avez tous signée ! Je vous remercie — un petit discours : merci, mes amis. Vous me… vous êtes ma deuxième famille.",
+              "en": "I love it! And the card… you all signed it! Thank you all — a little speech: thank you, my friends. You… you are my second family.",
+              "vi": "Tớ mê quyển này! Cả tấm thiệp nữa… mọi người đều ký! Cảm ơn cả nhà — một bài phát biểu nhỏ nhé: cảm ơn các bạn của tớ. Mọi người là… gia đình thứ hai của tớ."
+            },
+            {
+              "sp": "Karim",
+              "fr": "On lève nos verres : à ta santé, Bastien ! Et à l’année prochaine — sois à l’heure aussi !",
+              "en": "Raise your glasses: to your health, Bastien! And to next year — be on time then too!",
+              "vi": "Nâng ly nào: chúc sức khỏe Bastien! Và hẹn năm sau — nhớ lại đến đúng giờ nhé!"
+            }
+          ],
+          "glossary": [
+            [
+              "Bravo !",
+              {
+                "en": "Bravo! Well done!",
+                "vi": "Hoan hô!"
+              }
+            ],
+            [
+              "l’architecture",
+              {
+                "en": "architecture",
+                "vi": "kiến trúc"
+              }
+            ],
+            [
+              "sois",
+              {
+                "en": "be! (the imperative of être)",
+                "vi": "hãy là! (mệnh lệnh của être)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w21d05-s-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "« On l’a choisi ensemble » — what did they choose?",
+              "vi": "« On l’a choisi ensemble » — họ đã chọn gì?"
+            },
+            "options": [
+              "The café",
+              "The book",
+              "The cake"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "un livre sur l’architecture → l’.",
+              "vi": "un livre sur l’architecture → l’."
+            },
+            "optionsVi": [
+              "Quán cà phê",
+              "Quyển sách",
+              "Cái bánh"
+            ]
+          }
+        },
+        {
+          "id": "w21d05-s-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "« Vous l’avez tous signée » — what did they sign?",
+              "vi": "« Vous l’avez tous signée » — họ đã ký gì?"
+            },
+            "options": [
+              "The card",
+              "The book",
+              "The bill"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "la carte → l’ (signée, with the written agreement).",
+              "vi": "la carte → l’ (signée, với sự hòa hợp trong văn viết)."
+            },
+            "optionsVi": [
+              "Tấm thiệp",
+              "Quyển sách",
+              "Hóa đơn"
+            ]
+          }
+        },
+        {
+          "id": "w21d05-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "You give the present: hand it over, say who chose it and why — with pronouns.",
+            "vi": "Bạn là người tặng quà: trao quà, nói ai đã chọn và vì sao — dùng đại từ."
+          },
+          "question": "Oh, un cadeau ? Pour moi ?",
+          "reference": "Tiens, c’est pour toi ! On l’a choisi ensemble, parce que tu parles toujours d’architecture. Ouvre-le !"
+        },
+        {
+          "id": "w21d05-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "You receive a present you love: react, thank everyone, and say a tiny speech (two sentences).",
+            "vi": "Bạn nhận một món quà rất thích: phản ứng, cảm ơn mọi người, và nói một bài phát biểu tí hon (hai câu)."
+          },
+          "question": "Alors, tu l’aimes ?",
+          "reference": "Je l’adore — merci ! Je vous remercie tous : vous êtes formidables, et cette soirée est la meilleure de l’année. À votre santé !"
+        },
+        {
+          "id": "w21d05-s3",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Make the toast: raise your glass to the birthday person with one wish.",
+            "vi": "Bạn là người nâng ly: chúc người có sinh nhật với một điều ước."
+          },
+          "question": "Un toast ! Un toast !",
+          "reference": "Levons nos verres ! À ta santé, et à une année pleine de bonheur — et de trams à l’heure ! Joyeux anniversaire !"
+        }
+      ]
+    },
+    {
+      "id": "w21d05-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-pronouns-speech"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w21d05-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Les bougies ? Bastien … a soufflées… presque toutes !",
+              "vi": "Nến á? Bastien … a soufflées… gần hết!"
+            },
+            "options": [
+              "les",
+              "leur",
+              "la"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "les bougies → les, before a.",
+              "vi": "les bougies → les, trước a."
+            }
+          }
+        },
+        {
+          "id": "w21d05-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Complete: Le discours ? Tout le monde ___ applaudit !",
+              "vi": "Hoàn thành: Bài phát biểu á? Tout le monde ___ applaudit !"
+            },
+            "accepted": [
+              "l’"
+            ],
+            "explanation": {
+              "en": "le discours → l’ before applaudit.",
+              "vi": "le discours → l’ trước applaudit."
+            },
+            "frame": "Le discours ? Tout le monde ___ applaudit !"
+          }
+        },
+        {
+          "id": "w21d05-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Review from day 3: Dimanche, Bastien … téléphone pour dire merci. (to his friends)",
+              "vi": "Ôn ngày 3: Dimanche, Bastien … téléphone pour dire merci. (cho các bạn)"
+            },
+            "options": [
+              "les",
+              "lui",
+              "leur"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "téléphoner à + them → leur.",
+              "vi": "téléphoner à + họ → leur."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

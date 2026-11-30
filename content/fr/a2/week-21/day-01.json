@@ -1,0 +1,1076 @@
+{
+  "id": "fr-a2-w21-d01",
+  "language": "fr",
+  "level": "a2",
+  "week": 21,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "lunettes proposed as new but taught in week 3; replaced with portable. Checked the pronoun position rules (before the verb, after ne, before an infinitive) and kept every sentence to a single pronoun — double pronouns are explicitly out of scope, and the dialogue even plays with the limit (je te le… euh, je le rends)."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "I see it, I take it: le, la, les",
+    "vi": "Tôi thấy nó, tôi lấy nó: le, la, les"
+  },
+  "prerequisites": [
+    "fr-a2-w20-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-cod",
+      "en": "Replace a direct object with le, la, l’, les: Tu as mon livre ? — Oui, je le rends demain.",
+      "vi": "Thay tân ngữ trực tiếp bằng le, la, l’, les: Tu as mon livre ? — Oui, je le rends demain."
+    },
+    {
+      "id": "o-me-te",
+      "en": "Use me, te, nous, vous as objects: Je t’invite ! Tu m’entends ?",
+      "vi": "Dùng me, te, nous, vous làm tân ngữ: Je t’invite ! Tu m’entends ?"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-donner",
+      "fr": "donner",
+      "pos": "verb",
+      "ipa": "dɔ.ne",
+      "en": "to give",
+      "vi": "cho, đưa",
+      "ex": {
+        "fr": "Je donne mes vieux livres à la médiathèque.",
+        "en": "I’m giving my old books to the library.",
+        "vi": "Tôi tặng sách cũ cho thư viện."
+      },
+      "note": {
+        "en": "donner quelque chose à quelqu’un.",
+        "vi": "donner cái gì à cho ai."
+      }
+    },
+    {
+      "id": "v-preter",
+      "fr": "prêter",
+      "pos": "verb",
+      "ipa": "pʁɛ.te",
+      "en": "to lend",
+      "vi": "cho mượn",
+      "ex": {
+        "fr": "Tu me prêtes ton parapluie ?",
+        "en": "Will you lend me your umbrella?",
+        "vi": "Cậu cho tớ mượn ô nhé?"
+      },
+      "note": {
+        "en": "The pair of emprunter, to borrow (week 12).",
+        "vi": "Cặp với emprunter, mượn (tuần 12)."
+      }
+    },
+    {
+      "id": "v-rendre",
+      "fr": "rendre",
+      "pos": "verb",
+      "ipa": "ʁɑ̃dʁ",
+      "en": "to give back",
+      "vi": "trả lại",
+      "ex": {
+        "fr": "Je te rends ton livre demain, promis !",
+        "en": "I’ll give your book back tomorrow, promise!",
+        "vi": "Mai tớ trả sách cậu, hứa đấy!"
+      },
+      "note": {
+        "en": "Like attendre. You know rendre visite à (week 19) — same verb, special phrase.",
+        "vi": "Chia như attendre. Bạn đã biết rendre visite à (tuần 19) — cùng động từ, cụm đặc biệt."
+      }
+    },
+    {
+      "id": "v-montrer",
+      "fr": "montrer",
+      "pos": "verb",
+      "ipa": "mɔ̃.tʁe",
+      "en": "to show",
+      "vi": "cho xem, chỉ",
+      "ex": {
+        "fr": "Montre les photos de Paris !",
+        "en": "Show the Paris photos!",
+        "vi": "Cho xem ảnh Paris đi!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-chose",
+      "fr": "chose",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "choses",
+      "ipa": "ʃoz",
+      "en": "thing",
+      "vi": "thứ, đồ vật, điều",
+      "ex": {
+        "fr": "Où sont mes choses ? Mon casque, mes lunettes…",
+        "en": "Where are my things? My headphones, my glasses…",
+        "vi": "Đồ của tôi đâu rồi? Tai nghe, kính…"
+      },
+      "note": {
+        "en": "You know quelque chose (week 10).",
+        "vi": "Bạn đã biết quelque chose (tuần 10)."
+      }
+    },
+    {
+      "id": "v-portable",
+      "fr": "portable",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "portables",
+      "ipa": "pɔʁ.tabl",
+      "en": "mobile phone",
+      "vi": "điện thoại di động",
+      "ex": {
+        "fr": "Mon portable est à 3 % — où est le chargeur ?",
+        "en": "My mobile is at 3% — where is the charger?",
+        "vi": "Di động của tôi còn 3% — củ sạc đâu rồi?"
+      },
+      "note": {
+        "en": "Short for le téléphone portable; from porter (week 10).",
+        "vi": "Viết tắt của le téléphone portable; từ porter (tuần 10)."
+      }
+    },
+    {
+      "id": "v-casque",
+      "fr": "casque",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "casques",
+      "ipa": "kask",
+      "en": "headphones; helmet",
+      "vi": "tai nghe (chụp); mũ bảo hiểm",
+      "ex": {
+        "fr": "Kenji écoute du piano avec son casque.",
+        "en": "Kenji listens to piano with his headphones.",
+        "vi": "Kenji nghe piano bằng tai nghe."
+      },
+      "note": {
+        "en": "Also the bike helmet — à vélo, il le faut !",
+        "vi": "Cũng là mũ bảo hiểm xe đạp — đi xe đạp thì phải đội!"
+      }
+    },
+    {
+      "id": "v-chargeur",
+      "fr": "chargeur",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "chargeurs",
+      "ipa": "ʃaʁ.ʒœʁ",
+      "en": "charger",
+      "vi": "củ sạc, dây sạc",
+      "ex": {
+        "fr": "Qui a mon chargeur ? Mon téléphone est à 3 % !",
+        "en": "Who has my charger? My phone is at 3%!",
+        "vi": "Ai cầm củ sạc của tôi thế? Điện thoại còn 3%!"
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w21d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-cod"
+      ],
+      "title": {
+        "en": "New words: things that travel",
+        "vi": "Từ mới: những món đồ hay “đi lạc”"
+      },
+      "words": [
+        "v-donner",
+        "v-preter",
+        "v-rendre",
+        "v-montrer",
+        "v-chose",
+        "v-portable",
+        "v-casque",
+        "v-chargeur"
+      ],
+      "steps": [
+        {
+          "id": "w21d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "donner",
+                {
+                  "en": "to give",
+                  "vi": "cho, đưa"
+                }
+              ],
+              [
+                "prêter",
+                {
+                  "en": "to lend",
+                  "vi": "cho mượn"
+                }
+              ],
+              [
+                "rendre",
+                {
+                  "en": "to give back",
+                  "vi": "trả lại"
+                }
+              ],
+              [
+                "montrer",
+                {
+                  "en": "to show",
+                  "vi": "cho xem"
+                }
+              ],
+              [
+                "le portable",
+                {
+                  "en": "the mobile phone",
+                  "vi": "điện thoại di động"
+                }
+              ],
+              [
+                "le chargeur",
+                {
+                  "en": "the charger",
+                  "vi": "củ sạc"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w21d01-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "prêter ou emprunter ? « Tu me … ton vélo ? »",
+              "vi": "prêter hay emprunter? « Tu me … ton vélo ? »"
+            },
+            "options": [
+              "prêtes",
+              "empruntes"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "You lend your bike; I borrow it.",
+              "vi": "Bạn cho mượn xe của bạn; tôi mượn nó."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w21d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 15,
+        "60": 19
+      },
+      "outcomes": [
+        "o-cod",
+        "o-me-te"
+      ],
+      "title": {
+        "en": "Grammar: the word that saves words",
+        "vi": "Ngữ pháp: từ nhỏ tiết kiệm lời"
+      },
+      "grammarTopic": {
+        "id": "g-cod-pronouns",
+        "level": "a2",
+        "title": {
+          "en": "Direct object pronouns: le, la, l’, les; me, te, nous, vous",
+          "vi": "Đại từ tân ngữ trực tiếp: le, la, l’, les; me, te, nous, vous"
+        }
+      },
+      "steps": [
+        {
+          "id": "w21d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Stop repeating the noun",
+            "vi": "Đừng lặp lại danh từ nữa"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can answer without repeating: Tu as mon chargeur ? — Oui, je le rends ce soir !",
+                "vi": "Cuối bài, bạn có thể trả lời mà không lặp lại: Tu as mon chargeur ? — Oui, je le rends ce soir !"
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "When everyone knows what you are talking about, replace the thing (or person) with a little pronoun before the verb: le (masculine), la (feminine), l’ (before a vowel), les (plural). Tu vois le bus ? — Je le vois. Tu as la clé ? — Je l’ai. Tu aimes les crêpes ? — Je les adore !",
+                "vi": "Khi ai cũng biết bạn đang nói về cái gì, hãy thay món đồ (hoặc người) bằng một đại từ nhỏ trước động từ: le (giống đực), la (giống cái), l’ (trước nguyên âm), les (số nhiều). Tu vois le bus ? — Je le vois. Tu as la clé ? — Je l’ai. Tu aimes les crêpes ? — Je les adore !"
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "For people, you already know some of them: me / m’, te / t’, nous, vous — the same little words as the reflexives (week 17), now pointing at someone else: Je t’invite ! Tu m’entends ? Le professeur nous regarde.",
+                "vi": "Với người, bạn đã biết vài từ: me / m’, te / t’, nous, vous — chính những từ nhỏ của động từ phản thân (tuần 17), giờ hướng về người khác: Je t’invite ! Tu m’entends ? Le professeur nous regarde."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Position: right before the verb, even in the negative: Je ne le vois pas. With aller + infinitive, before the infinitive: Je vais le rendre demain.",
+                "vi": "Vị trí: ngay trước động từ, kể cả ở phủ định: Je ne le vois pas. Với aller + nguyên mẫu, đứng trước nguyên mẫu: Je vais le rendre demain."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Ton casque ? Kenji l’emprunte pour le tram.",
+                  {
+                    "en": "Your headphones? Kenji is borrowing them for the tram.",
+                    "vi": "Tai nghe của cậu á? Kenji mượn để đi tàu điện."
+                  }
+                ],
+                [
+                  "Ces photos ! Tu me les montres ?… pardon : Montre-moi ces photos !",
+                  {
+                    "en": "Those photos! Will you… — one pronoun at a time this week: Show me those photos!",
+                    "vi": "Mấy tấm ảnh kia! Tuần này mỗi câu một đại từ thôi: Montre-moi ces photos !"
+                  }
+                ],
+                [
+                  "Je ne trouve pas mes lunettes. — Je les vois : sur ta tête !",
+                  {
+                    "en": "I can’t find my glasses. — I see them: on your head!",
+                    "vi": "Tớ không thấy kính đâu. — Tớ thấy nó này: ngay trên đầu cậu!"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "compare",
+              "text": {
+                "en": "English puts it after the verb (I see it); French puts it before (Je le vois). Vietnamese often just drops it!",
+                "vi": "Tiếng Anh đặt sau động từ (I see it); tiếng Pháp đặt trước (Je le vois). Tiếng Việt thì thường… bỏ luôn!"
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Je vois le.",
+                  "Je le vois.",
+                  {
+                    "en": "The pronoun comes before the verb.",
+                    "vi": "Đại từ đứng trước động từ."
+                  }
+                ],
+                [
+                  "Je le ne vois pas.",
+                  "Je ne le vois pas.",
+                  {
+                    "en": "ne comes first: ne + pronoun + verb + pas.",
+                    "vi": "ne đứng trước: ne + đại từ + động từ + pas."
+                  }
+                ],
+                [
+                  "Tu la aimes ?",
+                  "Tu l’aimes ?",
+                  {
+                    "en": "la + vowel → l’.",
+                    "vi": "la + nguyên âm → l’."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w21d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Tu vois le tram ? — Oui, je … vois.",
+              "vi": "Tu vois le tram ? — Oui, je … vois."
+            },
+            "options": [
+              "le",
+              "la",
+              "les"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le tram → le.",
+              "vi": "le tram → le."
+            }
+          }
+        },
+        {
+          "id": "w21d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Answer with a pronoun: Tu as la clé ? — Oui, je ___ ai.",
+              "vi": "Trả lời với đại từ: Tu as la clé ? — Oui, je ___ ai."
+            },
+            "accepted": [
+              "l’"
+            ],
+            "explanation": {
+              "en": "la + ai → l’ai.",
+              "vi": "la + ai → l’ai."
+            },
+            "frame": "Oui, je ___ ai."
+          }
+        },
+        {
+          "id": "w21d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Tu aimes les crêpes ? — Je … adore !",
+              "vi": "Tu aimes les crêpes ? — Je … adore !"
+            },
+            "options": [
+              "l’",
+              "les",
+              "la"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "les crêpes → les.",
+              "vi": "les crêpes → les."
+            }
+          }
+        },
+        {
+          "id": "w21d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Replace with a pronoun: Je rends ton livre demain. → Je ___ rends demain.",
+              "vi": "Thay bằng đại từ: Je rends ton livre demain. → Je ___ rends demain."
+            },
+            "accepted": [
+              "le"
+            ],
+            "explanation": {
+              "en": "ton livre (m) → le.",
+              "vi": "ton livre (giống đực) → le."
+            },
+            "frame": "Je ___ rends demain."
+          }
+        },
+        {
+          "id": "w21d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Je ne trouve pas mes lunettes. Tu … vois ?",
+              "vi": "Je ne trouve pas mes lunettes. Tu … vois ?"
+            },
+            "options": [
+              "la",
+              "le",
+              "les"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "mes lunettes (plural) → les.",
+              "vi": "mes lunettes (số nhiều) → les."
+            }
+          }
+        },
+        {
+          "id": "w21d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Samedi, c’est mon anniversaire : je … invite !",
+              "vi": "Thứ bảy là sinh nhật tớ: je … invite !"
+            },
+            "options": [
+              "te",
+              "t’",
+              "tu"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "te + invite → t’invite.",
+              "vi": "te + invite → t’invite."
+            }
+          }
+        },
+        {
+          "id": "w21d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Make it negative: Je le vois. → Je ___ vois pas.",
+              "vi": "Chuyển sang phủ định: Je le vois. → Je ___ vois pas."
+            },
+            "accepted": [
+              "ne le"
+            ],
+            "explanation": {
+              "en": "ne + le + verb + pas.",
+              "vi": "ne + le + động từ + pas."
+            },
+            "frame": "Je ___ vois pas."
+          }
+        },
+        {
+          "id": "w21d01-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Ton chargeur ? Je vais … rendre ce soir.",
+              "vi": "Củ sạc của cậu á? Je vais … rendre ce soir."
+            },
+            "options": [
+              "le",
+              "la",
+              "les"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Before the infinitive: je vais le rendre.",
+              "vi": "Trước động từ nguyên mẫu: je vais le rendre."
+            }
+          }
+        },
+        {
+          "id": "w21d01-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Put the words in order: “I don’t see them.”",
+              "vi": "Sắp xếp các từ: “Tôi không thấy chúng.”"
+            },
+            "tokens": [
+              "vois",
+              "les",
+              "Je",
+              "pas",
+              "ne"
+            ],
+            "answer": [
+              "Je",
+              "ne",
+              "les",
+              "vois",
+              "pas"
+            ],
+            "explanation": {
+              "en": "ne + les + verb + pas.",
+              "vi": "ne + les + động từ + pas."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w21d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-cod"
+      ],
+      "title": {
+        "en": "Listening: where are my things?",
+        "vi": "Nghe: đồ của tôi đâu rồi?"
+      },
+      "steps": [
+        {
+          "id": "w21d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "La chasse aux objets",
+            "vi": "La chasse aux objets"
+          },
+          "context": {
+            "en": "Saturday morning at the flat-share. Paul is late for work — and everything has disappeared.",
+            "vi": "Sáng thứ bảy ở căn hộ chung. Paul sắp muộn làm — mà đồ đạc thì biến đâu hết."
+          },
+          "lines": [
+            {
+              "sp": "Paul",
+              "fr": "Mes lunettes ! Je ne les trouve pas. Quelqu’un les voit ?",
+              "en": "My glasses! I can’t find them. Does anyone see them?",
+              "vi": "Kính của tôi! Tôi không tìm thấy nó. Có ai thấy không?"
+            },
+            {
+              "sp": "Mei",
+              "fr": "Je les vois… elles sont sur ta tête, Paul.",
+              "en": "I see them… they’re on your head, Paul.",
+              "vi": "Em thấy này… nó ở ngay trên đầu anh kìa, Paul."
+            },
+            {
+              "sp": "Paul",
+              "fr": "Ah. Merci. Et mon casque de vélo ? Je ne le vois pas non plus.",
+              "en": "Ah. Thanks. And my bike helmet? I don’t see it either.",
+              "vi": "À. Cảm ơn. Thế mũ bảo hiểm xe đạp của anh? Cũng không thấy đâu."
+            },
+            {
+              "sp": "Kenji",
+              "fr": "Désolé, je l’emprunte ce matin — mon vélo est réparé ! Je te le… euh, je le rends à midi !",
+              "en": "Sorry, I’m borrowing it this morning — my bike is fixed! I’ll… er, I’ll give it back at midday!",
+              "vi": "Xin lỗi, sáng nay em mượn — xe đạp của em sửa xong rồi! Em… à, trưa em trả!"
+            },
+            {
+              "sp": "Paul",
+              "fr": "D’accord, d’accord. Et le chargeur de la cuisine ? Mon téléphone est à 3 % !",
+              "en": "Fine, fine. And the kitchen charger? My phone is at 3%!",
+              "vi": "Được rồi, được rồi. Thế củ sạc trong bếp? Điện thoại tôi còn 3%!"
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Je l’ai ! Tiens. Et ta montre, elle est dans la salle de bains — je la vois tous les matins.",
+              "en": "I have it! Here. And your watch is in the bathroom — I see it every morning.",
+              "vi": "Chị cầm đây! Này. Còn đồng hồ của em ở trong phòng tắm — sáng nào chị cũng thấy nó."
+            },
+            {
+              "sp": "Paul",
+              "fr": "Vous êtes géniaux. Moka, toi aussi, je t’aime — mais rends-moi mon stylo !",
+              "en": "You’re all great. Moka, I love you too — but give me back my pen!",
+              "vi": "Cả nhà tuyệt thật. Moka, tao cũng thương mày — nhưng trả cái bút đây!"
+            }
+          ],
+          "glossary": [
+            [
+              "Tiens.",
+              {
+                "en": "Here you are. (holding something out)",
+                "vi": "Này, cầm lấy."
+              }
+            ],
+            [
+              "la chasse",
+              {
+                "en": "the hunt",
+                "vi": "cuộc săn lùng"
+              }
+            ],
+            [
+              "le stylo",
+              {
+                "en": "the pen (week 3)",
+                "vi": "cái bút (tuần 3)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w21d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Where are Paul’s glasses?",
+              "vi": "Kính của Paul ở đâu?"
+            },
+            "options": [
+              "On his head",
+              "In the kitchen",
+              "In the bathroom"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "elles sont sur ta tête.",
+              "vi": "elles sont sur ta tête."
+            },
+            "optionsVi": [
+              "Trên đầu anh ấy",
+              "Trong bếp",
+              "Trong phòng tắm"
+            ]
+          }
+        },
+        {
+          "id": "w21d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "« Je l’emprunte ce matin » — what is Kenji borrowing?",
+              "vi": "« Je l’emprunte ce matin » — Kenji mượn gì?"
+            },
+            "options": [
+              "The charger",
+              "The bike helmet",
+              "The watch"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le casque de vélo → l’.",
+              "vi": "le casque de vélo → l’."
+            },
+            "optionsVi": [
+              "Củ sạc",
+              "Mũ bảo hiểm xe đạp",
+              "Đồng hồ"
+            ]
+          }
+        },
+        {
+          "id": "w21d01-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "When will Kenji give it back?",
+              "vi": "Khi nào Kenji trả?"
+            },
+            "options": [
+              "This evening",
+              "Tomorrow",
+              "At midday"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "je le rends à midi !",
+              "vi": "je le rends à midi !"
+            },
+            "optionsVi": [
+              "Tối nay",
+              "Ngày mai",
+              "Buổi trưa"
+            ]
+          }
+        },
+        {
+          "id": "w21d01-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "« Je la vois tous les matins » — what does Sofia see?",
+              "vi": "« Je la vois tous les matins » — Sofia thấy gì?"
+            },
+            "options": [
+              "The watch",
+              "The charger",
+              "The pen"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "ta montre (f) → la.",
+              "vi": "ta montre (giống cái) → la."
+            },
+            "optionsVi": [
+              "Đồng hồ",
+              "Củ sạc",
+              "Cái bút"
+            ]
+          }
+        },
+        {
+          "id": "w21d01-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Listen. What does she take?",
+              "vi": "Nghe. Cô ấy lấy gì?"
+            },
+            "options": [
+              "The keys",
+              "The books",
+              "The bag"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "les prends → plural: les livres.",
+              "vi": "les prends → số nhiều: les livres."
+            },
+            "audio": "Les livres ? Je les prends pour le voyage.",
+            "optionsVi": [
+              "Chìa khóa",
+              "Những quyển sách",
+              "Cái túi"
+            ]
+          }
+        },
+        {
+          "id": "w21d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Je ne le vois pas, mais je vais le chercher."
+            ],
+            "explanation": {
+              "en": "le before vois and before chercher.",
+              "vi": "le đứng trước vois và trước chercher."
+            },
+            "audio": "Je ne le vois pas, mais je vais le chercher.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w21d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-cod",
+        "o-me-te"
+      ],
+      "title": {
+        "en": "Writing and speaking: without repeating",
+        "vi": "Viết và nói: không lặp lại"
+      },
+      "steps": [
+        {
+          "id": "w21d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Answer four messages in one or two sentences each, replacing the thing with le, la, l’ or les: 1) Tu as mon chargeur ? 2) Tu regardes la série ce soir ? 3) Tu aimes mes photos de Paris ? 4) Tu m’invites samedi ?",
+            "vi": "Trả lời bốn tin nhắn, mỗi tin một hai câu, thay món đồ bằng le, la, l’ hoặc les: 1) Tu as mon chargeur ? 2) Tu regardes la série ce soir ? 3) Tu aimes mes photos de Paris ? 4) Tu m’invites samedi ?"
+          },
+          "model": "Oui, je l’ai — je le rends ce soir ! La série ? Je la regarde avec Léa. Tes photos, je les adore, surtout la tour Eiffel. Et samedi, bien sûr : je t’invite !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])je (le|la|les) [a-zéèêâîôç]+|(?<![a-zà-ÿœ])je l['’][a-zéèêâîôç]+",
+              "label": {
+                "en": "le / la / l’ / les before a verb.",
+                "vi": "Đã có le / la / l’ / les trước động từ."
+              },
+              "miss": {
+                "en": "Replace the noun: je le rends, je la regarde…",
+                "vi": "Thay danh từ: je le rends, je la regarde…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(je t['’]|je te )[a-zéèêâîôç]+",
+              "label": {
+                "en": "te / t’ as an object.",
+                "vi": "Đã có te / t’ làm tân ngữ."
+              },
+              "miss": {
+                "en": "Answer the invitation: je t’invite !",
+                "vi": "Trả lời lời mời: je t’invite !"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "The pronoun matches the gender and number of the noun.",
+              "vi": "Đại từ hòa hợp giống và số với danh từ."
+            },
+            {
+              "en": "Pronoun before the verb, after ne.",
+              "vi": "Đại từ trước động từ, sau ne."
+            }
+          ]
+        },
+        {
+          "id": "w21d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "A friend asks for three of your things. Lend two, refuse one — always with a pronoun.",
+            "vi": "Một người bạn hỏi mượn ba món đồ của bạn. Cho mượn hai, từ chối một — luôn dùng đại từ."
+          },
+          "question": "Tu me prêtes ton vélo, ton casque et ta montre ?",
+          "reference": "Le vélo ? Oui, je te le… euh — oui, prends-le ! Le casque aussi, je ne l’utilise pas aujourd’hui. Mais ma montre, non : je la garde, désolé !"
+        }
+      ]
+    },
+    {
+      "id": "w21d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-cod"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w21d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Match each noun with its pronoun.",
+              "vi": "Nối mỗi danh từ với đại từ của nó."
+            },
+            "pairs": [
+              [
+                "le casque",
+                {
+                  "en": "le",
+                  "vi": "le"
+                }
+              ],
+              [
+                "la montre",
+                {
+                  "en": "la",
+                  "vi": "la"
+                }
+              ],
+              [
+                "l’ordinateur (+ voyelle)",
+                {
+                  "en": "l’",
+                  "vi": "l’"
+                }
+              ],
+              [
+                "les lunettes",
+                {
+                  "en": "les",
+                  "vi": "les"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Gender and number decide: le, la, l’, les.",
+              "vi": "Giống và số quyết định: le, la, l’, les."
+            }
+          }
+        },
+        {
+          "id": "w21d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Complete: Ce film est génial — tu ___ regardes avec moi ?",
+              "vi": "Hoàn thành: Ce film est génial — tu ___ regardes avec moi ?"
+            },
+            "accepted": [
+              "le"
+            ],
+            "explanation": {
+              "en": "ce film → le.",
+              "vi": "ce film → le."
+            },
+            "frame": "Ce film est génial — tu ___ regardes avec moi ?"
+          }
+        },
+        {
+          "id": "w21d01-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "obligation",
+            "prompt": {
+              "en": "Review from week 20: Tu es malade : tu … rester au lit.",
+              "vi": "Ôn tuần 20: Tu es malade: tu … rester au lit."
+            },
+            "options": [
+              "dois",
+              "peux",
+              "faut"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "tu dois.",
+              "vi": "tu dois."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

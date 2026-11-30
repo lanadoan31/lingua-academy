@@ -103,6 +103,7 @@ module.exports = {
     health: L('Health', 'Sức khỏe'),
     obligation: L('Obligation and advice', 'Bắt buộc và lời khuyên'),
     problems: L('Everyday problems', 'Sự cố thường ngày'),
+    'object-pronouns': L('Object pronouns', 'Đại từ tân ngữ'),
   },
   pos: {
     determiner: L('determiner', 'từ hạn định'), verb: L('verb', 'động từ'), pronoun: L('pronoun', 'đại từ'),

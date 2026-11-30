@@ -1,0 +1,996 @@
+{
+  "id": "fr-a2-w21-d04",
+  "language": "fr",
+  "level": "a2",
+  "week": 21,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "dire proposed as new but taught in week 13; replaced with bise. The passé composé agreement with a preceding direct object is treated as recognition-only, with examples (signée) but no production exercises. A garbled checklist line rewritten. A quoting error in a hint regex fixed."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "I thanked him: pronouns in the past",
+    "vi": "Tôi đã cảm ơn cậu ấy: đại từ ở thì quá khứ"
+  },
+  "prerequisites": [
+    "fr-a2-w21-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-choose-pronoun",
+      "en": "Choose between le / la / les and lui / leur by asking the verb: à or no à.",
+      "vi": "Chọn giữa le / la / les và lui / leur bằng cách hỏi động từ: có à hay không."
+    },
+    {
+      "id": "o-pronoun-pc",
+      "en": "Place a pronoun in the passé composé: Je l’ai invité. Je ne lui ai pas dit.",
+      "vi": "Đặt đại từ trong passé composé: Je l’ai invité. Je ne lui ai pas dit."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-joyeux",
+      "fr": "joyeux / joyeuse",
+      "pos": "adjective",
+      "ipa": "ʒwa.jø",
+      "en": "joyful, happy (greetings)",
+      "vi": "vui vẻ (trong lời chúc)",
+      "ex": {
+        "fr": "Joyeux anniversaire, Bastien !",
+        "en": "Happy birthday, Bastien!",
+        "vi": "Chúc mừng sinh nhật, Bastien!"
+      },
+      "note": {
+        "en": "-eux → -euse: joyeuse fête !",
+        "vi": "-eux → -euse: joyeuse fête !"
+      }
+    },
+    {
+      "id": "v-feter",
+      "fr": "fêter",
+      "pos": "verb",
+      "ipa": "fɛ.te",
+      "en": "to celebrate",
+      "vi": "ăn mừng",
+      "ex": {
+        "fr": "On fête ses vingt-trois ans samedi.",
+        "en": "We’re celebrating his twenty-third birthday on Saturday.",
+        "vi": "Thứ bảy chúng tôi mừng sinh nhật hai mươi ba tuổi của cậu ấy."
+      },
+      "note": {
+        "en": "From la fête (week 11).",
+        "vi": "Từ la fête (tuần 11)."
+      }
+    },
+    {
+      "id": "v-remercier",
+      "fr": "remercier",
+      "pos": "verb",
+      "ipa": "ʁə.mɛʁ.sje",
+      "en": "to thank",
+      "vi": "cảm ơn",
+      "ex": {
+        "fr": "Je te remercie pour le cadeau !",
+        "en": "Thank you for the present!",
+        "vi": "Cảm ơn cậu vì món quà!"
+      },
+      "note": {
+        "en": "remercier quelqu’un (no à): je le remercie.",
+        "vi": "remercier quelqu’un (không có à): je le remercie."
+      }
+    },
+    {
+      "id": "v-embrasser",
+      "fr": "embrasser",
+      "pos": "verb",
+      "ipa": "ɑ̃.bʁa.se",
+      "en": "to kiss; (letters) with love",
+      "vi": "hôn; (cuối thư) thân ái",
+      "ex": {
+        "fr": "Je t’embrasse — à dimanche !",
+        "en": "Love — see you Sunday!",
+        "vi": "Thân ái — hẹn chủ nhật!"
+      },
+      "note": {
+        "en": "Je t’embrasse closes a friendly letter, like Bises.",
+        "vi": "Je t’embrasse dùng để kết thư thân mật, như Bises."
+      }
+    },
+    {
+      "id": "v-sourire",
+      "fr": "sourire",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "sourires",
+      "ipa": "su.ʁiʁ",
+      "en": "smile",
+      "vi": "nụ cười",
+      "ex": {
+        "fr": "Ton sourire sur la photo est génial !",
+        "en": "Your smile in the photo is great!",
+        "vi": "Nụ cười của cậu trong ảnh tuyệt lắm!"
+      },
+      "note": {
+        "en": "sous + rire (week 15): a little laugh under the surface.",
+        "vi": "sous + rire (tuần 15): một tiếng cười nhỏ ẩn bên dưới."
+      }
+    },
+    {
+      "id": "v-penser",
+      "fr": "penser (à)",
+      "pos": "verb",
+      "ipa": "pɑ̃.se",
+      "en": "to think (of)",
+      "vi": "nghĩ (đến)",
+      "ex": {
+        "fr": "On pense à toi — bon courage pour l’examen !",
+        "en": "We’re thinking of you — good luck with the exam!",
+        "vi": "Cả nhóm nghĩ đến cậu — cố lên với kỳ thi nhé!"
+      },
+      "note": {
+        "en": "You saw j’ai pensé à toi in week 16.",
+        "vi": "Bạn đã gặp j’ai pensé à toi ở tuần 16."
+      }
+    },
+    {
+      "id": "v-bonheur",
+      "fr": "bonheur",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "bonheurs",
+      "ipa": "bɔ.nœʁ",
+      "en": "happiness",
+      "vi": "hạnh phúc, niềm vui",
+      "ex": {
+        "fr": "Beaucoup de bonheur pour ta nouvelle année !",
+        "en": "Much happiness for your new year!",
+        "vi": "Chúc nhiều niềm vui cho tuổi mới!"
+      },
+      "note": {
+        "en": "bon + heure: literally “the good hour”.",
+        "vi": "bon + heure: nghĩa đen “giờ lành”."
+      }
+    },
+    {
+      "id": "v-bise",
+      "fr": "bise",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "bises",
+      "ipa": "biz",
+      "en": "kiss on the cheek",
+      "vi": "nụ hôn má (chào hỏi)",
+      "ex": {
+        "fr": "En France, on fait la bise pour dire bonjour.",
+        "en": "In France, people kiss on the cheek to say hello.",
+        "vi": "Ở Pháp, người ta hôn má để chào nhau."
+      },
+      "note": {
+        "en": "Bises ! closes friendly messages — you have seen it since week 8.",
+        "vi": "Bises ! dùng để kết tin nhắn thân mật — bạn đã thấy từ tuần 8."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w21d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-choose-pronoun"
+      ],
+      "title": {
+        "en": "New words: words for a card",
+        "vi": "Từ mới: ngôn từ cho tấm thiệp"
+      },
+      "words": [
+        "v-joyeux",
+        "v-feter",
+        "v-remercier",
+        "v-embrasser",
+        "v-sourire",
+        "v-penser",
+        "v-bonheur",
+        "v-bise"
+      ],
+      "steps": [
+        {
+          "id": "w21d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "joyeux",
+                {
+                  "en": "joyful (greetings)",
+                  "vi": "vui vẻ (lời chúc)"
+                }
+              ],
+              [
+                "fêter",
+                {
+                  "en": "to celebrate",
+                  "vi": "ăn mừng"
+                }
+              ],
+              [
+                "remercier",
+                {
+                  "en": "to thank",
+                  "vi": "cảm ơn"
+                }
+              ],
+              [
+                "embrasser",
+                {
+                  "en": "to kiss; with love",
+                  "vi": "hôn; thân ái"
+                }
+              ],
+              [
+                "le sourire",
+                {
+                  "en": "the smile",
+                  "vi": "nụ cười"
+                }
+              ],
+              [
+                "le bonheur",
+                {
+                  "en": "happiness",
+                  "vi": "hạnh phúc"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w21d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "To close a friendly letter:",
+              "vi": "Để kết một bức thư thân mật:"
+            },
+            "options": [
+              "Je t’embrasse !",
+              "Je te remercie ?",
+              "Joyeux sourire !"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Je t’embrasse = with love.",
+              "vi": "Je t’embrasse = thân ái."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w21d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 13,
+        "60": 17
+      },
+      "outcomes": [
+        "o-choose-pronoun",
+        "o-pronoun-pc"
+      ],
+      "title": {
+        "en": "Grammar: the pronoun machine",
+        "vi": "Ngữ pháp: cỗ máy đại từ"
+      },
+      "grammarTopic": {
+        "id": "g-pronoun-choice-pc",
+        "level": "a2",
+        "title": {
+          "en": "le/la/les vs lui/leur; pronouns with the passé composé",
+          "vi": "le/la/les và lui/leur; đại từ với passé composé"
+        }
+      },
+      "steps": [
+        {
+          "id": "w21d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Two questions, one answer",
+            "vi": "Hai câu hỏi, một đáp án"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can tell the whole party story with pronouns: Je l’ai invité, je lui ai donné le cadeau…",
+                "vi": "Cuối bài, bạn có thể kể cả câu chuyện bữa tiệc bằng đại từ: Je l’ai invité, je lui ai donné le cadeau…"
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Ask the verb",
+                  "vi": "Hỏi động từ"
+                },
+                {
+                  "en": "Pronoun",
+                  "vi": "Đại từ"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "verb + someone (no à): voir, inviter, remercier, aider, écouter",
+                    "vi": "động từ + ai (không có à): voir, inviter, remercier, aider, écouter"
+                  },
+                  "le / la / l’ / les",
+                  "Bastien ? Je l’invite. Je les remercie."
+                ],
+                [
+                  {
+                    "en": "verb + à + someone: téléphoner, dire, donner, écrire, offrir, souhaiter",
+                    "vi": "động từ + à + ai: téléphoner, dire, donner, écrire, offrir, souhaiter"
+                  },
+                  "lui / leur",
+                  "Je lui téléphone. Je leur offre un café."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "In the passé composé, the pronoun comes before avoir or être: Je l’ai invité. Tu lui as téléphoné ? Negative: Je ne lui ai pas dit. One detail for your eyes: with le / la / les before avoir, written French agrees the participle — je l’ai invitée (her). Just recognise it when you read; we practise it later.",
+                "vi": "Ở passé composé, đại từ đứng trước avoir hoặc être: Je l’ai invité. Tu lui as téléphoné ? Phủ định: Je ne lui ai pas dit. Một chi tiết cho đôi mắt: với le / la / les trước avoir, văn viết hòa hợp phân từ — je l’ai invitée (cô ấy). Bây giờ chỉ cần nhận ra khi đọc; luyện sau."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Bastien ? Linh l’a invité pour « un café tranquille ».",
+                  {
+                    "en": "Bastien? Linh invited him for “a quiet coffee”.",
+                    "vi": "Bastien á? Linh đã mời cậu ấy đi “uống cà phê yên tĩnh”."
+                  }
+                ],
+                [
+                  "La carte ? Tout le monde l’a signée mercredi.",
+                  {
+                    "en": "The card? Everyone signed it on Wednesday.",
+                    "vi": "Tấm thiệp á? Mọi người đã ký hôm thứ tư."
+                  }
+                ],
+                [
+                  "Je ne lui ai rien dit — promis !",
+                  {
+                    "en": "I didn’t tell him anything — promise!",
+                    "vi": "Tớ chưa nói gì với cậu ấy — hứa đấy!"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "J’ai lui téléphoné.",
+                  "Je lui ai téléphoné.",
+                  {
+                    "en": "The pronoun comes before avoir.",
+                    "vi": "Đại từ đứng trước avoir."
+                  }
+                ],
+                [
+                  "Je lui invite.",
+                  "Je l’invite.",
+                  {
+                    "en": "inviter quelqu’un (no à) → l’.",
+                    "vi": "inviter quelqu’un (không có à) → l’."
+                  }
+                ],
+                [
+                  "Je le ai remercié.",
+                  "Je l’ai remercié.",
+                  {
+                    "en": "le + ai → l’ai.",
+                    "vi": "le + ai → l’ai."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w21d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Hier, je … ai téléphoné pour l’inviter. (to Bastien)",
+              "vi": "Hier, je … ai téléphoné pour l’inviter. (cho Bastien)"
+            },
+            "options": [
+              "l’",
+              "lui",
+              "leur"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "téléphoner à → lui, before ai.",
+              "vi": "téléphoner à → lui, trước ai."
+            }
+          }
+        },
+        {
+          "id": "w21d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Replace: J’ai invité Bastien. → Je ___ ai invité.",
+              "vi": "Thay thế: J’ai invité Bastien. → Je ___ ai invité."
+            },
+            "accepted": [
+              "l’"
+            ],
+            "explanation": {
+              "en": "inviter (no à) → le → l’ before ai.",
+              "vi": "inviter (không có à) → le → l’ trước ai."
+            },
+            "frame": "Je ___ ai invité."
+          }
+        },
+        {
+          "id": "w21d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Mes parents ? Je … ai envoyé les photos de la fête.",
+              "vi": "Bố mẹ tôi á? Je … ai envoyé les photos de la fête."
+            },
+            "options": [
+              "leur",
+              "les",
+              "lui"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "envoyer à + them → leur.",
+              "vi": "envoyer à + họ → leur."
+            }
+          }
+        },
+        {
+          "id": "w21d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Sofia nous a aidés : nous … avons remerciée.",
+              "vi": "Sofia đã giúp chúng tôi: nous … avons remerciée."
+            },
+            "options": [
+              "lui",
+              "l’",
+              "la"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "remercier (no à) → la → l’ before avons.",
+              "vi": "remercier (không có à) → la → l’ trước avons."
+            }
+          }
+        },
+        {
+          "id": "w21d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Make it negative: Je lui ai dit. → Je ___ ai pas dit.",
+              "vi": "Chuyển sang phủ định: Je lui ai dit. → Je ___ ai pas dit."
+            },
+            "accepted": [
+              "ne lui"
+            ],
+            "explanation": {
+              "en": "ne + lui + ai + pas.",
+              "vi": "ne + lui + ai + pas."
+            },
+            "frame": "Je ___ ai pas dit."
+          }
+        },
+        {
+          "id": "w21d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "La carte ? Tout le monde … a signée.",
+              "vi": "Tấm thiệp á? Tout le monde … a signée."
+            },
+            "options": [
+              "la",
+              "l’",
+              "lui"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "la + a → l’a (signée: the written agreement you just met).",
+              "vi": "la + a → l’a (signée: sự hòa hợp trong văn viết bạn vừa gặp)."
+            }
+          }
+        },
+        {
+          "id": "w21d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "le remercier ou lui remercier ?",
+              "vi": "le remercier hay lui remercier?"
+            },
+            "options": [
+              "le remercier",
+              "lui remercier"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "remercier quelqu’un, no à.",
+              "vi": "remercier quelqu’un, không có à."
+            }
+          }
+        },
+        {
+          "id": "w21d04-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Put the words in order: “I didn’t tell them anything.”",
+              "vi": "Sắp xếp các từ: “Tôi chưa nói gì với họ.”"
+            },
+            "tokens": [
+              "rien",
+              "leur",
+              "Je",
+              "dit",
+              "ai",
+              "ne"
+            ],
+            "answer": [
+              "Je",
+              "ne",
+              "leur",
+              "ai",
+              "rien",
+              "dit"
+            ],
+            "explanation": {
+              "en": "ne + leur + ai + rien + dit.",
+              "vi": "ne + leur + ai + rien + dit."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w21d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-choose-pronoun"
+      ],
+      "title": {
+        "en": "A model card: for Bastien",
+        "vi": "Thiệp mẫu: tặng Bastien"
+      },
+      "steps": [
+        {
+          "id": "w21d04-r-model",
+          "kind": "reading",
+          "heading": {
+            "en": "La carte des amis",
+            "vi": "La carte des amis"
+          },
+          "words": 86,
+          "origin": "original",
+          "intro": {
+            "en": "The card the friends wrote for Bastien — four hands, one message.",
+            "vi": "Tấm thiệp các bạn viết cho Bastien — bốn người, một lời nhắn."
+          },
+          "paras": [
+            "Joyeux anniversaire, Bastien !",
+            "Vingt-trois ans — et toujours en retard, mais on t’aime comme ça. (Linh)",
+            "Merci pour le vietnamien du jeudi : tu nous aides beaucoup… et on te corrige avec plaisir ! (Minh)",
+            "On te souhaite une année pleine de bonheur, de phở et de trams à l’heure. (Léa)",
+            "Je te remercie pour tes plans de maisons — un jour, tu nous dessines un café ? (Hugo)",
+            "On pense à toi aujourd’hui. Souffle les bougies et garde ton grand sourire !",
+            "On t’embrasse tous. À samedi !"
+          ],
+          "annotations": {
+            "a-corrige": {
+              "fr": "corriger",
+              "en": "to correct",
+              "vi": "sửa (lỗi)",
+              "note": null
+            },
+            "a-pleine": {
+              "fr": "plein / pleine de",
+              "en": "full of",
+              "vi": "đầy ắp",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w21d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "« On t’aime comme ça » — whom do they love?",
+              "vi": "« On t’aime comme ça » — họ quý ai?"
+            },
+            "options": [
+              "Each other",
+              "The tram",
+              "Bastien"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "t’ = te = Bastien, the reader of the card.",
+              "vi": "t’ = te = Bastien, người đọc thiệp."
+            },
+            "optionsVi": [
+              "Nhau",
+              "Tàu điện",
+              "Bastien"
+            ]
+          }
+        },
+        {
+          "id": "w21d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "« Tu nous aides beaucoup » — with what?",
+              "vi": "« Tu nous aides beaucoup » — giúp việc gì?"
+            },
+            "options": [
+              "The Thursday Vietnamese",
+              "The homework",
+              "The cake"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Merci pour le vietnamien du jeudi.",
+              "vi": "Merci pour le vietnamien du jeudi."
+            },
+            "optionsVi": [
+              "Tiếng Việt ngày thứ năm",
+              "Bài tập",
+              "Cái bánh"
+            ]
+          }
+        },
+        {
+          "id": "w21d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "« On te souhaite une année pleine de bonheur » — te is…",
+              "vi": "« On te souhaite une année pleine de bonheur » — te là…"
+            },
+            "options": [
+              "a reflexive pronoun",
+              "an object pronoun (to you)",
+              "an article"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "souhaiter à quelqu’un → te (to you).",
+              "vi": "souhaiter à ai → te (cho cậu)."
+            },
+            "optionsVi": [
+              "đại từ phản thân",
+              "đại từ tân ngữ (cho cậu)",
+              "mạo từ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w21d04-write",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-choose-pronoun",
+        "o-pronoun-pc"
+      ],
+      "title": {
+        "en": "Writing: your card",
+        "vi": "Viết: tấm thiệp của bạn"
+      },
+      "steps": [
+        {
+          "id": "w21d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan your card",
+            "vi": "Lên dàn ý cho tấm thiệp"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Part",
+                  "vi": "Phần"
+                },
+                {
+                  "en": "Useful French",
+                  "vi": "Tiếng Pháp hữu ích"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "The greeting",
+                    "vi": "Lời chúc mở đầu"
+                  },
+                  "Joyeux anniversaire ! / Bonne fête !"
+                ],
+                [
+                  {
+                    "en": "A thank-you",
+                    "vi": "Một lời cảm ơn"
+                  },
+                  "Je te remercie pour… / Merci pour…"
+                ],
+                [
+                  {
+                    "en": "A memory",
+                    "vi": "Một kỷ niệm"
+                  },
+                  "Tu nous as aidés quand… / On a ri quand…"
+                ],
+                [
+                  {
+                    "en": "Wishes and the close",
+                    "vi": "Lời chúc và kết thư"
+                  },
+                  "On te souhaite… / Je t’embrasse !"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w21d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write a card (60–80 words) for someone you like (a birthday or a thank-you): a greeting, one thank-you with a pronoun, one shared memory in the passé composé with a pronoun, wishes (on te souhaite…), and a warm close.",
+            "vi": "Viết một tấm thiệp (60–80 từ) cho một người bạn quý (sinh nhật hoặc cảm ơn): lời chúc mở đầu, một lời cảm ơn với đại từ, một kỷ niệm chung ở passé composé với đại từ, lời chúc (on te souhaite…), và lời kết ấm áp."
+          },
+          "model": "Joyeuse fête, Camille ! Je te remercie pour cette année de mardis au café — nos « réunions très sérieuses » ! Tu m’as aidée en janvier, quand tout marchait mal, et je ne l’ai pas oublié. On te souhaite une année pleine de bonheur et de voyages — et moi, je te souhaite surtout du soleil. Garde ton grand sourire. Je t’embrasse ! Linh",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(joyeux|joyeuse|bon) [a-zéèêâîôç]+",
+              "label": {
+                "en": "A greeting.",
+                "vi": "Đã có lời chúc mở đầu."
+              },
+              "miss": {
+                "en": "Open with Joyeux anniversaire !…",
+                "vi": "Mở đầu bằng Joyeux anniversaire !…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(te|t['’]|vous) remercie(?![a-zà-ÿœ])|(?<![a-zà-ÿœ])merci pour(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A thank-you.",
+                "vi": "Đã có lời cảm ơn."
+              },
+              "miss": {
+                "en": "Thank them: je te remercie pour…",
+                "vi": "Cảm ơn họ: je te remercie pour…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(m['’]|t['’]|nous |lui )a(s|i)? [a-zà-ÿœ]+(é|u|i|t)(e|es|s)?(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A memory with a pronoun in the passé composé.",
+                "vi": "Đã có kỷ niệm với đại từ ở passé composé."
+              },
+              "miss": {
+                "en": "A memory: tu m’as aidé(e) quand…",
+                "vi": "Một kỷ niệm: tu m’as aidé(e) quand…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(te|vous) souhaite(?![a-zà-ÿœ])",
+              "label": {
+                "en": "Wishes.",
+                "vi": "Đã có lời chúc."
+              },
+              "miss": {
+                "en": "Wish something: on te souhaite…",
+                "vi": "Chúc điều gì đó: on te souhaite…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "me, te, nous, vous work for both kinds of verbs; lui / leur only for à-verbs.",
+              "vi": "me, te, nous, vous dùng được cho cả hai loại động từ; lui / leur chỉ dùng cho động từ có à."
+            },
+            {
+              "en": "Pronoun before avoir in the passé composé.",
+              "vi": "Đại từ trước avoir ở passé composé."
+            },
+            {
+              "en": "60 to 80 words.",
+              "vi": "Từ 60 đến 80 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w21d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 9
+      },
+      "outcomes": [
+        "o-pronoun-pc"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w21d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Tu … as dit, pour samedi ?! (to Bastien)",
+              "vi": "Tu … as dit, pour samedi ?! (với Bastien)"
+            },
+            "options": [
+              "le",
+              "lui",
+              "leur"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "dire à → lui.",
+              "vi": "dire à → lui."
+            }
+          }
+        },
+        {
+          "id": "w21d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Complete: Les photos ? Je ___ ai envoyées à tout le monde.",
+              "vi": "Hoàn thành: Les photos ? Je ___ ai envoyées à tout le monde."
+            },
+            "accepted": [
+              "les"
+            ],
+            "explanation": {
+              "en": "les photos → les, before ai.",
+              "vi": "les photos → les, trước ai."
+            },
+            "frame": "Les photos ? Je ___ ai envoyées à tout le monde."
+          }
+        },
+        {
+          "id": "w21d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Review from day 3: Ma grand-mère ? Je … écris une carte par mois.",
+              "vi": "Ôn ngày 3: Bà tôi á? Je … écris une carte par mois."
+            },
+            "options": [
+              "lui",
+              "la",
+              "leur"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "écrire à → lui.",
+              "vi": "écrire à → lui."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

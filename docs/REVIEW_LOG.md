@@ -307,3 +307,16 @@ Rules checked and found accurate: imparfait from the nous stem with -ais, -ais, 
 | 6 Four-week checkpoint (weeks 17–20) | 29 | Two options that gave away their answers replaced; t’asseoir (untaught s’asseoir) → te reposer. Anna’s recovery timeline, Yuki’s Wednesday 3 March arrival and the lui self-correction (object pronouns arrive in week 21) verified. |
 
 **Recurring risks:** (1) story timelines — twice this month a message contradicted the Monday/Wednesday class schedule; now checked against docs/CHARACTERS.md before writing any absence or appointment; (2) scripted batch edits must assert the exact old string, or they can silently corrupt an exercise (one was caught by the build this week).
+
+## Week 21 — Objects and recipients: object pronouns (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 le, la, l’, les; me, te, nous, vous | 20 | lunettes already taught (week 3); replaced with portable. Single-pronoun-per-sentence policy enforced everywhere (doubles are out of scope, and the dialogues joke about it). |
+| 2 Hearing pronouns; the surprise plan | 22 | boisson was in use but never taught; added. ne la sait pas (odd with savoir) replaced; a confused elision explanation rewritten. All listening contrasts are segmental (the liaison z), never TTS intonation. |
+| 3 lui and leur | 18 | lui taught as “to him AND to her”; manquer’s reversed logic given its own card. Mme Petit gains a daughter in Canada (new fact, no contradiction). Rebalanced twice. |
+| 4 le/la/les vs lui/leur; the passé composé | 16 | dire already taught (week 13); replaced with bise. Preceding-direct-object agreement is recognition-only (examples, no production). A quoting error in a hint regex and a garbled checklist fixed. |
+| 5 The party: giving, thanking, toasting | 16 | plaire and espérer (untaught) removed from prompts; two self-corrections cleaned from tips; ?! typography fixed. Bastien arrives on time for once — the pay-off of his lateness arc. |
+| 6 Week 21 review and check | 26 | A hint regex failed its own model (missing space); en souriant (gerund) removed; answers rebalanced (70%). The grandmother’s fluent French matches her 1975 arrival. |
+
+**Recurring risk:** hint regexes that fail their own model (two this month) — every write task is now spot-checked by QA’s model-passes-hints rule, but alternations need a trailing space or boundary on each branch.
