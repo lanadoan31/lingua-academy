@@ -31,6 +31,12 @@ module.exports = {
     home: L('The home', 'Nhà cửa'),
     'cest-cesont': L('C’est / ce sont', 'C’est / ce sont'),
     'gender-people': L('Words for men and women', 'Từ chỉ nam và nữ'),
+    'er-verbs': L('Regular -er verbs', 'Động từ nhóm -er'),
+    activities: L('Everyday activities', 'Hoạt động hằng ngày'),
+    places: L('Places in town', 'Địa điểm trong thành phố'),
+    hobbies: L('Hobbies and free time', 'Sở thích và thời gian rảnh'),
+    likes: L('Likes and dislikes', 'Thích và không thích'),
+    'word-order': L('Sentence structure', 'Cấu trúc câu'),
   },
   pos: {
     determiner: L('determiner', 'từ hạn định'), verb: L('verb', 'động từ'), pronoun: L('pronoun', 'đại từ'),
