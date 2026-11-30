@@ -1,0 +1,967 @@
+{
+  "id": "fr-a1-w06-d06",
+  "language": "fr",
+  "level": "a1",
+  "week": 6,
+  "day": 6,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Continuity: Sofia works at the hospital every Thursday (day 1), so her night shifts are now Tuesday, Thursday and Friday and her free day Saturday. A non-word distractor (trois centes) replaced. Writing hint \\bà fixed (never matched). Word count corrected."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Week 6 review and check",
+    "vi": "Ôn tập và kiểm tra tuần 6"
+  },
+  "prerequisites": [
+    "fr-a1-w06-d05"
+  ],
+  "outcomes": [
+    {
+      "id": "o-w6-numbers",
+      "en": "Use numbers up to 1000 for prices, phone numbers and years.",
+      "vi": "Dùng các số đến 1000 cho giá tiền, số điện thoại và năm."
+    },
+    {
+      "id": "o-w6-time",
+      "en": "Tell the time and understand timetables, dates and opening hours.",
+      "vi": "Nói giờ và hiểu lịch trình, ngày tháng và giờ mở cửa."
+    },
+    {
+      "id": "o-w6-routine",
+      "en": "Describe a routine and arrange a meeting.",
+      "vi": "Miêu tả sinh hoạt hằng ngày và hẹn gặp."
+    }
+  ],
+  "vocabulary": [],
+  "activities": [
+    {
+      "id": "w06d06-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-w6-numbers",
+        "o-w6-time"
+      ],
+      "title": {
+        "en": "Review: numbers, time and dates",
+        "vi": "Ôn tập: số, giờ và ngày tháng"
+      },
+      "grammarTopic": {
+        "id": "g-w06-review",
+        "level": "a1",
+        "title": {
+          "en": "Week 6 grammar review",
+          "vi": "Ôn tập ngữ pháp tuần 6"
+        }
+      },
+      "steps": [
+        {
+          "id": "w06d06-g-sum",
+          "kind": "info",
+          "heading": {
+            "en": "Week 6 at a glance",
+            "vi": "Tuần 6 tóm tắt"
+          },
+          "blocks": [
+            {
+              "t": "list",
+              "items": [
+                {
+                  "en": "70 soixante-dix, 71 soixante et onze, 80 quatre-vingts, 81 quatre-vingt-un, 90 quatre-vingt-dix, 100 cent, 200 deux cents, 250 deux cent cinquante, 1000 mille.",
+                  "vi": "70 soixante-dix, 71 soixante et onze, 80 quatre-vingts, 81 quatre-vingt-un, 90 quatre-vingt-dix, 100 cent, 200 deux cents, 250 deux cent cinquante, 1000 mille."
+                },
+                {
+                  "en": "Il est trois heures et quart / et demie / quatre heures moins le quart; midi, minuit. Timetables: 14 h 30 = quatorze heures trente.",
+                  "vi": "Il est trois heures et quart / et demie / quatre heures moins le quart; midi, minuit. Lịch trình: 14 h 30 = quatorze heures trente."
+                },
+                {
+                  "en": "Dates: le 14 juillet, le 1er (premier) mai, en août, en 2026. Days and months: no capital letter.",
+                  "vi": "Ngày tháng: le 14 juillet, le 1er (premier) mai, en août, en 2026. Ngày và tháng: không viết hoa."
+                },
+                {
+                  "en": "lundi = this Monday; le lundi = every Monday. toujours, souvent, parfois after the verb; d’habitude at the start.",
+                  "vi": "lundi = thứ Hai này; le lundi = mọi thứ Hai. toujours, souvent, parfois sau động từ; d’habitude ở đầu câu."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w06d06-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Write 75 in letters.",
+              "vi": "Viết số 75 bằng chữ."
+            },
+            "accepted": [
+              "soixante-quinze"
+            ],
+            "explanation": {
+              "en": "60 + 15.",
+              "vi": "60 + 15."
+            }
+          }
+        },
+        {
+          "id": "w06d06-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Write 80 in letters.",
+              "vi": "Viết số 80 bằng chữ."
+            },
+            "accepted": [
+              "quatre-vingts"
+            ],
+            "explanation": {
+              "en": "quatre-vingts, with -s.",
+              "vi": "quatre-vingts, có -s."
+            }
+          }
+        },
+        {
+          "id": "w06d06-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "numbers",
+            "prompt": {
+              "en": "six cents euros = ?",
+              "vi": "six cents euros = ?"
+            },
+            "options": [
+              "60 €",
+              "106 €",
+              "600 €"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "6 × 100 = 600.",
+              "vi": "6 × 100 = 600."
+            }
+          }
+        },
+        {
+          "id": "w06d06-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "time",
+            "prompt": {
+              "en": "10 h 45 (everyday speech) = Il est …",
+              "vi": "10 h 45 (giao tiếp hằng ngày) = Il est …"
+            },
+            "options": [
+              "onze heures moins le quart",
+              "dix heures moins le quart",
+              "dix heures et quart"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Count down to eleven.",
+              "vi": "Đếm lùi về mười một giờ."
+            }
+          }
+        },
+        {
+          "id": "w06d06-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "dates",
+            "prompt": {
+              "en": "Write “the 1st of January” with a word: le ___ janvier",
+              "vi": "Viết “ngày 1 tháng Một” bằng chữ: le ___ janvier"
+            },
+            "accepted": [
+              "premier"
+            ],
+            "explanation": {
+              "en": "le premier janvier.",
+              "vi": "le premier janvier."
+            },
+            "frame": "le ___ janvier"
+          }
+        },
+        {
+          "id": "w06d06-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "days",
+            "prompt": {
+              "en": "“On Sundays, I cook.”",
+              "vi": "“Chủ nhật nào tôi cũng nấu ăn.”"
+            },
+            "options": [
+              "Dimanche, je cuisine.",
+              "Le dimanche, je cuisine.",
+              "En dimanche, je cuisine."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Every Sunday: le dimanche.",
+              "vi": "Mọi Chủ nhật: le dimanche."
+            }
+          }
+        },
+        {
+          "id": "w06d06-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "frequency",
+            "prompt": {
+              "en": "Put the words in order: “She often has lunch at noon.”",
+              "vi": "Sắp xếp các từ: “Cô ấy thường ăn trưa lúc mười hai giờ.”"
+            },
+            "tokens": [
+              "midi",
+              "souvent",
+              "Elle",
+              "à",
+              "déjeune"
+            ],
+            "answer": [
+              "Elle",
+              "déjeune",
+              "souvent",
+              "à",
+              "midi"
+            ],
+            "explanation": {
+              "en": "Elle déjeune souvent à midi.",
+              "vi": "Elle déjeune souvent à midi."
+            }
+          }
+        },
+        {
+          "id": "w06d06-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Complete with commencer: Nous ___ à huit heures.",
+              "vi": "Hoàn thành với commencer: Nous ___ à huit heures."
+            },
+            "accepted": [
+              "commençons"
+            ],
+            "explanation": {
+              "en": "ç before o.",
+              "vi": "ç trước o."
+            },
+            "frame": "Nous ___ à huit heures."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w06d06-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 8,
+        "60": 11
+      },
+      "outcomes": [
+        "o-w6-time",
+        "o-w6-routine"
+      ],
+      "title": {
+        "en": "Listening check",
+        "vi": "Kiểm tra nghe"
+      },
+      "steps": [
+        {
+          "id": "w06d06-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "A nurse’s week",
+            "vi": "Một tuần của y tá"
+          },
+          "context": {
+            "en": "In the flat-share, Paul asks Sofia about her week.",
+            "vi": "Ở căn hộ ở ghép, Paul hỏi Sofia về tuần làm việc của cô."
+          },
+          "lines": [
+            {
+              "sp": "Paul",
+              "fr": "Tu travailles quand, cette semaine ?",
+              "en": "When are you working this week?",
+              "vi": "Tuần này bạn làm việc khi nào?"
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Mardi, jeudi et vendredi, je travaille de nuit, de vingt et une heures à sept heures.",
+              "en": "Tuesday, Thursday and Friday, I work nights, from 9 p.m. to 7 a.m.",
+              "vi": "Thứ Ba, thứ Năm và thứ Sáu, mình làm ca đêm, từ 21 giờ đến 7 giờ sáng."
+            },
+            {
+              "sp": "Paul",
+              "fr": "C’est fatigant ! Et samedi ?",
+              "en": "That’s tiring! And Saturday?",
+              "vi": "Mệt thật! Còn thứ Bảy?"
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Samedi, je suis libre. D’habitude, je reste à la maison et je dors !",
+              "en": "On Saturday I’m free. Usually I stay home and sleep!",
+              "vi": "Thứ Bảy mình rảnh. Thường thì mình ở nhà và ngủ!"
+            },
+            {
+              "sp": "Paul",
+              "fr": "Samedi soir, on dîne ensemble ? Kenji cuisine, vers vingt heures.",
+              "en": "Saturday evening, shall we have dinner together? Kenji is cooking, around 8 p.m.",
+              "vi": "Tối thứ Bảy mình ăn tối cùng nhau nhé? Kenji nấu, khoảng 20 giờ."
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Avec plaisir !",
+              "en": "I’d love to!",
+              "vi": "Rất sẵn lòng!"
+            }
+          ],
+          "glossary": [
+            [
+              "de nuit",
+              {
+                "en": "at night, on night shifts",
+                "vi": "ca đêm"
+              }
+            ],
+            [
+              "je dors",
+              {
+                "en": "I sleep (from dormir, an irregular verb)",
+                "vi": "tôi ngủ (từ dormir, động từ bất quy tắc)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w06d06-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "time",
+            "prompt": {
+              "en": "What are Sofia’s hours on Tuesday?",
+              "vi": "Thứ Ba Sofia làm việc giờ nào?"
+            },
+            "options": [
+              "9 a.m. to 7 p.m.",
+              "7 a.m. to 9 p.m.",
+              "9 p.m. to 7 a.m."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "de vingt et une heures à sept heures.",
+              "vi": "de vingt et une heures à sept heures."
+            },
+            "optionsVi": [
+              "9 giờ sáng đến 7 giờ tối",
+              "7 giờ sáng đến 9 giờ tối",
+              "21 giờ đến 7 giờ sáng"
+            ]
+          }
+        },
+        {
+          "id": "w06d06-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "days",
+            "prompt": {
+              "en": "When is Sofia free?",
+              "vi": "Khi nào Sofia rảnh?"
+            },
+            "options": [
+              "Saturday",
+              "Tuesday",
+              "Friday"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Samedi, je suis libre.",
+              "vi": "Samedi, je suis libre."
+            },
+            "optionsVi": [
+              "Thứ Bảy",
+              "Thứ Ba",
+              "Thứ Sáu"
+            ]
+          }
+        },
+        {
+          "id": "w06d06-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "routine",
+            "prompt": {
+              "en": "What is planned for Saturday evening?",
+              "vi": "Tối thứ Bảy có kế hoạch gì?"
+            },
+            "options": [
+              "A film at the cinema",
+              "Dinner together, cooked by Kenji",
+              "Sofia works"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Samedi soir, on dîne ensemble ? Kenji cuisine.",
+              "vi": "Samedi soir, on dîne ensemble ? Kenji cuisine."
+            },
+            "optionsVi": [
+              "Xem phim ở rạp",
+              "Ăn tối cùng nhau, Kenji nấu",
+              "Sofia đi làm"
+            ]
+          }
+        },
+        {
+          "id": "w06d06-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Je suis libre samedi."
+            ],
+            "explanation": {
+              "en": "libre; samedi without a capital letter.",
+              "vi": "libre; samedi không viết hoa."
+            },
+            "audio": "Je suis libre samedi.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w06d06-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-w6-time"
+      ],
+      "title": {
+        "en": "Reading check",
+        "vi": "Kiểm tra đọc"
+      },
+      "steps": [
+        {
+          "id": "w06d06-r-text",
+          "kind": "reading",
+          "heading": {
+            "en": "Boulangerie Garnier — horaires",
+            "vi": "Boulangerie Garnier — horaires"
+          },
+          "words": 31,
+          "origin": "original",
+          "paras": [
+            "Du mardi au samedi : de 7 h à 13 h et de 15 h 30 à 19 h 30.",
+            "Le dimanche : de 7 h à 13 h.",
+            "{{Fermé|a-ferme}} le lundi.",
+            "Vacances : la boulangerie est fermée du 1er au 21 août."
+          ],
+          "annotations": {
+            "a-ferme": {
+              "fr": "fermé / fermée",
+              "en": "closed",
+              "vi": "đóng cửa",
+              "note": {
+                "en": "The opposite is ouvert / ouverte (open).",
+                "vi": "Trái nghĩa là ouvert / ouverte (mở cửa)."
+              }
+            }
+          }
+        },
+        {
+          "id": "w06d06-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "days",
+            "prompt": {
+              "en": "Which day is the bakery closed every week?",
+              "vi": "Tiệm bánh đóng cửa vào thứ mấy hằng tuần?"
+            },
+            "options": [
+              "Sunday",
+              "Monday",
+              "Saturday"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Fermé le lundi.",
+              "vi": "Fermé le lundi."
+            },
+            "optionsVi": [
+              "Chủ nhật",
+              "Thứ Hai",
+              "Thứ Bảy"
+            ]
+          }
+        },
+        {
+          "id": "w06d06-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "time",
+            "prompt": {
+              "en": "Can you buy bread on a Thursday at 2 p.m.?",
+              "vi": "Bạn có mua được bánh mì vào thứ Năm lúc 14 giờ không?"
+            },
+            "options": [
+              "Yes",
+              "No, it’s closed from 1 p.m. to 3:30 p.m.",
+              "Only in August"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "de 7 h à 13 h et de 15 h 30 à 19 h 30.",
+              "vi": "de 7 h à 13 h et de 15 h 30 à 19 h 30."
+            },
+            "optionsVi": [
+              "Có",
+              "Không, đóng cửa từ 13 giờ đến 15 giờ 30",
+              "Chỉ vào tháng Tám"
+            ]
+          }
+        },
+        {
+          "id": "w06d06-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "dates",
+            "prompt": {
+              "en": "When is the bakery on holiday?",
+              "vi": "Tiệm bánh nghỉ lễ khi nào?"
+            },
+            "options": [
+              "From 1 to 21 August",
+              "All of July",
+              "On Sundays"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "du 1er au 21 août.",
+              "vi": "du 1er au 21 août."
+            },
+            "optionsVi": [
+              "Từ 1 đến 21 tháng Tám",
+              "Cả tháng Bảy",
+              "Chủ nhật hằng tuần"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w06d06-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 10,
+        "60": 14
+      },
+      "outcomes": [
+        "o-w6-routine"
+      ],
+      "title": {
+        "en": "Writing and speaking check",
+        "vi": "Kiểm tra viết và nói"
+      },
+      "steps": [
+        {
+          "id": "w06d06-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write a message to a friend (40–50 words): say when you are busy this week, suggest a day and a time to meet, and say where.",
+            "vi": "Viết tin nhắn cho một người bạn (40–50 từ): nói khi nào bạn bận trong tuần này, đề nghị một ngày và giờ để gặp, và nói ở đâu."
+          },
+          "model": "Salut Léa ! Cette semaine, je travaille lundi et mardi, de 9 h à 18 h. Le mercredi soir, j’ai cours de français. Tu es libre jeudi ? Rendez-vous à 19 h au café de Karim ? On dîne ensemble après. Bisous !",
+          "hints": [
+            {
+              "re": "\\b(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)\\b",
+              "label": {
+                "en": "A day of the week.",
+                "vi": "Đã có thứ trong tuần."
+              },
+              "miss": {
+                "en": "Name a day: jeudi, samedi…",
+                "vi": "Nêu một ngày: jeudi, samedi…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])à [0-9]{1,2} ?h(?![a-zà-ÿœ])|(?<![a-zà-ÿœ])à [a-zé-]+ heures?(?![a-zà-ÿœ])|(?<![a-zà-ÿœ])à (midi|minuit)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A time with à.",
+                "vi": "Đã có giờ với à."
+              },
+              "miss": {
+                "en": "Give a time: à 19 h, à sept heures…",
+                "vi": "Ghi giờ: à 19 h, à sept heures…"
+              }
+            },
+            {
+              "re": "\\b(libre|rendez-vous|c[’']est possible)\\b",
+              "label": {
+                "en": "A suggestion.",
+                "vi": "Đã có lời đề nghị."
+              },
+              "miss": {
+                "en": "Suggest a meeting: Tu es libre… ? Rendez-vous à… ?",
+                "vi": "Đề nghị gặp: Tu es libre… ? Rendez-vous à… ?"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Days and months without capitals.",
+              "vi": "Ngày và tháng không viết hoa."
+            },
+            {
+              "en": "le + day for habits, day alone for this week.",
+              "vi": "le + ngày cho thói quen, chỉ tên ngày cho tuần này."
+            },
+            {
+              "en": "heure(s) or h after the number.",
+              "vi": "heure(s) hoặc h sau con số."
+            }
+          ]
+        },
+        {
+          "id": "w06d06-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Describe your typical day in 3–4 sentences with times.",
+            "vi": "Miêu tả một ngày điển hình của bạn trong 3–4 câu, có giờ giấc."
+          },
+          "question": "Ta journée, c’est comment ?",
+          "reference": "Je commence à neuf heures. Je déjeune à midi et demi. Je termine à dix-sept heures et je rentre à la maison vers six heures."
+        },
+        {
+          "id": "w06d06-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Say the date of your birthday and the year now.",
+            "vi": "Nói ngày sinh nhật của bạn và năm hiện tại."
+          },
+          "question": "Ton anniversaire, c’est quand ?",
+          "reference": "C’est le 3 avril. Et nous sommes en deux mille vingt-six."
+        }
+      ]
+    },
+    {
+      "id": "w06d06-check",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-w6-numbers",
+        "o-w6-time"
+      ],
+      "title": {
+        "en": "Week 6 check",
+        "vi": "Kiểm tra tuần 6"
+      },
+      "steps": [
+        {
+          "id": "w06d06-c-intro",
+          "kind": "info",
+          "heading": {
+            "en": "Your week 6 check",
+            "vi": "Bài kiểm tra tuần 6"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Ten questions. Aim for at least seven correct. This is a self-check for practice, not an official test.",
+                "vi": "Mười câu hỏi. Hãy cố gắng đúng ít nhất bảy câu. Đây là bài tự kiểm tra để luyện tập, không phải bài thi chính thức."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w06d06-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Listen. Which number do you hear?",
+              "vi": "Nghe. Bạn nghe thấy số nào?"
+            },
+            "options": [
+              "93",
+              "73",
+              "83"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "quatre-vingt-treize = 93.",
+              "vi": "quatre-vingt-treize = 93."
+            },
+            "audio": "quatre-vingt-treize"
+          }
+        },
+        {
+          "id": "w06d06-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Write 71 in letters.",
+              "vi": "Viết số 71 bằng chữ."
+            },
+            "accepted": [
+              "soixante et onze",
+              "soixante-et-onze"
+            ],
+            "explanation": {
+              "en": "soixante et onze.",
+              "vi": "soixante et onze."
+            }
+          }
+        },
+        {
+          "id": "w06d06-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Which is correct for 300?",
+              "vi": "Cách nào đúng cho số 300?"
+            },
+            "options": [
+              "trois cent",
+              "trois cents",
+              "trente"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "cents ends the number: trois cents.",
+              "vi": "cents đứng cuối số: trois cents."
+            }
+          }
+        },
+        {
+          "id": "w06d06-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "time",
+            "prompt": {
+              "en": "Listen. What time is it?",
+              "vi": "Nghe. Mấy giờ rồi?"
+            },
+            "options": [
+              "3 h 30",
+              "2 h 30",
+              "3 h 15"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "trois heures et demie = 3 h 30.",
+              "vi": "trois heures et demie = 3 h 30."
+            },
+            "audio": "Il est trois heures et demie."
+          }
+        },
+        {
+          "id": "w06d06-c5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "time",
+            "prompt": {
+              "en": "Translate: “It’s noon.”",
+              "vi": "Dịch: “Bây giờ là mười hai giờ trưa.”"
+            },
+            "accepted": [
+              "Il est midi."
+            ],
+            "explanation": {
+              "en": "Il est midi.",
+              "vi": "Il est midi."
+            }
+          }
+        },
+        {
+          "id": "w06d06-c6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "dates",
+            "prompt": {
+              "en": "“In July” is…",
+              "vi": "“Vào tháng Bảy” là…"
+            },
+            "options": [
+              "le juillet",
+              "à juillet",
+              "en juillet"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "en + month.",
+              "vi": "en + tháng."
+            }
+          }
+        },
+        {
+          "id": "w06d06-c7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "days",
+            "prompt": {
+              "en": "Which day comes before jeudi?",
+              "vi": "Ngày nào đứng trước jeudi?"
+            },
+            "options": [
+              "vendredi",
+              "mercredi",
+              "mardi"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "mercredi → jeudi.",
+              "vi": "mercredi → jeudi."
+            }
+          }
+        },
+        {
+          "id": "w06d06-c8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "frequency",
+            "prompt": {
+              "en": "Choose the correct sentence.",
+              "vi": "Chọn câu đúng."
+            },
+            "options": [
+              "Il arrive toujours à l’heure.",
+              "Il toujours arrive à l’heure."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "toujours after the verb.",
+              "vi": "toujours sau động từ."
+            }
+          }
+        },
+        {
+          "id": "w06d06-c9",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "frequency",
+            "prompt": {
+              "en": "Translate: “Are you free on Saturday?” (tu)",
+              "vi": "Dịch: “Thứ Bảy bạn rảnh không?” (tu)"
+            },
+            "accepted": [
+              "Tu es libre samedi ?",
+              "Est-ce que tu es libre samedi ?"
+            ],
+            "explanation": {
+              "en": "Tu es libre samedi ?",
+              "vi": "Tu es libre samedi ?"
+            }
+          }
+        },
+        {
+          "id": "w06d06-c10",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Review from week 5: Linh téléphone à … parents.",
+              "vi": "Ôn tuần 5: Linh téléphone à … parents."
+            },
+            "options": [
+              "sa",
+              "son",
+              "ses"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Plural: ses parents.",
+              "vi": "Số nhiều: ses parents."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

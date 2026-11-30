@@ -1089,7 +1089,7 @@
           "model": "Mon père est grand. Ma mère est grande aussi.",
           "hints": [
             {
-              "re": "\\b(grand|petit|blond|brun|gentil|âgé)\\b",
+              "re": "(?<![a-zà-ÿœ])(grand|petit|blond|brun|gentil|âgé)(?![a-zà-ÿœ])",
               "label": {
                 "en": "A masculine adjective.",
                 "vi": "Đã có tính từ giống đực."
@@ -1100,7 +1100,7 @@
               }
             },
             {
-              "re": "\\b(grande|petite|blonde|brune|gentille|âgée)\\b",
+              "re": "(?<![a-zà-ÿœ])(grande|petite|blonde|brune|gentille|âgée)(?![a-zà-ÿœ])",
               "label": {
                 "en": "A feminine adjective.",
                 "vi": "Đã có tính từ giống cái."

@@ -78,3 +78,18 @@ Known limits for this batch: the checkpoint is an ordinary lesson with a self-ch
 Rules checked and found accurate: possessives agree with the noun owned; mon / ton / son before a feminine noun starting with a vowel; notre / votre / leur do not mark gender; adjective feminines (-e, -eux → -euse, -if → -ive, -il → -ille) and which are audible; -s / -x adjectives unchanged in the masculine plural; short adjectives before the noun (petit, grand, jeune, joli); avoir les yeux / les cheveux; marron invariable; fils [fis].
 
 App fixes found during this week: the vocabulary notebook and flashcards decided whether to write “l’” by testing the first letter against a short vowel list, so l’âge and l’œil appeared as “l’ âge” / “l’ œil” (with a space); both now use the article as authored (QA already guarantees it). QA’s own vowel check now includes œ and the other accented vowels.
+
+## Week 6 — Numbers, time and schedules (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 Numbers 70–100; days | 22 | Sofia answered “what’s your number?” with “Oui :”; now “C’est le zéro six…”. Answers rebalanced (67% in one slot). Checked: soixante et onze vs quatre-vingt-un, quatre-vingts / quatre-vingt-trois, septante / nonante (Belgium, Switzerland; huitante in parts of Switzerland), 1990 hyphen spelling accepted. |
+| 2 Telling the time | 21 | Times written with a colon (3:15) changed to French notation (3 h 15), with a tip; QA had flagged the colon. English sentences keep 7:15 p.m. Checked: midi et demi (et demie accepted), liaison before heures, Lyon–Hanoi difference (6 h in winter, 5 h in the French summer). |
+| 3 Months and dates; reading | 19 | Two words in the invitation (fêter, boisson) annotated. Word counts corrected. Every weekday + date in the texts checked against the real December 2026 calendar; Têt 2027 = 6 February. |
+| 4 Numbers to 1000; my day | 18 | The writing hint started with `\b` before “à”, which never matches in JavaScript (ASCII-only word boundary): a learner writing only “à neuf heures” was told the time was missing. Fixed. |
+| 5 Frequency; appointments | 17 | Vietnamese tip about jamais was ambiguous (“Không bao giờ (jamais) cần…” can read as “jamais never needs…”); reworded. |
+| 6 Review and check | 25 | Continuity: day 1 says Sofia works at the hospital every Thursday, but here she was free on Thursday; her night shifts are now Tuesday, Thursday and Friday, free day Saturday. Non-word distractor (“trois centes”) replaced. Same `\bà` hint bug fixed. |
+
+**Hint bug in earlier weeks (verified, fixed):** the new QA rule found the same `\b`-before-accent problem in Week 1 Day 1 (`\b(au revoir|bonne journée|à bientôt)\b`: a closing “Bonne journée” or “À bientôt” was not recognised) and in Week 5 Days 2 and 4 (adjectives âgé / âgée). All now use accent-aware boundaries `(?<![a-zà-ÿœ])…(?![a-zà-ÿœ])`. No lesson text or ID changed.
+
+**Character continuity note:** the Paul in Week 1 Day 4 (a student from Lyon in “madame Dubois’s class”) and Paul the flatmate (31, waiter, from Week 2 Day 6) are treated as two different people; the student Paul is not reused. Recorded in `docs/CHARACTERS.md`.

@@ -3,12 +3,20 @@
 ## Current status (2026-11-30)
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (271 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (922 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–5 authored and AI-reviewed — 30 of 312 sessions, 661 graded exercises, 240 words, 30 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-11-30, after Week 5):** unit 22/22; content QA 30 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 30 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 6 (numbers 70–1000, dates, time, daily routines).
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (281 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (1054 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–6 authored and AI-reviewed — 36 of 312 sessions, 783 graded exercises, 285 words, 36 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-11-30, after Week 6):** unit 22/22; content QA 36 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 36 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 7 (questions and negation: ne…pas, est-ce que, question words).
 
 ## History (newest first)
+
+## 2026-11-30 — Week 6 complete (numbers, time and schedules)
+
+Done
+- Authored Week 6: numbers 70–100 and the days of the week (phone numbers); telling the time and the 24-hour clock (Lyon–Hanoi call, cinema times); months, dates and years with a reading day (médiathèque programme, birthday invitation); numbers to 1000 and a written daily routine; frequency adverbs and making appointments (speaking); review and weekly check. QA gained a rule that catches writing hints using `\\b` next to accented letters (it never matches in JavaScript); this fixed real hint bugs in W1 D1, W5 D2, W5 D4 and W6. Authoring guide: hint boundaries, months as `noun (month)`, real-word distractors, French time notation. 122 exercises.
+- AI review pass with corrections in `docs/REVIEW_LOG.md`; each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated.
+
+Tests actually run: `npm run build` (0 errors; QA 36 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 36 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-11-30 — Week 5 complete (family and people)
 

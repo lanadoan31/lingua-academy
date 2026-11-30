@@ -54,6 +54,10 @@ Rules:
 - **Realism:** natural French, realistic situations, correct register (adults use vous with strangers, staff and teachers use vous with adult learners), plausible numbers and places.
 - **Audio:** the app reads French with the device’s text-to-speech; write audio prompts that TTS reads well (e.g. `la lettre J` rather than `J`). Don’t build exercises that depend on intonation the TTS may not produce.
 - **Writing tasks:** the model answer must pass every hint regex (QA checks); include a learner checklist.
+- **Hint regexes:** `\b` only knows ASCII letters, so never put it next to à, é, â… (`\bà`, `\b(âgé)`): it silently never matches. Use `(?<![a-zà-ÿœ])` before and `(?![a-zà-ÿœ])` after instead. QA flags this.
+- **Nouns used without an article** (months): `pos: 'noun (month)'` with `gender` but no `article`/`plural`; the card shows “noun” and no article. Countries use `pos: 'proper noun'`.
+- **Distractors** are real French words or forms, never invented spellings (learners remember what they see). Intentional errors belong only in `mistakes` tables, which label them as wrong.
+- **Times** are written the French way: 9 h, 14 h 30 — not 14:30.
 - **Speaking tasks:** a prompt, a spoken question and a model answer; mark one `optional45: true` per session when time is tight.
 - **Names:** add new proper names to `content/fr/qa-allow.txt` so the spell-checker accepts them.
 

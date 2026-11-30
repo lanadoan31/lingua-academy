@@ -936,7 +936,7 @@
               }
             },
             {
-              "re": "\\b(grande?s?|petite?s?|blonde?s?|brune?s?|jeunes?|âgée?s?)\\b",
+              "re": "(?<![a-zà-ÿœ])(grande?s?|petite?s?|blonde?s?|brune?s?|jeunes?|âgée?s?)(?![a-zà-ÿœ])",
               "label": {
                 "en": "Appearance described.",
                 "vi": "Đã miêu tả ngoại hình."

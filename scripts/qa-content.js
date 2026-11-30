@@ -168,6 +168,12 @@ for (const day of days) {
     for (const h of s.hints || []) {
       let re; try { re = new RegExp(h.re, 'i'); } catch (x) { err(d, `${s.id}: bad hint regex ${h.re}`); continue; }
       if (!re.test(s.model)) err(d, `${s.id}: model answer fails hint /${h.re}/`);
+      // \b only knows ASCII letters, so \b next to à, é, â… never matches. Use (?<![a-zà-ÿœ]) / (?![a-zà-ÿœ]) instead.
+      const NA = /[À-ÿœŒ]/;
+      const badB = /\\b[À-ÿœŒ]|[À-ÿœŒ]\\b/.test(h.re)
+        || [...h.re.matchAll(/\\b\((?:\?:)?([^()]*)\)/g)].some(m => m[1].split('|').some(a => NA.test(a.charAt(0))))
+        || [...h.re.matchAll(/\(([^()]*)\)\??\\b/g)].some(m => m[1].split('|').some(a => NA.test(a.replace(/(\[[^\]]*\]|[a-z])\?$/i, '').replace(/\?$/, '').slice(-1))));
+      if (badB) err(d, `${s.id}: hint uses \\b next to an accented letter (never matches): /${h.re}/`);
     }
     if (!s.checklist || !s.checklist.length) err(d, `${s.id}: writing task needs a checklist`);
   }

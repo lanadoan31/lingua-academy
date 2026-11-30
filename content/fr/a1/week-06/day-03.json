@@ -1,0 +1,1205 @@
+{
+  "id": "fr-a1-w06-d03",
+  "language": "fr",
+  "level": "a1",
+  "week": 6,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Two words in the invitation (fêter, boisson) were not annotated; added. Reading word counts corrected (64 → 40, 62 → 48). Calendar checked: every weekday + date in the texts matches December 2026; Têt 2027 falls on 6 February."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Months and dates: reading a programme",
+    "vi": "Tháng và ngày: đọc một chương trình"
+  },
+  "prerequisites": [
+    "fr-a1-w06-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-months",
+      "en": "Name the months and say the date: le 14 juillet, le premier mai.",
+      "vi": "Gọi tên các tháng và nói ngày: le 14 juillet, le premier mai."
+    },
+    {
+      "id": "o-years",
+      "en": "Say a year: en deux mille vingt-six.",
+      "vi": "Nói một năm: en deux mille vingt-six."
+    },
+    {
+      "id": "o-read-dates",
+      "en": "Find dates and times in a programme and an invitation.",
+      "vi": "Tìm ngày và giờ trong một chương trình và một lời mời."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-janvier",
+      "fr": "janvier",
+      "pos": "noun (month)",
+      "gender": "m",
+      "ipa": "ʒɑ̃.vje",
+      "en": "January",
+      "vi": "tháng Một",
+      "ex": {
+        "fr": "Le 1er janvier, c’est le Nouvel An.",
+        "en": "The 1st of January is New Year’s Day.",
+        "vi": "Ngày 1 tháng Một là Tết Dương lịch."
+      },
+      "note": {
+        "en": "Months have no capital letter in French.",
+        "vi": "Trong tiếng Pháp, tên tháng không viết hoa."
+      }
+    },
+    {
+      "id": "v-fevrier",
+      "fr": "février",
+      "pos": "noun (month)",
+      "gender": "m",
+      "ipa": "fe.vʁi.je",
+      "en": "February",
+      "vi": "tháng Hai",
+      "ex": {
+        "fr": "En février, il fait froid à Lyon.",
+        "en": "In February, it’s cold in Lyon.",
+        "vi": "Tháng Hai ở Lyon trời lạnh."
+      },
+      "note": null
+    },
+    {
+      "id": "v-mars",
+      "fr": "mars",
+      "pos": "noun (month)",
+      "gender": "m",
+      "ipa": "maʁs",
+      "en": "March",
+      "vi": "tháng Ba",
+      "ex": {
+        "fr": "Mon anniversaire, c’est le 12 mars.",
+        "en": "My birthday is on the 12th of March.",
+        "vi": "Sinh nhật tôi là ngày 12 tháng Ba."
+      },
+      "note": {
+        "en": "The s is pronounced: [maʁs].",
+        "vi": "Chữ s được đọc: [maʁs]."
+      }
+    },
+    {
+      "id": "v-avril",
+      "fr": "avril",
+      "pos": "noun (month)",
+      "gender": "m",
+      "ipa": "a.vʁil",
+      "en": "April",
+      "vi": "tháng Tư",
+      "ex": {
+        "fr": "En avril, nous voyageons.",
+        "en": "In April, we travel.",
+        "vi": "Tháng Tư, chúng tôi đi du lịch."
+      },
+      "note": null
+    },
+    {
+      "id": "v-mai",
+      "fr": "mai",
+      "pos": "noun (month)",
+      "gender": "m",
+      "ipa": "mɛ",
+      "en": "May",
+      "vi": "tháng Năm",
+      "ex": {
+        "fr": "Le 1er mai est un jour férié.",
+        "en": "The 1st of May is a public holiday.",
+        "vi": "Ngày 1 tháng Năm là ngày nghỉ lễ."
+      },
+      "note": null
+    },
+    {
+      "id": "v-juin",
+      "fr": "juin",
+      "pos": "noun (month)",
+      "gender": "m",
+      "ipa": "ʒɥɛ̃",
+      "en": "June",
+      "vi": "tháng Sáu",
+      "ex": {
+        "fr": "Les examens sont en juin.",
+        "en": "The exams are in June.",
+        "vi": "Các kỳ thi diễn ra vào tháng Sáu."
+      },
+      "note": null
+    },
+    {
+      "id": "v-juillet",
+      "fr": "juillet",
+      "pos": "noun (month)",
+      "gender": "m",
+      "ipa": "ʒɥi.jɛ",
+      "en": "July",
+      "vi": "tháng Bảy",
+      "ex": {
+        "fr": "Le 14 juillet, c’est la fête nationale.",
+        "en": "The 14th of July is the national holiday.",
+        "vi": "Ngày 14 tháng Bảy là Quốc khánh Pháp."
+      },
+      "note": null
+    },
+    {
+      "id": "v-aout",
+      "fr": "août",
+      "pos": "noun (month)",
+      "gender": "m",
+      "ipa": "ut",
+      "en": "August",
+      "vi": "tháng Tám",
+      "ex": {
+        "fr": "En août, beaucoup de Français sont en vacances.",
+        "en": "In August, many French people are on holiday.",
+        "vi": "Tháng Tám, nhiều người Pháp đi nghỉ."
+      },
+      "note": {
+        "en": "Usually pronounced [ut]; some people say [u].",
+        "vi": "Thường đọc là [ut]; một số người đọc là [u]."
+      }
+    },
+    {
+      "id": "v-septembre",
+      "fr": "septembre",
+      "pos": "noun (month)",
+      "gender": "m",
+      "ipa": "sɛp.tɑ̃bʁ",
+      "en": "September",
+      "vi": "tháng Chín",
+      "ex": {
+        "fr": "Les cours commencent en septembre.",
+        "en": "Classes start in September.",
+        "vi": "Các lớp học bắt đầu vào tháng Chín."
+      },
+      "note": {
+        "en": "Here the p is pronounced, unlike in sept.",
+        "vi": "Ở đây chữ p được đọc, khác với sept."
+      }
+    },
+    {
+      "id": "v-octobre",
+      "fr": "octobre",
+      "pos": "noun (month)",
+      "gender": "m",
+      "ipa": "ɔk.tɔbʁ",
+      "en": "October",
+      "vi": "tháng Mười",
+      "ex": {
+        "fr": "Linh habite à Lyon depuis octobre.",
+        "en": "Linh has lived in Lyon since October.",
+        "vi": "Linh sống ở Lyon từ tháng Mười."
+      },
+      "note": null
+    },
+    {
+      "id": "v-novembre",
+      "fr": "novembre",
+      "pos": "noun (month)",
+      "gender": "m",
+      "ipa": "nɔ.vɑ̃bʁ",
+      "en": "November",
+      "vi": "tháng Mười Một",
+      "ex": {
+        "fr": "Aujourd’hui, c’est le 30 novembre.",
+        "en": "Today is the 30th of November.",
+        "vi": "Hôm nay là ngày 30 tháng Mười Một."
+      },
+      "note": null
+    },
+    {
+      "id": "v-decembre",
+      "fr": "décembre",
+      "pos": "noun (month)",
+      "gender": "m",
+      "ipa": "de.sɑ̃bʁ",
+      "en": "December",
+      "vi": "tháng Mười Hai",
+      "ex": {
+        "fr": "Noël, c’est le 25 décembre.",
+        "en": "Christmas is on the 25th of December.",
+        "vi": "Lễ Giáng sinh là ngày 25 tháng Mười Hai."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w06d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-months"
+      ],
+      "title": {
+        "en": "New words: the twelve months",
+        "vi": "Từ mới: mười hai tháng"
+      },
+      "words": [
+        "v-janvier",
+        "v-fevrier",
+        "v-mars",
+        "v-avril",
+        "v-mai",
+        "v-juin",
+        "v-juillet",
+        "v-aout",
+        "v-septembre",
+        "v-octobre",
+        "v-novembre",
+        "v-decembre"
+      ],
+      "steps": [
+        {
+          "id": "w06d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "dates",
+            "prompt": {
+              "en": "Match each month with its meaning.",
+              "vi": "Nối mỗi tháng với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "janvier",
+                {
+                  "en": "January",
+                  "vi": "tháng Một"
+                }
+              ],
+              [
+                "mars",
+                {
+                  "en": "March",
+                  "vi": "tháng Ba"
+                }
+              ],
+              [
+                "juin",
+                {
+                  "en": "June",
+                  "vi": "tháng Sáu"
+                }
+              ],
+              [
+                "juillet",
+                {
+                  "en": "July",
+                  "vi": "tháng Bảy"
+                }
+              ],
+              [
+                "août",
+                {
+                  "en": "August",
+                  "vi": "tháng Tám"
+                }
+              ],
+              [
+                "décembre",
+                {
+                  "en": "December",
+                  "vi": "tháng Mười Hai"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "juin and juillet are easy to mix up: juin = June, juillet = July.",
+              "vi": "juin và juillet dễ nhầm: juin = tháng Sáu, juillet = tháng Bảy."
+            }
+          }
+        },
+        {
+          "id": "w06d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "dates",
+            "prompt": {
+              "en": "Which month comes after septembre?",
+              "vi": "Tháng nào đứng sau septembre?"
+            },
+            "options": [
+              "octobre",
+              "août",
+              "novembre"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "septembre → octobre → novembre.",
+              "vi": "septembre → octobre → novembre."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w06d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-months",
+        "o-years"
+      ],
+      "title": {
+        "en": "Grammar: saying the date",
+        "vi": "Ngữ pháp: nói ngày tháng"
+      },
+      "grammarTopic": {
+        "id": "g-dates",
+        "level": "a1",
+        "title": {
+          "en": "Dates: le + number + month; years; en + month",
+          "vi": "Ngày tháng: le + số + tháng; năm; en + tháng"
+        }
+      },
+      "steps": [
+        {
+          "id": "w06d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "le 14 juillet",
+            "vi": "le 14 juillet"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can say and understand dates, birthdays and years.",
+                "vi": "Cuối bài, bạn có thể nói và hiểu ngày tháng, ngày sinh nhật và năm."
+              }
+            },
+            {
+              "t": "patterns",
+              "rows": [
+                [
+                  "le 14 juillet",
+                  {
+                    "en": "le + number + month",
+                    "vi": "le + số + tháng"
+                  },
+                  {
+                    "en": "the 14th of July",
+                    "vi": "ngày 14 tháng Bảy"
+                  }
+                ],
+                [
+                  "le 1er mai (le premier mai)",
+                  {
+                    "en": "only the 1st uses premier",
+                    "vi": "chỉ ngày mùng 1 dùng premier"
+                  },
+                  {
+                    "en": "the 1st of May",
+                    "vi": "ngày 1 tháng Năm"
+                  }
+                ],
+                [
+                  "en juin / au mois de juin",
+                  {
+                    "en": "in + month",
+                    "vi": "trong tháng"
+                  },
+                  {
+                    "en": "in June",
+                    "vi": "vào tháng Sáu"
+                  }
+                ],
+                [
+                  "lundi 30 novembre 2026",
+                  {
+                    "en": "day, date, month, year",
+                    "vi": "thứ, ngày, tháng, năm"
+                  },
+                  {
+                    "en": "Monday 30 November 2026",
+                    "vi": "thứ Hai, ngày 30 tháng 11 năm 2026"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "French uses ordinary numbers for dates (le deux, le trois…), except the first: le premier. Written: le 1er.",
+                "vi": "Tiếng Pháp dùng số đếm thường cho ngày (le deux, le trois…), trừ ngày đầu tháng: le premier. Viết tắt: le 1er."
+              }
+            },
+            {
+              "t": "compare",
+              "text": {
+                "en": "Like Vietnamese, French puts the day before the month: 30/11/2026. English (US) often writes 11/30/2026.",
+                "vi": "Giống tiếng Việt, tiếng Pháp đặt ngày trước tháng: 30/11/2026. Tiếng Anh (Mỹ) thường viết 11/30/2026."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w06d03-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "Years and questions",
+            "vi": "Năm và câu hỏi"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Years from 2000: deux mille + number. 2026 = deux mille vingt-six. In a year: en 2026.",
+                "vi": "Năm từ 2000: deux mille + số. 2026 = deux mille vingt-six. Vào năm nào đó: en 2026."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "On est le combien, aujourd’hui ? — On est le 30.",
+                  {
+                    "en": "What’s the date today? — It’s the 30th.",
+                    "vi": "Hôm nay ngày bao nhiêu? — Ngày 30."
+                  }
+                ],
+                [
+                  "Quelle est la date, aujourd’hui ?",
+                  {
+                    "en": "What is today’s date? (more formal)",
+                    "vi": "Hôm nay là ngày mấy? (trang trọng hơn)"
+                  }
+                ],
+                [
+                  "Ton anniversaire, c’est quand ? — C’est le 12 mars.",
+                  {
+                    "en": "When is your birthday? — It’s on the 12th of March.",
+                    "vi": "Sinh nhật bạn là khi nào? — Ngày 12 tháng Ba."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "le un mai",
+                  "le premier mai (le 1er mai)",
+                  {
+                    "en": "The first day of the month: premier.",
+                    "vi": "Ngày đầu tháng: premier."
+                  }
+                ],
+                [
+                  "le juillet 14",
+                  "le 14 juillet",
+                  {
+                    "en": "Number before the month.",
+                    "vi": "Số đứng trước tháng."
+                  }
+                ],
+                [
+                  "en le juin",
+                  "en juin",
+                  {
+                    "en": "en + month, no article.",
+                    "vi": "en + tháng, không có mạo từ."
+                  }
+                ],
+                [
+                  "Juillet",
+                  "juillet",
+                  {
+                    "en": "No capital letter.",
+                    "vi": "Không viết hoa."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w06d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "dates",
+            "prompt": {
+              "en": "Write in letters: “the 1st of May” — le ___ mai",
+              "vi": "Viết bằng chữ: “ngày 1 tháng Năm” — le ___ mai"
+            },
+            "accepted": [
+              "premier"
+            ],
+            "explanation": {
+              "en": "le premier mai.",
+              "vi": "le premier mai."
+            },
+            "frame": "le ___ mai"
+          }
+        },
+        {
+          "id": "w06d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "dates",
+            "prompt": {
+              "en": "“The 14th of July” is…",
+              "vi": "“Ngày 14 tháng Bảy” là…"
+            },
+            "options": [
+              "le juillet 14",
+              "le quatorze juillet",
+              "le quatorzième juillet"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le + number + month: le quatorze juillet.",
+              "vi": "le + số + tháng: le quatorze juillet."
+            }
+          }
+        },
+        {
+          "id": "w06d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "dates",
+            "prompt": {
+              "en": "“In August” is…",
+              "vi": "“Vào tháng Tám” là…"
+            },
+            "options": [
+              "en août",
+              "le août",
+              "à août"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "en + month.",
+              "vi": "en + tháng."
+            }
+          }
+        },
+        {
+          "id": "w06d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Write the year 2026 in letters.",
+              "vi": "Viết năm 2026 bằng chữ."
+            },
+            "accepted": [
+              "deux mille vingt-six",
+              "deux-mille-vingt-six"
+            ],
+            "explanation": {
+              "en": "deux mille vingt-six. (mille never takes -s.)",
+              "vi": "deux mille vingt-six. (mille không bao giờ thêm -s.)"
+            }
+          }
+        },
+        {
+          "id": "w06d03-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "dates",
+            "prompt": {
+              "en": "Translate: “My birthday is on the 12th of March.” (numbers in digits are fine)",
+              "vi": "Dịch: “Sinh nhật tôi là ngày 12 tháng Ba.” (có thể viết số bằng chữ số)"
+            },
+            "accepted": [
+              "Mon anniversaire, c’est le 12 mars.",
+              "Mon anniversaire est le 12 mars.",
+              "Mon anniversaire, c’est le douze mars.",
+              "Mon anniversaire est le douze mars."
+            ],
+            "explanation": {
+              "en": "Mon anniversaire, c’est le 12 mars.",
+              "vi": "Mon anniversaire, c’est le 12 mars."
+            }
+          }
+        },
+        {
+          "id": "w06d03-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "dates",
+            "prompt": {
+              "en": "How do you ask the date informally?",
+              "vi": "Hỏi ngày một cách thân mật thế nào?"
+            },
+            "options": [
+              "Il est quelle heure ?",
+              "Tu as quel âge ?",
+              "On est le combien ?"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "On est le combien ? — On est le 30.",
+              "vi": "On est le combien ? — On est le 30."
+            }
+          }
+        },
+        {
+          "id": "w06d03-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "dates",
+            "prompt": {
+              "en": "Put the words in order: “Christmas is on the 25th of December.”",
+              "vi": "Sắp xếp các từ: “Giáng sinh là ngày 25 tháng Mười Hai.”"
+            },
+            "tokens": [
+              "décembre",
+              "le",
+              "Noël",
+              "25",
+              "est"
+            ],
+            "answer": [
+              "Noël",
+              "est",
+              "le",
+              "25",
+              "décembre"
+            ],
+            "explanation": {
+              "en": "Noël est le 25 décembre.",
+              "vi": "Noël est le 25 décembre."
+            }
+          }
+        },
+        {
+          "id": "w06d03-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "dates",
+            "prompt": {
+              "en": "Listen. Which date do you hear?",
+              "vi": "Nghe. Bạn nghe thấy ngày nào?"
+            },
+            "options": [
+              "12 June",
+              "2 July",
+              "12 July"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "le douze juillet.",
+              "vi": "le douze juillet."
+            },
+            "audio": "C’est le douze juillet.",
+            "optionsVi": [
+              "12 tháng Sáu",
+              "2 tháng Bảy",
+              "12 tháng Bảy"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w06d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 17,
+        "60": 22
+      },
+      "outcomes": [
+        "o-read-dates"
+      ],
+      "title": {
+        "en": "Reading: a programme and an invitation",
+        "vi": "Đọc: một chương trình và một lời mời"
+      },
+      "steps": [
+        {
+          "id": "w06d03-r-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Reading strategy: scan for what you need",
+            "vi": "Chiến lược đọc: lướt tìm thông tin cần"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "You don’t need to read a programme from top to bottom. Read the question first, then look only for the day, the date or the time you need.",
+                "vi": "Bạn không cần đọc một chương trình từ đầu đến cuối. Hãy đọc câu hỏi trước, rồi chỉ tìm thứ, ngày hoặc giờ bạn cần."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w06d03-r-t1",
+          "kind": "reading",
+          "heading": {
+            "en": "Médiathèque : le programme de décembre",
+            "vi": "Médiathèque : le programme de décembre"
+          },
+          "words": 40,
+          "origin": "original",
+          "paras": [
+            "Mercredi 2 décembre, 15 h : {{l’heure du conte|a-conte}} (enfants de 4 à 8 ans).",
+            "Samedi 5 décembre, 10 h 30 : {{atelier|a-atelier}} de conversation français-anglais. {{Gratuit|a-gratuit}} !",
+            "Vendredi 18 décembre, 20 h : concert de piano avec Kenji et des étudiants du {{Conservatoire|a-conserv}}.",
+            "{{Fermeture|a-fermeture}} : du jeudi 24 décembre au vendredi 1er janvier."
+          ],
+          "annotations": {
+            "a-conte": {
+              "fr": "l’heure du conte",
+              "en": "story time",
+              "vi": "giờ kể chuyện",
+              "note": null
+            },
+            "a-atelier": {
+              "fr": "un atelier",
+              "en": "a workshop",
+              "vi": "buổi sinh hoạt, hội thảo nhỏ",
+              "note": null
+            },
+            "a-gratuit": {
+              "fr": "gratuit / gratuite",
+              "en": "free (of charge)",
+              "vi": "miễn phí",
+              "note": null
+            },
+            "a-conserv": {
+              "fr": "le Conservatoire",
+              "en": "the music school (conservatoire)",
+              "vi": "nhạc viện",
+              "note": null
+            },
+            "a-fermeture": {
+              "fr": "la fermeture",
+              "en": "closure",
+              "vi": "thời gian đóng cửa",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w06d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "dates",
+            "prompt": {
+              "en": "When is the conversation workshop?",
+              "vi": "Buổi sinh hoạt hội thoại diễn ra khi nào?"
+            },
+            "options": [
+              "Wednesday 2 December, 3 p.m.",
+              "Saturday 5 December, 10:30 a.m.",
+              "Friday 18 December, 8 p.m."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Samedi 5 décembre, 10 h 30.",
+              "vi": "Samedi 5 décembre, 10 h 30."
+            },
+            "optionsVi": [
+              "Thứ Tư 2/12, 15 giờ",
+              "Thứ Bảy 5/12, 10 giờ 30",
+              "Thứ Sáu 18/12, 20 giờ"
+            ]
+          }
+        },
+        {
+          "id": "w06d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "time",
+            "prompt": {
+              "en": "What time is Kenji’s concert?",
+              "vi": "Buổi hòa nhạc của Kenji lúc mấy giờ?"
+            },
+            "options": [
+              "8 p.m.",
+              "3 p.m.",
+              "10:30 a.m."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "20 h = vingt heures (8 p.m.).",
+              "vi": "20 h = vingt heures (8 giờ tối)."
+            },
+            "optionsVi": [
+              "20 giờ",
+              "15 giờ",
+              "10 giờ 30"
+            ]
+          }
+        },
+        {
+          "id": "w06d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "dates",
+            "prompt": {
+              "en": "Is the médiathèque open on 31 December?",
+              "vi": "Médiathèque có mở cửa ngày 31/12 không?"
+            },
+            "options": [
+              "Yes, in the morning",
+              "Yes, all day",
+              "No, it is closed from 24 December to 1 January"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Fermeture : du jeudi 24 décembre au vendredi 1er janvier.",
+              "vi": "Fermeture : du jeudi 24 décembre au vendredi 1er janvier."
+            },
+            "optionsVi": [
+              "Có, buổi sáng",
+              "Có, cả ngày",
+              "Không, đóng cửa từ 24/12 đến 1/1"
+            ]
+          }
+        },
+        {
+          "id": "w06d03-r-t2",
+          "kind": "reading",
+          "heading": {
+            "en": "Invitation : les vingt ans de Léa",
+            "vi": "Invitation : les vingt ans de Léa"
+          },
+          "words": 48,
+          "origin": "original",
+          "paras": [
+            "Salut tout le monde !",
+            "Le 10 décembre, j’ai vingt ans ! On {{fête ça|a-fete}} samedi 12 décembre, à partir de 20 h, {{chez moi|a-chezmoi}}.",
+            "Il y a de la musique et un {{gâteau|a-gateau}} — mon frère Théo cuisine. Vous apportez une {{boisson|a-boisson}} ?",
+            "Réponse avant le 8 décembre, s’il vous plaît. Bisous, Léa"
+          ],
+          "annotations": {
+            "a-chezmoi": {
+              "fr": "chez moi",
+              "en": "at my place",
+              "vi": "ở nhà mình",
+              "note": null
+            },
+            "a-fete": {
+              "fr": "fêter quelque chose",
+              "en": "to celebrate something",
+              "vi": "ăn mừng điều gì",
+              "note": {
+                "en": "A regular -er verb: on fête ça = let’s celebrate it.",
+                "vi": "Động từ nhóm -er có quy tắc: on fête ça = cùng ăn mừng nhé."
+              }
+            },
+            "a-boisson": {
+              "fr": "une boisson",
+              "en": "a drink",
+              "vi": "đồ uống",
+              "note": null
+            },
+            "a-gateau": {
+              "fr": "le gâteau",
+              "en": "the cake",
+              "vi": "bánh ngọt, bánh kem",
+              "note": {
+                "en": "Plural with -x: les gâteaux.",
+                "vi": "Số nhiều với -x: les gâteaux."
+              }
+            }
+          }
+        },
+        {
+          "id": "w06d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "dates",
+            "prompt": {
+              "en": "When is Léa’s birthday?",
+              "vi": "Sinh nhật Léa là ngày nào?"
+            },
+            "options": [
+              "12 December",
+              "8 December",
+              "10 December"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Le 10 décembre, j’ai vingt ans !",
+              "vi": "Le 10 décembre, j’ai vingt ans !"
+            },
+            "optionsVi": [
+              "12 tháng 12",
+              "8 tháng 12",
+              "10 tháng 12"
+            ]
+          }
+        },
+        {
+          "id": "w06d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "dates",
+            "prompt": {
+              "en": "When is the party?",
+              "vi": "Bữa tiệc diễn ra khi nào?"
+            },
+            "options": [
+              "Saturday 12 December from 8 p.m.",
+              "Thursday 10 December at noon",
+              "Friday 18 December at 8 p.m."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "samedi 12 décembre, à partir de 20 h.",
+              "vi": "samedi 12 décembre, à partir de 20 h."
+            },
+            "optionsVi": [
+              "Thứ Bảy 12/12 từ 20 giờ",
+              "Thứ Năm 10/12 lúc trưa",
+              "Thứ Sáu 18/12 lúc 20 giờ"
+            ]
+          }
+        },
+        {
+          "id": "w06d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "dates",
+            "prompt": {
+              "en": "By when should guests answer?",
+              "vi": "Khách cần trả lời trước ngày nào?"
+            },
+            "options": [
+              "10 December",
+              "Before 8 December",
+              "12 December"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Réponse avant le 8 décembre.",
+              "vi": "Réponse avant le 8 décembre."
+            },
+            "optionsVi": [
+              "10 tháng 12",
+              "Trước ngày 8 tháng 12",
+              "12 tháng 12"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w06d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-months",
+        "o-years"
+      ],
+      "title": {
+        "en": "Writing and speaking: your important dates",
+        "vi": "Viết và nói: những ngày quan trọng của bạn"
+      },
+      "steps": [
+        {
+          "id": "w06d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write 3 sentences: your birthday, a holiday or festival you like (with its date), and when you study French.",
+            "vi": "Viết 3 câu: sinh nhật của bạn, một ngày lễ bạn thích (kèm ngày), và khi nào bạn học tiếng Pháp."
+          },
+          "model": "Mon anniversaire, c’est le 3 avril. J’adore le Têt : en 2027, c’est le 6 février. J’étudie le français le lundi et le jeudi.",
+          "hints": [
+            {
+              "re": "\\ble (1er|premier|[0-9]{1,2}|[a-zé-]+) (janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)\\b",
+              "label": {
+                "en": "A date: le + number + month.",
+                "vi": "Đã có ngày: le + số + tháng."
+              },
+              "miss": {
+                "en": "Give a date: le 3 avril, le 1er mai…",
+                "vi": "Ghi một ngày: le 3 avril, le 1er mai…"
+              }
+            },
+            {
+              "re": "\\banniversaire\\b",
+              "label": {
+                "en": "Your birthday.",
+                "vi": "Đã có sinh nhật."
+              },
+              "miss": {
+                "en": "Say when your birthday is: Mon anniversaire, c’est le…",
+                "vi": "Nói sinh nhật bạn: Mon anniversaire, c’est le…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Months without capital letters.",
+              "vi": "Tên tháng không viết hoa."
+            },
+            {
+              "en": "le 1er (premier), then le 2, le 3…",
+              "vi": "le 1er (premier), rồi le 2, le 3…"
+            },
+            {
+              "en": "en + month or year: en mars, en 2027.",
+              "vi": "en + tháng hoặc năm: en mars, en 2027."
+            }
+          ]
+        },
+        {
+          "id": "w06d03-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "A friend asks when your birthday is. Answer.",
+            "vi": "Một người bạn hỏi sinh nhật bạn là khi nào. Trả lời."
+          },
+          "question": "Ton anniversaire, c’est quand ?",
+          "reference": "C’est le 3 avril. Et toi ?"
+        }
+      ]
+    },
+    {
+      "id": "w06d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-months"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w06d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "dates",
+            "prompt": {
+              "en": "Which month is juin?",
+              "vi": "juin là tháng nào?"
+            },
+            "options": [
+              "July",
+              "June",
+              "January"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "juin = June; juillet = July.",
+              "vi": "juin = tháng Sáu; juillet = tháng Bảy."
+            },
+            "optionsVi": [
+              "tháng Bảy",
+              "tháng Sáu",
+              "tháng Một"
+            ]
+          }
+        },
+        {
+          "id": "w06d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "dates",
+            "prompt": {
+              "en": "Write “in March” in French.",
+              "vi": "Viết “vào tháng Ba” bằng tiếng Pháp."
+            },
+            "accepted": [
+              "en mars",
+              "au mois de mars"
+            ],
+            "explanation": {
+              "en": "en mars.",
+              "vi": "en mars."
+            }
+          }
+        },
+        {
+          "id": "w06d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "time",
+            "prompt": {
+              "en": "Review from day 2: 20 h 30 on a cinema timetable is…",
+              "vi": "Ôn ngày 2: 20 h 30 trên lịch chiếu phim là…"
+            },
+            "options": [
+              "vingt heures trente",
+              "huit heures et quart",
+              "vingt heures et quart"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "24-hour clock: vingt heures trente.",
+              "vi": "Hệ 24 giờ: vingt heures trente."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -41,6 +41,11 @@ module.exports = {
     adjectives: L('Adjective agreement', 'Sự hòa hợp của tính từ'),
     appearance: L('Describing appearance', 'Miêu tả ngoại hình'),
     personality: L('Describing personality', 'Miêu tả tính cách'),
+    days: L('Days of the week', 'Các ngày trong tuần'),
+    time: L('Telling the time', 'Nói giờ'),
+    dates: L('Dates and months', 'Ngày tháng'),
+    routine: L('Daily routine', 'Sinh hoạt hằng ngày'),
+    frequency: L('How often', 'Tần suất'),
   },
   pos: {
     determiner: L('determiner', 'từ hạn định'), verb: L('verb', 'động từ'), pronoun: L('pronoun', 'đại từ'),

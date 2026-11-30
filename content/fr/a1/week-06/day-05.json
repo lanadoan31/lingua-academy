@@ -1,0 +1,1094 @@
+{
+  "id": "fr-a1-w06-d05",
+  "language": "fr",
+  "level": "a1",
+  "week": 6,
+  "day": 5,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Vietnamese tip about jamais was ambiguous (could be read as “jamais never needs negation”); reworded. Continuity checked: Linh’s and Minh’s class is on Monday and Wednesday evenings."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "How often? Making an appointment",
+    "vi": "Bao lâu một lần? Đặt lịch hẹn"
+  },
+  "prerequisites": [
+    "fr-a1-w06-d04"
+  ],
+  "outcomes": [
+    {
+      "id": "o-frequency",
+      "en": "Say how often you do things: toujours, souvent, parfois, tous les jours.",
+      "vi": "Nói bạn làm việc gì thường xuyên đến đâu: toujours, souvent, parfois, tous les jours."
+    },
+    {
+      "id": "o-appointment",
+      "en": "Suggest a day and time, accept or offer another, and make an appointment by phone.",
+      "vi": "Đề nghị ngày giờ, nhận lời hoặc đề nghị lúc khác, và đặt lịch hẹn qua điện thoại."
+    },
+    {
+      "id": "o-when",
+      "en": "Ask quand ? and à quelle heure ?",
+      "vi": "Hỏi quand ? và à quelle heure ?"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-toujours",
+      "fr": "toujours",
+      "pos": "adverb",
+      "ipa": "tu.ʒuʁ",
+      "en": "always; still",
+      "vi": "luôn luôn; vẫn",
+      "ex": {
+        "fr": "Je téléphone toujours à ma famille le dimanche.",
+        "en": "I always phone my family on Sundays.",
+        "vi": "Chủ nhật tôi luôn gọi điện cho gia đình."
+      },
+      "note": {
+        "en": "After the verb, like souvent.",
+        "vi": "Đứng sau động từ, giống souvent."
+      }
+    },
+    {
+      "id": "v-parfois",
+      "fr": "parfois",
+      "pos": "adverb",
+      "ipa": "paʁ.fwa",
+      "en": "sometimes",
+      "vi": "thỉnh thoảng",
+      "ex": {
+        "fr": "Parfois, nous dînons au restaurant.",
+        "en": "Sometimes we have dinner at a restaurant.",
+        "vi": "Thỉnh thoảng chúng tôi ăn tối ở nhà hàng."
+      },
+      "note": {
+        "en": "After the verb or at the start of the sentence.",
+        "vi": "Đứng sau động từ hoặc ở đầu câu."
+      }
+    },
+    {
+      "id": "v-dhabitude",
+      "fr": "d’habitude",
+      "pos": "adverb",
+      "ipa": "da.bi.tyd",
+      "en": "usually",
+      "vi": "thường thường, thông thường",
+      "ex": {
+        "fr": "D’habitude, je rentre à six heures.",
+        "en": "Usually I get home at six.",
+        "vi": "Thường thì tôi về nhà lúc sáu giờ."
+      },
+      "note": {
+        "en": "Usually at the start of the sentence.",
+        "vi": "Thường đứng ở đầu câu."
+      }
+    },
+    {
+      "id": "v-touslesjours",
+      "fr": "tous les jours",
+      "pos": "expression",
+      "ipa": "tu le ʒuʁ",
+      "en": "every day",
+      "vi": "mỗi ngày, hằng ngày",
+      "ex": {
+        "fr": "Nam joue au football tous les jours.",
+        "en": "Nam plays football every day.",
+        "vi": "Nam chơi bóng đá mỗi ngày."
+      },
+      "note": {
+        "en": "Also: toutes les semaines (every week), une fois par semaine (once a week).",
+        "vi": "Cũng có: toutes les semaines (mỗi tuần), une fois par semaine (mỗi tuần một lần)."
+      }
+    },
+    {
+      "id": "v-rendezvous",
+      "fr": "rendez-vous",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "rendez-vous",
+      "ipa": "ʁɑ̃.de.vu",
+      "en": "appointment; meeting (with a friend)",
+      "vi": "cuộc hẹn",
+      "ex": {
+        "fr": "J’ai rendez-vous chez le médecin jeudi.",
+        "en": "I have a doctor’s appointment on Thursday.",
+        "vi": "Thứ Năm tôi có hẹn với bác sĩ."
+      },
+      "note": {
+        "en": "Same form in the plural. Rendez-vous à 15 h ! = Let’s meet at 3 p.m.!",
+        "vi": "Số nhiều giữ nguyên. Rendez-vous à 15 h ! = Hẹn gặp lúc 15 giờ nhé!"
+      }
+    },
+    {
+      "id": "v-libre",
+      "fr": "libre",
+      "pos": "adjective",
+      "ipa": "libʁ",
+      "en": "free, available",
+      "vi": "rảnh, trống",
+      "ex": {
+        "fr": "Tu es libre samedi ?",
+        "en": "Are you free on Saturday?",
+        "vi": "Thứ Bảy bạn có rảnh không?"
+      },
+      "note": {
+        "en": "Not “free of charge” — that is gratuit.",
+        "vi": "Không phải “miễn phí” — miễn phí là gratuit."
+      }
+    },
+    {
+      "id": "v-quand",
+      "fr": "quand",
+      "pos": "adverb",
+      "ipa": "kɑ̃",
+      "en": "when",
+      "vi": "khi nào",
+      "ex": {
+        "fr": "Le concert, c’est quand ?",
+        "en": "When is the concert?",
+        "vi": "Buổi hòa nhạc là khi nào?"
+      },
+      "note": {
+        "en": "The d is silent, except in liaison: Quand est-ce que… [kɑ̃.t‿ɛs.kə].",
+        "vi": "Chữ d không đọc, trừ khi nối âm: Quand est-ce que… [kɑ̃.t‿ɛs.kə]."
+      }
+    },
+    {
+      "id": "v-aquelleheure",
+      "fr": "À quelle heure ?",
+      "pos": "expression",
+      "ipa": "a kɛ.l‿œʁ",
+      "en": "At what time?",
+      "vi": "Lúc mấy giờ?",
+      "ex": {
+        "fr": "— Le film commence à quelle heure ? — À vingt heures.",
+        "en": "— What time does the film start? — At 8 p.m.",
+        "vi": "— Phim bắt đầu lúc mấy giờ? — Lúc 20 giờ."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w06d05-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-frequency",
+        "o-appointment"
+      ],
+      "title": {
+        "en": "New words: how often and when",
+        "vi": "Từ mới: bao lâu một lần và khi nào"
+      },
+      "words": [
+        "v-toujours",
+        "v-parfois",
+        "v-dhabitude",
+        "v-touslesjours",
+        "v-rendezvous",
+        "v-libre",
+        "v-quand",
+        "v-aquelleheure"
+      ],
+      "steps": [
+        {
+          "id": "w06d05-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "frequency",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "toujours",
+                {
+                  "en": "always",
+                  "vi": "luôn luôn"
+                }
+              ],
+              [
+                "parfois",
+                {
+                  "en": "sometimes",
+                  "vi": "thỉnh thoảng"
+                }
+              ],
+              [
+                "d’habitude",
+                {
+                  "en": "usually",
+                  "vi": "thường thường"
+                }
+              ],
+              [
+                "tous les jours",
+                {
+                  "en": "every day",
+                  "vi": "mỗi ngày"
+                }
+              ],
+              [
+                "libre",
+                {
+                  "en": "free, available",
+                  "vi": "rảnh"
+                }
+              ],
+              [
+                "quand",
+                {
+                  "en": "when",
+                  "vi": "khi nào"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w06d05-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "frequency",
+            "prompt": {
+              "en": "Put in order, from most to least often: souvent, toujours, parfois",
+              "vi": "Sắp xếp từ thường xuyên nhất đến ít nhất: souvent, toujours, parfois"
+            },
+            "options": [
+              "souvent, toujours, parfois",
+              "parfois, souvent, toujours",
+              "toujours, souvent, parfois"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "toujours (always) > souvent (often) > parfois (sometimes).",
+              "vi": "toujours (luôn luôn) > souvent (thường) > parfois (thỉnh thoảng)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w06d05-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-frequency",
+        "o-when",
+        "o-appointment"
+      ],
+      "title": {
+        "en": "Grammar: frequency, and arranging a time",
+        "vi": "Ngữ pháp: tần suất, và hẹn giờ"
+      },
+      "grammarTopic": {
+        "id": "g-frequency",
+        "level": "a1",
+        "title": {
+          "en": "Frequency adverbs; quand, à quelle heure; making an appointment",
+          "vi": "Trạng từ tần suất; quand, à quelle heure; đặt lịch hẹn"
+        }
+      },
+      "steps": [
+        {
+          "id": "w06d05-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "How often?",
+            "vi": "Bao lâu một lần?"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can talk about your habits and agree on a day and time with someone.",
+                "vi": "Cuối bài, bạn có thể nói về thói quen của mình và thống nhất ngày giờ với ai đó."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Je téléphone toujours à ma famille le dimanche.",
+                  {
+                    "en": "always — after the verb",
+                    "vi": "luôn luôn — sau động từ"
+                  }
+                ],
+                [
+                  "Je regarde souvent des films.",
+                  {
+                    "en": "often — after the verb",
+                    "vi": "thường — sau động từ"
+                  }
+                ],
+                [
+                  "Je cuisine parfois. / Parfois, je cuisine.",
+                  {
+                    "en": "sometimes — after the verb or at the start",
+                    "vi": "thỉnh thoảng — sau động từ hoặc ở đầu câu"
+                  }
+                ],
+                [
+                  "D’habitude, je rentre à six heures.",
+                  {
+                    "en": "usually — at the start",
+                    "vi": "thường thường — ở đầu câu"
+                  }
+                ],
+                [
+                  "Il joue au football tous les jours.",
+                  {
+                    "en": "every day — at the end",
+                    "vi": "mỗi ngày — ở cuối câu"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Never (jamais) needs negation, which comes in week 7.",
+                "vi": "Muốn nói “không bao giờ” (jamais) thì cần câu phủ định, sẽ học ở tuần 7."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w06d05-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "Arranging a time",
+            "vi": "Hẹn giờ"
+          },
+          "blocks": [
+            {
+              "t": "patterns",
+              "rows": [
+                [
+                  "Tu es libre samedi ?",
+                  {
+                    "en": "asking a friend",
+                    "vi": "hỏi bạn bè"
+                  },
+                  {
+                    "en": "Are you free on Saturday?",
+                    "vi": "Thứ Bảy bạn rảnh không?"
+                  }
+                ],
+                [
+                  "Samedi, je travaille. Dimanche, c’est possible ?",
+                  {
+                    "en": "offering another day",
+                    "vi": "đề nghị ngày khác"
+                  },
+                  {
+                    "en": "On Saturday I’m working. Is Sunday possible?",
+                    "vi": "Thứ Bảy mình đi làm. Chủ nhật được không?"
+                  }
+                ],
+                [
+                  "Rendez-vous à quelle heure ? — À trois heures.",
+                  {
+                    "en": "fixing the time",
+                    "vi": "chốt giờ"
+                  },
+                  {
+                    "en": "Meet at what time? — At three.",
+                    "vi": "Hẹn lúc mấy giờ? — Lúc ba giờ."
+                  }
+                ],
+                [
+                  "Je voudrais un rendez-vous, s’il vous plaît.",
+                  {
+                    "en": "polite: at a doctor’s, an office",
+                    "vi": "lịch sự: ở phòng khám, văn phòng"
+                  },
+                  {
+                    "en": "I would like an appointment, please.",
+                    "vi": "Tôi muốn đặt một cuộc hẹn."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Je voudrais (I would like) is the polite way to ask for something. Learn it as a set phrase for now; the verb vouloir comes in week 10.",
+                "vi": "Je voudrais (tôi muốn) là cách lịch sự để xin điều gì đó. Tạm thời hãy học như một cụm cố định; động từ vouloir sẽ học ở tuần 10."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Je toujours téléphone.",
+                  "Je téléphone toujours.",
+                  {
+                    "en": "toujours goes after the verb.",
+                    "vi": "toujours đứng sau động từ."
+                  }
+                ],
+                [
+                  "Tu es gratuit samedi ?",
+                  "Tu es libre samedi ?",
+                  {
+                    "en": "Available = libre; gratuit = free of charge.",
+                    "vi": "Rảnh = libre; gratuit = miễn phí."
+                  }
+                ],
+                [
+                  "À quelle heure tu es libre à ?",
+                  "Tu es libre à quelle heure ?",
+                  {
+                    "en": "Only one à.",
+                    "vi": "Chỉ dùng một à."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w06d05-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "frequency",
+            "prompt": {
+              "en": "Put the words in order: “I always work on Mondays.”",
+              "vi": "Sắp xếp các từ: “Thứ Hai nào tôi cũng làm việc.”"
+            },
+            "tokens": [
+              "lundi",
+              "toujours",
+              "Je",
+              "le",
+              "travaille"
+            ],
+            "answer": [
+              "Je",
+              "travaille",
+              "toujours",
+              "le",
+              "lundi"
+            ],
+            "explanation": {
+              "en": "Je travaille toujours le lundi. — toujours after the verb.",
+              "vi": "Je travaille toujours le lundi. — toujours sau động từ."
+            }
+          }
+        },
+        {
+          "id": "w06d05-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "frequency",
+            "prompt": {
+              "en": "Choose the correct sentence.",
+              "vi": "Chọn câu đúng."
+            },
+            "options": [
+              "Elle souvent cuisine.",
+              "Elle cuisine souvent."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "souvent after the verb.",
+              "vi": "souvent sau động từ."
+            }
+          }
+        },
+        {
+          "id": "w06d05-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "frequency",
+            "prompt": {
+              "en": "“Are you free on Friday?”",
+              "vi": "“Thứ Sáu bạn rảnh không?”"
+            },
+            "options": [
+              "Tu es libre vendredi ?",
+              "Tu es gratuit vendredi ?",
+              "Tu as libre vendredi ?"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "être libre = to be free, available.",
+              "vi": "être libre = rảnh."
+            }
+          }
+        },
+        {
+          "id": "w06d05-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "frequency",
+            "prompt": {
+              "en": "Translate: “Usually, I have dinner at eight.”",
+              "vi": "Dịch: “Thường thì tôi ăn tối lúc tám giờ.”"
+            },
+            "accepted": [
+              "D’habitude, je dîne à huit heures.",
+              "D’habitude je dîne à huit heures.",
+              "D’habitude, je dîne à 20 h.",
+              "D’habitude, je dîne à vingt heures."
+            ],
+            "explanation": {
+              "en": "D’habitude, je dîne à huit heures.",
+              "vi": "D’habitude, je dîne à huit heures."
+            }
+          }
+        },
+        {
+          "id": "w06d05-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "time",
+            "prompt": {
+              "en": "Your friend asks: “Rendez-vous à quelle heure ?” You answer:",
+              "vi": "Bạn của bạn hỏi: “Rendez-vous à quelle heure ?” Bạn trả lời:"
+            },
+            "options": [
+              "Samedi.",
+              "Au cinéma.",
+              "À trois heures."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "à quelle heure → à + time.",
+              "vi": "à quelle heure → à + giờ."
+            }
+          }
+        },
+        {
+          "id": "w06d05-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "frequency",
+            "prompt": {
+              "en": "At the doctor’s, on the phone, you say:",
+              "vi": "Gọi điện đến phòng khám, bạn nói:"
+            },
+            "options": [
+              "Je voudrais un rendez-vous, s’il vous plaît.",
+              "Tu es libre, docteur ?",
+              "Rendez-vous à trois heures !"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Polite: Je voudrais un rendez-vous, s’il vous plaît.",
+              "vi": "Lịch sự: Je voudrais un rendez-vous, s’il vous plaît."
+            }
+          }
+        },
+        {
+          "id": "w06d05-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "frequency",
+            "prompt": {
+              "en": "Translate: “When is the class?” (informal)",
+              "vi": "Dịch: “Lớp học là khi nào?” (thân mật)"
+            },
+            "accepted": [
+              "Le cours, c’est quand ?",
+              "Le cours est quand ?",
+              "C’est quand, le cours ?"
+            ],
+            "explanation": {
+              "en": "Le cours, c’est quand ?",
+              "vi": "Le cours, c’est quand ?"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w06d05-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-appointment"
+      ],
+      "title": {
+        "en": "Listening: arranging to meet",
+        "vi": "Nghe: hẹn gặp"
+      },
+      "steps": [
+        {
+          "id": "w06d05-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Next tandem meeting",
+            "vi": "Buổi trao đổi ngôn ngữ tới"
+          },
+          "context": {
+            "en": "Bastien and Linh arrange their next language exchange.",
+            "vi": "Bastien và Linh hẹn buổi trao đổi ngôn ngữ tiếp theo."
+          },
+          "lines": [
+            {
+              "sp": "Bastien",
+              "fr": "Tu es libre quand, cette semaine ?",
+              "en": "When are you free this week?",
+              "vi": "Tuần này bạn rảnh khi nào?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Le lundi et le mercredi, j’ai cours le soir. Jeudi, c’est possible ?",
+              "en": "On Mondays and Wednesdays I have class in the evening. Is Thursday possible?",
+              "vi": "Thứ Hai và thứ Tư mình có lớp buổi tối. Thứ Năm được không?"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "Jeudi, d’accord. À quelle heure ?",
+              "en": "Thursday, OK. At what time?",
+              "vi": "Thứ Năm, được. Mấy giờ?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "À dix-huit heures, au café de Karim ?",
+              "en": "At 6 p.m., at Karim’s café?",
+              "vi": "18 giờ, ở quán cà phê chỗ Karim làm nhé?"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "Parfait. Et d’habitude, je suis toujours en retard… mais jeudi, je suis à l’heure, promis !",
+              "en": "Perfect. And usually I’m always late… but on Thursday I’ll be on time, I promise!",
+              "vi": "Tuyệt. Mà thường thì mình hay đến muộn lắm… nhưng thứ Năm này mình sẽ đúng giờ, hứa đấy!"
+            }
+          ],
+          "glossary": [
+            [
+              "cette semaine",
+              {
+                "en": "this week",
+                "vi": "tuần này"
+              }
+            ],
+            [
+              "le café de Karim",
+              {
+                "en": "the café where Karim works",
+                "vi": "quán cà phê nơi Karim làm việc"
+              }
+            ],
+            [
+              "en retard / à l’heure",
+              {
+                "en": "late / on time",
+                "vi": "muộn / đúng giờ"
+              }
+            ],
+            [
+              "promis !",
+              {
+                "en": "promise!",
+                "vi": "hứa đấy!"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w06d05-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "days",
+            "prompt": {
+              "en": "When do they meet?",
+              "vi": "Họ gặp nhau khi nào?"
+            },
+            "options": [
+              "Monday",
+              "Thursday at 6 p.m.",
+              "Wednesday evening"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Jeudi … À dix-huit heures.",
+              "vi": "Jeudi … À dix-huit heures."
+            },
+            "optionsVi": [
+              "Thứ Hai",
+              "Thứ Năm lúc 18 giờ",
+              "Tối thứ Tư"
+            ]
+          }
+        },
+        {
+          "id": "w06d05-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "frequency",
+            "prompt": {
+              "en": "What is Bastien usually like?",
+              "vi": "Bastien thường như thế nào?"
+            },
+            "options": [
+              "Always early",
+              "Always late",
+              "Always busy"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "d’habitude, je suis toujours en retard.",
+              "vi": "d’habitude, je suis toujours en retard."
+            },
+            "optionsVi": [
+              "Luôn đến sớm",
+              "Luôn đến muộn",
+              "Luôn bận rộn"
+            ]
+          }
+        },
+        {
+          "id": "w06d05-l-d2",
+          "kind": "dialogue",
+          "heading": {
+            "en": "At the doctor’s, by phone",
+            "vi": "Gọi điện đến phòng khám"
+          },
+          "context": {
+            "en": "Minh phones a doctor’s surgery.",
+            "vi": "Minh gọi điện đến phòng khám của bác sĩ."
+          },
+          "lines": [
+            {
+              "sp": "Secrétaire",
+              "fr": "Cabinet du docteur Morel, bonjour !",
+              "en": "Dr Morel’s surgery, hello!",
+              "vi": "Phòng khám bác sĩ Morel xin nghe!"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Bonjour, madame. Je voudrais un rendez-vous, s’il vous plaît.",
+              "en": "Hello. I would like an appointment, please.",
+              "vi": "Chào chị. Tôi muốn đặt lịch hẹn ạ."
+            },
+            {
+              "sp": "Secrétaire",
+              "fr": "Mardi à neuf heures et quart ?",
+              "en": "Tuesday at a quarter past nine?",
+              "vi": "Thứ Ba lúc chín giờ mười lăm được không ạ?"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Désolé, le mardi matin, j’ai cours. Mercredi après-midi, c’est possible ?",
+              "en": "Sorry, on Tuesday mornings I have classes. Is Wednesday afternoon possible?",
+              "vi": "Xin lỗi, sáng thứ Ba tôi có giờ học. Chiều thứ Tư có được không ạ?"
+            },
+            {
+              "sp": "Secrétaire",
+              "fr": "Mercredi à seize heures trente. Votre nom, s’il vous plaît ?",
+              "en": "Wednesday at 4:30 p.m. Your name, please?",
+              "vi": "Thứ Tư lúc 16 giờ 30. Xin cho biết tên anh?"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Tran, T-R-A-N. Merci beaucoup, madame !",
+              "en": "Tran, T-R-A-N. Thank you very much!",
+              "vi": "Tran, T-R-A-N. Cảm ơn chị nhiều!"
+            }
+          ],
+          "glossary": [
+            [
+              "le cabinet (médical)",
+              {
+                "en": "the (doctor’s) surgery, practice",
+                "vi": "phòng khám"
+              }
+            ],
+            [
+              "j’ai cours",
+              {
+                "en": "I have class(es)",
+                "vi": "tôi có giờ học"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w06d05-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "time",
+            "prompt": {
+              "en": "When is Minh’s appointment?",
+              "vi": "Lịch hẹn của Minh là khi nào?"
+            },
+            "options": [
+              "Tuesday at 9:15",
+              "Wednesday at 4:30 p.m.",
+              "Wednesday at 6 p.m."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Mercredi à seize heures trente.",
+              "vi": "Mercredi à seize heures trente."
+            },
+            "optionsVi": [
+              "Thứ Ba lúc 9 giờ 15",
+              "Thứ Tư lúc 16 giờ 30",
+              "Thứ Tư lúc 18 giờ"
+            ]
+          }
+        },
+        {
+          "id": "w06d05-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "days",
+            "prompt": {
+              "en": "Why not Tuesday morning?",
+              "vi": "Tại sao không phải sáng thứ Ba?"
+            },
+            "options": [
+              "Minh has classes",
+              "The doctor is not there",
+              "Minh works"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le mardi matin, j’ai cours.",
+              "vi": "le mardi matin, j’ai cours."
+            },
+            "optionsVi": [
+              "Minh có giờ học",
+              "Bác sĩ không có mặt",
+              "Minh đi làm"
+            ]
+          }
+        },
+        {
+          "id": "w06d05-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Tu es libre jeudi ?"
+            ],
+            "explanation": {
+              "en": "libre: free, available; jeudi without a capital.",
+              "vi": "libre: rảnh; jeudi không viết hoa."
+            },
+            "audio": "Tu es libre jeudi ?",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w06d05-speak",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-frequency",
+        "o-appointment"
+      ],
+      "title": {
+        "en": "Speaking: role-plays",
+        "vi": "Nói: đóng vai"
+      },
+      "steps": [
+        {
+          "id": "w06d05-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "A friend asks whether you often watch television. Answer with a frequency word.",
+            "vi": "Một người bạn hỏi bạn có hay xem ti vi không. Trả lời với một từ chỉ tần suất."
+          },
+          "question": "Tu regardes souvent la télévision ?",
+          "reference": "Parfois, le soir. Mais j’écoute la radio tous les jours."
+        },
+        {
+          "id": "w06d05-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "A friend asks if you are free on Saturday. You work; suggest Sunday afternoon.",
+            "vi": "Một người bạn hỏi thứ Bảy bạn có rảnh không. Bạn đi làm; hãy đề nghị chiều Chủ nhật."
+          },
+          "question": "Tu es libre samedi ?",
+          "reference": "Désolé, samedi, je travaille. Dimanche après-midi, c’est possible ?"
+        },
+        {
+          "id": "w06d05-s3",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Phone a doctor’s surgery. Greet politely, ask for an appointment and suggest Thursday morning.",
+            "vi": "Gọi điện đến phòng khám. Chào lịch sự, xin đặt lịch hẹn và đề nghị sáng thứ Năm."
+          },
+          "question": "Cabinet médical, bonjour !",
+          "reference": "Bonjour, madame. Je voudrais un rendez-vous, s’il vous plaît. Jeudi matin, c’est possible ?"
+        },
+        {
+          "id": "w06d05-s4",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "A friend asks what you do on Sundays. Describe your usual Sunday.",
+            "vi": "Một người bạn hỏi bạn làm gì vào Chủ nhật. Miêu tả một ngày Chủ nhật bình thường của bạn."
+          },
+          "question": "Tu fais quoi le dimanche ?",
+          "reference": "D’habitude, je reste à la maison. Je téléphone toujours à ma famille et parfois, je cuisine avec des amis."
+        }
+      ]
+    },
+    {
+      "id": "w06d05-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-frequency"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w06d05-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "frequency",
+            "prompt": {
+              "en": "Where does toujours go? “Elle (1) arrive (2) à l’heure.”",
+              "vi": "toujours đứng ở đâu? “Elle (1) arrive (2) à l’heure.”"
+            },
+            "options": [
+              "position 1",
+              "position 2"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "After the verb: Elle arrive toujours à l’heure.",
+              "vi": "Sau động từ: Elle arrive toujours à l’heure."
+            },
+            "optionsVi": [
+              "vị trí 1",
+              "vị trí 2"
+            ]
+          }
+        },
+        {
+          "id": "w06d05-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "time",
+            "prompt": {
+              "en": "Translate: “At what time?”",
+              "vi": "Dịch: “Lúc mấy giờ?”"
+            },
+            "accepted": [
+              "À quelle heure ?"
+            ],
+            "explanation": {
+              "en": "À quelle heure ?",
+              "vi": "À quelle heure ?"
+            }
+          }
+        },
+        {
+          "id": "w06d05-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Review from day 4: deux cent cinquante = ?",
+              "vi": "Ôn ngày 4: deux cent cinquante = ?"
+            },
+            "options": [
+              "250",
+              "205",
+              "2050"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "2 × 100 + 50 = 250.",
+              "vi": "2 × 100 + 50 = 250."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

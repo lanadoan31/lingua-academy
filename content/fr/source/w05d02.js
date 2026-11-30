@@ -135,8 +135,8 @@ const day = {
           prompt: L('Write two sentences: one about a man and one about a woman in your family, with the same adjective.', 'Viết hai câu: một câu về một người nam và một câu về một người nữ trong gia đình bạn, với cùng một tính từ.'),
           model: 'Mon père est grand. Ma mère est grande aussi.',
           hints: [
-            { re: '\\b(grand|petit|blond|brun|gentil|âgé)\\b', label: L('A masculine adjective.', 'Đã có tính từ giống đực.'), miss: L('Describe a man: grand, petit, blond…', 'Miêu tả một người nam: grand, petit, blond…') },
-            { re: '\\b(grande|petite|blonde|brune|gentille|âgée)\\b', label: L('A feminine adjective.', 'Đã có tính từ giống cái.'), miss: L('Describe a woman: grande, petite, blonde…', 'Miêu tả một người nữ: grande, petite, blonde…') }],
+            { re: '(?<![a-zà-ÿœ])(grand|petit|blond|brun|gentil|âgé)(?![a-zà-ÿœ])', label: L('A masculine adjective.', 'Đã có tính từ giống đực.'), miss: L('Describe a man: grand, petit, blond…', 'Miêu tả một người nam: grand, petit, blond…') },
+            { re: '(?<![a-zà-ÿœ])(grande|petite|blonde|brune|gentille|âgée)(?![a-zà-ÿœ])', label: L('A feminine adjective.', 'Đã có tính từ giống cái.'), miss: L('Describe a woman: grande, petite, blonde…', 'Miêu tả một người nữ: grande, petite, blonde…') }],
           checklist: [L('-e for a woman; gentil → gentille.', '-e với người nữ; gentil → gentille.'), L('être, not avoir: il est grand.', 'Dùng être, không dùng avoir: il est grand.')] },
       ],
     },

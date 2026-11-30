@@ -1964,7 +1964,7 @@
               }
             },
             {
-              "re": "\\b(au revoir|bonne journée|à bientôt)\\b",
+              "re": "(?<![a-zà-ÿœ])(au revoir|bonne journée|à bientôt)(?![a-zà-ÿœ])",
               "label": {
                 "en": "Goodbye found.",
                 "vi": "Đã có lời tạm biệt."
