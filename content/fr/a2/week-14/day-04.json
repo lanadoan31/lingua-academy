@@ -1,0 +1,996 @@
+{
+  "id": "fr-a2-w14-d04",
+  "language": "fr",
+  "level": "a2",
+  "week": 14,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "An object pronoun (je suis allé les chercher, week 21) removed from the model and the plan table. An untaught verb (ranger) simplified. Answers rebalanced. Checked: the être list (movement or change of state), agreement with nous / vous / on, no agreement with avoir, la veille / le lendemain in past stories."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "A visit to tell: avoir and être together",
+    "vi": "Kể về một chuyến thăm: avoir và être cùng nhau"
+  },
+  "prerequisites": [
+    "fr-a2-w14-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-aux-choice",
+      "en": "Choose avoir or être in a story and make être participles agree (nous sommes allés, on est partis).",
+      "vi": "Chọn avoir hay être trong một câu chuyện và cho phân từ đi với être hòa hợp (nous sommes allés, on est partis)."
+    },
+    {
+      "id": "o-narrate-visit",
+      "en": "Write the story of a visit or a short trip with le lendemain, la veille, plus tard.",
+      "vi": "Viết câu chuyện về một chuyến thăm hay chuyến đi ngắn với le lendemain, la veille, plus tard."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-revenir",
+      "fr": "revenir",
+      "pos": "verb",
+      "ipa": "ʁə.və.niʁ",
+      "en": "to come back",
+      "vi": "quay lại, trở lại",
+      "conj": {
+        "en": "like venir: je reviens… ils reviennent — passé composé: je suis revenu(e)",
+        "vi": "giống venir: je reviens… ils reviennent — passé composé: je suis revenu(e)"
+      },
+      "ex": {
+        "fr": "Elle est revenue chercher son téléphone.",
+        "en": "She came back to get her phone.",
+        "vi": "Cô ấy quay lại lấy điện thoại."
+      },
+      "note": null
+    },
+    {
+      "id": "v-repartir",
+      "fr": "repartir",
+      "pos": "verb",
+      "ipa": "ʁə.paʁ.tiʁ",
+      "en": "to leave again, to set off again",
+      "vi": "lại đi, lên đường trở về",
+      "ex": {
+        "fr": "Mes parents sont repartis lundi.",
+        "en": "My parents left again on Monday.",
+        "vi": "Bố mẹ tôi đã về vào thứ hai."
+      },
+      "note": {
+        "en": "re- = again: revenir, repartir, recommencer.",
+        "vi": "re- = lại: revenir, repartir, recommencer."
+      }
+    },
+    {
+      "id": "v-puis",
+      "fr": "puis",
+      "pos": "adverb",
+      "ipa": "pɥi",
+      "en": "then",
+      "vi": "rồi, sau đó",
+      "ex": {
+        "fr": "Nous avons mangé, puis nous sommes sortis.",
+        "en": "We ate, then we went out.",
+        "vi": "Chúng tôi ăn, rồi chúng tôi đi chơi."
+      },
+      "note": {
+        "en": "Like ensuite (week 13), but shorter; avoid starting every sentence with it.",
+        "vi": "Giống ensuite (tuần 13), nhưng ngắn hơn; đừng bắt đầu mọi câu bằng nó."
+      }
+    },
+    {
+      "id": "v-apres",
+      "fr": "après",
+      "pos": "preposition",
+      "ipa": "a.pʁɛ",
+      "en": "after; afterwards",
+      "vi": "sau, sau đó",
+      "ex": {
+        "fr": "Après le dîner, nous avons regardé un film.",
+        "en": "After dinner we watched a film.",
+        "vi": "Sau bữa tối, chúng tôi xem một bộ phim."
+      },
+      "note": {
+        "en": "après + noun (après le dîner) or alone at the start: Après, … The opposite: avant (before).",
+        "vi": "après + danh từ (après le dîner) hoặc đứng một mình ở đầu câu: Après, … Từ trái nghĩa: avant (trước)."
+      }
+    },
+    {
+      "id": "v-lendemain",
+      "fr": "lendemain",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "lendemains",
+      "ipa": "lɑ̃d.mɛ̃",
+      "en": "the next day, the day after",
+      "vi": "ngày hôm sau",
+      "ex": {
+        "fr": "Le lendemain, ils sont montés à Fourvière.",
+        "en": "The next day they went up to Fourvière.",
+        "vi": "Ngày hôm sau, họ lên đồi Fourvière."
+      },
+      "note": {
+        "en": "In a story told in the past, say le lendemain, not demain.",
+        "vi": "Khi kể chuyện ở quá khứ, nói le lendemain, không nói demain."
+      }
+    },
+    {
+      "id": "v-veille",
+      "fr": "veille",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "veilles",
+      "ipa": "vɛj",
+      "en": "the day before, the eve",
+      "vi": "ngày hôm trước",
+      "ex": {
+        "fr": "La veille, j’ai fait le ménage.",
+        "en": "The day before, I cleaned the house.",
+        "vi": "Hôm trước, tôi đã dọn dẹp nhà."
+      },
+      "note": {
+        "en": "In a story: la veille, not hier. la veille de Noël = Christmas Eve.",
+        "vi": "Khi kể chuyện: la veille, không nói hier. la veille de Noël = đêm Giáng sinh."
+      }
+    },
+    {
+      "id": "v-plustard",
+      "fr": "plus tard",
+      "pos": "expression",
+      "ipa": "ply taʁ",
+      "en": "later",
+      "vi": "sau đó, muộn hơn",
+      "ex": {
+        "fr": "Deux heures plus tard, le train est arrivé.",
+        "en": "Two hours later, the train arrived.",
+        "vi": "Hai tiếng sau, tàu đã đến."
+      },
+      "note": {
+        "en": "À plus tard ! = See you later!",
+        "vi": "À plus tard ! = Hẹn gặp lại sau!"
+      }
+    },
+    {
+      "id": "v-allerchercher",
+      "fr": "aller chercher",
+      "pos": "expression",
+      "ipa": "a.le ʃɛʁ.ʃe",
+      "en": "to go and get, to pick up (someone)",
+      "vi": "đi đón (ai), đi lấy (cái gì)",
+      "ex": {
+        "fr": "Je suis allé chercher mes parents à la gare.",
+        "en": "I went to pick up my parents at the station.",
+        "vi": "Tôi đã đi đón bố mẹ ở nhà ga."
+      },
+      "note": {
+        "en": "chercher alone = to look for (week 3: je cherche…).",
+        "vi": "chercher đứng một mình = tìm (tuần 3: je cherche…)."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w14d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-narrate-visit"
+      ],
+      "title": {
+        "en": "New words: telling a story in order",
+        "vi": "Từ mới: kể chuyện theo thứ tự"
+      },
+      "words": [
+        "v-revenir",
+        "v-repartir",
+        "v-puis",
+        "v-apres",
+        "v-lendemain",
+        "v-veille",
+        "v-plustard",
+        "v-allerchercher"
+      ],
+      "steps": [
+        {
+          "id": "w14d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "sequencing",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le lendemain",
+                {
+                  "en": "the next day",
+                  "vi": "ngày hôm sau"
+                }
+              ],
+              [
+                "la veille",
+                {
+                  "en": "the day before",
+                  "vi": "ngày hôm trước"
+                }
+              ],
+              [
+                "plus tard",
+                {
+                  "en": "later",
+                  "vi": "sau đó"
+                }
+              ],
+              [
+                "puis",
+                {
+                  "en": "then",
+                  "vi": "rồi"
+                }
+              ],
+              [
+                "revenir",
+                {
+                  "en": "to come back",
+                  "vi": "quay lại"
+                }
+              ],
+              [
+                "aller chercher",
+                {
+                  "en": "to pick up",
+                  "vi": "đi đón"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w14d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "sequencing",
+            "prompt": {
+              "en": "In a story in the past: “They arrived on Friday. … they visited the museum.” (the next day)",
+              "vi": "Trong câu chuyện ở quá khứ: “Họ đến vào thứ sáu. … họ đi thăm bảo tàng.” (ngày hôm sau)"
+            },
+            "options": [
+              "Demain",
+              "Le lendemain",
+              "Hier"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le lendemain = the next day (in the past).",
+              "vi": "le lendemain = ngày hôm sau (trong quá khứ)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w14d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 13,
+        "60": 17
+      },
+      "outcomes": [
+        "o-aux-choice"
+      ],
+      "title": {
+        "en": "Grammar: avoir or être? Agreement with nous and on",
+        "vi": "Ngữ pháp: avoir hay être? Hòa hợp với nous và on"
+      },
+      "grammarTopic": {
+        "id": "g-pc-aux-choice",
+        "level": "a2",
+        "title": {
+          "en": "Choosing avoir or être; agreement with nous, vous, on",
+          "vi": "Chọn avoir hay être; hòa hợp với nous, vous, on"
+        }
+      },
+      "steps": [
+        {
+          "id": "w14d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "One story, two auxiliaries",
+            "vi": "Một câu chuyện, hai trợ động từ"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can write a story that mixes avoir and être correctly.",
+                "vi": "Cuối bài, bạn có thể viết một câu chuyện kết hợp đúng avoir và être."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Ask yourself: is it one of the être verbs (movement or change: aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, rentrer, retourner, naître, mourir, devenir, revenir, repartir)? → être. Everything else → avoir.",
+                "vi": "Hãy tự hỏi: đó có phải là một động từ dùng être không (di chuyển hoặc thay đổi trạng thái: aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, rentrer, retourner, naître, mourir, devenir, revenir, repartir)? → être. Tất cả các động từ khác → avoir."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Ils sont arrivés à 11 h et ils ont déjeuné chez moi.",
+                  {
+                    "en": "They arrived at 11 and had lunch at my place.",
+                    "vi": "Họ đến lúc 11 giờ và ăn trưa ở nhà tôi."
+                  }
+                ],
+                [
+                  "Nous sommes sortis, puis nous avons pris le métro.",
+                  {
+                    "en": "We went out, then we took the metro.",
+                    "vi": "Chúng tôi ra ngoài, rồi đi tàu điện ngầm."
+                  }
+                ],
+                [
+                  "Elle est restée deux jours et elle a visité le Vieux-Lyon.",
+                  {
+                    "en": "She stayed two days and visited Vieux-Lyon.",
+                    "vi": "Cô ấy ở lại hai ngày và đi thăm khu Vieux-Lyon."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Subject",
+                  "vi": "Chủ ngữ"
+                },
+                {
+                  "en": "Agreement with être",
+                  "vi": "Hòa hợp với être"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "nous = Karim + his parents",
+                    "vi": "nous = Karim + bố mẹ"
+                  },
+                  "nous sommes allés"
+                ],
+                [
+                  {
+                    "en": "nous = Nadia + Samia",
+                    "vi": "nous = Nadia + Samia"
+                  },
+                  "nous sommes allées"
+                ],
+                [
+                  {
+                    "en": "vous (polite, to one woman)",
+                    "vi": "vous (lịch sự, với một phụ nữ)"
+                  },
+                  "vous êtes allée"
+                ],
+                [
+                  {
+                    "en": "on = we (informal)",
+                    "vi": "on = chúng tôi (thân mật)"
+                  },
+                  "on est allés / on est allées"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "With avoir there is no agreement with the subject: elle a mangé, ils ont mangé.",
+                "vi": "Với avoir, phân từ không hòa hợp với chủ ngữ: elle a mangé, ils ont mangé."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Elle a restée deux jours.",
+                  "Elle est restée deux jours.",
+                  {
+                    "en": "rester uses être.",
+                    "vi": "rester dùng être."
+                  }
+                ],
+                [
+                  "Ils sont visité Lyon.",
+                  "Ils ont visité Lyon.",
+                  {
+                    "en": "visiter is not an être verb.",
+                    "vi": "visiter không phải động từ dùng être."
+                  }
+                ],
+                [
+                  "Elles ont mangées.",
+                  "Elles ont mangé.",
+                  {
+                    "en": "No agreement with avoir.",
+                    "vi": "Không hòa hợp với avoir."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w14d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "passe-compose-etre",
+            "prompt": {
+              "en": "Elle … visité le musée.",
+              "vi": "Elle … visité le musée."
+            },
+            "options": [
+              "est",
+              "a",
+              "es"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "visiter: avoir.",
+              "vi": "visiter: avoir."
+            }
+          }
+        },
+        {
+          "id": "w14d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "passe-compose-etre",
+            "prompt": {
+              "en": "Mes parents … restés deux jours.",
+              "vi": "Mes parents … restés deux jours."
+            },
+            "options": [
+              "ont",
+              "avons",
+              "sont"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "rester: être.",
+              "vi": "rester: être."
+            }
+          }
+        },
+        {
+          "id": "w14d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "passe-compose-etre",
+            "prompt": {
+              "en": "Complete with aller (Nadia and Samia speaking): Nous sommes ___ à Fourvière.",
+              "vi": "Hoàn thành với aller (Nadia và Samia nói): Nous sommes ___ à Fourvière."
+            },
+            "accepted": [
+              "allées"
+            ],
+            "explanation": {
+              "en": "Two women: allées.",
+              "vi": "Hai người nữ: allées."
+            },
+            "frame": "Nous sommes ___ à Fourvière."
+          }
+        },
+        {
+          "id": "w14d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "passe-compose-etre",
+            "prompt": {
+              "en": "Elles ont … une crêpe.",
+              "vi": "Elles ont … une crêpe."
+            },
+            "options": [
+              "mangé",
+              "mangées",
+              "mangés"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "avoir: no agreement with the subject.",
+              "vi": "avoir: không hòa hợp với chủ ngữ."
+            }
+          }
+        },
+        {
+          "id": "w14d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "passe-compose-etre",
+            "prompt": {
+              "en": "Put in the past: Ils arrivent à 11 h et ils déjeunent chez moi. → Ils ___ à 11 h et ils ___ chez moi. (write the two verbs separated by “ / ”)",
+              "vi": "Chuyển sang quá khứ: Ils arrivent à 11 h et ils déjeunent chez moi. → Ils ___ à 11 h et ils ___ chez moi. (viết hai động từ, cách nhau bằng “ / ”)"
+            },
+            "accepted": [
+              "sont arrivés / ont déjeuné",
+              "sont arrivés/ont déjeuné"
+            ],
+            "explanation": {
+              "en": "arriver → être (+ -s); déjeuner → avoir.",
+              "vi": "arriver → être (+ -s); déjeuner → avoir."
+            }
+          }
+        },
+        {
+          "id": "w14d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "passe-compose-etre",
+            "prompt": {
+              "en": "Put the words in order: “The next day, we went up to Fourvière.”",
+              "vi": "Sắp xếp các từ: “Ngày hôm sau, chúng tôi lên đồi Fourvière.”"
+            },
+            "tokens": [
+              "Fourvière",
+              "montés",
+              "Le",
+              "à",
+              "nous",
+              "lendemain",
+              "sommes"
+            ],
+            "answer": [
+              "Le",
+              "lendemain",
+              "nous",
+              "sommes",
+              "montés",
+              "à",
+              "Fourvière"
+            ],
+            "explanation": {
+              "en": "Le lendemain, nous sommes montés à Fourvière.",
+              "vi": "Le lendemain, nous sommes montés à Fourvière."
+            }
+          }
+        },
+        {
+          "id": "w14d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "passe-compose-etre",
+            "prompt": {
+              "en": "(Léa, informal) Samedi, on … allés au cinéma.",
+              "vi": "(Léa, thân mật) Samedi, on … allés au cinéma."
+            },
+            "options": [
+              "est",
+              "a",
+              "sont"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "on + est (like il); the participle often agrees with the real people: allés.",
+              "vi": "on + est (giống il); phân từ thường hòa hợp với những người thật: allés."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w14d04-model",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-narrate-visit"
+      ],
+      "title": {
+        "en": "Model text: Karim’s parents in Lyon",
+        "vi": "Bài mẫu: bố mẹ Karim ở Lyon"
+      },
+      "steps": [
+        {
+          "id": "w14d04-r-text",
+          "kind": "reading",
+          "heading": {
+            "en": "La visite de mes parents",
+            "vi": "La visite de mes parents"
+          },
+          "words": 97,
+          "origin": "original",
+          "paras": [
+            "En novembre, mes parents sont venus de Marseille pour un week-end. La veille, j’ai fait le ménage et j’ai acheté du poisson au marché.",
+            "Ils sont arrivés le samedi à 11 h 15 et je suis allé chercher mes parents à la gare. À midi, j’ai cuisiné le poisson avec des légumes : mon père, un vrai cuisinier, a dit « Pas mal ! ».",
+            "Le lendemain, nous sommes montés à Fourvière, puis nous sommes descendus dans le Vieux-Lyon. Ils sont repartis le lundi matin. Deux heures plus tard, ma mère a téléphoné : « Quand est-ce que tu reviens à Marseille ? »"
+          ],
+          "annotations": {}
+        },
+        {
+          "id": "w14d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "sequencing",
+            "prompt": {
+              "en": "What did Karim do the day before?",
+              "vi": "Ngày hôm trước Karim đã làm gì?"
+            },
+            "options": [
+              "He cleaned and bought fish",
+              "He went to Marseille",
+              "He went up to Fourvière"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "La veille, j’ai fait le ménage et j’ai acheté du poisson.",
+              "vi": "La veille, j’ai fait le ménage et j’ai acheté du poisson."
+            },
+            "optionsVi": [
+              "Anh ấy dọn nhà và mua cá",
+              "Anh ấy đi Marseille",
+              "Anh ấy lên đồi Fourvière"
+            ]
+          }
+        },
+        {
+          "id": "w14d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "passe-compose-etre",
+            "prompt": {
+              "en": "Find a verb with être in the text.",
+              "vi": "Tìm một động từ dùng être trong bài."
+            },
+            "options": [
+              "j’ai cuisiné",
+              "ils sont repartis",
+              "ma mère a téléphoné"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "repartir → être: ils sont repartis.",
+              "vi": "repartir → être: ils sont repartis."
+            }
+          }
+        },
+        {
+          "id": "w14d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "sequencing",
+            "prompt": {
+              "en": "What did his mother ask two hours after leaving?",
+              "vi": "Hai tiếng sau khi về, mẹ anh ấy hỏi gì?"
+            },
+            "options": [
+              "When he is coming back to Marseille",
+              "Where her phone is",
+              "If he liked the fish"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Quand est-ce que tu reviens à Marseille ?",
+              "vi": "Quand est-ce que tu reviens à Marseille ?"
+            },
+            "optionsVi": [
+              "Khi nào anh ấy về Marseille",
+              "Điện thoại của bà ở đâu",
+              "Anh ấy có thích món cá không"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w14d04-write",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-narrate-visit",
+        "o-aux-choice"
+      ],
+      "title": {
+        "en": "Writing: tell a visit or a short trip",
+        "vi": "Viết: kể về một chuyến thăm hay chuyến đi ngắn"
+      },
+      "steps": [
+        {
+          "id": "w14d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan your story",
+            "vi": "Lên dàn ý cho câu chuyện"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Part",
+                  "vi": "Phần"
+                },
+                {
+                  "en": "Useful French",
+                  "vi": "Tiếng Pháp hữu ích"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "When and who",
+                    "vi": "Khi nào và ai"
+                  },
+                  "En décembre, mon amie est venue… / Le mois dernier, je suis allé(e) à…"
+                ],
+                [
+                  {
+                    "en": "Before",
+                    "vi": "Trước đó"
+                  },
+                  "La veille, j’ai…"
+                ],
+                [
+                  {
+                    "en": "Arrival",
+                    "vi": "Đến nơi"
+                  },
+                  "Elle est arrivée à… Je suis allé(e) chercher mon amie à la gare."
+                ],
+                [
+                  {
+                    "en": "Activities",
+                    "vi": "Hoạt động"
+                  },
+                  "Nous avons visité… Nous sommes montés / sortis…"
+                ],
+                [
+                  {
+                    "en": "Next day, later",
+                    "vi": "Hôm sau, sau đó"
+                  },
+                  "Le lendemain… Puis… Deux jours plus tard…"
+                ],
+                [
+                  {
+                    "en": "Departure and a last detail",
+                    "vi": "Lúc đi và một chi tiết cuối"
+                  },
+                  "Elle est repartie le… C’était super !"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w14d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Tell the story of a visit (someone came to see you) or a short trip (70–90 words). Use at least three être verbs and three avoir verbs, and two of: la veille, le lendemain, puis, plus tard.",
+            "vi": "Kể câu chuyện về một chuyến thăm (ai đó đến thăm bạn) hoặc một chuyến đi ngắn (70–90 từ). Dùng ít nhất ba động từ với être và ba động từ với avoir, và hai trong số: la veille, le lendemain, puis, plus tard."
+          },
+          "model": "Le mois dernier, ma cousine Thu est venue de Paris pour trois jours. La veille, j’ai fait le ménage dans mon studio. Elle est arrivée le vendredi soir et nous avons dîné dans un restaurant vietnamien. Le lendemain, nous sommes allées au parc de la Tête d’Or, puis nous sommes montées à Fourvière. Nous avons pris beaucoup de photos. Elle est repartie le lundi. Deux jours plus tard, elle a envoyé un message : « Merci, Lyon est magnifique ! »",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(suis|es|est|sommes|êtes|sont) (allé|venu|parti|reparti|arrivé|sorti|resté|rentré|monté|descendu|tombé|revenu|retourné|entré)e?s?(?![a-zà-ÿœ])",
+              "label": {
+                "en": "être + a verb of movement.",
+                "vi": "Đã có être + động từ chỉ sự di chuyển."
+              },
+              "miss": {
+                "en": "Use être verbs: elle est arrivée, nous sommes allés…",
+                "vi": "Dùng động từ với être: elle est arrivée, nous sommes allés…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(ai|as|a|avons|avez|ont) [a-zéèêâîôç]+(é|i|u|t|s)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "avoir + a participle.",
+                "vi": "Đã có avoir + phân từ."
+              },
+              "miss": {
+                "en": "Use avoir verbs too: nous avons visité…",
+                "vi": "Dùng cả động từ với avoir: nous avons visité…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(la veille|le lendemain|puis|plus tard)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A story time word.",
+                "vi": "Đã có từ chỉ thời gian khi kể chuyện."
+              },
+              "miss": {
+                "en": "Add la veille, le lendemain, puis or plus tard.",
+                "vi": "Thêm la veille, le lendemain, puis hoặc plus tard."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "être verbs agree (elle est arrivée, nous sommes allé(e)s); avoir verbs don’t.",
+              "vi": "Động từ với être hòa hợp (elle est arrivée, nous sommes allé(e)s); động từ với avoir thì không."
+            },
+            {
+              "en": "In a past story: la veille / le lendemain, not hier / demain.",
+              "vi": "Trong câu chuyện quá khứ: la veille / le lendemain, không dùng hier / demain."
+            },
+            {
+              "en": "70 to 90 words.",
+              "vi": "Từ 70 đến 90 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w14d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 9
+      },
+      "outcomes": [
+        "o-aux-choice"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w14d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "passe-compose-etre",
+            "prompt": {
+              "en": "avoir or être? Match each verb with its auxiliary in the passé composé.",
+              "vi": "avoir hay être? Nối mỗi động từ với trợ động từ của nó ở passé composé."
+            },
+            "pairs": [
+              [
+                "rester",
+                {
+                  "en": "être",
+                  "vi": "être"
+                }
+              ],
+              [
+                "visiter",
+                {
+                  "en": "avoir",
+                  "vi": "avoir"
+                }
+              ],
+              [
+                "revenir",
+                {
+                  "en": "être",
+                  "vi": "être"
+                }
+              ],
+              [
+                "prendre",
+                {
+                  "en": "avoir",
+                  "vi": "avoir"
+                }
+              ],
+              [
+                "tomber",
+                {
+                  "en": "être",
+                  "vi": "être"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Movement or change of state → être; the rest → avoir.",
+              "vi": "Di chuyển hoặc thay đổi trạng thái → être; còn lại → avoir."
+            }
+          }
+        },
+        {
+          "id": "w14d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "passe-compose-etre",
+            "prompt": {
+              "en": "Complete with rester: Ma cousine ___ trois jours.",
+              "vi": "Hoàn thành với rester: Ma cousine ___ trois jours."
+            },
+            "accepted": [
+              "est restée"
+            ],
+            "explanation": {
+              "en": "être + resté + e.",
+              "vi": "être + resté + e."
+            },
+            "frame": "Ma cousine ___ trois jours."
+          }
+        },
+        {
+          "id": "w14d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "sequencing",
+            "prompt": {
+              "en": "In a story in the past, “the day before” is…",
+              "vi": "Trong câu chuyện ở quá khứ, “ngày hôm trước” là…"
+            },
+            "options": [
+              "hier",
+              "la veille",
+              "avant-hier"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "la veille (hier = the day before today).",
+              "vi": "la veille (hier = hôm qua, tính từ hôm nay)."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

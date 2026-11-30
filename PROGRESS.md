@@ -4,12 +4,20 @@
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (343 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (1867 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–13 authored and AI-reviewed (A1 complete, A2 started) — 78 of 312 sessions, 1609 graded exercises, 573 words, 78 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-11-30, after Week 13):** unit 22/22; content QA 78 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 78 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 14 (passé composé with être, introductory agreement).
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (353 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (1992 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–14 authored and AI-reviewed (A1 complete, A2 in progress) — 84 of 312 sessions, 1721 graded exercises, 613 words, 84 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-11-30, after Week 14):** unit 22/22; content QA 84 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 84 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 15 (habits and childhood: introduction to the imparfait).
 
 ## History (newest first)
+
+## 2026-11-30 — Week 14 complete (Movement and personal events: passé composé with être)
+
+Done
+- Six sessions: the passé composé with être for verbs of movement and agreement with the subject (Linh’s day in Grenoble); hearing être vs avoir and the liaisons (Sofia’s delayed flight, Karim’s twin sisters); biographies with naître, mourir, devenir (the Lumière brothers, Saint-Exupéry, Mme Dubois); avoir and être in one story, agreement with nous / on, la veille / le lendemain, writing about a visit; asking and answering about trips (speaking); weekly review and check. 40 new words, 112 exercises. New topic labels (passe-compose-etre, movement, biography, travel, trip-questions). New helper `scripts/authoring/fixwords.py` (reading word counts).
+- AI review pass with corrections in `docs/REVIEW_LOG.md`; each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated.
+
+Tests actually run: `npm run build` (0 errors; QA 84 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 84 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-11-30 — Week 13 complete (Past experiences: passé composé with avoir)
 

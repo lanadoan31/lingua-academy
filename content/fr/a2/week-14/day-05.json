@@ -1,0 +1,984 @@
+{
+  "id": "fr-a2-w14-d05",
+  "language": "fr",
+  "level": "a2",
+  "week": 14,
+  "day": 5,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "One exercise added (14 → 15). Checked: trip questions with être, je suis resté une semaine (no pour), Christmas 2026 dates (25 December a Friday, back on Sunday 27, shop reopening on Tuesday 29), Montmartre, en Thaïlande."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Where did you go on holiday? Talking about trips",
+    "vi": "Bạn đã đi nghỉ ở đâu? Nói về chuyến đi"
+  },
+  "prerequisites": [
+    "fr-a2-w14-d04"
+  ],
+  "outcomes": [
+    {
+      "id": "o-ask-trip",
+      "en": "Ask about someone’s trip: Tu es allé(e) où ? Tu es parti(e) quand ? Tu es resté(e) combien de temps ?",
+      "vi": "Hỏi về chuyến đi của người khác: Tu es allé(e) où ? Tu es parti(e) quand ? Tu es resté(e) combien de temps ?"
+    },
+    {
+      "id": "o-tell-trip",
+      "en": "Tell about a trip in a conversation: where, when, how long, with whom, how it was.",
+      "vi": "Kể về một chuyến đi trong cuộc trò chuyện: ở đâu, khi nào, bao lâu, với ai, như thế nào."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-hotel",
+      "fr": "hôtel",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "hôtels",
+      "ipa": "o.tɛl",
+      "en": "hotel",
+      "vi": "khách sạn",
+      "ex": {
+        "fr": "Nous sommes restés trois nuits à l’hôtel.",
+        "en": "We stayed three nights at the hotel.",
+        "vi": "Chúng tôi đã ở khách sạn ba đêm."
+      },
+      "note": {
+        "en": "Mute h: l’hôtel, cet hôtel.",
+        "vi": "h câm: l’hôtel, cet hôtel."
+      }
+    },
+    {
+      "id": "v-sejour",
+      "fr": "séjour",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "séjours",
+      "ipa": "se.ʒuʁ",
+      "en": "stay (a period away)",
+      "vi": "kỳ lưu trú, chuyến ở lại",
+      "ex": {
+        "fr": "Bon séjour à Paris !",
+        "en": "Enjoy your stay in Paris!",
+        "vi": "Chúc bạn có kỳ lưu trú vui vẻ ở Paris!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-plage",
+      "fr": "plage",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "plages",
+      "ipa": "plaʒ",
+      "en": "beach",
+      "vi": "bãi biển",
+      "ex": {
+        "fr": "Nous sommes allés à la plage tous les jours.",
+        "en": "We went to the beach every day.",
+        "vi": "Ngày nào chúng tôi cũng ra bãi biển."
+      },
+      "note": {
+        "en": "Feminine, although it ends in -age (week 12).",
+        "vi": "Giống cái, dù kết thúc bằng -age (tuần 12)."
+      }
+    },
+    {
+      "id": "v-campagne",
+      "fr": "campagne",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "campagnes",
+      "ipa": "kɑ̃.paɲ",
+      "en": "countryside",
+      "vi": "nông thôn, vùng quê",
+      "ex": {
+        "fr": "Mes grands-parents habitent à la campagne.",
+        "en": "My grandparents live in the countryside.",
+        "vi": "Ông bà tôi sống ở vùng quê."
+      },
+      "note": {
+        "en": "à la campagne, à la mer, à la montagne (week 12).",
+        "vi": "à la campagne, à la mer, à la montagne (tuần 12)."
+      }
+    },
+    {
+      "id": "v-paysage",
+      "fr": "paysage",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "paysages",
+      "ipa": "pe.i.zaʒ",
+      "en": "landscape, scenery",
+      "vi": "phong cảnh",
+      "ex": {
+        "fr": "Les paysages sont magnifiques.",
+        "en": "The scenery is magnificent.",
+        "vi": "Phong cảnh tuyệt đẹp."
+      },
+      "note": {
+        "en": "From pays (country, week 12).",
+        "vi": "Từ pays (đất nước, tuần 12)."
+      }
+    },
+    {
+      "id": "v-souvenir",
+      "fr": "souvenir",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "souvenirs",
+      "ipa": "suv.niʁ",
+      "en": "memory; souvenir",
+      "vi": "kỷ niệm; quà lưu niệm",
+      "ex": {
+        "fr": "C’est un très bon souvenir.",
+        "en": "It’s a very good memory.",
+        "vi": "Đó là một kỷ niệm rất đẹp."
+      },
+      "note": {
+        "en": "In French, mostly a memory; a souvenir you buy is also un souvenir.",
+        "vi": "Trong tiếng Pháp, chủ yếu nghĩa là kỷ niệm; món quà lưu niệm cũng gọi là un souvenir."
+      }
+    },
+    {
+      "id": "v-etranger",
+      "fr": "à l’étranger",
+      "pos": "expression",
+      "ipa": "a le.tʁɑ̃.ʒe",
+      "en": "abroad",
+      "vi": "ở nước ngoài",
+      "ex": {
+        "fr": "Tu es déjà parti à l’étranger ?",
+        "en": "Have you ever been abroad?",
+        "vi": "Bạn đã từng ra nước ngoài chưa?"
+      },
+      "note": {
+        "en": "un étranger / une étrangère = a foreigner.",
+        "vi": "un étranger / une étrangère = người nước ngoài."
+      }
+    },
+    {
+      "id": "v-photo",
+      "fr": "photo",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "photos",
+      "ipa": "fɔ.to",
+      "en": "photo",
+      "vi": "ảnh, bức ảnh",
+      "ex": {
+        "fr": "J’ai pris beaucoup de photos.",
+        "en": "I took a lot of photos.",
+        "vi": "Tôi đã chụp rất nhiều ảnh."
+      },
+      "note": {
+        "en": "prendre une photo = to take a photo; also faire des photos.",
+        "vi": "prendre une photo = chụp ảnh; cũng nói faire des photos."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w14d05-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-tell-trip"
+      ],
+      "title": {
+        "en": "New words: holidays",
+        "vi": "Từ mới: kỳ nghỉ"
+      },
+      "words": [
+        "v-hotel",
+        "v-sejour",
+        "v-plage",
+        "v-campagne",
+        "v-paysage",
+        "v-souvenir",
+        "v-etranger",
+        "v-photo"
+      ],
+      "steps": [
+        {
+          "id": "w14d05-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "travel",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "l’hôtel",
+                {
+                  "en": "the hotel",
+                  "vi": "khách sạn"
+                }
+              ],
+              [
+                "la plage",
+                {
+                  "en": "the beach",
+                  "vi": "bãi biển"
+                }
+              ],
+              [
+                "la campagne",
+                {
+                  "en": "the countryside",
+                  "vi": "vùng quê"
+                }
+              ],
+              [
+                "le paysage",
+                {
+                  "en": "the scenery",
+                  "vi": "phong cảnh"
+                }
+              ],
+              [
+                "le souvenir",
+                {
+                  "en": "the memory",
+                  "vi": "kỷ niệm"
+                }
+              ],
+              [
+                "à l’étranger",
+                {
+                  "en": "abroad",
+                  "vi": "ở nước ngoài"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w14d05-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "travel",
+            "prompt": {
+              "en": "Your friend is leaving for a week in Paris. You say:",
+              "vi": "Bạn của bạn sắp đi Paris một tuần. Bạn nói:"
+            },
+            "options": [
+              "Bon séjour !",
+              "Bon appétit !",
+              "Bonne nuit !"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Bon séjour ! = Enjoy your stay!",
+              "vi": "Bon séjour ! = Chúc kỳ lưu trú vui vẻ!"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w14d05-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-ask-trip"
+      ],
+      "title": {
+        "en": "Grammar for talking: questions about a trip",
+        "vi": "Ngữ pháp để nói: câu hỏi về một chuyến đi"
+      },
+      "grammarTopic": {
+        "id": "g-trip-questions",
+        "level": "a2",
+        "title": {
+          "en": "Asking about a trip in the passé composé",
+          "vi": "Hỏi về một chuyến đi ở thì passé composé"
+        }
+      },
+      "steps": [
+        {
+          "id": "w14d05-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Six questions for any trip",
+            "vi": "Sáu câu hỏi cho mọi chuyến đi"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can have a real conversation about holidays and trips.",
+                "vi": "Cuối bài, bạn có thể trò chuyện thật sự về kỳ nghỉ và chuyến đi."
+              }
+            },
+            {
+              "t": "patterns",
+              "rows": [
+                [
+                  "Tu es allé(e) où ?",
+                  {
+                    "en": "where",
+                    "vi": "ở đâu"
+                  },
+                  {
+                    "en": "Where did you go?",
+                    "vi": "Bạn đã đi đâu?"
+                  }
+                ],
+                [
+                  "Tu es parti(e) quand ?",
+                  {
+                    "en": "when",
+                    "vi": "khi nào"
+                  },
+                  {
+                    "en": "When did you leave?",
+                    "vi": "Bạn đi khi nào?"
+                  }
+                ],
+                [
+                  "Tu es resté(e) combien de temps ?",
+                  {
+                    "en": "how long",
+                    "vi": "bao lâu"
+                  },
+                  {
+                    "en": "How long did you stay?",
+                    "vi": "Bạn ở lại bao lâu?"
+                  }
+                ],
+                [
+                  "Tu es parti(e) avec qui ?",
+                  {
+                    "en": "with whom",
+                    "vi": "với ai"
+                  },
+                  {
+                    "en": "Who did you go with?",
+                    "vi": "Bạn đi với ai?"
+                  }
+                ],
+                [
+                  "Qu’est-ce que tu as fait / visité ?",
+                  {
+                    "en": "activities (avoir)",
+                    "vi": "hoạt động (avoir)"
+                  },
+                  {
+                    "en": "What did you do / visit?",
+                    "vi": "Bạn đã làm / thăm gì?"
+                  }
+                ],
+                [
+                  "C’était comment ?",
+                  {
+                    "en": "opinion",
+                    "vi": "ý kiến"
+                  },
+                  {
+                    "en": "How was it?",
+                    "vi": "Thế nào?"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Polite version with inversion (week 7): Où êtes-vous allé(e) ? Combien de temps êtes-vous resté(e) ? Duration: je suis resté(e) une semaine / trois jours (no preposition needed; pendant is possible).",
+                "vi": "Dạng lịch sự với đảo ngữ (tuần 7): Où êtes-vous allé(e) ? Combien de temps êtes-vous resté(e) ? Thời lượng: je suis resté(e) une semaine / trois jours (không cần giới từ; có thể dùng pendant)."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Tu as resté combien de temps ?",
+                  "Tu es resté(e) combien de temps ?",
+                  {
+                    "en": "rester: être.",
+                    "vi": "rester: être."
+                  }
+                ],
+                [
+                  "Je suis resté pour une semaine.",
+                  "Je suis resté une semaine.",
+                  {
+                    "en": "No pour for a duration in the past.",
+                    "vi": "Không dùng pour cho thời lượng trong quá khứ."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w14d05-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "trip-questions",
+            "prompt": {
+              "en": "Tu … partie quand ?",
+              "vi": "Tu … partie quand ?"
+            },
+            "options": [
+              "as",
+              "es",
+              "est"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "tu es partie.",
+              "vi": "tu es partie."
+            }
+          }
+        },
+        {
+          "id": "w14d05-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "trip-questions",
+            "prompt": {
+              "en": "Ask Léa (informal): “How long did you stay?”",
+              "vi": "Hỏi Léa (thân mật): “Bạn đã ở lại bao lâu?”"
+            },
+            "accepted": [
+              "Tu es restée combien de temps ?",
+              "Combien de temps est-ce que tu es restée ?",
+              "Combien de temps es-tu restée ?"
+            ],
+            "explanation": {
+              "en": "rester: être + -e (Léa).",
+              "vi": "rester: être + -e (Léa)."
+            }
+          }
+        },
+        {
+          "id": "w14d05-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "trip-questions",
+            "prompt": {
+              "en": "The answer is “Avec ma sœur.” The question was:",
+              "vi": "Câu trả lời là “Avec ma sœur.” Câu hỏi là:"
+            },
+            "options": [
+              "Tu es partie quand ?",
+              "Tu es partie avec qui ?",
+              "Tu es allée où ?"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "avec qui → avec ma sœur.",
+              "vi": "avec qui → avec ma sœur."
+            }
+          }
+        },
+        {
+          "id": "w14d05-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "trip-questions",
+            "prompt": {
+              "en": "Put the words in order (polite): “Where did you go, sir?”",
+              "vi": "Sắp xếp các từ (lịch sự): “Ông đã đi đâu ạ?”"
+            },
+            "tokens": [
+              "allé",
+              "monsieur",
+              "êtes-vous",
+              "Où"
+            ],
+            "answer": [
+              "Où",
+              "êtes-vous",
+              "allé",
+              "monsieur"
+            ],
+            "explanation": {
+              "en": "Où êtes-vous allé, monsieur ?",
+              "vi": "Où êtes-vous allé, monsieur ?"
+            }
+          }
+        },
+        {
+          "id": "w14d05-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "trip-questions",
+            "prompt": {
+              "en": "Je suis resté … à Madrid.",
+              "vi": "Je suis resté … à Madrid."
+            },
+            "options": [
+              "pour une semaine",
+              "une semaine",
+              "depuis une semaine"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Past duration: je suis resté une semaine (or pendant une semaine).",
+              "vi": "Thời lượng trong quá khứ: je suis resté une semaine (hoặc pendant une semaine)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w14d05-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-ask-trip",
+        "o-tell-trip"
+      ],
+      "title": {
+        "en": "Listening: Christmas in Paris",
+        "vi": "Nghe: Giáng sinh ở Paris"
+      },
+      "steps": [
+        {
+          "id": "w14d05-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Noël chez mon père",
+            "vi": "Noël chez mon père"
+          },
+          "context": {
+            "en": "Saturday afternoon, at the Boutique Lila. Sofia comes in to see Chloé.",
+            "vi": "Chiều thứ bảy, ở cửa hàng Lila. Sofia ghé vào gặp Chloé."
+          },
+          "lines": [
+            {
+              "sp": "Sofia",
+              "fr": "Salut Chloé ! Tu es allée à Paris pour Noël, non ?",
+              "en": "Hi Chloé! You went to Paris for Christmas, didn’t you?",
+              "vi": "Chào Chloé! Cậu đi Paris dịp Giáng sinh phải không?"
+            },
+            {
+              "sp": "Chloé",
+              "fr": "Oui, chez mon père. Je suis partie le 25 au matin, en train.",
+              "en": "Yes, to my father’s. I left on the morning of the 25th, by train.",
+              "vi": "Ừ, về nhà bố tớ. Tớ đi sáng ngày 25, bằng tàu."
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Tu es restée combien de temps ?",
+              "en": "How long did you stay?",
+              "vi": "Cậu ở lại bao lâu?"
+            },
+            {
+              "sp": "Chloé",
+              "fr": "Trois jours seulement : le magasin a rouvert le mardi. Mais nous sommes montés à Montmartre, et j’ai joué avec les enfants de mon père. Ils sont très drôles !",
+              "en": "Only three days: the shop reopened on Tuesday. But we went up to Montmartre, and I played with my father’s children. They’re very funny!",
+              "vi": "Chỉ ba ngày thôi: cửa hàng mở lại vào thứ ba. Nhưng bọn tớ đã lên đồi Montmartre, và tớ chơi với các con của bố tớ. Bọn trẻ vui tính lắm!"
+            },
+            {
+              "sp": "Sofia",
+              "fr": "C’était comment, avec sa femme ?",
+              "en": "How was it with his wife?",
+              "vi": "Với vợ của bố cậu thì thế nào?"
+            },
+            {
+              "sp": "Chloé",
+              "fr": "Très bien ! Elle a cuisiné un repas magnifique. Je suis rentrée le dimanche soir, fatiguée mais contente.",
+              "en": "Very good! She cooked a magnificent meal. I came back on Sunday evening, tired but happy.",
+              "vi": "Rất ổn! Cô ấy nấu một bữa ăn tuyệt vời. Tớ về vào tối chủ nhật, mệt nhưng vui."
+            }
+          ],
+          "glossary": [
+            [
+              "seulement",
+              {
+                "en": "only",
+                "vi": "chỉ"
+              }
+            ],
+            [
+              "rouvrir (a rouvert)",
+              {
+                "en": "to reopen (reopened)",
+                "vi": "mở lại (đã mở lại)"
+              }
+            ],
+            [
+              "Montmartre",
+              {
+                "en": "a hill in the north of Paris",
+                "vi": "một ngọn đồi ở phía bắc Paris"
+              }
+            ],
+            [
+              "content / contente",
+              {
+                "en": "happy, pleased",
+                "vi": "vui, hài lòng"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w14d05-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "trip-questions",
+            "prompt": {
+              "en": "When did Chloé leave for Paris?",
+              "vi": "Chloé đi Paris khi nào?"
+            },
+            "options": [
+              "On the 24th in the evening",
+              "On the 25th in the morning",
+              "On the 27th"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Je suis partie le 25 au matin.",
+              "vi": "Je suis partie le 25 au matin."
+            },
+            "optionsVi": [
+              "Tối ngày 24",
+              "Sáng ngày 25",
+              "Ngày 27"
+            ]
+          }
+        },
+        {
+          "id": "w14d05-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "trip-questions",
+            "prompt": {
+              "en": "Why did she stay only three days?",
+              "vi": "Tại sao cô ấy chỉ ở lại ba ngày?"
+            },
+            "options": [
+              "The shop reopened on Tuesday",
+              "Her father was ill",
+              "The train was expensive"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le magasin a rouvert le mardi.",
+              "vi": "le magasin a rouvert le mardi."
+            },
+            "optionsVi": [
+              "Cửa hàng mở lại vào thứ ba",
+              "Bố cô ấy bị ốm",
+              "Vé tàu đắt"
+            ]
+          }
+        },
+        {
+          "id": "w14d05-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "passe-compose-etre",
+            "prompt": {
+              "en": "Where did they go in Paris?",
+              "vi": "Họ đã đi đâu ở Paris?"
+            },
+            "options": [
+              "To the Eiffel Tower",
+              "To a museum",
+              "Up to Montmartre"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "nous sommes montés à Montmartre.",
+              "vi": "nous sommes montés à Montmartre."
+            },
+            "optionsVi": [
+              "Tháp Eiffel",
+              "Một bảo tàng",
+              "Lên đồi Montmartre"
+            ]
+          }
+        },
+        {
+          "id": "w14d05-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "How did Chloé feel when she came back?",
+              "vi": "Khi trở về Chloé cảm thấy thế nào?"
+            },
+            "options": [
+              "Tired but happy",
+              "Sad",
+              "Ill"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "fatiguée mais contente.",
+              "vi": "fatiguée mais contente."
+            },
+            "optionsVi": [
+              "Mệt nhưng vui",
+              "Buồn",
+              "Bị ốm"
+            ]
+          }
+        },
+        {
+          "id": "w14d05-l-rep",
+          "kind": "repeat",
+          "heading": {
+            "en": "Listen and repeat: questions about a trip",
+            "vi": "Nghe và nhắc lại: câu hỏi về một chuyến đi"
+          },
+          "items": [
+            {
+              "fr": "Tu es allée où ?",
+              "ipa": "ty ɛ.z‿a.le u"
+            },
+            {
+              "fr": "Tu es restée combien de temps ?",
+              "ipa": "ty ɛ ʁɛs.te kɔ̃.bjɛ̃ d(ə) tɑ̃"
+            },
+            {
+              "fr": "Tu es partie avec qui ?",
+              "ipa": "ty ɛ paʁ.ti a.vɛk ki"
+            },
+            {
+              "fr": "C’était comment ?",
+              "ipa": "se.tɛ kɔ.mɑ̃"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w14d05-speak",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-ask-trip",
+        "o-tell-trip"
+      ],
+      "title": {
+        "en": "Speaking: holiday conversations",
+        "vi": "Nói: trò chuyện về kỳ nghỉ"
+      },
+      "steps": [
+        {
+          "id": "w14d05-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "A colleague asks about your last holidays. Say where you went, when, how long and with whom.",
+            "vi": "Một đồng nghiệp hỏi về kỳ nghỉ gần nhất của bạn. Nói bạn đã đi đâu, khi nào, bao lâu và với ai."
+          },
+          "question": "Vous êtes parti en vacances cet été ?",
+          "reference": "Oui, je suis allé à Da Nang avec ma famille en juillet. Nous sommes restés dix jours. Nous sommes allés à la plage tous les jours."
+        },
+        {
+          "id": "w14d05-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Your friend just came back from a trip. Ask three questions (where, how long, how it was).",
+            "vi": "Bạn của bạn vừa đi du lịch về. Hỏi ba câu (ở đâu, bao lâu, thế nào)."
+          },
+          "question": "Je suis rentrée hier soir ! Je suis fatiguée mais contente.",
+          "reference": "Ah, super ! Tu es allée où ? Tu es restée combien de temps ? Et c’était comment ?"
+        },
+        {
+          "id": "w14d05-s3",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Show a holiday photo and describe it: where, who, what you did.",
+            "vi": "Cho xem một bức ảnh kỳ nghỉ và mô tả: ở đâu, với ai, bạn đã làm gì."
+          },
+          "question": "Oh, c’est où, cette photo ?",
+          "reference": "C’est à la campagne, chez mes grands-parents. Nous avons fait une promenade et j’ai pris cette photo du paysage. C’est un très bon souvenir !"
+        },
+        {
+          "id": "w14d05-s4",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Answer: have you ever been abroad? Where and when?",
+            "vi": "Trả lời: bạn đã từng ra nước ngoài chưa? Ở đâu và khi nào?"
+          },
+          "question": "Tu es déjà parti à l’étranger ?",
+          "reference": "Oui, je suis allé en Thaïlande il y a deux ans, et maintenant j’habite en France !"
+        }
+      ]
+    },
+    {
+      "id": "w14d05-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-ask-trip"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w14d05-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "trip-questions",
+            "prompt": {
+              "en": "The answer is “Trois jours.” The question was:",
+              "vi": "Câu trả lời là “Trois jours.” Câu hỏi là:"
+            },
+            "options": [
+              "Tu es parti quand ?",
+              "Tu es allé où ?",
+              "Tu es resté combien de temps ?"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "combien de temps → trois jours.",
+              "vi": "combien de temps → trois jours."
+            }
+          }
+        },
+        {
+          "id": "w14d05-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "trip-questions",
+            "prompt": {
+              "en": "Translate (to a male friend): “Where did you go?”",
+              "vi": "Dịch (nói với bạn nam): “Bạn đã đi đâu?”"
+            },
+            "accepted": [
+              "Tu es allé où ?",
+              "Où es-tu allé ?",
+              "Où est-ce que tu es allé ?"
+            ],
+            "explanation": {
+              "en": "aller: être; tu es allé.",
+              "vi": "aller: être; tu es allé."
+            }
+          }
+        },
+        {
+          "id": "w14d05-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "passe-compose-etre",
+            "prompt": {
+              "en": "Complete with partir (Linh speaking about herself and Léa): Nous ___ le 3 août.",
+              "vi": "Hoàn thành với partir (Linh nói về mình và Léa): Nous ___ le 3 août."
+            },
+            "accepted": [
+              "sommes parties"
+            ],
+            "explanation": {
+              "en": "Two women: sommes parties.",
+              "vi": "Hai người nữ: sommes parties."
+            },
+            "frame": "Nous ___ le 3 août."
+          }
+        },
+        {
+          "id": "w14d05-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "travel",
+            "prompt": {
+              "en": "“J’ai pris beaucoup de photos” means…",
+              "vi": "“J’ai pris beaucoup de photos” nghĩa là…"
+            },
+            "options": [
+              "I took a lot of photos.",
+              "I bought a lot of photos.",
+              "I saw a lot of photos."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "prendre une photo = to take a photo.",
+              "vi": "prendre une photo = chụp ảnh."
+            },
+            "optionsVi": [
+              "Tôi đã chụp rất nhiều ảnh.",
+              "Tôi đã mua rất nhiều ảnh.",
+              "Tôi đã xem rất nhiều ảnh."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

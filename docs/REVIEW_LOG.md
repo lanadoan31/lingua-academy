@@ -208,3 +208,18 @@ Rules checked and found accurate: the je / nous / ils forms of être, avoir, all
 Facts checked: 11 January 2027 a Monday, 14 a Thursday, 16 a Saturday; Parc de la Tête d’Or; tram line at Part-Dieu. The Lyon–Marseille match, the cat on the tram, the restaurant reviews and the cinema job are fictional.
 
 Rules checked and found accurate: passé composé with avoir (form, negative, questions); -er → -é, -ir → -i, -re → -u as patterns with exceptions; irregular participles fait, pris, eu, été, vu, lu, écrit, bu, pu, voulu, dit, plu, attendu, compris; short adverbs between avoir and the participle; de after pas and jamais; il y a + duration = ago; pendant vs depuis; être verbs flagged as next week.
+
+## Week 14 — Movement and personal events: the passé composé with être (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 Passé composé with être; agreement with the subject | 21 | A speaking reference answered “Oui” to a qu’est-ce que question; fixed. An English table cell made bilingual. Answers rebalanced. |
+| 2 Hearing être / avoir; liaisons; plane and visit stories | 19 | A reflexive in the past (Ça s’est bien passé ?, week 17) replaced. |
+| 3 Biographies: naître, mourir, devenir; the Lumière brothers, Saint-Exupéry | 17 | A non-word distractor (mourie) and an imparfait distractor replaced; an ambiguous item replaced; three untaught words annotated; a model sent Linh’s mother to Paris (unlikely new fact), now Hô Chi Minh-Ville. Word counts corrected. |
+| 4 avoir or être in one story; nous / vous / on; la veille, le lendemain; writing | 15 | An object pronoun (je suis allé les chercher, week 21) removed from the model and the plan; an untaught verb simplified; answers rebalanced. |
+| 5 Talking about trips (speaking) | 15 | One exercise added to reach 15. |
+| 6 Week 14 review and check | 25 | Minh’s arrival in Lyon contradicted week 12; fixed. An untaught adjective removed; ça va mieux annotated. Answers rebalanced (71% in one slot). |
+
+Facts checked: Auguste Lumière (born 1862) and Louis Lumière (born 1864) in Besançon; the family in Lyon from 1870; the cinématographe in 1895; La Sortie de l’usine Lumière à Lyon; the first public screening in Paris on 28 December 1895; Louis died in 1948, Auguste in 1954; the Institut Lumière in Lyon. Antoine de Saint-Exupéry born in Lyon in 1900, pilot and writer, Le Petit Prince published in 1943, lost on a mission flight in July 1944, Lyon airport named Lyon-Saint-Exupéry in 2000. Grenoble’s Bastille and its cable car; the Rhônexpress tram between Lyon airport and Part-Dieu; the Fourvière funicular; Montmartre; Chamonix near Mont Blanc. Dates: 17 January 2027 a Sunday, 18 a Monday; 25 December 2026 a Friday. The flight delay, the twins’ visit, Mme Petit’s holiday, Sofia’s illness and Linh’s cousin are fictional.
+
+Rules checked and found accurate: the être verbs (movement or change of state) and their participles; agreement with the subject (mixed group masculine plural; on often agrees with the people meant); no agreement with avoir; ne… pas around être; liaisons [z] after suis and [t] after est / sont; décoller / atterrir with avoir; naître → né, mourir → mort (agreement audible), devenir → devenu with no article before a job; en + year; la veille / le lendemain in past narration; je suis resté une semaine (no pour).

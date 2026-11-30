@@ -85,6 +85,11 @@ module.exports = {
     experiences: L('Talking about experiences', 'Nói về trải nghiệm'),
     sequencing: L('Ordering events', 'Sắp xếp sự việc'),
     media: L('Books, films and series', 'Sách, phim và phim truyền hình'),
+    'passe-compose-etre': L('The passé composé with être', 'Thì passé composé với être'),
+    movement: L('Verbs of movement', 'Động từ chỉ sự di chuyển'),
+    biography: L('Life stories', 'Tiểu sử'),
+    travel: L('Travel', 'Du lịch'),
+    'trip-questions': L('Asking about a trip', 'Hỏi về chuyến đi'),
   },
   pos: {
     determiner: L('determiner', 'từ hạn định'), verb: L('verb', 'động từ'), pronoun: L('pronoun', 'đại từ'),
