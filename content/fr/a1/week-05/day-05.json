@@ -1,0 +1,1055 @@
+{
+  "id": "fr-a1-w05-d05",
+  "language": "fr",
+  "level": "a1",
+  "week": 5,
+  "day": 5,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Non-word distractor (œux) replaced; a model answer that mixed English into the French moved its alternative into the prompt; Vietnamese literal gloss of les yeux verts corrected. App display fix found here: the vocabulary notebook and flashcards showed l’ âge / l’ œil with a stray space."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "What do they look like? Speaking about people",
+    "vi": "Họ trông thế nào? Nói về người khác"
+  },
+  "prerequisites": [
+    "fr-a1-w05-d04"
+  ],
+  "outcomes": [
+    {
+      "id": "o-appearance",
+      "en": "Describe hair and eyes with avoir: Elle a les yeux verts.",
+      "vi": "Miêu tả tóc và mắt với avoir: Elle a les yeux verts."
+    },
+    {
+      "id": "o-ask-family",
+      "en": "Ask and answer questions about someone’s family and what people look like.",
+      "vi": "Hỏi và trả lời về gia đình ai đó và ngoại hình của mọi người."
+    },
+    {
+      "id": "o-describe-talk",
+      "en": "Describe a person aloud in three or four sentences.",
+      "vi": "Miêu tả một người bằng lời trong ba hoặc bốn câu."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-estcomment",
+      "fr": "Il est comment ? / Elle est comment ?",
+      "pos": "expression",
+      "ipa": "i.l‿ɛ kɔ.mɑ̃, ɛ.l‿ɛ kɔ.mɑ̃",
+      "en": "What is he / she like? What does he / she look like?",
+      "vi": "Anh ấy / Cô ấy trông thế nào? Là người thế nào?",
+      "ex": {
+        "fr": "— Elle est comment, ta sœur ? — Elle est grande et drôle.",
+        "en": "— What’s your sister like? — She’s tall and funny.",
+        "vi": "— Chị bạn trông thế nào? — Chị ấy cao và vui tính."
+      },
+      "note": {
+        "en": "Also: Comment est ton frère ? Answer with appearance or personality.",
+        "vi": "Cũng có thể nói: Comment est ton frère ? Trả lời về ngoại hình hoặc tính cách."
+      }
+    },
+    {
+      "id": "v-cheveu",
+      "fr": "cheveu",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "cheveux",
+      "ipa": "ʃə.vø",
+      "en": "a hair; (plural) hair",
+      "vi": "sợi tóc; (số nhiều) tóc",
+      "ex": {
+        "fr": "Elle a les cheveux longs.",
+        "en": "She has long hair.",
+        "vi": "Cô ấy để tóc dài."
+      },
+      "note": {
+        "en": "For the hair on your head, French uses the plural: les cheveux.",
+        "vi": "Để nói tóc trên đầu, tiếng Pháp dùng số nhiều: les cheveux."
+      }
+    },
+    {
+      "id": "v-oeil",
+      "fr": "œil",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "yeux",
+      "ipa": "œj",
+      "en": "eye",
+      "vi": "mắt",
+      "ex": {
+        "fr": "Il a les yeux bleus.",
+        "en": "He has blue eyes.",
+        "vi": "Anh ấy có đôi mắt xanh."
+      },
+      "note": {
+        "en": "A very irregular plural: un œil, des yeux [de.zjø].",
+        "vi": "Số nhiều rất bất quy tắc: un œil, des yeux [de.zjø]."
+      }
+    },
+    {
+      "id": "v-bleu",
+      "fr": "bleu / bleue",
+      "pos": "adjective",
+      "ipa": "blø",
+      "en": "blue",
+      "vi": "xanh lam, xanh dương",
+      "ex": {
+        "fr": "Jules a les yeux bleus.",
+        "en": "Jules has blue eyes.",
+        "vi": "Jules có mắt xanh."
+      },
+      "note": {
+        "en": "bleu and bleue sound the same.",
+        "vi": "bleu và bleue đọc giống nhau."
+      }
+    },
+    {
+      "id": "v-vert",
+      "fr": "vert / verte",
+      "pos": "adjective",
+      "ipa": "vɛʁ, vɛʁt",
+      "en": "green",
+      "vi": "xanh lá",
+      "ex": {
+        "fr": "Ma cousine a les yeux verts.",
+        "en": "My cousin has green eyes.",
+        "vi": "Em họ tôi có đôi mắt xanh lục."
+      },
+      "note": null
+    },
+    {
+      "id": "v-marron",
+      "fr": "marron",
+      "pos": "adjective",
+      "ipa": "ma.ʁɔ̃",
+      "en": "brown (eyes, objects)",
+      "vi": "nâu",
+      "ex": {
+        "fr": "Elle a les yeux marron.",
+        "en": "She has brown eyes.",
+        "vi": "Cô ấy có đôi mắt nâu."
+      },
+      "note": {
+        "en": "Never changes: les yeux marron, not “marrons”. For hair, say brun / châtain.",
+        "vi": "Không bao giờ đổi: les yeux marron, không viết “marrons”. Với tóc, nói brun / châtain."
+      }
+    },
+    {
+      "id": "v-noir",
+      "fr": "noir / noire",
+      "pos": "adjective",
+      "ipa": "nwaʁ",
+      "en": "black",
+      "vi": "đen",
+      "ex": {
+        "fr": "Nam a les cheveux noirs.",
+        "en": "Nam has black hair.",
+        "vi": "Nam có tóc đen."
+      },
+      "note": {
+        "en": "noir and noire sound the same.",
+        "vi": "noir và noire đọc giống nhau."
+      }
+    },
+    {
+      "id": "v-long",
+      "fr": "long / longue",
+      "pos": "adjective",
+      "ipa": "lɔ̃, lɔ̃ɡ",
+      "en": "long",
+      "vi": "dài",
+      "ex": {
+        "fr": "Sofia a les cheveux longs.",
+        "en": "Sofia has long hair.",
+        "vi": "Sofia để tóc dài."
+      },
+      "note": {
+        "en": "Feminine: longue [lɔ̃ɡ]. The opposite is court / courte (short).",
+        "vi": "Giống cái: longue [lɔ̃ɡ]. Trái nghĩa là court / courte (ngắn)."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w05d05-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-appearance"
+      ],
+      "title": {
+        "en": "New words: hair, eyes and colours",
+        "vi": "Từ mới: tóc, mắt và màu sắc"
+      },
+      "words": [
+        "v-estcomment",
+        "v-cheveu",
+        "v-oeil",
+        "v-bleu",
+        "v-vert",
+        "v-marron",
+        "v-noir",
+        "v-long"
+      ],
+      "steps": [
+        {
+          "id": "w05d05-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "appearance",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "les yeux",
+                {
+                  "en": "the eyes",
+                  "vi": "đôi mắt"
+                }
+              ],
+              [
+                "les cheveux",
+                {
+                  "en": "the hair",
+                  "vi": "tóc"
+                }
+              ],
+              [
+                "bleu",
+                {
+                  "en": "blue",
+                  "vi": "xanh lam"
+                }
+              ],
+              [
+                "vert",
+                {
+                  "en": "green",
+                  "vi": "xanh lá"
+                }
+              ],
+              [
+                "noir",
+                {
+                  "en": "black",
+                  "vi": "đen"
+                }
+              ],
+              [
+                "long",
+                {
+                  "en": "long",
+                  "vi": "dài"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w05d05-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "appearance",
+            "prompt": {
+              "en": "Complete: un œil, deux …",
+              "vi": "Hoàn thành: un œil, deux …"
+            },
+            "options": [
+              "cheveux",
+              "yeux",
+              "œil"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "un œil, des yeux — a very irregular plural.",
+              "vi": "un œil, des yeux — số nhiều rất bất quy tắc."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w05d05-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-appearance",
+        "o-ask-family"
+      ],
+      "title": {
+        "en": "Grammar: describing with être and avoir",
+        "vi": "Ngữ pháp: miêu tả với être và avoir"
+      },
+      "grammarTopic": {
+        "id": "g-describe-appearance",
+        "level": "a1",
+        "title": {
+          "en": "Describing appearance: être + adjective, avoir les yeux / les cheveux",
+          "vi": "Miêu tả ngoại hình: être + tính từ, avoir les yeux / les cheveux"
+        }
+      },
+      "steps": [
+        {
+          "id": "w05d05-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "être or avoir?",
+            "vi": "être hay avoir?"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can describe what someone looks like and ask about a person’s family.",
+                "vi": "Cuối bài, bạn có thể miêu tả ngoại hình của một người và hỏi về gia đình của ai đó."
+              }
+            },
+            {
+              "t": "patterns",
+              "rows": [
+                [
+                  "Il est grand et brun.",
+                  {
+                    "en": "être + adjective",
+                    "vi": "être + tính từ"
+                  },
+                  {
+                    "en": "He is tall and dark-haired.",
+                    "vi": "Anh ấy cao và tóc sẫm."
+                  }
+                ],
+                [
+                  "Elle a les yeux verts.",
+                  {
+                    "en": "avoir + les yeux + colour",
+                    "vi": "avoir + les yeux + màu"
+                  },
+                  {
+                    "en": "She has green eyes.",
+                    "vi": "Cô ấy có mắt xanh lục."
+                  }
+                ],
+                [
+                  "Il a les cheveux courts et noirs.",
+                  {
+                    "en": "avoir + les cheveux + adjectives",
+                    "vi": "avoir + les cheveux + tính từ"
+                  },
+                  {
+                    "en": "He has short black hair.",
+                    "vi": "Anh ấy có tóc đen ngắn."
+                  }
+                ],
+                [
+                  "Elle est comment, ta sœur ?",
+                  {
+                    "en": "asking for a description",
+                    "vi": "hỏi để được miêu tả"
+                  },
+                  {
+                    "en": "What is your sister like?",
+                    "vi": "Chị bạn trông thế nào?"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "yeux and cheveux are masculine plural, so their adjectives take -s: les yeux bleus, les cheveux longs. Exception: marron never changes.",
+                "vi": "yeux và cheveux là giống đực số nhiều, nên tính từ đi kèm thêm -s: les yeux bleus, les cheveux longs. Ngoại lệ: marron không bao giờ đổi."
+              }
+            },
+            {
+              "t": "compare",
+              "text": {
+                "en": "French uses les (the) for body parts: Elle a les yeux verts, literally “she has the eyes green”.",
+                "vi": "Tiếng Pháp dùng les (mạo từ xác định) cho bộ phận cơ thể: Elle a les yeux verts, nghĩa đen là “cô ấy có các mắt xanh lục” (dùng les, không phải des)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w05d05-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "Asking about family",
+            "vi": "Hỏi về gia đình"
+          },
+          "blocks": [
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Tu as des frères et sœurs ?",
+                  {
+                    "en": "Do you have brothers and sisters?",
+                    "vi": "Bạn có anh chị em không?"
+                  }
+                ],
+                [
+                  "Oui, j’ai un frère et une sœur.",
+                  {
+                    "en": "Yes, I have a brother and a sister.",
+                    "vi": "Có, mình có một anh trai và một em gái."
+                  }
+                ],
+                [
+                  "Je suis fils unique. / Je suis fille unique.",
+                  {
+                    "en": "I’m an only child (man / woman).",
+                    "vi": "Mình là con một (nam / nữ)."
+                  }
+                ],
+                [
+                  "Il est comment, ton frère ?",
+                  {
+                    "en": "What’s your brother like?",
+                    "vi": "Anh trai bạn trông thế nào?"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Elle est les yeux bleus.",
+                  "Elle a les yeux bleus.",
+                  {
+                    "en": "Eyes and hair: avoir.",
+                    "vi": "Mắt và tóc: dùng avoir."
+                  }
+                ],
+                [
+                  "Il a les yeux bleu.",
+                  "Il a les yeux bleus.",
+                  {
+                    "en": "yeux is plural: bleus.",
+                    "vi": "yeux là số nhiều: bleus."
+                  }
+                ],
+                [
+                  "Elle a les yeux marrons.",
+                  "Elle a les yeux marron.",
+                  {
+                    "en": "marron never changes.",
+                    "vi": "marron không bao giờ đổi."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w05d05-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "appearance",
+            "prompt": {
+              "en": "Elle … les yeux verts.",
+              "vi": "Elle … les yeux verts."
+            },
+            "options": [
+              "est",
+              "a"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Eyes: avoir. Elle a les yeux verts.",
+              "vi": "Mắt: avoir. Elle a les yeux verts."
+            }
+          }
+        },
+        {
+          "id": "w05d05-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "appearance",
+            "prompt": {
+              "en": "Complete with bleu: Il a les yeux ___.",
+              "vi": "Hoàn thành với bleu: Il a les yeux ___."
+            },
+            "accepted": [
+              "bleus"
+            ],
+            "explanation": {
+              "en": "Masculine plural: bleus.",
+              "vi": "Giống đực số nhiều: bleus."
+            },
+            "frame": "Il a les yeux ___."
+          }
+        },
+        {
+          "id": "w05d05-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "appearance",
+            "prompt": {
+              "en": "Complete with long: Elle a les cheveux ___.",
+              "vi": "Hoàn thành với long: Elle a les cheveux ___."
+            },
+            "accepted": [
+              "longs"
+            ],
+            "explanation": {
+              "en": "cheveux is masculine plural: longs (even for a woman).",
+              "vi": "cheveux là giống đực số nhiều: longs (kể cả với người nữ)."
+            },
+            "frame": "Elle a les cheveux ___."
+          }
+        },
+        {
+          "id": "w05d05-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "appearance",
+            "prompt": {
+              "en": "Choose the correct sentence.",
+              "vi": "Chọn câu đúng."
+            },
+            "options": [
+              "Il a les yeux marrons.",
+              "Il a les yeux marron."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "marron is invariable.",
+              "vi": "marron không biến đổi."
+            }
+          }
+        },
+        {
+          "id": "w05d05-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "appearance",
+            "prompt": {
+              "en": "How do you ask “What’s your sister like?”",
+              "vi": "Hỏi “Chị bạn trông thế nào?” ra sao?"
+            },
+            "options": [
+              "Elle est comment, ta sœur ?",
+              "Comment tu t’appelles ?",
+              "Ta sœur a quel âge ?"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Elle est comment, ta sœur ?",
+              "vi": "Elle est comment, ta sœur ?"
+            }
+          }
+        },
+        {
+          "id": "w05d05-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "appearance",
+            "prompt": {
+              "en": "Translate: “She has black hair.”",
+              "vi": "Dịch: “Cô ấy có tóc đen.”"
+            },
+            "accepted": [
+              "Elle a les cheveux noirs."
+            ],
+            "explanation": {
+              "en": "avoir + les cheveux + noirs.",
+              "vi": "avoir + les cheveux + noirs."
+            }
+          }
+        },
+        {
+          "id": "w05d05-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "appearance",
+            "prompt": {
+              "en": "Put the words in order: “He has short hair.”",
+              "vi": "Sắp xếp các từ: “Anh ấy để tóc ngắn.”"
+            },
+            "tokens": [
+              "courts",
+              "les",
+              "Il",
+              "cheveux",
+              "a"
+            ],
+            "answer": [
+              "Il",
+              "a",
+              "les",
+              "cheveux",
+              "courts"
+            ],
+            "explanation": {
+              "en": "Il a les cheveux courts.",
+              "vi": "Il a les cheveux courts."
+            }
+          }
+        },
+        {
+          "id": "w05d05-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "family",
+            "prompt": {
+              "en": "A woman with no brothers or sisters says:",
+              "vi": "Một người nữ không có anh chị em nói:"
+            },
+            "options": [
+              "Je suis fils unique.",
+              "Je suis une sœur.",
+              "Je suis fille unique."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "fille unique = only child (woman).",
+              "vi": "fille unique = con một (nữ)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w05d05-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-ask-family",
+        "o-appearance"
+      ],
+      "title": {
+        "en": "Listening: Bastien’s grandmother",
+        "vi": "Nghe: bà của Bastien"
+      },
+      "steps": [
+        {
+          "id": "w05d05-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "A Vietnamese grandmother",
+            "vi": "Một người bà gốc Việt"
+          },
+          "context": {
+            "en": "At their language exchange, Linh asks Bastien about his grandmother.",
+            "vi": "Trong buổi trao đổi ngôn ngữ, Linh hỏi Bastien về bà của anh."
+          },
+          "lines": [
+            {
+              "sp": "Linh",
+              "fr": "Elle est comment, ta grand-mère ?",
+              "en": "What’s your grandmother like?",
+              "vi": "Bà của bạn trông thế nào?"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "Elle est petite. Elle a les cheveux blancs et les yeux noirs. Elle est très drôle !",
+              "en": "She’s short. She has white hair and dark eyes. She’s very funny!",
+              "vi": "Bà thấp. Bà có tóc bạc và mắt đen. Bà vui tính lắm!"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Elle habite à Lyon ?",
+              "en": "Does she live in Lyon?",
+              "vi": "Bà sống ở Lyon à?"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "Non, à Grenoble, avec mon grand-père. Ils sont âgés, mais très actifs.",
+              "en": "No, in Grenoble, with my grandfather. They’re elderly, but very active.",
+              "vi": "Không, ở Grenoble, cùng với ông mình. Ông bà đã cao tuổi, nhưng rất năng động."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Et toi, tu ressembles à ta grand-mère ?",
+              "en": "And you, do you look like your grandmother?",
+              "vi": "Còn bạn, bạn có giống bà không?"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "Un peu. J’ai les yeux noirs, comme elle !",
+              "en": "A little. I have dark eyes, like her!",
+              "vi": "Một chút. Mình có mắt đen, giống bà!"
+            }
+          ],
+          "glossary": [
+            [
+              "blanc / blanche",
+              {
+                "en": "white (for hair: white, grey)",
+                "vi": "trắng (với tóc: bạc)"
+              }
+            ],
+            [
+              "comme elle",
+              {
+                "en": "like her",
+                "vi": "giống bà"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w05d05-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "appearance",
+            "prompt": {
+              "en": "What is Bastien’s grandmother’s hair like?",
+              "vi": "Tóc của bà Bastien thế nào?"
+            },
+            "options": [
+              "Long and black",
+              "White",
+              "Blond"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Elle a les cheveux blancs.",
+              "vi": "Elle a les cheveux blancs."
+            },
+            "optionsVi": [
+              "Dài và đen",
+              "Bạc trắng",
+              "Vàng"
+            ]
+          }
+        },
+        {
+          "id": "w05d05-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "family",
+            "prompt": {
+              "en": "Where do his grandparents live?",
+              "vi": "Ông bà của anh ấy sống ở đâu?"
+            },
+            "options": [
+              "In Grenoble",
+              "In Lyon",
+              "In Hanoi"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "à Grenoble, avec mon grand-père.",
+              "vi": "à Grenoble, avec mon grand-père."
+            },
+            "optionsVi": [
+              "Ở Grenoble",
+              "Ở Lyon",
+              "Ở Hà Nội"
+            ]
+          }
+        },
+        {
+          "id": "w05d05-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "appearance",
+            "prompt": {
+              "en": "How does Bastien look like his grandmother?",
+              "vi": "Bastien giống bà ở điểm nào?"
+            },
+            "options": [
+              "He is short",
+              "He has white hair",
+              "He has dark eyes"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "J’ai les yeux noirs, comme elle !",
+              "vi": "J’ai les yeux noirs, comme elle !"
+            },
+            "optionsVi": [
+              "Anh ấy thấp",
+              "Anh ấy tóc bạc",
+              "Anh ấy có mắt đen"
+            ]
+          }
+        },
+        {
+          "id": "w05d05-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "appearance",
+            "prompt": {
+              "en": "Listen. What colour are her eyes?",
+              "vi": "Nghe. Mắt cô ấy màu gì?"
+            },
+            "options": [
+              "blue",
+              "brown",
+              "green"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "les yeux verts [vɛʁ].",
+              "vi": "les yeux verts [vɛʁ]."
+            },
+            "audio": "Elle a les yeux verts.",
+            "optionsVi": [
+              "xanh lam",
+              "nâu",
+              "xanh lá"
+            ]
+          }
+        },
+        {
+          "id": "w05d05-l-rep",
+          "kind": "repeat",
+          "heading": {
+            "en": "Listen and repeat",
+            "vi": "Nghe và nhắc lại"
+          },
+          "items": [
+            {
+              "fr": "les yeux bleus",
+              "ipa": "le.z‿jø blø"
+            },
+            {
+              "fr": "Elle a les cheveux longs.",
+              "ipa": "ɛ.l‿a le ʃə.vø lɔ̃"
+            },
+            {
+              "fr": "Il est comment, ton frère ?",
+              "ipa": "i.l‿ɛ kɔ.mɑ̃ tɔ̃ fʁɛʁ"
+            },
+            {
+              "fr": "Je suis fille unique.",
+              "ipa": "ʒə sɥi fi.j‿y.nik"
+            }
+          ]
+        },
+        {
+          "id": "w05d05-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Elle a les yeux bleus."
+            ],
+            "explanation": {
+              "en": "les yeux with liaison [le.zjø]; bleus with a silent plural -s.",
+              "vi": "les yeux nối âm [le.zjø]; bleus có -s số nhiều không đọc."
+            },
+            "audio": "Elle a les yeux bleus.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w05d05-speak",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-describe-talk",
+        "o-ask-family"
+      ],
+      "title": {
+        "en": "Speaking: role-plays",
+        "vi": "Nói: đóng vai"
+      },
+      "steps": [
+        {
+          "id": "w05d05-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "A new friend asks about your brothers and sisters. Answer (if you have none: Je suis fils unique / fille unique).",
+            "vi": "Một người bạn mới hỏi về anh chị em của bạn. Trả lời (nếu không có: Je suis fils unique / fille unique)."
+          },
+          "question": "Tu as des frères et sœurs ?",
+          "reference": "Oui, j’ai une sœur. Elle a dix-huit ans."
+        },
+        {
+          "id": "w05d05-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Your friend wants to know what your brother (or another relative) looks like. Describe him: height, hair, eyes.",
+            "vi": "Bạn của bạn muốn biết anh trai bạn (hoặc một người thân khác) trông thế nào. Miêu tả: chiều cao, tóc, mắt."
+          },
+          "question": "Il est comment, ton frère ?",
+          "reference": "Il est grand et brun. Il a les yeux noirs et les cheveux courts."
+        },
+        {
+          "id": "w05d05-s3",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "A friend of a friend will meet you at the station and asks what you look like. Describe yourself.",
+            "vi": "Một người bạn của bạn bè sẽ đón bạn ở nhà ga và hỏi bạn trông thế nào. Hãy tự miêu tả."
+          },
+          "question": "Rendez-vous à la gare ! Tu es comment ?",
+          "reference": "Je suis petite et brune. J’ai les cheveux longs et des lunettes."
+        },
+        {
+          "id": "w05d05-s4",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Mme Dubois asks about your mother. Answer politely in 2–3 sentences.",
+            "vi": "Bà Dubois hỏi về mẹ bạn. Trả lời lịch sự trong 2–3 câu."
+          },
+          "question": "Et votre mère, elle est comment ?",
+          "reference": "Ma mère est petite. Elle a les cheveux noirs et les yeux marron. Elle est très gentille."
+        }
+      ]
+    },
+    {
+      "id": "w05d05-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-appearance"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w05d05-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "appearance",
+            "prompt": {
+              "en": "Mes cousines ont les cheveux …",
+              "vi": "Mes cousines ont les cheveux …"
+            },
+            "options": [
+              "blonds",
+              "blondes",
+              "blond"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The adjective agrees with cheveux (masculine plural): blonds.",
+              "vi": "Tính từ hòa hợp với cheveux (giống đực số nhiều): blonds."
+            }
+          }
+        },
+        {
+          "id": "w05d05-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "appearance",
+            "prompt": {
+              "en": "Translate: “He has green eyes.”",
+              "vi": "Dịch: “Anh ấy có mắt xanh lá.”"
+            },
+            "accepted": [
+              "Il a les yeux verts."
+            ],
+            "explanation": {
+              "en": "Il a les yeux verts.",
+              "vi": "Il a les yeux verts."
+            }
+          }
+        },
+        {
+          "id": "w05d05-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Review from day 4: Les jumelles ressemblent à … mère.",
+              "vi": "Ôn ngày 4: Les jumelles ressemblent à … mère."
+            },
+            "options": [
+              "leurs",
+              "leur",
+              "ses"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "One mother: leur mère.",
+              "vi": "Một người mẹ: leur mère."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

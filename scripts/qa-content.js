@@ -123,8 +123,8 @@ for (const day of days) {
     if (v.pos === 'noun') {
       if (v.article === 'le' && v.gender !== 'm') err(d, `${v.id}: article le but gender ${v.gender}`);
       if (v.article === 'la' && v.gender !== 'f') err(d, `${v.id}: article la but gender ${v.gender}`);
-      if (v.article === 'l’' && !/^[aeiouyhéèêâîôû]/i.test(v.fr)) err(d, `${v.id}: l’ before a consonant`);
-      if ((v.article === 'le' || v.article === 'la') && /^[aeiouyéèêâîô]/i.test(v.fr)) err(d, `${v.id}: ${v.article} before a vowel should be l’ (keep gender in “gender”)`);
+      if (v.article === 'l’' && !/^[aeiouyhàâäéèêëîïôöùûüœæ]/i.test(v.fr)) err(d, `${v.id}: l’ before a consonant`);
+      if ((v.article === 'le' || v.article === 'la') && /^[aeiouyàâäéèêëîïôöùûüœæ]/i.test(v.fr)) err(d, `${v.id}: ${v.article} before a vowel should be l’ (keep gender in “gender”)`);
     }
     const k = v.fr.toLowerCase();
     if (vocabSeen[k] && vocabSeen[k].day !== d && vocabSeen[k].en !== v.en) warn(d, `“${v.fr}” already taught in ${vocabSeen[k].day} as “${vocabSeen[k].en}”; now “${v.en}”`);

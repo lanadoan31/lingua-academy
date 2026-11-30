@@ -37,6 +37,10 @@ module.exports = {
     hobbies: L('Hobbies and free time', 'Sở thích và thời gian rảnh'),
     likes: L('Likes and dislikes', 'Thích và không thích'),
     'word-order': L('Sentence structure', 'Cấu trúc câu'),
+    possessives: L('Possessive adjectives', 'Tính từ sở hữu'),
+    adjectives: L('Adjective agreement', 'Sự hòa hợp của tính từ'),
+    appearance: L('Describing appearance', 'Miêu tả ngoại hình'),
+    personality: L('Describing personality', 'Miêu tả tính cách'),
   },
   pos: {
     determiner: L('determiner', 'từ hạn định'), verb: L('verb', 'động từ'), pronoun: L('pronoun', 'đại từ'),

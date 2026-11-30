@@ -1,0 +1,1109 @@
+{
+  "id": "fr-a1-w05-d04",
+  "language": "fr",
+  "level": "a1",
+  "week": 5,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "A Vietnamese place name spelt Đà Nẵng inside French changed to the course spelling Da Nang; answer positions rebalanced (63% → 38%); word count corrected. Continuity checked: Karim’s parents have three children (Karim and the twins)."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Our family: a written portrait",
+    "vi": "Gia đình chúng tôi: viết chân dung"
+  },
+  "prerequisites": [
+    "fr-a1-w05-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-poss-plur",
+      "en": "Use notre / nos, votre / vos and leur / leurs.",
+      "vi": "Dùng notre / nos, votre / vos và leur / leurs."
+    },
+    {
+      "id": "o-ressembler",
+      "en": "Say who someone looks like with ressembler à.",
+      "vi": "Nói một người giống ai với ressembler à."
+    },
+    {
+      "id": "o-portrait",
+      "en": "Write a short portrait of a family member.",
+      "vi": "Viết một đoạn chân dung ngắn về một người trong gia đình."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-cousin",
+      "fr": "cousin",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "cousins",
+      "ipa": "ku.zɛ̃",
+      "en": "cousin (male)",
+      "vi": "anh/em họ (nam)",
+      "ex": {
+        "fr": "Mon cousin habite à Paris.",
+        "en": "My cousin lives in Paris.",
+        "vi": "Anh họ tôi sống ở Paris."
+      },
+      "note": {
+        "en": "Female cousin: la cousine [ku.zin].",
+        "vi": "Chị/em họ nữ: la cousine [ku.zin]."
+      }
+    },
+    {
+      "id": "v-grandsparents",
+      "fr": "grands-parents",
+      "pos": "noun",
+      "gender": "m",
+      "article": "les",
+      "plural": "grands-parents",
+      "ipa": "ɡʁɑ̃.pa.ʁɑ̃",
+      "en": "grandparents",
+      "vi": "ông bà",
+      "ex": {
+        "fr": "Nos grands-parents sont âgés.",
+        "en": "Our grandparents are elderly.",
+        "vi": "Ông bà chúng tôi đã cao tuổi."
+      },
+      "note": {
+        "en": "Almost always plural.",
+        "vi": "Hầu như luôn ở số nhiều."
+      }
+    },
+    {
+      "id": "v-neveu",
+      "fr": "neveu",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "neveux",
+      "ipa": "nə.vø",
+      "en": "nephew",
+      "vi": "cháu trai (con của anh chị em)",
+      "ex": {
+        "fr": "Mon neveu a trois ans.",
+        "en": "My nephew is three.",
+        "vi": "Cháu trai tôi ba tuổi."
+      },
+      "note": {
+        "en": "Plural with -x: neveux.",
+        "vi": "Số nhiều với -x: neveux."
+      }
+    },
+    {
+      "id": "v-niece",
+      "fr": "nièce",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "nièces",
+      "ipa": "njɛs",
+      "en": "niece",
+      "vi": "cháu gái (con của anh chị em)",
+      "ex": {
+        "fr": "Lucía est la nièce de Sofia.",
+        "en": "Lucía is Sofia’s niece.",
+        "vi": "Lucía là cháu gái của Sofia."
+      },
+      "note": {
+        "en": "French says “the niece of Sofia”: la nièce de Sofia. There is no ’s.",
+        "vi": "Tiếng Pháp nói “cháu gái của Sofia”: la nièce de Sofia. Không có ’s."
+      }
+    },
+    {
+      "id": "v-jumeau",
+      "fr": "jumeau",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "jumeaux",
+      "ipa": "ʒy.mo",
+      "en": "twin (male)",
+      "vi": "anh/em sinh đôi (nam)",
+      "ex": {
+        "fr": "Ils sont jumeaux.",
+        "en": "They are twins.",
+        "vi": "Họ là anh em sinh đôi."
+      },
+      "note": {
+        "en": "Female twin: la jumelle; plural jumeaux / jumelles.",
+        "vi": "Nữ: la jumelle; số nhiều jumeaux / jumelles."
+      }
+    },
+    {
+      "id": "v-aine",
+      "fr": "aîné / aînée",
+      "pos": "adjective",
+      "ipa": "e.ne",
+      "en": "older, eldest (sibling)",
+      "vi": "lớn nhất, cả (trong anh chị em)",
+      "ex": {
+        "fr": "C’est ma sœur aînée.",
+        "en": "She’s my older sister.",
+        "vi": "Đó là chị cả của tôi."
+      },
+      "note": {
+        "en": "A more formal way to say grand frère / grande sœur.",
+        "vi": "Cách nói trang trọng hơn của grand frère / grande sœur."
+      }
+    },
+    {
+      "id": "v-ressembler",
+      "fr": "ressembler à",
+      "pos": "verb",
+      "ipa": "ʁə.sɑ̃.ble a",
+      "en": "to look like, to resemble",
+      "vi": "giống (ai)",
+      "ex": {
+        "fr": "Elle ressemble à sa mère.",
+        "en": "She looks like her mother.",
+        "vi": "Cô ấy giống mẹ."
+      },
+      "note": {
+        "en": "A regular -er verb, always followed by à: je ressemble à mon père.",
+        "vi": "Động từ nhóm -er có quy tắc, luôn đi với à: je ressemble à mon père."
+      }
+    },
+    {
+      "id": "v-divorce",
+      "fr": "divorcé / divorcée",
+      "pos": "adjective",
+      "ipa": "di.vɔʁ.se",
+      "en": "divorced",
+      "vi": "đã ly hôn",
+      "ex": {
+        "fr": "Mes parents sont divorcés.",
+        "en": "My parents are divorced.",
+        "vi": "Bố mẹ tôi đã ly hôn."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w05d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-portrait"
+      ],
+      "title": {
+        "en": "New words: the wider family",
+        "vi": "Từ mới: họ hàng"
+      },
+      "words": [
+        "v-cousin",
+        "v-grandsparents",
+        "v-neveu",
+        "v-niece",
+        "v-jumeau",
+        "v-aine",
+        "v-ressembler",
+        "v-divorce"
+      ],
+      "steps": [
+        {
+          "id": "w05d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "family",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le cousin",
+                {
+                  "en": "the (male) cousin",
+                  "vi": "anh/em họ (nam)"
+                }
+              ],
+              [
+                "les grands-parents",
+                {
+                  "en": "the grandparents",
+                  "vi": "ông bà"
+                }
+              ],
+              [
+                "le neveu",
+                {
+                  "en": "the nephew",
+                  "vi": "cháu trai"
+                }
+              ],
+              [
+                "la nièce",
+                {
+                  "en": "the niece",
+                  "vi": "cháu gái"
+                }
+              ],
+              [
+                "les jumeaux",
+                {
+                  "en": "the twins",
+                  "vi": "anh em sinh đôi"
+                }
+              ],
+              [
+                "ressembler à",
+                {
+                  "en": "to look like",
+                  "vi": "giống"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w05d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "family",
+            "prompt": {
+              "en": "Your sister’s son is your…",
+              "vi": "Con trai của chị/em gái bạn là … của bạn"
+            },
+            "options": [
+              "cousin",
+              "neveu",
+              "oncle"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le neveu — the nephew.",
+              "vi": "le neveu — cháu trai."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w05d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 12,
+        "60": 15
+      },
+      "outcomes": [
+        "o-poss-plur",
+        "o-ressembler"
+      ],
+      "title": {
+        "en": "Grammar: our, your, their",
+        "vi": "Ngữ pháp: của chúng tôi, của các bạn, của họ"
+      },
+      "grammarTopic": {
+        "id": "g-possessives-2",
+        "level": "a1",
+        "title": {
+          "en": "Possessive adjectives: notre, votre, leur",
+          "vi": "Tính từ sở hữu: notre, votre, leur"
+        }
+      },
+      "steps": [
+        {
+          "id": "w05d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "The full set",
+            "vi": "Bảng đầy đủ"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can use every possessive adjective and write a portrait of a relative.",
+                "vi": "Cuối bài, bạn có thể dùng mọi tính từ sở hữu và viết chân dung một người thân."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Owner",
+                  "vi": "Người sở hữu"
+                },
+                {
+                  "en": "One thing (m / f)",
+                  "vi": "Một vật (đ / c)"
+                },
+                {
+                  "en": "Several things",
+                  "vi": "Nhiều vật"
+                }
+              ],
+              "rows": [
+                [
+                  "je",
+                  "mon / ma",
+                  "mes"
+                ],
+                [
+                  "tu",
+                  "ton / ta",
+                  "tes"
+                ],
+                [
+                  "il / elle",
+                  "son / sa",
+                  "ses"
+                ],
+                [
+                  "nous",
+                  "notre",
+                  "nos"
+                ],
+                [
+                  "vous",
+                  "votre",
+                  "vos"
+                ],
+                [
+                  "ils / elles",
+                  "leur",
+                  "leurs"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "notre, votre and leur are the same for masculine and feminine: notre père, notre mère. Only singular and plural matter.",
+                "vi": "notre, votre và leur giống nhau cho giống đực và giống cái: notre père, notre mère. Chỉ cần phân biệt số ít và số nhiều."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Nous habitons avec nos grands-parents.",
+                  {
+                    "en": "We live with our grandparents.",
+                    "vi": "Chúng tôi sống với ông bà."
+                  }
+                ],
+                [
+                  "Madame, votre fils est très sérieux.",
+                  {
+                    "en": "Madam, your son is very hard-working.",
+                    "vi": "Thưa bà, con trai bà rất chăm chỉ."
+                  }
+                ],
+                [
+                  "Mes voisins et leurs enfants sont sympas.",
+                  {
+                    "en": "My neighbours and their children are nice.",
+                    "vi": "Hàng xóm của tôi và các con họ rất dễ mến."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w05d04-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "leur or leurs?",
+            "vi": "leur hay leurs?"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "leur = one thing that belongs to them; leurs = several things. Karim’s parents have one restaurant: leur restaurant. They have three children: leurs enfants.",
+                "vi": "leur = một vật thuộc về họ; leurs = nhiều vật. Bố mẹ Karim có một nhà hàng: leur restaurant. Họ có ba người con: leurs enfants."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Look like someone: ressembler à + person. Elle ressemble à notre mère. Ils ressemblent à leur père.",
+                "vi": "Giống ai đó: ressembler à + người. Elle ressemble à notre mère. Ils ressemblent à leur père."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "notres parents",
+                  "nos parents",
+                  {
+                    "en": "Plural of notre is nos.",
+                    "vi": "Số nhiều của notre là nos."
+                  }
+                ],
+                [
+                  "leurs père",
+                  "leur père",
+                  {
+                    "en": "One father: leur.",
+                    "vi": "Một người bố: leur."
+                  }
+                ],
+                [
+                  "Il ressemble son père.",
+                  "Il ressemble à son père.",
+                  {
+                    "en": "ressembler needs à.",
+                    "vi": "ressembler cần có à."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w05d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "our: ___ parents",
+              "vi": "của chúng tôi: ___ parents"
+            },
+            "accepted": [
+              "nos"
+            ],
+            "explanation": {
+              "en": "Plural: nos parents.",
+              "vi": "Số nhiều: nos parents."
+            },
+            "frame": "___ parents"
+          }
+        },
+        {
+          "id": "w05d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "our: ___ maison",
+              "vi": "của chúng tôi: ___ maison"
+            },
+            "accepted": [
+              "notre"
+            ],
+            "explanation": {
+              "en": "One thing: notre maison.",
+              "vi": "Một vật: notre maison."
+            },
+            "frame": "___ maison"
+          }
+        },
+        {
+          "id": "w05d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "their (one daughter): ___ fille",
+              "vi": "của họ (một con gái): ___ fille"
+            },
+            "accepted": [
+              "leur"
+            ],
+            "explanation": {
+              "en": "One daughter: leur fille.",
+              "vi": "Một con gái: leur fille."
+            },
+            "frame": "___ fille"
+          }
+        },
+        {
+          "id": "w05d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "their: ___ enfants",
+              "vi": "của họ: ___ enfants"
+            },
+            "accepted": [
+              "leurs"
+            ],
+            "explanation": {
+              "en": "Plural: leurs enfants.",
+              "vi": "Số nhiều: leurs enfants."
+            },
+            "frame": "___ enfants"
+          }
+        },
+        {
+          "id": "w05d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "To your teacher: Madame, … enfants sont sportifs ?",
+              "vi": "Với cô giáo: Madame, … enfants sont sportifs ?"
+            },
+            "options": [
+              "votre",
+              "vos",
+              "tes"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Polite and plural: vos enfants.",
+              "vi": "Lịch sự và số nhiều: vos enfants."
+            }
+          }
+        },
+        {
+          "id": "w05d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Karim’s parents and … restaurant",
+              "vi": "Bố mẹ Karim và … nhà hàng"
+            },
+            "options": [
+              "leur",
+              "leurs",
+              "ses"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "One restaurant, two owners: leur restaurant.",
+              "vi": "Một nhà hàng, hai người chủ: leur restaurant."
+            }
+          }
+        },
+        {
+          "id": "w05d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Nous habitons avec … grands-parents.",
+              "vi": "Nous habitons avec … grands-parents."
+            },
+            "options": [
+              "nos",
+              "notre",
+              "leurs"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "nous + plural: nos.",
+              "vi": "nous + số nhiều: nos."
+            }
+          }
+        },
+        {
+          "id": "w05d04-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Translate: “our grandparents”",
+              "vi": "Dịch: “ông bà của chúng tôi”"
+            },
+            "accepted": [
+              "nos grands-parents"
+            ],
+            "explanation": {
+              "en": "nos grands-parents.",
+              "vi": "nos grands-parents."
+            }
+          }
+        },
+        {
+          "id": "w05d04-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Complete with ressembler: Ils ___ à leur père.",
+              "vi": "Hoàn thành với ressembler: Ils ___ à leur père."
+            },
+            "accepted": [
+              "ressemblent"
+            ],
+            "explanation": {
+              "en": "ils ressemblent — silent -ent.",
+              "vi": "ils ressemblent — đuôi -ent không đọc."
+            },
+            "frame": "Ils ___ à leur père."
+          }
+        },
+        {
+          "id": "w05d04-g-e10",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Put the words in order: “She looks like our mother.”",
+              "vi": "Sắp xếp các từ: “Cô ấy giống mẹ chúng tôi.”"
+            },
+            "tokens": [
+              "notre",
+              "Elle",
+              "mère",
+              "ressemble",
+              "à"
+            ],
+            "answer": [
+              "Elle",
+              "ressemble",
+              "à",
+              "notre",
+              "mère"
+            ],
+            "explanation": {
+              "en": "Elle ressemble à notre mère.",
+              "vi": "Elle ressemble à notre mère."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w05d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-portrait"
+      ],
+      "title": {
+        "en": "Reading: a model portrait",
+        "vi": "Đọc: một bài chân dung mẫu"
+      },
+      "steps": [
+        {
+          "id": "w05d04-r-text",
+          "kind": "reading",
+          "heading": {
+            "en": "Portrait : ma sœur Hoa, par Minh",
+            "vi": "Portrait : ma sœur Hoa, par Minh"
+          },
+          "words": 67,
+          "origin": "original",
+          "paras": [
+            "Ma sœur s’appelle Hoa. Elle a seize ans et elle habite à Hué avec nos parents.",
+            "Elle est grande et brune. Elle ressemble beaucoup à notre mère.",
+            "Hoa est sportive et très drôle, mais elle est aussi sérieuse : elle étudie beaucoup. Nos parents sont heureux : leur fille est une {{excellente élève|a-eleve}} !",
+            "Elle aime la musique et elle adore danser. Elle est un peu bavarde… comme moi !"
+          ],
+          "annotations": {
+            "a-eleve": {
+              "fr": "un / une élève ; excellent / excellente",
+              "en": "a pupil (at school); excellent",
+              "vi": "học sinh; xuất sắc",
+              "note": {
+                "en": "élève is for school pupils; étudiant(e) is for university students.",
+                "vi": "élève dùng cho học sinh phổ thông; étudiant(e) dùng cho sinh viên đại học."
+              }
+            }
+          }
+        },
+        {
+          "id": "w05d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "family",
+            "prompt": {
+              "en": "Who does Hoa look like?",
+              "vi": "Hoa giống ai?"
+            },
+            "options": [
+              "Minh",
+              "Their mother",
+              "Their father"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Elle ressemble beaucoup à notre mère.",
+              "vi": "Elle ressemble beaucoup à notre mère."
+            },
+            "optionsVi": [
+              "Minh",
+              "Mẹ của họ",
+              "Bố của họ"
+            ]
+          }
+        },
+        {
+          "id": "w05d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "personality",
+            "prompt": {
+              "en": "Why are their parents happy?",
+              "vi": "Vì sao bố mẹ họ vui?"
+            },
+            "options": [
+              "Hoa is an excellent pupil",
+              "Hoa dances well",
+              "Hoa lives in Lyon"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "leur fille est une excellente élève.",
+              "vi": "leur fille est une excellente élève."
+            },
+            "optionsVi": [
+              "Hoa là học sinh xuất sắc",
+              "Hoa nhảy giỏi",
+              "Hoa sống ở Lyon"
+            ]
+          }
+        },
+        {
+          "id": "w05d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Why does Minh write leur fille and not leurs fille?",
+              "vi": "Tại sao Minh viết leur fille mà không phải leurs fille?"
+            },
+            "options": [
+              "fille is feminine",
+              "Leurs is only for people",
+              "It is one daughter"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "One daughter: leur. Several: leurs filles.",
+              "vi": "Một con gái: leur. Nhiều con gái: leurs filles."
+            },
+            "optionsVi": [
+              "fille là giống cái",
+              "Leurs chỉ dùng cho người",
+              "Chỉ có một con gái"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w05d04-write",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 15,
+        "60": 20
+      },
+      "outcomes": [
+        "o-portrait",
+        "o-poss-plur"
+      ],
+      "title": {
+        "en": "Writing: a family portrait",
+        "vi": "Viết: chân dung một người thân"
+      },
+      "steps": [
+        {
+          "id": "w05d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan your portrait",
+            "vi": "Lên ý cho bài chân dung"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Part",
+                  "vi": "Phần"
+                },
+                {
+                  "en": "Useful French",
+                  "vi": "Tiếng Pháp hữu ích"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "Who and where",
+                    "vi": "Ai và ở đâu"
+                  },
+                  "Mon cousin s’appelle… Il a … ans. Il habite à…"
+                ],
+                [
+                  {
+                    "en": "Appearance",
+                    "vi": "Ngoại hình"
+                  },
+                  "Il est grand / petit, blond / brun. Il ressemble à…"
+                ],
+                [
+                  {
+                    "en": "Personality",
+                    "vi": "Tính cách"
+                  },
+                  "Il est drôle, sérieux, sportif, un peu timide…"
+                ],
+                [
+                  {
+                    "en": "What he or she does",
+                    "vi": "Người đó làm gì"
+                  },
+                  "Il travaille… Il aime… Le week-end, nous…"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Check every adjective against the person: -e for a woman, -s for several people. Check every possessive against the noun.",
+                "vi": "Kiểm tra từng tính từ với người được miêu tả: -e cho người nữ, -s cho nhiều người. Kiểm tra từng tính từ sở hữu với danh từ."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w05d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write a portrait of someone in your family (about 60 words): name, age, where they live, appearance, personality, and what they like.",
+            "vi": "Viết chân dung một người trong gia đình bạn (khoảng 60 từ): tên, tuổi, nơi sống, ngoại hình, tính cách và sở thích."
+          },
+          "model": "Ma cousine s’appelle Mai. Elle a vingt-trois ans et elle habite à Da Nang avec ses parents. Elle est petite et brune, et elle ressemble à sa mère. Elle est intelligente et très gentille, mais un peu timide. Elle adore la musique. Le week-end, nous parlons au téléphone et nous regardons des films ensemble.",
+          "hints": [
+            {
+              "re": "(s[’']appelle|a [a-zé0-9-]+ ans)",
+              "label": {
+                "en": "Name or age given.",
+                "vi": "Đã có tên hoặc tuổi."
+              },
+              "miss": {
+                "en": "Give a name and an age: Il s’appelle… Il a … ans.",
+                "vi": "Cho biết tên và tuổi: Il s’appelle… Il a … ans."
+              }
+            },
+            {
+              "re": "\\b(grande?s?|petite?s?|blonde?s?|brune?s?|jeunes?|âgée?s?)\\b",
+              "label": {
+                "en": "Appearance described.",
+                "vi": "Đã miêu tả ngoại hình."
+              },
+              "miss": {
+                "en": "Describe their appearance: grand, petite, brune…",
+                "vi": "Miêu tả ngoại hình: grand, petite, brune…"
+              }
+            },
+            {
+              "re": "\\b(drôles?|timides?|calmes?|sérieu(x|se|ses)|sporti(f|ve|fs|ves)|bavarde?s?|intelligente?s?|heureu(x|se|ses)|gentil(le)?s?|sympas?)\\b",
+              "label": {
+                "en": "Personality described.",
+                "vi": "Đã miêu tả tính cách."
+              },
+              "miss": {
+                "en": "Describe their personality: drôle, sérieuse, sportif…",
+                "vi": "Miêu tả tính cách: drôle, sérieuse, sportif…"
+              }
+            },
+            {
+              "re": "\\b(son|sa|ses|notre|nos|leur|leurs|mon|ma|mes)\\b",
+              "label": {
+                "en": "A possessive adjective.",
+                "vi": "Đã có tính từ sở hữu."
+              },
+              "miss": {
+                "en": "Use a possessive: ses parents, sa mère, notre…",
+                "vi": "Dùng một tính từ sở hữu: ses parents, sa mère, notre…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Adjectives agree with the person (-e, -euse, -ive, -s).",
+              "vi": "Tính từ hòa hợp với người (-e, -euse, -ive, -s)."
+            },
+            {
+              "en": "Possessives agree with the noun (son père, sa mère, leurs enfants).",
+              "vi": "Tính từ sở hữu hòa hợp với danh từ (son père, sa mère, leurs enfants)."
+            },
+            {
+              "en": "ressembler à, with à.",
+              "vi": "ressembler à, có à."
+            },
+            {
+              "en": "Verb endings match their subjects.",
+              "vi": "Đuôi động từ khớp với chủ ngữ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w05d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 9
+      },
+      "outcomes": [
+        "o-poss-plur"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w05d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Match each subject with the possessive for several things.",
+              "vi": "Nối mỗi chủ ngữ với tính từ sở hữu dùng cho nhiều vật."
+            },
+            "pairs": [
+              [
+                "je",
+                {
+                  "en": "mes",
+                  "vi": "mes"
+                }
+              ],
+              [
+                "tu",
+                {
+                  "en": "tes",
+                  "vi": "tes"
+                }
+              ],
+              [
+                "nous",
+                {
+                  "en": "nos",
+                  "vi": "nos"
+                }
+              ],
+              [
+                "vous",
+                {
+                  "en": "vos",
+                  "vi": "vos"
+                }
+              ],
+              [
+                "ils",
+                {
+                  "en": "leurs",
+                  "vi": "leurs"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "mes, tes, ses, nos, vos, leurs.",
+              "vi": "mes, tes, ses, nos, vos, leurs."
+            }
+          }
+        },
+        {
+          "id": "w05d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Review from day 3: Ma grand-mère est très …",
+              "vi": "Ôn ngày 3: Ma grand-mère est très …"
+            },
+            "options": [
+              "actif",
+              "actives",
+              "active"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "One woman: active (-if → -ive).",
+              "vi": "Một người nữ: active (-if → -ive)."
+            }
+          }
+        },
+        {
+          "id": "w05d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Translate: “their parents”",
+              "vi": "Dịch: “bố mẹ của họ”"
+            },
+            "accepted": [
+              "leurs parents"
+            ],
+            "explanation": {
+              "en": "leurs parents — plural.",
+              "vi": "leurs parents — số nhiều."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

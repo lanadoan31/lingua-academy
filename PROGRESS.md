@@ -2,13 +2,21 @@
 
 ## Current status (2026-11-30)
 
-- **Phase:** MVP Alpha, developed in Claude Code.
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (252 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (745 KB) is the self-contained single-file version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–4 authored and AI-reviewed — 24 of 312 sessions, 536 graded exercises, 198 words, 24 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-11-30):** unit 22/22 (engine 18, content split 4); content QA 24 days, 0 errors, 0 warnings (Hunspell spelling active); `tests/e2e/flow.py` passed at 1280×860 and 390×844 on both builds; `tests/e2e/week.py` played all 24 days with their answer keys, 0 wrong grades, 0 page errors; `tests/e2e/loading.py` and `tests/e2e/data.py` passed.
-- **Next:** Week 5 (family and people), then Weeks 6–8. See `TASKS.md`.
+- **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (271 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (922 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–5 authored and AI-reviewed — 30 of 312 sessions, 661 graded exercises, 240 words, 30 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-11-30, after Week 5):** unit 22/22; content QA 30 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 30 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 6 (numbers 70–1000, dates, time, daily routines).
 
 ## History (newest first)
+
+## 2026-11-30 — Week 5 complete (family and people)
+
+Done
+- Authored Week 5: family words and mon / ton / son; hearing adjective agreement; personality adjectives (-eux / -euse, -if / -ive) and position, with a reading day; notre / votre / leur and a written portrait; describing appearance (avoir les yeux / les cheveux, marron invariable) in speaking; review and weekly check. New: `scripts/setup-cloud.sh` for fresh cloud containers. App fix: vocabulary notebook and flashcards no longer show “l’ âge” with a space. QA vowel check now includes œ. 125 exercises.
+- AI review pass with corrections in `docs/REVIEW_LOG.md`; each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated.
+
+Tests actually run: `npm run build` (0 errors; QA 30 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 30 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-11-30 — Progress export and import
 

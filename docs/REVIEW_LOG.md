@@ -63,3 +63,18 @@ Process note: answers had drifted towards the second option; positions are now v
 Rules checked and found accurate: -e / -es / -ent are silent, -ons / -ez pronounced; liaison [z] after ils / elles only before a vowel sound (and [n] after on); -ger verbs keep e before -ons; aimer + le / la / les for general likes, + infinitive for activities; short adverbs after the conjugated verb; on + il form for suggestions. Negation is not exercised (week 7); “Désolé(e), je travaille” is offered as a polite refusal instead.
 
 Known limits for this batch: the checkpoint is an ordinary lesson with a self-check — scored assessments are a separate planned feature (`TASKS.md`). Intonation of questions is explained and modelled but not graded, because it depends on the device’s text-to-speech voice.
+
+## Week 5 — Family and people (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 My family: mon, ma, mes | 22 | No language corrections. Checked the son / sa rule with examples where the owner’s sex and the noun’s gender differ (Minh et sa sœur, Léa et son père), liaison with mon / mes, and the Vietnamese kinship terms for oncle / tante. |
+| 2 Hearing he or she | 22 | No language corrections. Checked which feminine forms are audible and which are not, and that the “you can’t tell” item is genuinely ambiguous (mon ami / mon amie + jeune). |
+| 3 Personality; reading | 20 | A non-word distractor (“heureuxs”) replaced by real forms. A convoluted speaking question simplified. Reading word counts corrected. |
+| 4 notre / votre / leur; portrait | 18 | A Vietnamese place name with Vietnamese diacritics inside French (Đà Nẵng) changed to the course spelling Da Nang. Answers rebalanced (63% in one slot). Continuity: Karim’s parents have three children (Karim and his twin sisters), as the leurs enfants example says. |
+| 5 Describing appearance | 18 | Non-word distractor (“œux”) replaced. A model answer that mixed English into the French (“Or: …”) fixed. The Vietnamese literal gloss of les yeux verts (“những đôi mắt”, several pairs) corrected. |
+| 6 Review and check | 25 | A speaking question used the imperative with an object pronoun (Parle-moi de…, not taught until later); replaced by Tu as une grande famille ? Repeated thanks removed from the writing model. |
+
+Rules checked and found accurate: possessives agree with the noun owned; mon / ton / son before a feminine noun starting with a vowel; notre / votre / leur do not mark gender; adjective feminines (-e, -eux → -euse, -if → -ive, -il → -ille) and which are audible; -s / -x adjectives unchanged in the masculine plural; short adjectives before the noun (petit, grand, jeune, joli); avoir les yeux / les cheveux; marron invariable; fils [fis].
+
+App fixes found during this week: the vocabulary notebook and flashcards decided whether to write “l’” by testing the first letter against a short vowel list, so l’âge and l’œil appeared as “l’ âge” / “l’ œil” (with a space); both now use the article as authored (QA already guarantees it). QA’s own vowel check now includes œ and the other accented vowels.
