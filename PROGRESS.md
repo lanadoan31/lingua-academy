@@ -1,0 +1,98 @@
+# Progress
+
+## Current status (2026-11-29)
+
+- **Phase:** MVP Alpha, migrated from Claude Artifacts to this repository for Claude Code.
+- **App:** complete and working (`dist/index.html`); see `docs/FEATURES.md`.
+- **Content:** Weeks 1–3 authored and AI-reviewed — 18 of 312 sessions, 411 graded exercises, 155 words, 18 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-11-29):** engine 15/15; content QA 18 days, 0 errors, 0 warnings; `tests/e2e/flow.py` passed at 1280×860 and 390×844; `tests/e2e/week.py` played all 18 days with their answer keys, 0 wrong grades, 0 page errors.
+- **Next:** Week 4 (checkpoint), per-week content loading, progress export/import. See `TASKS.md`.
+
+## History (newest first)
+
+## 2026-11-29 — Migration package for Claude Code
+
+Done
+- Separated content from code: lesson sources moved from `scripts/authoring/` to `content/fr/source/`, spell-check allow list to `content/fr/qa-allow.txt`. `scripts/` now holds only tooling.
+- New `scripts/export-content-docs.js` (part of `npm run content`): readable lessons with answer keys in `docs/content/week-NN.md`, plus `VOCABULARY_INDEX.md` and `GRAMMAR_INDEX.md`.
+- Browser tests made portable (no sandbox paths; `CHROMIUM_PATH` optional). `npm run test:e2e` runs both browser tests; `npm run serve` added.
+- New or rewritten docs: `README.md`, `CLAUDE.md`, `TASKS.md`, this file (moved from docs/), `docs/BUSINESS_RULES.md`, `docs/FEATURES.md`, `docs/ARCHITECTURE.md`, `docs/CONTENT_AUTHORING.md`, `docs/PRODUCT_REQUIREMENTS.md` (reconstructed; original spec not available).
+- No change to app behaviour, UI or lesson content.
+
+Tests actually run: all of the above, after the restructure.
+
+## 2026-11-29 — Week 3 complete (batch 3)
+
+Done
+- Authored Week 3 (objects and surroundings): gender and articles; plurals by ear; the home, c’est / ce sont and gender clues; irregular plurals and a written description; flea-market speaking; review and check. 114 exercises.
+- AI review corrections in docs/REVIEW_LOG.md; character list updated.
+
+Tests actually run
+- QA: 18 days, 0 errors, 0 warnings. tests/e2e/week.py: 18 days, 0 wrongly graded answers, no errors. tests/e2e/flow.py passed.
+
+Next
+- Week 4 (-er verbs, checkpoint week). Bundle 574 KB; per-week loading still needed before about week 20.
+
+## 2026-11-29 — Week 2 complete (batch 2)
+
+Done
+- Authored Week 2 (personal identity): avoir, numbers 0–20 and age; nationalities and countries (en / au / aux); jobs with feminine forms and il est vs c’est un; numbers 20–69, forms and a written profile; getting-to-know-you questions with quel; review and 10-question check. 134 exercises.
+- AI expert review pass with corrections in docs/REVIEW_LOG.md. New docs/CHARACTERS.md tracks recurring characters; two continuity clashes fixed.
+- Roadmap now shows each authored lesson’s real title (the build copies package titles into the bundled outline).
+- New label: “proper noun” part of speech (country names have no plural).
+
+Tests actually run
+- QA: 12 days, 0 errors, 0 warnings.
+- tests/e2e/week.py: all 12 days played with their answer keys; 0 wrongly graded answers, no page errors, no untranslated labels.
+- tests/e2e/flow.py: passed at both viewport sizes.
+
+Next
+- Batch 3: Week 3 (gender, definite and indefinite articles, singular and plural), then Week 4 (-er verbs) and the Week 4 checkpoint.
+- Bundle is 477 KB for 12 sessions; plan per-week content loading before about week 20.
+
+## 2026-11-29 — Week 1 complete (batch 1 of the content plan)
+
+Done
+- Authored Week 1 Days 2–6 (alphabet and spelling; first dialogues; être and a written introduction; meeting people; week review and self-check). Week 1 is now 6/6 sessions, 163 graded exercises in total, all EN + VI.
+- New automated QA (`scripts/qa-content.js`, run by `npm run build`): Hunspell spelling in French, British English and Vietnamese; French typography; every accepted answer graded correct by the app’s grader; dictation consistency; noun article ↔ gender; model answers pass their own hints; topic/part-of-speech labels exist; answer positions balanced. Report: docs/QA_REPORT.md.
+- AI expert review pass on all six days, corrections logged in docs/REVIEW_LOG.md. New status `published-ai-reviewed`; teacher review stays a separate field (`provenance.humanReview`) and is still 0.
+- Build loads every `scripts/authoring/wNNdNN.js` (now `content/fr/source/`) automatically; topic and part-of-speech labels live in `content/fr/source/_labels.js`; shared helpers in `content/fr/source/_lib.js`.
+- Fixed an app bug: the matching exercise’s shuffle repeated one item when an exercise had 5 or 10 pairs, making it impossible to finish.
+
+Tests actually run
+- Engine unit tests: 15 passed.
+- `tests/e2e/week.py` (new): plays all 6 days in Chromium at 390×844 using each lesson’s answer key; 0 keyed answers graded wrong, all days complete, no page errors, no untranslated labels in EN or VI.
+- `tests/e2e/flow.py`: passed at 1280×860 and 390×844 (one assertion updated now that Day 2 exists).
+
+Known limitations
+- Bundle size grows about 50 KB per session; the full year would approach the 16 MB page limit. Before Week 20 or so, split content into per-week files loaded on demand.
+- No human teacher review yet.
+
+Next
+- Batch 2: Week 2 (personal identity: subject pronouns, être, avoir, nationality, age, professions), then Weeks 3–4 and the Week 4 checkpoint.
+
+## 2026-11-29 — MVP Alpha prototype (claude.ai session)
+Built a working local-first prototype and the content pipeline.
+
+Done
+- 52-week curriculum manifest (content/fr/curriculum.json) and docs/FRENCH_CURRICULUM.md.
+- Week 1 Day 1 complete: 17 words, 7 activities, 34 graded exercises, explicit grammar (tu/vous, s’appeler, être), pronunciation, two listening dialogues with dictation, annotated reading, writing and speaking tasks, consolidation. EN + VI throughout. Fits 45 and 60 minutes.
+- Learning engine (src/engine.js): French answer normalisation, FSRS-4.5 scheduling, deterministic daily planner with deferral, plan merging, competency evidence, DELF readiness states.
+- App: onboarding (8 steps), Today dashboard, Daily Study, My Journey (52 weeks, availability per day), Grammar library with search, Vocabulary notebook and reviews, Pronunciation/Reading/Listening/Writing/Speaking modules, Mistake Notebook with targeted review, Progress (separate evidence layers, 4-week calendar), DELF page (structure, readiness ladder, external assessment records), Preferences (languages, theme, voice, schedule, time zone, exam date, reset). Light/dark mode. English/Vietnamese interface and explanations. Resume after reload. Problem reporting.
+- Content validation (scripts/build-content.js) and i18n coverage check.
+
+Tests actually run
+- Engine unit tests: 15 passed, 0 failed (node --test).
+- End-to-end (Playwright, Chromium): onboarding → full Day 1 session → reload and resume → completion → mistakes, journey, language switch, all module pages. Passed at 1280×860 and 390×844, no console errors.
+- Not run: automated accessibility audit (axe), real-device audio/microphone, offline, push.
+
+Known limitations
+- Single-device storage only (localStorage). No accounts, sync, offline service worker or push reminders.
+- Audio depends on a French voice installed on the device. Recordings are not stored after leaving the page.
+- Placement, weekly and milestone assessments not built. Reading texts have word notes but no full-text translation.
+- All content is AI-authored and awaits review by a qualified French teacher. DELF figures not re-verified.
+
+Next
+1. Port to the target stack (see CLAUDE.md), keeping engine tests green; add ts-fsrs, Dexie, service worker, manifest.
+2. Author Week 1 Days 2–6 and the Week 1 assessment, then Weeks 2–4 and the 4-week checkpoint.
+3. Optional Supabase auth/sync with RLS and two-account isolation tests; Web Push reminders.

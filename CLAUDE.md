@@ -1,0 +1,70 @@
+# CLAUDE.md — Lingua Academy, French Edition
+
+Persistent instructions for every Claude Code session. Read this file, then `PROGRESS.md` (current state) and `TASKS.md` (what to do next). Everything needed to continue is in this repository; do not ask the owner to re-explain the project.
+
+## What this is
+
+A free, ad-free, local-first web course in French from absolute beginner (Pre-A1) to DELF B2 readiness, for English- and Vietnamese-speaking adults. 52 core weeks × 6 sessions = 312 sessions of 45 or 60 minutes. The owner is an absolute beginner in French: they cannot check French themselves, so **you are responsible for linguistic accuracy**, and you must never overstate how well content has been checked.
+
+Current state: MVP Alpha. The app is complete and working as a single self-contained HTML file built from `src/`. Content exists for Weeks 1–3 (18 sessions). The main work remaining is content for Weeks 4–52, plus the features listed in `TASKS.md`.
+
+## Ground rules
+
+1. **Do not redesign the app.** Keep the existing UI, visual design (forest green / ivory / sage / champagne gold, Lora + Inter, light and dark), screens, navigation and behaviour. Fix bugs and add planned features in the same style. Porting to another stack is a planned option in `TASKS.md` that needs the owner’s explicit go-ahead.
+2. **Never discard or rewrite completed lessons** except to fix a verified error. Log every content correction in `docs/REVIEW_LOG.md`. Keep all IDs stable: learner progress, flashcards and mistakes are keyed by them.
+3. **Keep application logic and learning content separate.** `src/` holds no lesson content; `content/` holds no application code. The bridge is the generated `src/content.bundle.js`.
+4. **Honesty rules (non-negotiable, from the product spec):**
+   - Never present unfinished content as available. Unauthored days show “Not yet available”.
+   - Never fabricate progress, pronunciation scores, writing evaluations or readiness. Lesson completion ≠ demonstrated competency ≠ self-assessment ≠ independent assessment ≠ official certification; keep them separate in the UI.
+   - Curriculum position advances only when activities are completed, never with the calendar.
+   - Daily required minutes never exceed the learner’s budget (45 or 60). Overflow is deferred, not dropped.
+   - AI-authored content is labelled. Review status goes `published-unreviewed-ai` → `published-ai-reviewed` (after the AI review pass) → teacher-reviewed only when a qualified human signs off in `provenance.humanReview`. **Never set `humanReview` yourself.**
+   - DELF facts must be checked against france-education-international.fr before being changed or extended; say they are unverified otherwise.
+5. **French only** in this product. No other course languages, no placeholder language switchers.
+6. **No mascots, virtual currency, hearts or lives, streak pressure or leaderboards.**
+7. **No mandatory paid services or API keys.** The app must work offline-capable, accountless and free.
+
+## Commands
+
+| Command | What it does |
+|---|---|
+| `npm run build` | Regenerates the roadmap, validates content, writes JSON packages and readable docs, runs content QA, checks interface strings, builds `dist/index.html`. Must finish with 0 errors. |
+| `npm run qa` | Content QA only (spelling in fr/en/vi via Hunspell, French typography, answer keys graded by the app’s own grader, noun gender, hint/model consistency, labels, answer-position balance). Writes `docs/QA_REPORT.md`. Pass a day ID prefix to check one day: `node scripts/qa-content.js fr-a1-w04-d01`. |
+| `npm test` | Engine unit tests. |
+| `npm run test:e2e` | Playwright: the full Day 1 flow (both viewports), then every authored day played with its own answer key. 0 wrong answers and 0 page errors required. |
+| `npm run serve` | Serves `dist/` on port 8080. |
+
+## Definition of done
+
+For any change: `npm run build` (0 errors, 0 warnings left unexplained), `npm test` and `npm run test:e2e` all pass; `PROGRESS.md` updated with what changed and **which tests were actually run**; `TASKS.md` updated. Never claim a test passed that you did not run.
+
+## Content work (the main ongoing task)
+
+Follow `docs/CONTENT_AUTHORING.md` exactly. In short:
+
+- Author one week (6 sessions) at a time, in order, following `docs/FRENCH_CURRICULUM.md` and the weekly cycle: day 1 new grammar and vocabulary, day 2 listening/pronunciation, day 3 reading, day 4 grammar and writing, day 5 speaking, day 6 review and weekly check. Checkpoint weeks (4, 8, 16, 20, 28, 32, 36, 44) and milestone weeks (12, 24, 40, 48) need a fuller day-6 assessment.
+- One file per session in `content/fr/source/wNNdNN.js`, using the helpers in `_lib.js`. Every learner-facing string in English **and** Vietnamese.
+- Respect what has been taught: don’t use grammar from later weeks in exercises (exposure in glossed examples is fine). Check `docs/content/GRAMMAR_INDEX.md` and `VOCABULARY_INDEX.md`.
+- Reuse recurring characters consistently: check and update `docs/CHARACTERS.md`.
+- After writing a week: run QA, then do the review pass (below), fix, stamp each day `published-ai-reviewed` with notes, add a section to `docs/REVIEW_LOG.md`, rebuild and run the browser tests.
+
+### The AI review pass
+
+Re-read every day as a demanding French teacher: grammar, spelling and accents, gender and agreement, natural usage and register (tu/vous, formal/informal), cultural realism, level fit, the accuracy of every rule stated, IPA, Vietnamese translations, answer keys (are all correct answers accepted?), distractors, and character continuity. Typical past findings are in `docs/REVIEW_LOG.md` — learn from them. Record what you changed, or that nothing needed changing.
+
+## Architecture constraints
+
+- Vanilla JavaScript, no framework, no npm dependencies, no bundler. `scripts/build-app.js` inlines CSS, strings, content and scripts into `dist/index.html`. Keep it working as a single file opened from disk.
+- Script load order: i18n → content bundle → engine → app → player → views → actions. Modules share state through `window.__LA` (see `docs/ARCHITECTURE.md`).
+- `src/engine.js` must stay pure (no DOM) and unit-tested.
+- Saved state: `localStorage['lingua-academy-fr-v1']`, `schema: 1`. Any change to its shape needs a migration in `load()` that keeps existing progress.
+- New interface text goes in `src/i18n.js` in both languages; `npm run check` enforces it. Topic and part-of-speech labels for content go in `content/fr/source/_labels.js`.
+- **Size:** the bundle grows about 30–50 KB per session (574 KB at 18 sessions). Before about Week 15, implement per-week content loading (see `TASKS.md`), keeping the single-file option working.
+
+## When to stop and ask the owner
+
+Only for: porting to a new stack, adding accounts or any server, anything that costs money, changing the curriculum sequence, or changing a non-negotiable rule. Otherwise, proceed.
+
+## Original specification
+
+The original three-part master specification was not saved into this repository during the claude.ai phase. `docs/PRODUCT_REQUIREMENTS.md` and `docs/BUSINESS_RULES.md` are reconstructed from the code, the earlier condensed summary and the project history. If the owner provides the original parts, save them in `docs/spec/` and treat them as authoritative where they differ.

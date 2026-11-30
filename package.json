@@ -1,0 +1,18 @@
+{
+  "name": "lingua-academy-french",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lingua Academy \u2014 French Edition. Local-first French course (Pre-A1 to DELF B2) with a content pipeline. MVP Alpha.",
+  "scripts": {
+    "content": "node scripts/build-manifest.js && node scripts/build-content.js && node scripts/build-docs.js && node scripts/export-content-docs.js",
+    "qa": "node scripts/qa-content.js",
+    "check": "node scripts/check-i18n.js",
+    "build": "npm run content && npm run qa && npm run check && node scripts/build-app.js",
+    "test": "node --test tests/engine.test.js",
+    "test:e2e": "python3 tests/e2e/flow.py && python3 tests/e2e/week.py",
+    "serve": "python3 -m http.server 8080 --directory dist"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
