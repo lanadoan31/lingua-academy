@@ -1,0 +1,986 @@
+{
+  "id": "fr-a2-w17-d04",
+  "language": "fr",
+  "level": "a2",
+  "week": 17,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "rater and en avance were proposed as new but are from weeks 13-14; replaced with miroir and serviette. j'ai couru (untaught participle) removed from the model; the ending said je me suis trompée de jour although the mistake was the hour — corrected to d'heure. A table cell in English was being spell-checked as French; translated."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "I got up late: reflexives in the past",
+    "vi": "Tôi dậy muộn: động từ phản thân ở quá khứ"
+  },
+  "prerequisites": [
+    "fr-a2-w17-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-reflexive-pc",
+      "en": "Use reflexive verbs in the passé composé with être: je me suis levé(e), elle s’est trompée.",
+      "vi": "Dùng động từ phản thân ở passé composé với être: je me suis levé(e), elle s’est trompée."
+    },
+    {
+      "id": "o-write-morning",
+      "en": "Write the story of a difficult (or perfect) morning.",
+      "vi": "Viết câu chuyện về một buổi sáng vất vả (hoặc hoàn hảo)."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-sepasser",
+      "fr": "se passer",
+      "pos": "verb",
+      "ipa": "sə pa.se",
+      "en": "to happen",
+      "vi": "xảy ra",
+      "ex": {
+        "fr": "Qu’est-ce qui se passe ici ?",
+        "en": "What’s going on here?",
+        "vi": "Ở đây đang có chuyện gì thế?"
+      },
+      "note": {
+        "en": "Week 16’s chunk explained: Qu’est-ce qui s’est passé ? = se passer in the past.",
+        "vi": "Giải thích cụm từ của tuần 16: Qu’est-ce qui s’est passé ? = se passer ở quá khứ."
+      }
+    },
+    {
+      "id": "v-setromper",
+      "fr": "se tromper (de)",
+      "pos": "verb",
+      "ipa": "sə tʁɔ̃.pe",
+      "en": "to make a mistake, to get the wrong…",
+      "vi": "nhầm, nhầm lẫn",
+      "ex": {
+        "fr": "Je me suis trompé de bus !",
+        "en": "I took the wrong bus!",
+        "vi": "Tôi lên nhầm xe buýt!"
+      },
+      "note": {
+        "en": "se tromper de + noun without an article: de bus, de porte, de jour.",
+        "vi": "se tromper de + danh từ không có mạo từ: de bus, de porte, de jour."
+      }
+    },
+    {
+      "id": "v-miroir",
+      "fr": "miroir",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "miroirs",
+      "ipa": "mi.ʁwaʁ",
+      "en": "mirror",
+      "vi": "cái gương",
+      "ex": {
+        "fr": "Il y a un grand miroir dans la salle de bains.",
+        "en": "There is a big mirror in the bathroom.",
+        "vi": "Trong phòng tắm có một cái gương lớn."
+      },
+      "note": null
+    },
+    {
+      "id": "v-casser",
+      "fr": "casser",
+      "pos": "verb",
+      "ipa": "ka.se",
+      "en": "to break",
+      "vi": "làm vỡ, làm gãy",
+      "ex": {
+        "fr": "J’ai cassé une tasse ce matin.",
+        "en": "I broke a cup this morning.",
+        "vi": "Sáng nay tôi làm vỡ một cái tách."
+      },
+      "note": null
+    },
+    {
+      "id": "v-serviette",
+      "fr": "serviette",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "serviettes",
+      "ipa": "sɛʁ.vjɛt",
+      "en": "towel; napkin",
+      "vi": "khăn tắm; khăn ăn",
+      "ex": {
+        "fr": "Je me douche, puis je prends ma serviette.",
+        "en": "I shower, then take my towel.",
+        "vi": "Tôi tắm vòi sen, rồi lấy khăn tắm."
+      },
+      "note": null
+    },
+    {
+      "id": "v-secoiffer",
+      "fr": "se coiffer",
+      "pos": "verb",
+      "ipa": "sə kwa.fe",
+      "en": "to do one’s hair",
+      "vi": "chải tóc, làm tóc",
+      "ex": {
+        "fr": "Elle se coiffe devant le miroir.",
+        "en": "She does her hair in front of the mirror.",
+        "vi": "Cô ấy chải tóc trước gương."
+      },
+      "note": {
+        "en": "un miroir = a mirror.",
+        "vi": "un miroir = cái gương."
+      }
+    },
+    {
+      "id": "v-secalmer",
+      "fr": "se calmer",
+      "pos": "verb",
+      "ipa": "sə kal.me",
+      "en": "to calm down",
+      "vi": "bình tĩnh lại",
+      "ex": {
+        "fr": "Je bois un thé et je me calme.",
+        "en": "I drink a tea and calm down.",
+        "vi": "Tôi uống một tách trà và bình tĩnh lại."
+      },
+      "note": {
+        "en": "From calme (week 5).",
+        "vi": "Từ calme (tuần 5)."
+      }
+    },
+    {
+      "id": "v-montre",
+      "fr": "montre",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "montres",
+      "ipa": "mɔ̃tʁ",
+      "en": "watch",
+      "vi": "đồng hồ đeo tay",
+      "ex": {
+        "fr": "Ma montre s’est arrêtée à 7 h 10 !",
+        "en": "My watch stopped at 7:10!",
+        "vi": "Đồng hồ của tôi dừng lúc 7 giờ 10!"
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w17d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-write-morning"
+      ],
+      "title": {
+        "en": "New words: when mornings go wrong",
+        "vi": "Từ mới: khi buổi sáng trục trặc"
+      },
+      "words": [
+        "v-sepasser",
+        "v-setromper",
+        "v-miroir",
+        "v-casser",
+        "v-serviette",
+        "v-secoiffer",
+        "v-secalmer",
+        "v-montre"
+      ],
+      "steps": [
+        {
+          "id": "w17d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "routine",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "se passer",
+                {
+                  "en": "to happen",
+                  "vi": "xảy ra"
+                }
+              ],
+              [
+                "se tromper",
+                {
+                  "en": "to make a mistake",
+                  "vi": "nhầm lẫn"
+                }
+              ],
+              [
+                "rater",
+                {
+                  "en": "to miss (a bus)",
+                  "vi": "lỡ (xe buýt)"
+                }
+              ],
+              [
+                "casser",
+                {
+                  "en": "to break",
+                  "vi": "làm vỡ"
+                }
+              ],
+              [
+                "le miroir",
+                {
+                  "en": "the mirror",
+                  "vi": "cái gương"
+                }
+              ],
+              [
+                "se calmer",
+                {
+                  "en": "to calm down",
+                  "vi": "bình tĩnh lại"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w17d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "routine",
+            "prompt": {
+              "en": "Je me coiffe devant le…",
+              "vi": "Tôi chải tóc trước cái…"
+            },
+            "options": [
+              "placard",
+              "miroir",
+              "réveil"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "se coiffer devant le miroir.",
+              "vi": "se coiffer devant le miroir."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w17d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 13,
+        "60": 17
+      },
+      "outcomes": [
+        "o-reflexive-pc"
+      ],
+      "title": {
+        "en": "Grammar: je me suis levé(e)",
+        "vi": "Ngữ pháp: je me suis levé(e)"
+      },
+      "grammarTopic": {
+        "id": "g-reflexives-pc",
+        "level": "a2",
+        "title": {
+          "en": "Reflexive verbs in the passé composé",
+          "vi": "Động từ phản thân ở passé composé"
+        }
+      },
+      "steps": [
+        {
+          "id": "w17d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Always with être",
+            "vi": "Luôn đi với être"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can tell what happened this morning: je me suis réveillé(e) tard, je me suis dépêché(e)…",
+                "vi": "Cuối bài, bạn có thể kể chuyện sáng nay: je me suis réveillé(e) tard, je me suis dépêché(e)…"
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "In the passé composé, every reflexive verb uses être — and, like the être verbs of week 14, the participle agrees with the subject: il s’est levé, elle s’est levée, ils se sont levés, elles se sont levées.",
+                "vi": "Ở passé composé, mọi động từ phản thân đều dùng être — và, như các động từ đi với être ở tuần 14, phân từ hòa hợp với chủ ngữ: il s’est levé, elle s’est levée, ils se sont levés, elles se sont levées."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Subject",
+                  "vi": "Chủ ngữ"
+                },
+                "se lever",
+                {
+                  "en": "Notice",
+                  "vi": "Chú ý"
+                }
+              ],
+              "rows": [
+                [
+                  "je",
+                  "je me suis levé(e)",
+                  {
+                    "en": "-e if you are a woman",
+                    "vi": "thêm -e nếu bạn là nữ"
+                  }
+                ],
+                [
+                  "tu",
+                  "tu t’es levé(e)",
+                  {
+                    "en": "t’es: te + es run together",
+                    "vi": "t’es: te + es đọc liền"
+                  }
+                ],
+                [
+                  "il / elle",
+                  "il s’est levé / elle s’est levée",
+                  {
+                    "en": "agreement",
+                    "vi": "hòa hợp"
+                  }
+                ],
+                [
+                  "nous",
+                  "nous nous sommes levés / levées",
+                  ""
+                ],
+                [
+                  "vous",
+                  "vous vous êtes levé(e)(s)",
+                  ""
+                ],
+                [
+                  "ils / elles",
+                  "ils se sont levés / elles se sont levées",
+                  ""
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Negative: ne … pas goes around the pronoun and être: Je ne me suis pas réveillé. Question: Tu t’es levé à quelle heure ? And now you understand week 16: Qu’est-ce qui s’est passé ? is simply se passer in the passé composé!",
+                "vi": "Phủ định: ne … pas bao quanh đại từ và être: Je ne me suis pas réveillé. Câu hỏi: Tu t’es levé à quelle heure ? Và giờ bạn hiểu tuần 16: Qu’est-ce qui s’est passé ? chính là se passer ở passé composé!"
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Ce matin, je me suis réveillée à 8 h 20 !",
+                  {
+                    "en": "This morning I woke up at 8:20! (a woman speaking)",
+                    "vi": "Sáng nay tôi tỉnh dậy lúc 8 giờ 20! (một phụ nữ nói)"
+                  }
+                ],
+                [
+                  "Linh et Léa se sont promenées au parc.",
+                  {
+                    "en": "Linh and Léa went for a walk in the park.",
+                    "vi": "Linh và Léa đã đi dạo trong công viên."
+                  }
+                ],
+                [
+                  "Nous ne nous sommes pas dépêchés : nous étions en avance.",
+                  {
+                    "en": "We didn’t hurry: we were early.",
+                    "vi": "Chúng tôi không vội: chúng tôi đến sớm."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Je m’ai levé à 7 h.",
+                  "Je me suis levé à 7 h.",
+                  {
+                    "en": "Reflexives never take avoir: me suis, t’es, s’est…",
+                    "vi": "Động từ phản thân không bao giờ dùng avoir: me suis, t’es, s’est…"
+                  }
+                ],
+                [
+                  "Elle s’est levé tard.",
+                  "Elle s’est levée tard.",
+                  {
+                    "en": "elle → levée, with -e.",
+                    "vi": "elle → levée, thêm -e."
+                  }
+                ],
+                [
+                  "Je ne me suis réveillé pas.",
+                  "Je ne me suis pas réveillé.",
+                  {
+                    "en": "pas comes right after être.",
+                    "vi": "pas đứng ngay sau être."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w17d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Ce matin, je … réveillé très tard.",
+              "vi": "Ce matin, je … réveillé très tard."
+            },
+            "options": [
+              "me suis",
+              "m’ai",
+              "me"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Reflexive + passé composé = être: je me suis réveillé.",
+              "vi": "Phản thân + passé composé = être: je me suis réveillé."
+            }
+          }
+        },
+        {
+          "id": "w17d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Complete with se lever (passé composé): Elle ___ à 6 h.",
+              "vi": "Hoàn thành với se lever (passé composé): Elle ___ à 6 h."
+            },
+            "accepted": [
+              "s’est levée"
+            ],
+            "explanation": {
+              "en": "elle s’est levée — with the -e.",
+              "vi": "elle s’est levée — thêm -e."
+            },
+            "frame": "Elle ___ à 6 h."
+          }
+        },
+        {
+          "id": "w17d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Tu … à quelle heure hier soir ?",
+              "vi": "Tu … à quelle heure hier soir ?"
+            },
+            "options": [
+              "t’es couché",
+              "tu es couché",
+              "t’as couché"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "tu t’es couché.",
+              "vi": "tu t’es couché."
+            }
+          }
+        },
+        {
+          "id": "w17d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Complete with se tromper (passé composé): Nous ___ de métro !",
+              "vi": "Hoàn thành với se tromper (passé composé): Nous ___ de métro !"
+            },
+            "accepted": [
+              "nous sommes trompés",
+              "nous sommes trompées"
+            ],
+            "explanation": {
+              "en": "nous nous sommes trompés (or trompées).",
+              "vi": "nous nous sommes trompés (hoặc trompées)."
+            },
+            "frame": "Nous ___ de métro !"
+          }
+        },
+        {
+          "id": "w17d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Linh et Léa … promenées au parc.",
+              "vi": "Linh et Léa … promenées au parc."
+            },
+            "options": [
+              "sont se",
+              "se sont",
+              "ont"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "elles se sont promenées.",
+              "vi": "elles se sont promenées."
+            }
+          }
+        },
+        {
+          "id": "w17d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Make it negative: Je me suis dépêché. → Je ___ dépêché.",
+              "vi": "Chuyển sang phủ định: Je me suis dépêché. → Je ___ dépêché."
+            },
+            "accepted": [
+              "ne me suis pas"
+            ],
+            "explanation": {
+              "en": "ne me suis pas dépêché.",
+              "vi": "ne me suis pas dépêché."
+            },
+            "frame": "Je ___ dépêché."
+          }
+        },
+        {
+          "id": "w17d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Which question asks what happened?",
+              "vi": "Câu hỏi nào hỏi chuyện gì đã xảy ra?"
+            },
+            "options": [
+              "Qu’est-ce qui se passe ?",
+              "Qu’est-ce qui s’est passé ?",
+              "Qu’est-ce que tu fais ?"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "s’est passé: the passé composé of se passer.",
+              "vi": "s’est passé: passé composé của se passer."
+            }
+          }
+        },
+        {
+          "id": "w17d04-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Put the words in order: “She did not wake up before 9.”",
+              "vi": "Sắp xếp các từ: “Cô ấy không tỉnh dậy trước 9 giờ.”"
+            },
+            "tokens": [
+              "réveillée",
+              "pas",
+              "Elle",
+              "9",
+              "s’est",
+              "avant",
+              "ne",
+              "h"
+            ],
+            "answer": [
+              "Elle",
+              "ne",
+              "s’est",
+              "pas",
+              "réveillée",
+              "avant",
+              "9",
+              "h"
+            ],
+            "explanation": {
+              "en": "Elle ne s’est pas réveillée avant 9 h.",
+              "vi": "Elle ne s’est pas réveillée avant 9 h."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w17d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-write-morning"
+      ],
+      "title": {
+        "en": "A model story: Minh’s Tuesday",
+        "vi": "Bài mẫu: thứ ba của Minh"
+      },
+      "steps": [
+        {
+          "id": "w17d04-r-model",
+          "kind": "reading",
+          "heading": {
+            "en": "Un mardi difficile",
+            "vi": "Un mardi difficile"
+          },
+          "words": 99,
+          "origin": "original",
+          "intro": {
+            "en": "For the class blog, Minh tells the story of last Tuesday — he has classes at the university on Tuesday mornings.",
+            "vi": "Trên blog của lớp, Minh kể chuyện thứ ba tuần trước — sáng thứ ba anh ấy có giờ học ở trường đại học."
+          },
+          "paras": [
+            "Mardi dernier, mon réveil n’a pas sonné. Je me suis réveillé à 8 h 20 — le cours commence à 9 h !",
+            "Je me suis douché en trois minutes et je me suis habillé très vite. Dans la cuisine, j’ai cassé une tasse. Je ne me suis pas calmé : je suis parti très vite… et je me suis trompé de bus !",
+            "Dans ce bus, j’ai regardé ma montre : elle s’est arrêtée à 7 h 10. Quelle matinée !",
+            "Je suis arrivé au cours à 9 h 40. Mais devine quoi : le professeur est arrivé à 9 h 45. Son réveil n’a pas sonné non plus !"
+          ],
+          "annotations": {}
+        },
+        {
+          "id": "w17d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Why did Minh wake up at 8:20?",
+              "vi": "Vì sao 8 giờ 20 Minh mới tỉnh dậy?"
+            },
+            "options": [
+              "His alarm didn’t ring",
+              "He went to bed at midnight",
+              "His watch stopped"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "mon réveil n’a pas sonné.",
+              "vi": "mon réveil n’a pas sonné."
+            },
+            "optionsVi": [
+              "Báo thức không reo",
+              "Anh ấy đi ngủ lúc nửa đêm",
+              "Đồng hồ đeo tay bị dừng"
+            ]
+          }
+        },
+        {
+          "id": "w17d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "What went wrong on the way?",
+              "vi": "Trên đường đi có chuyện gì trục trặc?"
+            },
+            "options": [
+              "He lost his bag",
+              "He took the wrong bus",
+              "He missed the tram"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "je me suis trompé de bus !",
+              "vi": "je me suis trompé de bus !"
+            },
+            "optionsVi": [
+              "Anh ấy mất túi",
+              "Anh ấy lên nhầm xe buýt",
+              "Anh ấy lỡ tàu điện"
+            ]
+          }
+        },
+        {
+          "id": "w17d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "narration",
+            "prompt": {
+              "en": "What is the funny ending?",
+              "vi": "Kết thúc hài hước là gì?"
+            },
+            "options": [
+              "There was no class",
+              "Minh was early",
+              "The teacher’s alarm didn’t ring either"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Son réveil n’a pas sonné non plus !",
+              "vi": "Son réveil n’a pas sonné non plus !"
+            },
+            "optionsVi": [
+              "Không có buổi học",
+              "Minh đến sớm",
+              "Báo thức của thầy giáo cũng không reo"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w17d04-write",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-write-morning"
+      ],
+      "title": {
+        "en": "Writing: a difficult (or perfect) morning",
+        "vi": "Viết: một buổi sáng vất vả (hoặc hoàn hảo)"
+      },
+      "steps": [
+        {
+          "id": "w17d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan your story",
+            "vi": "Lên dàn ý cho câu chuyện"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Part",
+                  "vi": "Phần"
+                },
+                {
+                  "en": "Useful French",
+                  "vi": "Tiếng Pháp hữu ích"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "The scene",
+                    "vi": "Khung cảnh"
+                  },
+                  "C’était lundi matin… Il pleuvait… J’étais fatigué(e)…"
+                ],
+                [
+                  {
+                    "en": "The morning, step by step",
+                    "vi": "Buổi sáng, từng bước"
+                  },
+                  "Je me suis réveillé(e)… je me suis douché(e)… je me suis habillé(e)…"
+                ],
+                [
+                  {
+                    "en": "The problem",
+                    "vi": "Sự cố"
+                  },
+                  "Je me suis trompé(e) de… / J’ai raté… / J’ai cassé…"
+                ],
+                [
+                  {
+                    "en": "The ending",
+                    "vi": "Kết thúc"
+                  },
+                  "Heureusement… / À la fin… / Je me suis calmé(e)."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w17d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write the story of a difficult or a perfect morning (60–80 words), real or invented: the scene in the imparfait (week 16), then what happened, with at least three reflexive verbs in the passé composé.",
+            "vi": "Viết câu chuyện về một buổi sáng vất vả hoặc hoàn hảo (60–80 từ), có thật hoặc tự nghĩ: khung cảnh ở imparfait (tuần 16), rồi chuyện đã xảy ra, với ít nhất ba động từ phản thân ở passé composé."
+          },
+          "model": "C’était un lundi et il faisait encore nuit. Je me suis réveillée en retard : mon téléphone était dans le salon ! Je me suis préparée en dix minutes et je ne me suis pas coiffée. Dans l’escalier, je suis presque tombée ! Je me suis calmée dans le bus. À la fin, je suis arrivée en avance : le cours commençait à 10 h, pas à 9 h ! Je me suis trompée d’heure.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(me suis|t['’]es|s['’]est|nous sommes|vous êtes|se sont) [a-zà-ÿœ]+",
+              "label": {
+                "en": "A reflexive in the passé composé.",
+                "vi": "Đã có phản thân ở passé composé."
+              },
+              "miss": {
+                "en": "Use je me suis levé(e), je me suis trompé(e)…",
+                "vi": "Dùng je me suis levé(e), je me suis trompé(e)…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(?!(mais|jamais|français|anglais|vrais|frais)(?![a-zà-ÿœ]))[a-zéèêâîôç]+(ais|ait|ions|iez|aient)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "The scene in the imparfait.",
+                "vi": "Đã có khung cảnh ở imparfait."
+              },
+              "miss": {
+                "en": "Set the scene: c’était…, il faisait…",
+                "vi": "Dựng khung cảnh: c’était…, il faisait…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(en retard|en avance|heureusement|malheureusement)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "en retard / en avance or an ending word.",
+                "vi": "Đã có en retard / en avance hoặc từ kết thúc."
+              },
+              "miss": {
+                "en": "Say how it ended: en retard ? en avance ? heureusement ?",
+                "vi": "Nói kết cục: en retard? en avance? heureusement?"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Reflexives in the past use être and agree: elle s’est levée.",
+              "vi": "Phản thân ở quá khứ dùng être và hòa hợp: elle s’est levée."
+            },
+            {
+              "en": "Scene in the imparfait, events in the passé composé (week 16).",
+              "vi": "Khung cảnh ở imparfait, sự việc ở passé composé (tuần 16)."
+            },
+            {
+              "en": "60 to 80 words.",
+              "vi": "Từ 60 đến 80 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w17d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 9
+      },
+      "outcomes": [
+        "o-reflexive-pc"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w17d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Hier, elles … couchées à minuit.",
+              "vi": "Hier, elles … couchées à minuit."
+            },
+            "options": [
+              "se sont",
+              "sont se",
+              "se ont"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "elles se sont couchées.",
+              "vi": "elles se sont couchées."
+            }
+          }
+        },
+        {
+          "id": "w17d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Complete with s’arrêter (passé composé): Ma montre ___ à 7 h 10.",
+              "vi": "Hoàn thành với s’arrêter (passé composé): Ma montre ___ à 7 h 10."
+            },
+            "accepted": [
+              "s’est arrêtée"
+            ],
+            "explanation": {
+              "en": "la montre → s’est arrêtée, with -e.",
+              "vi": "la montre → s’est arrêtée, thêm -e."
+            },
+            "frame": "Ma montre ___ à 7 h 10."
+          }
+        },
+        {
+          "id": "w17d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "passe-compose-etre",
+            "prompt": {
+              "en": "Review from week 14: Minh … tombé dans l’escalier.",
+              "vi": "Ôn tuần 14: Minh … tombé dans l’escalier."
+            },
+            "options": [
+              "a",
+              "est",
+              "s’est"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "tomber takes être (not reflexive): il est tombé.",
+              "vi": "tomber đi với être (không phản thân): il est tombé."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

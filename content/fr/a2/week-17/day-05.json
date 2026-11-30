@@ -1,0 +1,902 @@
+{
+  "id": "fr-a2-w17-d05",
+  "language": "fr",
+  "level": "a2",
+  "week": 17,
+  "day": 5,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Checked the imperative transformation (te → toi, negative returns in front) and the stress note. Lave-toi les mains used untaught main; replaced with Brosse-toi les dents. Intonation-dependent items avoided: command vs statement is audible from word order."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Wake up! Routines in conversation",
+    "vi": "Dậy đi! Trò chuyện về nếp sinh hoạt"
+  },
+  "prerequisites": [
+    "fr-a2-w17-d04"
+  ],
+  "outcomes": [
+    {
+      "id": "o-reflexive-imperative",
+      "en": "Give instructions with reflexive verbs: Lève-toi ! Dépêchez-vous ! Ne te couche pas tard !",
+      "vi": "Ra chỉ dẫn với động từ phản thân: Lève-toi ! Dépêchez-vous ! Ne te couche pas tard !"
+    },
+    {
+      "id": "o-talk-routine",
+      "en": "Ask and answer questions about daily routines in conversation.",
+      "vi": "Hỏi và trả lời về nếp sinh hoạt hằng ngày trong hội thoại."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-allez",
+      "fr": "Allez !",
+      "pos": "expression",
+      "ipa": "a.le",
+      "en": "Come on!",
+      "vi": "Nào! Nhanh lên nào!",
+      "ex": {
+        "fr": "Allez, dépêche-toi ! Le bus arrive.",
+        "en": "Come on, hurry up! The bus is coming.",
+        "vi": "Nào, nhanh lên! Xe buýt đến rồi."
+      },
+      "note": {
+        "en": "From aller — but here it just encourages someone.",
+        "vi": "Từ aller — nhưng ở đây chỉ để thúc giục, động viên."
+      }
+    },
+    {
+      "id": "v-paresseux",
+      "fr": "paresseux / paresseuse",
+      "pos": "adjective",
+      "ipa": "pa.ʁɛ.sø",
+      "en": "lazy",
+      "vi": "lười",
+      "ex": {
+        "fr": "Le dimanche, je suis très paresseux.",
+        "en": "On Sundays I’m very lazy.",
+        "vi": "Chủ nhật tôi lười lắm."
+      },
+      "note": {
+        "en": "-eux → -euse, like sérieux (week 5).",
+        "vi": "-eux → -euse, giống sérieux (tuần 5)."
+      }
+    },
+    {
+      "id": "v-toutlemonde",
+      "fr": "tout le monde",
+      "pos": "phrase",
+      "ipa": "tul.mɔ̃d",
+      "en": "everyone, everybody",
+      "vi": "mọi người, tất cả mọi người",
+      "ex": {
+        "fr": "Le matin, tout le monde se dépêche.",
+        "en": "In the morning everyone hurries.",
+        "vi": "Buổi sáng, ai cũng vội."
+      },
+      "note": {
+        "en": "Singular verb: tout le monde se lève.",
+        "vi": "Động từ số ít: tout le monde se lève."
+      }
+    },
+    {
+      "id": "v-prendresontemps",
+      "fr": "prendre son temps",
+      "pos": "phrase",
+      "ipa": "pʁɑ̃dʁ sɔ̃ tɑ̃",
+      "en": "to take one’s time",
+      "vi": "thong thả, không vội",
+      "ex": {
+        "fr": "Le week-end, je prends mon temps.",
+        "en": "At the weekend I take my time.",
+        "vi": "Cuối tuần, tôi cứ thong thả."
+      },
+      "note": {
+        "en": "son changes with the person: je prends mon temps, tu prends ton temps.",
+        "vi": "son thay đổi theo ngôi: je prends mon temps, tu prends ton temps."
+      }
+    },
+    {
+      "id": "v-grassematinee",
+      "fr": "faire la grasse matinée",
+      "pos": "phrase",
+      "ipa": "fɛʁ la gʁas ma.ti.ne",
+      "en": "to sleep in, to have a lie-in",
+      "vi": "ngủ nướng",
+      "ex": {
+        "fr": "Dimanche, j’ai fait la grasse matinée.",
+        "en": "On Sunday I slept in.",
+        "vi": "Chủ nhật, tôi đã ngủ nướng."
+      },
+      "note": {
+        "en": "Literally “the fat morning”!",
+        "vi": "Nghĩa đen là “buổi sáng béo”!"
+      }
+    },
+    {
+      "id": "v-pied",
+      "fr": "pied",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "pieds",
+      "ipa": "pje",
+      "en": "foot",
+      "vi": "bàn chân",
+      "ex": {
+        "fr": "Je vais au travail à pied.",
+        "en": "I walk to work.",
+        "vi": "Tôi đi bộ đi làm."
+      },
+      "note": {
+        "en": "You know à pied (week 9).",
+        "vi": "Bạn đã biết à pied (tuần 9)."
+      }
+    },
+    {
+      "id": "v-piedgauche",
+      "fr": "se lever du pied gauche",
+      "pos": "expression",
+      "ipa": "sə lə.ve dy pje goʃ",
+      "en": "to get up on the wrong side of the bed",
+      "vi": "ngủ dậy đã cáu kỉnh (dậy bằng chân trái)",
+      "ex": {
+        "fr": "Il ne dit pas bonjour ? Il s’est levé du pied gauche !",
+        "en": "He’s not saying hello? He got up on the wrong side of the bed!",
+        "vi": "Anh ấy không chào à? Chắc sáng nay dậy bằng chân trái rồi!"
+      },
+      "note": {
+        "en": "Literally “to get up on the left foot”.",
+        "vi": "Nghĩa đen: “dậy bằng chân trái”."
+      }
+    },
+    {
+      "id": "v-fatigant",
+      "fr": "fatigant / fatigante",
+      "pos": "adjective",
+      "ipa": "fa.ti.gɑ̃",
+      "en": "tiring",
+      "vi": "mệt, gây mệt mỏi",
+      "ex": {
+        "fr": "Les nuits à l’hôpital sont fatigantes.",
+        "en": "Nights at the hospital are tiring.",
+        "vi": "Những ca đêm ở bệnh viện rất mệt."
+      },
+      "note": {
+        "en": "fatigant = tiring; fatigué = tired (week 13).",
+        "vi": "fatigant = gây mệt; fatigué = bị mệt (tuần 13)."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w17d05-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-talk-routine"
+      ],
+      "title": {
+        "en": "New words: slow mornings, fast mornings",
+        "vi": "Từ mới: sáng thong thả, sáng vội vàng"
+      },
+      "words": [
+        "v-allez",
+        "v-paresseux",
+        "v-toutlemonde",
+        "v-prendresontemps",
+        "v-grassematinee",
+        "v-pied",
+        "v-piedgauche",
+        "v-fatigant"
+      ],
+      "steps": [
+        {
+          "id": "w17d05-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "routine",
+            "prompt": {
+              "en": "Match each expression with its meaning.",
+              "vi": "Nối mỗi cách nói với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "Allez !",
+                {
+                  "en": "Come on!",
+                  "vi": "Nào, nhanh lên nào!"
+                }
+              ],
+              [
+                "paresseux",
+                {
+                  "en": "lazy",
+                  "vi": "lười"
+                }
+              ],
+              [
+                "tout le monde",
+                {
+                  "en": "everyone",
+                  "vi": "mọi người"
+                }
+              ],
+              [
+                "prendre son temps",
+                {
+                  "en": "to take one’s time",
+                  "vi": "thong thả"
+                }
+              ],
+              [
+                "faire la grasse matinée",
+                {
+                  "en": "to sleep in",
+                  "vi": "ngủ nướng"
+                }
+              ],
+              [
+                "fatigant",
+                {
+                  "en": "tiring",
+                  "vi": "gây mệt mỏi"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w17d05-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "routine",
+            "prompt": {
+              "en": "fatigant ou fatigué ? « Ce travail est très … »",
+              "vi": "fatigant hay fatigué? « Ce travail est très … »"
+            },
+            "options": [
+              "fatigué",
+              "fatigant"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The work is tiring (fatigant); the person is tired (fatigué).",
+              "vi": "Công việc gây mệt (fatigant); con người bị mệt (fatigué)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w17d05-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-reflexive-imperative"
+      ],
+      "title": {
+        "en": "Grammar: Lève-toi !",
+        "vi": "Ngữ pháp: Lève-toi !"
+      },
+      "grammarTopic": {
+        "id": "g-reflexive-imperative",
+        "level": "a2",
+        "title": {
+          "en": "The imperative of reflexive verbs; avant de + infinitive",
+          "vi": "Mệnh lệnh của động từ phản thân; avant de + động từ nguyên mẫu"
+        }
+      },
+      "steps": [
+        {
+          "id": "w17d05-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "The pronoun jumps after the verb",
+            "vi": "Đại từ nhảy ra sau động từ"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In the imperative (week 11), the reflexive pronoun moves after the verb, and te becomes toi: Lève-toi ! Dépêche-toi ! Levez-vous ! Dépêchons-nous ! In the negative, it comes back in front: Ne te lève pas ! Ne vous couchez pas trop tard !",
+                "vi": "Ở mệnh lệnh (tuần 11), đại từ phản thân chuyển ra sau động từ, và te thành toi: Lève-toi ! Dépêche-toi ! Levez-vous ! Dépêchons-nous ! Ở phủ định, nó quay lại phía trước: Ne te lève pas ! Ne vous couchez pas trop tard !"
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Another handy pattern: avant de + infinitive (before doing something): Je lis avant de dormir. Brosse-toi les dents avant de te coucher !",
+                "vi": "Một mẫu câu hữu ích khác: avant de + động từ nguyên mẫu (trước khi làm gì): Je lis avant de dormir. Brosse-toi les dents avant de te coucher !"
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Allez, lève-toi ! Il est déjà 8 h !",
+                  {
+                    "en": "Come on, get up! It’s already 8!",
+                    "vi": "Nào, dậy đi! 8 giờ rồi đấy!"
+                  }
+                ],
+                [
+                  "Reposez-vous bien ce week-end.",
+                  {
+                    "en": "Rest well this weekend.",
+                    "vi": "Cuối tuần này anh chị nghỉ ngơi cho khỏe nhé."
+                  }
+                ],
+                [
+                  "Ne te dépêche pas, nous avons le temps.",
+                  {
+                    "en": "Don’t hurry, we have time.",
+                    "vi": "Đừng vội, chúng ta còn thời gian."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Lève-te !",
+                  "Lève-toi !",
+                  {
+                    "en": "After the verb, te → toi.",
+                    "vi": "Sau động từ, te → toi."
+                  }
+                ],
+                [
+                  "Te lève !",
+                  "Lève-toi !",
+                  {
+                    "en": "Imperative: verb first, then the pronoun.",
+                    "vi": "Mệnh lệnh: động từ trước, đại từ sau."
+                  }
+                ],
+                [
+                  "Ne lève-toi pas !",
+                  "Ne te lève pas !",
+                  {
+                    "en": "Negative: the pronoun returns before the verb.",
+                    "vi": "Phủ định: đại từ quay lại trước động từ."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w17d05-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Your friend is still in bed at 11. You say:",
+              "vi": "Bạn của bạn 11 giờ vẫn trên giường. Bạn nói:"
+            },
+            "options": [
+              "Lève-te !",
+              "Te lèves !",
+              "Lève-toi !"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "te → toi after the verb: Lève-toi !",
+              "vi": "te → toi sau động từ: Lève-toi !"
+            }
+          }
+        },
+        {
+          "id": "w17d05-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Complete with se dépêcher (imperative, vous): ___, le film commence !",
+              "vi": "Hoàn thành với se dépêcher (mệnh lệnh, vous): ___, le film commence !"
+            },
+            "accepted": [
+              "Dépêchez-vous"
+            ],
+            "explanation": {
+              "en": "Dépêchez-vous !",
+              "vi": "Dépêchez-vous !"
+            },
+            "frame": "___, le film commence !"
+          }
+        },
+        {
+          "id": "w17d05-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "A doctor to a tired patient:",
+              "vi": "Bác sĩ nói với một bệnh nhân mệt mỏi:"
+            },
+            "options": [
+              "Reposez-vous bien.",
+              "Repose-vous bien.",
+              "Vous reposez bien."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "vous → Reposez-vous.",
+              "vi": "vous → Reposez-vous."
+            }
+          }
+        },
+        {
+          "id": "w17d05-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Make it negative: Couche-toi tard. → ___ tard !",
+              "vi": "Chuyển sang phủ định: Couche-toi tard. → ___ tard !"
+            },
+            "accepted": [
+              "Ne te couche pas"
+            ],
+            "explanation": {
+              "en": "Ne te couche pas tard !",
+              "vi": "Ne te couche pas tard !"
+            },
+            "frame": "___ tard !"
+          }
+        },
+        {
+          "id": "w17d05-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Je me brosse les dents avant … coucher.",
+              "vi": "Je me brosse les dents avant … coucher."
+            },
+            "options": [
+              "de me",
+              "me",
+              "de se"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "avant de + infinitive; the pronoun matches je: avant de me coucher.",
+              "vi": "avant de + nguyên mẫu; đại từ hòa hợp với je: avant de me coucher."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w17d05-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-reflexive-imperative"
+      ],
+      "title": {
+        "en": "Pronunciation: commands that carry",
+        "vi": "Phát âm: câu mệnh lệnh vang rõ"
+      },
+      "steps": [
+        {
+          "id": "w17d05-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "toi, vous, nous at the end",
+            "vi": "toi, vous, nous ở cuối câu"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In Lève-toi !, the stress falls on toi [twa] — the last syllable, as always in French. Say the pairs: tu te lèves (flat) / Lève-toi ! (energetic); vous vous dépêchez / Dépêchez-vous !",
+                "vi": "Trong Lève-toi !, trọng âm rơi vào toi [twa] — âm tiết cuối, như mọi khi trong tiếng Pháp. Hãy đọc các cặp: tu te lèves (bình thường) / Lève-toi ! (dứt khoát); vous vous dépêchez / Dépêchez-vous !"
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Allez [a.le] has no s sound. And in tout le monde, tout le is said [tul]: [tul.mɔ̃d].",
+                "vi": "Allez [a.le] không có âm s. Và trong tout le monde, tout le đọc là [tul]: [tul.mɔ̃d]."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w17d05-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Listen. Command or statement?",
+              "vi": "Nghe. Mệnh lệnh hay câu kể?"
+            },
+            "options": [
+              "Lève-toi !",
+              "Tu te lèves."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The verb comes first and you hear toi at the end: a command.",
+              "vi": "Động từ đứng trước và bạn nghe toi ở cuối: mệnh lệnh."
+            },
+            "audio": "Lève-toi !"
+          }
+        },
+        {
+          "id": "w17d05-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Listen. Command or statement?",
+              "vi": "Nghe. Mệnh lệnh hay câu kể?"
+            },
+            "options": [
+              "Dépêchez-vous !",
+              "Vous vous dépêchez."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "You hear vous vous before the verb: a statement.",
+              "vi": "Bạn nghe vous vous trước động từ: câu kể."
+            },
+            "audio": "Vous vous dépêchez."
+          }
+        },
+        {
+          "id": "w17d05-p-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "routine",
+            "prompt": {
+              "en": "Listen. Which do you hear?",
+              "vi": "Nghe. Bạn nghe thấy cụm nào?"
+            },
+            "options": [
+              "tout le monde",
+              "tous les jours"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[tul.mɔ̃d]: tout le monde.",
+              "vi": "[tul.mɔ̃d]: tout le monde."
+            },
+            "audio": "Tout le monde se lève tôt ici."
+          }
+        },
+        {
+          "id": "w17d05-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Allez, dépêche-toi ! Le bus arrive."
+            ],
+            "explanation": {
+              "en": "dépêche-toi with the hyphen; Allez with a capital.",
+              "vi": "dépêche-toi có gạch nối; Allez viết hoa."
+            },
+            "audio": "Allez, dépêche-toi ! Le bus arrive.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w17d05-speak",
+      "type": "speaking",
+      "skill": "speaking",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-talk-routine",
+        "o-reflexive-imperative"
+      ],
+      "title": {
+        "en": "Speaking: Saturday morning at the flat-share",
+        "vi": "Nói: sáng thứ bảy ở căn hộ chung"
+      },
+      "steps": [
+        {
+          "id": "w17d05-s-model",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Le marché de 9 h",
+            "vi": "Le marché de 9 h"
+          },
+          "context": {
+            "en": "Saturday, 8:40 a.m. Mei and Kenji are going to the Croix-Rousse market — but Kenji is taking his time.",
+            "vi": "Thứ bảy, 8 giờ 40 sáng. Mei và Kenji chuẩn bị đi chợ Croix-Rousse — nhưng Kenji cứ thong thả."
+          },
+          "lines": [
+            {
+              "sp": "Mei",
+              "fr": "Kenji ! Le marché ferme à midi. Dépêche-toi !",
+              "en": "Kenji! The market closes at midday. Hurry up!",
+              "vi": "Kenji! Chợ đóng cửa lúc giữa trưa. Nhanh lên!"
+            },
+            {
+              "sp": "Kenji",
+              "fr": "Je prends mon temps… Le samedi, je ne me dépêche pas !",
+              "en": "I’m taking my time… On Saturdays I don’t hurry!",
+              "vi": "Anh đang thong thả mà… Thứ bảy anh không vội đâu!"
+            },
+            {
+              "sp": "Mei",
+              "fr": "Paresseux ! Tu t’es levé à 10 h !",
+              "en": "Lazy! You got up at 10!",
+              "vi": "Đồ lười! 10 giờ anh mới dậy đấy!"
+            },
+            {
+              "sp": "Kenji",
+              "fr": "Eh oui, la grasse matinée du samedi. En semaine, je me lève à 6 h 30, moi !",
+              "en": "Well yes, the Saturday lie-in. On weekdays I get up at 6:30, I’ll have you know!",
+              "vi": "Thì đấy, ngủ nướng sáng thứ bảy mà. Ngày thường anh dậy lúc 6 giờ 30 cơ mà!"
+            },
+            {
+              "sp": "Mei",
+              "fr": "Allez, habille-toi ! Et chut — Sofia dort, elle a travaillé cette nuit.",
+              "en": "Come on, get dressed! And quiet — Sofia’s sleeping, she worked last night.",
+              "vi": "Nào, mặc đồ đi! Và suỵt — chị Sofia đang ngủ, đêm qua chị ấy làm việc."
+            },
+            {
+              "sp": "Kenji",
+              "fr": "D’accord, d’accord. Ne te lève pas du pied gauche, Mei !",
+              "en": "OK, OK. Don’t get up on the wrong side of the bed, Mei!",
+              "vi": "Được rồi, được rồi. Đừng có cáu thế chứ, Mei!"
+            }
+          ],
+          "glossary": [
+            [
+              "Eh oui",
+              {
+                "en": "Well, yes",
+                "vi": "Thì đấy, đúng vậy"
+              }
+            ],
+            [
+              "D’accord",
+              {
+                "en": "OK, all right (week 11)",
+                "vi": "Được rồi (tuần 11)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w17d05-s-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "routine",
+            "prompt": {
+              "en": "Why does Mei want to hurry?",
+              "vi": "Vì sao Mei muốn đi nhanh?"
+            },
+            "options": [
+              "Sofia is waiting",
+              "The market closes at midday",
+              "It is raining"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Le marché ferme à midi.",
+              "vi": "Le marché ferme à midi."
+            },
+            "optionsVi": [
+              "Sofia đang chờ",
+              "Chợ đóng cửa lúc giữa trưa",
+              "Trời đang mưa"
+            ]
+          }
+        },
+        {
+          "id": "w17d05-s-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Why must they be quiet?",
+              "vi": "Vì sao họ phải giữ yên lặng?"
+            },
+            "options": [
+              "Sofia worked last night and is sleeping",
+              "Paul is studying",
+              "Moka is sleeping"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Sofia dort, elle a travaillé cette nuit.",
+              "vi": "Sofia dort, elle a travaillé cette nuit."
+            },
+            "optionsVi": [
+              "Sofia làm ca đêm và đang ngủ",
+              "Paul đang học",
+              "Moka đang ngủ"
+            ]
+          }
+        },
+        {
+          "id": "w17d05-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Your friend is still in bed and you leave in 20 minutes. Wake them with three commands (get up, get dressed, hurry) and one reason.",
+            "vi": "Bạn của bạn vẫn trên giường mà 20 phút nữa hai người phải đi. Hãy đánh thức họ bằng ba câu mệnh lệnh (dậy, mặc đồ, nhanh lên) và một lý do."
+          },
+          "question": "Mmm… encore cinq minutes…",
+          "reference": "Allez, lève-toi ! Le train part à 9 h 30. Habille-toi vite et brosse-toi les dents — dépêche-toi, tout le monde est prêt !"
+        },
+        {
+          "id": "w17d05-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "A classmate interviews you: answer with your real times — when you get up on weekdays, what you do first, when you go to bed.",
+            "vi": "Một bạn cùng lớp phỏng vấn bạn: trả lời với giờ giấc thật của bạn — ngày thường bạn dậy lúc nào, việc đầu tiên bạn làm, bạn đi ngủ lúc nào."
+          },
+          "question": "Tu te lèves à quelle heure en semaine ? Et qu’est-ce que tu fais d’abord ?",
+          "reference": "Je me lève à 6 h 45. D’abord, je me douche, et je prends mon petit-déjeuner après. Le soir, je me couche vers 23 h — mais le week-end, je fais la grasse matinée !"
+        },
+        {
+          "id": "w17d05-s3",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Describe your perfect lazy Sunday with three reflexive verbs.",
+            "vi": "Miêu tả một chủ nhật lười lý tưởng của bạn với ba động từ phản thân."
+          },
+          "question": "C’est quoi, ton dimanche parfait ?",
+          "reference": "Je fais la grasse matinée : je me lève à 11 h ! Je prends mon temps, je me promène un peu, et le soir, je me couche tôt. Un dimanche très paresseux !"
+        }
+      ]
+    },
+    {
+      "id": "w17d05-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-reflexive-imperative"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w17d05-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Nous sommes en retard. …",
+              "vi": "Nous sommes en retard. …"
+            },
+            "options": [
+              "Dépêchons-nous !",
+              "Nous dépêchons !",
+              "Dépêche-nous !"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "nous → Dépêchons-nous !",
+              "vi": "nous → Dépêchons-nous !"
+            }
+          }
+        },
+        {
+          "id": "w17d05-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Complete with se brosser (imperative, tu): ___ les dents avant de te coucher !",
+              "vi": "Hoàn thành với se brosser (mệnh lệnh, tu): ___ les dents avant de te coucher !"
+            },
+            "accepted": [
+              "Brosse-toi"
+            ],
+            "explanation": {
+              "en": "Brosse-toi les dents !",
+              "vi": "Brosse-toi les dents !"
+            },
+            "frame": "___ les dents avant de te coucher !"
+          }
+        },
+        {
+          "id": "w17d05-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Review from day 4: Ce matin, Mei … levée très tôt.",
+              "vi": "Ôn ngày 4: Ce matin, Mei … levée très tôt."
+            },
+            "options": [
+              "est",
+              "s’est",
+              "a"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "se lever in the passé composé: elle s’est levée.",
+              "vi": "se lever ở passé composé: elle s’est levée."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

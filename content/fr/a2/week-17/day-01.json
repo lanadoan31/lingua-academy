@@ -1,0 +1,1146 @@
+{
+  "id": "fr-a2-w17-d01",
+  "language": "fr",
+  "level": "a2",
+  "week": 17,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Checked the conjugation table (è in the four silent-ending forms), elision, negation and the futur proche + reflexive rule. An audio item dragged in untaught health vocabulary (c'est bon pour la santé); replaced. Hooked the lesson to je m'appelle, known since week 1."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Getting up: reflexive verbs",
+    "vi": "Thức dậy: động từ phản thân"
+  },
+  "prerequisites": [
+    "fr-a2-w16-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-reflexive-present",
+      "en": "Use reflexive verbs in the present: je me lève, tu te lèves, il s’habille.",
+      "vi": "Dùng động từ phản thân ở hiện tại: je me lève, tu te lèves, il s’habille."
+    },
+    {
+      "id": "o-routine-morning",
+      "en": "Describe your morning routine with times.",
+      "vi": "Miêu tả nếp sinh hoạt buổi sáng của bạn kèm giờ giấc."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-sereveiller",
+      "fr": "se réveiller",
+      "pos": "verb",
+      "ipa": "sə ʁe.vɛ.je",
+      "en": "to wake up",
+      "vi": "thức dậy, tỉnh giấc",
+      "ex": {
+        "fr": "Je me réveille à 7 h.",
+        "en": "I wake up at 7.",
+        "vi": "Tôi thức dậy lúc 7 giờ."
+      },
+      "note": {
+        "en": "Waking up — getting out of bed is se lever.",
+        "vi": "Tỉnh giấc — còn ra khỏi giường là se lever."
+      }
+    },
+    {
+      "id": "v-selever",
+      "fr": "se lever",
+      "pos": "verb",
+      "ipa": "sə lə.ve",
+      "en": "to get up",
+      "vi": "dậy, ra khỏi giường",
+      "ex": {
+        "fr": "Linh se lève à 7 h 15.",
+        "en": "Linh gets up at 7:15.",
+        "vi": "Linh dậy lúc 7 giờ 15."
+      },
+      "note": {
+        "en": "e → è in four forms: je me lève, tu te lèves, il se lève, ils se lèvent — like j’achète (week 8).",
+        "vi": "e → è ở bốn dạng: je me lève, tu te lèves, il se lève, ils se lèvent — giống j’achète (tuần 8)."
+      }
+    },
+    {
+      "id": "v-selaver",
+      "fr": "se laver",
+      "pos": "verb",
+      "ipa": "sə la.ve",
+      "en": "to wash (oneself)",
+      "vi": "tắm rửa",
+      "ex": {
+        "fr": "Mon chat se lave tout le temps !",
+        "en": "My cat washes itself all the time!",
+        "vi": "Con mèo của tôi lúc nào cũng tự liếm rửa!"
+      },
+      "note": {
+        "en": "laver le chat = to wash the cat; se laver = to wash yourself.",
+        "vi": "laver le chat = tắm cho con mèo; se laver = tự tắm rửa."
+      }
+    },
+    {
+      "id": "v-shabiller",
+      "fr": "s’habiller",
+      "pos": "verb",
+      "ipa": "sa.bi.je",
+      "en": "to get dressed",
+      "vi": "mặc quần áo",
+      "ex": {
+        "fr": "Je m’habille en cinq minutes.",
+        "en": "I get dressed in five minutes.",
+        "vi": "Tôi mặc quần áo trong năm phút."
+      },
+      "note": {
+        "en": "me → m’ before a vowel: je m’habille.",
+        "vi": "me → m’ trước nguyên âm: je m’habille."
+      }
+    },
+    {
+      "id": "v-secoucher",
+      "fr": "se coucher",
+      "pos": "verb",
+      "ipa": "sə ku.ʃe",
+      "en": "to go to bed",
+      "vi": "đi ngủ",
+      "ex": {
+        "fr": "Après la nuit à l’hôpital, Sofia se couche à 8 h du matin.",
+        "en": "After a night at the hospital, Sofia goes to bed at 8 a.m.",
+        "vi": "Sau ca đêm ở bệnh viện, Sofia đi ngủ lúc 8 giờ sáng."
+      },
+      "note": null
+    },
+    {
+      "id": "v-sebrosser",
+      "fr": "se brosser (les dents)",
+      "pos": "verb",
+      "ipa": "sə bʁɔ.se",
+      "en": "to brush (one’s teeth)",
+      "vi": "đánh (răng)",
+      "ex": {
+        "fr": "Je me brosse les dents après le petit-déjeuner.",
+        "en": "I brush my teeth after breakfast.",
+        "vi": "Tôi đánh răng sau bữa sáng."
+      },
+      "note": {
+        "en": "French says les dents, not mes dents, after a reflexive verb.",
+        "vi": "Tiếng Pháp nói les dents, không phải mes dents, sau động từ phản thân."
+      }
+    },
+    {
+      "id": "v-dent",
+      "fr": "dent",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "dents",
+      "ipa": "dɑ̃",
+      "en": "tooth",
+      "vi": "răng",
+      "ex": {
+        "fr": "Les enfants se brossent les dents le soir.",
+        "en": "Children brush their teeth in the evening.",
+        "vi": "Trẻ em đánh răng vào buổi tối."
+      },
+      "note": null
+    },
+    {
+      "id": "v-reveil",
+      "fr": "réveil",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "réveils",
+      "ipa": "ʁe.vɛj",
+      "en": "alarm clock",
+      "vi": "đồng hồ báo thức",
+      "ex": {
+        "fr": "Mon réveil sonne à 6 h 30.",
+        "en": "My alarm rings at 6:30.",
+        "vi": "Đồng hồ báo thức của tôi reo lúc 6 giờ 30."
+      },
+      "note": {
+        "en": "From se réveiller; sonner is from week 16.",
+        "vi": "Từ se réveiller; sonner học ở tuần 16."
+      }
+    },
+    {
+      "id": "v-douche",
+      "fr": "douche",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "douches",
+      "ipa": "duʃ",
+      "en": "shower",
+      "vi": "vòi sen, việc tắm vòi sen",
+      "ex": {
+        "fr": "Je prends une douche le matin.",
+        "en": "I take a shower in the morning.",
+        "vi": "Tôi tắm vòi sen vào buổi sáng."
+      },
+      "note": {
+        "en": "prendre une douche; the verb se doucher comes tomorrow.",
+        "vi": "prendre une douche; động từ se doucher sẽ học vào ngày mai."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w17d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-routine-morning"
+      ],
+      "title": {
+        "en": "New words: the morning",
+        "vi": "Từ mới: buổi sáng"
+      },
+      "words": [
+        "v-sereveiller",
+        "v-selever",
+        "v-selaver",
+        "v-shabiller",
+        "v-secoucher",
+        "v-sebrosser",
+        "v-dent",
+        "v-reveil",
+        "v-douche"
+      ],
+      "steps": [
+        {
+          "id": "w17d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "routine",
+            "prompt": {
+              "en": "Match each verb with its meaning.",
+              "vi": "Nối mỗi động từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "se réveiller",
+                {
+                  "en": "to wake up",
+                  "vi": "thức dậy"
+                }
+              ],
+              [
+                "se lever",
+                {
+                  "en": "to get up",
+                  "vi": "dậy, ra khỏi giường"
+                }
+              ],
+              [
+                "se laver",
+                {
+                  "en": "to wash (oneself)",
+                  "vi": "tắm rửa"
+                }
+              ],
+              [
+                "s’habiller",
+                {
+                  "en": "to get dressed",
+                  "vi": "mặc quần áo"
+                }
+              ],
+              [
+                "se coucher",
+                {
+                  "en": "to go to bed",
+                  "vi": "đi ngủ"
+                }
+              ],
+              [
+                "le réveil",
+                {
+                  "en": "the alarm clock",
+                  "vi": "đồng hồ báo thức"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w17d01-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "routine",
+            "prompt": {
+              "en": "First you wake up, then you…",
+              "vi": "Đầu tiên bạn thức dậy, sau đó bạn…"
+            },
+            "options": [
+              "te couches",
+              "te lèves",
+              "te réveilles"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "se réveiller (eyes open) → se lever (out of bed).",
+              "vi": "se réveiller (mở mắt) → se lever (ra khỏi giường)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w17d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 15,
+        "60": 19
+      },
+      "outcomes": [
+        "o-reflexive-present"
+      ],
+      "title": {
+        "en": "Grammar: me, te, se — verbs with a mirror",
+        "vi": "Ngữ pháp: me, te, se — động từ soi gương"
+      },
+      "grammarTopic": {
+        "id": "g-reflexives-present",
+        "level": "a2",
+        "title": {
+          "en": "Reflexive verbs in the present",
+          "vi": "Động từ phản thân ở hiện tại"
+        }
+      },
+      "steps": [
+        {
+          "id": "w17d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "You have known one since day 1",
+            "vi": "Bạn đã biết một động từ như thế từ ngày đầu tiên"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can say what you do every morning and evening: je me lève, je m’habille, je me couche.",
+                "vi": "Cuối bài, bạn có thể nói những việc bạn làm mỗi sáng và mỗi tối: je me lève, je m’habille, je me couche."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "When the action comes back to the person who does it, French adds a small pronoun before the verb: Je lave mon chat (I wash the cat) but Je me lave (I wash myself). These are reflexive verbs — and you have used one since week 1: je m’appelle (literally “I call myself”).",
+                "vi": "Khi hành động quay về chính người thực hiện, tiếng Pháp thêm một đại từ nhỏ trước động từ: Je lave mon chat (tôi tắm cho mèo) nhưng Je me lave (tôi tự tắm). Đó là động từ phản thân — và bạn đã dùng một động từ như thế từ tuần 1: je m’appelle (nghĩa đen “tôi gọi chính mình”)."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Subject",
+                  "vi": "Chủ ngữ"
+                },
+                {
+                  "en": "Pronoun",
+                  "vi": "Đại từ"
+                },
+                "se lever",
+                "s’habiller"
+              ],
+              "rows": [
+                [
+                  "je",
+                  "me / m’",
+                  "je me lève",
+                  "je m’habille"
+                ],
+                [
+                  "tu",
+                  "te / t’",
+                  "tu te lèves",
+                  "tu t’habilles"
+                ],
+                [
+                  "il / elle / on",
+                  "se / s’",
+                  "elle se lève",
+                  "il s’habille"
+                ],
+                [
+                  "nous",
+                  "nous",
+                  "nous nous levons",
+                  "nous nous habillons"
+                ],
+                [
+                  "vous",
+                  "vous",
+                  "vous vous levez",
+                  "vous vous habillez"
+                ],
+                [
+                  "ils / elles",
+                  "se / s’",
+                  "ils se lèvent",
+                  "elles s’habillent"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Before a vowel, me / te / se become m’ / t’ / s’: je m’habille, tu t’habilles, il s’appelle. And se lever changes e → è exactly like j’achète (week 8): je me lève, but nous nous levons.",
+                "vi": "Trước nguyên âm, me / te / se thành m’ / t’ / s’: je m’habille, tu t’habilles, il s’appelle. Và se lever đổi e → è đúng như j’achète (tuần 8): je me lève, nhưng nous nous levons."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Negative: ne comes before the pronoun — Je ne me lève pas tôt. With aller + infinitive (week 11), the pronoun stays with the infinitive and matches the subject: Je vais me coucher. Tu vas te coucher ?",
+                "vi": "Phủ định: ne đứng trước đại từ — Je ne me lève pas tôt. Với aller + động từ nguyên mẫu (tuần 11), đại từ đi cùng động từ nguyên mẫu và hòa hợp với chủ ngữ: Je vais me coucher. Tu vas te coucher ?"
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Je me réveille à 6 h 30, mais je me lève à 7 h.",
+                  {
+                    "en": "I wake up at 6:30, but I get up at 7.",
+                    "vi": "Tôi tỉnh giấc lúc 6 giờ 30, nhưng 7 giờ mới dậy."
+                  }
+                ],
+                [
+                  "Minh ne se couche pas avant minuit.",
+                  {
+                    "en": "Minh doesn’t go to bed before midnight.",
+                    "vi": "Minh không đi ngủ trước nửa đêm."
+                  }
+                ],
+                [
+                  "Vous vous levez à quelle heure ?",
+                  {
+                    "en": "What time do you get up?",
+                    "vi": "Mấy giờ anh chị dậy?"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Je lève à 7 h.",
+                  "Je me lève à 7 h.",
+                  {
+                    "en": "Getting (yourself) up needs the pronoun: je me lève.",
+                    "vi": "Tự dậy cần đại từ: je me lève."
+                  }
+                ],
+                [
+                  "Je me habille.",
+                  "Je m’habille.",
+                  {
+                    "en": "me + a vowel → m’.",
+                    "vi": "me + nguyên âm → m’."
+                  }
+                ],
+                [
+                  "Je me ne couche pas tard.",
+                  "Je ne me couche pas tard.",
+                  {
+                    "en": "ne comes before me: ne me couche pas.",
+                    "vi": "ne đứng trước me: ne me couche pas."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w17d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Je … réveille à 7 h.",
+              "vi": "Je … réveille à 7 h."
+            },
+            "options": [
+              "me",
+              "te",
+              "se"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "je → me: je me réveille.",
+              "vi": "je → me: je me réveille."
+            }
+          }
+        },
+        {
+          "id": "w17d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Complete with s’habiller: Tu ___ très vite !",
+              "vi": "Hoàn thành với s’habiller: Tu ___ très vite !"
+            },
+            "accepted": [
+              "t’habilles"
+            ],
+            "explanation": {
+              "en": "tu → t’ before a vowel: tu t’habilles.",
+              "vi": "tu → t’ trước nguyên âm: tu t’habilles."
+            },
+            "frame": "Tu ___ très vite !"
+          }
+        },
+        {
+          "id": "w17d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Nous … levons à 6 h 45.",
+              "vi": "Nous … levons à 6 h 45."
+            },
+            "options": [
+              "vous",
+              "se",
+              "nous"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "nous nous levons — the pronoun repeats.",
+              "vi": "nous nous levons — đại từ lặp lại."
+            }
+          }
+        },
+        {
+          "id": "w17d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Complete with se lever: Elle ___ à 8 h le dimanche.",
+              "vi": "Hoàn thành với se lever: Elle ___ à 8 h le dimanche."
+            },
+            "accepted": [
+              "se lève"
+            ],
+            "explanation": {
+              "en": "elle se lève — with è.",
+              "vi": "elle se lève — với è."
+            },
+            "frame": "Elle ___ à 8 h le dimanche."
+          }
+        },
+        {
+          "id": "w17d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Which sentence is correct?",
+              "vi": "Câu nào đúng?"
+            },
+            "options": [
+              "Je me habille dans ma chambre.",
+              "Je m’habille dans ma chambre.",
+              "Je habille dans ma chambre."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "me + habille → m’habille.",
+              "vi": "me + habille → m’habille."
+            }
+          }
+        },
+        {
+          "id": "w17d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Make it negative: Je me couche tard. → Je ___ tard.",
+              "vi": "Chuyển sang phủ định: Je me couche tard. → Je ___ tard."
+            },
+            "accepted": [
+              "ne me couche pas"
+            ],
+            "explanation": {
+              "en": "ne before the pronoun: je ne me couche pas.",
+              "vi": "ne đứng trước đại từ: je ne me couche pas."
+            },
+            "frame": "Je ___ tard."
+          }
+        },
+        {
+          "id": "w17d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Il est 23 h. Je vais … coucher.",
+              "vi": "Il est 23 h. Je vais … coucher."
+            },
+            "options": [
+              "se",
+              "te",
+              "me"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "The pronoun matches the subject: je vais me coucher.",
+              "vi": "Đại từ hòa hợp với chủ ngữ: je vais me coucher."
+            }
+          }
+        },
+        {
+          "id": "w17d01-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Mes sœurs … les dents après le dîner.",
+              "vi": "Mes sœurs … les dents après le dîner."
+            },
+            "options": [
+              "se brossent",
+              "se brosse",
+              "brossent"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "elles se brossent les dents.",
+              "vi": "elles se brossent les dents."
+            }
+          }
+        },
+        {
+          "id": "w17d01-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Put the words in order: “What time do you (vous) get up?”",
+              "vi": "Sắp xếp các từ: “Mấy giờ anh chị dậy?”"
+            },
+            "tokens": [
+              "levez",
+              "quelle",
+              "Vous",
+              "à",
+              "?",
+              "vous",
+              "heure"
+            ],
+            "answer": [
+              "Vous",
+              "vous",
+              "levez",
+              "à",
+              "quelle",
+              "heure",
+              "?"
+            ],
+            "explanation": {
+              "en": "Vous vous levez à quelle heure ?",
+              "vi": "Vous vous levez à quelle heure ?"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w17d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-routine-morning"
+      ],
+      "title": {
+        "en": "Listening: who gets up first?",
+        "vi": "Nghe: ai dậy sớm nhất?"
+      },
+      "steps": [
+        {
+          "id": "w17d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Vos matinées",
+            "vi": "Vos matinées"
+          },
+          "context": {
+            "en": "Monday 8 February. Mme Dubois starts the new chapter: daily routines.",
+            "vi": "Thứ hai, ngày 8 tháng hai. Cô Dubois bắt đầu chương mới: nếp sinh hoạt hằng ngày."
+          },
+          "lines": [
+            {
+              "sp": "Mme Dubois",
+              "fr": "Cette semaine, on parle de vos journées. Linh, vous vous levez à quelle heure ?",
+              "en": "This week we’re talking about your days. Linh, what time do you get up?",
+              "vi": "Tuần này chúng ta nói về một ngày của các em. Linh, em dậy lúc mấy giờ?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Mon réveil sonne à 7 h. Je me lève à 7 h 15, je prends une douche, je m’habille et je vais au bureau à vélo.",
+              "en": "My alarm rings at 7. I get up at 7:15, take a shower, get dressed and bike to the office.",
+              "vi": "Báo thức của em reo lúc 7 giờ. Em dậy lúc 7 giờ 15, tắm vòi sen, mặc quần áo rồi đạp xe đến văn phòng."
+            },
+            {
+              "sp": "Minh",
+              "fr": "Moi, je me réveille à 7 h… mais je me lève à 7 h 40 ! Alors je m’habille en cinq minutes et je suis souvent en retard.",
+              "en": "I wake up at 7… but I get up at 7:40! So I get dressed in five minutes and I’m often late.",
+              "vi": "Em thì tỉnh giấc lúc 7 giờ… nhưng 7 giờ 40 mới dậy! Thế nên em mặc quần áo trong năm phút và hay bị muộn."
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Ma routine est différente : après une nuit à l’hôpital, je me couche à 8 h du matin et je me lève à 15 h.",
+              "en": "My routine is different: after a night at the hospital I go to bed at 8 a.m. and get up at 3 p.m.",
+              "vi": "Nếp sinh hoạt của em thì khác: sau ca đêm ở bệnh viện, em đi ngủ lúc 8 giờ sáng và dậy lúc 15 giờ."
+            },
+            {
+              "sp": "Anna",
+              "fr": "Et moi, le dimanche, je ne me lève pas avant 11 h !",
+              "en": "And me, on Sundays I don’t get up before 11!",
+              "vi": "Còn em, chủ nhật em không dậy trước 11 giờ đâu!"
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Ha ha ! Vous voyez : se lever, s’habiller, se coucher… Le petit mot change avec la personne.",
+              "en": "Ha ha! You see: se lever, s’habiller, se coucher… The little word changes with the person.",
+              "vi": "Ha ha! Các em thấy chưa: se lever, s’habiller, se coucher… Từ nhỏ ấy thay đổi theo ngôi."
+            }
+          ],
+          "glossary": [
+            [
+              "différent / différente",
+              {
+                "en": "different",
+                "vi": "khác"
+              }
+            ],
+            [
+              "la routine",
+              {
+                "en": "the routine",
+                "vi": "nếp sinh hoạt"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w17d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "routine",
+            "prompt": {
+              "en": "What does Linh do after getting up?",
+              "vi": "Sau khi dậy, Linh làm gì?"
+            },
+            "options": [
+              "She takes a shower and gets dressed",
+              "She goes back to sleep",
+              "She brushes the cat"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "je prends une douche, je m’habille.",
+              "vi": "je prends une douche, je m’habille."
+            },
+            "optionsVi": [
+              "Tắm vòi sen và mặc quần áo",
+              "Ngủ tiếp",
+              "Chải lông mèo"
+            ]
+          }
+        },
+        {
+          "id": "w17d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "routine",
+            "prompt": {
+              "en": "Why is Minh often late?",
+              "vi": "Vì sao Minh hay bị muộn?"
+            },
+            "options": [
+              "His alarm doesn’t ring",
+              "He gets up 40 minutes after waking",
+              "He takes long showers"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "je me réveille à 7 h… mais je me lève à 7 h 40 !",
+              "vi": "je me réveille à 7 h… mais je me lève à 7 h 40 !"
+            },
+            "optionsVi": [
+              "Báo thức không reo",
+              "Anh ấy dậy 40 phút sau khi tỉnh giấc",
+              "Anh ấy tắm lâu"
+            ]
+          }
+        },
+        {
+          "id": "w17d01-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "routine",
+            "prompt": {
+              "en": "When does Sofia go to bed after a night shift?",
+              "vi": "Sau ca đêm, Sofia đi ngủ lúc nào?"
+            },
+            "options": [
+              "At 11 p.m.",
+              "At 3 p.m.",
+              "At 8 in the morning"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "je me couche à 8 h du matin.",
+              "vi": "je me couche à 8 h du matin."
+            },
+            "optionsVi": [
+              "23 giờ",
+              "15 giờ",
+              "8 giờ sáng"
+            ]
+          }
+        },
+        {
+          "id": "w17d01-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Listen. Does she wash the dog or herself?",
+              "vi": "Nghe. Cô ấy tắm cho con chó hay tự tắm?"
+            },
+            "options": [
+              "The dog",
+              "Herself"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Je lave mon chien — no reflexive pronoun: the dog.",
+              "vi": "Je lave mon chien — không có đại từ phản thân: con chó."
+            },
+            "audio": "Le samedi, je lave mon chien dans le jardin.",
+            "optionsVi": [
+              "Con chó",
+              "Tự tắm"
+            ]
+          }
+        },
+        {
+          "id": "w17d01-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Listen. Wash the dog or herself?",
+              "vi": "Nghe. Tắm cho chó hay tự tắm?"
+            },
+            "options": [
+              "The dog",
+              "Herself"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Je me lave — the reflexive pronoun me: herself.",
+              "vi": "Je me lave — đại từ phản thân me: tự tắm."
+            },
+            "audio": "Je me lave à l’eau froide tous les matins !",
+            "optionsVi": [
+              "Con chó",
+              "Tự tắm"
+            ]
+          }
+        },
+        {
+          "id": "w17d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Je me lève à sept heures et je m’habille."
+            ],
+            "explanation": {
+              "en": "me lève, then m’ before habille.",
+              "vi": "me lève, rồi m’ trước habille."
+            },
+            "audio": "Je me lève à sept heures et je m’habille.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w17d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-routine-morning"
+      ],
+      "title": {
+        "en": "Writing and speaking: your morning",
+        "vi": "Viết và nói: buổi sáng của bạn"
+      },
+      "steps": [
+        {
+          "id": "w17d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write 4 sentences about your mornings and evenings: when you get up, two things you do, and when you go to bed. Use at least three reflexive verbs and one time.",
+            "vi": "Viết 4 câu về buổi sáng và buổi tối của bạn: bạn dậy lúc nào, hai việc bạn làm, và bạn đi ngủ lúc nào. Dùng ít nhất ba động từ phản thân và một mốc giờ."
+          },
+          "model": "Mon réveil sonne à 6 h 30, mais je me lève à 7 h ! Je prends une douche et je m’habille. Après le petit-déjeuner, je me brosse les dents. Le soir, je me couche à 23 h.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(me|te|se) [a-zéèêâîôç]+|(?<![a-zà-ÿœ])(m|t|s)['’][a-zéèêâîôç]+",
+              "label": {
+                "en": "A reflexive verb.",
+                "vi": "Đã có động từ phản thân."
+              },
+              "miss": {
+                "en": "Use je me lève, je m’habille…",
+                "vi": "Dùng je me lève, je m’habille…"
+              }
+            },
+            {
+              "re": "[0-9]+ h( [0-9]+)?|(?<![a-zà-ÿœ])(sept|huit|neuf|dix|onze) heures",
+              "label": {
+                "en": "A time.",
+                "vi": "Đã có mốc giờ."
+              },
+              "miss": {
+                "en": "Add a time: à 7 h, à 23 h…",
+                "vi": "Thêm mốc giờ: à 7 h, à 23 h…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(me|se) couche",
+              "label": {
+                "en": "Going to bed.",
+                "vi": "Đã có việc đi ngủ."
+              },
+              "miss": {
+                "en": "Say when you go to bed: je me couche à…",
+                "vi": "Nói bạn đi ngủ lúc nào: je me couche à…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "The pronoun matches the subject: je me…, il se…",
+              "vi": "Đại từ hòa hợp với chủ ngữ: je me…, il se…"
+            },
+            {
+              "en": "m’ / t’ / s’ before a vowel.",
+              "vi": "m’ / t’ / s’ trước nguyên âm."
+            },
+            {
+              "en": "Times the French way: 7 h, 23 h.",
+              "vi": "Giờ viết kiểu Pháp: 7 h, 23 h."
+            }
+          ]
+        },
+        {
+          "id": "w17d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "A friend asks about your mornings. Answer with two reflexive verbs and a time.",
+            "vi": "Một người bạn hỏi về buổi sáng của bạn. Trả lời với hai động từ phản thân và một mốc giờ."
+          },
+          "question": "Tu te lèves à quelle heure, toi ?",
+          "reference": "Je me réveille à 6 h 30, mais je me lève à 7 h. Et le week-end, je ne me lève pas avant 10 h !"
+        }
+      ]
+    },
+    {
+      "id": "w17d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-reflexive-present"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w17d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Match each subject with the right pronoun.",
+              "vi": "Nối mỗi chủ ngữ với đại từ đúng."
+            },
+            "pairs": [
+              [
+                "je",
+                {
+                  "en": "me",
+                  "vi": "me"
+                }
+              ],
+              [
+                "tu",
+                {
+                  "en": "te",
+                  "vi": "te"
+                }
+              ],
+              [
+                "elle",
+                {
+                  "en": "se",
+                  "vi": "se"
+                }
+              ],
+              [
+                "nous",
+                {
+                  "en": "nous",
+                  "vi": "nous"
+                }
+              ],
+              [
+                "vous",
+                {
+                  "en": "vous",
+                  "vi": "vous"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "je me, tu te, il / elle se, nous nous, vous vous, ils se.",
+              "vi": "je me, tu te, il / elle se, nous nous, vous vous, ils se."
+            }
+          }
+        },
+        {
+          "id": "w17d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Complete with se coucher: Ils ___ très tard le samedi.",
+              "vi": "Hoàn thành với se coucher: Ils ___ très tard le samedi."
+            },
+            "accepted": [
+              "se couchent"
+            ],
+            "explanation": {
+              "en": "ils se couchent.",
+              "vi": "ils se couchent."
+            },
+            "frame": "Ils ___ très tard le samedi."
+          }
+        },
+        {
+          "id": "w17d01-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Review from week 16: Je dormais quand mon réveil …",
+              "vi": "Ôn tuần 16: Je dormais quand mon réveil …"
+            },
+            "options": [
+              "sonnait",
+              "a sonné",
+              "sonne"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The event that interrupts: a sonné.",
+              "vi": "Sự việc cắt ngang: a sonné."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -4,12 +4,20 @@
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (373 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (2253 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–16 authored and AI-reviewed (A1 complete, A2 in progress) — 96 of 312 sessions, 1955 graded exercises, 696 words, 96 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-11-30, after Week 16):** unit 22/22; content QA 96 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 96 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 17 (reflexive verbs and daily routine).
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (383 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (2374 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–17 authored and AI-reviewed (A1 complete, A2 in progress) — 102 of 312 sessions, 2069 graded exercises, 737 words, 102 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-11-30, after Week 17):** unit 22/22; content QA 102 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 102 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 18 (people and comparisons: comparatives, superlatives, descriptive language).
 
 ## History (newest first)
+
+## 2026-11-30 — Week 17 complete (Daily responsibilities: reflexive verbs)
+
+Done
+- Six sessions on reflexive verbs and the daily routine: the present (me / te / se, elision, negation, aller + infinitive) through the class’s mornings; hearing the pronouns (lève / lave minimal pair, questions, on se…) with Kenji’s musician routine and Léa’s Sunday call; reading a (fictional) survey of French mornings, Sofia’s upside-down night-shift day and Moka the cat’s routine; reflexives in the passé composé with être and agreement — explaining week 16’s chunk Qu’est-ce qui s’est passé ? — with Minh’s “difficult Tuesday” model and the writing task “a difficult (or perfect) morning”; reflexive imperatives (Lève-toi !, Dépêchez-vous !, avant de + infinitive) and routine conversations; weekly review and 10-item check. 41 new words, 114 exercises. New topic label (reflexives).
+- AI review pass with corrections in `docs/REVIEW_LOG.md` (three “new” words that earlier weeks already taught, untaught verbs in texts, à quatre pieds → à quatre pattes, a logic slip — trompée de jour vs d’heure); each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated (11 characters).
+
+Tests actually run: `npm run build` (0 errors; QA 102 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 102 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-11-30 — Week 16 complete (Narrating events: passé composé vs imparfait; four-week checkpoint)
 

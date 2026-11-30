@@ -255,3 +255,16 @@ Rules checked and found accurate: imparfait from the nous stem with -ais, -ais, 
 | 6 Review; four-week checkpoint (weeks 13–16) | 29 | Story error: Carmen lives in Madrid, so « Sofia et Carmen sont allées à Madrid » made no sense; replaced with Linh and Léa’s Saturday market trip. A speaking reference modelled hesitation around an untaught object pronoun; cleaned. Facts verified against docs/CHARACTERS.md (Mme Dubois born in Bordeaux; Max the dog). |
 
 **Recurring risks this week:** (1) multiple-choice tense items where both tenses are grammatically possible without more context — every passé composé vs imparfait item now carries a disambiguator (trois fois, tout le temps, a parenthesis) or an explanation of the intended reading; (2) story facts that sound right but contradict the character sheet (Carmen already lives in Madrid).
+
+## Week 17 — Daily responsibilities: reflexive verbs (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 Reflexives in the present; the morning routine | 20 | A listening item dragged in untaught health vocabulary (c’est bon pour la santé); replaced. A straight apostrophe in an accepted answer removed (the grader normalises apostrophes). |
+| 2 Hearing the pronouns; weekday vs weekend | 19 | d’habitude proposed as new but taught in week 6; replaced with prêt / prête. ?! typography fixed; a drafting fragment removed from a prompt; shhh (unknown to the English dictionary) → quiet. |
+| 3 Reading: a survey, Sofia’s night-shift day, Moka | 17 | je vis (vivre untaught) → je fais comme tout le monde. Word counts corrected. |
+| 4 Reflexives in the passé composé; a difficult morning | 16 | rater and en avance proposed as new but taught in weeks 13–14; replaced with miroir and serviette. j’ai couru (untaught participle) removed; the model said je me suis trompée de jour although the mistake was the hour — corrected to d’heure. An English table cell was being spell-checked as French. |
+| 5 Reflexive imperatives; talking about routines | 16 | Lave-toi les mains used untaught main; replaced with Brosse-toi les dents. Command-vs-statement listening relies on word order, never on intonation the TTS may not produce. |
+| 6 Week 17 review and check | 26 | Un réveil à quatre pieds corrected to à quatre pattes (animals have pattes) with a gloss; Je sais (savoir untaught) annotated; answers rebalanced (60% in one slot); a reading question mislabelled as listening fixed; word count corrected. |
+
+**Recurring risk:** proposing “new” vocabulary that an earlier week already taught under another guise (d’habitude W6, rater W13, en avance W14) — the duplicate-ID check catches identical IDs, but only a search of VOCABULARY_INDEX.md catches the word itself; three slipped through drafting this week before the check.
