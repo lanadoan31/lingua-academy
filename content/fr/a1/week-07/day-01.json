@@ -1,0 +1,1252 @@
+{
+  "id": "fr-a1-w07-d01",
+  "language": "fr",
+  "level": "a1",
+  "week": 7,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "No language corrections on re-reading. Answer positions rebalanced (75% → 42%). Checked: un / une / des → de after negation but not after être; le / la / les unchanged; n’ before a vowel or silent h; Je n’ai pas le temps keeps le."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Saying no: ne… pas",
+    "vi": "Nói “không”: ne… pas"
+  },
+  "prerequisites": [
+    "fr-a1-w06-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-nepas",
+      "en": "Make sentences negative with ne… pas (n’ before a vowel).",
+      "vi": "Đặt câu phủ định với ne… pas (n’ trước nguyên âm)."
+    },
+    {
+      "id": "o-pasde",
+      "en": "Use pas de instead of un / une / des after a negative verb.",
+      "vi": "Dùng pas de thay cho un / une / des sau động từ phủ định."
+    },
+    {
+      "id": "o-neg-reply",
+      "en": "Reply with moi aussi, moi non plus, pas du tout.",
+      "vi": "Đáp lại với moi aussi, moi non plus, pas du tout."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-nepas",
+      "fr": "ne… pas",
+      "pos": "adverb",
+      "ipa": "nə… pa",
+      "en": "not (around the verb)",
+      "vi": "không (bao quanh động từ)",
+      "ex": {
+        "fr": "Je ne parle pas allemand.",
+        "en": "I don’t speak German.",
+        "vi": "Tôi không nói tiếng Đức."
+      },
+      "note": {
+        "en": "ne goes before the verb and pas after it. ne → n’ before a vowel: je n’aime pas.",
+        "vi": "ne đứng trước động từ và pas đứng sau. ne → n’ trước nguyên âm: je n’aime pas."
+      }
+    },
+    {
+      "id": "v-pasde",
+      "fr": "pas de",
+      "pos": "expression",
+      "ipa": "pa də",
+      "en": "no, not any (after a negative verb)",
+      "vi": "không có (sau động từ phủ định)",
+      "ex": {
+        "fr": "Je n’ai pas de voiture.",
+        "en": "I don’t have a car.",
+        "vi": "Tôi không có ô tô."
+      },
+      "note": {
+        "en": "un, une, des become de (d’) after a negative verb.",
+        "vi": "un, une, des thành de (d’) sau động từ phủ định."
+      }
+    },
+    {
+      "id": "v-pasdutout",
+      "fr": "pas du tout",
+      "pos": "expression",
+      "ipa": "pa dy tu",
+      "en": "not at all",
+      "vi": "hoàn toàn không, chẳng chút nào",
+      "ex": {
+        "fr": "Je n’aime pas du tout le football.",
+        "en": "I don’t like football at all.",
+        "vi": "Tôi chẳng thích bóng đá chút nào."
+      },
+      "note": null
+    },
+    {
+      "id": "v-moinonplus",
+      "fr": "moi non plus",
+      "pos": "expression",
+      "ipa": "mwa nɔ̃ ply",
+      "en": "me neither",
+      "vi": "tôi cũng không",
+      "ex": {
+        "fr": "— Je ne parle pas allemand. — Moi non plus.",
+        "en": "— I don’t speak German. — Me neither.",
+        "vi": "— Tôi không nói tiếng Đức. — Tôi cũng không."
+      },
+      "note": {
+        "en": "Answer to a negative sentence. To a positive one, say moi aussi.",
+        "vi": "Đáp lại câu phủ định. Với câu khẳng định, nói moi aussi."
+      }
+    },
+    {
+      "id": "v-aimerbien",
+      "fr": "aimer bien",
+      "pos": "verb",
+      "ipa": "e.me bjɛ̃",
+      "en": "to like, to quite like",
+      "vi": "khá thích, thích",
+      "ex": {
+        "fr": "J’aime bien le cinéma.",
+        "en": "I quite like the cinema.",
+        "vi": "Tôi khá thích điện ảnh."
+      },
+      "note": {
+        "en": "Softer than aimer for things; with people, j’aime bien = I like (not love).",
+        "vi": "Nhẹ hơn aimer khi nói về đồ vật; với người, j’aime bien = tôi quý (không phải yêu)."
+      }
+    },
+    {
+      "id": "v-voiture",
+      "fr": "voiture",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "voitures",
+      "ipa": "vwa.tyʁ",
+      "en": "car",
+      "vi": "ô tô, xe hơi",
+      "ex": {
+        "fr": "Mes parents ont une voiture.",
+        "en": "My parents have a car.",
+        "vi": "Bố mẹ tôi có một chiếc ô tô."
+      },
+      "note": null
+    },
+    {
+      "id": "v-velo",
+      "fr": "vélo",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "vélos",
+      "ipa": "ve.lo",
+      "en": "bike, bicycle",
+      "vi": "xe đạp",
+      "ex": {
+        "fr": "À Lyon, Linh a un vélo.",
+        "en": "In Lyon, Linh has a bike.",
+        "vi": "Ở Lyon, Linh có một chiếc xe đạp."
+      },
+      "note": null
+    },
+    {
+      "id": "v-temps",
+      "fr": "temps",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "temps",
+      "ipa": "tɑ̃",
+      "en": "time; weather",
+      "vi": "thời gian; thời tiết",
+      "ex": {
+        "fr": "Désolé, je n’ai pas le temps.",
+        "en": "Sorry, I don’t have time.",
+        "vi": "Xin lỗi, tôi không có thời gian."
+      },
+      "note": {
+        "en": "“Time on the clock” is l’heure; temps is time in general (and the weather). Je n’ai pas le temps keeps le.",
+        "vi": "“Giờ trên đồng hồ” là l’heure; temps là thời gian nói chung (và thời tiết). Je n’ai pas le temps giữ nguyên le."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w07d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-neg-reply"
+      ],
+      "title": {
+        "en": "New words: saying no",
+        "vi": "Từ mới: nói không"
+      },
+      "words": [
+        "v-nepas",
+        "v-pasde",
+        "v-pasdutout",
+        "v-moinonplus",
+        "v-aimerbien",
+        "v-voiture",
+        "v-velo",
+        "v-temps"
+      ],
+      "steps": [
+        {
+          "id": "w07d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "negation",
+            "prompt": {
+              "en": "Match each expression with its meaning.",
+              "vi": "Nối mỗi cụm từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "pas du tout",
+                {
+                  "en": "not at all",
+                  "vi": "hoàn toàn không"
+                }
+              ],
+              [
+                "moi non plus",
+                {
+                  "en": "me neither",
+                  "vi": "tôi cũng không"
+                }
+              ],
+              [
+                "moi aussi",
+                {
+                  "en": "me too",
+                  "vi": "tôi cũng vậy"
+                }
+              ],
+              [
+                "la voiture",
+                {
+                  "en": "the car",
+                  "vi": "ô tô"
+                }
+              ],
+              [
+                "le vélo",
+                {
+                  "en": "the bike",
+                  "vi": "xe đạp"
+                }
+              ],
+              [
+                "le temps",
+                {
+                  "en": "time",
+                  "vi": "thời gian"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w07d01-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "negation",
+            "prompt": {
+              "en": "Your friend says: “Je n’aime pas le café.” You don’t like it either. You say:",
+              "vi": "Bạn của bạn nói: “Je n’aime pas le café.” Bạn cũng không thích. Bạn nói:"
+            },
+            "options": [
+              "Moi non plus.",
+              "Moi aussi.",
+              "Bien sûr."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "After a negative sentence: moi non plus.",
+              "vi": "Sau câu phủ định: moi non plus."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w07d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 15,
+        "60": 19
+      },
+      "outcomes": [
+        "o-nepas",
+        "o-pasde"
+      ],
+      "title": {
+        "en": "Grammar: negative sentences",
+        "vi": "Ngữ pháp: câu phủ định"
+      },
+      "grammarTopic": {
+        "id": "g-negation",
+        "level": "a1",
+        "title": {
+          "en": "Negation: ne… pas; pas de",
+          "vi": "Câu phủ định: ne… pas; pas de"
+        }
+      },
+      "steps": [
+        {
+          "id": "w07d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "ne + verb + pas",
+            "vi": "ne + động từ + pas"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can say what you don’t do, don’t have and don’t like.",
+                "vi": "Cuối bài, bạn có thể nói điều mình không làm, không có và không thích."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "French negation has two parts that go around the conjugated verb: ne before it, pas after it.",
+                "vi": "Câu phủ định tiếng Pháp có hai phần bao quanh động từ đã chia: ne đứng trước, pas đứng sau."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Je parle allemand. → Je ne parle pas allemand.",
+                  {
+                    "en": "I don’t speak German.",
+                    "vi": "Tôi không nói tiếng Đức."
+                  }
+                ],
+                [
+                  "Il est français. → Il n’est pas français.",
+                  {
+                    "en": "He isn’t French.",
+                    "vi": "Anh ấy không phải người Pháp."
+                  }
+                ],
+                [
+                  "J’habite ici. → Je n’habite pas ici.",
+                  {
+                    "en": "I don’t live here.",
+                    "vi": "Tôi không sống ở đây."
+                  }
+                ],
+                [
+                  "J’aime danser. → Je n’aime pas danser.",
+                  {
+                    "en": "I don’t like dancing.",
+                    "vi": "Tôi không thích nhảy."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "ne becomes n’ before a vowel or silent h: je n’aime pas, il n’habite pas. With two verbs, ne… pas goes around the first (conjugated) one: Je n’aime pas danser.",
+                "vi": "ne thành n’ trước nguyên âm hoặc h câm: je n’aime pas, il n’habite pas. Với hai động từ, ne… pas bao quanh động từ thứ nhất (đã chia): Je n’aime pas danser."
+              }
+            },
+            {
+              "t": "compare",
+              "text": {
+                "en": "Vietnamese and English use one word (không, not). French needs both ne and pas in writing.",
+                "vi": "Tiếng Việt và tiếng Anh dùng một từ (không, not). Văn viết tiếng Pháp cần cả ne và pas."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w07d01-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "pas de: no articles un, une, des",
+            "vi": "pas de: không dùng un, une, des"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "After a negative verb, un, une and des become de (d’ before a vowel). le, la, les do not change.",
+                "vi": "Sau động từ phủ định, un, une và des thành de (d’ trước nguyên âm). le, la, les không đổi."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Positive",
+                  "vi": "Khẳng định"
+                },
+                {
+                  "en": "Negative",
+                  "vi": "Phủ định"
+                }
+              ],
+              "rows": [
+                [
+                  "J’ai une voiture.",
+                  "Je n’ai pas de voiture."
+                ],
+                [
+                  "Il y a des cafés.",
+                  "Il n’y a pas de café."
+                ],
+                [
+                  "J’ai un ami ici.",
+                  "Je n’ai pas d’ami ici."
+                ],
+                [
+                  "J’aime le sport.",
+                  "Je n’aime pas le sport."
+                ],
+                [
+                  "C’est un chat.",
+                  "Ce n’est pas un chat."
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Exception: after être, keep un / une / des: Ce n’est pas un chat, c’est un chien.",
+                "vi": "Ngoại lệ: sau être, giữ nguyên un / une / des: Ce n’est pas un chat, c’est un chien."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Je pas parle anglais.",
+                  "Je ne parle pas anglais.",
+                  {
+                    "en": "ne before the verb, pas after.",
+                    "vi": "ne trước động từ, pas sau."
+                  }
+                ],
+                [
+                  "Je ne ai pas de vélo.",
+                  "Je n’ai pas de vélo.",
+                  {
+                    "en": "ne → n’ before a vowel.",
+                    "vi": "ne → n’ trước nguyên âm."
+                  }
+                ],
+                [
+                  "Je n’ai pas une voiture.",
+                  "Je n’ai pas de voiture.",
+                  {
+                    "en": "une → de after a negative verb.",
+                    "vi": "une → de sau động từ phủ định."
+                  }
+                ],
+                [
+                  "Je ne pas aime danser.",
+                  "Je n’aime pas danser.",
+                  {
+                    "en": "pas goes after the conjugated verb.",
+                    "vi": "pas đứng sau động từ đã chia."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w07d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "Make it negative: Je travaille le samedi. → Je ___ le samedi.",
+              "vi": "Chuyển sang phủ định: Je travaille le samedi. → Je ___ le samedi."
+            },
+            "accepted": [
+              "ne travaille pas"
+            ],
+            "explanation": {
+              "en": "ne + verb + pas.",
+              "vi": "ne + động từ + pas."
+            },
+            "frame": "Je ___ le samedi."
+          }
+        },
+        {
+          "id": "w07d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "Make it negative: Elle aime le café. → Elle ___ le café.",
+              "vi": "Chuyển sang phủ định: Elle aime le café. → Elle ___ le café."
+            },
+            "accepted": [
+              "n’aime pas"
+            ],
+            "explanation": {
+              "en": "n’ before a vowel: elle n’aime pas.",
+              "vi": "n’ trước nguyên âm: elle n’aime pas."
+            },
+            "frame": "Elle ___ le café."
+          }
+        },
+        {
+          "id": "w07d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "Make it negative: Nous sommes français. → Nous ___ français.",
+              "vi": "Chuyển sang phủ định: Nous sommes français. → Nous ___ français."
+            },
+            "accepted": [
+              "ne sommes pas"
+            ],
+            "explanation": {
+              "en": "nous ne sommes pas.",
+              "vi": "nous ne sommes pas."
+            },
+            "frame": "Nous ___ français."
+          }
+        },
+        {
+          "id": "w07d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "J’ai un vélo. → Je n’ai pas … vélo.",
+              "vi": "J’ai un vélo. → Je n’ai pas … vélo."
+            },
+            "options": [
+              "un",
+              "le",
+              "de"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "un → de after a negative verb.",
+              "vi": "un → de sau động từ phủ định."
+            }
+          }
+        },
+        {
+          "id": "w07d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "J’aime le sport. → Je n’aime pas … sport.",
+              "vi": "J’aime le sport. → Je n’aime pas … sport."
+            },
+            "options": [
+              "le",
+              "de",
+              "un"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le does not change.",
+              "vi": "le không đổi."
+            }
+          }
+        },
+        {
+          "id": "w07d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "C’est un chien ? — Non, ce n’est pas … chien, c’est un chat.",
+              "vi": "C’est un chien ? — Non, ce n’est pas … chien, c’est un chat."
+            },
+            "options": [
+              "de",
+              "un",
+              "d’"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "After être, un stays: ce n’est pas un chien.",
+              "vi": "Sau être, un giữ nguyên: ce n’est pas un chien."
+            }
+          }
+        },
+        {
+          "id": "w07d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "Translate: “I don’t have a car.”",
+              "vi": "Dịch: “Tôi không có ô tô.”"
+            },
+            "accepted": [
+              "Je n’ai pas de voiture."
+            ],
+            "explanation": {
+              "en": "Je n’ai pas de voiture.",
+              "vi": "Je n’ai pas de voiture."
+            }
+          }
+        },
+        {
+          "id": "w07d01-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "Translate: “There isn’t a café here.”",
+              "vi": "Dịch: “Ở đây không có quán cà phê.”"
+            },
+            "accepted": [
+              "Il n’y a pas de café ici.",
+              "Ici, il n’y a pas de café."
+            ],
+            "explanation": {
+              "en": "il y a → il n’y a pas de.",
+              "vi": "il y a → il n’y a pas de."
+            }
+          }
+        },
+        {
+          "id": "w07d01-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "Put the words in order: “I don’t like dancing.”",
+              "vi": "Sắp xếp các từ: “Tôi không thích nhảy.”"
+            },
+            "tokens": [
+              "danser",
+              "pas",
+              "Je",
+              "n’aime"
+            ],
+            "answer": [
+              "Je",
+              "n’aime",
+              "pas",
+              "danser"
+            ],
+            "explanation": {
+              "en": "Je n’aime pas danser. — ne… pas around aime.",
+              "vi": "Je n’aime pas danser. — ne… pas bao quanh aime."
+            }
+          }
+        },
+        {
+          "id": "w07d01-g-e10",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "Choose the correct sentence.",
+              "vi": "Chọn câu đúng."
+            },
+            "options": [
+              "Je ne pas habite à Paris.",
+              "Je ne habite pas à Paris.",
+              "Je n’habite pas à Paris."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "n’ before the silent h, pas after the verb.",
+              "vi": "n’ trước h câm, pas sau động từ."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w07d01-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-nepas"
+      ],
+      "title": {
+        "en": "Pronunciation: hearing yes or no",
+        "vi": "Phát âm: nghe khẳng định hay phủ định"
+      },
+      "steps": [
+        {
+          "id": "w07d01-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Listen for pas",
+            "vi": "Hãy nghe chữ pas"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "n’ is very short and easy to miss: il aime [i.l‿ɛm] / il n’aime pas [il nɛm pa]. The clearest sign of a negative sentence is pas after the verb.",
+                "vi": "n’ rất ngắn và dễ nghe sót: il aime [i.l‿ɛm] / il n’aime pas [il nɛm pa]. Dấu hiệu rõ nhất của câu phủ định là chữ pas sau động từ."
+              }
+            },
+            {
+              "t": "say",
+              "items": [
+                [
+                  "Il aime le café.",
+                  "i.l‿ɛm lə ka.fe"
+                ],
+                [
+                  "Il n’aime pas le café.",
+                  "il nɛm pa lə ka.fe"
+                ],
+                [
+                  "Je ne sais pas.",
+                  "ʒə nə sɛ pa"
+                ],
+                [
+                  "Je n’ai pas le temps.",
+                  "ʒə ne pa lə tɑ̃"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "In careful speech you hear ne [nə]; in quick speech it is often dropped — more about that on day 2.",
+                "vi": "Khi nói cẩn thận bạn nghe thấy ne [nə]; khi nói nhanh nó thường bị lược — sẽ học thêm ở ngày 2."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w07d01-p-rep",
+          "kind": "repeat",
+          "heading": {
+            "en": "Listen and repeat",
+            "vi": "Nghe và nhắc lại"
+          },
+          "items": [
+            {
+              "fr": "Je ne parle pas allemand.",
+              "ipa": "ʒə nə paʁl pa.z‿al.mɑ̃"
+            },
+            {
+              "fr": "Elle n’habite pas ici.",
+              "ipa": "ɛl na.bit pa.z‿i.si"
+            },
+            {
+              "fr": "Je n’ai pas de voiture.",
+              "ipa": "ʒə ne pa də vwa.tyʁ"
+            },
+            {
+              "fr": "Moi non plus.",
+              "ipa": "mwa nɔ̃ ply"
+            }
+          ]
+        },
+        {
+          "id": "w07d01-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "negation",
+            "prompt": {
+              "en": "Listen. Positive or negative?",
+              "vi": "Nghe. Khẳng định hay phủ định?"
+            },
+            "options": [
+              "positive",
+              "negative"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "pas: Il n’aime pas le football.",
+              "vi": "pas: Il n’aime pas le football."
+            },
+            "audio": "Il n’aime pas le football.",
+            "optionsVi": [
+              "khẳng định",
+              "phủ định"
+            ]
+          }
+        },
+        {
+          "id": "w07d01-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "negation",
+            "prompt": {
+              "en": "Listen. Positive or negative?",
+              "vi": "Nghe. Khẳng định hay phủ định?"
+            },
+            "options": [
+              "positive",
+              "negative"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "No pas: Elle habite à Lyon.",
+              "vi": "Không có pas: Elle habite à Lyon."
+            },
+            "audio": "Elle habite à Lyon.",
+            "optionsVi": [
+              "khẳng định",
+              "phủ định"
+            ]
+          }
+        },
+        {
+          "id": "w07d01-p-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "negation",
+            "prompt": {
+              "en": "Listen. Does he have a car?",
+              "vi": "Nghe. Anh ấy có ô tô không?"
+            },
+            "options": [
+              "yes",
+              "no"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Il n’a pas de voiture.",
+              "vi": "Il n’a pas de voiture."
+            },
+            "audio": "Il n’a pas de voiture, il a un vélo.",
+            "optionsVi": [
+              "có",
+              "không"
+            ]
+          }
+        },
+        {
+          "id": "w07d01-p-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "negation",
+            "prompt": {
+              "en": "How is il n’aime pas pronounced?",
+              "vi": "il n’aime pas được đọc thế nào?"
+            },
+            "options": [
+              "[il nɛm pa]",
+              "[i.l‿ɛm pa]",
+              "[il nə ɛm pa]"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[il nɛm pa]: the n’ joins aime.",
+              "vi": "[il nɛm pa]: n’ dính vào aime."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w07d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-nepas",
+        "o-pasde",
+        "o-neg-reply"
+      ],
+      "title": {
+        "en": "Listening: no car, no problem",
+        "vi": "Nghe: không có ô tô cũng không sao"
+      },
+      "steps": [
+        {
+          "id": "w07d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Getting around Lyon",
+            "vi": "Đi lại ở Lyon"
+          },
+          "context": {
+            "en": "Sofia and Linh talk after class.",
+            "vi": "Sofia và Linh trò chuyện sau giờ học."
+          },
+          "lines": [
+            {
+              "sp": "Sofia",
+              "fr": "Tu as une voiture, Linh ?",
+              "en": "Do you have a car, Linh?",
+              "vi": "Linh có ô tô không?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Non, je n’ai pas de voiture. J’ai un vélo. Et toi ?",
+              "en": "No, I don’t have a car. I have a bike. And you?",
+              "vi": "Không, mình không có ô tô. Mình có xe đạp. Còn bạn?"
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Moi non plus. Je n’aime pas du tout conduire !",
+              "en": "Me neither. I don’t like driving at all!",
+              "vi": "Mình cũng không. Mình chẳng thích lái xe chút nào!"
+            },
+            {
+              "sp": "Linh",
+              "fr": "À Hanoï, j’ai une moto. Ici, ce n’est pas nécessaire.",
+              "en": "In Hanoi, I have a motorbike. Here, it isn’t necessary.",
+              "vi": "Ở Hà Nội, mình có xe máy. Ở đây thì không cần."
+            }
+          ],
+          "glossary": [
+            [
+              "conduire",
+              {
+                "en": "to drive",
+                "vi": "lái xe"
+              }
+            ],
+            [
+              "une moto",
+              {
+                "en": "a motorbike",
+                "vi": "xe máy"
+              }
+            ],
+            [
+              "nécessaire",
+              {
+                "en": "necessary",
+                "vi": "cần thiết"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w07d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "negation",
+            "prompt": {
+              "en": "How does Linh get around in Lyon?",
+              "vi": "Ở Lyon, Linh đi lại bằng gì?"
+            },
+            "options": [
+              "By car",
+              "By bike",
+              "By motorbike"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Je n’ai pas de voiture. J’ai un vélo.",
+              "vi": "Je n’ai pas de voiture. J’ai un vélo."
+            },
+            "optionsVi": [
+              "Bằng ô tô",
+              "Bằng xe đạp",
+              "Bằng xe máy"
+            ]
+          }
+        },
+        {
+          "id": "w07d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "negation",
+            "prompt": {
+              "en": "What does Sofia think of driving?",
+              "vi": "Sofia nghĩ gì về việc lái xe?"
+            },
+            "options": [
+              "She loves it",
+              "She likes it quite a lot",
+              "She doesn’t like it at all"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Je n’aime pas du tout conduire !",
+              "vi": "Je n’aime pas du tout conduire !"
+            },
+            "optionsVi": [
+              "Cô ấy rất thích",
+              "Cô ấy khá thích",
+              "Cô ấy chẳng thích chút nào"
+            ]
+          }
+        },
+        {
+          "id": "w07d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Je n’ai pas de voiture."
+            ],
+            "explanation": {
+              "en": "n’ai (elision) and pas de: no article une.",
+              "vi": "n’ai (lược âm) và pas de: không có mạo từ une."
+            },
+            "audio": "Je n’ai pas de voiture.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w07d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-nepas",
+        "o-pasde"
+      ],
+      "title": {
+        "en": "Writing and speaking: what you don’t do",
+        "vi": "Viết và nói: những điều bạn không làm"
+      },
+      "steps": [
+        {
+          "id": "w07d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write 3 negative sentences about yourself: something you don’t have, something you don’t like, something you don’t do.",
+            "vi": "Viết 3 câu phủ định về bản thân: một thứ bạn không có, một điều bạn không thích, một việc bạn không làm."
+          },
+          "model": "Je n’ai pas de voiture. Je n’aime pas du tout le football. Je ne travaille pas le dimanche.",
+          "hints": [
+            {
+              "re": "\\b(ne|n['’])\\s?[a-zéèêâîôç]+\\s+pas\\b",
+              "label": {
+                "en": "ne… pas around a verb.",
+                "vi": "Đã có ne… pas bao quanh động từ."
+              },
+              "miss": {
+                "en": "Put ne before the verb and pas after it.",
+                "vi": "Đặt ne trước động từ và pas sau động từ."
+              }
+            },
+            {
+              "re": "\\bpas d(e|[’'])",
+              "label": {
+                "en": "pas de / pas d’.",
+                "vi": "Đã có pas de / pas d’."
+              },
+              "miss": {
+                "en": "Say what you don’t have: je n’ai pas de…",
+                "vi": "Nói thứ bạn không có: je n’ai pas de…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "n’ before a vowel: je n’aime, je n’ai.",
+              "vi": "n’ trước nguyên âm: je n’aime, je n’ai."
+            },
+            {
+              "en": "pas de, not pas un / une / des (except after être).",
+              "vi": "pas de, không dùng pas un / une / des (trừ sau être)."
+            }
+          ]
+        },
+        {
+          "id": "w07d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "A friend says something negative. Agree with moi non plus, then add something about you.",
+            "vi": "Một người bạn nói một câu phủ định. Đồng ý với moi non plus, rồi nói thêm về bạn."
+          },
+          "question": "Je n’aime pas le football.",
+          "reference": "Moi non plus ! Je n’aime pas du tout le sport à la télévision."
+        }
+      ]
+    },
+    {
+      "id": "w07d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-nepas",
+        "o-pasde"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w07d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "Match each positive sentence with its negative.",
+              "vi": "Nối mỗi câu khẳng định với câu phủ định."
+            },
+            "pairs": [
+              [
+                "J’ai un chat.",
+                {
+                  "en": "Je n’ai pas de chat.",
+                  "vi": "Je n’ai pas de chat."
+                }
+              ],
+              [
+                "J’aime le thé.",
+                {
+                  "en": "Je n’aime pas le thé.",
+                  "vi": "Je n’aime pas le thé."
+                }
+              ],
+              [
+                "Il y a des voitures.",
+                {
+                  "en": "Il n’y a pas de voitures.",
+                  "vi": "Il n’y a pas de voitures."
+                }
+              ],
+              [
+                "C’est un vélo.",
+                {
+                  "en": "Ce n’est pas un vélo.",
+                  "vi": "Ce n’est pas un vélo."
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "un / des → de; le stays; after être, un stays.",
+              "vi": "un / des → de; le giữ nguyên; sau être, un giữ nguyên."
+            }
+          }
+        },
+        {
+          "id": "w07d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "Translate: “Sorry, I don’t have time.”",
+              "vi": "Dịch: “Xin lỗi, tôi không có thời gian.”"
+            },
+            "accepted": [
+              "Désolé, je n’ai pas le temps.",
+              "Désolée, je n’ai pas le temps.",
+              "Pardon, je n’ai pas le temps."
+            ],
+            "explanation": {
+              "en": "Je n’ai pas le temps — this set phrase keeps le.",
+              "vi": "Je n’ai pas le temps — cụm cố định này giữ nguyên le."
+            }
+          }
+        },
+        {
+          "id": "w07d01-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "frequency",
+            "prompt": {
+              "en": "Review from week 6: Il … arrive … à l’heure. (always)",
+              "vi": "Ôn tuần 6: Il … arrive … à l’heure. (luôn luôn)"
+            },
+            "options": [
+              "Il toujours arrive à l’heure.",
+              "Il arrive toujours à l’heure."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "toujours after the verb.",
+              "vi": "toujours sau động từ."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

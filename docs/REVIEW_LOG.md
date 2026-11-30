@@ -93,3 +93,16 @@ App fixes found during this week: the vocabulary notebook and flashcards decided
 **Hint bug in earlier weeks (verified, fixed):** the new QA rule found the same `\b`-before-accent problem in Week 1 Day 1 (`\b(au revoir|bonne journée|à bientôt)\b`: a closing “Bonne journée” or “À bientôt” was not recognised) and in Week 5 Days 2 and 4 (adjectives âgé / âgée). All now use accent-aware boundaries `(?<![a-zà-ÿœ])…(?![a-zà-ÿœ])`. No lesson text or ID changed.
 
 **Character continuity note:** the Paul in Week 1 Day 4 (a student from Lyon in “madame Dubois’s class”) and Paul the flatmate (31, waiter, from Week 2 Day 6) are treated as two different people; the student Paul is not reused. Recorded in `docs/CHARACTERS.md`.
+
+## Week 7 — Questions and negation (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 ne… pas, pas de | 22 | No language corrections. Answers rebalanced (75% in one slot). Checked: un / une / des → de after negation except after être; le / la / les unchanged; Je n’ai pas le temps keeps le. |
+| 2 est-ce que, oui / si, spoken negation | 21 | A prompt and its gap frame disagreed (C’___ / Ce ___); aligned. Listening items test words (pas, est-ce que, si), not intonation, because device voices vary. |
+| 3 Question words; reading | 19 | Three expressions in the FAQ annotated (étrangères, du monde entier, il faut réserver). Word counts corrected. |
+| 4 Three registers; formal email | 17 | English placeholder (“your name”) in a French column replaced; IPA of cordialement corrected; word count corrected. Inversion is taught mainly with vous; mixing est-ce que with inversion is flagged as a mistake. |
+| 5 Short answers; polite refusals | 16 | No language corrections. |
+| 6 Review and check | 25 | Two exercises used structures not yet taught (venir; avoir faim) and were replaced. Unannotated entretien and imperative écrivez annotated. Answers rebalanced (63%). Continuity with week 3 checked (rent 450 €, cats welcome). |
+
+Rules checked and found accurate: si contradicts a negative question; spoken French often drops ne but written French keeps it; quoi at the end / qu’est-ce que at the start; où vs ou; quels for masculine plural nouns (tarifs, horaires); Belgium’s official languages (Dutch, French, German).

@@ -1,0 +1,1181 @@
+{
+  "id": "fr-a1-w07-d02",
+  "language": "fr",
+  "level": "a1",
+  "week": 7,
+  "day": 2,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "A consolidation prompt said “C’___ grave” while its gap frame said “Ce ___ grave”; aligned. Checked si vs oui / non with negative questions, spoken negation without ne (recognition only, written forms keep ne), and Belgium’s three official languages."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Questions and answers: est-ce que, oui, si",
+    "vi": "Hỏi và đáp: est-ce que, oui, si"
+  },
+  "prerequisites": [
+    "fr-a1-w07-d01"
+  ],
+  "outcomes": [
+    {
+      "id": "o-yesno",
+      "en": "Ask yes/no questions with est-ce que or with intonation.",
+      "vi": "Đặt câu hỏi có/không với est-ce que hoặc bằng ngữ điệu."
+    },
+    {
+      "id": "o-si",
+      "en": "Answer oui, non or si correctly.",
+      "vi": "Trả lời đúng oui, non hoặc si."
+    },
+    {
+      "id": "o-spoken-neg",
+      "en": "Understand everyday spoken negation without ne (je sais pas, c’est pas grave).",
+      "vi": "Hiểu câu phủ định trong khẩu ngữ không có ne (je sais pas, c’est pas grave)."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-estceque",
+      "fr": "est-ce que",
+      "pos": "expression",
+      "ipa": "ɛs.kə",
+      "en": "(turns a sentence into a yes/no question)",
+      "vi": "(biến câu kể thành câu hỏi có/không)",
+      "ex": {
+        "fr": "Est-ce que tu es libre ce soir ?",
+        "en": "Are you free this evening?",
+        "vi": "Tối nay bạn có rảnh không?"
+      },
+      "note": {
+        "en": "Before a vowel: est-ce qu’il, est-ce qu’elle.",
+        "vi": "Trước nguyên âm: est-ce qu’il, est-ce qu’elle."
+      }
+    },
+    {
+      "id": "v-si",
+      "fr": "si",
+      "pos": "adverb",
+      "ipa": "si",
+      "en": "yes (answering a negative question)",
+      "vi": "có chứ (đáp lại câu hỏi phủ định)",
+      "ex": {
+        "fr": "— Tu n’aimes pas le café ? — Si, j’adore ça !",
+        "en": "— Don’t you like coffee? — Yes, I love it!",
+        "vi": "— Bạn không thích cà phê à? — Có chứ, mình mê lắm!"
+      },
+      "note": {
+        "en": "Use si, not oui, to contradict a negative question.",
+        "vi": "Dùng si, không dùng oui, để phản bác một câu hỏi phủ định."
+      }
+    },
+    {
+      "id": "v-peutetre",
+      "fr": "peut-être",
+      "pos": "adverb",
+      "ipa": "pø.tɛtʁ",
+      "en": "maybe, perhaps",
+      "vi": "có lẽ, có thể",
+      "ex": {
+        "fr": "Demain, peut-être.",
+        "en": "Tomorrow, maybe.",
+        "vi": "Có lẽ là ngày mai."
+      },
+      "note": {
+        "en": "With a hyphen.",
+        "vi": "Có gạch nối."
+      }
+    },
+    {
+      "id": "v-vrai",
+      "fr": "vrai / vraie",
+      "pos": "adjective",
+      "ipa": "vʁɛ",
+      "en": "true",
+      "vi": "đúng, thật",
+      "ex": {
+        "fr": "C’est vrai ?",
+        "en": "Is that true? Really?",
+        "vi": "Thật à?"
+      },
+      "note": null
+    },
+    {
+      "id": "v-faux",
+      "fr": "faux / fausse",
+      "pos": "adjective",
+      "ipa": "fo, fos",
+      "en": "false, wrong",
+      "vi": "sai",
+      "ex": {
+        "fr": "Vrai ou faux ?",
+        "en": "True or false?",
+        "vi": "Đúng hay sai?"
+      },
+      "note": {
+        "en": "Feminine: fausse.",
+        "vi": "Giống cái: fausse."
+      }
+    },
+    {
+      "id": "v-pasencore",
+      "fr": "pas encore",
+      "pos": "expression",
+      "ipa": "pa.z‿ɑ̃.kɔʁ",
+      "en": "not yet",
+      "vi": "chưa",
+      "ex": {
+        "fr": "Je ne sais pas encore.",
+        "en": "I don’t know yet.",
+        "vi": "Tôi chưa biết."
+      },
+      "note": null
+    },
+    {
+      "id": "v-question",
+      "fr": "question",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "questions",
+      "ipa": "kɛs.tjɔ̃",
+      "en": "question",
+      "vi": "câu hỏi",
+      "ex": {
+        "fr": "J’ai une question, madame.",
+        "en": "I have a question.",
+        "vi": "Thưa cô, em có một câu hỏi."
+      },
+      "note": {
+        "en": "-tion: feminine.",
+        "vi": "-tion: giống cái."
+      }
+    },
+    {
+      "id": "v-reponse",
+      "fr": "réponse",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "réponses",
+      "ipa": "ʁe.pɔ̃s",
+      "en": "answer",
+      "vi": "câu trả lời",
+      "ex": {
+        "fr": "C’est la bonne réponse !",
+        "en": "That’s the right answer!",
+        "vi": "Đó là câu trả lời đúng!"
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w07d02-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-yesno",
+        "o-si"
+      ],
+      "title": {
+        "en": "New words: questions and answers",
+        "vi": "Từ mới: câu hỏi và câu trả lời"
+      },
+      "words": [
+        "v-estceque",
+        "v-si",
+        "v-peutetre",
+        "v-vrai",
+        "v-faux",
+        "v-pasencore",
+        "v-question",
+        "v-reponse"
+      ],
+      "steps": [
+        {
+          "id": "w07d02-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "questions",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "peut-être",
+                {
+                  "en": "maybe",
+                  "vi": "có lẽ"
+                }
+              ],
+              [
+                "vrai",
+                {
+                  "en": "true",
+                  "vi": "đúng"
+                }
+              ],
+              [
+                "faux",
+                {
+                  "en": "false",
+                  "vi": "sai"
+                }
+              ],
+              [
+                "pas encore",
+                {
+                  "en": "not yet",
+                  "vi": "chưa"
+                }
+              ],
+              [
+                "la question",
+                {
+                  "en": "the question",
+                  "vi": "câu hỏi"
+                }
+              ],
+              [
+                "la réponse",
+                {
+                  "en": "the answer",
+                  "vi": "câu trả lời"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w07d02-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "questions",
+            "prompt": {
+              "en": "“Tu n’es pas français ?” You ARE French. You answer:",
+              "vi": "“Tu n’es pas français ?” Bạn LÀ người Pháp. Bạn trả lời:"
+            },
+            "options": [
+              "Si, je suis français.",
+              "Oui, je suis français.",
+              "Non, je suis français."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "To contradict a negative question: si.",
+              "vi": "Để phản bác câu hỏi phủ định: si."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w07d02-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 12,
+        "60": 15
+      },
+      "outcomes": [
+        "o-yesno",
+        "o-si",
+        "o-spoken-neg"
+      ],
+      "title": {
+        "en": "Grammar: yes/no questions",
+        "vi": "Ngữ pháp: câu hỏi có/không"
+      },
+      "grammarTopic": {
+        "id": "g-yesno-questions",
+        "level": "a1",
+        "title": {
+          "en": "Yes/no questions: intonation, est-ce que; oui / non / si",
+          "vi": "Câu hỏi có/không: ngữ điệu, est-ce que; oui / non / si"
+        }
+      },
+      "steps": [
+        {
+          "id": "w07d02-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Two everyday ways to ask",
+            "vi": "Hai cách hỏi hằng ngày"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can ask yes/no questions and answer negative questions correctly.",
+                "vi": "Cuối bài, bạn có thể đặt câu hỏi có/không và trả lời đúng câu hỏi phủ định."
+              }
+            },
+            {
+              "t": "patterns",
+              "rows": [
+                [
+                  "Tu es libre ce soir ?",
+                  {
+                    "en": "statement + rising voice",
+                    "vi": "câu kể + giọng lên cao"
+                  },
+                  {
+                    "en": "Are you free tonight?",
+                    "vi": "Tối nay bạn rảnh không?"
+                  }
+                ],
+                [
+                  "Est-ce que tu es libre ce soir ?",
+                  {
+                    "en": "est-ce que + statement",
+                    "vi": "est-ce que + câu kể"
+                  },
+                  {
+                    "en": "Are you free tonight?",
+                    "vi": "Tối nay bạn có rảnh không?"
+                  }
+                ],
+                [
+                  "Est-ce qu’il habite ici ?",
+                  {
+                    "en": "est-ce qu’ before a vowel",
+                    "vi": "est-ce qu’ trước nguyên âm"
+                  },
+                  {
+                    "en": "Does he live here?",
+                    "vi": "Anh ấy có sống ở đây không?"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "compare",
+              "text": {
+                "en": "est-ce que works like Vietnamese có… không: it simply marks the question. The word order of the sentence does not change.",
+                "vi": "est-ce que giống như có… không trong tiếng Việt: nó chỉ đánh dấu câu hỏi. Trật tự từ trong câu không đổi."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w07d02-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "oui, non, si",
+            "vi": "oui, non, si"
+          },
+          "blocks": [
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Tu aimes le thé ? — Oui. / Non.",
+                  {
+                    "en": "positive question: oui or non",
+                    "vi": "câu hỏi khẳng định: oui hoặc non"
+                  }
+                ],
+                [
+                  "Tu n’aimes pas le thé ? — Si, j’aime le thé !",
+                  {
+                    "en": "negative question, you disagree: si",
+                    "vi": "câu hỏi phủ định, bạn không đồng ý: si"
+                  }
+                ],
+                [
+                  "Tu n’aimes pas le thé ? — Non, je n’aime pas le thé.",
+                  {
+                    "en": "negative question, you agree: non",
+                    "vi": "câu hỏi phủ định, bạn đồng ý: non"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "In everyday speech, French people often drop ne: je sais pas, c’est pas grave, j’aime pas ça. Understand it when you hear it, but write ne… pas.",
+                "vi": "Trong giao tiếp hằng ngày, người Pháp thường bỏ ne: je sais pas, c’est pas grave, j’aime pas ça. Hãy hiểu khi nghe thấy, nhưng khi viết thì dùng ne… pas."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Tu n’es pas libre ? — Oui, je suis libre.",
+                  "Tu n’es pas libre ? — Si, je suis libre.",
+                  {
+                    "en": "Contradicting a negative question: si.",
+                    "vi": "Phản bác câu hỏi phủ định: si."
+                  }
+                ],
+                [
+                  "Est-ce que il travaille ?",
+                  "Est-ce qu’il travaille ?",
+                  {
+                    "en": "que → qu’ before a vowel.",
+                    "vi": "que → qu’ trước nguyên âm."
+                  }
+                ],
+                [
+                  "Est-ce que tu es libre est ?",
+                  "Est-ce que tu es libre ?",
+                  {
+                    "en": "Don’t add anything else: est-ce que + normal sentence.",
+                    "vi": "Không thêm gì khác: est-ce que + câu bình thường."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w07d02-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "Make a question with est-ce que: Tu parles anglais. → ___ tu parles anglais ?",
+              "vi": "Đặt câu hỏi với est-ce que: Tu parles anglais. → ___ tu parles anglais ?"
+            },
+            "accepted": [
+              "Est-ce que"
+            ],
+            "explanation": {
+              "en": "Est-ce que + statement.",
+              "vi": "Est-ce que + câu kể."
+            },
+            "frame": "___ tu parles anglais ?"
+          }
+        },
+        {
+          "id": "w07d02-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "Make a question: Elle habite à Lyon. → ___ elle habite à Lyon ?",
+              "vi": "Đặt câu hỏi: Elle habite à Lyon. → ___ elle habite à Lyon ?"
+            },
+            "accepted": [
+              "Est-ce qu’"
+            ],
+            "explanation": {
+              "en": "Before elle: est-ce qu’.",
+              "vi": "Trước elle: est-ce qu’."
+            },
+            "frame": "___ elle habite à Lyon ?"
+          }
+        },
+        {
+          "id": "w07d02-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "“Tu n’as pas de vélo ?” You have one. You answer:",
+              "vi": "“Tu n’as pas de vélo ?” Bạn có xe đạp. Bạn trả lời:"
+            },
+            "options": [
+              "Oui, j’ai un vélo.",
+              "Non, j’ai un vélo.",
+              "Si, j’ai un vélo."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "si contradicts a negative question.",
+              "vi": "si phản bác câu hỏi phủ định."
+            }
+          }
+        },
+        {
+          "id": "w07d02-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "“Tu n’es pas libre ce soir ?” You aren’t free. You answer:",
+              "vi": "“Tu n’es pas libre ce soir ?” Bạn không rảnh. Bạn trả lời:"
+            },
+            "options": [
+              "Non, je ne suis pas libre.",
+              "Si, je ne suis pas libre.",
+              "Oui, je ne suis pas libre."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "You agree with the negative: non.",
+              "vi": "Bạn đồng ý với câu phủ định: non."
+            }
+          }
+        },
+        {
+          "id": "w07d02-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "You hear: “Je sais pas.” What does it mean?",
+              "vi": "Bạn nghe: “Je sais pas.” Câu đó nghĩa là gì?"
+            },
+            "options": [
+              "I know.",
+              "I don’t know.",
+              "I know now."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Spoken form of je ne sais pas: ne is dropped.",
+              "vi": "Dạng khẩu ngữ của je ne sais pas: bỏ ne."
+            },
+            "optionsVi": [
+              "Tôi biết.",
+              "Tôi không biết.",
+              "Giờ tôi biết rồi."
+            ]
+          }
+        },
+        {
+          "id": "w07d02-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "Translate with est-ce que: “Do you like music?” (tu)",
+              "vi": "Dịch với est-ce que: “Bạn có thích âm nhạc không?” (tu)"
+            },
+            "accepted": [
+              "Est-ce que tu aimes la musique ?"
+            ],
+            "explanation": {
+              "en": "Est-ce que tu aimes la musique ?",
+              "vi": "Est-ce que tu aimes la musique ?"
+            }
+          }
+        },
+        {
+          "id": "w07d02-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "Put the words in order: “Does he work here?”",
+              "vi": "Sắp xếp các từ: “Anh ấy có làm việc ở đây không?”"
+            },
+            "tokens": [
+              "ici",
+              "travaille",
+              "?",
+              "Est-ce",
+              "qu’il"
+            ],
+            "answer": [
+              "Est-ce",
+              "qu’il",
+              "travaille",
+              "ici",
+              "?"
+            ],
+            "explanation": {
+              "en": "Est-ce qu’il travaille ici ?",
+              "vi": "Est-ce qu’il travaille ici ?"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w07d02-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 17,
+        "60": 22
+      },
+      "outcomes": [
+        "o-spoken-neg",
+        "o-yesno",
+        "o-si"
+      ],
+      "title": {
+        "en": "Listening: real conversations",
+        "vi": "Nghe: hội thoại thực tế"
+      },
+      "steps": [
+        {
+          "id": "w07d02-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "negation",
+            "prompt": {
+              "en": "Listen. Positive or negative?",
+              "vi": "Nghe. Khẳng định hay phủ định?"
+            },
+            "options": [
+              "positive",
+              "negative"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "C’est pas grave — negative, ne dropped.",
+              "vi": "C’est pas grave — phủ định, bỏ ne."
+            },
+            "audio": "C’est pas grave.",
+            "optionsVi": [
+              "khẳng định",
+              "phủ định"
+            ]
+          }
+        },
+        {
+          "id": "w07d02-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "questions",
+            "prompt": {
+              "en": "Listen. Is it a question?",
+              "vi": "Nghe. Đó có phải câu hỏi không?"
+            },
+            "options": [
+              "yes",
+              "no"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Est-ce que… always marks a question.",
+              "vi": "Est-ce que… luôn đánh dấu câu hỏi."
+            },
+            "audio": "Est-ce que tu habites à Lyon ?",
+            "optionsVi": [
+              "có",
+              "không"
+            ]
+          }
+        },
+        {
+          "id": "w07d02-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "questions",
+            "prompt": {
+              "en": "Listen to the answer. Does the person like tea?",
+              "vi": "Nghe câu trả lời. Người đó có thích trà không?"
+            },
+            "options": [
+              "yes",
+              "no"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Si, j’aime le thé ! — si means yes.",
+              "vi": "Si, j’aime le thé ! — si nghĩa là có."
+            },
+            "audio": "Tu n’aimes pas le thé ? Si, j’aime le thé !",
+            "optionsVi": [
+              "có",
+              "không"
+            ]
+          }
+        },
+        {
+          "id": "w07d02-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "This evening?",
+            "vi": "Tối nay nhé?"
+          },
+          "context": {
+            "en": "Hugo phones Karim. They speak quickly and informally.",
+            "vi": "Hugo gọi điện cho Karim. Họ nói nhanh và thân mật."
+          },
+          "lines": [
+            {
+              "sp": "Hugo",
+              "fr": "Est-ce que tu es libre ce soir ? Il y a un film d’action au cinéma.",
+              "en": "Are you free this evening? There’s an action film at the cinema.",
+              "vi": "Tối nay cậu rảnh không? Rạp đang chiếu một phim hành động."
+            },
+            {
+              "sp": "Karim",
+              "fr": "Non, je suis pas libre, je travaille jusqu’à minuit.",
+              "en": "No, I’m not free, I’m working until midnight.",
+              "vi": "Không, tớ không rảnh, tớ làm đến nửa đêm."
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Et demain soir ?",
+              "en": "And tomorrow evening?",
+              "vi": "Thế tối mai?"
+            },
+            {
+              "sp": "Karim",
+              "fr": "Demain, peut-être. Je sais pas encore.",
+              "en": "Tomorrow, maybe. I don’t know yet.",
+              "vi": "Mai thì có lẽ. Tớ chưa biết."
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Tu n’aimes pas les films d’action ?",
+              "en": "Don’t you like action films?",
+              "vi": "Cậu không thích phim hành động à?"
+            },
+            {
+              "sp": "Karim",
+              "fr": "Si ! J’adore ça ! C’est pas le problème.",
+              "en": "Yes! I love them! That’s not the problem.",
+              "vi": "Có chứ! Tớ mê lắm! Không phải vấn đề đó."
+            }
+          ],
+          "glossary": [
+            [
+              "jusqu’à minuit",
+              {
+                "en": "until midnight",
+                "vi": "đến nửa đêm"
+              }
+            ],
+            [
+              "je suis pas, je sais pas, c’est pas",
+              {
+                "en": "spoken forms without ne (written: je ne suis pas…)",
+                "vi": "dạng khẩu ngữ không có ne (khi viết: je ne suis pas…)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w07d02-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "negation",
+            "prompt": {
+              "en": "Is Karim free this evening?",
+              "vi": "Tối nay Karim có rảnh không?"
+            },
+            "options": [
+              "Yes",
+              "No, he works until midnight",
+              "Maybe"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "je suis pas libre, je travaille jusqu’à minuit.",
+              "vi": "je suis pas libre, je travaille jusqu’à minuit."
+            },
+            "optionsVi": [
+              "Có",
+              "Không, anh ấy làm đến nửa đêm",
+              "Có lẽ"
+            ]
+          }
+        },
+        {
+          "id": "w07d02-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "questions",
+            "prompt": {
+              "en": "Does Karim like action films?",
+              "vi": "Karim có thích phim hành động không?"
+            },
+            "options": [
+              "Yes, he loves them",
+              "No, not at all",
+              "He doesn’t know"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Si ! J’adore ça !",
+              "vi": "Si ! J’adore ça !"
+            },
+            "optionsVi": [
+              "Có, anh ấy rất mê",
+              "Không, chẳng chút nào",
+              "Anh ấy không biết"
+            ]
+          }
+        },
+        {
+          "id": "w07d02-l-d2",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Radio quiz: vrai ou faux ?",
+            "vi": "Câu đố trên đài: đúng hay sai?"
+          },
+          "context": {
+            "en": "A presenter asks a listener questions about France.",
+            "vi": "Một người dẫn chương trình hỏi thính giả các câu hỏi về nước Pháp."
+          },
+          "lines": [
+            {
+              "sp": "Animateur",
+              "fr": "Première question : est-ce que Lyon est la capitale de la France ?",
+              "en": "First question: is Lyon the capital of France?",
+              "vi": "Câu hỏi thứ nhất: Lyon có phải là thủ đô của Pháp không?"
+            },
+            {
+              "sp": "Auditrice",
+              "fr": "Non, ce n’est pas la capitale. C’est Paris !",
+              "en": "No, it isn’t the capital. It’s Paris!",
+              "vi": "Không, đó không phải là thủ đô. Là Paris!"
+            },
+            {
+              "sp": "Animateur",
+              "fr": "Bonne réponse ! Deuxième question, vrai ou faux : la fête nationale, c’est le 14 juillet.",
+              "en": "Correct! Second question, true or false: the national holiday is on the 14th of July.",
+              "vi": "Chính xác! Câu thứ hai, đúng hay sai: Quốc khánh là ngày 14 tháng Bảy."
+            },
+            {
+              "sp": "Auditrice",
+              "fr": "Vrai !",
+              "en": "True!",
+              "vi": "Đúng!"
+            },
+            {
+              "sp": "Animateur",
+              "fr": "Bravo ! Et est-ce qu’on parle français en Belgique ?",
+              "en": "Well done! And do people speak French in Belgium?",
+              "vi": "Hoan hô! Còn ở Bỉ người ta có nói tiếng Pháp không?"
+            },
+            {
+              "sp": "Auditrice",
+              "fr": "Oui, mais pas seulement : on parle aussi néerlandais et allemand.",
+              "en": "Yes, but not only: people also speak Dutch and German.",
+              "vi": "Có, nhưng không chỉ vậy: người ta còn nói tiếng Hà Lan và tiếng Đức."
+            }
+          ],
+          "glossary": [
+            [
+              "la capitale",
+              {
+                "en": "the capital city",
+                "vi": "thủ đô"
+              }
+            ],
+            [
+              "pas seulement",
+              {
+                "en": "not only",
+                "vi": "không chỉ"
+              }
+            ],
+            [
+              "la Belgique",
+              {
+                "en": "Belgium",
+                "vi": "nước Bỉ"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w07d02-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "questions",
+            "prompt": {
+              "en": "What is the answer to the first question?",
+              "vi": "Câu trả lời cho câu hỏi thứ nhất là gì?"
+            },
+            "options": [
+              "Lyon is the capital",
+              "The capital is Paris, not Lyon",
+              "She doesn’t know"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Non, ce n’est pas la capitale. C’est Paris !",
+              "vi": "Non, ce n’est pas la capitale. C’est Paris !"
+            },
+            "optionsVi": [
+              "Lyon là thủ đô",
+              "Thủ đô là Paris, không phải Lyon",
+              "Cô ấy không biết"
+            ]
+          }
+        },
+        {
+          "id": "w07d02-l-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "languages",
+            "prompt": {
+              "en": "Which languages are spoken in Belgium, according to the listener?",
+              "vi": "Theo thính giả, ở Bỉ người ta nói những thứ tiếng nào?"
+            },
+            "options": [
+              "Only French",
+              "French and English",
+              "French, Dutch and German"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "on parle aussi néerlandais et allemand. (Belgium has three official languages.)",
+              "vi": "on parle aussi néerlandais et allemand. (Bỉ có ba ngôn ngữ chính thức.)"
+            },
+            "optionsVi": [
+              "Chỉ tiếng Pháp",
+              "Tiếng Pháp và tiếng Anh",
+              "Tiếng Pháp, tiếng Hà Lan và tiếng Đức"
+            ]
+          }
+        },
+        {
+          "id": "w07d02-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Est-ce que tu es libre ce soir ?"
+            ],
+            "explanation": {
+              "en": "Est-ce que + statement; ce soir = this evening.",
+              "vi": "Est-ce que + câu kể; ce soir = tối nay."
+            },
+            "audio": "Est-ce que tu es libre ce soir ?",
+            "dictation": true
+          }
+        },
+        {
+          "id": "w07d02-l-dict2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Je ne sais pas encore.",
+              "Je ne sais pas encore"
+            ],
+            "explanation": {
+              "en": "Written: ne… pas, even if people often say je sais pas.",
+              "vi": "Khi viết: ne… pas, dù người ta hay nói je sais pas."
+            },
+            "audio": "Je ne sais pas encore.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w07d02-produce",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-yesno",
+        "o-si"
+      ],
+      "title": {
+        "en": "Speaking and writing: ask and answer",
+        "vi": "Nói và viết: hỏi và đáp"
+      },
+      "steps": [
+        {
+          "id": "w07d02-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Your friend thinks you don’t like music. Contradict them with si, then add something.",
+            "vi": "Bạn của bạn nghĩ bạn không thích âm nhạc. Hãy phản bác bằng si, rồi nói thêm."
+          },
+          "question": "Tu n’aimes pas la musique ?",
+          "reference": "Si ! J’adore la musique. J’écoute la radio tous les jours."
+        },
+        {
+          "id": "w07d02-w1",
+          "kind": "write",
+          "skill": "writing",
+          "optional45": true,
+          "prompt": {
+            "en": "Write three yes/no questions with est-ce que for a new classmate.",
+            "vi": "Viết ba câu hỏi có/không với est-ce que cho một bạn cùng lớp mới."
+          },
+          "model": "Est-ce que tu habites à Lyon ? Est-ce que tu parles anglais ? Est-ce qu’il y a un café près de l’école ?",
+          "hints": [
+            {
+              "re": "\\best-ce qu(e|['’])",
+              "label": {
+                "en": "est-ce que used.",
+                "vi": "Đã dùng est-ce que."
+              },
+              "miss": {
+                "en": "Start your questions with est-ce que.",
+                "vi": "Bắt đầu câu hỏi bằng est-ce que."
+              }
+            },
+            {
+              "re": "\\?",
+              "label": {
+                "en": "Question marks.",
+                "vi": "Đã có dấu chấm hỏi."
+              },
+              "miss": {
+                "en": "End each question with ? (with a space before it).",
+                "vi": "Kết thúc mỗi câu hỏi bằng ? (có khoảng trắng phía trước)."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "est-ce qu’ before a vowel.",
+              "vi": "est-ce qu’ trước nguyên âm."
+            },
+            {
+              "en": "Normal word order after est-ce que.",
+              "vi": "Trật tự từ bình thường sau est-ce que."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w07d02-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-si",
+        "o-yesno"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w07d02-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "Which answer contradicts “Tu ne travailles pas ?”",
+              "vi": "Câu trả lời nào phản bác “Tu ne travailles pas ?”"
+            },
+            "options": [
+              "Non.",
+              "Si.",
+              "Oui."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "si.",
+              "vi": "si."
+            }
+          }
+        },
+        {
+          "id": "w07d02-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "Write in correct written French: “C’est pas grave.” → Ce ___ grave.",
+              "vi": "Viết đúng văn viết: “C’est pas grave.” → Ce ___ grave."
+            },
+            "accepted": [
+              "n’est pas"
+            ],
+            "explanation": {
+              "en": "Ce n’est pas grave. (written with ne)",
+              "vi": "Ce n’est pas grave. (văn viết có ne)"
+            },
+            "frame": "Ce ___ grave."
+          }
+        },
+        {
+          "id": "w07d02-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "Review from day 1: Il y a un parc ? — Non, il n’y a pas … parc.",
+              "vi": "Ôn ngày 1: Il y a un parc ? — Non, il n’y a pas … parc."
+            },
+            "options": [
+              "un",
+              "de",
+              "le"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "un → de after a negative verb.",
+              "vi": "un → de sau động từ phủ định."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

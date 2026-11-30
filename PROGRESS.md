@@ -3,12 +3,20 @@
 ## Current status (2026-11-30)
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (281 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (1054 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–6 authored and AI-reviewed — 36 of 312 sessions, 783 graded exercises, 285 words, 36 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-11-30, after Week 6):** unit 22/22; content QA 36 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 36 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 7 (questions and negation: ne…pas, est-ce que, question words).
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (292 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (1189 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–7 authored and AI-reviewed — 42 of 312 sessions, 903 graded exercises, 325 words, 42 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-11-30, after Week 7):** unit 22/22; content QA 42 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 42 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 8 (food and partitive articles — four-week checkpoint).
 
 ## History (newest first)
+
+## 2026-11-30 — Week 7 complete (questions and negation)
+
+Done
+- Authored Week 7: ne… pas and pas de (except after être); yes/no questions with est-ce que, answering si, and recognising spoken negation without ne; question words with a reading day (teacher interview, language-café FAQ); three registers of question (intonation, est-ce que, inversion with vous) and a written formal enquiry; short negative answers and polite refusals in speaking; review and weekly check. 120 exercises.
+- AI review pass with corrections in `docs/REVIEW_LOG.md`; each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated.
+
+Tests actually run: `npm run build` (0 errors; QA 42 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 42 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-11-30 — Week 6 complete (numbers, time and schedules)
 

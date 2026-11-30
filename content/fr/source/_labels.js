@@ -46,6 +46,9 @@ module.exports = {
     dates: L('Dates and months', 'Ngày tháng'),
     routine: L('Daily routine', 'Sinh hoạt hằng ngày'),
     frequency: L('How often', 'Tần suất'),
+    negation: L('Negation (ne… pas)', 'Câu phủ định (ne… pas)'),
+    questions: L('Asking questions', 'Đặt câu hỏi'),
+    'question-words': L('Question words', 'Từ để hỏi'),
   },
   pos: {
     determiner: L('determiner', 'từ hạn định'), verb: L('verb', 'động từ'), pronoun: L('pronoun', 'đại từ'),

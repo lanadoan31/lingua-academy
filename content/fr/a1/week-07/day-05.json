@@ -1,0 +1,994 @@
+{
+  "id": "fr-a1-w07-d05",
+  "language": "fr",
+  "level": "a1",
+  "week": 7,
+  "day": 5,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "No language corrections. Checked: polite refusal pattern (apology + reason with ne… pas + suggestion), moi non plus after a negative, and that pouvoir / venir are not used in exercises."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Getting to know someone: questions and polite no’s",
+    "vi": "Làm quen: câu hỏi và cách từ chối lịch sự"
+  },
+  "prerequisites": [
+    "fr-a1-w07-d04"
+  ],
+  "outcomes": [
+    {
+      "id": "o-short-answers",
+      "en": "Answer with short phrases: pas vraiment, pas encore, pas du tout, moi non plus.",
+      "vi": "Trả lời bằng cụm ngắn: pas vraiment, pas encore, pas du tout, moi non plus."
+    },
+    {
+      "id": "o-polite-no",
+      "en": "Say no politely, give a reason and suggest something else.",
+      "vi": "Từ chối lịch sự, nêu lý do và đề nghị việc khác."
+    },
+    {
+      "id": "o-ask-follow",
+      "en": "Keep a conversation going with follow-up questions.",
+      "vi": "Duy trì cuộc trò chuyện bằng câu hỏi tiếp nối."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-pasgrave",
+      "fr": "Ce n’est pas grave.",
+      "pos": "expression",
+      "ipa": "sə nɛ pa ɡʁav",
+      "en": "It doesn’t matter. / Never mind.",
+      "vi": "Không sao đâu.",
+      "ex": {
+        "fr": "— Pardon, je suis en retard ! — Ce n’est pas grave.",
+        "en": "— Sorry, I’m late! — It doesn’t matter.",
+        "vi": "— Xin lỗi, mình đến muộn! — Không sao đâu."
+      },
+      "note": {
+        "en": "Spoken: C’est pas grave.",
+        "vi": "Khẩu ngữ: C’est pas grave."
+      }
+    },
+    {
+      "id": "v-pasdeprobleme",
+      "fr": "Pas de problème.",
+      "pos": "expression",
+      "ipa": "pa d pʁɔ.blɛm",
+      "en": "No problem.",
+      "vi": "Không vấn đề gì.",
+      "ex": {
+        "fr": "— Dimanche, c’est possible ? — Pas de problème !",
+        "en": "— Is Sunday possible? — No problem!",
+        "vi": "— Chủ nhật được không? — Không vấn đề gì!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-pasvraiment",
+      "fr": "Pas vraiment.",
+      "pos": "expression",
+      "ipa": "pa vʁɛ.mɑ̃",
+      "en": "Not really.",
+      "vi": "Không hẳn.",
+      "ex": {
+        "fr": "— Tu aimes le football ? — Pas vraiment.",
+        "en": "— Do you like football? — Not really.",
+        "vi": "— Bạn thích bóng đá không? — Không hẳn."
+      },
+      "note": {
+        "en": "Softer than Non or Pas du tout.",
+        "vi": "Nhẹ nhàng hơn Non hay Pas du tout."
+      }
+    },
+    {
+      "id": "v-passur",
+      "fr": "Je ne suis pas sûr / sûre.",
+      "pos": "expression",
+      "ipa": "ʒə nə sɥi pa syʁ",
+      "en": "I’m not sure.",
+      "vi": "Tôi không chắc.",
+      "ex": {
+        "fr": "Le cours est à 18 h ? Je ne suis pas sûre.",
+        "en": "Is the class at 6 p.m.? I’m not sure.",
+        "vi": "Lớp học lúc 18 giờ à? Tôi không chắc."
+      },
+      "note": {
+        "en": "A woman writes sûre; it sounds the same.",
+        "vi": "Người nữ viết sûre; đọc giống nhau."
+      }
+    },
+    {
+      "id": "v-catedit",
+      "fr": "Ça te dit ?",
+      "pos": "expression",
+      "ipa": "sa tə di",
+      "en": "Do you fancy it? How about it? (informal)",
+      "vi": "Bạn thấy sao? Có muốn không? (thân mật)",
+      "ex": {
+        "fr": "Un café samedi, ça te dit ?",
+        "en": "A coffee on Saturday, how about it?",
+        "vi": "Cà phê thứ Bảy nhé, bạn thấy sao?"
+      },
+      "note": {
+        "en": "Polite: Ça vous dit ? Learn it as a set phrase.",
+        "vi": "Lịch sự: Ça vous dit ? Hãy học như một cụm cố định."
+      }
+    },
+    {
+      "id": "v-tantpis",
+      "fr": "Tant pis.",
+      "pos": "expression",
+      "ipa": "tɑ̃ pi",
+      "en": "Never mind. / Too bad.",
+      "vi": "Thôi đành vậy.",
+      "ex": {
+        "fr": "— Le café est fermé. — Tant pis !",
+        "en": "— The café is closed. — Too bad!",
+        "vi": "— Quán cà phê đóng cửa rồi. — Thôi đành vậy!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-volontiers",
+      "fr": "volontiers",
+      "pos": "adverb",
+      "ipa": "vɔ.lɔ̃.tje",
+      "en": "gladly, with pleasure",
+      "vi": "sẵn lòng",
+      "ex": {
+        "fr": "— Un thé ? — Volontiers, merci !",
+        "en": "— Some tea? — Yes please, thank you!",
+        "vi": "— Một tách trà nhé? — Rất sẵn lòng, cảm ơn!"
+      },
+      "note": {
+        "en": "A warm yes, a little formal. Like Avec plaisir.",
+        "vi": "Một lời đồng ý ấm áp, hơi trang trọng. Giống Avec plaisir."
+      }
+    },
+    {
+      "id": "v-bienvenue",
+      "fr": "Bienvenue !",
+      "pos": "expression",
+      "ipa": "bjɛ̃v.ny",
+      "en": "Welcome!",
+      "vi": "Chào mừng!",
+      "ex": {
+        "fr": "Bienvenue à Lyon !",
+        "en": "Welcome to Lyon!",
+        "vi": "Chào mừng đến Lyon!"
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w07d05-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-short-answers",
+        "o-polite-no"
+      ],
+      "title": {
+        "en": "New words: reacting in conversation",
+        "vi": "Từ mới: phản hồi khi trò chuyện"
+      },
+      "words": [
+        "v-pasgrave",
+        "v-pasdeprobleme",
+        "v-pasvraiment",
+        "v-passur",
+        "v-catedit",
+        "v-tantpis",
+        "v-volontiers",
+        "v-bienvenue"
+      ],
+      "steps": [
+        {
+          "id": "w07d05-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "negation",
+            "prompt": {
+              "en": "Match each phrase with its meaning.",
+              "vi": "Nối mỗi cụm từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "Ce n’est pas grave.",
+                {
+                  "en": "It doesn’t matter.",
+                  "vi": "Không sao đâu."
+                }
+              ],
+              [
+                "Pas vraiment.",
+                {
+                  "en": "Not really.",
+                  "vi": "Không hẳn."
+                }
+              ],
+              [
+                "Tant pis.",
+                {
+                  "en": "Too bad.",
+                  "vi": "Thôi đành vậy."
+                }
+              ],
+              [
+                "Volontiers !",
+                {
+                  "en": "Gladly!",
+                  "vi": "Sẵn lòng!"
+                }
+              ],
+              [
+                "Bienvenue !",
+                {
+                  "en": "Welcome!",
+                  "vi": "Chào mừng!"
+                }
+              ],
+              [
+                "Ça te dit ?",
+                {
+                  "en": "How about it?",
+                  "vi": "Bạn thấy sao?"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w07d05-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "negation",
+            "prompt": {
+              "en": "Your friend apologises: “Pardon, je suis en retard !” You say:",
+              "vi": "Bạn của bạn xin lỗi: “Pardon, je suis en retard !” Bạn nói:"
+            },
+            "options": [
+              "Volontiers !",
+              "Ce n’est pas grave.",
+              "Bienvenue !"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Ce n’est pas grave — it doesn’t matter.",
+              "vi": "Ce n’est pas grave — không sao đâu."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w07d05-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-short-answers",
+        "o-polite-no",
+        "o-ask-follow"
+      ],
+      "title": {
+        "en": "Grammar: short answers and saying no politely",
+        "vi": "Ngữ pháp: câu trả lời ngắn và từ chối lịch sự"
+      },
+      "grammarTopic": {
+        "id": "g-interaction-negation",
+        "level": "a1",
+        "title": {
+          "en": "Short negative answers; refusing politely; follow-up questions",
+          "vi": "Câu trả lời phủ định ngắn; từ chối lịch sự; câu hỏi tiếp nối"
+        }
+      },
+      "steps": [
+        {
+          "id": "w07d05-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Short answers",
+            "vi": "Câu trả lời ngắn"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can chat with a new person and say no without being rude.",
+                "vi": "Cuối bài, bạn có thể trò chuyện với người mới quen và từ chối mà không bất lịch sự."
+              }
+            },
+            {
+              "t": "patterns",
+              "rows": [
+                [
+                  "Tu aimes le sport ? — Pas vraiment.",
+                  {
+                    "en": "soft no",
+                    "vi": "từ chối nhẹ nhàng"
+                  },
+                  {
+                    "en": "Not really.",
+                    "vi": "Không hẳn."
+                  }
+                ],
+                [
+                  "Tu travailles ? — Pas encore.",
+                  {
+                    "en": "not yet",
+                    "vi": "chưa"
+                  },
+                  {
+                    "en": "Not yet.",
+                    "vi": "Chưa."
+                  }
+                ],
+                [
+                  "Tu aimes le jazz ? — Pas du tout !",
+                  {
+                    "en": "strong no",
+                    "vi": "phủ định mạnh"
+                  },
+                  {
+                    "en": "Not at all!",
+                    "vi": "Chẳng chút nào!"
+                  }
+                ],
+                [
+                  "Je ne fume pas. — Moi non plus.",
+                  {
+                    "en": "agreeing with a negative",
+                    "vi": "đồng ý với câu phủ định"
+                  },
+                  {
+                    "en": "Me neither.",
+                    "vi": "Tôi cũng không."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w07d05-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "Saying no politely",
+            "vi": "Từ chối lịch sự"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "A polite no has three parts: an apology, a reason with ne… pas, and another suggestion.",
+                "vi": "Một lời từ chối lịch sự gồm ba phần: lời xin lỗi, lý do với ne… pas, và một đề nghị khác."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Désolé(e), je ne suis pas libre samedi. Dimanche, ça te dit ?",
+                  {
+                    "en": "Sorry, I’m not free on Saturday. How about Sunday?",
+                    "vi": "Xin lỗi, thứ Bảy mình không rảnh. Chủ nhật thì sao?"
+                  }
+                ],
+                [
+                  "Merci, mais je n’aime pas beaucoup le jazz. On regarde un film ?",
+                  {
+                    "en": "Thanks, but I don’t really like jazz. Shall we watch a film?",
+                    "vi": "Cảm ơn, nhưng mình không thích jazz lắm. Mình xem phim nhé?"
+                  }
+                ],
+                [
+                  "Je suis désolé, je n’ai pas le temps aujourd’hui.",
+                  {
+                    "en": "I’m sorry, I don’t have time today.",
+                    "vi": "Tôi xin lỗi, hôm nay tôi không có thời gian."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Keep the conversation going with a question: Et toi ? Tu es d’où ? Pourquoi ? Qu’est-ce que tu aimes ?",
+                "vi": "Duy trì cuộc trò chuyện bằng một câu hỏi: Et toi ? Tu es d’où ? Pourquoi ? Qu’est-ce que tu aimes ?"
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Non.",
+                  "Non, pas vraiment. / Désolé, je ne suis pas libre.",
+                  {
+                    "en": "A bare non can sound rude; add a little more.",
+                    "vi": "Chỉ nói non có thể nghe bất lịch sự; hãy nói thêm một chút."
+                  }
+                ],
+                [
+                  "— Je n’aime pas le café. — Moi aussi.",
+                  "— Je n’aime pas le café. — Moi non plus.",
+                  {
+                    "en": "After a negative: moi non plus.",
+                    "vi": "Sau câu phủ định: moi non plus."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w07d05-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "“Tu travailles ?” You are still looking for a job. You answer:",
+              "vi": "“Tu travailles ?” Bạn vẫn đang tìm việc. Bạn trả lời:"
+            },
+            "options": [
+              "Pas du tout !",
+              "Pas encore.",
+              "Moi non plus."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Pas encore — not yet.",
+              "vi": "Pas encore — chưa."
+            }
+          }
+        },
+        {
+          "id": "w07d05-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "“Je ne parle pas allemand.” You don’t either. You answer:",
+              "vi": "“Je ne parle pas allemand.” Bạn cũng vậy. Bạn trả lời:"
+            },
+            "options": [
+              "Moi aussi.",
+              "Si.",
+              "Moi non plus."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Agreeing with a negative: moi non plus.",
+              "vi": "Đồng ý với câu phủ định: moi non plus."
+            }
+          }
+        },
+        {
+          "id": "w07d05-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "Which refusal is the most polite?",
+              "vi": "Lời từ chối nào lịch sự nhất?"
+            },
+            "options": [
+              "Désolée, je ne suis pas libre samedi. Dimanche, ça te dit ?",
+              "Non.",
+              "Samedi ? Pas question."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Apology + reason + new suggestion.",
+              "vi": "Xin lỗi + lý do + đề nghị mới."
+            }
+          }
+        },
+        {
+          "id": "w07d05-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "Translate: “Sorry, I’m not free this evening.” (a man speaking)",
+              "vi": "Dịch: “Xin lỗi, tối nay tôi không rảnh.” (người nói là nam)"
+            },
+            "accepted": [
+              "Désolé, je ne suis pas libre ce soir.",
+              "Désolé, ce soir, je ne suis pas libre.",
+              "Pardon, je ne suis pas libre ce soir."
+            ],
+            "explanation": {
+              "en": "Désolé, je ne suis pas libre ce soir.",
+              "vi": "Désolé, je ne suis pas libre ce soir."
+            }
+          }
+        },
+        {
+          "id": "w07d05-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "Complete the reply: “Le café est fermé !” — “___ !” (Too bad!)",
+              "vi": "Hoàn thành câu đáp: “Le café est fermé !” — “___ !” (Thôi đành vậy!)"
+            },
+            "accepted": [
+              "Tant pis"
+            ],
+            "explanation": {
+              "en": "Tant pis !",
+              "vi": "Tant pis !"
+            },
+            "frame": "___ !"
+          }
+        },
+        {
+          "id": "w07d05-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "Put the words in order: “I don’t have time today.”",
+              "vi": "Sắp xếp các từ: “Hôm nay tôi không có thời gian.”"
+            },
+            "tokens": [
+              "temps",
+              "aujourd’hui",
+              "pas",
+              "Je",
+              "le",
+              "n’ai"
+            ],
+            "answer": [
+              "Je",
+              "n’ai",
+              "pas",
+              "le",
+              "temps",
+              "aujourd’hui"
+            ],
+            "explanation": {
+              "en": "Je n’ai pas le temps aujourd’hui.",
+              "vi": "Je n’ai pas le temps aujourd’hui."
+            }
+          }
+        },
+        {
+          "id": "w07d05-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "question-words",
+            "prompt": {
+              "en": "A new classmate says “Je suis de Madrid.” A good follow-up question:",
+              "vi": "Một bạn cùng lớp mới nói “Je suis de Madrid.” Một câu hỏi tiếp nối hay:"
+            },
+            "options": [
+              "Tu habites à Lyon depuis quand ?",
+              "Quelle heure est-il ?",
+              "Ça coûte combien ?"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A question about them keeps the conversation going. (depuis quand = since when)",
+              "vi": "Một câu hỏi về họ giúp duy trì cuộc trò chuyện. (depuis quand = từ khi nào)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w07d05-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-short-answers",
+        "o-polite-no"
+      ],
+      "title": {
+        "en": "Listening: at the language café",
+        "vi": "Nghe: ở quán cà phê ngôn ngữ"
+      },
+      "steps": [
+        {
+          "id": "w07d05-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "A first time",
+            "vi": "Lần đầu tiên"
+          },
+          "context": {
+            "en": "At the Tuesday language café, Chloé meets John.",
+            "vi": "Ở buổi cà phê ngôn ngữ tối thứ Ba, Chloé gặp John."
+          },
+          "lines": [
+            {
+              "sp": "Chloé",
+              "fr": "Bonsoir ! C’est ta première fois ici ?",
+              "en": "Good evening! Is it your first time here?",
+              "vi": "Chào buổi tối! Đây là lần đầu bạn đến à?"
+            },
+            {
+              "sp": "John",
+              "fr": "Oui. Je ne parle pas très bien français…",
+              "en": "Yes. I don’t speak French very well…",
+              "vi": "Ừ. Mình nói tiếng Pháp chưa giỏi lắm…"
+            },
+            {
+              "sp": "Chloé",
+              "fr": "Ce n’est pas grave ! Bienvenue ! Tu es anglais ?",
+              "en": "It doesn’t matter! Welcome! Are you English?",
+              "vi": "Không sao đâu! Chào mừng bạn! Bạn là người Anh à?"
+            },
+            {
+              "sp": "John",
+              "fr": "Non, je ne suis pas anglais, je suis américain, de Boston. Je cherche du travail à Lyon.",
+              "en": "No, I’m not English, I’m American, from Boston. I’m looking for work in Lyon.",
+              "vi": "Không, mình không phải người Anh, mình là người Mỹ, ở Boston. Mình đang tìm việc ở Lyon."
+            },
+            {
+              "sp": "Chloé",
+              "fr": "Moi, je cherche un partenaire pour parler anglais. Un café le samedi, une heure en français, une heure en anglais… ça te dit ?",
+              "en": "I’m looking for a partner to speak English with. A coffee on Saturdays, an hour in French, an hour in English… how about it?",
+              "vi": "Mình thì đang tìm bạn để luyện tiếng Anh. Cà phê vào thứ Bảy, một tiếng tiếng Pháp, một tiếng tiếng Anh… bạn thấy sao?"
+            },
+            {
+              "sp": "John",
+              "fr": "Volontiers ! Mais samedi, je ne suis pas libre. Dimanche ?",
+              "en": "Gladly! But I’m not free on Saturday. Sunday?",
+              "vi": "Rất sẵn lòng! Nhưng thứ Bảy mình không rảnh. Chủ nhật nhé?"
+            },
+            {
+              "sp": "Chloé",
+              "fr": "Pas de problème !",
+              "en": "No problem!",
+              "vi": "Không vấn đề gì!"
+            }
+          ],
+          "glossary": [
+            [
+              "ta première fois",
+              {
+                "en": "your first time",
+                "vi": "lần đầu tiên của bạn"
+              }
+            ],
+            [
+              "du travail",
+              {
+                "en": "work (a job)",
+                "vi": "việc làm"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w07d05-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "nationalities",
+            "prompt": {
+              "en": "Is John English?",
+              "vi": "John có phải người Anh không?"
+            },
+            "options": [
+              "Yes",
+              "No, he is American",
+              "No, he is French"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "je ne suis pas anglais, je suis américain.",
+              "vi": "je ne suis pas anglais, je suis américain."
+            },
+            "optionsVi": [
+              "Có",
+              "Không, anh ấy là người Mỹ",
+              "Không, anh ấy là người Pháp"
+            ]
+          }
+        },
+        {
+          "id": "w07d05-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "negation",
+            "prompt": {
+              "en": "Does John have a job in Lyon?",
+              "vi": "John có việc làm ở Lyon không?"
+            },
+            "options": [
+              "Yes, in a café",
+              "Not yet: he is looking for work",
+              "Yes, he is a teacher"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Je cherche du travail à Lyon.",
+              "vi": "Je cherche du travail à Lyon."
+            },
+            "optionsVi": [
+              "Có, ở một quán cà phê",
+              "Chưa: anh ấy đang tìm việc",
+              "Có, anh ấy là giáo viên"
+            ]
+          }
+        },
+        {
+          "id": "w07d05-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "days",
+            "prompt": {
+              "en": "When will Chloé and John meet?",
+              "vi": "Chloé và John sẽ gặp nhau khi nào?"
+            },
+            "options": [
+              "On Saturday",
+              "On Tuesday",
+              "On Sunday"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "samedi, je ne suis pas libre. Dimanche ? — Pas de problème !",
+              "vi": "samedi, je ne suis pas libre. Dimanche ? — Pas de problème !"
+            },
+            "optionsVi": [
+              "Thứ Bảy",
+              "Thứ Ba",
+              "Chủ nhật"
+            ]
+          }
+        },
+        {
+          "id": "w07d05-l-rep",
+          "kind": "repeat",
+          "heading": {
+            "en": "Listen and repeat",
+            "vi": "Nghe và nhắc lại"
+          },
+          "items": [
+            {
+              "fr": "Ce n’est pas grave.",
+              "ipa": "sə nɛ pa ɡʁav"
+            },
+            {
+              "fr": "Pas vraiment.",
+              "ipa": "pa vʁɛ.mɑ̃"
+            },
+            {
+              "fr": "Désolée, je ne suis pas libre.",
+              "ipa": "de.zɔ.le ʒə nə sɥi pa libʁ"
+            },
+            {
+              "fr": "Un café dimanche, ça te dit ?",
+              "ipa": "ɛ̃ ka.fe di.mɑ̃ʃ sa tə di"
+            }
+          ]
+        },
+        {
+          "id": "w07d05-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Je ne suis pas libre samedi."
+            ],
+            "explanation": {
+              "en": "ne… pas around suis.",
+              "vi": "ne… pas bao quanh suis."
+            },
+            "audio": "Je ne suis pas libre samedi.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w07d05-speak",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-polite-no",
+        "o-ask-follow",
+        "o-short-answers"
+      ],
+      "title": {
+        "en": "Speaking: role-plays",
+        "vi": "Nói: đóng vai"
+      },
+      "steps": [
+        {
+          "id": "w07d05-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Someone guesses your nationality wrongly. Correct them politely and ask a question back.",
+            "vi": "Một người đoán sai quốc tịch của bạn. Sửa lại lịch sự và hỏi lại họ một câu."
+          },
+          "question": "Tu es chinois ?",
+          "reference": "Non, je ne suis pas chinois, je suis vietnamien. Et toi, tu es d’où ?"
+        },
+        {
+          "id": "w07d05-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "A friend suggests a film tonight. You aren’t free: apologise, give a reason and suggest another day.",
+            "vi": "Một người bạn rủ xem phim tối nay. Bạn không rảnh: xin lỗi, nêu lý do và đề nghị ngày khác."
+          },
+          "question": "On regarde un film ce soir ?",
+          "reference": "Désolé, ce soir, je ne suis pas libre : je travaille. Demain soir, ça te dit ?"
+        },
+        {
+          "id": "w07d05-s3",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "A new student joins your class. Welcome them and ask three questions.",
+            "vi": "Một học viên mới vào lớp. Chào mừng và hỏi họ ba câu."
+          },
+          "question": "Bonjour ! Je suis nouvelle dans la classe.",
+          "reference": "Bienvenue ! Tu t’appelles comment ? Tu es d’où ? Pourquoi est-ce que tu étudies le français ?"
+        },
+        {
+          "id": "w07d05-s4",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "A friend asks if you like jazz. You don’t, really. Answer softly and say what you prefer.",
+            "vi": "Một người bạn hỏi bạn có thích nhạc jazz không. Bạn không thích lắm. Trả lời nhẹ nhàng và nói bạn thích gì hơn."
+          },
+          "question": "Tu aimes le jazz ?",
+          "reference": "Pas vraiment. J’aime bien la musique pop et j’adore la chanson française."
+        }
+      ]
+    },
+    {
+      "id": "w07d05-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-short-answers"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w07d05-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "“Tu aimes le football ?” You like it a little, not much. You say:",
+              "vi": "“Tu aimes le football ?” Bạn thích một chút, không nhiều. Bạn nói:"
+            },
+            "options": [
+              "Pas vraiment.",
+              "Si !",
+              "Bienvenue !"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Pas vraiment — not really.",
+              "vi": "Pas vraiment — không hẳn."
+            }
+          }
+        },
+        {
+          "id": "w07d05-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "Translate: “No problem!”",
+              "vi": "Dịch: “Không vấn đề gì!”"
+            },
+            "accepted": [
+              "Pas de problème !",
+              "Pas de problème"
+            ],
+            "explanation": {
+              "en": "Pas de problème !",
+              "vi": "Pas de problème !"
+            }
+          }
+        },
+        {
+          "id": "w07d05-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "Review from day 4: the formal question is…",
+              "vi": "Ôn ngày 4: câu hỏi trang trọng là…"
+            },
+            "options": [
+              "Tu es libre ?",
+              "Êtes-vous libre ?",
+              "T’es libre ?"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Inversion with vous: Êtes-vous libre ?",
+              "vi": "Đảo ngữ với vous: Êtes-vous libre ?"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
