@@ -99,6 +99,10 @@ module.exports = {
     reflexives: L('Reflexive verbs', 'Động từ phản thân'),
     comparisons: L('Comparing', 'So sánh'),
     opinions: L('Giving an opinion', 'Nêu ý kiến'),
+    body: L('The body', 'Cơ thể'),
+    health: L('Health', 'Sức khỏe'),
+    obligation: L('Obligation and advice', 'Bắt buộc và lời khuyên'),
+    problems: L('Everyday problems', 'Sự cố thường ngày'),
   },
   pos: {
     determiner: L('determiner', 'từ hạn định'), verb: L('verb', 'động từ'), pronoun: L('pronoun', 'đại từ'),

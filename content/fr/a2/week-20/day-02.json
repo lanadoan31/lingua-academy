@@ -1,0 +1,1008 @@
+{
+  "id": "fr-a2-w20-d02",
+  "language": "fr",
+  "level": "a2",
+  "week": 20,
+  "day": 2,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Checked the devoir conjugation and [dwa]/[dwav], the fever written the French way (38,5) and the realistic diagnosis and dosage. Dr Morel is Minh's established doctor (week 6). The vous register between doctor and patient is kept throughout."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "At the doctor’s: you must rest",
+    "vi": "Ở phòng khám: bạn phải nghỉ ngơi"
+  },
+  "prerequisites": [
+    "fr-a2-w20-d01"
+  ],
+  "outcomes": [
+    {
+      "id": "o-devoir",
+      "en": "Use devoir for obligation: je dois rester au lit, vous devez boire de l’eau.",
+      "vi": "Dùng devoir chỉ sự bắt buộc: je dois rester au lit, vous devez boire de l’eau."
+    },
+    {
+      "id": "o-doctor-visit",
+      "en": "Follow a doctor’s appointment: symptoms, diagnosis, instructions.",
+      "vi": "Hiểu một buổi khám bệnh: triệu chứng, chẩn đoán, lời dặn."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-fievre",
+      "fr": "fièvre",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "fièvres",
+      "ipa": "fjɛvʁ",
+      "en": "fever, temperature",
+      "vi": "sốt",
+      "ex": {
+        "fr": "Il a 38,5 de fièvre.",
+        "en": "He has a temperature of 38.5.",
+        "vi": "Cậu ấy sốt 38,5 độ."
+      },
+      "note": {
+        "en": "avoir de la fièvre = to have a temperature.",
+        "vi": "avoir de la fièvre = bị sốt."
+      }
+    },
+    {
+      "id": "v-tousser",
+      "fr": "tousser",
+      "pos": "verb",
+      "ipa": "tu.se",
+      "en": "to cough",
+      "vi": "ho",
+      "ex": {
+        "fr": "Je tousse depuis trois jours.",
+        "en": "I have been coughing for three days.",
+        "vi": "Tôi ho đã ba ngày nay."
+      },
+      "note": null
+    },
+    {
+      "id": "v-rhume",
+      "fr": "rhume",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "rhumes",
+      "ipa": "ʁym",
+      "en": "cold (illness)",
+      "vi": "cảm lạnh",
+      "ex": {
+        "fr": "Ce n’est pas grave : c’est un rhume.",
+        "en": "It’s nothing serious: it’s a cold.",
+        "vi": "Không có gì nghiêm trọng: chỉ là cảm lạnh."
+      },
+      "note": {
+        "en": "The h is silent: un rhume [ʁym].",
+        "vi": "Chữ h câm: un rhume [ʁym]."
+      }
+    },
+    {
+      "id": "v-grippe",
+      "fr": "grippe",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "grippes",
+      "ipa": "gʁip",
+      "en": "flu",
+      "vi": "cúm",
+      "ex": {
+        "fr": "La grippe est plus forte qu’un rhume.",
+        "en": "Flu is stronger than a cold.",
+        "vi": "Cúm nặng hơn cảm lạnh."
+      },
+      "note": null
+    },
+    {
+      "id": "v-medicament",
+      "fr": "médicament",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "médicaments",
+      "ipa": "me.di.ka.mɑ̃",
+      "en": "medicine, medication",
+      "vi": "thuốc",
+      "ex": {
+        "fr": "Prenez ce médicament matin et soir.",
+        "en": "Take this medicine morning and evening.",
+        "vi": "Uống thuốc này sáng và tối."
+      },
+      "note": null
+    },
+    {
+      "id": "v-ordonnance",
+      "fr": "ordonnance",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "ordonnances",
+      "ipa": "ɔʁ.dɔ.nɑ̃s",
+      "en": "prescription",
+      "vi": "đơn thuốc",
+      "ex": {
+        "fr": "Voici l’ordonnance pour la pharmacie.",
+        "en": "Here is the prescription for the pharmacy.",
+        "vi": "Đây là đơn thuốc để mua ở hiệu thuốc."
+      },
+      "note": null
+    },
+    {
+      "id": "v-sesentir",
+      "fr": "se sentir",
+      "pos": "verb",
+      "ipa": "sə sɑ̃.tiʁ",
+      "en": "to feel",
+      "vi": "cảm thấy",
+      "ex": {
+        "fr": "Je me sens fatigué depuis lundi.",
+        "en": "I have felt tired since Monday.",
+        "vi": "Tôi thấy mệt từ thứ hai."
+      },
+      "note": {
+        "en": "A week-17 reflexive: je me sens, tu te sens, il se sent.",
+        "vi": "Động từ phản thân như tuần 17: je me sens, tu te sens, il se sent."
+      }
+    },
+    {
+      "id": "v-docteur",
+      "fr": "docteur",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "docteurs",
+      "ipa": "dɔk.tœʁ",
+      "en": "doctor (also the title)",
+      "vi": "bác sĩ (cũng là cách xưng hô)",
+      "ex": {
+        "fr": "Bonjour, docteur. — Bonjour, asseyez-vous.",
+        "en": "Hello, doctor. — Hello, have a seat.",
+        "vi": "Chào bác sĩ. — Chào bạn, mời ngồi."
+      },
+      "note": {
+        "en": "The profession is le médecin (week 2); you address them as docteur.",
+        "vi": "Nghề là le médecin (tuần 2); khi xưng hô thì gọi docteur."
+      }
+    },
+    {
+      "id": "v-grave",
+      "fr": "grave",
+      "pos": "adjective",
+      "ipa": "gʁav",
+      "en": "serious",
+      "vi": "nghiêm trọng",
+      "ex": {
+        "fr": "Ce n’est pas grave !",
+        "en": "It’s not serious! / No worries!",
+        "vi": "Không nghiêm trọng đâu! / Không sao đâu!"
+      },
+      "note": {
+        "en": "Ce n’est pas grave also just means “no problem”.",
+        "vi": "Ce n’est pas grave cũng chỉ có nghĩa “không sao”."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w20d02-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-doctor-visit"
+      ],
+      "title": {
+        "en": "New words: the appointment",
+        "vi": "Từ mới: buổi khám"
+      },
+      "words": [
+        "v-fievre",
+        "v-tousser",
+        "v-rhume",
+        "v-grippe",
+        "v-medicament",
+        "v-ordonnance",
+        "v-sesentir",
+        "v-docteur",
+        "v-grave"
+      ],
+      "steps": [
+        {
+          "id": "w20d02-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "health",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "la fièvre",
+                {
+                  "en": "the fever",
+                  "vi": "sốt"
+                }
+              ],
+              [
+                "tousser",
+                {
+                  "en": "to cough",
+                  "vi": "ho"
+                }
+              ],
+              [
+                "le rhume",
+                {
+                  "en": "the cold",
+                  "vi": "cảm lạnh"
+                }
+              ],
+              [
+                "le médicament",
+                {
+                  "en": "the medicine",
+                  "vi": "thuốc"
+                }
+              ],
+              [
+                "l’ordonnance",
+                {
+                  "en": "the prescription",
+                  "vi": "đơn thuốc"
+                }
+              ],
+              [
+                "se sentir",
+                {
+                  "en": "to feel",
+                  "vi": "cảm thấy"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w20d02-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "health",
+            "prompt": {
+              "en": "Plus fort qu’un rhume :",
+              "vi": "Nặng hơn cảm lạnh:"
+            },
+            "options": [
+              "la grippe",
+              "la fièvre",
+              "la gorge"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "la grippe = the flu.",
+              "vi": "la grippe = cúm."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w20d02-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-devoir"
+      ],
+      "title": {
+        "en": "Grammar: devoir — what you must do",
+        "vi": "Ngữ pháp: devoir — điều bạn phải làm"
+      },
+      "grammarTopic": {
+        "id": "g-devoir",
+        "level": "a2",
+        "title": {
+          "en": "devoir + infinitive: obligation",
+          "vi": "devoir + động từ nguyên mẫu: sự bắt buộc"
+        }
+      },
+      "steps": [
+        {
+          "id": "w20d02-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "A new modal verb",
+            "vi": "Một động từ khuyết thiếu mới"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "You know vouloir and pouvoir (week 10). The third of the family is devoir (must, to have to): je dois, tu dois, il doit, nous devons, vous devez, ils doivent + infinitive. Vous devez rester au lit. Negative = must not: Tu ne dois pas sortir ce soir !",
+                "vi": "Bạn đã biết vouloir và pouvoir (tuần 10). Động từ thứ ba trong gia đình là devoir (phải): je dois, tu dois, il doit, nous devons, vous devez, ils doivent + động từ nguyên mẫu. Vous devez rester au lit. Phủ định = không được: Tu ne dois pas sortir ce soir !"
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Say [dwa] for dois / doit, [dwav] for doivent. And yes — les devoirs (homework, week 16) are literally “the things you must do”!",
+                "vi": "Đọc [dwa] cho dois / doit, [dwav] cho doivent. Và đúng vậy — les devoirs (bài tập, tuần 16) nghĩa đen là “những việc phải làm”!"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w20d02-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "obligation",
+            "prompt": {
+              "en": "Vous êtes malade : vous … rester au lit.",
+              "vi": "Vous êtes malade: vous … rester au lit."
+            },
+            "options": [
+              "devez",
+              "devons",
+              "doivent"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "vous devez.",
+              "vi": "vous devez."
+            }
+          }
+        },
+        {
+          "id": "w20d02-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "obligation",
+            "prompt": {
+              "en": "Complete with devoir: Je ___ prendre ce médicament matin et soir.",
+              "vi": "Hoàn thành với devoir: Je ___ prendre ce médicament matin et soir."
+            },
+            "accepted": [
+              "dois"
+            ],
+            "explanation": {
+              "en": "je dois + infinitive.",
+              "vi": "je dois + động từ nguyên mẫu."
+            },
+            "frame": "Je ___ prendre ce médicament matin et soir."
+          }
+        },
+        {
+          "id": "w20d02-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "obligation",
+            "prompt": {
+              "en": "Les enfants malades ne … pas aller à l’école.",
+              "vi": "Les enfants malades ne … pas aller à l’école."
+            },
+            "options": [
+              "doit",
+              "doivent",
+              "devez"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "ils doivent [dwav].",
+              "vi": "ils doivent [dwav]."
+            }
+          }
+        },
+        {
+          "id": "w20d02-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "obligation",
+            "prompt": {
+              "en": "Make it negative: Tu dois sortir. → Tu ___ sortir.",
+              "vi": "Chuyển sang phủ định: Tu dois sortir. → Tu ___ sortir."
+            },
+            "accepted": [
+              "ne dois pas"
+            ],
+            "explanation": {
+              "en": "must not: tu ne dois pas.",
+              "vi": "không được: tu ne dois pas."
+            },
+            "frame": "Tu ___ sortir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w20d02-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 15,
+        "60": 20
+      },
+      "outcomes": [
+        "o-doctor-visit",
+        "o-devoir"
+      ],
+      "title": {
+        "en": "Listening: Minh chez le docteur Morel",
+        "vi": "Nghe: Minh ở phòng khám bác sĩ Morel"
+      },
+      "steps": [
+        {
+          "id": "w20d02-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "La consultation",
+            "vi": "La consultation"
+          },
+          "context": {
+            "en": "Tuesday 9 March. Minh sees Dr Morel — his usual doctor since week 6.",
+            "vi": "Thứ ba, ngày 9 tháng ba. Minh khám bác sĩ Morel — bác sĩ quen của cậu từ tuần 6."
+          },
+          "lines": [
+            {
+              "sp": "Dr Morel",
+              "fr": "Bonjour, Minh. Asseyez-vous. Qu’est-ce qui ne va pas ?",
+              "en": "Hello, Minh. Have a seat. What’s wrong?",
+              "vi": "Chào Minh. Mời em ngồi. Em làm sao thế?"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Bonjour, docteur. Je ne me sens pas bien : j’ai mal à la gorge depuis samedi, je tousse, et ce matin j’avais mal à la tête.",
+              "en": "Hello, doctor. I don’t feel well: my throat has hurt since Saturday, I’m coughing, and this morning my head hurt.",
+              "vi": "Chào bác sĩ. Em thấy không khỏe: em đau họng từ thứ bảy, em ho, và sáng nay còn đau đầu."
+            },
+            {
+              "sp": "Dr Morel",
+              "fr": "Vous avez de la fièvre ?",
+              "en": "Do you have a temperature?",
+              "vi": "Em có sốt không?"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Oui, 38,5 ce matin.",
+              "en": "Yes, 38.5 this morning.",
+              "vi": "Có ạ, sáng nay 38,5 độ."
+            },
+            {
+              "sp": "Dr Morel",
+              "fr": "Bon… La gorge est rouge, mais ce n’est pas grave : c’est une petite grippe. Voici l’ordonnance : un médicament matin et soir, pendant cinq jours.",
+              "en": "Right… Your throat is red, but it’s not serious: it’s a mild flu. Here’s the prescription: one medicine morning and evening, for five days.",
+              "vi": "Nào… Họng em đỏ, nhưng không nghiêm trọng: chỉ là cúm nhẹ. Đây là đơn thuốc: một loại thuốc uống sáng và tối, trong năm ngày."
+            },
+            {
+              "sp": "Minh",
+              "fr": "Je peux aller en cours ce soir ?",
+              "en": "Can I go to class this evening?",
+              "vi": "Tối nay em đi học được không ạ?"
+            },
+            {
+              "sp": "Dr Morel",
+              "fr": "Non ! Vous devez rester au lit deux jours, boire beaucoup d’eau et dormir. Et vous ne devez pas faire de sport cette semaine.",
+              "en": "No! You must stay in bed for two days, drink lots of water and sleep. And you must not do any sport this week.",
+              "vi": "Không! Em phải nằm nghỉ hai ngày, uống thật nhiều nước và ngủ. Và tuần này em không được chơi thể thao."
+            },
+            {
+              "sp": "Minh",
+              "fr": "D’accord, docteur. Merci !",
+              "en": "OK, doctor. Thank you!",
+              "vi": "Vâng ạ, bác sĩ. Em cảm ơn!"
+            }
+          ],
+          "glossary": [
+            [
+              "Asseyez-vous.",
+              {
+                "en": "Have a seat.",
+                "vi": "Mời ngồi."
+              }
+            ],
+            [
+              "Qu’est-ce qui ne va pas ?",
+              {
+                "en": "What’s wrong?",
+                "vi": "Bạn làm sao thế?"
+              }
+            ],
+            [
+              "la consultation",
+              {
+                "en": "the (medical) appointment",
+                "vi": "buổi khám"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w20d02-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "health",
+            "prompt": {
+              "en": "What are Minh’s symptoms?",
+              "vi": "Triệu chứng của Minh là gì?"
+            },
+            "options": [
+              "Sore throat, cough, headache, fever",
+              "Stomach ache and backache",
+              "Earache only"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "mal à la gorge, je tousse, mal à la tête, 38,5.",
+              "vi": "mal à la gorge, je tousse, mal à la tête, 38,5."
+            },
+            "optionsVi": [
+              "Đau họng, ho, đau đầu, sốt",
+              "Đau bụng và đau lưng",
+              "Chỉ đau tai"
+            ]
+          }
+        },
+        {
+          "id": "w20d02-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "health",
+            "prompt": {
+              "en": "What is the diagnosis?",
+              "vi": "Chẩn đoán là gì?"
+            },
+            "options": [
+              "A serious illness",
+              "A mild flu",
+              "A broken arm"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "ce n’est pas grave : c’est une petite grippe.",
+              "vi": "ce n’est pas grave : c’est une petite grippe."
+            },
+            "optionsVi": [
+              "Bệnh nghiêm trọng",
+              "Cúm nhẹ",
+              "Gãy tay"
+            ]
+          }
+        },
+        {
+          "id": "w20d02-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "obligation",
+            "prompt": {
+              "en": "How must Minh take the medicine?",
+              "vi": "Minh phải uống thuốc thế nào?"
+            },
+            "options": [
+              "Morning and evening, for five days",
+              "Once a day, for two days",
+              "Only with fever"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "matin et soir, pendant cinq jours.",
+              "vi": "matin et soir, pendant cinq jours."
+            },
+            "optionsVi": [
+              "Sáng và tối, trong năm ngày",
+              "Mỗi ngày một lần, trong hai ngày",
+              "Chỉ khi sốt"
+            ]
+          }
+        },
+        {
+          "id": "w20d02-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "obligation",
+            "prompt": {
+              "en": "What must Minh NOT do?",
+              "vi": "Minh KHÔNG được làm gì?"
+            },
+            "options": [
+              "Drink water",
+              "Sleep",
+              "Do sport this week"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "vous ne devez pas faire de sport.",
+              "vi": "vous ne devez pas faire de sport."
+            },
+            "optionsVi": [
+              "Uống nước",
+              "Ngủ",
+              "Chơi thể thao tuần này"
+            ]
+          }
+        },
+        {
+          "id": "w20d02-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "obligation",
+            "prompt": {
+              "en": "Listen. What must she do?",
+              "vi": "Nghe. Cô ấy phải làm gì?"
+            },
+            "options": [
+              "Stay in bed",
+              "Go to the pharmacy",
+              "Phone the doctor"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "aller à la pharmacie avec l’ordonnance.",
+              "vi": "aller à la pharmacie avec l’ordonnance."
+            },
+            "audio": "Vous devez aller à la pharmacie avec cette ordonnance.",
+            "optionsVi": [
+              "Nằm nghỉ",
+              "Đến hiệu thuốc",
+              "Gọi cho bác sĩ"
+            ]
+          }
+        },
+        {
+          "id": "w20d02-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Vous devez rester au lit et boire beaucoup d’eau."
+            ],
+            "explanation": {
+              "en": "devez + two infinitives.",
+              "vi": "devez + hai động từ nguyên mẫu."
+            },
+            "audio": "Vous devez rester au lit et boire beaucoup d’eau.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w20d02-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-devoir"
+      ],
+      "title": {
+        "en": "Pronunciation: dois, doit, doivent",
+        "vi": "Phát âm: dois, doit, doivent"
+      },
+      "steps": [
+        {
+          "id": "w20d02-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "One sound for three forms",
+            "vi": "Một âm cho ba dạng"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "je dois, tu dois, il doit are all [dwa]; ils doivent is [dwav] — the only spoken difference in the singular family. tousser is [tu.se]; rhume starts [ʁy], the h is silent.",
+                "vi": "je dois, tu dois, il doit đều đọc [dwa]; ils doivent là [dwav] — khác biệt duy nhất khi nói. tousser đọc [tu.se]; rhume bắt đầu [ʁy], chữ h câm."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Hear the difference: il doit [dwa] partir / ils doivent [dwav] partir.",
+                "vi": "Nghe sự khác biệt: il doit [dwa] partir / ils doivent [dwav] partir."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w20d02-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "obligation",
+            "prompt": {
+              "en": "Listen. One person or several?",
+              "vi": "Nghe. Một người hay nhiều người?"
+            },
+            "options": [
+              "il doit",
+              "ils doivent"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[dwav]: doivent.",
+              "vi": "[dwav]: doivent."
+            },
+            "audio": "Ils doivent rester au lit."
+          }
+        },
+        {
+          "id": "w20d02-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "obligation",
+            "prompt": {
+              "en": "Listen. One person or several?",
+              "vi": "Nghe. Một người hay nhiều người?"
+            },
+            "options": [
+              "elle doit",
+              "elles doivent"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[dwa]: doit.",
+              "vi": "[dwa]: doit."
+            },
+            "audio": "Elle doit prendre un médicament."
+          }
+        },
+        {
+          "id": "w20d02-p-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "health",
+            "prompt": {
+              "en": "Listen. rhume or légume?",
+              "vi": "Nghe. rhume hay légume?"
+            },
+            "options": [
+              "un rhume",
+              "un légume"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[ʁym]: rhume.",
+              "vi": "[ʁym]: rhume."
+            },
+            "audio": "Ce n’est pas grave, c’est un rhume."
+          }
+        },
+        {
+          "id": "w20d02-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Je tousse et j’ai de la fièvre."
+            ],
+            "explanation": {
+              "en": "tousse with double s; de la fièvre.",
+              "vi": "tousse với hai chữ s; de la fièvre."
+            },
+            "audio": "Je tousse et j’ai de la fièvre.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w20d02-produce",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-doctor-visit"
+      ],
+      "title": {
+        "en": "Speaking and writing: the patient",
+        "vi": "Nói và viết: bệnh nhân"
+      },
+      "steps": [
+        {
+          "id": "w20d02-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "You are at the doctor’s. Describe three symptoms and say since when.",
+            "vi": "Bạn đang ở phòng khám. Miêu tả ba triệu chứng và nói từ khi nào."
+          },
+          "question": "Bonjour ! Qu’est-ce qui ne va pas ?",
+          "reference": "Bonjour, docteur. Je ne me sens pas bien depuis lundi : j’ai mal à la tête, je tousse beaucoup, et j’ai de la fièvre — 38 ce matin."
+        },
+        {
+          "id": "w20d02-w1",
+          "kind": "write",
+          "skill": "writing",
+          "optional45": true,
+          "prompt": {
+            "en": "Write the doctor’s two instructions for a friend with a cold: one devoir, one ne pas devoir.",
+            "vi": "Viết hai lời dặn của bác sĩ cho một người bạn bị cảm: một câu devoir, một câu ne pas devoir."
+          },
+          "model": "Tu dois boire beaucoup d’eau et dormir. Tu ne dois pas sortir ce soir !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(dois|doit|devez|devons|doivent) [a-zéèêâîôç]+",
+              "label": {
+                "en": "devoir + infinitive.",
+                "vi": "Đã có devoir + nguyên mẫu."
+              },
+              "miss": {
+                "en": "Give an order: tu dois dormir…",
+                "vi": "Ra y lệnh: tu dois dormir…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])ne (dois|doit|devez|devons|doivent) pas(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A must-not.",
+                "vi": "Đã có điều không được làm."
+              },
+              "miss": {
+                "en": "Forbid something: tu ne dois pas…",
+                "vi": "Cấm một việc: tu ne dois pas…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "devoir + infinitive, never two conjugated verbs.",
+              "vi": "devoir + động từ nguyên mẫu, không chia hai động từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w20d02-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-devoir"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w20d02-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "obligation",
+            "prompt": {
+              "en": "Nous … prendre rendez-vous chez le médecin.",
+              "vi": "Nous … prendre rendez-vous chez le médecin."
+            },
+            "options": [
+              "devons",
+              "devez",
+              "doivent"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "nous devons.",
+              "vi": "nous devons."
+            }
+          }
+        },
+        {
+          "id": "w20d02-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "health",
+            "prompt": {
+              "en": "Complete with se sentir: Je ___ mieux depuis hier !",
+              "vi": "Hoàn thành với se sentir: Je ___ mieux depuis hier !"
+            },
+            "accepted": [
+              "me sens"
+            ],
+            "explanation": {
+              "en": "je me sens mieux.",
+              "vi": "je me sens mieux."
+            },
+            "frame": "Je ___ mieux depuis hier !"
+          }
+        },
+        {
+          "id": "w20d02-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "health",
+            "prompt": {
+              "en": "Review from day 1: Elle a mal … oreilles.",
+              "vi": "Ôn ngày 1: Elle a mal … oreilles."
+            },
+            "options": [
+              "à la",
+              "aux",
+              "au"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "les oreilles → aux.",
+              "vi": "les oreilles → aux."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

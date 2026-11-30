@@ -1,0 +1,924 @@
+{
+  "id": "fr-a2-w20-d03",
+  "language": "fr",
+  "level": "a2",
+  "week": 20,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "A careless scripted edit briefly corrupted one question (caught by the build and repaired). The medicine label advises seeing a doctor after five days and keeps doses realistic; il faut is introduced for general rules and contrasted with devoir. Toussol (fictional brand) added to the allow list."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Honey, lemon and rest: reading advice",
+    "vi": "Mật ong, chanh và nghỉ ngơi: đọc lời khuyên"
+  },
+  "prerequisites": [
+    "fr-a2-w20-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-ilfaut",
+      "en": "Understand and give general advice with il faut / il ne faut pas + infinitive.",
+      "vi": "Hiểu và đưa ra lời khuyên chung với il faut / il ne faut pas + động từ nguyên mẫu."
+    },
+    {
+      "id": "o-read-label",
+      "en": "Read health texts: an advice column and a medicine label (doses, times per day).",
+      "vi": "Đọc văn bản sức khỏe: mục lời khuyên và nhãn thuốc (liều, số lần mỗi ngày)."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-conseil",
+      "fr": "conseil",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "conseils",
+      "ipa": "kɔ̃.sɛj",
+      "en": "piece of advice, tip",
+      "vi": "lời khuyên",
+      "ex": {
+        "fr": "Un bon conseil : reste au lit !",
+        "en": "A good piece of advice: stay in bed!",
+        "vi": "Một lời khuyên hay: hãy nằm nghỉ!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-ilfaut",
+      "fr": "il faut",
+      "pos": "phrase",
+      "ipa": "il fo",
+      "en": "you have to, one must",
+      "vi": "cần phải, phải",
+      "ex": {
+        "fr": "Il faut boire beaucoup d’eau.",
+        "en": "You have to drink lots of water.",
+        "vi": "Cần phải uống thật nhiều nước."
+      },
+      "note": {
+        "en": "Always il, for everyone in general. Negative: il ne faut pas…",
+        "vi": "Luôn dùng il, cho mọi người nói chung. Phủ định: il ne faut pas…"
+      }
+    },
+    {
+      "id": "v-sirop",
+      "fr": "sirop",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "sirops",
+      "ipa": "si.ʁo",
+      "en": "syrup (medicine or sweet)",
+      "vi": "si rô (thuốc hoặc nước ngọt)",
+      "ex": {
+        "fr": "Prenez le sirop trois fois par jour.",
+        "en": "Take the syrup three times a day.",
+        "vi": "Uống si rô ba lần mỗi ngày."
+      },
+      "note": null
+    },
+    {
+      "id": "v-parjour",
+      "fr": "par jour",
+      "pos": "phrase",
+      "ipa": "paʁ ʒuʁ",
+      "en": "per day, a day",
+      "vi": "mỗi ngày",
+      "ex": {
+        "fr": "Trois fois par jour, après les repas.",
+        "en": "Three times a day, after meals.",
+        "vi": "Ba lần mỗi ngày, sau bữa ăn."
+      },
+      "note": {
+        "en": "Also par semaine, par mois (week 18: le loyer par mois).",
+        "vi": "Cũng có par semaine, par mois (tuần 18: le loyer par mois)."
+      }
+    },
+    {
+      "id": "v-miel",
+      "fr": "miel",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "miels",
+      "ipa": "mjɛl",
+      "en": "honey",
+      "vi": "mật ong",
+      "ex": {
+        "fr": "Du thé avec du miel et du citron !",
+        "en": "Tea with honey and lemon!",
+        "vi": "Trà với mật ong và chanh!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-citron",
+      "fr": "citron",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "citrons",
+      "ipa": "si.tʁɔ̃",
+      "en": "lemon",
+      "vi": "chanh",
+      "ex": {
+        "fr": "Le citron est bon pour la gorge.",
+        "en": "Lemon is good for the throat.",
+        "vi": "Chanh tốt cho họng."
+      },
+      "note": null
+    },
+    {
+      "id": "v-sesoigner",
+      "fr": "se soigner",
+      "pos": "verb",
+      "ipa": "sə swa.ɲe",
+      "en": "to look after yourself, to treat an illness",
+      "vi": "tự chăm sóc, chữa bệnh",
+      "ex": {
+        "fr": "Soigne-toi bien !",
+        "en": "Get well soon! (Look after yourself!)",
+        "vi": "Giữ gìn sức khỏe, mau khỏe nhé!"
+      },
+      "note": {
+        "en": "A week-17 reflexive. Soigne-toi bien ! closes a message to someone ill.",
+        "vi": "Động từ phản thân như tuần 17. Soigne-toi bien ! dùng để kết thúc tin nhắn gửi người ốm."
+      }
+    },
+    {
+      "id": "v-repos",
+      "fr": "repos",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "repos",
+      "ipa": "ʁə.po",
+      "en": "rest",
+      "vi": "sự nghỉ ngơi",
+      "ex": {
+        "fr": "Le meilleur médicament, c’est le repos.",
+        "en": "The best medicine is rest.",
+        "vi": "Liều thuốc tốt nhất là nghỉ ngơi."
+      },
+      "note": {
+        "en": "From se reposer (week 17).",
+        "vi": "Từ se reposer (tuần 17)."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w20d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-ilfaut"
+      ],
+      "title": {
+        "en": "New words: home remedies",
+        "vi": "Từ mới: các bài thuốc tại nhà"
+      },
+      "words": [
+        "v-conseil",
+        "v-ilfaut",
+        "v-sirop",
+        "v-parjour",
+        "v-miel",
+        "v-citron",
+        "v-sesoigner",
+        "v-repos"
+      ],
+      "steps": [
+        {
+          "id": "w20d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "health",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le conseil",
+                {
+                  "en": "the advice",
+                  "vi": "lời khuyên"
+                }
+              ],
+              [
+                "le sirop",
+                {
+                  "en": "the syrup",
+                  "vi": "si rô"
+                }
+              ],
+              [
+                "le miel",
+                {
+                  "en": "the honey",
+                  "vi": "mật ong"
+                }
+              ],
+              [
+                "le citron",
+                {
+                  "en": "the lemon",
+                  "vi": "chanh"
+                }
+              ],
+              [
+                "se soigner",
+                {
+                  "en": "to look after yourself",
+                  "vi": "tự chăm sóc"
+                }
+              ],
+              [
+                "le repos",
+                {
+                  "en": "the rest",
+                  "vi": "sự nghỉ ngơi"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w20d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "health",
+            "prompt": {
+              "en": "« Trois fois … jour » (three times a day)",
+              "vi": "« Trois fois … jour » (ba lần mỗi ngày)"
+            },
+            "options": [
+              "pour",
+              "par",
+              "de"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "par jour.",
+              "vi": "par jour."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w20d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-ilfaut"
+      ],
+      "title": {
+        "en": "Grammar: il faut — advice for everyone",
+        "vi": "Ngữ pháp: il faut — lời khuyên cho mọi người"
+      },
+      "grammarTopic": {
+        "id": "g-il-faut",
+        "level": "a2",
+        "title": {
+          "en": "il faut / il ne faut pas + infinitive; devoir vs il faut",
+          "vi": "il faut / il ne faut pas + động từ nguyên mẫu; devoir và il faut"
+        }
+      },
+      "steps": [
+        {
+          "id": "w20d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "One little verb for all rules",
+            "vi": "Một động từ nhỏ cho mọi quy tắc"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "il faut + infinitive gives a rule or general advice: Il faut dormir huit heures. It only exists with il. Negative: Il ne faut pas sortir sans manteau. Compare devoir (day 2), which points at a person: Tu dois dormir (you, specifically) — Il faut dormir (everyone, in general).",
+                "vi": "il faut + động từ nguyên mẫu đưa ra quy tắc hoặc lời khuyên chung: Il faut dormir huit heures. Nó chỉ tồn tại với il. Phủ định: Il ne faut pas sortir sans manteau. So sánh với devoir (ngày 2), vốn nhắm vào một người: Tu dois dormir (chính bạn) — Il faut dormir (mọi người nói chung)."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "In advice columns you will see all three: il faut…, vous devez…, and the imperative (buvez !, reposez-vous !).",
+                "vi": "Trong các mục lời khuyên, bạn sẽ gặp cả ba: il faut…, vous devez…, và mệnh lệnh (buvez !, reposez-vous !)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w20d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "obligation",
+            "prompt": {
+              "en": "… boire beaucoup d’eau quand on est malade.",
+              "vi": "… boire beaucoup d’eau quand on est malade."
+            },
+            "options": [
+              "Il faut",
+              "Il doit",
+              "On faut"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "General advice: il faut.",
+              "vi": "Lời khuyên chung: il faut."
+            }
+          }
+        },
+        {
+          "id": "w20d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "obligation",
+            "prompt": {
+              "en": "Make it negative: Il faut sortir ce soir. → Il ___ sortir ce soir.",
+              "vi": "Chuyển sang phủ định: Il faut sortir ce soir. → Il ___ sortir ce soir."
+            },
+            "accepted": [
+              "ne faut pas"
+            ],
+            "explanation": {
+              "en": "il ne faut pas + infinitive.",
+              "vi": "il ne faut pas + động từ nguyên mẫu."
+            },
+            "frame": "Il ___ sortir ce soir."
+          }
+        },
+        {
+          "id": "w20d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "obligation",
+            "prompt": {
+              "en": "General or personal? « Minh, tu … rester au lit ! »",
+              "vi": "Chung hay cá nhân? « Minh, tu … rester au lit ! »"
+            },
+            "options": [
+              "faut",
+              "dois",
+              "il faut"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A specific person: devoir.",
+              "vi": "Một người cụ thể: devoir."
+            }
+          }
+        },
+        {
+          "id": "w20d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "obligation",
+            "prompt": {
+              "en": "Complete: Pour la gorge, il ___ boire du thé au miel.",
+              "vi": "Hoàn thành: Pour la gorge, il ___ boire du thé au miel."
+            },
+            "accepted": [
+              "faut"
+            ],
+            "explanation": {
+              "en": "il faut + infinitive.",
+              "vi": "il faut + động từ nguyên mẫu."
+            },
+            "frame": "Pour la gorge, il ___ boire du thé au miel."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w20d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 18,
+        "60": 24
+      },
+      "outcomes": [
+        "o-ilfaut",
+        "o-read-label"
+      ],
+      "title": {
+        "en": "Reading: advice, a label, a kind message",
+        "vi": "Đọc: lời khuyên, nhãn thuốc, một tin nhắn ấm áp"
+      },
+      "steps": [
+        {
+          "id": "w20d03-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "Contre le rhume : cinq conseils",
+            "vi": "Contre le rhume : cinq conseils"
+          },
+          "words": 78,
+          "origin": "original",
+          "intro": {
+            "en": "From the health page of a (fictional) free magazine.",
+            "vi": "Từ trang sức khỏe của một tạp chí miễn phí (hư cấu)."
+          },
+          "paras": [
+            "Un rhume ? Pas de panique : voici cinq conseils simples.",
+            "1. Il faut boire beaucoup : de l’eau, du thé au miel et au citron.",
+            "2. Il faut dormir plus que d’habitude. Le meilleur médicament, c’est le repos !",
+            "3. Il faut se laver les mains souvent — pour vous et pour les autres.",
+            "4. Il ne faut pas faire de sport avec de la fièvre.",
+            "5. La gorge ou les oreilles ont très mal depuis trois jours ? Alors il faut voir un médecin."
+          ],
+          "annotations": {
+            "a-autres": {
+              "fr": "les autres",
+              "en": "other people",
+              "vi": "những người khác",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w20d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "health",
+            "prompt": {
+              "en": "What is “the best medicine”?",
+              "vi": "“Liều thuốc tốt nhất” là gì?"
+            },
+            "options": [
+              "Syrup",
+              "Rest",
+              "Tea"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Le meilleur médicament, c’est le repos !",
+              "vi": "Le meilleur médicament, c’est le repos !"
+            },
+            "optionsVi": [
+              "Si rô",
+              "Nghỉ ngơi",
+              "Trà"
+            ]
+          }
+        },
+        {
+          "id": "w20d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "obligation",
+            "prompt": {
+              "en": "What must you NOT do with a fever?",
+              "vi": "Khi sốt, KHÔNG được làm gì?"
+            },
+            "options": [
+              "Sleep",
+              "Drink tea",
+              "Do sport"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Il ne faut pas faire de sport avec de la fièvre.",
+              "vi": "Il ne faut pas faire de sport avec de la fièvre."
+            },
+            "optionsVi": [
+              "Ngủ",
+              "Uống trà",
+              "Chơi thể thao"
+            ]
+          }
+        },
+        {
+          "id": "w20d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "health",
+            "prompt": {
+              "en": "When should you see a doctor?",
+              "vi": "Khi nào nên đi khám bác sĩ?"
+            },
+            "options": [
+              "After one day of cough",
+              "If the throat or ears have hurt badly for three days",
+              "Never, for a cold"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "depuis trois jours ? Alors il faut voir un médecin.",
+              "vi": "depuis trois jours ? Alors il faut voir un médecin."
+            },
+            "optionsVi": [
+              "Sau một ngày ho",
+              "Nếu họng hoặc tai đau nhiều đã ba ngày",
+              "Cảm lạnh thì không bao giờ cần"
+            ]
+          }
+        },
+        {
+          "id": "w20d03-r-text2",
+          "kind": "reading",
+          "heading": {
+            "en": "Sirop Toussol — mode d’emploi",
+            "vi": "Sirop Toussol — mode d’emploi"
+          },
+          "words": 52,
+          "origin": "original",
+          "intro": {
+            "en": "The label of Minh’s (fictional) cough syrup.",
+            "vi": "Nhãn chai si rô ho (hư cấu) của Minh."
+          },
+          "paras": [
+            "Sirop Toussol — contre la toux.",
+            "Adultes : trois fois par jour, après les repas.",
+            "Enfants de 6 à 12 ans : deux fois par jour.",
+            "Il ne faut pas prendre ce médicament avant de conduire.",
+            "Il faut garder ce sirop loin des enfants. À prendre pendant cinq jours au maximum : après, il faut voir un médecin."
+          ],
+          "annotations": {
+            "a-toux": {
+              "fr": "la toux",
+              "en": "the cough",
+              "vi": "cơn ho",
+              "note": {
+                "en": "From tousser (day 2).",
+                "vi": "Từ tousser (ngày 2)."
+              }
+            },
+            "a-conduire": {
+              "fr": "conduire",
+              "en": "to drive",
+              "vi": "lái xe",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w20d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "health",
+            "prompt": {
+              "en": "How often do adults take the syrup?",
+              "vi": "Người lớn uống si rô mấy lần?"
+            },
+            "options": [
+              "Three times a day, after meals",
+              "Twice a day",
+              "Only in the evening"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Adultes : trois fois par jour, après les repas.",
+              "vi": "Adultes : trois fois par jour, après les repas."
+            },
+            "optionsVi": [
+              "Ba lần mỗi ngày, sau bữa ăn",
+              "Hai lần mỗi ngày",
+              "Chỉ buổi tối"
+            ]
+          }
+        },
+        {
+          "id": "w20d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "obligation",
+            "prompt": {
+              "en": "What must you not do after taking it?",
+              "vi": "Sau khi uống, không được làm gì?"
+            },
+            "options": [
+              "Eat",
+              "Sleep",
+              "Drive"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Il ne faut pas prendre ce médicament avant de conduire.",
+              "vi": "Il ne faut pas prendre ce médicament avant de conduire."
+            },
+            "optionsVi": [
+              "Ăn",
+              "Ngủ",
+              "Lái xe"
+            ]
+          }
+        },
+        {
+          "id": "w20d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "health",
+            "prompt": {
+              "en": "What happens after five days of syrup?",
+              "vi": "Sau năm ngày dùng si rô thì sao?"
+            },
+            "options": [
+              "You stop and see a doctor",
+              "You double the dose",
+              "Nothing special"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "cinq jours au maximum : après, il faut voir un médecin.",
+              "vi": "cinq jours au maximum : après, il faut voir un médecin."
+            },
+            "optionsVi": [
+              "Ngừng thuốc và đi khám bác sĩ",
+              "Tăng gấp đôi liều",
+              "Không có gì đặc biệt"
+            ]
+          }
+        },
+        {
+          "id": "w20d03-r-text3",
+          "kind": "reading",
+          "heading": {
+            "en": "Le message de Sofia",
+            "vi": "Le message de Sofia"
+          },
+          "words": 54,
+          "origin": "original",
+          "intro": {
+            "en": "Sofia, the class’s nurse, writes to Anna, still in bed.",
+            "vi": "Sofia, y tá của lớp, nhắn cho Anna, vẫn đang nằm nghỉ."
+          },
+          "paras": [
+            "Coucou Anna, comment tu te sens ce soir ?",
+            "Conseil d’infirmière : il faut dormir, boire chaud et prendre ta température matin et soir. Avec de la fièvre après jeudi, il faut appeler ton médecin.",
+            "Il ne faut pas revenir en cours trop tôt — le cours peut attendre, ta santé non !",
+            "Repose-toi bien. Bises, Sofia"
+          ],
+          "annotations": {
+            "a-coucou": {
+              "fr": "Coucou",
+              "en": "Hi (very informal)",
+              "vi": "Chào (rất thân mật)",
+              "note": null
+            },
+            "a-temperature": {
+              "fr": "la température",
+              "en": "the temperature",
+              "vi": "nhiệt độ",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w20d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "health",
+            "prompt": {
+              "en": "What should Anna check morning and evening?",
+              "vi": "Anna nên kiểm tra gì sáng và tối?"
+            },
+            "options": [
+              "Her temperature",
+              "Her emails",
+              "Her throat"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "prendre ta température matin et soir.",
+              "vi": "prendre ta température matin et soir."
+            },
+            "optionsVi": [
+              "Nhiệt độ",
+              "Email",
+              "Họng"
+            ]
+          }
+        },
+        {
+          "id": "w20d03-r-q8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "obligation",
+            "prompt": {
+              "en": "« Il ne faut pas revenir en cours trop tôt » means…",
+              "vi": "« Il ne faut pas revenir en cours trop tôt » nghĩa là…"
+            },
+            "options": [
+              "Come back quickly",
+              "Don’t come back too early",
+              "Never come back"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "il ne faut pas = one must not.",
+              "vi": "il ne faut pas = không nên, không được."
+            },
+            "optionsVi": [
+              "Hãy quay lại nhanh",
+              "Đừng quay lại quá sớm",
+              "Đừng bao giờ quay lại"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w20d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-ilfaut"
+      ],
+      "title": {
+        "en": "Writing: your three tips",
+        "vi": "Viết: ba lời khuyên của bạn"
+      },
+      "steps": [
+        {
+          "id": "w20d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write three tips against tiredness (or stress): two with il faut, one with il ne faut pas. Add one home remedy from your country!",
+            "vi": "Viết ba lời khuyên chống mệt mỏi (hoặc căng thẳng): hai câu với il faut, một câu với il ne faut pas. Thêm một bài thuốc dân gian của nước bạn!"
+          },
+          "model": "Contre la fatigue, il faut dormir huit heures et il faut marcher un peu tous les jours. Il ne faut pas boire de café après 17 h ! Et le conseil de ma grand-mère : il faut boire un thé au gingembre, chaud, le soir.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])[Ii]l faut [a-zéèêâîôç]+",
+              "label": {
+                "en": "il faut + infinitive.",
+                "vi": "Đã có il faut + nguyên mẫu."
+              },
+              "miss": {
+                "en": "Give a rule: il faut dormir…",
+                "vi": "Đưa ra quy tắc: il faut dormir…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])[Ii]l ne faut pas(?![a-zà-ÿœ])",
+              "label": {
+                "en": "il ne faut pas.",
+                "vi": "Đã có il ne faut pas."
+              },
+              "miss": {
+                "en": "Forbid something: il ne faut pas…",
+                "vi": "Cấm một việc: il ne faut pas…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "il faut + infinitive, never a conjugated verb.",
+              "vi": "il faut + động từ nguyên mẫu, không chia động từ."
+            },
+            {
+              "en": "After pas: de (il ne faut pas boire de café).",
+              "vi": "Sau pas: de (il ne faut pas boire de café)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w20d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-read-label"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w20d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "obligation",
+            "prompt": {
+              "en": "devoir ou il faut ? Rule for everyone: « … se laver les mains. »",
+              "vi": "devoir hay il faut? Quy tắc cho mọi người: « … se laver les mains. »"
+            },
+            "options": [
+              "Il faut",
+              "Tu dois",
+              "Vous devez"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "General rule: il faut.",
+              "vi": "Quy tắc chung: il faut."
+            }
+          }
+        },
+        {
+          "id": "w20d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "health",
+            "prompt": {
+              "en": "Complete: Du thé au ___ et au citron pour la gorge.",
+              "vi": "Hoàn thành: Du thé au ___ et au citron pour la gorge."
+            },
+            "accepted": [
+              "miel"
+            ],
+            "explanation": {
+              "en": "du thé au miel.",
+              "vi": "du thé au miel."
+            },
+            "frame": "Du thé au ___ et au citron pour la gorge."
+          }
+        },
+        {
+          "id": "w20d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "health",
+            "prompt": {
+              "en": "Review from day 2: Vous toussez ? Vous … prendre ce sirop.",
+              "vi": "Ôn ngày 2: Vous toussez ? Vous … prendre ce sirop."
+            },
+            "options": [
+              "faut",
+              "devez",
+              "doit"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "vous devez.",
+              "vi": "vous devez."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -4,12 +4,20 @@
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (403 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (2616 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–19 authored and AI-reviewed (A1 complete, A2 in progress) — 114 of 312 sessions, 2298 graded exercises, 820 words, 114 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-11-30, after Week 19):** unit 22/22; content QA 114 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 114 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 20 (health and everyday problems: modal expressions, advice, obligation; four-week checkpoint for weeks 17–20).
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (413 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (2735 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–20 authored and AI-reviewed (A1 complete, A2 in progress) — 120 of 312 sessions, 2415 graded exercises, 863 words, 120 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-11-30, after Week 20):** unit 22/22; content QA 120 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 120 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 21 (object pronouns).
 
 ## History (newest first)
+
+## 2026-11-30 — Week 20 complete (Health and everyday problems; four-week checkpoint)
+
+Done
+- Six sessions on health and obligation: the body and avoir mal à (au / à la / à l’ / aux, article not possessive) with être malade and depuis; the doctor’s appointment (Dr Morel sees Minh’s mild flu) and devoir in full; reading advice (il faut / il ne faut pas) through a five-tips column, a fictional medicine label and nurse Sofia’s message to ill Anna; the modal toolbox (vouloir, pouvoir, devoir, il faut) and the polite excuse message (apology, problem, what you can’t do, solution); the pharmacy (doses, toutes les six heures, warnings, conseiller) and giving a friend advice in three registers; day 6 is the four-week checkpoint for weeks 17–20 (12-item self-check, three per week, three listening items), with Anna’s recovery and Yuki’s arrival threading the story. 43 new words, 117 exercises. New topic labels (body, health, obligation, problems).
+- AI review pass with corrections in `docs/REVIEW_LOG.md` (a timeline fix — the class meets Monday and Wednesday, so Tuesday-writing Minh only misses Wednesday; untaught structures removed from models; a scripted edit that briefly corrupted a question, caught by the build; gimmicky options replaced); each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated (6 characters).
+
+Tests actually run: `npm run build` (0 errors; QA 120 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 120 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-11-30 — Week 19 complete (Travel and transport)
 

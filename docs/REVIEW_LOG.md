@@ -294,3 +294,16 @@ Rules checked and found accurate: imparfait from the nous stem with -ais, -ais, 
 | 6 Week 19 review and check | 26 | Linh’s story self-corrects j’ai couru (untaught) into je suis partie très vite. The refund FAQ keeps figures vague and the company fictional. Place names (Hội An, Vaulx-en-Velin, Tolbiac) added to the allow list. |
 
 **Recurring risk (now structural):** week 12’s ticket-buying day already taught much of the station register (aller simple, à destination de, en provenance de, guichet, voie…). Five duplicates were caught this week by checking VOCABULARY_INDEX.md and vocabcheck.js — for later travel-adjacent weeks (20 health, 24 milestone), re-read week 12 and 19 word lists before drafting.
+
+## Week 20 — Health and everyday problems; four-week checkpoint (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 The body; avoir mal à; être malade | 20 | Answers rebalanced (67%). The article-not-possessive rule cross-checked with week 17 (se brosser les dents); character facts (Nam’s football, Linh’s Paris walking) verified. |
+| 2 At the doctor’s; devoir | 19 | Fever written the French way (38,5); dosage and diagnosis kept realistic; Dr Morel is Minh’s established doctor (week 6); vous register throughout. |
+| 3 Advice and il faut; a medicine label | 17 | A careless scripted edit briefly corrupted one question — the build caught it and it was repaired; the batch-edit script lesson: always assert the old string. Toussol (fictional) added to the allow list. |
+| 4 Modal toolbox; the excuse message | 16 | **Timeline fix:** class meets Monday and Wednesday, so Minh (writing Tuesday) only misses Wednesday. dire que (week 30) removed; an emoji distractor and a joke option replaced; garage, réunion (untaught) removed; ambiguous modal items got meaning cues. |
+| 5 At the pharmacy; giving advice | 16 | Pharmacy warnings consistent with the day-3 label (no syrup before driving); carte Vitale as cultural gloss only; ph = [f]. |
+| 6 Four-week checkpoint (weeks 17–20) | 29 | Two options that gave away their answers replaced; t’asseoir (untaught s’asseoir) → te reposer. Anna’s recovery timeline, Yuki’s Wednesday 3 March arrival and the lui self-correction (object pronouns arrive in week 21) verified. |
+
+**Recurring risks:** (1) story timelines — twice this month a message contradicted the Monday/Wednesday class schedule; now checked against docs/CHARACTERS.md before writing any absence or appointment; (2) scripted batch edits must assert the exact old string, or they can silently corrupt an exercise (one was caught by the build this week).

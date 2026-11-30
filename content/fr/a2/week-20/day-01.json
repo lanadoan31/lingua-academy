@@ -1,0 +1,1118 @@
+{
+  "id": "fr-a2-w20-d01",
+  "language": "fr",
+  "level": "a2",
+  "week": 20,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Checked the avoir mal à contractions against week 9, the article-not-possessive rule against se brosser les dents (week 17), and the avoir mal / être malade split. Answers rebalanced (67% in one slot). Nam's football and Linh's Paris walking match the character sheet."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Ouch! The body and avoir mal",
+    "vi": "Ái! Cơ thể và avoir mal"
+  },
+  "prerequisites": [
+    "fr-a2-w19-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-body-pain",
+      "en": "Name the main parts of the body and say what hurts: j’ai mal à la tête, au ventre, aux jambes.",
+      "vi": "Gọi tên các bộ phận chính của cơ thể và nói chỗ đau: j’ai mal à la tête, au ventre, aux jambes."
+    },
+    {
+      "id": "o-say-ill",
+      "en": "Say you are ill and since when: je suis malade depuis dimanche.",
+      "vi": "Nói bạn bị ốm và từ khi nào: je suis malade depuis dimanche."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-tete",
+      "fr": "tête",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "têtes",
+      "ipa": "tɛt",
+      "en": "head",
+      "vi": "đầu",
+      "ex": {
+        "fr": "J’ai mal à la tête.",
+        "en": "I have a headache.",
+        "vi": "Tôi đau đầu."
+      },
+      "note": null
+    },
+    {
+      "id": "v-ventre",
+      "fr": "ventre",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "ventres",
+      "ipa": "vɑ̃tʁ",
+      "en": "stomach, belly",
+      "vi": "bụng",
+      "ex": {
+        "fr": "Trop de crêpes : j’ai mal au ventre !",
+        "en": "Too many crêpes: I have a stomach ache!",
+        "vi": "Ăn nhiều bánh crêpe quá: tôi đau bụng!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-gorge",
+      "fr": "gorge",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "gorges",
+      "ipa": "gɔʁʒ",
+      "en": "throat",
+      "vi": "họng",
+      "ex": {
+        "fr": "Elle a mal à la gorge depuis hier.",
+        "en": "Her throat has hurt since yesterday.",
+        "vi": "Cô ấy đau họng từ hôm qua."
+      },
+      "note": null
+    },
+    {
+      "id": "v-dos",
+      "fr": "dos",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "dos",
+      "ipa": "do",
+      "en": "back",
+      "vi": "lưng",
+      "ex": {
+        "fr": "Après le jardin, mon père a mal au dos.",
+        "en": "After the garden, my father’s back hurts.",
+        "vi": "Sau khi làm vườn, bố tôi đau lưng."
+      },
+      "note": {
+        "en": "The final s is silent: [do].",
+        "vi": "Âm s cuối câm: [do]."
+      }
+    },
+    {
+      "id": "v-bras",
+      "fr": "bras",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "bras",
+      "ipa": "bʁa",
+      "en": "arm",
+      "vi": "cánh tay",
+      "ex": {
+        "fr": "Il porte sa valise sur le bras.",
+        "en": "He carries his suitcase on his arm.",
+        "vi": "Anh ấy xách va li trên tay."
+      },
+      "note": {
+        "en": "Same spelling in the plural: les bras.",
+        "vi": "Số nhiều viết y hệt: les bras."
+      }
+    },
+    {
+      "id": "v-jambe",
+      "fr": "jambe",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "jambes",
+      "ipa": "ʒɑ̃b",
+      "en": "leg",
+      "vi": "chân (cẳng chân)",
+      "ex": {
+        "fr": "Après le match, Nam a mal aux jambes.",
+        "en": "After the match, Nam’s legs hurt.",
+        "vi": "Sau trận đấu, Nam đau hai chân."
+      },
+      "note": {
+        "en": "le pied (week 17) is at the end of la jambe!",
+        "vi": "le pied (tuần 17) nằm ở cuối la jambe!"
+      }
+    },
+    {
+      "id": "v-main",
+      "fr": "main",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "mains",
+      "ipa": "mɛ̃",
+      "en": "hand",
+      "vi": "bàn tay",
+      "ex": {
+        "fr": "On se lave les mains avant de manger.",
+        "en": "We wash our hands before eating.",
+        "vi": "Chúng ta rửa tay trước khi ăn."
+      },
+      "note": {
+        "en": "Feminine, although it does not end in -e.",
+        "vi": "Giống cái, dù không kết thúc bằng -e."
+      }
+    },
+    {
+      "id": "v-oreille",
+      "fr": "oreille",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "oreilles",
+      "ipa": "ɔ.ʁɛj",
+      "en": "ear",
+      "vi": "tai",
+      "ex": {
+        "fr": "Le bébé a mal à l’oreille.",
+        "en": "The baby has earache.",
+        "vi": "Em bé bị đau tai."
+      },
+      "note": null
+    },
+    {
+      "id": "v-malade",
+      "fr": "malade",
+      "pos": "adjective",
+      "ipa": "ma.lad",
+      "en": "ill, sick",
+      "vi": "ốm, bệnh",
+      "ex": {
+        "fr": "Minh est malade : il reste au lit.",
+        "en": "Minh is ill: he’s staying in bed.",
+        "vi": "Minh bị ốm: cậu ấy nằm nghỉ trên giường."
+      },
+      "note": {
+        "en": "Same form for a man or a woman. un / une malade = a sick person.",
+        "vi": "Cùng một dạng cho nam và nữ. un / une malade = người bệnh."
+      }
+    },
+    {
+      "id": "v-avoirmal",
+      "fr": "avoir mal (à)",
+      "pos": "phrase",
+      "ipa": "a.vwaʁ mal",
+      "en": "to hurt, to have a pain (in)",
+      "vi": "đau, bị đau (ở)",
+      "ex": {
+        "fr": "Où est-ce que tu as mal ? — J’ai mal au dos.",
+        "en": "Where does it hurt? — My back hurts.",
+        "vi": "Bạn đau ở đâu? — Tôi đau lưng."
+      },
+      "note": {
+        "en": "With avoir, like avoir faim, avoir peur (week 16).",
+        "vi": "Dùng với avoir, như avoir faim, avoir peur (tuần 16)."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w20d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-body-pain"
+      ],
+      "title": {
+        "en": "New words: the body",
+        "vi": "Từ mới: cơ thể"
+      },
+      "words": [
+        "v-tete",
+        "v-ventre",
+        "v-gorge",
+        "v-dos",
+        "v-bras",
+        "v-jambe",
+        "v-main",
+        "v-oreille",
+        "v-malade",
+        "v-avoirmal"
+      ],
+      "steps": [
+        {
+          "id": "w20d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "body",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "la tête",
+                {
+                  "en": "the head",
+                  "vi": "đầu"
+                }
+              ],
+              [
+                "le ventre",
+                {
+                  "en": "the stomach",
+                  "vi": "bụng"
+                }
+              ],
+              [
+                "la gorge",
+                {
+                  "en": "the throat",
+                  "vi": "họng"
+                }
+              ],
+              [
+                "le dos",
+                {
+                  "en": "the back",
+                  "vi": "lưng"
+                }
+              ],
+              [
+                "la jambe",
+                {
+                  "en": "the leg",
+                  "vi": "chân"
+                }
+              ],
+              [
+                "la main",
+                {
+                  "en": "the hand",
+                  "vi": "bàn tay"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w20d01-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "body",
+            "prompt": {
+              "en": "You listen with your…",
+              "vi": "Bạn nghe bằng…"
+            },
+            "options": [
+              "oreilles",
+              "jambes",
+              "mains"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "les oreilles = the ears.",
+              "vi": "les oreilles = tai."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w20d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 15,
+        "60": 19
+      },
+      "outcomes": [
+        "o-body-pain",
+        "o-say-ill"
+      ],
+      "title": {
+        "en": "Grammar: j’ai mal au, à la, aux",
+        "vi": "Ngữ pháp: j’ai mal au, à la, aux"
+      },
+      "grammarTopic": {
+        "id": "g-avoir-mal",
+        "level": "a2",
+        "title": {
+          "en": "avoir mal à + body part; être malade; depuis",
+          "vi": "avoir mal à + bộ phận cơ thể; être malade; depuis"
+        }
+      },
+      "steps": [
+        {
+          "id": "w20d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Pain speaks with à",
+            "vi": "Cơn đau nói bằng à"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can say exactly what hurts, and since when.",
+                "vi": "Cuối bài, bạn có thể nói chính xác chỗ đau, và đau từ khi nào."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "French says “I have pain at the head”: avoir mal à + the body part, with the article. à + le → au, à + les → aux (week 9): j’ai mal au ventre, à la tête, à l’oreille, aux jambes. The body part keeps le / la / les — not mon / ma (like se brosser les dents, week 17).",
+                "vi": "Tiếng Pháp nói “tôi có cơn đau ở đầu”: avoir mal à + bộ phận cơ thể, kèm mạo từ. à + le → au, à + les → aux (tuần 9): j’ai mal au ventre, à la tête, à l’oreille, aux jambes. Bộ phận cơ thể giữ le / la / les — không dùng mon / ma (như se brosser les dents, tuần 17)."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Being ill: je suis malade. Since when? depuis (week 11): Je suis malade depuis dimanche. J’ai mal à la gorge depuis deux jours. Getting better: ça va mieux (mieux, week 18!).",
+                "vi": "Bị ốm: je suis malade. Từ khi nào? depuis (tuần 11): Je suis malade depuis dimanche. J’ai mal à la gorge depuis deux jours. Đỡ hơn: ça va mieux (mieux, tuần 18!)."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "J’ai mal à la tête depuis ce matin.",
+                  {
+                    "en": "I have had a headache since this morning.",
+                    "vi": "Tôi đau đầu từ sáng nay."
+                  }
+                ],
+                [
+                  "Après le football, Nam a mal aux jambes.",
+                  {
+                    "en": "After football, Nam’s legs hurt.",
+                    "vi": "Sau khi đá bóng, Nam đau hai chân."
+                  }
+                ],
+                [
+                  "Tu es malade ? — Oui, mais ça va mieux.",
+                  {
+                    "en": "Are you ill? — Yes, but it’s getting better.",
+                    "vi": "Bạn ốm à? — Ừ, nhưng đỡ hơn rồi."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "compare",
+              "text": {
+                "en": "English says “my head hurts”; French says “I have pain at the head” — the body part comes last, with le / la / les.",
+                "vi": "Tiếng Anh nói “đầu tôi đau”; tiếng Pháp nói “tôi có cơn đau ở đầu” — bộ phận cơ thể đứng cuối, với le / la / les."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "J’ai mal à ma tête.",
+                  "J’ai mal à la tête.",
+                  {
+                    "en": "The article, not the possessive.",
+                    "vi": "Dùng mạo từ, không dùng tính từ sở hữu."
+                  }
+                ],
+                [
+                  "J’ai mal à le ventre.",
+                  "J’ai mal au ventre.",
+                  {
+                    "en": "à + le → au.",
+                    "vi": "à + le → au."
+                  }
+                ],
+                [
+                  "Je suis mal.",
+                  "J’ai mal. / Je suis malade.",
+                  {
+                    "en": "Pain: avoir mal. Illness: être malade.",
+                    "vi": "Đau: avoir mal. Ốm: être malade."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w20d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "health",
+            "prompt": {
+              "en": "J’ai mal … tête.",
+              "vi": "J’ai mal … tête."
+            },
+            "options": [
+              "à la",
+              "au",
+              "à le"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "la tête → à la tête.",
+              "vi": "la tête → à la tête."
+            }
+          }
+        },
+        {
+          "id": "w20d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "health",
+            "prompt": {
+              "en": "Complete: Trop de gâteau ! J’ai mal ___ ventre.",
+              "vi": "Hoàn thành: Trop de gâteau ! J’ai mal ___ ventre."
+            },
+            "accepted": [
+              "au"
+            ],
+            "explanation": {
+              "en": "à + le ventre → au ventre.",
+              "vi": "à + le ventre → au ventre."
+            },
+            "frame": "J’ai mal ___ ventre."
+          }
+        },
+        {
+          "id": "w20d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "health",
+            "prompt": {
+              "en": "Après le match, il a mal … jambes.",
+              "vi": "Après le match, il a mal … jambes."
+            },
+            "options": [
+              "aux",
+              "à les",
+              "à la"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "à + les → aux.",
+              "vi": "à + les → aux."
+            }
+          }
+        },
+        {
+          "id": "w20d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "health",
+            "prompt": {
+              "en": "Complete: Le bébé a mal ___ oreille.",
+              "vi": "Hoàn thành: Le bébé a mal ___ oreille."
+            },
+            "accepted": [
+              "à l’"
+            ],
+            "explanation": {
+              "en": "Before a vowel: à l’oreille.",
+              "vi": "Trước nguyên âm: à l’oreille."
+            },
+            "frame": "Le bébé a mal ___ oreille."
+          }
+        },
+        {
+          "id": "w20d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "health",
+            "prompt": {
+              "en": "Which sentence is correct?",
+              "vi": "Câu nào đúng?"
+            },
+            "options": [
+              "J’ai mal à ma gorge.",
+              "J’ai mal à la gorge.",
+              "Je suis mal à la gorge."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "avoir mal à + article.",
+              "vi": "avoir mal à + mạo từ."
+            }
+          }
+        },
+        {
+          "id": "w20d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "health",
+            "prompt": {
+              "en": "Sofia est … depuis dimanche. (ill)",
+              "vi": "Sofia est … depuis dimanche. (ốm)"
+            },
+            "options": [
+              "malade",
+              "mal",
+              "mauvaise"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Illness: être malade.",
+              "vi": "Ốm: être malade."
+            }
+          }
+        },
+        {
+          "id": "w20d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "health",
+            "prompt": {
+              "en": "Complete: J’ai mal à la gorge ___ deux jours. (since)",
+              "vi": "Hoàn thành: J’ai mal à la gorge ___ deux jours. (từ … nay)"
+            },
+            "accepted": [
+              "depuis"
+            ],
+            "explanation": {
+              "en": "depuis + duration (week 11).",
+              "vi": "depuis + khoảng thời gian (tuần 11)."
+            },
+            "frame": "J’ai mal à la gorge ___ deux jours."
+          }
+        },
+        {
+          "id": "w20d01-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "health",
+            "prompt": {
+              "en": "Hier, j’avais mal à la tête ; aujourd’hui, ça va …",
+              "vi": "Hier, j’avais mal à la tête ; aujourd’hui, ça va …"
+            },
+            "options": [
+              "meilleur",
+              "mieux",
+              "bien que"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "ça va mieux (week 18).",
+              "vi": "ça va mieux (tuần 18)."
+            }
+          }
+        },
+        {
+          "id": "w20d01-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "health",
+            "prompt": {
+              "en": "Put the words in order: “My back has hurt since yesterday.”",
+              "vi": "Sắp xếp các từ: “Tôi đau lưng từ hôm qua.”"
+            },
+            "tokens": [
+              "dos",
+              "depuis",
+              "J’ai",
+              "hier",
+              "mal",
+              "au"
+            ],
+            "answer": [
+              "J’ai",
+              "mal",
+              "au",
+              "dos",
+              "depuis",
+              "hier"
+            ],
+            "explanation": {
+              "en": "avoir mal au + depuis.",
+              "vi": "avoir mal au + depuis."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w20d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-say-ill"
+      ],
+      "title": {
+        "en": "Listening: who feels what?",
+        "vi": "Nghe: ai thấy thế nào?"
+      },
+      "steps": [
+        {
+          "id": "w20d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Le lundi des malades",
+            "vi": "Le lundi des malades"
+          },
+          "context": {
+            "en": "Monday 8 March. Half the class looks tired — winter is not finished.",
+            "vi": "Thứ hai, ngày 8 tháng ba. Nửa lớp trông mệt mỏi — mùa đông chưa chịu hết."
+          },
+          "lines": [
+            {
+              "sp": "Mme Dubois",
+              "fr": "Bonsoir à tous… Minh, ça va ? Vous avez l’air fatigué.",
+              "en": "Good evening everyone… Minh, are you OK? You look tired.",
+              "vi": "Chào cả lớp… Minh, em ổn không? Trông em có vẻ mệt."
+            },
+            {
+              "sp": "Minh",
+              "fr": "Pas très bien… J’ai mal à la gorge depuis samedi, et ce matin, j’avais aussi mal à la tête.",
+              "en": "Not great… My throat has hurt since Saturday, and this morning my head hurt too.",
+              "vi": "Không khỏe lắm ạ… Em đau họng từ thứ bảy, và sáng nay còn đau cả đầu."
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Et Anna n’est pas là ?",
+              "en": "And Anna isn’t here?",
+              "vi": "Còn Anna không đến à?"
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Elle est malade : elle reste au lit aujourd’hui. À l’hôpital aussi, tout le monde a le même {{virus|a-virus}} cette semaine !",
+              "en": "She’s ill: she’s staying in bed today. At the hospital too, everyone has the same virus this week!",
+              "vi": "Chị ấy ốm: hôm nay chị ấy nằm nghỉ. Ở bệnh viện cũng vậy, tuần này ai cũng dính cùng một con vi rút!"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Moi, ça va — mais après le week-end à Paris, j’avais mal aux jambes : nous avons marché pendant des heures !",
+              "en": "I’m fine — but after the Paris weekend my legs hurt: we walked for hours!",
+              "vi": "Em thì ổn — nhưng sau cuối tuần ở Paris, em đau hai chân: bọn em đi bộ hàng tiếng liền!"
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Bon. Minh, rentrez chez vous après le cours et reposez-vous. La santé d’abord !",
+              "en": "Right. Minh, go home after class and rest. Health first!",
+              "vi": "Được rồi. Minh, sau giờ học em về nhà nghỉ ngơi nhé. Sức khỏe trước đã!"
+            }
+          ],
+          "glossary": [
+            [
+              "le virus",
+              {
+                "en": "the virus",
+                "vi": "vi rút"
+              }
+            ],
+            [
+              "la santé",
+              {
+                "en": "health",
+                "vi": "sức khỏe"
+              }
+            ],
+            [
+              "rentrez chez vous",
+              {
+                "en": "go home (rentrer, week 14)",
+                "vi": "về nhà đi (rentrer, tuần 14)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w20d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "health",
+            "prompt": {
+              "en": "What hurts Minh, and since when?",
+              "vi": "Minh đau ở đâu, từ khi nào?"
+            },
+            "options": [
+              "His throat, since Saturday",
+              "His back, since this morning",
+              "His ear, since yesterday"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "J’ai mal à la gorge depuis samedi.",
+              "vi": "J’ai mal à la gorge depuis samedi."
+            },
+            "optionsVi": [
+              "Họng, từ thứ bảy",
+              "Lưng, từ sáng nay",
+              "Tai, từ hôm qua"
+            ]
+          }
+        },
+        {
+          "id": "w20d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "health",
+            "prompt": {
+              "en": "Why is Anna absent?",
+              "vi": "Vì sao Anna vắng mặt?"
+            },
+            "options": [
+              "She is travelling",
+              "She is working",
+              "She is ill and staying in bed"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Elle est malade : elle reste au lit.",
+              "vi": "Elle est malade : elle reste au lit."
+            },
+            "optionsVi": [
+              "Cô ấy đi xa",
+              "Cô ấy đi làm",
+              "Cô ấy ốm và nằm nghỉ"
+            ]
+          }
+        },
+        {
+          "id": "w20d01-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "health",
+            "prompt": {
+              "en": "Why did Linh’s legs hurt?",
+              "vi": "Vì sao Linh đau chân?"
+            },
+            "options": [
+              "She is ill",
+              "She walked for hours in Paris",
+              "She played football"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "nous avons marché pendant des heures !",
+              "vi": "nous avons marché pendant des heures !"
+            },
+            "optionsVi": [
+              "Cô ấy ốm",
+              "Cô ấy đi bộ hàng giờ ở Paris",
+              "Cô ấy đá bóng"
+            ]
+          }
+        },
+        {
+          "id": "w20d01-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "health",
+            "prompt": {
+              "en": "Listen. Where does it hurt?",
+              "vi": "Nghe. Đau ở đâu?"
+            },
+            "options": [
+              "The head",
+              "The stomach",
+              "The back"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "mal au ventre.",
+              "vi": "mal au ventre."
+            },
+            "audio": "J’ai très mal au ventre depuis le dîner.",
+            "optionsVi": [
+              "Đầu",
+              "Bụng",
+              "Lưng"
+            ]
+          }
+        },
+        {
+          "id": "w20d01-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "health",
+            "prompt": {
+              "en": "Listen. Is she better?",
+              "vi": "Nghe. Cô ấy đỡ hơn chưa?"
+            },
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "ça va mieux.",
+              "vi": "ça va mieux."
+            },
+            "audio": "J’étais malade lundi, mais ça va mieux maintenant.",
+            "optionsVi": [
+              "Rồi",
+              "Chưa"
+            ]
+          }
+        },
+        {
+          "id": "w20d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "J’ai mal à la tête et à la gorge."
+            ],
+            "explanation": {
+              "en": "à la — twice, no contraction before la.",
+              "vi": "à la — hai lần, không rút gọn trước la."
+            },
+            "audio": "J’ai mal à la tête et à la gorge.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w20d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-body-pain",
+        "o-say-ill"
+      ],
+      "title": {
+        "en": "Writing and speaking: how do you feel?",
+        "vi": "Viết và nói: bạn thấy thế nào?"
+      },
+      "steps": [
+        {
+          "id": "w20d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write 4 sentences about aches (real or invented): what hurts and since when, after which activity, and whether it is getting better.",
+            "vi": "Viết 4 câu về những chỗ đau (thật hoặc tự nghĩ): đau ở đâu và từ khi nào, sau hoạt động nào, và đã đỡ hơn chưa."
+          },
+          "model": "Depuis lundi, j’ai mal au dos — trop d’heures devant l’ordinateur ! Après le vélo de dimanche, j’avais aussi mal aux jambes. Ce matin, j’ai un peu mal à la tête. Mais ça va mieux ce soir !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])mal (au|à la|à l['’]|aux) [a-zéèêâîôç]+",
+              "label": {
+                "en": "avoir mal à + body part.",
+                "vi": "Đã có avoir mal à + bộ phận."
+              },
+              "miss": {
+                "en": "Say what hurts: j’ai mal au dos…",
+                "vi": "Nói chỗ đau: j’ai mal au dos…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])depuis(?![a-zà-ÿœ])",
+              "label": {
+                "en": "depuis.",
+                "vi": "Đã có depuis."
+              },
+              "miss": {
+                "en": "Say since when: depuis lundi…",
+                "vi": "Nói từ khi nào: depuis lundi…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])mieux(?![a-zà-ÿœ])",
+              "label": {
+                "en": "ça va mieux.",
+                "vi": "Đã có ça va mieux."
+              },
+              "miss": {
+                "en": "End with ça va mieux (or not!).",
+                "vi": "Kết thúc bằng ça va mieux (hoặc chưa đỡ!)."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "au / à la / à l’ / aux by gender and number.",
+              "vi": "au / à la / à l’ / aux theo giống và số."
+            },
+            {
+              "en": "The article, never mon / ma, after avoir mal à.",
+              "vi": "Dùng mạo từ, không dùng mon / ma, sau avoir mal à."
+            }
+          ]
+        },
+        {
+          "id": "w20d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "A friend asks how you are. You are a little ill: say what hurts and since when.",
+            "vi": "Một người bạn hỏi thăm bạn. Bạn hơi ốm: nói chỗ đau và từ khi nào."
+          },
+          "question": "Ça va ? Tu as l’air fatigué…",
+          "reference": "Pas très bien : je suis un peu malade. J’ai mal à la gorge depuis hier soir, et ce matin, j’avais mal à la tête."
+        }
+      ]
+    },
+    {
+      "id": "w20d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-body-pain"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w20d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "health",
+            "prompt": {
+              "en": "Match the pain with the body part.",
+              "vi": "Nối cơn đau với bộ phận cơ thể."
+            },
+            "pairs": [
+              [
+                "mal au",
+                {
+                  "en": "ventre, dos, bras",
+                  "vi": "ventre, dos, bras"
+                }
+              ],
+              [
+                "mal à la",
+                {
+                  "en": "tête, gorge, jambe",
+                  "vi": "tête, gorge, jambe"
+                }
+              ],
+              [
+                "mal à l’",
+                {
+                  "en": "oreille",
+                  "vi": "oreille"
+                }
+              ],
+              [
+                "mal aux",
+                {
+                  "en": "jambes, oreilles",
+                  "vi": "jambes, oreilles"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "au (m), à la (f), à l’ (vowel), aux (plural).",
+              "vi": "au (giống đực), à la (giống cái), à l’ (nguyên âm), aux (số nhiều)."
+            }
+          }
+        },
+        {
+          "id": "w20d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "health",
+            "prompt": {
+              "en": "Complete: Après le concert, Kenji a mal ___ mains !",
+              "vi": "Hoàn thành: Après le concert, Kenji a mal ___ mains !"
+            },
+            "accepted": [
+              "aux"
+            ],
+            "explanation": {
+              "en": "les mains → aux mains.",
+              "vi": "les mains → aux mains."
+            },
+            "frame": "Après le concert, Kenji a mal ___ mains !"
+          }
+        },
+        {
+          "id": "w20d01-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reflexives",
+            "prompt": {
+              "en": "Review from week 17: Avant de manger, on … les mains.",
+              "vi": "Ôn tuần 17: Avant de manger, on … les mains."
+            },
+            "options": [
+              "lave",
+              "se lave",
+              "se lavent"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "on se lave les mains.",
+              "vi": "on se lave les mains."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
