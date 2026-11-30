@@ -5,11 +5,15 @@
   "week": 4,
   "day": 1,
   "version": "0.1.0",
-  "reviewStatus": "published-unreviewed-ai",
+  "reviewStatus": "published-ai-reviewed",
   "provenance": {
     "author": "AI-authored (Claude, Anthropic)",
-    "created": "2026-11-29",
-    "aiReview": null,
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Vietnamese register in the Mme Petit dialogue (cô/tôi → cháu/bà, matching Linh’s cháu/bà); “no article after parler” softened to “usually”, and le vietnamien accepted; listening question no longer relies on facts outside the dialogue; distractor manger (not yet taught) replaced; ID clash v-travailler (W2 expression) avoided with v-travailler-verbe; la radio added to vocabulary because exercises use it."
+    },
     "humanReview": null,
     "license": "Original content for this project"
   },
@@ -103,8 +107,8 @@
         "vi": "Linh học tiếng Pháp."
       },
       "note": {
-        "en": "The language takes le: j’étudie le français. But with parler, no article: je parle français.",
-        "vi": "Tên ngôn ngữ đi với le: j’étudie le français. Nhưng với parler thì không có mạo từ: je parle français."
+        "en": "The language takes le: j’étudie le français. But after parler there is usually no article: je parle français.",
+        "vi": "Tên ngôn ngữ đi với le: j’étudie le français. Nhưng sau parler thường không có mạo từ: je parle français."
       }
     },
     {
@@ -332,7 +336,7 @@
             "options": [
               "écouter",
               "habiter",
-              "manger"
+              "travailler"
             ],
             "answer": 0,
             "explanation": {
@@ -777,11 +781,13 @@
             },
             "accepted": [
               "Nous parlons vietnamien.",
-              "On parle vietnamien."
+              "On parle vietnamien.",
+              "Nous parlons le vietnamien.",
+              "On parle le vietnamien."
             ],
             "explanation": {
-              "en": "Nous parlons vietnamien. — languages after parler take no article.",
-              "vi": "Nous parlons vietnamien. — tên ngôn ngữ sau parler không cần mạo từ."
+              "en": "Nous parlons vietnamien. — after parler, the language usually has no article (le vietnamien is also correct).",
+              "vi": "Nous parlons vietnamien. — sau parler, tên ngôn ngữ thường không có mạo từ (le vietnamien cũng đúng)."
             }
           }
         },
@@ -1031,7 +1037,7 @@
               "sp": "Mme Petit",
               "fr": "Vous étudiez le français, Linh ?",
               "en": "Are you studying French, Linh?",
-              "vi": "Cô đang học tiếng Pháp à, Linh?"
+              "vi": "Cháu đang học tiếng Pháp à, Linh?"
             },
             {
               "sp": "Linh",
@@ -1043,7 +1049,7 @@
               "sp": "Mme Petit",
               "fr": "Vous parlez très bien. Vous habitez où ?",
               "en": "You speak very well. Where do you live?",
-              "vi": "Cô nói rất tốt. Cô sống ở đâu?"
+              "vi": "Cháu nói giỏi lắm. Cháu sống ở đâu?"
             },
             {
               "sp": "Linh",
@@ -1055,7 +1061,7 @@
               "sp": "Mme Petit",
               "fr": "Moi aussi. Thomas et moi, nous travaillons dans le bureau 12.",
               "en": "Me too. Thomas and I work in office 12.",
-              "vi": "Tôi cũng vậy. Thomas và tôi làm việc ở phòng số 12."
+              "vi": "Bà cũng vậy. Thomas và bà làm việc ở phòng số 12."
             }
           ],
           "glossary": [
@@ -1089,17 +1095,17 @@
             "options": [
               "She works in a café",
               "She watches French films",
-              "She studies French and works in the office"
+              "She studies French"
             ],
             "answer": 2,
             "explanation": {
-              "en": "J’étudie le français… and she is Mme Petit’s intern.",
-              "vi": "J’étudie le français… và cô ấy là thực tập sinh của bà Petit."
+              "en": "J’étudie le français.",
+              "vi": "J’étudie le français."
             },
             "optionsVi": [
               "Cô ấy làm việc ở quán cà phê",
               "Cô ấy xem phim Pháp",
-              "Cô ấy học tiếng Pháp và làm việc ở văn phòng"
+              "Cô ấy học tiếng Pháp"
             ]
           }
         },

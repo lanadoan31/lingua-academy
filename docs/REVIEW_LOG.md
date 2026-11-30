@@ -48,3 +48,18 @@ New this batch: docs/CHARACTERS.md, a list of recurring characters and their est
 | 6 Review and check | 25 | Checked against the character list; no corrections. |
 
 Process note: answers had drifted towards the second option; positions are now varied while writing, and the QA check remains the backstop.
+
+## Week 4 — Everyday activities, four-week checkpoint (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 Regular -er verbs | 23 | Register in the Vietnamese translation: Mme Petit addressed Linh as “cô” and herself as “tôi” while Linh used “cháu / bà”; now “cháu / bà” on both sides. “No article after parler” was too absolute (je parle le vietnamien is also correct): softened to “usually”, and the article form is accepted. A listening question relied on facts not in the dialogue; rewritten. A distractor used manger before it is taught; replaced. Vocabulary ID v-travailler already existed (W2 expression je travaille…); the verb uses v-travailler-verbe. la radio added to the vocabulary because exercises use it. |
+| 2 Hearing -er verbs (liaison) | 19 | English words in the French column of a mistakes table removed. An invented misspelling (“chansones”) used as a distractor replaced by an article/plural choice, so learners don’t see a non-word. |
+| 3 Likes and dislikes; reading | 20 | Note on adorer said “for people, use aimer” too absolutely; reworded. Continuity: Bastien has been Linh’s tandem partner since W2 D5, so his “looking for a partner” profile is now introduced as the profile through which Linh found him. Sofia signs “À bientôt !” instead of “Bisous” to someone she has met once. Reading word counts corrected. A full stop token removed from a word-order exercise (it produced “télévision .”). |
+| 4 Sentence structure; writing | 18 | No language corrections. Reading word count corrected (78 → 66); answers rebalanced (56% in one slot). |
+| 5 Speaking: free time, suggestions with on | 16 | No language corrections. Answers rebalanced (60% in one slot). Vietnamese “tùy” (modern tone placement, consistent with khóa / thủy elsewhere) added to the spell-check allow list. |
+| 6 Four-week checkpoint | 29 | A glossary entry named a phrase not used in the dialogue; replaced. Reading word count corrected. Checked that the 12-item self-check covers weeks 1–4 evenly (three each) and is described as practice, not an official or scored test. |
+
+Rules checked and found accurate: -e / -es / -ent are silent, -ons / -ez pronounced; liaison [z] after ils / elles only before a vowel sound (and [n] after on); -ger verbs keep e before -ons; aimer + le / la / les for general likes, + infinitive for activities; short adverbs after the conjugated verb; on + il form for suggestions. Negation is not exercised (week 7); “Désolé(e), je travaille” is offered as a polite refusal instead.
+
+Known limits for this batch: the checkpoint is an ordinary lesson with a self-check — scored assessments are a separate planned feature (`TASKS.md`). Intonation of questions is explained and modelled but not graded, because it depends on the device’s text-to-speech voice.

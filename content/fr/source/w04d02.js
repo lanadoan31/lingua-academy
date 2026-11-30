@@ -64,7 +64,7 @@ const day = {
           { t: 'p', text: L('Before a consonant there is no liaison: il chante and ils chantent sound exactly the same, [il ʃɑ̃t]. The sentence around them tells you who sings.', 'Trước phụ âm thì không có nối âm: il chante và ils chantent nghe giống hệt nhau, [il ʃɑ̃t]. Ngữ cảnh của câu cho bạn biết ai hát.') },
           { t: 'tip', text: L('on also links to a vowel: on aime [ɔ̃.n‿ɛm] — the sound [n], not [z], so you know it is on, not ils.', 'on cũng nối âm với nguyên âm: on aime [ɔ̃.n‿ɛm] — âm [n], không phải [z], nên bạn biết đó là on, không phải ils.') },
           { t: 'mistakes', rows: [
-            ['Ils aiment, pronounced [il ɛm]', 'ils aiment [il.z‿ɛm]', L('Don’t skip the liaison: without the [z], French ears hear il aime (one person).', 'Đừng bỏ nối âm: thiếu âm [z], người Pháp sẽ nghe thành il aime (một người).')],
+            ['ils aiment [il ɛm]', 'ils aiment [il.z‿ɛm]', L('Don’t skip the liaison: without the [z], French ears hear il aime (one person).', 'Đừng bỏ nối âm: thiếu âm [z], người Pháp sẽ nghe thành il aime (một người).')],
             ['il chante [il ʃɑ̃.tə]', 'il chante [il ʃɑ̃t]', L('The final -e is silent; don’t add a vowel after the [t].', 'Đuôi -e không đọc; đừng thêm nguyên âm sau âm [t].')]] },
         ]),
         text('w04d02-g-e1', 'grammar', 'er-verbs', L('Complete with chanter: Elles ___ une chanson.', 'Hoàn thành với chanter: Elles ___ une chanson.'), ['chantent'], L('elles chantent — silent -ent.', 'elles chantent — đuôi -ent không đọc.'), { frame: 'Elles ___ une chanson.' }),
@@ -142,5 +142,11 @@ const day = {
     },
   ],
 };
+
+day.provenance.created = '2026-11-30';
+
+// AI expert review pass (see docs/REVIEW_LOG.md). Not a qualified human review.
+day.reviewStatus = 'published-ai-reviewed';
+day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: 'English text removed from the French column of the mistakes table; invented misspelling (chansones) replaced by article/plural choices; checked against docs/CHARACTERS.md (Kenji music student, Karim from Marseille).' };
 
 module.exports = day;

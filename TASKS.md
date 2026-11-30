@@ -6,8 +6,7 @@ Legend: **[ ]** not started · **[~]** partly done · **[x]** done · *(owner)* 
 
 ## 1. Next up
 
-- [ ] **Week 4 — Everyday activities (checkpoint week).** Regular -er verbs in the present (parler, habiter, travailler, aimer, regarder, écouter, manger…), common actions, basic word order (subject–verb–object). Day 6 is the **four-week checkpoint**: a fuller assessment of Weeks 1–4 across all four skills (not only Week 4). Several -er forms (j’habite, je parle, je travaille, je cherche) were taught as fixed phrases in Weeks 1–3; Week 4 should name and systematise them.
-- [ ] **Per-week content loading** (before about Week 15). The single bundle is 574 KB at 18 sessions and would pass the 16 MB limit of a published page near the end of the year. Keep `dist/index.html` working from disk: e.g. build the shell with the manifest only, plus one `dist/content/week-NN.js` per week loaded on demand by a `<script>` tag, with a combined single-file build kept as an option. Player, Journey, Vocabulary, Mistakes and the planner all read `DAYS`/`STEP`/`VOCAB` maps built at startup in `src/app.js`; they must handle weeks not yet loaded.
+- [ ] **Per-week content loading** (before about Week 15). The single bundle is 695 KB at 24 sessions and would pass the 16 MB limit of a published page near the end of the year. Keep `dist/index.html` working from disk: e.g. build the shell with the manifest only, plus one `dist/content/week-NN.js` per week loaded on demand by a `<script>` tag, with a combined single-file build kept as an option. Player, Journey, Vocabulary, Mistakes and the planner all read `DAYS`/`STEP`/`VOCAB` maps built at startup in `src/app.js`; they must handle weeks not yet loaded.
 - [ ] **Progress export and import.** Progress lives only in `localStorage`. Add “Download my progress” (JSON file) and “Restore from file” in Preferences → Your data, with schema check and a confirmation before overwriting. Also lets learners move from the published artifact to a local copy.
 
 ## 2. Content batches (Weeks 5–52)
@@ -40,7 +39,7 @@ From about Week 20 on, reading and listening texts get longer; keep each session
 
 ## 4. Quality and review
 
-- [ ] **Human teacher review** of Weeks 1–3 (and each later batch). Give the reviewer `docs/content/week-NN.md`; record sign-off in each day’s `provenance.humanReview` (name, date, scope) — only from a real reviewer. Add a “Teacher-reviewed” column to the coverage report (it already exists, at 0).
+- [ ] **Human teacher review** of Weeks 1–4 (and each later batch). Give the reviewer `docs/content/week-NN.md`; record sign-off in each day’s `provenance.humanReview` (name, date, scope) — only from a real reviewer. Add a “Teacher-reviewed” column to the coverage report (it already exists, at 0).
 - [ ] **Recover the original specification** (three parts) from the owner and save it in `docs/spec/`; reconcile `docs/PRODUCT_REQUIREMENTS.md` and acceptance criteria AC-01…AC-23 with it.
 - [ ] Verify DELF B2 figures (sections, timings, pass marks) against the official site and record the source URL and date in the app’s DELF strings.
 - [ ] Topic label `topic.names` in `src/i18n.js` reads “Comprehension” — rename the content topic or the label so they match.
@@ -58,6 +57,6 @@ From about Week 20 on, reading and listening texts get longer; keep each session
 - [x] 52-week curriculum roadmap (outline for all 312 sessions).
 - [x] App MVP: onboarding, Today, Daily Study, Journey, all practice modules, Mistake Notebook, Progress, DELF page, Preferences, lesson player, EN/VI, light/dark.
 - [x] Learning engine: grading, FSRS scheduling, planner with deferral, progression, competency evidence, DELF readiness.
-- [x] Content Weeks 1–3 (18 sessions, 411 graded exercises), AI-reviewed.
+- [x] Content Weeks 1–4 (24 sessions, 536 graded exercises), AI-reviewed; Week 4 includes the four-week checkpoint (as a self-check; scored assessments are still a separate feature).
 - [x] Content pipeline: validation, automated QA, readable exports, review log, character list.
 - [x] Browser tests covering every authored day.

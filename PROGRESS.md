@@ -1,14 +1,34 @@
 # Progress
 
-## Current status (2026-11-29)
+## Current status (2026-11-30)
 
-- **Phase:** MVP Alpha, migrated from Claude Artifacts to this repository for Claude Code.
-- **App:** complete and working (`dist/index.html`); see `docs/FEATURES.md`.
-- **Content:** Weeks 1–3 authored and AI-reviewed — 18 of 312 sessions, 411 graded exercises, 155 words, 18 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-11-29):** engine 15/15; content QA 18 days, 0 errors, 0 warnings; `tests/e2e/flow.py` passed at 1280×860 and 390×844; `tests/e2e/week.py` played all 18 days with their answer keys, 0 wrong grades, 0 page errors.
-- **Next:** Week 4 (checkpoint), per-week content loading, progress export/import. See `TASKS.md`.
+- **Phase:** MVP Alpha, developed in Claude Code.
+- **App:** complete and working (`dist/index.html`, 695 KB); see `docs/FEATURES.md`.
+- **Content:** Weeks 1–4 authored and AI-reviewed — 24 of 312 sessions, 536 graded exercises, 198 words, 24 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-11-30):** engine 15/15; content QA 24 days, 0 errors, 0 warnings (Hunspell spelling active); `tests/e2e/flow.py` passed at 1280×860 and 390×844; `tests/e2e/week.py` played all 24 days with their answer keys, 0 wrong grades, 0 page errors.
+- **Next:** per-week content loading, then progress export/import, then Week 5. See `TASKS.md`.
 
 ## History (newest first)
+
+## 2026-11-30 — Week 4 complete (four-week checkpoint)
+
+Setup on the new machine (cloud container)
+- Hunspell and the fr, en_GB, en_US and vi_VN dictionaries were missing, so spelling checks had been skipped; installed with `apt-get update && apt-get install -y hunspell hunspell-fr hunspell-en-gb hunspell-en-us hunspell-vi`. With spelling active, Weeks 1–3 still give 0 errors and 0 warnings.
+- The browser tests need the Python Playwright package (`pip install playwright`). Here they ran against the pre-installed Chromium with `CHROMIUM_PATH=/opt/pw-browsers/chromium npm run test:e2e`.
+
+Done
+- Authored Week 4 (everyday activities): regular -er verbs and silent endings; hearing singular/plural through liaison (music, sport, cinema); likes and dislikes with aimer / adorer / détester + le / la / les or + infinitive, reading a tandem profile and a flat-share message; sentence structure, adverb and time-expression placement, writing “my week”; speaking about free time and suggestions with on; day 6 is the four-week checkpoint (grammar summary of weeks 1–4, listening, reading, writing and speaking checks, 12-item self-check with three items per week). 125 exercises, 43 new words, 6 grammar topics.
+- AI review pass, corrections in `docs/REVIEW_LOG.md` (Vietnamese register in one dialogue, two over-absolute rules, Bastien continuity, a non-word distractor, word counts). Each day stamped `published-ai-reviewed`; creation date set to 2026-11-30.
+- New topic labels (er-verbs, activities, places, hobbies, likes, word-order). Vocabulary ID `v-travailler-verbe` because `v-travailler` was already the W2 expression “je travaille…”.
+- `docs/CHARACTERS.md` updated (routines and likes for Linh, Bastien, Chloé, Sofia and her flatmates; Minh met Mei).
+
+Tests actually run
+- `npm run build`: 0 errors; QA 24 days, 0 errors, 0 warnings.
+- `npm test`: 15 passed.
+- `npm run test:e2e`: flow.py passed at both viewports; week.py completed all 24 days, 0 wrongly graded keyed answers, 0 page errors.
+
+Next
+- Per-week content loading (bundle 695 KB at 24 sessions, about 20 KB per session this week), then progress export/import, then Week 5.
 
 ## 2026-11-29 — Migration package for Claude Code
 

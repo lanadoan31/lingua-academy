@@ -13,7 +13,7 @@ const vocabulary = [
     ex: { fr: 'Karim travaille dans un café.', en: 'Karim works in a café.', vi: 'Karim làm việc trong một quán cà phê.' }, note: null },
   { id: 'v-etudier', fr: 'étudier', pos: 'verb', ipa: 'e.ty.dje', en: 'to study', vi: 'học',
     ex: { fr: 'Linh étudie le français.', en: 'Linh studies French.', vi: 'Linh học tiếng Pháp.' },
-    note: L('The language takes le: j’étudie le français. But with parler, no article: je parle français.', 'Tên ngôn ngữ đi với le: j’étudie le français. Nhưng với parler thì không có mạo từ: je parle français.') },
+    note: L('The language takes le: j’étudie le français. But after parler there is usually no article: je parle français.', 'Tên ngôn ngữ đi với le: j’étudie le français. Nhưng sau parler thường không có mạo từ: je parle français.') },
   { id: 'v-ecouter', fr: 'écouter', pos: 'verb', ipa: 'e.ku.te', en: 'to listen (to)', vi: 'nghe',
     ex: { fr: 'J’écoute la radio.', en: 'I listen to the radio.', vi: 'Tôi nghe đài.' },
     note: L('No preposition in French: écouter la radio, not “écouter à”.', 'Tiếng Pháp không cần giới từ: écouter la radio, không nói “écouter à”.') },
@@ -52,7 +52,7 @@ const day = {
           [['parler', L('to speak', 'nói')], ['travailler', L('to work', 'làm việc')], ['écouter', L('to listen', 'nghe')],
            ['regarder', L('to watch', 'xem')], ['habiter', L('to live somewhere', 'sống ở đâu đó')], ['aimer', L('to like', 'thích')]],
           L('Review any pair you missed on its flashcard.', 'Hãy xem lại thẻ từ của những cặp bạn nối sai.')),
-        mcq('w04d01-v-e1', 'vocabulary', 'activities', L('Which verb goes with la radio?', 'Động từ nào đi với la radio?'), ['écouter', 'habiter', 'manger'], 0,
+        mcq('w04d01-v-e1', 'vocabulary', 'activities', L('Which verb goes with la radio?', 'Động từ nào đi với la radio?'), ['écouter', 'habiter', 'travailler'], 0,
           L('écouter la radio — to listen to the radio.', 'écouter la radio — nghe đài.')),
       ],
     },
@@ -97,7 +97,7 @@ const day = {
         mcq('w04d01-g-e8', 'grammar', 'er-verbs', L('On ___ la télévision.', 'On ___ la télévision.'), ['regarde', 'regardons', 'regardent'], 0, L('on takes the same form as il / elle: on regarde.', 'on dùng cùng dạng với il / elle: on regarde.')),
         order('w04d01-g-e9', 'grammar', 'er-verbs', L('Put the words in order: “Where do you (vous) work?”', 'Sắp xếp các từ: “Ông/bà làm việc ở đâu?”'),
           ['Vous', 'travaillez', 'où', '?'], L('Vous travaillez où ? — the question word can come last in spoken French.', 'Vous travaillez où ? — trong văn nói, từ để hỏi có thể đứng cuối.'), ['où', 'travaillez', '?', 'Vous']),
-        text('w04d01-g-e10', 'grammar', 'er-verbs', L('Translate: “We speak Vietnamese.”', 'Dịch: “Chúng tôi nói tiếng Việt.”'), ['Nous parlons vietnamien.', 'On parle vietnamien.'], L('Nous parlons vietnamien. — languages after parler take no article.', 'Nous parlons vietnamien. — tên ngôn ngữ sau parler không cần mạo từ.')),
+        text('w04d01-g-e10', 'grammar', 'er-verbs', L('Translate: “We speak Vietnamese.”', 'Dịch: “Chúng tôi nói tiếng Việt.”'), ['Nous parlons vietnamien.', 'On parle vietnamien.', 'Nous parlons le vietnamien.', 'On parle le vietnamien.'], L('Nous parlons vietnamien. — after parler, the language usually has no article (le vietnamien is also correct).', 'Nous parlons vietnamien. — sau parler, tên ngôn ngữ thường không có mạo từ (le vietnamien cũng đúng).')),
         mcq('w04d01-g-e11', 'listening', 'er-verbs', L('Listen. Which form do you hear?', 'Nghe. Bạn nghe thấy dạng nào?'), ['écoutez', 'écoutons', 'écoute'], 1, L('You heard [e.ku.tɔ̃]: nous écoutons.', 'Bạn nghe [e.ku.tɔ̃]: nous écoutons.'), { audio: 'Nous écoutons la radio.' }),
       ],
     },
@@ -129,15 +129,15 @@ const day = {
       title: L('Listening: at the office', 'Nghe: ở văn phòng'),
       steps: [
         { id: 'w04d01-l-d1', kind: 'dialogue', heading: L('A chat with Mme Petit', 'Trò chuyện với bà Petit'), context: L('Linh talks with her supervisor during a break.', 'Linh trò chuyện với người phụ trách của mình trong giờ nghỉ.'), lines: [
-          { sp: 'Mme Petit', fr: 'Vous étudiez le français, Linh ?', en: 'Are you studying French, Linh?', vi: 'Cô đang học tiếng Pháp à, Linh?' },
+          { sp: 'Mme Petit', fr: 'Vous étudiez le français, Linh ?', en: 'Are you studying French, Linh?', vi: 'Cháu đang học tiếng Pháp à, Linh?' },
           { sp: 'Linh', fr: 'Oui, madame. J’étudie le français et j’aime beaucoup la langue !', en: 'Yes, madam. I’m studying French and I really like the language!', vi: 'Vâng, thưa bà. Cháu đang học tiếng Pháp và rất thích ngôn ngữ này!' },
-          { sp: 'Mme Petit', fr: 'Vous parlez très bien. Vous habitez où ?', en: 'You speak very well. Where do you live?', vi: 'Cô nói rất tốt. Cô sống ở đâu?' },
+          { sp: 'Mme Petit', fr: 'Vous parlez très bien. Vous habitez où ?', en: 'You speak very well. Where do you live?', vi: 'Cháu nói giỏi lắm. Cháu sống ở đâu?' },
           { sp: 'Linh', fr: 'J’habite à Lyon. Et vous ?', en: 'I live in Lyon. And you?', vi: 'Cháu sống ở Lyon. Còn bà?' },
-          { sp: 'Mme Petit', fr: 'Moi aussi. Thomas et moi, nous travaillons dans le bureau 12.', en: 'Me too. Thomas and I work in office 12.', vi: 'Tôi cũng vậy. Thomas và tôi làm việc ở phòng số 12.' }],
+          { sp: 'Mme Petit', fr: 'Moi aussi. Thomas et moi, nous travaillons dans le bureau 12.', en: 'Me too. Thomas and I work in office 12.', vi: 'Bà cũng vậy. Thomas và bà làm việc ở phòng số 12.' }],
           glossary: [['beaucoup', L('a lot, very much', 'nhiều, rất')], ['Thomas et moi, nous…', L('Thomas and I, we… (the pronoun repeats the subject)', 'Thomas và tôi, chúng tôi… (đại từ nhắc lại chủ ngữ)')]] },
-        mcq('w04d01-l-q1', 'listening', 'activities', L('What does Linh do?', 'Linh làm gì?'), ['She works in a café', 'She watches French films', 'She studies French and works in the office'], 2,
-          L('J’étudie le français… and she is Mme Petit’s intern.', 'J’étudie le français… và cô ấy là thực tập sinh của bà Petit.'),
-          { optionsVi: ['Cô ấy làm việc ở quán cà phê', 'Cô ấy xem phim Pháp', 'Cô ấy học tiếng Pháp và làm việc ở văn phòng'] }),
+        mcq('w04d01-l-q1', 'listening', 'activities', L('What does Linh do?', 'Linh làm gì?'), ['She works in a café', 'She watches French films', 'She studies French'], 2,
+          L('J’étudie le français.', 'J’étudie le français.'),
+          { optionsVi: ['Cô ấy làm việc ở quán cà phê', 'Cô ấy xem phim Pháp', 'Cô ấy học tiếng Pháp'] }),
         mcq('w04d01-l-q2', 'listening', 'activities', L('Where does Mme Petit live?', 'Bà Petit sống ở đâu?'), ['In Paris', 'In Lyon', 'In Marseille'], 1,
           L('Linh says she lives in Lyon and Mme Petit answers Moi aussi.', 'Linh nói cô ấy sống ở Lyon và bà Petit đáp Moi aussi.'), { optionsVi: ['Ở Paris', 'Ở Lyon', 'Ở Marseille'] }),
         dictation('w04d01-l-dict1', 'Nous travaillons ici.', L('nous travaillons — the ending -ons is pronounced [ɔ̃].', 'nous travaillons — đuôi -ons đọc là [ɔ̃].')),
@@ -175,5 +175,11 @@ const day = {
     },
   ],
 };
+
+day.provenance.created = '2026-11-30';
+
+// AI expert review pass (see docs/REVIEW_LOG.md). Not a qualified human review.
+day.reviewStatus = 'published-ai-reviewed';
+day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: 'Vietnamese register in the Mme Petit dialogue (cô/tôi → cháu/bà, matching Linh’s cháu/bà); “no article after parler” softened to “usually”, and le vietnamien accepted; listening question no longer relies on facts outside the dialogue; distractor manger (not yet taught) replaced; ID clash v-travailler (W2 expression) avoided with v-travailler-verbe; la radio added to vocabulary because exercises use it.' };
 
 module.exports = day;
