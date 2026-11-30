@@ -3,12 +3,20 @@
 ## Current status (2026-11-30)
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (302 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (1319 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–8 authored and AI-reviewed — 48 of 312 sessions, 1027 graded exercises, 367 words, 48 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-11-30, after Week 8):** unit 22/22; content QA 48 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 48 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 9 (places and directions: prepositions of place, il y a, aller).
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (313 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (1451 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–9 authored and AI-reviewed — 54 of 312 sessions, 1143 graded exercises, 409 words, 54 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-11-30, after Week 9):** unit 22/22; content QA 54 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 54 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 10 (shopping and preferences: clothes, demonstratives ce/cet/cette/ces, colours, préférer, vouloir and pouvoir).
 
 ## History (newest first)
+
+## 2026-11-30 — Week 9 complete (Places and directions)
+
+Done
+- Six sessions on places and directions: aller and à + article (au, à la, à l’, aux) with places in town; directions (tout droit, à gauche, à droite, tourner, traverser), ordinal numbers and the French r; prepositions of place with de + article (du, des) and a reading on Lyon; il y a vs c’est with a model text and the writing task “Mon quartier”; asking the way and transport (en bus, à pied); weekly review and check. Story: Mei moves into the Croix-Rousse flat-share. 116 exercises.
+- AI review pass with corrections in `docs/REVIEW_LOG.md`; each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated.
+
+Tests actually run: `npm run build` (0 errors; QA 54 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 54 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-11-30 — Week 8 complete (food and restaurants, four-week checkpoint)
 

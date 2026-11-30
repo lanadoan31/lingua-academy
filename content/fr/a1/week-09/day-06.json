@@ -1,0 +1,905 @@
+{
+  "id": "fr-a1-w09-d06",
+  "language": "fr",
+  "level": "a1",
+  "week": 9,
+  "day": 6,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "A dialogue line contained annotation markup (not supported in dialogues); removed. A check item (… un quartier très agréable) also accepted Il y a in some contexts; the stem now starts “La Croix-Rousse ?”. The guide’s route “to the city centre” via Hôtel de Ville (already central) now goes to Bellecour (metro C then A, correct). Reading word count corrected (78 → 87). Checked: Croix-Rousse market Tuesday–Sunday mornings; metro C to Croix-Rousse; tu + present for directions."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Week 9 review and check",
+    "vi": "Ôn tập và kiểm tra tuần 9"
+  },
+  "prerequisites": [
+    "fr-a1-w09-d05"
+  ],
+  "outcomes": [
+    {
+      "id": "o-w9-places",
+      "en": "Say where you are going and where places are (aller à, au, prepositions of place).",
+      "vi": "Nói bạn đi đâu và các địa điểm ở đâu (aller à, au, giới từ chỉ vị trí)."
+    },
+    {
+      "id": "o-w9-directions",
+      "en": "Ask for and follow simple directions.",
+      "vi": "Hỏi và làm theo lời chỉ đường đơn giản."
+    },
+    {
+      "id": "o-w9-describe",
+      "en": "Describe a neighbourhood with il y a and c’est.",
+      "vi": "Miêu tả một khu phố với il y a và c’est."
+    }
+  ],
+  "vocabulary": [],
+  "activities": [
+    {
+      "id": "w09d06-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-w9-places",
+        "o-w9-describe"
+      ],
+      "title": {
+        "en": "Review: aller, places and prepositions",
+        "vi": "Ôn tập: aller, địa điểm và giới từ"
+      },
+      "grammarTopic": {
+        "id": "g-w09-review",
+        "level": "a1",
+        "title": {
+          "en": "Week 9 grammar review",
+          "vi": "Ôn tập ngữ pháp tuần 9"
+        }
+      },
+      "steps": [
+        {
+          "id": "w09d06-g-sum",
+          "kind": "info",
+          "heading": {
+            "en": "Week 9 at a glance",
+            "vi": "Tuần 9 tóm tắt"
+          },
+          "blocks": [
+            {
+              "t": "list",
+              "items": [
+                {
+                  "en": "aller: je vais, tu vas, il va, nous allons, vous allez, ils vont. à + le = au, à + les = aux; à la and à l’ stay.",
+                  "vi": "aller: je vais, tu vas, il va, nous allons, vous allez, ils vont. à + le = au, à + les = aux; à la và à l’ giữ nguyên."
+                },
+                {
+                  "en": "Directions: tout droit, à gauche, à droite; vous tournez, vous traversez, vous prenez la première / deuxième rue.",
+                  "vi": "Chỉ đường: tout droit, à gauche, à droite; vous tournez, vous traversez, vous prenez la première / deuxième rue."
+                },
+                {
+                  "en": "Place: devant, derrière, entre (no de); à côté de, en face de, près de, loin de (de + le = du, de + les = des).",
+                  "vi": "Vị trí: devant, derrière, entre (không có de); à côté de, en face de, près de, loin de (de + le = du, de + les = des)."
+                },
+                {
+                  "en": "il y a / il n’y a pas de = what is (not) there; c’est = what it is, what it is like.",
+                  "vi": "il y a / il n’y a pas de = có / không có gì; c’est = đó là gì, như thế nào."
+                },
+                {
+                  "en": "Transport: en bus, en métro, en voiture; à pied, à vélo. Pour aller à… ? C’est loin ?",
+                  "vi": "Phương tiện: en bus, en métro, en voiture; à pied, à vélo. Pour aller à… ? C’est loin ?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w09d06-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "aller",
+            "prompt": {
+              "en": "Complete with aller: Vous ___ à la piscine ?",
+              "vi": "Hoàn thành với aller: Vous ___ à la piscine ?"
+            },
+            "accepted": [
+              "allez"
+            ],
+            "explanation": {
+              "en": "vous allez.",
+              "vi": "vous allez."
+            },
+            "frame": "Vous ___ à la piscine ?"
+          }
+        },
+        {
+          "id": "w09d06-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "aller",
+            "prompt": {
+              "en": "Les enfants vont … parc.",
+              "vi": "Les enfants vont … parc."
+            },
+            "options": [
+              "à la",
+              "au",
+              "aux"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le parc → au parc.",
+              "vi": "le parc → au parc."
+            }
+          }
+        },
+        {
+          "id": "w09d06-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "prepositions",
+            "prompt": {
+              "en": "J’habite près … magasins.",
+              "vi": "J’habite près … magasins."
+            },
+            "options": [
+              "des",
+              "de les",
+              "du"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "de + les = des.",
+              "vi": "de + les = des."
+            }
+          }
+        },
+        {
+          "id": "w09d06-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "il-y-a",
+            "prompt": {
+              "en": "Dans mon quartier, … deux boulangeries.",
+              "vi": "Dans mon quartier, … deux boulangeries."
+            },
+            "options": [
+              "c’est",
+              "il y a",
+              "ce sont"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Saying what is there: il y a.",
+              "vi": "Nói có gì: il y a."
+            }
+          }
+        },
+        {
+          "id": "w09d06-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "transport",
+            "prompt": {
+              "en": "Put the words in order: “I go to work by metro.”",
+              "vi": "Sắp xếp các từ: “Tôi đi làm bằng tàu điện ngầm.”"
+            },
+            "tokens": [
+              "métro",
+              "au",
+              "Je",
+              "en",
+              "travail",
+              "vais"
+            ],
+            "answer": [
+              "Je",
+              "vais",
+              "au",
+              "travail",
+              "en",
+              "métro"
+            ],
+            "explanation": {
+              "en": "Je vais au travail en métro.",
+              "vi": "Je vais au travail en métro."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w09d06-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 8,
+        "60": 11
+      },
+      "outcomes": [
+        "o-w9-directions"
+      ],
+      "title": {
+        "en": "Listening check",
+        "vi": "Kiểm tra nghe"
+      },
+      "steps": [
+        {
+          "id": "w09d06-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "A voice message from Mei",
+            "vi": "Tin nhắn thoại của Mei"
+          },
+          "context": {
+            "en": "Mei invites Linh to a small party at the flat-share and explains the way.",
+            "vi": "Mei mời Linh đến một bữa tiệc nhỏ ở căn hộ ở ghép và chỉ đường."
+          },
+          "lines": [
+            {
+              "sp": "Mei",
+              "fr": "Salut Linh, c’est Mei ! Samedi soir, il y a une petite fête à la coloc. Tu es libre ?",
+              "en": "Hi Linh, it’s Mei! On Saturday evening there’s a little party at the flat-share. Are you free?",
+              "vi": "Chào Linh, Mei đây! Tối thứ bảy có một bữa tiệc nhỏ ở căn hộ ở ghép. Bạn rảnh không?"
+            },
+            {
+              "sp": "Mei",
+              "fr": "Tu prends le métro C et tu descends à Croix-Rousse.",
+              "en": "You take metro line C and get off at Croix-Rousse.",
+              "vi": "Bạn đi tàu điện ngầm tuyến C và xuống ở ga Croix-Rousse."
+            },
+            {
+              "sp": "Mei",
+              "fr": "Après, tu traverses le boulevard et tu prends la deuxième rue à gauche, la rue des Tisserands.",
+              "en": "Then you cross the boulevard and take the second street on the left, rue des Tisserands.",
+              "vi": "Sau đó bạn đi qua đại lộ và rẽ vào phố thứ hai bên trái, phố Tisserands."
+            },
+            {
+              "sp": "Mei",
+              "fr": "L’immeuble est au numéro 8, en face de la boulangerie. C’est au deuxième étage. À samedi !",
+              "en": "The building is at number 8, opposite the bakery. It’s on the second floor. See you on Saturday!",
+              "vi": "Tòa nhà ở số 8, đối diện tiệm bánh mì. Ở tầng hai. Hẹn gặp thứ bảy nhé!"
+            }
+          ],
+          "glossary": [
+            [
+              "une fête",
+              {
+                "en": "a party",
+                "vi": "một bữa tiệc"
+              }
+            ],
+            [
+              "descendre",
+              {
+                "en": "to get off (a bus, the metro)",
+                "vi": "xuống (xe buýt, tàu điện)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w09d06-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "transport",
+            "prompt": {
+              "en": "How does Linh get there?",
+              "vi": "Linh đến đó bằng gì?"
+            },
+            "options": [
+              "By bus",
+              "By metro, line C",
+              "By tram"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Tu prends le métro C.",
+              "vi": "Tu prends le métro C."
+            },
+            "optionsVi": [
+              "Bằng xe buýt",
+              "Bằng tàu điện ngầm, tuyến C",
+              "Bằng tàu điện mặt đất"
+            ]
+          }
+        },
+        {
+          "id": "w09d06-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "directions",
+            "prompt": {
+              "en": "After the metro, which street does she take?",
+              "vi": "Sau khi xuống tàu, cô ấy rẽ vào phố nào?"
+            },
+            "options": [
+              "The second on the left",
+              "The first on the right",
+              "The second on the right"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "la deuxième rue à gauche.",
+              "vi": "la deuxième rue à gauche."
+            },
+            "optionsVi": [
+              "Phố thứ hai bên trái",
+              "Phố đầu tiên bên phải",
+              "Phố thứ hai bên phải"
+            ]
+          }
+        },
+        {
+          "id": "w09d06-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "prepositions",
+            "prompt": {
+              "en": "Where is the building?",
+              "vi": "Tòa nhà ở đâu?"
+            },
+            "options": [
+              "Next to the pharmacy",
+              "Behind the market",
+              "Opposite the bakery"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "en face de la boulangerie.",
+              "vi": "en face de la boulangerie."
+            },
+            "optionsVi": [
+              "Cạnh hiệu thuốc",
+              "Phía sau chợ",
+              "Đối diện tiệm bánh mì"
+            ]
+          }
+        },
+        {
+          "id": "w09d06-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "L’immeuble est en face de la boulangerie."
+            ],
+            "explanation": {
+              "en": "immeuble with two m; en face de (three words).",
+              "vi": "immeuble có hai chữ m; en face de (ba từ)."
+            },
+            "audio": "L’immeuble est en face de la boulangerie.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w09d06-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-w9-places",
+        "o-w9-describe"
+      ],
+      "title": {
+        "en": "Reading check",
+        "vi": "Kiểm tra đọc"
+      },
+      "steps": [
+        {
+          "id": "w09d06-r-text",
+          "kind": "reading",
+          "heading": {
+            "en": "Petit guide du quartier, par Sofia",
+            "vi": "Petit guide du quartier, par Sofia"
+          },
+          "words": 87,
+          "origin": "original",
+          "paras": [
+            "Bienvenue à la coloc, Mei ! Voici le quartier.",
+            "Le pain : la boulangerie en face de l’immeuble. Elle est {{fermée|a-fermee}} le lundi.",
+            "Les médicaments : la pharmacie à côté de l’immeuble.",
+            "Les fruits et les légumes : le marché, sur le boulevard, du mardi au dimanche, le matin.",
+            "Le métro : la station Croix-Rousse (ligne C), à cinq minutes à pied. Pour aller à Bellecour, on prend le métro C, puis le métro A à Hôtel de Ville.",
+            "Les livres : la bibliothèque, près de la place de la Croix-Rousse."
+          ],
+          "annotations": {
+            "a-fermee": {
+              "fr": "fermé / fermée",
+              "en": "closed",
+              "vi": "đóng cửa",
+              "note": {
+                "en": "The opposite is ouvert / ouverte (open).",
+                "vi": "Từ trái nghĩa là ouvert / ouverte (mở cửa)."
+              }
+            }
+          }
+        },
+        {
+          "id": "w09d06-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "days",
+            "prompt": {
+              "en": "When is the bakery closed?",
+              "vi": "Tiệm bánh mì đóng cửa khi nào?"
+            },
+            "options": [
+              "On Sundays",
+              "On Mondays",
+              "Every morning"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Elle est fermée le lundi.",
+              "vi": "Elle est fermée le lundi."
+            },
+            "optionsVi": [
+              "Chủ nhật",
+              "Thứ hai",
+              "Mỗi buổi sáng"
+            ]
+          }
+        },
+        {
+          "id": "w09d06-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "town",
+            "prompt": {
+              "en": "Where does Mei buy fruit and vegetables?",
+              "vi": "Mei mua hoa quả và rau ở đâu?"
+            },
+            "options": [
+              "At the market on the boulevard",
+              "At the pharmacy",
+              "At the bakery"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le marché, sur le boulevard.",
+              "vi": "le marché, sur le boulevard."
+            },
+            "optionsVi": [
+              "Ở chợ trên đại lộ",
+              "Ở hiệu thuốc",
+              "Ở tiệm bánh mì"
+            ]
+          }
+        },
+        {
+          "id": "w09d06-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "transport",
+            "prompt": {
+              "en": "How do you get to Bellecour?",
+              "vi": "Đi đến Bellecour thế nào?"
+            },
+            "options": [
+              "On foot, five minutes",
+              "Metro C, then metro A",
+              "Metro A, then the bus"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Pour aller à Bellecour, on prend le métro C, puis le métro A.",
+              "vi": "Pour aller à Bellecour, on prend le métro C, puis le métro A."
+            },
+            "optionsVi": [
+              "Đi bộ, năm phút",
+              "Tàu điện C, rồi tàu điện A",
+              "Tàu điện A, rồi xe buýt"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w09d06-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 10,
+        "60": 14
+      },
+      "outcomes": [
+        "o-w9-directions",
+        "o-w9-describe"
+      ],
+      "title": {
+        "en": "Writing and speaking check",
+        "vi": "Kiểm tra viết và nói"
+      },
+      "steps": [
+        {
+          "id": "w09d06-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "A friend is coming to your home for the first time. Write a message (40–50 words): how to come (transport), the way from the stop or station, and what is near your building.",
+            "vi": "Một người bạn lần đầu đến nhà bạn. Viết một tin nhắn (40–50 từ): đến bằng gì, đường đi từ trạm hoặc ga, và gần tòa nhà của bạn có gì."
+          },
+          "model": "Salut Hugo ! Tu prends le bus 9 et tu descends à l’arrêt Mairie. Après, tu vas tout droit et tu prends la première rue à droite. Mon immeuble est au numéro 15, à côté d’une pharmacie. Il y a un café en face. C’est au troisième étage. À samedi !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(en (bus|métro|tram|tramway|voiture|train)|à pied|à vélo|le (bus|métro|tram|tramway|train))(?![a-zà-ÿœ])",
+              "label": {
+                "en": "Transport.",
+                "vi": "Đã có phương tiện."
+              },
+              "miss": {
+                "en": "Say how to come: tu prends le bus, en métro, à pied…",
+                "vi": "Nói cách đến: tu prends le bus, en métro, à pied…"
+              }
+            },
+            {
+              "re": "\\b(gauche|droite|tout droit)\\b",
+              "label": {
+                "en": "Directions.",
+                "vi": "Đã có chỉ hướng."
+              },
+              "miss": {
+                "en": "Give directions: tout droit, à gauche, à droite.",
+                "vi": "Chỉ đường: tout droit, à gauche, à droite."
+              }
+            },
+            {
+              "re": "(à côté|en face|près|loin|au coin|devant|derrière|entre)",
+              "label": {
+                "en": "A preposition of place.",
+                "vi": "Đã có giới từ chỉ vị trí."
+              },
+              "miss": {
+                "en": "Say what is near: à côté d’une pharmacie, en face de…",
+                "vi": "Nói gần đó có gì: à côté d’une pharmacie, en face de…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "tu + verb: tu prends, tu vas, tu traverses.",
+              "vi": "tu + động từ: tu prends, tu vas, tu traverses."
+            },
+            {
+              "en": "la première rue (feminine).",
+              "vi": "la première rue (giống cái)."
+            },
+            {
+              "en": "de + le = du; à + le = au.",
+              "vi": "de + le = du; à + le = au."
+            }
+          ]
+        },
+        {
+          "id": "w09d06-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "A tourist asks the way to the museum. It is straight on, then the first street on the right, opposite the bank.",
+            "vi": "Một du khách hỏi đường đến bảo tàng. Đi thẳng, rồi phố đầu tiên bên phải, đối diện ngân hàng."
+          },
+          "question": "Excusez-moi, pour aller au musée, s’il vous plaît ?",
+          "reference": "Vous allez tout droit, puis vous prenez la première rue à droite. Le musée est en face de la banque."
+        },
+        {
+          "id": "w09d06-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Describe your neighbourhood in three sentences: il y a, il n’y a pas de, c’est.",
+            "vi": "Miêu tả khu phố của bạn bằng ba câu: il y a, il n’y a pas de, c’est."
+          },
+          "question": "Ton quartier, il est comment ?",
+          "reference": "Il y a beaucoup de magasins et un grand parc. Il n’y a pas de piscine. C’est un quartier agréable, mais un peu bruyant."
+        }
+      ]
+    },
+    {
+      "id": "w09d06-check",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-w9-places",
+        "o-w9-directions",
+        "o-w9-describe"
+      ],
+      "title": {
+        "en": "Week 9 check",
+        "vi": "Kiểm tra tuần 9"
+      },
+      "steps": [
+        {
+          "id": "w09d06-c-intro",
+          "kind": "info",
+          "heading": {
+            "en": "Your week 9 check",
+            "vi": "Bài kiểm tra tuần 9"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Ten questions. Aim for at least seven correct. This is a self-check for practice, not an official test.",
+                "vi": "Mười câu hỏi. Hãy cố gắng đúng ít nhất bảy câu. Đây là bài tự kiểm tra để luyện tập, không phải bài thi chính thức."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w09d06-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "aller",
+            "prompt": {
+              "en": "Ils … au cinéma ce soir.",
+              "vi": "Ils … au cinéma ce soir."
+            },
+            "options": [
+              "vont",
+              "vas",
+              "allez"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "ils vont.",
+              "vi": "ils vont."
+            }
+          }
+        },
+        {
+          "id": "w09d06-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "aller",
+            "prompt": {
+              "en": "Je vais … marché.",
+              "vi": "Je vais … marché."
+            },
+            "options": [
+              "à le",
+              "à la",
+              "au"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "à + le = au.",
+              "vi": "à + le = au."
+            }
+          }
+        },
+        {
+          "id": "w09d06-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "aller",
+            "prompt": {
+              "en": "Translate: “I’m going to the hospital.”",
+              "vi": "Dịch: “Tôi đi đến bệnh viện.”"
+            },
+            "accepted": [
+              "Je vais à l’hôpital."
+            ],
+            "explanation": {
+              "en": "l’hôpital → à l’hôpital.",
+              "vi": "l’hôpital → à l’hôpital."
+            }
+          }
+        },
+        {
+          "id": "w09d06-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "directions",
+            "prompt": {
+              "en": "Listen. Right or straight on?",
+              "vi": "Nghe. Rẽ phải hay đi thẳng?"
+            },
+            "options": [
+              "right (à droite)",
+              "straight on (tout droit)"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[tu dʁwa], no final [t]: tout droit.",
+              "vi": "[tu dʁwa], không có [t] cuối: tout droit."
+            },
+            "audio": "Vous continuez tout droit.",
+            "optionsVi": [
+              "phải (à droite)",
+              "thẳng (tout droit)"
+            ]
+          }
+        },
+        {
+          "id": "w09d06-c5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "directions",
+            "prompt": {
+              "en": "Write in French: “the third street”.",
+              "vi": "Viết bằng tiếng Pháp: “con phố thứ ba”."
+            },
+            "accepted": [
+              "la troisième rue"
+            ],
+            "explanation": {
+              "en": "la troisième rue.",
+              "vi": "la troisième rue."
+            }
+          }
+        },
+        {
+          "id": "w09d06-c6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "prepositions",
+            "prompt": {
+              "en": "La poste est en face … musée.",
+              "vi": "La poste est en face … musée."
+            },
+            "options": [
+              "de le",
+              "du",
+              "de la"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "de + le = du.",
+              "vi": "de + le = du."
+            }
+          }
+        },
+        {
+          "id": "w09d06-c7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "prepositions",
+            "prompt": {
+              "en": "Le café est … la banque et la gare.",
+              "vi": "Le café est … la banque et la gare."
+            },
+            "options": [
+              "à côté",
+              "en face",
+              "entre"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "entre … et …",
+              "vi": "entre … et …"
+            }
+          }
+        },
+        {
+          "id": "w09d06-c8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "il-y-a",
+            "prompt": {
+              "en": "La Croix-Rousse ? … un quartier très agréable.",
+              "vi": "La Croix-Rousse ? … un quartier très agréable."
+            },
+            "options": [
+              "C’est",
+              "Il y a",
+              "Il est"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Describing: c’est un quartier…",
+              "vi": "Miêu tả: c’est un quartier…"
+            }
+          }
+        },
+        {
+          "id": "w09d06-c9",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "Make it negative: Il y a un cinéma.",
+              "vi": "Chuyển sang phủ định: Il y a un cinéma."
+            },
+            "accepted": [
+              "Il n’y a pas de cinéma."
+            ],
+            "explanation": {
+              "en": "il n’y a pas de cinéma.",
+              "vi": "il n’y a pas de cinéma."
+            }
+          }
+        },
+        {
+          "id": "w09d06-c10",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "transport",
+            "prompt": {
+              "en": "Je rentre … pied.",
+              "vi": "Je rentre … pied."
+            },
+            "options": [
+              "en",
+              "à",
+              "au"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "à pied.",
+              "vi": "à pied."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -121,3 +121,18 @@ Rules checked and found accurate: si contradicts a negative question; spoken Fre
 **Hint bug in earlier weeks (verified, fixed):** the negation hint `\b(ne|n’)\s?[letters]+\s+pas\b` expects exactly one word between n’ and pas, so “il n’y a pas de…” was reported as missing a negative. Fixed in W7 D1, W7 D6 and W8 D6 by also accepting “n’y a pas”. No lesson text or ID changed.
 
 Rules checked and found accurate: du = de + le; de l’ before a vowel; definite article for general likes; de after a negative and after a quantity; boire, prendre, acheter forms; nasal vs non-nasal spelling rule; un œuf [œf] / des œufs [ø]; entrée = starter in France; service compris.
+
+## Week 9 — Places and directions (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 aller; au / à la / à l’ / aux; places | 22 | A writing hint used `\b` before au/aux/à and missed matches; fixed with letter look-arounds. The aller table’s English now covers “on” (one). |
+| 2 Directions; ordinals; the French r | 21 | Two non-word spelling distractors (quatreième, quatième) replaced with real numbers; “second” removed as a distractor (la seconde rue is also correct). Dated “mademoiselle” removed. The language café renamed (Le Café des Langues) to avoid confusion with a Lyon bouchon. |
+| 3 Prepositions of place; de + le = du; reading on Lyon | 20 | Word counts corrected. The bouchon note said “elsewhere” it means cork / traffic jam; it means that everywhere. |
+| 4 Il y a or c’est; writing “Mon quartier” | 15 | French-column table labels made bilingual. “C’est loin” (an adverb) no longer illustrates “c’est + adjective”. |
+| 5 Asking the way; en bus / à pied | 16 | “billet” removed as a wrong option for a metro ticket (un billet de métro is also heard); the note says so. The woman Minh asks is now described as older, matching the Vietnamese cháu / bà. |
+| 6 Week 9 review and check | 22 | Annotation markup removed from a dialogue line (unsupported there). A check item that could also take “Il y a” rewritten. A route “to the city centre” from Hôtel de Ville (already central) now goes to Bellecour (metro C then A). Word count corrected. |
+
+Facts checked: Place Bellecour (Louis XIV statue), Presqu’île between Rhône and Saône, Vieux-Lyon across the Saône below Fourvière, funicular, metro lines A–D (C serves Croix-Rousse, A and C meet at Hôtel de Ville), the Croix-Rousse boulevard market (Tuesday–Sunday mornings), traboules. The rue des Tisserands, Le Café des Langues and the flat’s address are fictional.
+
+Rules checked and found accurate: aller forms; à / de + article contractions; no de after devant, derrière, entre; ordinals (premier / première, -ième, quatrième); droit [dʁwa] vs droite [dʁwat]; il y a vs c’est; en + vehicle, à pied / à vélo; prendre le métro; un arrêt de bus, une station de métro.

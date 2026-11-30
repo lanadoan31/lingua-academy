@@ -1,0 +1,1263 @@
+{
+  "id": "fr-a1-w09-d02",
+  "language": "fr",
+  "level": "a1",
+  "week": 9,
+  "day": 2,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Two non-word spelling distractors (quatreième, quatième) replaced with real numbers (quatorze, quarante); “second” removed as a distractor (la seconde rue would be correct). “Mademoiselle” removed from the tourist’s greeting (dated); the language café renamed (Le Café des Langues) so it is not confused with a Lyon bouchon. Checked: droit [dʁwa] vs droite [dʁwat]; ordinals (premier/première, -ième, quatre → quatrième); the French r description; the rue de la République leads to Place Bellecour."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Left, right, straight on: understanding directions",
+    "vi": "Trái, phải, đi thẳng: hiểu lời chỉ đường"
+  },
+  "prerequisites": [
+    "fr-a1-w09-d01"
+  ],
+  "outcomes": [
+    {
+      "id": "o-directions",
+      "en": "Understand directions: tout droit, à gauche, à droite, tourner, traverser.",
+      "vi": "Hiểu lời chỉ đường: tout droit, à gauche, à droite, tourner, traverser."
+    },
+    {
+      "id": "o-ordinals",
+      "en": "Use premier / première, deuxième, troisième.",
+      "vi": "Dùng premier / première, deuxième, troisième."
+    },
+    {
+      "id": "o-french-r",
+      "en": "Pronounce the French r [ʁ].",
+      "vi": "Phát âm âm r tiếng Pháp [ʁ]."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-agauche",
+      "fr": "à gauche",
+      "pos": "expression",
+      "ipa": "a ɡoʃ",
+      "en": "on the left, (to the) left",
+      "vi": "bên trái, rẽ trái",
+      "ex": {
+        "fr": "Vous tournez à gauche.",
+        "en": "You turn left.",
+        "vi": "Anh/chị rẽ trái."
+      },
+      "note": null
+    },
+    {
+      "id": "v-adroite",
+      "fr": "à droite",
+      "pos": "expression",
+      "ipa": "a dʁwat",
+      "en": "on the right, (to the) right",
+      "vi": "bên phải, rẽ phải",
+      "ex": {
+        "fr": "La banque est à droite.",
+        "en": "The bank is on the right.",
+        "vi": "Ngân hàng ở bên phải."
+      },
+      "note": {
+        "en": "Don’t confuse with tout droit (straight on).",
+        "vi": "Đừng nhầm với tout droit (đi thẳng)."
+      }
+    },
+    {
+      "id": "v-toutdroit",
+      "fr": "tout droit",
+      "pos": "expression",
+      "ipa": "tu dʁwa",
+      "en": "straight on, straight ahead",
+      "vi": "đi thẳng",
+      "ex": {
+        "fr": "Vous allez tout droit.",
+        "en": "You go straight on.",
+        "vi": "Anh/chị đi thẳng."
+      },
+      "note": {
+        "en": "droit [dʁwa] (straight) vs droite [dʁwat] (right): listen for the final [t].",
+        "vi": "droit [dʁwa] (thẳng) và droite [dʁwat] (phải): hãy nghe âm [t] cuối."
+      }
+    },
+    {
+      "id": "v-tourner",
+      "fr": "tourner",
+      "pos": "verb",
+      "ipa": "tuʁ.ne",
+      "en": "to turn",
+      "vi": "rẽ, quẹo",
+      "ex": {
+        "fr": "Tournez à droite après la banque.",
+        "en": "Turn right after the bank.",
+        "vi": "Rẽ phải sau ngân hàng."
+      },
+      "note": null
+    },
+    {
+      "id": "v-traverser",
+      "fr": "traverser",
+      "pos": "verb",
+      "ipa": "tʁa.vɛʁ.se",
+      "en": "to cross",
+      "vi": "băng qua, đi qua",
+      "ex": {
+        "fr": "Vous traversez la place.",
+        "en": "You cross the square.",
+        "vi": "Anh/chị đi qua quảng trường."
+      },
+      "note": null
+    },
+    {
+      "id": "v-rue",
+      "fr": "rue",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "rues",
+      "ipa": "ʁy",
+      "en": "street",
+      "vi": "phố, đường phố",
+      "ex": {
+        "fr": "Prenez la deuxième rue à gauche.",
+        "en": "Take the second street on the left.",
+        "vi": "Đi vào con phố thứ hai bên trái."
+      },
+      "note": {
+        "en": "[ʁy]: the French r and the French u together.",
+        "vi": "[ʁy]: âm r và âm u của tiếng Pháp cùng lúc."
+      }
+    },
+    {
+      "id": "v-place",
+      "fr": "place",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "places",
+      "ipa": "plas",
+      "en": "square (in a town); seat, space",
+      "vi": "quảng trường; chỗ ngồi",
+      "ex": {
+        "fr": "La place Bellecour est très grande.",
+        "en": "Place Bellecour is very big.",
+        "vi": "Quảng trường Bellecour rất rộng."
+      },
+      "note": null
+    },
+    {
+      "id": "v-carrefour",
+      "fr": "carrefour",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "carrefours",
+      "ipa": "kaʁ.fuʁ",
+      "en": "crossroads, junction",
+      "vi": "ngã tư",
+      "ex": {
+        "fr": "Au carrefour, tournez à gauche.",
+        "en": "At the crossroads, turn left.",
+        "vi": "Đến ngã tư, rẽ trái."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w09d02-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-directions"
+      ],
+      "title": {
+        "en": "New words: directions",
+        "vi": "Từ mới: chỉ đường"
+      },
+      "words": [
+        "v-agauche",
+        "v-adroite",
+        "v-toutdroit",
+        "v-tourner",
+        "v-traverser",
+        "v-rue",
+        "v-place",
+        "v-carrefour"
+      ],
+      "steps": [
+        {
+          "id": "w09d02-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "directions",
+            "prompt": {
+              "en": "Match each expression with its meaning.",
+              "vi": "Nối mỗi cụm từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "à gauche",
+                {
+                  "en": "left",
+                  "vi": "bên trái"
+                }
+              ],
+              [
+                "à droite",
+                {
+                  "en": "right",
+                  "vi": "bên phải"
+                }
+              ],
+              [
+                "tout droit",
+                {
+                  "en": "straight on",
+                  "vi": "đi thẳng"
+                }
+              ],
+              [
+                "traverser",
+                {
+                  "en": "to cross",
+                  "vi": "băng qua"
+                }
+              ],
+              [
+                "la rue",
+                {
+                  "en": "the street",
+                  "vi": "đường phố"
+                }
+              ],
+              [
+                "le carrefour",
+                {
+                  "en": "the crossroads",
+                  "vi": "ngã tư"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w09d02-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "directions",
+            "prompt": {
+              "en": "“Tout droit” means…",
+              "vi": "“Tout droit” nghĩa là…"
+            },
+            "options": [
+              "turn right",
+              "straight on",
+              "on the left"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "tout droit = straight on; à droite = right.",
+              "vi": "tout droit = đi thẳng; à droite = bên phải."
+            },
+            "optionsVi": [
+              "rẽ phải",
+              "đi thẳng",
+              "bên trái"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w09d02-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 12,
+        "60": 15
+      },
+      "outcomes": [
+        "o-directions",
+        "o-ordinals"
+      ],
+      "title": {
+        "en": "Grammar: giving directions; first, second, third",
+        "vi": "Ngữ pháp: chỉ đường; thứ nhất, thứ hai, thứ ba"
+      },
+      "grammarTopic": {
+        "id": "g-directions",
+        "level": "a1",
+        "title": {
+          "en": "Directions with vous + present; ordinal numbers",
+          "vi": "Chỉ đường với vous + hiện tại; số thứ tự"
+        }
+      },
+      "steps": [
+        {
+          "id": "w09d02-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Directions with vous",
+            "vi": "Chỉ đường với vous"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can follow directions in the street.",
+                "vi": "Cuối bài, bạn có thể làm theo lời chỉ đường trên phố."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "People often give directions with vous + the present tense, as a description of the route.",
+                "vi": "Người ta thường chỉ đường bằng vous + thì hiện tại, như miêu tả lộ trình."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Vous allez tout droit.",
+                  {
+                    "en": "You go straight on.",
+                    "vi": "Anh/chị đi thẳng."
+                  }
+                ],
+                [
+                  "Vous tournez à gauche au carrefour.",
+                  {
+                    "en": "You turn left at the crossroads.",
+                    "vi": "Đến ngã tư anh/chị rẽ trái."
+                  }
+                ],
+                [
+                  "Vous traversez la place.",
+                  {
+                    "en": "You cross the square.",
+                    "vi": "Anh/chị đi qua quảng trường."
+                  }
+                ],
+                [
+                  "Vous prenez la deuxième rue à droite.",
+                  {
+                    "en": "You take the second street on the right.",
+                    "vi": "Anh/chị đi vào con phố thứ hai bên phải."
+                  }
+                ],
+                [
+                  "C’est sur votre gauche.",
+                  {
+                    "en": "It’s on your left.",
+                    "vi": "Nó ở bên trái anh/chị."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "You will also hear the imperative (Tournez à gauche !) — the same form without vous. It comes in week 11.",
+                "vi": "Bạn cũng sẽ nghe thấy câu mệnh lệnh (Tournez à gauche !) — cùng dạng nhưng bỏ vous. Sẽ học ở tuần 11."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w09d02-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "premier, deuxième, troisième",
+            "vi": "premier, deuxième, troisième"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Number",
+                  "vi": "Số"
+                },
+                {
+                  "en": "Ordinal",
+                  "vi": "Số thứ tự"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  "1",
+                  "premier / première",
+                  "la première rue, le premier carrefour"
+                ],
+                [
+                  "2",
+                  "deuxième",
+                  "la deuxième rue"
+                ],
+                [
+                  "3",
+                  "troisième",
+                  "le troisième étage"
+                ],
+                [
+                  "4",
+                  "quatrième",
+                  "la quatrième rue"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "After first, add -ième to the number: deux → deuxième, trois → troisième. If the number ends in -e, drop it: quatre → quatrième.",
+                "vi": "Từ thứ hai trở đi, thêm -ième vào số: deux → deuxième, trois → troisième. Nếu số kết thúc bằng -e, bỏ -e: quatre → quatrième."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "la unième rue",
+                  "la première rue",
+                  {
+                    "en": "First = premier / première.",
+                    "vi": "Thứ nhất = premier / première."
+                  }
+                ],
+                [
+                  "la quatreième rue",
+                  "la quatrième rue",
+                  {
+                    "en": "Drop the -e: quatrième.",
+                    "vi": "Bỏ -e: quatrième."
+                  }
+                ],
+                [
+                  "Vous tournez à droit.",
+                  "Vous tournez à droite.",
+                  {
+                    "en": "Right = à droite (with -e).",
+                    "vi": "Phải = à droite (có -e)."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w09d02-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "directions",
+            "prompt": {
+              "en": "“Turn left” =",
+              "vi": "“Rẽ trái” ="
+            },
+            "options": [
+              "Vous tournez à droite.",
+              "Vous allez tout droit.",
+              "Vous tournez à gauche."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "à gauche = left.",
+              "vi": "à gauche = bên trái."
+            }
+          }
+        },
+        {
+          "id": "w09d02-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "directions",
+            "prompt": {
+              "en": "Complete: Vous allez ___ (straight on).",
+              "vi": "Hoàn thành: Vous allez ___ (đi thẳng)."
+            },
+            "accepted": [
+              "tout droit"
+            ],
+            "explanation": {
+              "en": "tout droit.",
+              "vi": "tout droit."
+            },
+            "frame": "Vous allez ___."
+          }
+        },
+        {
+          "id": "w09d02-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "directions",
+            "prompt": {
+              "en": "Complete: Prenez la ___ rue à droite. (1st)",
+              "vi": "Hoàn thành: Prenez la ___ rue à droite. (thứ nhất)"
+            },
+            "accepted": [
+              "première"
+            ],
+            "explanation": {
+              "en": "rue is feminine: la première rue.",
+              "vi": "rue là giống cái: la première rue."
+            },
+            "frame": "Prenez la ___ rue à droite."
+          }
+        },
+        {
+          "id": "w09d02-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "directions",
+            "prompt": {
+              "en": "Write the ordinal of trois.",
+              "vi": "Viết số thứ tự của trois."
+            },
+            "accepted": [
+              "troisième"
+            ],
+            "explanation": {
+              "en": "trois → troisième.",
+              "vi": "trois → troisième."
+            }
+          }
+        },
+        {
+          "id": "w09d02-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "directions",
+            "prompt": {
+              "en": "The ordinal of quatre is…",
+              "vi": "Số thứ tự của quatre là…"
+            },
+            "options": [
+              "quatrième",
+              "quatorze",
+              "quarante"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "quatre − e + ième = quatrième. (quatorze = 14, quarante = 40)",
+              "vi": "quatre − e + ième = quatrième. (quatorze = 14, quarante = 40)"
+            }
+          }
+        },
+        {
+          "id": "w09d02-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "directions",
+            "prompt": {
+              "en": "Translate: “You cross the square.” (vous)",
+              "vi": "Dịch: “Anh/chị đi qua quảng trường.” (vous)"
+            },
+            "accepted": [
+              "Vous traversez la place."
+            ],
+            "explanation": {
+              "en": "Vous traversez la place.",
+              "vi": "Vous traversez la place."
+            }
+          }
+        },
+        {
+          "id": "w09d02-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "directions",
+            "prompt": {
+              "en": "Put the words in order: “You take the second street on the left.”",
+              "vi": "Sắp xếp các từ: “Anh/chị đi vào con phố thứ hai bên trái.”"
+            },
+            "tokens": [
+              "gauche",
+              "deuxième",
+              "Vous",
+              "à",
+              "rue",
+              "prenez",
+              "la"
+            ],
+            "answer": [
+              "Vous",
+              "prenez",
+              "la",
+              "deuxième",
+              "rue",
+              "à",
+              "gauche"
+            ],
+            "explanation": {
+              "en": "Vous prenez la deuxième rue à gauche.",
+              "vi": "Vous prenez la deuxième rue à gauche."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w09d02-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 17,
+        "60": 22
+      },
+      "outcomes": [
+        "o-directions",
+        "o-french-r",
+        "o-ordinals"
+      ],
+      "title": {
+        "en": "Listening: finding the way",
+        "vi": "Nghe: tìm đường"
+      },
+      "steps": [
+        {
+          "id": "w09d02-l-i1",
+          "kind": "info",
+          "heading": {
+            "en": "The French r",
+            "vi": "Âm r tiếng Pháp"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "The French r [ʁ] is made at the back of the mouth, where you say [ɡ], with air rubbing softly. It is close to the Vietnamese g in “ga”, said a little further back — not the r of English or of Vietnamese “ra”.",
+                "vi": "Âm r tiếng Pháp [ʁ] được phát ra ở phía sau miệng, chỗ bạn phát âm [ɡ], với luồng hơi cọ xát nhẹ. Nó gần với âm g trong “ga” của tiếng Việt, phát ra lùi vào trong một chút — không giống âm r của tiếng Anh hay “ra” của tiếng Việt."
+              }
+            },
+            {
+              "t": "say",
+              "items": [
+                [
+                  "la rue",
+                  "la ʁy"
+                ],
+                [
+                  "à droite",
+                  "a dʁwat"
+                ],
+                [
+                  "traverser",
+                  "tʁa.vɛʁ.se"
+                ],
+                [
+                  "le carrefour",
+                  "lə kaʁ.fuʁ"
+                ],
+                [
+                  "tourner",
+                  "tuʁ.ne"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Listen for droite [dʁwat] (right) vs droit [dʁwa] (straight): the final [t] matters.",
+                "vi": "Hãy nghe droite [dʁwat] (phải) và droit [dʁwa] (thẳng): âm [t] cuối rất quan trọng."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w09d02-l-rep",
+          "kind": "repeat",
+          "heading": {
+            "en": "Listen and repeat",
+            "vi": "Nghe và nhắc lại"
+          },
+          "items": [
+            {
+              "fr": "Vous tournez à droite.",
+              "ipa": "vu tuʁ.ne a dʁwat"
+            },
+            {
+              "fr": "Vous allez tout droit.",
+              "ipa": "vu.z‿a.le tu dʁwa"
+            },
+            {
+              "fr": "Traversez la rue.",
+              "ipa": "tʁa.vɛʁ.se la ʁy"
+            },
+            {
+              "fr": "Au carrefour, à gauche.",
+              "ipa": "o kaʁ.fuʁ a ɡoʃ"
+            }
+          ]
+        },
+        {
+          "id": "w09d02-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "directions",
+            "prompt": {
+              "en": "Listen. Right or straight on?",
+              "vi": "Nghe. Rẽ phải hay đi thẳng?"
+            },
+            "options": [
+              "right (à droite)",
+              "straight on (tout droit)"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[a dʁwat] with a final [t]: à droite.",
+              "vi": "[a dʁwat] có [t] cuối: à droite."
+            },
+            "audio": "Vous tournez à droite.",
+            "optionsVi": [
+              "phải (à droite)",
+              "thẳng (tout droit)"
+            ]
+          }
+        },
+        {
+          "id": "w09d02-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "directions",
+            "prompt": {
+              "en": "Listen. Right or straight on?",
+              "vi": "Nghe. Rẽ phải hay đi thẳng?"
+            },
+            "options": [
+              "right (à droite)",
+              "straight on (tout droit)"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[tu dʁwa], no [t]: tout droit.",
+              "vi": "[tu dʁwa], không có [t]: tout droit."
+            },
+            "audio": "Vous allez tout droit.",
+            "optionsVi": [
+              "phải (à droite)",
+              "thẳng (tout droit)"
+            ]
+          }
+        },
+        {
+          "id": "w09d02-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "directions",
+            "prompt": {
+              "en": "Listen. Which street?",
+              "vi": "Nghe. Con phố nào?"
+            },
+            "options": [
+              "the 1st on the left",
+              "the 3rd on the left",
+              "the 3rd on the right"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "la troisième rue à droite.",
+              "vi": "la troisième rue à droite."
+            },
+            "audio": "Vous prenez la troisième rue à droite.",
+            "optionsVi": [
+              "phố thứ 1 bên trái",
+              "phố thứ 3 bên trái",
+              "phố thứ 3 bên phải"
+            ]
+          }
+        },
+        {
+          "id": "w09d02-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "A tourist in Lyon",
+            "vi": "Một du khách ở Lyon"
+          },
+          "context": {
+            "en": "Near the Hôtel de Ville, an older tourist stops Linh.",
+            "vi": "Gần tòa thị chính, một du khách lớn tuổi hỏi đường Linh."
+          },
+          "lines": [
+            {
+              "sp": "Touriste",
+              "fr": "Excusez-moi. La place Bellecour, s’il vous plaît ?",
+              "en": "Excuse me. Place Bellecour, please?",
+              "vi": "Xin lỗi cô. Cho hỏi quảng trường Bellecour ở đâu ạ?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Vous allez tout droit dans la rue de la République, pendant dix minutes.",
+              "en": "You go straight down rue de la République, for ten minutes.",
+              "vi": "Ông đi thẳng theo phố République, khoảng mười phút."
+            },
+            {
+              "sp": "Touriste",
+              "fr": "Tout droit ? Je ne tourne pas ?",
+              "en": "Straight on? I don’t turn?",
+              "vi": "Đi thẳng à? Tôi không phải rẽ à?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Non. La place est au bout de la rue. C’est une très grande place, avec une statue au milieu.",
+              "en": "No. The square is at the end of the street. It’s a very big square, with a statue in the middle.",
+              "vi": "Không ạ. Quảng trường ở cuối phố. Đó là một quảng trường rất rộng, có một bức tượng ở giữa."
+            },
+            {
+              "sp": "Touriste",
+              "fr": "Merci beaucoup !",
+              "en": "Thank you very much!",
+              "vi": "Cảm ơn cô nhiều!"
+            }
+          ],
+          "glossary": [
+            [
+              "pendant dix minutes",
+              {
+                "en": "for ten minutes",
+                "vi": "trong mười phút"
+              }
+            ],
+            [
+              "au bout de",
+              {
+                "en": "at the end of",
+                "vi": "ở cuối"
+              }
+            ],
+            [
+              "au milieu",
+              {
+                "en": "in the middle",
+                "vi": "ở giữa"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w09d02-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "directions",
+            "prompt": {
+              "en": "How does the tourist get to Place Bellecour?",
+              "vi": "Du khách đến quảng trường Bellecour bằng cách nào?"
+            },
+            "options": [
+              "Straight on for ten minutes",
+              "Second street on the left",
+              "Cross the river"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "tout droit dans la rue de la République, pendant dix minutes.",
+              "vi": "tout droit dans la rue de la République, pendant dix minutes."
+            },
+            "optionsVi": [
+              "Đi thẳng khoảng mười phút",
+              "Phố thứ hai bên trái",
+              "Qua sông"
+            ]
+          }
+        },
+        {
+          "id": "w09d02-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "directions",
+            "prompt": {
+              "en": "What is in the middle of the square?",
+              "vi": "Ở giữa quảng trường có gì?"
+            },
+            "options": [
+              "A fountain",
+              "A statue",
+              "A café"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "une statue au milieu.",
+              "vi": "une statue au milieu."
+            },
+            "optionsVi": [
+              "Một đài phun nước",
+              "Một bức tượng",
+              "Một quán cà phê"
+            ]
+          }
+        },
+        {
+          "id": "w09d02-l-d2",
+          "kind": "dialogue",
+          "heading": {
+            "en": "On the phone",
+            "vi": "Qua điện thoại"
+          },
+          "context": {
+            "en": "Minh can’t find the language café. He phones Linh.",
+            "vi": "Minh không tìm thấy quán cà phê ngôn ngữ. Anh gọi cho Linh."
+          },
+          "lines": [
+            {
+              "sp": "Minh",
+              "fr": "Allô, Linh ? Je suis devant la pharmacie, rue de la République. Le café est où ?",
+              "en": "Hello, Linh? I’m in front of the pharmacy, rue de la République. Where’s the café?",
+              "vi": "Alô, Linh à? Mình đang đứng trước hiệu thuốc, phố République. Quán cà phê ở đâu?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Tu continues tout droit et tu prends la première rue à gauche.",
+              "en": "You carry on straight and you take the first street on the left.",
+              "vi": "Bạn cứ đi thẳng rồi rẽ vào phố đầu tiên bên trái."
+            },
+            {
+              "sp": "Minh",
+              "fr": "La première à gauche… et après ?",
+              "en": "The first on the left… and then?",
+              "vi": "Phố đầu tiên bên trái… rồi sao nữa?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Le café est à droite, à côté de la banque. Le Café des Langues, numéro 12 !",
+              "en": "The café is on the right, next to the bank. Le Café des Langues, number 12!",
+              "vi": "Quán ở bên phải, cạnh ngân hàng. Quán Le Café des Langues, số 12!"
+            }
+          ],
+          "glossary": [
+            [
+              "devant",
+              {
+                "en": "in front of (day 3)",
+                "vi": "phía trước (ngày 3)"
+              }
+            ],
+            [
+              "continuer",
+              {
+                "en": "to carry on, continue",
+                "vi": "tiếp tục"
+              }
+            ],
+            [
+              "à côté de",
+              {
+                "en": "next to (day 3)",
+                "vi": "bên cạnh (ngày 3)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w09d02-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "directions",
+            "prompt": {
+              "en": "Which street does Minh take?",
+              "vi": "Minh rẽ vào phố nào?"
+            },
+            "options": [
+              "The second on the right",
+              "The first on the left",
+              "The first on the right"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "la première rue à gauche.",
+              "vi": "la première rue à gauche."
+            },
+            "optionsVi": [
+              "Phố thứ hai bên phải",
+              "Phố đầu tiên bên trái",
+              "Phố đầu tiên bên phải"
+            ]
+          }
+        },
+        {
+          "id": "w09d02-l-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "directions",
+            "prompt": {
+              "en": "Where is the café?",
+              "vi": "Quán cà phê ở đâu?"
+            },
+            "options": [
+              "On the right, next to the bank",
+              "Opposite the pharmacy",
+              "At the end of the street"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "à droite, à côté de la banque.",
+              "vi": "à droite, à côté de la banque."
+            },
+            "optionsVi": [
+              "Bên phải, cạnh ngân hàng",
+              "Đối diện hiệu thuốc",
+              "Ở cuối phố"
+            ]
+          }
+        },
+        {
+          "id": "w09d02-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Vous tournez à gauche."
+            ],
+            "explanation": {
+              "en": "tournez: -ez with vous; gauche with -che.",
+              "vi": "tournez: -ez với vous; gauche có -che."
+            },
+            "audio": "Vous tournez à gauche.",
+            "dictation": true
+          }
+        },
+        {
+          "id": "w09d02-l-dict2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Prenez la deuxième rue à droite."
+            ],
+            "explanation": {
+              "en": "deuxième with -ième; droite with -e.",
+              "vi": "deuxième có -ième; droite có -e."
+            },
+            "audio": "Prenez la deuxième rue à droite.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w09d02-produce",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-directions"
+      ],
+      "title": {
+        "en": "Speaking and writing: give simple directions",
+        "vi": "Nói và viết: chỉ đường đơn giản"
+      },
+      "steps": [
+        {
+          "id": "w09d02-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Someone asks the way to the station. Tell them: straight on, then the second street on the right.",
+            "vi": "Một người hỏi đường đến nhà ga. Hãy nói: đi thẳng, rồi rẽ vào phố thứ hai bên phải."
+          },
+          "question": "Excusez-moi, la gare, s’il vous plaît ?",
+          "reference": "Vous allez tout droit, puis vous prenez la deuxième rue à droite. La gare est au bout de la rue."
+        },
+        {
+          "id": "w09d02-w1",
+          "kind": "write",
+          "skill": "writing",
+          "optional45": true,
+          "prompt": {
+            "en": "Write the way from your home to a shop or café near you (2–3 sentences, with vous).",
+            "vi": "Viết đường đi từ nhà bạn đến một cửa hàng hoặc quán cà phê gần đó (2–3 câu, dùng vous)."
+          },
+          "model": "Vous tournez à gauche. Vous allez tout droit et vous traversez la place. Le café est à droite.",
+          "hints": [
+            {
+              "re": "\\b(gauche|droite|tout droit)\\b",
+              "label": {
+                "en": "Directions.",
+                "vi": "Đã có chỉ hướng."
+              },
+              "miss": {
+                "en": "Use à gauche, à droite or tout droit.",
+                "vi": "Dùng à gauche, à droite hoặc tout droit."
+              }
+            },
+            {
+              "re": "\\bvous [a-zé]+ez\\b",
+              "label": {
+                "en": "vous + -ez.",
+                "vi": "Đã có vous + -ez."
+              },
+              "miss": {
+                "en": "Use vous + verb: vous tournez, vous allez…",
+                "vi": "Dùng vous + động từ: vous tournez, vous allez…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "à droite (right) has -e; tout droit (straight) doesn’t.",
+              "vi": "à droite (phải) có -e; tout droit (thẳng) thì không."
+            },
+            {
+              "en": "vous allez (aller is irregular).",
+              "vi": "vous allez (aller bất quy tắc)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w09d02-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-directions",
+        "o-ordinals"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w09d02-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "directions",
+            "prompt": {
+              "en": "“la … rue” (the second)",
+              "vi": "“la … rue” (thứ hai)"
+            },
+            "options": [
+              "deuxième",
+              "deux",
+              "troisième"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "la deuxième rue.",
+              "vi": "la deuxième rue."
+            }
+          }
+        },
+        {
+          "id": "w09d02-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "directions",
+            "prompt": {
+              "en": "Translate: “Turn right.” (vous, present)",
+              "vi": "Dịch: “Anh/chị rẽ phải.” (vous, hiện tại)"
+            },
+            "accepted": [
+              "Vous tournez à droite.",
+              "Tournez à droite."
+            ],
+            "explanation": {
+              "en": "Vous tournez à droite.",
+              "vi": "Vous tournez à droite."
+            }
+          }
+        },
+        {
+          "id": "w09d02-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "aller",
+            "prompt": {
+              "en": "Review from day 1: Nous … à la gare.",
+              "vi": "Ôn ngày 1: Nous … à la gare."
+            },
+            "options": [
+              "allons",
+              "vont",
+              "allez"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "nous allons.",
+              "vi": "nous allons."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
