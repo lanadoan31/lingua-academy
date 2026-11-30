@@ -1,0 +1,996 @@
+{
+  "id": "fr-a2-w16-d03",
+  "language": "fr",
+  "level": "a2",
+  "week": 16,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Checked both texts against the taught grammar (no object pronouns, no reflexives outside glosses), the Lyon line D facts (driverless, Saxe-Gambetta is on line D), continuity with Mei's writing-workshop text from week 13 and Moka from week 11. Invented participle distractors (ouvri, ouvru) replaced with real forms."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "A cat, a dog, a story: reading the past",
+    "vi": "Một con mèo, một con chó, một câu chuyện: đọc về quá khứ"
+  },
+  "prerequisites": [
+    "fr-a2-w16-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-read-story",
+      "en": "Follow a short written story by spotting background (imparfait) and events (passé composé).",
+      "vi": "Theo dõi một câu chuyện ngắn bằng cách nhận ra bối cảnh (imparfait) và sự việc (passé composé)."
+    },
+    {
+      "id": "o-read-faitdivers",
+      "en": "Read a short news-in-brief item (fait divers): who, where, when, what happened.",
+      "vi": "Đọc một mẩu tin vắn (fait divers): ai, ở đâu, khi nào, chuyện gì đã xảy ra."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-article",
+      "fr": "article",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "articles",
+      "ipa": "aʁ.tikl",
+      "en": "(newspaper) article",
+      "vi": "bài báo",
+      "ex": {
+        "fr": "J’ai lu un article sur Lyon dans le journal.",
+        "en": "I read an article about Lyon in the newspaper.",
+        "vi": "Tôi đã đọc một bài báo về Lyon trên tờ báo."
+      },
+      "note": null
+    },
+    {
+      "id": "v-ouvrir",
+      "fr": "ouvrir",
+      "pos": "verb",
+      "ipa": "u.vʁiʁ",
+      "en": "to open",
+      "vi": "mở",
+      "ex": {
+        "fr": "Kenji a ouvert le placard.",
+        "en": "Kenji opened the cupboard.",
+        "vi": "Kenji đã mở tủ."
+      },
+      "note": {
+        "en": "Irregular past participle: ouvert — add it to your week 13 list.",
+        "vi": "Quá khứ phân từ bất quy tắc: ouvert — hãy thêm vào danh sách tuần 13 của bạn."
+      }
+    },
+    {
+      "id": "v-chercher",
+      "fr": "chercher",
+      "pos": "verb",
+      "ipa": "ʃɛʁ.ʃe",
+      "en": "to look for",
+      "vi": "tìm",
+      "ex": {
+        "fr": "Nous avons cherché le chat dans toutes les chambres.",
+        "en": "We looked for the cat in all the bedrooms.",
+        "vi": "Chúng tôi đã tìm con mèo khắp các phòng."
+      },
+      "note": {
+        "en": "No preposition: chercher le chat. You know aller chercher (week 14).",
+        "vi": "Không có giới từ: chercher le chat. Bạn đã biết aller chercher (tuần 14)."
+      }
+    },
+    {
+      "id": "v-retrouver",
+      "fr": "retrouver",
+      "pos": "verb",
+      "ipa": "ʁə.tʁu.ve",
+      "en": "to find (again), to get back",
+      "vi": "tìm lại được",
+      "ex": {
+        "fr": "La dame a retrouvé son chien à 9 h 30.",
+        "en": "The lady got her dog back at 9:30.",
+        "vi": "Người phụ nữ tìm lại được con chó lúc 9 giờ 30."
+      },
+      "note": {
+        "en": "re- + trouver (week 13): to find something you lost.",
+        "vi": "re- + trouver (tuần 13): tìm lại thứ đã mất."
+      }
+    },
+    {
+      "id": "v-crier",
+      "fr": "crier",
+      "pos": "verb",
+      "ipa": "kʁi.je",
+      "en": "to shout, to cry out",
+      "vi": "kêu to, hét lên",
+      "ex": {
+        "fr": "J’ai crié son nom dans l’appartement.",
+        "en": "I shouted its name in the flat.",
+        "vi": "Tôi gọi to tên nó trong căn hộ."
+      },
+      "note": null
+    },
+    {
+      "id": "v-placard",
+      "fr": "placard",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "placards",
+      "ipa": "pla.kaʁ",
+      "en": "cupboard",
+      "vi": "tủ (âm tường)",
+      "ex": {
+        "fr": "Le chat dormait dans le placard de la cuisine !",
+        "en": "The cat was sleeping in the kitchen cupboard!",
+        "vi": "Con mèo đang ngủ trong tủ bếp!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-partout",
+      "fr": "partout",
+      "pos": "adverb",
+      "ipa": "paʁ.tu",
+      "en": "everywhere",
+      "vi": "khắp nơi",
+      "ex": {
+        "fr": "Nous avons cherché partout.",
+        "en": "We looked everywhere.",
+        "vi": "Chúng tôi đã tìm khắp nơi."
+      },
+      "note": null
+    },
+    {
+      "id": "v-devoirs",
+      "fr": "devoirs",
+      "pos": "noun",
+      "gender": "m",
+      "article": "les",
+      "plural": "devoirs",
+      "ipa": "də.vwaʁ",
+      "en": "homework",
+      "vi": "bài tập về nhà",
+      "ex": {
+        "fr": "Je faisais mes devoirs de français.",
+        "en": "I was doing my French homework.",
+        "vi": "Tôi đang làm bài tập tiếng Pháp."
+      },
+      "note": {
+        "en": "Usually plural: faire ses devoirs.",
+        "vi": "Thường ở số nhiều: faire ses devoirs."
+      }
+    },
+    {
+      "id": "v-voyageur",
+      "fr": "voyageur / voyageuse",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "voyageurs",
+      "ipa": "vwa.ja.ʒœʁ",
+      "en": "passenger, traveller",
+      "vi": "hành khách, người đi tàu xe",
+      "ex": {
+        "fr": "Les voyageurs de la ligne D ont vu un petit chien.",
+        "en": "The passengers on line D saw a little dog.",
+        "vi": "Hành khách tuyến D nhìn thấy một con chó nhỏ."
+      },
+      "note": {
+        "en": "From voyager (week 4).",
+        "vi": "Từ voyager (tuần 4)."
+      }
+    },
+    {
+      "id": "v-seul",
+      "fr": "seul / seule",
+      "pos": "adjective",
+      "ipa": "sœl",
+      "en": "alone; only",
+      "vi": "một mình; duy nhất",
+      "ex": {
+        "fr": "Le chien était seul dans le métro.",
+        "en": "The dog was alone on the metro.",
+        "vi": "Con chó ở một mình trên tàu điện ngầm."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w16d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-read-story"
+      ],
+      "title": {
+        "en": "New words: searching and finding",
+        "vi": "Từ mới: tìm kiếm và tìm thấy"
+      },
+      "words": [
+        "v-article",
+        "v-ouvrir",
+        "v-chercher",
+        "v-retrouver",
+        "v-crier",
+        "v-placard",
+        "v-partout",
+        "v-devoirs",
+        "v-voyageur",
+        "v-seul"
+      ],
+      "steps": [
+        {
+          "id": "w16d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "narration",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "ouvrir",
+                {
+                  "en": "to open",
+                  "vi": "mở"
+                }
+              ],
+              [
+                "chercher",
+                {
+                  "en": "to look for",
+                  "vi": "tìm"
+                }
+              ],
+              [
+                "retrouver",
+                {
+                  "en": "to find again",
+                  "vi": "tìm lại được"
+                }
+              ],
+              [
+                "crier",
+                {
+                  "en": "to shout",
+                  "vi": "kêu to, hét lên"
+                }
+              ],
+              [
+                "partout",
+                {
+                  "en": "everywhere",
+                  "vi": "khắp nơi"
+                }
+              ],
+              [
+                "seul",
+                {
+                  "en": "alone",
+                  "vi": "một mình"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w16d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "narration",
+            "prompt": {
+              "en": "chercher ou retrouver ? « Après une heure, j’ai … mes clés ! »",
+              "vi": "chercher hay retrouver? « Après une heure, j’ai … mes clés ! »"
+            },
+            "options": [
+              "cherché",
+              "retrouvé"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The happy ending: retrouver = to find again.",
+              "vi": "Kết thúc có hậu: retrouver = tìm lại được."
+            }
+          }
+        },
+        {
+          "id": "w16d03-v-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "narration",
+            "prompt": {
+              "en": "The past participle of ouvrir is…",
+              "vi": "Quá khứ phân từ của ouvrir là…"
+            },
+            "options": [
+              "ouvrez",
+              "ouvert",
+              "ouvrir"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "ouvrir → ouvert: j’ai ouvert la porte.",
+              "vi": "ouvrir → ouvert: j’ai ouvert la porte."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w16d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-read-faitdivers"
+      ],
+      "title": {
+        "en": "Grammar: the shape of a fait divers",
+        "vi": "Ngữ pháp: khung của một mẩu tin vắn"
+      },
+      "grammarTopic": {
+        "id": "g-faitdivers",
+        "level": "a2",
+        "title": {
+          "en": "Reading a story: the tenses show the structure",
+          "vi": "Đọc một câu chuyện: các thì cho thấy bố cục"
+        }
+      },
+      "steps": [
+        {
+          "id": "w16d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Who, where, when — and then?",
+            "vi": "Ai, ở đâu, khi nào — rồi sao?"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "A fait divers is a small true story in a newspaper: a lost dog, a forgotten wallet. It almost always has the same shape, and the tenses draw it for you.",
+                "vi": "Fait divers là một mẩu chuyện có thật, nho nhỏ trên báo: một con chó đi lạc, một chiếc ví bỏ quên. Nó hầu như luôn có cùng một khung, và các thì vẽ khung đó cho bạn."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Part",
+                  "vi": "Phần"
+                },
+                {
+                  "en": "Tense",
+                  "vi": "Thì"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "The scene: when, where, who",
+                    "vi": "Khung cảnh: khi nào, ở đâu, ai"
+                  },
+                  "imparfait",
+                  "Mardi matin, il y avait du monde dans le métro."
+                ],
+                [
+                  {
+                    "en": "The events, in order",
+                    "vi": "Các sự việc, theo thứ tự"
+                  },
+                  "passé composé",
+                  "Un chien est monté à Saxe-Gambetta. Il est descendu trois stations après."
+                ],
+                [
+                  {
+                    "en": "The ending",
+                    "vi": "Kết thúc"
+                  },
+                  {
+                    "en": "passé composé (often with heureusement)",
+                    "vi": "passé composé (thường đi với heureusement)"
+                  },
+                  "Heureusement, la dame a retrouvé son chien."
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "When you read, underline the passé composé verbs: they are the skeleton of the story. The imparfait around them is the scenery.",
+                "vi": "Khi đọc, hãy gạch chân các động từ ở passé composé: chúng là bộ xương của câu chuyện. Imparfait xung quanh là phông nền."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w16d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "In a fait divers, « il était 8 h et le bus était plein » is…",
+              "vi": "Trong một mẩu tin vắn, « il était 8 h et le bus était plein » là…"
+            },
+            "options": [
+              "the scene",
+              "an event",
+              "the ending"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Time and description: the scene, in the imparfait.",
+              "vi": "Thời gian và miêu tả: khung cảnh, ở imparfait."
+            },
+            "optionsVi": [
+              "khung cảnh",
+              "một sự việc",
+              "kết thúc"
+            ]
+          }
+        },
+        {
+          "id": "w16d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Complete with ouvrir in the passé composé: Kenji ___ le placard de la cuisine.",
+              "vi": "Hoàn thành với ouvrir ở passé composé: Kenji ___ le placard de la cuisine."
+            },
+            "accepted": [
+              "a ouvert"
+            ],
+            "explanation": {
+              "en": "One event in the story: a ouvert.",
+              "vi": "Một sự việc trong câu chuyện: a ouvert."
+            },
+            "frame": "Kenji ___ le placard de la cuisine."
+          }
+        },
+        {
+          "id": "w16d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Le chien … calme et il … la porte.",
+              "vi": "Le chien … calme et il … la porte."
+            },
+            "options": [
+              "a été / a regardé",
+              "était / regardait",
+              "était / a regardé"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Both describe the scene: imparfait twice.",
+              "vi": "Cả hai đều miêu tả khung cảnh: imparfait hai lần."
+            }
+          }
+        },
+        {
+          "id": "w16d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Complete with chercher in the passé composé: Nous ___ partout.",
+              "vi": "Hoàn thành với chercher ở passé composé: Nous ___ partout."
+            },
+            "accepted": [
+              "avons cherché"
+            ],
+            "explanation": {
+              "en": "An event: nous avons cherché.",
+              "vi": "Một sự việc: nous avons cherché."
+            },
+            "frame": "Nous ___ partout."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w16d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 18,
+        "60": 24
+      },
+      "outcomes": [
+        "o-read-story",
+        "o-read-faitdivers"
+      ],
+      "title": {
+        "en": "Reading: two little stories",
+        "vi": "Đọc: hai câu chuyện nhỏ"
+      },
+      "steps": [
+        {
+          "id": "w16d03-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "Mon chat a disparu (Mei’s workshop text)",
+            "vi": "Mon chat a disparu (bài viết của Mei ở xưởng viết)"
+          },
+          "words": 112,
+          "origin": "original",
+          "intro": {
+            "en": "At the library writing workshop in January, Mei wrote about her cat. Here is her text.",
+            "vi": "Ở xưởng viết của thư viện hồi tháng một, Mei đã viết về con mèo của mình. Đây là bài của cô ấy."
+          },
+          "paras": [
+            "Il était dix heures du soir. Je faisais mes devoirs de français dans ma chambre. Tous les soirs, mon chat dort sous mon lit — mais ce soir-là, il n’était pas là !",
+            "J’ai cherché dans ma chambre, dans le salon, dans la salle de bains : {{rien|a-rien}}. J’ai crié son nom partout. Sofia et Paul ont cherché avec moi. Moka, le chat de Paul, dormait sur une chaise, très calme.",
+            "Enfin, Kenji a ouvert le placard de la cuisine. Et là, dans une {{boîte|a-boite}}… mon chat ! Il dormait, très content. La porte du placard était ouverte l’après-midi, et il adore les boîtes.",
+            "Maintenant, le soir, je ferme toujours le placard !"
+          ],
+          "annotations": {
+            "a-rien": {
+              "fr": "rien",
+              "en": "nothing",
+              "vi": "không có gì",
+              "note": null
+            },
+            "a-boite": {
+              "fr": "une boîte",
+              "en": "a box",
+              "vi": "một cái hộp",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w16d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "What was Mei doing when she noticed the cat was missing?",
+              "vi": "Mei đang làm gì khi phát hiện con mèo biến mất?"
+            },
+            "options": [
+              "Sleeping",
+              "Her French homework",
+              "Cooking"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Je faisais mes devoirs de français.",
+              "vi": "Je faisais mes devoirs de français."
+            },
+            "optionsVi": [
+              "Đang ngủ",
+              "Bài tập tiếng Pháp",
+              "Đang nấu ăn"
+            ]
+          }
+        },
+        {
+          "id": "w16d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "narration",
+            "prompt": {
+              "en": "Where does Mei’s cat sleep every evening?",
+              "vi": "Mỗi tối con mèo của Mei ngủ ở đâu?"
+            },
+            "options": [
+              "Under her bed",
+              "In the kitchen cupboard",
+              "On a chair"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Tous les soirs, mon chat dort sous mon lit.",
+              "vi": "Tous les soirs, mon chat dort sous mon lit."
+            },
+            "optionsVi": [
+              "Dưới giường của cô ấy",
+              "Trong tủ bếp",
+              "Trên ghế"
+            ]
+          }
+        },
+        {
+          "id": "w16d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "narration",
+            "prompt": {
+              "en": "Who found the cat?",
+              "vi": "Ai đã tìm thấy con mèo?"
+            },
+            "options": [
+              "Paul",
+              "Sofia",
+              "Kenji"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Kenji a ouvert le placard de la cuisine.",
+              "vi": "Kenji a ouvert le placard de la cuisine."
+            },
+            "optionsVi": [
+              "Paul",
+              "Sofia",
+              "Kenji"
+            ]
+          }
+        },
+        {
+          "id": "w16d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "« Il dormait, très content » — why the imparfait?",
+              "vi": "« Il dormait, très content » — vì sao dùng imparfait?"
+            },
+            "options": [
+              "It describes the scene Mei discovered",
+              "It is a sudden event",
+              "It is a habit"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "What she saw when the cupboard opened: background description.",
+              "vi": "Cảnh cô ấy nhìn thấy khi tủ mở ra: miêu tả bối cảnh."
+            },
+            "optionsVi": [
+              "Nó miêu tả cảnh Mei nhìn thấy",
+              "Đó là một sự việc đột ngột",
+              "Đó là một thói quen"
+            ]
+          }
+        },
+        {
+          "id": "w16d03-r-text2",
+          "kind": "reading",
+          "heading": {
+            "en": "Un chien seul sur la ligne D",
+            "vi": "Un chien seul sur la ligne D"
+          },
+          "words": 95,
+          "origin": "original",
+          "intro": {
+            "en": "A news-in-brief item from a (fictional) free Lyon paper.",
+            "vi": "Một mẩu tin vắn từ một tờ báo miễn phí (hư cấu) ở Lyon."
+          },
+          "paras": [
+            "Mardi matin, {{vers|a-vers}} 8 h, il y avait beaucoup de monde dans le métro. À la {{station|a-station}} Saxe-Gambetta, les voyageurs de la ligne D ont vu un passager bizarre : un petit chien noir, tout seul.",
+            "Le chien était très calme. Il regardait la porte et il attendait, comme les autres voyageurs. Trois stations après, il est descendu.",
+            "Un employé du métro a attendu avec lui. À 9 h 30, une dame est arrivée : c’était son chien, Filou. « Il adore le métro, mais d’habitude, il voyage avec moi ! » Heureusement, Filou a retrouvé sa maison le matin même."
+          ],
+          "annotations": {
+            "a-vers": {
+              "fr": "vers 8 h",
+              "en": "at around 8 o’clock",
+              "vi": "khoảng 8 giờ",
+              "note": null
+            },
+            "a-station": {
+              "fr": "la station",
+              "en": "the (metro) station",
+              "vi": "ga tàu điện ngầm",
+              "note": {
+                "en": "A metro stop; a railway station is la gare.",
+                "vi": "Ga tàu điện ngầm; ga tàu hỏa là la gare."
+              }
+            }
+          }
+        },
+        {
+          "id": "w16d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "narration",
+            "prompt": {
+              "en": "What was strange on line D on Tuesday morning?",
+              "vi": "Sáng thứ ba, có gì lạ trên tuyến D?"
+            },
+            "options": [
+              "A dog was travelling alone",
+              "The metro was empty",
+              "A passenger was singing"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "un passager bizarre : un petit chien noir, tout seul.",
+              "vi": "un passager bizarre : un petit chien noir, tout seul."
+            },
+            "optionsVi": [
+              "Một con chó đi tàu một mình",
+              "Tàu điện ngầm vắng khách",
+              "Một hành khách đang hát"
+            ]
+          }
+        },
+        {
+          "id": "w16d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Which sentence describes the dog (background)?",
+              "vi": "Câu nào miêu tả con chó (bối cảnh)?"
+            },
+            "options": [
+              "Il est descendu.",
+              "Il était très calme.",
+              "Une dame est arrivée."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "était: description in the imparfait.",
+              "vi": "était: miêu tả ở imparfait."
+            }
+          }
+        },
+        {
+          "id": "w16d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "narration",
+            "prompt": {
+              "en": "How did the story end?",
+              "vi": "Câu chuyện kết thúc thế nào?"
+            },
+            "options": [
+              "The dog stayed at the station",
+              "The police took the dog",
+              "The owner came and got her dog back"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "une dame est arrivée… Filou a retrouvé sa maison.",
+              "vi": "une dame est arrivée… Filou a retrouvé sa maison."
+            },
+            "optionsVi": [
+              "Con chó ở lại ga",
+              "Cảnh sát đưa con chó đi",
+              "Chủ đến và tìm lại được con chó"
+            ]
+          }
+        },
+        {
+          "id": "w16d03-r-q8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "sequencing",
+            "prompt": {
+              "en": "Put the skeleton in order: which event came first?",
+              "vi": "Xếp bộ xương câu chuyện: sự việc nào xảy ra trước?"
+            },
+            "options": [
+              "Le chien est descendu.",
+              "Les voyageurs ont vu le chien.",
+              "La dame est arrivée."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "First they saw it, then it got off, then the lady arrived.",
+              "vi": "Đầu tiên họ nhìn thấy nó, rồi nó xuống tàu, rồi người phụ nữ đến."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w16d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-read-faitdivers"
+      ],
+      "title": {
+        "en": "Writing: your own fait divers",
+        "vi": "Viết: mẩu tin vắn của bạn"
+      },
+      "steps": [
+        {
+          "id": "w16d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write a three-sentence fait divers about a lost object (a bag, keys, a phone): the scene in the imparfait, one or two events in the passé composé, and a happy ending.",
+            "vi": "Viết một mẩu tin vắn ba câu về một đồ vật bị bỏ quên (túi, chìa khóa, điện thoại): khung cảnh ở imparfait, một hai sự việc ở passé composé, và một kết thúc có hậu."
+          },
+          "model": "Jeudi soir, il pleuvait et le tram était plein. Une femme a laissé son sac sous une chaise. Heureusement, un étudiant a trouvé le sac, il a attendu, et la femme a retrouvé son sac le soir même !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(?!(mais|jamais|français|anglais|vrais|frais)(?![a-zà-ÿœ]))[a-zéèêâîôç]+(ais|ait|ions|iez|aient)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "The scene in the imparfait.",
+                "vi": "Đã có khung cảnh ở imparfait."
+              },
+              "miss": {
+                "en": "Start with the scene: il pleuvait, le tram était plein…",
+                "vi": "Bắt đầu bằng khung cảnh: il pleuvait, le tram était plein…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(ai|as|a|avons|avez|ont|suis|es|est|sommes|êtes|sont) [a-zà-ÿœ]+(é|u|i|t)(e|es|s)?(?![a-zà-ÿœ])",
+              "label": {
+                "en": "An event in the passé composé.",
+                "vi": "Đã có sự việc ở passé composé."
+              },
+              "miss": {
+                "en": "Add an event: elle a laissé…, il a trouvé…",
+                "vi": "Thêm một sự việc: elle a laissé…, il a trouvé…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(heureusement|malheureusement)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "heureusement or malheureusement.",
+                "vi": "Đã có heureusement hoặc malheureusement."
+              },
+              "miss": {
+                "en": "End with heureusement… (or malheureusement…).",
+                "vi": "Kết thúc bằng heureusement… (hoặc malheureusement…)."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Scene (imparfait) → events (passé composé) → ending.",
+              "vi": "Khung cảnh (imparfait) → sự việc (passé composé) → kết thúc."
+            },
+            {
+              "en": "laisser = to leave something; retrouver = to get it back.",
+              "vi": "laisser = để quên; retrouver = tìm lại được."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-read-story"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w16d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Complete with dormir in the imparfait: Le chat ___ dans une boîte.",
+              "vi": "Hoàn thành với dormir ở imparfait: Le chat ___ dans une boîte."
+            },
+            "accepted": [
+              "dormait"
+            ],
+            "explanation": {
+              "en": "The scene Kenji discovered: imparfait.",
+              "vi": "Cảnh Kenji nhìn thấy: imparfait."
+            },
+            "frame": "Le chat ___ dans une boîte."
+          }
+        },
+        {
+          "id": "w16d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "narration",
+            "prompt": {
+              "en": "« J’ai cherché mes clés … dans la maison, mais rien ! »",
+              "vi": "« J’ai cherché mes clés … dans la maison, mais rien ! »"
+            },
+            "options": [
+              "partout",
+              "parfois",
+              "pendant"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "partout = everywhere.",
+              "vi": "partout = khắp nơi."
+            }
+          }
+        },
+        {
+          "id": "w16d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "passe-compose-etre",
+            "prompt": {
+              "en": "Review from week 14: Le chien … descendu trois stations après.",
+              "vi": "Ôn tuần 14: Le chien … descendu trois stations après."
+            },
+            "options": [
+              "a",
+              "est",
+              "était"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "descendre takes être: il est descendu.",
+              "vi": "descendre đi với être: il est descendu."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

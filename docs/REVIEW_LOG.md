@@ -242,3 +242,16 @@ Rules checked and found accurate: the être verbs (movement or change of state) 
 Facts checked: Wednesday became the school day off in France in 1972; the Vieux-Port fish market in Marseille; tube houses in Hanoi’s old quarter; Yokohama near Tokyo. M. Garnier’s school, the local radio programme, Hugo’s grandfather’s cinema and Bastien’s grandmother’s arrival in 1975 are fictional.
 
 Rules checked and found accurate: imparfait from the nous stem with -ais, -ais, -ait, -ions, -iez, -aient; être → ét-; je mangeais / nous mangions; je commençais / vous commenciez; nous riions; imparfait for habits, descriptions and age; il y avait / il faisait / c’était; avant + imparfait vs maintenant + present; ne… plus (de); toujours / encore = still; en été, en automne, en hiver, au printemps.
+
+## Week 16 — Narrating events: passé composé vs imparfait; four-week checkpoint (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 Scene vs events; quand / pendant que | 21 | The pendant que item accepted two tenses (ma sœur téléphonait is also correct French); trois fois added to force the passé composé. Dates checked: Monday 1 February 2027, class now in room 15 (announced in week 12). |
+| 2 La Chandeleur crêpe evening; hearing the tense | 22 | v-chance renamed v-chance-nom (Quelle chance ! already exists from week 13). Bonne nuit at a 7 p.m. send-off corrected to bonne soirée. An English-option MCQ was spell-checked as French; options given Vietnamese translations. Chandeleur facts (2 February, the coin tradition) and Sofia’s Tuesday night shift verified. |
+| 3 Reading: a lost cat and a fait divers | 18 | Invented participle distractors (ouvri, ouvru) replaced with real forms (ouvrez, ouvrir). Missing plural on les devoirs added; a typography error (space before a comma) fixed; word counts corrected. Line D facts and Moka/Mei continuity verified. |
+| 4 States vs changes; writing a memorable day | 16 | A reading question quoted le ciel était gris although the text says il faisait gris; aligned. The model called a studio a chambre; rewritten. The j’ai été surprise item also accepted j’étais, so it now tests the auxiliary (j’ai été, never je suis été). Answers rebalanced (73% in one slot). |
+| 5 Telling an anecdote and reacting | 15 | An ambiguous vouloir item (j’ai voulu parler is also correct) replaced with a week-15 childhood-wish review. A confusing dictation note rewritten. Register notes checked: Devine quoi ! and C’est pas vrai ! marked as tu-only; neutral forms given for the teacher. |
+| 6 Review; four-week checkpoint (weeks 13–16) | 29 | Story error: Carmen lives in Madrid, so « Sofia et Carmen sont allées à Madrid » made no sense; replaced with Linh and Léa’s Saturday market trip. A speaking reference modelled hesitation around an untaught object pronoun; cleaned. Facts verified against docs/CHARACTERS.md (Mme Dubois born in Bordeaux; Max the dog). |
+
+**Recurring risks this week:** (1) multiple-choice tense items where both tenses are grammatically possible without more context — every passé composé vs imparfait item now carries a disambiguator (trois fois, tout le temps, a parenthesis) or an explanation of the intended reading; (2) story facts that sound right but contradict the character sheet (Carmen already lives in Madrid).

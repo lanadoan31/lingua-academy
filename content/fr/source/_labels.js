@@ -93,6 +93,9 @@ module.exports = {
     imparfait: L('The imparfait', 'Thì imparfait'),
     childhood: L('Childhood', 'Tuổi thơ'),
     'then-now': L('Then and now', 'Xưa và nay'),
+    'pc-imparfait': L('Passé composé or imparfait', 'Passé composé hay imparfait'),
+    narration: L('Telling a story', 'Kể chuyện'),
+    anecdotes: L('Anecdotes and reactions', 'Giai thoại và lời đáp'),
   },
   pos: {
     determiner: L('determiner', 'từ hạn định'), verb: L('verb', 'động từ'), pronoun: L('pronoun', 'đại từ'),

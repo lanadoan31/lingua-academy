@@ -4,12 +4,20 @@
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (363 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (2118 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–15 authored and AI-reviewed (A1 complete, A2 in progress) — 90 of 312 sessions, 1834 graded exercises, 653 words, 90 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-11-30, after Week 15):** unit 22/22; content QA 90 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 90 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 16 (narrating events: passé composé vs imparfait; four-week checkpoint for weeks 13–16).
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (373 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (2253 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–16 authored and AI-reviewed (A1 complete, A2 in progress) — 96 of 312 sessions, 1955 graded exercises, 696 words, 96 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-11-30, after Week 16):** unit 22/22; content QA 96 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 96 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 17 (reflexive verbs and daily routine).
 
 ## History (newest first)
+
+## 2026-11-30 — Week 16 complete (Narrating events: passé composé vs imparfait; four-week checkpoint)
+
+Done
+- Six sessions on telling a story in the past: the core contrast (imparfait = the scene, passé composé = the events; quand and pendant que) with the class telling their weekends; la Chandeleur crêpe evening (2 February) and hearing the tense (auxiliary, était / a été, signal words), plus Karim’s wallet anecdote; reading a lost-cat story (Mei’s workshop text) and a fait divers (a dog alone on metro line D) with the fait-divers structure; states vs changes (j’avais peur / j’ai eu peur) and the writing task “une journée inoubliable” with Linh’s first-day-in-Lyon model; telling an anecdote aloud and reacting (Devine quoi !, C’est pas vrai !, Et alors ?, Qu’est-ce qui s’est passé ? as a chunk before reflexives); day 6 is the four-week checkpoint for weeks 13–16 (12-item self-check, three per week, two listening items). 43 new words, 121 exercises. New topic labels (pc-imparfait, narration, anecdotes).
+- AI review pass with corrections in `docs/REVIEW_LOG.md` (ambiguous tense items disambiguated, a story error — Carmen already lives in Madrid, invented participle distractors, bonne nuit → bonne soirée); each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated (12 characters).
+
+Tests actually run: `npm run build` (0 errors; QA 96 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 96 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-11-30 — Week 15 complete (Habits and childhood: the imparfait)
 

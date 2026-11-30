@@ -1,0 +1,946 @@
+{
+  "id": "fr-a2-w16-d04",
+  "language": "fr",
+  "level": "a2",
+  "week": 16,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "A reading question quoted le ciel était gris although the text says il faisait gris; aligned. The model repeated studio/chambre oddly; rewritten (a studio is one room). The j'ai été surprise exercise accepted j'étais as correct French, so it now tests the auxiliary (j'ai été, not je suis été). Linh's arrival story matches her established October arrival and bright studio."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "An unforgettable day: writing a story",
+    "vi": "Một ngày không thể quên: viết một câu chuyện"
+  },
+  "prerequisites": [
+    "fr-a2-w16-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-states-changes",
+      "en": "Use the imparfait for states (j’avais peur) and the passé composé for changes and reactions (j’ai eu peur).",
+      "vi": "Dùng imparfait cho trạng thái (j’avais peur) và passé composé cho thay đổi, phản ứng (j’ai eu peur)."
+    },
+    {
+      "id": "o-write-story",
+      "en": "Write a short story about a memorable day, with a beginning, events and an end.",
+      "vi": "Viết một câu chuyện ngắn về một ngày đáng nhớ, có mở đầu, sự việc và kết thúc."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-inoubliable",
+      "fr": "inoubliable",
+      "pos": "adjective",
+      "ipa": "i.nu.bli.jabl",
+      "en": "unforgettable",
+      "vi": "không thể quên",
+      "ex": {
+        "fr": "C’était une journée inoubliable.",
+        "en": "It was an unforgettable day.",
+        "vi": "Đó là một ngày không thể quên."
+      },
+      "note": {
+        "en": "in- + oublier (week 11) + -able.",
+        "vi": "in- + oublier (tuần 11) + -able."
+      }
+    },
+    {
+      "id": "v-debut",
+      "fr": "début",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "débuts",
+      "ipa": "de.by",
+      "en": "beginning, start",
+      "vi": "lúc bắt đầu, phần đầu",
+      "ex": {
+        "fr": "Au début, je ne parlais pas français.",
+        "en": "At the beginning I didn’t speak French.",
+        "vi": "Lúc đầu, tôi không nói được tiếng Pháp."
+      },
+      "note": {
+        "en": "au début = at the beginning.",
+        "vi": "au début = lúc đầu."
+      }
+    },
+    {
+      "id": "v-fin",
+      "fr": "fin",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "fins",
+      "ipa": "fɛ̃",
+      "en": "end",
+      "vi": "kết thúc, phần cuối",
+      "ex": {
+        "fr": "À la fin de la journée, j’étais très fatigué.",
+        "en": "At the end of the day I was very tired.",
+        "vi": "Cuối ngày, tôi rất mệt."
+      },
+      "note": {
+        "en": "à la fin = at the end. You know finir (week 13).",
+        "vi": "à la fin = vào lúc cuối. Bạn đã biết finir (tuần 13)."
+      }
+    },
+    {
+      "id": "v-triste",
+      "fr": "triste",
+      "pos": "adjective",
+      "ipa": "tʁist",
+      "en": "sad",
+      "vi": "buồn",
+      "ex": {
+        "fr": "J’étais un peu triste : ma famille était loin.",
+        "en": "I was a little sad: my family was far away.",
+        "vi": "Tôi hơi buồn: gia đình tôi ở xa."
+      },
+      "note": {
+        "en": "Same form for a man or a woman.",
+        "vi": "Cùng một dạng cho nam và nữ."
+      }
+    },
+    {
+      "id": "v-surpris",
+      "fr": "surpris / surprise",
+      "pos": "adjective",
+      "ipa": "syʁ.pʁi",
+      "en": "surprised",
+      "vi": "ngạc nhiên",
+      "ex": {
+        "fr": "J’ai été surpris : tout le monde parlait très vite !",
+        "en": "I was surprised: everyone spoke very fast!",
+        "vi": "Tôi đã rất ngạc nhiên: ai cũng nói rất nhanh!"
+      },
+      "note": {
+        "en": "Feminine: surprise [syʁ.pʁiz].",
+        "vi": "Giống cái: surprise [syʁ.pʁiz]."
+      }
+    },
+    {
+      "id": "v-taxi",
+      "fr": "taxi",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "taxis",
+      "ipa": "tak.si",
+      "en": "taxi",
+      "vi": "tắc xi",
+      "ex": {
+        "fr": "J’ai pris un taxi avec mes deux valises.",
+        "en": "I took a taxi with my two suitcases.",
+        "vi": "Tôi bắt tắc xi với hai chiếc va li."
+      },
+      "note": null
+    },
+    {
+      "id": "v-pleurer",
+      "fr": "pleurer",
+      "pos": "verb",
+      "ipa": "plœ.ʁe",
+      "en": "to cry",
+      "vi": "khóc",
+      "ex": {
+        "fr": "Le soir, j’ai téléphoné à ma mère et j’ai pleuré un peu.",
+        "en": "In the evening I phoned my mother and cried a little.",
+        "vi": "Buổi tối, tôi gọi điện cho mẹ và khóc một chút."
+      },
+      "note": {
+        "en": "Don’t mix it up with crier (to shout, day 3).",
+        "vi": "Đừng nhầm với crier (hét lên, ngày 3)."
+      }
+    },
+    {
+      "id": "v-toutdesuite",
+      "fr": "tout de suite",
+      "pos": "phrase",
+      "ipa": "tud.sɥit",
+      "en": "right away, immediately",
+      "vi": "ngay lập tức",
+      "ex": {
+        "fr": "J’ai tout de suite aimé la ville.",
+        "en": "I liked the city right away.",
+        "vi": "Tôi thích thành phố ấy ngay lập tức."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w16d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-write-story"
+      ],
+      "title": {
+        "en": "New words: feelings and story parts",
+        "vi": "Từ mới: cảm xúc và các phần của câu chuyện"
+      },
+      "words": [
+        "v-inoubliable",
+        "v-debut",
+        "v-fin",
+        "v-triste",
+        "v-surpris",
+        "v-taxi",
+        "v-pleurer",
+        "v-toutdesuite"
+      ],
+      "steps": [
+        {
+          "id": "w16d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "narration",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "inoubliable",
+                {
+                  "en": "unforgettable",
+                  "vi": "không thể quên"
+                }
+              ],
+              [
+                "le début",
+                {
+                  "en": "the beginning",
+                  "vi": "lúc bắt đầu"
+                }
+              ],
+              [
+                "la fin",
+                {
+                  "en": "the end",
+                  "vi": "kết thúc"
+                }
+              ],
+              [
+                "triste",
+                {
+                  "en": "sad",
+                  "vi": "buồn"
+                }
+              ],
+              [
+                "pleurer",
+                {
+                  "en": "to cry",
+                  "vi": "khóc"
+                }
+              ],
+              [
+                "tout de suite",
+                {
+                  "en": "right away",
+                  "vi": "ngay lập tức"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w16d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "narration",
+            "prompt": {
+              "en": "pleurer ou crier ? Le bébé … parce qu’il avait faim.",
+              "vi": "pleurer hay crier? Le bébé … parce qu’il avait faim."
+            },
+            "options": [
+              "criait",
+              "pleurait"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "pleurer = to cry (tears); crier = to shout.",
+              "vi": "pleurer = khóc (nước mắt); crier = hét lên."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w16d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 13,
+        "60": 17
+      },
+      "outcomes": [
+        "o-states-changes"
+      ],
+      "title": {
+        "en": "Grammar: j’avais peur or j’ai eu peur?",
+        "vi": "Ngữ pháp: j’avais peur hay j’ai eu peur?"
+      },
+      "grammarTopic": {
+        "id": "g-states-changes",
+        "level": "a2",
+        "title": {
+          "en": "States in the imparfait, changes in the passé composé",
+          "vi": "Trạng thái ở imparfait, thay đổi ở passé composé"
+        }
+      },
+      "steps": [
+        {
+          "id": "w16d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "States and changes",
+            "vi": "Trạng thái và thay đổi"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can choose the tense for feelings, weather and thoughts in a story — and build the story with au début, à ce moment-là, à la fin.",
+                "vi": "Cuối bài, bạn biết chọn thì cho cảm xúc, thời tiết và suy nghĩ trong một câu chuyện — và dựng câu chuyện với au début, à ce moment-là, à la fin."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Verbs of state — être, avoir, feelings, weather, age — usually describe the background, so they are usually in the imparfait: j’étais triste, j’avais peur, il pleuvait, elle avait dix ans.",
+                "vi": "Các động từ chỉ trạng thái — être, avoir, cảm xúc, thời tiết, tuổi — thường miêu tả bối cảnh, nên thường ở imparfait: j’étais triste, j’avais peur, il pleuvait, elle avait dix ans."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "In the passé composé, the same verbs tell a change at one moment — a reaction: J’ai eu peur ! (I got a fright.) J’ai été surpris. (I was suddenly surprised.) Compare: J’avais peur = fear was already there, in the background.",
+                "vi": "Ở passé composé, chính các động từ đó kể một thay đổi tại một thời điểm — một phản ứng: J’ai eu peur ! (Tôi hết hồn.) J’ai été surpris. (Tôi chợt ngạc nhiên.) So sánh: J’avais peur = nỗi sợ đã có sẵn, ở phông nền."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "J’avais froid, alors je suis resté à la maison.",
+                  {
+                    "en": "I was cold (state), so I stayed at home.",
+                    "vi": "Tôi thấy lạnh (trạng thái), nên tôi ở nhà."
+                  }
+                ],
+                [
+                  "Quand j’ai entendu le bruit, j’ai eu peur.",
+                  {
+                    "en": "When I heard the noise, I got scared (reaction).",
+                    "vi": "Khi nghe tiếng động, tôi hết hồn (phản ứng)."
+                  }
+                ],
+                [
+                  "Au début, je ne parlais pas français. À la fin de l’année, j’ai eu une bonne surprise : j’ai lu tout un article en français !",
+                  {
+                    "en": "At the beginning I didn’t speak French. At the end of the year I had a nice surprise: I read a whole article in French!",
+                    "vi": "Lúc đầu, tôi không nói được tiếng Pháp. Cuối năm, tôi có một bất ngờ thú vị: tôi đọc được cả một bài báo tiếng Pháp!"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Words that build a story: au début…, à ce moment-là…, puis / ensuite…, le lendemain (week 14)…, à la fin… They work like d’abord / ensuite / enfin (week 13).",
+                "vi": "Những từ dựng câu chuyện: au début…, à ce moment-là…, puis / ensuite…, le lendemain (tuần 14)…, à la fin… Chúng hoạt động như d’abord / ensuite / enfin (tuần 13)."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Hier, il faisait beau toute la journée, et soudain il faisait froid.",
+                  "Hier, il faisait beau toute la journée, et soudain il a fait froid.",
+                  {
+                    "en": "soudain = a change: passé composé.",
+                    "vi": "soudain = một thay đổi: passé composé."
+                  }
+                ],
+                [
+                  "Quand j’ai été petit, j’avais un chien.",
+                  "Quand j’étais petit, j’avais un chien.",
+                  {
+                    "en": "Childhood and age: states, imparfait (week 15).",
+                    "vi": "Tuổi thơ và tuổi tác: trạng thái, imparfait (tuần 15)."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w16d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Quand le téléphone a sonné à 3 h du matin, j’… peur.",
+              "vi": "Quand le téléphone a sonné à 3 h du matin, j’… peur."
+            },
+            "options": [
+              "ai eu",
+              "avais",
+              "ai"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A reaction at one moment: j’ai eu peur.",
+              "vi": "Phản ứng tại một thời điểm: j’ai eu peur."
+            }
+          }
+        },
+        {
+          "id": "w16d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Petite, elle … peur des chiens.",
+              "vi": "Hồi nhỏ, cô ấy … peur des chiens."
+            },
+            "options": [
+              "avait",
+              "a eu",
+              "a"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A lasting childhood state: elle avait peur.",
+              "vi": "Trạng thái kéo dài thời thơ ấu: elle avait peur."
+            }
+          }
+        },
+        {
+          "id": "w16d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Complete with être in the imparfait: Au début, j’___ un peu triste.",
+              "vi": "Hoàn thành với être ở imparfait: Au début, j’___ un peu triste."
+            },
+            "accepted": [
+              "étais"
+            ],
+            "explanation": {
+              "en": "A state at the beginning: j’étais triste.",
+              "vi": "Trạng thái lúc đầu: j’étais triste."
+            },
+            "frame": "Au début, j’___ un peu triste."
+          }
+        },
+        {
+          "id": "w16d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Il pleuvait. Soudain, le soleil …",
+              "vi": "Il pleuvait. Soudain, le soleil …"
+            },
+            "options": [
+              "revenait",
+              "revient",
+              "est revenu"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "soudain + a change: le soleil est revenu.",
+              "vi": "soudain + một thay đổi: le soleil est revenu."
+            }
+          }
+        },
+        {
+          "id": "w16d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Complete with être in the imparfait: Mes valises ___ très lourdes.",
+              "vi": "Hoàn thành với être ở imparfait: Mes valises ___ très lourdes."
+            },
+            "accepted": [
+              "étaient"
+            ],
+            "explanation": {
+              "en": "Description: elles étaient lourdes.",
+              "vi": "Miêu tả: elles étaient lourdes."
+            },
+            "frame": "Mes valises ___ très lourdes."
+          }
+        },
+        {
+          "id": "w16d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "narration",
+            "prompt": {
+              "en": "Which word starts the end of a story?",
+              "vi": "Từ nào mở đầu phần kết của câu chuyện?"
+            },
+            "options": [
+              "À la fin",
+              "Au début",
+              "Pendant que"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "à la fin = at the end.",
+              "vi": "à la fin = vào lúc cuối."
+            }
+          }
+        },
+        {
+          "id": "w16d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Put the words in order: “When I heard the noise, I got scared.”",
+              "vi": "Sắp xếp các từ: “Khi nghe tiếng động, tôi hết hồn.”"
+            },
+            "tokens": [
+              "peur",
+              "j’ai",
+              "le",
+              "entendu",
+              "Quand",
+              "eu",
+              "bruit",
+              "j’ai"
+            ],
+            "answer": [
+              "Quand",
+              "j’ai",
+              "entendu",
+              "le",
+              "bruit",
+              "j’ai",
+              "eu",
+              "peur"
+            ],
+            "explanation": {
+              "en": "Two events, one after the other: both in the passé composé.",
+              "vi": "Hai sự việc nối tiếp nhau: cả hai ở passé composé."
+            }
+          }
+        },
+        {
+          "id": "w16d04-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "J’… été très surprise quand j’ai ouvert la porte. (a sudden reaction)",
+              "vi": "J’… été très surprise quand j’ai ouvert la porte. (một phản ứng đột ngột)"
+            },
+            "options": [
+              "suis",
+              "ai",
+              "es"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "être forms its passé composé with avoir: j’ai été.",
+              "vi": "être tạo passé composé với avoir: j’ai été."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w16d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-write-story"
+      ],
+      "title": {
+        "en": "A model story: Linh’s first day in Lyon",
+        "vi": "Bài mẫu: ngày đầu tiên của Linh ở Lyon"
+      },
+      "steps": [
+        {
+          "id": "w16d04-r-model",
+          "kind": "reading",
+          "heading": {
+            "en": "Mon premier jour à Lyon",
+            "vi": "Mon premier jour à Lyon"
+          },
+          "words": 118,
+          "origin": "original",
+          "intro": {
+            "en": "For homework, Mme Dubois asked for “an unforgettable day”. Linh wrote about her arrival in October.",
+            "vi": "Bài tập về nhà của cô Dubois là “một ngày không thể quên”. Linh viết về ngày cô đến Lyon hồi tháng mười."
+          },
+          "paras": [
+            "Je suis arrivée à l’aéroport de Lyon un matin d’octobre. Il pleuvait, il faisait gris, et j’étais très fatiguée après le long voyage. J’étais un peu triste aussi : ma famille était loin.",
+            "J’ai pris un taxi avec mes deux valises. Dans la rue, tout le monde parlait très vite — j’ai été surprise ! À ce moment-là, je parlais très peu français.",
+            "Mais quand j’ai ouvert la porte, j’ai tout de suite aimé mon petit studio et sa grande fenêtre. Le soir, j’ai téléphoné à ma mère et j’ai pleuré un peu.",
+            "Le lendemain, le soleil est revenu. C’était le début de ma vie à Lyon — une journée inoubliable."
+          ],
+          "annotations": {}
+        },
+        {
+          "id": "w16d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "« Il pleuvait, il faisait gris » — why the imparfait?",
+              "vi": "« Il pleuvait, il faisait gris » — vì sao dùng imparfait?"
+            },
+            "options": [
+              "It is the scene of the story",
+              "It is a sudden event",
+              "It is a habit"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The weather: the background of the day.",
+              "vi": "Thời tiết: bối cảnh của ngày hôm đó."
+            },
+            "optionsVi": [
+              "Đó là khung cảnh của câu chuyện",
+              "Đó là một sự việc đột ngột",
+              "Đó là một thói quen"
+            ]
+          }
+        },
+        {
+          "id": "w16d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "« J’ai été surprise » tells us…",
+              "vi": "« J’ai été surprise » cho ta biết…"
+            },
+            "options": [
+              "a lasting state",
+              "a reaction at that moment",
+              "a habit"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Hearing fast French surprised her at that moment.",
+              "vi": "Tiếng Pháp nói nhanh làm cô ấy ngạc nhiên vào lúc đó."
+            },
+            "optionsVi": [
+              "một trạng thái kéo dài",
+              "một phản ứng vào lúc đó",
+              "một thói quen"
+            ]
+          }
+        },
+        {
+          "id": "w16d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "narration",
+            "prompt": {
+              "en": "How does the story end?",
+              "vi": "Câu chuyện kết thúc thế nào?"
+            },
+            "options": [
+              "Linh went back to Hanoi",
+              "Linh lost her suitcases",
+              "The sun came back the next day"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Le lendemain, le soleil est revenu.",
+              "vi": "Le lendemain, le soleil est revenu."
+            },
+            "optionsVi": [
+              "Linh quay về Hà Nội",
+              "Linh mất va li",
+              "Hôm sau mặt trời trở lại"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w16d04-write",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-write-story"
+      ],
+      "title": {
+        "en": "Writing: an unforgettable day",
+        "vi": "Viết: một ngày không thể quên"
+      },
+      "steps": [
+        {
+          "id": "w16d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan your story",
+            "vi": "Lên dàn ý cho câu chuyện"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Part",
+                  "vi": "Phần"
+                },
+                {
+                  "en": "Useful French",
+                  "vi": "Tiếng Pháp hữu ích"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "The scene: when, where, how you felt",
+                    "vi": "Khung cảnh: khi nào, ở đâu, cảm xúc"
+                  },
+                  "C’était en… Il faisait… J’étais… J’avais…"
+                ],
+                [
+                  {
+                    "en": "The events, in order",
+                    "vi": "Các sự việc, theo thứ tự"
+                  },
+                  "D’abord… Puis… À ce moment-là… Soudain…"
+                ],
+                [
+                  {
+                    "en": "A reaction",
+                    "vi": "Một phản ứng"
+                  },
+                  "J’ai eu peur… / J’ai été surpris(e)…"
+                ],
+                [
+                  {
+                    "en": "The end",
+                    "vi": "Kết thúc"
+                  },
+                  "À la fin… / Le lendemain… Heureusement…"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w16d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write about an unforgettable day (70–90 words): a first day somewhere, a trip, a party. Set the scene in the imparfait, tell two or three events in the passé composé, give one reaction (j’ai eu peur / j’ai été surpris(e)), and end the story.",
+            "vi": "Viết về một ngày không thể quên (70–90 từ): ngày đầu tiên ở một nơi, một chuyến đi, một bữa tiệc. Dựng khung cảnh ở imparfait, kể hai ba sự việc ở passé composé, nêu một phản ứng (j’ai eu peur / j’ai été surpris(e)), và kết thúc câu chuyện."
+          },
+          "model": "C’était en septembre : mon premier jour de travail. Il faisait très chaud et j’avais un peu peur. D’abord, je n’ai pas trouvé le bureau ! Un collègue très gentil a cherché avec moi. À ce moment-là, j’ai été surpris : tout le monde attendait avec un café pour moi. À la fin de la journée, j’étais fatigué mais très content. Le soir, j’ai téléphoné à mes parents pour tout raconter.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(c[’']était|il faisait|j[’']?étais|j[’']avais)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "The scene in the imparfait.",
+                "vi": "Đã có khung cảnh ở imparfait."
+              },
+              "miss": {
+                "en": "Set the scene: C’était en… Il faisait… J’étais…",
+                "vi": "Dựng khung cảnh: C’était en… Il faisait… J’étais…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(ai|as|a|avons|avez|ont|suis|es|est|sommes|êtes|sont) [a-zà-ÿœ]+(é|u|i|t)(e|es|s)?(?![a-zà-ÿœ])",
+              "label": {
+                "en": "Events in the passé composé.",
+                "vi": "Đã có sự việc ở passé composé."
+              },
+              "miss": {
+                "en": "Tell the events: d’abord, j’ai…",
+                "vi": "Kể các sự việc: d’abord, j’ai…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(j[’']ai eu|j[’']ai été)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A reaction (j’ai eu / j’ai été).",
+                "vi": "Đã có phản ứng (j’ai eu / j’ai été)."
+              },
+              "miss": {
+                "en": "Add a reaction: j’ai eu peur, j’ai été surpris(e)…",
+                "vi": "Thêm một phản ứng: j’ai eu peur, j’ai été surpris(e)…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(à la fin|le lendemain|heureusement|enfin)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "An ending.",
+                "vi": "Đã có kết thúc."
+              },
+              "miss": {
+                "en": "End the story: à la fin…, le lendemain…",
+                "vi": "Kết thúc câu chuyện: à la fin…, le lendemain…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Scene: imparfait. Events: passé composé.",
+              "vi": "Khung cảnh: imparfait. Sự việc: passé composé."
+            },
+            {
+              "en": "One reaction: j’ai eu peur / j’ai été surpris(e).",
+              "vi": "Một phản ứng: j’ai eu peur / j’ai été surpris(e)."
+            },
+            {
+              "en": "70 to 90 words.",
+              "vi": "Từ 70 đến 90 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 9
+      },
+      "outcomes": [
+        "o-states-changes"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w16d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Pendant le film, j’… peur tout le temps.",
+              "vi": "Pendant le film, j’… peur tout le temps."
+            },
+            "options": [
+              "ai eu",
+              "avais"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "tout le temps = the whole time: a state, imparfait.",
+              "vi": "tout le temps = suốt thời gian đó: trạng thái, imparfait."
+            }
+          }
+        },
+        {
+          "id": "w16d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Complete with pleurer in the passé composé: Le soir, j’___ un peu.",
+              "vi": "Hoàn thành với pleurer ở passé composé: Le soir, j’___ un peu."
+            },
+            "accepted": [
+              "ai pleuré"
+            ],
+            "explanation": {
+              "en": "One event that evening: j’ai pleuré.",
+              "vi": "Một sự việc tối hôm đó: j’ai pleuré."
+            },
+            "frame": "Le soir, j’___ un peu."
+          }
+        },
+        {
+          "id": "w16d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "imparfait",
+            "prompt": {
+              "en": "Review from week 15: Tous les étés, nous … à la mer.",
+              "vi": "Ôn tuần 15: Tous les étés, nous … à la mer."
+            },
+            "options": [
+              "allions",
+              "sommes allés",
+              "allons"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A yearly habit: imparfait, nous allions.",
+              "vi": "Thói quen hằng năm: imparfait, nous allions."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

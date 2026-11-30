@@ -1,0 +1,1111 @@
+{
+  "id": "fr-a2-w16-d01",
+  "language": "fr",
+  "level": "a2",
+  "week": 16,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Checked the contrast rule, signal words and all answer keys. The pendant que exercise accepted two readings (ma sœur téléphonait is also correct); added trois fois to force the passé composé. Dates verified: Monday 1 February 2027, class now in room 15 as announced in week 12."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Suddenly: passé composé or imparfait?",
+    "vi": "Bỗng nhiên: passé composé hay imparfait?"
+  },
+  "prerequisites": [
+    "fr-a2-w15-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-pc-imp-contrast",
+      "en": "Choose the imparfait for the situation and the passé composé for the events of a story.",
+      "vi": "Chọn imparfait cho bối cảnh và passé composé cho các sự việc trong một câu chuyện."
+    },
+    {
+      "id": "o-interrupted",
+      "en": "Say what was going on when something happened: Je dormais quand le téléphone a sonné.",
+      "vi": "Nói việc gì đang diễn ra thì một việc khác xảy ra: Je dormais quand le téléphone a sonné."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-raconter",
+      "fr": "raconter",
+      "pos": "verb",
+      "ipa": "ʁa.kɔ̃.te",
+      "en": "to tell (a story, what happened)",
+      "vi": "kể (chuyện)",
+      "ex": {
+        "fr": "Linh raconte son voyage à Grenoble.",
+        "en": "Linh tells the story of her trip to Grenoble.",
+        "vi": "Linh kể về chuyến đi Grenoble của mình."
+      },
+      "note": {
+        "en": "You saw raconter des histoires in week 15 (Linh’s grandmother).",
+        "vi": "Bạn đã gặp raconter des histoires ở tuần 15 (bà của Linh)."
+      }
+    },
+    {
+      "id": "v-soudain",
+      "fr": "soudain",
+      "pos": "adverb",
+      "ipa": "su.dɛ̃",
+      "en": "suddenly",
+      "vi": "bỗng nhiên",
+      "ex": {
+        "fr": "Je lisais. Soudain, on a sonné à la porte.",
+        "en": "I was reading. Suddenly the doorbell rang.",
+        "vi": "Tôi đang đọc sách. Bỗng nhiên có người bấm chuông cửa."
+      },
+      "note": null
+    },
+    {
+      "id": "v-toutacoup",
+      "fr": "tout à coup",
+      "pos": "phrase",
+      "ipa": "tu.ta.ku",
+      "en": "all of a sudden",
+      "vi": "đột nhiên",
+      "ex": {
+        "fr": "Tout à coup, il a commencé à pleuvoir.",
+        "en": "All of a sudden it started to rain.",
+        "vi": "Đột nhiên trời bắt đầu mưa."
+      },
+      "note": {
+        "en": "Same meaning as soudain.",
+        "vi": "Nghĩa giống soudain."
+      }
+    },
+    {
+      "id": "v-entendre",
+      "fr": "entendre",
+      "pos": "verb",
+      "ipa": "ɑ̃.tɑ̃dʁ",
+      "en": "to hear",
+      "vi": "nghe thấy",
+      "ex": {
+        "fr": "J’ai entendu un bruit dans la cuisine.",
+        "en": "I heard a noise in the kitchen.",
+        "vi": "Tôi nghe thấy một tiếng động trong bếp."
+      },
+      "note": {
+        "en": "Past participle entendu, like the -re verbs of week 13.",
+        "vi": "Quá khứ phân từ entendu, như các động từ -re ở tuần 13."
+      }
+    },
+    {
+      "id": "v-sonner",
+      "fr": "sonner",
+      "pos": "verb",
+      "ipa": "sɔ.ne",
+      "en": "to ring",
+      "vi": "reo, đổ chuông",
+      "ex": {
+        "fr": "Le téléphone a sonné à minuit.",
+        "en": "The phone rang at midnight.",
+        "vi": "Điện thoại reo lúc nửa đêm."
+      },
+      "note": {
+        "en": "On a sonné à la porte = someone rang the doorbell.",
+        "vi": "On a sonné à la porte = có người bấm chuông cửa."
+      }
+    },
+    {
+      "id": "v-moment",
+      "fr": "moment",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "moments",
+      "ipa": "mɔ.mɑ̃",
+      "en": "moment",
+      "vi": "lúc, khoảnh khắc",
+      "ex": {
+        "fr": "À ce moment-là, j’étais dans le bus.",
+        "en": "At that moment I was on the bus.",
+        "vi": "Lúc đó, tôi đang ở trên xe buýt."
+      },
+      "note": {
+        "en": "À ce moment-là = at that moment (in a story).",
+        "vi": "À ce moment-là = vào lúc đó (trong một câu chuyện)."
+      }
+    },
+    {
+      "id": "v-heureusement",
+      "fr": "heureusement",
+      "pos": "adverb",
+      "ipa": "ø.ʁøz.mɑ̃",
+      "en": "fortunately, luckily",
+      "vi": "may mà, may thay",
+      "ex": {
+        "fr": "Heureusement, il n’a pas plu !",
+        "en": "Fortunately it didn’t rain!",
+        "vi": "May mà trời đã không mưa!"
+      },
+      "note": {
+        "en": "The opposite of malheureusement (week 11).",
+        "vi": "Trái nghĩa với malheureusement (tuần 11)."
+      }
+    },
+    {
+      "id": "v-vite",
+      "fr": "vite",
+      "pos": "adverb",
+      "ipa": "vit",
+      "en": "fast, quickly",
+      "vi": "nhanh",
+      "ex": {
+        "fr": "Il a vite fermé la fenêtre.",
+        "en": "He quickly shut the window.",
+        "vi": "Anh ấy đóng nhanh cửa sổ."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w16d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-pc-imp-contrast"
+      ],
+      "title": {
+        "en": "New words: telling a story",
+        "vi": "Từ mới: kể chuyện"
+      },
+      "words": [
+        "v-raconter",
+        "v-soudain",
+        "v-toutacoup",
+        "v-entendre",
+        "v-sonner",
+        "v-moment",
+        "v-heureusement",
+        "v-vite"
+      ],
+      "steps": [
+        {
+          "id": "w16d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "narration",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "raconter",
+                {
+                  "en": "to tell (a story)",
+                  "vi": "kể (chuyện)"
+                }
+              ],
+              [
+                "soudain",
+                {
+                  "en": "suddenly",
+                  "vi": "bỗng nhiên"
+                }
+              ],
+              [
+                "entendre",
+                {
+                  "en": "to hear",
+                  "vi": "nghe thấy"
+                }
+              ],
+              [
+                "sonner",
+                {
+                  "en": "to ring",
+                  "vi": "reo, đổ chuông"
+                }
+              ],
+              [
+                "heureusement",
+                {
+                  "en": "fortunately",
+                  "vi": "may mà"
+                }
+              ],
+              [
+                "vite",
+                {
+                  "en": "fast, quickly",
+                  "vi": "nhanh"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w16d01-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "narration",
+            "prompt": {
+              "en": "The opposite of malheureusement is…",
+              "vi": "Từ trái nghĩa với malheureusement là…"
+            },
+            "options": [
+              "soudain",
+              "heureusement",
+              "vite"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "heureusement = fortunately; malheureusement = unfortunately.",
+              "vi": "heureusement = may mà; malheureusement = thật không may."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w16d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 15,
+        "60": 19
+      },
+      "outcomes": [
+        "o-pc-imp-contrast",
+        "o-interrupted"
+      ],
+      "title": {
+        "en": "Grammar: two tenses, one story",
+        "vi": "Ngữ pháp: hai thì, một câu chuyện"
+      },
+      "grammarTopic": {
+        "id": "g-pc-vs-imparfait",
+        "level": "a2",
+        "title": {
+          "en": "Passé composé vs imparfait: events and background",
+          "vi": "Passé composé và imparfait: sự việc và bối cảnh"
+        }
+      },
+      "steps": [
+        {
+          "id": "w16d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "The camera and the photos",
+            "vi": "Máy quay và những tấm ảnh"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can tell a short story: the background in the imparfait, the events in the passé composé.",
+                "vi": "Cuối bài, bạn có thể kể một câu chuyện ngắn: bối cảnh ở imparfait, các sự việc ở passé composé."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "You know both past tenses. In a real story they work together. The imparfait is the camera filming the scene: the weather, the time, how people felt, what was already going on. The passé composé is the photos: the events, one after another, that move the story forward.",
+                "vi": "Bạn đã biết cả hai thì quá khứ. Trong một câu chuyện thực, chúng đi cùng nhau. Imparfait là máy quay đang quay khung cảnh: thời tiết, thời gian, cảm xúc, việc đang diễn ra. Passé composé là những tấm ảnh: các sự việc nối tiếp nhau, đẩy câu chuyện đi tới."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Question it answers",
+                  "vi": "Trả lời cho câu hỏi"
+                },
+                {
+                  "en": "Tense",
+                  "vi": "Thì"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "How was it? What was going on?",
+                    "vi": "Lúc đó thế nào? Việc gì đang diễn ra?"
+                  },
+                  "imparfait",
+                  "Il faisait nuit. Je regardais un film."
+                ],
+                [
+                  {
+                    "en": "What happened? What happened next?",
+                    "vi": "Chuyện gì đã xảy ra? Rồi sao nữa?"
+                  },
+                  "passé composé",
+                  "Soudain, on a sonné à la porte. J’ai ouvert."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "The classic story sentence: background + quand + event. Je dormais quand le téléphone a sonné (I was sleeping when the phone rang). With pendant que, the background clause follows it: Pendant que je préparais le dîner, ma sœur a téléphoné.",
+                "vi": "Câu kể chuyện kinh điển: bối cảnh + quand + sự việc. Je dormais quand le téléphone a sonné (Tôi đang ngủ thì điện thoại reo). Với pendant que, mệnh đề bối cảnh đứng sau nó: Pendant que je préparais le dîner, ma sœur a téléphoné."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Signal words. Imparfait: tous les jours, le samedi, souvent, pendant que. Passé composé: soudain, tout à coup, hier, une fois, d’abord / ensuite / enfin (week 13).",
+                "vi": "Từ tín hiệu. Imparfait: tous les jours, le samedi, souvent, pendant que. Passé composé: soudain, tout à coup, hier, une fois, d’abord / ensuite / enfin (tuần 13)."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Je dormais quand le téléphone a sonné.",
+                  {
+                    "en": "I was sleeping when the phone rang.",
+                    "vi": "Tôi đang ngủ thì điện thoại reo."
+                  }
+                ],
+                [
+                  "Il faisait froid, alors nous sommes restés à la maison.",
+                  {
+                    "en": "It was cold, so we stayed at home.",
+                    "vi": "Trời lạnh nên chúng tôi ở nhà."
+                  }
+                ],
+                [
+                  "Pendant que Linh travaillait, Bastien a envoyé un message.",
+                  {
+                    "en": "While Linh was working, Bastien sent a message.",
+                    "vi": "Trong lúc Linh đang làm việc, Bastien đã gửi tin nhắn."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "compare",
+              "text": {
+                "en": "English: “was doing” is usually the imparfait, “did” is usually the passé composé. Vietnamese: đang (đang ngủ) for the background, thì / đã for the event.",
+                "vi": "Tiếng Anh: “was doing” thường là imparfait, “did” thường là passé composé. Tiếng Việt: đang (đang ngủ) cho bối cảnh, thì / đã cho sự việc."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Je regardais la télé quand Hugo arrivait.",
+                  "Je regardais la télé quand Hugo est arrivé.",
+                  {
+                    "en": "The arrival is one event: passé composé.",
+                    "vi": "Việc đến là một sự việc: passé composé."
+                  }
+                ],
+                [
+                  "Pendant que mon frère a fait ses devoirs, j’ai regardé un film.",
+                  "Pendant que mon frère faisait ses devoirs, j’ai regardé un film.",
+                  {
+                    "en": "After pendant que: the imparfait (action in progress).",
+                    "vi": "Sau pendant que: imparfait (hành động đang diễn ra)."
+                  }
+                ],
+                [
+                  "Quand j’étais petit, j’ai joué au foot tous les dimanches.",
+                  "Quand j’étais petit, je jouais au foot tous les dimanches.",
+                  {
+                    "en": "tous les dimanches = a habit: imparfait (week 15).",
+                    "vi": "tous les dimanches = thói quen: imparfait (tuần 15)."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w16d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "J’… la radio quand Linh est arrivée.",
+              "vi": "J’… la radio quand Linh est arrivée."
+            },
+            "options": [
+              "écoutais",
+              "ai écouté",
+              "écoute"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Action in progress (background): imparfait.",
+              "vi": "Hành động đang diễn ra (bối cảnh): imparfait."
+            }
+          }
+        },
+        {
+          "id": "w16d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Complete with sonner in the passé composé: Je dormais quand le téléphone ___.",
+              "vi": "Hoàn thành với sonner ở passé composé: Je dormais quand le téléphone ___."
+            },
+            "accepted": [
+              "a sonné"
+            ],
+            "explanation": {
+              "en": "One event interrupts the background: a sonné.",
+              "vi": "Một sự việc cắt ngang bối cảnh: a sonné."
+            },
+            "frame": "Je dormais quand le téléphone ___."
+          }
+        },
+        {
+          "id": "w16d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Il … froid, alors nous sommes restés à la maison.",
+              "vi": "Il … froid, alors nous sommes restés à la maison."
+            },
+            "options": [
+              "a fait",
+              "fait",
+              "faisait"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "The weather is background: il faisait froid.",
+              "vi": "Thời tiết là bối cảnh: il faisait froid."
+            }
+          }
+        },
+        {
+          "id": "w16d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Complete with entendre in the passé composé: Soudain, j’___ un bruit.",
+              "vi": "Hoàn thành với entendre ở passé composé: Soudain, j’___ un bruit."
+            },
+            "accepted": [
+              "ai entendu"
+            ],
+            "explanation": {
+              "en": "soudain + one event: j’ai entendu.",
+              "vi": "soudain + một sự việc: j’ai entendu."
+            },
+            "frame": "Soudain, j’___ un bruit."
+          }
+        },
+        {
+          "id": "w16d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Pendant que je préparais le dîner, ma sœur … trois fois.",
+              "vi": "Pendant que je préparais le dîner, ma sœur … trois fois."
+            },
+            "options": [
+              "téléphonait",
+              "a téléphoné",
+              "téléphone"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "trois fois = counted events: passé composé.",
+              "vi": "trois fois = sự việc đếm được: passé composé."
+            }
+          }
+        },
+        {
+          "id": "w16d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Which sentence is correct?",
+              "vi": "Câu nào đúng?"
+            },
+            "options": [
+              "Quand Hugo est arrivé, nous regardions un film.",
+              "Quand Hugo arrivait, nous avons regardé un film.",
+              "Quand Hugo est arrivé, nous avons regardions un film."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Event (est arrivé) + background (regardions).",
+              "vi": "Sự việc (est arrivé) + bối cảnh (regardions)."
+            }
+          }
+        },
+        {
+          "id": "w16d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Complete with regarder in the imparfait: Quand Hugo est arrivé, nous ___ un film.",
+              "vi": "Hoàn thành với regarder ở imparfait: Quand Hugo est arrivé, nous ___ un film."
+            },
+            "accepted": [
+              "regardions"
+            ],
+            "explanation": {
+              "en": "The film was already on: imparfait, nous regardions.",
+              "vi": "Bộ phim đang chiếu: imparfait, nous regardions."
+            },
+            "frame": "Quand Hugo est arrivé, nous ___ un film."
+          }
+        },
+        {
+          "id": "w16d01-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Tous les soirs, nous … au parc.",
+              "vi": "Tous les soirs, nous … au parc."
+            },
+            "options": [
+              "allions",
+              "sommes allés",
+              "allons"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "tous les soirs = a habit in the past: imparfait.",
+              "vi": "tous les soirs = thói quen trong quá khứ: imparfait."
+            }
+          }
+        },
+        {
+          "id": "w16d01-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Put the words in order: “I was sleeping when the phone rang.”",
+              "vi": "Sắp xếp các từ: “Tôi đang ngủ thì điện thoại reo.”"
+            },
+            "tokens": [
+              "téléphone",
+              "a",
+              "Je",
+              "quand",
+              "sonné",
+              "le",
+              "dormais"
+            ],
+            "answer": [
+              "Je",
+              "dormais",
+              "quand",
+              "le",
+              "téléphone",
+              "a",
+              "sonné"
+            ],
+            "explanation": {
+              "en": "Background (imparfait) + quand + event (passé composé).",
+              "vi": "Bối cảnh (imparfait) + quand + sự việc (passé composé)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w16d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-pc-imp-contrast",
+        "o-interrupted"
+      ],
+      "title": {
+        "en": "Listening: the weekend, told in two tenses",
+        "vi": "Nghe: cuối tuần, kể bằng hai thì"
+      },
+      "steps": [
+        {
+          "id": "w16d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Racontez votre week-end !",
+            "vi": "Racontez votre week-end !"
+          },
+          "context": {
+            "en": "Monday 1 February. The French class meets for the first time in room 15, on the second floor.",
+            "vi": "Thứ hai, ngày 1 tháng hai. Lớp tiếng Pháp học buổi đầu tiên ở phòng 15, tầng hai."
+          },
+          "lines": [
+            {
+              "sp": "Mme Dubois",
+              "fr": "Bienvenue dans la salle 15 ! Alors, racontez : qu’est-ce que vous avez fait ce week-end ?",
+              "en": "Welcome to room 15! So, tell us: what did you do this weekend?",
+              "vi": "Chào mừng đến phòng 15! Nào, kể đi: cuối tuần các em đã làm gì?"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Samedi, je regardais un match à la télévision quand Hugo a téléphoné. Alors, le soir, nous sommes allés au cinéma.",
+              "en": "On Saturday I was watching a match on TV when Hugo phoned. So in the evening we went to the cinema.",
+              "vi": "Thứ bảy, em đang xem một trận đấu trên ti vi thì Hugo gọi điện. Thế là buổi tối, bọn em đi xem phim."
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Moi, j’ai travaillé samedi soir à l’hôpital. Dimanche, je dormais encore à midi quand ma sœur Carmen a téléphoné de Madrid !",
+              "en": "I worked on Saturday night at the hospital. On Sunday I was still sleeping at midday when my sister Carmen phoned from Madrid!",
+              "vi": "Em thì làm việc tối thứ bảy ở bệnh viện. Chủ nhật, 12 giờ trưa em vẫn đang ngủ thì chị Carmen gọi điện từ Madrid!"
+            },
+            {
+              "sp": "Anna",
+              "fr": "Il faisait très froid dimanche. Je suis restée à la maison et j’ai lu un roman.",
+              "en": "It was very cold on Sunday. I stayed at home and read a novel.",
+              "vi": "Chủ nhật trời rất lạnh. Em ở nhà và đọc một cuốn tiểu thuyết."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Pendant que je préparais le dîner dimanche, ma grand-mère a téléphoné de Hanoï. Nous avons parlé pendant une heure !",
+              "en": "While I was making dinner on Sunday, my grandmother phoned from Hanoi. We talked for an hour!",
+              "vi": "Trong lúc em đang nấu bữa tối chủ nhật, bà em gọi điện từ Hà Nội. Hai bà cháu nói chuyện cả một tiếng!"
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Très bien ! Vous voyez ? La situation à l’imparfait, les événements au passé composé.",
+              "en": "Very good! You see? The situation in the imparfait, the events in the passé composé.",
+              "vi": "Rất tốt! Các em thấy chưa? Bối cảnh ở imparfait, các sự việc ở passé composé."
+            }
+          ],
+          "glossary": [
+            [
+              "un événement",
+              {
+                "en": "an event",
+                "vi": "sự việc, sự kiện"
+              }
+            ],
+            [
+              "alors",
+              {
+                "en": "so, then",
+                "vi": "thế là, vậy nên"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w16d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "What was Minh doing when Hugo phoned?",
+              "vi": "Minh đang làm gì thì Hugo gọi điện?"
+            },
+            "options": [
+              "Watching a match on TV",
+              "Sleeping",
+              "Making dinner"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "je regardais un match… quand Hugo a téléphoné.",
+              "vi": "je regardais un match… quand Hugo a téléphoné."
+            },
+            "optionsVi": [
+              "Đang xem một trận đấu trên ti vi",
+              "Đang ngủ",
+              "Đang nấu bữa tối"
+            ]
+          }
+        },
+        {
+          "id": "w16d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Why was Sofia still sleeping at midday on Sunday?",
+              "vi": "Vì sao 12 giờ trưa chủ nhật Sofia vẫn đang ngủ?"
+            },
+            "options": [
+              "She was ill",
+              "She had worked on Saturday night",
+              "She had watched a film"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "j’ai travaillé samedi soir à l’hôpital.",
+              "vi": "j’ai travaillé samedi soir à l’hôpital."
+            },
+            "optionsVi": [
+              "Cô ấy bị ốm",
+              "Cô ấy đã làm việc tối thứ bảy",
+              "Cô ấy đã xem một bộ phim"
+            ]
+          }
+        },
+        {
+          "id": "w16d01-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "weather",
+            "prompt": {
+              "en": "Who stayed at home because of the cold?",
+              "vi": "Ai ở nhà vì trời lạnh?"
+            },
+            "options": [
+              "Sofia",
+              "Linh",
+              "Anna"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Il faisait très froid… Je suis restée à la maison (Anna).",
+              "vi": "Il faisait très froid… Je suis restée à la maison (Anna)."
+            },
+            "optionsVi": [
+              "Sofia",
+              "Linh",
+              "Anna"
+            ]
+          }
+        },
+        {
+          "id": "w16d01-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "What was Linh doing when her grandmother phoned?",
+              "vi": "Linh đang làm gì thì bà gọi điện?"
+            },
+            "options": [
+              "Reading a novel",
+              "Making dinner",
+              "Sleeping"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Pendant que je préparais le dîner… ma grand-mère a téléphoné.",
+              "vi": "Pendant que je préparais le dîner… ma grand-mère a téléphoné."
+            },
+            "optionsVi": [
+              "Đang đọc tiểu thuyết",
+              "Đang nấu bữa tối",
+              "Đang ngủ"
+            ]
+          }
+        },
+        {
+          "id": "w16d01-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Listen. Background (imparfait) or event (passé composé)?",
+              "vi": "Nghe. Bối cảnh (imparfait) hay sự việc (passé composé)?"
+            },
+            "options": [
+              "background (imparfait)",
+              "event (passé composé)"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Il faisait nuit: the scene, not an event.",
+              "vi": "Il faisait nuit: khung cảnh, không phải sự việc."
+            },
+            "audio": "Il faisait nuit et les rues étaient calmes.",
+            "optionsVi": [
+              "bối cảnh (imparfait)",
+              "sự việc (passé composé)"
+            ]
+          }
+        },
+        {
+          "id": "w16d01-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Listen. Background (imparfait) or event (passé composé)?",
+              "vi": "Nghe. Bối cảnh (imparfait) hay sự việc (passé composé)?"
+            },
+            "options": [
+              "background (imparfait)",
+              "event (passé composé)"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Tout à coup + a sonné: an event.",
+              "vi": "Tout à coup + a sonné: một sự việc."
+            },
+            "audio": "Tout à coup, on a sonné à la porte.",
+            "optionsVi": [
+              "bối cảnh (imparfait)",
+              "sự việc (passé composé)"
+            ]
+          }
+        },
+        {
+          "id": "w16d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Je dormais quand le téléphone a sonné."
+            ],
+            "explanation": {
+              "en": "dormais (imparfait) + a sonné (passé composé).",
+              "vi": "dormais (imparfait) + a sonné (passé composé)."
+            },
+            "audio": "Je dormais quand le téléphone a sonné.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w16d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-pc-imp-contrast",
+        "o-interrupted"
+      ],
+      "title": {
+        "en": "Writing and speaking: your weekend story",
+        "vi": "Viết và nói: chuyện cuối tuần của bạn"
+      },
+      "steps": [
+        {
+          "id": "w16d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write 4 sentences about last weekend: the situation (weather or how you felt) in the imparfait, two events in the passé composé, and one sentence with quand or pendant que.",
+            "vi": "Viết 4 câu về cuối tuần vừa rồi: bối cảnh (thời tiết hoặc cảm xúc) ở imparfait, hai sự việc ở passé composé, và một câu với quand hoặc pendant que."
+          },
+          "model": "Dimanche, il faisait froid et j’étais un peu fatigué. Le matin, j’ai lu un roman. Je lisais quand ma mère a téléphoné. Heureusement, l’après-midi, j’ai dormi !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(?!(mais|jamais|français|anglais|vrais|frais)(?![a-zà-ÿœ]))[a-zéèêâîôç]+(ais|ait|ions|iez|aient)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A verb in the imparfait.",
+                "vi": "Đã có động từ ở imparfait."
+              },
+              "miss": {
+                "en": "Describe the situation: il faisait froid, j’étais fatigué(e)…",
+                "vi": "Miêu tả bối cảnh: il faisait froid, j’étais fatigué(e)…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(ai|as|a|avons|avez|ont|suis|es|est|sommes|êtes|sont) [a-zà-ÿœ]+(é|u|i|t)(e|es|s)?(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A verb in the passé composé.",
+                "vi": "Đã có động từ ở passé composé."
+              },
+              "miss": {
+                "en": "Add an event: j’ai lu, ma mère a téléphoné…",
+                "vi": "Thêm một sự việc: j’ai lu, ma mère a téléphoné…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(quand|pendant que)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "quand or pendant que.",
+                "vi": "Đã có quand hoặc pendant que."
+              },
+              "miss": {
+                "en": "Join a background and an event: Je lisais quand…",
+                "vi": "Nối bối cảnh và sự việc: Je lisais quand…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Imparfait for the situation; passé composé for the events.",
+              "vi": "Imparfait cho bối cảnh; passé composé cho sự việc."
+            },
+            {
+              "en": "quand + the event in the passé composé.",
+              "vi": "quand + sự việc ở passé composé."
+            },
+            {
+              "en": "Pendant que + the imparfait.",
+              "vi": "Pendant que + imparfait."
+            }
+          ]
+        },
+        {
+          "id": "w16d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "A friend asks about your weekend. Give the situation, then one event.",
+            "vi": "Một người bạn hỏi về cuối tuần của bạn. Nêu bối cảnh, rồi một sự việc."
+          },
+          "question": "Qu’est-ce que tu as fait ce week-end ? Raconte !",
+          "reference": "Samedi, il pleuvait, alors je suis resté chez moi. Je regardais une série quand mon frère est arrivé, et nous avons préparé le dîner ensemble."
+        }
+      ]
+    },
+    {
+      "id": "w16d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-pc-imp-contrast"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w16d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Tous les dimanches, nous … chez ma grand-mère.",
+              "vi": "Tous les dimanches, nous … chez ma grand-mère."
+            },
+            "options": [
+              "mangions",
+              "avons mangé",
+              "mangeons"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "tous les dimanches = a past habit: imparfait (week 15).",
+              "vi": "tous les dimanches = thói quen trong quá khứ: imparfait (tuần 15)."
+            }
+          }
+        },
+        {
+          "id": "w16d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "passe-compose-etre",
+            "prompt": {
+              "en": "Review from week 14 — complete with partir in the passé composé: Elles ___ à 8 h.",
+              "vi": "Ôn tuần 14 — hoàn thành với partir ở passé composé: Elles ___ à 8 h."
+            },
+            "accepted": [
+              "sont parties"
+            ],
+            "explanation": {
+              "en": "partir takes être; elles → parties.",
+              "vi": "partir đi với être; elles → parties."
+            },
+            "frame": "Elles ___ à 8 h."
+          }
+        },
+        {
+          "id": "w16d01-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "Review from week 13: Tu as … le film ? (voir)",
+              "vi": "Ôn tuần 13: Tu as … le film ? (voir)"
+            },
+            "options": [
+              "vu",
+              "vous",
+              "voir"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "voir → vu.",
+              "vi": "voir → vu."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
