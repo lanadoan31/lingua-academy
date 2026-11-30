@@ -1,0 +1,1214 @@
+{
+  "id": "fr-a1-w05-d02",
+  "language": "fr",
+  "level": "a1",
+  "week": 5,
+  "day": 2,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "No language corrections. Checked which feminine forms are audible (petit / petite, brun / brune) and which are not (âgé / âgée, jeune), the “you can’t tell” item (mon ami / mon amie + jeune), and grand frère = older brother."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Describing people: hearing he or she",
+    "vi": "Miêu tả người: nghe ra nam hay nữ"
+  },
+  "prerequisites": [
+    "fr-a1-w05-d01"
+  ],
+  "outcomes": [
+    {
+      "id": "o-adj-fem",
+      "en": "Make adjectives feminine and plural.",
+      "vi": "Chuyển tính từ sang giống cái và số nhiều."
+    },
+    {
+      "id": "o-adj-hear",
+      "en": "Hear when an adjective is feminine (a pronounced final consonant).",
+      "vi": "Nghe ra khi nào tính từ ở giống cái (phụ âm cuối được đọc)."
+    },
+    {
+      "id": "o-describe-listen",
+      "en": "Understand short descriptions of family members.",
+      "vi": "Hiểu các đoạn miêu tả ngắn về người trong gia đình."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-grand",
+      "fr": "grand / grande",
+      "pos": "adjective",
+      "ipa": "ɡʁɑ̃, ɡʁɑ̃d",
+      "en": "tall; big",
+      "vi": "cao; to, lớn",
+      "ex": {
+        "fr": "Théo est grand et sa sœur est grande aussi.",
+        "en": "Théo is tall and his sister is tall too.",
+        "vi": "Théo cao và em gái anh ấy cũng cao."
+      },
+      "note": {
+        "en": "mon grand frère = my older brother (not necessarily tall).",
+        "vi": "mon grand frère = anh trai tôi (không nhất thiết là cao)."
+      }
+    },
+    {
+      "id": "v-petit",
+      "fr": "petit / petite",
+      "pos": "adjective",
+      "ipa": "pə.ti, pə.tit",
+      "en": "short (person); small, little",
+      "vi": "thấp (người); nhỏ, bé",
+      "ex": {
+        "fr": "Ma grand-mère est petite.",
+        "en": "My grandmother is short.",
+        "vi": "Bà tôi thấp."
+      },
+      "note": {
+        "en": "mon petit frère = my younger brother.",
+        "vi": "mon petit frère = em trai tôi."
+      }
+    },
+    {
+      "id": "v-jeune",
+      "fr": "jeune",
+      "pos": "adjective",
+      "ipa": "ʒœn",
+      "en": "young",
+      "vi": "trẻ",
+      "ex": {
+        "fr": "Ta tante est jeune !",
+        "en": "Your aunt is young!",
+        "vi": "Cô của bạn trẻ thật!"
+      },
+      "note": {
+        "en": "Already ends in -e: the same form for men and women.",
+        "vi": "Đã kết thúc bằng -e: nam và nữ dùng cùng một dạng."
+      }
+    },
+    {
+      "id": "v-agee",
+      "fr": "âgé / âgée",
+      "pos": "adjective",
+      "ipa": "ɑ.ʒe",
+      "en": "old, elderly (polite)",
+      "vi": "lớn tuổi, cao tuổi (lịch sự)",
+      "ex": {
+        "fr": "Mon grand-père est âgé, mais il est sportif.",
+        "en": "My grandfather is elderly, but he is sporty.",
+        "vi": "Ông tôi đã cao tuổi, nhưng ông rất năng vận động."
+      },
+      "note": {
+        "en": "More polite than vieux (old) for people. âgé and âgée sound the same.",
+        "vi": "Lịch sự hơn vieux (già) khi nói về người. âgé và âgée đọc giống nhau."
+      }
+    },
+    {
+      "id": "v-blond",
+      "fr": "blond / blonde",
+      "pos": "adjective",
+      "ipa": "blɔ̃, blɔ̃d",
+      "en": "blond, fair-haired",
+      "vi": "tóc vàng",
+      "ex": {
+        "fr": "Jules est blond.",
+        "en": "Jules is blond.",
+        "vi": "Jules tóc vàng."
+      },
+      "note": null
+    },
+    {
+      "id": "v-brun",
+      "fr": "brun / brune",
+      "pos": "adjective",
+      "ipa": "bʁɛ̃, bʁyn",
+      "en": "dark-haired",
+      "vi": "tóc nâu sẫm, tóc đen",
+      "ex": {
+        "fr": "Carmen est brune.",
+        "en": "Carmen has dark hair.",
+        "vi": "Carmen tóc sẫm màu."
+      },
+      "note": {
+        "en": "brun has a nasal vowel; in brune the vowel is [y] and the n is pronounced. (Some speakers say brun as [bʁœ̃].)",
+        "vi": "brun có nguyên âm mũi; trong brune nguyên âm là [y] và chữ n được đọc. (Một số người đọc brun là [bʁœ̃].)"
+      }
+    },
+    {
+      "id": "v-gentil",
+      "fr": "gentil / gentille",
+      "pos": "adjective",
+      "ipa": "ʒɑ̃.ti, ʒɑ̃.tij",
+      "en": "kind, nice",
+      "vi": "tốt bụng, dễ thương",
+      "ex": {
+        "fr": "Ta mère est très gentille.",
+        "en": "Your mother is very kind.",
+        "vi": "Mẹ bạn rất tốt bụng."
+      },
+      "note": {
+        "en": "The feminine doubles the l: gentille [ʒɑ̃.tij].",
+        "vi": "Dạng giống cái gấp đôi chữ l: gentille [ʒɑ̃.tij]."
+      }
+    },
+    {
+      "id": "v-sympa",
+      "fr": "sympa",
+      "pos": "adjective",
+      "ipa": "sɛ̃.pa",
+      "en": "nice, friendly (informal)",
+      "vi": "dễ mến, thân thiện (thân mật)",
+      "ex": {
+        "fr": "Ton frère est sympa.",
+        "en": "Your brother is nice.",
+        "vi": "Anh trai bạn dễ mến thật."
+      },
+      "note": {
+        "en": "Short for sympathique. Same form for men and women; plural sympas.",
+        "vi": "Viết tắt của sympathique. Nam và nữ cùng một dạng; số nhiều là sympas."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w05d02-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-describe-listen"
+      ],
+      "title": {
+        "en": "New words: describing people",
+        "vi": "Từ mới: miêu tả người"
+      },
+      "words": [
+        "v-grand",
+        "v-petit",
+        "v-jeune",
+        "v-agee",
+        "v-blond",
+        "v-brun",
+        "v-gentil",
+        "v-sympa"
+      ],
+      "steps": [
+        {
+          "id": "w05d02-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "appearance",
+            "prompt": {
+              "en": "Match each adjective with its meaning.",
+              "vi": "Nối mỗi tính từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "grand",
+                {
+                  "en": "tall",
+                  "vi": "cao"
+                }
+              ],
+              [
+                "petit",
+                {
+                  "en": "short, small",
+                  "vi": "thấp, nhỏ"
+                }
+              ],
+              [
+                "jeune",
+                {
+                  "en": "young",
+                  "vi": "trẻ"
+                }
+              ],
+              [
+                "blond",
+                {
+                  "en": "fair-haired",
+                  "vi": "tóc vàng"
+                }
+              ],
+              [
+                "brun",
+                {
+                  "en": "dark-haired",
+                  "vi": "tóc sẫm màu"
+                }
+              ],
+              [
+                "gentil",
+                {
+                  "en": "kind",
+                  "vi": "tốt bụng"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w05d02-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "family",
+            "prompt": {
+              "en": "Léa says “mon grand frère”. What does she mean?",
+              "vi": "Léa nói “mon grand frère”. Cô ấy muốn nói gì?"
+            },
+            "options": [
+              "my older brother",
+              "my tall father",
+              "my younger brother"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "grand frère = older brother; petit frère = younger brother.",
+              "vi": "grand frère = anh trai; petit frère = em trai."
+            },
+            "optionsVi": [
+              "anh trai tôi",
+              "bố tôi, người cao",
+              "em trai tôi"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w05d02-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 12,
+        "60": 15
+      },
+      "outcomes": [
+        "o-adj-fem",
+        "o-adj-hear"
+      ],
+      "title": {
+        "en": "Grammar: feminine and plural adjectives",
+        "vi": "Ngữ pháp: tính từ giống cái và số nhiều"
+      },
+      "grammarTopic": {
+        "id": "g-adj-agreement",
+        "level": "a1",
+        "title": {
+          "en": "Adjective agreement: feminine and plural",
+          "vi": "Hòa hợp tính từ: giống cái và số nhiều"
+        }
+      },
+      "steps": [
+        {
+          "id": "w05d02-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Add -e, and listen for the last consonant",
+            "vi": "Thêm -e, và nghe phụ âm cuối"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can describe a man or a woman and hear which one is being described.",
+                "vi": "Cuối bài, bạn có thể miêu tả một người nam hay nữ và nghe ra người được miêu tả là ai."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "An adjective agrees with the person it describes. For a woman, add -e. You already know this from nationalities: français / française.",
+                "vi": "Tính từ hòa hợp với người được miêu tả. Với nữ, thêm -e. Bạn đã biết điều này qua quốc tịch: français / française."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Man",
+                  "vi": "Nam"
+                },
+                {
+                  "en": "Woman",
+                  "vi": "Nữ"
+                },
+                {
+                  "en": "What you hear",
+                  "vi": "Điều bạn nghe"
+                }
+              ],
+              "rows": [
+                [
+                  "petit [pə.ti]",
+                  "petite [pə.tit]",
+                  {
+                    "en": "the t is pronounced",
+                    "vi": "chữ t được đọc"
+                  }
+                ],
+                [
+                  "grand [ɡʁɑ̃]",
+                  "grande [ɡʁɑ̃d]",
+                  {
+                    "en": "the d is pronounced",
+                    "vi": "chữ d được đọc"
+                  }
+                ],
+                [
+                  "blond [blɔ̃]",
+                  "blonde [blɔ̃d]",
+                  {
+                    "en": "the d is pronounced",
+                    "vi": "chữ d được đọc"
+                  }
+                ],
+                [
+                  "brun [bʁɛ̃]",
+                  "brune [bʁyn]",
+                  {
+                    "en": "the nasal vowel becomes [y] + [n]",
+                    "vi": "nguyên âm mũi thành [y] + [n]"
+                  }
+                ],
+                [
+                  "gentil [ʒɑ̃.ti]",
+                  "gentille [ʒɑ̃.tij]",
+                  {
+                    "en": "-ille: [ij]",
+                    "vi": "-ille: [ij]"
+                  }
+                ],
+                [
+                  "âgé, jeune, sympa",
+                  "âgée, jeune, sympa",
+                  {
+                    "en": "no difference",
+                    "vi": "không khác nhau"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "A consonant that is silent at the end of the masculine is often pronounced in the feminine, because the -e protects it.",
+                "vi": "Phụ âm cuối không đọc ở dạng giống đực thường được đọc ở dạng giống cái, vì có chữ -e “giữ” nó lại."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w05d02-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "Plural: add a silent -s",
+            "vi": "Số nhiều: thêm -s không đọc"
+          },
+          "blocks": [
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Mes frères sont grands.",
+                  {
+                    "en": "My brothers are tall.",
+                    "vi": "Các anh trai tôi cao."
+                  }
+                ],
+                [
+                  "Mes sœurs sont petites.",
+                  {
+                    "en": "My sisters are short.",
+                    "vi": "Các chị em gái tôi thấp."
+                  }
+                ],
+                [
+                  "Mes parents sont sympas.",
+                  {
+                    "en": "My parents are nice.",
+                    "vi": "Bố mẹ tôi dễ mến."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "For a mixed group (men and women), use the masculine plural: Théo et Léa sont grands.",
+                "vi": "Với nhóm có cả nam và nữ, dùng giống đực số nhiều: Théo et Léa sont grands."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Ma mère est petit.",
+                  "Ma mère est petite.",
+                  {
+                    "en": "A woman: add -e.",
+                    "vi": "Người nữ: thêm -e."
+                  }
+                ],
+                [
+                  "Elle est gentile.",
+                  "Elle est gentille.",
+                  {
+                    "en": "Double l: gentille.",
+                    "vi": "Gấp đôi l: gentille."
+                  }
+                ],
+                [
+                  "Mes frères sont grand.",
+                  "Mes frères sont grands.",
+                  {
+                    "en": "Plural: add -s (silent).",
+                    "vi": "Số nhiều: thêm -s (không đọc)."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w05d02-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Complete with petit: Ma sœur est ___.",
+              "vi": "Hoàn thành với petit: Ma sœur est ___."
+            },
+            "accepted": [
+              "petite"
+            ],
+            "explanation": {
+              "en": "A woman: petite.",
+              "vi": "Người nữ: petite."
+            },
+            "frame": "Ma sœur est ___."
+          }
+        },
+        {
+          "id": "w05d02-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Complete with gentil: Ta tante est ___.",
+              "vi": "Hoàn thành với gentil: Ta tante est ___."
+            },
+            "accepted": [
+              "gentille"
+            ],
+            "explanation": {
+              "en": "gentille — double l.",
+              "vi": "gentille — gấp đôi l."
+            },
+            "frame": "Ta tante est ___."
+          }
+        },
+        {
+          "id": "w05d02-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Complete with grand: Mes frères sont ___.",
+              "vi": "Hoàn thành với grand: Mes frères sont ___."
+            },
+            "accepted": [
+              "grands"
+            ],
+            "explanation": {
+              "en": "Masculine plural: grands.",
+              "vi": "Giống đực số nhiều: grands."
+            },
+            "frame": "Mes frères sont ___."
+          }
+        },
+        {
+          "id": "w05d02-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Complete with blond: Mes cousines sont ___.",
+              "vi": "Hoàn thành với blond: Mes cousines sont ___."
+            },
+            "accepted": [
+              "blondes"
+            ],
+            "explanation": {
+              "en": "Feminine plural: blondes. (une cousine = a female cousin)",
+              "vi": "Giống cái số nhiều: blondes. (une cousine = chị/em họ nữ)"
+            },
+            "frame": "Mes cousines sont ___."
+          }
+        },
+        {
+          "id": "w05d02-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Mon grand-père et ma grand-mère sont …",
+              "vi": "Mon grand-père et ma grand-mère sont …"
+            },
+            "options": [
+              "âgées",
+              "âgé",
+              "âgés"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "A man and a woman: masculine plural, âgés.",
+              "vi": "Một nam và một nữ: giống đực số nhiều, âgés."
+            }
+          }
+        },
+        {
+          "id": "w05d02-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "In which pair do the two forms sound the same?",
+              "vi": "Cặp nào có hai dạng đọc giống nhau?"
+            },
+            "options": [
+              "petit / petite",
+              "âgé / âgée",
+              "brun / brune"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "âgé and âgée are both [ɑ.ʒe].",
+              "vi": "âgé và âgée đều đọc là [ɑ.ʒe]."
+            }
+          }
+        },
+        {
+          "id": "w05d02-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Listen. Is it about a man or a woman?",
+              "vi": "Nghe. Câu nói về một người nam hay nữ?"
+            },
+            "options": [
+              "a man",
+              "a woman",
+              "you can’t tell"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "mon ami and mon amie sound the same, but grande [ɡʁɑ̃d] tells you it is a woman.",
+              "vi": "mon ami và mon amie đọc giống nhau, nhưng grande [ɡʁɑ̃d] cho biết đó là một người nữ."
+            },
+            "audio": "Mon amie est grande.",
+            "optionsVi": [
+              "một người nam",
+              "một người nữ",
+              "không biết được"
+            ]
+          }
+        },
+        {
+          "id": "w05d02-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Listen. Is it about a man or a woman?",
+              "vi": "Nghe. Câu nói về một người nam hay nữ?"
+            },
+            "options": [
+              "a man",
+              "a woman",
+              "you can’t tell"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "petit [pə.ti] without [t]: a man.",
+              "vi": "petit [pə.ti] không có [t]: một người nam."
+            },
+            "audio": "Mon ami est petit.",
+            "optionsVi": [
+              "một người nam",
+              "một người nữ",
+              "không biết được"
+            ]
+          }
+        },
+        {
+          "id": "w05d02-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Listen. Is it about a man or a woman?",
+              "vi": "Nghe. Câu nói về một người nam hay nữ?"
+            },
+            "options": [
+              "a man",
+              "a woman",
+              "you can’t tell"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "mon ami / mon amie and jeune all sound the same: you can’t tell by ear.",
+              "vi": "mon ami / mon amie và jeune đều đọc giống nhau: không thể nghe ra."
+            },
+            "audio": "Mon ami est jeune.",
+            "optionsVi": [
+              "một người nam",
+              "một người nữ",
+              "không biết được"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w05d02-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 17,
+        "60": 22
+      },
+      "outcomes": [
+        "o-describe-listen",
+        "o-adj-hear"
+      ],
+      "title": {
+        "en": "Listening: brothers and sisters",
+        "vi": "Nghe: anh chị em"
+      },
+      "steps": [
+        {
+          "id": "w05d02-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Léa’s brothers",
+            "vi": "Các anh em trai của Léa"
+          },
+          "context": {
+            "en": "Léa shows Minh a photo of her brothers.",
+            "vi": "Léa cho Minh xem ảnh các anh em trai của cô."
+          },
+          "lines": [
+            {
+              "sp": "Léa",
+              "fr": "Voici mes frères. Théo, c’est mon grand frère. Il a vingt-quatre ans.",
+              "en": "Here are my brothers. Théo is my older brother. He’s twenty-four.",
+              "vi": "Đây là các anh em trai mình. Théo là anh trai mình. Anh ấy hai mươi bốn tuổi."
+            },
+            {
+              "sp": "Minh",
+              "fr": "Il est grand et brun, comme toi !",
+              "en": "He’s tall and dark-haired, like you!",
+              "vi": "Anh ấy cao và tóc sẫm, giống bạn!"
+            },
+            {
+              "sp": "Léa",
+              "fr": "Oui. Et le petit blond, c’est Jules, mon petit frère. Il a quatorze ans.",
+              "en": "Yes. And the little blond one is Jules, my younger brother. He’s fourteen.",
+              "vi": "Ừ. Còn cậu bé tóc vàng là Jules, em trai mình. Em ấy mười bốn tuổi."
+            },
+            {
+              "sp": "Minh",
+              "fr": "Il est sympa ?",
+              "en": "Is he nice?",
+              "vi": "Em ấy có dễ thương không?"
+            },
+            {
+              "sp": "Léa",
+              "fr": "Très gentil ! Et voilà Max, notre chien. Il est petit, mais il adore jouer.",
+              "en": "Very kind! And there’s Max, our dog. He’s small, but he loves playing.",
+              "vi": "Rất ngoan! Còn đây là Max, con chó nhà mình. Nó nhỏ, nhưng rất thích chơi."
+            }
+          ],
+          "glossary": [
+            [
+              "comme toi",
+              {
+                "en": "like you",
+                "vi": "giống bạn"
+              }
+            ],
+            [
+              "notre chien",
+              {
+                "en": "our dog (notre: day 4)",
+                "vi": "con chó của chúng tôi (notre: ngày 4)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w05d02-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "age",
+            "prompt": {
+              "en": "How old is Théo?",
+              "vi": "Théo bao nhiêu tuổi?"
+            },
+            "options": [
+              "14",
+              "24",
+              "34"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Il a vingt-quatre ans.",
+              "vi": "Il a vingt-quatre ans."
+            }
+          }
+        },
+        {
+          "id": "w05d02-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "appearance",
+            "prompt": {
+              "en": "Who is blond?",
+              "vi": "Ai tóc vàng?"
+            },
+            "options": [
+              "Théo",
+              "Léa",
+              "Jules"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "le petit blond, c’est Jules.",
+              "vi": "le petit blond, c’est Jules."
+            }
+          }
+        },
+        {
+          "id": "w05d02-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "family",
+            "prompt": {
+              "en": "Is Théo older or younger than Léa?",
+              "vi": "Théo lớn hay nhỏ tuổi hơn Léa?"
+            },
+            "options": [
+              "Older",
+              "Younger",
+              "The same age"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "mon grand frère = my older brother.",
+              "vi": "mon grand frère = anh trai tôi."
+            },
+            "optionsVi": [
+              "Lớn tuổi hơn",
+              "Nhỏ tuổi hơn",
+              "Bằng tuổi"
+            ]
+          }
+        },
+        {
+          "id": "w05d02-l-d2",
+          "kind": "dialogue",
+          "heading": {
+            "en": "A visit from Madrid",
+            "vi": "Khách đến từ Madrid"
+          },
+          "context": {
+            "en": "In the flat-share kitchen, Paul asks Sofia about her sister.",
+            "vi": "Trong bếp của căn hộ ở ghép, Paul hỏi Sofia về chị gái cô."
+          },
+          "lines": [
+            {
+              "sp": "Paul",
+              "fr": "Ta sœur arrive ce week-end ?",
+              "en": "Is your sister arriving this weekend?",
+              "vi": "Chị bạn đến vào cuối tuần này à?"
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Oui ! Carmen est petite et brune, et elle est très sympa.",
+              "en": "Yes! Carmen is short and dark-haired, and she’s very nice.",
+              "vi": "Ừ! Carmen thấp, tóc sẫm, và chị ấy dễ mến lắm."
+            },
+            {
+              "sp": "Paul",
+              "fr": "Elle est jeune ?",
+              "en": "Is she young?",
+              "vi": "Chị ấy còn trẻ không?"
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Elle a trente-deux ans. Son mari s’appelle Diego. Il est grand et blond.",
+              "en": "She’s thirty-two. Her husband is called Diego. He’s tall and blond.",
+              "vi": "Chị ấy ba mươi hai tuổi. Chồng chị ấy tên là Diego. Anh ấy cao và tóc vàng."
+            },
+            {
+              "sp": "Paul",
+              "fr": "Ils ont des enfants ?",
+              "en": "Do they have children?",
+              "vi": "Họ có con chưa?"
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Oui, une petite fille, Lucía. Elle a deux ans.",
+              "en": "Yes, a little girl, Lucía. She’s two.",
+              "vi": "Có, một bé gái, Lucía. Bé hai tuổi."
+            }
+          ],
+          "glossary": [
+            [
+              "arriver",
+              {
+                "en": "to arrive (a regular -er verb)",
+                "vi": "đến (động từ nhóm -er có quy tắc)"
+              }
+            ],
+            [
+              "une petite fille",
+              {
+                "en": "a little girl (une petite-fille, with a hyphen, is a granddaughter)",
+                "vi": "một bé gái (une petite-fille, có gạch nối, là cháu gái của ông bà)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w05d02-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "appearance",
+            "prompt": {
+              "en": "Who is tall and blond?",
+              "vi": "Ai cao và tóc vàng?"
+            },
+            "options": [
+              "Carmen",
+              "Diego",
+              "Paul"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Son mari s’appelle Diego. Il est grand et blond.",
+              "vi": "Son mari s’appelle Diego. Il est grand et blond."
+            }
+          }
+        },
+        {
+          "id": "w05d02-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "appearance",
+            "prompt": {
+              "en": "What is Carmen like?",
+              "vi": "Carmen là người thế nào?"
+            },
+            "options": [
+              "Tall and blond",
+              "Young and shy",
+              "Short, dark-haired and nice"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "petite et brune, et elle est très sympa.",
+              "vi": "petite et brune, et elle est très sympa."
+            },
+            "optionsVi": [
+              "Cao và tóc vàng",
+              "Trẻ và nhút nhát",
+              "Thấp, tóc sẫm và dễ mến"
+            ]
+          }
+        },
+        {
+          "id": "w05d02-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "family",
+            "prompt": {
+              "en": "Who is Lucía?",
+              "vi": "Lucía là ai?"
+            },
+            "options": [
+              "Carmen and Diego’s daughter",
+              "Sofia’s grandmother",
+              "Paul’s sister"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "une petite fille, Lucía — Carmen and Diego’s child, so Sofia’s niece.",
+              "vi": "une petite fille, Lucía — con của Carmen và Diego, tức cháu gái của Sofia."
+            },
+            "optionsVi": [
+              "Con gái của Carmen và Diego",
+              "Bà của Sofia",
+              "Em gái của Paul"
+            ]
+          }
+        },
+        {
+          "id": "w05d02-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Elle est petite et brune."
+            ],
+            "explanation": {
+              "en": "Feminine: petite, brune — the t and the n are pronounced.",
+              "vi": "Giống cái: petite, brune — chữ t và chữ n được đọc."
+            },
+            "audio": "Elle est petite et brune.",
+            "dictation": true
+          }
+        },
+        {
+          "id": "w05d02-l-dict2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Mes frères sont grands et blonds."
+            ],
+            "explanation": {
+              "en": "Masculine plural: the -s of grands and blonds is written but silent.",
+              "vi": "Giống đực số nhiều: chữ -s của grands và blonds được viết nhưng không đọc."
+            },
+            "audio": "Mes frères sont grands et blonds.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w05d02-produce",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-adj-fem"
+      ],
+      "title": {
+        "en": "Speaking and writing: describe someone",
+        "vi": "Nói và viết: miêu tả một người"
+      },
+      "steps": [
+        {
+          "id": "w05d02-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Describe a brother, sister or friend in two sentences: age and two adjectives.",
+            "vi": "Miêu tả anh chị em hoặc một người bạn trong hai câu: tuổi và hai tính từ."
+          },
+          "question": "Et ta sœur ? Ou ton frère ?",
+          "reference": "Ma sœur a vingt-deux ans. Elle est petite et très gentille."
+        },
+        {
+          "id": "w05d02-w1",
+          "kind": "write",
+          "skill": "writing",
+          "optional45": true,
+          "prompt": {
+            "en": "Write two sentences: one about a man and one about a woman in your family, with the same adjective.",
+            "vi": "Viết hai câu: một câu về một người nam và một câu về một người nữ trong gia đình bạn, với cùng một tính từ."
+          },
+          "model": "Mon père est grand. Ma mère est grande aussi.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(grand|petit|blond|brun|gentil|âgé)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A masculine adjective.",
+                "vi": "Đã có tính từ giống đực."
+              },
+              "miss": {
+                "en": "Describe a man: grand, petit, blond…",
+                "vi": "Miêu tả một người nam: grand, petit, blond…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(grande|petite|blonde|brune|gentille|âgée)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A feminine adjective.",
+                "vi": "Đã có tính từ giống cái."
+              },
+              "miss": {
+                "en": "Describe a woman: grande, petite, blonde…",
+                "vi": "Miêu tả một người nữ: grande, petite, blonde…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "-e for a woman; gentil → gentille.",
+              "vi": "-e với người nữ; gentil → gentille."
+            },
+            {
+              "en": "être, not avoir: il est grand.",
+              "vi": "Dùng être, không dùng avoir: il est grand."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w05d02-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-adj-fem",
+        "o-adj-hear"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w05d02-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Choose the correct sentence.",
+              "vi": "Chọn câu đúng."
+            },
+            "options": [
+              "Ma tante est blond.",
+              "Ma tante est blonde.",
+              "Ma tante est blondes."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "One woman: blonde.",
+              "vi": "Một người nữ: blonde."
+            }
+          }
+        },
+        {
+          "id": "w05d02-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Complete with brun: Mes cousins sont ___.",
+              "vi": "Hoàn thành với brun: Mes cousins sont ___."
+            },
+            "accepted": [
+              "bruns"
+            ],
+            "explanation": {
+              "en": "Masculine plural: bruns.",
+              "vi": "Giống đực số nhiều: bruns."
+            },
+            "frame": "Mes cousins sont ___."
+          }
+        },
+        {
+          "id": "w05d02-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Review from day 1: Sofia et … sœur",
+              "vi": "Ôn ngày 1: Sofia et … sœur"
+            },
+            "options": [
+              "son",
+              "sa",
+              "ses"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "sœur is feminine: sa sœur.",
+              "vi": "sœur là giống cái: sa sœur."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

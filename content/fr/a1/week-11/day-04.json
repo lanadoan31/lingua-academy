@@ -1,0 +1,1118 @@
+{
+  "id": "fr-a1-w11-d04",
+  "language": "fr",
+  "level": "a1",
+  "week": 11,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "A hint used \\b next to an accented letter (désolé); fixed. An English gloss inside a French table cell moved to its own bilingual line (Je t’invite). A distractor (“avec la maison de”) replaced. Word count corrected. Checked: venir forms and [vjɛ̃] / [vjɛn]; chez + person; polite refusals; 31 December 2026 is a Thursday."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Are you coming? venir and invitations",
+    "vi": "Bạn có đến không? venir và lời mời"
+  },
+  "prerequisites": [
+    "fr-a1-w11-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-venir",
+      "en": "Conjugate venir and use chez.",
+      "vi": "Chia động từ venir và dùng chez."
+    },
+    {
+      "id": "o-invite",
+      "en": "Invite someone, accept, or refuse politely with a reason.",
+      "vi": "Mời ai đó, nhận lời, hoặc từ chối lịch sự kèm lý do."
+    },
+    {
+      "id": "o-write-reply",
+      "en": "Write a reply to an invitation (about 40 words).",
+      "vi": "Viết thư trả lời một lời mời (khoảng 40 từ)."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-venir",
+      "fr": "venir",
+      "pos": "verb",
+      "ipa": "və.niʁ",
+      "en": "to come",
+      "vi": "đến",
+      "ex": {
+        "fr": "Tu viens à la fête samedi ?",
+        "en": "Are you coming to the party on Saturday?",
+        "vi": "Thứ bảy bạn có đến bữa tiệc không?"
+      },
+      "note": {
+        "en": "Irregular. venir de = to come from: Je viens de Hanoï.",
+        "vi": "Bất quy tắc. venir de = đến từ: Je viens de Hanoï."
+      },
+      "conj": {
+        "en": "je viens, tu viens, il/elle/on vient, nous venons, vous venez, ils/elles viennent",
+        "vi": "je viens, tu viens, il/elle/on vient, nous venons, vous venez, ils/elles viennent"
+      }
+    },
+    {
+      "id": "v-chez",
+      "fr": "chez",
+      "pos": "preposition",
+      "ipa": "ʃe",
+      "en": "at / to (someone’s home or shop)",
+      "vi": "ở nhà (ai), đến nhà (ai)",
+      "ex": {
+        "fr": "On mange chez moi ce soir.",
+        "en": "We’re eating at my place tonight.",
+        "vi": "Tối nay mình ăn ở nhà mình."
+      },
+      "note": {
+        "en": "chez moi, chez toi, chez Sofia, chez le médecin.",
+        "vi": "chez moi, chez toi, chez Sofia, chez le médecin."
+      }
+    },
+    {
+      "id": "v-fete",
+      "fr": "fête",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "fêtes",
+      "ipa": "fɛt",
+      "en": "party; celebration",
+      "vi": "bữa tiệc; lễ hội",
+      "ex": {
+        "fr": "On fait une fête pour le Nouvel An.",
+        "en": "We’re having a party for New Year.",
+        "vi": "Chúng mình tổ chức tiệc mừng năm mới."
+      },
+      "note": {
+        "en": "Bonnes fêtes ! = Happy holidays! (in December)",
+        "vi": "Bonnes fêtes ! = Chúc mừng ngày lễ! (vào tháng mười hai)"
+      }
+    },
+    {
+      "id": "v-soiree",
+      "fr": "soirée",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "soirées",
+      "ipa": "swa.ʁe",
+      "en": "evening; evening party",
+      "vi": "buổi tối; buổi tiệc tối",
+      "ex": {
+        "fr": "Merci pour cette belle soirée !",
+        "en": "Thank you for this lovely evening!",
+        "vi": "Cảm ơn vì buổi tối tuyệt vời này!"
+      },
+      "note": {
+        "en": "le soir = the evening (time); la soirée = the whole evening, or an evening event.",
+        "vi": "le soir = buổi tối (thời điểm); la soirée = cả buổi tối, hoặc một sự kiện buổi tối."
+      }
+    },
+    {
+      "id": "v-invitation",
+      "fr": "invitation",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "invitations",
+      "ipa": "ɛ̃.vi.ta.sjɔ̃",
+      "en": "invitation",
+      "vi": "lời mời, thiệp mời",
+      "ex": {
+        "fr": "Merci pour l’invitation !",
+        "en": "Thanks for the invitation!",
+        "vi": "Cảm ơn lời mời nhé!"
+      },
+      "note": {
+        "en": "inviter = to invite (week 4).",
+        "vi": "inviter = mời (tuần 4)."
+      }
+    },
+    {
+      "id": "v-accepter",
+      "fr": "accepter",
+      "pos": "verb",
+      "ipa": "ak.sɛp.te",
+      "en": "to accept",
+      "vi": "nhận lời, chấp nhận",
+      "ex": {
+        "fr": "J’accepte avec plaisir.",
+        "en": "I accept with pleasure.",
+        "vi": "Tôi vui lòng nhận lời."
+      },
+      "note": {
+        "en": "The opposite: refuser (to refuse).",
+        "vi": "Ngược lại: refuser (từ chối)."
+      }
+    },
+    {
+      "id": "v-malheureusement",
+      "fr": "malheureusement",
+      "pos": "adverb",
+      "ipa": "ma.lø.ʁøz.mɑ̃",
+      "en": "unfortunately",
+      "vi": "tiếc là, thật không may",
+      "ex": {
+        "fr": "Malheureusement, je ne suis pas libre.",
+        "en": "Unfortunately, I’m not free.",
+        "vi": "Tiếc là tôi không rảnh."
+      },
+      "note": {
+        "en": "From malheureux (unhappy) + -ment. heureusement = fortunately.",
+        "vi": "Từ malheureux (bất hạnh) + -ment. heureusement = may mắn thay."
+      }
+    },
+    {
+      "id": "v-apporter",
+      "fr": "apporter",
+      "pos": "verb",
+      "ipa": "a.pɔʁ.te",
+      "en": "to bring",
+      "vi": "mang đến",
+      "ex": {
+        "fr": "J’apporte un dessert ?",
+        "en": "Shall I bring a dessert?",
+        "vi": "Mình mang món tráng miệng đến nhé?"
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w11d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-invite"
+      ],
+      "title": {
+        "en": "New words: invitations",
+        "vi": "Từ mới: lời mời"
+      },
+      "words": [
+        "v-venir",
+        "v-chez",
+        "v-fete",
+        "v-soiree",
+        "v-invitation",
+        "v-accepter",
+        "v-malheureusement",
+        "v-apporter"
+      ],
+      "steps": [
+        {
+          "id": "w11d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "invitations",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "venir",
+                {
+                  "en": "to come",
+                  "vi": "đến"
+                }
+              ],
+              [
+                "la fête",
+                {
+                  "en": "the party",
+                  "vi": "bữa tiệc"
+                }
+              ],
+              [
+                "accepter",
+                {
+                  "en": "to accept",
+                  "vi": "nhận lời"
+                }
+              ],
+              [
+                "malheureusement",
+                {
+                  "en": "unfortunately",
+                  "vi": "tiếc là"
+                }
+              ],
+              [
+                "apporter",
+                {
+                  "en": "to bring",
+                  "vi": "mang đến"
+                }
+              ],
+              [
+                "chez moi",
+                {
+                  "en": "at my place",
+                  "vi": "ở nhà tôi"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w11d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "invitations",
+            "prompt": {
+              "en": "“Chez Sofia” means…",
+              "vi": "“Chez Sofia” nghĩa là…"
+            },
+            "options": [
+              "with Sofia",
+              "at Sofia’s place",
+              "for Sofia"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "chez + person = at / to that person’s home.",
+              "vi": "chez + người = ở / đến nhà người đó."
+            },
+            "optionsVi": [
+              "cùng Sofia",
+              "ở nhà Sofia",
+              "cho Sofia"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w11d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 12,
+        "60": 15
+      },
+      "outcomes": [
+        "o-venir",
+        "o-invite"
+      ],
+      "title": {
+        "en": "Grammar: venir; inviting and answering",
+        "vi": "Ngữ pháp: venir; mời và trả lời"
+      },
+      "grammarTopic": {
+        "id": "g-venir-invitations",
+        "level": "a1",
+        "title": {
+          "en": "venir in the present; chez; inviting, accepting, refusing",
+          "vi": "venir ở thì hiện tại; chez; mời, nhận lời, từ chối"
+        }
+      },
+      "steps": [
+        {
+          "id": "w11d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "venir: to come",
+            "vi": "venir: đến"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can invite friends and answer an invitation.",
+                "vi": "Cuối bài, bạn có thể mời bạn bè và trả lời một lời mời."
+              }
+            },
+            {
+              "t": "conj",
+              "verb": "venir",
+              "rows": [
+                [
+                  "je viens",
+                  "ʒə vjɛ̃",
+                  {
+                    "en": "I come",
+                    "vi": "tôi đến"
+                  }
+                ],
+                [
+                  "tu viens",
+                  "ty vjɛ̃",
+                  {
+                    "en": "you come",
+                    "vi": "bạn đến"
+                  }
+                ],
+                [
+                  "il / elle / on vient",
+                  "il vjɛ̃",
+                  {
+                    "en": "he / she comes",
+                    "vi": "anh ấy / cô ấy đến"
+                  }
+                ],
+                [
+                  "nous venons",
+                  "nu və.nɔ̃",
+                  {
+                    "en": "we come",
+                    "vi": "chúng tôi đến"
+                  }
+                ],
+                [
+                  "vous venez",
+                  "vu və.ne",
+                  {
+                    "en": "you come",
+                    "vi": "các bạn đến"
+                  }
+                ],
+                [
+                  "ils / elles viennent",
+                  "il vjɛn",
+                  {
+                    "en": "they come",
+                    "vi": "họ đến"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "je viens, tu viens, il vient sound the same [vjɛ̃]. In ils viennent, the n is heard: [vjɛn].",
+                "vi": "je viens, tu viens, il vient đọc giống nhau [vjɛ̃]. Trong ils viennent, nghe thấy âm n: [vjɛn]."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Tu viens au cinéma avec nous ?",
+                  {
+                    "en": "Are you coming to the cinema with us?",
+                    "vi": "Bạn đi xem phim với bọn mình không?"
+                  }
+                ],
+                [
+                  "Je viens de Hanoï.",
+                  {
+                    "en": "I come from Hanoi.",
+                    "vi": "Tôi đến từ Hà Nội."
+                  }
+                ],
+                [
+                  "Venez chez moi samedi !",
+                  {
+                    "en": "Come to my place on Saturday!",
+                    "vi": "Thứ bảy đến nhà tôi nhé!"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "chez + person or pronoun = at / to someone’s home: chez moi, chez toi, chez nous, chez Linh. No article: chez moi, not à la maison de moi.",
+                "vi": "chez + người hoặc đại từ = ở / đến nhà ai: chez moi, chez toi, chez nous, chez Linh. Không có mạo từ: chez moi, không nói à la maison de moi."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w11d04-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "Invite, accept, refuse",
+            "vi": "Mời, nhận lời, từ chối"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "To…",
+                  "vi": "Để…"
+                },
+                {
+                  "en": "Useful French",
+                  "vi": "Tiếng Pháp hữu ích"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "invite",
+                    "vi": "mời"
+                  },
+                  "Tu veux venir… ? Tu es libre samedi ? Ça te dit de venir… ? Je t’invite !"
+                ],
+                [
+                  {
+                    "en": "accept",
+                    "vi": "nhận lời"
+                  },
+                  "Oui, avec plaisir ! Volontiers ! D’accord, super ! Je viens !"
+                ],
+                [
+                  {
+                    "en": "refuse politely",
+                    "vi": "từ chối lịch sự"
+                  },
+                  "Désolé(e), je ne peux pas. Malheureusement, je ne suis pas libre : je travaille. Merci quand même !"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Je t’invite ! = I’m inviting you! (it’s my treat). t’ = you: object pronouns come in A2; learn it as a phrase.",
+                "vi": "Je t’invite ! = Mình mời bạn! (mình trả tiền). t’ = bạn: đại từ tân ngữ học ở A2; hãy học như một cụm từ."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "A polite refusal has three parts: thanks or sorry, a reason, and a kind word (Une autre fois ? = Another time? Merci quand même = thanks anyway).",
+                "vi": "Một lời từ chối lịch sự có ba phần: cảm ơn hoặc xin lỗi, lý do, và một lời tốt đẹp (Une autre fois ? = Lần khác nhé? Merci quand même = dù sao cũng cảm ơn)."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Ils vienent.",
+                  "Ils viennent.",
+                  {
+                    "en": "Double n: viennent.",
+                    "vi": "Hai chữ n: viennent."
+                  }
+                ],
+                [
+                  "Je viens à chez toi.",
+                  "Je viens chez toi.",
+                  {
+                    "en": "No à before chez.",
+                    "vi": "Không có à trước chez."
+                  }
+                ],
+                [
+                  "Non.",
+                  "Désolé, je ne peux pas : je travaille. Merci quand même !",
+                  {
+                    "en": "Always give a reason and thank the person.",
+                    "vi": "Luôn nêu lý do và cảm ơn người mời."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w11d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "venir",
+            "prompt": {
+              "en": "Tu … à la fête ?",
+              "vi": "Tu … à la fête ?"
+            },
+            "options": [
+              "viens",
+              "vient",
+              "venez"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "tu viens.",
+              "vi": "tu viens."
+            }
+          }
+        },
+        {
+          "id": "w11d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "venir",
+            "prompt": {
+              "en": "Complete with venir: Ils ___ de Marseille.",
+              "vi": "Hoàn thành với venir: Ils ___ de Marseille."
+            },
+            "accepted": [
+              "viennent"
+            ],
+            "explanation": {
+              "en": "ils viennent (double n).",
+              "vi": "ils viennent (hai chữ n)."
+            },
+            "frame": "Ils ___ de Marseille."
+          }
+        },
+        {
+          "id": "w11d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "venir",
+            "prompt": {
+              "en": "Complete with venir: Nous ___ à 20 heures.",
+              "vi": "Hoàn thành với venir: Nous ___ à 20 heures."
+            },
+            "accepted": [
+              "venons"
+            ],
+            "explanation": {
+              "en": "nous venons.",
+              "vi": "nous venons."
+            },
+            "frame": "Nous ___ à 20 heures."
+          }
+        },
+        {
+          "id": "w11d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "invitations",
+            "prompt": {
+              "en": "On mange … moi ce soir ?",
+              "vi": "On mange … moi ce soir ?"
+            },
+            "options": [
+              "à",
+              "chez",
+              "de"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "chez moi = at my place.",
+              "vi": "chez moi = ở nhà tôi."
+            }
+          }
+        },
+        {
+          "id": "w11d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "invitations",
+            "prompt": {
+              "en": "Which is a polite refusal?",
+              "vi": "Câu nào là lời từ chối lịch sự?"
+            },
+            "options": [
+              "Non, je ne veux pas.",
+              "Avec plaisir !",
+              "Désolée, je ne peux pas : je travaille. Une autre fois ?"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Sorry + reason + kind word.",
+              "vi": "Xin lỗi + lý do + lời tốt đẹp."
+            }
+          }
+        },
+        {
+          "id": "w11d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "invitations",
+            "prompt": {
+              "en": "Translate: “Do you want to come to my place on Saturday?” (tu)",
+              "vi": "Dịch: “Thứ bảy bạn muốn đến nhà mình không?” (tu)"
+            },
+            "accepted": [
+              "Tu veux venir chez moi samedi ?",
+              "Est-ce que tu veux venir chez moi samedi ?",
+              "Samedi, tu veux venir chez moi ?",
+              "Veux-tu venir chez moi samedi ?"
+            ],
+            "explanation": {
+              "en": "Tu veux venir chez moi samedi ?",
+              "vi": "Tu veux venir chez moi samedi ?"
+            }
+          }
+        },
+        {
+          "id": "w11d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "invitations",
+            "prompt": {
+              "en": "Put the words in order: “Unfortunately, I’m not free on Friday.”",
+              "vi": "Sắp xếp các từ: “Tiếc là thứ sáu mình không rảnh.”"
+            },
+            "tokens": [
+              "libre",
+              "suis",
+              "Malheureusement",
+              "pas",
+              "vendredi",
+              "je",
+              "ne"
+            ],
+            "answer": [
+              "Malheureusement",
+              "je",
+              "ne",
+              "suis",
+              "pas",
+              "libre",
+              "vendredi"
+            ],
+            "explanation": {
+              "en": "Malheureusement, je ne suis pas libre vendredi.",
+              "vi": "Malheureusement, je ne suis pas libre vendredi."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w11d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-invite",
+        "o-write-reply"
+      ],
+      "title": {
+        "en": "Reading: an invitation and two replies",
+        "vi": "Đọc: một lời mời và hai thư trả lời"
+      },
+      "steps": [
+        {
+          "id": "w11d04-r-text",
+          "kind": "reading",
+          "heading": {
+            "en": "Une fête pour le Nouvel An",
+            "vi": "Une fête pour le Nouvel An"
+          },
+          "words": 102,
+          "origin": "original",
+          "paras": [
+            "Salut tout le monde ! Le jeudi 31 décembre, Kenji et moi, nous faisons une petite fête chez nous pour le Nouvel An. Venez à partir de 20 heures ! Paul va préparer un grand repas végétarien et Kenji va jouer du piano. Apportez un dessert ou une boisson, {{si vous voulez|a-si}}. Sofia est à Madrid, mais elle va appeler à minuit ! Adresse : 8, rue des Tisserands, deuxième étage. Vous venez ? Mei",
+            "Linh : Oui, avec plaisir ! Je viens avec Minh. J’apporte des nems !",
+            "Léa : Merci pour l’invitation ! Malheureusement, je ne suis pas libre : je vais chez mes parents à Annecy. Bonne fête et bonne année !"
+          ],
+          "annotations": {
+            "a-si": {
+              "fr": "si vous voulez",
+              "en": "if you like",
+              "vi": "nếu các bạn muốn",
+              "note": {
+                "en": "A fixed phrase: si tu veux, si vous voulez.",
+                "vi": "Cụm cố định: si tu veux, si vous voulez."
+              }
+            }
+          }
+        },
+        {
+          "id": "w11d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "invitations",
+            "prompt": {
+              "en": "When does the party start?",
+              "vi": "Bữa tiệc bắt đầu lúc nào?"
+            },
+            "options": [
+              "31 December, from 8 p.m.",
+              "1 January, at midnight",
+              "31 December, at 10 p.m."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Le jeudi 31 décembre… à partir de 20 heures.",
+              "vi": "Le jeudi 31 décembre… à partir de 20 heures."
+            },
+            "optionsVi": [
+              "31 tháng mười hai, từ 20 giờ",
+              "1 tháng một, lúc nửa đêm",
+              "31 tháng mười hai, lúc 22 giờ"
+            ]
+          }
+        },
+        {
+          "id": "w11d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "invitations",
+            "prompt": {
+              "en": "What can guests bring?",
+              "vi": "Khách có thể mang gì?"
+            },
+            "options": [
+              "Music",
+              "A dessert or a drink",
+              "Nothing"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Apportez un dessert ou une boisson.",
+              "vi": "Apportez un dessert ou une boisson."
+            },
+            "optionsVi": [
+              "Nhạc",
+              "Món tráng miệng hoặc đồ uống",
+              "Không gì cả"
+            ]
+          }
+        },
+        {
+          "id": "w11d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "invitations",
+            "prompt": {
+              "en": "Why can’t Léa come?",
+              "vi": "Tại sao Léa không đến được?"
+            },
+            "options": [
+              "She works",
+              "She is ill",
+              "She is going to her parents’ in Annecy"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "je vais chez mes parents à Annecy.",
+              "vi": "je vais chez mes parents à Annecy."
+            },
+            "optionsVi": [
+              "Cô ấy đi làm",
+              "Cô ấy bị ốm",
+              "Cô ấy về nhà bố mẹ ở Annecy"
+            ]
+          }
+        },
+        {
+          "id": "w11d04-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "futur-proche",
+            "prompt": {
+              "en": "What is Sofia going to do?",
+              "vi": "Sofia sẽ làm gì?"
+            },
+            "options": [
+              "Phone at midnight from Madrid",
+              "Come at 8 p.m.",
+              "Cook the meal"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "elle va appeler à minuit.",
+              "vi": "elle va appeler à minuit."
+            },
+            "optionsVi": [
+              "Gọi điện lúc nửa đêm từ Madrid",
+              "Đến lúc 20 giờ",
+              "Nấu bữa ăn"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w11d04-write",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 15,
+        "60": 20
+      },
+      "outcomes": [
+        "o-write-reply",
+        "o-invite"
+      ],
+      "title": {
+        "en": "Writing: answer an invitation",
+        "vi": "Viết: trả lời một lời mời"
+      },
+      "steps": [
+        {
+          "id": "w11d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan your reply",
+            "vi": "Lên ý cho thư trả lời"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Part",
+                  "vi": "Phần"
+                },
+                {
+                  "en": "Useful French",
+                  "vi": "Tiếng Pháp hữu ích"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "Thanks",
+                    "vi": "Cảm ơn"
+                  },
+                  "Merci pour l’invitation !"
+                ],
+                [
+                  {
+                    "en": "Yes or no",
+                    "vi": "Có hay không"
+                  },
+                  "Oui, avec plaisir, je viens ! / Malheureusement, je ne peux pas…"
+                ],
+                [
+                  {
+                    "en": "Details or reason",
+                    "vi": "Chi tiết hoặc lý do"
+                  },
+                  "J’apporte un dessert. / Je travaille ce soir-là. / Je vais chez ma sœur."
+                ],
+                [
+                  {
+                    "en": "A question",
+                    "vi": "Một câu hỏi"
+                  },
+                  "Je peux venir avec un ami ? On fait une autre fête en janvier ?"
+                ],
+                [
+                  {
+                    "en": "Ending",
+                    "vi": "Kết thư"
+                  },
+                  "À jeudi ! / Bonne fête ! Bises."
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Use the near future for plans: je vais apporter…, je vais être à Paris.",
+                "vi": "Dùng tương lai gần cho dự định: je vais apporter…, je vais être à Paris."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w11d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Reply to Mei’s invitation (about 40 words): thank her, accept or refuse (with a reason), say what you will bring or do, and ask one question.",
+            "vi": "Trả lời lời mời của Mei (khoảng 40 từ): cảm ơn, nhận lời hoặc từ chối (kèm lý do), nói bạn sẽ mang gì hoặc làm gì, và hỏi một câu."
+          },
+          "model": "Salut Mei ! Merci pour l’invitation ! Oui, avec plaisir, je viens. Je vais apporter une tarte aux pommes et du jus de fruits. Est-ce que je peux venir avec mon amie Anna ? Elle est très sympa. À jeudi ! Bises.",
+          "hints": [
+            {
+              "re": "\\b(merci)\\b",
+              "label": {
+                "en": "Thanks.",
+                "vi": "Đã có lời cảm ơn."
+              },
+              "miss": {
+                "en": "Thank Mei: Merci pour l’invitation !",
+                "vi": "Cảm ơn Mei: Merci pour l’invitation !"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(viens|vient|venons|venez|viennent|venir|plaisir|volontiers|malheureusement|désolée?)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "Yes or no.",
+                "vi": "Đã nhận lời hoặc từ chối."
+              },
+              "miss": {
+                "en": "Say yes or no: je viens / malheureusement, je ne peux pas.",
+                "vi": "Nói có hoặc không: je viens / malheureusement, je ne peux pas."
+              }
+            },
+            {
+              "re": "\\?",
+              "label": {
+                "en": "A question.",
+                "vi": "Đã có câu hỏi."
+              },
+              "miss": {
+                "en": "Ask one question.",
+                "vi": "Hỏi một câu."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "venir: je viens, nous venons, ils viennent.",
+              "vi": "venir: je viens, nous venons, ils viennent."
+            },
+            {
+              "en": "A refusal needs a reason.",
+              "vi": "Lời từ chối cần có lý do."
+            },
+            {
+              "en": "A space before ? and !",
+              "vi": "Có khoảng trắng trước ? và !"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w11d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 9
+      },
+      "outcomes": [
+        "o-venir"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w11d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "venir",
+            "prompt": {
+              "en": "Match each pronoun with its form of venir.",
+              "vi": "Nối mỗi đại từ với dạng của venir."
+            },
+            "pairs": [
+              [
+                "je",
+                {
+                  "en": "viens",
+                  "vi": "viens"
+                }
+              ],
+              [
+                "il",
+                {
+                  "en": "vient",
+                  "vi": "vient"
+                }
+              ],
+              [
+                "vous",
+                {
+                  "en": "venez",
+                  "vi": "venez"
+                }
+              ],
+              [
+                "elles",
+                {
+                  "en": "viennent",
+                  "vi": "viennent"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "viens, viens, vient, venons, venez, viennent.",
+              "vi": "viens, viens, vient, venons, venez, viennent."
+            }
+          }
+        },
+        {
+          "id": "w11d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "invitations",
+            "prompt": {
+              "en": "Someone invites you and you accept:",
+              "vi": "Ai đó mời bạn và bạn nhận lời:"
+            },
+            "options": [
+              "Volontiers !",
+              "Malheureusement…",
+              "Désolé."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Volontiers ! = Gladly!",
+              "vi": "Volontiers ! = Rất sẵn lòng!"
+            }
+          }
+        },
+        {
+          "id": "w11d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "imperative",
+            "prompt": {
+              "en": "Review from day 3: Imperative (vous): venir → ___ chez nous !",
+              "vi": "Ôn ngày 3: Mệnh lệnh (vous): venir → ___ chez nous !"
+            },
+            "accepted": [
+              "Venez"
+            ],
+            "explanation": {
+              "en": "vous venez → Venez !",
+              "vi": "vous venez → Venez !"
+            },
+            "frame": "___ chez nous !"
+          }
+        }
+      ]
+    }
+  ]
+}

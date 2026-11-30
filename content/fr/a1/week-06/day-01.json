@@ -1,0 +1,1283 @@
+{
+  "id": "fr-a1-w06-d01",
+  "language": "fr",
+  "level": "a1",
+  "week": 6,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Sofia answered “what is your number?” with “Oui :”; now “C’est le zéro six…” (also in the speaking model). Answer positions rebalanced (67% → 42%). Checked: 71 soixante et onze vs 81 quatre-vingt-un, quatre-vingts / quatre-vingt-trois, Belgian and Swiss septante / nonante (huitante in parts of Switzerland), 1990 hyphen spelling accepted."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Numbers 70–100 and the days of the week",
+    "vi": "Số từ 70 đến 100 và các ngày trong tuần"
+  },
+  "prerequisites": [
+    "fr-a1-w05-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-num100",
+      "en": "Say, write and understand numbers from 70 to 100.",
+      "vi": "Nói, viết và hiểu các số từ 70 đến 100."
+    },
+    {
+      "id": "o-days",
+      "en": "Name the days of the week and say when you do things.",
+      "vi": "Gọi tên các ngày trong tuần và nói khi nào bạn làm việc gì."
+    },
+    {
+      "id": "o-le-lundi",
+      "en": "Tell the difference between lundi (this Monday) and le lundi (every Monday).",
+      "vi": "Phân biệt lundi (thứ Hai này) và le lundi (mọi thứ Hai)."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-lundi",
+      "fr": "lundi",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "lundis",
+      "ipa": "lœ̃.di",
+      "en": "Monday",
+      "vi": "thứ Hai",
+      "ex": {
+        "fr": "Le lundi, je travaille au bureau.",
+        "en": "On Mondays, I work at the office.",
+        "vi": "Thứ Hai nào tôi cũng làm việc ở văn phòng."
+      },
+      "note": {
+        "en": "Days have no capital letter in French and are masculine: le lundi.",
+        "vi": "Trong tiếng Pháp, tên các ngày không viết hoa và là giống đực: le lundi."
+      }
+    },
+    {
+      "id": "v-mardi",
+      "fr": "mardi",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "mardis",
+      "ipa": "maʁ.di",
+      "en": "Tuesday",
+      "vi": "thứ Ba",
+      "ex": {
+        "fr": "Mardi, je travaille à la maison.",
+        "en": "On Tuesday, I’m working at home.",
+        "vi": "Thứ Ba này, tôi làm việc ở nhà."
+      },
+      "note": null
+    },
+    {
+      "id": "v-mercredi",
+      "fr": "mercredi",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "mercredis",
+      "ipa": "mɛʁ.kʁə.di",
+      "en": "Wednesday",
+      "vi": "thứ Tư",
+      "ex": {
+        "fr": "Le cours de français est le mercredi.",
+        "en": "The French class is on Wednesdays.",
+        "vi": "Lớp tiếng Pháp học vào thứ Tư."
+      },
+      "note": null
+    },
+    {
+      "id": "v-jeudi",
+      "fr": "jeudi",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "jeudis",
+      "ipa": "ʒø.di",
+      "en": "Thursday",
+      "vi": "thứ Năm",
+      "ex": {
+        "fr": "Jeudi, je regarde un film.",
+        "en": "On Thursday, I’m watching a film.",
+        "vi": "Thứ Năm này, tôi xem phim."
+      },
+      "note": null
+    },
+    {
+      "id": "v-vendredi",
+      "fr": "vendredi",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "vendredis",
+      "ipa": "vɑ̃.dʁə.di",
+      "en": "Friday",
+      "vi": "thứ Sáu",
+      "ex": {
+        "fr": "Le vendredi soir, Karim travaille.",
+        "en": "On Friday evenings, Karim works.",
+        "vi": "Tối thứ Sáu nào Karim cũng làm việc."
+      },
+      "note": null
+    },
+    {
+      "id": "v-samedi",
+      "fr": "samedi",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "samedis",
+      "ipa": "sam.di",
+      "en": "Saturday",
+      "vi": "thứ Bảy",
+      "ex": {
+        "fr": "Samedi, Léa danse avec Sofia.",
+        "en": "On Saturday, Léa is dancing with Sofia.",
+        "vi": "Thứ Bảy này, Léa đi nhảy với Sofia."
+      },
+      "note": null
+    },
+    {
+      "id": "v-dimanche",
+      "fr": "dimanche",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "dimanches",
+      "ipa": "di.mɑ̃ʃ",
+      "en": "Sunday",
+      "vi": "Chủ nhật",
+      "ex": {
+        "fr": "Le dimanche, je téléphone à ma famille.",
+        "en": "On Sundays, I phone my family.",
+        "vi": "Chủ nhật nào tôi cũng gọi điện cho gia đình."
+      },
+      "note": null
+    },
+    {
+      "id": "v-aujourdhui",
+      "fr": "aujourd’hui",
+      "pos": "adverb",
+      "ipa": "o.ʒuʁ.dɥi",
+      "en": "today",
+      "vi": "hôm nay",
+      "ex": {
+        "fr": "Aujourd’hui, c’est lundi.",
+        "en": "Today is Monday.",
+        "vi": "Hôm nay là thứ Hai."
+      },
+      "note": {
+        "en": "Written with an apostrophe, as one word.",
+        "vi": "Viết có dấu lược, như một từ."
+      }
+    },
+    {
+      "id": "v-jour",
+      "fr": "jour",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "jours",
+      "ipa": "ʒuʁ",
+      "en": "day",
+      "vi": "ngày",
+      "ex": {
+        "fr": "Il y a sept jours dans une semaine.",
+        "en": "There are seven days in a week.",
+        "vi": "Một tuần có bảy ngày."
+      },
+      "note": {
+        "en": "You know bonjour: “good day”. journée (week 1) is the day as a stretch of time.",
+        "vi": "Bạn đã biết bonjour: “ngày tốt lành”. journée (tuần 1) là ngày như một khoảng thời gian."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w06d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-days"
+      ],
+      "title": {
+        "en": "New words: the days of the week",
+        "vi": "Từ mới: các ngày trong tuần"
+      },
+      "words": [
+        "v-lundi",
+        "v-mardi",
+        "v-mercredi",
+        "v-jeudi",
+        "v-vendredi",
+        "v-samedi",
+        "v-dimanche",
+        "v-aujourdhui",
+        "v-jour"
+      ],
+      "steps": [
+        {
+          "id": "w06d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "days",
+            "prompt": {
+              "en": "Match each day with its meaning.",
+              "vi": "Nối mỗi ngày với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "lundi",
+                {
+                  "en": "Monday",
+                  "vi": "thứ Hai"
+                }
+              ],
+              [
+                "mardi",
+                {
+                  "en": "Tuesday",
+                  "vi": "thứ Ba"
+                }
+              ],
+              [
+                "mercredi",
+                {
+                  "en": "Wednesday",
+                  "vi": "thứ Tư"
+                }
+              ],
+              [
+                "jeudi",
+                {
+                  "en": "Thursday",
+                  "vi": "thứ Năm"
+                }
+              ],
+              [
+                "vendredi",
+                {
+                  "en": "Friday",
+                  "vi": "thứ Sáu"
+                }
+              ],
+              [
+                "dimanche",
+                {
+                  "en": "Sunday",
+                  "vi": "Chủ nhật"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w06d01-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "days",
+            "prompt": {
+              "en": "Which day comes after vendredi?",
+              "vi": "Ngày nào đứng sau vendredi?"
+            },
+            "options": [
+              "jeudi",
+              "samedi",
+              "dimanche"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "vendredi → samedi → dimanche.",
+              "vi": "vendredi → samedi → dimanche."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w06d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-num100",
+        "o-le-lundi"
+      ],
+      "title": {
+        "en": "Grammar: counting from 70 to 100",
+        "vi": "Ngữ pháp: đếm từ 70 đến 100"
+      },
+      "grammarTopic": {
+        "id": "g-numbers-100",
+        "level": "a1",
+        "title": {
+          "en": "Numbers 70–100; lundi or le lundi",
+          "vi": "Số từ 70 đến 100; lundi hay le lundi"
+        }
+      },
+      "steps": [
+        {
+          "id": "w06d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "French counts in twenties from 70",
+            "vi": "Từ 70, tiếng Pháp đếm theo hai mươi"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can understand prices, ages and phone numbers up to 100.",
+                "vi": "Cuối bài, bạn có thể hiểu giá tiền, tuổi và số điện thoại đến 100."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Number",
+                  "vi": "Số"
+                },
+                {
+                  "en": "French",
+                  "vi": "Tiếng Pháp"
+                },
+                {
+                  "en": "Literally",
+                  "vi": "Nghĩa đen"
+                }
+              ],
+              "rows": [
+                [
+                  "70",
+                  "soixante-dix",
+                  {
+                    "en": "60 + 10",
+                    "vi": "60 + 10"
+                  }
+                ],
+                [
+                  "71",
+                  "soixante et onze",
+                  {
+                    "en": "60 and 11",
+                    "vi": "60 và 11"
+                  }
+                ],
+                [
+                  "75",
+                  "soixante-quinze",
+                  {
+                    "en": "60 + 15",
+                    "vi": "60 + 15"
+                  }
+                ],
+                [
+                  "80",
+                  "quatre-vingts",
+                  {
+                    "en": "4 × 20",
+                    "vi": "4 × 20"
+                  }
+                ],
+                [
+                  "81",
+                  "quatre-vingt-un",
+                  {
+                    "en": "4 × 20 + 1",
+                    "vi": "4 × 20 + 1"
+                  }
+                ],
+                [
+                  "90",
+                  "quatre-vingt-dix",
+                  {
+                    "en": "4 × 20 + 10",
+                    "vi": "4 × 20 + 10"
+                  }
+                ],
+                [
+                  "99",
+                  "quatre-vingt-dix-neuf",
+                  {
+                    "en": "4 × 20 + 19",
+                    "vi": "4 × 20 + 19"
+                  }
+                ],
+                [
+                  "100",
+                  "cent",
+                  {
+                    "en": "100",
+                    "vi": "100"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "quatre-vingts takes an -s only when nothing follows: quatre-vingts (80) but quatre-vingt-trois (83). 71 has et (soixante et onze); 81 and 91 do not (quatre-vingt-un, quatre-vingt-onze).",
+                "vi": "quatre-vingts chỉ có -s khi không có gì đi sau: quatre-vingts (80) nhưng quatre-vingt-trois (83). 71 có et (soixante et onze); 81 và 91 thì không (quatre-vingt-un, quatre-vingt-onze)."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Since a 1990 spelling reform, hyphens everywhere are also correct: soixante-et-onze. In Belgium and Switzerland, people say septante (70) and nonante (90); in parts of Switzerland, also huitante (80).",
+                "vi": "Từ cải cách chính tả năm 1990, viết gạch nối ở mọi chỗ cũng đúng: soixante-et-onze. Ở Bỉ và Thụy Sĩ, người ta nói septante (70) và nonante (90); ở một số vùng Thụy Sĩ, còn nói huitante (80)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w06d01-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "lundi or le lundi?",
+            "vi": "lundi hay le lundi?"
+          },
+          "blocks": [
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Lundi, je travaille.",
+                  {
+                    "en": "On Monday (this coming Monday), I’m working.",
+                    "vi": "Thứ Hai này, tôi làm việc."
+                  }
+                ],
+                [
+                  "Le lundi, je travaille.",
+                  {
+                    "en": "On Mondays (every Monday), I work.",
+                    "vi": "Thứ Hai nào tôi cũng làm việc."
+                  }
+                ],
+                [
+                  "Aujourd’hui, c’est jeudi.",
+                  {
+                    "en": "Today is Thursday.",
+                    "vi": "Hôm nay là thứ Năm."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "compare",
+              "text": {
+                "en": "English says “on Monday”; French uses no preposition: lundi. Days have no capital letter.",
+                "vi": "Tiếng Anh nói “on Monday”; tiếng Pháp không dùng giới từ: lundi. Tên các ngày không viết hoa."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "quatre-vingt",
+                  "quatre-vingts",
+                  {
+                    "en": "80 on its own takes -s.",
+                    "vi": "Số 80 đứng một mình có -s."
+                  }
+                ],
+                [
+                  "quatre-vingts-cinq",
+                  "quatre-vingt-cinq",
+                  {
+                    "en": "No -s when another number follows.",
+                    "vi": "Không có -s khi có số khác đi sau."
+                  }
+                ],
+                [
+                  "Je travaille sur lundi.",
+                  "Je travaille lundi.",
+                  {
+                    "en": "No preposition before a day.",
+                    "vi": "Không có giới từ trước tên ngày."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w06d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Write 70 in letters.",
+              "vi": "Viết số 70 bằng chữ."
+            },
+            "accepted": [
+              "soixante-dix"
+            ],
+            "explanation": {
+              "en": "60 + 10: soixante-dix.",
+              "vi": "60 + 10: soixante-dix."
+            }
+          }
+        },
+        {
+          "id": "w06d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Write 80 in letters.",
+              "vi": "Viết số 80 bằng chữ."
+            },
+            "accepted": [
+              "quatre-vingts"
+            ],
+            "explanation": {
+              "en": "4 × 20, with -s: quatre-vingts.",
+              "vi": "4 × 20, có -s: quatre-vingts."
+            }
+          }
+        },
+        {
+          "id": "w06d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Write 71 in letters.",
+              "vi": "Viết số 71 bằng chữ."
+            },
+            "accepted": [
+              "soixante et onze",
+              "soixante-et-onze"
+            ],
+            "explanation": {
+              "en": "soixante et onze (or soixante-et-onze).",
+              "vi": "soixante et onze (hoặc soixante-et-onze)."
+            }
+          }
+        },
+        {
+          "id": "w06d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Write 92 in letters.",
+              "vi": "Viết số 92 bằng chữ."
+            },
+            "accepted": [
+              "quatre-vingt-douze"
+            ],
+            "explanation": {
+              "en": "4 × 20 + 12: quatre-vingt-douze — no -s on vingt.",
+              "vi": "4 × 20 + 12: quatre-vingt-douze — vingt không có -s."
+            }
+          }
+        },
+        {
+          "id": "w06d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "numbers",
+            "prompt": {
+              "en": "quatre-vingt-quinze = ?",
+              "vi": "quatre-vingt-quinze = ?"
+            },
+            "options": [
+              "95",
+              "85",
+              "75"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "4 × 20 + 15 = 95.",
+              "vi": "4 × 20 + 15 = 95."
+            }
+          }
+        },
+        {
+          "id": "w06d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "numbers",
+            "prompt": {
+              "en": "soixante-dix-huit = ?",
+              "vi": "soixante-dix-huit = ?"
+            },
+            "options": [
+              "78",
+              "68",
+              "98"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "60 + 18 = 78.",
+              "vi": "60 + 18 = 78."
+            }
+          }
+        },
+        {
+          "id": "w06d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Which spelling is correct for 84?",
+              "vi": "Cách viết nào đúng cho số 84?"
+            },
+            "options": [
+              "quatre-vingts-quatre",
+              "quatre-vingt-quatre"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "No -s on vingt when a number follows.",
+              "vi": "vingt không có -s khi có số đi sau."
+            }
+          }
+        },
+        {
+          "id": "w06d01-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "days",
+            "prompt": {
+              "en": "“On Saturdays, I dance.”",
+              "vi": "“Thứ Bảy nào tôi cũng đi nhảy.”"
+            },
+            "options": [
+              "Le samedi, je danse.",
+              "Samedi, je danse.",
+              "Sur samedi, je danse."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Every Saturday: le samedi.",
+              "vi": "Mọi thứ Bảy: le samedi."
+            }
+          }
+        },
+        {
+          "id": "w06d01-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "days",
+            "prompt": {
+              "en": "Translate: “Today is Wednesday.”",
+              "vi": "Dịch: “Hôm nay là thứ Tư.”"
+            },
+            "accepted": [
+              "Aujourd’hui, c’est mercredi.",
+              "Aujourd’hui c’est mercredi.",
+              "Aujourd’hui, nous sommes mercredi.",
+              "Nous sommes mercredi.",
+              "On est mercredi."
+            ],
+            "explanation": {
+              "en": "Aujourd’hui, c’est mercredi. (Also: Nous sommes mercredi.)",
+              "vi": "Aujourd’hui, c’est mercredi. (Cũng có thể: Nous sommes mercredi.)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w06d01-numbers",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-num100"
+      ],
+      "title": {
+        "en": "Numbers 70 to 100 by ear",
+        "vi": "Nghe số từ 70 đến 100"
+      },
+      "steps": [
+        {
+          "id": "w06d01-n-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Listen for the first word",
+            "vi": "Nghe từ đầu tiên"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "soixante… starts every number from 60 to 79; quatre-vingt… starts every number from 80 to 99. Listen to the first word, then add.",
+                "vi": "soixante… mở đầu mọi số từ 60 đến 79; quatre-vingt… mở đầu mọi số từ 80 đến 99. Nghe từ đầu tiên, rồi cộng thêm."
+              }
+            },
+            {
+              "t": "say",
+              "items": [
+                [
+                  "soixante-dix",
+                  "swa.sɑ̃t.dis"
+                ],
+                [
+                  "soixante et onze",
+                  "swa.sɑ̃.te.ɔ̃z"
+                ],
+                [
+                  "quatre-vingts",
+                  "ka.tʁə.vɛ̃"
+                ],
+                [
+                  "quatre-vingt-un",
+                  "ka.tʁə.vɛ̃.ɛ̃"
+                ],
+                [
+                  "quatre-vingt-dix",
+                  "ka.tʁə.vɛ̃.dis"
+                ],
+                [
+                  "cent",
+                  "sɑ̃"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "The t of vingt is silent in quatre-vingts and quatre-vingt-un: [ka.tʁə.vɛ̃.ɛ̃]. (In vingt et un, from 21 to 29, it is pronounced.)",
+                "vi": "Chữ t của vingt không đọc trong quatre-vingts và quatre-vingt-un: [ka.tʁə.vɛ̃.ɛ̃]. (Trong vingt et un, từ 21 đến 29, chữ t được đọc.)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w06d01-n-rep",
+          "kind": "repeat",
+          "heading": {
+            "en": "Listen and repeat",
+            "vi": "Nghe và nhắc lại"
+          },
+          "items": [
+            {
+              "fr": "soixante-dix, soixante et onze, soixante-douze",
+              "ipa": "swa.sɑ̃t.dis swa.sɑ̃.te.ɔ̃z swa.sɑ̃t.duz"
+            },
+            {
+              "fr": "quatre-vingts, quatre-vingt-un, quatre-vingt-deux",
+              "ipa": "ka.tʁə.vɛ̃ ka.tʁə.vɛ̃.ɛ̃ ka.tʁə.vɛ̃.dø"
+            },
+            {
+              "fr": "quatre-vingt-dix, quatre-vingt-onze, cent",
+              "ipa": "ka.tʁə.vɛ̃.dis ka.tʁə.vɛ̃.ɔ̃z sɑ̃"
+            },
+            {
+              "fr": "lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche",
+              "ipa": "lœ̃.di maʁ.di mɛʁ.kʁə.di ʒø.di vɑ̃.dʁə.di sam.di di.mɑ̃ʃ"
+            }
+          ]
+        },
+        {
+          "id": "w06d01-n-l1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Listen. Which number do you hear?",
+              "vi": "Nghe. Bạn nghe thấy số nào?"
+            },
+            "options": [
+              "65",
+              "75",
+              "95"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "soixante-quinze = 75.",
+              "vi": "soixante-quinze = 75."
+            },
+            "audio": "soixante-quinze"
+          }
+        },
+        {
+          "id": "w06d01-n-l2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Listen. Which number do you hear?",
+              "vi": "Nghe. Bạn nghe thấy số nào?"
+            },
+            "options": [
+              "97",
+              "87",
+              "77"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "quatre-vingt-dix-sept = 97.",
+              "vi": "quatre-vingt-dix-sept = 97."
+            },
+            "audio": "quatre-vingt-dix-sept"
+          }
+        },
+        {
+          "id": "w06d01-n-l3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Listen. Which number do you hear?",
+              "vi": "Nghe. Bạn nghe thấy số nào?"
+            },
+            "options": [
+              "24",
+              "64",
+              "84"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "quatre-vingt-quatre = 84.",
+              "vi": "quatre-vingt-quatre = 84."
+            },
+            "audio": "quatre-vingt-quatre"
+          }
+        },
+        {
+          "id": "w06d01-n-l4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "days",
+            "prompt": {
+              "en": "Listen. Which day do you hear?",
+              "vi": "Nghe. Bạn nghe thấy ngày nào?"
+            },
+            "options": [
+              "mardi",
+              "mercredi",
+              "vendredi"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "vendredi [vɑ̃.dʁə.di].",
+              "vi": "vendredi [vɑ̃.dʁə.di]."
+            },
+            "audio": "Le vendredi, je travaille."
+          }
+        },
+        {
+          "id": "w06d01-n-w1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Listen and write the number in digits.",
+              "vi": "Nghe và viết số bằng chữ số."
+            },
+            "accepted": [
+              "91"
+            ],
+            "explanation": {
+              "en": "quatre-vingt-onze = 91.",
+              "vi": "quatre-vingt-onze = 91."
+            },
+            "audio": "quatre-vingt-onze"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w06d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-num100",
+        "o-days"
+      ],
+      "title": {
+        "en": "Listening: a phone number",
+        "vi": "Nghe: một số điện thoại"
+      },
+      "steps": [
+        {
+          "id": "w06d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "After class",
+            "vi": "Sau giờ học"
+          },
+          "context": {
+            "en": "Anna, a classmate, asks Sofia for her phone number.",
+            "vi": "Anna, một bạn cùng lớp, hỏi số điện thoại của Sofia."
+          },
+          "lines": [
+            {
+              "sp": "Anna",
+              "fr": "Sofia, c’est quoi, ton numéro de téléphone ?",
+              "en": "Sofia, what’s your phone number?",
+              "vi": "Sofia ơi, số điện thoại của bạn là gì?"
+            },
+            {
+              "sp": "Sofia",
+              "fr": "C’est le zéro six, soixante-douze, quatre-vingt-cinq, quatre-vingt-onze, quarante.",
+              "en": "It’s zero six, seventy-two, eighty-five, ninety-one, forty.",
+              "vi": "Số của mình là không sáu, bảy mươi hai, tám mươi lăm, chín mươi mốt, bốn mươi."
+            },
+            {
+              "sp": "Anna",
+              "fr": "Merci ! Le cours est mercredi ?",
+              "en": "Thanks! Is the class on Wednesday?",
+              "vi": "Cảm ơn! Thứ Tư này có lớp phải không?"
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Oui, le lundi et le mercredi. Moi, le jeudi, je travaille à l’hôpital.",
+              "en": "Yes, on Mondays and Wednesdays. On Thursdays, I work at the hospital.",
+              "vi": "Ừ, thứ Hai và thứ Tư hằng tuần. Còn mình thì thứ Năm nào cũng làm ở bệnh viện."
+            }
+          ],
+          "glossary": [
+            [
+              "C’est quoi, ton numéro ?",
+              {
+                "en": "What’s your number? (informal)",
+                "vi": "Số của bạn là gì? (thân mật)"
+              }
+            ],
+            [
+              "zéro six…",
+              {
+                "en": "French phone numbers are read in pairs of digits.",
+                "vi": "Số điện thoại Pháp được đọc theo từng cặp chữ số."
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w06d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "numbers",
+            "prompt": {
+              "en": "What is Sofia’s number?",
+              "vi": "Số điện thoại của Sofia là gì?"
+            },
+            "options": [
+              "06 72 85 91 40",
+              "06 62 75 81 40",
+              "06 72 95 91 14"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "zéro six, soixante-douze, quatre-vingt-cinq, quatre-vingt-onze, quarante.",
+              "vi": "zéro six, soixante-douze, quatre-vingt-cinq, quatre-vingt-onze, quarante."
+            }
+          }
+        },
+        {
+          "id": "w06d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "days",
+            "prompt": {
+              "en": "When is the French class?",
+              "vi": "Lớp tiếng Pháp học vào khi nào?"
+            },
+            "options": [
+              "On Thursdays",
+              "On Mondays and Wednesdays",
+              "On Saturdays"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le lundi et le mercredi — every Monday and Wednesday.",
+              "vi": "le lundi et le mercredi — thứ Hai và thứ Tư hằng tuần."
+            },
+            "optionsVi": [
+              "Thứ Năm hằng tuần",
+              "Thứ Hai và thứ Tư hằng tuần",
+              "Thứ Bảy hằng tuần"
+            ]
+          }
+        },
+        {
+          "id": "w06d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Le cours est le lundi et le mercredi."
+            ],
+            "explanation": {
+              "en": "le lundi, le mercredi: every week; no capital letters.",
+              "vi": "le lundi, le mercredi: hằng tuần; không viết hoa."
+            },
+            "audio": "Le cours est le lundi et le mercredi.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w06d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-days",
+        "o-le-lundi"
+      ],
+      "title": {
+        "en": "Writing and speaking: your week",
+        "vi": "Viết và nói: tuần của bạn"
+      },
+      "steps": [
+        {
+          "id": "w06d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write 3 sentences: what you do on three days of your usual week (le lundi…, le samedi…).",
+            "vi": "Viết 3 câu: bạn làm gì vào ba ngày trong tuần bình thường (le lundi…, le samedi…)."
+          },
+          "model": "Le lundi, je travaille au bureau. Le mercredi soir, j’étudie le français. Le dimanche, je reste à la maison et je cuisine.",
+          "hints": [
+            {
+              "re": "\\ble (lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)\\b",
+              "label": {
+                "en": "A habit with le + day.",
+                "vi": "Đã có thói quen với le + ngày."
+              },
+              "miss": {
+                "en": "Use le + day for habits: le lundi…",
+                "vi": "Dùng le + ngày để nói thói quen: le lundi…"
+              }
+            },
+            {
+              "re": "\\b(je|j[’'])\\s?[a-zéèêç]+e\\b",
+              "label": {
+                "en": "A verb with je / j’.",
+                "vi": "Đã có động từ với je / j’."
+              },
+              "miss": {
+                "en": "Say what you do: je travaille, j’étudie…",
+                "vi": "Nói bạn làm gì: je travaille, j’étudie…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Days without capital letters.",
+              "vi": "Tên ngày không viết hoa."
+            },
+            {
+              "en": "le + day = every week.",
+              "vi": "le + ngày = hằng tuần."
+            },
+            {
+              "en": "No preposition before the day.",
+              "vi": "Không có giới từ trước tên ngày."
+            }
+          ]
+        },
+        {
+          "id": "w06d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Give your phone number in French, in pairs of digits (you can invent one).",
+            "vi": "Đọc số điện thoại của bạn bằng tiếng Pháp, theo từng cặp chữ số (có thể tự nghĩ ra)."
+          },
+          "question": "C’est quoi, ton numéro de téléphone ?",
+          "reference": "C’est le zéro six, quatre-vingt-dix-huit, soixante-seize, trente et un, quinze."
+        }
+      ]
+    },
+    {
+      "id": "w06d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-num100"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w06d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Match each number with its French name.",
+              "vi": "Nối mỗi số với tên tiếng Pháp của nó."
+            },
+            "pairs": [
+              [
+                "70",
+                {
+                  "en": "soixante-dix",
+                  "vi": "soixante-dix"
+                }
+              ],
+              [
+                "80",
+                {
+                  "en": "quatre-vingts",
+                  "vi": "quatre-vingts"
+                }
+              ],
+              [
+                "90",
+                {
+                  "en": "quatre-vingt-dix",
+                  "vi": "quatre-vingt-dix"
+                }
+              ],
+              [
+                "100",
+                {
+                  "en": "cent",
+                  "vi": "cent"
+                }
+              ],
+              [
+                "77",
+                {
+                  "en": "soixante-dix-sept",
+                  "vi": "soixante-dix-sept"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "60 + 10, 4 × 20, 4 × 20 + 10, cent.",
+              "vi": "60 + 10, 4 × 20, 4 × 20 + 10, cent."
+            }
+          }
+        },
+        {
+          "id": "w06d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Write 99 in letters.",
+              "vi": "Viết số 99 bằng chữ."
+            },
+            "accepted": [
+              "quatre-vingt-dix-neuf"
+            ],
+            "explanation": {
+              "en": "4 × 20 + 19: quatre-vingt-dix-neuf.",
+              "vi": "4 × 20 + 19: quatre-vingt-dix-neuf."
+            }
+          }
+        },
+        {
+          "id": "w06d01-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Review from week 5: Sofia et … numéro de téléphone",
+              "vi": "Ôn tuần 5: Sofia et … numéro de téléphone"
+            },
+            "options": [
+              "sa",
+              "son",
+              "ses"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "numéro is masculine: son numéro.",
+              "vi": "numéro là giống đực: son numéro."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

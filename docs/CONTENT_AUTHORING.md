@@ -5,7 +5,7 @@ How lessons for Weeks 1–3 were written, checked and reviewed. Follow the same 
 ## 1. Before writing a week
 
 1. Read the week’s line in `docs/FRENCH_CURRICULUM.md` and the previous week’s `docs/content/week-NN.md`.
-2. Check `docs/content/GRAMMAR_INDEX.md` and `VOCABULARY_INDEX.md`: what learners already know. Don’t re-teach a word with a different meaning; do recycle known words.
+2. Check `docs/content/GRAMMAR_INDEX.md` and `VOCABULARY_INDEX.md`: what learners already know. Don’t re-teach a word with a different meaning; do recycle known words. Vocabulary IDs must be unique across the whole course: Weeks 1–3 define words with short helpers (`n('v-…', …)`), so search for `'v-word'`, not only `id: 'v-word'`; the build stops on a duplicate ID.
 3. Check `docs/CHARACTERS.md` for the recurring people and their facts.
 4. Plan six days following the weekly cycle:
 
@@ -54,6 +54,10 @@ Rules:
 - **Realism:** natural French, realistic situations, correct register (adults use vous with strangers, staff and teachers use vous with adult learners), plausible numbers and places.
 - **Audio:** the app reads French with the device’s text-to-speech; write audio prompts that TTS reads well (e.g. `la lettre J` rather than `J`). Don’t build exercises that depend on intonation the TTS may not produce.
 - **Writing tasks:** the model answer must pass every hint regex (QA checks); include a learner checklist.
+- **Hint regexes:** `\b` only knows ASCII letters, so never put it next to à, é, â… (`\bà`, `\b(âgé)`): it silently never matches. Use `(?<![a-zà-ÿœ])` before and `(?![a-zà-ÿœ])` after instead. QA flags this.
+- **Nouns used without an article** (months): `pos: 'noun (month)'` with `gender` but no `article`/`plural`; the card shows “noun” and no article. Countries use `pos: 'proper noun'`.
+- **Distractors** are real French words or forms, never invented spellings (learners remember what they see). Intentional errors belong only in `mistakes` tables, which label them as wrong.
+- **Times** are written the French way: 9 h, 14 h 30 — not 14:30.
 - **Speaking tasks:** a prompt, a spoken question and a model answer; mark one `optional45: true` per session when time is tight.
 - **Names:** add new proper names to `content/fr/qa-allow.txt` so the spell-checker accepts them.
 
@@ -85,3 +89,7 @@ Add a section to `docs/REVIEW_LOG.md` (one row per day), update `docs/CHARACTERS
 ## 5. Teacher review
 
 Only a qualified human may set `provenance.humanReview` (`{ name, qualification, date, scope, notes }`). Give the reviewer the generated `docs/content/week-NN.md`, apply their corrections in the source files, and log them in `docs/REVIEW_LOG.md`.
+
+## Helper scripts
+
+`scripts/authoring/` has the small tools used for this workflow: a plain-text dump of a week for the review pass, reading word counts, a duplicate-vocabulary check, the review stamp, and a one-command definition-of-done check. See `scripts/authoring/README.md`.

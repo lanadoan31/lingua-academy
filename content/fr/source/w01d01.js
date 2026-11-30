@@ -298,7 +298,7 @@ const day = {
             { re: '\\b(bonjour|bonsoir)\\b', label: L('Polite greeting found.', 'Đã có lời chào lịch sự.'), miss: L('Add a polite greeting: Bonjour or Bonsoir.', 'Thêm lời chào lịch sự: Bonjour hoặc Bonsoir.') },
             { re: "je m['’]appelle", label: L('je m’appelle found.', 'Đã có je m’appelle.'), miss: L('Say your name with je m’appelle (with the apostrophe).', 'Nói tên bạn với je m’appelle (có dấu nháy).') },
             { re: '\\benchanté', label: L('enchanté(e) found.', 'Đã có enchanté(e).'), miss: L('Add enchanté (or enchantée if you are a woman).', 'Thêm enchanté (hoặc enchantée nếu bạn là nữ).') },
-            { re: '\\b(au revoir|bonne journée|à bientôt)\\b', label: L('Goodbye found.', 'Đã có lời tạm biệt.'), miss: L('End with au revoir or bonne journée.', 'Kết thúc bằng au revoir hoặc bonne journée.') }],
+            { re: '(?<![a-zà-ÿœ])(au revoir|bonne journée|à bientôt)(?![a-zà-ÿœ])', label: L('Goodbye found.', 'Đã có lời tạm biệt.'), miss: L('End with au revoir or bonne journée.', 'Kết thúc bằng au revoir hoặc bonne journée.') }],
           checklist: [L('I used vous-style politeness (no salut).', 'Tôi dùng cách nói lịch sự (không dùng salut).'), L('I wrote m’ with an apostrophe.', 'Tôi viết m’ có dấu nháy.'), L('I checked accents: é in enchanté.', 'Tôi đã kiểm tra dấu: é trong enchanté.')] },
         { id: 'w01d01-s1', kind: 'speak', skill: 'speaking', optional45: true,
           prompt: L('Listen to the question, then record your answer. Introduce yourself in one or two sentences.', 'Nghe câu hỏi, rồi ghi âm câu trả lời. Tự giới thiệu trong một hoặc hai câu.'),

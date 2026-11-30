@@ -1,0 +1,1342 @@
+{
+  "id": "fr-a1-w09-d01",
+  "language": "fr",
+  "level": "a1",
+  "week": 9,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "A writing hint used \\b before au/aux/à and so missed “à la” and “à l’” at the start of a word; fixed with letter look-arounds. The aller table’s English for il / elle / on va now includes “one”. Checked: aller forms and IPA; à + le = au, à + les = aux, à l’ before a silent h; à + town; hôpital/hôpitaux; librairie vs bibliothèque."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Where are you going? aller and places in town",
+    "vi": "Bạn đi đâu? aller và các địa điểm trong thành phố"
+  },
+  "prerequisites": [
+    "fr-a1-w08-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-aller",
+      "en": "Conjugate aller in the present.",
+      "vi": "Chia động từ aller ở thì hiện tại."
+    },
+    {
+      "id": "o-au",
+      "en": "Say where you are going with au, à la, à l’, aux.",
+      "vi": "Nói bạn đi đâu với au, à la, à l’, aux."
+    },
+    {
+      "id": "o-town",
+      "en": "Name common places in a town.",
+      "vi": "Gọi tên các địa điểm thông dụng trong thành phố."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-aller",
+      "fr": "aller",
+      "pos": "verb",
+      "ipa": "a.le",
+      "en": "to go",
+      "vi": "đi",
+      "ex": {
+        "fr": "Je vais au cinéma ce soir.",
+        "en": "I’m going to the cinema tonight.",
+        "vi": "Tối nay tôi đi xem phim."
+      },
+      "conj": {
+        "en": "je vais, tu vas, il/elle/on va, nous allons, vous allez, ils/elles vont",
+        "vi": "je vais, tu vas, il/elle/on va, nous allons, vous allez, ils/elles vont"
+      },
+      "note": {
+        "en": "Very irregular, although it ends in -er. You know it from Ça va ? and Comment allez-vous ?",
+        "vi": "Rất bất quy tắc, dù kết thúc bằng -er. Bạn đã biết qua Ça va ? và Comment allez-vous ?"
+      }
+    },
+    {
+      "id": "v-gare",
+      "fr": "gare",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "gares",
+      "ipa": "ɡaʁ",
+      "en": "railway station",
+      "vi": "nhà ga",
+      "ex": {
+        "fr": "La gare Part-Dieu est grande.",
+        "en": "Part-Dieu station is big.",
+        "vi": "Ga Part-Dieu rất lớn."
+      },
+      "note": null
+    },
+    {
+      "id": "v-banque",
+      "fr": "banque",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "banques",
+      "ipa": "bɑ̃k",
+      "en": "bank",
+      "vi": "ngân hàng",
+      "ex": {
+        "fr": "La banque est fermée le dimanche.",
+        "en": "The bank is closed on Sundays.",
+        "vi": "Ngân hàng đóng cửa vào Chủ nhật."
+      },
+      "note": null
+    },
+    {
+      "id": "v-poste",
+      "fr": "poste",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "postes",
+      "ipa": "pɔst",
+      "en": "post office",
+      "vi": "bưu điện",
+      "ex": {
+        "fr": "Je vais à la poste.",
+        "en": "I’m going to the post office.",
+        "vi": "Tôi đi bưu điện."
+      },
+      "note": null
+    },
+    {
+      "id": "v-pharmacie",
+      "fr": "pharmacie",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "pharmacies",
+      "ipa": "faʁ.ma.si",
+      "en": "chemist’s, pharmacy",
+      "vi": "hiệu thuốc",
+      "ex": {
+        "fr": "Il y a une pharmacie près d’ici ?",
+        "en": "Is there a pharmacy near here?",
+        "vi": "Gần đây có hiệu thuốc không?"
+      },
+      "note": {
+        "en": "Look for the green cross.",
+        "vi": "Hãy tìm biển chữ thập xanh lá."
+      }
+    },
+    {
+      "id": "v-supermarche",
+      "fr": "supermarché",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "supermarchés",
+      "ipa": "sy.pɛʁ.maʁ.ʃe",
+      "en": "supermarket",
+      "vi": "siêu thị",
+      "ex": {
+        "fr": "Nous allons au supermarché le samedi.",
+        "en": "We go to the supermarket on Saturdays.",
+        "vi": "Thứ Bảy nào chúng tôi cũng đi siêu thị."
+      },
+      "note": null
+    },
+    {
+      "id": "v-musee",
+      "fr": "musée",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "musées",
+      "ipa": "my.ze",
+      "en": "museum",
+      "vi": "bảo tàng",
+      "ex": {
+        "fr": "Le musée est gratuit le premier dimanche du mois.",
+        "en": "The museum is free on the first Sunday of the month.",
+        "vi": "Bảo tàng miễn phí vào Chủ nhật đầu tiên của tháng."
+      },
+      "note": {
+        "en": "Masculine, although it ends in -ée.",
+        "vi": "Giống đực, dù kết thúc bằng -ée."
+      }
+    },
+    {
+      "id": "v-bibliotheque",
+      "fr": "bibliothèque",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "bibliothèques",
+      "ipa": "bi.bli.jɔ.tɛk",
+      "en": "library",
+      "vi": "thư viện",
+      "ex": {
+        "fr": "Linh étudie à la bibliothèque.",
+        "en": "Linh studies at the library.",
+        "vi": "Linh học ở thư viện."
+      },
+      "note": {
+        "en": "A bookshop is une librairie — a false friend!",
+        "vi": "Hiệu sách là une librairie — từ dễ nhầm!"
+      }
+    },
+    {
+      "id": "v-hopital",
+      "fr": "hôpital",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "hôpitaux",
+      "ipa": "o.pi.tal",
+      "en": "hospital",
+      "vi": "bệnh viện",
+      "ex": {
+        "fr": "Sofia travaille à l’hôpital.",
+        "en": "Sofia works at the hospital.",
+        "vi": "Sofia làm việc ở bệnh viện."
+      },
+      "note": {
+        "en": "Plural: hôpitaux (-al → -aux). The h is silent.",
+        "vi": "Số nhiều: hôpitaux (-al → -aux). Chữ h không đọc."
+      }
+    },
+    {
+      "id": "v-piscine",
+      "fr": "piscine",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "piscines",
+      "ipa": "pi.sin",
+      "en": "swimming pool",
+      "vi": "bể bơi",
+      "ex": {
+        "fr": "Le mercredi, Nam va à la piscine.",
+        "en": "On Wednesdays, Nam goes to the pool.",
+        "vi": "Thứ Tư nào Nam cũng đi bơi."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w09d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-town"
+      ],
+      "title": {
+        "en": "New words: places in town",
+        "vi": "Từ mới: các địa điểm trong thành phố"
+      },
+      "words": [
+        "v-aller",
+        "v-gare",
+        "v-banque",
+        "v-poste",
+        "v-pharmacie",
+        "v-supermarche",
+        "v-musee",
+        "v-bibliotheque",
+        "v-hopital",
+        "v-piscine"
+      ],
+      "steps": [
+        {
+          "id": "w09d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "town",
+            "prompt": {
+              "en": "Match each place with its meaning.",
+              "vi": "Nối mỗi địa điểm với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "la gare",
+                {
+                  "en": "the station",
+                  "vi": "nhà ga"
+                }
+              ],
+              [
+                "la banque",
+                {
+                  "en": "the bank",
+                  "vi": "ngân hàng"
+                }
+              ],
+              [
+                "la pharmacie",
+                {
+                  "en": "the pharmacy",
+                  "vi": "hiệu thuốc"
+                }
+              ],
+              [
+                "le musée",
+                {
+                  "en": "the museum",
+                  "vi": "bảo tàng"
+                }
+              ],
+              [
+                "la bibliothèque",
+                {
+                  "en": "the library",
+                  "vi": "thư viện"
+                }
+              ],
+              [
+                "la piscine",
+                {
+                  "en": "the swimming pool",
+                  "vi": "bể bơi"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w09d01-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "town",
+            "prompt": {
+              "en": "Where do you borrow books?",
+              "vi": "Bạn mượn sách ở đâu?"
+            },
+            "options": [
+              "à la librairie",
+              "à la bibliothèque",
+              "à la pharmacie"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "la bibliothèque = library. (une librairie = a bookshop, where you buy books.)",
+              "vi": "la bibliothèque = thư viện. (une librairie = hiệu sách, nơi mua sách.)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w09d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 15,
+        "60": 19
+      },
+      "outcomes": [
+        "o-aller",
+        "o-au"
+      ],
+      "title": {
+        "en": "Grammar: aller à",
+        "vi": "Ngữ pháp: aller à"
+      },
+      "grammarTopic": {
+        "id": "g-aller-a",
+        "level": "a1",
+        "title": {
+          "en": "aller; à + le = au, à + les = aux",
+          "vi": "aller; à + le = au, à + les = aux"
+        }
+      },
+      "steps": [
+        {
+          "id": "w09d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "aller: to go",
+            "vi": "aller: đi"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can say where you and other people are going.",
+                "vi": "Cuối bài, bạn có thể nói mình và người khác đang đi đâu."
+              }
+            },
+            {
+              "t": "conj",
+              "verb": "aller",
+              "rows": [
+                [
+                  "je vais",
+                  "ʒə vɛ",
+                  {
+                    "en": "I go",
+                    "vi": "tôi đi"
+                  }
+                ],
+                [
+                  "tu vas",
+                  "ty va",
+                  {
+                    "en": "you go",
+                    "vi": "bạn đi"
+                  }
+                ],
+                [
+                  "il / elle / on va",
+                  "il va",
+                  {
+                    "en": "he / she / one goes",
+                    "vi": "anh ấy / cô ấy / người ta đi"
+                  }
+                ],
+                [
+                  "nous allons",
+                  "nu.z‿a.lɔ̃",
+                  {
+                    "en": "we go",
+                    "vi": "chúng tôi đi"
+                  }
+                ],
+                [
+                  "vous allez",
+                  "vu.z‿a.le",
+                  {
+                    "en": "you go",
+                    "vi": "các bạn đi"
+                  }
+                ],
+                [
+                  "ils / elles vont",
+                  "il vɔ̃",
+                  {
+                    "en": "they go",
+                    "vi": "họ đi"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "aller is irregular even though it ends in -er. Don’t confuse ils vont (go) with ils font (do) and ils sont (are).",
+                "vi": "aller là động từ bất quy tắc dù kết thúc bằng -er. Đừng nhầm ils vont (đi) với ils font (làm) và ils sont (là)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w09d01-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "à + the article: au, à la, à l’, aux",
+            "vi": "à + mạo từ: au, à la, à l’, aux"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Place",
+                  "vi": "Địa điểm"
+                },
+                {
+                  "en": "Article",
+                  "vi": "Mạo từ"
+                },
+                {
+                  "en": "aller à…",
+                  "vi": "aller à…"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "masculine",
+                    "vi": "giống đực"
+                  },
+                  "le musée",
+                  "Je vais au musée. (à + le = au)"
+                ],
+                [
+                  {
+                    "en": "feminine",
+                    "vi": "giống cái"
+                  },
+                  "la banque",
+                  "Je vais à la banque."
+                ],
+                [
+                  {
+                    "en": "vowel or silent h",
+                    "vi": "nguyên âm hoặc h câm"
+                  },
+                  "l’hôpital",
+                  "Je vais à l’hôpital."
+                ],
+                [
+                  {
+                    "en": "plural",
+                    "vi": "số nhiều"
+                  },
+                  "les toilettes",
+                  "Je vais aux toilettes. (à + les = aux)"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Never write “à le” or “à les”: they always join into au and aux. With a town, just à: Je vais à Paris.",
+                "vi": "Không bao giờ viết “à le” hay “à les”: chúng luôn gộp thành au và aux. Với tên thành phố, chỉ dùng à: Je vais à Paris."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "You already used au in au restaurant, au café, jouer au football. Now you know why!",
+                "vi": "Bạn đã dùng au trong au restaurant, au café, jouer au football. Giờ bạn biết tại sao rồi!"
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Je vais à le cinéma.",
+                  "Je vais au cinéma.",
+                  {
+                    "en": "à + le = au.",
+                    "vi": "à + le = au."
+                  }
+                ],
+                [
+                  "Nous allons à les toilettes.",
+                  "Nous allons aux toilettes.",
+                  {
+                    "en": "à + les = aux.",
+                    "vi": "à + les = aux."
+                  }
+                ],
+                [
+                  "Ils allent au parc.",
+                  "Ils vont au parc.",
+                  {
+                    "en": "aller is irregular: ils vont.",
+                    "vi": "aller bất quy tắc: ils vont."
+                  }
+                ],
+                [
+                  "Je vais à la hôpital.",
+                  "Je vais à l’hôpital.",
+                  {
+                    "en": "Silent h: à l’.",
+                    "vi": "h câm: à l’."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w09d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "aller",
+            "prompt": {
+              "en": "Complete with aller: Je ___ à la gare.",
+              "vi": "Hoàn thành với aller: Je ___ à la gare."
+            },
+            "accepted": [
+              "vais"
+            ],
+            "explanation": {
+              "en": "je vais.",
+              "vi": "je vais."
+            },
+            "frame": "Je ___ à la gare."
+          }
+        },
+        {
+          "id": "w09d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "aller",
+            "prompt": {
+              "en": "Complete with aller: Nous ___ au musée.",
+              "vi": "Hoàn thành với aller: Nous ___ au musée."
+            },
+            "accepted": [
+              "allons"
+            ],
+            "explanation": {
+              "en": "nous allons.",
+              "vi": "nous allons."
+            },
+            "frame": "Nous ___ au musée."
+          }
+        },
+        {
+          "id": "w09d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "aller",
+            "prompt": {
+              "en": "Complete with aller: Ils ___ à la piscine.",
+              "vi": "Hoàn thành với aller: Ils ___ à la piscine."
+            },
+            "accepted": [
+              "vont"
+            ],
+            "explanation": {
+              "en": "ils vont.",
+              "vi": "ils vont."
+            },
+            "frame": "Ils ___ à la piscine."
+          }
+        },
+        {
+          "id": "w09d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "aller",
+            "prompt": {
+              "en": "Tu vas … supermarché ?",
+              "vi": "Tu vas … supermarché ?"
+            },
+            "options": [
+              "à le",
+              "au",
+              "à la"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "supermarché (m): à + le = au.",
+              "vi": "supermarché (đ): à + le = au."
+            }
+          }
+        },
+        {
+          "id": "w09d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "aller",
+            "prompt": {
+              "en": "Elle va … pharmacie.",
+              "vi": "Elle va … pharmacie."
+            },
+            "options": [
+              "à la",
+              "au",
+              "aux"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "pharmacie (f): à la.",
+              "vi": "pharmacie (c): à la."
+            }
+          }
+        },
+        {
+          "id": "w09d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "aller",
+            "prompt": {
+              "en": "Sofia va … hôpital.",
+              "vi": "Sofia va … hôpital."
+            },
+            "options": [
+              "au",
+              "à la",
+              "à l’"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Silent h: à l’hôpital.",
+              "vi": "h câm: à l’hôpital."
+            }
+          }
+        },
+        {
+          "id": "w09d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "aller",
+            "prompt": {
+              "en": "Complete: Les enfants vont ___ toilettes.",
+              "vi": "Hoàn thành: Les enfants vont ___ toilettes."
+            },
+            "accepted": [
+              "aux"
+            ],
+            "explanation": {
+              "en": "à + les = aux.",
+              "vi": "à + les = aux."
+            },
+            "frame": "Les enfants vont ___ toilettes."
+          }
+        },
+        {
+          "id": "w09d01-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "aller",
+            "prompt": {
+              "en": "Translate: “I’m going to the bank.”",
+              "vi": "Dịch: “Tôi đi ngân hàng.”"
+            },
+            "accepted": [
+              "Je vais à la banque."
+            ],
+            "explanation": {
+              "en": "Je vais à la banque.",
+              "vi": "Je vais à la banque."
+            }
+          }
+        },
+        {
+          "id": "w09d01-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "aller",
+            "prompt": {
+              "en": "Put the words in order: “Where are you going?” (tu)",
+              "vi": "Sắp xếp các từ: “Bạn đi đâu?” (tu)"
+            },
+            "tokens": [
+              "où",
+              "?",
+              "vas",
+              "Tu"
+            ],
+            "answer": [
+              "Tu",
+              "vas",
+              "où",
+              "?"
+            ],
+            "explanation": {
+              "en": "Tu vas où ? (or Où est-ce que tu vas ?)",
+              "vi": "Tu vas où ? (hoặc Où est-ce que tu vas ?)"
+            }
+          }
+        },
+        {
+          "id": "w09d01-g-e10",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "aller",
+            "prompt": {
+              "en": "Which is correct?",
+              "vi": "Câu nào đúng?"
+            },
+            "options": [
+              "Je vais à Lyon.",
+              "Je vais au Lyon.",
+              "Je vais à la Lyon."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Towns: just à.",
+              "vi": "Tên thành phố: chỉ dùng à."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w09d01-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-aller",
+        "o-au"
+      ],
+      "title": {
+        "en": "Pronunciation: vais, va, vont; au [o]",
+        "vi": "Phát âm: vais, va, vont; au [o]"
+      },
+      "steps": [
+        {
+          "id": "w09d01-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Short words, different vowels",
+            "vi": "Từ ngắn, nguyên âm khác nhau"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "je vais [vɛ], il va [va], ils vont [vɔ̃]: the vowel tells you who goes. au sounds just [o], like eau.",
+                "vi": "je vais [vɛ], il va [va], ils vont [vɔ̃]: nguyên âm cho biết ai đi. au đọc là [o], giống eau."
+              }
+            },
+            {
+              "t": "say",
+              "items": [
+                [
+                  "je vais",
+                  "ʒə vɛ"
+                ],
+                [
+                  "il va",
+                  "il va"
+                ],
+                [
+                  "ils vont",
+                  "il vɔ̃"
+                ],
+                [
+                  "nous allons",
+                  "nu.z‿a.lɔ̃"
+                ],
+                [
+                  "au musée",
+                  "o my.ze"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Liaison: nous allons [nu.z‿a.lɔ̃], vous allez [vu.z‿a.le].",
+                "vi": "Nối âm: nous allons [nu.z‿a.lɔ̃], vous allez [vu.z‿a.le]."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w09d01-p-rep",
+          "kind": "repeat",
+          "heading": {
+            "en": "Listen and repeat",
+            "vi": "Nghe và nhắc lại"
+          },
+          "items": [
+            {
+              "fr": "Je vais au musée.",
+              "ipa": "ʒə vɛ o my.ze"
+            },
+            {
+              "fr": "Tu vas à la gare ?",
+              "ipa": "ty va a la ɡaʁ"
+            },
+            {
+              "fr": "Nous allons à la piscine.",
+              "ipa": "nu.z‿a.lɔ̃ a la pi.sin"
+            },
+            {
+              "fr": "Ils vont aux toilettes.",
+              "ipa": "il vɔ̃ o twa.lɛt"
+            }
+          ]
+        },
+        {
+          "id": "w09d01-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "aller",
+            "prompt": {
+              "en": "Listen. One person or several?",
+              "vi": "Nghe. Một người hay nhiều người?"
+            },
+            "options": [
+              "one (il va)",
+              "several (ils vont)"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[vɔ̃]: ils vont.",
+              "vi": "[vɔ̃]: ils vont."
+            },
+            "audio": "Ils vont au parc.",
+            "optionsVi": [
+              "một người (il va)",
+              "nhiều người (ils vont)"
+            ]
+          }
+        },
+        {
+          "id": "w09d01-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "town",
+            "prompt": {
+              "en": "Listen. Where is she going?",
+              "vi": "Nghe. Cô ấy đi đâu?"
+            },
+            "options": [
+              "to the bank",
+              "to the post office",
+              "to the station"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "à la gare.",
+              "vi": "à la gare."
+            },
+            "audio": "Elle va à la gare.",
+            "optionsVi": [
+              "ngân hàng",
+              "bưu điện",
+              "nhà ga"
+            ]
+          }
+        },
+        {
+          "id": "w09d01-p-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "aller",
+            "prompt": {
+              "en": "Listen. Which do you hear?",
+              "vi": "Nghe. Bạn nghe thấy gì?"
+            },
+            "options": [
+              "au cinéma",
+              "à la cinéma"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[o si.ne.ma]: au cinéma.",
+              "vi": "[o si.ne.ma]: au cinéma."
+            },
+            "audio": "Je vais au cinéma."
+          }
+        },
+        {
+          "id": "w09d01-p-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "liaison",
+            "prompt": {
+              "en": "How is nous allons pronounced?",
+              "vi": "nous allons được đọc thế nào?"
+            },
+            "options": [
+              "[nu a.lɔ̃]",
+              "[nu.z‿a.lɔ̃]",
+              "[nu.za.lɔ̃s]"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Liaison [z], silent final s.",
+              "vi": "Nối âm [z], s cuối không đọc."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w09d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-aller",
+        "o-town"
+      ],
+      "title": {
+        "en": "Listening: a busy Saturday",
+        "vi": "Nghe: một ngày thứ Bảy bận rộn"
+      },
+      "steps": [
+        {
+          "id": "w09d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Saturday plans",
+            "vi": "Kế hoạch thứ Bảy"
+          },
+          "context": {
+            "en": "In the flat-share kitchen, Saturday morning.",
+            "vi": "Trong bếp căn hộ ở ghép, sáng thứ Bảy."
+          },
+          "lines": [
+            {
+              "sp": "Kenji",
+              "fr": "Tu vas où, Sofia ?",
+              "en": "Where are you going, Sofia?",
+              "vi": "Sofia đi đâu thế?"
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Je vais au marché, puis à la poste. Et toi ?",
+              "en": "I’m going to the market, then to the post office. And you?",
+              "vi": "Mình đi chợ, rồi đi bưu điện. Còn bạn?"
+            },
+            {
+              "sp": "Kenji",
+              "fr": "Moi, je vais à la bibliothèque du Conservatoire. Paul et Mei vont au musée.",
+              "en": "I’m going to the Conservatoire library. Paul and Mei are going to the museum.",
+              "vi": "Mình đến thư viện của Nhạc viện. Paul và Mei đi bảo tàng."
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Mei ? Elle habite ici maintenant ?",
+              "en": "Mei? Does she live here now?",
+              "vi": "Mei à? Giờ cô ấy sống ở đây à?"
+            },
+            {
+              "sp": "Kenji",
+              "fr": "Oui, depuis lundi ! Elle est dans la chambre libre.",
+              "en": "Yes, since Monday! She’s in the free room.",
+              "vi": "Ừ, từ thứ Hai! Cô ấy ở phòng trống."
+            }
+          ],
+          "glossary": [
+            [
+              "puis",
+              {
+                "en": "then, next",
+                "vi": "rồi, sau đó"
+              }
+            ],
+            [
+              "maintenant",
+              {
+                "en": "now",
+                "vi": "bây giờ"
+              }
+            ],
+            [
+              "depuis lundi",
+              {
+                "en": "since Monday",
+                "vi": "từ thứ Hai"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w09d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "town",
+            "prompt": {
+              "en": "Where is Sofia going first?",
+              "vi": "Sofia đi đâu trước?"
+            },
+            "options": [
+              "To the market",
+              "To the post office",
+              "To the museum"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Je vais au marché, puis à la poste.",
+              "vi": "Je vais au marché, puis à la poste."
+            },
+            "optionsVi": [
+              "Đi chợ",
+              "Đi bưu điện",
+              "Đi bảo tàng"
+            ]
+          }
+        },
+        {
+          "id": "w09d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "aller",
+            "prompt": {
+              "en": "What is the news about Mei?",
+              "vi": "Tin gì về Mei?"
+            },
+            "options": [
+              "She lives in the flat-share now",
+              "She is going to Shanghai",
+              "She works at the museum"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Elle habite ici maintenant… depuis lundi.",
+              "vi": "Elle habite ici maintenant… depuis lundi."
+            },
+            "optionsVi": [
+              "Giờ cô ấy sống ở căn hộ ở ghép",
+              "Cô ấy về Thượng Hải",
+              "Cô ấy làm ở bảo tàng"
+            ]
+          }
+        },
+        {
+          "id": "w09d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Je vais au marché."
+            ],
+            "explanation": {
+              "en": "à + le marché = au marché.",
+              "vi": "à + le marché = au marché."
+            },
+            "audio": "Je vais au marché.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w09d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-au",
+        "o-town"
+      ],
+      "title": {
+        "en": "Writing and speaking: your week in town",
+        "vi": "Viết và nói: tuần của bạn trong thành phố"
+      },
+      "steps": [
+        {
+          "id": "w09d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write 3 sentences: where you go during the week (le lundi, je vais…).",
+            "vi": "Viết 3 câu: bạn đi đâu trong tuần (le lundi, je vais…)."
+          },
+          "model": "Le lundi, je vais à l’université. Le mercredi, je vais à la piscine. Le samedi, nous allons au marché.",
+          "hints": [
+            {
+              "re": "\\b(vais|vas|va|allons|allez|vont)\\b",
+              "label": {
+                "en": "A form of aller.",
+                "vi": "Đã có một dạng của aller."
+              },
+              "miss": {
+                "en": "Use aller: je vais, nous allons…",
+                "vi": "Dùng aller: je vais, nous allons…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(au|aux|à la|à l['’])\\s?[a-zéèêâîôç]+",
+              "label": {
+                "en": "au / à la / à l’ / aux.",
+                "vi": "Đã có au / à la / à l’ / aux."
+              },
+              "miss": {
+                "en": "Say where: au musée, à la gare, à l’hôpital…",
+                "vi": "Nói đi đâu: au musée, à la gare, à l’hôpital…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "à + le = au; à + les = aux.",
+              "vi": "à + le = au; à + les = aux."
+            },
+            {
+              "en": "aller is irregular: je vais, ils vont.",
+              "vi": "aller bất quy tắc: je vais, ils vont."
+            }
+          ]
+        },
+        {
+          "id": "w09d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "A friend asks where you are going this afternoon. Answer.",
+            "vi": "Một người bạn hỏi chiều nay bạn đi đâu. Trả lời."
+          },
+          "question": "Tu vas où cet après-midi ?",
+          "reference": "Je vais à la bibliothèque, puis au supermarché."
+        }
+      ]
+    },
+    {
+      "id": "w09d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-aller",
+        "o-au"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w09d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "aller",
+            "prompt": {
+              "en": "Match each pronoun with its form of aller.",
+              "vi": "Nối mỗi đại từ với dạng của aller."
+            },
+            "pairs": [
+              [
+                "je",
+                {
+                  "en": "vais",
+                  "vi": "vais"
+                }
+              ],
+              [
+                "tu",
+                {
+                  "en": "vas",
+                  "vi": "vas"
+                }
+              ],
+              [
+                "nous",
+                {
+                  "en": "allons",
+                  "vi": "allons"
+                }
+              ],
+              [
+                "vous",
+                {
+                  "en": "allez",
+                  "vi": "allez"
+                }
+              ],
+              [
+                "ils",
+                {
+                  "en": "vont",
+                  "vi": "vont"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "vais, vas, va, allons, allez, vont.",
+              "vi": "vais, vas, va, allons, allez, vont."
+            }
+          }
+        },
+        {
+          "id": "w09d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "aller",
+            "prompt": {
+              "en": "Complete: Je vais ___ restaurant ce soir.",
+              "vi": "Hoàn thành: Je vais ___ restaurant ce soir."
+            },
+            "accepted": [
+              "au"
+            ],
+            "explanation": {
+              "en": "à + le = au.",
+              "vi": "à + le = au."
+            },
+            "frame": "Je vais ___ restaurant ce soir."
+          }
+        },
+        {
+          "id": "w09d01-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "partitive",
+            "prompt": {
+              "en": "Review from week 8: Au marché, j’achète … tomates.",
+              "vi": "Ôn tuần 8: Au marché, j’achète … tomates."
+            },
+            "options": [
+              "des",
+              "du",
+              "de la"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Countable, plural: des tomates.",
+              "vi": "Đếm được, số nhiều: des tomates."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

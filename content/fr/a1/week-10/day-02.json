@@ -1,0 +1,1165 @@
+{
+  "id": "fr-a1-w10-d02",
+  "language": "fr",
+  "level": "a1",
+  "week": 10,
+  "day": 2,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "A non-word distractor (blance) and a doubtful one (marronnes) replaced. A Sofia line used an object pronoun (Vous l’avez en rouge ?); now “Elle existe en rouge ?”. The couleur note wrongly implied most -eur nouns are masculine; rewritten. porter introduced explicitly. Answers rebalanced (62% → 54%). Checked: colour agreement (blanc/blanche, violet/violette, gris/grise; marron and orange invariable), en + colour, the [ø] / [œ] rule and the -euse exception, IPA."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Red, white, grey: colours by ear",
+    "vi": "Đỏ, trắng, xám: nghe màu sắc"
+  },
+  "prerequisites": [
+    "fr-a1-w10-d01"
+  ],
+  "outcomes": [
+    {
+      "id": "o-colours",
+      "en": "Name colours and make them agree with the noun.",
+      "vi": "Gọi tên màu sắc và hòa hợp chúng với danh từ."
+    },
+    {
+      "id": "o-eu-sounds",
+      "en": "Hear and say [ø] (bleu, deux) and [œ] (sœur, heure).",
+      "vi": "Nghe và nói [ø] (bleu, deux) và [œ] (sœur, heure)."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-couleur",
+      "fr": "couleur",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "couleurs",
+      "ipa": "ku.lœʁ",
+      "en": "colour",
+      "vi": "màu sắc",
+      "ex": {
+        "fr": "Tu aimes cette couleur ?",
+        "en": "Do you like this colour?",
+        "vi": "Bạn có thích màu này không?"
+      },
+      "note": {
+        "en": "Feminine: la couleur. But -eur nouns for people are masculine: le vendeur, le professeur.",
+        "vi": "Giống cái: la couleur. Nhưng danh từ đuôi -eur chỉ người là giống đực: le vendeur, le professeur."
+      }
+    },
+    {
+      "id": "v-rouge",
+      "fr": "rouge",
+      "pos": "adjective",
+      "ipa": "ʁuʒ",
+      "en": "red",
+      "vi": "đỏ",
+      "ex": {
+        "fr": "Elle porte une robe rouge.",
+        "en": "She’s wearing a red dress.",
+        "vi": "Cô ấy mặc váy đỏ."
+      },
+      "note": {
+        "en": "Ends in -e: same form for masculine and feminine.",
+        "vi": "Kết thúc bằng -e: giống đực và giống cái như nhau."
+      }
+    },
+    {
+      "id": "v-blanc",
+      "fr": "blanc / blanche",
+      "pos": "adjective",
+      "ipa": "blɑ̃, blɑ̃ʃ",
+      "en": "white",
+      "vi": "trắng",
+      "ex": {
+        "fr": "un pull blanc, une chemise blanche",
+        "en": "a white jumper, a white shirt",
+        "vi": "một cái áo len trắng, một cái áo sơ mi trắng"
+      },
+      "note": {
+        "en": "Irregular feminine: blanche [blɑ̃ʃ].",
+        "vi": "Giống cái bất quy tắc: blanche [blɑ̃ʃ]."
+      }
+    },
+    {
+      "id": "v-jaune",
+      "fr": "jaune",
+      "pos": "adjective",
+      "ipa": "ʒon",
+      "en": "yellow",
+      "vi": "vàng",
+      "ex": {
+        "fr": "Les bananes sont jaunes.",
+        "en": "Bananas are yellow.",
+        "vi": "Chuối có màu vàng."
+      },
+      "note": null
+    },
+    {
+      "id": "v-gris",
+      "fr": "gris / grise",
+      "pos": "adjective",
+      "ipa": "ɡʁi, ɡʁiz",
+      "en": "grey",
+      "vi": "xám",
+      "ex": {
+        "fr": "J’ai une veste grise.",
+        "en": "I have a grey jacket.",
+        "vi": "Tôi có một cái áo khoác xám."
+      },
+      "note": {
+        "en": "The s is silent in gris, heard in grise [ɡʁiz].",
+        "vi": "Chữ s câm trong gris, được đọc trong grise [ɡʁiz]."
+      }
+    },
+    {
+      "id": "v-rose",
+      "fr": "rose",
+      "pos": "adjective",
+      "ipa": "ʁoz",
+      "en": "pink",
+      "vi": "hồng",
+      "ex": {
+        "fr": "Ces chaussures roses sont jolies.",
+        "en": "These pink shoes are pretty.",
+        "vi": "Đôi giày hồng này đẹp."
+      },
+      "note": {
+        "en": "une rose = a rose (the flower).",
+        "vi": "une rose = hoa hồng."
+      }
+    },
+    {
+      "id": "v-orange",
+      "fr": "orange",
+      "pos": "adjective",
+      "ipa": "ɔ.ʁɑ̃ʒ",
+      "en": "orange",
+      "vi": "cam",
+      "ex": {
+        "fr": "des tee-shirts orange",
+        "en": "orange T-shirts",
+        "vi": "những cái áo phông màu cam"
+      },
+      "note": {
+        "en": "Never changes: orange, like marron, comes from a fruit.",
+        "vi": "Không bao giờ thay đổi: orange, giống marron, có nguồn gốc từ tên một loại quả."
+      }
+    },
+    {
+      "id": "v-violet",
+      "fr": "violet / violette",
+      "pos": "adjective",
+      "ipa": "vjɔ.lɛ, vjɔ.lɛt",
+      "en": "purple",
+      "vi": "tím",
+      "ex": {
+        "fr": "une jupe violette",
+        "en": "a purple skirt",
+        "vi": "một cái chân váy tím"
+      },
+      "note": {
+        "en": "-et → -ette in the feminine.",
+        "vi": "-et → -ette ở giống cái."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w10d02-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-colours"
+      ],
+      "title": {
+        "en": "New words: colours",
+        "vi": "Từ mới: màu sắc"
+      },
+      "words": [
+        "v-couleur",
+        "v-rouge",
+        "v-blanc",
+        "v-jaune",
+        "v-gris",
+        "v-rose",
+        "v-orange",
+        "v-violet"
+      ],
+      "steps": [
+        {
+          "id": "w10d02-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "colours",
+            "prompt": {
+              "en": "Match each colour with its meaning.",
+              "vi": "Nối mỗi màu với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "rouge",
+                {
+                  "en": "red",
+                  "vi": "đỏ"
+                }
+              ],
+              [
+                "blanc",
+                {
+                  "en": "white",
+                  "vi": "trắng"
+                }
+              ],
+              [
+                "jaune",
+                {
+                  "en": "yellow",
+                  "vi": "vàng"
+                }
+              ],
+              [
+                "gris",
+                {
+                  "en": "grey",
+                  "vi": "xám"
+                }
+              ],
+              [
+                "rose",
+                {
+                  "en": "pink",
+                  "vi": "hồng"
+                }
+              ],
+              [
+                "violet",
+                {
+                  "en": "purple",
+                  "vi": "tím"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w10d02-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "colours",
+            "prompt": {
+              "en": "Review from week 5: “noir” is…",
+              "vi": "Ôn tuần 5: “noir” là…"
+            },
+            "options": [
+              "brown",
+              "black",
+              "blue"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "noir = black; marron = brown; bleu = blue.",
+              "vi": "noir = đen; marron = nâu; bleu = xanh dương."
+            },
+            "optionsVi": [
+              "nâu",
+              "đen",
+              "xanh dương"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w10d02-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-colours"
+      ],
+      "title": {
+        "en": "Grammar: colour adjectives",
+        "vi": "Ngữ pháp: tính từ chỉ màu"
+      },
+      "grammarTopic": {
+        "id": "g-colours",
+        "level": "a1",
+        "title": {
+          "en": "Colour adjectives: position and agreement; en + colour",
+          "vi": "Tính từ chỉ màu: vị trí và hòa hợp; en + màu"
+        }
+      },
+      "steps": [
+        {
+          "id": "w10d02-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "After the noun, and they agree",
+            "vi": "Đứng sau danh từ, và phải hòa hợp"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can describe clothes with their colour.",
+                "vi": "Cuối bài, bạn có thể miêu tả quần áo cùng màu sắc của chúng."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Colours come after the noun and agree like other adjectives (week 5): -e for feminine, -s for plural.",
+                "vi": "Màu sắc đứng sau danh từ và hòa hợp như các tính từ khác (tuần 5): thêm -e cho giống cái, -s cho số nhiều."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Type",
+                  "vi": "Loại"
+                },
+                {
+                  "en": "Masculine",
+                  "vi": "Giống đực"
+                },
+                {
+                  "en": "Feminine",
+                  "vi": "Giống cái"
+                },
+                {
+                  "en": "Plural",
+                  "vi": "Số nhiều"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "regular",
+                    "vi": "quy tắc"
+                  },
+                  "un pull vert",
+                  "une robe verte",
+                  "des chaussures vertes"
+                ],
+                [
+                  {
+                    "en": "ends in -e",
+                    "vi": "kết thúc bằng -e"
+                  },
+                  "un pull rouge",
+                  "une robe rouge",
+                  "des pulls rouges"
+                ],
+                [
+                  {
+                    "en": "irregular",
+                    "vi": "bất quy tắc"
+                  },
+                  "un pull blanc",
+                  "une robe blanche",
+                  "des robes blanches"
+                ],
+                [
+                  {
+                    "en": "never changes",
+                    "vi": "không đổi"
+                  },
+                  "un pull marron",
+                  "une veste orange",
+                  "des chaussures marron"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "porter = to wear (a regular -er verb): Je porte un pull bleu. Elle porte une robe rouge.",
+                "vi": "porter = mặc, mang (động từ -er có quy tắc): Je porte un pull bleu. Elle porte une robe rouge."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "To ask about other colours, use en + colour: Vous avez cette robe en bleu ? — Oui, en bleu et en noir.",
+                "vi": "Để hỏi màu khác, dùng en + màu: Vous avez cette robe en bleu ? — Oui, en bleu et en noir."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "une rouge robe",
+                  "une robe rouge",
+                  {
+                    "en": "Colours go after the noun.",
+                    "vi": "Màu sắc đứng sau danh từ."
+                  }
+                ],
+                [
+                  "une chemise blanc",
+                  "une chemise blanche",
+                  {
+                    "en": "Feminine of blanc: blanche.",
+                    "vi": "Giống cái của blanc: blanche."
+                  }
+                ],
+                [
+                  "des chaussures marrons",
+                  "des chaussures marron",
+                  {
+                    "en": "marron and orange never change.",
+                    "vi": "marron và orange không bao giờ thay đổi."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w10d02-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "colours",
+            "prompt": {
+              "en": "une jupe …",
+              "vi": "une jupe …"
+            },
+            "options": [
+              "noire",
+              "noir",
+              "noirs"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "jupe (f.): noire.",
+              "vi": "jupe (c): noire."
+            }
+          }
+        },
+        {
+          "id": "w10d02-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "colours",
+            "prompt": {
+              "en": "une chemise …",
+              "vi": "une chemise …"
+            },
+            "options": [
+              "blanche",
+              "blanc",
+              "blancs"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "blanc → blanche.",
+              "vi": "blanc → blanche."
+            }
+          }
+        },
+        {
+          "id": "w10d02-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "colours",
+            "prompt": {
+              "en": "Complete with gris: des pantalons ___",
+              "vi": "Hoàn thành với gris: des pantalons ___"
+            },
+            "accepted": [
+              "gris"
+            ],
+            "explanation": {
+              "en": "gris already ends in -s: des pantalons gris.",
+              "vi": "gris đã kết thúc bằng -s: des pantalons gris."
+            },
+            "frame": "des pantalons ___"
+          }
+        },
+        {
+          "id": "w10d02-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "colours",
+            "prompt": {
+              "en": "Complete with vert: des chaussures ___",
+              "vi": "Hoàn thành với vert: des chaussures ___"
+            },
+            "accepted": [
+              "vertes"
+            ],
+            "explanation": {
+              "en": "chaussures (f. pl.): vertes.",
+              "vi": "chaussures (c, số nhiều): vertes."
+            },
+            "frame": "des chaussures ___"
+          }
+        },
+        {
+          "id": "w10d02-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "colours",
+            "prompt": {
+              "en": "des vestes …",
+              "vi": "des vestes …"
+            },
+            "options": [
+              "oranges",
+              "orange",
+              "orangées"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "orange never changes.",
+              "vi": "orange không bao giờ thay đổi."
+            }
+          }
+        },
+        {
+          "id": "w10d02-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "colours",
+            "prompt": {
+              "en": "Translate: “a purple dress”",
+              "vi": "Dịch: “một chiếc váy tím”"
+            },
+            "accepted": [
+              "une robe violette"
+            ],
+            "explanation": {
+              "en": "une robe violette (-ette).",
+              "vi": "une robe violette (-ette)."
+            }
+          }
+        },
+        {
+          "id": "w10d02-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "colours",
+            "prompt": {
+              "en": "Put the words in order: “Do you have this jumper in red?”",
+              "vi": "Sắp xếp các từ: “Anh/chị có cái áo len này màu đỏ không?”"
+            },
+            "tokens": [
+              "rouge",
+              "pull",
+              "Vous",
+              "en",
+              "ce",
+              "avez"
+            ],
+            "answer": [
+              "Vous",
+              "avez",
+              "ce",
+              "pull",
+              "en",
+              "rouge"
+            ],
+            "explanation": {
+              "en": "Vous avez ce pull en rouge ?",
+              "vi": "Vous avez ce pull en rouge ?"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w10d02-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 18,
+        "60": 24
+      },
+      "outcomes": [
+        "o-colours",
+        "o-eu-sounds"
+      ],
+      "title": {
+        "en": "Listening and pronunciation: bleu or sœur?",
+        "vi": "Nghe và phát âm: bleu hay sœur?"
+      },
+      "steps": [
+        {
+          "id": "w10d02-l-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Two sounds for eu",
+            "vi": "Hai cách đọc eu"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "eu and œu have two sounds. [ø] is closed: round your lips as for [o] and say [e]. [œ] is more open: lips rounded, mouth a little wider.",
+                "vi": "eu và œu có hai cách đọc. [ø] là âm đóng: tròn môi như khi nói [o] và phát âm [e]. [œ] mở hơn: môi tròn, miệng mở rộng hơn một chút."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Sound",
+                  "vi": "Âm"
+                },
+                {
+                  "en": "When",
+                  "vi": "Khi nào"
+                },
+                {
+                  "en": "Examples",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  "[ø]",
+                  {
+                    "en": "at the end of a syllable (nothing pronounced after it)",
+                    "vi": "ở cuối âm tiết (không có âm nào được đọc sau nó)"
+                  },
+                  "bleu, deux, je veux, il peut"
+                ],
+                [
+                  "[œ]",
+                  {
+                    "en": "before a pronounced consonant",
+                    "vi": "trước một phụ âm được đọc"
+                  },
+                  "sœur, heure, couleur, jeune, ils veulent"
+                ]
+              ]
+            },
+            {
+              "t": "say",
+              "items": [
+                [
+                  "bleu",
+                  "blø"
+                ],
+                [
+                  "deux",
+                  "dø"
+                ],
+                [
+                  "sœur",
+                  "sœʁ"
+                ],
+                [
+                  "la couleur",
+                  "la ku.lœʁ"
+                ],
+                [
+                  "jeune",
+                  "ʒœn"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Exception to remember: -euse is [øz]: vendeuse [vɑ̃.døz], sérieuse.",
+                "vi": "Ngoại lệ cần nhớ: -euse đọc là [øz]: vendeuse [vɑ̃.døz], sérieuse."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w10d02-l-rep",
+          "kind": "repeat",
+          "heading": {
+            "en": "Listen and repeat",
+            "vi": "Nghe và nhắc lại"
+          },
+          "items": [
+            {
+              "fr": "un pull bleu",
+              "ipa": "œ̃ pyl blø"
+            },
+            {
+              "fr": "deux chemises",
+              "ipa": "dø ʃə.miz"
+            },
+            {
+              "fr": "Quelle couleur ?",
+              "ipa": "kɛl ku.lœʁ"
+            },
+            {
+              "fr": "Ma sœur est jeune.",
+              "ipa": "ma sœʁ ɛ ʒœn"
+            }
+          ]
+        },
+        {
+          "id": "w10d02-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "colours",
+            "prompt": {
+              "en": "Listen. [ø] or [œ]?",
+              "vi": "Nghe. [ø] hay [œ]?"
+            },
+            "options": [
+              "[ø] as in bleu",
+              "[œ] as in sœur"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "deux [dø]: nothing after eu.",
+              "vi": "deux [dø]: sau eu không có âm nào."
+            },
+            "audio": "deux",
+            "optionsVi": [
+              "[ø] như trong bleu",
+              "[œ] như trong sœur"
+            ]
+          }
+        },
+        {
+          "id": "w10d02-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "colours",
+            "prompt": {
+              "en": "Listen. [ø] or [œ]?",
+              "vi": "Nghe. [ø] hay [œ]?"
+            },
+            "options": [
+              "[ø] as in bleu",
+              "[œ] as in sœur"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "couleur [ku.lœʁ]: a pronounced r after eu.",
+              "vi": "couleur [ku.lœʁ]: có r được đọc sau eu."
+            },
+            "audio": "couleur",
+            "optionsVi": [
+              "[ø] như trong bleu",
+              "[œ] như trong sœur"
+            ]
+          }
+        },
+        {
+          "id": "w10d02-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "colours",
+            "prompt": {
+              "en": "Listen. Masculine or feminine?",
+              "vi": "Nghe. Giống đực hay giống cái?"
+            },
+            "options": [
+              "masculine (blanc)",
+              "feminine (blanche)"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[blɑ̃ʃ]: blanche.",
+              "vi": "[blɑ̃ʃ]: blanche."
+            },
+            "audio": "Elle est blanche.",
+            "optionsVi": [
+              "giống đực (blanc)",
+              "giống cái (blanche)"
+            ]
+          }
+        },
+        {
+          "id": "w10d02-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "colours",
+            "prompt": {
+              "en": "Listen. Masculine or feminine?",
+              "vi": "Nghe. Giống đực hay giống cái?"
+            },
+            "options": [
+              "masculine (gris)",
+              "feminine (grise)"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[ɡʁi], no [z]: gris.",
+              "vi": "[ɡʁi], không có [z]: gris."
+            },
+            "audio": "Il est gris.",
+            "optionsVi": [
+              "giống đực (gris)",
+              "giống cái (grise)"
+            ]
+          }
+        },
+        {
+          "id": "w10d02-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "A dress for the concert",
+            "vi": "Một chiếc váy cho buổi hòa nhạc"
+          },
+          "context": {
+            "en": "Sofia wants a dress for Kenji’s piano concert. She goes to Chloé’s shop.",
+            "vi": "Sofia muốn một chiếc váy cho buổi hòa nhạc piano của Kenji. Cô ấy đến cửa hàng của Chloé."
+          },
+          "lines": [
+            {
+              "sp": "Sofia",
+              "fr": "Bonjour Chloé ! Je cherche une robe pour le concert de Kenji.",
+              "en": "Hello Chloé! I’m looking for a dress for Kenji’s concert.",
+              "vi": "Chào Chloé! Mình tìm một chiếc váy cho buổi hòa nhạc của Kenji."
+            },
+            {
+              "sp": "Chloé",
+              "fr": "Regarde cette robe noire. Elle est très jolie !",
+              "en": "Look at this black dress. It’s very pretty!",
+              "vi": "Xem chiếc váy đen này này. Đẹp lắm!"
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Oui, mais je n’aime pas beaucoup le noir. Elle existe en rouge ?",
+              "en": "Yes, but I don’t really like black. Does it come in red?",
+              "vi": "Ừ, nhưng mình không thích màu đen lắm. Có màu đỏ không?"
+            },
+            {
+              "sp": "Chloé",
+              "fr": "Non, en bleu ou en vert.",
+              "en": "No, in blue or green.",
+              "vi": "Không, có màu xanh dương hoặc xanh lá."
+            },
+            {
+              "sp": "Sofia",
+              "fr": "En vert, c’est parfait ! Et ces chaussures blanches, c’est combien ?",
+              "en": "Green is perfect! And these white shoes, how much are they?",
+              "vi": "Màu xanh lá thì tuyệt! Còn đôi giày trắng này bao nhiêu tiền?"
+            },
+            {
+              "sp": "Chloé",
+              "fr": "Quarante-neuf euros.",
+              "en": "Forty-nine euros.",
+              "vi": "Bốn mươi chín euro."
+            }
+          ],
+          "glossary": [
+            [
+              "Elle existe en rouge ?",
+              {
+                "en": "Does it come in red? (exister = to exist)",
+                "vi": "Có màu đỏ không? (exister = tồn tại, có)"
+              }
+            ],
+            [
+              "parfait",
+              {
+                "en": "perfect",
+                "vi": "hoàn hảo"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w10d02-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "colours",
+            "prompt": {
+              "en": "Which colour does Sofia not like much?",
+              "vi": "Sofia không thích màu nào lắm?"
+            },
+            "options": [
+              "Red",
+              "Black",
+              "Green"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "je n’aime pas beaucoup le noir.",
+              "vi": "je n’aime pas beaucoup le noir."
+            },
+            "optionsVi": [
+              "Đỏ",
+              "Đen",
+              "Xanh lá"
+            ]
+          }
+        },
+        {
+          "id": "w10d02-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "colours",
+            "prompt": {
+              "en": "Which colour does she choose?",
+              "vi": "Cô ấy chọn màu nào?"
+            },
+            "options": [
+              "Green",
+              "Blue",
+              "Red"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "En vert, c’est parfait !",
+              "vi": "En vert, c’est parfait !"
+            },
+            "optionsVi": [
+              "Xanh lá",
+              "Xanh dương",
+              "Đỏ"
+            ]
+          }
+        },
+        {
+          "id": "w10d02-l-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "numbers",
+            "prompt": {
+              "en": "How much are the white shoes?",
+              "vi": "Đôi giày trắng giá bao nhiêu?"
+            },
+            "options": [
+              "49 €",
+              "59 €",
+              "45 €"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Quarante-neuf euros.",
+              "vi": "Quarante-neuf euros."
+            }
+          }
+        },
+        {
+          "id": "w10d02-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Une chemise blanche et un pull bleu."
+            ],
+            "explanation": {
+              "en": "blanche (f.) with -che; bleu (m.) with no -e.",
+              "vi": "blanche (c) có -che; bleu (đ) không có -e."
+            },
+            "audio": "Une chemise blanche et un pull bleu.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w10d02-produce",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-colours"
+      ],
+      "title": {
+        "en": "Speaking and writing: what are you wearing?",
+        "vi": "Nói và viết: bạn đang mặc gì?"
+      },
+      "steps": [
+        {
+          "id": "w10d02-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "A friend asks what you are wearing today. Describe two or three items with their colours.",
+            "vi": "Một người bạn hỏi hôm nay bạn mặc gì. Miêu tả hai hoặc ba món đồ cùng màu sắc."
+          },
+          "question": "Tu portes quoi aujourd’hui ?",
+          "reference": "Aujourd’hui, je porte un pantalon noir, une chemise blanche et des chaussures marron."
+        },
+        {
+          "id": "w10d02-w1",
+          "kind": "write",
+          "skill": "writing",
+          "optional45": true,
+          "prompt": {
+            "en": "Write what you are wearing today (two or three items with colours). Start with: Aujourd’hui, je porte…",
+            "vi": "Viết hôm nay bạn mặc gì (hai hoặc ba món đồ kèm màu sắc). Bắt đầu bằng: Aujourd’hui, je porte…"
+          },
+          "model": "Aujourd’hui, je porte un pull gris, un pantalon bleu et des chaussures blanches.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(rouges?|blanc|blancs|blanches?|jaunes?|gris|grises?|roses?|orange|violets?|violettes?|bleus?|bleues?|verts?|vertes?|noirs?|noires?|marron)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A colour.",
+                "vi": "Đã có màu sắc."
+              },
+              "miss": {
+                "en": "Add colours: un pull gris, une jupe noire…",
+                "vi": "Thêm màu sắc: un pull gris, une jupe noire…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Colour after the noun.",
+              "vi": "Màu đứng sau danh từ."
+            },
+            {
+              "en": "Agreement: une chemise blanche, des chaussures noires; marron and orange never change.",
+              "vi": "Hòa hợp: une chemise blanche, des chaussures noires; marron và orange không đổi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w10d02-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-colours",
+        "o-eu-sounds"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w10d02-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "colours",
+            "prompt": {
+              "en": "des chaussures …",
+              "vi": "des chaussures …"
+            },
+            "options": [
+              "marron",
+              "marrons",
+              "noir"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "marron never changes.",
+              "vi": "marron không bao giờ thay đổi."
+            }
+          }
+        },
+        {
+          "id": "w10d02-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "colours",
+            "prompt": {
+              "en": "Which word has the sound [œ] (as in sœur)?",
+              "vi": "Từ nào có âm [œ] (như trong sœur)?"
+            },
+            "options": [
+              "bleu",
+              "deux",
+              "heure"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "heure [œʁ]: a pronounced r after eu.",
+              "vi": "heure [œʁ]: có r được đọc sau eu."
+            }
+          }
+        },
+        {
+          "id": "w10d02-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "demonstratives",
+            "prompt": {
+              "en": "Review from day 1: ___ robe est jolie.",
+              "vi": "Ôn ngày 1: ___ robe est jolie."
+            },
+            "accepted": [
+              "Cette"
+            ],
+            "explanation": {
+              "en": "robe (f.): cette.",
+              "vi": "robe (c): cette."
+            },
+            "frame": "___ robe est jolie."
+          }
+        }
+      ]
+    }
+  ]
+}

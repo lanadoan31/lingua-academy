@@ -1,0 +1,1121 @@
+{
+  "id": "fr-a1-w09-d03",
+  "language": "fr",
+  "level": "a1",
+  "week": 9,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Reading word counts corrected (102 → 117, 84 → 90). The bouchon note wrongly said “elsewhere” it means a cork or traffic jam; it means that everywhere. Checked: de + le = du, de + les = des after à côté de / près de / loin de / en face de; no de after devant, derrière, entre; Lyon facts (Presqu’île between Rhône and Saône, Louis XIV statue on Place Bellecour, Vieux-Lyon across the Saône, Fourvière basilica on the hill above it, funicular, four metro lines A–D; Rhône a fleuve, Saône a rivière)."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Next to, opposite, between: where things are",
+    "vi": "Bên cạnh, đối diện, ở giữa: vị trí của sự vật"
+  },
+  "prerequisites": [
+    "fr-a1-w09-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-prep-place",
+      "en": "Say where a place is: devant, derrière, à côté de, en face de, près de, loin de, entre.",
+      "vi": "Nói vị trí một nơi: devant, derrière, à côté de, en face de, près de, loin de, entre."
+    },
+    {
+      "id": "o-de-contract",
+      "en": "Use du / de la / de l’ / des after à côté de, près de, loin de…",
+      "vi": "Dùng du / de la / de l’ / des sau à côté de, près de, loin de…"
+    },
+    {
+      "id": "o-read-city",
+      "en": "Understand a short text about a town and a neighbourhood.",
+      "vi": "Hiểu một đoạn văn ngắn về một thành phố và một khu phố."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-devant",
+      "fr": "devant",
+      "pos": "preposition",
+      "ipa": "də.vɑ̃",
+      "en": "in front of",
+      "vi": "phía trước, trước",
+      "ex": {
+        "fr": "Le bus est devant la gare.",
+        "en": "The bus is in front of the station.",
+        "vi": "Xe buýt ở trước nhà ga."
+      },
+      "note": null
+    },
+    {
+      "id": "v-derriere",
+      "fr": "derrière",
+      "pos": "preposition",
+      "ipa": "dɛ.ʁjɛʁ",
+      "en": "behind",
+      "vi": "phía sau, đằng sau",
+      "ex": {
+        "fr": "Le jardin est derrière la maison.",
+        "en": "The garden is behind the house.",
+        "vi": "Khu vườn ở phía sau ngôi nhà."
+      },
+      "note": null
+    },
+    {
+      "id": "v-acotede",
+      "fr": "à côté de",
+      "pos": "preposition",
+      "ipa": "a ko.te də",
+      "en": "next to",
+      "vi": "bên cạnh",
+      "ex": {
+        "fr": "La pharmacie est à côté de la banque.",
+        "en": "The pharmacy is next to the bank.",
+        "vi": "Hiệu thuốc ở bên cạnh ngân hàng."
+      },
+      "note": {
+        "en": "de + le = du: à côté du musée.",
+        "vi": "de + le = du: à côté du musée."
+      }
+    },
+    {
+      "id": "v-enfacede",
+      "fr": "en face de",
+      "pos": "preposition",
+      "ipa": "ɑ̃ fas də",
+      "en": "opposite, facing",
+      "vi": "đối diện",
+      "ex": {
+        "fr": "J’habite en face de la poste.",
+        "en": "I live opposite the post office.",
+        "vi": "Tôi sống đối diện bưu điện."
+      },
+      "note": null
+    },
+    {
+      "id": "v-presde",
+      "fr": "près de",
+      "pos": "preposition",
+      "ipa": "pʁɛ də",
+      "en": "near, close to",
+      "vi": "gần",
+      "ex": {
+        "fr": "La piscine est près de l’école.",
+        "en": "The swimming pool is near the school.",
+        "vi": "Bể bơi ở gần trường học."
+      },
+      "note": null
+    },
+    {
+      "id": "v-loinde",
+      "fr": "loin de",
+      "pos": "preposition",
+      "ipa": "lwɛ̃ də",
+      "en": "far from",
+      "vi": "xa",
+      "ex": {
+        "fr": "L’hôpital est loin du centre.",
+        "en": "The hospital is far from the centre.",
+        "vi": "Bệnh viện ở xa trung tâm."
+      },
+      "note": {
+        "en": "C’est loin ? = Is it far?",
+        "vi": "C’est loin ? = Có xa không?"
+      }
+    },
+    {
+      "id": "v-entre",
+      "fr": "entre",
+      "pos": "preposition",
+      "ipa": "ɑ̃tʁ",
+      "en": "between",
+      "vi": "giữa (hai thứ)",
+      "ex": {
+        "fr": "Le café est entre la banque et la poste.",
+        "en": "The café is between the bank and the post office.",
+        "vi": "Quán cà phê ở giữa ngân hàng và bưu điện."
+      },
+      "note": {
+        "en": "No de after entre.",
+        "vi": "Sau entre không có de."
+      }
+    },
+    {
+      "id": "v-aucoinde",
+      "fr": "au coin de",
+      "pos": "preposition",
+      "ipa": "o kwɛ̃ də",
+      "en": "on the corner of",
+      "vi": "ở góc",
+      "ex": {
+        "fr": "La boulangerie est au coin de la rue.",
+        "en": "The bakery is on the corner of the street.",
+        "vi": "Tiệm bánh mì ở góc phố."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w09d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-prep-place"
+      ],
+      "title": {
+        "en": "New words: where is it?",
+        "vi": "Từ mới: nó ở đâu?"
+      },
+      "words": [
+        "v-devant",
+        "v-derriere",
+        "v-acotede",
+        "v-enfacede",
+        "v-presde",
+        "v-loinde",
+        "v-entre",
+        "v-aucoinde"
+      ],
+      "steps": [
+        {
+          "id": "w09d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "prepositions",
+            "prompt": {
+              "en": "Match each preposition with its meaning.",
+              "vi": "Nối mỗi giới từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "devant",
+                {
+                  "en": "in front of",
+                  "vi": "phía trước"
+                }
+              ],
+              [
+                "derrière",
+                {
+                  "en": "behind",
+                  "vi": "phía sau"
+                }
+              ],
+              [
+                "à côté de",
+                {
+                  "en": "next to",
+                  "vi": "bên cạnh"
+                }
+              ],
+              [
+                "en face de",
+                {
+                  "en": "opposite",
+                  "vi": "đối diện"
+                }
+              ],
+              [
+                "loin de",
+                {
+                  "en": "far from",
+                  "vi": "xa"
+                }
+              ],
+              [
+                "entre",
+                {
+                  "en": "between",
+                  "vi": "ở giữa"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w09d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "prepositions",
+            "prompt": {
+              "en": "The opposite of “près de” is…",
+              "vi": "Từ trái nghĩa với “près de” là…"
+            },
+            "options": [
+              "à côté de",
+              "loin de",
+              "devant"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "près de (near) ≠ loin de (far from).",
+              "vi": "près de (gần) ≠ loin de (xa)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w09d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-prep-place",
+        "o-de-contract"
+      ],
+      "title": {
+        "en": "Grammar: prepositions of place; de + le = du",
+        "vi": "Ngữ pháp: giới từ chỉ vị trí; de + le = du"
+      },
+      "grammarTopic": {
+        "id": "g-prep-place",
+        "level": "a1",
+        "title": {
+          "en": "Prepositions of place; de + article (du, de la, de l’, des)",
+          "vi": "Giới từ chỉ vị trí; de + mạo từ (du, de la, de l’, des)"
+        }
+      },
+      "steps": [
+        {
+          "id": "w09d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Two kinds of prepositions",
+            "vi": "Hai loại giới từ"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can say exactly where a place is.",
+                "vi": "Cuối bài, bạn có thể nói chính xác vị trí của một nơi."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Some prepositions are one word, followed directly by the noun: devant, derrière, entre, sur (on), sous (under), dans (in).",
+                "vi": "Một số giới từ là một từ, đứng ngay trước danh từ: devant, derrière, entre, sur (trên), sous (dưới), dans (trong)."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "devant la gare",
+                  {
+                    "en": "in front of the station",
+                    "vi": "trước nhà ga"
+                  }
+                ],
+                [
+                  "derrière le musée",
+                  {
+                    "en": "behind the museum",
+                    "vi": "sau bảo tàng"
+                  }
+                ],
+                [
+                  "entre la poste et la banque",
+                  {
+                    "en": "between the post office and the bank",
+                    "vi": "giữa bưu điện và ngân hàng"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Others end in de: à côté de, en face de, près de, loin de, au coin de. Like à (day 1), de joins with le and les.",
+                "vi": "Một số khác kết thúc bằng de: à côté de, en face de, près de, loin de, au coin de. Giống à (ngày 1), de kết hợp với le và les."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "de + article",
+                  "vi": "de + mạo từ"
+                },
+                {
+                  "en": "Form",
+                  "vi": "Dạng"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  "de + le",
+                  "du",
+                  "à côté du musée"
+                ],
+                [
+                  "de + la",
+                  "de la",
+                  "en face de la gare"
+                ],
+                [
+                  "de + l’",
+                  "de l’",
+                  "près de l’hôpital"
+                ],
+                [
+                  "de + les",
+                  "des",
+                  "loin des magasins"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "You already know du, de la, des for food (du pain). Here they mean “of the”: à côté du musée = next to (of) the museum.",
+                "vi": "Bạn đã biết du, de la, des khi nói về thức ăn (du pain). Ở đây chúng có nghĩa là “của cái”: à côté du musée = bên cạnh (của) bảo tàng."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "à côté de le musée",
+                  "à côté du musée",
+                  {
+                    "en": "de + le → du.",
+                    "vi": "de + le → du."
+                  }
+                ],
+                [
+                  "près de les magasins",
+                  "près des magasins",
+                  {
+                    "en": "de + les → des.",
+                    "vi": "de + les → des."
+                  }
+                ],
+                [
+                  "entre de la banque et la poste",
+                  "entre la banque et la poste",
+                  {
+                    "en": "No de after entre.",
+                    "vi": "Sau entre không có de."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w09d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "prepositions",
+            "prompt": {
+              "en": "La pharmacie est à côté … supermarché.",
+              "vi": "La pharmacie est à côté … supermarché."
+            },
+            "options": [
+              "de le",
+              "du",
+              "de la"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le supermarché → à côté du supermarché.",
+              "vi": "le supermarché → à côté du supermarché."
+            }
+          }
+        },
+        {
+          "id": "w09d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "prepositions",
+            "prompt": {
+              "en": "J’habite en face … gare.",
+              "vi": "J’habite en face … gare."
+            },
+            "options": [
+              "du",
+              "des",
+              "de la"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "la gare → en face de la gare.",
+              "vi": "la gare → en face de la gare."
+            }
+          }
+        },
+        {
+          "id": "w09d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "prepositions",
+            "prompt": {
+              "en": "C’est près … hôpital.",
+              "vi": "C’est près … hôpital."
+            },
+            "options": [
+              "de l’",
+              "du",
+              "de la"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "l’hôpital → près de l’hôpital.",
+              "vi": "l’hôpital → près de l’hôpital."
+            }
+          }
+        },
+        {
+          "id": "w09d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "prepositions",
+            "prompt": {
+              "en": "Complete with du, de la, de l’ or des: Le parc est loin ___ magasins.",
+              "vi": "Điền du, de la, de l’ hoặc des: Le parc est loin ___ magasins."
+            },
+            "accepted": [
+              "des"
+            ],
+            "explanation": {
+              "en": "les magasins → loin des magasins.",
+              "vi": "les magasins → loin des magasins."
+            },
+            "frame": "Le parc est loin ___ magasins."
+          }
+        },
+        {
+          "id": "w09d03-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "prepositions",
+            "prompt": {
+              "en": "Complete: La banque est ___ la poste. (in front of)",
+              "vi": "Hoàn thành: La banque est ___ la poste. (phía trước)"
+            },
+            "accepted": [
+              "devant"
+            ],
+            "explanation": {
+              "en": "devant + noun, no de.",
+              "vi": "devant + danh từ, không có de."
+            },
+            "frame": "La banque est ___ la poste."
+          }
+        },
+        {
+          "id": "w09d03-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "prepositions",
+            "prompt": {
+              "en": "Translate: “The café is next to the museum.”",
+              "vi": "Dịch: “Quán cà phê ở bên cạnh bảo tàng.”"
+            },
+            "accepted": [
+              "Le café est à côté du musée."
+            ],
+            "explanation": {
+              "en": "à côté de + le musée → à côté du musée.",
+              "vi": "à côté de + le musée → à côté du musée."
+            }
+          }
+        },
+        {
+          "id": "w09d03-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "prepositions",
+            "prompt": {
+              "en": "Put the words in order: “The bakery is between the bank and the pharmacy.”",
+              "vi": "Sắp xếp các từ: “Tiệm bánh mì ở giữa ngân hàng và hiệu thuốc.”"
+            },
+            "tokens": [
+              "entre",
+              "pharmacie",
+              "la",
+              "est",
+              "banque",
+              "La",
+              "et",
+              "boulangerie",
+              "la"
+            ],
+            "answer": [
+              "La",
+              "boulangerie",
+              "est",
+              "entre",
+              "la",
+              "banque",
+              "et",
+              "la",
+              "pharmacie"
+            ],
+            "explanation": {
+              "en": "La boulangerie est entre la banque et la pharmacie.",
+              "vi": "La boulangerie est entre la banque et la pharmacie."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w09d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 17,
+        "60": 22
+      },
+      "outcomes": [
+        "o-read-city",
+        "o-prep-place"
+      ],
+      "title": {
+        "en": "Reading: Lyon and a new neighbourhood",
+        "vi": "Đọc: Lyon và một khu phố mới"
+      },
+      "steps": [
+        {
+          "id": "w09d03-r-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Reading strategy: draw a map",
+            "vi": "Chiến lược đọc: vẽ bản đồ"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "When a text describes places, draw a quick map as you read. Each preposition (devant, en face de, entre…) tells you where to put the next place.",
+                "vi": "Khi một đoạn văn miêu tả các địa điểm, hãy vẽ nhanh một bản đồ trong lúc đọc. Mỗi giới từ (devant, en face de, entre…) cho bạn biết đặt địa điểm tiếp theo ở đâu."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w09d03-r-t1",
+          "kind": "reading",
+          "heading": {
+            "en": "Lyon en une journée",
+            "vi": "Lyon en une journée"
+          },
+          "words": 117,
+          "origin": "original",
+          "paras": [
+            "Lyon est une grande ville. Il y a deux {{cours d’eau|a-coursdeau}} : le Rhône et la Saône. Au centre, entre le Rhône et la Saône, il y a la {{Presqu’île|a-presquile}}, avec la place Bellecour. Au milieu de la place, il y a une statue du {{roi|a-roi}} Louis XIV.",
+            "En face de la Presqu’île, de l’autre côté de la Saône, il y a le Vieux-Lyon, avec ses petites rues et ses {{bouchons|a-bouchons}}. Derrière le Vieux-Lyon, sur la {{colline|a-colline}}, il y a la basilique de Fourvière. Pour {{monter|a-monter}}, on prend le funiculaire.",
+            "La gare de la Part-Dieu n’est pas près du Vieux-Lyon, mais il y a le métro : quatre lignes, A, B, C et D."
+          ],
+          "annotations": {
+            "a-coursdeau": {
+              "fr": "un cours d’eau",
+              "en": "a river (any flowing water)",
+              "vi": "một dòng sông, con sông",
+              "note": {
+                "en": "The Rhône is a fleuve (it reaches the sea); the Saône is a rivière.",
+                "vi": "Sông Rhône là fleuve (chảy ra biển); sông Saône là rivière."
+              }
+            },
+            "a-presquile": {
+              "fr": "la Presqu’île",
+              "en": "the Peninsula (Lyon’s city centre)",
+              "vi": "bán đảo (trung tâm Lyon)",
+              "note": null
+            },
+            "a-roi": {
+              "fr": "le roi",
+              "en": "the king",
+              "vi": "nhà vua",
+              "note": null
+            },
+            "a-bouchons": {
+              "fr": "un bouchon",
+              "en": "a traditional Lyon restaurant",
+              "vi": "quán ăn truyền thống của Lyon",
+              "note": {
+                "en": "Un bouchon also means a cork or a traffic jam.",
+                "vi": "Un bouchon còn có nghĩa là nút chai hoặc tắc đường."
+              }
+            },
+            "a-colline": {
+              "fr": "la colline",
+              "en": "the hill",
+              "vi": "ngọn đồi",
+              "note": null
+            },
+            "a-monter": {
+              "fr": "monter",
+              "en": "to go up",
+              "vi": "đi lên",
+              "note": {
+                "en": "le funiculaire = a small railway that goes up a hill.",
+                "vi": "le funiculaire = tàu leo núi, đường ray nhỏ đi lên đồi."
+              }
+            }
+          }
+        },
+        {
+          "id": "w09d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "town",
+            "prompt": {
+              "en": "Where is Place Bellecour?",
+              "vi": "Quảng trường Bellecour ở đâu?"
+            },
+            "options": [
+              "In the Vieux-Lyon",
+              "On the Presqu’île, between the two rivers",
+              "Behind the basilica"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Au centre, entre le Rhône et la Saône, il y a la Presqu’île, avec la place Bellecour.",
+              "vi": "Au centre, entre le Rhône et la Saône, il y a la Presqu’île, avec la place Bellecour."
+            },
+            "optionsVi": [
+              "Ở khu Vieux-Lyon",
+              "Trên bán đảo, giữa hai con sông",
+              "Phía sau vương cung thánh đường"
+            ]
+          }
+        },
+        {
+          "id": "w09d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "town",
+            "prompt": {
+              "en": "What is in the middle of the square?",
+              "vi": "Ở giữa quảng trường có gì?"
+            },
+            "options": [
+              "A statue of a king",
+              "A metro station",
+              "A basilica"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "une statue du roi Louis XIV.",
+              "vi": "une statue du roi Louis XIV."
+            },
+            "optionsVi": [
+              "Tượng một vị vua",
+              "Một ga tàu điện ngầm",
+              "Một vương cung thánh đường"
+            ]
+          }
+        },
+        {
+          "id": "w09d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "prepositions",
+            "prompt": {
+              "en": "Where is the basilica of Fourvière?",
+              "vi": "Vương cung thánh đường Fourvière ở đâu?"
+            },
+            "options": [
+              "In front of the station",
+              "Next to Place Bellecour",
+              "On the hill behind the Vieux-Lyon"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Derrière le Vieux-Lyon, sur la colline.",
+              "vi": "Derrière le Vieux-Lyon, sur la colline."
+            },
+            "optionsVi": [
+              "Trước nhà ga",
+              "Bên cạnh quảng trường Bellecour",
+              "Trên đồi phía sau Vieux-Lyon"
+            ]
+          }
+        },
+        {
+          "id": "w09d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "town",
+            "prompt": {
+              "en": "Is the Part-Dieu station near the Vieux-Lyon?",
+              "vi": "Ga Part-Dieu có gần Vieux-Lyon không?"
+            },
+            "options": [
+              "Yes, it’s next to it",
+              "No, but there is the metro",
+              "No, and there is no metro"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "n’est pas près du Vieux-Lyon, mais il y a le métro.",
+              "vi": "n’est pas près du Vieux-Lyon, mais il y a le métro."
+            },
+            "optionsVi": [
+              "Có, ngay bên cạnh",
+              "Không, nhưng có tàu điện ngầm",
+              "Không, và không có tàu điện ngầm"
+            ]
+          }
+        },
+        {
+          "id": "w09d03-r-t2",
+          "kind": "reading",
+          "heading": {
+            "en": "Message de Mei à Minh",
+            "vi": "Message de Mei à Minh"
+          },
+          "words": 90,
+          "origin": "original",
+          "paras": [
+            "Salut Minh !",
+            "Ça y est, j’habite à la Croix-Rousse avec Sofia, Kenji et Paul ! L’appartement est au deuxième {{étage|a-etage}}, en face d’une boulangerie. À côté de l’{{immeuble|a-immeuble}}, il y a une pharmacie et un petit supermarché. Le marché est près de l’appartement, sur le boulevard. Le métro (ligne C) est à cinq minutes {{à pied|a-apied}}.",
+            "Ma chambre est entre la chambre de Kenji et la salle de bains. Mon chat adore la chambre : il est toujours sous mon lit !",
+            "Tu es libre samedi ? Bises, Mei"
+          ],
+          "annotations": {
+            "a-etage": {
+              "fr": "l’étage (m.)",
+              "en": "floor, storey",
+              "vi": "tầng (lầu)",
+              "note": {
+                "en": "au deuxième étage = on the second floor (the French ground floor is le rez-de-chaussée).",
+                "vi": "au deuxième étage = ở tầng hai (tầng trệt trong tiếng Pháp là le rez-de-chaussée)."
+              }
+            },
+            "a-immeuble": {
+              "fr": "l’immeuble (m.)",
+              "en": "the building, block of flats",
+              "vi": "tòa nhà, chung cư",
+              "note": {
+                "en": "More on day 4.",
+                "vi": "Học thêm ở ngày 4."
+              }
+            },
+            "a-apied": {
+              "fr": "à pied",
+              "en": "on foot",
+              "vi": "đi bộ",
+              "note": {
+                "en": "à cinq minutes à pied = a five-minute walk away.",
+                "vi": "à cinq minutes à pied = cách năm phút đi bộ."
+              }
+            }
+          }
+        },
+        {
+          "id": "w09d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "prepositions",
+            "prompt": {
+              "en": "What is opposite Mei’s building?",
+              "vi": "Đối diện tòa nhà của Mei là gì?"
+            },
+            "options": [
+              "A pharmacy",
+              "A bakery",
+              "The market"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "en face d’une boulangerie.",
+              "vi": "en face d’une boulangerie."
+            },
+            "optionsVi": [
+              "Một hiệu thuốc",
+              "Một tiệm bánh mì",
+              "Chợ"
+            ]
+          }
+        },
+        {
+          "id": "w09d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "prepositions",
+            "prompt": {
+              "en": "Where is Mei’s room?",
+              "vi": "Phòng của Mei ở đâu?"
+            },
+            "options": [
+              "Between Kenji’s room and the bathroom",
+              "Next to the kitchen",
+              "Opposite Sofia’s room"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "entre la chambre de Kenji et la salle de bains.",
+              "vi": "entre la chambre de Kenji et la salle de bains."
+            },
+            "optionsVi": [
+              "Giữa phòng của Kenji và phòng tắm",
+              "Bên cạnh nhà bếp",
+              "Đối diện phòng của Sofia"
+            ]
+          }
+        },
+        {
+          "id": "w09d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "prepositions",
+            "prompt": {
+              "en": "Where is Mei’s cat?",
+              "vi": "Con mèo của Mei ở đâu?"
+            },
+            "options": [
+              "On the bed",
+              "Under the bed",
+              "In the kitchen"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "sous mon lit = under my bed.",
+              "vi": "sous mon lit = dưới giường của tôi."
+            },
+            "optionsVi": [
+              "Trên giường",
+              "Dưới giường",
+              "Trong bếp"
+            ]
+          }
+        },
+        {
+          "id": "w09d03-r-q8",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "reading",
+            "topic": "transport",
+            "prompt": {
+              "en": "Which metro line is near Mei’s flat? (one letter)",
+              "vi": "Tuyến tàu điện ngầm nào gần căn hộ của Mei? (một chữ cái)"
+            },
+            "accepted": [
+              "C",
+              "la ligne C",
+              "ligne C"
+            ],
+            "explanation": {
+              "en": "Le métro (ligne C).",
+              "vi": "Le métro (ligne C)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w09d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-prep-place",
+        "o-de-contract"
+      ],
+      "title": {
+        "en": "Writing and speaking: where is it?",
+        "vi": "Viết và nói: nó ở đâu?"
+      },
+      "steps": [
+        {
+          "id": "w09d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Describe your street: what is next to, opposite, near your home? (3 sentences)",
+            "vi": "Miêu tả con phố của bạn: cạnh, đối diện, gần nhà bạn có gì? (3 câu)"
+          },
+          "model": "J’habite en face d’un parc. À côté de mon immeuble, il y a une boulangerie. La gare est loin, mais le supermarché est près de la maison.",
+          "hints": [
+            {
+              "re": "(à côté|en face|près|loin|au coin) (du|de la|de l[’']|des|de|d[’'])",
+              "label": {
+                "en": "A preposition + de.",
+                "vi": "Đã có giới từ + de."
+              },
+              "miss": {
+                "en": "Use à côté de, en face de, près de or loin de.",
+                "vi": "Dùng à côté de, en face de, près de hoặc loin de."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "de + le = du, de + les = des.",
+              "vi": "de + le = du, de + les = des."
+            },
+            {
+              "en": "No de after devant, derrière, entre.",
+              "vi": "Không có de sau devant, derrière, entre."
+            }
+          ]
+        },
+        {
+          "id": "w09d03-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "A friend asks where the pharmacy is. It is next to the bank, opposite the post office.",
+            "vi": "Một người bạn hỏi hiệu thuốc ở đâu. Nó ở cạnh ngân hàng, đối diện bưu điện."
+          },
+          "question": "La pharmacie, c’est où ?",
+          "reference": "C’est à côté de la banque, en face de la poste."
+        }
+      ]
+    },
+    {
+      "id": "w09d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-prep-place",
+        "o-de-contract"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w09d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "prepositions",
+            "prompt": {
+              "en": "Le café est … la banque et la poste.",
+              "vi": "Le café est … la banque et la poste."
+            },
+            "options": [
+              "entre",
+              "à côté",
+              "près"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "entre … et … = between … and …",
+              "vi": "entre … et … = giữa … và …"
+            }
+          }
+        },
+        {
+          "id": "w09d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "prepositions",
+            "prompt": {
+              "en": "J’habite loin … centre.",
+              "vi": "J’habite loin … centre."
+            },
+            "options": [
+              "du",
+              "de le",
+              "des"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le centre → loin du centre.",
+              "vi": "le centre → loin du centre."
+            }
+          }
+        },
+        {
+          "id": "w09d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "directions",
+            "prompt": {
+              "en": "Review from day 2: “on the left” = à ___",
+              "vi": "Ôn ngày 2: “bên trái” = à ___"
+            },
+            "accepted": [
+              "gauche"
+            ],
+            "explanation": {
+              "en": "à gauche.",
+              "vi": "à gauche."
+            },
+            "frame": "à ___"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1076 @@
+{
+  "id": "fr-a1-w07-d04",
+  "language": "fr",
+  "level": "a1",
+  "week": 7,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "An English placeholder (“your name”) in the French column of the plan table replaced by Prénom Nom; IPA of cordialement corrected; word count corrected (66 → 57). Checked: inversion taught mainly with vous; est-ce que and inversion never mixed."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Formal questions: writing to ask for information",
+    "vi": "Câu hỏi trang trọng: viết thư hỏi thông tin"
+  },
+  "prerequisites": [
+    "fr-a1-w07-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-three-ways",
+      "en": "Ask the same question in three registers: intonation, est-ce que, inversion.",
+      "vi": "Đặt cùng một câu hỏi ở ba mức độ: ngữ điệu, est-ce que, đảo ngữ."
+    },
+    {
+      "id": "o-inversion",
+      "en": "Form simple inverted questions with vous: Avez-vous… ? Parlez-vous… ?",
+      "vi": "Tạo câu hỏi đảo ngữ đơn giản với vous: Avez-vous… ? Parlez-vous… ?"
+    },
+    {
+      "id": "o-email-info",
+      "en": "Write a short, polite email asking for information.",
+      "vi": "Viết một thư điện tử ngắn, lịch sự để hỏi thông tin."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-renseignement",
+      "fr": "renseignement",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "renseignements",
+      "ipa": "ʁɑ̃.sɛɲ.mɑ̃",
+      "en": "piece of information",
+      "vi": "thông tin (cần hỏi)",
+      "ex": {
+        "fr": "Je voudrais des renseignements, s’il vous plaît.",
+        "en": "I would like some information, please.",
+        "vi": "Tôi muốn hỏi một số thông tin."
+      },
+      "note": {
+        "en": "Usually plural: des renseignements.",
+        "vi": "Thường ở số nhiều: des renseignements."
+      }
+    },
+    {
+      "id": "v-inscription",
+      "fr": "inscription",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "inscriptions",
+      "ipa": "ɛ̃s.kʁip.sjɔ̃",
+      "en": "registration, enrolment",
+      "vi": "việc đăng ký, ghi danh",
+      "ex": {
+        "fr": "L’inscription est en septembre.",
+        "en": "Registration is in September.",
+        "vi": "Việc đăng ký diễn ra vào tháng Chín."
+      },
+      "note": null
+    },
+    {
+      "id": "v-debutant",
+      "fr": "débutant",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "débutants",
+      "ipa": "de.by.tɑ̃",
+      "en": "beginner",
+      "vi": "người mới bắt đầu",
+      "ex": {
+        "fr": "C’est un cours pour débutants.",
+        "en": "It’s a class for beginners.",
+        "vi": "Đây là lớp cho người mới bắt đầu."
+      },
+      "note": {
+        "en": "Feminine: une débutante.",
+        "vi": "Giống cái: une débutante."
+      }
+    },
+    {
+      "id": "v-niveau",
+      "fr": "niveau",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "niveaux",
+      "ipa": "ni.vo",
+      "en": "level",
+      "vi": "trình độ, cấp độ",
+      "ex": {
+        "fr": "J’ai le niveau A1.",
+        "en": "I am at level A1.",
+        "vi": "Tôi có trình độ A1."
+      },
+      "note": {
+        "en": "-eau → -eaux in the plural.",
+        "vi": "-eau → -eaux ở số nhiều."
+      }
+    },
+    {
+      "id": "v-tarif",
+      "fr": "tarif",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "tarifs",
+      "ipa": "ta.ʁif",
+      "en": "price, rate (official)",
+      "vi": "bảng giá, mức giá",
+      "ex": {
+        "fr": "Quels sont vos tarifs ?",
+        "en": "What are your prices?",
+        "vi": "Bảng giá của quý vị thế nào?"
+      },
+      "note": {
+        "en": "More formal than prix; used for services and courses.",
+        "vi": "Trang trọng hơn prix; dùng cho dịch vụ và khóa học."
+      }
+    },
+    {
+      "id": "v-horaire",
+      "fr": "horaire",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "horaires",
+      "ipa": "ɔ.ʁɛʁ",
+      "en": "timetable, opening hours",
+      "vi": "lịch giờ, giờ mở cửa",
+      "ex": {
+        "fr": "Quels sont les horaires du cours ?",
+        "en": "What are the class times?",
+        "vi": "Lịch giờ của lớp học thế nào?"
+      },
+      "note": {
+        "en": "Usually plural: les horaires.",
+        "vi": "Thường ở số nhiều: les horaires."
+      }
+    },
+    {
+      "id": "v-madamemonsieur",
+      "fr": "Madame, Monsieur,",
+      "pos": "expression",
+      "ipa": "ma.dam mə.sjø",
+      "en": "Dear Sir or Madam, (opening a formal letter)",
+      "vi": "Kính gửi Quý ông/bà, (mở đầu thư trang trọng)",
+      "ex": {
+        "fr": "Madame, Monsieur, je voudrais des renseignements sur vos cours.",
+        "en": "Dear Sir or Madam, I would like information about your classes.",
+        "vi": "Kính gửi Quý ông/bà, tôi muốn hỏi thông tin về các khóa học."
+      },
+      "note": {
+        "en": "Used when you don’t know the person’s name.",
+        "vi": "Dùng khi bạn không biết tên người nhận."
+      }
+    },
+    {
+      "id": "v-cordialement",
+      "fr": "Cordialement",
+      "pos": "expression",
+      "ipa": "kɔʁ.djal.mɑ̃",
+      "en": "Kind regards (ending a formal email)",
+      "vi": "Trân trọng (kết thư điện tử trang trọng)",
+      "ex": {
+        "fr": "Merci d’avance. Cordialement, Mei Chen",
+        "en": "Thank you in advance. Kind regards, Mei Chen",
+        "vi": "Xin cảm ơn trước. Trân trọng, Mei Chen"
+      },
+      "note": {
+        "en": "Not for friends: with friends, end with À bientôt ! or Bisous.",
+        "vi": "Không dùng với bạn bè: với bạn bè, kết thúc bằng À bientôt ! hoặc Bisous."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w07d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-email-info"
+      ],
+      "title": {
+        "en": "New words: asking about a course",
+        "vi": "Từ mới: hỏi về một khóa học"
+      },
+      "words": [
+        "v-renseignement",
+        "v-inscription",
+        "v-debutant",
+        "v-niveau",
+        "v-tarif",
+        "v-horaire",
+        "v-madamemonsieur",
+        "v-cordialement"
+      ],
+      "steps": [
+        {
+          "id": "w07d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "questions",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "les renseignements",
+                {
+                  "en": "information",
+                  "vi": "thông tin"
+                }
+              ],
+              [
+                "l’inscription",
+                {
+                  "en": "registration",
+                  "vi": "việc đăng ký"
+                }
+              ],
+              [
+                "le débutant",
+                {
+                  "en": "the beginner",
+                  "vi": "người mới bắt đầu"
+                }
+              ],
+              [
+                "le niveau",
+                {
+                  "en": "the level",
+                  "vi": "trình độ"
+                }
+              ],
+              [
+                "les tarifs",
+                {
+                  "en": "the prices",
+                  "vi": "bảng giá"
+                }
+              ],
+              [
+                "les horaires",
+                {
+                  "en": "the timetable",
+                  "vi": "lịch giờ"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w07d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "questions",
+            "prompt": {
+              "en": "How do you end a formal email to a school?",
+              "vi": "Kết thúc thư điện tử trang trọng gửi một trường học thế nào?"
+            },
+            "options": [
+              "Bisous !",
+              "Cordialement,",
+              "Salut !"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Cordialement — formal.",
+              "vi": "Cordialement — trang trọng."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w07d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 12,
+        "60": 15
+      },
+      "outcomes": [
+        "o-three-ways",
+        "o-inversion"
+      ],
+      "title": {
+        "en": "Grammar: three ways to ask",
+        "vi": "Ngữ pháp: ba cách đặt câu hỏi"
+      },
+      "grammarTopic": {
+        "id": "g-question-patterns",
+        "level": "a1",
+        "title": {
+          "en": "Question patterns: intonation, est-ce que, inversion",
+          "vi": "Các mẫu câu hỏi: ngữ điệu, est-ce que, đảo ngữ"
+        }
+      },
+      "steps": [
+        {
+          "id": "w07d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "From informal to formal",
+            "vi": "Từ thân mật đến trang trọng"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can choose the right kind of question for the situation and write a polite enquiry.",
+                "vi": "Cuối bài, bạn có thể chọn kiểu câu hỏi phù hợp với tình huống và viết thư hỏi thông tin lịch sự."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Register",
+                  "vi": "Mức độ"
+                },
+                {
+                  "en": "Question",
+                  "vi": "Câu hỏi"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "informal (speaking)",
+                    "vi": "thân mật (nói)"
+                  },
+                  "Vous parlez anglais ?"
+                ],
+                [
+                  {
+                    "en": "neutral (speaking and writing)",
+                    "vi": "trung tính (nói và viết)"
+                  },
+                  "Est-ce que vous parlez anglais ?"
+                ],
+                [
+                  {
+                    "en": "formal (writing, polite speech)",
+                    "vi": "trang trọng (viết, nói lịch sự)"
+                  },
+                  "Parlez-vous anglais ?"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Inversion: the verb comes before the pronoun, joined by a hyphen. You already know some: Comment allez-vous ? Quel âge avez-vous ?",
+                "vi": "Đảo ngữ: động từ đứng trước đại từ, nối bằng gạch nối. Bạn đã biết vài câu: Comment allez-vous ? Quel âge avez-vous ?"
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Avez-vous des cours le samedi ?",
+                  {
+                    "en": "Do you have classes on Saturdays?",
+                    "vi": "Quý vị có lớp vào thứ Bảy không?"
+                  }
+                ],
+                [
+                  "Êtes-vous libre jeudi ?",
+                  {
+                    "en": "Are you free on Thursday?",
+                    "vi": "Ông/bà có rảnh vào thứ Năm không?"
+                  }
+                ],
+                [
+                  "Où habitez-vous ?",
+                  {
+                    "en": "Where do you live?",
+                    "vi": "Ông/bà sống ở đâu?"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "At this level, use inversion mainly with vous. With other subjects, est-ce que is always correct and easier.",
+                "vi": "Ở trình độ này, chủ yếu dùng đảo ngữ với vous. Với các chủ ngữ khác, est-ce que luôn đúng và dễ hơn."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w07d04-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "Polite questions in an email",
+            "vi": "Câu hỏi lịch sự trong thư"
+          },
+          "blocks": [
+            {
+              "t": "patterns",
+              "rows": [
+                [
+                  "Est-ce qu’il y a des cours pour débutants ?",
+                  {
+                    "en": "Are there… ?",
+                    "vi": "Có… không?"
+                  },
+                  {
+                    "en": "Are there classes for beginners?",
+                    "vi": "Có lớp cho người mới bắt đầu không?"
+                  }
+                ],
+                [
+                  "Quels sont vos tarifs ?",
+                  {
+                    "en": "quel + être + noun",
+                    "vi": "quel + être + danh từ"
+                  },
+                  {
+                    "en": "What are your prices?",
+                    "vi": "Bảng giá của quý vị thế nào?"
+                  }
+                ],
+                [
+                  "Avez-vous des places le soir ?",
+                  {
+                    "en": "inversion with vous",
+                    "vi": "đảo ngữ với vous"
+                  },
+                  {
+                    "en": "Do you have places in the evening?",
+                    "vi": "Quý vị còn chỗ buổi tối không?"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Parlez vous anglais ?",
+                  "Parlez-vous anglais ?",
+                  {
+                    "en": "Inversion needs a hyphen.",
+                    "vi": "Đảo ngữ cần gạch nối."
+                  }
+                ],
+                [
+                  "Est-ce que parlez-vous anglais ?",
+                  "Est-ce que vous parlez anglais ?",
+                  {
+                    "en": "Don’t mix est-ce que and inversion.",
+                    "vi": "Không trộn est-ce que với đảo ngữ."
+                  }
+                ],
+                [
+                  "Quel sont vos tarifs ?",
+                  "Quels sont vos tarifs ?",
+                  {
+                    "en": "tarifs is masculine plural: quels.",
+                    "vi": "tarifs là giống đực số nhiều: quels."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w07d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "Formal: ___-vous des cours le samedi ? (avoir)",
+              "vi": "Trang trọng: ___-vous des cours le samedi ? (avoir)"
+            },
+            "accepted": [
+              "Avez"
+            ],
+            "explanation": {
+              "en": "Avez-vous… ?",
+              "vi": "Avez-vous… ?"
+            },
+            "frame": "___-vous des cours le samedi ?"
+          }
+        },
+        {
+          "id": "w07d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "Formal: ___-vous anglais ? (parler)",
+              "vi": "Trang trọng: ___-vous anglais ? (parler)"
+            },
+            "accepted": [
+              "Parlez"
+            ],
+            "explanation": {
+              "en": "Parlez-vous anglais ?",
+              "vi": "Parlez-vous anglais ?"
+            },
+            "frame": "___-vous anglais ?"
+          }
+        },
+        {
+          "id": "w07d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "Which question is the most formal?",
+              "vi": "Câu hỏi nào trang trọng nhất?"
+            },
+            "options": [
+              "Vous êtes libre jeudi ?",
+              "Est-ce que vous êtes libre jeudi ?",
+              "Êtes-vous libre jeudi ?"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Inversion: Êtes-vous… ?",
+              "vi": "Đảo ngữ: Êtes-vous… ?"
+            }
+          }
+        },
+        {
+          "id": "w07d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "Choose the correct sentence.",
+              "vi": "Chọn câu đúng."
+            },
+            "options": [
+              "Est-ce que vous habitez à Lyon ?",
+              "Est-ce que habitez-vous à Lyon ?"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "est-ce que + normal order. No inversion after it.",
+              "vi": "est-ce que + trật tự bình thường. Không đảo ngữ sau nó."
+            }
+          }
+        },
+        {
+          "id": "w07d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "question-words",
+            "prompt": {
+              "en": "… sont vos horaires ?",
+              "vi": "… sont vos horaires ?"
+            },
+            "options": [
+              "Quel",
+              "Quelle",
+              "Quels"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "horaires: masculine plural → quels.",
+              "vi": "horaires: giống đực số nhiều → quels."
+            }
+          }
+        },
+        {
+          "id": "w07d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "Rewrite with est-ce que: Il y a un test de niveau ? → ___ il y a un test de niveau ?",
+              "vi": "Viết lại với est-ce que: Il y a un test de niveau ? → ___ il y a un test de niveau ?"
+            },
+            "accepted": [
+              "Est-ce qu’"
+            ],
+            "explanation": {
+              "en": "Est-ce qu’il y a… ?",
+              "vi": "Est-ce qu’il y a… ?"
+            },
+            "frame": "___ il y a un test de niveau ?"
+          }
+        },
+        {
+          "id": "w07d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "Translate, formally with inversion: “Where do you live?” (vous)",
+              "vi": "Dịch trang trọng với đảo ngữ: “Ông/bà sống ở đâu?” (vous)"
+            },
+            "accepted": [
+              "Où habitez-vous ?"
+            ],
+            "explanation": {
+              "en": "Où habitez-vous ?",
+              "vi": "Où habitez-vous ?"
+            }
+          }
+        },
+        {
+          "id": "w07d04-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "question-words",
+            "prompt": {
+              "en": "Put the words in order: “What are your prices?”",
+              "vi": "Sắp xếp các từ: “Bảng giá của quý vị thế nào?”"
+            },
+            "tokens": [
+              "tarifs",
+              "vos",
+              "?",
+              "Quels",
+              "sont"
+            ],
+            "answer": [
+              "Quels",
+              "sont",
+              "vos",
+              "tarifs",
+              "?"
+            ],
+            "explanation": {
+              "en": "Quels sont vos tarifs ?",
+              "vi": "Quels sont vos tarifs ?"
+            }
+          }
+        },
+        {
+          "id": "w07d04-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "“Vous n’avez pas de cours le dimanche ?” They DO have classes on Sundays. The school answers:",
+              "vi": "“Vous n’avez pas de cours le dimanche ?” Trường CÓ lớp vào Chủ nhật. Trường trả lời:"
+            },
+            "options": [
+              "Non, nous avons des cours le dimanche.",
+              "Si, nous avons des cours le dimanche.",
+              "Oui, nous n’avons pas de cours."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Contradicting a negative question: si.",
+              "vi": "Phản bác câu hỏi phủ định: si."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w07d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-email-info"
+      ],
+      "title": {
+        "en": "Reading: a model email",
+        "vi": "Đọc: một thư mẫu"
+      },
+      "steps": [
+        {
+          "id": "w07d04-r-text",
+          "kind": "reading",
+          "heading": {
+            "en": "Un e-mail de Mei à une école de langues",
+            "vi": "Un e-mail de Mei à une école de langues"
+          },
+          "words": 57,
+          "origin": "original",
+          "paras": [
+            "Madame, Monsieur,",
+            "Je suis étudiante chinoise à Lyon et je cherche un cours de français le soir. J’ai le niveau A1.",
+            "Avez-vous des cours pour débutants le mardi ou le jeudi ? Quels sont les horaires et les tarifs ? Est-ce qu’il y a un test de niveau avant l’inscription ?",
+            "{{Merci d’avance|a-avance}}.",
+            "Cordialement,",
+            "Mei Chen"
+          ],
+          "annotations": {
+            "a-avance": {
+              "fr": "Merci d’avance",
+              "en": "Thank you in advance",
+              "vi": "Xin cảm ơn trước",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w07d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "questions",
+            "prompt": {
+              "en": "What is Mei looking for?",
+              "vi": "Mei đang tìm gì?"
+            },
+            "options": [
+              "A room in a flat-share",
+              "An evening French class",
+              "A job"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "je cherche un cours de français le soir.",
+              "vi": "je cherche un cours de français le soir."
+            },
+            "optionsVi": [
+              "Một phòng trong căn hộ ở ghép",
+              "Một lớp tiếng Pháp buổi tối",
+              "Một công việc"
+            ]
+          }
+        },
+        {
+          "id": "w07d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "questions",
+            "prompt": {
+              "en": "How many questions does Mei ask?",
+              "vi": "Mei hỏi bao nhiêu câu?"
+            },
+            "options": [
+              "Two",
+              "Four",
+              "Three"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Avez-vous… ? Quels sont… ? Est-ce qu’il y a… ?",
+              "vi": "Avez-vous… ? Quels sont… ? Est-ce qu’il y a… ?"
+            },
+            "optionsVi": [
+              "Hai",
+              "Bốn",
+              "Ba"
+            ]
+          }
+        },
+        {
+          "id": "w07d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "questions",
+            "prompt": {
+              "en": "Which question uses inversion?",
+              "vi": "Câu hỏi nào dùng đảo ngữ?"
+            },
+            "options": [
+              "Avez-vous des cours pour débutants… ?",
+              "Est-ce qu’il y a un test de niveau… ?",
+              "Quels sont les horaires… ?"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Avez-vous: verb + hyphen + pronoun.",
+              "vi": "Avez-vous: động từ + gạch nối + đại từ."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w07d04-write",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 15,
+        "60": 20
+      },
+      "outcomes": [
+        "o-email-info",
+        "o-three-ways"
+      ],
+      "title": {
+        "en": "Writing: a polite enquiry",
+        "vi": "Viết: thư hỏi thông tin lịch sự"
+      },
+      "steps": [
+        {
+          "id": "w07d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan your email",
+            "vi": "Lên ý cho thư"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Part",
+                  "vi": "Phần"
+                },
+                {
+                  "en": "Useful French",
+                  "vi": "Tiếng Pháp hữu ích"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "Opening",
+                    "vi": "Mở đầu"
+                  },
+                  "Madame, Monsieur,"
+                ],
+                [
+                  {
+                    "en": "Who you are, what you want",
+                    "vi": "Bạn là ai, bạn muốn gì"
+                  },
+                  "Je suis… Je cherche… / Je voudrais des renseignements sur…"
+                ],
+                [
+                  {
+                    "en": "Two or three questions",
+                    "vi": "Hai hoặc ba câu hỏi"
+                  },
+                  "Avez-vous… ? Est-ce qu’il y a… ? Quels sont… ?"
+                ],
+                [
+                  {
+                    "en": "Ending",
+                    "vi": "Kết thúc"
+                  },
+                  "Merci d’avance. Cordialement, Prénom Nom"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Use vous throughout. Check every question mark (with a space before it) and every hyphen in inversion.",
+                "vi": "Dùng vous trong toàn bộ thư. Kiểm tra mọi dấu chấm hỏi (có khoảng trắng phía trước) và mọi gạch nối trong đảo ngữ."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w07d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write a polite email (50–60 words) to a sports club, a music school or a language café: say who you are and ask three questions (days, times, prices…).",
+            "vi": "Viết một thư lịch sự (50–60 từ) gửi một câu lạc bộ thể thao, trường nhạc hoặc quán cà phê ngôn ngữ: nói bạn là ai và hỏi ba câu (ngày, giờ, giá…)."
+          },
+          "model": "Madame, Monsieur, Je m’appelle Minh Tran et je suis étudiant à Lyon. Je voudrais des renseignements sur vos cours de piano. Avez-vous des cours pour débutants le samedi ? Quels sont les tarifs ? Est-ce qu’il y a un piano à l’école pour les étudiants ? Merci d’avance. Cordialement, Minh Tran",
+          "hints": [
+            {
+              "re": "madame, monsieur",
+              "label": {
+                "en": "Formal opening.",
+                "vi": "Đã có lời mở đầu trang trọng."
+              },
+              "miss": {
+                "en": "Start with Madame, Monsieur,",
+                "vi": "Bắt đầu bằng Madame, Monsieur,"
+              }
+            },
+            {
+              "re": "(-vous|est-ce qu['’e]|quel(le)?s? sont)",
+              "label": {
+                "en": "A polite question.",
+                "vi": "Đã có câu hỏi lịch sự."
+              },
+              "miss": {
+                "en": "Ask with inversion (Avez-vous… ?), est-ce que, or Quels sont… ?",
+                "vi": "Hỏi bằng đảo ngữ (Avez-vous… ?), est-ce que, hoặc Quels sont… ?"
+              }
+            },
+            {
+              "re": "cordialement",
+              "label": {
+                "en": "Formal ending.",
+                "vi": "Đã có lời kết trang trọng."
+              },
+              "miss": {
+                "en": "End with Cordialement and your name.",
+                "vi": "Kết thúc bằng Cordialement và tên bạn."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "vous everywhere, never tu.",
+              "vi": "Dùng vous ở mọi chỗ, không dùng tu."
+            },
+            {
+              "en": "A hyphen in every inversion: Avez-vous.",
+              "vi": "Có gạch nối trong mỗi câu đảo ngữ: Avez-vous."
+            },
+            {
+              "en": "Not mixed: est-ce que + normal order.",
+              "vi": "Không trộn: est-ce que + trật tự bình thường."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w07d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 9
+      },
+      "outcomes": [
+        "o-three-ways"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w07d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "Match each question with its register.",
+              "vi": "Nối mỗi câu hỏi với mức độ trang trọng của nó."
+            },
+            "pairs": [
+              [
+                "Tu es libre ?",
+                {
+                  "en": "informal",
+                  "vi": "thân mật"
+                }
+              ],
+              [
+                "Est-ce que vous êtes libre ?",
+                {
+                  "en": "neutral",
+                  "vi": "trung tính"
+                }
+              ],
+              [
+                "Êtes-vous libre ?",
+                {
+                  "en": "formal",
+                  "vi": "trang trọng"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "intonation → est-ce que → inversion.",
+              "vi": "ngữ điệu → est-ce que → đảo ngữ."
+            }
+          }
+        },
+        {
+          "id": "w07d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "Translate (formal, inversion): “Do you have a beginners’ class?” (vous)",
+              "vi": "Dịch (trang trọng, đảo ngữ): “Quý vị có lớp cho người mới bắt đầu không?” (vous)"
+            },
+            "accepted": [
+              "Avez-vous un cours pour débutants ?",
+              "Avez-vous des cours pour débutants ?"
+            ],
+            "explanation": {
+              "en": "Avez-vous un cours pour débutants ?",
+              "vi": "Avez-vous un cours pour débutants ?"
+            }
+          }
+        },
+        {
+          "id": "w07d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "question-words",
+            "prompt": {
+              "en": "Review from day 3: Ça coûte … ? — Trente euros.",
+              "vi": "Ôn ngày 3: Ça coûte … ? — Trente euros."
+            },
+            "options": [
+              "combien",
+              "comment",
+              "quand"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A price: combien.",
+              "vi": "Giá tiền: combien."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

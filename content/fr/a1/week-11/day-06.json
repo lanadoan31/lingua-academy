@@ -1,0 +1,907 @@
+{
+  "id": "fr-a1-w11-d06",
+  "language": "fr",
+  "level": "a1",
+  "week": 11,
+  "day": 6,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "A distractor (Fermez-tu) replaced. The floor question now explains premier étage (one floor above the ground floor) in English and Vietnamese, since “first floor” and “tầng một” mean different things in different countries. Word count corrected. Checked: the review summary; Mme Dubois’s class on Monday and Wednesday evenings at 18 h 30."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Week 11 review and check",
+    "vi": "Ôn tập và kiểm tra tuần 11"
+  },
+  "prerequisites": [
+    "fr-a1-w11-d05"
+  ],
+  "outcomes": [
+    {
+      "id": "o-w11-future",
+      "en": "Talk about plans and the weather with the near future and faire.",
+      "vi": "Nói về dự định và thời tiết với tương lai gần và faire."
+    },
+    {
+      "id": "o-w11-imperative",
+      "en": "Give and understand instructions with the imperative.",
+      "vi": "Đưa ra và hiểu chỉ dẫn bằng câu mệnh lệnh."
+    },
+    {
+      "id": "o-w11-invite",
+      "en": "Invite, accept, refuse and arrange to meet (venir).",
+      "vi": "Mời, nhận lời, từ chối và hẹn gặp (venir)."
+    }
+  ],
+  "vocabulary": [],
+  "activities": [
+    {
+      "id": "w11d06-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-w11-future",
+        "o-w11-imperative",
+        "o-w11-invite"
+      ],
+      "title": {
+        "en": "Review: near future, faire, imperative, venir",
+        "vi": "Ôn tập: tương lai gần, faire, mệnh lệnh, venir"
+      },
+      "grammarTopic": {
+        "id": "g-w11-review",
+        "level": "a1",
+        "title": {
+          "en": "Week 11 grammar review",
+          "vi": "Ôn tập ngữ pháp tuần 11"
+        }
+      },
+      "steps": [
+        {
+          "id": "w11d06-g-sum",
+          "kind": "info",
+          "heading": {
+            "en": "Week 11 at a glance",
+            "vi": "Tuần 11 tóm tắt"
+          },
+          "blocks": [
+            {
+              "t": "list",
+              "items": [
+                {
+                  "en": "Near future: aller + infinitive: je vais travailler; negative je ne vais pas travailler. demain, ce soir, la semaine prochaine, bientôt.",
+                  "vi": "Tương lai gần: aller + nguyên mẫu: je vais travailler; phủ định je ne vais pas travailler. demain, ce soir, la semaine prochaine, bientôt."
+                },
+                {
+                  "en": "faire: je fais, nous faisons, vous faites, ils font. Weather: il fait beau / froid / chaud, il pleut, il neige, il va pleuvoir.",
+                  "vi": "faire: je fais, nous faisons, vous faites, ils font. Thời tiết: il fait beau / froid / chaud, il pleut, il neige, il va pleuvoir."
+                },
+                {
+                  "en": "Imperative: Regarde ! Allons ! Prenez ! (-er verbs and aller: no -s with tu). Negative: N’oublie pas !",
+                  "vi": "Mệnh lệnh: Regarde ! Allons ! Prenez ! (động từ -er và aller: không có -s với tu). Phủ định: N’oublie pas !"
+                },
+                {
+                  "en": "venir: je viens, nous venons, ils viennent; chez moi. Accept: Avec plaisir ! Refuse: Désolé(e), je ne peux pas : + reason.",
+                  "vi": "venir: je viens, nous venons, ils viennent; chez moi. Nhận lời: Avec plaisir ! Từ chối: Désolé(e), je ne peux pas : + lý do."
+                },
+                {
+                  "en": "Arrangements: On se retrouve où ? À quelle heure ? Plutôt à 20 h ? Ça marche ! Je vais être en retard. J’arrive dans dix minutes.",
+                  "vi": "Hẹn gặp: On se retrouve où ? À quelle heure ? Plutôt à 20 h ? Ça marche ! Je vais être en retard. J’arrive dans dix minutes."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w11d06-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "futur-proche",
+            "prompt": {
+              "en": "Near future: Elle travaille. → Elle ___.",
+              "vi": "Tương lai gần: Elle travaille. → Elle ___."
+            },
+            "accepted": [
+              "va travailler"
+            ],
+            "explanation": {
+              "en": "elle va travailler.",
+              "vi": "elle va travailler."
+            },
+            "frame": "Elle ___."
+          }
+        },
+        {
+          "id": "w11d06-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "faire",
+            "prompt": {
+              "en": "Qu’est-ce que vous … ce week-end ?",
+              "vi": "Qu’est-ce que vous … ce week-end ?"
+            },
+            "options": [
+              "faites",
+              "font",
+              "faisons"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "vous faites.",
+              "vi": "vous faites."
+            }
+          }
+        },
+        {
+          "id": "w11d06-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "imperative",
+            "prompt": {
+              "en": "(to a friend) … la fenêtre, s’il te plaît !",
+              "vi": "(nói với bạn) … la fenêtre, s’il te plaît !"
+            },
+            "options": [
+              "Fermes",
+              "Fermez",
+              "Ferme"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "-er verb, tu: Ferme (no -s).",
+              "vi": "Động từ -er, tu: Ferme (không có -s)."
+            }
+          }
+        },
+        {
+          "id": "w11d06-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "venir",
+            "prompt": {
+              "en": "Complete with venir: Mes parents ___ à Lyon demain.",
+              "vi": "Hoàn thành với venir: Mes parents ___ à Lyon demain."
+            },
+            "accepted": [
+              "viennent"
+            ],
+            "explanation": {
+              "en": "ils viennent.",
+              "vi": "ils viennent."
+            },
+            "frame": "Mes parents ___ à Lyon demain."
+          }
+        },
+        {
+          "id": "w11d06-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "weather",
+            "prompt": {
+              "en": "Put the words in order: “It’s going to snow tomorrow.”",
+              "vi": "Sắp xếp các từ: “Ngày mai trời sẽ có tuyết.”"
+            },
+            "tokens": [
+              "neiger",
+              "demain",
+              "Il",
+              "va"
+            ],
+            "answer": [
+              "Il",
+              "va",
+              "neiger",
+              "demain"
+            ],
+            "explanation": {
+              "en": "Il va neiger demain.",
+              "vi": "Il va neiger demain."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w11d06-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 8,
+        "60": 11
+      },
+      "outcomes": [
+        "o-w11-future",
+        "o-w11-imperative"
+      ],
+      "title": {
+        "en": "Listening check",
+        "vi": "Kiểm tra nghe"
+      },
+      "steps": [
+        {
+          "id": "w11d06-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "A message from Mme Dubois",
+            "vi": "Tin nhắn của cô Dubois"
+          },
+          "context": {
+            "en": "2 January. Mme Dubois leaves a voice message for her class.",
+            "vi": "Ngày 2 tháng một. Cô Dubois để lại tin nhắn thoại cho lớp."
+          },
+          "lines": [
+            {
+              "sp": "Mme Dubois",
+              "fr": "Bonjour à tous, c’est Claire Dubois. Bonne année !",
+              "en": "Hello everyone, it’s Claire Dubois. Happy New Year!",
+              "vi": "Chào cả lớp, cô Claire Dubois đây. Chúc mừng năm mới!"
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Le cours va recommencer le lundi 4 janvier, à 18 h 30. Mais attention : nous allons changer de salle.",
+              "en": "Class is going to start again on Monday 4 January at 6.30 p.m. But careful: we’re going to change rooms.",
+              "vi": "Lớp sẽ học lại vào thứ hai ngày 4 tháng một, lúc 18 giờ 30. Nhưng chú ý: chúng ta sẽ đổi phòng."
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Venez dans la salle 12, au premier étage.",
+              "en": "Come to room 12, on the first floor.",
+              "vi": "Các em đến phòng 12, ở tầng một."
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Apportez votre cahier et n’oubliez pas : le mercredi 6, nous allons faire un petit test. À lundi !",
+              "en": "Bring your exercise book and don’t forget: on Wednesday the 6th we’re going to do a little test. See you Monday!",
+              "vi": "Mang theo vở và đừng quên: thứ tư ngày 6, chúng ta sẽ làm một bài kiểm tra nhỏ. Hẹn thứ hai!"
+            }
+          ],
+          "glossary": [
+            [
+              "changer de salle",
+              {
+                "en": "to change rooms",
+                "vi": "đổi phòng"
+              }
+            ],
+            [
+              "la salle",
+              {
+                "en": "the room (in a school)",
+                "vi": "phòng học"
+              }
+            ],
+            [
+              "au premier étage",
+              {
+                "en": "on the first floor (one floor above the ground floor, le rez-de-chaussée)",
+                "vi": "ở tầng một (trên tầng trệt, le rez-de-chaussée, một tầng)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w11d06-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "dates",
+            "prompt": {
+              "en": "When does the class start again?",
+              "vi": "Khi nào lớp học lại?"
+            },
+            "options": [
+              "Monday 4 January, 6.30 p.m.",
+              "Wednesday 6 January",
+              "Monday 11 January"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le lundi 4 janvier, à 18 h 30.",
+              "vi": "le lundi 4 janvier, à 18 h 30."
+            },
+            "optionsVi": [
+              "Thứ hai 4 tháng một, 18 giờ 30",
+              "Thứ tư 6 tháng một",
+              "Thứ hai 11 tháng một"
+            ]
+          }
+        },
+        {
+          "id": "w11d06-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "directions",
+            "prompt": {
+              "en": "Where is the class now?",
+              "vi": "Lớp học giờ ở đâu?"
+            },
+            "options": [
+              "Room 2, ground floor",
+              "Room 12, first floor",
+              "Room 12, second floor"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "la salle 12, au premier étage.",
+              "vi": "la salle 12, au premier étage."
+            },
+            "optionsVi": [
+              "Phòng 2, tầng trệt",
+              "Phòng 12, tầng một (trên tầng trệt)",
+              "Phòng 12, tầng hai (trên tầng trệt hai tầng)"
+            ]
+          }
+        },
+        {
+          "id": "w11d06-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "futur-proche",
+            "prompt": {
+              "en": "What is going to happen on Wednesday the 6th?",
+              "vi": "Thứ tư ngày 6 sẽ có gì?"
+            },
+            "options": [
+              "A party",
+              "No class",
+              "A little test"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "nous allons faire un petit test.",
+              "vi": "nous allons faire un petit test."
+            },
+            "optionsVi": [
+              "Một bữa tiệc",
+              "Không có lớp",
+              "Một bài kiểm tra nhỏ"
+            ]
+          }
+        },
+        {
+          "id": "w11d06-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "N’oubliez pas votre cahier."
+            ],
+            "explanation": {
+              "en": "N’ + oubliez + pas; votre (vous).",
+              "vi": "N’ + oubliez + pas; votre (vous)."
+            },
+            "audio": "N’oubliez pas votre cahier.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w11d06-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-w11-invite",
+        "o-w11-future"
+      ],
+      "title": {
+        "en": "Reading check",
+        "vi": "Kiểm tra đọc"
+      },
+      "steps": [
+        {
+          "id": "w11d06-r-text",
+          "kind": "reading",
+          "heading": {
+            "en": "Messages du 31 décembre",
+            "vi": "Messages du 31 décembre"
+          },
+          "words": 59,
+          "origin": "original",
+          "paras": [
+            "Mei (17 h) : Attention, il neige à la Croix-Rousse ! Prenez le métro, pas le vélo.",
+            "Minh (17 h 30) : Pas de problème. Linh et moi, on arrive à 20 h.",
+            "Hugo (18 h) : Désolé, Mei, je ne vais pas venir : je suis {{malade|a-malade}}. Bonne fête à tous !",
+            "Paul (19 h) : Le repas est {{prêt|a-pret}} ! Il y a de la soupe, des légumes et trois desserts."
+          ],
+          "annotations": {
+            "a-malade": {
+              "fr": "malade",
+              "en": "ill, sick",
+              "vi": "bị ốm",
+              "note": null
+            },
+            "a-pret": {
+              "fr": "prêt / prête",
+              "en": "ready",
+              "vi": "sẵn sàng, xong",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w11d06-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "weather",
+            "prompt": {
+              "en": "What is the weather like?",
+              "vi": "Thời tiết thế nào?"
+            },
+            "options": [
+              "It’s snowing",
+              "It’s raining",
+              "It’s sunny"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "il neige à la Croix-Rousse.",
+              "vi": "il neige à la Croix-Rousse."
+            },
+            "optionsVi": [
+              "Có tuyết",
+              "Mưa",
+              "Nắng"
+            ]
+          }
+        },
+        {
+          "id": "w11d06-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "imperative",
+            "prompt": {
+              "en": "What does Mei tell her friends to do?",
+              "vi": "Mei bảo bạn bè làm gì?"
+            },
+            "options": [
+              "Bring a dessert",
+              "Take the metro, not the bike",
+              "Arrive at 17 h"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Prenez le métro, pas le vélo.",
+              "vi": "Prenez le métro, pas le vélo."
+            },
+            "optionsVi": [
+              "Mang món tráng miệng",
+              "Đi tàu điện ngầm, không đi xe đạp",
+              "Đến lúc 17 giờ"
+            ]
+          }
+        },
+        {
+          "id": "w11d06-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "invitations",
+            "prompt": {
+              "en": "Who is not going to come, and why?",
+              "vi": "Ai sẽ không đến, và tại sao?"
+            },
+            "options": [
+              "Minh: he works",
+              "Paul: he is cooking",
+              "Hugo: he is ill"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Hugo : je ne vais pas venir : je suis malade.",
+              "vi": "Hugo : je ne vais pas venir : je suis malade."
+            },
+            "optionsVi": [
+              "Minh: anh ấy đi làm",
+              "Paul: anh ấy đang nấu ăn",
+              "Hugo: anh ấy bị ốm"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w11d06-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 10,
+        "60": 14
+      },
+      "outcomes": [
+        "o-w11-invite",
+        "o-w11-imperative",
+        "o-w11-future"
+      ],
+      "title": {
+        "en": "Writing and speaking check",
+        "vi": "Kiểm tra viết và nói"
+      },
+      "steps": [
+        {
+          "id": "w11d06-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Invite your friends to an event (40–50 words): what, when, where; what you are going to do there; two instructions (imperative: come…, bring…, don’t forget…).",
+            "vi": "Mời bạn bè đến một sự kiện (40–50 từ): cái gì, khi nào, ở đâu; các bạn sẽ làm gì ở đó; hai lời dặn (mệnh lệnh: hãy đến…, hãy mang…, đừng quên…)."
+          },
+          "model": "Salut tout le monde ! Samedi prochain, je fais un pique-nique au parc de la Tête d’Or. On va manger, jouer au foot et écouter de la musique. Venez à midi, devant l’entrée. Apportez une boisson et n’oubliez pas vos lunettes de soleil ! Bises, Linh",
+          "hints": [
+            {
+              "re": "\\b(vais|vas|va|allons|allez|vont) [a-zéèêâîôç]+(er|ir|re)\\b",
+              "label": {
+                "en": "Near future.",
+                "vi": "Đã có tương lai gần."
+              },
+              "miss": {
+                "en": "Say what you are going to do: on va manger…",
+                "vi": "Nói các bạn sẽ làm gì: on va manger…"
+              }
+            },
+            {
+              "re": "\\b(venez|viens|apportez|apporte|prenez|prends|n[’']oubliez pas|n[’']oublie pas)\\b",
+              "label": {
+                "en": "An instruction.",
+                "vi": "Đã có lời dặn."
+              },
+              "miss": {
+                "en": "Add an instruction: Venez…, Apportez…, N’oubliez pas…",
+                "vi": "Thêm lời dặn: Venez…, Apportez…, N’oubliez pas…"
+              }
+            },
+            {
+              "re": "\\b(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|demain|[0-9]+ ?h)\\b",
+              "label": {
+                "en": "A day or time.",
+                "vi": "Đã có ngày hoặc giờ."
+              },
+              "miss": {
+                "en": "Say when: samedi, à 20 h…",
+                "vi": "Nói khi nào: samedi, à 20 h…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "aller + infinitive for the plan.",
+              "vi": "aller + nguyên mẫu cho dự định."
+            },
+            {
+              "en": "Imperative with vous for a group: Venez, Apportez.",
+              "vi": "Mệnh lệnh với vous cho một nhóm: Venez, Apportez."
+            },
+            {
+              "en": "French time: 20 h, à midi.",
+              "vi": "Giờ kiểu Pháp: 20 h, à midi."
+            }
+          ]
+        },
+        {
+          "id": "w11d06-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "A friend asks about your weekend. Say what the weather is going to be like and what you are going to do (two plans).",
+            "vi": "Một người bạn hỏi về cuối tuần của bạn. Nói thời tiết sẽ thế nào và bạn sẽ làm gì (hai dự định)."
+          },
+          "question": "Tu vas faire quoi ce week-end ?",
+          "reference": "Samedi, il va pleuvoir : je vais rester chez moi et faire la cuisine. Dimanche, il va faire beau, alors je vais faire une promenade."
+        },
+        {
+          "id": "w11d06-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "A colleague invites you to dinner on Friday, but you are not free. Refuse politely with a reason and suggest another day.",
+            "vi": "Một đồng nghiệp mời bạn ăn tối thứ sáu, nhưng bạn không rảnh. Từ chối lịch sự kèm lý do và đề nghị ngày khác."
+          },
+          "question": "Vous voulez venir dîner chez nous vendredi ?",
+          "reference": "Merci beaucoup ! Malheureusement, je ne suis pas libre vendredi : je travaille. Samedi, c’est possible ?"
+        }
+      ]
+    },
+    {
+      "id": "w11d06-check",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-w11-future",
+        "o-w11-imperative",
+        "o-w11-invite"
+      ],
+      "title": {
+        "en": "Week 11 check",
+        "vi": "Kiểm tra tuần 11"
+      },
+      "steps": [
+        {
+          "id": "w11d06-c-intro",
+          "kind": "info",
+          "heading": {
+            "en": "Your week 11 check",
+            "vi": "Bài kiểm tra tuần 11"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Ten questions. Aim for at least seven correct. This is a self-check for practice, not an official test.",
+                "vi": "Mười câu hỏi. Hãy cố gắng đúng ít nhất bảy câu. Đây là bài tự kiểm tra để luyện tập, không phải bài thi chính thức."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w11d06-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "futur-proche",
+            "prompt": {
+              "en": "Demain, nous … visiter le musée.",
+              "vi": "Demain, nous … visiter le musée."
+            },
+            "options": [
+              "allons",
+              "vont",
+              "allez"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "nous allons + infinitive.",
+              "vi": "nous allons + nguyên mẫu."
+            }
+          }
+        },
+        {
+          "id": "w11d06-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "futur-proche",
+            "prompt": {
+              "en": "Make it negative: Je vais sortir ce soir.",
+              "vi": "Chuyển sang phủ định: Je vais sortir ce soir."
+            },
+            "accepted": [
+              "Je ne vais pas sortir ce soir."
+            ],
+            "explanation": {
+              "en": "ne… pas around vais.",
+              "vi": "ne… pas bao quanh vais."
+            }
+          }
+        },
+        {
+          "id": "w11d06-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "faire",
+            "prompt": {
+              "en": "Ils … du sport le samedi.",
+              "vi": "Ils … du sport le samedi."
+            },
+            "options": [
+              "fait",
+              "font",
+              "faites"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "ils font.",
+              "vi": "ils font."
+            }
+          }
+        },
+        {
+          "id": "w11d06-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "weather",
+            "prompt": {
+              "en": "Translate: “It’s cold.”",
+              "vi": "Dịch: “Trời lạnh.”"
+            },
+            "accepted": [
+              "Il fait froid."
+            ],
+            "explanation": {
+              "en": "il fait froid.",
+              "vi": "il fait froid."
+            }
+          }
+        },
+        {
+          "id": "w11d06-c5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "imperative",
+            "prompt": {
+              "en": "(to a friend) … attention !",
+              "vi": "(nói với bạn) … attention !"
+            },
+            "options": [
+              "Fait",
+              "Faites",
+              "Fais"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "faire, tu: Fais (it keeps the -s).",
+              "vi": "faire, tu: Fais (giữ -s)."
+            }
+          }
+        },
+        {
+          "id": "w11d06-c6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "imperative",
+            "prompt": {
+              "en": "Imperative (tu): écouter → ___ !",
+              "vi": "Mệnh lệnh (tu): écouter → ___ !"
+            },
+            "accepted": [
+              "Écoute"
+            ],
+            "explanation": {
+              "en": "-er verb: Écoute (no -s).",
+              "vi": "Động từ -er: Écoute (không có -s)."
+            },
+            "frame": "___ !"
+          }
+        },
+        {
+          "id": "w11d06-c7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "venir",
+            "prompt": {
+              "en": "Elles … de Lyon.",
+              "vi": "Elles … de Lyon."
+            },
+            "options": [
+              "viennent",
+              "vient",
+              "venez"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "elles viennent.",
+              "vi": "elles viennent."
+            }
+          }
+        },
+        {
+          "id": "w11d06-c8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "invitations",
+            "prompt": {
+              "en": "“Tu viens samedi ?” You can’t. The best answer:",
+              "vi": "“Tu viens samedi ?” Bạn không đến được. Câu trả lời tốt nhất:"
+            },
+            "options": [
+              "Non.",
+              "Désolée, je ne peux pas : je travaille. Une autre fois ?",
+              "Avec plaisir !"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Sorry + reason + kind word.",
+              "vi": "Xin lỗi + lý do + lời tốt đẹp."
+            }
+          }
+        },
+        {
+          "id": "w11d06-c9",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "faire",
+            "prompt": {
+              "en": "Listen. faire or aller?",
+              "vi": "Nghe. faire hay aller?"
+            },
+            "options": [
+              "ils font (faire)",
+              "ils vont (aller)"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[fɔ̃]: ils font du sport.",
+              "vi": "[fɔ̃]: ils font du sport."
+            },
+            "audio": "Ils font du sport."
+          }
+        },
+        {
+          "id": "w11d06-c10",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "invitations",
+            "prompt": {
+              "en": "J’arrive … dix minutes.",
+              "vi": "J’arrive … dix minutes."
+            },
+            "options": [
+              "en",
+              "dans",
+              "à"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "dans + time from now.",
+              "vi": "dans + khoảng thời gian kể từ bây giờ."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

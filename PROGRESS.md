@@ -2,13 +2,69 @@
 
 ## Current status (2026-11-30)
 
-- **Phase:** MVP Alpha, developed in Claude Code.
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (252 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (745 KB) is the self-contained single-file version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–4 authored and AI-reviewed — 24 of 312 sessions, 536 graded exercises, 198 words, 24 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-11-30):** unit 22/22 (engine 18, content split 4); content QA 24 days, 0 errors, 0 warnings (Hunspell spelling active); `tests/e2e/flow.py` passed at 1280×860 and 390×844 on both builds; `tests/e2e/week.py` played all 24 days with their answer keys, 0 wrong grades, 0 page errors; `tests/e2e/loading.py` and `tests/e2e/data.py` passed.
-- **Next:** Week 5 (family and people), then Weeks 6–8. See `TASKS.md`.
+- **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (334 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (1703 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–11 authored and AI-reviewed — 66 of 312 sessions, 1366 graded exercises, 489 words, 66 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-11-30, after Week 11):** unit 22/22; content QA 66 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 66 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 12 (A1 milestone: integration review of Weeks 1–11 and a four-skill A1 assessment on day 6).
 
 ## History (newest first)
+
+## 2026-11-30 — Week 11 complete (Plans and simple instructions)
+
+Done
+- Six sessions on plans and instructions: the near future (aller + infinitive) with time expressions; faire, the weather and the nasal vowels; the imperative with signs and a concert flyer; venir, chez and invitations with the writing task “answer an invitation”; making arrangements (place, time, changes, being late); weekly review and check. faire and venir are conjugated for the first time. 112 exercises.
+- AI review pass with corrections in `docs/REVIEW_LOG.md`; each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated.
+
+Tests actually run: `npm run build` (0 errors; QA 66 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 66 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
+
+## 2026-11-30 — Week 10 complete (Shopping and preferences)
+
+Done
+- Six sessions on shopping: clothes and the demonstratives ce / cet / cette / ces; colours and their agreement with the sounds [ø] / [œ]; préférer, coûter and a reading on the French sales and an online price list; vouloir, pouvoir and the polite je voudrais with the writing task “a shopping plan”; speaking in a clothes shop (sizes, trying on, paying); weekly review and check. Build check added: vocabulary conj lines must be bilingual. 111 exercises.
+- AI review pass with corrections in `docs/REVIEW_LOG.md`; each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated.
+
+Tests actually run: `npm run build` (0 errors; QA 60 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 60 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
+
+## 2026-11-30 — Week 9 complete (Places and directions)
+
+Done
+- Six sessions on places and directions: aller and à + article (au, à la, à l’, aux) with places in town; directions (tout droit, à gauche, à droite, tourner, traverser), ordinal numbers and the French r; prepositions of place with de + article (du, des) and a reading on Lyon; il y a vs c’est with a model text and the writing task “Mon quartier”; asking the way and transport (en bus, à pied); weekly review and check. Story: Mei moves into the Croix-Rousse flat-share. 116 exercises.
+- AI review pass with corrections in `docs/REVIEW_LOG.md`; each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated.
+
+Tests actually run: `npm run build` (0 errors; QA 54 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 54 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
+
+## 2026-11-30 — Week 8 complete (food and restaurants, four-week checkpoint)
+
+Done
+- Authored Week 8: partitive articles du / de la / de l’ / des and boire; at the market and bakery (nasal-vowel rule, prices with cents); quantities with de, with a reading day (crêpe recipe, supermarket flyer); choosing le / un / du / de and acheter, with a written text about meals; ordering at a restaurant with prendre; day 6 is the four-week checkpoint for weeks 5–8 (12-item self-check, three per week). The negation writing hint now also accepts “il n’y a pas de…” (fixed in W7 D1, W7 D6, W8 D6). 124 exercises.
+- AI review pass with corrections in `docs/REVIEW_LOG.md`; each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated.
+
+Tests actually run: `npm run build` (0 errors; QA 48 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 48 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
+
+## 2026-11-30 — Week 7 complete (questions and negation)
+
+Done
+- Authored Week 7: ne… pas and pas de (except after être); yes/no questions with est-ce que, answering si, and recognising spoken negation without ne; question words with a reading day (teacher interview, language-café FAQ); three registers of question (intonation, est-ce que, inversion with vous) and a written formal enquiry; short negative answers and polite refusals in speaking; review and weekly check. 120 exercises.
+- AI review pass with corrections in `docs/REVIEW_LOG.md`; each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated.
+
+Tests actually run: `npm run build` (0 errors; QA 42 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 42 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
+
+## 2026-11-30 — Week 6 complete (numbers, time and schedules)
+
+Done
+- Authored Week 6: numbers 70–100 and the days of the week (phone numbers); telling the time and the 24-hour clock (Lyon–Hanoi call, cinema times); months, dates and years with a reading day (médiathèque programme, birthday invitation); numbers to 1000 and a written daily routine; frequency adverbs and making appointments (speaking); review and weekly check. QA gained a rule that catches writing hints using `\\b` next to accented letters (it never matches in JavaScript); this fixed real hint bugs in W1 D1, W5 D2, W5 D4 and W6. Authoring guide: hint boundaries, months as `noun (month)`, real-word distractors, French time notation. 122 exercises.
+- AI review pass with corrections in `docs/REVIEW_LOG.md`; each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated.
+
+Tests actually run: `npm run build` (0 errors; QA 36 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 36 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
+
+## 2026-11-30 — Week 5 complete (family and people)
+
+Done
+- Authored Week 5: family words and mon / ton / son; hearing adjective agreement; personality adjectives (-eux / -euse, -if / -ive) and position, with a reading day; notre / votre / leur and a written portrait; describing appearance (avoir les yeux / les cheveux, marron invariable) in speaking; review and weekly check. New: `scripts/setup-cloud.sh` for fresh cloud containers. App fix: vocabulary notebook and flashcards no longer show “l’ âge” with a space. QA vowel check now includes œ. 125 exercises.
+- AI review pass with corrections in `docs/REVIEW_LOG.md`; each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated.
+
+Tests actually run: `npm run build` (0 errors; QA 30 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 30 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-11-30 — Progress export and import
 

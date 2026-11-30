@@ -1,0 +1,1148 @@
+{
+  "id": "fr-a1-w05-d03",
+  "language": "fr",
+  "level": "a1",
+  "week": 5,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "A non-word distractor (heureuxs) replaced by real forms; a convoluted speaking question simplified; reading word counts corrected (84 → 78, 74 → 72)."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Personality: reading about families",
+    "vi": "Tính cách: đọc về các gia đình"
+  },
+  "prerequisites": [
+    "fr-a1-w05-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-adj-patterns",
+      "en": "Use the common feminine patterns: -eux / -euse, -if / -ive, and adjectives ending in -e.",
+      "vi": "Dùng các mẫu giống cái thường gặp: -eux / -euse, -if / -ive, và tính từ kết thúc bằng -e."
+    },
+    {
+      "id": "o-adj-position",
+      "en": "Place adjectives after the noun, except a few short ones.",
+      "vi": "Đặt tính từ sau danh từ, trừ một vài tính từ ngắn."
+    },
+    {
+      "id": "o-read-family",
+      "en": "Understand an email and a blog post describing a family.",
+      "vi": "Hiểu một email và một bài blog miêu tả gia đình."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-drole",
+      "fr": "drôle",
+      "pos": "adjective",
+      "ipa": "dʁol",
+      "en": "funny",
+      "vi": "vui tính, hài hước",
+      "ex": {
+        "fr": "Ma mère est très drôle.",
+        "en": "My mother is very funny.",
+        "vi": "Mẹ tôi rất vui tính."
+      },
+      "note": {
+        "en": "Same form for men and women.",
+        "vi": "Nam và nữ cùng một dạng."
+      }
+    },
+    {
+      "id": "v-timide",
+      "fr": "timide",
+      "pos": "adjective",
+      "ipa": "ti.mid",
+      "en": "shy",
+      "vi": "nhút nhát, rụt rè",
+      "ex": {
+        "fr": "Nam est un peu timide.",
+        "en": "Nam is a bit shy.",
+        "vi": "Nam hơi nhút nhát."
+      },
+      "note": null
+    },
+    {
+      "id": "v-calme",
+      "fr": "calme",
+      "pos": "adjective",
+      "ipa": "kalm",
+      "en": "calm, quiet",
+      "vi": "điềm tĩnh, trầm tính",
+      "ex": {
+        "fr": "Mon père est calme.",
+        "en": "My father is calm.",
+        "vi": "Bố tôi điềm tĩnh."
+      },
+      "note": null
+    },
+    {
+      "id": "v-serieux",
+      "fr": "sérieux / sérieuse",
+      "pos": "adjective",
+      "ipa": "se.ʁjø, se.ʁjøz",
+      "en": "serious; reliable",
+      "vi": "nghiêm túc; đáng tin cậy",
+      "ex": {
+        "fr": "C’est une étudiante sérieuse.",
+        "en": "She’s a hard-working student.",
+        "vi": "Cô ấy là một sinh viên chăm chỉ."
+      },
+      "note": {
+        "en": "-eux → -euse. The masculine plural does not change: ils sont sérieux.",
+        "vi": "-eux → -euse. Giống đực số nhiều không đổi: ils sont sérieux."
+      }
+    },
+    {
+      "id": "v-sportif",
+      "fr": "sportif / sportive",
+      "pos": "adjective",
+      "ipa": "spɔʁ.tif, spɔʁ.tiv",
+      "en": "sporty, athletic",
+      "vi": "thích thể thao, năng vận động",
+      "ex": {
+        "fr": "Ma sœur est très sportive.",
+        "en": "My sister is very sporty.",
+        "vi": "Em gái tôi rất mê thể thao."
+      },
+      "note": {
+        "en": "-if → -ive.",
+        "vi": "-if → -ive."
+      }
+    },
+    {
+      "id": "v-bavard",
+      "fr": "bavard / bavarde",
+      "pos": "adjective",
+      "ipa": "ba.vaʁ, ba.vaʁd",
+      "en": "chatty, talkative",
+      "vi": "nói nhiều, hay chuyện",
+      "ex": {
+        "fr": "Mon oncle est bavard.",
+        "en": "My uncle is talkative.",
+        "vi": "Chú tôi nói nhiều."
+      },
+      "note": null
+    },
+    {
+      "id": "v-intelligent",
+      "fr": "intelligent / intelligente",
+      "pos": "adjective",
+      "ipa": "ɛ̃.te.li.ʒɑ̃, ɛ̃.te.li.ʒɑ̃t",
+      "en": "intelligent, clever",
+      "vi": "thông minh",
+      "ex": {
+        "fr": "Tes sœurs sont intelligentes.",
+        "en": "Your sisters are clever.",
+        "vi": "Các chị em gái bạn thông minh."
+      },
+      "note": null
+    },
+    {
+      "id": "v-heureux",
+      "fr": "heureux / heureuse",
+      "pos": "adjective",
+      "ipa": "œ.ʁø, œ.ʁøz",
+      "en": "happy",
+      "vi": "hạnh phúc, vui",
+      "ex": {
+        "fr": "Ma grand-mère est heureuse.",
+        "en": "My grandmother is happy.",
+        "vi": "Bà tôi hạnh phúc."
+      },
+      "note": {
+        "en": "The h is silent.",
+        "vi": "Chữ h không đọc."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w05d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-adj-patterns"
+      ],
+      "title": {
+        "en": "New words: personality",
+        "vi": "Từ mới: tính cách"
+      },
+      "words": [
+        "v-drole",
+        "v-timide",
+        "v-calme",
+        "v-serieux",
+        "v-sportif",
+        "v-bavard",
+        "v-intelligent",
+        "v-heureux"
+      ],
+      "steps": [
+        {
+          "id": "w05d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "personality",
+            "prompt": {
+              "en": "Match each adjective with its meaning.",
+              "vi": "Nối mỗi tính từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "drôle",
+                {
+                  "en": "funny",
+                  "vi": "vui tính"
+                }
+              ],
+              [
+                "timide",
+                {
+                  "en": "shy",
+                  "vi": "nhút nhát"
+                }
+              ],
+              [
+                "bavard",
+                {
+                  "en": "chatty",
+                  "vi": "nói nhiều"
+                }
+              ],
+              [
+                "sportif",
+                {
+                  "en": "sporty",
+                  "vi": "mê thể thao"
+                }
+              ],
+              [
+                "heureux",
+                {
+                  "en": "happy",
+                  "vi": "hạnh phúc"
+                }
+              ],
+              [
+                "calme",
+                {
+                  "en": "calm",
+                  "vi": "điềm tĩnh"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w05d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "personality",
+            "prompt": {
+              "en": "Someone who talks a lot is…",
+              "vi": "Người nói rất nhiều là người…"
+            },
+            "options": [
+              "timide",
+              "bavard",
+              "calme"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "bavard = chatty.",
+              "vi": "bavard = nói nhiều."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w05d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-adj-patterns",
+        "o-adj-position"
+      ],
+      "title": {
+        "en": "Grammar: adjective endings and position",
+        "vi": "Ngữ pháp: đuôi và vị trí của tính từ"
+      },
+      "grammarTopic": {
+        "id": "g-adj-patterns",
+        "level": "a1",
+        "title": {
+          "en": "Adjective endings (-eux, -if) and position",
+          "vi": "Đuôi tính từ (-eux, -if) và vị trí"
+        }
+      },
+      "steps": [
+        {
+          "id": "w05d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Common feminine patterns",
+            "vi": "Các mẫu giống cái thường gặp"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can describe someone’s character with correctly agreed adjectives.",
+                "vi": "Cuối bài, bạn có thể miêu tả tính cách của một người với tính từ hòa hợp đúng."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Ending",
+                  "vi": "Đuôi"
+                },
+                {
+                  "en": "Masculine",
+                  "vi": "Giống đực"
+                },
+                {
+                  "en": "Feminine",
+                  "vi": "Giống cái"
+                },
+                {
+                  "en": "Masculine plural",
+                  "vi": "Giống đực số nhiều"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "-e: no change",
+                    "vi": "-e: không đổi"
+                  },
+                  "drôle, timide, calme",
+                  "drôle, timide, calme",
+                  "drôles"
+                ],
+                [
+                  {
+                    "en": "-eux → -euse",
+                    "vi": "-eux → -euse"
+                  },
+                  "sérieux, heureux",
+                  "sérieuse, heureuse",
+                  {
+                    "en": "sérieux (no change)",
+                    "vi": "sérieux (không đổi)"
+                  }
+                ],
+                [
+                  {
+                    "en": "-if → -ive",
+                    "vi": "-if → -ive"
+                  },
+                  "sportif",
+                  "sportive",
+                  "sportifs"
+                ],
+                [
+                  {
+                    "en": "most others: + e",
+                    "vi": "phần lớn còn lại: + e"
+                  },
+                  "bavard, intelligent",
+                  "bavarde, intelligente",
+                  "bavards"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "A word that already ends in -s or -x does not add another -s in the masculine plural: un ami sérieux, des amis sérieux.",
+                "vi": "Từ đã kết thúc bằng -s hoặc -x thì không thêm -s nữa ở giống đực số nhiều: un ami sérieux, des amis sérieux."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w05d03-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "Where does the adjective go?",
+            "vi": "Tính từ đặt ở đâu?"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Most adjectives come after the noun, as in Vietnamese: un ami drôle (một người bạn vui tính). A few short, very common adjectives come before it: un petit frère, une grande maison, une jeune femme, un joli studio.",
+                "vi": "Phần lớn tính từ đứng sau danh từ, giống tiếng Việt: un ami drôle (một người bạn vui tính). Một vài tính từ ngắn, rất thông dụng đứng trước: un petit frère, une grande maison, une jeune femme, un joli studio."
+              }
+            },
+            {
+              "t": "compare",
+              "text": {
+                "en": "English puts adjectives before the noun (a funny friend); French usually puts them after (un ami drôle).",
+                "vi": "Tiếng Anh đặt tính từ trước danh từ (a funny friend); tiếng Pháp thường đặt sau (un ami drôle)."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "une fille sérieux",
+                  "une fille sérieuse",
+                  {
+                    "en": "-eux → -euse for a feminine noun.",
+                    "vi": "-eux → -euse với danh từ giống cái."
+                  }
+                ],
+                [
+                  "des amis sérieuxs",
+                  "des amis sérieux",
+                  {
+                    "en": "Already ends in -x: no -s.",
+                    "vi": "Đã kết thúc bằng -x: không thêm -s."
+                  }
+                ],
+                [
+                  "une sportive fille",
+                  "une fille sportive",
+                  {
+                    "en": "Most adjectives go after the noun.",
+                    "vi": "Phần lớn tính từ đứng sau danh từ."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w05d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Complete with sérieux: Ma sœur est ___.",
+              "vi": "Hoàn thành với sérieux: Ma sœur est ___."
+            },
+            "accepted": [
+              "sérieuse"
+            ],
+            "explanation": {
+              "en": "-eux → -euse.",
+              "vi": "-eux → -euse."
+            },
+            "frame": "Ma sœur est ___."
+          }
+        },
+        {
+          "id": "w05d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Complete with sportif: Ma mère est ___.",
+              "vi": "Hoàn thành với sportif: Ma mère est ___."
+            },
+            "accepted": [
+              "sportive"
+            ],
+            "explanation": {
+              "en": "-if → -ive.",
+              "vi": "-if → -ive."
+            },
+            "frame": "Ma mère est ___."
+          }
+        },
+        {
+          "id": "w05d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Complete with heureux: Mes parents sont ___.",
+              "vi": "Hoàn thành với heureux: Mes parents sont ___."
+            },
+            "accepted": [
+              "heureux"
+            ],
+            "explanation": {
+              "en": "Masculine plural of heureux: no change.",
+              "vi": "Giống đực số nhiều của heureux: không đổi."
+            },
+            "frame": "Mes parents sont ___."
+          }
+        },
+        {
+          "id": "w05d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Complete with intelligent: Mes sœurs sont ___.",
+              "vi": "Hoàn thành với intelligent: Mes sœurs sont ___."
+            },
+            "accepted": [
+              "intelligentes"
+            ],
+            "explanation": {
+              "en": "Feminine plural: intelligentes.",
+              "vi": "Giống cái số nhiều: intelligentes."
+            },
+            "frame": "Mes sœurs sont ___."
+          }
+        },
+        {
+          "id": "w05d03-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Which adjective is the same for a man and a woman?",
+              "vi": "Tính từ nào giống nhau cho nam và nữ?"
+            },
+            "options": [
+              "bavard",
+              "drôle",
+              "sportif"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "drôle already ends in -e.",
+              "vi": "drôle đã kết thúc bằng -e."
+            }
+          }
+        },
+        {
+          "id": "w05d03-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Choose the correct phrase.",
+              "vi": "Chọn cụm từ đúng."
+            },
+            "options": [
+              "une timide fille",
+              "une fille timide"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "timide goes after the noun.",
+              "vi": "timide đứng sau danh từ."
+            }
+          }
+        },
+        {
+          "id": "w05d03-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Choose the correct phrase.",
+              "vi": "Chọn cụm từ đúng."
+            },
+            "options": [
+              "un petit frère",
+              "un frère petit"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "petit is one of the short adjectives that go before the noun.",
+              "vi": "petit là một trong những tính từ ngắn đứng trước danh từ."
+            }
+          }
+        },
+        {
+          "id": "w05d03-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Translate: “a chatty (female) friend”",
+              "vi": "Dịch: “một người bạn (nữ) nói nhiều”"
+            },
+            "accepted": [
+              "une amie bavarde"
+            ],
+            "explanation": {
+              "en": "une amie bavarde — feminine, adjective after the noun.",
+              "vi": "une amie bavarde — giống cái, tính từ sau danh từ."
+            }
+          }
+        },
+        {
+          "id": "w05d03-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Listen. Is it about a man or a woman?",
+              "vi": "Nghe. Câu nói về một người nam hay nữ?"
+            },
+            "options": [
+              "a man",
+              "a woman"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[se.ʁjøz] with a final [z]: sérieuse, a woman.",
+              "vi": "[se.ʁjøz] có âm [z] cuối: sérieuse, một người nữ."
+            },
+            "audio": "Mon amie est sérieuse.",
+            "optionsVi": [
+              "một người nam",
+              "một người nữ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w05d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 17,
+        "60": 22
+      },
+      "outcomes": [
+        "o-read-family",
+        "o-adj-patterns"
+      ],
+      "title": {
+        "en": "Reading: two families",
+        "vi": "Đọc: hai gia đình"
+      },
+      "steps": [
+        {
+          "id": "w05d03-r-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Reading strategy: who is who?",
+            "vi": "Chiến lược đọc: ai là ai?"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In a text about a family, first find the people (mon père, ma sœur…), then the adjectives that describe each one. The ending of the adjective often tells you who it belongs to.",
+                "vi": "Trong một bài viết về gia đình, trước hết hãy tìm các nhân vật (mon père, ma sœur…), rồi tìm tính từ miêu tả từng người. Đuôi của tính từ thường cho bạn biết nó thuộc về ai."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w05d03-r-t1",
+          "kind": "reading",
+          "heading": {
+            "en": "Un e-mail de Linh",
+            "vi": "Un e-mail de Linh"
+          },
+          "words": 78,
+          "origin": "original",
+          "paras": [
+            "Salut Chloé !",
+            "Voici ma famille à Hanoï. Mon père est ingénieur. Il est calme et un peu sérieux. Ma mère est {{professeure de mathématiques|a-maths}} : elle est drôle et très bavarde !",
+            "Mon petit frère, Nam, a quinze ans. Il est sportif — il joue au football {{tous les jours|a-tlj}} — mais il est timide.",
+            "Ma grand-mère habite avec nous. Elle est âgée, mais très {{active|a-active}} : elle cuisine {{le meilleur|a-meilleur}} phở de Hanoï !",
+            "Le week-end, je {{téléphone à|a-tel}} ma famille. Bisous, Linh"
+          ],
+          "annotations": {
+            "a-maths": {
+              "fr": "professeure de mathématiques",
+              "en": "maths teacher",
+              "vi": "giáo viên toán",
+              "note": null
+            },
+            "a-tlj": {
+              "fr": "tous les jours",
+              "en": "every day",
+              "vi": "mỗi ngày",
+              "note": null
+            },
+            "a-active": {
+              "fr": "actif / active",
+              "en": "active",
+              "vi": "năng động",
+              "note": {
+                "en": "Same pattern as sportif / sportive.",
+                "vi": "Cùng mẫu với sportif / sportive."
+              }
+            },
+            "a-meilleur": {
+              "fr": "le meilleur",
+              "en": "the best",
+              "vi": "ngon nhất, tốt nhất",
+              "note": null
+            },
+            "a-tel": {
+              "fr": "téléphoner à",
+              "en": "to phone (someone)",
+              "vi": "gọi điện cho (ai)",
+              "note": {
+                "en": "A regular -er verb.",
+                "vi": "Một động từ nhóm -er có quy tắc."
+              }
+            }
+          }
+        },
+        {
+          "id": "w05d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "personality",
+            "prompt": {
+              "en": "What is Linh’s father like?",
+              "vi": "Bố của Linh là người thế nào?"
+            },
+            "options": [
+              "Funny and chatty",
+              "Calm and a bit serious",
+              "Sporty and shy"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Il est calme et un peu sérieux.",
+              "vi": "Il est calme et un peu sérieux."
+            },
+            "optionsVi": [
+              "Vui tính và nói nhiều",
+              "Điềm tĩnh và hơi nghiêm túc",
+              "Mê thể thao và nhút nhát"
+            ]
+          }
+        },
+        {
+          "id": "w05d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "personality",
+            "prompt": {
+              "en": "Who is chatty?",
+              "vi": "Ai nói nhiều?"
+            },
+            "options": [
+              "Linh’s mother",
+              "Nam",
+              "Linh’s grandmother"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Ma mère … elle est drôle et très bavarde.",
+              "vi": "Ma mère … elle est drôle et très bavarde."
+            },
+            "optionsVi": [
+              "Mẹ của Linh",
+              "Nam",
+              "Bà của Linh"
+            ]
+          }
+        },
+        {
+          "id": "w05d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "personality",
+            "prompt": {
+              "en": "What is Nam like?",
+              "vi": "Nam là người thế nào?"
+            },
+            "options": [
+              "Calm and serious",
+              "Chatty",
+              "Sporty but shy"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Il est sportif … mais il est timide.",
+              "vi": "Il est sportif … mais il est timide."
+            },
+            "optionsVi": [
+              "Điềm tĩnh và nghiêm túc",
+              "Nói nhiều",
+              "Mê thể thao nhưng nhút nhát"
+            ]
+          }
+        },
+        {
+          "id": "w05d03-r-t2",
+          "kind": "reading",
+          "heading": {
+            "en": "Le blog de Karim : ma famille",
+            "vi": "Le blog de Karim : ma famille"
+          },
+          "words": 72,
+          "origin": "original",
+          "paras": [
+            "Ma famille habite à Marseille. Mes parents ont un petit restaurant {{près du port|a-port}}.",
+            "Mon père est {{cuisinier|a-cuisinier}} : il est sérieux, mais très gentil. Ma mère est très {{sociable|a-sociable}} : elle parle avec {{tous les clients|a-clients}} !",
+            "J’ai deux sœurs, Nadia et Samia. Ce sont des {{jumelles|a-jumelles}} : elles ont dix-huit ans. Elles sont intelligentes et drôles.",
+            "Moi, je suis serveur dans un café à Lyon. Le restaurant, c’est une histoire de famille !"
+          ],
+          "annotations": {
+            "a-port": {
+              "fr": "près du port",
+              "en": "near the harbour",
+              "vi": "gần cảng",
+              "note": null
+            },
+            "a-cuisinier": {
+              "fr": "cuisinier / cuisinière",
+              "en": "cook, chef",
+              "vi": "đầu bếp",
+              "note": null
+            },
+            "a-sociable": {
+              "fr": "sociable",
+              "en": "sociable, outgoing",
+              "vi": "hòa đồng",
+              "note": null
+            },
+            "a-clients": {
+              "fr": "tous les clients",
+              "en": "all the customers",
+              "vi": "tất cả khách hàng",
+              "note": null
+            },
+            "a-jumelles": {
+              "fr": "des jumelles (f) / des jumeaux (m)",
+              "en": "twins",
+              "vi": "chị em sinh đôi",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w05d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "family",
+            "prompt": {
+              "en": "What do Karim’s parents have?",
+              "vi": "Bố mẹ của Karim có gì?"
+            },
+            "options": [
+              "A café in Lyon",
+              "A small restaurant in Marseille",
+              "A shop"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Mes parents ont un petit restaurant près du port.",
+              "vi": "Mes parents ont un petit restaurant près du port."
+            },
+            "optionsVi": [
+              "Một quán cà phê ở Lyon",
+              "Một nhà hàng nhỏ ở Marseille",
+              "Một cửa hàng"
+            ]
+          }
+        },
+        {
+          "id": "w05d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "family",
+            "prompt": {
+              "en": "What is special about Nadia and Samia?",
+              "vi": "Nadia và Samia có gì đặc biệt?"
+            },
+            "options": [
+              "They are twins",
+              "They are cooks",
+              "They live in Lyon"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Ce sont des jumelles : elles ont dix-huit ans.",
+              "vi": "Ce sont des jumelles : elles ont dix-huit ans."
+            },
+            "optionsVi": [
+              "Họ là chị em sinh đôi",
+              "Họ là đầu bếp",
+              "Họ sống ở Lyon"
+            ]
+          }
+        },
+        {
+          "id": "w05d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "In “Elles sont intelligentes et drôles”, why is there no extra -e on drôles?",
+              "vi": "Trong “Elles sont intelligentes et drôles”, tại sao drôles không thêm -e?"
+            },
+            "options": [
+              "It’s a mistake",
+              "drôle is only for men",
+              "drôle already ends in -e; only the plural -s is added"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "drôle → drôles: just the plural -s.",
+              "vi": "drôle → drôles: chỉ thêm -s số nhiều."
+            },
+            "optionsVi": [
+              "Đó là lỗi",
+              "drôle chỉ dùng cho nam",
+              "drôle đã kết thúc bằng -e; chỉ thêm -s số nhiều"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w05d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-adj-patterns",
+        "o-adj-position"
+      ],
+      "title": {
+        "en": "Writing and speaking: their personality",
+        "vi": "Viết và nói: tính cách của họ"
+      },
+      "steps": [
+        {
+          "id": "w05d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Like Linh, describe the personality of two people in your family (3–4 sentences, at least three adjectives).",
+            "vi": "Giống Linh, miêu tả tính cách của hai người trong gia đình bạn (3–4 câu, ít nhất ba tính từ)."
+          },
+          "model": "Ma mère est sérieuse et très gentille. Mon frère a vingt ans. Il est drôle et bavard, mais il est un peu timide avec les gens.",
+          "hints": [
+            {
+              "re": "\\b(mon|ma|mes)\\s+[a-zéèêç-]+",
+              "label": {
+                "en": "mon / ma / mes used.",
+                "vi": "Đã dùng mon / ma / mes."
+              },
+              "miss": {
+                "en": "Say who: ma mère, mon frère…",
+                "vi": "Nói là ai: ma mère, mon frère…"
+              }
+            },
+            {
+              "re": "\\b(drôles?|timides?|calmes?|sérieu(x|se|ses)|sporti(f|ve|fs|ves)|bavarde?s?|intelligente?s?|heureu(x|se|ses)|gentil(le)?s?|sympas?)\\b",
+              "label": {
+                "en": "Personality adjectives used.",
+                "vi": "Đã dùng tính từ chỉ tính cách."
+              },
+              "miss": {
+                "en": "Use adjectives from today: drôle, sérieux, sportif…",
+                "vi": "Dùng tính từ hôm nay: drôle, sérieux, sportif…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Each adjective agrees: -euse, -ive, -e, plural -s.",
+              "vi": "Mỗi tính từ đều hòa hợp: -euse, -ive, -e, số nhiều -s."
+            },
+            {
+              "en": "Adjectives after the noun, except petit, grand, jeune, joli.",
+              "vi": "Tính từ sau danh từ, trừ petit, grand, jeune, joli."
+            }
+          ]
+        },
+        {
+          "id": "w05d03-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "A friend asks about your best friend (meilleur ami / meilleure amie). Give two adjectives.",
+            "vi": "Một người bạn hỏi về bạn thân của bạn (meilleur ami / meilleure amie). Đưa ra hai tính từ."
+          },
+          "question": "Et ta meilleure amie ? Ou ton meilleur ami ?",
+          "reference": "Ma meilleure amie est drôle et très intelligente."
+        }
+      ]
+    },
+    {
+      "id": "w05d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-adj-patterns"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w05d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Match each masculine form with its feminine.",
+              "vi": "Nối mỗi dạng giống đực với dạng giống cái."
+            },
+            "pairs": [
+              [
+                "sérieux",
+                {
+                  "en": "sérieuse",
+                  "vi": "sérieuse"
+                }
+              ],
+              [
+                "sportif",
+                {
+                  "en": "sportive",
+                  "vi": "sportive"
+                }
+              ],
+              [
+                "gentil",
+                {
+                  "en": "gentille",
+                  "vi": "gentille"
+                }
+              ],
+              [
+                "petit",
+                {
+                  "en": "petite",
+                  "vi": "petite"
+                }
+              ],
+              [
+                "drôle",
+                {
+                  "en": "drôle",
+                  "vi": "drôle"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "-eux → -euse, -if → -ive, -il → -ille, + e; -e stays.",
+              "vi": "-eux → -euse, -if → -ive, -il → -ille, + e; -e giữ nguyên."
+            }
+          }
+        },
+        {
+          "id": "w05d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Mes cousins sont très …",
+              "vi": "Mes cousins sont très …"
+            },
+            "options": [
+              "heureuses",
+              "heureux",
+              "heureuse"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Masculine plural: heureux.",
+              "vi": "Giống đực số nhiều: heureux."
+            }
+          }
+        },
+        {
+          "id": "w05d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Review from day 1: Karim et … sœurs",
+              "vi": "Ôn ngày 1: Karim et … sœurs"
+            },
+            "options": [
+              "ses",
+              "sa",
+              "son"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Plural: ses sœurs.",
+              "vi": "Số nhiều: ses sœurs."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

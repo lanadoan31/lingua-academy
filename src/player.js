@@ -109,7 +109,7 @@
     if (!v) return `<p>${t('flash.missing')}</p>`;
     const card = A.S.cards[desc.card];
     const head = desc.learn && !(card && card.reps) ? t('flash.new') : t('flash.review');
-    const art = v.article ? (/^[aeiouyhéèêâ]/i.test(v.fr) ? 'l’' : v.article + ' ') : '';
+    const art = v.article ? (v.article === 'l’' ? 'l’' : v.article + ' ') : '';
     let out = `<p class="kicker">${head}</p><div class="card flash"><div class="word" lang="fr"><span class="art">${h(art)}</span>${frt(v.fr)}</div>`;
     if (v.ipa) out += `<div class="ipa">[${h(v.ipa)}]</div>`;
     const meta = [v.gender ? (v.gender === 'm' ? t('flash.masc') : t('flash.fem')) : '', v.pos ? t('pos.' + v.pos.split(' ')[0]) : ''].filter(Boolean).join(' · ');

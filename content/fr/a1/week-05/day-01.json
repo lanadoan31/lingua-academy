@@ -1,0 +1,1294 @@
+{
+  "id": "fr-a1-w05-d01",
+  "language": "fr",
+  "level": "a1",
+  "week": 5,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "No language corrections after re-reading. Checked the son / sa rule (examples where the owner’s sex and the noun’s gender differ), liaison with mon / mes, and the Vietnamese kinship terms for oncle / tante. Hanoi without diaeresis accepted in the dictation."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "My family: mon, ma, mes",
+    "vi": "Gia đình tôi: mon, ma, mes"
+  },
+  "prerequisites": [
+    "fr-a1-w04-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-fam-words",
+      "en": "Name the members of a family.",
+      "vi": "Gọi tên các thành viên trong gia đình."
+    },
+    {
+      "id": "o-poss-sing",
+      "en": "Use mon / ma / mes, ton / ta / tes and son / sa / ses correctly.",
+      "vi": "Dùng đúng mon / ma / mes, ton / ta / tes và son / sa / ses."
+    },
+    {
+      "id": "o-son-sa",
+      "en": "Know that son / sa agree with the thing owned, not with the owner.",
+      "vi": "Biết rằng son / sa hòa hợp với vật được sở hữu, không phải với người sở hữu."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-famille",
+      "fr": "famille",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "familles",
+      "ipa": "fa.mij",
+      "en": "family",
+      "vi": "gia đình",
+      "ex": {
+        "fr": "Ma famille habite à Hanoï.",
+        "en": "My family lives in Hanoi.",
+        "vi": "Gia đình tôi sống ở Hà Nội."
+      },
+      "note": {
+        "en": "-ille sounds [ij], as in fille.",
+        "vi": "-ille đọc là [ij], như trong fille."
+      }
+    },
+    {
+      "id": "v-pere",
+      "fr": "père",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "pères",
+      "ipa": "pɛʁ",
+      "en": "father",
+      "vi": "bố, cha",
+      "ex": {
+        "fr": "Mon père est ingénieur.",
+        "en": "My father is an engineer.",
+        "vi": "Bố tôi là kỹ sư."
+      },
+      "note": null
+    },
+    {
+      "id": "v-mere",
+      "fr": "mère",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "mères",
+      "ipa": "mɛʁ",
+      "en": "mother",
+      "vi": "mẹ",
+      "ex": {
+        "fr": "Ma mère est professeure.",
+        "en": "My mother is a teacher.",
+        "vi": "Mẹ tôi là giáo viên."
+      },
+      "note": null
+    },
+    {
+      "id": "v-parent",
+      "fr": "parent",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "parents",
+      "ipa": "pa.ʁɑ̃",
+      "en": "parent; (plural) parents",
+      "vi": "bố hoặc mẹ; (số nhiều) bố mẹ",
+      "ex": {
+        "fr": "Mes parents habitent à Hué.",
+        "en": "My parents live in Hue.",
+        "vi": "Bố mẹ tôi sống ở Huế."
+      },
+      "note": {
+        "en": "Mostly used in the plural: mes parents = my mother and father.",
+        "vi": "Thường dùng ở số nhiều: mes parents = bố mẹ tôi."
+      }
+    },
+    {
+      "id": "v-fils",
+      "fr": "fils",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "fils",
+      "ipa": "fis",
+      "en": "son",
+      "vi": "con trai",
+      "ex": {
+        "fr": "Ils ont un fils et une fille.",
+        "en": "They have a son and a daughter.",
+        "vi": "Họ có một con trai và một con gái."
+      },
+      "note": {
+        "en": "The l is silent and the s is pronounced: [fis]. Same form in the plural.",
+        "vi": "Chữ l không đọc và chữ s được đọc: [fis]. Số nhiều giữ nguyên."
+      }
+    },
+    {
+      "id": "v-mari",
+      "fr": "mari",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "maris",
+      "ipa": "ma.ʁi",
+      "en": "husband",
+      "vi": "chồng",
+      "ex": {
+        "fr": "Son mari est médecin.",
+        "en": "Her husband is a doctor.",
+        "vi": "Chồng cô ấy là bác sĩ."
+      },
+      "note": {
+        "en": "For “wife”, French uses femme (also “woman”): sa femme.",
+        "vi": "Để nói “vợ”, tiếng Pháp dùng femme (cũng có nghĩa “người phụ nữ”): sa femme."
+      }
+    },
+    {
+      "id": "v-grandpere",
+      "fr": "grand-père",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "grands-pères",
+      "ipa": "ɡʁɑ̃.pɛʁ",
+      "en": "grandfather",
+      "vi": "ông",
+      "ex": {
+        "fr": "Mon grand-père a quatre-vingts ans.",
+        "en": "My grandfather is eighty.",
+        "vi": "Ông tôi tám mươi tuổi."
+      },
+      "note": {
+        "en": "Plural: grands-pères — both parts change. (quatre-vingts = 80: numbers above 69 come in week 6.)",
+        "vi": "Số nhiều: grands-pères — cả hai phần đều đổi. (quatre-vingts = 80: các số trên 69 sẽ học ở tuần 6.)"
+      }
+    },
+    {
+      "id": "v-grandmere",
+      "fr": "grand-mère",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "grands-mères",
+      "ipa": "ɡʁɑ̃.mɛʁ",
+      "en": "grandmother",
+      "vi": "bà",
+      "ex": {
+        "fr": "Ma grand-mère cuisine très bien.",
+        "en": "My grandmother cooks very well.",
+        "vi": "Bà tôi nấu ăn rất ngon."
+      },
+      "note": {
+        "en": "grand stays without -e here: la grand-mère.",
+        "vi": "Ở đây grand không thêm -e: la grand-mère."
+      }
+    },
+    {
+      "id": "v-oncle",
+      "fr": "oncle",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "oncles",
+      "ipa": "ɔ̃kl",
+      "en": "uncle",
+      "vi": "chú, bác, cậu, dượng",
+      "ex": {
+        "fr": "Mon oncle habite à Paris.",
+        "en": "My uncle lives in Paris.",
+        "vi": "Chú tôi sống ở Paris."
+      },
+      "note": {
+        "en": "One French word for all of Vietnamese chú, bác, cậu, dượng.",
+        "vi": "Một từ tiếng Pháp cho tất cả chú, bác, cậu, dượng trong tiếng Việt."
+      }
+    },
+    {
+      "id": "v-tante",
+      "fr": "tante",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "tantes",
+      "ipa": "tɑ̃t",
+      "en": "aunt",
+      "vi": "cô, dì, thím, mợ, bác gái",
+      "ex": {
+        "fr": "Ma tante a deux enfants.",
+        "en": "My aunt has two children.",
+        "vi": "Cô tôi có hai người con."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w05d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-fam-words"
+      ],
+      "title": {
+        "en": "New words: the family",
+        "vi": "Từ mới: gia đình"
+      },
+      "words": [
+        "v-famille",
+        "v-pere",
+        "v-mere",
+        "v-parent",
+        "v-fils",
+        "v-mari",
+        "v-grandpere",
+        "v-grandmere",
+        "v-oncle",
+        "v-tante"
+      ],
+      "steps": [
+        {
+          "id": "w05d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "family",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le père",
+                {
+                  "en": "the father",
+                  "vi": "bố"
+                }
+              ],
+              [
+                "la mère",
+                {
+                  "en": "the mother",
+                  "vi": "mẹ"
+                }
+              ],
+              [
+                "le fils",
+                {
+                  "en": "the son",
+                  "vi": "con trai"
+                }
+              ],
+              [
+                "le mari",
+                {
+                  "en": "the husband",
+                  "vi": "chồng"
+                }
+              ],
+              [
+                "la grand-mère",
+                {
+                  "en": "the grandmother",
+                  "vi": "bà"
+                }
+              ],
+              [
+                "l’oncle",
+                {
+                  "en": "the uncle",
+                  "vi": "chú, bác, cậu"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w05d01-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "family",
+            "prompt": {
+              "en": "Your father’s sister is your…",
+              "vi": "Chị hoặc em gái của bố bạn là…"
+            },
+            "options": [
+              "tante",
+              "mère",
+              "grand-mère"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "la tante — the aunt.",
+              "vi": "la tante — cô."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w05d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 15,
+        "60": 19
+      },
+      "outcomes": [
+        "o-poss-sing",
+        "o-son-sa"
+      ],
+      "title": {
+        "en": "Grammar: my, your, his and her",
+        "vi": "Ngữ pháp: của tôi, của bạn, của anh ấy, của cô ấy"
+      },
+      "grammarTopic": {
+        "id": "g-possessives-1",
+        "level": "a1",
+        "title": {
+          "en": "Possessive adjectives: mon, ton, son",
+          "vi": "Tính từ sở hữu: mon, ton, son"
+        }
+      },
+      "steps": [
+        {
+          "id": "w05d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Three forms for each person",
+            "vi": "Ba dạng cho mỗi ngôi"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can talk about your family and other people’s families.",
+                "vi": "Cuối bài, bạn có thể nói về gia đình mình và gia đình người khác."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "A possessive adjective comes before the noun, like an article, and agrees with that noun: masculine, feminine or plural.",
+                "vi": "Tính từ sở hữu đứng trước danh từ, giống như mạo từ, và hòa hợp với danh từ đó: giống đực, giống cái hay số nhiều."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Owner",
+                  "vi": "Người sở hữu"
+                },
+                {
+                  "en": "Masculine",
+                  "vi": "Giống đực"
+                },
+                {
+                  "en": "Feminine",
+                  "vi": "Giống cái"
+                },
+                {
+                  "en": "Plural",
+                  "vi": "Số nhiều"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "je (my)",
+                    "vi": "je (của tôi)"
+                  },
+                  "mon père",
+                  "ma mère",
+                  "mes parents"
+                ],
+                [
+                  {
+                    "en": "tu (your)",
+                    "vi": "tu (của bạn)"
+                  },
+                  "ton père",
+                  "ta mère",
+                  "tes parents"
+                ],
+                [
+                  {
+                    "en": "il / elle (his / her)",
+                    "vi": "il / elle (của anh ấy / cô ấy)"
+                  },
+                  "son père",
+                  "sa mère",
+                  "ses parents"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Before a feminine noun starting with a vowel or silent h, use mon / ton / son so the words link: mon amie [mɔ̃.n‿a.mi], ton école, son adresse.",
+                "vi": "Trước danh từ giống cái bắt đầu bằng nguyên âm hoặc h câm, dùng mon / ton / son để nối âm: mon amie [mɔ̃.n‿a.mi], ton école, son adresse."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w05d01-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "His or her? Look at the noun, not the person",
+            "vi": "Của anh ấy hay của cô ấy? Nhìn danh từ, không nhìn người"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "son, sa and ses agree with the thing or person owned. They do not show whether the owner is a man or a woman.",
+                "vi": "son, sa và ses hòa hợp với vật hoặc người được sở hữu. Chúng không cho biết người sở hữu là nam hay nữ."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Minh et sa sœur",
+                  {
+                    "en": "Minh and his sister (sœur is feminine)",
+                    "vi": "Minh và em gái của anh ấy (sœur là giống cái)"
+                  }
+                ],
+                [
+                  "Léa et son père",
+                  {
+                    "en": "Léa and her father (père is masculine)",
+                    "vi": "Léa và bố của cô ấy (père là giống đực)"
+                  }
+                ],
+                [
+                  "Linh et ses parents",
+                  {
+                    "en": "Linh and her parents (plural)",
+                    "vi": "Linh và bố mẹ của cô ấy (số nhiều)"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "compare",
+              "text": {
+                "en": "English chooses his or her by the owner. French chooses son or sa by the noun that follows. Vietnamese says của anh ấy / của cô ấy after the noun — French puts son / sa before it.",
+                "vi": "Tiếng Anh chọn his hay her theo người sở hữu. Tiếng Pháp chọn son hay sa theo danh từ đi sau. Tiếng Việt nói của anh ấy / của cô ấy sau danh từ — tiếng Pháp đặt son / sa trước danh từ."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Léa et sa père",
+                  "Léa et son père",
+                  {
+                    "en": "père is masculine → son, even though Léa is a woman.",
+                    "vi": "père là giống đực → son, dù Léa là nữ."
+                  }
+                ],
+                [
+                  "ma amie",
+                  "mon amie",
+                  {
+                    "en": "Before a vowel: mon, ton, son.",
+                    "vi": "Trước nguyên âm: mon, ton, son."
+                  }
+                ],
+                [
+                  "mes frère",
+                  "mes frères",
+                  {
+                    "en": "After mes / tes / ses, the noun is plural too.",
+                    "vi": "Sau mes / tes / ses, danh từ cũng ở số nhiều."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w05d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "my: ___ mère",
+              "vi": "của tôi: ___ mère"
+            },
+            "accepted": [
+              "ma"
+            ],
+            "explanation": {
+              "en": "mère is feminine: ma mère.",
+              "vi": "mère là giống cái: ma mère."
+            },
+            "frame": "___ mère"
+          }
+        },
+        {
+          "id": "w05d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "my: ___ parents",
+              "vi": "của tôi: ___ parents"
+            },
+            "accepted": [
+              "mes"
+            ],
+            "explanation": {
+              "en": "Plural: mes parents.",
+              "vi": "Số nhiều: mes parents."
+            },
+            "frame": "___ parents"
+          }
+        },
+        {
+          "id": "w05d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "your (tu): ___ oncle",
+              "vi": "của bạn (tu): ___ oncle"
+            },
+            "accepted": [
+              "ton"
+            ],
+            "explanation": {
+              "en": "oncle is masculine: ton oncle.",
+              "vi": "oncle là giống đực: ton oncle."
+            },
+            "frame": "___ oncle"
+          }
+        },
+        {
+          "id": "w05d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "my: ___ amie Chloé",
+              "vi": "của tôi: ___ amie Chloé"
+            },
+            "accepted": [
+              "mon"
+            ],
+            "explanation": {
+              "en": "amie is feminine but starts with a vowel: mon amie.",
+              "vi": "amie là giống cái nhưng bắt đầu bằng nguyên âm: mon amie."
+            },
+            "frame": "___ amie Chloé"
+          }
+        },
+        {
+          "id": "w05d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Minh and his sister: Minh et … sœur",
+              "vi": "Minh và em gái của anh ấy: Minh et … sœur"
+            },
+            "options": [
+              "son",
+              "sa",
+              "ses"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "sœur is feminine: sa sœur — even though Minh is a man.",
+              "vi": "sœur là giống cái: sa sœur — dù Minh là nam."
+            }
+          }
+        },
+        {
+          "id": "w05d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Léa and her father: Léa et … père",
+              "vi": "Léa và bố của cô ấy: Léa et … père"
+            },
+            "options": [
+              "sa",
+              "ses",
+              "son"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "père is masculine: son père — even though Léa is a woman.",
+              "vi": "père là giống đực: son père — dù Léa là nữ."
+            }
+          }
+        },
+        {
+          "id": "w05d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Sofia and her parents: Sofia et … parents",
+              "vi": "Sofia và bố mẹ của cô ấy: Sofia et … parents"
+            },
+            "options": [
+              "ses",
+              "son",
+              "sa"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Plural: ses parents.",
+              "vi": "Số nhiều: ses parents."
+            }
+          }
+        },
+        {
+          "id": "w05d01-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Translate: “his mother”",
+              "vi": "Dịch: “mẹ của anh ấy”"
+            },
+            "accepted": [
+              "sa mère"
+            ],
+            "explanation": {
+              "en": "sa mère — mère is feminine.",
+              "vi": "sa mère — mère là giống cái."
+            }
+          }
+        },
+        {
+          "id": "w05d01-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Translate: “her husband”",
+              "vi": "Dịch: “chồng của cô ấy”"
+            },
+            "accepted": [
+              "son mari"
+            ],
+            "explanation": {
+              "en": "son mari — mari is masculine.",
+              "vi": "son mari — mari là giống đực."
+            }
+          }
+        },
+        {
+          "id": "w05d01-g-e10",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Put the words in order: “My parents live in Hanoi.”",
+              "vi": "Sắp xếp các từ: “Bố mẹ tôi sống ở Hà Nội.”"
+            },
+            "tokens": [
+              "habitent",
+              "Hanoï",
+              "Mes",
+              "à",
+              "parents"
+            ],
+            "answer": [
+              "Mes",
+              "parents",
+              "habitent",
+              "à",
+              "Hanoï"
+            ],
+            "explanation": {
+              "en": "Mes parents habitent à Hanoï. — plural subject, so -ent.",
+              "vi": "Mes parents habitent à Hanoï. — chủ ngữ số nhiều, nên đuôi -ent."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w05d01-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-poss-sing"
+      ],
+      "title": {
+        "en": "Pronunciation: mon, ma, mes and liaison",
+        "vi": "Phát âm: mon, ma, mes và nối âm"
+      },
+      "steps": [
+        {
+          "id": "w05d01-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Hear the difference",
+            "vi": "Nghe sự khác nhau"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "The vowel tells you which form you hear: mon [ɔ̃] (nasal), ma [a], mes [e]. Before a vowel, mon / ton / son link with [n], and mes / tes / ses link with [z].",
+                "vi": "Nguyên âm cho bạn biết đó là dạng nào: mon [ɔ̃] (âm mũi), ma [a], mes [e]. Trước nguyên âm, mon / ton / son nối âm bằng [n], còn mes / tes / ses nối âm bằng [z]."
+              }
+            },
+            {
+              "t": "say",
+              "items": [
+                [
+                  "mon père",
+                  "mɔ̃ pɛʁ"
+                ],
+                [
+                  "ma mère",
+                  "ma mɛʁ"
+                ],
+                [
+                  "mes parents",
+                  "me pa.ʁɑ̃"
+                ],
+                [
+                  "mon oncle",
+                  "mɔ̃.n‿ɔ̃kl"
+                ],
+                [
+                  "mes enfants",
+                  "me.z‿ɑ̃.fɑ̃"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "fils [fis] and fille [fij] sound different: the s of fils is pronounced, its l is silent.",
+                "vi": "fils [fis] và fille [fij] nghe khác nhau: chữ s của fils được đọc, chữ l thì không."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w05d01-p-rep",
+          "kind": "repeat",
+          "heading": {
+            "en": "Listen and repeat",
+            "vi": "Nghe và nhắc lại"
+          },
+          "items": [
+            {
+              "fr": "mon père, ma mère, mes parents",
+              "ipa": "mɔ̃ pɛʁ ma mɛʁ me pa.ʁɑ̃"
+            },
+            {
+              "fr": "mon oncle et ma tante",
+              "ipa": "mɔ̃.n‿ɔ̃kl e ma tɑ̃t"
+            },
+            {
+              "fr": "son fils et sa fille",
+              "ipa": "sɔ̃ fis e sa fij"
+            },
+            {
+              "fr": "Mes enfants habitent à Lyon.",
+              "ipa": "me.z‿ɑ̃.fɑ̃ a.bit a ljɔ̃"
+            }
+          ]
+        },
+        {
+          "id": "w05d01-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Listen. Which do you hear?",
+              "vi": "Nghe. Bạn nghe thấy gì?"
+            },
+            "options": [
+              "ton oncle",
+              "son oncle",
+              "mon oncle"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "[mɔ̃.n‿ɔ̃kl]: mon oncle.",
+              "vi": "[mɔ̃.n‿ɔ̃kl]: mon oncle."
+            },
+            "audio": "C’est mon oncle."
+          }
+        },
+        {
+          "id": "w05d01-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Listen. One child or several?",
+              "vi": "Nghe. Một người con hay nhiều người con?"
+            },
+            "options": [
+              "one",
+              "several"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[se.z‿ɑ̃.fɑ̃]: ses enfants, with liaison [z].",
+              "vi": "[se.z‿ɑ̃.fɑ̃]: ses enfants, có nối âm [z]."
+            },
+            "audio": "Ses enfants habitent à Paris.",
+            "optionsVi": [
+              "một",
+              "nhiều"
+            ]
+          }
+        },
+        {
+          "id": "w05d01-p-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "family",
+            "prompt": {
+              "en": "Listen. Son or daughter?",
+              "vi": "Nghe. Con trai hay con gái?"
+            },
+            "options": [
+              "son (fils)",
+              "daughter (fille)"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[fis]: le fils, with a pronounced s.",
+              "vi": "[fis]: le fils, chữ s được đọc."
+            },
+            "audio": "C’est son fils.",
+            "optionsVi": [
+              "con trai (fils)",
+              "con gái (fille)"
+            ]
+          }
+        },
+        {
+          "id": "w05d01-p-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "liaison",
+            "prompt": {
+              "en": "How is mon amie pronounced?",
+              "vi": "mon amie được đọc thế nào?"
+            },
+            "options": [
+              "[mɔ̃ a.mi]",
+              "[mɔ̃.n‿a.mi]",
+              "[ma a.mi]"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Liaison with [n]: [mɔ̃.n‿a.mi].",
+              "vi": "Nối âm với [n]: [mɔ̃.n‿a.mi]."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w05d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-fam-words",
+        "o-poss-sing"
+      ],
+      "title": {
+        "en": "Listening: a family photo",
+        "vi": "Nghe: một tấm ảnh gia đình"
+      },
+      "steps": [
+        {
+          "id": "w05d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Linh’s photo",
+            "vi": "Tấm ảnh của Linh"
+          },
+          "context": {
+            "en": "After class, Sofia sees a photo on Linh’s phone.",
+            "vi": "Sau giờ học, Sofia nhìn thấy một tấm ảnh trên điện thoại của Linh."
+          },
+          "lines": [
+            {
+              "sp": "Sofia",
+              "fr": "C’est ta famille ?",
+              "en": "Is that your family?",
+              "vi": "Đây là gia đình bạn à?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Oui ! Voici mon père et ma mère. Mon père est ingénieur et ma mère est professeure.",
+              "en": "Yes! Here are my father and my mother. My father is an engineer and my mother is a teacher.",
+              "vi": "Ừ! Đây là bố và mẹ mình. Bố mình là kỹ sư còn mẹ mình là giáo viên."
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Et le garçon, c’est ton frère ?",
+              "en": "And the boy, is he your brother?",
+              "vi": "Còn cậu bé, là em trai bạn à?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Oui, c’est mon frère, Nam. Il a quinze ans.",
+              "en": "Yes, that’s my brother, Nam. He’s fifteen.",
+              "vi": "Ừ, đó là em trai mình, Nam. Em ấy mười lăm tuổi."
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Tes parents habitent à Hanoï ?",
+              "en": "Do your parents live in Hanoi?",
+              "vi": "Bố mẹ bạn sống ở Hà Nội à?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Oui, avec mon frère et ma grand-mère.",
+              "en": "Yes, with my brother and my grandmother.",
+              "vi": "Ừ, cùng với em trai và bà mình."
+            }
+          ]
+        },
+        {
+          "id": "w05d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "professions",
+            "prompt": {
+              "en": "What does Linh’s mother do?",
+              "vi": "Mẹ của Linh làm nghề gì?"
+            },
+            "options": [
+              "She is an engineer",
+              "She is a teacher",
+              "She is a doctor"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "ma mère est professeure.",
+              "vi": "ma mère est professeure."
+            },
+            "optionsVi": [
+              "Bà là kỹ sư",
+              "Bà là giáo viên",
+              "Bà là bác sĩ"
+            ]
+          }
+        },
+        {
+          "id": "w05d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "family",
+            "prompt": {
+              "en": "Who lives with Linh’s parents?",
+              "vi": "Ai sống cùng bố mẹ của Linh?"
+            },
+            "options": [
+              "Her brother and her grandmother",
+              "Her uncle and her aunt",
+              "Her sister"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "avec mon frère et ma grand-mère.",
+              "vi": "avec mon frère et ma grand-mère."
+            },
+            "optionsVi": [
+              "Em trai và bà của cô ấy",
+              "Chú và cô của cô ấy",
+              "Chị gái của cô ấy"
+            ]
+          }
+        },
+        {
+          "id": "w05d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Mes parents habitent à Hanoï.",
+              "Mes parents habitent à Hanoi."
+            ],
+            "explanation": {
+              "en": "mes parents (plural) → habitent. Hanoï has a diaeresis on the i in French.",
+              "vi": "mes parents (số nhiều) → habitent. Trong tiếng Pháp, Hanoï có dấu hai chấm trên chữ i."
+            },
+            "audio": "Mes parents habitent à Hanoï.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w05d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-fam-words",
+        "o-poss-sing"
+      ],
+      "title": {
+        "en": "Writing and speaking: your family",
+        "vi": "Viết và nói: gia đình bạn"
+      },
+      "steps": [
+        {
+          "id": "w05d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write 3–4 sentences about your family: who they are, where they live, what they do.",
+            "vi": "Viết 3–4 câu về gia đình bạn: họ là ai, sống ở đâu, làm nghề gì."
+          },
+          "model": "Ma famille habite à Hué. Mon père est médecin et ma mère est vendeuse. J’ai une sœur. Ma sœur a seize ans et elle étudie l’anglais.",
+          "hints": [
+            {
+              "re": "\\b(mon|ma|mes)\\s+[a-zéèêç-]+",
+              "label": {
+                "en": "mon / ma / mes used.",
+                "vi": "Đã dùng mon / ma / mes."
+              },
+              "miss": {
+                "en": "Use mon, ma or mes: ma mère, mon père, mes parents…",
+                "vi": "Dùng mon, ma hoặc mes: ma mère, mon père, mes parents…"
+              }
+            },
+            {
+              "re": "\\b(père|mère|parents|frère|sœur|soeur|grand-mère|grand-père|oncle|tante|fils|fille|mari|femme)\\b",
+              "label": {
+                "en": "Family words used.",
+                "vi": "Đã dùng từ chỉ gia đình."
+              },
+              "miss": {
+                "en": "Name family members: père, mère, frère…",
+                "vi": "Gọi tên người trong gia đình: père, mère, frère…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "ma before a feminine noun, mon before a masculine noun or a vowel, mes before a plural.",
+              "vi": "ma trước danh từ giống cái, mon trước danh từ giống đực hoặc nguyên âm, mes trước số nhiều."
+            },
+            {
+              "en": "Jobs after est have no article: Mon père est médecin.",
+              "vi": "Nghề nghiệp sau est không có mạo từ: Mon père est médecin."
+            },
+            {
+              "en": "Plural subjects take -ent: mes parents habitent.",
+              "vi": "Chủ ngữ số nhiều đi với -ent: mes parents habitent."
+            }
+          ]
+        },
+        {
+          "id": "w05d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "A classmate asks where your parents live. Answer and add one more fact.",
+            "vi": "Một bạn cùng lớp hỏi bố mẹ bạn sống ở đâu. Trả lời và thêm một thông tin."
+          },
+          "question": "Tes parents habitent où ?",
+          "reference": "Mes parents habitent à Hanoï. Mon père est ingénieur."
+        }
+      ]
+    },
+    {
+      "id": "w05d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-poss-sing",
+        "o-son-sa"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w05d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Match each phrase with its meaning.",
+              "vi": "Nối mỗi cụm từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "ma tante",
+                {
+                  "en": "my aunt",
+                  "vi": "cô của tôi"
+                }
+              ],
+              [
+                "ton père",
+                {
+                  "en": "your father",
+                  "vi": "bố của bạn"
+                }
+              ],
+              [
+                "ses enfants",
+                {
+                  "en": "his / her children",
+                  "vi": "các con của anh ấy / cô ấy"
+                }
+              ],
+              [
+                "mon amie",
+                {
+                  "en": "my (female) friend",
+                  "vi": "bạn (nữ) của tôi"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "ma + feminine, mon + masculine or vowel, ses + plural.",
+              "vi": "ma + giống cái, mon + giống đực hoặc nguyên âm, ses + số nhiều."
+            }
+          }
+        },
+        {
+          "id": "w05d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Review from week 4: Mon oncle et ma tante … à Paris.",
+              "vi": "Ôn tuần 4: Mon oncle et ma tante … à Paris."
+            },
+            "options": [
+              "habite",
+              "habitent",
+              "habitons"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Two people = ils: habitent.",
+              "vi": "Hai người = ils: habitent."
+            }
+          }
+        },
+        {
+          "id": "w05d01-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Translate: “her son”",
+              "vi": "Dịch: “con trai của cô ấy”"
+            },
+            "accepted": [
+              "son fils"
+            ],
+            "explanation": {
+              "en": "son fils — fils is masculine.",
+              "vi": "son fils — fils là giống đực."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

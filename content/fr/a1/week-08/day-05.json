@@ -1,0 +1,1097 @@
+{
+  "id": "fr-a1-w08-d05",
+  "language": "fr",
+  "level": "a1",
+  "week": 8,
+  "day": 5,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "The spelling note on dessert wrongly said “one s” and its Vietnamese version was garbled; rewritten (two s’s; désert = desert). Answers rebalanced (75% → 38%). Checked: entrée = starter in France; service included, tip optional; carafe d’eau free."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "At the restaurant: ordering a meal",
+    "vi": "Ở nhà hàng: gọi món"
+  },
+  "prerequisites": [
+    "fr-a1-w08-d04"
+  ],
+  "outcomes": [
+    {
+      "id": "o-prendre",
+      "en": "Conjugate prendre and use it to order.",
+      "vi": "Chia động từ prendre và dùng nó để gọi món."
+    },
+    {
+      "id": "o-order",
+      "en": "Order a starter, a main course, a dessert and a drink politely.",
+      "vi": "Gọi món khai vị, món chính, tráng miệng và đồ uống một cách lịch sự."
+    },
+    {
+      "id": "o-restaurant-ask",
+      "en": "Ask what there is, ask for the bill and answer a waiter’s questions.",
+      "vi": "Hỏi quán có gì, xin hóa đơn và trả lời câu hỏi của người phục vụ."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-prendre",
+      "fr": "prendre",
+      "pos": "verb",
+      "ipa": "pʁɑ̃dʁ",
+      "en": "to take; to have (food, drink)",
+      "vi": "lấy; dùng (đồ ăn, thức uống)",
+      "ex": {
+        "fr": "Je prends un café, s’il vous plaît.",
+        "en": "I’ll have a coffee, please.",
+        "vi": "Cho tôi một ly cà phê."
+      },
+      "conj": {
+        "en": "je prends, tu prends, il/elle/on prend, nous prenons, vous prenez, ils/elles prennent",
+        "vi": "je prends, tu prends, il/elle/on prend, nous prenons, vous prenez, ils/elles prennent"
+      },
+      "note": {
+        "en": "Irregular. ils prennent has two n’s: [pʁɛn].",
+        "vi": "Bất quy tắc. ils prennent có hai chữ n: [pʁɛn]."
+      }
+    },
+    {
+      "id": "v-entree",
+      "fr": "entrée",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "entrées",
+      "ipa": "ɑ̃.tʁe",
+      "en": "starter (first course); entrance",
+      "vi": "món khai vị; lối vào",
+      "ex": {
+        "fr": "En entrée, je prends la salade.",
+        "en": "As a starter, I’ll have the salad.",
+        "vi": "Món khai vị, tôi chọn món salad."
+      },
+      "note": {
+        "en": "In France, the entrée is the starter, not the main course (as in the US).",
+        "vi": "Ở Pháp, entrée là món khai vị, không phải món chính (như ở Mỹ)."
+      }
+    },
+    {
+      "id": "v-plat",
+      "fr": "plat",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "plats",
+      "ipa": "pla",
+      "en": "main course; dish",
+      "vi": "món chính; món ăn",
+      "ex": {
+        "fr": "Le plat du jour, c’est le poisson.",
+        "en": "The dish of the day is fish.",
+        "vi": "Món của ngày hôm nay là cá."
+      },
+      "note": {
+        "en": "le plat du jour = today’s special.",
+        "vi": "le plat du jour = món đặc biệt hôm nay."
+      }
+    },
+    {
+      "id": "v-dessert",
+      "fr": "dessert",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "desserts",
+      "ipa": "de.sɛʁ",
+      "en": "dessert",
+      "vi": "món tráng miệng",
+      "ex": {
+        "fr": "Comme dessert, une tarte aux pommes.",
+        "en": "For dessert, an apple tart.",
+        "vi": "Món tráng miệng, một bánh tart táo."
+      },
+      "note": {
+        "en": "Two s’s: dessert [de.sɛʁ]. Don’t confuse it with désert (one s, an accent, [de.zɛʁ]), which means desert.",
+        "vi": "Hai chữ s: dessert [de.sɛʁ]. Đừng nhầm với désert (một chữ s, có dấu, đọc [de.zɛʁ]), nghĩa là sa mạc."
+      }
+    },
+    {
+      "id": "v-addition",
+      "fr": "addition",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "additions",
+      "ipa": "a.di.sjɔ̃",
+      "en": "bill (in a restaurant)",
+      "vi": "hóa đơn (ở nhà hàng)",
+      "ex": {
+        "fr": "L’addition, s’il vous plaît !",
+        "en": "The bill, please!",
+        "vi": "Làm ơn cho xin hóa đơn!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-comme",
+      "fr": "comme",
+      "pos": "adverb",
+      "ipa": "kɔm",
+      "en": "as, for (a type); like",
+      "vi": "làm món…, về… (loại gì); giống như",
+      "ex": {
+        "fr": "Qu’est-ce que vous avez comme desserts ?",
+        "en": "What do you have for dessert?",
+        "vi": "Quán có những món tráng miệng gì?"
+      },
+      "note": {
+        "en": "You know comme toi (like you).",
+        "vi": "Bạn đã biết comme toi (giống bạn)."
+      }
+    },
+    {
+      "id": "v-bonappetit",
+      "fr": "Bon appétit !",
+      "pos": "expression",
+      "ipa": "bɔ.n‿a.pe.ti",
+      "en": "Enjoy your meal!",
+      "vi": "Chúc ngon miệng!",
+      "ex": {
+        "fr": "Voilà vos plats. Bon appétit !",
+        "en": "Here are your dishes. Enjoy your meal!",
+        "vi": "Món của quý khách đây. Chúc ngon miệng!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-surplace",
+      "fr": "Sur place ou à emporter ?",
+      "pos": "expression",
+      "ipa": "syʁ plas u a ɑ̃.pɔʁ.te",
+      "en": "To eat in or to take away?",
+      "vi": "Ăn tại chỗ hay mang đi?",
+      "ex": {
+        "fr": "— Sur place ou à emporter ? — À emporter, s’il vous plaît.",
+        "en": "— Eat in or take away? — Take away, please.",
+        "vi": "— Ăn tại chỗ hay mang đi? — Mang đi ạ."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w08d05-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-order"
+      ],
+      "title": {
+        "en": "New words: at the restaurant",
+        "vi": "Từ mới: ở nhà hàng"
+      },
+      "words": [
+        "v-prendre",
+        "v-entree",
+        "v-plat",
+        "v-dessert",
+        "v-addition",
+        "v-comme",
+        "v-bonappetit",
+        "v-surplace"
+      ],
+      "steps": [
+        {
+          "id": "w08d05-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "restaurant",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "l’entrée",
+                {
+                  "en": "the starter",
+                  "vi": "món khai vị"
+                }
+              ],
+              [
+                "le plat",
+                {
+                  "en": "the main course",
+                  "vi": "món chính"
+                }
+              ],
+              [
+                "le dessert",
+                {
+                  "en": "the dessert",
+                  "vi": "món tráng miệng"
+                }
+              ],
+              [
+                "l’addition",
+                {
+                  "en": "the bill",
+                  "vi": "hóa đơn"
+                }
+              ],
+              [
+                "Bon appétit !",
+                {
+                  "en": "Enjoy your meal!",
+                  "vi": "Chúc ngon miệng!"
+                }
+              ],
+              [
+                "à emporter",
+                {
+                  "en": "to take away",
+                  "vi": "mang đi"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w08d05-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "restaurant",
+            "prompt": {
+              "en": "In a French restaurant, the entrée is…",
+              "vi": "Ở nhà hàng Pháp, entrée là…"
+            },
+            "options": [
+              "the main course",
+              "the starter",
+              "the dessert"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "l’entrée = the first course, the starter.",
+              "vi": "l’entrée = món đầu tiên, món khai vị."
+            },
+            "optionsVi": [
+              "món chính",
+              "món khai vị",
+              "món tráng miệng"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w08d05-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-prendre",
+        "o-order",
+        "o-restaurant-ask"
+      ],
+      "title": {
+        "en": "Grammar: prendre and ordering",
+        "vi": "Ngữ pháp: prendre và gọi món"
+      },
+      "grammarTopic": {
+        "id": "g-ordering",
+        "level": "a1",
+        "title": {
+          "en": "prendre; ordering in a restaurant",
+          "vi": "prendre; gọi món ở nhà hàng"
+        }
+      },
+      "steps": [
+        {
+          "id": "w08d05-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "prendre: to take, to have",
+            "vi": "prendre: lấy, dùng"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can order a whole meal and pay.",
+                "vi": "Cuối bài, bạn có thể gọi cả một bữa ăn và thanh toán."
+              }
+            },
+            {
+              "t": "conj",
+              "verb": "prendre",
+              "rows": [
+                [
+                  "je prends",
+                  "ʒə pʁɑ̃",
+                  {
+                    "en": "I take / have",
+                    "vi": "tôi lấy / dùng"
+                  }
+                ],
+                [
+                  "tu prends",
+                  "ty pʁɑ̃",
+                  {
+                    "en": "you take",
+                    "vi": "bạn lấy"
+                  }
+                ],
+                [
+                  "il / elle / on prend",
+                  "il pʁɑ̃",
+                  {
+                    "en": "he / she takes",
+                    "vi": "anh ấy / cô ấy lấy"
+                  }
+                ],
+                [
+                  "nous prenons",
+                  "nu pʁə.nɔ̃",
+                  {
+                    "en": "we take",
+                    "vi": "chúng tôi lấy"
+                  }
+                ],
+                [
+                  "vous prenez",
+                  "vu pʁə.ne",
+                  {
+                    "en": "you take",
+                    "vi": "quý khách lấy"
+                  }
+                ],
+                [
+                  "ils / elles prennent",
+                  "il pʁɛn",
+                  {
+                    "en": "they take",
+                    "vi": "họ lấy"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "For food and drink, prendre means “to have”: Je prends un thé = I’ll have a tea. The d of prend(s) is silent.",
+                "vi": "Với đồ ăn, thức uống, prendre nghĩa là “dùng”: Je prends un thé = Tôi dùng một tách trà. Chữ d của prend(s) không đọc."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w08d05-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "Ordering politely",
+            "vi": "Gọi món lịch sự"
+          },
+          "blocks": [
+            {
+              "t": "patterns",
+              "rows": [
+                [
+                  "Vous avez choisi ? — Oui, je voudrais… / Je prends…",
+                  {
+                    "en": "the waiter / you",
+                    "vi": "người phục vụ / bạn"
+                  },
+                  {
+                    "en": "Have you chosen? — Yes, I’d like… / I’ll have…",
+                    "vi": "Quý khách chọn món chưa? — Rồi, cho tôi… / Tôi lấy…"
+                  }
+                ],
+                [
+                  "En entrée, la salade. En plat, le poisson.",
+                  {
+                    "en": "course by course",
+                    "vi": "từng món"
+                  },
+                  {
+                    "en": "As a starter, the salad. As a main, the fish.",
+                    "vi": "Khai vị, salad. Món chính, cá."
+                  }
+                ],
+                [
+                  "Qu’est-ce que vous avez comme desserts ?",
+                  {
+                    "en": "asking what there is",
+                    "vi": "hỏi quán có gì"
+                  },
+                  {
+                    "en": "What do you have for dessert?",
+                    "vi": "Quán có món tráng miệng gì?"
+                  }
+                ],
+                [
+                  "L’addition, s’il vous plaît. Par carte, c’est possible ?",
+                  {
+                    "en": "paying",
+                    "vi": "thanh toán"
+                  },
+                  {
+                    "en": "The bill, please. Is it possible by card?",
+                    "vi": "Cho xin hóa đơn. Trả bằng thẻ được không?"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "compare",
+              "text": {
+                "en": "Call the waiter Monsieur or Madame, never “garçon” (old-fashioned and rude today). In France, service is included in the prices; a tip is optional.",
+                "vi": "Gọi người phục vụ là Monsieur hoặc Madame, không bao giờ gọi “garçon” (cũ và bất lịch sự ngày nay). Ở Pháp, phí phục vụ đã tính trong giá; tiền boa là tùy ý."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Je prendre un café.",
+                  "Je prends un café.",
+                  {
+                    "en": "Conjugate the verb: je prends.",
+                    "vi": "Chia động từ: je prends."
+                  }
+                ],
+                [
+                  "Ils prenent le menu.",
+                  "Ils prennent le menu.",
+                  {
+                    "en": "Two n’s: prennent.",
+                    "vi": "Hai chữ n: prennent."
+                  }
+                ],
+                [
+                  "Garçon ! L’addition !",
+                  "Monsieur, l’addition, s’il vous plaît.",
+                  {
+                    "en": "Polite address and s’il vous plaît.",
+                    "vi": "Xưng hô lịch sự và s’il vous plaît."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w08d05-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "restaurant",
+            "prompt": {
+              "en": "Complete with prendre: Je ___ le poisson.",
+              "vi": "Hoàn thành với prendre: Je ___ le poisson."
+            },
+            "accepted": [
+              "prends"
+            ],
+            "explanation": {
+              "en": "je prends — silent d and s.",
+              "vi": "je prends — d và s không đọc."
+            },
+            "frame": "Je ___ le poisson."
+          }
+        },
+        {
+          "id": "w08d05-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "restaurant",
+            "prompt": {
+              "en": "Complete with prendre: Nous ___ deux cafés.",
+              "vi": "Hoàn thành với prendre: Nous ___ deux cafés."
+            },
+            "accepted": [
+              "prenons"
+            ],
+            "explanation": {
+              "en": "nous prenons — one n.",
+              "vi": "nous prenons — một chữ n."
+            },
+            "frame": "Nous ___ deux cafés."
+          }
+        },
+        {
+          "id": "w08d05-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "restaurant",
+            "prompt": {
+              "en": "Complete with prendre: Ils ___ le menu.",
+              "vi": "Hoàn thành với prendre: Ils ___ le menu."
+            },
+            "accepted": [
+              "prennent"
+            ],
+            "explanation": {
+              "en": "ils prennent — two n’s.",
+              "vi": "ils prennent — hai chữ n."
+            },
+            "frame": "Ils ___ le menu."
+          }
+        },
+        {
+          "id": "w08d05-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "restaurant",
+            "prompt": {
+              "en": "The waiter asks: “Vous prenez un dessert ?” You want to know what there is. You say:",
+              "vi": "Người phục vụ hỏi: “Vous prenez un dessert ?” Bạn muốn biết có món gì. Bạn nói:"
+            },
+            "options": [
+              "L’addition, s’il vous plaît.",
+              "Qu’est-ce que vous avez comme desserts ?",
+              "Bon appétit !"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Qu’est-ce que vous avez comme… ?",
+              "vi": "Qu’est-ce que vous avez comme… ?"
+            }
+          }
+        },
+        {
+          "id": "w08d05-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "restaurant",
+            "prompt": {
+              "en": "How do you call the waiter politely?",
+              "vi": "Gọi người phục vụ lịch sự thế nào?"
+            },
+            "options": [
+              "Monsieur, s’il vous plaît !",
+              "Garçon !",
+              "Hé, toi !"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Monsieur / Madame, s’il vous plaît.",
+              "vi": "Monsieur / Madame, s’il vous plaît."
+            }
+          }
+        },
+        {
+          "id": "w08d05-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "restaurant",
+            "prompt": {
+              "en": "Translate: “The bill, please.”",
+              "vi": "Dịch: “Làm ơn cho xin hóa đơn.”"
+            },
+            "accepted": [
+              "L’addition, s’il vous plaît.",
+              "L’addition s’il vous plaît."
+            ],
+            "explanation": {
+              "en": "L’addition, s’il vous plaît.",
+              "vi": "L’addition, s’il vous plaît."
+            }
+          }
+        },
+        {
+          "id": "w08d05-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "restaurant",
+            "prompt": {
+              "en": "Put the words in order: “As a starter, I’ll have the soup.”",
+              "vi": "Sắp xếp các từ: “Món khai vị, tôi chọn súp.”"
+            },
+            "tokens": [
+              "soupe",
+              "prends",
+              "En",
+              "la",
+              "je",
+              "entrée"
+            ],
+            "answer": [
+              "En",
+              "entrée",
+              "je",
+              "prends",
+              "la",
+              "soupe"
+            ],
+            "explanation": {
+              "en": "En entrée, je prends la soupe.",
+              "vi": "En entrée, je prends la soupe."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w08d05-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-order",
+        "o-restaurant-ask"
+      ],
+      "title": {
+        "en": "Listening: dinner at Chez Lucien",
+        "vi": "Nghe: bữa tối ở nhà hàng Chez Lucien"
+      },
+      "steps": [
+        {
+          "id": "w08d05-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Three friends at a restaurant",
+            "vi": "Ba người bạn ở nhà hàng"
+          },
+          "context": {
+            "en": "Linh, Minh and Bastien have dinner at Chez Lucien, where Paul is a waiter.",
+            "vi": "Linh, Minh và Bastien ăn tối ở nhà hàng Chez Lucien, nơi Paul làm phục vụ."
+          },
+          "lines": [
+            {
+              "sp": "Paul",
+              "fr": "Bonsoir ! Vous avez choisi ?",
+              "en": "Good evening! Have you chosen?",
+              "vi": "Chào buổi tối! Quý khách đã chọn món chưa ạ?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Oui. Pour moi, en entrée, la soupe à l’oignon, et en plat, le poisson.",
+              "en": "Yes. For me, as a starter, the onion soup, and as a main, the fish.",
+              "vi": "Rồi ạ. Cho tôi món khai vị là súp hành, món chính là cá."
+            },
+            {
+              "sp": "Bastien",
+              "fr": "Moi, je prends le plat du jour. C’est quoi ?",
+              "en": "I’ll have the dish of the day. What is it?",
+              "vi": "Tôi lấy món của ngày. Món gì vậy?"
+            },
+            {
+              "sp": "Paul",
+              "fr": "Un bœuf bourguignon. Et comme boisson ?",
+              "en": "A beef bourguignon. And to drink?",
+              "vi": "Bò hầm vang đỏ ạ. Còn đồ uống?"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Une carafe d’eau, s’il vous plaît. Et pour moi, le menu végétarien.",
+              "en": "A jug of water, please. And for me, the vegetarian set menu.",
+              "vi": "Cho một bình nước lọc. Còn tôi thì lấy thực đơn chay."
+            },
+            {
+              "sp": "Paul",
+              "fr": "Très bien. Bon appétit !",
+              "en": "Very good. Enjoy your meal!",
+              "vi": "Vâng ạ. Chúc quý khách ngon miệng!"
+            },
+            {
+              "sp": "Linh",
+              "fr": "(plus tard) L’addition, s’il vous plaît. Par carte, c’est possible ?",
+              "en": "(later) The bill, please. Is it possible by card?",
+              "vi": "(lát sau) Cho xin hóa đơn. Trả bằng thẻ được không ạ?"
+            },
+            {
+              "sp": "Paul",
+              "fr": "Bien sûr !",
+              "en": "Of course!",
+              "vi": "Tất nhiên ạ!"
+            }
+          ],
+          "glossary": [
+            [
+              "la soupe à l’oignon",
+              {
+                "en": "French onion soup",
+                "vi": "súp hành kiểu Pháp"
+              }
+            ],
+            [
+              "le bœuf bourguignon",
+              {
+                "en": "beef stewed in red wine (a dish from Burgundy)",
+                "vi": "bò hầm rượu vang đỏ (món vùng Bourgogne)"
+              }
+            ],
+            [
+              "une carafe d’eau",
+              {
+                "en": "a jug of tap water (free in French restaurants)",
+                "vi": "một bình nước máy (miễn phí ở nhà hàng Pháp)"
+              }
+            ],
+            [
+              "le menu",
+              {
+                "en": "the set menu (a fixed-price meal)",
+                "vi": "thực đơn trọn gói (bữa ăn giá cố định)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w08d05-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "restaurant",
+            "prompt": {
+              "en": "What does Linh have as a starter?",
+              "vi": "Linh gọi món khai vị gì?"
+            },
+            "options": [
+              "The fish",
+              "Onion soup",
+              "The dish of the day"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "en entrée, la soupe à l’oignon.",
+              "vi": "en entrée, la soupe à l’oignon."
+            },
+            "optionsVi": [
+              "Cá",
+              "Súp hành",
+              "Món của ngày"
+            ]
+          }
+        },
+        {
+          "id": "w08d05-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "restaurant",
+            "prompt": {
+              "en": "What is the dish of the day?",
+              "vi": "Món của ngày là gì?"
+            },
+            "options": [
+              "Beef bourguignon",
+              "Fish",
+              "Crêpes"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Un bœuf bourguignon.",
+              "vi": "Un bœuf bourguignon."
+            },
+            "optionsVi": [
+              "Bò hầm vang đỏ",
+              "Cá",
+              "Bánh crêpe"
+            ]
+          }
+        },
+        {
+          "id": "w08d05-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "restaurant",
+            "prompt": {
+              "en": "How does Linh want to pay?",
+              "vi": "Linh muốn thanh toán thế nào?"
+            },
+            "options": [
+              "By card",
+              "In cash",
+              "Bastien pays"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Par carte, c’est possible ?",
+              "vi": "Par carte, c’est possible ?"
+            },
+            "optionsVi": [
+              "Bằng thẻ",
+              "Bằng tiền mặt",
+              "Bastien trả"
+            ]
+          }
+        },
+        {
+          "id": "w08d05-l-rep",
+          "kind": "repeat",
+          "heading": {
+            "en": "Listen and repeat",
+            "vi": "Nghe và nhắc lại"
+          },
+          "items": [
+            {
+              "fr": "Je prends le plat du jour.",
+              "ipa": "ʒə pʁɑ̃ lə pla dy ʒuʁ"
+            },
+            {
+              "fr": "Qu’est-ce que vous avez comme desserts ?",
+              "ipa": "kɛs.kə vu.z‿a.ve kɔm de.sɛʁ"
+            },
+            {
+              "fr": "L’addition, s’il vous plaît.",
+              "ipa": "la.di.sjɔ̃ sil vu plɛ"
+            },
+            {
+              "fr": "Bon appétit !",
+              "ipa": "bɔ.n‿a.pe.ti"
+            }
+          ]
+        },
+        {
+          "id": "w08d05-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Je prends le poisson."
+            ],
+            "explanation": {
+              "en": "je prends: silent d and s.",
+              "vi": "je prends: d và s không đọc."
+            },
+            "audio": "Je prends le poisson.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w08d05-speak",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-order",
+        "o-restaurant-ask"
+      ],
+      "title": {
+        "en": "Speaking: role-plays",
+        "vi": "Nói: đóng vai"
+      },
+      "steps": [
+        {
+          "id": "w08d05-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "The waiter asks if you have chosen. Order a starter and a main course.",
+            "vi": "Người phục vụ hỏi bạn đã chọn món chưa. Gọi một món khai vị và một món chính."
+          },
+          "question": "Bonsoir ! Vous avez choisi ?",
+          "reference": "Oui. En entrée, je prends la salade, et en plat, le poisson, s’il vous plaît."
+        },
+        {
+          "id": "w08d05-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "The waiter offers dessert. Ask what desserts they have, then choose one.",
+            "vi": "Người phục vụ mời món tráng miệng. Hỏi quán có những món tráng miệng gì, rồi chọn một món."
+          },
+          "question": "Vous prenez un dessert ?",
+          "reference": "Oui ! Qu’est-ce que vous avez comme desserts ? … Une tarte aux pommes, s’il vous plaît."
+        },
+        {
+          "id": "w08d05-s3",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "At a bakery counter, order a coffee and a croissant to take away.",
+            "vi": "Ở quầy tiệm bánh, gọi một ly cà phê và một bánh sừng bò mang đi."
+          },
+          "question": "Bonjour ! Sur place ou à emporter ?",
+          "reference": "À emporter, s’il vous plaît. Un café et un croissant."
+        },
+        {
+          "id": "w08d05-s4",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Ask for the bill and whether you can pay by card.",
+            "vi": "Xin hóa đơn và hỏi có thể trả bằng thẻ không."
+          },
+          "question": "Autre chose ?",
+          "reference": "Non merci. L’addition, s’il vous plaît. Par carte, c’est possible ?"
+        }
+      ]
+    },
+    {
+      "id": "w08d05-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-prendre"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w08d05-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "restaurant",
+            "prompt": {
+              "en": "Match each pronoun with its form of prendre.",
+              "vi": "Nối mỗi đại từ với dạng của prendre."
+            },
+            "pairs": [
+              [
+                "je",
+                {
+                  "en": "prends",
+                  "vi": "prends"
+                }
+              ],
+              [
+                "il",
+                {
+                  "en": "prend",
+                  "vi": "prend"
+                }
+              ],
+              [
+                "nous",
+                {
+                  "en": "prenons",
+                  "vi": "prenons"
+                }
+              ],
+              [
+                "vous",
+                {
+                  "en": "prenez",
+                  "vi": "prenez"
+                }
+              ],
+              [
+                "ils",
+                {
+                  "en": "prennent",
+                  "vi": "prennent"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "prends, prend, prenons, prenez, prennent.",
+              "vi": "prends, prend, prenons, prenez, prennent."
+            }
+          }
+        },
+        {
+          "id": "w08d05-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "restaurant",
+            "prompt": {
+              "en": "“Sur place ou à emporter ?” You want to eat there. You answer:",
+              "vi": "“Sur place ou à emporter ?” Bạn muốn ăn tại chỗ. Bạn trả lời:"
+            },
+            "options": [
+              "À emporter.",
+              "L’addition.",
+              "Sur place."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Sur place = to eat in.",
+              "vi": "Sur place = ăn tại chỗ."
+            }
+          }
+        },
+        {
+          "id": "w08d05-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "partitive",
+            "prompt": {
+              "en": "Review from day 4: Je voudrais … eau, s’il vous plaît.",
+              "vi": "Ôn ngày 4: Je voudrais … eau, s’il vous plaît."
+            },
+            "options": [
+              "de l’",
+              "du",
+              "la"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "An amount, before a vowel: de l’eau.",
+              "vi": "Một lượng, trước nguyên âm: de l’eau."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

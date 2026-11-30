@@ -1,0 +1,1065 @@
+{
+  "id": "fr-a1-w09-d04",
+  "language": "fr",
+  "level": "a1",
+  "week": 9,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Grammar table labels in the French column made bilingual (noun / adjective). The “c’est + adjective” example “C’est loin” (an adverb) replaced with “C’est agréable”. Checked: il y a + un/une/des, il n’y a pas de, c’est for identification and description; bruyant/bruyante IPA; immeuble masculine; Croix-Rousse on a hill north of the centre, traboules, the boulevard market; pas de grand supermarché (de before an adjective)."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Il y a or c’est? Describing your neighbourhood",
+    "vi": "Il y a hay c’est? Miêu tả khu phố của bạn"
+  },
+  "prerequisites": [
+    "fr-a1-w09-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-ilya-cest",
+      "en": "Choose between il y a (what is there) and c’est (what it is, what it’s like).",
+      "vi": "Chọn giữa il y a (có gì) và c’est (đó là gì, như thế nào)."
+    },
+    {
+      "id": "o-write-quartier",
+      "en": "Write a short description of your neighbourhood (about 60 words).",
+      "vi": "Viết một đoạn ngắn miêu tả khu phố của bạn (khoảng 60 từ)."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-quartier",
+      "fr": "quartier",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "quartiers",
+      "ipa": "kaʁ.tje",
+      "en": "neighbourhood, district",
+      "vi": "khu phố, khu vực",
+      "ex": {
+        "fr": "J’aime mon quartier.",
+        "en": "I like my neighbourhood.",
+        "vi": "Tôi thích khu phố của tôi."
+      },
+      "note": null
+    },
+    {
+      "id": "v-magasin",
+      "fr": "magasin",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "magasins",
+      "ipa": "ma.ɡa.zɛ̃",
+      "en": "shop, store",
+      "vi": "cửa hàng",
+      "ex": {
+        "fr": "Il y a beaucoup de magasins dans le centre.",
+        "en": "There are lots of shops in the centre.",
+        "vi": "Ở trung tâm có nhiều cửa hàng."
+      },
+      "note": null
+    },
+    {
+      "id": "v-boulangerie",
+      "fr": "boulangerie",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "boulangeries",
+      "ipa": "bu.lɑ̃ʒ.ʁi",
+      "en": "bakery",
+      "vi": "tiệm bánh mì",
+      "ex": {
+        "fr": "La boulangerie est au coin de la rue.",
+        "en": "The bakery is on the corner of the street.",
+        "vi": "Tiệm bánh mì ở góc phố."
+      },
+      "note": {
+        "en": "le boulanger / la boulangère = the baker.",
+        "vi": "le boulanger / la boulangère = người làm bánh mì."
+      }
+    },
+    {
+      "id": "v-marche",
+      "fr": "marché",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "marchés",
+      "ipa": "maʁ.ʃe",
+      "en": "market",
+      "vi": "chợ",
+      "ex": {
+        "fr": "Le marché est le samedi matin.",
+        "en": "The market is on Saturday mornings.",
+        "vi": "Chợ họp vào sáng thứ bảy."
+      },
+      "note": null
+    },
+    {
+      "id": "v-centreville",
+      "fr": "centre-ville",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "centres-villes",
+      "ipa": "sɑ̃.tʁə.vil",
+      "en": "town centre, city centre",
+      "vi": "trung tâm thành phố",
+      "ex": {
+        "fr": "Je travaille dans le centre-ville.",
+        "en": "I work in the city centre.",
+        "vi": "Tôi làm việc ở trung tâm thành phố."
+      },
+      "note": null
+    },
+    {
+      "id": "v-immeuble",
+      "fr": "immeuble",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "immeubles",
+      "ipa": "i.mœbl",
+      "en": "building, block of flats",
+      "vi": "tòa nhà, chung cư",
+      "ex": {
+        "fr": "Mon immeuble est vieux.",
+        "en": "My building is old.",
+        "vi": "Tòa nhà của tôi cũ."
+      },
+      "note": {
+        "en": "Masculine, even though it ends in -e.",
+        "vi": "Giống đực, dù kết thúc bằng -e."
+      }
+    },
+    {
+      "id": "v-bruyant",
+      "fr": "bruyant",
+      "pos": "adjective",
+      "ipa": "bʁɥi.jɑ̃",
+      "en": "noisy",
+      "vi": "ồn ào",
+      "ex": {
+        "fr": "La rue est bruyante le soir.",
+        "en": "The street is noisy in the evening.",
+        "vi": "Con phố ồn ào vào buổi tối."
+      },
+      "note": {
+        "en": "Feminine: bruyante [bʁɥi.jɑ̃t].",
+        "vi": "Giống cái: bruyante [bʁɥi.jɑ̃t]."
+      }
+    },
+    {
+      "id": "v-tranquille",
+      "fr": "tranquille",
+      "pos": "adjective",
+      "ipa": "tʁɑ̃.kil",
+      "en": "quiet, peaceful",
+      "vi": "yên tĩnh",
+      "ex": {
+        "fr": "C’est un quartier tranquille.",
+        "en": "It’s a quiet neighbourhood.",
+        "vi": "Đó là một khu phố yên tĩnh."
+      },
+      "note": {
+        "en": "Same form for masculine and feminine. -ille here is said [il].",
+        "vi": "Giống đực và giống cái giống nhau. -ille ở đây đọc là [il]."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w09d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-write-quartier"
+      ],
+      "title": {
+        "en": "New words: the neighbourhood",
+        "vi": "Từ mới: khu phố"
+      },
+      "words": [
+        "v-quartier",
+        "v-magasin",
+        "v-boulangerie",
+        "v-marche",
+        "v-centreville",
+        "v-immeuble",
+        "v-bruyant",
+        "v-tranquille"
+      ],
+      "steps": [
+        {
+          "id": "w09d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "town",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le quartier",
+                {
+                  "en": "the neighbourhood",
+                  "vi": "khu phố"
+                }
+              ],
+              [
+                "le magasin",
+                {
+                  "en": "the shop",
+                  "vi": "cửa hàng"
+                }
+              ],
+              [
+                "la boulangerie",
+                {
+                  "en": "the bakery",
+                  "vi": "tiệm bánh mì"
+                }
+              ],
+              [
+                "le marché",
+                {
+                  "en": "the market",
+                  "vi": "chợ"
+                }
+              ],
+              [
+                "bruyant",
+                {
+                  "en": "noisy",
+                  "vi": "ồn ào"
+                }
+              ],
+              [
+                "tranquille",
+                {
+                  "en": "quiet",
+                  "vi": "yên tĩnh"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w09d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "town",
+            "prompt": {
+              "en": "“Un immeuble” is…",
+              "vi": "“Un immeuble” là…"
+            },
+            "options": [
+              "a building, a block of flats",
+              "a piece of furniture",
+              "a shop"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "un immeuble = a building. (Furniture = un meuble.)",
+              "vi": "un immeuble = một tòa nhà. (Đồ nội thất = un meuble.)"
+            },
+            "optionsVi": [
+              "một tòa nhà, chung cư",
+              "một món đồ nội thất",
+              "một cửa hàng"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w09d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 12,
+        "60": 15
+      },
+      "outcomes": [
+        "o-ilya-cest"
+      ],
+      "title": {
+        "en": "Grammar: il y a or c’est?",
+        "vi": "Ngữ pháp: il y a hay c’est?"
+      },
+      "grammarTopic": {
+        "id": "g-ilya-cest",
+        "level": "a1",
+        "title": {
+          "en": "Il y a / il n’y a pas de vs c’est",
+          "vi": "Il y a / il n’y a pas de và c’est"
+        }
+      },
+      "steps": [
+        {
+          "id": "w09d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Two different jobs",
+            "vi": "Hai chức năng khác nhau"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can say what there is in a place and what it is like.",
+                "vi": "Cuối bài, bạn có thể nói ở một nơi có gì và nơi đó như thế nào."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Use",
+                  "vi": "Dùng"
+                },
+                {
+                  "en": "Structure",
+                  "vi": "Cấu trúc"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "Say what exists, what is there",
+                    "vi": "Nói có cái gì, ở đâu có gì"
+                  },
+                  {
+                    "en": "il y a + un / une / des + noun",
+                    "vi": "il y a + un / une / des + danh từ"
+                  },
+                  "Il y a une boulangerie dans ma rue."
+                ],
+                [
+                  {
+                    "en": "Say what is not there",
+                    "vi": "Nói không có cái gì"
+                  },
+                  {
+                    "en": "il n’y a pas de / d’ + noun",
+                    "vi": "il n’y a pas de / d’ + danh từ"
+                  },
+                  "Il n’y a pas de cinéma."
+                ],
+                [
+                  {
+                    "en": "Identify something",
+                    "vi": "Xác định cái gì"
+                  },
+                  {
+                    "en": "c’est + un / une / le / la + noun",
+                    "vi": "c’est + un / une / le / la + danh từ"
+                  },
+                  "C’est la gare de la Part-Dieu."
+                ],
+                [
+                  {
+                    "en": "Describe, give an opinion",
+                    "vi": "Miêu tả, nêu ý kiến"
+                  },
+                  {
+                    "en": "c’est + adjective",
+                    "vi": "c’est + tính từ"
+                  },
+                  "C’est tranquille. C’est agréable."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "A neighbourhood description often uses both: first il y a (what is there), then c’est (what it is like).",
+                "vi": "Một đoạn miêu tả khu phố thường dùng cả hai: trước tiên il y a (có gì), sau đó c’est (như thế nào)."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Il y a un parc. C’est très agréable.",
+                  {
+                    "en": "There is a park. It’s very pleasant.",
+                    "vi": "Có một công viên. Rất dễ chịu."
+                  }
+                ],
+                [
+                  "C’est un quartier bruyant : il y a beaucoup de bars.",
+                  {
+                    "en": "It’s a noisy neighbourhood: there are lots of bars.",
+                    "vi": "Đó là một khu phố ồn ào: có nhiều quán bar."
+                  }
+                ],
+                [
+                  "Est-ce qu’il y a une pharmacie près d’ici ?",
+                  {
+                    "en": "Is there a pharmacy near here?",
+                    "vi": "Gần đây có hiệu thuốc không?"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "C’est une boulangerie dans ma rue.",
+                  "Il y a une boulangerie dans ma rue.",
+                  {
+                    "en": "Saying what is there → il y a.",
+                    "vi": "Nói có cái gì → il y a."
+                  }
+                ],
+                [
+                  "Il y a tranquille.",
+                  "C’est tranquille.",
+                  {
+                    "en": "Adjective → c’est.",
+                    "vi": "Tính từ → c’est."
+                  }
+                ],
+                [
+                  "Il n’y a pas un cinéma.",
+                  "Il n’y a pas de cinéma.",
+                  {
+                    "en": "After a negative: pas de (week 7).",
+                    "vi": "Sau phủ định: pas de (tuần 7)."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "In speech you will often hear “y a pas de…” or “y a…”: the il and the ne disappear. Write il n’y a pas de.",
+                "vi": "Khi nói, bạn sẽ thường nghe “y a pas de…” hoặc “y a…”: il và ne biến mất. Khi viết, hãy viết il n’y a pas de."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w09d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "il-y-a",
+            "prompt": {
+              "en": "… une boulangerie dans ma rue.",
+              "vi": "… une boulangerie dans ma rue."
+            },
+            "options": [
+              "Il y a",
+              "C’est",
+              "Ce sont"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Saying what is there: il y a.",
+              "vi": "Nói có cái gì: il y a."
+            }
+          }
+        },
+        {
+          "id": "w09d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "il-y-a",
+            "prompt": {
+              "en": "Mon quartier ? … très tranquille.",
+              "vi": "Mon quartier ? … très tranquille."
+            },
+            "options": [
+              "Il y a",
+              "C’est",
+              "Ce sont"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Describing with an adjective: c’est.",
+              "vi": "Miêu tả bằng tính từ: c’est."
+            }
+          }
+        },
+        {
+          "id": "w09d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "il-y-a",
+            "prompt": {
+              "en": "Qu’est-ce que c’est ? — … la gare de la Part-Dieu.",
+              "vi": "Qu’est-ce que c’est ? — … la gare de la Part-Dieu."
+            },
+            "options": [
+              "Il y a",
+              "Elle est",
+              "C’est"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Identifying: c’est + la + noun.",
+              "vi": "Xác định: c’est + la + danh từ."
+            }
+          }
+        },
+        {
+          "id": "w09d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "Make it negative: Il y a une piscine.",
+              "vi": "Chuyển sang phủ định: Il y a une piscine."
+            },
+            "accepted": [
+              "Il n’y a pas de piscine."
+            ],
+            "explanation": {
+              "en": "il n’y a pas de + noun.",
+              "vi": "il n’y a pas de + danh từ."
+            }
+          }
+        },
+        {
+          "id": "w09d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "il-y-a",
+            "prompt": {
+              "en": "Complete: Dans ma rue, il y a ___ magasins.",
+              "vi": "Hoàn thành: Dans ma rue, il y a ___ magasins."
+            },
+            "accepted": [
+              "des",
+              "beaucoup de",
+              "trois",
+              "deux"
+            ],
+            "explanation": {
+              "en": "il y a des magasins (plural, not counted).",
+              "vi": "il y a des magasins (số nhiều, không đếm cụ thể)."
+            },
+            "frame": "Dans ma rue, il y a ___ magasins."
+          }
+        },
+        {
+          "id": "w09d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "il-y-a",
+            "prompt": {
+              "en": "Translate: “Is there a bank near here?” (près d’ici)",
+              "vi": "Dịch: “Gần đây có ngân hàng không?” (près d’ici)"
+            },
+            "accepted": [
+              "Est-ce qu’il y a une banque près d’ici ?",
+              "Il y a une banque près d’ici ?",
+              "Y a-t-il une banque près d’ici ?"
+            ],
+            "explanation": {
+              "en": "Est-ce qu’il y a une banque près d’ici ?",
+              "vi": "Est-ce qu’il y a une banque près d’ici ?"
+            }
+          }
+        },
+        {
+          "id": "w09d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "Put the words in order: “There is no cinema in my neighbourhood.”",
+              "vi": "Sắp xếp các từ: “Khu phố của tôi không có rạp chiếu phim.”"
+            },
+            "tokens": [
+              "cinéma",
+              "a",
+              "mon",
+              "Il",
+              "pas",
+              "quartier",
+              "n’y",
+              "de",
+              "dans"
+            ],
+            "answer": [
+              "Il",
+              "n’y",
+              "a",
+              "pas",
+              "de",
+              "cinéma",
+              "dans",
+              "mon",
+              "quartier"
+            ],
+            "explanation": {
+              "en": "Il n’y a pas de cinéma dans mon quartier.",
+              "vi": "Il n’y a pas de cinéma dans mon quartier."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w09d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-write-quartier",
+        "o-ilya-cest"
+      ],
+      "title": {
+        "en": "Reading: a model text",
+        "vi": "Đọc: một bài mẫu"
+      },
+      "steps": [
+        {
+          "id": "w09d04-r-text",
+          "kind": "reading",
+          "heading": {
+            "en": "Mon quartier, par Sofia",
+            "vi": "Mon quartier, par Sofia"
+          },
+          "words": 86,
+          "origin": "original",
+          "paras": [
+            "J’habite à la Croix-Rousse, un quartier sur une colline, {{au nord du|a-nord}} centre-ville. C’est un quartier tranquille, mais il y a beaucoup de magasins, de cafés et de petits restaurants.",
+            "Il y a aussi un grand marché sur le boulevard : j’adore le samedi matin ! Entre les immeubles, il y a des {{traboules|a-traboules}}. Il n’y a pas de grand supermarché, mais ce n’est pas un problème.",
+            "Mon immeuble est vieux, mais l’appartement est grand et {{lumineux|a-lumineux}}. C’est mon quartier {{préféré|a-prefere}} !"
+          ],
+          "annotations": {
+            "a-nord": {
+              "fr": "au nord de",
+              "en": "north of",
+              "vi": "ở phía bắc của",
+              "note": {
+                "en": "le nord, le sud, l’est, l’ouest = north, south, east, west.",
+                "vi": "le nord, le sud, l’est, l’ouest = bắc, nam, đông, tây."
+              }
+            },
+            "a-traboules": {
+              "fr": "une traboule",
+              "en": "a covered passageway through buildings (a Lyon speciality)",
+              "vi": "lối đi có mái xuyên qua các tòa nhà (đặc trưng của Lyon)",
+              "note": {
+                "en": "Silk workers used them to carry fabric under cover.",
+                "vi": "Thợ dệt lụa xưa dùng chúng để chuyển vải mà không bị ướt."
+              }
+            },
+            "a-lumineux": {
+              "fr": "lumineux / lumineuse",
+              "en": "bright, full of light",
+              "vi": "sáng sủa, nhiều ánh sáng",
+              "note": null
+            },
+            "a-prefere": {
+              "fr": "préféré / préférée",
+              "en": "favourite",
+              "vi": "yêu thích nhất",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w09d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "town",
+            "prompt": {
+              "en": "Where is the Croix-Rousse?",
+              "vi": "Croix-Rousse ở đâu?"
+            },
+            "options": [
+              "On a hill, north of the city centre",
+              "By the station",
+              "In the south of Lyon"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "un quartier sur une colline, au nord du centre-ville.",
+              "vi": "un quartier sur une colline, au nord du centre-ville."
+            },
+            "optionsVi": [
+              "Trên một ngọn đồi, phía bắc trung tâm thành phố",
+              "Gần nhà ga",
+              "Ở phía nam Lyon"
+            ]
+          }
+        },
+        {
+          "id": "w09d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "negation",
+            "prompt": {
+              "en": "What is there NOT in Sofia’s neighbourhood?",
+              "vi": "Khu phố của Sofia KHÔNG có gì?"
+            },
+            "options": [
+              "A market",
+              "A big supermarket",
+              "Cafés"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Il n’y a pas de grand supermarché.",
+              "vi": "Il n’y a pas de grand supermarché."
+            },
+            "optionsVi": [
+              "Chợ",
+              "Siêu thị lớn",
+              "Quán cà phê"
+            ]
+          }
+        },
+        {
+          "id": "w09d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "town",
+            "prompt": {
+              "en": "Which sentence describes (c’est + adjective / description)?",
+              "vi": "Câu nào là câu miêu tả (c’est + tính từ / miêu tả)?"
+            },
+            "options": [
+              "Il y a aussi un grand marché.",
+              "C’est un quartier tranquille.",
+              "Il n’y a pas de grand supermarché."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "c’est + un quartier + adjective: a description.",
+              "vi": "c’est + un quartier + tính từ: câu miêu tả."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w09d04-write",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 15,
+        "60": 20
+      },
+      "outcomes": [
+        "o-write-quartier",
+        "o-ilya-cest"
+      ],
+      "title": {
+        "en": "Writing: my neighbourhood",
+        "vi": "Viết: khu phố của tôi"
+      },
+      "steps": [
+        {
+          "id": "w09d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan your text",
+            "vi": "Lên ý cho bài viết"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Part",
+                  "vi": "Phần"
+                },
+                {
+                  "en": "Useful French",
+                  "vi": "Tiếng Pháp hữu ích"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "Where",
+                    "vi": "Ở đâu"
+                  },
+                  "J’habite à… / dans le quartier de… C’est près de / loin du centre-ville."
+                ],
+                [
+                  {
+                    "en": "What there is",
+                    "vi": "Có gì"
+                  },
+                  "Il y a un / une / des… À côté de mon immeuble, il y a…"
+                ],
+                [
+                  {
+                    "en": "What there isn’t",
+                    "vi": "Không có gì"
+                  },
+                  "Il n’y a pas de…"
+                ],
+                [
+                  {
+                    "en": "What it is like",
+                    "vi": "Như thế nào"
+                  },
+                  "C’est tranquille / bruyant / agréable. C’est un quartier…"
+                ],
+                [
+                  {
+                    "en": "Your opinion",
+                    "vi": "Ý kiến của bạn"
+                  },
+                  "J’aime / Je n’aime pas mon quartier parce que…"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Reuse day 3: en face de, à côté de, près de… and remember de + le = du.",
+                "vi": "Dùng lại ngày 3: en face de, à côté de, près de… và nhớ de + le = du."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w09d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Describe your neighbourhood (about 60 words): where it is, what there is and isn’t, what it is like, and what you think of it.",
+            "vi": "Miêu tả khu phố của bạn (khoảng 60 từ): nó ở đâu, có gì và không có gì, nó như thế nào, và bạn nghĩ gì về nó."
+          },
+          "model": "J’habite dans un petit quartier près du centre-ville. C’est un quartier tranquille. Il y a une boulangerie en face de mon immeuble et un marché le dimanche. Il y a aussi un parc à côté de la poste. Il n’y a pas de cinéma, mais ce n’est pas loin en bus. J’aime mon quartier parce que c’est calme.",
+          "hints": [
+            {
+              "re": "\\bil y a\\b",
+              "label": {
+                "en": "il y a.",
+                "vi": "Đã có il y a."
+              },
+              "miss": {
+                "en": "Say what there is: il y a un / une / des…",
+                "vi": "Nói có gì: il y a un / une / des…"
+              }
+            },
+            {
+              "re": "\\bn['’]y a pas d(e|['’])",
+              "label": {
+                "en": "il n’y a pas de.",
+                "vi": "Đã có il n’y a pas de."
+              },
+              "miss": {
+                "en": "Say what there isn’t: il n’y a pas de…",
+                "vi": "Nói không có gì: il n’y a pas de…"
+              }
+            },
+            {
+              "re": "\\bc['’]est\\b",
+              "label": {
+                "en": "c’est.",
+                "vi": "Đã có c’est."
+              },
+              "miss": {
+                "en": "Describe with c’est: c’est tranquille, c’est un quartier…",
+                "vi": "Miêu tả bằng c’est: c’est tranquille, c’est un quartier…"
+              }
+            },
+            {
+              "re": "(à côté|en face|près|loin|au coin|devant|derrière|entre)",
+              "label": {
+                "en": "A preposition of place.",
+                "vi": "Đã có giới từ chỉ vị trí."
+              },
+              "miss": {
+                "en": "Say where things are: à côté de, en face de, près de…",
+                "vi": "Nói vị trí các nơi: à côté de, en face de, près de…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "il y a + un / une / des; il n’y a pas de.",
+              "vi": "il y a + un / une / des; il n’y a pas de."
+            },
+            {
+              "en": "c’est + adjective or c’est un / une + noun.",
+              "vi": "c’est + tính từ hoặc c’est un / une + danh từ."
+            },
+            {
+              "en": "de + le = du: près du centre.",
+              "vi": "de + le = du: près du centre."
+            },
+            {
+              "en": "Adjective agreement: une rue bruyante.",
+              "vi": "Hòa hợp tính từ: une rue bruyante."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w09d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 9
+      },
+      "outcomes": [
+        "o-ilya-cest"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w09d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "il-y-a",
+            "prompt": {
+              "en": "Match each sentence start with its ending.",
+              "vi": "Nối mỗi đầu câu với phần cuối."
+            },
+            "pairs": [
+              [
+                "Il y a",
+                {
+                  "en": "un marché.",
+                  "vi": "un marché."
+                }
+              ],
+              [
+                "Il n’y a pas",
+                {
+                  "en": "de cinéma.",
+                  "vi": "de cinéma."
+                }
+              ],
+              [
+                "C’est",
+                {
+                  "en": "tranquille.",
+                  "vi": "tranquille."
+                }
+              ],
+              [
+                "Ce sont",
+                {
+                  "en": "des magasins.",
+                  "vi": "des magasins."
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "il y a + noun; pas de + noun; c’est + adjective; ce sont + plural noun.",
+              "vi": "il y a + danh từ; pas de + danh từ; c’est + tính từ; ce sont + danh từ số nhiều."
+            }
+          }
+        },
+        {
+          "id": "w09d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "prepositions",
+            "prompt": {
+              "en": "Review from day 3: Le parc est ___ la gare. (next to)",
+              "vi": "Ôn ngày 3: Le parc est ___ la gare. (bên cạnh)"
+            },
+            "accepted": [
+              "à côté de"
+            ],
+            "explanation": {
+              "en": "à côté de la gare.",
+              "vi": "à côté de la gare."
+            },
+            "frame": "Le parc est ___ la gare."
+          }
+        },
+        {
+          "id": "w09d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "town",
+            "prompt": {
+              "en": "A noisy street = une rue…",
+              "vi": "Một con phố ồn ào = une rue…"
+            },
+            "options": [
+              "bruyante",
+              "bruyant",
+              "tranquille"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "rue is feminine: bruyante.",
+              "vi": "rue là giống cái: bruyante."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -63,3 +63,112 @@ Process note: answers had drifted towards the second option; positions are now v
 Rules checked and found accurate: -e / -es / -ent are silent, -ons / -ez pronounced; liaison [z] after ils / elles only before a vowel sound (and [n] after on); -ger verbs keep e before -ons; aimer + le / la / les for general likes, + infinitive for activities; short adverbs after the conjugated verb; on + il form for suggestions. Negation is not exercised (week 7); “Désolé(e), je travaille” is offered as a polite refusal instead.
 
 Known limits for this batch: the checkpoint is an ordinary lesson with a self-check — scored assessments are a separate planned feature (`TASKS.md`). Intonation of questions is explained and modelled but not graded, because it depends on the device’s text-to-speech voice.
+
+## Week 5 — Family and people (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 My family: mon, ma, mes | 22 | No language corrections. Checked the son / sa rule with examples where the owner’s sex and the noun’s gender differ (Minh et sa sœur, Léa et son père), liaison with mon / mes, and the Vietnamese kinship terms for oncle / tante. |
+| 2 Hearing he or she | 22 | No language corrections. Checked which feminine forms are audible and which are not, and that the “you can’t tell” item is genuinely ambiguous (mon ami / mon amie + jeune). |
+| 3 Personality; reading | 20 | A non-word distractor (“heureuxs”) replaced by real forms. A convoluted speaking question simplified. Reading word counts corrected. |
+| 4 notre / votre / leur; portrait | 18 | A Vietnamese place name with Vietnamese diacritics inside French (Đà Nẵng) changed to the course spelling Da Nang. Answers rebalanced (63% in one slot). Continuity: Karim’s parents have three children (Karim and his twin sisters), as the leurs enfants example says. |
+| 5 Describing appearance | 18 | Non-word distractor (“œux”) replaced. A model answer that mixed English into the French (“Or: …”) fixed. The Vietnamese literal gloss of les yeux verts (“những đôi mắt”, several pairs) corrected. |
+| 6 Review and check | 25 | A speaking question used the imperative with an object pronoun (Parle-moi de…, not taught until later); replaced by Tu as une grande famille ? Repeated thanks removed from the writing model. |
+
+Rules checked and found accurate: possessives agree with the noun owned; mon / ton / son before a feminine noun starting with a vowel; notre / votre / leur do not mark gender; adjective feminines (-e, -eux → -euse, -if → -ive, -il → -ille) and which are audible; -s / -x adjectives unchanged in the masculine plural; short adjectives before the noun (petit, grand, jeune, joli); avoir les yeux / les cheveux; marron invariable; fils [fis].
+
+App fixes found during this week: the vocabulary notebook and flashcards decided whether to write “l’” by testing the first letter against a short vowel list, so l’âge and l’œil appeared as “l’ âge” / “l’ œil” (with a space); both now use the article as authored (QA already guarantees it). QA’s own vowel check now includes œ and the other accented vowels.
+
+## Week 6 — Numbers, time and schedules (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 Numbers 70–100; days | 22 | Sofia answered “what’s your number?” with “Oui :”; now “C’est le zéro six…”. Answers rebalanced (67% in one slot). Checked: soixante et onze vs quatre-vingt-un, quatre-vingts / quatre-vingt-trois, septante / nonante (Belgium, Switzerland; huitante in parts of Switzerland), 1990 hyphen spelling accepted. |
+| 2 Telling the time | 21 | Times written with a colon (3:15) changed to French notation (3 h 15), with a tip; QA had flagged the colon. English sentences keep 7:15 p.m. Checked: midi et demi (et demie accepted), liaison before heures, Lyon–Hanoi difference (6 h in winter, 5 h in the French summer). |
+| 3 Months and dates; reading | 19 | Two words in the invitation (fêter, boisson) annotated. Word counts corrected. Every weekday + date in the texts checked against the real December 2026 calendar; Têt 2027 = 6 February. |
+| 4 Numbers to 1000; my day | 18 | The writing hint started with `\b` before “à”, which never matches in JavaScript (ASCII-only word boundary): a learner writing only “à neuf heures” was told the time was missing. Fixed. |
+| 5 Frequency; appointments | 17 | Vietnamese tip about jamais was ambiguous (“Không bao giờ (jamais) cần…” can read as “jamais never needs…”); reworded. |
+| 6 Review and check | 25 | Continuity: day 1 says Sofia works at the hospital every Thursday, but here she was free on Thursday; her night shifts are now Tuesday, Thursday and Friday, free day Saturday. Non-word distractor (“trois centes”) replaced. Same `\bà` hint bug fixed. |
+
+**Hint bug in earlier weeks (verified, fixed):** the new QA rule found the same `\b`-before-accent problem in Week 1 Day 1 (`\b(au revoir|bonne journée|à bientôt)\b`: a closing “Bonne journée” or “À bientôt” was not recognised) and in Week 5 Days 2 and 4 (adjectives âgé / âgée). All now use accent-aware boundaries `(?<![a-zà-ÿœ])…(?![a-zà-ÿœ])`. No lesson text or ID changed.
+
+**Character continuity note:** the Paul in Week 1 Day 4 (a student from Lyon in “madame Dubois’s class”) and Paul the flatmate (31, waiter, from Week 2 Day 6) are treated as two different people; the student Paul is not reused. Recorded in `docs/CHARACTERS.md`.
+
+## Week 7 — Questions and negation (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 ne… pas, pas de | 22 | No language corrections. Answers rebalanced (75% in one slot). Checked: un / une / des → de after negation except after être; le / la / les unchanged; Je n’ai pas le temps keeps le. |
+| 2 est-ce que, oui / si, spoken negation | 21 | A prompt and its gap frame disagreed (C’___ / Ce ___); aligned. Listening items test words (pas, est-ce que, si), not intonation, because device voices vary. |
+| 3 Question words; reading | 19 | Three expressions in the FAQ annotated (étrangères, du monde entier, il faut réserver). Word counts corrected. |
+| 4 Three registers; formal email | 17 | English placeholder (“your name”) in a French column replaced; IPA of cordialement corrected; word count corrected. Inversion is taught mainly with vous; mixing est-ce que with inversion is flagged as a mistake. |
+| 5 Short answers; polite refusals | 16 | No language corrections. |
+| 6 Review and check | 25 | Two exercises used structures not yet taught (venir; avoir faim) and were replaced. Unannotated entretien and imperative écrivez annotated. Answers rebalanced (63%). Continuity with week 3 checked (rent 450 €, cats welcome). |
+
+Rules checked and found accurate: si contradicts a negative question; spoken French often drops ne but written French keeps it; quoi at the end / qu’est-ce que at the start; où vs ou; quels for masculine plural nouns (tarifs, horaires); Belgium’s official languages (Dutch, French, German).
+
+## Week 8 — Food and restaurants, four-week checkpoint (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 Partitive articles; boire | 22 | A comma token in a word-order exercise produced “l’eau , s’il”; removed. An exercise used frigo (not taught). Answers rebalanced. |
+| 2 At the market; nasal rule | 21 | A tip used italien / italienne (not taught); replaced with vietnamien / vietnamienne. Checked the nasal rule, prices with cents, and the cultural details (Croix-Rousse market, Martinique bananas). |
+| 3 Quantities; recipe and flyer | 19 | Eggs and butter appeared before being taught; annotated. Word counts corrected. |
+| 4 Choosing the article; acheter | 17 | No language corrections. |
+| 5 Ordering; prendre | 16 | The vocabulary note on dessert said “one s” (wrong: two) and the Vietnamese note was garbled; rewritten. Answers rebalanced (75% in one slot). |
+| 6 Four-week checkpoint (weeks 5–8) | 29 | Removed two later structures (je t’invite; an imperative with a pronoun). Answers rebalanced. |
+
+**Hint bug in earlier weeks (verified, fixed):** the negation hint `\b(ne|n’)\s?[letters]+\s+pas\b` expects exactly one word between n’ and pas, so “il n’y a pas de…” was reported as missing a negative. Fixed in W7 D1, W7 D6 and W8 D6 by also accepting “n’y a pas”. No lesson text or ID changed.
+
+Rules checked and found accurate: du = de + le; de l’ before a vowel; definite article for general likes; de after a negative and after a quantity; boire, prendre, acheter forms; nasal vs non-nasal spelling rule; un œuf [œf] / des œufs [ø]; entrée = starter in France; service compris.
+
+## Week 9 — Places and directions (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 aller; au / à la / à l’ / aux; places | 22 | A writing hint used `\b` before au/aux/à and missed matches; fixed with letter look-arounds. The aller table’s English now covers “on” (one). |
+| 2 Directions; ordinals; the French r | 21 | Two non-word spelling distractors (quatreième, quatième) replaced with real numbers; “second” removed as a distractor (la seconde rue is also correct). Dated “mademoiselle” removed. The language café renamed (Le Café des Langues) to avoid confusion with a Lyon bouchon. |
+| 3 Prepositions of place; de + le = du; reading on Lyon | 20 | Word counts corrected. The bouchon note said “elsewhere” it means cork / traffic jam; it means that everywhere. |
+| 4 Il y a or c’est; writing “Mon quartier” | 15 | French-column table labels made bilingual. “C’est loin” (an adverb) no longer illustrates “c’est + adjective”. |
+| 5 Asking the way; en bus / à pied | 16 | “billet” removed as a wrong option for a metro ticket (un billet de métro is also heard); the note says so. The woman Minh asks is now described as older, matching the Vietnamese cháu / bà. |
+| 6 Week 9 review and check | 22 | Annotation markup removed from a dialogue line (unsupported there). A check item that could also take “Il y a” rewritten. A route “to the city centre” from Hôtel de Ville (already central) now goes to Bellecour (metro C then A). Word count corrected. |
+
+Facts checked: Place Bellecour (Louis XIV statue), Presqu’île between Rhône and Saône, Vieux-Lyon across the Saône below Fourvière, funicular, metro lines A–D (C serves Croix-Rousse, A and C meet at Hôtel de Ville), the Croix-Rousse boulevard market (Tuesday–Sunday mornings), traboules. The rue des Tisserands, Le Café des Langues and the flat’s address are fictional.
+
+Rules checked and found accurate: aller forms; à / de + article contractions; no de after devant, derrière, entre; ordinals (premier / première, -ième, quatrième); droit [dʁwa] vs droite [dʁwat]; il y a vs c’est; en + vehicle, à pied / à vélo; prendre le métro; un arrêt de bus, une station de métro.
+
+## Week 10 — Shopping and preferences (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 Clothes; ce / cet / cette / ces | 20 | An item used connaître (not taught); rewritten. The veste false-friend note now covers UK and US “vest”. |
+| 2 Colours and agreement; [ø] / [œ] | 20 | Non-word / doubtful distractors (blance, marronnes) replaced. An object pronoun in a dialogue (Vous l’avez en rouge ?) replaced by “Elle existe en rouge ?”. The couleur note wrongly implied most -eur nouns are masculine. Answers rebalanced. |
+| 3 préférer, coûter; reading on the sales | 18 | The préférer conjugation line was a plain string, so the app would have shown “undefined”; made bilingual. A non-word distractor (préfére) replaced. “plus calme” annotated. Word counts corrected. |
+| 4 vouloir, pouvoir, je voudrais; writing | 15 | Same conjugation-line bug for vouloir and pouvoir; fixed. venir (later) removed from the plan table. A confusing mistakes row replaced. |
+| 5 In a clothes shop (speaking) | 15 | A confusing mistakes row simplified. Answers rebalanced (78% in one slot). |
+| 6 Week 10 review and check | 23 | A si-clause removed from the writing model. A size hint matched any one-letter word; tightened. |
+
+**Repeated words:** three vocabulary entries (prix, cadeau, sac) repeated words taught in Week 3, where entries use a different helper; the build’s duplicate-ID check caught them. Replaced by étiquette, en ligne and caisse; the Week 3 entries are unchanged.
+
+**Build check added (verified bug class):** `scripts/build-content.js` now requires a vocabulary entry’s `conj` line to have English and Vietnamese, like notes. The two Week 10 days were the only affected entries; no earlier lesson used a plain-string `conj`.
+
+Facts checked: French sales twice a year (winter in January, summer in June or July), dates set by the State, four weeks; Lyon as a silk city; Olympique Lyonnais (OL). The Boutique Lila and its 30-day exchange policy are fictional (a shop policy, not a legal right).
+
+Rules checked and found accurate: ce / cet / cette / ces; colour agreement and invariable marron / orange; [ø] at the end of a syllable vs [œ] before a pronounced consonant, -euse [øz]; préférer é → è; coûte / coûtent; vouloir and pouvoir forms; je voudrais as the polite form; faire du + size; payer + direct object.
+
+## Week 11 — Plans and simple instructions (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 Near future (aller + infinitive); time expressions | 20 | Items using partir and venir (not yet taught) replaced. A distractor that was not a real phrase replaced. |
+| 2 faire; the weather; nasal vowels | 20 | A non-word distractor (faisez) replaced. Table labels made bilingual. Note added that un is now usually [ɛ̃]. |
+| 3 The imperative; signs and a concert flyer | 18 | Answers rebalanced (64% in one slot). Word counts corrected. The entrer note rewritten. |
+| 4 venir; chez; invitations; writing a reply | 16 | A hint with `\b` next to é (désolé) fixed. “Je t’invite” explained on its own bilingual line. A distractor replaced. |
+| 5 Making arrangements (speaking) | 16 | A reflexive verb (je me lève) removed from an example. |
+| 6 Week 11 review and check | 22 | A distractor replaced. “premier étage” explained in both languages (UK, US and Vietnamese floor numbering differ). |
+
+**Gap closed:** faire and venir had never been conjugated in Weeks 1–10 (only fixed phrases); they are now taught in W11 D2 and D4.
+
+Facts checked: 18 December 2026 is a Friday, 31 December 2026 a Thursday, 4 January 2027 a Monday; Parc de la Tête d’Or is in Lyon; Debussy and Satie are French composers. The médiathèque, the radio forecast and Léa’s parents in Annecy are fictional.
+
+Rules checked and found accurate: futur proche and its negative; faire forms (faisons [fə.zɔ̃], faites, font); weather with il fait / il pleut / il neige; avoir froid / chaud for people; nasal vowels [ɑ̃] [ɔ̃] [ɛ̃]; imperative formation including Va ! and the kept -s of Prends / Fais; venir forms; chez; dans + duration from now; en retard vs tard.

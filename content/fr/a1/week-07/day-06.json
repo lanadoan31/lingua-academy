@@ -1,0 +1,1009 @@
+{
+  "id": "fr-a1-w07-d06",
+  "language": "fr",
+  "level": "a1",
+  "week": 7,
+  "day": 6,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Two exercises used structures not yet taught (venir; avoir faim); replaced with taught material. An unannotated noun (entretien) and an imperative (écrivez) annotated. Answers rebalanced (63% → 42%); word count corrected. Continuity: rent 450 € and the cat-friendly flat-share match week 3."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Week 7 review and check",
+    "vi": "Ôn tập và kiểm tra tuần 7"
+  },
+  "prerequisites": [
+    "fr-a1-w07-d05"
+  ],
+  "outcomes": [
+    {
+      "id": "o-w7-neg",
+      "en": "Make negative sentences with ne… pas and pas de.",
+      "vi": "Đặt câu phủ định với ne… pas và pas de."
+    },
+    {
+      "id": "o-w7-questions",
+      "en": "Ask yes/no and open questions in different registers, and answer oui / non / si.",
+      "vi": "Đặt câu hỏi có/không và câu hỏi mở ở các mức độ khác nhau, và trả lời oui / non / si."
+    },
+    {
+      "id": "o-w7-interact",
+      "en": "Understand and take part in short exchanges with questions and refusals.",
+      "vi": "Hiểu và tham gia các trao đổi ngắn có câu hỏi và lời từ chối."
+    }
+  ],
+  "vocabulary": [],
+  "activities": [
+    {
+      "id": "w07d06-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-w7-neg",
+        "o-w7-questions"
+      ],
+      "title": {
+        "en": "Review: negation and questions",
+        "vi": "Ôn tập: phủ định và câu hỏi"
+      },
+      "grammarTopic": {
+        "id": "g-w07-review",
+        "level": "a1",
+        "title": {
+          "en": "Week 7 grammar review",
+          "vi": "Ôn tập ngữ pháp tuần 7"
+        }
+      },
+      "steps": [
+        {
+          "id": "w07d06-g-sum",
+          "kind": "info",
+          "heading": {
+            "en": "Week 7 at a glance",
+            "vi": "Tuần 7 tóm tắt"
+          },
+          "blocks": [
+            {
+              "t": "list",
+              "items": [
+                {
+                  "en": "ne + verb + pas (n’ before a vowel). un / une / des → de after a negative verb, except after être. le / la / les stay.",
+                  "vi": "ne + động từ + pas (n’ trước nguyên âm). un / une / des → de sau động từ phủ định, trừ sau être. le / la / les giữ nguyên."
+                },
+                {
+                  "en": "Yes/no questions: Tu es libre ? / Est-ce que tu es libre ? / Êtes-vous libre ? Answer a negative question with si to disagree.",
+                  "vi": "Câu hỏi có/không: Tu es libre ? / Est-ce que tu es libre ? / Êtes-vous libre ? Trả lời câu hỏi phủ định bằng si khi không đồng ý."
+                },
+                {
+                  "en": "Question words: où, quand, comment, pourquoi (— parce que), qui, combien; quoi at the end, qu’est-ce que at the start.",
+                  "vi": "Từ để hỏi: où, quand, comment, pourquoi (— parce que), qui, combien; quoi ở cuối, qu’est-ce que ở đầu."
+                },
+                {
+                  "en": "Spoken French often drops ne (je sais pas); written French keeps it.",
+                  "vi": "Tiếng Pháp nói thường bỏ ne (je sais pas); tiếng Pháp viết thì giữ ne."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w07d06-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "Make it negative: Il parle chinois. → Il ___ chinois.",
+              "vi": "Chuyển sang phủ định: Il parle chinois. → Il ___ chinois."
+            },
+            "accepted": [
+              "ne parle pas"
+            ],
+            "explanation": {
+              "en": "ne… pas around the verb.",
+              "vi": "ne… pas bao quanh động từ."
+            },
+            "frame": "Il ___ chinois."
+          }
+        },
+        {
+          "id": "w07d06-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "J’ai des frères. → Je n’ai pas … frères.",
+              "vi": "J’ai des frères. → Je n’ai pas … frères."
+            },
+            "options": [
+              "des",
+              "de",
+              "les"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "des → de after a negative verb.",
+              "vi": "des → de sau động từ phủ định."
+            }
+          }
+        },
+        {
+          "id": "w07d06-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "Choose the correct sentence.",
+              "vi": "Chọn câu đúng."
+            },
+            "options": [
+              "Elle n’aime pas le thé.",
+              "Elle ne aime pas le thé.",
+              "Elle n’aime le thé pas."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "n’ before a vowel; pas after the verb.",
+              "vi": "n’ trước nguyên âm; pas sau động từ."
+            }
+          }
+        },
+        {
+          "id": "w07d06-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "“Tu n’aimes pas le chocolat ?” You love it. You answer:",
+              "vi": "“Tu n’aimes pas le chocolat ?” Bạn rất thích. Bạn trả lời:"
+            },
+            "options": [
+              "Oui, j’adore le chocolat.",
+              "Si, j’adore le chocolat !",
+              "Non, j’adore le chocolat."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Contradicting a negative question: si.",
+              "vi": "Phản bác câu hỏi phủ định: si."
+            }
+          }
+        },
+        {
+          "id": "w07d06-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "Make a question: Il habite ici. → ___ il habite ici ?",
+              "vi": "Đặt câu hỏi: Il habite ici. → ___ il habite ici ?"
+            },
+            "accepted": [
+              "Est-ce qu’"
+            ],
+            "explanation": {
+              "en": "Est-ce qu’ before il.",
+              "vi": "Est-ce qu’ trước il."
+            },
+            "frame": "___ il habite ici ?"
+          }
+        },
+        {
+          "id": "w07d06-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "question-words",
+            "prompt": {
+              "en": "… est-ce que tu n’es pas libre ? — Parce que je travaille.",
+              "vi": "… est-ce que tu n’es pas libre ? — Parce que je travaille."
+            },
+            "options": [
+              "Quand",
+              "Pourquoi",
+              "Où"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Answer with parce que → pourquoi.",
+              "vi": "Trả lời bằng parce que → pourquoi."
+            }
+          }
+        },
+        {
+          "id": "w07d06-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "Formal: ___-vous un cours le soir ? (avoir)",
+              "vi": "Trang trọng: ___-vous un cours le soir ? (avoir)"
+            },
+            "accepted": [
+              "Avez"
+            ],
+            "explanation": {
+              "en": "Avez-vous… ?",
+              "vi": "Avez-vous… ?"
+            },
+            "frame": "___-vous un cours le soir ?"
+          }
+        },
+        {
+          "id": "w07d06-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "question-words",
+            "prompt": {
+              "en": "Which question is correct?",
+              "vi": "Câu hỏi nào đúng?"
+            },
+            "options": [
+              "Qu’est-ce que tu fais ?",
+              "Quoi tu fais ?"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "qu’est-ce que at the start; quoi only at the end.",
+              "vi": "qu’est-ce que ở đầu; quoi chỉ ở cuối."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w07d06-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 8,
+        "60": 11
+      },
+      "outcomes": [
+        "o-w7-interact"
+      ],
+      "title": {
+        "en": "Listening check",
+        "vi": "Kiểm tra nghe"
+      },
+      "steps": [
+        {
+          "id": "w07d06-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Is the room still free?",
+            "vi": "Phòng vẫn còn trống chứ?"
+          },
+          "context": {
+            "en": "Mei phones the flat-share about the free room. Paul answers.",
+            "vi": "Mei gọi điện đến căn hộ ở ghép hỏi về phòng trống. Paul nghe máy."
+          },
+          "lines": [
+            {
+              "sp": "Mei",
+              "fr": "Bonjour, c’est Mei. Est-ce que la chambre est toujours libre ?",
+              "en": "Hello, it’s Mei. Is the room still free?",
+              "vi": "Chào anh, em là Mei. Phòng vẫn còn trống chứ ạ?"
+            },
+            {
+              "sp": "Paul",
+              "fr": "Oui, elle est toujours libre !",
+              "en": "Yes, it’s still free!",
+              "vi": "Ừ, vẫn còn trống!"
+            },
+            {
+              "sp": "Mei",
+              "fr": "Le loyer, c’est combien ?",
+              "en": "How much is the rent?",
+              "vi": "Tiền thuê bao nhiêu ạ?"
+            },
+            {
+              "sp": "Paul",
+              "fr": "Quatre cent cinquante euros par mois.",
+              "en": "Four hundred and fifty euros a month.",
+              "vi": "Bốn trăm năm mươi euro một tháng."
+            },
+            {
+              "sp": "Mei",
+              "fr": "Est-ce qu’il y a une machine à laver ?",
+              "en": "Is there a washing machine?",
+              "vi": "Có máy giặt không ạ?"
+            },
+            {
+              "sp": "Paul",
+              "fr": "Non, il n’y a pas de machine, mais il y a une laverie à côté.",
+              "en": "No, there isn’t a machine, but there’s a launderette next door.",
+              "vi": "Không, không có máy giặt, nhưng có tiệm giặt ngay bên cạnh."
+            },
+            {
+              "sp": "Mei",
+              "fr": "D’accord. Je ne sais pas encore… Je téléphone demain !",
+              "en": "OK. I don’t know yet… I’ll phone tomorrow!",
+              "vi": "Vâng. Em chưa quyết định được… Mai em gọi lại nhé!"
+            }
+          ],
+          "glossary": [
+            [
+              "le loyer",
+              {
+                "en": "the rent",
+                "vi": "tiền thuê nhà"
+              }
+            ],
+            [
+              "une machine à laver",
+              {
+                "en": "a washing machine",
+                "vi": "máy giặt"
+              }
+            ],
+            [
+              "une laverie",
+              {
+                "en": "a launderette",
+                "vi": "tiệm giặt tự động"
+              }
+            ],
+            [
+              "à côté",
+              {
+                "en": "next door, nearby",
+                "vi": "ngay bên cạnh"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w07d06-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "numbers",
+            "prompt": {
+              "en": "How much is the rent?",
+              "vi": "Tiền thuê bao nhiêu?"
+            },
+            "options": [
+              "540 € a month",
+              "450 € a month",
+              "415 € a month"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Quatre cent cinquante euros par mois.",
+              "vi": "Quatre cent cinquante euros par mois."
+            },
+            "optionsVi": [
+              "540 € một tháng",
+              "450 € một tháng",
+              "415 € một tháng"
+            ]
+          }
+        },
+        {
+          "id": "w07d06-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "negation",
+            "prompt": {
+              "en": "Is there a washing machine in the flat?",
+              "vi": "Trong căn hộ có máy giặt không?"
+            },
+            "options": [
+              "No, but there’s a launderette next door",
+              "Yes",
+              "Yes, two"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "il n’y a pas de machine, mais il y a une laverie à côté.",
+              "vi": "il n’y a pas de machine, mais il y a une laverie à côté."
+            },
+            "optionsVi": [
+              "Không, nhưng có tiệm giặt bên cạnh",
+              "Có",
+              "Có, hai cái"
+            ]
+          }
+        },
+        {
+          "id": "w07d06-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "negation",
+            "prompt": {
+              "en": "Does Mei take the room now?",
+              "vi": "Mei có nhận phòng ngay không?"
+            },
+            "options": [
+              "Yes, today",
+              "No, never",
+              "She doesn’t know yet; she will phone tomorrow"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Je ne sais pas encore… Je téléphone demain !",
+              "vi": "Je ne sais pas encore… Je téléphone demain !"
+            },
+            "optionsVi": [
+              "Có, hôm nay",
+              "Không bao giờ",
+              "Cô ấy chưa quyết định; mai cô ấy sẽ gọi lại"
+            ]
+          }
+        },
+        {
+          "id": "w07d06-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Il n’y a pas de machine à laver."
+            ],
+            "explanation": {
+              "en": "il n’y a pas de: no article une after the negative.",
+              "vi": "il n’y a pas de: không có mạo từ une sau phủ định."
+            },
+            "audio": "Il n’y a pas de machine à laver.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w07d06-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-w7-interact"
+      ],
+      "title": {
+        "en": "Reading check",
+        "vi": "Kiểm tra đọc"
+      },
+      "steps": [
+        {
+          "id": "w07d06-r-text",
+          "kind": "reading",
+          "heading": {
+            "en": "Le coin des questions",
+            "vi": "Le coin des questions"
+          },
+          "words": 88,
+          "origin": "original",
+          "paras": [
+            "Question de Tuan, Nantes : « Au travail, mes collègues {{disent|a-disent}} “je sais pas” et “c’est pas grave”. Est-ce que c’est correct ? »",
+            "Réponse : Bonjour Tuan ! Oui et non. À l’oral, beaucoup de Français ne disent pas “ne”. Ce n’est pas une {{faute|a-faute}} : c’est le français {{familier|a-familier}}.",
+            "Mais à l’écrit, et dans une situation {{formelle|a-formel}} — un {{entretien|a-entretien}}, un e-mail à un client —, on dit et on écrit “ne… pas” : “je ne sais pas”, “ce n’est pas grave”.",
+            "Alors, écoutez vos collègues… mais {{écrivez|a-ecrivez}} “ne” !"
+          ],
+          "annotations": {
+            "a-disent": {
+              "fr": "ils disent (dire)",
+              "en": "they say (from dire, an irregular verb)",
+              "vi": "họ nói (từ dire, động từ bất quy tắc)",
+              "note": null
+            },
+            "a-faute": {
+              "fr": "une faute",
+              "en": "a mistake",
+              "vi": "một lỗi",
+              "note": null
+            },
+            "a-entretien": {
+              "fr": "un entretien",
+              "en": "a (job) interview",
+              "vi": "một buổi phỏng vấn",
+              "note": null
+            },
+            "a-ecrivez": {
+              "fr": "écrivez (écrire)",
+              "en": "write! (an instruction, from écrire)",
+              "vi": "hãy viết! (lời khuyên, từ écrire)",
+              "note": null
+            },
+            "a-familier": {
+              "fr": "familier / familière",
+              "en": "informal, colloquial",
+              "vi": "thân mật, khẩu ngữ",
+              "note": null
+            },
+            "a-formel": {
+              "fr": "formel / formelle",
+              "en": "formal",
+              "vi": "trang trọng",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w07d06-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "negation",
+            "prompt": {
+              "en": "What does Tuan hear at work?",
+              "vi": "Ở chỗ làm, Tuan nghe thấy gì?"
+            },
+            "options": [
+              "Questions without est-ce que",
+              "Negative sentences without ne",
+              "Vietnamese"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "“je sais pas”, “c’est pas grave” — no ne.",
+              "vi": "“je sais pas”, “c’est pas grave” — không có ne."
+            },
+            "optionsVi": [
+              "Câu hỏi không có est-ce que",
+              "Câu phủ định không có ne",
+              "Tiếng Việt"
+            ]
+          }
+        },
+        {
+          "id": "w07d06-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "negation",
+            "prompt": {
+              "en": "Is dropping ne a mistake, according to the answer?",
+              "vi": "Theo câu trả lời, bỏ ne có phải là lỗi không?"
+            },
+            "options": [
+              "No, it’s informal spoken French",
+              "Yes, always",
+              "Only in Nantes"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Ce n’est pas une faute : c’est le français familier.",
+              "vi": "Ce n’est pas une faute : c’est le français familier."
+            },
+            "optionsVi": [
+              "Không, đó là tiếng Pháp nói thân mật",
+              "Có, luôn luôn",
+              "Chỉ ở Nantes"
+            ]
+          }
+        },
+        {
+          "id": "w07d06-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "negation",
+            "prompt": {
+              "en": "When should Tuan use ne… pas?",
+              "vi": "Khi nào Tuan nên dùng ne… pas?"
+            },
+            "options": [
+              "Never",
+              "With his friends",
+              "In writing and formal situations"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "à l’écrit, et dans une situation formelle.",
+              "vi": "à l’écrit, et dans une situation formelle."
+            },
+            "optionsVi": [
+              "Không bao giờ",
+              "Với bạn bè",
+              "Khi viết và trong tình huống trang trọng"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w07d06-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 10,
+        "60": 14
+      },
+      "outcomes": [
+        "o-w7-interact"
+      ],
+      "title": {
+        "en": "Writing and speaking check",
+        "vi": "Kiểm tra viết và nói"
+      },
+      "steps": [
+        {
+          "id": "w07d06-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "A friend writes: “Samedi, on dîne au restaurant vietnamien ? Ça te dit ?” Reply (40–50 words): say no politely with a reason, suggest another day, and ask two questions (where? what time?).",
+            "vi": "Một người bạn viết: “Samedi, on dîne au restaurant vietnamien ? Ça te dit ?” Trả lời (40–50 từ): từ chối lịch sự kèm lý do, đề nghị ngày khác, và hỏi hai câu (ở đâu? mấy giờ?)."
+          },
+          "model": "Salut Hugo ! Merci pour l’invitation, mais samedi, je ne suis pas libre : je travaille le soir. Dimanche, ça te dit ? Le restaurant, c’est où ? Et on dîne à quelle heure ? Je n’aime pas beaucoup dîner tard ! À bientôt !",
+          "hints": [
+            {
+              "re": "\\b(ne|n['’])\\s?(y a|[a-zéèêâîôç]+)\\s+pas\\b",
+              "label": {
+                "en": "A reason with ne… pas.",
+                "vi": "Đã có lý do với ne… pas."
+              },
+              "miss": {
+                "en": "Give a reason with ne… pas: je ne suis pas libre…",
+                "vi": "Nêu lý do với ne… pas: je ne suis pas libre…"
+              }
+            },
+            {
+              "re": "(lundi|mardi|mercredi|jeudi|vendredi|dimanche|demain)",
+              "label": {
+                "en": "Another day suggested.",
+                "vi": "Đã đề nghị ngày khác."
+              },
+              "miss": {
+                "en": "Suggest another day: Dimanche, ça te dit ?",
+                "vi": "Đề nghị ngày khác: Dimanche, ça te dit ?"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(où|quand|quelle heure|comment|pourquoi)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A question word.",
+                "vi": "Đã có từ để hỏi."
+              },
+              "miss": {
+                "en": "Ask where or at what time: C’est où ? À quelle heure ?",
+                "vi": "Hỏi ở đâu hoặc mấy giờ: C’est où ? À quelle heure ?"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Apology or thanks, reason, new suggestion.",
+              "vi": "Có lời xin lỗi hoặc cảm ơn, lý do, đề nghị mới."
+            },
+            {
+              "en": "ne… pas in writing (not just pas).",
+              "vi": "Viết ne… pas (không chỉ pas)."
+            },
+            {
+              "en": "A space before ? and !",
+              "vi": "Có khoảng trắng trước ? và !"
+            }
+          ]
+        },
+        {
+          "id": "w07d06-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Answer three questions about you: two answers must be negative.",
+            "vi": "Trả lời ba câu hỏi về bạn: hai câu trả lời phải ở dạng phủ định."
+          },
+          "question": "Tu as une voiture ? Tu parles allemand ? Tu aimes le café ?",
+          "reference": "Non, je n’ai pas de voiture. Non, je ne parle pas allemand. Mais oui, j’adore le café !"
+        },
+        {
+          "id": "w07d06-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Phone a sports club and ask two formal questions (days, prices).",
+            "vi": "Gọi điện đến một câu lạc bộ thể thao và hỏi hai câu trang trọng (ngày, giá)."
+          },
+          "question": "Club de sport, bonjour !",
+          "reference": "Bonjour, madame. Avez-vous des cours le samedi ? Et quels sont vos tarifs, s’il vous plaît ?"
+        }
+      ]
+    },
+    {
+      "id": "w07d06-check",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-w7-neg",
+        "o-w7-questions"
+      ],
+      "title": {
+        "en": "Week 7 check",
+        "vi": "Kiểm tra tuần 7"
+      },
+      "steps": [
+        {
+          "id": "w07d06-c-intro",
+          "kind": "info",
+          "heading": {
+            "en": "Your week 7 check",
+            "vi": "Bài kiểm tra tuần 7"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Ten questions. Aim for at least seven correct. This is a self-check for practice, not an official test.",
+                "vi": "Mười câu hỏi. Hãy cố gắng đúng ít nhất bảy câu. Đây là bài tự kiểm tra để luyện tập, không phải bài thi chính thức."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w07d06-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "Translate: “I don’t speak German.”",
+              "vi": "Dịch: “Tôi không nói tiếng Đức.”"
+            },
+            "accepted": [
+              "Je ne parle pas allemand."
+            ],
+            "explanation": {
+              "en": "Je ne parle pas allemand.",
+              "vi": "Je ne parle pas allemand."
+            }
+          }
+        },
+        {
+          "id": "w07d06-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "Il y a une banque ici ? — Non, il n’y a pas … banque.",
+              "vi": "Il y a une banque ici ? — Non, il n’y a pas … banque."
+            },
+            "options": [
+              "une",
+              "la",
+              "de"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "une → de after a negative verb.",
+              "vi": "une → de sau động từ phủ định."
+            }
+          }
+        },
+        {
+          "id": "w07d06-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "C’est un stylo ? — Non, ce n’est pas … stylo.",
+              "vi": "C’est un stylo ? — Non, ce n’est pas … stylo."
+            },
+            "options": [
+              "un",
+              "de",
+              "d’"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "After être, un stays.",
+              "vi": "Sau être, un giữ nguyên."
+            }
+          }
+        },
+        {
+          "id": "w07d06-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "negation",
+            "prompt": {
+              "en": "Listen. Positive or negative?",
+              "vi": "Nghe. Khẳng định hay phủ định?"
+            },
+            "options": [
+              "positive",
+              "negative"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "C’est pas possible: ne dropped, but pas tells you.",
+              "vi": "C’est pas possible: bỏ ne, nhưng pas cho bạn biết."
+            },
+            "audio": "C’est pas possible !",
+            "optionsVi": [
+              "khẳng định",
+              "phủ định"
+            ]
+          }
+        },
+        {
+          "id": "w07d06-c5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "“Tu n’es pas fatigué ?” You are tired. You answer:",
+              "vi": "“Tu n’es pas fatigué ?” Bạn đang mệt. Bạn trả lời:"
+            },
+            "options": [
+              "Si, je suis fatigué.",
+              "Non, je suis fatigué."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "si to contradict the negative question.",
+              "vi": "si để phản bác câu hỏi phủ định."
+            }
+          }
+        },
+        {
+          "id": "w07d06-c6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "Translate with est-ce que: “Do you live in Lyon?” (tu)",
+              "vi": "Dịch với est-ce que: “Bạn có sống ở Lyon không?” (tu)"
+            },
+            "accepted": [
+              "Est-ce que tu habites à Lyon ?"
+            ],
+            "explanation": {
+              "en": "Est-ce que tu habites à Lyon ?",
+              "vi": "Est-ce que tu habites à Lyon ?"
+            }
+          }
+        },
+        {
+          "id": "w07d06-c7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "question-words",
+            "prompt": {
+              "en": "… est-ce que le cours commence ? — À 18 h 30.",
+              "vi": "… est-ce que le cours commence ? — À 18 h 30."
+            },
+            "options": [
+              "Où",
+              "Quand",
+              "Qui"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Answer = a time: quand.",
+              "vi": "Câu trả lời là thời gian: quand."
+            }
+          }
+        },
+        {
+          "id": "w07d06-c8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "questions",
+            "prompt": {
+              "en": "Which inversion is written correctly?",
+              "vi": "Câu đảo ngữ nào viết đúng?"
+            },
+            "options": [
+              "Parlez-vous anglais ?",
+              "Parlez vous anglais ?"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A hyphen joins the verb and the pronoun.",
+              "vi": "Gạch nối nối động từ và đại từ."
+            }
+          }
+        },
+        {
+          "id": "w07d06-c9",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "“Je n’aime pas le jazz.” You don’t either:",
+              "vi": "“Je n’aime pas le jazz.” Bạn cũng không:"
+            },
+            "options": [
+              "Moi aussi.",
+              "Moi non plus."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "moi non plus after a negative.",
+              "vi": "moi non plus sau câu phủ định."
+            }
+          }
+        },
+        {
+          "id": "w07d06-c10",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "time",
+            "prompt": {
+              "en": "Review from week 6: 15 h 45 in everyday speech is…",
+              "vi": "Ôn tuần 6: 15 h 45 trong giao tiếp hằng ngày là…"
+            },
+            "options": [
+              "quatre heures moins le quart",
+              "trois heures et quart",
+              "trois heures moins le quart"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Count down to four: quatre heures moins le quart.",
+              "vi": "Đếm lùi về bốn giờ: quatre heures moins le quart."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1328 @@
+{
+  "id": "fr-a1-w11-d02",
+  "language": "fr",
+  "level": "a1",
+  "week": 11,
+  "day": 2,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "A non-word distractor (faisez) replaced. English labels in the French column of a table made bilingual. A note added that un [œ̃] is now said [ɛ̃] by most speakers. Checked: faire forms and IPA (nous faisons [fə.zɔ̃], vous faites, ils font); il fait + adjective, il pleut / il neige, il va pleuvoir; j’ai froid (not je suis froid); the three nasal vowels and their spellings."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "What’s the weather like? faire and the weather",
+    "vi": "Thời tiết thế nào? faire và thời tiết"
+  },
+  "prerequisites": [
+    "fr-a1-w11-d01"
+  ],
+  "outcomes": [
+    {
+      "id": "o-faire",
+      "en": "Conjugate faire and use it for activities and the weather.",
+      "vi": "Chia động từ faire và dùng nó cho hoạt động và thời tiết."
+    },
+    {
+      "id": "o-weather",
+      "en": "Understand a simple weather forecast.",
+      "vi": "Hiểu một bản dự báo thời tiết đơn giản."
+    },
+    {
+      "id": "o-nasals",
+      "en": "Hear the three nasal vowels: [ɑ̃] temps, [ɔ̃] font, [ɛ̃] demain.",
+      "vi": "Nghe ba nguyên âm mũi: [ɑ̃] temps, [ɔ̃] font, [ɛ̃] demain."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-faire",
+      "fr": "faire",
+      "pos": "verb",
+      "ipa": "fɛʁ",
+      "en": "to do; to make",
+      "vi": "làm",
+      "ex": {
+        "fr": "Qu’est-ce que tu fais ce soir ?",
+        "en": "What are you doing tonight?",
+        "vi": "Tối nay bạn làm gì?"
+      },
+      "note": {
+        "en": "Irregular: nous faisons [fə.zɔ̃], vous faites (no -ez!), ils font.",
+        "vi": "Bất quy tắc: nous faisons [fə.zɔ̃], vous faites (không có -ez!), ils font."
+      },
+      "conj": {
+        "en": "je fais, tu fais, il/elle/on fait, nous faisons, vous faites, ils/elles font",
+        "vi": "je fais, tu fais, il/elle/on fait, nous faisons, vous faites, ils/elles font"
+      }
+    },
+    {
+      "id": "v-ilfaitbeau",
+      "fr": "il fait beau",
+      "pos": "expression",
+      "ipa": "il fɛ bo",
+      "en": "the weather is nice, it’s sunny",
+      "vi": "trời đẹp",
+      "ex": {
+        "fr": "Aujourd’hui, il fait beau.",
+        "en": "Today the weather is nice.",
+        "vi": "Hôm nay trời đẹp."
+      },
+      "note": {
+        "en": "The opposite: il fait mauvais (the weather is bad).",
+        "vi": "Ngược lại: il fait mauvais (trời xấu)."
+      }
+    },
+    {
+      "id": "v-ilfaitfroid",
+      "fr": "il fait froid",
+      "pos": "expression",
+      "ipa": "il fɛ fʁwa",
+      "en": "it’s cold",
+      "vi": "trời lạnh",
+      "ex": {
+        "fr": "En décembre, il fait froid à Lyon.",
+        "en": "In December, it’s cold in Lyon.",
+        "vi": "Tháng mười hai, ở Lyon trời lạnh."
+      },
+      "note": {
+        "en": "For a person: j’ai froid (I’m cold), not je suis froid.",
+        "vi": "Với người: j’ai froid (tôi lạnh), không nói je suis froid."
+      }
+    },
+    {
+      "id": "v-ilfaitchaud",
+      "fr": "il fait chaud",
+      "pos": "expression",
+      "ipa": "il fɛ ʃo",
+      "en": "it’s hot, it’s warm",
+      "vi": "trời nóng",
+      "ex": {
+        "fr": "À Hanoï, en juillet, il fait très chaud.",
+        "en": "In Hanoi in July, it’s very hot.",
+        "vi": "Ở Hà Nội tháng bảy trời rất nóng."
+      },
+      "note": {
+        "en": "For a person: j’ai chaud (I’m hot).",
+        "vi": "Với người: j’ai chaud (tôi nóng)."
+      }
+    },
+    {
+      "id": "v-ilpleut",
+      "fr": "il pleut",
+      "pos": "expression",
+      "ipa": "il plø",
+      "en": "it’s raining, it rains",
+      "vi": "trời mưa",
+      "ex": {
+        "fr": "Il pleut : prends ton parapluie !",
+        "en": "It’s raining: take your umbrella!",
+        "vi": "Trời mưa: mang ô theo nhé!"
+      },
+      "note": {
+        "en": "From pleuvoir: il va pleuvoir = it’s going to rain. la pluie = the rain.",
+        "vi": "Từ pleuvoir: il va pleuvoir = trời sắp mưa. la pluie = mưa."
+      }
+    },
+    {
+      "id": "v-ilneige",
+      "fr": "il neige",
+      "pos": "expression",
+      "ipa": "il nɛʒ",
+      "en": "it’s snowing",
+      "vi": "trời có tuyết",
+      "ex": {
+        "fr": "Il neige à la montagne.",
+        "en": "It’s snowing in the mountains.",
+        "vi": "Trên núi đang có tuyết."
+      },
+      "note": {
+        "en": "From neiger: il va neiger. la neige = the snow.",
+        "vi": "Từ neiger: il va neiger. la neige = tuyết."
+      }
+    },
+    {
+      "id": "v-meteo",
+      "fr": "météo",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "météos",
+      "ipa": "me.te.o",
+      "en": "weather forecast",
+      "vi": "dự báo thời tiết",
+      "ex": {
+        "fr": "Qu’est-ce que la météo dit pour demain ?",
+        "en": "What does the forecast say for tomorrow?",
+        "vi": "Dự báo thời tiết ngày mai thế nào?"
+      },
+      "note": null
+    },
+    {
+      "id": "v-soleil",
+      "fr": "soleil",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "soleils",
+      "ipa": "sɔ.lɛj",
+      "en": "sun",
+      "vi": "mặt trời, nắng",
+      "ex": {
+        "fr": "Il y a du soleil.",
+        "en": "It’s sunny.",
+        "vi": "Trời có nắng."
+      },
+      "note": {
+        "en": "Il y a du soleil / du vent (wind) / des nuages (clouds).",
+        "vi": "Il y a du soleil / du vent (gió) / des nuages (mây)."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w11d02-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-weather"
+      ],
+      "title": {
+        "en": "New words: the weather",
+        "vi": "Từ mới: thời tiết"
+      },
+      "words": [
+        "v-faire",
+        "v-ilfaitbeau",
+        "v-ilfaitfroid",
+        "v-ilfaitchaud",
+        "v-ilpleut",
+        "v-ilneige",
+        "v-meteo",
+        "v-soleil"
+      ],
+      "steps": [
+        {
+          "id": "w11d02-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "weather",
+            "prompt": {
+              "en": "Match each expression with its meaning.",
+              "vi": "Nối mỗi cụm từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "il fait beau",
+                {
+                  "en": "the weather is nice",
+                  "vi": "trời đẹp"
+                }
+              ],
+              [
+                "il fait froid",
+                {
+                  "en": "it’s cold",
+                  "vi": "trời lạnh"
+                }
+              ],
+              [
+                "il fait chaud",
+                {
+                  "en": "it’s hot",
+                  "vi": "trời nóng"
+                }
+              ],
+              [
+                "il pleut",
+                {
+                  "en": "it’s raining",
+                  "vi": "trời mưa"
+                }
+              ],
+              [
+                "il neige",
+                {
+                  "en": "it’s snowing",
+                  "vi": "trời có tuyết"
+                }
+              ],
+              [
+                "la météo",
+                {
+                  "en": "the forecast",
+                  "vi": "dự báo thời tiết"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w11d02-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "weather",
+            "prompt": {
+              "en": "You are cold. You say:",
+              "vi": "Bạn thấy lạnh. Bạn nói:"
+            },
+            "options": [
+              "Je suis froid.",
+              "J’ai froid.",
+              "Il fait froid moi."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "avoir froid: j’ai froid.",
+              "vi": "avoir froid: j’ai froid."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w11d02-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-faire",
+        "o-weather"
+      ],
+      "title": {
+        "en": "Grammar: faire; il fait…",
+        "vi": "Ngữ pháp: faire; il fait…"
+      },
+      "grammarTopic": {
+        "id": "g-faire-weather",
+        "level": "a1",
+        "title": {
+          "en": "faire in the present; weather expressions",
+          "vi": "faire ở thì hiện tại; cách nói thời tiết"
+        }
+      },
+      "steps": [
+        {
+          "id": "w11d02-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "faire: to do, to make",
+            "vi": "faire: làm"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can say what you do and what the weather is like.",
+                "vi": "Cuối bài, bạn có thể nói bạn làm gì và thời tiết thế nào."
+              }
+            },
+            {
+              "t": "conj",
+              "verb": "faire",
+              "rows": [
+                [
+                  "je fais",
+                  "ʒə fɛ",
+                  {
+                    "en": "I do",
+                    "vi": "tôi làm"
+                  }
+                ],
+                [
+                  "tu fais",
+                  "ty fɛ",
+                  {
+                    "en": "you do",
+                    "vi": "bạn làm"
+                  }
+                ],
+                [
+                  "il / elle / on fait",
+                  "il fɛ",
+                  {
+                    "en": "he / she does",
+                    "vi": "anh ấy / cô ấy làm"
+                  }
+                ],
+                [
+                  "nous faisons",
+                  "nu fə.zɔ̃",
+                  {
+                    "en": "we do",
+                    "vi": "chúng tôi làm"
+                  }
+                ],
+                [
+                  "vous faites",
+                  "vu fɛt",
+                  {
+                    "en": "you do",
+                    "vi": "các bạn làm"
+                  }
+                ],
+                [
+                  "ils / elles font",
+                  "il fɔ̃",
+                  {
+                    "en": "they do",
+                    "vi": "họ làm"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Three surprises: nous faisons is said [fə.zɔ̃]; vous faites ends in -tes, like vous êtes; ils font rhymes with ils vont and ils sont.",
+                "vi": "Ba điều bất ngờ: nous faisons đọc là [fə.zɔ̃]; vous faites kết thúc bằng -tes, giống vous êtes; ils font vần với ils vont và ils sont."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "Je fais du sport le samedi.",
+                  {
+                    "en": "I do sport on Saturdays.",
+                    "vi": "Tôi chơi thể thao vào thứ bảy."
+                  }
+                ],
+                [
+                  "Nous faisons les courses au marché.",
+                  {
+                    "en": "We do the shopping at the market.",
+                    "vi": "Chúng tôi đi chợ ở chợ."
+                  }
+                ],
+                [
+                  "Vous faites quoi ce soir ?",
+                  {
+                    "en": "What are you doing tonight?",
+                    "vi": "Tối nay các bạn làm gì?"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w11d02-g-i2",
+          "kind": "info",
+          "heading": {
+            "en": "The weather",
+            "vi": "Thời tiết"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "French talks about the weather with il (“it”, no real subject): il fait + adjective, or a weather verb.",
+                "vi": "Tiếng Pháp nói về thời tiết với il (“nó”, không có chủ ngữ thật): il fait + tính từ, hoặc một động từ chỉ thời tiết."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Structure",
+                  "vi": "Cấu trúc"
+                },
+                {
+                  "en": "Examples",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "il fait + adjective",
+                    "vi": "il fait + tính từ"
+                  },
+                  "il fait beau, il fait mauvais, il fait froid, il fait chaud, il fait 5 degrés"
+                ],
+                [
+                  {
+                    "en": "il + weather verb",
+                    "vi": "il + động từ thời tiết"
+                  },
+                  "il pleut (pleuvoir), il neige (neiger)"
+                ],
+                [
+                  {
+                    "en": "il y a + du / des",
+                    "vi": "il y a + du / des"
+                  },
+                  "il y a du soleil, il y a du vent, il y a des nuages"
+                ],
+                [
+                  {
+                    "en": "near future",
+                    "vi": "tương lai gần"
+                  },
+                  "il va faire beau, il va pleuvoir, il va neiger"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Quel temps fait-il ? / Il fait quel temps ? = What’s the weather like?",
+                "vi": "Quel temps fait-il ? / Il fait quel temps ? = Thời tiết thế nào?"
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "vous faisez",
+                  "vous faites",
+                  {
+                    "en": "Irregular: vous faites.",
+                    "vi": "Bất quy tắc: vous faites."
+                  }
+                ],
+                [
+                  "C’est froid aujourd’hui.",
+                  "Il fait froid aujourd’hui.",
+                  {
+                    "en": "Weather: il fait.",
+                    "vi": "Thời tiết: il fait."
+                  }
+                ],
+                [
+                  "Il va pleut.",
+                  "Il va pleuvoir.",
+                  {
+                    "en": "aller + infinitive: pleuvoir.",
+                    "vi": "aller + nguyên mẫu: pleuvoir."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w11d02-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "faire",
+            "prompt": {
+              "en": "Vous … du sport ?",
+              "vi": "Vous … du sport ?"
+            },
+            "options": [
+              "faisons",
+              "faites",
+              "font"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "vous faites.",
+              "vi": "vous faites."
+            }
+          }
+        },
+        {
+          "id": "w11d02-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "faire",
+            "prompt": {
+              "en": "Complete with faire: Ils ___ les courses.",
+              "vi": "Hoàn thành với faire: Ils ___ les courses."
+            },
+            "accepted": [
+              "font"
+            ],
+            "explanation": {
+              "en": "ils font.",
+              "vi": "ils font."
+            },
+            "frame": "Ils ___ les courses."
+          }
+        },
+        {
+          "id": "w11d02-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "faire",
+            "prompt": {
+              "en": "Complete with faire: Nous ___ la cuisine ensemble.",
+              "vi": "Hoàn thành với faire: Nous ___ la cuisine ensemble."
+            },
+            "accepted": [
+              "faisons"
+            ],
+            "explanation": {
+              "en": "nous faisons [fə.zɔ̃].",
+              "vi": "nous faisons [fə.zɔ̃]."
+            },
+            "frame": "Nous ___ la cuisine ensemble."
+          }
+        },
+        {
+          "id": "w11d02-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "weather",
+            "prompt": {
+              "en": "Aujourd’hui, … froid.",
+              "vi": "Aujourd’hui, … froid."
+            },
+            "options": [
+              "c’est",
+              "il est",
+              "il fait"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Weather: il fait froid.",
+              "vi": "Thời tiết: il fait froid."
+            }
+          }
+        },
+        {
+          "id": "w11d02-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "weather",
+            "prompt": {
+              "en": "Near future: Il pleut. → Il va ___.",
+              "vi": "Tương lai gần: Il pleut. → Il va ___."
+            },
+            "accepted": [
+              "pleuvoir"
+            ],
+            "explanation": {
+              "en": "pleuvoir is the infinitive of il pleut.",
+              "vi": "pleuvoir là nguyên mẫu của il pleut."
+            },
+            "frame": "Il va ___."
+          }
+        },
+        {
+          "id": "w11d02-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "weather",
+            "prompt": {
+              "en": "Translate: “What’s the weather like in Lyon?”",
+              "vi": "Dịch: “Thời tiết ở Lyon thế nào?”"
+            },
+            "accepted": [
+              "Quel temps fait-il à Lyon ?",
+              "Il fait quel temps à Lyon ?",
+              "À Lyon, il fait quel temps ?",
+              "Quel temps il fait à Lyon ?"
+            ],
+            "explanation": {
+              "en": "Quel temps fait-il à Lyon ?",
+              "vi": "Quel temps fait-il à Lyon ?"
+            }
+          }
+        },
+        {
+          "id": "w11d02-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "weather",
+            "prompt": {
+              "en": "Put the words in order: “Tomorrow the weather is going to be nice.”",
+              "vi": "Sắp xếp các từ: “Ngày mai trời sẽ đẹp.”"
+            },
+            "tokens": [
+              "beau",
+              "va",
+              "Demain",
+              "faire",
+              "il"
+            ],
+            "answer": [
+              "Demain",
+              "il",
+              "va",
+              "faire",
+              "beau"
+            ],
+            "explanation": {
+              "en": "Demain, il va faire beau.",
+              "vi": "Demain, il va faire beau."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w11d02-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 17,
+        "60": 22
+      },
+      "outcomes": [
+        "o-weather",
+        "o-nasals",
+        "o-faire"
+      ],
+      "title": {
+        "en": "Listening and pronunciation: the forecast",
+        "vi": "Nghe và phát âm: dự báo thời tiết"
+      },
+      "steps": [
+        {
+          "id": "w11d02-l-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Three nasal vowels",
+            "vi": "Ba nguyên âm mũi"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In a nasal vowel, air goes through the nose and the mouth. The n or m is not pronounced. French has three in everyday speech.",
+                "vi": "Ở nguyên âm mũi, hơi đi qua cả mũi và miệng. Chữ n hoặc m không được đọc. Tiếng Pháp hằng ngày có ba nguyên âm mũi."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Sound",
+                  "vi": "Âm"
+                },
+                {
+                  "en": "Spellings",
+                  "vi": "Cách viết"
+                },
+                {
+                  "en": "Examples",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  "[ɑ̃]",
+                  "an, am, en, em",
+                  "le temps, le vent, les vacances, ensemble"
+                ],
+                [
+                  "[ɔ̃]",
+                  "on, om",
+                  "ils font, ils vont, bon, le nom"
+                ],
+                [
+                  "[ɛ̃]",
+                  "in, im, ain, ein, un",
+                  "demain, prochain, vingt, un"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "un was once a fourth nasal vowel [œ̃]; today most speakers in France say it [ɛ̃].",
+                "vi": "un từng là nguyên âm mũi thứ tư [œ̃]; ngày nay phần lớn người Pháp đọc là [ɛ̃]."
+              }
+            },
+            {
+              "t": "say",
+              "items": [
+                [
+                  "le vent",
+                  "lə vɑ̃"
+                ],
+                [
+                  "ils vont",
+                  "il vɔ̃"
+                ],
+                [
+                  "demain",
+                  "də.mɛ̃"
+                ],
+                [
+                  "le temps",
+                  "lə tɑ̃"
+                ],
+                [
+                  "bon",
+                  "bɔ̃"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Lips help: [ɑ̃] mouth open; [ɔ̃] lips round and pushed forward; [ɛ̃] lips spread, as in a smile.",
+                "vi": "Môi giúp bạn: [ɑ̃] miệng mở; [ɔ̃] môi tròn và đẩy ra trước; [ɛ̃] môi kéo sang hai bên, như khi cười."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w11d02-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "weather",
+            "prompt": {
+              "en": "Listen. Which do you hear?",
+              "vi": "Nghe. Bạn nghe thấy từ nào?"
+            },
+            "options": [
+              "le vent [ɑ̃]",
+              "ils vont [ɔ̃]"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[ɔ̃], lips round: ils vont.",
+              "vi": "[ɔ̃], môi tròn: ils vont."
+            },
+            "audio": "ils vont"
+          }
+        },
+        {
+          "id": "w11d02-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "weather",
+            "prompt": {
+              "en": "Listen. Which do you hear?",
+              "vi": "Nghe. Bạn nghe thấy từ nào?"
+            },
+            "options": [
+              "le vent [ɑ̃]",
+              "ils vont [ɔ̃]"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[ɑ̃], mouth open: le vent.",
+              "vi": "[ɑ̃], miệng mở: le vent."
+            },
+            "audio": "le vent"
+          }
+        },
+        {
+          "id": "w11d02-l-rep",
+          "kind": "repeat",
+          "heading": {
+            "en": "Listen and repeat",
+            "vi": "Nghe và nhắc lại"
+          },
+          "items": [
+            {
+              "fr": "Il fait beau.",
+              "ipa": "il fɛ bo"
+            },
+            {
+              "fr": "Demain, il va pleuvoir.",
+              "ipa": "də.mɛ̃ il va plø.vwaʁ"
+            },
+            {
+              "fr": "Il y a du vent.",
+              "ipa": "il ja dy vɑ̃"
+            },
+            {
+              "fr": "Ils font du sport.",
+              "ipa": "il fɔ̃ dy spɔʁ"
+            }
+          ]
+        },
+        {
+          "id": "w11d02-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "La météo à la radio",
+            "vi": "La météo à la radio"
+          },
+          "context": {
+            "en": "A weather forecast on a Lyon radio station, Friday morning.",
+            "vi": "Dự báo thời tiết trên một đài phát thanh ở Lyon, sáng thứ sáu."
+          },
+          "lines": [
+            {
+              "sp": "Radio",
+              "fr": "Bonjour à tous ! Aujourd’hui, à Lyon, il fait froid : trois degrés ce matin, sept degrés cet après-midi.",
+              "en": "Hello everyone! Today in Lyon it’s cold: three degrees this morning, seven degrees this afternoon.",
+              "vi": "Xin chào quý vị! Hôm nay ở Lyon trời lạnh: sáng nay ba độ, chiều nay bảy độ."
+            },
+            {
+              "sp": "Radio",
+              "fr": "Il y a des nuages, mais il ne pleut pas.",
+              "en": "There are clouds, but it isn’t raining.",
+              "vi": "Có mây, nhưng không mưa."
+            },
+            {
+              "sp": "Radio",
+              "fr": "Demain, samedi, il va pleuvoir toute la journée. Prenez votre parapluie !",
+              "en": "Tomorrow, Saturday, it’s going to rain all day. Take your umbrella!",
+              "vi": "Ngày mai, thứ bảy, trời sẽ mưa cả ngày. Hãy mang ô theo!"
+            },
+            {
+              "sp": "Radio",
+              "fr": "Et dimanche, il va faire beau, avec du soleil. Bon week-end !",
+              "en": "And on Sunday the weather is going to be nice, with sunshine. Have a good weekend!",
+              "vi": "Còn chủ nhật, trời sẽ đẹp, có nắng. Chúc cuối tuần vui vẻ!"
+            }
+          ],
+          "glossary": [
+            [
+              "trois degrés",
+              {
+                "en": "three degrees (°C)",
+                "vi": "ba độ (°C)"
+              }
+            ],
+            [
+              "toute la journée",
+              {
+                "en": "all day",
+                "vi": "cả ngày"
+              }
+            ],
+            [
+              "prenez",
+              {
+                "en": "take (an instruction: day 3)",
+                "vi": "hãy mang (câu mệnh lệnh: ngày 3)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w11d02-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "weather",
+            "prompt": {
+              "en": "What is the temperature this afternoon?",
+              "vi": "Chiều nay nhiệt độ bao nhiêu?"
+            },
+            "options": [
+              "3 °C",
+              "7 °C",
+              "17 °C"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "sept degrés cet après-midi.",
+              "vi": "sept degrés cet après-midi."
+            }
+          }
+        },
+        {
+          "id": "w11d02-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "weather",
+            "prompt": {
+              "en": "Is it raining today?",
+              "vi": "Hôm nay trời có mưa không?"
+            },
+            "options": [
+              "Yes, all day",
+              "No, but there are clouds",
+              "No, it’s sunny"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Il y a des nuages, mais il ne pleut pas.",
+              "vi": "Il y a des nuages, mais il ne pleut pas."
+            },
+            "optionsVi": [
+              "Có, cả ngày",
+              "Không, nhưng có mây",
+              "Không, trời nắng"
+            ]
+          }
+        },
+        {
+          "id": "w11d02-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "weather",
+            "prompt": {
+              "en": "What will the weather be like on Saturday?",
+              "vi": "Thứ bảy thời tiết sẽ thế nào?"
+            },
+            "options": [
+              "Rain all day",
+              "Sunny",
+              "Snow"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "il va pleuvoir toute la journée.",
+              "vi": "il va pleuvoir toute la journée."
+            },
+            "optionsVi": [
+              "Mưa cả ngày",
+              "Nắng",
+              "Tuyết"
+            ]
+          }
+        },
+        {
+          "id": "w11d02-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "weather",
+            "prompt": {
+              "en": "And on Sunday?",
+              "vi": "Còn chủ nhật?"
+            },
+            "options": [
+              "Cold and snowy",
+              "Rainy",
+              "Nice and sunny"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "il va faire beau, avec du soleil.",
+              "vi": "il va faire beau, avec du soleil."
+            },
+            "optionsVi": [
+              "Lạnh và có tuyết",
+              "Mưa",
+              "Đẹp và có nắng"
+            ]
+          }
+        },
+        {
+          "id": "w11d02-l-d2",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Saturday plans",
+            "vi": "Dự định thứ bảy"
+          },
+          "context": {
+            "en": "In the flat-share kitchen, Mei and Kenji listen to the forecast.",
+            "vi": "Trong bếp căn hộ ở ghép, Mei và Kenji nghe dự báo thời tiết."
+          },
+          "lines": [
+            {
+              "sp": "Mei",
+              "fr": "Il va pleuvoir demain… On ne va pas faire la promenade à Fourvière ?",
+              "en": "It’s going to rain tomorrow… We’re not going to do the walk to Fourvière?",
+              "vi": "Mai trời sẽ mưa… Mình không đi dạo lên Fourvière à?"
+            },
+            {
+              "sp": "Kenji",
+              "fr": "Non, on va faire la promenade dimanche. Il va faire beau.",
+              "en": "No, we’ll do the walk on Sunday. The weather is going to be nice.",
+              "vi": "Không, mình sẽ đi dạo vào chủ nhật. Trời sẽ đẹp."
+            },
+            {
+              "sp": "Mei",
+              "fr": "Et demain, qu’est-ce qu’on fait ?",
+              "en": "And tomorrow, what shall we do?",
+              "vi": "Thế mai mình làm gì?"
+            },
+            {
+              "sp": "Kenji",
+              "fr": "On fait un gâteau et on regarde un film !",
+              "en": "We’ll make a cake and watch a film!",
+              "vi": "Mình làm bánh và xem phim!"
+            }
+          ],
+          "glossary": [
+            [
+              "une promenade",
+              {
+                "en": "a walk",
+                "vi": "một cuộc đi dạo"
+              }
+            ],
+            [
+              "un gâteau",
+              {
+                "en": "a cake",
+                "vi": "một cái bánh ngọt"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w11d02-l-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "futur-proche",
+            "prompt": {
+              "en": "When are Mei and Kenji going to walk to Fourvière?",
+              "vi": "Khi nào Mei và Kenji sẽ đi dạo lên Fourvière?"
+            },
+            "options": [
+              "Saturday",
+              "Sunday",
+              "Tonight"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "on va faire la promenade dimanche.",
+              "vi": "on va faire la promenade dimanche."
+            },
+            "optionsVi": [
+              "Thứ bảy",
+              "Chủ nhật",
+              "Tối nay"
+            ]
+          }
+        },
+        {
+          "id": "w11d02-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Demain, il va pleuvoir."
+            ],
+            "explanation": {
+              "en": "demain [ɛ̃] with -ain; pleuvoir, the infinitive.",
+              "vi": "demain [ɛ̃] viết -ain; pleuvoir, dạng nguyên mẫu."
+            },
+            "audio": "Demain, il va pleuvoir.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w11d02-produce",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-weather",
+        "o-faire"
+      ],
+      "title": {
+        "en": "Speaking and writing: weather and plans",
+        "vi": "Nói và viết: thời tiết và dự định"
+      },
+      "steps": [
+        {
+          "id": "w11d02-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "A friend in another country asks about the weather where you are. Say what it is like today and what it is going to be like tomorrow.",
+            "vi": "Một người bạn ở nước khác hỏi thời tiết chỗ bạn. Nói hôm nay thế nào và ngày mai sẽ thế nào."
+          },
+          "question": "Il fait quel temps chez toi ?",
+          "reference": "Aujourd’hui, il fait froid et il y a des nuages. Demain, il va pleuvoir."
+        },
+        {
+          "id": "w11d02-w1",
+          "kind": "write",
+          "skill": "writing",
+          "optional45": true,
+          "prompt": {
+            "en": "Write the weather for today and tomorrow where you live, and one thing you are going to do because of it (2–3 sentences).",
+            "vi": "Viết thời tiết hôm nay và ngày mai nơi bạn sống, và một việc bạn sẽ làm vì thời tiết đó (2–3 câu)."
+          },
+          "model": "Aujourd’hui, il fait chaud et il y a du soleil. Demain, il va pleuvoir : je vais rester à la maison et faire la cuisine.",
+          "hints": [
+            {
+              "re": "\\b(il fait|il pleut|il neige|il y a du (soleil|vent)|il va (pleuvoir|neiger|faire))\\b",
+              "label": {
+                "en": "Weather.",
+                "vi": "Đã có thời tiết."
+              },
+              "miss": {
+                "en": "Describe the weather: il fait beau, il pleut…",
+                "vi": "Miêu tả thời tiết: il fait beau, il pleut…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "il fait + adjective; il pleut, il neige.",
+              "vi": "il fait + tính từ; il pleut, il neige."
+            },
+            {
+              "en": "Future: il va pleuvoir, il va faire beau.",
+              "vi": "Tương lai: il va pleuvoir, il va faire beau."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w11d02-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-faire",
+        "o-weather"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w11d02-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "faire",
+            "prompt": {
+              "en": "Match each pronoun with its form of faire.",
+              "vi": "Nối mỗi đại từ với dạng của faire."
+            },
+            "pairs": [
+              [
+                "je",
+                {
+                  "en": "fais",
+                  "vi": "fais"
+                }
+              ],
+              [
+                "il",
+                {
+                  "en": "fait",
+                  "vi": "fait"
+                }
+              ],
+              [
+                "nous",
+                {
+                  "en": "faisons",
+                  "vi": "faisons"
+                }
+              ],
+              [
+                "vous",
+                {
+                  "en": "faites",
+                  "vi": "faites"
+                }
+              ],
+              [
+                "ils",
+                {
+                  "en": "font",
+                  "vi": "font"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "fais, fais, fait, faisons, faites, font.",
+              "vi": "fais, fais, fait, faisons, faites, font."
+            }
+          }
+        },
+        {
+          "id": "w11d02-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "weather",
+            "prompt": {
+              "en": "Which word has the nasal vowel [ɛ̃]?",
+              "vi": "Từ nào có nguyên âm mũi [ɛ̃]?"
+            },
+            "options": [
+              "demain",
+              "le temps",
+              "bon"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "demain [də.mɛ̃].",
+              "vi": "demain [də.mɛ̃]."
+            }
+          }
+        },
+        {
+          "id": "w11d02-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "futur-proche",
+            "prompt": {
+              "en": "Review from day 1: Ce soir, je ___ cuisiner. (aller)",
+              "vi": "Ôn ngày 1: Ce soir, je ___ cuisiner. (aller)"
+            },
+            "accepted": [
+              "vais"
+            ],
+            "explanation": {
+              "en": "je vais + infinitive.",
+              "vi": "je vais + động từ nguyên mẫu."
+            },
+            "frame": "Ce soir, je ___ cuisiner."
+          }
+        }
+      ]
+    }
+  ]
+}

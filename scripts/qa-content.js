@@ -123,8 +123,8 @@ for (const day of days) {
     if (v.pos === 'noun') {
       if (v.article === 'le' && v.gender !== 'm') err(d, `${v.id}: article le but gender ${v.gender}`);
       if (v.article === 'la' && v.gender !== 'f') err(d, `${v.id}: article la but gender ${v.gender}`);
-      if (v.article === 'l’' && !/^[aeiouyhéèêâîôû]/i.test(v.fr)) err(d, `${v.id}: l’ before a consonant`);
-      if ((v.article === 'le' || v.article === 'la') && /^[aeiouyéèêâîô]/i.test(v.fr)) err(d, `${v.id}: ${v.article} before a vowel should be l’ (keep gender in “gender”)`);
+      if (v.article === 'l’' && !/^[aeiouyhàâäéèêëîïôöùûüœæ]/i.test(v.fr)) err(d, `${v.id}: l’ before a consonant`);
+      if ((v.article === 'le' || v.article === 'la') && /^[aeiouyàâäéèêëîïôöùûüœæ]/i.test(v.fr)) err(d, `${v.id}: ${v.article} before a vowel should be l’ (keep gender in “gender”)`);
     }
     const k = v.fr.toLowerCase();
     if (vocabSeen[k] && vocabSeen[k].day !== d && vocabSeen[k].en !== v.en) warn(d, `“${v.fr}” already taught in ${vocabSeen[k].day} as “${vocabSeen[k].en}”; now “${v.en}”`);
@@ -168,6 +168,12 @@ for (const day of days) {
     for (const h of s.hints || []) {
       let re; try { re = new RegExp(h.re, 'i'); } catch (x) { err(d, `${s.id}: bad hint regex ${h.re}`); continue; }
       if (!re.test(s.model)) err(d, `${s.id}: model answer fails hint /${h.re}/`);
+      // \b only knows ASCII letters, so \b next to à, é, â… never matches. Use (?<![a-zà-ÿœ]) / (?![a-zà-ÿœ]) instead.
+      const NA = /[À-ÿœŒ]/;
+      const badB = /\\b[À-ÿœŒ]|[À-ÿœŒ]\\b/.test(h.re)
+        || [...h.re.matchAll(/\\b\((?:\?:)?([^()]*)\)/g)].some(m => m[1].split('|').some(a => NA.test(a.charAt(0))))
+        || [...h.re.matchAll(/\(([^()]*)\)\??\\b/g)].some(m => m[1].split('|').some(a => NA.test(a.replace(/(\[[^\]]*\]|[a-z])\?$/i, '').replace(/\?$/, '').slice(-1))));
+      if (badB) err(d, `${s.id}: hint uses \\b next to an accented letter (never matches): /${h.re}/`);
     }
     if (!s.checklist || !s.checklist.length) err(d, `${s.id}: writing task needs a checklist`);
   }

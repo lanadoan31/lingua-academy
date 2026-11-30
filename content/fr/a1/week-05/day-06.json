@@ -1,0 +1,965 @@
+{
+  "id": "fr-a1-w05-d06",
+  "language": "fr",
+  "level": "a1",
+  "week": 5,
+  "day": 6,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "A speaking question using the imperative with an object pronoun (Parle-moi de…, not yet taught) replaced by Tu as une grande famille ?; repeated thanks removed from the writing model; word count corrected."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Week 5 review and check",
+    "vi": "Ôn tập và kiểm tra tuần 5"
+  },
+  "prerequisites": [
+    "fr-a1-w05-d05"
+  ],
+  "outcomes": [
+    {
+      "id": "o-w5-poss",
+      "en": "Choose the right possessive adjective for any owner and noun.",
+      "vi": "Chọn đúng tính từ sở hữu cho mọi người sở hữu và danh từ."
+    },
+    {
+      "id": "o-w5-adj",
+      "en": "Make adjectives agree and place them correctly.",
+      "vi": "Cho tính từ hòa hợp và đặt đúng vị trí."
+    },
+    {
+      "id": "o-w5-describe",
+      "en": "Understand and give descriptions of family members.",
+      "vi": "Hiểu và đưa ra lời miêu tả về người trong gia đình."
+    }
+  ],
+  "vocabulary": [],
+  "activities": [
+    {
+      "id": "w05d06-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-w5-poss",
+        "o-w5-adj"
+      ],
+      "title": {
+        "en": "Review: possessives and adjectives",
+        "vi": "Ôn tập: tính từ sở hữu và tính từ"
+      },
+      "grammarTopic": {
+        "id": "g-w05-review",
+        "level": "a1",
+        "title": {
+          "en": "Week 5 grammar review",
+          "vi": "Ôn tập ngữ pháp tuần 5"
+        }
+      },
+      "steps": [
+        {
+          "id": "w05d06-g-sum",
+          "kind": "info",
+          "heading": {
+            "en": "Week 5 at a glance",
+            "vi": "Tuần 5 tóm tắt"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Owner",
+                  "vi": "Người sở hữu"
+                },
+                {
+                  "en": "One (m / f)",
+                  "vi": "Một (đ / c)"
+                },
+                {
+                  "en": "Several",
+                  "vi": "Nhiều"
+                }
+              ],
+              "rows": [
+                [
+                  "je / tu / il, elle",
+                  "mon, ton, son / ma, ta, sa",
+                  "mes, tes, ses"
+                ],
+                [
+                  "nous / vous / ils, elles",
+                  "notre, votre, leur",
+                  "nos, vos, leurs"
+                ]
+              ]
+            },
+            {
+              "t": "list",
+              "items": [
+                {
+                  "en": "son / sa / ses agree with the noun owned: Léa et son père, Minh et sa sœur. Before a vowel: mon amie.",
+                  "vi": "son / sa / ses hòa hợp với danh từ được sở hữu: Léa et son père, Minh et sa sœur. Trước nguyên âm: mon amie."
+                },
+                {
+                  "en": "Adjectives agree: petit / petite, sérieux / sérieuse, sportif / sportive, gentil / gentille; -e stays; plural + s (-x stays).",
+                  "vi": "Tính từ hòa hợp: petit / petite, sérieux / sérieuse, sportif / sportive, gentil / gentille; -e giữ nguyên; số nhiều + s (-x giữ nguyên)."
+                },
+                {
+                  "en": "Most adjectives go after the noun; petit, grand, jeune, joli go before.",
+                  "vi": "Phần lớn tính từ đứng sau danh từ; petit, grand, jeune, joli đứng trước."
+                },
+                {
+                  "en": "être + adjective (Il est grand); avoir + les yeux / les cheveux (Il a les yeux bleus). marron never changes.",
+                  "vi": "être + tính từ (Il est grand); avoir + les yeux / les cheveux (Il a les yeux bleus). marron không bao giờ đổi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w05d06-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Léa et … frères",
+              "vi": "Léa et … frères"
+            },
+            "options": [
+              "sa",
+              "ses",
+              "son"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Plural: ses frères.",
+              "vi": "Số nhiều: ses frères."
+            }
+          }
+        },
+        {
+          "id": "w05d06-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "our: ___ grands-parents",
+              "vi": "của chúng tôi: ___ grands-parents"
+            },
+            "accepted": [
+              "nos"
+            ],
+            "explanation": {
+              "en": "Plural: nos.",
+              "vi": "Số nhiều: nos."
+            },
+            "frame": "___ grands-parents"
+          }
+        },
+        {
+          "id": "w05d06-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Ma sœur est …",
+              "vi": "Ma sœur est …"
+            },
+            "options": [
+              "sérieuse",
+              "sérieux",
+              "sérieuses"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "One woman: sérieuse.",
+              "vi": "Một người nữ: sérieuse."
+            }
+          }
+        },
+        {
+          "id": "w05d06-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Complete with gentil: Mes parents sont ___.",
+              "vi": "Hoàn thành với gentil: Mes parents sont ___."
+            },
+            "accepted": [
+              "gentils"
+            ],
+            "explanation": {
+              "en": "Masculine plural: gentils.",
+              "vi": "Giống đực số nhiều: gentils."
+            },
+            "frame": "Mes parents sont ___."
+          }
+        },
+        {
+          "id": "w05d06-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "appearance",
+            "prompt": {
+              "en": "Il … les cheveux courts.",
+              "vi": "Il … les cheveux courts."
+            },
+            "options": [
+              "est",
+              "a"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Hair: avoir.",
+              "vi": "Tóc: avoir."
+            }
+          }
+        },
+        {
+          "id": "w05d06-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Translate: “their son”",
+              "vi": "Dịch: “con trai của họ”"
+            },
+            "accepted": [
+              "leur fils"
+            ],
+            "explanation": {
+              "en": "One son: leur fils.",
+              "vi": "Một con trai: leur fils."
+            }
+          }
+        },
+        {
+          "id": "w05d06-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Choose the correct phrase.",
+              "vi": "Chọn cụm từ đúng."
+            },
+            "options": [
+              "ma amie",
+              "mon amie"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Before a vowel: mon amie.",
+              "vi": "Trước nguyên âm: mon amie."
+            }
+          }
+        },
+        {
+          "id": "w05d06-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Choose the correct phrase.",
+              "vi": "Chọn cụm từ đúng."
+            },
+            "options": [
+              "une femme drôle",
+              "une drôle femme"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "drôle goes after the noun.",
+              "vi": "drôle đứng sau danh từ."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w05d06-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 8,
+        "60": 11
+      },
+      "outcomes": [
+        "o-w5-describe"
+      ],
+      "title": {
+        "en": "Listening check",
+        "vi": "Kiểm tra nghe"
+      },
+      "steps": [
+        {
+          "id": "w05d06-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Chloé’s family",
+            "vi": "Gia đình của Chloé"
+          },
+          "context": {
+            "en": "Linh and Chloé chat in a café.",
+            "vi": "Linh và Chloé trò chuyện ở quán cà phê."
+          },
+          "lines": [
+            {
+              "sp": "Linh",
+              "fr": "Ta famille habite à Lyon ?",
+              "en": "Does your family live in Lyon?",
+              "vi": "Gia đình bạn sống ở Lyon à?"
+            },
+            {
+              "sp": "Chloé",
+              "fr": "Mes parents sont divorcés. Ma mère habite à Lyon, près de chez moi.",
+              "en": "My parents are divorced. My mother lives in Lyon, near my place.",
+              "vi": "Bố mẹ mình đã ly hôn. Mẹ mình sống ở Lyon, gần nhà mình."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Et ton père ?",
+              "en": "And your father?",
+              "vi": "Còn bố bạn?"
+            },
+            {
+              "sp": "Chloé",
+              "fr": "Il habite à Paris avec sa femme et leurs deux enfants.",
+              "en": "He lives in Paris with his wife and their two children.",
+              "vi": "Bố sống ở Paris cùng vợ và hai đứa con của họ."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Tu ressembles à ta mère ?",
+              "en": "Do you look like your mother?",
+              "vi": "Bạn có giống mẹ không?"
+            },
+            {
+              "sp": "Chloé",
+              "fr": "Oui ! Elle est petite et blonde, et elle est très bavarde… comme moi !",
+              "en": "Yes! She’s short and blonde, and she’s very chatty… like me!",
+              "vi": "Có! Mẹ thấp, tóc vàng, và rất nói nhiều… giống mình!"
+            }
+          ],
+          "glossary": [
+            [
+              "près de chez moi",
+              {
+                "en": "near my place",
+                "vi": "gần nhà mình"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w05d06-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "family",
+            "prompt": {
+              "en": "Where does Chloé’s father live?",
+              "vi": "Bố của Chloé sống ở đâu?"
+            },
+            "options": [
+              "In Lyon",
+              "In Marseille",
+              "In Paris"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Il habite à Paris.",
+              "vi": "Il habite à Paris."
+            },
+            "optionsVi": [
+              "Ở Lyon",
+              "Ở Marseille",
+              "Ở Paris"
+            ]
+          }
+        },
+        {
+          "id": "w05d06-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Who lives with him?",
+              "vi": "Ai sống cùng ông ấy?"
+            },
+            "options": [
+              "His wife and their two children",
+              "Chloé and her mother",
+              "His parents"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "avec sa femme et leurs deux enfants.",
+              "vi": "avec sa femme et leurs deux enfants."
+            },
+            "optionsVi": [
+              "Vợ ông và hai đứa con của họ",
+              "Chloé và mẹ cô",
+              "Bố mẹ ông"
+            ]
+          }
+        },
+        {
+          "id": "w05d06-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "appearance",
+            "prompt": {
+              "en": "What is Chloé’s mother like?",
+              "vi": "Mẹ của Chloé là người thế nào?"
+            },
+            "options": [
+              "Tall and calm",
+              "Short, blonde and chatty",
+              "Dark-haired and shy"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Elle est petite et blonde, et elle est très bavarde.",
+              "vi": "Elle est petite et blonde, et elle est très bavarde."
+            },
+            "optionsVi": [
+              "Cao và điềm tĩnh",
+              "Thấp, tóc vàng và nói nhiều",
+              "Tóc sẫm và nhút nhát"
+            ]
+          }
+        },
+        {
+          "id": "w05d06-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Mes parents sont divorcés."
+            ],
+            "explanation": {
+              "en": "divorcés: masculine plural (a mixed couple), so -s.",
+              "vi": "divorcés: giống đực số nhiều (một cặp nam nữ), nên có -s."
+            },
+            "audio": "Mes parents sont divorcés.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w05d06-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-w5-describe"
+      ],
+      "title": {
+        "en": "Reading check",
+        "vi": "Kiểm tra đọc"
+      },
+      "steps": [
+        {
+          "id": "w05d06-r-text",
+          "kind": "reading",
+          "heading": {
+            "en": "Un week-end en famille",
+            "vi": "Un week-end en famille"
+          },
+          "words": 65,
+          "origin": "original",
+          "paras": [
+            "Ma sœur aînée, Carmen, son mari Diego et leur fille Lucía sont à Lyon ce week-end !",
+            "Lucía a deux ans. Elle ressemble à son père : elle est blonde et elle a les yeux bleus. Elle est très drôle et un peu bavarde… comme sa tante !",
+            "Kenji joue du piano pour Lucía : elle adore la musique. Le soir, nous mangeons tous ensemble à la coloc. — Sofia"
+          ],
+          "annotations": {}
+        },
+        {
+          "id": "w05d06-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "family",
+            "prompt": {
+              "en": "Who is Carmen?",
+              "vi": "Carmen là ai?"
+            },
+            "options": [
+              "Sofia’s older sister",
+              "Sofia’s niece",
+              "Diego’s sister"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Ma sœur aînée, Carmen.",
+              "vi": "Ma sœur aînée, Carmen."
+            },
+            "optionsVi": [
+              "Chị gái của Sofia",
+              "Cháu gái của Sofia",
+              "Em gái của Diego"
+            ]
+          }
+        },
+        {
+          "id": "w05d06-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "appearance",
+            "prompt": {
+              "en": "Who does Lucía look like?",
+              "vi": "Lucía giống ai?"
+            },
+            "options": [
+              "Her mother",
+              "Kenji",
+              "Her father"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Elle ressemble à son père : elle est blonde.",
+              "vi": "Elle ressemble à son père : elle est blonde."
+            },
+            "optionsVi": [
+              "Mẹ bé",
+              "Kenji",
+              "Bố bé"
+            ]
+          }
+        },
+        {
+          "id": "w05d06-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "family",
+            "prompt": {
+              "en": "“comme sa tante”: who is Lucía’s aunt here?",
+              "vi": "“comme sa tante”: ở đây cô (dì) của Lucía là ai?"
+            },
+            "options": [
+              "Carmen",
+              "Sofia",
+              "Mei"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Sofia is Carmen’s sister, so she is Lucía’s aunt.",
+              "vi": "Sofia là em gái của Carmen, nên là dì của Lucía."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w05d06-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 10,
+        "60": 14
+      },
+      "outcomes": [
+        "o-w5-describe"
+      ],
+      "title": {
+        "en": "Writing and speaking check",
+        "vi": "Kiểm tra viết và nói"
+      },
+      "steps": [
+        {
+          "id": "w05d06-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Your cousin arrives at the station this evening, and a friend is going to meet him or her. Write a message (40–50 words) so your friend can recognise your cousin: appearance and personality.",
+            "vi": "Tối nay anh/chị/em họ của bạn đến nhà ga, và một người bạn sẽ đi đón. Viết tin nhắn (40–50 từ) để bạn của bạn nhận ra người đó: ngoại hình và tính cách."
+          },
+          "model": "Salut Hugo ! Ma cousine s’appelle Mai. Elle est petite et brune. Elle a les cheveux longs et les yeux noirs, et elle a des lunettes. Elle est un peu timide, mais très gentille. Elle ressemble à ma mère. Merci beaucoup !",
+          "hints": [
+            {
+              "re": "\\ba les (yeux|cheveux)\\b",
+              "label": {
+                "en": "Eyes or hair with avoir.",
+                "vi": "Đã tả mắt hoặc tóc với avoir."
+              },
+              "miss": {
+                "en": "Describe eyes or hair: Il / Elle a les yeux…, les cheveux…",
+                "vi": "Tả mắt hoặc tóc: Il / Elle a les yeux…, les cheveux…"
+              }
+            },
+            {
+              "re": "\\best (très |un peu )?(grande?|petite?|blonde?|brune?|jeune|drôle|timide|calme|gentil(le)?|sympa|sérieu(x|se)|bavarde?|sporti(f|ve))\\b",
+              "label": {
+                "en": "être + adjective.",
+                "vi": "Đã có être + tính từ."
+              },
+              "miss": {
+                "en": "Use il / elle est + adjective.",
+                "vi": "Dùng il / elle est + tính từ."
+              }
+            },
+            {
+              "re": "\\b(mon|ma|mes|son|sa|ses)\\b",
+              "label": {
+                "en": "A possessive adjective.",
+                "vi": "Đã có tính từ sở hữu."
+              },
+              "miss": {
+                "en": "Use a possessive: ma cousine, mon cousin…",
+                "vi": "Dùng tính từ sở hữu: ma cousine, mon cousin…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "être for size and character, avoir for eyes and hair.",
+              "vi": "être cho vóc dáng và tính cách, avoir cho mắt và tóc."
+            },
+            {
+              "en": "Every adjective agrees (cheveux and yeux are masculine plural).",
+              "vi": "Mỗi tính từ đều hòa hợp (cheveux và yeux là giống đực số nhiều)."
+            },
+            {
+              "en": "A friendly greeting and thanks.",
+              "vi": "Có lời chào thân mật và lời cảm ơn."
+            }
+          ]
+        },
+        {
+          "id": "w05d06-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Present your family in 3–4 sentences: who they are, where they live, one description.",
+            "vi": "Giới thiệu gia đình bạn trong 3–4 câu: họ là ai, sống ở đâu, một lời miêu tả."
+          },
+          "question": "Tu as une grande famille ?",
+          "reference": "Dans ma famille, il y a quatre personnes : mes parents, mon frère et moi. Mes parents habitent à Hanoï. Mon frère est grand et sportif."
+        },
+        {
+          "id": "w05d06-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Describe your best friend: appearance and personality.",
+            "vi": "Miêu tả bạn thân của bạn: ngoại hình và tính cách."
+          },
+          "question": "Et ton meilleur ami ou ta meilleure amie ?",
+          "reference": "Ma meilleure amie est grande. Elle a les cheveux courts et les yeux verts. Elle est drôle et intelligente."
+        }
+      ]
+    },
+    {
+      "id": "w05d06-check",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-w5-poss",
+        "o-w5-adj"
+      ],
+      "title": {
+        "en": "Week 5 check",
+        "vi": "Kiểm tra tuần 5"
+      },
+      "steps": [
+        {
+          "id": "w05d06-c-intro",
+          "kind": "info",
+          "heading": {
+            "en": "Your week 5 check",
+            "vi": "Bài kiểm tra tuần 5"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Ten questions. Aim for at least seven correct. This is a self-check for practice, not an official test.",
+                "vi": "Mười câu hỏi. Hãy cố gắng đúng ít nhất bảy câu. Đây là bài tự kiểm tra để luyện tập, không phải bài thi chính thức."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w05d06-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Tu habites avec … parents ?",
+              "vi": "Tu habites avec … parents ?"
+            },
+            "options": [
+              "ta",
+              "tes",
+              "ton"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "tu + plural: tes.",
+              "vi": "tu + số nhiều: tes."
+            }
+          }
+        },
+        {
+          "id": "w05d06-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Karim and his sisters: Karim et … sœurs",
+              "vi": "Karim và các em gái: Karim et … sœurs"
+            },
+            "options": [
+              "leurs",
+              "sa",
+              "ses"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "One owner, several sisters: ses.",
+              "vi": "Một người sở hữu, nhiều em gái: ses."
+            }
+          }
+        },
+        {
+          "id": "w05d06-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Polite: Madame, ___ fils est très sérieux.",
+              "vi": "Lịch sự: Madame, ___ fils est très sérieux."
+            },
+            "accepted": [
+              "votre"
+            ],
+            "explanation": {
+              "en": "vous + one thing: votre.",
+              "vi": "vous + một vật: votre."
+            },
+            "frame": "Madame, ___ fils est très sérieux."
+          }
+        },
+        {
+          "id": "w05d06-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Ma grand-mère est …",
+              "vi": "Ma grand-mère est …"
+            },
+            "options": [
+              "sportif",
+              "sportives",
+              "sportive"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "-if → -ive.",
+              "vi": "-if → -ive."
+            }
+          }
+        },
+        {
+          "id": "w05d06-c5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Complete with heureux: Ils sont ___.",
+              "vi": "Hoàn thành với heureux: Ils sont ___."
+            },
+            "accepted": [
+              "heureux"
+            ],
+            "explanation": {
+              "en": "-x stays in the masculine plural.",
+              "vi": "-x giữ nguyên ở giống đực số nhiều."
+            },
+            "frame": "Ils sont ___."
+          }
+        },
+        {
+          "id": "w05d06-c6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Listen. Is it about a man or a woman?",
+              "vi": "Nghe. Câu nói về một người nam hay nữ?"
+            },
+            "options": [
+              "a man",
+              "a woman"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "petite [pə.tit]: a woman.",
+              "vi": "petite [pə.tit]: một người nữ."
+            },
+            "audio": "Mon amie est petite.",
+            "optionsVi": [
+              "một người nam",
+              "một người nữ"
+            ]
+          }
+        },
+        {
+          "id": "w05d06-c7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "appearance",
+            "prompt": {
+              "en": "Elle a les yeux …",
+              "vi": "Elle a les yeux …"
+            },
+            "options": [
+              "marron",
+              "marrons"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "marron never changes.",
+              "vi": "marron không bao giờ đổi."
+            }
+          }
+        },
+        {
+          "id": "w05d06-c8",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "possessives",
+            "prompt": {
+              "en": "Translate: “She looks like her father.”",
+              "vi": "Dịch: “Cô ấy giống bố.”"
+            },
+            "accepted": [
+              "Elle ressemble à son père."
+            ],
+            "explanation": {
+              "en": "ressembler à + son père (père is masculine).",
+              "vi": "ressembler à + son père (père là giống đực)."
+            }
+          }
+        },
+        {
+          "id": "w05d06-c9",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Choose the correct phrase.",
+              "vi": "Chọn cụm từ đúng."
+            },
+            "options": [
+              "un bavard ami",
+              "un ami bavard"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "bavard goes after the noun.",
+              "vi": "bavard đứng sau danh từ."
+            }
+          }
+        },
+        {
+          "id": "w05d06-c10",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "er-verbs",
+            "prompt": {
+              "en": "Review from week 4: Mes grands-parents … à Grenoble.",
+              "vi": "Ôn tuần 4: Mes grands-parents … à Grenoble."
+            },
+            "options": [
+              "habite",
+              "habitons",
+              "habitent"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Plural subject: habitent.",
+              "vi": "Chủ ngữ số nhiều: habitent."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
