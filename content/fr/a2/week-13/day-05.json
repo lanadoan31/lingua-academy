@@ -1,0 +1,983 @@
+{
+  "id": "fr-a2-w13-d05",
+  "language": "fr",
+  "level": "a2",
+  "week": 13,
+  "day": 5,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "A speaking reference used rire (ri, not taught) and a question used an imperative with a pronoun (Raconte-moi); both rewritten. Checked: ne… jamais position and de after jamais, pas encore vs jamais, dire forms (vous dites), c’était introduced as a fixed phrase; Paul’s vegetarianism."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Have you ever…? Talking about experiences",
+    "vi": "Bạn đã bao giờ…? Nói về trải nghiệm"
+  },
+  "prerequisites": [
+    "fr-a2-w13-d04"
+  ],
+  "outcomes": [
+    {
+      "id": "o-experiences",
+      "en": "Ask and answer about experiences: Tu as déjà… ? Oui, une fois. / Non, jamais.",
+      "vi": "Hỏi và trả lời về trải nghiệm: Tu as déjà… ? Oui, une fois. / Non, jamais."
+    },
+    {
+      "id": "o-react",
+      "en": "React to what someone tells you: C’était comment ? Génial ! Quelle chance !",
+      "vi": "Phản hồi khi ai đó kể chuyện: C’était comment ? Génial ! Quelle chance !"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-jamais",
+      "fr": "ne… jamais",
+      "pos": "adverb",
+      "ipa": "nə ʒa.mɛ",
+      "en": "never",
+      "vi": "không bao giờ, chưa bao giờ",
+      "ex": {
+        "fr": "Je n’ai jamais vu la mer.",
+        "en": "I have never seen the sea.",
+        "vi": "Tôi chưa bao giờ nhìn thấy biển."
+      },
+      "note": {
+        "en": "Like ne… pas: around avoir. Alone as an answer: Jamais !",
+        "vi": "Giống ne… pas: bao quanh avoir. Đứng một mình khi trả lời: Jamais !"
+      }
+    },
+    {
+      "id": "v-fois",
+      "fr": "fois",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "fois",
+      "ipa": "fwa",
+      "en": "time (occasion)",
+      "vi": "lần",
+      "ex": {
+        "fr": "J’ai vu ce film deux fois.",
+        "en": "I’ve seen this film twice.",
+        "vi": "Tôi đã xem bộ phim này hai lần."
+      },
+      "note": {
+        "en": "une fois (once), deux fois (twice), la première fois (the first time). The time on a clock is l’heure (week 6).",
+        "vi": "une fois (một lần), deux fois (hai lần), la première fois (lần đầu tiên). Giờ trên đồng hồ là l’heure (tuần 6)."
+      }
+    },
+    {
+      "id": "v-rencontrer",
+      "fr": "rencontrer",
+      "pos": "verb",
+      "ipa": "ʁɑ̃.kɔ̃.tʁe",
+      "en": "to meet (for the first time; by chance)",
+      "vi": "gặp (lần đầu; tình cờ)",
+      "ex": {
+        "fr": "J’ai rencontré Mei dans un café de langues.",
+        "en": "I met Mei at a language café.",
+        "vi": "Tôi đã gặp Mei ở một quán cà phê ngôn ngữ."
+      },
+      "note": {
+        "en": "To meet up with a friend (arranged): retrouver (week 11).",
+        "vi": "Gặp bạn (có hẹn trước): retrouver (tuần 11)."
+      }
+    },
+    {
+      "id": "v-gouter",
+      "fr": "goûter",
+      "pos": "verb",
+      "ipa": "gu.te",
+      "en": "to taste, to try (food)",
+      "vi": "nếm thử",
+      "ex": {
+        "fr": "Tu as déjà goûté la raclette ?",
+        "en": "Have you ever tried raclette?",
+        "vi": "Bạn đã từng ăn thử raclette chưa?"
+      },
+      "note": {
+        "en": "As a noun, le goûter is the afternoon snack of French children.",
+        "vi": "Khi là danh từ, le goûter là bữa ăn nhẹ buổi chiều của trẻ em Pháp."
+      }
+    },
+    {
+      "id": "v-dire",
+      "fr": "dire",
+      "pos": "verb",
+      "ipa": "diʁ",
+      "en": "to say, to tell",
+      "vi": "nói",
+      "conj": {
+        "en": "je dis, tu dis, il/elle/on dit, nous disons, vous dites, ils/elles disent — past participle: dit",
+        "vi": "je dis, tu dis, il/elle/on dit, nous disons, vous dites, ils/elles disent — phân từ quá khứ: dit"
+      },
+      "ex": {
+        "fr": "Qu’est-ce qu’il a dit ?",
+        "en": "What did he say?",
+        "vi": "Anh ấy đã nói gì?"
+      },
+      "note": {
+        "en": "vous dites ends in -tes, like vous êtes and vous faites.",
+        "vi": "vous dites kết thúc bằng -tes, giống vous êtes và vous faites."
+      }
+    },
+    {
+      "id": "v-cetait",
+      "fr": "C’était comment ?",
+      "pos": "expression",
+      "ipa": "se.tɛ kɔ.mɑ̃",
+      "en": "How was it?",
+      "vi": "Thế nào?",
+      "ex": {
+        "fr": "Tu as vu le film ? C’était comment ? — C’était super !",
+        "en": "Did you see the film? How was it? — It was great!",
+        "vi": "Bạn đã xem phim chưa? Thế nào? — Hay lắm!"
+      },
+      "note": {
+        "en": "c’était = it was. Learn it as a phrase for now; this tense (the imparfait) comes in week 15.",
+        "vi": "c’était = (nó) đã là. Bây giờ hãy học như một cụm cố định; thì này (imparfait) sẽ học ở tuần 15."
+      }
+    },
+    {
+      "id": "v-genial",
+      "fr": "génial / géniale",
+      "pos": "adjective",
+      "ipa": "ʒe.njal",
+      "en": "great, brilliant",
+      "vi": "tuyệt vời",
+      "ex": {
+        "fr": "C’était génial !",
+        "en": "It was brilliant!",
+        "vi": "Tuyệt vời lắm!"
+      },
+      "note": {
+        "en": "Masculine plural: géniaux. Informal opposite: nul (rubbish).",
+        "vi": "Giống đực số nhiều: géniaux. Từ trái nghĩa thân mật: nul (dở tệ)."
+      }
+    },
+    {
+      "id": "v-chance",
+      "fr": "Quelle chance !",
+      "pos": "expression",
+      "ipa": "kɛl ʃɑ̃s",
+      "en": "How lucky! Lucky you!",
+      "vi": "May quá!",
+      "ex": {
+        "fr": "Tu as gagné ? Quelle chance !",
+        "en": "You won? Lucky you!",
+        "vi": "Bạn thắng à? May quá!"
+      },
+      "note": {
+        "en": "avoir de la chance = to be lucky (day 3).",
+        "vi": "avoir de la chance = gặp may (ngày 3)."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w13d05-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-experiences"
+      ],
+      "title": {
+        "en": "New words: experiences and reactions",
+        "vi": "Từ mới: trải nghiệm và cách phản hồi"
+      },
+      "words": [
+        "v-jamais",
+        "v-fois",
+        "v-rencontrer",
+        "v-gouter",
+        "v-dire",
+        "v-cetait",
+        "v-genial",
+        "v-chance"
+      ],
+      "steps": [
+        {
+          "id": "w13d05-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "experiences",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "ne… jamais",
+                {
+                  "en": "never",
+                  "vi": "không bao giờ"
+                }
+              ],
+              [
+                "une fois",
+                {
+                  "en": "once",
+                  "vi": "một lần"
+                }
+              ],
+              [
+                "rencontrer",
+                {
+                  "en": "to meet",
+                  "vi": "gặp"
+                }
+              ],
+              [
+                "goûter",
+                {
+                  "en": "to taste",
+                  "vi": "nếm thử"
+                }
+              ],
+              [
+                "dire",
+                {
+                  "en": "to say",
+                  "vi": "nói"
+                }
+              ],
+              [
+                "génial",
+                {
+                  "en": "brilliant",
+                  "vi": "tuyệt vời"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w13d05-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "experiences",
+            "prompt": {
+              "en": "Your friend won a trip to Paris. You say:",
+              "vi": "Bạn của bạn trúng một chuyến đi Paris. Bạn nói:"
+            },
+            "options": [
+              "Quelle chance !",
+              "Ce n’est pas grave.",
+              "Pas de problème."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Quelle chance ! = Lucky you!",
+              "vi": "Quelle chance ! = May quá!"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w13d05-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-experiences"
+      ],
+      "title": {
+        "en": "Grammar for talking: déjà, jamais, pas encore",
+        "vi": "Ngữ pháp để nói: déjà, jamais, pas encore"
+      },
+      "grammarTopic": {
+        "id": "g-experiences",
+        "level": "a2",
+        "title": {
+          "en": "Experiences: déjà, ne… jamais, ne… pas encore; dire → dit",
+          "vi": "Trải nghiệm: déjà, ne… jamais, ne… pas encore; dire → dit"
+        }
+      },
+      "steps": [
+        {
+          "id": "w13d05-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Have you ever…?",
+            "vi": "Bạn đã bao giờ…?"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can chat about things you have done, or never done, and react naturally.",
+                "vi": "Cuối bài, bạn có thể trò chuyện về những việc mình đã làm hoặc chưa bao giờ làm, và phản hồi tự nhiên."
+              }
+            },
+            {
+              "t": "patterns",
+              "rows": [
+                [
+                  "Tu as déjà mangé des escargots ?",
+                  {
+                    "en": "déjà = ever / already",
+                    "vi": "déjà = đã bao giờ / đã… rồi"
+                  },
+                  {
+                    "en": "Have you ever eaten snails?",
+                    "vi": "Bạn đã bao giờ ăn ốc sên chưa?"
+                  }
+                ],
+                [
+                  "Oui, une fois. / Oui, souvent.",
+                  {
+                    "en": "how many times",
+                    "vi": "bao nhiêu lần"
+                  },
+                  {
+                    "en": "Yes, once. / Yes, often.",
+                    "vi": "Có, một lần. / Có, thường xuyên."
+                  }
+                ],
+                [
+                  "Non, je n’ai jamais mangé d’escargots.",
+                  {
+                    "en": "ne… jamais around avoir",
+                    "vi": "ne… jamais bao quanh avoir"
+                  },
+                  {
+                    "en": "No, I have never eaten snails.",
+                    "vi": "Không, tôi chưa bao giờ ăn ốc sên."
+                  }
+                ],
+                [
+                  "Non, pas encore.",
+                  {
+                    "en": "not yet (but maybe one day)",
+                    "vi": "chưa (nhưng có thể một ngày nào đó)"
+                  },
+                  {
+                    "en": "No, not yet.",
+                    "vi": "Chưa."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "After jamais, like after pas: un / une / du / des → de: je n’ai jamais mangé de raclette.",
+                "vi": "Sau jamais, giống như sau pas: un / une / du / des → de: je n’ai jamais mangé de raclette."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "To report words: Qu’est-ce qu’il a dit ? — Il a dit « bonjour ». (dire → dit)",
+                "vi": "Để thuật lại lời nói: Qu’est-ce qu’il a dit ? — Il a dit « bonjour ». (dire → dit)"
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Je n’ai mangé jamais.",
+                  "Je n’ai jamais mangé.",
+                  {
+                    "en": "jamais goes right after avoir, like pas.",
+                    "vi": "jamais đứng ngay sau avoir, giống pas."
+                  }
+                ],
+                [
+                  "J’ai jamais vu la mer.",
+                  "Je n’ai jamais vu la mer.",
+                  {
+                    "en": "In speech the ne often disappears; in writing keep it.",
+                    "vi": "Khi nói, ne thường bị lược; khi viết hãy giữ lại."
+                  }
+                ],
+                [
+                  "Tu as déjà vu la mer ? — Non, jamais pas.",
+                  "Non, jamais.",
+                  {
+                    "en": "jamais alone is enough.",
+                    "vi": "Chỉ jamais là đủ."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w13d05-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "experiences",
+            "prompt": {
+              "en": "Tu as … goûté la raclette ? (ever)",
+              "vi": "Tu as … goûté la raclette ? (đã bao giờ)"
+            },
+            "options": [
+              "déjà",
+              "jamais",
+              "encore"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Tu as déjà… ? = Have you ever…?",
+              "vi": "Tu as déjà… ? = Bạn đã bao giờ…?"
+            }
+          }
+        },
+        {
+          "id": "w13d05-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "experiences",
+            "prompt": {
+              "en": "Answer “never”: J’ai vu la mer. → Je ___ vu la mer.",
+              "vi": "Trả lời “chưa bao giờ”: J’ai vu la mer. → Je ___ vu la mer."
+            },
+            "accepted": [
+              "n’ai jamais"
+            ],
+            "explanation": {
+              "en": "ne… jamais around ai.",
+              "vi": "ne… jamais bao quanh ai."
+            },
+            "frame": "Je ___ vu la mer."
+          }
+        },
+        {
+          "id": "w13d05-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "experiences",
+            "prompt": {
+              "en": "Je n’ai jamais mangé … escargots.",
+              "vi": "Je n’ai jamais mangé … escargots."
+            },
+            "options": [
+              "des",
+              "les",
+              "d’"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "After jamais: de → d’ before a vowel.",
+              "vi": "Sau jamais: de → d’ trước nguyên âm."
+            }
+          }
+        },
+        {
+          "id": "w13d05-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "Complete with dire: Qu’est-ce qu’elle a ___ ?",
+              "vi": "Hoàn thành với dire: Qu’est-ce qu’elle a ___ ?"
+            },
+            "accepted": [
+              "dit"
+            ],
+            "explanation": {
+              "en": "dire → dit.",
+              "vi": "dire → dit."
+            },
+            "frame": "Qu’est-ce qu’elle a ___ ?"
+          }
+        },
+        {
+          "id": "w13d05-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "experiences",
+            "prompt": {
+              "en": "You haven’t seen the film yet, but you want to. You say:",
+              "vi": "Bạn chưa xem bộ phim nhưng muốn xem. Bạn nói:"
+            },
+            "options": [
+              "Non, jamais.",
+              "Non, pas encore.",
+              "Oui, une fois."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "pas encore = not yet.",
+              "vi": "pas encore = chưa."
+            }
+          }
+        },
+        {
+          "id": "w13d05-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "experiences",
+            "prompt": {
+              "en": "Put the words in order: “Have you ever met an actor?”",
+              "vi": "Sắp xếp các từ: “Bạn đã bao giờ gặp một diễn viên chưa?”"
+            },
+            "tokens": [
+              "acteur",
+              "rencontré",
+              "Tu",
+              "un",
+              "déjà",
+              "as"
+            ],
+            "answer": [
+              "Tu",
+              "as",
+              "déjà",
+              "rencontré",
+              "un",
+              "acteur"
+            ],
+            "explanation": {
+              "en": "Tu as déjà rencontré un acteur ?",
+              "vi": "Tu as déjà rencontré un acteur ?"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w13d05-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-experiences",
+        "o-react"
+      ],
+      "title": {
+        "en": "Listening: in the kitchen of the flat-share",
+        "vi": "Nghe: trong bếp của căn hộ chung"
+      },
+      "steps": [
+        {
+          "id": "w13d05-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Tu as déjà goûté… ?",
+            "vi": "Tu as déjà goûté… ?"
+          },
+          "context": {
+            "en": "Saturday evening. Kenji and Paul are cooking in the flat-share kitchen.",
+            "vi": "Tối thứ bảy. Kenji và Paul đang nấu ăn trong bếp của căn hộ chung."
+          },
+          "lines": [
+            {
+              "sp": "Kenji",
+              "fr": "Paul, tu as déjà mangé des escargots ?",
+              "en": "Paul, have you ever eaten snails?",
+              "vi": "Paul, cậu đã bao giờ ăn ốc sên chưa?"
+            },
+            {
+              "sp": "Paul",
+              "fr": "Jamais ! Je suis végétarien, tu sais bien. Et toi ?",
+              "en": "Never! I’m vegetarian, you know that. And you?",
+              "vi": "Chưa bao giờ! Tớ ăn chay mà, cậu biết rồi. Còn cậu?"
+            },
+            {
+              "sp": "Kenji",
+              "fr": "Oui, une fois, dans un restaurant à Paris. C’était… bizarre ! Mais j’ai beaucoup aimé la sauce.",
+              "en": "Yes, once, in a restaurant in Paris. It was… strange! But I really liked the sauce.",
+              "vi": "Có, một lần, ở một nhà hàng ở Paris. Lạ lắm! Nhưng tớ rất thích nước sốt."
+            },
+            {
+              "sp": "Paul",
+              "fr": "Et toi, tu as déjà rencontré une personne célèbre ?",
+              "en": "And you, have you ever met a famous person?",
+              "vi": "Còn cậu, cậu đã bao giờ gặp người nổi tiếng chưa?"
+            },
+            {
+              "sp": "Kenji",
+              "fr": "Oui ! Un grand pianiste, à Tokyo, après un concert. Il a dit : « Travaille beaucoup ! » Et toi ?",
+              "en": "Yes! A great pianist, in Tokyo, after a concert. He said: “Work hard!” And you?",
+              "vi": "Có! Một nghệ sĩ piano lớn, ở Tokyo, sau một buổi hòa nhạc. Ông ấy nói: “Hãy luyện tập nhiều vào!” Còn cậu?"
+            },
+            {
+              "sp": "Paul",
+              "fr": "Pas encore. Mais au restaurant, j’ai servi un acteur une fois. Il n’a pas laissé de pourboire !",
+              "en": "Not yet. But at the restaurant I served an actor once. He didn’t leave a tip!",
+              "vi": "Chưa. Nhưng ở nhà hàng, tớ đã phục vụ một diễn viên một lần. Ông ta không để lại tiền boa!"
+            },
+            {
+              "sp": "Kenji",
+              "fr": "Ah bon ? Quelle horreur !",
+              "en": "Really? How awful!",
+              "vi": "Thật à? Kinh khủng thật!"
+            }
+          ],
+          "glossary": [
+            [
+              "bizarre",
+              {
+                "en": "strange",
+                "vi": "lạ, kỳ quặc"
+              }
+            ],
+            [
+              "célèbre",
+              {
+                "en": "famous",
+                "vi": "nổi tiếng"
+              }
+            ],
+            [
+              "servir (j’ai servi)",
+              {
+                "en": "to serve (I served)",
+                "vi": "phục vụ (tôi đã phục vụ)"
+              }
+            ],
+            [
+              "laisser un pourboire",
+              {
+                "en": "to leave a tip",
+                "vi": "để lại tiền boa"
+              }
+            ],
+            [
+              "Ah bon ?",
+              {
+                "en": "Really?",
+                "vi": "Thật à?"
+              }
+            ],
+            [
+              "Quelle horreur !",
+              {
+                "en": "How awful!",
+                "vi": "Kinh khủng thật!"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w13d05-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "experiences",
+            "prompt": {
+              "en": "Has Paul ever eaten snails?",
+              "vi": "Paul đã bao giờ ăn ốc sên chưa?"
+            },
+            "options": [
+              "Yes, once",
+              "No, never: he is vegetarian",
+              "Not yet, but he wants to"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Jamais ! Je suis végétarien.",
+              "vi": "Jamais ! Je suis végétarien."
+            },
+            "optionsVi": [
+              "Có, một lần",
+              "Chưa bao giờ: anh ấy ăn chay",
+              "Chưa, nhưng anh ấy muốn thử"
+            ]
+          }
+        },
+        {
+          "id": "w13d05-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "experiences",
+            "prompt": {
+              "en": "What did Kenji like about the snails?",
+              "vi": "Kenji thích gì ở món ốc sên?"
+            },
+            "options": [
+              "The sauce",
+              "The price",
+              "Nothing"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "j’ai beaucoup aimé la sauce.",
+              "vi": "j’ai beaucoup aimé la sauce."
+            },
+            "optionsVi": [
+              "Nước sốt",
+              "Giá cả",
+              "Không gì cả"
+            ]
+          }
+        },
+        {
+          "id": "w13d05-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "participles",
+            "prompt": {
+              "en": "What did the pianist say to Kenji?",
+              "vi": "Nghệ sĩ piano đã nói gì với Kenji?"
+            },
+            "options": [
+              "“Bravo!”",
+              "“Come to Paris!”",
+              "“Work hard!”"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Il a dit : « Travaille beaucoup ! »",
+              "vi": "Il a dit : « Travaille beaucoup ! »"
+            },
+            "optionsVi": [
+              "“Hoan hô!”",
+              "“Hãy đến Paris!”",
+              "“Hãy luyện tập nhiều vào!”"
+            ]
+          }
+        },
+        {
+          "id": "w13d05-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "experiences",
+            "prompt": {
+              "en": "What did the actor not do?",
+              "vi": "Người diễn viên đã không làm gì?"
+            },
+            "options": [
+              "Pay the bill",
+              "Leave a tip",
+              "Say hello"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Il n’a pas laissé de pourboire !",
+              "vi": "Il n’a pas laissé de pourboire !"
+            },
+            "optionsVi": [
+              "Trả tiền",
+              "Để lại tiền boa",
+              "Chào hỏi"
+            ]
+          }
+        },
+        {
+          "id": "w13d05-l-rep",
+          "kind": "repeat",
+          "heading": {
+            "en": "Listen and repeat: questions and reactions",
+            "vi": "Nghe và nhắc lại: câu hỏi và phản hồi"
+          },
+          "items": [
+            {
+              "fr": "Tu as déjà goûté la raclette ?",
+              "ipa": "ty a de.ʒa gu.te la ʁa.klɛt"
+            },
+            {
+              "fr": "Non, jamais !",
+              "ipa": "nɔ̃ ʒa.mɛ"
+            },
+            {
+              "fr": "C’était comment ?",
+              "ipa": "se.tɛ kɔ.mɑ̃"
+            },
+            {
+              "fr": "Ah bon ? Quelle chance !",
+              "ipa": "a bɔ̃ kɛl ʃɑ̃s"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w13d05-speak",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-experiences",
+        "o-react"
+      ],
+      "title": {
+        "en": "Speaking: chat about experiences",
+        "vi": "Nói: trò chuyện về trải nghiệm"
+      },
+      "steps": [
+        {
+          "id": "w13d05-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "A friend asks if you have ever tried raclette. Answer (yes or no) and add one detail.",
+            "vi": "Một người bạn hỏi bạn đã bao giờ ăn thử raclette chưa. Trả lời (có hoặc không) và thêm một chi tiết."
+          },
+          "question": "Tu as déjà goûté la raclette ?",
+          "reference": "Non, jamais. Mais j’ai déjà mangé une fondue à Annecy, et j’ai beaucoup aimé !"
+        },
+        {
+          "id": "w13d05-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Your friend tells you some news. React and ask a follow-up question in the past.",
+            "vi": "Bạn của bạn kể một tin. Phản hồi và hỏi thêm một câu ở quá khứ."
+          },
+          "question": "Samedi, j’ai vu un concert de jazz, et j’ai rencontré le pianiste !",
+          "reference": "Génial ! Quelle chance ! C’était comment ? Qu’est-ce qu’il a dit ?"
+        },
+        {
+          "id": "w13d05-s3",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Ask your friend two “Tu as déjà… ?” questions (a food, a place, a film…).",
+            "vi": "Hỏi bạn của bạn hai câu “Tu as déjà… ?” (một món ăn, một nơi chốn, một bộ phim…)."
+          },
+          "question": "À toi de poser des questions !",
+          "reference": "Tu as déjà visité Paris ? Et tu as déjà mangé des escargots ?"
+        },
+        {
+          "id": "w13d05-s4",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Tell about something you did for the first time (when, where, how it was).",
+            "vi": "Kể về một việc bạn làm lần đầu tiên (khi nào, ở đâu, như thế nào)."
+          },
+          "question": "Une première fois ? Raconte !",
+          "reference": "Il y a deux ans, j’ai fait du ski pour la première fois, dans les Alpes. J’ai eu très froid, mais c’était génial !"
+        }
+      ]
+    },
+    {
+      "id": "w13d05-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-experiences",
+        "o-react"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w13d05-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "experiences",
+            "prompt": {
+              "en": "Which answer means “never”?",
+              "vi": "Câu trả lời nào có nghĩa là “chưa bao giờ”?"
+            },
+            "options": [
+              "Non, pas encore.",
+              "Oui, deux fois.",
+              "Non, jamais."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "jamais = never.",
+              "vi": "jamais = chưa bao giờ."
+            }
+          }
+        },
+        {
+          "id": "w13d05-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "experiences",
+            "prompt": {
+              "en": "Translate: “I have never met Kenji.”",
+              "vi": "Dịch: “Tôi chưa bao giờ gặp Kenji.”"
+            },
+            "accepted": [
+              "Je n’ai jamais rencontré Kenji."
+            ],
+            "explanation": {
+              "en": "Je n’ai jamais rencontré Kenji.",
+              "vi": "Je n’ai jamais rencontré Kenji."
+            }
+          }
+        },
+        {
+          "id": "w13d05-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "experiences",
+            "prompt": {
+              "en": "“J’ai vu ce film trois fois.” How many times?",
+              "vi": "“J’ai vu ce film trois fois.” Bao nhiêu lần?"
+            },
+            "options": [
+              "3",
+              "13",
+              "1"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "trois fois = three times.",
+              "vi": "trois fois = ba lần."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

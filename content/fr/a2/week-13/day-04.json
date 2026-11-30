@@ -1,0 +1,1016 @@
+{
+  "id": "fr-a2-w13-d04",
+  "language": "fr",
+  "level": "a2",
+  "week": 13,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Two distractors were not real words (choisé, choisu); replaced by choisis and choisir. The writing model gave Léa a sister she does not have; now Sofia. Checked: -er / -ir / -re participle patterns stated as patterns, not rules (pris, écrit as exceptions), adverb position (bien, beaucoup, déjà, pas encore), de after the negative; Vous avez choisi ? did appear in week 8."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "First, then, finally: telling your weekend",
+    "vi": "Trước tiên, sau đó, cuối cùng: kể về cuối tuần"
+  },
+  "prerequisites": [
+    "fr-a2-w13-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-pc-ir-re",
+      "en": "Form the participles of -ir and -re verbs (fini, dormi, perdu, répondu) and place short adverbs (bien, beaucoup, déjà, pas encore).",
+      "vi": "Tạo phân từ của động từ -ir và -re (fini, dormi, perdu, répondu) và đặt đúng vị trí các trạng từ ngắn (bien, beaucoup, déjà, pas encore)."
+    },
+    {
+      "id": "o-narrate",
+      "en": "Write a short email telling what you did, in order (d’abord, ensuite, enfin).",
+      "vi": "Viết một email ngắn kể lại những gì bạn đã làm, theo thứ tự (d’abord, ensuite, enfin)."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-finir",
+      "fr": "finir",
+      "pos": "verb",
+      "ipa": "fi.niʁ",
+      "en": "to finish",
+      "vi": "hoàn thành, kết thúc",
+      "conj": {
+        "en": "je finis, tu finis, il/elle/on finit, nous finissons, vous finissez, ils/elles finissent — past participle: fini",
+        "vi": "je finis, tu finis, il/elle/on finit, nous finissons, vous finissez, ils/elles finissent — phân từ quá khứ: fini"
+      },
+      "ex": {
+        "fr": "J’ai fini mes devoirs.",
+        "en": "I’ve finished my homework.",
+        "vi": "Tôi đã làm xong bài tập."
+      },
+      "note": {
+        "en": "A model for many -ir verbs (choisir, remplir): -iss- in the plural.",
+        "vi": "Mẫu cho nhiều động từ -ir (choisir, remplir): có -iss- ở số nhiều."
+      }
+    },
+    {
+      "id": "v-choisir",
+      "fr": "choisir",
+      "pos": "verb",
+      "ipa": "ʃwa.ziʁ",
+      "en": "to choose",
+      "vi": "chọn",
+      "conj": {
+        "en": "je choisis, tu choisis, il/elle/on choisit, nous choisissons, vous choisissez, ils/elles choisissent — past participle: choisi",
+        "vi": "je choisis, tu choisis, il/elle/on choisit, nous choisissons, vous choisissez, ils/elles choisissent — phân từ quá khứ: choisi"
+      },
+      "ex": {
+        "fr": "Vous avez choisi ?",
+        "en": "Have you chosen? (in a restaurant)",
+        "vi": "Quý khách đã chọn món chưa?"
+      },
+      "note": {
+        "en": "You heard Vous avez choisi ? in the restaurant (week 8).",
+        "vi": "Bạn đã nghe Vous avez choisi ? ở nhà hàng (tuần 8)."
+      }
+    },
+    {
+      "id": "v-dormir",
+      "fr": "dormir",
+      "pos": "verb",
+      "ipa": "dɔʁ.miʁ",
+      "en": "to sleep",
+      "vi": "ngủ",
+      "conj": {
+        "en": "je dors, tu dors, il/elle/on dort, nous dormons, vous dormez, ils/elles dorment — past participle: dormi",
+        "vi": "je dors, tu dors, il/elle/on dort, nous dormons, vous dormez, ils/elles dorment — phân từ quá khứ: dormi"
+      },
+      "ex": {
+        "fr": "Tu as bien dormi ?",
+        "en": "Did you sleep well?",
+        "vi": "Bạn ngủ ngon không?"
+      },
+      "note": null
+    },
+    {
+      "id": "v-perdre",
+      "fr": "perdre",
+      "pos": "verb",
+      "ipa": "pɛʁdʁ",
+      "en": "to lose",
+      "vi": "mất; thua",
+      "conj": {
+        "en": "je perds, tu perds, il/elle/on perd, nous perdons, vous perdez, ils/elles perdent — past participle: perdu",
+        "vi": "je perds, tu perds, il/elle/on perd, nous perdons, vous perdez, ils/elles perdent — phân từ quá khứ: perdu"
+      },
+      "ex": {
+        "fr": "Marseille a perdu le match.",
+        "en": "Marseille lost the match.",
+        "vi": "Marseille đã thua trận đấu."
+      },
+      "note": {
+        "en": "You know the adjective perdu (lost, week 9): Je suis perdu.",
+        "vi": "Bạn đã biết tính từ perdu (lạc đường, tuần 9): Je suis perdu."
+      }
+    },
+    {
+      "id": "v-repondre",
+      "fr": "répondre",
+      "pos": "verb",
+      "ipa": "ʁe.pɔ̃dʁ",
+      "en": "to answer, to reply",
+      "vi": "trả lời",
+      "conj": {
+        "en": "je réponds, tu réponds, il/elle/on répond, nous répondons, vous répondez, ils/elles répondent — past participle: répondu",
+        "vi": "je réponds, tu réponds, il/elle/on répond, nous répondons, vous répondez, ils/elles répondent — phân từ quá khứ: répondu"
+      },
+      "ex": {
+        "fr": "Elle n’a pas répondu à mon message.",
+        "en": "She didn’t answer my message.",
+        "vi": "Cô ấy chưa trả lời tin nhắn của tôi."
+      },
+      "note": {
+        "en": "répondre à quelqu’un / à un message.",
+        "vi": "répondre à quelqu’un / à un message (trả lời ai / trả lời tin nhắn)."
+      }
+    },
+    {
+      "id": "v-dabord",
+      "fr": "d’abord",
+      "pos": "adverb",
+      "ipa": "da.bɔʁ",
+      "en": "first, first of all",
+      "vi": "trước tiên",
+      "ex": {
+        "fr": "D’abord, j’ai fait les courses.",
+        "en": "First, I did the shopping.",
+        "vi": "Trước tiên, tôi đã đi chợ."
+      },
+      "note": null
+    },
+    {
+      "id": "v-ensuite",
+      "fr": "ensuite",
+      "pos": "adverb",
+      "ipa": "ɑ̃.sɥit",
+      "en": "then, next",
+      "vi": "sau đó, tiếp theo",
+      "ex": {
+        "fr": "Ensuite, nous avons déjeuné.",
+        "en": "Then we had lunch.",
+        "vi": "Sau đó, chúng tôi ăn trưa."
+      },
+      "note": {
+        "en": "Also puis (then) and après (afterwards).",
+        "vi": "Cũng dùng puis (rồi) và après (sau đó)."
+      }
+    },
+    {
+      "id": "v-enfin",
+      "fr": "enfin",
+      "pos": "adverb",
+      "ipa": "ɑ̃.fɛ̃",
+      "en": "finally, at last",
+      "vi": "cuối cùng",
+      "ex": {
+        "fr": "Enfin, le soir, j’ai téléphoné à ma famille.",
+        "en": "Finally, in the evening, I phoned my family.",
+        "vi": "Cuối cùng, buổi tối, tôi gọi điện cho gia đình."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w13d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-narrate"
+      ],
+      "title": {
+        "en": "New words: verbs and story words",
+        "vi": "Từ mới: động từ và từ nối khi kể chuyện"
+      },
+      "words": [
+        "v-finir",
+        "v-choisir",
+        "v-dormir",
+        "v-perdre",
+        "v-repondre",
+        "v-dabord",
+        "v-ensuite",
+        "v-enfin"
+      ],
+      "steps": [
+        {
+          "id": "w13d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "sequencing",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "d’abord",
+                {
+                  "en": "first",
+                  "vi": "trước tiên"
+                }
+              ],
+              [
+                "ensuite",
+                {
+                  "en": "then",
+                  "vi": "sau đó"
+                }
+              ],
+              [
+                "enfin",
+                {
+                  "en": "finally",
+                  "vi": "cuối cùng"
+                }
+              ],
+              [
+                "choisir",
+                {
+                  "en": "to choose",
+                  "vi": "chọn"
+                }
+              ],
+              [
+                "perdre",
+                {
+                  "en": "to lose",
+                  "vi": "mất; thua"
+                }
+              ],
+              [
+                "répondre",
+                {
+                  "en": "to answer",
+                  "vi": "trả lời"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w13d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "sequencing",
+            "prompt": {
+              "en": "Which word starts a story?",
+              "vi": "Từ nào dùng để bắt đầu câu chuyện?"
+            },
+            "options": [
+              "Enfin",
+              "Ensuite",
+              "D’abord"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "d’abord = first; ensuite = then; enfin = finally.",
+              "vi": "d’abord = trước tiên; ensuite = sau đó; enfin = cuối cùng."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w13d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 13,
+        "60": 17
+      },
+      "outcomes": [
+        "o-pc-ir-re"
+      ],
+      "title": {
+        "en": "Grammar: -i and -u participles; where adverbs go",
+        "vi": "Ngữ pháp: phân từ đuôi -i và -u; vị trí trạng từ"
+      },
+      "grammarTopic": {
+        "id": "g-pc-ir-re-adverbs",
+        "level": "a2",
+        "title": {
+          "en": "Passé composé: -ir and -re verbs; adverb position",
+          "vi": "Passé composé: động từ -ir và -re; vị trí trạng từ"
+        }
+      },
+      "steps": [
+        {
+          "id": "w13d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Three regular patterns",
+            "vi": "Ba mẫu có quy tắc"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can write a short story of your weekend with the right participles and the right word order.",
+                "vi": "Cuối bài, bạn có thể viết một câu chuyện ngắn về cuối tuần với phân từ đúng và trật tự từ đúng."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Infinitive ends in",
+                  "vi": "Nguyên mẫu kết thúc bằng"
+                },
+                {
+                  "en": "Participle",
+                  "vi": "Phân từ"
+                },
+                {
+                  "en": "Examples",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  "-er",
+                  "-é",
+                  "manger → mangé, trouver → trouvé"
+                ],
+                [
+                  "-ir",
+                  "-i",
+                  "finir → fini, choisir → choisi, dormir → dormi"
+                ],
+                [
+                  "-re",
+                  "-u",
+                  "attendre → attendu, perdre → perdu, répondre → répondu"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "These are patterns, not rules for every verb: prendre → pris and écrire → écrit (day 3) don’t follow them.",
+                "vi": "Đây là các mẫu, không phải quy tắc cho mọi động từ: prendre → pris và écrire → écrit (ngày 3) không theo mẫu."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Short adverbs go between avoir and the participle: bien, beaucoup, déjà, trop, assez. Time expressions (hier, samedi, le soir) go at the start or the end of the sentence.",
+                "vi": "Trạng từ ngắn đứng giữa avoir và phân từ: bien, beaucoup, déjà, trop, assez. Cụm từ chỉ thời gian (hier, samedi, le soir) đứng ở đầu hoặc cuối câu."
+              }
+            },
+            {
+              "t": "examples",
+              "rows": [
+                [
+                  "J’ai bien dormi.",
+                  {
+                    "en": "I slept well.",
+                    "vi": "Tôi đã ngủ ngon."
+                  }
+                ],
+                [
+                  "Nous avons beaucoup mangé.",
+                  {
+                    "en": "We ate a lot.",
+                    "vi": "Chúng tôi đã ăn rất nhiều."
+                  }
+                ],
+                [
+                  "Tu as déjà fini ?",
+                  {
+                    "en": "Have you finished already?",
+                    "vi": "Bạn đã xong rồi à?"
+                  }
+                ],
+                [
+                  "Je n’ai pas encore répondu.",
+                  {
+                    "en": "I haven’t answered yet.",
+                    "vi": "Tôi chưa trả lời."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "J’ai finé.",
+                  "J’ai fini.",
+                  {
+                    "en": "-ir → -i.",
+                    "vi": "-ir → -i."
+                  }
+                ],
+                [
+                  "J’ai dormi bien.",
+                  "J’ai bien dormi.",
+                  {
+                    "en": "bien between avoir and the participle.",
+                    "vi": "bien đứng giữa avoir và phân từ."
+                  }
+                ],
+                [
+                  "J’ai hier mangé.",
+                  "Hier, j’ai mangé.",
+                  {
+                    "en": "Time words don’t go in the middle.",
+                    "vi": "Từ chỉ thời gian không đứng ở giữa."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w13d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "Vous avez … ? (choisir)",
+              "vi": "Vous avez … ? (choisir)"
+            },
+            "options": [
+              "choisi",
+              "choisis",
+              "choisir"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "-ir → -i: choisi.",
+              "vi": "-ir → -i: choisi."
+            }
+          }
+        },
+        {
+          "id": "w13d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "Complete with perdre: Marseille a ___ le match.",
+              "vi": "Hoàn thành với perdre: Marseille a ___ le match."
+            },
+            "accepted": [
+              "perdu"
+            ],
+            "explanation": {
+              "en": "-re → -u: perdu.",
+              "vi": "-re → -u: perdu."
+            },
+            "frame": "Marseille a ___ le match."
+          }
+        },
+        {
+          "id": "w13d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "Complete with finir: Les cours ont ___ à 20 h.",
+              "vi": "Hoàn thành với finir: Les cours ont ___ à 20 h."
+            },
+            "accepted": [
+              "fini"
+            ],
+            "explanation": {
+              "en": "finir → fini.",
+              "vi": "finir → fini."
+            },
+            "frame": "Les cours ont ___ à 20 h."
+          }
+        },
+        {
+          "id": "w13d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "word-order",
+            "prompt": {
+              "en": "Which sentence is correct?",
+              "vi": "Câu nào đúng?"
+            },
+            "options": [
+              "J’ai dormi bien.",
+              "J’ai bien dormi.",
+              "Bien j’ai dormi."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "bien between avoir and the participle.",
+              "vi": "bien đứng giữa avoir và phân từ."
+            }
+          }
+        },
+        {
+          "id": "w13d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "word-order",
+            "prompt": {
+              "en": "Put the words in order: “We ate a lot on Saturday.”",
+              "vi": "Sắp xếp các từ: “Thứ bảy chúng tôi đã ăn rất nhiều.”"
+            },
+            "tokens": [
+              "mangé",
+              "beaucoup",
+              "Samedi",
+              "avons",
+              "nous"
+            ],
+            "answer": [
+              "Samedi",
+              "nous",
+              "avons",
+              "beaucoup",
+              "mangé"
+            ],
+            "explanation": {
+              "en": "Samedi, nous avons beaucoup mangé.",
+              "vi": "Samedi, nous avons beaucoup mangé."
+            }
+          }
+        },
+        {
+          "id": "w13d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "word-order",
+            "prompt": {
+              "en": "Translate: “I haven’t answered yet.”",
+              "vi": "Dịch: “Tôi chưa trả lời.”"
+            },
+            "accepted": [
+              "Je n’ai pas encore répondu."
+            ],
+            "explanation": {
+              "en": "ne… pas encore around ai: Je n’ai pas encore répondu.",
+              "vi": "ne… pas encore bao quanh ai: Je n’ai pas encore répondu."
+            }
+          }
+        },
+        {
+          "id": "w13d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "Tu as bien … ? — Oui, huit heures !",
+              "vi": "Tu as bien … ? — Oui, huit heures !"
+            },
+            "options": [
+              "dormir",
+              "dormi",
+              "dort"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "After avoir: the participle dormi.",
+              "vi": "Sau avoir: phân từ dormi."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w13d04-model",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-narrate"
+      ],
+      "title": {
+        "en": "Model text: Linh’s email",
+        "vi": "Bài mẫu: email của Linh"
+      },
+      "steps": [
+        {
+          "id": "w13d04-r-text",
+          "kind": "reading",
+          "heading": {
+            "en": "Mon week-end",
+            "vi": "Mon week-end"
+          },
+          "words": 94,
+          "origin": "original",
+          "paras": [
+            "Salut Chloé !",
+            "J’ai passé un super week-end. Samedi matin, d’abord, j’ai fait le marché avec Léa : nous avons acheté des légumes et du fromage. Ensuite, l’après-midi, nous avons mangé la galette des rois chez Mei. Minh a trouvé la fève ! Puis Kenji a joué du piano et nous avons beaucoup chanté.",
+            "Dimanche, j’ai bien dormi, et après, j’ai fini mes devoirs d’informatique. Enfin, le soir, j’ai téléphoné à ma famille.",
+            "Et toi, qu’est-ce que tu as fait ? Tu as lu un bon roman ?",
+            "Bises,",
+            "Linh"
+          ],
+          "annotations": {}
+        },
+        {
+          "id": "w13d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "sequencing",
+            "prompt": {
+              "en": "What did Linh do first on Saturday?",
+              "vi": "Thứ bảy Linh đã làm gì trước tiên?"
+            },
+            "options": [
+              "She went to the market with Léa",
+              "She ate the kings’ cake",
+              "She phoned her family"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Samedi matin, d’abord, j’ai fait le marché avec Léa.",
+              "vi": "Samedi matin, d’abord, j’ai fait le marché avec Léa."
+            },
+            "optionsVi": [
+              "Cô ấy đi chợ với Léa",
+              "Cô ấy ăn bánh vua",
+              "Cô ấy gọi điện cho gia đình"
+            ]
+          }
+        },
+        {
+          "id": "w13d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "participles",
+            "prompt": {
+              "en": "What did she finish on Sunday?",
+              "vi": "Chủ nhật cô ấy đã làm xong việc gì?"
+            },
+            "options": [
+              "A novel",
+              "Her computer-science homework",
+              "The shopping"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "j’ai fini mes devoirs d’informatique.",
+              "vi": "j’ai fini mes devoirs d’informatique."
+            },
+            "optionsVi": [
+              "Một cuốn tiểu thuyết",
+              "Bài tập tin học",
+              "Việc mua sắm"
+            ]
+          }
+        },
+        {
+          "id": "w13d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "word-order",
+            "prompt": {
+              "en": "Find the adverb between avoir and the participle: “nous avons … chanté”.",
+              "vi": "Tìm trạng từ giữa avoir và phân từ: “nous avons … chanté”."
+            },
+            "options": [
+              "bien",
+              "déjà",
+              "beaucoup"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "nous avons beaucoup chanté.",
+              "vi": "nous avons beaucoup chanté."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w13d04-write",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-narrate",
+        "o-pc-ir-re"
+      ],
+      "title": {
+        "en": "Writing: an email about your weekend",
+        "vi": "Viết: email kể về cuối tuần của bạn"
+      },
+      "steps": [
+        {
+          "id": "w13d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan your email",
+            "vi": "Lên dàn ý cho email"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Part",
+                  "vi": "Phần"
+                },
+                {
+                  "en": "Useful French",
+                  "vi": "Tiếng Pháp hữu ích"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "Greeting",
+                    "vi": "Lời chào"
+                  },
+                  "Salut… ! / Coucou… !"
+                ],
+                [
+                  {
+                    "en": "General impression",
+                    "vi": "Ấn tượng chung"
+                  },
+                  "J’ai passé un super / un bon / un week-end tranquille."
+                ],
+                [
+                  {
+                    "en": "Events in order",
+                    "vi": "Các sự việc theo thứ tự"
+                  },
+                  "D’abord, j’ai… Ensuite, nous avons… Puis… Après… Enfin…"
+                ],
+                [
+                  {
+                    "en": "Details",
+                    "vi": "Chi tiết"
+                  },
+                  "J’ai bien dormi. Nous avons beaucoup mangé. J’ai vu / lu / pris…"
+                ],
+                [
+                  {
+                    "en": "A negative",
+                    "vi": "Một câu phủ định"
+                  },
+                  "Je n’ai pas travaillé. Je n’ai pas encore fini…"
+                ],
+                [
+                  {
+                    "en": "Question and ending",
+                    "vi": "Câu hỏi và lời kết"
+                  },
+                  "Et toi, qu’est-ce que tu as fait ? Bises !"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Only avoir verbs this week. To say you went somewhere, use faire (j’ai fait le marché, j’ai fait une promenade) or visiter (j’ai visité le musée): aller in the past comes next week.",
+                "vi": "Tuần này chỉ dùng động từ với avoir. Để nói bạn đã đi đâu, hãy dùng faire (j’ai fait le marché, j’ai fait une promenade) hoặc visiter (j’ai visité le musée): aller ở quá khứ sẽ học tuần sau."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w13d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write an email to a French friend about your last weekend (60–80 words): say what you did in order (d’abord, ensuite, enfin), use at least four verbs in the passé composé (one irregular, one negative) and end with a question.",
+            "vi": "Viết email cho một người bạn Pháp về cuối tuần trước (60–80 từ): kể những gì bạn đã làm theo thứ tự (d’abord, ensuite, enfin), dùng ít nhất bốn động từ ở passé composé (một động từ bất quy tắc, một câu phủ định) và kết thúc bằng một câu hỏi."
+          },
+          "model": "Salut Hugo ! J’ai passé un week-end tranquille. D’abord, samedi matin, j’ai bien dormi. Ensuite, j’ai fait une promenade au parc de la Tête d’Or avec Sofia, et nous avons pris un chocolat chaud. Dimanche, il a plu, alors je n’ai pas fait de sport : j’ai lu et j’ai regardé une série. Enfin, le soir, j’ai cuisiné une soupe. Et toi, tu as passé un bon week-end ? Bises, Léa",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(d['’]abord|ensuite|puis|enfin)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "Sequencing words.",
+                "vi": "Đã có từ nối thứ tự."
+              },
+              "miss": {
+                "en": "Use d’abord, ensuite, enfin.",
+                "vi": "Dùng d’abord, ensuite, enfin."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(fait|pris|eu|été|vu|lu|écrit|bu|pu|voulu|plu)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "An irregular participle.",
+                "vi": "Đã có phân từ bất quy tắc."
+              },
+              "miss": {
+                "en": "Add an irregular participle: j’ai fait, j’ai pris…",
+                "vi": "Thêm một phân từ bất quy tắc: j’ai fait, j’ai pris…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])n['’](ai|as|a|avons|avez|ont) pas(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A negative.",
+                "vi": "Đã có câu phủ định."
+              },
+              "miss": {
+                "en": "Add a negative: je n’ai pas…",
+                "vi": "Thêm câu phủ định: je n’ai pas…"
+              }
+            },
+            {
+              "re": "\\?",
+              "label": {
+                "en": "A question.",
+                "vi": "Đã có câu hỏi."
+              },
+              "miss": {
+                "en": "End with a question to your friend.",
+                "vi": "Kết thúc bằng một câu hỏi cho bạn của bạn."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "avoir + participle: -é, -i, -u, or irregular (fait, pris…).",
+              "vi": "avoir + phân từ: -é, -i, -u, hoặc bất quy tắc (fait, pris…)."
+            },
+            {
+              "en": "bien / beaucoup between avoir and the participle.",
+              "vi": "bien / beaucoup đứng giữa avoir và phân từ."
+            },
+            {
+              "en": "je n’ai pas fait de sport: de after a negative.",
+              "vi": "je n’ai pas fait de sport: de sau phủ định."
+            },
+            {
+              "en": "60 to 80 words.",
+              "vi": "Từ 60 đến 80 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w13d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 9
+      },
+      "outcomes": [
+        "o-pc-ir-re"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w13d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "Match each infinitive with its participle.",
+              "vi": "Nối mỗi động từ nguyên mẫu với phân từ của nó."
+            },
+            "pairs": [
+              [
+                "finir",
+                {
+                  "en": "fini",
+                  "vi": "fini"
+                }
+              ],
+              [
+                "dormir",
+                {
+                  "en": "dormi",
+                  "vi": "dormi"
+                }
+              ],
+              [
+                "attendre",
+                {
+                  "en": "attendu",
+                  "vi": "attendu"
+                }
+              ],
+              [
+                "répondre",
+                {
+                  "en": "répondu",
+                  "vi": "répondu"
+                }
+              ],
+              [
+                "acheter",
+                {
+                  "en": "acheté",
+                  "vi": "acheté"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "-er → -é, -ir → -i, -re → -u.",
+              "vi": "-er → -é, -ir → -i, -re → -u."
+            }
+          }
+        },
+        {
+          "id": "w13d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "Complete with répondre: Elle n’a pas ___ à mon e-mail.",
+              "vi": "Hoàn thành với répondre: Elle n’a pas ___ à mon e-mail."
+            },
+            "accepted": [
+              "répondu"
+            ],
+            "explanation": {
+              "en": "répondre → répondu.",
+              "vi": "répondre → répondu."
+            },
+            "frame": "Elle n’a pas ___ à mon e-mail."
+          }
+        },
+        {
+          "id": "w13d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "J’ai fait du sport. → Je n’ai pas fait … sport.",
+              "vi": "J’ai fait du sport. → Je n’ai pas fait … sport."
+            },
+            "options": [
+              "du",
+              "de",
+              "le"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "After a negative: de (week 7), also in the past.",
+              "vi": "Sau phủ định: de (tuần 7), ở quá khứ cũng vậy."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1132 @@
+{
+  "id": "fr-a2-w13-d03",
+  "language": "fr",
+  "level": "a2",
+  "week": 13,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "A distractor was not a real word (prendu); replaced by prend. A checklist listed wrong forms outside a mistakes table; rewritten. An object pronoun (Je l’ai lu, week 21) replaced. Five words in the texts annotated (quand même, vol, sous un siège, collier, propriétaire, attendu). Word counts corrected. Checked: every participle in the table, eu said [y], roman as a false friend."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "What did they read and see? Irregular participles",
+    "vi": "Họ đã đọc và xem gì? Phân từ bất quy tắc"
+  },
+  "prerequisites": [
+    "fr-a2-w13-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-pc-irregular",
+      "en": "Use the most common irregular past participles: fait, pris, eu, été, vu, lu, écrit, bu, pu, voulu.",
+      "vi": "Dùng các phân từ quá khứ bất quy tắc thông dụng nhất: fait, pris, eu, été, vu, lu, écrit, bu, pu, voulu."
+    },
+    {
+      "id": "o-read-past",
+      "en": "Understand short texts that tell what happened: a blog, reviews, a news item.",
+      "vi": "Hiểu những văn bản ngắn kể lại sự việc: blog, bài đánh giá, mẩu tin."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-voir",
+      "fr": "voir",
+      "pos": "verb",
+      "ipa": "vwaʁ",
+      "en": "to see",
+      "vi": "nhìn thấy, xem",
+      "conj": {
+        "en": "je vois, tu vois, il/elle/on voit, nous voyons, vous voyez, ils/elles voient — past participle: vu",
+        "vi": "je vois, tu vois, il/elle/on voit, nous voyons, vous voyez, ils/elles voient — phân từ quá khứ: vu"
+      },
+      "ex": {
+        "fr": "J’ai vu un bon film.",
+        "en": "I saw a good film.",
+        "vi": "Tôi đã xem một bộ phim hay."
+      },
+      "note": {
+        "en": "voir un film = to see a film (at the cinema); regarder un film = to watch a film (at home or anywhere).",
+        "vi": "voir un film = xem phim (ở rạp); regarder un film = xem phim (ở nhà hay bất cứ đâu)."
+      }
+    },
+    {
+      "id": "v-lire",
+      "fr": "lire",
+      "pos": "verb",
+      "ipa": "liʁ",
+      "en": "to read",
+      "vi": "đọc",
+      "conj": {
+        "en": "je lis, tu lis, il/elle/on lit, nous lisons, vous lisez, ils/elles lisent — past participle: lu",
+        "vi": "je lis, tu lis, il/elle/on lit, nous lisons, vous lisez, ils/elles lisent — phân từ quá khứ: lu"
+      },
+      "ex": {
+        "fr": "Qu’est-ce que tu as lu cette semaine ?",
+        "en": "What have you read this week?",
+        "vi": "Tuần này bạn đã đọc gì?"
+      },
+      "note": null
+    },
+    {
+      "id": "v-ecrire",
+      "fr": "écrire",
+      "pos": "verb",
+      "ipa": "e.kʁiʁ",
+      "en": "to write",
+      "vi": "viết",
+      "conj": {
+        "en": "j’écris, tu écris, il/elle/on écrit, nous écrivons, vous écrivez, ils/elles écrivent — past participle: écrit",
+        "vi": "j’écris, tu écris, il/elle/on écrit, nous écrivons, vous écrivez, ils/elles écrivent — phân từ quá khứ: écrit"
+      },
+      "ex": {
+        "fr": "J’ai écrit à John.",
+        "en": "I wrote to John.",
+        "vi": "Tôi đã viết thư cho John."
+      },
+      "note": {
+        "en": "écrire à quelqu’un = to write to someone.",
+        "vi": "écrire à quelqu’un = viết cho ai đó."
+      }
+    },
+    {
+      "id": "v-roman",
+      "fr": "roman",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "romans",
+      "ipa": "ʁɔ.mɑ̃",
+      "en": "novel",
+      "vi": "tiểu thuyết",
+      "ex": {
+        "fr": "un roman policier",
+        "en": "a crime novel",
+        "vi": "một cuốn tiểu thuyết trinh thám"
+      },
+      "note": {
+        "en": "False friend: a “romance” is une histoire d’amour.",
+        "vi": "Từ dễ nhầm: “romance” trong tiếng Anh là une histoire d’amour."
+      }
+    },
+    {
+      "id": "v-serie",
+      "fr": "série",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "séries",
+      "ipa": "se.ʁi",
+      "en": "TV series, series",
+      "vi": "phim truyền hình nhiều tập",
+      "ex": {
+        "fr": "J’adore cette série coréenne.",
+        "en": "I love this Korean series.",
+        "vi": "Tôi rất thích bộ phim truyền hình Hàn Quốc này."
+      },
+      "note": null
+    },
+    {
+      "id": "v-histoire",
+      "fr": "histoire",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "histoires",
+      "ipa": "is.twaʁ",
+      "en": "story; history",
+      "vi": "câu chuyện; lịch sử",
+      "ex": {
+        "fr": "C’est l’histoire d’une famille à Lyon.",
+        "en": "It’s the story of a family in Lyon.",
+        "vi": "Đó là câu chuyện về một gia đình ở Lyon."
+      },
+      "note": {
+        "en": "Mute h: l’histoire.",
+        "vi": "h câm: l’histoire."
+      }
+    },
+    {
+      "id": "v-avis",
+      "fr": "avis",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "avis",
+      "ipa": "a.vi",
+      "en": "opinion; review (online)",
+      "vi": "ý kiến; bài đánh giá (trên mạng)",
+      "ex": {
+        "fr": "Je lis les avis avant de réserver.",
+        "en": "I read the reviews before booking.",
+        "vi": "Tôi đọc các bài đánh giá trước khi đặt chỗ."
+      },
+      "note": {
+        "en": "À mon avis = in my opinion. Same form in the plural.",
+        "vi": "À mon avis = theo ý tôi. Số nhiều giữ nguyên."
+      }
+    },
+    {
+      "id": "v-delicieux",
+      "fr": "délicieux / délicieuse",
+      "pos": "adjective",
+      "ipa": "de.li.sjø, de.li.sjøz",
+      "en": "delicious",
+      "vi": "ngon tuyệt",
+      "ex": {
+        "fr": "La soupe est délicieuse.",
+        "en": "The soup is delicious.",
+        "vi": "Món súp ngon tuyệt."
+      },
+      "note": {
+        "en": "-eux → -euse, like heureux (week 5).",
+        "vi": "-eux → -euse, giống heureux (tuần 5)."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w13d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-read-past"
+      ],
+      "title": {
+        "en": "New words: books, films and reviews",
+        "vi": "Từ mới: sách, phim và bài đánh giá"
+      },
+      "words": [
+        "v-voir",
+        "v-lire",
+        "v-ecrire",
+        "v-roman",
+        "v-serie",
+        "v-histoire",
+        "v-avis",
+        "v-delicieux"
+      ],
+      "steps": [
+        {
+          "id": "w13d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "media",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "voir",
+                {
+                  "en": "to see",
+                  "vi": "nhìn thấy, xem"
+                }
+              ],
+              [
+                "lire",
+                {
+                  "en": "to read",
+                  "vi": "đọc"
+                }
+              ],
+              [
+                "écrire",
+                {
+                  "en": "to write",
+                  "vi": "viết"
+                }
+              ],
+              [
+                "le roman",
+                {
+                  "en": "the novel",
+                  "vi": "tiểu thuyết"
+                }
+              ],
+              [
+                "la série",
+                {
+                  "en": "the TV series",
+                  "vi": "phim truyền hình"
+                }
+              ],
+              [
+                "l’avis",
+                {
+                  "en": "the review, opinion",
+                  "vi": "bài đánh giá, ý kiến"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w13d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "media",
+            "prompt": {
+              "en": "“A romance novel” in French is…",
+              "vi": "“Tiểu thuyết tình cảm” trong tiếng Pháp là…"
+            },
+            "options": [
+              "une romance",
+              "un roman",
+              "une histoire d’amour"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "un roman = any novel; a love story = une histoire d’amour.",
+              "vi": "un roman = tiểu thuyết nói chung; câu chuyện tình yêu = une histoire d’amour."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w13d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-pc-irregular"
+      ],
+      "title": {
+        "en": "Grammar: irregular past participles",
+        "vi": "Ngữ pháp: phân từ quá khứ bất quy tắc"
+      },
+      "grammarTopic": {
+        "id": "g-participles-irregular",
+        "level": "a2",
+        "title": {
+          "en": "Irregular past participles with avoir",
+          "vi": "Phân từ quá khứ bất quy tắc với avoir"
+        }
+      },
+      "steps": [
+        {
+          "id": "w13d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Participles to learn by heart",
+            "vi": "Những phân từ cần học thuộc"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can understand and use the past of the everyday irregular verbs.",
+                "vi": "Cuối bài, bạn có thể hiểu và dùng thì quá khứ của các động từ bất quy tắc thường ngày."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Infinitive",
+                  "vi": "Nguyên mẫu"
+                },
+                {
+                  "en": "Participle",
+                  "vi": "Phân từ"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  "faire",
+                  "fait",
+                  "Qu’est-ce que tu as fait ?"
+                ],
+                [
+                  "prendre",
+                  "pris",
+                  "J’ai pris le métro."
+                ],
+                [
+                  "avoir",
+                  "eu",
+                  "J’ai eu de la chance."
+                ],
+                [
+                  "être",
+                  "été",
+                  "Le film a été un succès."
+                ],
+                [
+                  "voir",
+                  "vu",
+                  "Nous avons vu un film."
+                ],
+                [
+                  "lire",
+                  "lu",
+                  "Elle a lu un roman."
+                ],
+                [
+                  "écrire",
+                  "écrit",
+                  "Ils ont écrit à Léa."
+                ],
+                [
+                  "boire",
+                  "bu",
+                  "J’ai bu un thé."
+                ],
+                [
+                  "pouvoir",
+                  "pu",
+                  "Je n’ai pas pu venir."
+                ],
+                [
+                  "vouloir",
+                  "voulu",
+                  "Il a voulu payer."
+                ],
+                [
+                  "pleuvoir",
+                  "plu",
+                  "Il a plu toute la journée."
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Group them by sound: [y] vu, lu, bu, eu, pu, voulu, plu; [i] pris, écrit (and dit: day 5); [ɛ] fait. Careful: eu is said [y], like the letter u.",
+                "vi": "Nhóm theo âm: [y] vu, lu, bu, eu, pu, voulu, plu; [i] pris, écrit (và dit: ngày 5); [ɛ] fait. Cẩn thận: eu đọc là [y], giống chữ u."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Verbs in -re like attendre take -u: attendu (week 13 day 2). Verbs built on prendre follow it: comprendre → compris, apprendre → appris.",
+                "vi": "Động từ đuôi -re như attendre có phân từ -u: attendu (tuần 13 ngày 2). Động từ gốc prendre theo nó: comprendre → compris, apprendre → appris."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "J’ai prendu le métro.",
+                  "J’ai pris le métro.",
+                  {
+                    "en": "prendre → pris.",
+                    "vi": "prendre → pris."
+                  }
+                ],
+                [
+                  "J’ai faisé mes devoirs.",
+                  "J’ai fait mes devoirs.",
+                  {
+                    "en": "faire → fait.",
+                    "vi": "faire → fait."
+                  }
+                ],
+                [
+                  "J’ai voir un film.",
+                  "J’ai vu un film.",
+                  {
+                    "en": "After avoir: the participle vu.",
+                    "vi": "Sau avoir: phân từ vu."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w13d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "Hier, j’ai … le bus pour aller au travail.",
+              "vi": "Hier, j’ai … le bus pour aller au travail."
+            },
+            "options": [
+              "pris",
+              "prend",
+              "prendre"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "prendre → pris.",
+              "vi": "prendre → pris."
+            }
+          }
+        },
+        {
+          "id": "w13d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "Complete with faire: Qu’est-ce que vous avez ___ ce week-end ?",
+              "vi": "Hoàn thành với faire: Qu’est-ce que vous avez ___ ce week-end ?"
+            },
+            "accepted": [
+              "fait"
+            ],
+            "explanation": {
+              "en": "faire → fait.",
+              "vi": "faire → fait."
+            },
+            "frame": "Qu’est-ce que vous avez ___ ce week-end ?"
+          }
+        },
+        {
+          "id": "w13d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "Nous avons … un film italien.",
+              "vi": "Nous avons … un film italien."
+            },
+            "options": [
+              "voir",
+              "vu",
+              "vus"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "voir → vu.",
+              "vi": "voir → vu."
+            }
+          }
+        },
+        {
+          "id": "w13d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "Complete with lire: Elle a ___ trois romans en décembre.",
+              "vi": "Hoàn thành với lire: Elle a ___ trois romans en décembre."
+            },
+            "accepted": [
+              "lu"
+            ],
+            "explanation": {
+              "en": "lire → lu.",
+              "vi": "lire → lu."
+            },
+            "frame": "Elle a ___ trois romans en décembre."
+          }
+        },
+        {
+          "id": "w13d03-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "Je n’ai pas … venir : j’ai travaillé.",
+              "vi": "Je n’ai pas … venir : j’ai travaillé."
+            },
+            "options": [
+              "voulu",
+              "eu",
+              "pu"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "pouvoir → pu: I couldn’t come.",
+              "vi": "pouvoir → pu: tôi đã không thể đến."
+            }
+          }
+        },
+        {
+          "id": "w13d03-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "Translate: “It rained all day.”",
+              "vi": "Dịch: “Trời đã mưa cả ngày.”"
+            },
+            "accepted": [
+              "Il a plu toute la journée.",
+              "Il a plu toute la journée"
+            ],
+            "explanation": {
+              "en": "pleuvoir → plu: Il a plu toute la journée.",
+              "vi": "pleuvoir → plu: Il a plu toute la journée."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w13d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 18,
+        "60": 24
+      },
+      "outcomes": [
+        "o-read-past",
+        "o-pc-irregular"
+      ],
+      "title": {
+        "en": "Reading: a blog, two reviews and a news item",
+        "vi": "Đọc: một blog, hai bài đánh giá và một mẩu tin"
+      },
+      "steps": [
+        {
+          "id": "w13d03-r-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Reading strategy: follow the verbs",
+            "vi": "Chiến lược đọc: theo dõi các động từ"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In a story, avoir + participle tells you what happened, in order. Underline each passé composé in your head: ai vu, a plu, ai lu… Then the time words (samedi, le soir, ensuite) show you when.",
+                "vi": "Trong một câu chuyện, avoir + phân từ cho bạn biết điều gì đã xảy ra, theo thứ tự. Hãy “gạch chân” trong đầu từng passé composé: ai vu, a plu, ai lu… Sau đó các từ chỉ thời gian (samedi, le soir, ensuite) cho biết khi nào."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w13d03-r-t1",
+          "kind": "reading",
+          "heading": {
+            "en": "Le blog de Chloé : mes lectures de décembre",
+            "vi": "Le blog de Chloé : mes lectures de décembre"
+          },
+          "words": 107,
+          "origin": "original",
+          "paras": [
+            "En décembre, au magasin, j’ai beaucoup travaillé : c’est la période de Noël ! Mais j’ai {{quand même|a-qm}} lu trois romans.",
+            "Mon préféré ? Un roman policier, l’histoire d’un {{vol|a-vol}} au musée des Beaux-Arts de Lyon. J’ai lu ce roman en un week-end : il a plu, je n’ai pas pu sortir, alors j’ai bu des litres de thé et j’ai lu !",
+            "J’ai aussi vu un film italien au cinéma avec mon amie Linh. Nous avons beaucoup aimé l’histoire, mais Linh n’a pas compris la fin… moi non plus !",
+            "Et vous, qu’est-ce que vous avez lu en décembre ?"
+          ],
+          "annotations": {
+            "a-qm": {
+              "fr": "quand même",
+              "en": "all the same, still",
+              "vi": "dù vậy, vẫn",
+              "note": {
+                "en": "la période de Noël = the Christmas season.",
+                "vi": "la période de Noël = mùa Giáng sinh."
+              }
+            },
+            "a-vol": {
+              "fr": "un vol",
+              "en": "a theft (also: a flight)",
+              "vi": "một vụ trộm (cũng có nghĩa: chuyến bay)",
+              "note": {
+                "en": "un roman policier = a crime novel. compris = understood (comprendre).",
+                "vi": "un roman policier = tiểu thuyết trinh thám. compris = đã hiểu (comprendre)."
+              }
+            }
+          }
+        },
+        {
+          "id": "w13d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "media",
+            "prompt": {
+              "en": "How many novels did Chloé read in December?",
+              "vi": "Tháng mười hai Chloé đã đọc bao nhiêu cuốn tiểu thuyết?"
+            },
+            "options": [
+              "One",
+              "Two",
+              "Three"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "j’ai quand même lu trois romans.",
+              "vi": "j’ai quand même lu trois romans."
+            },
+            "optionsVi": [
+              "Một",
+              "Hai",
+              "Ba"
+            ]
+          }
+        },
+        {
+          "id": "w13d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "participles",
+            "prompt": {
+              "en": "Why did she read her favourite novel in one weekend?",
+              "vi": "Tại sao cô ấy đọc cuốn tiểu thuyết yêu thích trong một cuối tuần?"
+            },
+            "options": [
+              "It rained and she couldn’t go out",
+              "She was ill",
+              "She didn’t work in December"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "il a plu, je n’ai pas pu sortir.",
+              "vi": "il a plu, je n’ai pas pu sortir."
+            },
+            "optionsVi": [
+              "Trời mưa và cô ấy không thể ra ngoài",
+              "Cô ấy bị ốm",
+              "Cô ấy không làm việc vào tháng mười hai"
+            ]
+          }
+        },
+        {
+          "id": "w13d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "media",
+            "prompt": {
+              "en": "Who didn’t understand the end of the film?",
+              "vi": "Ai đã không hiểu đoạn kết của bộ phim?"
+            },
+            "options": [
+              "Only Linh",
+              "Linh and Chloé",
+              "Only Chloé"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Linh n’a pas compris la fin… moi non plus !",
+              "vi": "Linh n’a pas compris la fin… moi non plus !"
+            },
+            "optionsVi": [
+              "Chỉ Linh",
+              "Linh và Chloé",
+              "Chỉ Chloé"
+            ]
+          }
+        },
+        {
+          "id": "w13d03-r-t2",
+          "kind": "reading",
+          "heading": {
+            "en": "Avis : restaurant Chez Lucien",
+            "vi": "Avis : restaurant Chez Lucien"
+          },
+          "words": 55,
+          "origin": "original",
+          "paras": [
+            "★★★★★ Julie, Lyon. Nous avons dîné chez Lucien vendredi soir. Nous avons pris le menu à 16,50 € : la soupe à l’oignon a été délicieuse ! Le serveur, Paul, a été très gentil.",
+            "★★☆☆☆ Marc, Paris. Samedi midi, nous avons {{attendu|a-attendu}} quarante minutes. Mon poisson ? Froid. Le dessert ? Bon, mais petit. Je n’ai pas voulu prendre de café."
+          ],
+          "annotations": {
+            "a-attendu": {
+              "fr": "attendre → attendu",
+              "en": "to wait → waited",
+              "vi": "đợi → đã đợi",
+              "note": {
+                "en": "froid = cold (here: the food).",
+                "vi": "froid = nguội, lạnh (ở đây: đồ ăn)."
+              }
+            }
+          }
+        },
+        {
+          "id": "w13d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "documents",
+            "prompt": {
+              "en": "What did Julie like?",
+              "vi": "Julie đã thích điều gì?"
+            },
+            "options": [
+              "The onion soup and the waiter",
+              "The fish",
+              "The price of the coffee"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "la soupe à l’oignon a été délicieuse ! Le serveur… très gentil.",
+              "vi": "la soupe à l’oignon a été délicieuse ! Le serveur… très gentil."
+            },
+            "optionsVi": [
+              "Món súp hành và người phục vụ",
+              "Món cá",
+              "Giá cà phê"
+            ]
+          }
+        },
+        {
+          "id": "w13d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "documents",
+            "prompt": {
+              "en": "What was Marc’s problem?",
+              "vi": "Marc gặp vấn đề gì?"
+            },
+            "options": [
+              "The menu was expensive",
+              "They waited a long time and the fish was cold",
+              "The waiter was rude"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "nous avons attendu quarante minutes. Mon poisson ? Froid.",
+              "vi": "nous avons attendu quarante minutes. Mon poisson ? Froid."
+            },
+            "optionsVi": [
+              "Thực đơn đắt",
+              "Họ đợi lâu và món cá bị nguội",
+              "Người phục vụ bất lịch sự"
+            ]
+          }
+        },
+        {
+          "id": "w13d03-r-t3",
+          "kind": "reading",
+          "heading": {
+            "en": "Un passager pas comme les autres",
+            "vi": "Un passager pas comme les autres"
+          },
+          "words": 54,
+          "origin": "original",
+          "paras": [
+            "Lyon, mardi. Hier matin, un chat noir a pris le tram à la gare Part-Dieu ! Il a voyagé pendant trois stations, {{sous un siège|a-siege}}.",
+            "Les passagers ont fait des photos. Une jeune femme a appelé le numéro sur son {{collier|a-collier}}, et {{la propriétaire|a-proprio}} a eu une grande surprise : son chat a fait du tourisme !"
+          ],
+          "annotations": {
+            "a-siege": {
+              "fr": "sous un siège",
+              "en": "under a seat",
+              "vi": "dưới một chiếc ghế",
+              "note": null
+            },
+            "a-collier": {
+              "fr": "un collier",
+              "en": "a collar (for an animal); a necklace",
+              "vi": "vòng cổ",
+              "note": null
+            },
+            "a-proprio": {
+              "fr": "la propriétaire",
+              "en": "the owner (a woman)",
+              "vi": "chủ (nữ)",
+              "note": {
+                "en": "faire du tourisme = to go sightseeing.",
+                "vi": "faire du tourisme = đi tham quan."
+              }
+            }
+          }
+        },
+        {
+          "id": "w13d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "participles",
+            "prompt": {
+              "en": "What did the cat do?",
+              "vi": "Con mèo đã làm gì?"
+            },
+            "options": [
+              "It took the tram for three stops",
+              "It took the metro to the station",
+              "It slept in a shop"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "un chat noir a pris le tram… pendant trois stations.",
+              "vi": "un chat noir a pris le tram… pendant trois stations."
+            },
+            "optionsVi": [
+              "Nó đi tàu điện ba trạm",
+              "Nó đi tàu điện ngầm đến nhà ga",
+              "Nó ngủ trong một cửa hàng"
+            ]
+          }
+        },
+        {
+          "id": "w13d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "participles",
+            "prompt": {
+              "en": "How did they find the owner?",
+              "vi": "Người ta đã tìm thấy chủ của nó bằng cách nào?"
+            },
+            "options": [
+              "With the photos",
+              "A woman phoned the number on its collar",
+              "The cat went home alone"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Une jeune femme a appelé le numéro sur son collier.",
+              "vi": "Une jeune femme a appelé le numéro sur son collier."
+            },
+            "optionsVi": [
+              "Nhờ những bức ảnh",
+              "Một phụ nữ đã gọi số điện thoại trên vòng cổ của nó",
+              "Con mèo tự về nhà"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w13d03-write",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-pc-irregular",
+        "o-read-past"
+      ],
+      "title": {
+        "en": "Writing: an online review",
+        "vi": "Viết: một bài đánh giá trên mạng"
+      },
+      "steps": [
+        {
+          "id": "w13d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write a short online review (40–60 words) of a restaurant, a café or a film you went to recently: when, what you ate or saw, what you liked and didn’t like. Use at least two irregular participles (pris, bu, vu, eu, été…).",
+            "vi": "Viết một bài đánh giá ngắn trên mạng (40–60 từ) về một nhà hàng, quán cà phê hay bộ phim bạn đã đến xem gần đây: khi nào, bạn đã ăn hoặc xem gì, bạn thích gì và không thích gì. Dùng ít nhất hai phân từ bất quy tắc (pris, bu, vu, eu, été…)."
+          },
+          "model": "★★★★☆ Samedi midi, nous avons déjeuné au Café des Langues. J’ai pris une salade et mon ami a pris le plat du jour. Nous avons bu un très bon thé. Le service a été rapide et le prix est correct. Mais il y a eu beaucoup de bruit !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(fait|pris|eu|été|vu|lu|écrit|bu|pu|voulu|plu)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "An irregular participle.",
+                "vi": "Đã có phân từ bất quy tắc."
+              },
+              "miss": {
+                "en": "Use an irregular participle: j’ai pris, nous avons bu…",
+                "vi": "Dùng một phân từ bất quy tắc: j’ai pris, nous avons bu…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(ai|as|a|avons|avez|ont) [a-zéèêâîôç]+é(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A regular -er participle.",
+                "vi": "Đã có phân từ -er có quy tắc."
+              },
+              "miss": {
+                "en": "Add an -er verb in the past: nous avons déjeuné…",
+                "vi": "Thêm một động từ -er ở quá khứ: nous avons déjeuné…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(mais|n['’](ai|a|avons|ont) pas)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "Something you didn’t like.",
+                "vi": "Đã có điều bạn không thích."
+              },
+              "miss": {
+                "en": "Say something you didn’t like: Mais…",
+                "vi": "Nói điều bạn không thích: Mais…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Irregular participles: pris, bu, vu, eu, été — check each one in the table.",
+              "vi": "Phân từ bất quy tắc: pris, bu, vu, eu, été — kiểm tra từng từ trong bảng."
+            },
+            {
+              "en": "A rating and a clear opinion.",
+              "vi": "Có điểm đánh giá và ý kiến rõ ràng."
+            },
+            {
+              "en": "40 to 60 words.",
+              "vi": "Từ 40 đến 60 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w13d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-pc-irregular"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w13d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "Match each infinitive with its past participle.",
+              "vi": "Nối mỗi động từ nguyên mẫu với phân từ quá khứ của nó."
+            },
+            "pairs": [
+              [
+                "faire",
+                {
+                  "en": "fait",
+                  "vi": "fait"
+                }
+              ],
+              [
+                "prendre",
+                {
+                  "en": "pris",
+                  "vi": "pris"
+                }
+              ],
+              [
+                "avoir",
+                {
+                  "en": "eu",
+                  "vi": "eu"
+                }
+              ],
+              [
+                "être",
+                {
+                  "en": "été",
+                  "vi": "été"
+                }
+              ],
+              [
+                "boire",
+                {
+                  "en": "bu",
+                  "vi": "bu"
+                }
+              ],
+              [
+                "écrire",
+                {
+                  "en": "écrit",
+                  "vi": "écrit"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Learn them in groups: [y] eu, bu; [i] pris, écrit; [ɛ] fait.",
+              "vi": "Học theo nhóm: [y] eu, bu; [i] pris, écrit; [ɛ] fait."
+            }
+          }
+        },
+        {
+          "id": "w13d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "Complete with boire: Nous avons ___ un café.",
+              "vi": "Hoàn thành với boire: Nous avons ___ un café."
+            },
+            "accepted": [
+              "bu"
+            ],
+            "explanation": {
+              "en": "boire → bu.",
+              "vi": "boire → bu."
+            },
+            "frame": "Nous avons ___ un café."
+          }
+        },
+        {
+          "id": "w13d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "J’ai … de la chance : j’ai trouvé la fève !",
+              "vi": "J’ai … de la chance : j’ai trouvé la fève !"
+            },
+            "options": [
+              "été",
+              "eu",
+              "fait"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "avoir de la chance (to be lucky) → j’ai eu de la chance.",
+              "vi": "avoir de la chance (gặp may) → j’ai eu de la chance."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

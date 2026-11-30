@@ -1,0 +1,1197 @@
+{
+  "id": "fr-a2-w13-d01",
+  "language": "fr",
+  "level": "a2",
+  "week": 13,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "No factual or grammatical errors found. Checked: avoir + -é for all -er verbs, ne… pas around avoir, -é vs -er spelling rule, the warning about être verbs, il y a + duration = ago, pendant vs depuis, passer un examen (to take, not to pass), 11 January 2027 is a Monday; continuity with the W12 galette (Minh finds the charm, Kenji plays the piano)."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "What did you do? The passé composé with avoir",
+    "vi": "Bạn đã làm gì? Thì passé composé với avoir"
+  },
+  "prerequisites": [
+    "fr-a1-w12-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-pc-avoir",
+      "en": "Say what you did with the passé composé: avoir + past participle of -er verbs (j’ai mangé).",
+      "vi": "Nói điều bạn đã làm với thì passé composé: avoir + phân từ quá khứ của động từ -er (j’ai mangé)."
+    },
+    {
+      "id": "o-past-time",
+      "en": "Place events in the past: hier, avant-hier, samedi dernier, il y a deux jours.",
+      "vi": "Đặt sự việc vào quá khứ: hier, avant-hier, samedi dernier, il y a deux jours."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-hier",
+      "fr": "hier",
+      "pos": "adverb",
+      "ipa": "jɛʁ",
+      "en": "yesterday",
+      "vi": "hôm qua",
+      "ex": {
+        "fr": "Hier soir, j’ai regardé un film.",
+        "en": "Yesterday evening I watched a film.",
+        "vi": "Tối hôm qua tôi đã xem một bộ phim."
+      },
+      "note": {
+        "en": "hier matin, hier après-midi, hier soir.",
+        "vi": "hier matin (sáng hôm qua), hier après-midi (chiều hôm qua), hier soir (tối hôm qua)."
+      }
+    },
+    {
+      "id": "v-avanthier",
+      "fr": "avant-hier",
+      "pos": "adverb",
+      "ipa": "a.vɑ̃.t‿jɛʁ",
+      "en": "the day before yesterday",
+      "vi": "hôm kia",
+      "ex": {
+        "fr": "Avant-hier, c’était samedi.",
+        "en": "The day before yesterday was Saturday.",
+        "vi": "Hôm kia là thứ bảy."
+      },
+      "note": {
+        "en": "The opposite of après-demain (week 11). c’était = it was.",
+        "vi": "Ngược với après-demain (tuần 11). c’était = đã là."
+      }
+    },
+    {
+      "id": "v-dernier",
+      "fr": "dernier / dernière",
+      "pos": "adjective",
+      "ipa": "dɛʁ.nje, dɛʁ.njɛʁ",
+      "en": "last",
+      "vi": "trước; cuối cùng",
+      "ex": {
+        "fr": "samedi dernier, la semaine dernière",
+        "en": "last Saturday, last week",
+        "vi": "thứ bảy tuần trước, tuần trước"
+      },
+      "note": {
+        "en": "After a time word it means “the one before this one”: la semaine dernière. Before a noun it means “the final one”: le dernier jour.",
+        "vi": "Sau từ chỉ thời gian nghĩa là “trước (vừa qua)”: la semaine dernière. Trước danh từ nghĩa là “cuối cùng”: le dernier jour."
+      }
+    },
+    {
+      "id": "v-ilya-ago",
+      "fr": "il y a (+ durée)",
+      "pos": "expression",
+      "ipa": "il ja",
+      "en": "ago",
+      "vi": "cách đây",
+      "ex": {
+        "fr": "J’ai acheté ce vélo il y a deux ans.",
+        "en": "I bought this bike two years ago.",
+        "vi": "Tôi mua chiếc xe đạp này cách đây hai năm."
+      },
+      "note": {
+        "en": "Same words as il y a = there is (week 9), but followed by a length of time it means “ago”.",
+        "vi": "Cùng các từ với il y a = có (tuần 9), nhưng khi theo sau là một khoảng thời gian thì nghĩa là “cách đây”."
+      }
+    },
+    {
+      "id": "v-deja",
+      "fr": "déjà",
+      "pos": "adverb",
+      "ipa": "de.ʒa",
+      "en": "already; ever",
+      "vi": "đã… rồi; đã từng",
+      "ex": {
+        "fr": "Tu as déjà mangé ?",
+        "en": "Have you already eaten?",
+        "vi": "Bạn đã ăn rồi à?"
+      },
+      "note": {
+        "en": "In the passé composé it goes between avoir and the participle: j’ai déjà mangé.",
+        "vi": "Ở thì passé composé, nó đứng giữa avoir và phân từ: j’ai déjà mangé."
+      }
+    },
+    {
+      "id": "v-pendant",
+      "fr": "pendant",
+      "pos": "preposition",
+      "ipa": "pɑ̃.dɑ̃",
+      "en": "during; for (a length of time)",
+      "vi": "trong (suốt)",
+      "ex": {
+        "fr": "J’ai travaillé pendant les vacances.",
+        "en": "I worked during the holidays.",
+        "vi": "Tôi đã làm việc trong kỳ nghỉ."
+      },
+      "note": {
+        "en": "pendant trois heures = for three hours (finished). depuis (week 12) = since / for (still going on).",
+        "vi": "pendant trois heures = trong ba tiếng (đã xong). depuis (tuần 12) = từ / được (vẫn đang tiếp diễn)."
+      }
+    },
+    {
+      "id": "v-trouver",
+      "fr": "trouver",
+      "pos": "verb",
+      "ipa": "tʁu.ve",
+      "en": "to find",
+      "vi": "tìm thấy",
+      "ex": {
+        "fr": "Minh a trouvé la fève !",
+        "en": "Minh found the charm!",
+        "vi": "Minh đã tìm thấy tượng nhỏ!"
+      },
+      "note": {
+        "en": "A regular -er verb.",
+        "vi": "Động từ -er có quy tắc."
+      }
+    },
+    {
+      "id": "v-passer",
+      "fr": "passer",
+      "pos": "verb",
+      "ipa": "pa.se",
+      "en": "to spend (time); to take (an exam)",
+      "vi": "trải qua (thời gian); thi (một bài thi)",
+      "ex": {
+        "fr": "Vous avez passé un bon week-end ?",
+        "en": "Did you have a good weekend?",
+        "vi": "Các bạn đã có một cuối tuần vui chứ?"
+      },
+      "note": {
+        "en": "passer un examen = to take an exam (not to pass it!). To pass = réussir.",
+        "vi": "passer un examen = đi thi (không phải thi đỗ!). Thi đỗ = réussir."
+      }
+    },
+    {
+      "id": "v-gagner",
+      "fr": "gagner",
+      "pos": "verb",
+      "ipa": "ga.ɲe",
+      "en": "to win; to earn",
+      "vi": "thắng; kiếm (tiền)",
+      "ex": {
+        "fr": "Lyon a gagné le match.",
+        "en": "Lyon won the match.",
+        "vi": "Lyon đã thắng trận đấu."
+      },
+      "note": {
+        "en": "gn = [ɲ], like Vietnamese nh.",
+        "vi": "gn = [ɲ], giống nh trong tiếng Việt."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w13d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-past-time"
+      ],
+      "title": {
+        "en": "New words: yesterday, last week, ago",
+        "vi": "Từ mới: hôm qua, tuần trước, cách đây"
+      },
+      "words": [
+        "v-hier",
+        "v-avanthier",
+        "v-dernier",
+        "v-ilya-ago",
+        "v-deja",
+        "v-pendant",
+        "v-trouver",
+        "v-passer",
+        "v-gagner"
+      ],
+      "steps": [
+        {
+          "id": "w13d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "past-time",
+            "prompt": {
+              "en": "Match each expression with its meaning.",
+              "vi": "Nối mỗi cụm từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "hier",
+                {
+                  "en": "yesterday",
+                  "vi": "hôm qua"
+                }
+              ],
+              [
+                "avant-hier",
+                {
+                  "en": "the day before yesterday",
+                  "vi": "hôm kia"
+                }
+              ],
+              [
+                "la semaine dernière",
+                {
+                  "en": "last week",
+                  "vi": "tuần trước"
+                }
+              ],
+              [
+                "il y a deux jours",
+                {
+                  "en": "two days ago",
+                  "vi": "cách đây hai ngày"
+                }
+              ],
+              [
+                "trouver",
+                {
+                  "en": "to find",
+                  "vi": "tìm thấy"
+                }
+              ],
+              [
+                "gagner",
+                {
+                  "en": "to win",
+                  "vi": "thắng"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w13d01-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "past-time",
+            "prompt": {
+              "en": "“Last Saturday” is…",
+              "vi": "“Thứ bảy tuần trước” là…"
+            },
+            "options": [
+              "samedi prochain",
+              "samedi dernier",
+              "le dernier samedi"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "samedi dernier (dernier after the day). le dernier samedi = the final Saturday (of a month, for example).",
+              "vi": "samedi dernier (dernier đứng sau thứ). le dernier samedi = thứ bảy cuối cùng (của một tháng, chẳng hạn)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w13d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 15,
+        "60": 19
+      },
+      "outcomes": [
+        "o-pc-avoir",
+        "o-past-time"
+      ],
+      "title": {
+        "en": "Grammar: the passé composé with avoir",
+        "vi": "Ngữ pháp: thì passé composé với avoir"
+      },
+      "grammarTopic": {
+        "id": "g-pc-avoir",
+        "level": "a2",
+        "title": {
+          "en": "The passé composé with avoir: -er verbs",
+          "vi": "Thì passé composé với avoir: động từ -er"
+        }
+      },
+      "steps": [
+        {
+          "id": "w13d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Talking about the past",
+            "vi": "Nói về quá khứ"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "Welcome to A2! By the end of this lesson you can say what you did yesterday, last weekend and during the holidays.",
+                "vi": "Chào mừng bạn đến với A2! Cuối bài, bạn có thể nói mình đã làm gì hôm qua, cuối tuần trước và trong kỳ nghỉ."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "The passé composé is the everyday past tense for finished actions. It has two parts: avoir in the present (week 2) + the past participle of the verb.",
+                "vi": "Passé composé là thì quá khứ thông dụng cho những hành động đã xong. Nó gồm hai phần: avoir ở thì hiện tại (tuần 2) + phân từ quá khứ của động từ."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "avoir",
+                  "vi": "avoir"
+                },
+                {
+                  "en": "+ participle",
+                  "vi": "+ phân từ"
+                },
+                {
+                  "en": "Meaning",
+                  "vi": "Nghĩa"
+                }
+              ],
+              "rows": [
+                [
+                  "j’ai",
+                  "mangé",
+                  {
+                    "en": "I ate / I have eaten",
+                    "vi": "tôi đã ăn"
+                  }
+                ],
+                [
+                  "tu as",
+                  "parlé",
+                  {
+                    "en": "you spoke",
+                    "vi": "bạn đã nói"
+                  }
+                ],
+                [
+                  "il / elle / on a",
+                  "travaillé",
+                  {
+                    "en": "he / she / we worked",
+                    "vi": "anh ấy / cô ấy / chúng ta đã làm việc"
+                  }
+                ],
+                [
+                  "nous avons",
+                  "regardé",
+                  {
+                    "en": "we watched",
+                    "vi": "chúng tôi đã xem"
+                  }
+                ],
+                [
+                  "vous avez",
+                  "acheté",
+                  {
+                    "en": "you bought",
+                    "vi": "các bạn đã mua"
+                  }
+                ],
+                [
+                  "ils / elles ont",
+                  "trouvé",
+                  {
+                    "en": "they found",
+                    "vi": "họ đã tìm thấy"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "For all -er verbs, the participle ends in -é: manger → mangé, acheter → acheté, préférer → préféré.",
+                "vi": "Với mọi động từ -er, phân từ kết thúc bằng -é: manger → mangé, acheter → acheté, préférer → préféré."
+              }
+            },
+            {
+              "t": "compare",
+              "text": {
+                "en": "One French form covers two English tenses: j’ai mangé = I ate and I have eaten. Vietnamese often just adds đã (or nothing): tôi đã ăn.",
+                "vi": "Một dạng tiếng Pháp tương ứng hai thì tiếng Anh: j’ai mangé = I ate và I have eaten. Tiếng Việt thường chỉ thêm đã (hoặc không thêm gì): tôi đã ăn."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Negative: ne… pas goes around avoir: Je n’ai pas mangé. The question “What did you do?” is Qu’est-ce que tu as fait ? (fait is the participle of faire: day 3).",
+                "vi": "Phủ định: ne… pas bao quanh avoir: Je n’ai pas mangé. Câu hỏi “Bạn đã làm gì?” là Qu’est-ce que tu as fait ? (fait là phân từ của faire: ngày 3)."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "mangé and manger sound the same [e]. After avoir write -é (j’ai mangé); after another verb or a preposition write -er (je vais manger, pour manger).",
+                "vi": "mangé và manger đọc giống nhau [e]. Sau avoir viết -é (j’ai mangé); sau một động từ khác hoặc giới từ viết -er (je vais manger, pour manger)."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "A few verbs of movement (aller, venir, arriver, rentrer…) use être, not avoir: that is next week. Don’t say “j’ai allé”.",
+                "vi": "Một số động từ chỉ sự di chuyển (aller, venir, arriver, rentrer…) dùng être chứ không dùng avoir: tuần sau sẽ học. Đừng nói “j’ai allé”."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "J’ai manger.",
+                  "J’ai mangé.",
+                  {
+                    "en": "After avoir: -é.",
+                    "vi": "Sau avoir: -é."
+                  }
+                ],
+                [
+                  "Je n’ai mangé pas.",
+                  "Je n’ai pas mangé.",
+                  {
+                    "en": "ne… pas around avoir only.",
+                    "vi": "ne… pas chỉ bao quanh avoir."
+                  }
+                ],
+                [
+                  "Je mangé hier.",
+                  "J’ai mangé hier.",
+                  {
+                    "en": "Don’t forget avoir.",
+                    "vi": "Đừng quên avoir."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w13d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "Hier, nous … mangé au restaurant.",
+              "vi": "Hier, nous … mangé au restaurant."
+            },
+            "options": [
+              "avons",
+              "avez",
+              "ont"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "nous avons + mangé.",
+              "vi": "nous avons + mangé."
+            }
+          }
+        },
+        {
+          "id": "w13d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "Complete with regarder: Hier soir, ils ___ un film.",
+              "vi": "Hoàn thành với regarder: Hier soir, ils ___ un film."
+            },
+            "accepted": [
+              "ont regardé"
+            ],
+            "explanation": {
+              "en": "ils ont + regardé.",
+              "vi": "ils ont + regardé."
+            },
+            "frame": "Hier soir, ils ___ un film."
+          }
+        },
+        {
+          "id": "w13d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "Samedi, j’ai … une robe.",
+              "vi": "Samedi, j’ai … une robe."
+            },
+            "options": [
+              "acheter",
+              "achète",
+              "acheté"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "After avoir: the participle acheté.",
+              "vi": "Sau avoir: phân từ acheté."
+            }
+          }
+        },
+        {
+          "id": "w13d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "Put in the past: Je travaille. → Hier, j’___.",
+              "vi": "Chuyển sang quá khứ: Je travaille. → Hier, j’___."
+            },
+            "accepted": [
+              "ai travaillé"
+            ],
+            "explanation": {
+              "en": "j’ai travaillé.",
+              "vi": "j’ai travaillé."
+            },
+            "frame": "Hier, j’___."
+          }
+        },
+        {
+          "id": "w13d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "Make it negative: J’ai regardé la télévision. → Je ___ la télévision.",
+              "vi": "Chuyển sang phủ định: J’ai regardé la télévision. → Je ___ la télévision."
+            },
+            "accepted": [
+              "n’ai pas regardé"
+            ],
+            "explanation": {
+              "en": "ne… pas around ai: je n’ai pas regardé.",
+              "vi": "ne… pas bao quanh ai: je n’ai pas regardé."
+            },
+            "frame": "Je ___ la télévision."
+          }
+        },
+        {
+          "id": "w13d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "Demain, je vais … avec Léa.",
+              "vi": "Demain, je vais … avec Léa."
+            },
+            "options": [
+              "dîné",
+              "dîner"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "After vais (another verb): the infinitive dîner.",
+              "vi": "Sau vais (một động từ khác): nguyên mẫu dîner."
+            }
+          }
+        },
+        {
+          "id": "w13d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "past-time",
+            "prompt": {
+              "en": "“J’ai acheté ce vélo il y a deux ans.” This means:",
+              "vi": "“J’ai acheté ce vélo il y a deux ans.” Câu này nghĩa là:"
+            },
+            "options": [
+              "I bought this bike two years ago.",
+              "I have had this bike for two years and I still have it.",
+              "There are two bikes."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "il y a + a length of time = ago.",
+              "vi": "il y a + khoảng thời gian = cách đây."
+            },
+            "optionsVi": [
+              "Tôi mua chiếc xe đạp này cách đây hai năm.",
+              "Tôi có chiếc xe đạp này được hai năm và vẫn còn.",
+              "Có hai chiếc xe đạp."
+            ]
+          }
+        },
+        {
+          "id": "w13d01-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "Translate: “Yesterday evening I watched a film.”",
+              "vi": "Dịch: “Tối hôm qua tôi đã xem một bộ phim.”"
+            },
+            "accepted": [
+              "Hier soir, j’ai regardé un film.",
+              "J’ai regardé un film hier soir.",
+              "Hier soir, j’ai vu un film.",
+              "J’ai vu un film hier soir."
+            ],
+            "explanation": {
+              "en": "Hier soir, j’ai regardé un film.",
+              "vi": "Hier soir, j’ai regardé un film."
+            }
+          }
+        },
+        {
+          "id": "w13d01-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "Put the words in order: “We didn’t work last week.”",
+              "vi": "Sắp xếp các từ: “Tuần trước chúng tôi đã không làm việc.”"
+            },
+            "tokens": [
+              "dernière",
+              "travaillé",
+              "Nous",
+              "semaine",
+              "pas",
+              "la",
+              "n’avons"
+            ],
+            "answer": [
+              "Nous",
+              "n’avons",
+              "pas",
+              "travaillé",
+              "la",
+              "semaine",
+              "dernière"
+            ],
+            "explanation": {
+              "en": "Nous n’avons pas travaillé la semaine dernière.",
+              "vi": "Nous n’avons pas travaillé la semaine dernière."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w13d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-pc-avoir",
+        "o-past-time"
+      ],
+      "title": {
+        "en": "Listening: what did you do this weekend?",
+        "vi": "Nghe: cuối tuần này bạn đã làm gì?"
+      },
+      "steps": [
+        {
+          "id": "w13d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Lundi soir, en classe",
+            "vi": "Lundi soir, en classe"
+          },
+          "context": {
+            "en": "Monday 11 January, at the start of Mme Dubois’s class. She has just given back the tests.",
+            "vi": "Thứ hai, ngày 11 tháng một, đầu buổi học của cô Dubois. Cô vừa trả bài kiểm tra."
+          },
+          "lines": [
+            {
+              "sp": "Mme Dubois",
+              "fr": "Alors, vous avez passé un bon week-end ?",
+              "en": "So, did you have a good weekend?",
+              "vi": "Nào, các em đã có một cuối tuần vui chứ?"
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Oui, très bon ! Samedi, nous avons mangé la galette des rois à l’appartement, avec Linh, Minh et mes colocataires.",
+              "en": "Yes, very good! On Saturday we ate the kings’ cake at the flat, with Linh, Minh and my flatmates.",
+              "vi": "Dạ, rất vui ạ! Thứ bảy, chúng em đã ăn bánh vua ở căn hộ, cùng Linh, Minh và các bạn ở chung của em."
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Ah, la galette ! Et qui a trouvé la fève ?",
+              "en": "Ah, the kings’ cake! And who found the charm?",
+              "vi": "À, bánh vua! Thế ai đã tìm thấy tượng nhỏ?"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Moi ! J’ai trouvé la fève, et j’ai porté la couronne toute la soirée !",
+              "en": "Me! I found the charm, and I wore the crown all evening!",
+              "vi": "Em ạ! Em đã tìm thấy tượng nhỏ, và em đã đội vương miện suốt cả buổi tối!"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Et Kenji a joué du piano. Nous avons chanté et dansé.",
+              "en": "And Kenji played the piano. We sang and danced.",
+              "vi": "Và Kenji đã chơi đàn piano. Chúng em đã hát và nhảy."
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Super ! Et vous, Anna ?",
+              "en": "Great! And you, Anna?",
+              "vi": "Tuyệt! Còn em, Anna?"
+            },
+            {
+              "sp": "Anna",
+              "fr": "Moi, j’ai travaillé samedi et dimanche. Je n’ai pas cuisiné, je n’ai pas regardé la télé… Mais dimanche soir, j’ai téléphoné à mes parents.",
+              "en": "I worked on Saturday and Sunday. I didn’t cook, I didn’t watch TV… But on Sunday evening I phoned my parents.",
+              "vi": "Em đã làm việc cả thứ bảy và chủ nhật. Em không nấu ăn, không xem ti vi… Nhưng tối chủ nhật, em đã gọi điện cho bố mẹ."
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Bon. Et pour le test de mercredi, bravo à tous : vous avez bien travaillé !",
+              "en": "Right. And for Wednesday’s test, well done everyone: you worked well!",
+              "vi": "Được rồi. Còn bài kiểm tra hôm thứ tư, cô khen cả lớp: các em đã học rất tốt!"
+            }
+          ],
+          "glossary": [
+            [
+              "les colocataires",
+              {
+                "en": "the flatmates",
+                "vi": "những người ở chung"
+              }
+            ],
+            [
+              "toute la soirée",
+              {
+                "en": "all evening",
+                "vi": "suốt cả buổi tối"
+              }
+            ],
+            [
+              "jouer du piano",
+              {
+                "en": "to play the piano",
+                "vi": "chơi đàn piano"
+              }
+            ],
+            [
+              "la télé",
+              {
+                "en": "the TV (short for télévision)",
+                "vi": "ti vi (dạng ngắn của télévision)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w13d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "Who found the charm in the kings’ cake?",
+              "vi": "Ai đã tìm thấy tượng nhỏ trong bánh vua?"
+            },
+            "options": [
+              "Sofia",
+              "Minh",
+              "Kenji"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Minh: J’ai trouvé la fève.",
+              "vi": "Minh: J’ai trouvé la fève."
+            }
+          }
+        },
+        {
+          "id": "w13d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "What did Kenji do at the party?",
+              "vi": "Kenji đã làm gì ở bữa tiệc?"
+            },
+            "options": [
+              "He sang",
+              "He cooked",
+              "He played the piano"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Kenji a joué du piano.",
+              "vi": "Kenji a joué du piano."
+            },
+            "optionsVi": [
+              "Anh ấy hát",
+              "Anh ấy nấu ăn",
+              "Anh ấy chơi đàn piano"
+            ]
+          }
+        },
+        {
+          "id": "w13d01-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "What did Anna do on Sunday evening?",
+              "vi": "Tối chủ nhật Anna đã làm gì?"
+            },
+            "options": [
+              "She phoned her parents",
+              "She watched TV",
+              "She cooked"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "dimanche soir, j’ai téléphoné à mes parents.",
+              "vi": "dimanche soir, j’ai téléphoné à mes parents."
+            },
+            "optionsVi": [
+              "Cô ấy gọi điện cho bố mẹ",
+              "Cô ấy xem ti vi",
+              "Cô ấy nấu ăn"
+            ]
+          }
+        },
+        {
+          "id": "w13d01-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "What does Mme Dubois think of the test?",
+              "vi": "Cô Dubois nghĩ gì về bài kiểm tra?"
+            },
+            "options": [
+              "The class did well",
+              "It was too difficult",
+              "Some students didn’t come"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "bravo à tous : vous avez bien travaillé !",
+              "vi": "bravo à tous : vous avez bien travaillé !"
+            },
+            "optionsVi": [
+              "Cả lớp làm tốt",
+              "Bài quá khó",
+              "Vài học viên không đến"
+            ]
+          }
+        },
+        {
+          "id": "w13d01-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "Listen. Present or past?",
+              "vi": "Nghe. Hiện tại hay quá khứ?"
+            },
+            "options": [
+              "present",
+              "past (passé composé)"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[ʒe]: j’ai + mangé = the past.",
+              "vi": "[ʒe]: j’ai + mangé = quá khứ."
+            },
+            "audio": "J’ai mangé une pomme.",
+            "optionsVi": [
+              "hiện tại",
+              "quá khứ (passé composé)"
+            ]
+          }
+        },
+        {
+          "id": "w13d01-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "Listen. Present or past?",
+              "vi": "Nghe. Hiện tại hay quá khứ?"
+            },
+            "options": [
+              "present",
+              "past (passé composé)"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[ʒə]: je mange = the present.",
+              "vi": "[ʒə]: je mange = hiện tại."
+            },
+            "audio": "Je mange une pomme.",
+            "optionsVi": [
+              "hiện tại",
+              "quá khứ (passé composé)"
+            ]
+          }
+        },
+        {
+          "id": "w13d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Hier, nous avons mangé au restaurant."
+            ],
+            "explanation": {
+              "en": "avons (avoir) + mangé with -é.",
+              "vi": "avons (avoir) + mangé có -é."
+            },
+            "audio": "Hier, nous avons mangé au restaurant.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w13d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-pc-avoir",
+        "o-past-time"
+      ],
+      "title": {
+        "en": "Writing and speaking: your weekend",
+        "vi": "Viết và nói: cuối tuần của bạn"
+      },
+      "steps": [
+        {
+          "id": "w13d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write 4 sentences about last weekend with -er verbs (one sentence negative). Say when: samedi, dimanche, le soir…",
+            "vi": "Viết 4 câu về cuối tuần trước với động từ -er (một câu phủ định). Nói khi nào: samedi, dimanche, le soir…"
+          },
+          "model": "Samedi, j’ai travaillé au magasin. Le soir, j’ai dîné chez ma mère. Dimanche, j’ai parlé anglais avec John au café. Et je n’ai pas regardé la télévision !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(ai|as|a|avons|avez|ont) [a-zéèêâîôç]+é(?![a-zà-ÿœ])",
+              "label": {
+                "en": "avoir + a participle in -é.",
+                "vi": "Đã có avoir + phân từ đuôi -é."
+              },
+              "miss": {
+                "en": "Use the passé composé: j’ai travaillé…",
+                "vi": "Dùng passé composé: j’ai travaillé…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])n['’](ai|as|a|avons|avez|ont) pas(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A negative.",
+                "vi": "Đã có câu phủ định."
+              },
+              "miss": {
+                "en": "Add a negative: je n’ai pas regardé…",
+                "vi": "Thêm câu phủ định: je n’ai pas regardé…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "avoir + participle in -é (not -er).",
+              "vi": "avoir + phân từ đuôi -é (không phải -er)."
+            },
+            {
+              "en": "ne… pas around avoir: je n’ai pas…",
+              "vi": "ne… pas bao quanh avoir: je n’ai pas…"
+            },
+            {
+              "en": "Not yet: verbs like aller and rentrer (they use être, next week).",
+              "vi": "Chưa dùng: các động từ như aller và rentrer (dùng être, tuần sau)."
+            }
+          ]
+        },
+        {
+          "id": "w13d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "A friend asks what you did yesterday evening. Answer with two actions.",
+            "vi": "Một người bạn hỏi tối qua bạn đã làm gì. Trả lời với hai hành động."
+          },
+          "question": "Qu’est-ce que tu as fait hier soir ?",
+          "reference": "Hier soir, j’ai cuisiné et j’ai regardé un film avec ma colocataire."
+        }
+      ]
+    },
+    {
+      "id": "w13d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-pc-avoir"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w13d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "Match each subject with the right form.",
+              "vi": "Nối mỗi chủ ngữ với dạng đúng."
+            },
+            "pairs": [
+              [
+                "j’",
+                {
+                  "en": "ai parlé",
+                  "vi": "ai parlé"
+                }
+              ],
+              [
+                "tu",
+                {
+                  "en": "as parlé",
+                  "vi": "as parlé"
+                }
+              ],
+              [
+                "nous",
+                {
+                  "en": "avons parlé",
+                  "vi": "avons parlé"
+                }
+              ],
+              [
+                "ils",
+                {
+                  "en": "ont parlé",
+                  "vi": "ont parlé"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Only avoir changes; the participle stays parlé.",
+              "vi": "Chỉ avoir thay đổi; phân từ giữ nguyên parlé."
+            }
+          }
+        },
+        {
+          "id": "w13d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "past-time",
+            "prompt": {
+              "en": "“Pendant les vacances” means…",
+              "vi": "“Pendant les vacances” nghĩa là…"
+            },
+            "options": [
+              "since the holidays",
+              "during the holidays",
+              "before the holidays"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "pendant = during.",
+              "vi": "pendant = trong (suốt)."
+            },
+            "optionsVi": [
+              "từ kỳ nghỉ",
+              "trong kỳ nghỉ",
+              "trước kỳ nghỉ"
+            ]
+          }
+        },
+        {
+          "id": "w13d01-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "depuis",
+            "prompt": {
+              "en": "Review from week 12: J’habite à Lyon … octobre.",
+              "vi": "Ôn tuần 12: J’habite à Lyon … octobre."
+            },
+            "options": [
+              "il y a",
+              "pendant",
+              "depuis"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Still true now: depuis + present.",
+              "vi": "Vẫn đúng bây giờ: depuis + hiện tại."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

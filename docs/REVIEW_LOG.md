@@ -189,3 +189,22 @@ Rules checked and found accurate: futur proche and its negative; faire forms (fa
 Facts checked: Epiphany in France (Sunday between 2 and 8 January) and the galette des rois customs (fève, paper crown, frangipane); la Chandeleur on 2 February with crêpes; 69004 is the Croix-Rousse postcode; French phone numbers read in pairs; Lyon Part-Dieu platforms are lettered; Annecy lake and mountains; 3 January 2027 a Sunday, 4 a Monday, 6 a Wednesday, 7–8 Thursday–Friday, 9 a Saturday, 11 a Monday, 13 a Wednesday, 16 a Saturday, 17 a Sunday, 2 February a Tuesday. The médiathèque programme, train times and prices, the doctor’s phone number and the door code are fictional.
 
 Rules checked and found accurate: the je / nous / ils forms of être, avoir, aller, faire, venir, prendre, vouloir, pouvoir; depuis + present for something still true; avoir … minutes de retard; Merci de + infinitive; rappeler (ll before a silent ending); à + infinitive on notices (à vendre, à louer); beau / bel / belle / beaux / belles and position; mon before a feminine noun starting with a vowel; quelle voie; billet vs ticket; je voudrais as the polite request.
+
+## Week 13 — Past experiences: the passé composé with avoir (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 Passé composé with avoir (-er verbs); hier, dernier, il y a | 21 | No corrections needed. |
+| 2 Hearing the past: je / j’ai; a match, a late tram, forgotten keys | 19 | Karim watched an evening match “until midnight” although he works daytime; moved to the afternoon. A Cyrillic letter inside an IPA transcription replaced. |
+| 3 Irregular participles; a blog, reviews and a news item | 18 | A non-word distractor (prendu) replaced. Wrong forms listed in a checklist removed (they belong only in mistakes tables). An object pronoun (Je l’ai lu, week 21) replaced. Six words annotated. Word counts corrected. |
+| 4 -ir / -re participles; adverb position; d’abord, ensuite, enfin; email | 15 | Two non-word distractors (choisé, choisu) replaced. The writing model gave Léa a sister; now Sofia. |
+| 5 Experiences: déjà, ne… jamais, pas encore; dire → dit (speaking) | 15 | rire (ri) and an imperative with a pronoun (Raconte-moi) removed. |
+| 6 Week 13 review and check | 25 | A non-word distractor (attendé) replaced. “Nous avons été douze” (unnatural; French uses the imparfait) changed to “Il y a eu douze participants”. A contradictory answer (“jamais, pas encore”) fixed. |
+
+**Tooling found before writing:** the shared `meta()` helper produced `fr-a1-…` IDs for every week; from Week 13 the roadmap uses `fr-a2-…`. `meta()` now follows the stage (A1 IDs unchanged) and QA parses any stage.
+
+**Recurring risk noted:** invented participles are tempting distractors in a past-tense week (prendu, choisé, attendé). The rule “distractors must be real words” caught four this week; check every participle option against a dictionary.
+
+Facts checked: 11 January 2027 a Monday, 14 a Thursday, 16 a Saturday; Parc de la Tête d’Or; tram line at Part-Dieu. The Lyon–Marseille match, the cat on the tram, the restaurant reviews and the cinema job are fictional.
+
+Rules checked and found accurate: passé composé with avoir (form, negative, questions); -er → -é, -ir → -i, -re → -u as patterns with exceptions; irregular participles fait, pris, eu, été, vu, lu, écrit, bu, pu, voulu, dit, plu, attendu, compris; short adverbs between avoir and the participle; de after pas and jamais; il y a + duration = ago; pendant vs depuis; être verbs flagged as next week.

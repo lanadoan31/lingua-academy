@@ -79,6 +79,12 @@ module.exports = {
     documents: L('Everyday documents', 'Văn bản hằng ngày'),
     traditions: L('French traditions', 'Truyền thống Pháp'),
     'a1-review': L('A1 review', 'Ôn tập A1'),
+    'passe-compose': L('The passé composé', 'Thì passé composé'),
+    'past-time': L('Time expressions for the past', 'Cụm từ chỉ thời gian quá khứ'),
+    participles: L('Past participles', 'Phân từ quá khứ'),
+    experiences: L('Talking about experiences', 'Nói về trải nghiệm'),
+    sequencing: L('Ordering events', 'Sắp xếp sự việc'),
+    media: L('Books, films and series', 'Sách, phim và phim truyền hình'),
   },
   pos: {
     determiner: L('determiner', 'từ hạn định'), verb: L('verb', 'động từ'), pronoun: L('pronoun', 'đại từ'),

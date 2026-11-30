@@ -1,0 +1,1181 @@
+{
+  "id": "fr-a2-w13-d02",
+  "language": "fr",
+  "level": "a2",
+  "week": 13,
+  "day": 2,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Karim watched the match at the café “until midnight”, but his hours are daytime; the match is now in the afternoon and the singing lasts an hour. A table cell had a Cyrillic letter inside an IPA transcription; replaced. Checked: [ʒə] / [ʒe], liaison in nous avons / ils ont, but [by(t)] singular vs [by] plural, rater as informal; Sofia’s night shift on a Thursday."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Did it happen? Hearing the past",
+    "vi": "Đã xảy ra chưa? Nghe thì quá khứ"
+  },
+  "prerequisites": [
+    "fr-a2-w13-d01"
+  ],
+  "outcomes": [
+    {
+      "id": "o-hear-pc",
+      "en": "Hear the difference between the present and the passé composé (je / j’ai, il parle / il a parlé).",
+      "vi": "Nghe phân biệt thì hiện tại và passé composé (je / j’ai, il parle / il a parlé)."
+    },
+    {
+      "id": "o-short-stories",
+      "en": "Understand short spoken stories about a weekend, a match or a problem.",
+      "vi": "Hiểu những câu chuyện ngắn kể về cuối tuần, một trận đấu hay một sự cố."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-match",
+      "fr": "match",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "matchs",
+      "ipa": "matʃ",
+      "en": "match, game",
+      "vi": "trận đấu",
+      "ex": {
+        "fr": "Tu as regardé le match hier ?",
+        "en": "Did you watch the match yesterday?",
+        "vi": "Hôm qua bạn có xem trận đấu không?"
+      },
+      "note": null
+    },
+    {
+      "id": "v-equipe",
+      "fr": "équipe",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "équipes",
+      "ipa": "e.kip",
+      "en": "team",
+      "vi": "đội",
+      "ex": {
+        "fr": "Mon équipe préférée, c’est Marseille.",
+        "en": "My favourite team is Marseille.",
+        "vi": "Đội tôi thích nhất là Marseille."
+      },
+      "note": {
+        "en": "mon équipe: mon before a vowel, although équipe is feminine (week 12).",
+        "vi": "mon équipe: mon trước nguyên âm, dù équipe là giống cái (tuần 12)."
+      }
+    },
+    {
+      "id": "v-but",
+      "fr": "but",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "buts",
+      "ipa": "by(t)",
+      "en": "goal",
+      "vi": "bàn thắng; mục tiêu",
+      "ex": {
+        "fr": "Lyon a marqué deux buts.",
+        "en": "Lyon scored two goals.",
+        "vi": "Lyon đã ghi hai bàn thắng."
+      },
+      "note": {
+        "en": "The final t is often said in the singular [byt], never in the plural [by].",
+        "vi": "Chữ t cuối thường được đọc ở số ít [byt], không bao giờ đọc ở số nhiều [by]."
+      }
+    },
+    {
+      "id": "v-marquer",
+      "fr": "marquer",
+      "pos": "verb",
+      "ipa": "maʁ.ke",
+      "en": "to score; to mark",
+      "vi": "ghi (bàn); đánh dấu",
+      "ex": {
+        "fr": "Qui a marqué ?",
+        "en": "Who scored?",
+        "vi": "Ai đã ghi bàn?"
+      },
+      "note": null
+    },
+    {
+      "id": "v-stade",
+      "fr": "stade",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "stades",
+      "ipa": "stad",
+      "en": "stadium",
+      "vi": "sân vận động",
+      "ex": {
+        "fr": "Le stade est plein.",
+        "en": "The stadium is full.",
+        "vi": "Sân vận động chật kín."
+      },
+      "note": null
+    },
+    {
+      "id": "v-fatigue",
+      "fr": "fatigué / fatiguée",
+      "pos": "adjective",
+      "ipa": "fa.ti.ge",
+      "en": "tired",
+      "vi": "mệt",
+      "ex": {
+        "fr": "Je suis très fatiguée ce matin.",
+        "en": "I’m very tired this morning.",
+        "vi": "Sáng nay tôi rất mệt."
+      },
+      "note": {
+        "en": "An adjective after être: it agrees (fatigué, fatiguée, fatigués).",
+        "vi": "Tính từ sau être: phải hòa hợp (fatigué, fatiguée, fatigués)."
+      }
+    },
+    {
+      "id": "v-nuit",
+      "fr": "nuit",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "nuits",
+      "ipa": "nɥi",
+      "en": "night",
+      "vi": "đêm",
+      "ex": {
+        "fr": "Sofia a travaillé toute la nuit.",
+        "en": "Sofia worked all night.",
+        "vi": "Sofia đã làm việc suốt đêm."
+      },
+      "note": {
+        "en": "Bonne nuit ! = Good night! (before sleeping). Bonsoir = good evening (when you arrive).",
+        "vi": "Bonne nuit ! = Chúc ngủ ngon! (trước khi ngủ). Bonsoir = chào buổi tối (khi gặp)."
+      }
+    },
+    {
+      "id": "v-rater",
+      "fr": "rater",
+      "pos": "verb",
+      "ipa": "ʁa.te",
+      "en": "to miss (a bus, a train); to fail (informal)",
+      "vi": "lỡ (xe buýt, tàu); trượt (thân mật)",
+      "ex": {
+        "fr": "J’ai raté le tram !",
+        "en": "I missed the tram!",
+        "vi": "Tôi lỡ chuyến tàu điện rồi!"
+      },
+      "note": {
+        "en": "Informal but very common. A neutral verb with the same meaning comes later (manquer).",
+        "vi": "Thân mật nhưng rất phổ biến. Một động từ trung tính cùng nghĩa sẽ học sau (manquer)."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w13d02-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-short-stories"
+      ],
+      "title": {
+        "en": "New words: sport and a long day",
+        "vi": "Từ mới: thể thao và một ngày dài"
+      },
+      "words": [
+        "v-match",
+        "v-equipe",
+        "v-but",
+        "v-marquer",
+        "v-stade",
+        "v-fatigue",
+        "v-nuit",
+        "v-rater"
+      ],
+      "steps": [
+        {
+          "id": "w13d02-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "hobbies",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le match",
+                {
+                  "en": "the match",
+                  "vi": "trận đấu"
+                }
+              ],
+              [
+                "l’équipe",
+                {
+                  "en": "the team",
+                  "vi": "đội"
+                }
+              ],
+              [
+                "le but",
+                {
+                  "en": "the goal",
+                  "vi": "bàn thắng"
+                }
+              ],
+              [
+                "la nuit",
+                {
+                  "en": "the night",
+                  "vi": "đêm"
+                }
+              ],
+              [
+                "fatigué",
+                {
+                  "en": "tired",
+                  "vi": "mệt"
+                }
+              ],
+              [
+                "rater",
+                {
+                  "en": "to miss",
+                  "vi": "lỡ"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w13d02-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "hobbies",
+            "prompt": {
+              "en": "Lyon … deux buts.",
+              "vi": "Lyon … deux buts."
+            },
+            "options": [
+              "a marqué",
+              "a raté",
+              "a gagné"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "marquer un but = to score a goal.",
+              "vi": "marquer un but = ghi bàn."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w13d02-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-hear-pc"
+      ],
+      "title": {
+        "en": "Grammar by ear: present or past?",
+        "vi": "Ngữ pháp qua tai nghe: hiện tại hay quá khứ?"
+      },
+      "grammarTopic": {
+        "id": "g-pc-hearing",
+        "level": "a2",
+        "title": {
+          "en": "Hearing the passé composé: je / j’ai, il parle / il a parlé",
+          "vi": "Nghe passé composé: je / j’ai, il parle / il a parlé"
+        }
+      },
+      "steps": [
+        {
+          "id": "w13d02-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Small sounds, big difference",
+            "vi": "Âm nhỏ, khác biệt lớn"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson you can hear whether someone is telling you what they do or what they did.",
+                "vi": "Cuối bài, bạn có thể nghe ra người khác đang nói điều họ làm hay điều họ đã làm."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Present",
+                  "vi": "Hiện tại"
+                },
+                {
+                  "en": "Passé composé",
+                  "vi": "Passé composé"
+                },
+                {
+                  "en": "Listen for",
+                  "vi": "Hãy nghe"
+                }
+              ],
+              "rows": [
+                [
+                  "je parle [ʒə paʁl]",
+                  "j’ai parlé [ʒe paʁ.le]",
+                  {
+                    "en": "[ʒə] or [ʒe] at the start; [e] at the end",
+                    "vi": "[ʒə] hay [ʒe] ở đầu; [e] ở cuối"
+                  }
+                ],
+                [
+                  "il parle [il paʁl]",
+                  "il a parlé [i.l‿a paʁ.le]",
+                  {
+                    "en": "an extra [a] + [e] at the end",
+                    "vi": "thêm âm [a] + [e] ở cuối"
+                  }
+                ],
+                [
+                  "nous parlons [nu paʁ.lɔ̃]",
+                  "nous avons parlé [nu.z‿a.vɔ̃ paʁ.le]",
+                  {
+                    "en": "the liaison [z] + avons",
+                    "vi": "âm nối [z] + avons"
+                  }
+                ],
+                [
+                  "ils parlent [il paʁl]",
+                  "ils ont parlé [il.z‿ɔ̃ paʁ.le]",
+                  {
+                    "en": "the liaison [z] + ont",
+                    "vi": "âm nối [z] + ont"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "The ending -é sounds like a clear [e], as in the English “café”. Smile a little and keep your lips still.",
+                "vi": "Đuôi -é đọc là [e] rõ ràng, như trong chữ “café”. Hơi mỉm cười và giữ môi yên."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Time words help too: hier, la semaine dernière, il y a deux jours → past.",
+                "vi": "Từ chỉ thời gian cũng giúp bạn: hier, la semaine dernière, il y a deux jours → quá khứ."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w13d02-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "Which sentence is in the past?",
+              "vi": "Câu nào ở thì quá khứ?"
+            },
+            "options": [
+              "Il joue au football.",
+              "Il va jouer au football.",
+              "Il a joué au football."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "il a + joué.",
+              "vi": "il a + joué."
+            }
+          }
+        },
+        {
+          "id": "w13d02-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "Complete with rater: J’___ le bus ce matin.",
+              "vi": "Hoàn thành với rater: J’___ le bus ce matin."
+            },
+            "accepted": [
+              "ai raté"
+            ],
+            "explanation": {
+              "en": "j’ai raté.",
+              "vi": "j’ai raté."
+            },
+            "frame": "J’___ le bus ce matin."
+          }
+        },
+        {
+          "id": "w13d02-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "Nous … gagné le match !",
+              "vi": "Nous … gagné le match !"
+            },
+            "options": [
+              "avons",
+              "avez",
+              "sommes"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "nous avons gagné.",
+              "vi": "nous avons gagné."
+            }
+          }
+        },
+        {
+          "id": "w13d02-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Complete with fatigué: Sofia est très ___.",
+              "vi": "Hoàn thành với fatigué: Sofia est très ___."
+            },
+            "accepted": [
+              "fatiguée"
+            ],
+            "explanation": {
+              "en": "Sofia is a woman: fatiguée.",
+              "vi": "Sofia là nữ: fatiguée."
+            },
+            "frame": "Sofia est très ___."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w13d02-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 15,
+        "60": 20
+      },
+      "outcomes": [
+        "o-short-stories",
+        "o-hear-pc"
+      ],
+      "title": {
+        "en": "Listening: three short stories",
+        "vi": "Nghe: ba câu chuyện ngắn"
+      },
+      "steps": [
+        {
+          "id": "w13d02-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Au café, lundi matin",
+            "vi": "Au café, lundi matin"
+          },
+          "context": {
+            "en": "Monday morning. Hugo comes into the café where Karim works. Lyon played Marseille on Sunday (an invented match).",
+            "vi": "Sáng thứ hai. Hugo vào quán cà phê nơi Karim làm việc. Chủ nhật, Lyon đã đá với Marseille (một trận đấu hư cấu)."
+          },
+          "lines": [
+            {
+              "sp": "Hugo",
+              "fr": "Salut Karim ! Tu as regardé le match hier ?",
+              "en": "Hi Karim! Did you watch the match yesterday?",
+              "vi": "Chào Karim! Hôm qua cậu có xem trận đấu không?"
+            },
+            {
+              "sp": "Karim",
+              "fr": "Oui, ici, au café, l’après-midi, avec des clients. Lyon a gagné, deux à un…",
+              "en": "Yes, here at the café, in the afternoon, with some customers. Lyon won, two–one…",
+              "vi": "Có, ở đây, trong quán, buổi chiều, với mấy vị khách. Lyon thắng, hai một…"
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Super ! Qui a marqué ?",
+              "en": "Great! Who scored?",
+              "vi": "Tuyệt! Ai ghi bàn thế?"
+            },
+            {
+              "sp": "Karim",
+              "fr": "Je ne sais pas, j’ai fermé les yeux ! Tu sais, moi, mon équipe, c’est Marseille. Les clients ont chanté pendant une heure…",
+              "en": "I don’t know, I closed my eyes! You know, my team is Marseille. The customers sang for an hour…",
+              "vi": "Tớ không biết, tớ nhắm mắt lại rồi! Cậu biết mà, đội của tớ là Marseille. Khách hát suốt một tiếng…"
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Pauvre Karim ! Allez, un café, s’il te plaît. C’est moi qui paie !",
+              "en": "Poor Karim! Come on, a coffee, please. It’s on me!",
+              "vi": "Tội nghiệp Karim! Thôi nào, cho tớ một cà phê. Tớ mời!"
+            }
+          ],
+          "glossary": [
+            [
+              "deux à un",
+              {
+                "en": "two–one (2–1)",
+                "vi": "hai một (2–1)"
+              }
+            ],
+            [
+              "fermer les yeux",
+              {
+                "en": "to close your eyes",
+                "vi": "nhắm mắt"
+              }
+            ],
+            [
+              "C’est moi qui paie !",
+              {
+                "en": "It’s on me! (I’m paying)",
+                "vi": "Tớ mời! (tớ trả tiền)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w13d02-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "hobbies",
+            "prompt": {
+              "en": "What was the score?",
+              "vi": "Tỉ số là bao nhiêu?"
+            },
+            "options": [
+              "Lyon 2, Marseille 1",
+              "Marseille 2, Lyon 1",
+              "Lyon 1, Marseille 1"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Lyon a gagné, deux à un.",
+              "vi": "Lyon a gagné, deux à un."
+            }
+          }
+        },
+        {
+          "id": "w13d02-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "hobbies",
+            "prompt": {
+              "en": "Why doesn’t Karim know who scored?",
+              "vi": "Tại sao Karim không biết ai ghi bàn?"
+            },
+            "options": [
+              "He was working in the kitchen",
+              "He closed his eyes: he supports Marseille",
+              "He didn’t watch the match"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "j’ai fermé les yeux… mon équipe, c’est Marseille.",
+              "vi": "j’ai fermé les yeux… mon équipe, c’est Marseille."
+            },
+            "optionsVi": [
+              "Anh ấy đang làm trong bếp",
+              "Anh ấy nhắm mắt: anh ấy cổ vũ Marseille",
+              "Anh ấy không xem trận đấu"
+            ]
+          }
+        },
+        {
+          "id": "w13d02-l-d2",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Encore en retard !",
+            "vi": "Encore en retard !"
+          },
+          "context": {
+            "en": "Thursday, 18 h 15, at the café. Linh has been waiting for Bastien for their language exchange.",
+            "vi": "Thứ năm, 18 giờ 15, ở quán cà phê. Linh đã đợi Bastien cho buổi trao đổi ngôn ngữ."
+          },
+          "lines": [
+            {
+              "sp": "Bastien",
+              "fr": "Désolé, Linh ! J’ai raté le tram, et j’ai attendu le suivant pendant vingt minutes.",
+              "en": "Sorry, Linh! I missed the tram, and I waited for the next one for twenty minutes.",
+              "vi": "Xin lỗi Linh! Tớ lỡ chuyến tàu điện, và tớ đã đợi chuyến sau hai mươi phút."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Ce n’est pas grave. Tu as passé un bon week-end ?",
+              "en": "Never mind. Did you have a good weekend?",
+              "vi": "Không sao đâu. Cuối tuần của cậu vui chứ?"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "J’ai beaucoup travaillé pour l’université : j’ai dessiné les plans d’une maison. Et j’ai téléphoné à ma grand-mère : elle a déjà acheté les légumes pour le phở de dimanche !",
+              "en": "I worked a lot for university: I drew the plans of a house. And I phoned my grandmother: she has already bought the vegetables for Sunday’s phở!",
+              "vi": "Tớ học rất nhiều cho trường: tớ đã vẽ bản thiết kế một ngôi nhà. Và tớ đã gọi cho bà: bà đã mua sẵn rau cho món phở chủ nhật rồi!"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Super ! J’ai déjà acheté mon billet pour Grenoble.",
+              "en": "Great! I’ve already bought my ticket to Grenoble.",
+              "vi": "Tuyệt! Tớ đã mua vé đi Grenoble rồi."
+            }
+          ],
+          "glossary": [
+            [
+              "attendre (j’ai attendu)",
+              {
+                "en": "to wait (for) (I waited)",
+                "vi": "đợi (tôi đã đợi)"
+              }
+            ],
+            [
+              "le suivant",
+              {
+                "en": "the next one",
+                "vi": "chuyến sau"
+              }
+            ],
+            [
+              "dessiner",
+              {
+                "en": "to draw",
+                "vi": "vẽ"
+              }
+            ],
+            [
+              "les plans",
+              {
+                "en": "the plans (of a building)",
+                "vi": "bản thiết kế"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w13d02-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "Why is Bastien late?",
+              "vi": "Tại sao Bastien đến muộn?"
+            },
+            "options": [
+              "He forgot",
+              "He missed the tram",
+              "He worked late"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "J’ai raté le tram.",
+              "vi": "J’ai raté le tram."
+            },
+            "optionsVi": [
+              "Anh ấy quên",
+              "Anh ấy lỡ chuyến tàu điện",
+              "Anh ấy làm việc muộn"
+            ]
+          }
+        },
+        {
+          "id": "w13d02-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "What has Bastien’s grandmother already done?",
+              "vi": "Bà của Bastien đã làm gì rồi?"
+            },
+            "options": [
+              "Bought the vegetables for the phở",
+              "Cooked the phở",
+              "Bought a train ticket"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "elle a déjà acheté les légumes pour le phở.",
+              "vi": "elle a déjà acheté les légumes pour le phở."
+            },
+            "optionsVi": [
+              "Mua rau cho món phở",
+              "Nấu phở",
+              "Mua vé tàu"
+            ]
+          }
+        },
+        {
+          "id": "w13d02-l-d3",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Un message de Sofia",
+            "vi": "Un message de Sofia"
+          },
+          "context": {
+            "en": "Friday morning. Sofia leaves a voice message for Mei.",
+            "vi": "Sáng thứ sáu. Sofia để lại lời nhắn thoại cho Mei."
+          },
+          "lines": [
+            {
+              "sp": "Sofia",
+              "fr": "Coucou Mei, c’est Sofia. J’ai travaillé toute la nuit à l’hôpital et je suis très fatiguée. J’ai oublié mes clés ! Tu es à l’appartement ? Je suis devant la porte, merci !",
+              "en": "Hi Mei, it’s Sofia. I worked all night at the hospital and I’m very tired. I forgot my keys! Are you at the flat? I’m in front of the door, thanks!",
+              "vi": "Chào Mei, Sofia đây. Mình đã làm việc suốt đêm ở bệnh viện và mình mệt lắm. Mình quên chìa khóa rồi! Cậu có ở căn hộ không? Mình đang đứng trước cửa, cảm ơn nhé!"
+            }
+          ],
+          "glossary": [
+            [
+              "Coucou !",
+              {
+                "en": "Hi! (very friendly)",
+                "vi": "Chào! (rất thân mật)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w13d02-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "What is Sofia’s problem?",
+              "vi": "Sofia gặp vấn đề gì?"
+            },
+            "options": [
+              "She lost her phone",
+              "She missed the bus",
+              "She forgot her keys"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "J’ai oublié mes clés !",
+              "vi": "J’ai oublié mes clés !"
+            },
+            "optionsVi": [
+              "Cô ấy mất điện thoại",
+              "Cô ấy lỡ xe buýt",
+              "Cô ấy quên chìa khóa"
+            ]
+          }
+        },
+        {
+          "id": "w13d02-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "J’ai raté le tram ce matin."
+            ],
+            "explanation": {
+              "en": "j’ai + raté (-é); tram ends in m.",
+              "vi": "j’ai + raté (-é); tram kết thúc bằng m."
+            },
+            "audio": "J’ai raté le tram ce matin.",
+            "dictation": true
+          }
+        },
+        {
+          "id": "w13d02-l-dict2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Ils ont gagné le match."
+            ],
+            "explanation": {
+              "en": "ils ont [il.z‿ɔ̃] + gagné.",
+              "vi": "ils ont [il.z‿ɔ̃] + gagné."
+            },
+            "audio": "Ils ont gagné le match.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w13d02-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-hear-pc"
+      ],
+      "title": {
+        "en": "Pronunciation: [ə] and [e]",
+        "vi": "Phát âm: [ə] và [e]"
+      },
+      "steps": [
+        {
+          "id": "w13d02-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "je [ʒə] or j’ai [ʒe]?",
+            "vi": "je [ʒə] hay j’ai [ʒe]?"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "[ə] (je, le, ce) is short and relaxed, with slightly rounded lips. [e] (j’ai, les, -é) is tense, with spread lips. This one sound changes the tense: je parle / j’ai parlé.",
+                "vi": "[ə] (je, le, ce) ngắn và thả lỏng, môi hơi tròn. [e] (j’ai, les, -é) căng, môi kéo sang hai bên. Chỉ một âm này làm thay đổi thì: je parle / j’ai parlé."
+              }
+            },
+            {
+              "t": "say",
+              "items": [
+                [
+                  "je",
+                  "ʒə"
+                ],
+                [
+                  "j’ai",
+                  "ʒe"
+                ],
+                [
+                  "le match",
+                  "lə matʃ"
+                ],
+                [
+                  "les matchs",
+                  "le matʃ"
+                ],
+                [
+                  "j’ai gagné",
+                  "ʒe ga.ɲe"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w13d02-p-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "Listen. Which do you hear?",
+              "vi": "Nghe. Bạn nghe thấy câu nào?"
+            },
+            "options": [
+              "je regarde",
+              "j’ai regardé"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[ʒe] at the start and [e] at the end: j’ai regardé.",
+              "vi": "[ʒe] ở đầu và [e] ở cuối: j’ai regardé."
+            },
+            "audio": "J’ai regardé."
+          }
+        },
+        {
+          "id": "w13d02-p-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "Listen. Which do you hear?",
+              "vi": "Nghe. Bạn nghe thấy câu nào?"
+            },
+            "options": [
+              "il travaille",
+              "il a travaillé"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "No [a], no final [e]: il travaille.",
+              "vi": "Không có [a], không có [e] cuối: il travaille."
+            },
+            "audio": "Il travaille."
+          }
+        },
+        {
+          "id": "w13d02-p-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "Listen. Which do you hear?",
+              "vi": "Nghe. Bạn nghe thấy câu nào?"
+            },
+            "options": [
+              "ils marquent",
+              "ils ont marqué"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The liaison [z] + ont: ils ont marqué.",
+              "vi": "Âm nối [z] + ont: ils ont marqué."
+            },
+            "audio": "Ils ont marqué."
+          }
+        },
+        {
+          "id": "w13d02-p-rep",
+          "kind": "repeat",
+          "heading": {
+            "en": "Listen and repeat",
+            "vi": "Nghe và nhắc lại"
+          },
+          "items": [
+            {
+              "fr": "J’ai raté le tram.",
+              "ipa": "ʒe ʁa.te lə tʁam"
+            },
+            {
+              "fr": "Nous avons gagné !",
+              "ipa": "nu.z‿a.vɔ̃ ga.ɲe"
+            },
+            {
+              "fr": "Elle a travaillé toute la nuit.",
+              "ipa": "ɛ.l‿a tʁa.va.je tut la nɥi"
+            },
+            {
+              "fr": "Je regarde, j’ai regardé.",
+              "ipa": "ʒə ʁə.gaʁd ʒe ʁə.gaʁ.de"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w13d02-produce",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-short-stories"
+      ],
+      "title": {
+        "en": "Speaking and writing: explain a problem",
+        "vi": "Nói và viết: giải thích một sự cố"
+      },
+      "steps": [
+        {
+          "id": "w13d02-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "You arrive late at a language exchange. Apologise and explain what happened (two sentences in the passé composé).",
+            "vi": "Bạn đến muộn buổi trao đổi ngôn ngữ. Xin lỗi và giải thích chuyện gì đã xảy ra (hai câu ở thì passé composé)."
+          },
+          "question": "Ah, te voilà ! Il est six heures et demie !",
+          "reference": "Désolée ! J’ai raté le bus et j’ai attendu le suivant pendant quinze minutes."
+        },
+        {
+          "id": "w13d02-w1",
+          "kind": "write",
+          "skill": "writing",
+          "optional45": true,
+          "prompt": {
+            "en": "Text a flatmate: you forgot something at home (keys, phone, wallet…) and ask for help.",
+            "vi": "Nhắn tin cho bạn cùng nhà: bạn quên một thứ ở nhà (chìa khóa, điện thoại, ví…) và nhờ giúp đỡ."
+          },
+          "model": "Salut Paul ! J’ai oublié mon portefeuille sur la table de la cuisine. Tu es à l’appartement ? Merci !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(ai|as|a|avons|avez|ont) (oublié|laissé)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "j’ai oublié…",
+                "vi": "Đã có j’ai oublié…"
+              },
+              "miss": {
+                "en": "Say what you forgot: J’ai oublié…",
+                "vi": "Nói bạn đã quên gì: J’ai oublié…"
+              }
+            },
+            {
+              "re": "\\?",
+              "label": {
+                "en": "A question.",
+                "vi": "Đã có câu hỏi."
+              },
+              "miss": {
+                "en": "Ask for help with a question.",
+                "vi": "Nhờ giúp đỡ bằng một câu hỏi."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "j’ai oublié + mon / ma / mes.",
+              "vi": "j’ai oublié + mon / ma / mes."
+            },
+            {
+              "en": "Informal register for a flatmate: Salut, tu.",
+              "vi": "Ngữ vực thân mật với bạn cùng nhà: Salut, tu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w13d02-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-hear-pc"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w13d02-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "Listen. Present or past?",
+              "vi": "Nghe. Hiện tại hay quá khứ?"
+            },
+            "options": [
+              "present",
+              "past (passé composé)"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "nous avons + dansé.",
+              "vi": "nous avons + dansé."
+            },
+            "audio": "Nous avons dansé.",
+            "optionsVi": [
+              "hiện tại",
+              "quá khứ (passé composé)"
+            ]
+          }
+        },
+        {
+          "id": "w13d02-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "Translate: “She forgot her keys.”",
+              "vi": "Dịch: “Cô ấy đã quên chìa khóa.”"
+            },
+            "accepted": [
+              "Elle a oublié ses clés.",
+              "Elle a oublié ses clefs."
+            ],
+            "explanation": {
+              "en": "elle a oublié + ses (plural).",
+              "vi": "elle a oublié + ses (số nhiều)."
+            }
+          }
+        },
+        {
+          "id": "w13d02-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "passe-compose",
+            "prompt": {
+              "en": "Put the words in order: “Who scored the goal?”",
+              "vi": "Sắp xếp các từ: “Ai đã ghi bàn?”"
+            },
+            "tokens": [
+              "but",
+              "marqué",
+              "Qui",
+              "le",
+              "a"
+            ],
+            "answer": [
+              "Qui",
+              "a",
+              "marqué",
+              "le",
+              "but"
+            ],
+            "explanation": {
+              "en": "Qui a marqué le but ?",
+              "vi": "Qui a marqué le but ?"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

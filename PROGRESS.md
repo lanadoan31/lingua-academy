@@ -4,12 +4,21 @@
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (333 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (1738 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–12 (all of A1) authored and AI-reviewed — 72 of 312 sessions, 1496 graded exercises, 532 words, 72 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-11-30, after Week 12):** unit 22/22; content QA 72 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 72 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 13 (A2 begins: passé composé with avoir).
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (343 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (1867 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–13 authored and AI-reviewed (A1 complete, A2 started) — 78 of 312 sessions, 1609 graded exercises, 573 words, 78 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-11-30, after Week 13):** unit 22/22; content QA 78 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 78 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 14 (passé composé with être, introductory agreement).
 
 ## History (newest first)
+
+## 2026-11-30 — Week 13 complete (Past experiences: passé composé with avoir)
+
+Done
+- Six sessions: the passé composé with avoir for -er verbs, with hier, dernier, il y a (ago), pendant; hearing present vs past ([ʒə] / [ʒe], liaison in nous avons / ils ont) through a football result, a late tram and a voicemail; irregular participles (fait, pris, eu, été, vu, lu, écrit, bu, pu, voulu, plu) with a blog, restaurant reviews and a news item; -ir / -re participles, adverb position and d’abord / ensuite / enfin with an email about the weekend; experiences with déjà, ne… jamais, pas encore and dire → dit (speaking); weekly review and check. 41 new words, 113 exercises. New topic labels (passe-compose, past-time, participles, experiences, sequencing, media).
+- AI review pass with corrections in `docs/REVIEW_LOG.md`; each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated.
+- Fix: the Week 12 update of `docs/CHARACTERS.md` had put new facts for Linh, Léa, Sofia, Mme Dubois and Mei inside the name cell (my script matched “ | W” in “| Woman”). Rows repaired; new helper `scripts/authoring/charfacts.py` appends facts to the right cell.
+
+Tests actually run: `npm run build` (0 errors; QA 78 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 78 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-11-30 — Public site on GitHub Pages (set-up)
 

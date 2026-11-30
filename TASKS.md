@@ -6,7 +6,7 @@ Legend: **[ ]** not started · **[~]** partly done · **[x]** done · *(owner)* 
 
 ## 1. Next up
 
-- [ ] **Week 13 onwards** — continue the content batches in section 2, starting with Week 13 (A2).
+- [ ] **Week 14 onwards** — continue the content batches in section 2, starting with Week 14.
 
 ## 2. Content batches (Weeks 5–52)
 
@@ -18,7 +18,7 @@ Author in order, one week per batch, with the review pass. Focus per week is in 
 - [x] Week 10: shopping and preferences (clothes, ce/cet/cette/ces, colours, préférer, vouloir/pouvoir, in a shop).
 - [x] Week 11: plans and instructions (futur proche, faire and the weather, imperative, venir and invitations, arrangements).
 - [x] Week 12: **A1 milestone** (four-skill review and 24-item self-check of all of A1; scored assessments remain a separate feature).
-- [ ] Weeks 13–24 (A2): passé composé with avoir and être, imparfait, passé composé vs imparfait (checkpoint 16), reflexives, comparisons, travel, health and obligation (checkpoint 20), object pronouns, futur simple, relative pronouns, **A2 milestone (24)**.
+- [~] Weeks 13–24 (A2) — Week 13 done (passé composé with avoir). Remaining: passé composé with être, imparfait, passé composé vs imparfait (checkpoint 16), reflexives, comparisons, travel, health and obligation (checkpoint 20), object pronouns, futur simple, relative pronouns, **A2 milestone (24)**.
 - [ ] Weeks 25–40 (B1): opinions, past narratives and plus-que-parfait, conditionnel, si clauses (checkpoint 28), y/en, indirect speech, subjonctif intro, media (checkpoint 32), dont, register, cause/consequence, passive (checkpoint 36), culture, argument, independent expression, **B1 milestone (40)**.
 - [ ] Weeks 41–48 (B2): complex argument, subjonctif vs indicatif, conditionnel passé, complex sentences (checkpoint 44), formal French, critical reading, persuasion, **B2 milestone (48)**.
 - [ ] Weeks 49–52: DELF B2 preparation (reading, listening, writing and speaking exam practice, full mock exam). Verify every DELF fact on france-education-international.fr first.
@@ -40,7 +40,7 @@ From about Week 20 on, reading and listening texts get longer; keep each session
 
 ## 4. Quality and review
 
-- [ ] **Human teacher review** of Weeks 1–12 (and each later batch). Give the reviewer `docs/content/week-NN.md`; record sign-off in each day’s `provenance.humanReview` (name, date, scope) — only from a real reviewer. Add a “Teacher-reviewed” column to the coverage report (it already exists, at 0).
+- [ ] **Human teacher review** of Weeks 1–13 (and each later batch). Give the reviewer `docs/content/week-NN.md`; record sign-off in each day’s `provenance.humanReview` (name, date, scope) — only from a real reviewer. Add a “Teacher-reviewed” column to the coverage report (it already exists, at 0).
 - [ ] **Recover the original specification** (three parts) from the owner and save it in `docs/spec/`; reconcile `docs/PRODUCT_REQUIREMENTS.md` and acceptance criteria AC-01…AC-23 with it.
 - [ ] Verify DELF B2 figures (sections, timings, pass marks) against the official site and record the source URL and date in the app’s DELF strings.
 - [ ] Topic label `topic.names` in `src/i18n.js` reads “Comprehension” — rename the content topic or the label so they match.
@@ -58,7 +58,7 @@ From about Week 20 on, reading and listening texts get longer; keep each session
 - [x] 52-week curriculum roadmap (outline for all 312 sessions).
 - [x] App MVP: onboarding, Today, Daily Study, Journey, all practice modules, Mistake Notebook, Progress, DELF page, Preferences, lesson player, EN/VI, light/dark.
 - [x] Learning engine: grading, FSRS scheduling, planner with deferral, progression, competency evidence, DELF readiness.
-- [x] Content Weeks 1–12 (72 sessions, 1496 graded exercises, all of A1), AI-reviewed; Week 4 includes the four-week checkpoint (as a self-check; scored assessments are still a separate feature).
+- [x] Content Weeks 1–13 (78 sessions, 1609 graded exercises; all of A1 and Week 13 of A2), AI-reviewed; Week 4 includes the four-week checkpoint (as a self-check; scored assessments are still a separate feature).
 - [x] Content pipeline: validation, automated QA, readable exports, review log, character list.
 - [x] Browser tests covering every authored day.
 - [x] Progress export and import (Preferences and first screen), with file checks and confirmation.
