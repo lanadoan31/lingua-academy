@@ -89,3 +89,7 @@ Add a section to `docs/REVIEW_LOG.md` (one row per day), update `docs/CHARACTERS
 ## 5. Teacher review
 
 Only a qualified human may set `provenance.humanReview` (`{ name, qualification, date, scope, notes }`). Give the reviewer the generated `docs/content/week-NN.md`, apply their corrections in the source files, and log them in `docs/REVIEW_LOG.md`.
+
+## Helper scripts
+
+`scripts/authoring/` has the small tools used for this workflow: a plain-text dump of a week for the review pass, reading word counts, a duplicate-vocabulary check, the review stamp, and a one-command definition-of-done check. See `scripts/authoring/README.md`.
