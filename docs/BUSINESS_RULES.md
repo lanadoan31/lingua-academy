@@ -64,6 +64,7 @@ Every rule the product follows, where it is enforced, and how it is tested. Sour
 ## 8. Product constraints
 
 - Free, no ads, no payments, no mandatory paid services or API keys; works without an account; data stays on the device.
+- Learners can download all their data as a file and restore it elsewhere. A restore is checked first (format, schema version, field types; a file from a newer version is refused), shows what the file contains, and replaces existing progress only after an explicit confirmation (`engine.readProgressFile`, Preferences). Nothing is uploaded.
 - French only. No mascots, virtual currency, hearts or lives, streak pressure or leaderboards.
 - Accessible: target WCAG 2.2 AA (not yet audited), keyboard focus visible, reduced motion respected, light and dark themes.
 - Interface languages: English and Vietnamese, chosen separately for the interface and for explanations.

@@ -72,7 +72,7 @@ dist/                  GENERATED app: index.html + content/week-NN.js, and lingu
 
 ## Migrated from Claude Artifacts
 
-This project was built in claude.ai and published as an artifact. This folder is the complete source; `dist/index.html` is the same build as the last published page. Learner progress saved while using the published artifact lives in that browser’s storage for the artifact’s site and does **not** carry over to a locally opened file (there is no export feature yet; see `TASKS.md`).
+This project was built in claude.ai and published as an artifact. This folder is the complete source; `dist/index.html` is the same build as the last published page. Learner progress saved while using the published artifact lives in that browser’s storage for the artifact’s site and does **not** carry over automatically to a locally opened file: once the published page is updated to a build from 2026-11-30 or later, use Preferences → Download my progress there, then Restore from file (also on the first screen) in the local copy. The page published on 2026-11-29 has no download button.
 
 ## Continuing with Claude Code
 

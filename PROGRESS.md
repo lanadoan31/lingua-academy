@@ -3,12 +3,28 @@
 ## Current status (2026-11-30)
 
 - **Phase:** MVP Alpha, developed in Claude Code.
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (244 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (737 KB) is the self-contained single-file version.
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (252 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (745 KB) is the self-contained single-file version. Learners can download and restore their progress as a file.
 - **Content:** Weeks 1–4 authored and AI-reviewed — 24 of 312 sessions, 536 graded exercises, 198 words, 24 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-11-30):** unit 19/19 (engine 15, content split 4); content QA 24 days, 0 errors, 0 warnings (Hunspell spelling active); `tests/e2e/flow.py` passed at 1280×860 and 390×844 on both builds; `tests/e2e/week.py` played all 24 days with their answer keys, 0 wrong grades, 0 page errors; `tests/e2e/loading.py` passed.
-- **Next:** progress export/import, then Week 5. See `TASKS.md`.
+- **Tests (last run 2026-11-30):** unit 22/22 (engine 18, content split 4); content QA 24 days, 0 errors, 0 warnings (Hunspell spelling active); `tests/e2e/flow.py` passed at 1280×860 and 390×844 on both builds; `tests/e2e/week.py` played all 24 days with their answer keys, 0 wrong grades, 0 page errors; `tests/e2e/loading.py` and `tests/e2e/data.py` passed.
+- **Next:** Week 5 (family and people), then Weeks 6–8. See `TASKS.md`.
 
 ## History (newest first)
+
+## 2026-11-30 — Progress export and import
+
+Done
+- Preferences → Your data: “Download my progress” saves `lingua-academy-progress-YYYY-MM-DD.json` (all saved data including writing, settings and problem reports; an unfinished lesson is left out). “Restore from file” checks the file first (`engine.readProgressFile`: format, schema version, field types; refuses files from a newer version), shows what it contains (completed sessions, words, open mistakes, date) and replaces progress only after “Replace my progress”. Nothing is uploaded.
+- The same restore is offered on the first screen (bilingual), so a learner on a new device or a fresh local copy can restore without going through onboarding.
+- After a restore the app loads the lesson weeks the restored progress needs.
+- The “Your data” text no longer promises account sync (accounts need the owner’s approval); it now mentions restoring from a file. README explains how to move from the published page to a local copy (needs the page republished with this build).
+- The browser’s file-picker button is styled like the app’s buttons. New interface strings in English and Vietnamese.
+- No change to the saved-state shape (schema 1).
+
+Tests actually run
+- `npm run build`: 0 errors; QA 24 days, 0 errors, 0 warnings.
+- `npm test`: 22 passed (3 new: round trip; rejection of foreign, damaged, newer and empty files; raw saved state accepted).
+- `npm run test:e2e`: flow.py on both builds, week.py (24 days, 0 wrong grades, 0 page errors), loading.py, and new data.py (download; restore in a fresh browser from the first screen at phone size; damaged and newer files refused with nothing changed; cancel; restore over changed settings from Preferences) — all passed.
+- Screenshots of the first screen (390 px) and the Your data card checked by eye.
 
 ## 2026-11-30 — Per-week content loading
 

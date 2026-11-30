@@ -260,10 +260,15 @@
     return w;
   }
   const ready = ensureWeeks(startupWeeks()).catch(() => { loadError = true; });
+  // Replaces all saved progress (restore from file), then loads the weeks the new state needs.
+  function replaceState(state) {
+    S = Object.assign(blank(), state); P = null; onb = null; save();
+    return ensureWeeks(startupWeeks()).catch(() => { loadError = true; });
+  }
 
   // ---------------- Exports for the view module ----------------
   window.__LA = {
-    get loading() { return loading; }, get loadError() { return loadError; }, set loadError(v) { loadError = v; }, ready, ensureWeeks, LOADED, WEEKS,
+    get loading() { return loading; }, get loadError() { return loadError; }, set loadError(v) { loadError = v; }, ready, ensureWeeks, LOADED, WEEKS, replaceState,
     get S() { return S; }, set S(v) { S = v; }, get P() { return P; }, set P(v) { P = v; }, get onb() { return onb; }, set onb(v) { onb = v; },
     get route() { return route; }, set route(v) { route = v; }, ui$, C, E, M, DAYS, STEP, ACT, VOCAB, LEVELS, LEVEL_LABEL, TOTAL_SESSIONS, AU, REC,
     get storageOK() { return storageOK; }, save, blank, uid, logEvent, t, tu, tx, h, frt, now, today, fmtMin, fmtDate, fmtDue, icon, audioBtns, audioRef, speak, pickVoice,

@@ -118,3 +118,39 @@ test('content: every noun shows gender and article; Day 1 fits both budgets', ()
   assert.ok(day1.activities.reduce((a, x) => a + x.minutes[45], 0) <= 45);
   assert.ok(day1.activities.reduce((a, x) => a + x.minutes[60], 0) <= 60);
 });
+
+// ---------- Progress files ----------
+const sampleState = () => ({ schema: 1, prefs: { ui: 'vi', expl: 'en', minutes: 45, startLevel: 'pre-a1' }, progress: { 'fr-a1-w01-d01': { done: { 'w01d01-vocab': 1 } } },
+  cards: { 'v-bonjour': { reps: 2, s: 3, d: 5, due: 0 }, 'v-new': { reps: 0 } }, stats: {}, mistakes: { a: { resolved: null }, b: { resolved: 5 } }, plans: {}, log: {},
+  completedDays: { 'fr-a1-w01-d01': 1 }, writing: [], speaking: [], external: [], reports: [{ note: 'x' }], events: [], active: { queue: [] } });
+
+test('progress export round-trips and leaves out the unfinished lesson', () => {
+  const file = JSON.parse(JSON.stringify(E.exportState(sampleState(), Date.UTC(2026, 10, 30))));
+  assert.strictEqual(file.format, E.PROGRESS_FORMAT);
+  assert.strictEqual(file.data.active, undefined);
+  assert.deepStrictEqual(file.data.reports, [{ note: 'x' }]);
+  const r = E.readProgressFile(file);
+  assert.ok(r.ok);
+  assert.strictEqual(r.state.active, null);
+  assert.deepStrictEqual(r.state.progress, sampleState().progress);
+  assert.deepStrictEqual(r.summary, { sessions: 1, words: 1, mistakes: 1, exportedAt: Date.UTC(2026, 10, 30) });
+});
+
+test('progress import rejects foreign, damaged, newer or empty files', () => {
+  const file = E.exportState(sampleState(), 0);
+  assert.deepStrictEqual(E.readProgressFile(null), { ok: false, error: 'invalid' });
+  assert.deepStrictEqual(E.readProgressFile([1, 2]), { ok: false, error: 'invalid' });
+  assert.strictEqual(E.readProgressFile(Object.assign({}, file, { format: 'other-app' })).error, 'invalid');
+  assert.strictEqual(E.readProgressFile(Object.assign({}, file, { schema: 2 })).error, 'newer');
+  assert.strictEqual(E.readProgressFile(Object.assign({}, file, { data: Object.assign({}, file.data, { cards: [] }) })).error, 'invalid');
+  assert.strictEqual(E.readProgressFile(Object.assign({}, file, { data: Object.assign({}, file.data, { writing: {} }) })).error, 'invalid');
+  assert.strictEqual(E.readProgressFile(Object.assign({}, file, { data: Object.assign({}, file.data, { prefs: null }) })).error, 'invalid');
+  assert.strictEqual(E.readProgressFile({ format: E.PROGRESS_FORMAT, schema: 1 }).error, 'invalid');
+});
+
+test('progress import also accepts a raw saved state copied from storage', () => {
+  const r = E.readProgressFile(sampleState());
+  assert.ok(r.ok);
+  assert.strictEqual(r.summary.exportedAt, null);
+  assert.strictEqual(r.state.active, null);
+});

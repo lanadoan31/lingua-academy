@@ -53,7 +53,9 @@ Rendering is string templates: each state change calls `render()`, which rebuild
 | `external` | Outside scores: skill, score /25, date, source. |
 | `reports` | Problem reports: step reference, note, time. |
 | `events` | Last 1,500 events (attempts, reviews, completions) for analytics. |
-| `active` | The unfinished lesson, for resume. |
+| `active` | The unfinished lesson, for resume. Not included in progress files. |
+
+Progress files (Preferences → Download my progress) are `{ format: 'lingua-academy-fr-progress', schema: 1, exportedAt, data: <the state above> }`. `engine.readProgressFile` also accepts a raw saved state. A future schema change must update `readProgressFile` to migrate older files the same way `load()` does.
 
 **IDs are permanent.** Day, activity, step and vocabulary IDs are keys in saved progress; never rename them once published. Changing the state shape requires a migration in `load()` in `src/app.js`.
 
@@ -95,8 +97,9 @@ Consolidation activities automatically include up to 6 of the learner’s open m
 
 ## Tests
 
-- `tests/engine.test.js` (Node test runner): 15 tests of grading, FSRS, time zones, planner budget and deferral, position, replanning, competency evidence, DELF readiness, content sanity.
+- `tests/engine.test.js` (Node test runner): 18 tests of grading, FSRS, time zones, planner budget and deferral, position, replanning, competency evidence, DELF readiness, content sanity, and progress files (round trip, rejection of foreign, damaged and newer files).
 - `tests/content-split.test.js`: the outline and week files agree (same days, activities, minutes); step IDs start with their week; every word maps to its week.
+- `tests/e2e/data.py` (Playwright): download progress; restore it in a fresh browser from the first screen; damaged and newer files are refused without changes; cancel; restore over existing progress from Preferences.
 - `tests/e2e/loading.py` (Playwright): only needed weeks load; other weeks load on demand; saved mistakes preload their week after a reload; a missing week file shows a message instead of breaking; the single-file build requests no files.
 - `tests/e2e/flow.py` (Playwright): onboarding → full Day 1 → reload and resume → completion → mistakes, journey, language switch, every module page; at 1280×860 and 390×844. Run on the split build and, with `LA_HTML=lingua-academy-single.html`, on the single-file build.
 - `tests/e2e/week.py` (Playwright): plays every authored day using the content’s own answer keys; fails on any wrongly graded keyed answer, unfinishable day, page error or untranslated label.
