@@ -126,6 +126,8 @@ module.exports = {
     culture: L('French culture and society', 'Văn hóa và xã hội Pháp'),
     gerondif: L('The gérondif (en + -ant)', 'Gérondif (en + -ant)'),
     contrast: L('Contrast and comparison', 'Đối lập và so sánh'),
+    solutions: L('Problems and solutions', 'Vấn đề và giải pháp'),
+    argument: L('Organising an argument', 'Tổ chức lập luận'),
     description: L('Describing places', 'Miêu tả địa điểm'),
     technology: L('Technology and daily life', 'Công nghệ và đời sống hằng ngày'),
   },

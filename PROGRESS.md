@@ -4,12 +4,28 @@
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (581 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (4911 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–37 authored and AI-reviewed (A1 and A2 complete, B1 in progress) — 222 of 312 sessions, 4348 graded exercises, 1432 words, 222 grammar topics. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
-- **Tests (last run 2026-12-01, after Week 37):** unit 22/22; content QA 222 days, 0 errors, 1 explained warning (the deliberate le poste / la poste gender twin); `flow.py` passed on both builds at both viewports; `week.py` played all 222 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 38 — problems and solutions: organising arguments, proposing and justifying solutions (B1). Culture-first. In-story: Linh in Hanoi until 6 August (weekly « Lettre de Hanoï » on the class blog; Thursday video exchanges with Bastien, 13 h Lyon / 18 h Hanoi; the album’s last page still to write); 14 July in France (Thu in Paris until 30 July, in Hanoi 2–20 August); Karim back from Marseille after the week of 5 July; Camille covers the office; Mme Dubois in Brittany; Sofia to Madrid in August.
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (592 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (5063 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–38 authored and AI-reviewed (A1 and A2 complete, B1 in progress) — 228 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
+- **Tests (last run 2026-12-01, after Week 38):** see the Week 38 entry below.
+- **Next:** Week 39 — independent expression: connected essays, summaries, short presentations (B1). Culture-first. In-story: Week 39 is Monday 19 – Saturday 24 July 2027. Linh in Hanoi until 6 August (« Lettre de Hanoï » n° 4 due Saturday 24 July; Thursday video exchanges with Bastien, 13 h Lyon / 18 h Hanoi; the album’s last page to be written in her last week); the two grandmothers’ first Sunday video call was Sunday 18 July (9 h Grenoble / 14 h Hanoi); the neighbourhood council votes in September (forty proposals; the friends’ letter asks for a fountain and benches first, trees at the Sainte-Catherine); the médiathèque opens all afternoon in August; Thu in Paris until 30 July, in Hanoi 2–20 August; Mme Dubois in Brittany; Sofia to Madrid in August.
 
 ## History (newest first)
+
+## 2026-12-01 — Week 38 complete (Problems and solutions: organising arguments, proposing and justifying solutions)
+
+Done
+- Six sessions, Monday 12 – Saturday 17 July 2027:
+  - **Day 1:** the solution toolbox (il faudrait, on pourrait, il vaudrait mieux, pourquoi ne pas, je propose de / qu’on + subjonctif) as the friends rescue Karim’s empty terrace in a heatwave. Culture: Descartes’ method and the cogito, the free carafe d’eau.
+  - **Day 2:** hearing obligation vs proposal and the signposts of an argument at the neighbourhood council (« À la Sainte-Catherine, tout bois prend racine »), [ɔ̃]/[ɑ̃], and the bal des pompiers.
+  - **Day 3:** reading problem–solution texts on 14 July — 1789 and the cahiers de doléances, the Fédération, the fête nationale since 1880, the traboules, the Canal du Midi, Parmentier — and Thu’s Eiffel Tower fireworks.
+  - **Day 4:** argument connectors (de plus, en outre, par ailleurs; en effet, car, la preuve; pour conclure) and the French dissertation plan. Minh and Hugo’s proposal letter; Linh and Bastien solve the grandmothers’ problem (Sunday video calls, 9 h Grenoble / 14 h Hanoi).
+  - **Day 5:** negotiating a compromise (« Coupons la poire en deux »; Sartre and Beauvoir at the Flore) before the 18 h deadline.
+  - **Day 6:** the Saturday market (forty proposals, the vote in September), « Lettre de Hanoï n° 3 » written as a dissertation, and the 10-item check.
+  - Totals: 37 new words, 117 exercises. New topic labels: solutions, argument.
+- AI review pass by an independent second reader. Corrections are in `docs/REVIEW_LOG.md`: avoir chaud used for a place; a spoken « en outre » breaking the lesson’s own register note; pour cela without a goal; invented plural distractors; an e-mail/letter inconsistency; a fountain promised « cet été » before a September vote; the grandmothers’ synthesis contradicting its own aim. Each day is stamped `published-ai-reviewed`.
+- `docs/CHARACTERS.md` updated (12 rows, plus a new row for M. Lambert).
+
+Tests actually run: `npm run build` (0 errors; QA 228 days, 0 errors, 1 explained warning), `npm test` (22 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 228 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-12-01 — Week 37 complete (Culture and travel: narration, cultural comparisons, extended descriptions)
 

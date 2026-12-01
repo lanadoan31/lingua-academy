@@ -1,0 +1,1173 @@
+{
+  "id": "fr-b1-w38-d01",
+  "language": "fr",
+  "level": "b1",
+  "week": 38,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Proposing solutions (il faudrait, on pourrait, il vaudrait mieux, pourquoi ne pas, je propose de / qu'on + subjonctif) through the heatwave at Karim's café, Monday 12 July. Culture: Descartes' Discours de la méthode (1637) and the cogito; the free carafe d'eau; Marseille's morning-and-evening summer life. Review (incl. an independent second AI reader): an invented distractor (En sorti) replaced; frais and mettre kept out (untaught); justement glossed; « il faut sounds like an order » softened to « can sound »; Vietnamese prompts given gaps instead of giving the answer away."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "« Il faudrait… » — proposing solutions",
+    "vi": "« Có lẽ cần… » — đề xuất giải pháp"
+  },
+  "prerequisites": [
+    "fr-b1-w37-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-propose",
+      "en": "Propose a solution politely: il faudrait, on pourrait, il vaudrait mieux + infinitive; pourquoi ne pas + infinitive ?",
+      "vi": "Đề xuất giải pháp một cách lịch sự: il faudrait, on pourrait, il vaudrait mieux + nguyên thể; pourquoi ne pas + nguyên thể ?"
+    },
+    {
+      "id": "o-propose-que",
+      "en": "Use je propose de + infinitive and je propose qu’on + subjunctive, and name the problem (le problème, c’est que…).",
+      "vi": "Dùng je propose de + nguyên thể và je propose qu’on + giả định cách, và gọi tên vấn đề (le problème, c’est que…)."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-canicule",
+      "fr": "canicule",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "canicules",
+      "ipa": "ka.ni.kyl",
+      "en": "heatwave",
+      "vi": "đợt nắng nóng gay gắt",
+      "ex": {
+        "fr": "Trente-six degrés depuis trois jours : c’est la canicule.",
+        "en": "Thirty-six degrees for three days: it’s a heatwave.",
+        "vi": "Ba mươi sáu độ suốt ba ngày: đúng là đợt nắng nóng."
+      },
+      "note": null
+    },
+    {
+      "id": "v-ombre",
+      "fr": "ombre",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "ombres",
+      "ipa": "ɔ̃bʁ",
+      "en": "shade, shadow",
+      "vi": "bóng râm, bóng",
+      "ex": {
+        "fr": "L’après-midi, on reste à l’ombre.",
+        "en": "In the afternoon, we stay in the shade.",
+        "vi": "Buổi chiều, người ta ở trong bóng râm."
+      },
+      "note": {
+        "en": "à l’ombre = in the shade.",
+        "vi": "à l’ombre = trong bóng râm."
+      }
+    },
+    {
+      "id": "v-eviter",
+      "fr": "éviter",
+      "pos": "verb",
+      "ipa": "e.vi.te",
+      "en": "to avoid",
+      "vi": "tránh",
+      "ex": {
+        "fr": "Pour éviter la chaleur, sortez le matin.",
+        "en": "To avoid the heat, go out in the morning.",
+        "vi": "Để tránh nóng, hãy ra ngoài vào buổi sáng."
+      },
+      "note": {
+        "en": "éviter de + infinitive: évitez de sortir à 15 h.",
+        "vi": "éviter de + nguyên thể: évitez de sortir à 15 h (tránh ra ngoài lúc 15 giờ)."
+      }
+    },
+    {
+      "id": "v-resoudre",
+      "fr": "résoudre",
+      "pos": "verb",
+      "ipa": "ʁe.zudʁ",
+      "en": "to solve",
+      "vi": "giải quyết",
+      "ex": {
+        "fr": "Comment résoudre ce problème ?",
+        "en": "How can we solve this problem?",
+        "vi": "Làm sao giải quyết vấn đề này?"
+      },
+      "note": {
+        "en": "Irregular: je résous, nous résolvons; passé composé j’ai résolu.",
+        "vi": "Bất quy tắc: je résous, nous résolvons; passé composé j’ai résolu."
+      }
+    },
+    {
+      "id": "v-efficace",
+      "fr": "efficace",
+      "pos": "adjective",
+      "ipa": "e.fi.kas",
+      "en": "effective, efficient",
+      "vi": "hiệu quả",
+      "ex": {
+        "fr": "Une carafe d’eau, c’est simple et efficace.",
+        "en": "A jug of water is simple and effective.",
+        "vi": "Một bình nước, đơn giản mà hiệu quả."
+      },
+      "note": {
+        "en": "Same form for masculine and feminine.",
+        "vi": "Giống đực và giống cái cùng một dạng."
+      }
+    },
+    {
+      "id": "v-il-vaut-mieux",
+      "fr": "il vaut mieux / il vaudrait mieux",
+      "pos": "expression",
+      "ipa": "il.vo.mjø / il.vo.dʁɛ.mjø",
+      "en": "it is better to / it would be better to",
+      "vi": "tốt hơn là / có lẽ tốt hơn là",
+      "ex": {
+        "fr": "Il vaudrait mieux ouvrir la terrasse à 7 h.",
+        "en": "It would be better to open the terrace at 7 a.m.",
+        "vi": "Có lẽ tốt hơn là mở khu bàn ngoài trời lúc 7 giờ."
+      },
+      "note": {
+        "en": "+ infinitive, with no de: il vaut mieux partir.",
+        "vi": "+ nguyên thể, không có de: il vaut mieux partir."
+      }
+    },
+    {
+      "id": "v-suggerer",
+      "fr": "suggérer",
+      "pos": "verb",
+      "ipa": "syɡ.ʒe.ʁe",
+      "en": "to suggest",
+      "vi": "gợi ý",
+      "ex": {
+        "fr": "Je suggère de changer la carte en été.",
+        "en": "I suggest changing the menu in summer.",
+        "vi": "Tôi gợi ý đổi thực đơn vào mùa hè."
+      },
+      "note": {
+        "en": "Like préférer: je suggère, nous suggérons. suggérer de + infinitive.",
+        "vi": "Giống préférer: je suggère, nous suggérons. suggérer de + nguyên thể."
+      }
+    },
+    {
+      "id": "v-mesure",
+      "fr": "mesure",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "mesures",
+      "ipa": "mə.zyʁ",
+      "en": "measure (an action taken)",
+      "vi": "biện pháp",
+      "ex": {
+        "fr": "Pendant une canicule, la ville prend des mesures.",
+        "en": "During a heatwave, the city takes measures.",
+        "vi": "Trong đợt nắng nóng, thành phố áp dụng các biện pháp."
+      },
+      "note": {
+        "en": "prendre des mesures = to take measures.",
+        "vi": "prendre des mesures = áp dụng biện pháp."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w38d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-propose"
+      ],
+      "title": {
+        "en": "New words: a problem, a solution",
+        "vi": "Từ mới: một vấn đề, một giải pháp"
+      },
+      "words": [
+        "v-canicule",
+        "v-ombre",
+        "v-eviter",
+        "v-resoudre",
+        "v-efficace",
+        "v-il-vaut-mieux",
+        "v-suggerer",
+        "v-mesure"
+      ],
+      "steps": [
+        {
+          "id": "w38d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "solutions",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "la canicule",
+                {
+                  "en": "heatwave",
+                  "vi": "nắng nóng"
+                }
+              ],
+              [
+                "l’ombre",
+                {
+                  "en": "shade",
+                  "vi": "bóng râm"
+                }
+              ],
+              [
+                "éviter",
+                {
+                  "en": "to avoid",
+                  "vi": "tránh"
+                }
+              ],
+              [
+                "résoudre",
+                {
+                  "en": "to solve",
+                  "vi": "giải quyết"
+                }
+              ],
+              [
+                "efficace",
+                {
+                  "en": "effective",
+                  "vi": "hiệu quả"
+                }
+              ],
+              [
+                "suggérer",
+                {
+                  "en": "to suggest",
+                  "vi": "gợi ý"
+                }
+              ],
+              [
+                "la mesure",
+                {
+                  "en": "measure",
+                  "vi": "biện pháp"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w38d01-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "solutions",
+            "prompt": {
+              "en": "Il fait trente-six degrés : restez à l’…",
+              "vi": "Trời ba mươi sáu độ: hãy ở trong…"
+            },
+            "options": [
+              "mesure",
+              "canicule",
+              "ombre"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "à l’ombre = in the shade.",
+              "vi": "à l’ombre = trong bóng râm."
+            },
+            "optionsVi": [
+              "biện pháp",
+              "nắng nóng",
+              "bóng râm"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w38d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 15,
+        "60": 19
+      },
+      "outcomes": [
+        "o-propose",
+        "o-propose-que"
+      ],
+      "title": {
+        "en": "Grammar: the solution toolbox",
+        "vi": "Ngữ pháp: hộp công cụ giải pháp"
+      },
+      "grammarTopic": {
+        "id": "g-propose-solutions",
+        "level": "b1",
+        "title": {
+          "en": "Proposing solutions: il faudrait, on pourrait, il vaudrait mieux, pourquoi ne pas + infinitive; je propose de / qu’on + subjunctive",
+          "vi": "Đề xuất giải pháp: il faudrait, on pourrait, il vaudrait mieux, pourquoi ne pas + nguyên thể; je propose de / qu’on + giả định cách"
+        }
+      },
+      "steps": [
+        {
+          "id": "w38d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "First the problem, then the solution",
+            "vi": "Trước là vấn đề, sau là giải pháp"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "This week you learn to say what is wrong and what could be done — the French way: name the problem clearly, then propose with the conditionnel, which sounds open and polite.",
+                "vi": "Tuần này bạn học cách nói điều gì đang không ổn và có thể làm gì — theo cách của người Pháp: gọi tên vấn đề cho rõ, rồi đề xuất bằng thức điều kiện, nghe cởi mở và lịch sự."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Tool",
+                  "vi": "Công cụ"
+                },
+                {
+                  "en": "Followed by",
+                  "vi": "Theo sau là"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  "Le problème, c’est que…",
+                  {
+                    "en": "a full sentence",
+                    "vi": "một mệnh đề"
+                  },
+                  "Le problème, c’est que la terrasse est vide l’après-midi."
+                ],
+                [
+                  "Pourquoi ne pas… ?",
+                  {
+                    "en": "infinitive",
+                    "vi": "nguyên thể"
+                  },
+                  "Pourquoi ne pas ouvrir plus tôt ?"
+                ],
+                [
+                  "On pourrait…",
+                  {
+                    "en": "infinitive",
+                    "vi": "nguyên thể"
+                  },
+                  "On pourrait changer la carte."
+                ],
+                [
+                  "Il faudrait…",
+                  {
+                    "en": "infinitive or a noun",
+                    "vi": "nguyên thể hoặc danh từ"
+                  },
+                  "Il faudrait plus d’ombre."
+                ],
+                [
+                  "Il vaudrait mieux…",
+                  {
+                    "en": "infinitive (no de!)",
+                    "vi": "nguyên thể (không có de!)"
+                  },
+                  "Il vaudrait mieux ouvrir à 7 h."
+                ],
+                [
+                  "Je propose de… / Je suggère de…",
+                  {
+                    "en": "infinitive",
+                    "vi": "nguyên thể"
+                  },
+                  "Je propose d’ouvrir à 7 h."
+                ],
+                [
+                  "Je propose qu’on…",
+                  {
+                    "en": "subjunctive",
+                    "vi": "giả định cách"
+                  },
+                  "Je propose qu’on fasse une carte d’été."
+                ],
+                [
+                  "La meilleure solution, ce serait de…",
+                  {
+                    "en": "infinitive",
+                    "vi": "nguyên thể"
+                  },
+                  "La meilleure solution, ce serait d’ouvrir le matin."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Why the conditionnel? Il faut (present) can sound like an order; il faudrait (conditionnel of falloir) and on pourrait offer an idea that the others can discuss. After je propose que, the subjunctive comes back (week 31): it is a wish, not a fact — je propose qu’on fasse, qu’on aille, qu’on ouvre.",
+                "vi": "Vì sao dùng thức điều kiện? Il faut (hiện tại) có thể nghe như mệnh lệnh; il faudrait (thức điều kiện của falloir) và on pourrait đưa ra một ý để mọi người cùng bàn. Sau je propose que, giả định cách quay lại (tuần 31): đó là mong muốn, không phải sự thật — je propose qu’on fasse, qu’on aille, qu’on ouvre."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Culture inside the grammar: in 1637, the French philosopher René Descartes gave a famous rule in his Discours de la méthode — divide each difficulty into as many small parts as you can. French pupils still meet his method — and his « Je pense, donc je suis ». A big problem becomes several small ones, each with its own solution.",
+                "vi": "Văn hóa trong ngữ pháp: năm 1637, triết gia Pháp René Descartes đưa ra một quy tắc nổi tiếng trong Discours de la méthode (Luận về phương pháp) — hãy chia mỗi khó khăn thành càng nhiều phần nhỏ càng tốt. Học sinh Pháp ngày nay vẫn học phương pháp của ông — và câu « Je pense, donc je suis » (Tôi tư duy, vậy tôi tồn tại). Một vấn đề lớn trở thành nhiều vấn đề nhỏ, mỗi cái có giải pháp riêng."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Il vaut mieux de partir tôt.",
+                  "Il vaut mieux partir tôt.",
+                  {
+                    "en": "No de after il vaut mieux.",
+                    "vi": "Không có de sau il vaut mieux."
+                  }
+                ],
+                [
+                  "Je propose qu’on fait une carte d’été.",
+                  "Je propose qu’on fasse une carte d’été.",
+                  {
+                    "en": "je propose que + subjunctive.",
+                    "vi": "je propose que + giả định cách."
+                  }
+                ],
+                [
+                  "Pourquoi ne pas on ouvre plus tôt ?",
+                  "Pourquoi ne pas ouvrir plus tôt ?",
+                  {
+                    "en": "pourquoi ne pas + infinitive, with no subject.",
+                    "vi": "pourquoi ne pas + nguyên thể, không có chủ ngữ."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w38d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "solutions",
+            "prompt": {
+              "en": "Il vaut mieux … la terrasse à 7 h.",
+              "vi": "Tốt hơn là… khu bàn ngoài trời lúc 7 giờ."
+            },
+            "options": [
+              "d’ouvrir",
+              "ouvrir",
+              "ouvert"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "il vaut mieux + infinitive, without de.",
+              "vi": "il vaut mieux + nguyên thể, không có de."
+            }
+          }
+        },
+        {
+          "id": "w38d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "solutions",
+            "prompt": {
+              "en": "Conditionnel of falloir: « Il ___ plus d’ombre sur la place. »",
+              "vi": "Thức điều kiện của falloir: « Il ___ plus d’ombre sur la place. »"
+            },
+            "accepted": [
+              "faudrait"
+            ],
+            "explanation": {
+              "en": "il faut → il faudrait: softer, an idea to discuss.",
+              "vi": "il faut → il faudrait: mềm hơn, một ý để bàn."
+            },
+            "frame": "Il ___ plus d’ombre sur la place."
+          }
+        },
+        {
+          "id": "w38d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Je propose qu’on … une carte d’été.",
+              "vi": "Tôi đề nghị mình … một thực đơn mùa hè."
+            },
+            "options": [
+              "fait",
+              "faire",
+              "fasse"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "je propose que + subjunctive: qu’on fasse.",
+              "vi": "je propose que + giả định cách: qu’on fasse."
+            }
+          }
+        },
+        {
+          "id": "w38d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "solutions",
+            "prompt": {
+              "en": "Put in order: “Why not open the terrace earlier?”",
+              "vi": "Sắp xếp: “Sao không mở khu bàn ngoài trời sớm hơn?”"
+            },
+            "tokens": [
+              "tôt",
+              "ouvrir",
+              "pas",
+              "la",
+              "Pourquoi",
+              "?",
+              "plus",
+              "terrasse",
+              "ne"
+            ],
+            "answer": [
+              "Pourquoi",
+              "ne",
+              "pas",
+              "ouvrir",
+              "la",
+              "terrasse",
+              "plus",
+              "tôt",
+              "?"
+            ],
+            "explanation": {
+              "en": "pourquoi ne pas + infinitive.",
+              "vi": "pourquoi ne pas + nguyên thể."
+            }
+          }
+        },
+        {
+          "id": "w38d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "solutions",
+            "prompt": {
+              "en": "Which proposal sounds the most open to discussion?",
+              "vi": "Đề xuất nào nghe cởi mở nhất để bàn bạc?"
+            },
+            "options": [
+              "Fermez la terrasse !",
+              "On pourrait fermer la terrasse l’après-midi.",
+              "Il faut fermer la terrasse."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "on pourrait (conditionnel) = an idea, not an order.",
+              "vi": "on pourrait (thức điều kiện) = một ý kiến, không phải mệnh lệnh."
+            }
+          }
+        },
+        {
+          "id": "w38d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "solutions",
+            "prompt": {
+              "en": "Complete with de or d’: « Je propose ___ ouvrir à 7 h. »",
+              "vi": "Điền de hoặc d’: « Je propose ___ ouvrir à 7 h. »"
+            },
+            "accepted": [
+              "d’"
+            ],
+            "explanation": {
+              "en": "de + ouvrir → d’ouvrir (elision before a vowel).",
+              "vi": "de + ouvrir → d’ouvrir (lược âm trước nguyên âm)."
+            },
+            "frame": "Je propose ___ ouvrir à 7 h."
+          }
+        },
+        {
+          "id": "w38d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "solutions",
+            "prompt": {
+              "en": "Pour … la chaleur, sortez le matin.",
+              "vi": "Để… cái nóng, hãy ra ngoài vào buổi sáng."
+            },
+            "options": [
+              "résoudre",
+              "éviter",
+              "suggérer"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "éviter la chaleur = to avoid the heat.",
+              "vi": "éviter la chaleur = tránh nóng."
+            },
+            "optionsVi": [
+              "giải quyết",
+              "tránh",
+              "gợi ý"
+            ]
+          }
+        },
+        {
+          "id": "w38d01-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "conditionnel",
+            "prompt": {
+              "en": "La meilleure solution, ce … d’ouvrir le matin.",
+              "vi": "Giải pháp tốt nhất có lẽ … mở cửa vào buổi sáng."
+            },
+            "options": [
+              "serais",
+              "serait",
+              "serions"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "ce + serait (3rd person singular of the conditionnel).",
+              "vi": "ce + serait (ngôi thứ ba số ít của thức điều kiện)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w38d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-propose",
+        "o-propose-que"
+      ],
+      "title": {
+        "en": "Listening: a heatwave at Karim’s café",
+        "vi": "Nghe: nắng nóng ở quán cà phê của Karim"
+      },
+      "steps": [
+        {
+          "id": "w38d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "« Je pense, donc j’ai chaud »",
+            "vi": "« Tôi tư duy, vậy tôi thấy nóng »"
+          },
+          "context": {
+            "en": "Monday 12 July, 17 h. Karim is back from Marseille. In Lyon it is thirty-six degrees. Hugo, Léa and Minh sit inside the café, not on the terrace.",
+            "vi": "Thứ hai, ngày 12 tháng bảy, 17 giờ. Karim đã về từ Marseille. Ở Lyon trời ba mươi sáu độ. Hugo, Léa và Minh ngồi trong quán, không ngồi ngoài hiên."
+          },
+          "lines": [
+            {
+              "sp": "Hugo",
+              "fr": "Trente-six degrés aujourd’hui, et ça va durer jusqu’à jeudi. C’est une vraie canicule.",
+              "en": "Thirty-six degrees today, and it will last until Thursday. It’s a real heatwave.",
+              "vi": "Hôm nay ba mươi sáu độ, và sẽ kéo dài đến thứ năm. Đúng là nắng nóng thật sự."
+            },
+            {
+              "sp": "Karim",
+              "fr": "Justement, mon patron a un problème. Le problème, c’est que la terrasse est vide tout l’après-midi. Il cherche des idées.",
+              "en": "Exactly — my boss has a problem. The problem is that the terrace is empty all afternoon. He’s looking for ideas.",
+              "vi": "Đúng lúc ghê, ông chủ mình đang gặp vấn đề. Vấn đề là khu bàn ngoài trời vắng tanh suốt buổi chiều. Ông ấy đang tìm ý tưởng."
+            },
+            {
+              "sp": "Léa",
+              "fr": "Il faudrait plus d’ombre. Pourquoi ne pas acheter de grands parasols ?",
+              "en": "There should be more shade. Why not buy big parasols?",
+              "vi": "Cần thêm bóng râm. Sao không mua mấy cái dù lớn?"
+            },
+            {
+              "sp": "Karim",
+              "fr": "Ça coûte cher, et le trottoir est trop étroit.",
+              "en": "It’s expensive, and the pavement is too narrow.",
+              "vi": "Tốn tiền lắm, mà vỉa hè lại quá hẹp."
+            },
+            {
+              "sp": "Minh",
+              "fr": "Alors il vaudrait mieux ouvrir la terrasse plus tôt. À 7 h, il fait moins chaud.",
+              "en": "Then it would be better to open the terrace earlier. At 7 a.m. it’s less hot.",
+              "vi": "Vậy thì tốt hơn là mở khu bàn ngoài trời sớm hơn. Lúc 7 giờ trời bớt nóng."
+            },
+            {
+              "sp": "Karim",
+              "fr": "C’est ce qu’on fait à Marseille : on vit le matin et le soir, et l’après-midi, on reste à l’ombre.",
+              "en": "That’s what we do in Marseille: we live in the morning and the evening, and in the afternoon we stay in the shade.",
+              "vi": "Ở Marseille người ta làm vậy đấy: sống vào buổi sáng và buổi tối, còn buổi chiều thì ở trong bóng râm."
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Et je propose qu’on fasse une carte d’été : un café glacé, une citronnade… Et une carafe d’eau sur chaque table — en France, elle est gratuite !",
+              "en": "And I suggest we make a summer menu: an iced coffee, a lemonade… And a jug of water on every table — in France it’s free!",
+              "vi": "Và mình đề nghị làm một thực đơn mùa hè: cà phê đá, nước chanh… Và một bình nước trên mỗi bàn — ở Pháp, nước đó miễn phí mà!"
+            },
+            {
+              "sp": "Léa",
+              "fr": "Voilà : un grand problème, trois petites solutions. C’est la méthode de Descartes !",
+              "en": "There you go: one big problem, three small solutions. That’s Descartes’ method!",
+              "vi": "Đấy: một vấn đề lớn, ba giải pháp nhỏ. Phương pháp của Descartes đó!"
+            },
+            {
+              "sp": "Karim",
+              "fr": "Descartes disait : « Je pense, donc je suis. » Moi, je pense, donc j’ai chaud !",
+              "en": "Descartes said: “I think, therefore I am.” Me, I think, therefore I’m hot!",
+              "vi": "Descartes nói: « Tôi tư duy, vậy tôi tồn tại. » Còn tôi, tôi tư duy, vậy tôi thấy nóng!"
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Autre chose : demain soir, il y a une réunion du conseil de quartier. Le sujet : la place du marché, sans ombre en été. Vous venez ?",
+              "en": "Something else: tomorrow evening there’s a neighbourhood council meeting. The subject: the market square, with no shade in summer. Are you coming?",
+              "vi": "Chuyện khác nữa: tối mai có cuộc họp hội đồng khu phố. Chủ đề: quảng trường chợ, mùa hè chẳng có bóng râm. Các cậu đến không?"
+            },
+            {
+              "sp": "Karim (message, 21 h)",
+              "fr": "Bonne nouvelle : le patron est d’accord ! Terrasse ouverte dès 7 h, café glacé et carafe d’eau. Merci, les philosophes !",
+              "en": "Good news: the boss agrees! Terrace open from 7 a.m., iced coffee and a jug of water. Thanks, philosophers!",
+              "vi": "Tin vui: ông chủ đồng ý rồi! Khu bàn ngoài trời mở từ 7 giờ, có cà phê đá và bình nước. Cảm ơn các triết gia nhé!"
+            }
+          ],
+          "glossary": [
+            [
+              "justement",
+              {
+                "en": "exactly, as it happens",
+                "vi": "đúng lúc, chính vì thế"
+              }
+            ],
+            [
+              "un parasol",
+              {
+                "en": "a parasol, a big sunshade",
+                "vi": "cây dù che nắng"
+              }
+            ],
+            [
+              "glacé",
+              {
+                "en": "iced",
+                "vi": "đá, ướp lạnh"
+              }
+            ],
+            [
+              "une citronnade",
+              {
+                "en": "a lemonade (lemon, water, sugar)",
+                "vi": "nước chanh"
+              }
+            ],
+            [
+              "une carafe d’eau",
+              {
+                "en": "a jug of tap water — free in French restaurants and cafés",
+                "vi": "bình nước máy — miễn phí ở nhà hàng, quán cà phê Pháp"
+              }
+            ],
+            [
+              "un philosophe",
+              {
+                "en": "a philosopher",
+                "vi": "triết gia"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w38d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "solutions",
+            "prompt": {
+              "en": "What is the boss’s problem?",
+              "vi": "Vấn đề của ông chủ là gì?"
+            },
+            "options": [
+              "The coffee is too expensive",
+              "The terrace is empty all afternoon",
+              "Karim is on holiday"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Le problème, c’est que la terrasse est vide tout l’après-midi.",
+              "vi": "Vấn đề là khu bàn ngoài trời vắng suốt buổi chiều."
+            },
+            "optionsVi": [
+              "Cà phê quá đắt",
+              "Khu bàn ngoài trời vắng suốt buổi chiều",
+              "Karim đang đi nghỉ"
+            ]
+          }
+        },
+        {
+          "id": "w38d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "solutions",
+            "prompt": {
+              "en": "Why does Karim say no to the parasols?",
+              "vi": "Vì sao Karim gạt ý tưởng dù che nắng?"
+            },
+            "options": [
+              "They are ugly",
+              "The boss hates them",
+              "They cost a lot and the pavement is too narrow"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Ça coûte cher, et le trottoir est trop étroit.",
+              "vi": "Tốn tiền, và vỉa hè quá hẹp."
+            },
+            "optionsVi": [
+              "Chúng xấu",
+              "Ông chủ ghét chúng",
+              "Chúng tốn tiền và vỉa hè quá hẹp"
+            ]
+          }
+        },
+        {
+          "id": "w38d01-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "What do people do in Marseille in summer, according to Karim?",
+              "vi": "Theo Karim, mùa hè ở Marseille người ta làm gì?"
+            },
+            "options": [
+              "Live in the morning and evening, stay in the shade in the afternoon",
+              "Work all afternoon",
+              "Go to the mountains"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "on vit le matin et le soir, et l’après-midi, on reste à l’ombre.",
+              "vi": "sống vào buổi sáng và buổi tối, buổi chiều ở trong bóng râm."
+            },
+            "optionsVi": [
+              "Sống vào buổi sáng và buổi tối, buổi chiều ở trong bóng râm",
+              "Làm việc suốt buổi chiều",
+              "Lên núi"
+            ]
+          }
+        },
+        {
+          "id": "w38d01-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "What does Hugo say about the jug of water?",
+              "vi": "Hugo nói gì về bình nước?"
+            },
+            "options": [
+              "It is free in France",
+              "It costs two euros",
+              "It is only for children"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "en France, elle est gratuite — you can always ask for « une carafe d’eau ».",
+              "vi": "ở Pháp, nó miễn phí — bạn luôn có thể xin « une carafe d’eau »."
+            },
+            "optionsVi": [
+              "Ở Pháp nó miễn phí",
+              "Nó giá hai euro",
+              "Nó chỉ dành cho trẻ em"
+            ]
+          }
+        },
+        {
+          "id": "w38d01-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "What is « la méthode de Descartes », according to Léa?",
+              "vi": "Theo Léa, « phương pháp của Descartes » là gì?"
+            },
+            "options": [
+              "Never change your mind",
+              "Divide one big problem into small ones",
+              "Always think in the evening"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "un grand problème, trois petites solutions — divide each difficulty into parts.",
+              "vi": "một vấn đề lớn, ba giải pháp nhỏ — chia mỗi khó khăn thành nhiều phần."
+            },
+            "optionsVi": [
+              "Không bao giờ đổi ý",
+              "Chia một vấn đề lớn thành những vấn đề nhỏ",
+              "Luôn suy nghĩ vào buổi tối"
+            ]
+          }
+        },
+        {
+          "id": "w38d01-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "solutions",
+            "prompt": {
+              "en": "What did the boss finally decide?",
+              "vi": "Cuối cùng ông chủ quyết định gì?"
+            },
+            "options": [
+              "To close in July",
+              "To buy parasols",
+              "Terrace open from 7 a.m., iced coffee and a jug of water"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Terrasse ouverte dès 7 h, café glacé et carafe d’eau.",
+              "vi": "Mở từ 7 giờ, cà phê đá và bình nước."
+            },
+            "optionsVi": [
+              "Đóng cửa vào tháng bảy",
+              "Mua dù che nắng",
+              "Mở từ 7 giờ, cà phê đá và bình nước"
+            ]
+          }
+        },
+        {
+          "id": "w38d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Il vaudrait mieux ouvrir la terrasse plus tôt."
+            ],
+            "explanation": {
+              "en": "il vaudrait mieux [il.vo.dʁɛ.mjø] + infinitive.",
+              "vi": "il vaudrait mieux [il.vo.dʁɛ.mjø] + nguyên thể."
+            },
+            "audio": "Il vaudrait mieux ouvrir la terrasse plus tôt.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w38d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-propose",
+        "o-propose-que"
+      ],
+      "title": {
+        "en": "Writing and speaking: your ideas",
+        "vi": "Viết và nói: ý tưởng của bạn"
+      },
+      "steps": [
+        {
+          "id": "w38d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "A heatwave hits your town. Name the problem in one sentence, then propose two or three solutions with different tools (il faudrait, on pourrait, il vaudrait mieux, je propose…).",
+            "vi": "Một đợt nắng nóng ập đến thành phố của bạn. Nêu vấn đề trong một câu, rồi đề xuất hai hoặc ba giải pháp bằng các công cụ khác nhau (il faudrait, on pourrait, il vaudrait mieux, je propose…)."
+          },
+          "model": "Le problème, c’est que les personnes âgées restent seules chez elles pendant la canicule. Il faudrait les appeler tous les jours. On pourrait aussi ouvrir la médiathèque l’après-midi, parce qu’il y fait moins chaud. Et je propose qu’on fasse une liste de voisins qui peuvent les aider.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(il faudrait|on pourrait|il vaudrait mieux|je propose|je suggère|pourquoi ne pas)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A proposal tool.",
+                "vi": "Một công cụ đề xuất."
+              },
+              "miss": {
+                "en": "Add il faudrait…, on pourrait… or je propose…",
+                "vi": "Thêm il faudrait…, on pourrait… hoặc je propose…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])le problème, c[’']est qu",
+              "label": {
+                "en": "The problem named.",
+                "vi": "Vấn đề được gọi tên."
+              },
+              "miss": {
+                "en": "Start with « Le problème, c’est que… ».",
+                "vi": "Bắt đầu bằng « Le problème, c’est que… »."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "After je propose que: the subjunctive.",
+              "vi": "Sau je propose que: giả định cách."
+            },
+            {
+              "en": "After il vaut mieux: no de.",
+              "vi": "Sau il vaut mieux: không có de."
+            }
+          ]
+        },
+        {
+          "id": "w38d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "A friend can’t sleep because of the heat. Give three pieces of advice with three different tools.",
+            "vi": "Một người bạn không ngủ được vì nóng. Hãy cho ba lời khuyên bằng ba công cụ khác nhau."
+          },
+          "question": "Il fait trop chaud, je ne dors plus ! Qu’est-ce que je peux faire ?",
+          "reference": "Il vaudrait mieux fermer les fenêtres pendant la journée. Pourquoi ne pas prendre une douche avant de dormir ? Et on pourrait aller à la piscine demain matin, avant la chaleur !"
+        }
+      ]
+    },
+    {
+      "id": "w38d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-propose"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w38d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "solutions",
+            "prompt": {
+              "en": "Pourquoi ne pas … le matin ?",
+              "vi": "Sao không… vào buổi sáng?"
+            },
+            "options": [
+              "sortir",
+              "sortons",
+              "sortez"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "pourquoi ne pas + infinitive.",
+              "vi": "pourquoi ne pas + nguyên thể."
+            }
+          }
+        },
+        {
+          "id": "w38d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "solutions",
+            "prompt": {
+              "en": "Complete: Comment ___ ce problème ? (to solve)",
+              "vi": "Hoàn thành: Comment ___ ce problème ? (giải quyết)"
+            },
+            "accepted": [
+              "résoudre"
+            ],
+            "explanation": {
+              "en": "résoudre un problème.",
+              "vi": "résoudre un problème = giải quyết một vấn đề."
+            },
+            "frame": "Comment ___ ce problème ?"
+          }
+        },
+        {
+          "id": "w38d01-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "gerondif",
+            "prompt": {
+              "en": "Review from week 37: « … le matin, on évite la chaleur. »",
+              "vi": "Ôn tuần 37: « … buổi sáng, người ta tránh được cái nóng. »"
+            },
+            "options": [
+              "En sortant",
+              "En sortir",
+              "Sortir"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The gérondif of means: en sortant (nous sortons).",
+              "vi": "Gérondif chỉ cách thức: en sortant (nous sortons)."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
