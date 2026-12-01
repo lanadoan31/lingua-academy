@@ -1,0 +1,957 @@
+{
+  "id": "fr-b1-w29-d01",
+  "language": "fr",
+  "level": "b1",
+  "week": 29,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "mettre tried to enter twice (j'en ai mis; Paul en met partout) — replaced with envoyer / demander, its fifth catch. An imperative with a double pronoun (achète-m'en) removed from a review item as too advanced for day 1. The people-vs-things rule deferred to day 4. Answer positions rebalanced from 64%. Linh's parcel line pays off the week-21 April-parcel canon."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "The little word en: quantities without repeats",
+    "vi": "Từ nhỏ en: nói số lượng mà không lặp lại"
+  },
+  "prerequisites": [
+    "fr-b1-w28-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-en-form",
+      "en": "Replace du / de la / des + noun with en, in the right position: Tu veux du café ? — J’en veux bien.",
+      "vi": "Thay du / de la / des + danh từ bằng en, đúng vị trí: Tu veux du café ? — J’en veux bien."
+    },
+    {
+      "id": "o-en-quantity",
+      "en": "Use en with numbers and quantities: J’en ai deux; j’en voudrais un kilo; je n’en veux pas.",
+      "vi": "Dùng en với số và lượng: J’en ai deux; j’en voudrais un kilo; je n’en veux pas."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-quantite",
+      "fr": "quantité",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "quantités",
+      "ipa": "kɑ̃.ti.te",
+      "en": "quantity, amount",
+      "vi": "số lượng",
+      "ex": {
+        "fr": "Quelle quantité ? — Un kilo, s’il vous plaît.",
+        "en": "What quantity? — A kilo, please.",
+        "vi": "Số lượng bao nhiêu? — Một ký, xin vui lòng."
+      },
+      "note": null
+    },
+    {
+      "id": "v-tranche",
+      "fr": "tranche",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "tranches",
+      "ipa": "tʁɑ̃ʃ",
+      "en": "slice",
+      "vi": "lát, khoanh",
+      "ex": {
+        "fr": "Six tranches de jambon — j’en voudrais six.",
+        "en": "Six slices of ham — I would like six of them.",
+        "vi": "Sáu lát giăm bông — tôi muốn sáu lát."
+      },
+      "note": null
+    },
+    {
+      "id": "v-douzaine",
+      "fr": "douzaine",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "douzaines",
+      "ipa": "du.zɛn",
+      "en": "dozen",
+      "vi": "tá (mười hai)",
+      "ex": {
+        "fr": "Des œufs ? J’en prends une douzaine.",
+        "en": "Eggs? I’ll take a dozen.",
+        "vi": "Trứng à? Tôi lấy một tá."
+      },
+      "note": {
+        "en": "une douzaine d’œufs — the classic market quantity.",
+        "vi": "une douzaine d’œufs — số lượng kinh điển ở chợ."
+      }
+    },
+    {
+      "id": "v-peser",
+      "fr": "peser",
+      "pos": "verb",
+      "ipa": "pə.ze",
+      "en": "to weigh",
+      "vi": "cân",
+      "ex": {
+        "fr": "Le marchand pèse les fraises.",
+        "en": "The stallholder weighs the strawberries.",
+        "vi": "Người bán hàng cân những quả dâu."
+      },
+      "note": {
+        "en": "e → è like acheter: je pèse, nous pesons.",
+        "vi": "e → è như acheter: je pèse, nous pesons."
+      }
+    },
+    {
+      "id": "v-moitie",
+      "fr": "moitié",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "moitiés",
+      "ipa": "mwa.tje",
+      "en": "half",
+      "vi": "một nửa",
+      "ex": {
+        "fr": "Il reste la moitié du gâteau.",
+        "en": "Half of the cake is left.",
+        "vi": "Còn lại một nửa cái bánh."
+      },
+      "note": {
+        "en": "la moitié de + noun.",
+        "vi": "la moitié de + danh từ."
+      }
+    },
+    {
+      "id": "v-reste",
+      "fr": "reste",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "restes",
+      "ipa": "ʁɛst",
+      "en": "the rest, what is left",
+      "vi": "phần còn lại",
+      "ex": {
+        "fr": "Gardez le reste pour demain.",
+        "en": "Keep the rest for tomorrow.",
+        "vi": "Hãy giữ phần còn lại cho ngày mai."
+      },
+      "note": {
+        "en": "From rester (week 4): what stays.",
+        "vi": "Từ rester (tuần 4): cái còn ở lại."
+      }
+    },
+    {
+      "id": "v-marchand",
+      "fr": "marchand / marchande",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "marchands",
+      "ipa": "maʁ.ʃɑ̃",
+      "en": "stallholder, trader",
+      "vi": "người bán hàng",
+      "ex": {
+        "fr": "La marchande de fruits connaît Mei.",
+        "en": "The fruit seller knows Mei.",
+        "vi": "Cô bán trái cây quen Mei."
+      },
+      "note": {
+        "en": "Feminine la marchande [maʁ.ʃɑ̃d].",
+        "vi": "Giống cái la marchande [maʁ.ʃɑ̃d]."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w29d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-en-quantity"
+      ],
+      "title": {
+        "en": "New words: at the scales",
+        "vi": "Từ mới: bên chiếc cân"
+      },
+      "words": [
+        "v-quantite",
+        "v-tranche",
+        "v-douzaine",
+        "v-peser",
+        "v-moitie",
+        "v-reste",
+        "v-marchand"
+      ],
+      "steps": [
+        {
+          "id": "w29d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "quantities",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "la quantité",
+                {
+                  "en": "the quantity",
+                  "vi": "số lượng"
+                }
+              ],
+              [
+                "la tranche",
+                {
+                  "en": "the slice",
+                  "vi": "lát"
+                }
+              ],
+              [
+                "la douzaine",
+                {
+                  "en": "the dozen",
+                  "vi": "tá"
+                }
+              ],
+              [
+                "peser",
+                {
+                  "en": "to weigh",
+                  "vi": "cân"
+                }
+              ],
+              [
+                "la moitié",
+                {
+                  "en": "half",
+                  "vi": "một nửa"
+                }
+              ],
+              [
+                "le marchand",
+                {
+                  "en": "the stallholder",
+                  "vi": "người bán hàng"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w29d01-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "quantities",
+            "prompt": {
+              "en": "Douze œufs = une…",
+              "vi": "Mười hai quả trứng = một…"
+            },
+            "options": [
+              "moitié",
+              "douzaine",
+              "tranche"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "une douzaine = twelve.",
+              "vi": "une douzaine = mười hai."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w29d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 15,
+        "60": 19
+      },
+      "outcomes": [
+        "o-en-form",
+        "o-en-quantity"
+      ],
+      "title": {
+        "en": "Grammar: en, the quantity pronoun",
+        "vi": "Ngữ pháp: en, đại từ chỉ lượng"
+      },
+      "grammarTopic": {
+        "id": "g-pronoun-en",
+        "level": "b1",
+        "title": {
+          "en": "The pronoun en: du / de la / des and quantities",
+          "vi": "Đại từ en: du / de la / des và số lượng"
+        }
+      },
+      "steps": [
+        {
+          "id": "w29d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "The word the French say all day",
+            "vi": "Từ mà người Pháp nói cả ngày"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "Du café ? Des fraises ? To avoid repeating them, French uses one tiny pronoun: en. It replaces du / de la / de l’ / des + noun, and it sits BEFORE the verb — like le, la, les (week 21).",
+                "vi": "Du café ? Des fraises ? Để khỏi lặp lại, tiếng Pháp dùng một đại từ tí hon: en. Nó thay du / de la / de l’ / des + danh từ, và đứng TRƯỚC động từ — như le, la, les (tuần 21)."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Question",
+                  "vi": "Câu hỏi"
+                },
+                {
+                  "en": "Answer with en",
+                  "vi": "Trả lời với en"
+                }
+              ],
+              "rows": [
+                [
+                  "Tu veux du café ?",
+                  "Oui, j’en veux bien."
+                ],
+                [
+                  "Vous avez des fraises ?",
+                  "Oui, nous en avons."
+                ],
+                [
+                  "Combien de tranches ?",
+                  "J’en voudrais six."
+                ],
+                [
+                  "Tu as des sœurs ?",
+                  "J’en ai deux. / Non, je n’en ai pas."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "With a number or a quantity, say the number again after the verb: j’en ai deux, j’en prends un kilo, il en reste la moitié. In the passé composé, en goes before the helper: j’en ai acheté trois.",
+                "vi": "Với số hoặc lượng, hãy nhắc lại con số sau động từ: j’en ai deux, j’en prends un kilo, il en reste la moitié. Ở passé composé, en đứng trước trợ động từ: j’en ai acheté trois."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Tu veux du pain ? — Oui, je veux.",
+                  "Oui, j’en veux.",
+                  {
+                    "en": "French cannot drop the object: en is obligatory.",
+                    "vi": "Tiếng Pháp không được bỏ tân ngữ: en là bắt buộc."
+                  }
+                ],
+                [
+                  "Des frères ? J’ai deux.",
+                  "J’en ai deux.",
+                  {
+                    "en": "A number without its noun needs en.",
+                    "vi": "Số đếm không có danh từ thì cần en."
+                  }
+                ],
+                [
+                  "Je en prends un kilo.",
+                  "J’en prends un kilo.",
+                  {
+                    "en": "je + en → j’en, always.",
+                    "vi": "je + en → j’en, luôn luôn."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w29d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "quantities",
+            "prompt": {
+              "en": "Tu veux du thé ? — Oui, j’… veux bien.",
+              "vi": "Tu veux du thé ? — Oui, j’… veux bien."
+            },
+            "options": [
+              "en",
+              "le",
+              "y"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "du thé → en.",
+              "vi": "du thé → en."
+            }
+          }
+        },
+        {
+          "id": "w29d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "quantities",
+            "prompt": {
+              "en": "Complete: Combien de cerises ? — J’___ voudrais une douzaine.",
+              "vi": "Hoàn thành: Combien de cerises ? — J’___ voudrais une douzaine."
+            },
+            "accepted": [
+              "en"
+            ],
+            "explanation": {
+              "en": "combien de… → en + the quantity.",
+              "vi": "combien de… → en + số lượng."
+            },
+            "frame": "Combien de cerises ? — J’___ voudrais une douzaine."
+          }
+        },
+        {
+          "id": "w29d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "quantities",
+            "prompt": {
+              "en": "Des fraises ? Elle … achète un kilo chaque samedi.",
+              "vi": "Des fraises ? Elle … achète un kilo chaque samedi."
+            },
+            "options": [
+              "en",
+              "les",
+              "la"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "des fraises (quantity) → en… un kilo.",
+              "vi": "des fraises (số lượng) → en… un kilo."
+            }
+          }
+        },
+        {
+          "id": "w29d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "quantities",
+            "prompt": {
+              "en": "Complete: Tu as des frères ? — Oui, j’___ ai un, Nam !",
+              "vi": "Hoàn thành: Tu as des frères ? — Oui, j’___ ai un, Nam !"
+            },
+            "accepted": [
+              "en"
+            ],
+            "explanation": {
+              "en": "j’en ai un — the number comes back after the verb.",
+              "vi": "j’en ai un — con số quay lại sau động từ."
+            },
+            "frame": "Tu as des frères ? — Oui, j’___ ai un, Nam !"
+          }
+        },
+        {
+          "id": "w29d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "quantities",
+            "prompt": {
+              "en": "Du sucre dans ton café ?",
+              "vi": "Du sucre dans ton café ?"
+            },
+            "options": [
+              "Non, je ne prends pas.",
+              "Non, je n’en prends pas.",
+              "Non, je n’y prends pas."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Negative: je n’en prends pas.",
+              "vi": "Phủ định: je n’en prends pas."
+            }
+          }
+        },
+        {
+          "id": "w29d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "quantities",
+            "prompt": {
+              "en": "Put the words in order: “I bought three (of them).”",
+              "vi": "Sắp xếp các từ: “Tôi đã mua ba cái.”"
+            },
+            "tokens": [
+              "acheté",
+              "J’en",
+              "trois",
+              "ai"
+            ],
+            "answer": [
+              "J’en",
+              "ai",
+              "acheté",
+              "trois"
+            ],
+            "explanation": {
+              "en": "en before the helper: j’en ai acheté trois.",
+              "vi": "en đứng trước trợ động từ: j’en ai acheté trois."
+            }
+          }
+        },
+        {
+          "id": "w29d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "quantities",
+            "prompt": {
+              "en": "« Du fromage ? J’en ai envoyé cinq cents grammes dans le colis. » — en remplace…",
+              "vi": "« Du fromage ? J’en ai envoyé cinq cents grammes dans le colis. » — en thay cho…"
+            },
+            "options": [
+              "le colis",
+              "du fromage",
+              "cinq cents grammes"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "en = du fromage.",
+              "vi": "en = du fromage."
+            },
+            "optionsVi": [
+              "le colis",
+              "du fromage",
+              "cinq cents grammes"
+            ]
+          }
+        },
+        {
+          "id": "w29d01-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "quantities",
+            "prompt": {
+              "en": "Complete: Il reste du gâteau ? — Oui, il ___ reste la moitié !",
+              "vi": "Hoàn thành: Il reste du gâteau ? — Oui, il ___ reste la moitié !"
+            },
+            "accepted": [
+              "en"
+            ],
+            "explanation": {
+              "en": "il en reste la moitié.",
+              "vi": "il en reste la moitié."
+            },
+            "frame": "Il reste du gâteau ? — Oui, il ___ reste la moitié !"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w29d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-en-form"
+      ],
+      "title": {
+        "en": "Listening: the word is unlocked",
+        "vi": "Nghe: từ nhỏ được mở khóa"
+      },
+      "steps": [
+        {
+          "id": "w29d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Le petit mot des cafés",
+            "vi": "Từ nhỏ của những quán cà phê"
+          },
+          "context": {
+            "en": "Monday 10 May. Minh arrives in class with a question he has been carrying for months.",
+            "vi": "Thứ hai, ngày 10 tháng năm. Minh đến lớp với một câu hỏi cậu đã mang theo suốt nhiều tháng."
+          },
+          "lines": [
+            {
+              "sp": "Minh",
+              "fr": "Madame, au café, les clients disent tout le temps : « Vous en avez ? », « J’en prends deux »… C’est quoi, ce petit mot en ?",
+              "en": "Madame, at the café the customers say all the time: “Vous en avez?”, “J’en prends deux”… What is this little word en?",
+              "vi": "Thưa cô, ở quán cà phê khách cứ nói suốt: « Vous en avez ? », « J’en prends deux »… Từ nhỏ en này là gì ạ?"
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Ah, enfin ! Je vous attendais. En, c’est le pronom de du, de la, des : il évite la répétition. Du café ? J’en veux. Des fraises ? J’en achète un kilo.",
+              "en": "Ah, at last! I was waiting for you. En is the pronoun of du, de la, des: it avoids repetition. Some coffee? J’en veux. Strawberries? J’en achète un kilo.",
+              "vi": "A, cuối cùng! Cô đã chờ câu hỏi này. En là đại từ của du, de la, des: nó tránh việc lặp lại. Cà phê à? J’en veux. Dâu tây à? J’en achète un kilo."
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Alors à l’hôpital, quand une collègue demande « Il reste du café ? », je peux répondre : « Il en reste la moitié » ?",
+              "en": "So at the hospital, when a colleague asks “Is there coffee left?”, I can answer: “Il en reste la moitié”?",
+              "vi": "Vậy ở bệnh viện, khi đồng nghiệp hỏi « Il reste du café ? », em có thể trả lời: « Il en reste la moitié » ạ?"
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Parfait ! Et avec un nombre, on répète le nombre : Tu as des frères ? — J’en ai un. Linh, à vous : des cadeaux pour Hanoï ?",
+              "en": "Perfect! And with a number, you repeat the number: Do you have brothers? — J’en ai un. Linh, your turn: presents for Hanoi?",
+              "vi": "Hoàn hảo! Và với số đếm, ta nhắc lại con số: Có anh em trai không? — J’en ai un. Linh, đến em: quà cho Hà Nội?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Des cadeaux ? J’en ai déjà trois dans ma valise ! Et du fromage pour ma mère — j’en ai envoyé cinq cents grammes dans le colis d’avril.",
+              "en": "Presents? I already have three in my suitcase! And cheese for my mother — I sent five hundred grams in the April parcel.",
+              "vi": "Quà ấy ạ? Em đã có ba món trong va li rồi! Và phô mai cho mẹ — em đã gửi năm trăm gam trong gói hàng hồi tháng tư."
+            },
+            {
+              "sp": "Anna",
+              "fr": "Et si je ne veux pas de sucre ? — Vous dites : je n’en veux pas. Même tout petit, ce mot est obligatoire !",
+              "en": "And if I don’t want sugar? — You say: je n’en veux pas. Even tiny, this word is compulsory!",
+              "vi": "Thế nếu em không muốn đường thì sao? — Em nói: je n’en veux pas. Dù bé xíu, từ này là bắt buộc!"
+            }
+          ],
+          "glossary": [
+            [
+              "la répétition",
+              {
+                "en": "repetition",
+                "vi": "sự lặp lại"
+              }
+            ],
+            [
+              "obligatoire",
+              {
+                "en": "compulsory (week 20: the medicine label)",
+                "vi": "bắt buộc (tuần 20: nhãn thuốc)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w29d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "quantities",
+            "prompt": {
+              "en": "What does en replace?",
+              "vi": "en thay cho cái gì?"
+            },
+            "options": [
+              "le, la, les + noun",
+              "du, de la, des + noun",
+              "à + place"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le pronom de du, de la, des.",
+              "vi": "đại từ của du, de la, des."
+            },
+            "optionsVi": [
+              "le, la, les + danh từ",
+              "du, de la, des + danh từ",
+              "à + nơi chốn"
+            ]
+          }
+        },
+        {
+          "id": "w29d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "quantities",
+            "prompt": {
+              "en": "« Il en reste la moitié » — half of what?",
+              "vi": "« Il en reste la moitié » — một nửa của cái gì?"
+            },
+            "options": [
+              "The coffee",
+              "The hospital",
+              "The milk"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Il reste du café ? → il EN reste la moitié.",
+              "vi": "Il reste du café ? → il EN reste la moitié."
+            },
+            "optionsVi": [
+              "Cà phê",
+              "Bệnh viện",
+              "Sữa"
+            ]
+          }
+        },
+        {
+          "id": "w29d01-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "quantities",
+            "prompt": {
+              "en": "How many presents does Linh already have?",
+              "vi": "Linh đã có mấy món quà?"
+            },
+            "options": [
+              "One",
+              "Two",
+              "Three"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "J’en ai déjà trois dans ma valise.",
+              "vi": "J’en ai déjà trois dans ma valise."
+            },
+            "optionsVi": [
+              "Một",
+              "Hai",
+              "Ba"
+            ]
+          }
+        },
+        {
+          "id": "w29d01-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "quantities",
+            "prompt": {
+              "en": "How do you refuse sugar with en?",
+              "vi": "Từ chối đường với en thế nào?"
+            },
+            "options": [
+              "Je ne veux pas.",
+              "Je ne le veux pas.",
+              "Je n’en veux pas."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Même tout petit, ce mot est obligatoire.",
+              "vi": "Dù bé xíu, từ này là bắt buộc."
+            }
+          }
+        },
+        {
+          "id": "w29d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Tu veux du café ? — Oui, j’en veux bien, merci."
+            ],
+            "explanation": {
+              "en": "The café classic, now yours.",
+              "vi": "Câu kinh điển ở quán cà phê, giờ là của bạn."
+            },
+            "audio": "Tu veux du café ? — Oui, j’en veux bien, merci.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w29d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-en-quantity"
+      ],
+      "title": {
+        "en": "Writing and speaking: your quantities",
+        "vi": "Viết và nói: những số lượng của bạn"
+      },
+      "steps": [
+        {
+          "id": "w29d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write 4 question-and-answer pairs with en: about food, family, books… (Tu as des… ? — J’en ai…) Use a number twice, a quantity once, one negative.",
+            "vi": "Viết 4 cặp hỏi–đáp với en: về đồ ăn, gia đình, sách… (Tu as des… ? — J’en ai…) Dùng số đếm hai lần, một lượng, một câu phủ định."
+          },
+          "model": "Tu as des frères ? — J’en ai un, il a seize ans. Tu veux du thé ? — Oui, j’en veux bien une tasse. Tu as acheté des fraises ? — J’en ai acheté un kilo, c’est la saison ! Et du chocolat ? — Non merci, je n’en mange pas le soir.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(en ai|en veux|en prends|en mange|en achète|en voudrais|en reste)(?![a-zà-ÿœ])|j[’\\x27]en [a-zà-ÿœ]+",
+              "label": {
+                "en": "en before the verb.",
+                "vi": "Đã có en trước động từ."
+              },
+              "miss": {
+                "en": "Answer with en: j’en ai…, j’en veux…",
+                "vi": "Trả lời với en: j’en ai…, j’en veux…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])n[’\\x27]en [a-zà-ÿœ]+ pas(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A negative with en.",
+                "vi": "Đã có phủ định với en."
+              },
+              "miss": {
+                "en": "Refuse one: je n’en veux pas.",
+                "vi": "Từ chối một lần: je n’en veux pas."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "en in every answer — never a bare number.",
+              "vi": "en trong mọi câu trả lời — không bao giờ để số đếm trơ trọi."
+            },
+            {
+              "en": "Four pairs.",
+              "vi": "Bốn cặp."
+            }
+          ]
+        },
+        {
+          "id": "w29d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Answer aloud with en: Des amis à Lyon ? Des livres en français ? Du café le matin ?",
+            "vi": "Trả lời to với en: Des amis à Lyon ? Des livres en français ? Du café le matin ?"
+          },
+          "question": "Tu as des amis à Lyon ? Des livres en français ? Tu bois du café le matin ?",
+          "reference": "Des amis ? J’en ai beaucoup maintenant ! Des livres en français, j’en ai cinq — et j’en lis un en ce moment. Du café le matin ? Non, je n’en bois pas : je préfère le thé, et j’en bois deux tasses !"
+        }
+      ]
+    },
+    {
+      "id": "w29d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-en-form"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w29d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "quantities",
+            "prompt": {
+              "en": "La marchande pèse les fraises : « Vous … voulez combien ? »",
+              "vi": "La marchande cân dâu: « Vous … voulez combien ? »"
+            },
+            "options": [
+              "en",
+              "les",
+              "la"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Quantity question → en.",
+              "vi": "Câu hỏi về lượng → en."
+            }
+          }
+        },
+        {
+          "id": "w29d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "quantities",
+            "prompt": {
+              "en": "Complete: Des histoires pour le concours ? Il y ___ a plus de quarante !",
+              "vi": "Hoàn thành: Des histoires pour le concours ? Il y ___ a plus de quarante !"
+            },
+            "accepted": [
+              "en"
+            ],
+            "explanation": {
+              "en": "il y en a = there are (some) — your new favourite phrase.",
+              "vi": "il y en a = có (một số) — cụm từ ưa thích mới của bạn."
+            },
+            "frame": "Des histoires pour le concours ? Il y ___ a plus de quarante !"
+          }
+        },
+        {
+          "id": "w29d01-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "Review from week 28: Si tu … des fraises au marché, achète un kilo ! (voir, réel)",
+              "vi": "Ôn tuần 28: Si tu … des fraises au marché, achète un kilo ! (voir, thật)"
+            },
+            "options": [
+              "voyais",
+              "vois",
+              "verrais"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Real machine: si + présent.",
+              "vi": "Cỗ máy thật: si + présent."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

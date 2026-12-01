@@ -4,12 +4,20 @@
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (491 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (3755 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–28 authored and AI-reviewed (A1 and A2 complete, B1 in progress) — 168 of 312 sessions, 3334 graded exercises, 1173 words, 168 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-12-01, after Week 28):** unit 22/22; content QA 168 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 168 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 29 — pronoun development: y and en (at last unbanned), object-pronoun combinations kept light. Then 30 (indirect speech), 31 (subjonctif intro), 32 (media + checkpoint).
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (500 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (3871 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–29 authored and AI-reviewed (A1 and A2 complete, B1 in progress) — 174 of 312 sessions, 3446 graded exercises, 1201 words, 174 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-12-01, after Week 29):** unit 22/22; content QA 174 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 174 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 30 — reporting information: introduction to indirect speech. Note: Monday 17 May 2027 is Pentecôte (public holiday), so the Monday class moves in-story. Then 31 (subjonctif intro), 32 (media + checkpoint).
 
 ## History (newest first)
+
+## 2026-12-01 — Week 29 complete (Pronoun development: y and en)
+
+Done
+- Six sessions that finally unlock the two long-banned clitics, in class framed as « le petit mot des cafés »: en for du/de la/des, quantities and verb + de (j’en ai deux, j’en ai besoin — the number repeated after the verb, the negative, the passé-composé position); hearing en through its liaisons ([ʒɑ̃.nɛ], [vu.zɑ̃.na.ve], [i.li.jɑ̃.na]) at the Croix-Rousse market in strawberry season; y for places and verb + à (j’y vais, j’y pense) through Linh’s blog text « Mon été là-bas » (West Lake, the old quarter, « j’y suis chez moi, dans les deux ») and a generic going-abroad checklist (valable, visa, frontière); y and en with à/de verbs plus the people-vs-things rule (je pense à elle, never y) and the revision-pact writing task (Linh and Bastien’s pact: sixteen grammar cards, Thursday vocabulary, exam-question endings, ice creams on 16 June); the five frozen phrases (On y va ?, Vas-y !/Allez-y !, Ça y est !, J’en ai assez, il y en a) with their liaisons; and the deadline-day review — the contest closes at forty-two stories, four of them the group’s, with the evening results-talk ban until 5 June and the 10-item check. 28 new words, 112 exercises. New topic label (exams).
+- AI review pass with corrections in `docs/REVIEW_LOG.md` (mettre caught twice more — fifth time; a self-correction hidden inside an audio item that contradicted its own answer key; a doubled preposition J’en ai besoin DE in a plan table; à l’étranger and sud caught as duplicates by vocabcheck; an intonation-only TTS item replaced; savoir removed again); each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated (8 characters).
+
+Tests actually run: `npm run build` (0 errors; QA 174 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 174 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-12-01 — Week 28 complete (Conditions and consequences: si clauses; four-week checkpoint)
 

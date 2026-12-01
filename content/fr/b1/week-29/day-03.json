@@ -1,0 +1,920 @@
+{
+  "id": "fr-b1-w29-d03",
+  "language": "fr",
+  "level": "b1",
+  "week": 29,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "à l'étranger and sud proposed as new but already taught (weeks 14 and 22) — caught by vocabcheck, replaced with valable and frontière. A review item that falsely placed the group chez Léa in March (plan B was never used — the weather was fine) rewritten to the Thursday café. The travel checklist keeps visa facts generic (la règle change selon votre passeport) to avoid country-specific claims. Linh's blog pays off the week-21 ten-questions joke (il y en a cent)."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "The pronoun y: already there in your head",
+    "vi": "Đại từ y: đã ở đó trong đầu bạn"
+  },
+  "prerequisites": [
+    "fr-b1-w29-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-y-places",
+      "en": "Replace à / chez / dans + place with y: Tu vas à Hanoï ? — J’y vais en juillet !",
+      "vi": "Thay à / chez / dans + nơi chốn bằng y: Tu vas à Hanoï ? — J’y vais en juillet !"
+    },
+    {
+      "id": "o-read-travel",
+      "en": "Read travel texts and follow where y points.",
+      "vi": "Đọc văn bản du lịch và lần theo y đang chỉ về đâu."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-capitale",
+      "fr": "capitale",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "capitales",
+      "ipa": "ka.pi.tal",
+      "en": "capital (city)",
+      "vi": "thủ đô",
+      "ex": {
+        "fr": "Hanoï est la capitale du Vietnam.",
+        "en": "Hanoi is the capital of Vietnam.",
+        "vi": "Hà Nội là thủ đô của Việt Nam."
+      },
+      "note": null
+    },
+    {
+      "id": "v-la-bas",
+      "fr": "là-bas",
+      "pos": "adverb",
+      "ipa": "la.bɑ",
+      "en": "over there",
+      "vi": "ở đằng kia, ở bên đó",
+      "ex": {
+        "fr": "Ma famille habite là-bas, à Hanoï.",
+        "en": "My family lives over there, in Hanoi.",
+        "vi": "Gia đình tôi sống ở bên đó, Hà Nội."
+      },
+      "note": {
+        "en": "y and là-bas are cousins: J’y vais = je vais là-bas.",
+        "vi": "y và là-bas là họ hàng: J’y vais = je vais là-bas."
+      }
+    },
+    {
+      "id": "v-valable",
+      "fr": "valable",
+      "pos": "adjective",
+      "ipa": "va.labl",
+      "en": "valid",
+      "vi": "còn hiệu lực",
+      "ex": {
+        "fr": "Votre passeport est valable jusqu’à quand ?",
+        "en": "Until when is your passport valid?",
+        "vi": "Hộ chiếu của bạn còn hiệu lực đến khi nào?"
+      },
+      "note": {
+        "en": "Same form for masculine and feminine.",
+        "vi": "Giống đực và giống cái viết như nhau."
+      }
+    },
+    {
+      "id": "v-visa",
+      "fr": "visa",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "visas",
+      "ipa": "vi.za",
+      "en": "visa",
+      "vi": "thị thực, visa",
+      "ex": {
+        "fr": "Pour certains pays, il faut un visa.",
+        "en": "For some countries you need a visa.",
+        "vi": "Với một số nước, cần có thị thực."
+      },
+      "note": null
+    },
+    {
+      "id": "v-frontiere",
+      "fr": "frontière",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "frontières",
+      "ipa": "fʁɔ̃.tjɛʁ",
+      "en": "border",
+      "vi": "biên giới",
+      "ex": {
+        "fr": "On montre son passeport à la frontière.",
+        "en": "You show your passport at the border.",
+        "vi": "Người ta trình hộ chiếu ở biên giới."
+      },
+      "note": null
+    },
+    {
+      "id": "v-est-ouest",
+      "fr": "est / ouest",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "est",
+      "ipa": "ɛst / wɛst",
+      "en": "east / west",
+      "vi": "phía đông / phía tây",
+      "ex": {
+        "fr": "Le soleil se lève à l’est.",
+        "en": "The sun rises in the east.",
+        "vi": "Mặt trời mọc ở phía đông."
+      },
+      "note": {
+        "en": "l’est sounds [ɛst] — unlike est (is), which sounds [ɛ].",
+        "vi": "l’est đọc là [ɛst] — khác với est (là), đọc là [ɛ]."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w29d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-read-travel"
+      ],
+      "title": {
+        "en": "New words: the traveller’s compass",
+        "vi": "Từ mới: chiếc la bàn của người du hành"
+      },
+      "words": [
+        "v-capitale",
+        "v-la-bas",
+        "v-valable",
+        "v-visa",
+        "v-frontiere",
+        "v-est-ouest"
+      ],
+      "steps": [
+        {
+          "id": "w29d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "travel",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "la capitale",
+                {
+                  "en": "the capital",
+                  "vi": "thủ đô"
+                }
+              ],
+              [
+                "là-bas",
+                {
+                  "en": "over there",
+                  "vi": "ở bên đó"
+                }
+              ],
+              [
+                "valable",
+                {
+                  "en": "valid",
+                  "vi": "còn hiệu lực"
+                }
+              ],
+              [
+                "le visa",
+                {
+                  "en": "the visa",
+                  "vi": "thị thực"
+                }
+              ],
+              [
+                "la frontière",
+                {
+                  "en": "the border",
+                  "vi": "biên giới"
+                }
+              ],
+              [
+                "l’est",
+                {
+                  "en": "the east",
+                  "vi": "phía đông"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w29d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "travel",
+            "prompt": {
+              "en": "Hanoï est la … du Vietnam.",
+              "vi": "Hà Nội là … của Việt Nam."
+            },
+            "options": [
+              "capitale",
+              "saison",
+              "douzaine"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "la capitale.",
+              "vi": "thủ đô."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w29d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-y-places"
+      ],
+      "title": {
+        "en": "Grammar: y, the place pronoun",
+        "vi": "Ngữ pháp: y, đại từ nơi chốn"
+      },
+      "grammarTopic": {
+        "id": "g-pronoun-y",
+        "level": "b1",
+        "title": {
+          "en": "The pronoun y: places with à, chez, dans",
+          "vi": "Đại từ y: nơi chốn với à, chez, dans"
+        }
+      },
+      "steps": [
+        {
+          "id": "w29d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "en’s twin, for places",
+            "vi": "Người anh em của en, cho nơi chốn"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "Yesterday: en for de + things. Today its twin: y replaces à / chez / dans + a PLACE, and sits in the same seat, before the verb. You have known its most famous sentence for months: il y a !",
+                "vi": "Hôm qua: en cho de + sự vật. Hôm nay là người anh em: y thay à / chez / dans + NƠI CHỐN, và ngồi cùng chỗ, trước động từ. Bạn đã biết câu nổi tiếng nhất của nó từ nhiều tháng: il y a!"
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Question",
+                  "vi": "Câu hỏi"
+                },
+                {
+                  "en": "Answer with y",
+                  "vi": "Trả lời với y"
+                }
+              ],
+              "rows": [
+                [
+                  "Tu vas à Hanoï cet été ?",
+                  "Oui, j’y vais le 5 juillet !"
+                ],
+                [
+                  "Vous habitez dans la Croix-Rousse ?",
+                  "Nous y habitons depuis septembre."
+                ],
+                [
+                  "Tu étais chez Léa samedi ?",
+                  "Oui, j’y étais — quel pique-nique !"
+                ],
+                [
+                  "On va au marché ?",
+                  "On y va !"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "y = là-bas, in one letter. Same positions as en and the week-21 pronouns: before the verb (j’y vais), before the helper (j’y suis allé), after ne (je n’y vais pas).",
+                "vi": "y = là-bas, trong một chữ cái. Vị trí giống en và các đại từ tuần 21: trước động từ (j’y vais), trước trợ động từ (j’y suis allé), sau ne (je n’y vais pas)."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Tu vas au marché ? — Oui, je vais.",
+                  "Oui, j’y vais.",
+                  {
+                    "en": "aller needs its place: y is obligatory.",
+                    "vi": "aller cần nơi chốn của nó: y là bắt buộc."
+                  }
+                ],
+                [
+                  "J’y ne vais pas.",
+                  "Je n’y vais pas.",
+                  {
+                    "en": "ne comes first: je n’y vais pas.",
+                    "vi": "ne đứng trước: je n’y vais pas."
+                  }
+                ],
+                [
+                  "Hanoï ? Je y pense souvent.",
+                  "J’y pense souvent.",
+                  {
+                    "en": "je + y → j’y.",
+                    "vi": "je + y → j’y."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w29d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "travel",
+            "prompt": {
+              "en": "Tu vas à la médiathèque ? — Oui, j’… vais samedi.",
+              "vi": "Tu vas à la médiathèque ? — Oui, j’… vais samedi."
+            },
+            "options": [
+              "en",
+              "y",
+              "la"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "à + place → y.",
+              "vi": "à + nơi chốn → y."
+            }
+          }
+        },
+        {
+          "id": "w29d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "travel",
+            "prompt": {
+              "en": "Complete: Hanoï ? Ma famille ___ habite depuis toujours.",
+              "vi": "Hoàn thành: Hanoï ? Ma famille ___ habite depuis toujours."
+            },
+            "accepted": [
+              "y"
+            ],
+            "explanation": {
+              "en": "habiter à Hanoï → y habiter.",
+              "vi": "habiter à Hanoï → y habiter."
+            },
+            "frame": "Hanoï ? Ma famille ___ habite depuis toujours."
+          }
+        },
+        {
+          "id": "w29d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "travel",
+            "prompt": {
+              "en": "« J’y suis allée en février. » — y remplace…",
+              "vi": "« J’y suis allée en février. » — y thay cho…"
+            },
+            "options": [
+              "à Paris",
+              "des photos",
+              "du temps"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "y = a place with à.",
+              "vi": "y = một nơi chốn với à."
+            }
+          }
+        },
+        {
+          "id": "w29d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "travel",
+            "prompt": {
+              "en": "La négation correcte :",
+              "vi": "Câu phủ định đúng:"
+            },
+            "options": [
+              "Je n’y vais pas.",
+              "J’y ne vais pas.",
+              "Je ne vais pas y."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "ne + y + verb + pas.",
+              "vi": "ne + y + động từ + pas."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w29d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 18,
+        "60": 24
+      },
+      "outcomes": [
+        "o-y-places",
+        "o-read-travel"
+      ],
+      "title": {
+        "en": "Reading: the summer page and the checklist",
+        "vi": "Đọc: trang mùa hè và danh sách chuẩn bị"
+      },
+      "steps": [
+        {
+          "id": "w29d03-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "« Mon été là-bas » — le texte de Linh pour le blog de la classe",
+            "vi": "« Mùa hè của tôi ở bên đó » — bài của Linh cho blog của lớp"
+          },
+          "words": 120,
+          "origin": "original",
+          "intro": {
+            "en": "Mme Dubois asked for a blog text full of y. Linh wrote about the place she thinks of every day.",
+            "vi": "Cô Dubois yêu cầu một bài blog đầy y. Linh viết về nơi cô ấy nghĩ đến mỗi ngày."
+          },
+          "paras": [
+            "Hanoï, ma ville. J’y suis née, j’y ai grandi, et le 5 juillet, j’y retourne enfin — après neuf mois !",
+            "Ma grand-mère prépare déjà « le grand phở du retour ». Ma mère, elle, prépare des questions : il y en a cent, au minimum.",
+            "Qu’est-ce que je ferai là-bas ? J’y retrouverai ma cousine Thu en août. Nous irons au lac de l’Ouest — enfant, j’y allais le dimanche avec mon père. Et le vieux quartier ! On y mange la meilleure soupe de la capitale, dans une toute petite rue.",
+            "Trois semaines au Vietnam, puis le retour à Lyon. Mais je le sais maintenant : on peut avoir deux maisons. Hanoï, Lyon — j’y suis chez moi, dans les deux."
+          ],
+          "annotations": {
+            "a-grandi": {
+              "fr": "grandir",
+              "en": "to grow up (j’y ai grandi = I grew up there)",
+              "vi": "lớn lên (j’y ai grandi = tôi lớn lên ở đó)",
+              "note": null
+            },
+            "a-lac-ouest": {
+              "fr": "le lac de l’Ouest",
+              "en": "West Lake, the big lake of Hanoi",
+              "vi": "Hồ Tây, hồ lớn của Hà Nội",
+              "note": null
+            },
+            "a-au-minimum": {
+              "fr": "au minimum",
+              "en": "at least",
+              "vi": "ít nhất",
+              "note": {
+                "en": "The twin of au maximum (week 26).",
+                "vi": "Anh em sinh đôi của au maximum (tuần 26)."
+              }
+            }
+          }
+        },
+        {
+          "id": "w29d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "travel",
+            "prompt": {
+              "en": "« J’y suis née, j’y ai grandi » — y is…",
+              "vi": "« J’y suis née, j’y ai grandi » — y là…"
+            },
+            "options": [
+              "Hanoi",
+              "Lyon",
+              "the blog"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Hanoï, ma ville — the opening gives y its meaning.",
+              "vi": "Hanoï, ma ville — câu mở đầu trao nghĩa cho y."
+            },
+            "optionsVi": [
+              "Hà Nội",
+              "Lyon",
+              "blog"
+            ]
+          }
+        },
+        {
+          "id": "w29d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "quantities",
+            "prompt": {
+              "en": "« Ma mère prépare des questions : il y en a cent. » — en replaces…",
+              "vi": "« Ma mère prépare des questions : il y en a cent. » — en thay cho…"
+            },
+            "options": [
+              "des questions",
+              "des réponses",
+              "des mois"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A hundred QUESTIONS — the week-21 canon: her parents reply with ten questions… now a hundred!",
+              "vi": "Một trăm CÂU HỎI — tuần 21: bố mẹ cô trả lời bằng mười câu hỏi… giờ là một trăm!"
+            },
+            "optionsVi": [
+              "những câu hỏi",
+              "những câu trả lời",
+              "những tháng"
+            ]
+          }
+        },
+        {
+          "id": "w29d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "travel",
+            "prompt": {
+              "en": "« Enfant, j’y allais le dimanche » — where?",
+              "vi": "« Enfant, j’y allais le dimanche » — ở đâu?"
+            },
+            "options": [
+              "The old quarter",
+              "West Lake",
+              "Lyon"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Nous irons au lac de l’Ouest — enfant, j’y allais…",
+              "vi": "Nous irons au lac de l’Ouest — enfant, j’y allais…"
+            },
+            "optionsVi": [
+              "Khu phố cổ",
+              "Hồ Tây",
+              "Lyon"
+            ]
+          }
+        },
+        {
+          "id": "w29d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "travel",
+            "prompt": {
+              "en": "What does the last line say?",
+              "vi": "Câu cuối nói gì?"
+            },
+            "options": [
+              "She will stay in Hanoi",
+              "She feels at home in both cities",
+              "Lyon is better"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Hanoï, Lyon — j’y suis chez moi, dans les deux.",
+              "vi": "Hanoï, Lyon — j’y suis chez moi, dans les deux."
+            },
+            "optionsVi": [
+              "Cô ấy sẽ ở lại Hà Nội",
+              "Cô ấy thấy như ở nhà tại cả hai thành phố",
+              "Lyon tốt hơn"
+            ]
+          }
+        },
+        {
+          "id": "w29d03-r-text2",
+          "kind": "reading",
+          "heading": {
+            "en": "« Partir à l’étranger : la petite liste » — Bonjour Matin",
+            "vi": "« Đi nước ngoài: danh sách nhỏ » — Bonjour Matin"
+          },
+          "words": 102,
+          "origin": "original",
+          "intro": {
+            "en": "A practical checklist from the magazine — spot every y and en.",
+            "vi": "Danh sách thực dụng từ tạp chí — tìm mọi y và en."
+          },
+          "paras": [
+            "Vous partez à l’étranger cet été ? Trois questions avant le départ.",
+            "1. Le passeport. Regardez la date ! S’il finit dans moins de six mois, certains pays diront non. Vérifiez-la ce soir.",
+            "2. Le visa. Pour certains pays, il en faut un ; pour d’autres, non. La règle change selon votre passeport et la durée : demandez tôt, pas la veille du départ.",
+            "3. Les billets. Vous rêvez du sud, de l’est, de l’ouest ? Les prix changent chaque semaine. Comparez — et quand le bon prix arrive, prenez-le.",
+            "Dernière chose : la valise parfaite n’existe pas. Mais une liste, si. Faites-la — et bon voyage !"
+          ],
+          "annotations": {
+            "a-duree": {
+              "fr": "la durée",
+              "en": "the length (of stay) — from durer (week 19)",
+              "vi": "thời gian lưu trú — từ durer (tuần 19)",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w29d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "travel",
+            "prompt": {
+              "en": "When can a passport be a problem?",
+              "vi": "Khi nào hộ chiếu có thể thành vấn đề?"
+            },
+            "options": [
+              "If it ends in less than six months",
+              "If it is new",
+              "If it has no photo"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "S’il finit dans moins de six mois, certains pays diront non.",
+              "vi": "S’il finit dans moins de six mois, certains pays diront non."
+            },
+            "optionsVi": [
+              "Nếu còn hạn dưới sáu tháng",
+              "Nếu nó còn mới",
+              "Nếu không có ảnh"
+            ]
+          }
+        },
+        {
+          "id": "w29d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "quantities",
+            "prompt": {
+              "en": "« Pour certains pays, il en faut un » — en replaces…",
+              "vi": "« Pour certains pays, il en faut un » — en thay cho…"
+            },
+            "options": [
+              "un passeport",
+              "un visa",
+              "un billet"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The visa paragraph: il faut un visa → il en faut un.",
+              "vi": "Đoạn về thị thực: il faut un visa → il en faut un."
+            },
+            "optionsVi": [
+              "một hộ chiếu",
+              "một thị thực",
+              "một vé"
+            ]
+          }
+        },
+        {
+          "id": "w29d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "travel",
+            "prompt": {
+              "en": "What is the ticket advice?",
+              "vi": "Lời khuyên về vé là gì?"
+            },
+            "options": [
+              "Buy on the last day",
+              "Compare, and take the good price when it comes",
+              "Only travel west"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Comparez — et quand le bon prix arrive, prenez-le.",
+              "vi": "Comparez — et quand le bon prix arrive, prenez-le."
+            },
+            "optionsVi": [
+              "Mua vào ngày cuối",
+              "So sánh, và chốt khi được giá",
+              "Chỉ đi về phía tây"
+            ]
+          }
+        },
+        {
+          "id": "w29d03-r-q8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "travel",
+            "prompt": {
+              "en": "« La valise parfaite n’existe pas. Mais une liste, si. » means…",
+              "vi": "« La valise parfaite n’existe pas. Mais une liste, si. » nghĩa là…"
+            },
+            "options": [
+              "Lists are useless",
+              "A perfect list exists — make one",
+              "Suitcases are perfect"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "si contradicts the negative (week 7): a perfect LIST does exist.",
+              "vi": "si phản bác phủ định (tuần 7): một DANH SÁCH hoàn hảo thì có tồn tại."
+            },
+            "optionsVi": [
+              "Danh sách vô ích",
+              "Danh sách hoàn hảo có tồn tại — hãy làm một cái",
+              "Va li luôn hoàn hảo"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w29d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-y-places"
+      ],
+      "title": {
+        "en": "Writing: your place, with y",
+        "vi": "Viết: nơi chốn của bạn, với y"
+      },
+      "steps": [
+        {
+          "id": "w29d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write 4–5 sentences about a place you love, using y at least three times: when you went there, what you do there, why you would return there.",
+            "vi": "Viết 4–5 câu về một nơi bạn yêu, dùng y ít nhất ba lần: bạn đã đến đó khi nào, bạn làm gì ở đó, vì sao bạn sẽ quay lại đó."
+          },
+          "model": "Mon endroit préféré, c’est la petite plage près de chez ma grand-mère. J’y allais tous les étés, enfant. On y mange du poisson le soir, et on y regarde la mer pendant des heures. Je n’y suis pas retourné depuis deux ans — mais cet été, j’y retourne enfin !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(j[’\\x27]y|on y|nous y|n[’\\x27]y)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "y before the verb.",
+                "vi": "Đã có y trước động từ."
+              },
+              "miss": {
+                "en": "Point with y: j’y vais, on y mange…",
+                "vi": "Chỉ bằng y: j’y vais, on y mange…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])y (suis|étais|allais|vais|retourne|mange|regarde|habite)|y [a-zà-ÿœ]+ (allé|allée|retourné|retournée)",
+              "label": {
+                "en": "y in more than one tense.",
+                "vi": "Đã có y ở nhiều thì."
+              },
+              "miss": {
+                "en": "Mix the tenses: j’y allais…, j’y retourne…",
+                "vi": "Trộn các thì: j’y allais…, j’y retourne…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "y at least three times.",
+              "vi": "y ít nhất ba lần."
+            },
+            {
+              "en": "Past, present or future — y works everywhere.",
+              "vi": "Quá khứ, hiện tại hay tương lai — y dùng được ở mọi thì."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w29d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-y-places"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w29d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "travel",
+            "prompt": {
+              "en": "On va au marché ? — …",
+              "vi": "On va au marché ? — …"
+            },
+            "options": [
+              "On y va !",
+              "On en va !",
+              "On le va !"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "aller + place → y: on y va.",
+              "vi": "aller + nơi chốn → y: on y va."
+            }
+          }
+        },
+        {
+          "id": "w29d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "travel",
+            "prompt": {
+              "en": "Complete: Au café ? Nous ___ étions jeudi soir, pour l’échange.",
+              "vi": "Hoàn thành: Au café ? Nous ___ étions tối thứ năm, cho buổi trao đổi."
+            },
+            "accepted": [
+              "y"
+            ],
+            "explanation": {
+              "en": "au café = a place → y.",
+              "vi": "au café = nơi chốn → y."
+            },
+            "frame": "Au café ? Nous ___ étions jeudi soir, pour l’échange."
+          }
+        },
+        {
+          "id": "w29d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "quantities",
+            "prompt": {
+              "en": "Review from day 1: Des visas ? Pour le Vietnam, demandez tôt s’il … faut un !",
+              "vi": "Ôn ngày 1: Des visas ? Pour le Vietnam, demandez tôt s’il … faut un!"
+            },
+            "options": [
+              "y",
+              "en",
+              "les"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "il faut un visa → il en faut un.",
+              "vi": "il faut un visa → il en faut un."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

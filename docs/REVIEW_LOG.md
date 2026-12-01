@@ -411,3 +411,16 @@ Rules checked and found accurate: imparfait from the nous stem with -ais, -ais, 
 | 6 Checkpoint weeks 25–28 | 28 | **A passive slipped into a prompt (le pain était acheté — week 36 material) — rewritten active.** The verb pique-niquer (untaught) → faire un pique-nique; savoir removed from a reference. Ascension verified as Thursday 6 May 2027 (Easter 28 March + 39 days). 12-item check: three per week, honesty wording as in weeks 12/24. |
 
 **Recurring risks:** (1) structures from LATER weeks now sneak in, not only vocabulary — a passive this week, the en clitic last week; the pre-QA grep now includes « était/été + participle-as-passive » spot checks in prompts and models; (2) a taught noun invites its untaught verb (pique-nique → je pique-nique) — check the exact part of speech, not the lemma family; (3) Vietnamese dictionary gaps repeat (hủy twice now, cược new) — check docs/QA_REPORT.md’s vi warnings against a human eye before adding to the allow list, since a flagged word can also be a real typo.
+
+## Week 29 — Pronoun development: y and en (2026-12-01)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 en: quantities and de | 18 | mettre caught twice (j’en ai mis → envoyé; en met partout → en demande) — fifth catch of this verb; an imperative with a double pronoun (achète-m’en) removed as too early; rebalanced from 64%. The parcel line pays off week 21’s canon. |
+| 2 Hearing en; the market | 21 | **A self-correction hidden in an AUDIO item also contradicted its keyed answer** (une douzaine… non, deux paniers) — cut. Ear items rely on the nasal [ɑ̃] + liaison n, TTS-safe. Market facts (daily Croix-Rousse market, May strawberries) are real. |
+| 3 y: places; the travel checklist | 17 | à l’étranger and sud were already taught (weeks 14, 22) — vocabcheck caught both; replaced with valable and frontière. A review item placing the group chez Léa in March contradicted canon (plan B never used) — rewritten. Visa facts kept generic. |
+| 4 y / en with verb + à / de | 14 | The retired self-correction returned with an English word inside (chaque exchange… pardon) — cut; **the plan table doubled the preposition (J’en ai besoin DE…)** — a real French error, corrected; bien travailler order fixed. People-vs-things rule (à elle, not y) taught and tested. Rebalanced from 60%. |
+| 5 The little phrases | 16 | An intonation-only item (On y va ? / !) replaced per the TTS rule; Ça y est IPA simplified; a review item with an unanchored en rebuilt. Canon: forty entries on deadline eve. |
+| 6 Review and check | 26 | savoir in a reference (je sais que) — sixth catch; summary-table cells with English text and bare semicolons made bilingual (typography check). New canon: 42 entries, 4 from the group; jury reads three weeks; evening results-talk banned until 5 June. New topic label exams. |
+
+**Recurring risks:** (1) mettre is now the most-caught untaught verb (five times) — it is on the pre-QA grep list with couru and réunion; (2) self-corrections have found two new hiding places this month: inside audio strings and with English words embedded — the grep now runs over audio: fields too; (3) duplicate checking must include PHRASES (à l’étranger, week 14), not only single words — vocabcheck catches ids, but the French-form check needs the whole expression searched.
