@@ -1,0 +1,994 @@
+{
+  "id": "fr-b1-w34-d01",
+  "language": "fr",
+  "level": "b1",
+  "week": 34,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "diriger and the noun aide caught as untaught and rewritten; examinateur promoted to taught vocabulary after it kept being needed; the Garnier file reused from week-30 canon. The vous map includes the class's own both-ways vous (her rule since week 1) and the golden rule that tu is the other person's gift; the mistakes table bans Salut + boss, undressed je veux and tu + monsieur."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Your French has two outfits",
+    "vi": "Tiếng Pháp của bạn có hai bộ trang phục"
+  },
+  "prerequisites": [
+    "fr-b1-w33-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-register-map",
+      "en": "Know who gets tu and who gets vous, and when a situation asks for formal French.",
+      "vi": "Biết ai được xưng tu, ai phải xưng vous, và khi nào tình huống đòi hỏi tiếng Pháp trang trọng."
+    },
+    {
+      "id": "o-register-pairs",
+      "en": "Switch between informal and formal pairs: salut/bonjour, boulot/travail, je veux/je voudrais.",
+      "vi": "Chuyển đổi giữa các cặp thân mật và trang trọng: salut/bonjour, boulot/travail, je veux/je voudrais."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-formel",
+      "fr": "formel / formelle",
+      "pos": "adjective",
+      "ipa": "fɔʁ.mɛl",
+      "en": "formal",
+      "vi": "trang trọng",
+      "ex": {
+        "fr": "Avec vous, madame et une phrase complète : le message est formel.",
+        "en": "With vous, madame and a full sentence: the message is formal.",
+        "vi": "Với vous, madame và một câu đầy đủ: tin nhắn mang tính trang trọng."
+      },
+      "note": null
+    },
+    {
+      "id": "v-familier",
+      "fr": "familier / familière",
+      "pos": "adjective",
+      "ipa": "fa.mi.lje",
+      "en": "informal, colloquial",
+      "vi": "thân mật, suồng sã",
+      "ex": {
+        "fr": "« Salut, ça roule ? » — c’est très familier.",
+        "en": "“Salut, ça roule?” — that is very informal.",
+        "vi": "« Salut, ça roule ? » — rất thân mật."
+      },
+      "note": {
+        "en": "Feminine familière [fa.mi.ljɛʁ].",
+        "vi": "Giống cái familière [fa.mi.ljɛʁ]."
+      }
+    },
+    {
+      "id": "v-boulot",
+      "fr": "boulot",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "boulots",
+      "ipa": "bu.lo",
+      "en": "work, job (informal)",
+      "vi": "công việc (thân mật)",
+      "ex": {
+        "fr": "Le travail au bureau, le boulot au café : deux mots, une vie.",
+        "en": "Le travail at the office, le boulot at the café: two words, one life.",
+        "vi": "Le travail ở văn phòng, le boulot ở quán cà phê: hai từ, một cuộc sống."
+      },
+      "note": {
+        "en": "The informal twin of le travail — friends only, never in a formal letter.",
+        "vi": "Từ sinh đôi thân mật của le travail — chỉ dùng với bạn bè, không bao giờ trong thư trang trọng."
+      }
+    },
+    {
+      "id": "v-chef",
+      "fr": "chef / cheffe",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "chefs",
+      "ipa": "ʃɛf",
+      "en": "boss, head, chief",
+      "vi": "sếp, trưởng",
+      "ex": {
+        "fr": "Mme Petit est la cheffe du bureau — Linh la vouvoie.",
+        "en": "Mme Petit is the head of the office — Linh says vous to her.",
+        "vi": "Bà Petit là sếp của văn phòng — Linh xưng vous với bà."
+      },
+      "note": {
+        "en": "Also the kitchen chef — same word, two jobs.",
+        "vi": "Cũng là đầu bếp trưởng — một từ, hai nghề."
+      }
+    },
+    {
+      "id": "v-emploi",
+      "fr": "emploi",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "emplois",
+      "ipa": "ɑ̃.plwa",
+      "en": "job, employment",
+      "vi": "việc làm",
+      "ex": {
+        "fr": "Omar aime son emploi, mais il rêve de son propre restaurant.",
+        "en": "Omar likes his job, but he dreams of his own restaurant.",
+        "vi": "Omar thích việc làm của mình, nhưng anh ấy mơ về nhà hàng riêng."
+      },
+      "note": null
+    },
+    {
+      "id": "v-salaire",
+      "fr": "salaire",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "salaires",
+      "ipa": "sa.lɛʁ",
+      "en": "salary, pay",
+      "vi": "tiền lương",
+      "ex": {
+        "fr": "On ne parle pas de salaire au premier rendez-vous de travail — c’est la tradition française.",
+        "en": "You don’t talk about salary at a first work meeting — it’s the French tradition.",
+        "vi": "Người ta không nói về lương trong buổi gặp công việc đầu tiên — truyền thống Pháp là vậy."
+      },
+      "note": null
+    },
+    {
+      "id": "v-examinateur",
+      "fr": "examinateur / examinatrice",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "examinateurs",
+      "ipa": "ɛɡ.za.mi.na.tœʁ",
+      "en": "examiner",
+      "vi": "giám khảo",
+      "ex": {
+        "fr": "À l’oral, on dit vous à l’examinateur — toujours.",
+        "en": "In the oral, you say vous to the examiner — always.",
+        "vi": "Ở bài thi nói, luôn xưng vous với giám khảo."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w34d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-register-pairs"
+      ],
+      "title": {
+        "en": "New words: the world of work",
+        "vi": "Từ mới: thế giới công việc"
+      },
+      "words": [
+        "v-formel",
+        "v-familier",
+        "v-boulot",
+        "v-chef",
+        "v-emploi",
+        "v-salaire",
+        "v-examinateur"
+      ],
+      "steps": [
+        {
+          "id": "w34d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "register",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "formel",
+                {
+                  "en": "formal",
+                  "vi": "trang trọng"
+                }
+              ],
+              [
+                "familier",
+                {
+                  "en": "informal",
+                  "vi": "thân mật"
+                }
+              ],
+              [
+                "le boulot",
+                {
+                  "en": "work (informal)",
+                  "vi": "công việc (thân mật)"
+                }
+              ],
+              [
+                "le chef / la cheffe",
+                {
+                  "en": "the boss",
+                  "vi": "sếp"
+                }
+              ],
+              [
+                "l’emploi",
+                {
+                  "en": "the job",
+                  "vi": "việc làm"
+                }
+              ],
+              [
+                "le salaire",
+                {
+                  "en": "the salary",
+                  "vi": "tiền lương"
+                }
+              ],
+              [
+                "l’examinateur",
+                {
+                  "en": "the examiner",
+                  "vi": "giám khảo"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w34d01-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "register",
+            "prompt": {
+              "en": "Dans une lettre à une entreprise, on écrit…",
+              "vi": "Trong thư gửi một công ty, người ta viết…"
+            },
+            "options": [
+              "le boulot",
+              "le travail",
+              "le truc"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le travail — boulot stays with friends.",
+              "vi": "le travail — boulot chỉ dành cho bạn bè."
+            }
+          }
+        },
+        {
+          "id": "w34d01-v-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "register",
+            "prompt": {
+              "en": "La personne qui donne le travail au bureau, c’est…",
+              "vi": "Người giao việc ở văn phòng là…"
+            },
+            "options": [
+              "le salaire",
+              "l’emploi",
+              "le chef"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "le chef, la cheffe — like Mme Petit.",
+              "vi": "le chef, la cheffe — như bà Petit."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w34d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 15,
+        "60": 19
+      },
+      "outcomes": [
+        "o-register-map",
+        "o-register-pairs"
+      ],
+      "title": {
+        "en": "Grammar: the register map",
+        "vi": "Ngữ pháp: bản đồ các mức trang trọng"
+      },
+      "grammarTopic": {
+        "id": "g-register-system",
+        "level": "b1",
+        "title": {
+          "en": "Register: tu/vous, formal and informal French",
+          "vi": "Mức trang trọng: tu/vous, tiếng Pháp trang trọng và thân mật"
+        }
+      },
+      "steps": [
+        {
+          "id": "w34d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Jeans and the Sunday shirt",
+            "vi": "Quần jean và chiếc áo ngày chủ nhật"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "Since week 1 you know tu and vous. This week you learn the whole wardrobe: French changes its words, not only its pronouns, when the situation is formal. Same life, two outfits — and choosing the right one is a B1 skill the oral examiner listens for.",
+                "vi": "Từ tuần 1 bạn đã biết tu và vous. Tuần này bạn học cả tủ quần áo: tiếng Pháp thay đổi từ ngữ, không chỉ đại từ, khi tình huống trang trọng. Cùng một cuộc sống, hai bộ trang phục — và chọn đúng bộ là kỹ năng B1 mà giám khảo bài nói lắng nghe."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Informal (friends, family)",
+                  "vi": "Thân mật (bạn bè, gia đình)"
+                },
+                {
+                  "en": "Formal (work, strangers, exams)",
+                  "vi": "Trang trọng (công việc, người lạ, kỳ thi)"
+                }
+              ],
+              "rows": [
+                [
+                  "Salut ! Ça va ?",
+                  "Bonjour madame. Comment allez-vous ?"
+                ],
+                [
+                  "le boulot · un truc · super",
+                  "le travail · une chose · très bien"
+                ],
+                [
+                  "Je veux un café.",
+                  "Je voudrais un café, s’il vous plaît."
+                ],
+                [
+                  "Tu peux répéter ?",
+                  "Est-ce que vous pouvez répéter, s’il vous plaît ?"
+                ],
+                [
+                  "Bises · À plus !",
+                  "Cordialement · Bonne journée, madame."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "The vous map: strangers, shops and offices, your boss, your teacher (Mme Dubois says vous to her adult students, and they answer vous), anyone older you don’t know — and the examiner next week. The tu map: family, friends, children, and colleagues who offered it. Golden rule: start with vous; moving to tu is the other person’s gift.",
+                "vi": "Bản đồ vous: người lạ, cửa hàng và văn phòng, sếp của bạn, giáo viên của bạn (cô Dubois xưng vous với học viên người lớn, và họ đáp lại bằng vous), người lớn tuổi mà bạn không quen — và giám khảo tuần sau. Bản đồ tu: gia đình, bạn bè, trẻ em, và đồng nghiệp đã đề nghị. Quy tắc vàng: bắt đầu bằng vous; chuyển sang tu là món quà của người kia."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Salut madame Petit !",
+                  "Bonjour, madame.",
+                  {
+                    "en": "salut is informal — never with the boss.",
+                    "vi": "salut là thân mật — không bao giờ dùng với sếp."
+                  }
+                ],
+                [
+                  "Je veux un jour de congé.",
+                  "Je voudrais un jour de congé.",
+                  {
+                    "en": "At work, the conditional dresses the request.",
+                    "vi": "Ở nơi làm việc, thức điều kiện khoác áo cho lời đề nghị."
+                  }
+                ],
+                [
+                  "Tu peux m’aider, monsieur ?",
+                  "Est-ce que vous pouvez m’aider, monsieur ?",
+                  {
+                    "en": "monsieur calls for vous.",
+                    "vi": "monsieur đi với vous."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w34d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "register",
+            "prompt": {
+              "en": "À l’oral de la semaine prochaine, avec l’examinateur :",
+              "vi": "Ở bài thi nói tuần sau, với giám khảo:"
+            },
+            "options": [
+              "tu",
+              "vous",
+              "tu ou vous"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "vous — always, both ways.",
+              "vi": "vous — luôn luôn, cả hai chiều."
+            }
+          }
+        },
+        {
+          "id": "w34d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "register",
+            "prompt": {
+              "en": "« Salut, ça roule ? » est une salutation…",
+              "vi": "« Salut, ça roule ? » là một lời chào…"
+            },
+            "options": [
+              "formelle",
+              "familière",
+              "professionnelle"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Very informal — friends only.",
+              "vi": "Rất thân mật — chỉ dùng với bạn bè."
+            }
+          }
+        },
+        {
+          "id": "w34d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "register",
+            "prompt": {
+              "en": "Make it formal: « Je veux un jour de congé. » → « Je ___ un jour de congé. »",
+              "vi": "Làm cho trang trọng: « Je veux un jour de congé. » → « Je ___ un jour de congé. »"
+            },
+            "accepted": [
+              "voudrais"
+            ],
+            "explanation": {
+              "en": "The week-10 politeness conditional — now a work tool.",
+              "vi": "Thức điều kiện lịch sự của tuần 10 — giờ là công cụ nơi công sở."
+            },
+            "frame": "Je ___ un jour de congé."
+          }
+        },
+        {
+          "id": "w34d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "register",
+            "prompt": {
+              "en": "Un collègue propose : « On se tutoie ? » Cela veut dire :",
+              "vi": "Một đồng nghiệp đề nghị: « On se tutoie ? » Câu đó nghĩa là:"
+            },
+            "options": [
+              "Let’s say tu to each other",
+              "Let’s work together",
+              "Let’s have lunch"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "tutoyer (week 24) — the gift of tu.",
+              "vi": "tutoyer (tuần 24) — món quà tu."
+            },
+            "optionsVi": [
+              "Mình xưng tu với nhau nhé",
+              "Mình làm việc cùng nhau nhé",
+              "Mình đi ăn trưa nhé"
+            ]
+          }
+        },
+        {
+          "id": "w34d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "register",
+            "prompt": {
+              "en": "Which sentence belongs in a formal email?",
+              "vi": "Câu nào thuộc về một email trang trọng?"
+            },
+            "options": [
+              "C’est super, merci !",
+              "À plus !",
+              "Je vous remercie de votre réponse."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "vous + remercier — the formal thank-you.",
+              "vi": "vous + remercier — lời cảm ơn trang trọng."
+            }
+          }
+        },
+        {
+          "id": "w34d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "register",
+            "prompt": {
+              "en": "Put the formal question in order: “Could you repeat, please?”",
+              "vi": "Sắp xếp câu hỏi trang trọng: “Ông/bà có thể nhắc lại không ạ?”"
+            },
+            "tokens": [
+              "répéter",
+              "vous",
+              "Est-ce",
+              "s’il",
+              "pouvez",
+              "que",
+              "vous",
+              "plaît"
+            ],
+            "answer": [
+              "Est-ce",
+              "que",
+              "vous",
+              "pouvez",
+              "répéter",
+              "s’il",
+              "vous",
+              "plaît"
+            ],
+            "explanation": {
+              "en": "The full formal shape.",
+              "vi": "Dạng trang trọng đầy đủ."
+            }
+          }
+        },
+        {
+          "id": "w34d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "register",
+            "prompt": {
+              "en": "Mme Dubois dit vous à ses élèves adultes. Les élèves…",
+              "vi": "Cô Dubois xưng vous với học viên người lớn. Các học viên…"
+            },
+            "options": [
+              "disent tu",
+              "disent vous aussi",
+              "ne parlent pas"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Adult class, both ways vous — her rule since week 1.",
+              "vi": "Lớp người lớn, hai chiều đều vous — quy tắc của cô từ tuần 1."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w34d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-register-map"
+      ],
+      "title": {
+        "en": "Listening: the last class before Wednesday",
+        "vi": "Nghe: buổi học cuối trước thứ tư"
+      },
+      "steps": [
+        {
+          "id": "w34d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Les deux costumes du français",
+            "vi": "Hai bộ trang phục của tiếng Pháp"
+          },
+          "context": {
+            "en": "Monday 14 June, in class. Two days before the written exam, Mme Dubois opens the register chapter — the exam’s quiet weapon.",
+            "vi": "Thứ hai, ngày 14 tháng sáu, trong lớp. Hai ngày trước bài thi viết, cô Dubois mở chương về mức trang trọng — vũ khí thầm lặng của kỳ thi."
+          },
+          "lines": [
+            {
+              "sp": "Mme Dubois",
+              "fr": "Dernière leçon avant mercredi ! Ce soir, un secret d’examen : le registre. Votre français a deux costumes — le familier pour les amis, le formel pour le travail… et pour l’oral de la semaine prochaine.",
+              "en": "Last lesson before Wednesday! Tonight, an exam secret: register. Your French has two outfits — informal for friends, formal for work… and for next week’s oral.",
+              "vi": "Buổi học cuối trước thứ tư! Tối nay, một bí mật của kỳ thi: mức trang trọng. Tiếng Pháp của các em có hai bộ trang phục — thân mật cho bạn bè, trang trọng cho công việc… và cho bài thi nói tuần sau."
+            },
+            {
+              "sp": "Anna",
+              "fr": "Alors « Salut, ça va ? » à l’examinateur… — Exactement le problème, Anna ! À l’oral : « Bonjour madame » ou « Bonjour monsieur », et vous, du premier au dernier mot.",
+              "en": "So “Salut, ça va?” to the examiner… — Exactly the problem, Anna! In the oral: “Bonjour madame” or “Bonjour monsieur”, and vous, from the first word to the last.",
+              "vi": "Vậy « Salut, ça va ? » với giám khảo… — Chính xác là vấn đề đó, Anna! Ở bài thi nói: « Bonjour madame » hoặc « Bonjour monsieur », và vous, từ từ đầu tiên đến từ cuối cùng."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Au bureau, je connais ce costume : avec Mme Petit, c’est vous, bonjour madame, je voudrais. Mais au café, avec Karim, tout change — salut, le boulot, un truc !",
+              "en": "At the office I know that outfit: with Mme Petit it’s vous, bonjour madame, je voudrais. But at the café, with Karim, everything changes — salut, le boulot, un truc!",
+              "vi": "Ở văn phòng em biết bộ trang phục đó: với bà Petit là vous, bonjour madame, je voudrais. Nhưng ở quán cà phê, với Karim, mọi thứ thay đổi — salut, le boulot, un truc!"
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Parfait, Linh — vous changez de costume sans y penser. Minh, un test : votre chef vous propose « on se tutoie ? ». Vous répondez…",
+              "en": "Perfect, Linh — you change outfits without thinking about it. Minh, a test: your boss offers “on se tutoie?”. You answer…",
+              "vi": "Hoàn hảo, Linh — em thay trang phục mà không cần nghĩ. Minh, một bài kiểm tra: sếp của em đề nghị « on se tutoie ? ». Em trả lời…"
+            },
+            {
+              "sp": "Minh",
+              "fr": "« Avec plaisir ! » Et après, je peux dire tu. Mais c’est le chef qui ouvre la porte — pas moi.",
+              "en": "“With pleasure!” And after that, I can say tu. But the boss opens that door — not me.",
+              "vi": "« Avec plaisir ! » Và sau đó, em có thể xưng tu. Nhưng chính sếp là người mở cánh cửa đó — không phải em."
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Exactement. Mercredi, l’écrit ; la semaine prochaine, l’oral en costume formel. Et après tout ça… les glaces. Il paraît qu’un contrat existe.",
+              "en": "Exactly. Wednesday, the written exam; next week, the oral in its formal outfit. And after all that… ice creams. It seems a certain deal exists.",
+              "vi": "Chính xác. Thứ tư là bài thi viết; tuần sau là bài thi nói trong bộ trang phục trang trọng. Và sau tất cả… là kem. Nghe nói có một giao kèo tồn tại."
+            }
+          ],
+          "glossary": [
+            [
+              "le costume",
+              {
+                "en": "the suit; here: the outfit",
+                "vi": "bộ com-lê; ở đây: bộ trang phục"
+              }
+            ],
+            [
+              "Ça roule ?",
+              {
+                "en": "informal “all good?”",
+                "vi": "“ổn cả chứ?” (thân mật)"
+              }
+            ],
+            [
+              "Il paraît que…",
+              {
+                "en": "It seems that…, word has it that…",
+                "vi": "Nghe nói là…"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w34d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "register",
+            "prompt": {
+              "en": "What is the exam’s « quiet weapon »?",
+              "vi": "« Vũ khí thầm lặng » của kỳ thi là gì?"
+            },
+            "options": [
+              "Register — choosing the right outfit",
+              "Speed",
+              "Long words"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le registre: formal for the exam, informal for friends.",
+              "vi": "mức trang trọng: trang trọng cho kỳ thi, thân mật cho bạn bè."
+            },
+            "optionsVi": [
+              "Mức trang trọng — chọn đúng bộ trang phục",
+              "Tốc độ",
+              "Từ ngữ dài"
+            ]
+          }
+        },
+        {
+          "id": "w34d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "register",
+            "prompt": {
+              "en": "In the oral, you say vous…",
+              "vi": "Ở bài thi nói, bạn xưng vous…"
+            },
+            "options": [
+              "only at the start",
+              "if the examiner is old",
+              "from the first word to the last"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "du premier au dernier mot.",
+              "vi": "từ từ đầu tiên đến từ cuối cùng."
+            },
+            "optionsVi": [
+              "chỉ lúc mở đầu",
+              "nếu giám khảo lớn tuổi",
+              "từ từ đầu tiên đến từ cuối cùng"
+            ]
+          }
+        },
+        {
+          "id": "w34d01-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "register",
+            "prompt": {
+              "en": "Who may open the door to tu at work?",
+              "vi": "Ai được mở cánh cửa sang tu ở nơi làm việc?"
+            },
+            "options": [
+              "The newest colleague",
+              "Nobody",
+              "The boss"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "c’est le chef qui ouvre la porte.",
+              "vi": "chính sếp là người mở cánh cửa."
+            },
+            "optionsVi": [
+              "Đồng nghiệp mới nhất",
+              "Không ai cả",
+              "Sếp"
+            ]
+          }
+        },
+        {
+          "id": "w34d01-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "exams",
+            "prompt": {
+              "en": "The week’s programme, selon Mme Dubois:",
+              "vi": "Chương trình của tuần, theo cô Dubois:"
+            },
+            "options": [
+              "Written Wednesday, oral next week — then ice creams",
+              "Oral Wednesday, written next week",
+              "No exam at all"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "mercredi l’écrit, la semaine prochaine l’oral… et les glaces du contrat.",
+              "vi": "thứ tư thi viết, tuần sau thi nói… và kem của giao kèo."
+            },
+            "optionsVi": [
+              "Thi viết thứ tư, thi nói tuần sau — rồi đến kem",
+              "Thi nói thứ tư, thi viết tuần sau",
+              "Không có kỳ thi nào"
+            ]
+          }
+        },
+        {
+          "id": "w34d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Votre français a deux costumes : le familier et le formel."
+            ],
+            "explanation": {
+              "en": "The week in one sentence.",
+              "vi": "Cả tuần trong một câu."
+            },
+            "audio": "Votre français a deux costumes : le familier et le formel.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w34d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-register-pairs"
+      ],
+      "title": {
+        "en": "Writing and speaking: change the outfit",
+        "vi": "Viết và nói: thay trang phục"
+      },
+      "steps": [
+        {
+          "id": "w34d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write the same request twice (two or three sentences each): ask a friend to help you move a table (informal — tu, salut), then ask your boss for help with a file (formal — vous, bonjour, je voudrais).",
+            "vi": "Viết cùng một lời nhờ hai lần (mỗi lần hai hoặc ba câu): nhờ một người bạn giúp chuyển cái bàn (thân mật — tu, salut), rồi xin sếp giúp về một hồ sơ (trang trọng — vous, bonjour, je voudrais)."
+          },
+          "model": "Salut Hugo ! Tu peux m’aider avec ma table samedi ? Elle est très lourde — je t’offre une pizza après ! — Bonjour madame. Je voudrais dix minutes pour le dossier Garnier, s’il vous plaît. Est-ce que vous pouvez m’aider cet après-midi ? Je vous remercie.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(salut|tu peux|tu veux)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "The informal outfit.",
+                "vi": "Đã có bộ trang phục thân mật."
+              },
+              "miss": {
+                "en": "Start informal: Salut… tu peux… ?",
+                "vi": "Bắt đầu thân mật: Salut… tu peux… ?"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(je voudrais|vous pouvez|votre aide)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "The formal outfit.",
+                "vi": "Đã có bộ trang phục trang trọng."
+              },
+              "miss": {
+                "en": "Then formal: Bonjour madame, je voudrais…",
+                "vi": "Rồi trang trọng: Bonjour madame, je voudrais…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(s[’\\x27]il vous plaît|je vous remercie)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "Formal politeness.",
+                "vi": "Đã có phép lịch sự trang trọng."
+              },
+              "miss": {
+                "en": "Add s’il vous plaît or je vous remercie.",
+                "vi": "Thêm s’il vous plaît hoặc je vous remercie."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Same request, two registers.",
+              "vi": "Cùng một lời nhờ, hai mức trang trọng."
+            },
+            {
+              "en": "tu in the first, vous in the second.",
+              "vi": "tu ở phần đầu, vous ở phần sau."
+            }
+          ]
+        },
+        {
+          "id": "w34d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Say both versions aloud — hear your voice change outfits.",
+            "vi": "Nói to cả hai phiên bản — nghe giọng bạn thay trang phục."
+          },
+          "question": "Alors, la même demande en deux costumes ?",
+          "reference": "Version amis : Salut ! Tu peux m’aider cinq minutes ? Merci, tu es un champion ! Version travail : Bonjour madame. Est-ce que vous auriez cinq minutes pour m’aider, s’il vous plaît ? Je vous remercie beaucoup."
+        }
+      ]
+    },
+    {
+      "id": "w34d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-register-map"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w34d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "register",
+            "prompt": {
+              "en": "Au marché, à une vendeuse que vous ne connaissez pas :",
+              "vi": "Ở chợ, với một người bán hàng bạn không quen:"
+            },
+            "options": [
+              "Salut, je veux des fraises !",
+              "Bonjour madame, je voudrais des fraises, s’il vous plaît.",
+              "Des fraises !"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Stranger + shop = formal outfit.",
+              "vi": "Người lạ + cửa hàng = bộ trang phục trang trọng."
+            }
+          }
+        },
+        {
+          "id": "w34d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "register",
+            "prompt": {
+              "en": "Complete with the informal twin of « le travail » : Après le ___, on va au parc !",
+              "vi": "Hoàn thành với từ sinh đôi thân mật của « le travail »: Après le ___, on va au parc !"
+            },
+            "accepted": [
+              "boulot"
+            ],
+            "explanation": {
+              "en": "le boulot — with friends only.",
+              "vi": "le boulot — chỉ với bạn bè."
+            },
+            "frame": "Après le ___, on va au parc !"
+          }
+        },
+        {
+          "id": "w34d01-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Review from week 33: Le registre est la chose … l’examinateur se souvient.",
+              "vi": "Ôn tuần 33: Le registre est la chose … giám khảo nhớ đến."
+            },
+            "options": [
+              "que",
+              "dont",
+              "qui"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "se souvenir de → dont.",
+              "vi": "se souvenir de → dont."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

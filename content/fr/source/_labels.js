@@ -116,6 +116,9 @@ module.exports = {
     emotions: L('Feelings and emotions', 'Cảm xúc'),
     education: L('Education and learning', 'Giáo dục và việc học'),
     explaining: L('Explaining and defining', 'Giải thích và định nghĩa'),
+    register: L('Register: formal and informal', 'Mức trang trọng: trang trọng và thân mật'),
+    work: L('Work and professional life', 'Công việc và đời sống nghề nghiệp'),
+    correspondence: L('Letters and emails', 'Thư và email'),
   },
   pos: {
     determiner: L('determiner', 'từ hạn định'), verb: L('verb', 'động từ'), pronoun: L('pronoun', 'đại từ'),

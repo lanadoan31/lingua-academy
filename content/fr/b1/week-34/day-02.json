@@ -1,0 +1,964 @@
+{
+  "id": "fr-b1-w34-d02",
+  "language": "fr",
+  "level": "b1",
+  "week": 34,
+  "day": 2,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "intérêt and amical (untaught) rewritten; the t'as/t'es reduction taught as hear-it-don't-write-it with an explicit exam warning. Timeline kept honest: the interview for Linh's July cover runs Tuesday because the leave was agreed verbally weeks before — the written request follows Thursday (day 4), the French order of things. New one-scene character Camille Roche (allow-listed)."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Hearing the outfit: tu or vous?",
+    "vi": "Nghe ra bộ trang phục: tu hay vous?"
+  },
+  "prerequisites": [
+    "fr-b1-w34-d01"
+  ],
+  "outcomes": [
+    {
+      "id": "o-hear-register",
+      "en": "Hear in two seconds whether speech is formal or informal: tu/vous forms, salut/bonjour, word choice.",
+      "vi": "Nghe trong hai giây xem lời nói trang trọng hay thân mật: dạng tu/vous, salut/bonjour, cách chọn từ."
+    },
+    {
+      "id": "o-vous-liaisons",
+      "en": "Pronounce the formal liaisons cleanly: vous êtes [vu.zɛt], vous avez [vu.za.ve], vous attendez.",
+      "vi": "Phát âm sạch các âm nối trang trọng: vous êtes [vu.zɛt], vous avez [vu.za.ve], vous attendez."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-entretien",
+      "fr": "entretien",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "entretiens",
+      "ipa": "ɑ̃.tʁə.tjɛ̃",
+      "en": "interview (for a job); formal talk",
+      "vi": "cuộc phỏng vấn; buổi trao đổi",
+      "ex": {
+        "fr": "Ce matin, Mme Petit a un entretien avec une candidate.",
+        "en": "This morning, Mme Petit has an interview with a candidate.",
+        "vi": "Sáng nay, bà Petit có một cuộc phỏng vấn với một ứng viên."
+      },
+      "note": null
+    },
+    {
+      "id": "v-conge",
+      "fr": "congé",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "congés",
+      "ipa": "kɔ̃.ʒe",
+      "en": "leave, time off",
+      "vi": "kỳ nghỉ phép",
+      "ex": {
+        "fr": "Linh voudrait un congé en juillet pour aller à Hanoï.",
+        "en": "Linh would like leave in July to go to Hanoi.",
+        "vi": "Linh muốn xin nghỉ phép tháng bảy để về Hà Nội."
+      },
+      "note": {
+        "en": "un jour de congé = a day off; les congés d’été = the summer holidays (work).",
+        "vi": "un jour de congé = một ngày nghỉ; les congés d’été = kỳ nghỉ hè (của người đi làm)."
+      }
+    },
+    {
+      "id": "v-offre",
+      "fr": "offre",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "offres",
+      "ipa": "ɔfʁ",
+      "en": "offer",
+      "vi": "lời đề nghị, tin tuyển dụng",
+      "ex": {
+        "fr": "L’offre d’emploi demande deux langues — le français et l’anglais.",
+        "en": "The job offer asks for two languages — French and English.",
+        "vi": "Tin tuyển dụng yêu cầu hai ngôn ngữ — tiếng Pháp và tiếng Anh."
+      },
+      "note": {
+        "en": "The noun of offrir (week 21).",
+        "vi": "Danh từ của offrir (tuần 21)."
+      }
+    },
+    {
+      "id": "v-embaucher",
+      "fr": "embaucher",
+      "pos": "verb",
+      "ipa": "ɑ̃.bo.ʃe",
+      "en": "to hire",
+      "vi": "tuyển dụng",
+      "ex": {
+        "fr": "Le bureau embauche une stagiaire pour l’été.",
+        "en": "The office is hiring an intern for the summer.",
+        "vi": "Văn phòng tuyển một thực tập sinh cho mùa hè."
+      },
+      "note": null
+    },
+    {
+      "id": "v-poste-emploi",
+      "fr": "poste",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "postes",
+      "ipa": "pɔst",
+      "en": "position, post (job)",
+      "vi": "vị trí (công việc)",
+      "ex": {
+        "fr": "LE poste est un travail ; LA poste vend des timbres (semaine 9) !",
+        "en": "LE poste is a job; LA poste sells stamps (week 9)!",
+        "vi": "LE poste là một công việc; còn LA poste thì bán tem (tuần 9)!"
+      },
+      "note": {
+        "en": "Gender twins: le poste (job) vs la poste (post office).",
+        "vi": "Cặp sinh đôi khác giống: le poste (công việc) và la poste (bưu điện)."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w34d02-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-hear-register"
+      ],
+      "title": {
+        "en": "New words: hiring season",
+        "vi": "Từ mới: mùa tuyển dụng"
+      },
+      "words": [
+        "v-entretien",
+        "v-conge",
+        "v-offre",
+        "v-embaucher",
+        "v-poste-emploi"
+      ],
+      "steps": [
+        {
+          "id": "w34d02-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "work",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "l’entretien",
+                {
+                  "en": "the job interview",
+                  "vi": "cuộc phỏng vấn"
+                }
+              ],
+              [
+                "le congé",
+                {
+                  "en": "leave, time off",
+                  "vi": "kỳ nghỉ phép"
+                }
+              ],
+              [
+                "l’offre",
+                {
+                  "en": "the offer",
+                  "vi": "lời đề nghị"
+                }
+              ],
+              [
+                "embaucher",
+                {
+                  "en": "to hire",
+                  "vi": "tuyển dụng"
+                }
+              ],
+              [
+                "le poste",
+                {
+                  "en": "the position",
+                  "vi": "vị trí công việc"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w34d02-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "work",
+            "prompt": {
+              "en": "Avant d’embaucher quelqu’un, une entreprise organise…",
+              "vi": "Trước khi tuyển ai đó, công ty tổ chức…"
+            },
+            "options": [
+              "un congé",
+              "un entretien",
+              "une fête"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "un entretien — the formal conversation.",
+              "vi": "un entretien — cuộc trò chuyện trang trọng."
+            }
+          }
+        },
+        {
+          "id": "w34d02-v-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "work",
+            "prompt": {
+              "en": "« Je cherche un travail » — je lis les … d’emploi.",
+              "vi": "« Tôi tìm việc » — tôi đọc các … việc làm."
+            },
+            "options": [
+              "offres",
+              "postes",
+              "congés"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "les offres d’emploi — the job ads.",
+              "vi": "les offres d’emploi — tin tuyển dụng."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w34d02-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-hear-register"
+      ],
+      "title": {
+        "en": "Grammar for the ear: the register signals",
+        "vi": "Ngữ pháp cho đôi tai: tín hiệu mức trang trọng"
+      },
+      "grammarTopic": {
+        "id": "g-hear-register",
+        "level": "b1",
+        "title": {
+          "en": "Hearing formal vs informal French",
+          "vi": "Nghe tiếng Pháp trang trọng và thân mật"
+        }
+      },
+      "steps": [
+        {
+          "id": "w34d02-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Three signals in the first two seconds",
+            "vi": "Ba tín hiệu trong hai giây đầu"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Signal",
+                  "vi": "Tín hiệu"
+                },
+                {
+                  "en": "Informal",
+                  "vi": "Thân mật"
+                },
+                {
+                  "en": "Formal",
+                  "vi": "Trang trọng"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "the greeting",
+                    "vi": "lời chào"
+                  },
+                  "Salut ! Coucou !",
+                  "Bonjour madame / monsieur."
+                ],
+                [
+                  {
+                    "en": "the pronoun and its verb",
+                    "vi": "đại từ và động từ của nó"
+                  },
+                  "tu peux, tu es, t’as*",
+                  "vous pouvez, vous êtes"
+                ],
+                [
+                  {
+                    "en": "the words",
+                    "vi": "từ ngữ"
+                  },
+                  "le boulot, un truc, super",
+                  "le travail, une chose, très bien"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "*In fast informal speech, tu as often becomes t’as [ta] and tu es becomes t’es [tɛ] — hear it, understand it, but don’t write it in the exam. Formal French keeps every syllable: vous êtes [vu.zɛt], with its liaison z.",
+                "vi": "*Trong lời nói thân mật nhanh, tu as thường thành t’as [ta] và tu es thành t’es [tɛ] — hãy nghe và hiểu, nhưng đừng viết vậy trong bài thi. Tiếng Pháp trang trọng giữ đủ mọi âm tiết: vous êtes [vu.zɛt], với âm nối z."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w34d02-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "register",
+            "prompt": {
+              "en": "« T’as cinq minutes ? » — this is…",
+              "vi": "« T’as cinq minutes ? » — đây là…"
+            },
+            "options": [
+              "formal",
+              "fast informal speech for tu as",
+              "a mistake, never said"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "t’as [ta] — heard everywhere between friends, written nowhere formal.",
+              "vi": "t’as [ta] — nghe khắp nơi giữa bạn bè, không viết ở chỗ trang trọng."
+            },
+            "optionsVi": [
+              "trang trọng",
+              "lời nói thân mật nhanh của tu as",
+              "một lỗi sai, không ai nói vậy"
+            ]
+          }
+        },
+        {
+          "id": "w34d02-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "register",
+            "prompt": {
+              "en": "Which opening fits a job interview?",
+              "vi": "Lời mở đầu nào hợp với cuộc phỏng vấn?"
+            },
+            "options": [
+              "Coucou ! C’est moi !",
+              "Salut, ça roule ?",
+              "Bonjour madame, merci pour votre temps."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Formal greeting + vous + a full sentence.",
+              "vi": "Lời chào trang trọng + vous + một câu đầy đủ."
+            }
+          }
+        },
+        {
+          "id": "w34d02-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "register",
+            "prompt": {
+              "en": "Formal twin: « T’es libre demain ? » → « Est-ce que vous ___ libre demain ? »",
+              "vi": "Cặp trang trọng: « T’es libre demain ? » → « Est-ce que vous ___ libre demain ? »"
+            },
+            "accepted": [
+              "êtes"
+            ],
+            "explanation": {
+              "en": "vous êtes [vu.zɛt] — the liaison z is part of the outfit.",
+              "vi": "vous êtes [vu.zɛt] — âm nối z là một phần của bộ trang phục."
+            },
+            "frame": "Est-ce que vous ___ libre demain ?"
+          }
+        },
+        {
+          "id": "w34d02-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "register",
+            "prompt": {
+              "en": "In « vous attendez », the liaison sounds like…",
+              "vi": "Trong « vous attendez », âm nối nghe như…"
+            },
+            "options": [
+              "[vu.a.tɑ̃.de]",
+              "[vu.za.tɑ̃.de]",
+              "[vus.a.tɑ̃.de]"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "vous + vowel → [z] liaison.",
+              "vi": "vous + nguyên âm → âm nối [z]."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w34d02-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 15,
+        "60": 20
+      },
+      "outcomes": [
+        "o-hear-register"
+      ],
+      "title": {
+        "en": "Listening: the interview next door",
+        "vi": "Nghe: cuộc phỏng vấn ở phòng bên"
+      },
+      "steps": [
+        {
+          "id": "w34d02-l-a1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "register",
+            "prompt": {
+              "en": "Listen. Formal or informal?",
+              "vi": "Nghe. Trang trọng hay thân mật?"
+            },
+            "options": [
+              "Formal",
+              "Informal"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Bonjour madame + vous: the formal outfit.",
+              "vi": "Bonjour madame + vous: bộ trang phục trang trọng."
+            },
+            "audio": "Bonjour madame, est-ce que vous avez un moment pour moi ?",
+            "optionsVi": [
+              "Trang trọng",
+              "Thân mật"
+            ]
+          }
+        },
+        {
+          "id": "w34d02-l-a2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "register",
+            "prompt": {
+              "en": "Listen. Formal or informal?",
+              "vi": "Nghe. Trang trọng hay thân mật?"
+            },
+            "options": [
+              "Formal",
+              "Informal"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Salut + tu + boulot: jeans.",
+              "vi": "Salut + tu + boulot: quần jean."
+            },
+            "audio": "Salut ! Alors, ce nouveau boulot, ça va ?",
+            "optionsVi": [
+              "Trang trọng",
+              "Thân mật"
+            ]
+          }
+        },
+        {
+          "id": "w34d02-l-a3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "register",
+            "prompt": {
+              "en": "Listen. Which form do you hear?",
+              "vi": "Nghe. Bạn nghe thấy dạng nào?"
+            },
+            "options": [
+              "tu es",
+              "t’es",
+              "vous êtes"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "[vu.zɛt] — the z liaison gives it away.",
+              "vi": "[vu.zɛt] — âm nối z tiết lộ tất cả."
+            },
+            "audio": "Vous êtes la candidate pour le poste d’été ?"
+          }
+        },
+        {
+          "id": "w34d02-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "L’entretien du mardi matin",
+            "vi": "Cuộc phỏng vấn sáng thứ ba"
+          },
+          "context": {
+            "en": "Tuesday 15 June, at the office. The office is hiring a summer intern to cover July, and Linh — the eve of her exam — listens to formal French at work.",
+            "vi": "Thứ ba, ngày 15 tháng sáu, ở văn phòng. Văn phòng tuyển một thực tập sinh mùa hè cho tháng bảy, và Linh — trước ngày thi — lắng nghe tiếng Pháp trang trọng trong công việc."
+          },
+          "lines": [
+            {
+              "sp": "Mme Petit",
+              "fr": "Bonjour madame, merci d’être venue. Vous êtes étudiante en informatique, c’est bien ça ? Asseyez-vous, je vous en prie.",
+              "en": "Good morning, thank you for coming. You are a computer-science student, is that right? Please, have a seat.",
+              "vi": "Chào chị, cảm ơn chị đã đến. Chị là sinh viên tin học, đúng không ạ? Mời chị ngồi."
+            },
+            {
+              "sp": "La candidate",
+              "fr": "Bonjour madame, merci pour votre temps. Oui, et je cherche un poste pour l’été — votre offre demande l’anglais, et je parle aussi l’espagnol.",
+              "en": "Good morning, thank you for your time. Yes, and I am looking for a summer position — your offer asks for English, and I also speak Spanish.",
+              "vi": "Chào bà, cảm ơn bà đã dành thời gian. Vâng, em đang tìm một vị trí cho mùa hè — tin tuyển dụng của bà yêu cầu tiếng Anh, và em còn nói được tiếng Tây Ban Nha."
+            },
+            {
+              "sp": "Mme Petit",
+              "fr": "Très bien. Notre stagiaire, Linh, prend ses congés en juillet. Nous embauchons donc pour un mois : les e-mails, le téléphone, les dossiers. Est-ce que vous avez des questions ?",
+              "en": "Very good. Our intern, Linh, takes her leave in July. So we are hiring for one month: emails, the phone, the files. Do you have any questions?",
+              "vi": "Rất tốt. Thực tập sinh của chúng tôi, Linh, nghỉ phép tháng bảy. Vì vậy chúng tôi tuyển trong một tháng: email, điện thoại, hồ sơ. Chị có câu hỏi nào không?"
+            },
+            {
+              "sp": "La candidate",
+              "fr": "Une seule : qui va m’expliquer le travail ? — Linh, justement. C’est la personne dont les messages sont les plus clairs du bureau. Elle vous apprendra tout la dernière semaine de juin.",
+              "en": "Just one: who will explain the work to me? — Linh, as it happens. She is the person whose messages are the clearest in the office. She will teach you everything in the last week of June.",
+              "vi": "Chỉ một câu: ai sẽ giải thích công việc cho em ạ? — Chính là Linh. Đó là người mà tin nhắn của cô ấy rõ ràng nhất văn phòng. Cô ấy sẽ chỉ cho chị mọi thứ trong tuần cuối tháng sáu."
+            },
+            {
+              "sp": "Mme Petit",
+              "fr": "Nous vous écrirons cette semaine. Merci beaucoup, madame — bonne journée !",
+              "en": "We will write to you this week. Thank you very much — have a good day!",
+              "vi": "Chúng tôi sẽ viết thư cho chị trong tuần này. Cảm ơn chị rất nhiều — chúc một ngày tốt lành!"
+            }
+          ],
+          "glossary": [
+            [
+              "Asseyez-vous, je vous en prie.",
+              {
+                "en": "Please, have a seat — very formal politeness.",
+                "vi": "Mời ngồi — phép lịch sự rất trang trọng."
+              }
+            ],
+            [
+              "justement",
+              {
+                "en": "as it happens, precisely",
+                "vi": "vừa hay, chính là"
+              }
+            ],
+            [
+              "clair / claire",
+              {
+                "en": "clear",
+                "vi": "rõ ràng"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w34d02-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "work",
+            "prompt": {
+              "en": "Why is the office hiring?",
+              "vi": "Vì sao văn phòng tuyển người?"
+            },
+            "options": [
+              "Linh takes her July leave — one month to cover",
+              "Mme Petit is leaving",
+              "The office is growing"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "notre stagiaire prend ses congés en juillet.",
+              "vi": "thực tập sinh của chúng tôi nghỉ phép tháng bảy."
+            },
+            "optionsVi": [
+              "Linh nghỉ phép tháng bảy — cần người thay một tháng",
+              "Bà Petit sắp nghỉ",
+              "Văn phòng mở rộng"
+            ]
+          }
+        },
+        {
+          "id": "w34d02-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "register",
+            "prompt": {
+              "en": "Both women use…",
+              "vi": "Cả hai người phụ nữ dùng…"
+            },
+            "options": [
+              "tu",
+              "vous",
+              "first names"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "An interview is a vous ceremony, both ways.",
+              "vi": "Phỏng vấn là một nghi thức vous, cả hai chiều."
+            },
+            "optionsVi": [
+              "tu",
+              "vous",
+              "tên riêng"
+            ]
+          }
+        },
+        {
+          "id": "w34d02-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "work",
+            "prompt": {
+              "en": "Who will teach the new intern the job?",
+              "vi": "Ai sẽ chỉ việc cho thực tập sinh mới?"
+            },
+            "options": [
+              "Mme Petit",
+              "Thomas",
+              "Linh, in the last week of June"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Elle vous apprendra tout la dernière semaine de juin.",
+              "vi": "Cô ấy sẽ chỉ mọi thứ trong tuần cuối tháng sáu."
+            },
+            "optionsVi": [
+              "Bà Petit",
+              "Thomas",
+              "Linh, trong tuần cuối tháng sáu"
+            ]
+          }
+        },
+        {
+          "id": "w34d02-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "relatives",
+            "prompt": {
+              "en": "« la personne dont les messages sont les plus clairs » — whose messages?",
+              "vi": "« la personne dont les messages sont les plus clairs » — tin nhắn của ai?"
+            },
+            "options": [
+              "Linh’s",
+              "The candidate’s",
+              "Thomas’s"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "dont les messages = Linh’s messages — her week-30 title lives on.",
+              "vi": "dont les messages = tin nhắn của Linh — danh hiệu tuần 30 của cô ấy vẫn sống."
+            },
+            "optionsVi": [
+              "Của Linh",
+              "Của ứng viên",
+              "Của Thomas"
+            ]
+          }
+        },
+        {
+          "id": "w34d02-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Bonjour madame, merci pour votre temps."
+            ],
+            "explanation": {
+              "en": "The interview’s first sentence — learn it by heart.",
+              "vi": "Câu đầu tiên của buổi phỏng vấn — hãy học thuộc lòng."
+            },
+            "audio": "Bonjour madame, merci pour votre temps.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w34d02-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-vous-liaisons"
+      ],
+      "title": {
+        "en": "Pronunciation: the formal liaisons",
+        "vi": "Phát âm: những âm nối trang trọng"
+      },
+      "steps": [
+        {
+          "id": "w34d02-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "The z of respect",
+            "vi": "Âm z của sự tôn trọng"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Formal French loves its liaisons. Say each one three times, slowly: vous êtes [vu.zɛt] · vous avez [vu.za.ve] · vous attendez [vu.za.tɑ̃.de] · je vous en prie [ʒə.vu.zɑ̃.pʁi]. Then the pair: t’es là ? [tɛ.la] (jeans) vs vous êtes là ? [vu.zɛt.la] (the Sunday shirt).",
+                "vi": "Tiếng Pháp trang trọng rất yêu các âm nối. Đọc mỗi câu ba lần, chậm rãi: vous êtes [vu.zɛt] · vous avez [vu.za.ve] · vous attendez [vu.za.tɑ̃.de] · je vous en prie [ʒə.vu.zɑ̃.pʁi]. Rồi đến cặp: t’es là ? [tɛ.la] (quần jean) và vous êtes là ? [vu.zɛt.la] (áo ngày chủ nhật)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w34d02-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "register",
+            "prompt": {
+              "en": "Listen. Do you hear the liaison z?",
+              "vi": "Nghe. Bạn có nghe thấy âm nối z không?"
+            },
+            "options": [
+              "Yes — vous avez",
+              "No — tu as"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[vu.za.ve].",
+              "vi": "[vu.za.ve]."
+            },
+            "audio": "Est-ce que vous avez des questions ?"
+          }
+        },
+        {
+          "id": "w34d02-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "register",
+            "prompt": {
+              "en": "Listen. Jeans or Sunday shirt?",
+              "vi": "Nghe. Quần jean hay áo ngày chủ nhật?"
+            },
+            "options": [
+              "Jeans — informal",
+              "Sunday shirt — formal"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "je vous en prie — the most formal of welcomes.",
+              "vi": "je vous en prie — lời mời trang trọng bậc nhất."
+            },
+            "audio": "Asseyez-vous, je vous en prie.",
+            "optionsVi": [
+              "Quần jean — thân mật",
+              "Áo chủ nhật — trang trọng"
+            ]
+          }
+        },
+        {
+          "id": "w34d02-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Vous êtes la candidate pour le poste d’été."
+            ],
+            "explanation": {
+              "en": "Listen for [vu.zɛt].",
+              "vi": "Hãy nghe [vu.zɛt]."
+            },
+            "audio": "Vous êtes la candidate pour le poste d’été.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w34d02-produce",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-hear-register"
+      ],
+      "title": {
+        "en": "Speaking: your interview opening",
+        "vi": "Nói: lời mở đầu phỏng vấn của bạn"
+      },
+      "steps": [
+        {
+          "id": "w34d02-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "You arrive at an interview for a summer job. Say your opening: a formal greeting, who you are, which position you want — all in the formal outfit.",
+            "vi": "Bạn đến phỏng vấn cho một công việc mùa hè. Nói lời mở đầu: lời chào trang trọng, bạn là ai, bạn muốn vị trí nào — tất cả trong bộ trang phục trang trọng."
+          },
+          "question": "Entrez, je vous en prie. Vous êtes… ?",
+          "reference": "Bonjour madame, merci pour votre temps. Je suis étudiant en français et je cherche un poste pour l’été. J’ai lu votre offre, et ce poste est exactement ce que je cherche — est-ce que je peux vous poser deux questions sur le travail ?"
+        }
+      ]
+    },
+    {
+      "id": "w34d02-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-hear-register"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w34d02-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "work",
+            "prompt": {
+              "en": "LE poste ou LA poste ? « J’ai trouvé un ___ pour l’été. »",
+              "vi": "LE poste hay LA poste? « J’ai trouvé un ___ pour l’été. »"
+            },
+            "options": [
+              "le poste — un travail",
+              "la poste — les timbres"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "un poste = a job; la poste sells stamps.",
+              "vi": "un poste = công việc; la poste bán tem."
+            }
+          }
+        },
+        {
+          "id": "w34d02-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "register",
+            "prompt": {
+              "en": "« Coucou, t’as deux minutes ? » au chef — bonne idée ?",
+              "vi": "« Coucou, t’as deux minutes ? » với sếp — ý hay chứ?"
+            },
+            "options": [
+              "Oui, c’est sympa",
+              "Non — bonjour madame/monsieur + vous",
+              "Oui, le vendredi"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The boss gets the formal outfit until they offer tu.",
+              "vi": "Sếp nhận bộ trang phục trang trọng cho đến khi họ đề nghị tu."
+            },
+            "optionsVi": [
+              "Có, thân thiện mà",
+              "Không — bonjour madame/monsieur + vous",
+              "Có, vào thứ sáu"
+            ]
+          }
+        },
+        {
+          "id": "w34d02-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Review from week 31: Il faut que je … à l’heure demain. (être)",
+              "vi": "Ôn tuần 31: Il faut que je … đúng giờ ngày mai. (être)"
+            },
+            "options": [
+              "suis",
+              "serai",
+              "sois"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "il faut que → que je sois — tomorrow is the written exam.",
+              "vi": "il faut que → que je sois — ngày mai là bài thi viết."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

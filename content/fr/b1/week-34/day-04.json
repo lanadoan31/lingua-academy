@@ -1,0 +1,915 @@
+{
+  "id": "fr-b1-w34-d04",
+  "language": "fr",
+  "level": "b1",
+  "week": 34,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "le poste taught as the gender twin of week 9's la poste with a distinct ID (v-poste-emploi) after the build caught the duplicate; carnet-style slips avoided; the grand formula (Je vous prie d'agréer…) is recognition-only with Cordialement stated as enough at B1; the leave dates (5 July–6 August) match Linh's canon flight and return; answers rebalanced from 91%, the week's worst."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Writing the formal email: the leave request",
+    "vi": "Viết email trang trọng: thư xin nghỉ phép"
+  },
+  "prerequisites": [
+    "fr-b1-w34-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-build-formal-mail",
+      "en": "Build a formal email on the five floors: Objet, Madame/Monsieur, a clear request with vous, a formula, a signature.",
+      "vi": "Xây một email trang trọng trên năm tầng: Objet, Madame/Monsieur, lời đề nghị rõ ràng với vous, câu mẫu, chữ ký."
+    },
+    {
+      "id": "o-politeness-scale",
+      "en": "Choose the right closing: Bises → À bientôt → Cordialement → Salutations distinguées.",
+      "vi": "Chọn đúng lời kết: Bises → À bientôt → Cordialement → Salutations distinguées."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-formule",
+      "fr": "formule",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "formules",
+      "ipa": "fɔʁ.myl",
+      "en": "formula, set phrase",
+      "vi": "công thức, câu mẫu",
+      "ex": {
+        "fr": "La formule de politesse ferme la lettre comme une porte.",
+        "en": "The politeness formula closes the letter like a door.",
+        "vi": "Câu mẫu lịch sự khép lá thư lại như một cánh cửa."
+      },
+      "note": null
+    },
+    {
+      "id": "v-salutation",
+      "fr": "salutation",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "salutations",
+      "ipa": "sa.ly.ta.sjɔ̃",
+      "en": "greeting; (plural) regards",
+      "vi": "lời chào; (số nhiều) lời chào trân trọng",
+      "ex": {
+        "fr": "« Salutations distinguées » — la formule la plus habillée.",
+        "en": "“Salutations distinguées” — the most dressed-up formula.",
+        "vi": "« Salutations distinguées » — câu mẫu trang trọng bậc nhất."
+      },
+      "note": {
+        "en": "Cousin of saluer and salut (week 1).",
+        "vi": "Họ hàng của saluer và salut (tuần 1)."
+      }
+    },
+    {
+      "id": "v-destinataire",
+      "fr": "destinataire",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "destinataires",
+      "ipa": "dɛs.ti.na.tɛʁ",
+      "en": "recipient, addressee",
+      "vi": "người nhận",
+      "ex": {
+        "fr": "Avant d’envoyer, vérifie le destinataire — bonne personne, bon registre !",
+        "en": "Before sending, check the recipient — right person, right register!",
+        "vi": "Trước khi gửi, hãy kiểm tra người nhận — đúng người, đúng mức trang trọng!"
+      },
+      "note": {
+        "en": "le or la destinataire — same form for both.",
+        "vi": "le hoặc la destinataire — cùng một dạng cho cả hai giống."
+      }
+    },
+    {
+      "id": "v-piecejointe",
+      "fr": "pièce jointe",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "pièces jointes",
+      "ipa": "pjɛs ʒwɛ̃t",
+      "en": "attachment (email)",
+      "vi": "tệp đính kèm",
+      "ex": {
+        "fr": "Mon CV est en pièce jointe.",
+        "en": "My CV is attached.",
+        "vi": "CV của tôi ở trong tệp đính kèm."
+      },
+      "note": {
+        "en": "pièce was the coin of week 16 — here, the “piece” joined to an email.",
+        "vi": "pièce từng là đồng xu của tuần 16 — ở đây là “mảnh” được đính vào email."
+      }
+    },
+    {
+      "id": "v-recevoir",
+      "fr": "recevoir",
+      "pos": "verb",
+      "ipa": "ʁə.sə.vwaʁ",
+      "en": "to receive",
+      "vi": "nhận",
+      "ex": {
+        "fr": "Vous recevrez notre réponse avant vendredi.",
+        "en": "You will receive our answer before Friday.",
+        "vi": "Ông/bà sẽ nhận được câu trả lời của chúng tôi trước thứ sáu."
+      },
+      "note": {
+        "en": "Irregular: je reçois, nous recevons, ils reçoivent; past participle reçu.",
+        "vi": "Bất quy tắc: je reçois, nous recevons, ils reçoivent; quá khứ phân từ reçu."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w34d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-build-formal-mail"
+      ],
+      "title": {
+        "en": "New words: the email machine",
+        "vi": "Từ mới: cỗ máy email"
+      },
+      "words": [
+        "v-formule",
+        "v-salutation",
+        "v-destinataire",
+        "v-piecejointe",
+        "v-recevoir"
+      ],
+      "steps": [
+        {
+          "id": "w34d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "correspondence",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "la formule",
+                {
+                  "en": "the set phrase",
+                  "vi": "câu mẫu"
+                }
+              ],
+              [
+                "les salutations",
+                {
+                  "en": "regards",
+                  "vi": "lời chào trân trọng"
+                }
+              ],
+              [
+                "le destinataire",
+                {
+                  "en": "the recipient",
+                  "vi": "người nhận"
+                }
+              ],
+              [
+                "la pièce jointe",
+                {
+                  "en": "the attachment",
+                  "vi": "tệp đính kèm"
+                }
+              ],
+              [
+                "recevoir",
+                {
+                  "en": "to receive",
+                  "vi": "nhận"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w34d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "correspondence",
+            "prompt": {
+              "en": "Mon CV est… — où ?",
+              "vi": "CV của tôi ở… — đâu?"
+            },
+            "options": [
+              "en pièce jointe",
+              "en salutation",
+              "en formule"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "en pièce jointe — attached.",
+              "vi": "en pièce jointe — đính kèm."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w34d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 13,
+        "60": 17
+      },
+      "outcomes": [
+        "o-build-formal-mail",
+        "o-politeness-scale"
+      ],
+      "title": {
+        "en": "Grammar: the five floors and the closing ladder",
+        "vi": "Ngữ pháp: năm tầng và chiếc thang lời kết"
+      },
+      "grammarTopic": {
+        "id": "g-formal-mail-build",
+        "level": "b1",
+        "title": {
+          "en": "Writing professional correspondence",
+          "vi": "Viết thư tín công việc"
+        }
+      },
+      "steps": [
+        {
+          "id": "w34d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Build from floor one",
+            "vi": "Xây từ tầng một"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "Yesterday you read the five floors; today you build them. One floor at a time: Objet (three to six words, no verb needed) → Madame, / Monsieur, (with the comma) → the body: say WHY in one sentence, ASK in one sentence, THANK in one sentence → the closing formula → your full name.",
+                "vi": "Hôm qua bạn đã đọc năm tầng; hôm nay bạn xây chúng. Từng tầng một: Objet (ba đến sáu từ, không cần động từ) → Madame, / Monsieur, (kèm dấu phẩy) → phần thân: nói LÝ DO trong một câu, ĐỀ NGHỊ trong một câu, CẢM ƠN trong một câu → câu mẫu kết → họ tên đầy đủ."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Closing",
+                  "vi": "Lời kết"
+                },
+                {
+                  "en": "Outfit",
+                  "vi": "Trang phục"
+                },
+                {
+                  "en": "For whom",
+                  "vi": "Dành cho ai"
+                }
+              ],
+              "rows": [
+                [
+                  "Bises / À plus !",
+                  {
+                    "en": "jeans",
+                    "vi": "quần jean"
+                  },
+                  {
+                    "en": "friends and family",
+                    "vi": "bạn bè và gia đình"
+                  }
+                ],
+                [
+                  "À bientôt,",
+                  {
+                    "en": "a nice shirt",
+                    "vi": "áo sơ mi đẹp"
+                  },
+                  {
+                    "en": "people you know a little",
+                    "vi": "người quen sơ"
+                  }
+                ],
+                [
+                  "Cordialement,",
+                  {
+                    "en": "the work suit",
+                    "vi": "bộ đồ công sở"
+                  },
+                  {
+                    "en": "everyday professional emails",
+                    "vi": "email công việc hằng ngày"
+                  }
+                ],
+                [
+                  "Je vous prie d’agréer, Madame, mes salutations distinguées.",
+                  {
+                    "en": "the grand ceremony suit",
+                    "vi": "bộ lễ phục"
+                  },
+                  {
+                    "en": "official letters (recognise it; Cordialement is enough at B1)",
+                    "vi": "thư chính thức (nhận ra là đủ; ở B1 dùng Cordialement)"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Objet : Bonjour !",
+                  "Objet : demande de congé — juillet",
+                  {
+                    "en": "The subject line names the content, it does not greet.",
+                    "vi": "Dòng tiêu đề nêu nội dung, không chào hỏi."
+                  }
+                ],
+                [
+                  "Madame Petit, je veux mes vacances.",
+                  "Madame, je voudrais vous demander un congé.",
+                  {
+                    "en": "No family name after Madame in a letter; and the conditional dresses the request.",
+                    "vi": "Không ghi họ sau Madame trong thư; và thức điều kiện khoác áo cho lời đề nghị."
+                  }
+                ],
+                [
+                  "Cordialement, à plus !",
+                  "Cordialement,",
+                  {
+                    "en": "One closing, one register — never both outfits at once.",
+                    "vi": "Một lời kết, một mức trang trọng — không bao giờ mặc cả hai bộ cùng lúc."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w34d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "correspondence",
+            "prompt": {
+              "en": "The best Objet for a leave request:",
+              "vi": "Objet hay nhất cho thư xin nghỉ phép:"
+            },
+            "options": [
+              "Objet : demande de congé — juillet",
+              "Objet : bonjour madame !",
+              "Objet : c’est moi, Linh"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Content, not greeting: three to six words.",
+              "vi": "Nội dung, không phải lời chào: ba đến sáu từ."
+            }
+          }
+        },
+        {
+          "id": "w34d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "correspondence",
+            "prompt": {
+              "en": "In a letter, after « Madame, » comes…",
+              "vi": "Trong thư, sau « Madame, » là…"
+            },
+            "options": [
+              "her family name",
+              "your signature",
+              "the body of the letter"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Madame, alone — then the body.",
+              "vi": "Chỉ Madame, — rồi đến phần thân."
+            },
+            "optionsVi": [
+              "họ của bà ấy",
+              "chữ ký của bạn",
+              "phần thân của thư"
+            ]
+          }
+        },
+        {
+          "id": "w34d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "correspondence",
+            "prompt": {
+              "en": "For an everyday work email, the right closing is…",
+              "vi": "Với email công việc hằng ngày, lời kết đúng là…"
+            },
+            "options": [
+              "Bises",
+              "Cordialement,",
+              "Je vous prie d’agréer, Madame, mes salutations distinguées."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The grand formula is for official letters; Cordialement does the daily work.",
+              "vi": "Công thức lễ phục dành cho thư chính thức; Cordialement lo việc hằng ngày."
+            }
+          }
+        },
+        {
+          "id": "w34d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "correspondence",
+            "prompt": {
+              "en": "Dress the request: « Je veux un congé » → « Je ___ vous demander un congé. »",
+              "vi": "Khoác áo cho lời đề nghị: « Je veux un congé » → « Je ___ vous demander un congé. »"
+            },
+            "accepted": [
+              "voudrais"
+            ],
+            "explanation": {
+              "en": "je voudrais + infinitive — the formal request.",
+              "vi": "je voudrais + nguyên mẫu — lời đề nghị trang trọng."
+            },
+            "frame": "Je ___ vous demander un congé."
+          }
+        },
+        {
+          "id": "w34d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "correspondence",
+            "prompt": {
+              "en": "Put the floors in order (top to bottom).",
+              "vi": "Sắp xếp các tầng theo thứ tự (trên xuống dưới)."
+            },
+            "tokens": [
+              "la demande",
+              "Cordialement",
+              "Objet",
+              "la signature",
+              "Madame"
+            ],
+            "answer": [
+              "Objet",
+              "Madame",
+              "la demande",
+              "Cordialement",
+              "la signature"
+            ],
+            "explanation": {
+              "en": "Subject → greeting → body → formula → name.",
+              "vi": "Tiêu đề → lời chào → thân → câu mẫu → tên."
+            }
+          }
+        },
+        {
+          "id": "w34d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "correspondence",
+            "prompt": {
+              "en": "« Je reste à votre disposition » lives…",
+              "vi": "« Je reste à votre disposition » nằm ở…"
+            },
+            "options": [
+              "in the subject line",
+              "at the end of the body, before the formula",
+              "after the signature"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The body’s polite last word.",
+              "vi": "Lời cuối lịch sự của phần thân."
+            },
+            "optionsVi": [
+              "ở dòng tiêu đề",
+              "cuối phần thân, trước câu mẫu",
+              "sau chữ ký"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w34d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-build-formal-mail"
+      ],
+      "title": {
+        "en": "A model to read: Linh’s request",
+        "vi": "Một bài mẫu để đọc: lá thư của Linh"
+      },
+      "steps": [
+        {
+          "id": "w34d04-r-text",
+          "kind": "reading",
+          "heading": {
+            "en": "Objet : demande de congé — du 5 juillet au 6 août",
+            "vi": "Objet : xin nghỉ phép — từ 5 tháng bảy đến 6 tháng tám"
+          },
+          "words": 94,
+          "origin": "original",
+          "intro": {
+            "en": "Thursday 17 June. The exam is behind her, and Mme Petit has known about the July trip for weeks — the interview for her cover ran on Tuesday. Now Linh puts the agreement in writing, the French way: her first formal leave request, five floors, no mistakes.",
+            "vi": "Thứ năm, ngày 17 tháng sáu. Kỳ thi viết đã ở sau lưng, và bà Petit đã biết về chuyến đi tháng bảy từ nhiều tuần — buổi phỏng vấn tìm người thay đã diễn ra hôm thứ ba. Giờ Linh viết lại thỏa thuận thành văn bản, theo kiểu Pháp: lá thư xin nghỉ phép trang trọng đầu tiên, năm tầng, không lỗi."
+          },
+          "paras": [
+            "Madame,",
+            "Comme vous le savez, ma famille habite à Hanoï et je ne l’ai pas vue depuis octobre. Je voudrais donc vous demander un congé du lundi 5 juillet au vendredi 6 août.",
+            "Avant mon départ, je préparerai tout pour la nouvelle stagiaire : je lui apprendrai le téléphone, les e-mails et les dossiers pendant la dernière semaine de juin. Vous recevrez aussi, en pièce jointe, une petite liste de mes dossiers de l’été.",
+            "Je vous remercie de votre réponse et je reste à votre disposition pour en parler quand vous voulez.",
+            "Cordialement,",
+            "Linh Nguyen"
+          ],
+          "annotations": {
+            "a-depart": {
+              "fr": "le départ",
+              "en": "the departure (week 12)",
+              "vi": "sự khởi hành (tuần 12)",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w34d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "correspondence",
+            "prompt": {
+              "en": "What does Linh ask for?",
+              "vi": "Linh xin điều gì?"
+            },
+            "options": [
+              "Leave from 5 July to 6 August",
+              "A salary",
+              "A new job"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "un congé du 5 juillet au 6 août — the Hanoi summer.",
+              "vi": "nghỉ phép từ 5 tháng bảy đến 6 tháng tám — mùa hè Hà Nội."
+            },
+            "optionsVi": [
+              "Nghỉ phép từ 5 tháng bảy đến 6 tháng tám",
+              "Tiền lương",
+              "Một công việc mới"
+            ]
+          }
+        },
+        {
+          "id": "w34d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "correspondence",
+            "prompt": {
+              "en": "What does she promise before leaving?",
+              "vi": "Cô ấy hứa gì trước khi đi?"
+            },
+            "options": [
+              "Nothing",
+              "To train the new intern and leave a list of her files",
+              "To work in August"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "je lui apprendrai… vous recevrez une liste en pièce jointe.",
+              "vi": "em sẽ chỉ việc… bà sẽ nhận một danh sách trong tệp đính kèm."
+            },
+            "optionsVi": [
+              "Không gì cả",
+              "Chỉ việc cho thực tập sinh mới và để lại danh sách hồ sơ",
+              "Làm việc trong tháng tám"
+            ]
+          }
+        },
+        {
+          "id": "w34d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "correspondence",
+            "prompt": {
+              "en": "Which floor is missing from her email?",
+              "vi": "Tầng nào thiếu trong email của cô ấy?"
+            },
+            "options": [
+              "The greeting",
+              "The signature",
+              "None — all five are there"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Objet, Madame, body, Cordialement, signature: complete.",
+              "vi": "Objet, Madame, thân, Cordialement, chữ ký: đầy đủ."
+            },
+            "optionsVi": [
+              "Lời chào",
+              "Chữ ký",
+              "Không tầng nào — đủ cả năm"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w34d04-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 13,
+        "60": 18
+      },
+      "outcomes": [
+        "o-build-formal-mail"
+      ],
+      "title": {
+        "en": "Writing: your own formal request",
+        "vi": "Viết: lá thư đề nghị trang trọng của bạn"
+      },
+      "steps": [
+        {
+          "id": "w34d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan your five floors",
+            "vi": "Lập kế hoạch năm tầng"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Floor",
+                  "vi": "Tầng"
+                },
+                {
+                  "en": "Your line",
+                  "vi": "Dòng của bạn"
+                }
+              ],
+              "rows": [
+                [
+                  "Objet :",
+                  {
+                    "en": "the request in 3–6 words",
+                    "vi": "lời đề nghị trong 3–6 từ"
+                  }
+                ],
+                [
+                  "Madame, / Monsieur,",
+                  {
+                    "en": "just the greeting and its comma",
+                    "vi": "chỉ lời chào và dấu phẩy"
+                  }
+                ],
+                [
+                  {
+                    "en": "Body: why → ask → thank",
+                    "vi": "Thân: lý do → đề nghị → cảm ơn"
+                  },
+                  "Comme…, je voudrais…, je vous remercie…"
+                ],
+                [
+                  "Cordialement,",
+                  {
+                    "en": "the work closing",
+                    "vi": "lời kết công việc"
+                  }
+                ],
+                [
+                  {
+                    "en": "Signature",
+                    "vi": "Chữ ký"
+                  },
+                  {
+                    "en": "your full name",
+                    "vi": "họ tên đầy đủ"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w34d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write a formal email (60–80 words) asking YOUR boss or school for something real: a day of leave, a change of schedule, a document. All five floors, vous throughout, one je voudrais.",
+            "vi": "Viết một email trang trọng (60–80 từ) xin sếp hoặc trường của BẠN một điều có thật: một ngày nghỉ, đổi lịch, một giấy tờ. Đủ năm tầng, vous từ đầu đến cuối, một lần je voudrais."
+          },
+          "model": "Objet : demande de congé — vendredi 2 juillet. Madame, Comme ma sœur se marie samedi 3 juillet, je voudrais vous demander un jour de congé le vendredi 2 juillet. Je préparerai mes dossiers avant jeudi soir, et ma collègue pourra répondre au téléphone. Je vous remercie de votre réponse et je reste à votre disposition. Cordialement, Marco Alvès",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])objet(?![a-zà-ÿœ])",
+              "label": {
+                "en": "Floor 1: the subject line.",
+                "vi": "Tầng 1: dòng tiêu đề."
+              },
+              "miss": {
+                "en": "Start with Objet : …",
+                "vi": "Bắt đầu bằng Objet : …"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(madame|monsieur)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "Floor 2: the greeting.",
+                "vi": "Tầng 2: lời chào."
+              },
+              "miss": {
+                "en": "Then Madame, or Monsieur,",
+                "vi": "Rồi Madame, hoặc Monsieur,"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])je voudrais(?![a-zà-ÿœ])",
+              "label": {
+                "en": "The dressed request.",
+                "vi": "Lời đề nghị đã khoác áo."
+              },
+              "miss": {
+                "en": "Ask with je voudrais…",
+                "vi": "Đề nghị với je voudrais…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(je vous remercie|merci de votre)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "The thank-you.",
+                "vi": "Lời cảm ơn."
+              },
+              "miss": {
+                "en": "Thank them: je vous remercie…",
+                "vi": "Cảm ơn: je vous remercie…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])cordialement(?![a-zà-ÿœ])",
+              "label": {
+                "en": "Floor 4: the closing.",
+                "vi": "Tầng 4: lời kết."
+              },
+              "miss": {
+                "en": "Close with Cordialement,",
+                "vi": "Kết bằng Cordialement,"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Five floors in order.",
+              "vi": "Năm tầng đúng thứ tự."
+            },
+            {
+              "en": "vous from start to finish.",
+              "vi": "vous từ đầu đến cuối."
+            },
+            {
+              "en": "60–80 words.",
+              "vi": "60–80 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w34d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-politeness-scale"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w34d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "correspondence",
+            "prompt": {
+              "en": "À ta grand-mère, tu écris…",
+              "vi": "Với bà của bạn, bạn viết…"
+            },
+            "options": [
+              "Je t’embrasse",
+              "Cordialement",
+              "Salutations distinguées"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Family gets the warm closing (week 21).",
+              "vi": "Gia đình nhận lời kết ấm áp (tuần 21)."
+            }
+          }
+        },
+        {
+          "id": "w34d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "correspondence",
+            "prompt": {
+              "en": "La personne qui reçoit la lettre, c’est…",
+              "vi": "Người nhận lá thư là…"
+            },
+            "options": [
+              "la formule",
+              "la pièce jointe",
+              "le destinataire"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "le destinataire — check it before you send!",
+              "vi": "le destinataire — hãy kiểm tra trước khi gửi!"
+            }
+          }
+        },
+        {
+          "id": "w34d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "conditionnel",
+            "prompt": {
+              "en": "Review from week 27: at work, the polite ask is…",
+              "vi": "Ôn tuần 27: ở nơi làm việc, lời đề nghị lịch sự là…"
+            },
+            "options": [
+              "Je veux",
+              "Je voudrais",
+              "Donne-moi"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The conditional, the request’s suit.",
+              "vi": "Thức điều kiện, bộ com-lê của lời đề nghị."
+            },
+            "optionsVi": [
+              "Je veux",
+              "Je voudrais",
+              "Donne-moi"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

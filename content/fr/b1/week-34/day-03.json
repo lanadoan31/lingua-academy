@@ -1,0 +1,843 @@
+{
+  "id": "fr-b1-w34-d03",
+  "language": "fr",
+  "level": "b1",
+  "week": 34,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Ça y est !!! trimmed to one exclamation mark (typography rule); an annotation that misdated confirmer removed (taught week 28, not 19); cordialement caught by the build as already taught in week 7 — removed from the new-words list and used as known; answers rebalanced from 69%. The pact's ice creams pay off to the letter: Bastien, the park, 16 June, fine weather; no exam results are invented — the chat celebrates finishing, not passing."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Reading: two letters, two worlds",
+    "vi": "Đọc: hai lá thư, hai thế giới"
+  },
+  "prerequisites": [
+    "fr-b1-w34-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-read-formal-mail",
+      "en": "Read a professional email: Objet, Madame/Monsieur, the body, Cordialement, the signature.",
+      "vi": "Đọc một email công việc: Objet, Madame/Monsieur, phần thân, Cordialement, chữ ký."
+    },
+    {
+      "id": "o-spot-register",
+      "en": "Tell a text’s register from its first line — and read fast informal messages.",
+      "vi": "Nhận ra mức trang trọng của văn bản từ dòng đầu — và đọc nhanh tin nhắn thân mật."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-candidature",
+      "fr": "candidature",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "candidatures",
+      "ipa": "kɑ̃.di.da.tyʁ",
+      "en": "application (for a job)",
+      "vi": "hồ sơ ứng tuyển",
+      "ex": {
+        "fr": "Elle envoie sa candidature pour le poste d’été.",
+        "en": "She sends her application for the summer position.",
+        "vi": "Cô ấy gửi hồ sơ ứng tuyển cho vị trí mùa hè."
+      },
+      "note": {
+        "en": "From candidat (week 23).",
+        "vi": "Từ candidat (tuần 23)."
+      }
+    },
+    {
+      "id": "v-cv",
+      "fr": "CV",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "CV",
+      "ipa": "se.ve",
+      "en": "CV, résumé",
+      "vi": "sơ yếu lý lịch (CV)",
+      "ex": {
+        "fr": "Un bon CV tient sur une page.",
+        "en": "A good CV fits on one page.",
+        "vi": "Một CV tốt gói gọn trong một trang."
+      },
+      "note": {
+        "en": "Say the letters: [se.ve]. Short for curriculum vitae.",
+        "vi": "Đọc từng chữ cái: [se.ve]. Viết tắt của curriculum vitae."
+      }
+    },
+    {
+      "id": "v-experience",
+      "fr": "expérience",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "expériences",
+      "ipa": "ɛks.pe.ʁjɑ̃s",
+      "en": "experience",
+      "vi": "kinh nghiệm",
+      "ex": {
+        "fr": "Six mois de bureau : une vraie expérience de travail.",
+        "en": "Six months in an office: real work experience.",
+        "vi": "Sáu tháng ở văn phòng: một kinh nghiệm làm việc thực sự."
+      },
+      "note": null
+    },
+    {
+      "id": "v-motivation",
+      "fr": "motivation",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "motivations",
+      "ipa": "mo.ti.va.sjɔ̃",
+      "en": "motivation",
+      "vi": "động lực",
+      "ex": {
+        "fr": "En France, on envoie un CV et une lettre de motivation.",
+        "en": "In France, you send a CV and a cover letter.",
+        "vi": "Ở Pháp, người ta gửi CV và một thư trình bày động lực (lettre de motivation)."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w34d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-read-formal-mail"
+      ],
+      "title": {
+        "en": "New words: the application kit",
+        "vi": "Từ mới: bộ hồ sơ ứng tuyển"
+      },
+      "words": [
+        "v-candidature",
+        "v-cv",
+        "v-experience",
+        "v-motivation"
+      ],
+      "steps": [
+        {
+          "id": "w34d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "work",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "la candidature",
+                {
+                  "en": "the job application",
+                  "vi": "hồ sơ ứng tuyển"
+                }
+              ],
+              [
+                "le CV",
+                {
+                  "en": "the CV",
+                  "vi": "sơ yếu lý lịch"
+                }
+              ],
+              [
+                "l’expérience",
+                {
+                  "en": "experience",
+                  "vi": "kinh nghiệm"
+                }
+              ],
+              [
+                "la motivation",
+                {
+                  "en": "motivation",
+                  "vi": "động lực"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w34d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "work",
+            "prompt": {
+              "en": "En France, une candidature = un CV + …",
+              "vi": "Ở Pháp, một hồ sơ ứng tuyển = một CV + …"
+            },
+            "options": [
+              "une photo de chat",
+              "une lettre de motivation",
+              "un diplôme de cuisine"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "CV + lettre de motivation — the classic pair.",
+              "vi": "CV + lettre de motivation — cặp đôi kinh điển."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w34d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-read-formal-mail"
+      ],
+      "title": {
+        "en": "Grammar for reading: the five floors of a formal email",
+        "vi": "Ngữ pháp để đọc: năm tầng của một email trang trọng"
+      },
+      "grammarTopic": {
+        "id": "g-formal-mail-shape",
+        "level": "b1",
+        "title": {
+          "en": "The architecture of professional correspondence",
+          "vi": "Kiến trúc của thư tín công việc"
+        }
+      },
+      "steps": [
+        {
+          "id": "w34d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Read it like a building",
+            "vi": "Đọc nó như một tòa nhà"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Floor",
+                  "vi": "Tầng"
+                },
+                {
+                  "en": "What lives there",
+                  "vi": "Có gì ở đó"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "5. Signature",
+                    "vi": "5. Chữ ký"
+                  },
+                  {
+                    "en": "full name",
+                    "vi": "họ tên đầy đủ"
+                  },
+                  "Camille Roche"
+                ],
+                [
+                  {
+                    "en": "4. Closing formula",
+                    "vi": "4. Công thức kết"
+                  },
+                  "Cordialement,",
+                  "Cordialement,"
+                ],
+                [
+                  {
+                    "en": "3. Body — vous throughout",
+                    "vi": "3. Thân — vous từ đầu đến cuối"
+                  },
+                  {
+                    "en": "the request, the thanks",
+                    "vi": "lời đề nghị, lời cảm ơn"
+                  },
+                  "Je vous remercie de votre accueil…"
+                ],
+                [
+                  {
+                    "en": "2. Greeting",
+                    "vi": "2. Lời chào"
+                  },
+                  "Madame, / Monsieur,",
+                  "Madame,"
+                ],
+                [
+                  {
+                    "en": "1. Subject line",
+                    "vi": "1. Dòng tiêu đề"
+                  },
+                  "Objet : …",
+                  "Objet : candidature — poste d’été"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Reading order for speed: Objet first (what is this?), signature second (who writes?), then the body. The same five floors will carry YOUR formal email tomorrow.",
+                "vi": "Thứ tự đọc nhanh: Objet trước (thư về gì?), chữ ký sau (ai viết?), rồi mới đến phần thân. Chính năm tầng này sẽ nâng email trang trọng CỦA BẠN ngày mai."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w34d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "register",
+            "prompt": {
+              "en": "A formal email to a stranger opens with…",
+              "vi": "Email trang trọng gửi người lạ mở đầu bằng…"
+            },
+            "options": [
+              "Salut !",
+              "Madame, / Monsieur,",
+              "Coucou !"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Madame, or Monsieur, — nothing else before the body.",
+              "vi": "Madame, hoặc Monsieur, — không gì khác trước phần thân."
+            }
+          }
+        },
+        {
+          "id": "w34d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "register",
+            "prompt": {
+              "en": "Where does « Objet : » live?",
+              "vi": "« Objet : » nằm ở đâu?"
+            },
+            "options": [
+              "At the very top — the subject line",
+              "After the signature",
+              "In the middle"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Floor 1: the subject line (week 24).",
+              "vi": "Tầng 1: dòng tiêu đề (tuần 24)."
+            },
+            "optionsVi": [
+              "Trên cùng — dòng tiêu đề",
+              "Sau chữ ký",
+              "Ở giữa thư"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w34d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 19,
+        "60": 26
+      },
+      "outcomes": [
+        "o-read-formal-mail",
+        "o-spot-register"
+      ],
+      "title": {
+        "en": "Reading: the inbox and the group chat",
+        "vi": "Đọc: hộp thư và nhóm chat"
+      },
+      "steps": [
+        {
+          "id": "w34d03-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "L’e-mail de candidature — reçu au bureau mercredi matin",
+            "vi": "Email ứng tuyển — văn phòng nhận sáng thứ tư"
+          },
+          "words": 91,
+          "origin": "original",
+          "intro": {
+            "en": "Wednesday 16 June, 9 h. Linh opens the office inbox: the candidate from Tuesday writes. Find the five floors.",
+            "vi": "Thứ tư, ngày 16 tháng sáu, 9 giờ. Linh mở hộp thư văn phòng: ứng viên hôm thứ ba viết thư. Hãy tìm năm tầng."
+          },
+          "paras": [
+            "Objet : candidature — poste d’été",
+            "Madame,",
+            "Je vous remercie de votre accueil d’hier matin. Notre entretien a confirmé ma motivation : votre bureau est exactement l’endroit où je voudrais travailler cet été.",
+            "Avec cet e-mail, je vous envoie mon CV. Vous y trouverez mon expérience : deux étés dans une entreprise espagnole et un an d’anglais à l’université. Je suis libre du 28 juin au 31 août, et je peux commencer la dernière semaine de juin, comme vous le proposez.",
+            "Je reste à votre disposition pour toute question.",
+            "Cordialement,",
+            "Camille Roche"
+          ],
+          "annotations": {
+            "a-disposition": {
+              "fr": "Je reste à votre disposition",
+              "en": "“I remain at your disposal” — the formal way to say “ask me anything”",
+              "vi": "“Tôi luôn sẵn sàng” — cách trang trọng để nói “cứ hỏi tôi bất cứ điều gì”",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w34d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "work",
+            "prompt": {
+              "en": "What is in the email, besides the text?",
+              "vi": "Ngoài phần chữ, email còn có gì?"
+            },
+            "options": [
+              "Her CV",
+              "A photo",
+              "A contract"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "je vous envoie mon CV.",
+              "vi": "je vous envoie mon CV."
+            },
+            "optionsVi": [
+              "CV của cô ấy",
+              "Một tấm ảnh",
+              "Một hợp đồng"
+            ]
+          }
+        },
+        {
+          "id": "w34d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "work",
+            "prompt": {
+              "en": "When can Camille start?",
+              "vi": "Camille có thể bắt đầu khi nào?"
+            },
+            "options": [
+              "Today",
+              "The last week of June",
+              "In August"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "je peux commencer la dernière semaine de juin — when Linh will train her.",
+              "vi": "em có thể bắt đầu tuần cuối tháng sáu — khi Linh sẽ chỉ việc."
+            },
+            "optionsVi": [
+              "Hôm nay",
+              "Tuần cuối tháng sáu",
+              "Trong tháng tám"
+            ]
+          }
+        },
+        {
+          "id": "w34d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "register",
+            "prompt": {
+              "en": "Which floor is « Je reste à votre disposition » on?",
+              "vi": "« Je reste à votre disposition » ở tầng nào?"
+            },
+            "options": [
+              "The subject line",
+              "The signature",
+              "The body — formal politeness"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "The body’s last, most formal sentence.",
+              "vi": "Câu cuối, trang trọng nhất của phần thân."
+            },
+            "optionsVi": [
+              "Dòng tiêu đề",
+              "Chữ ký",
+              "Phần thân — phép lịch sự trang trọng"
+            ]
+          }
+        },
+        {
+          "id": "w34d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "relatives",
+            "prompt": {
+              "en": "« l’endroit où je voudrais travailler » — où because…",
+              "vi": "« l’endroit où je voudrais travailler » — où vì…"
+            },
+            "options": [
+              "endroit is a place",
+              "travailler takes de",
+              "it is a question"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A place → où, not dont.",
+              "vi": "Một nơi → où, không phải dont."
+            },
+            "optionsVi": [
+              "endroit là một nơi",
+              "travailler đi với de",
+              "đó là câu hỏi"
+            ]
+          }
+        },
+        {
+          "id": "w34d03-r-text2",
+          "kind": "reading",
+          "heading": {
+            "en": "Le groupe « Classe de Mme D » — mercredi, 20 h 15",
+            "vi": "Nhóm « Classe de Mme D » — thứ tư, 20 giờ 15"
+          },
+          "words": 125,
+          "origin": "original",
+          "intro": {
+            "en": "The written exam ended at 8 p.m. The phones wake up — jeans register, full speed. (You will see t’es and t’as: hear them, don’t write them in exams.)",
+            "vi": "Bài thi viết kết thúc lúc 20 giờ. Những chiếc điện thoại thức dậy — mức quần jean, tốc độ tối đa. (Bạn sẽ thấy t’es và t’as: nghe thì hiểu, nhưng đừng viết trong bài thi.)"
+          },
+          "paras": [
+            "Minh : Ça y est ! Une heure trente, et je suis VIVANT.",
+            "Anna : La question sur le subjonctif… il fallait que je sois calme, et je l’étais ! Merci les fiches.",
+            "Sofia : Sortie de la salle 15, direction la maison. Fatiguée mais contente. Et vous ?",
+            "Linh : T’es où, Minh ? Bastien nous attend au parc avec les glaces — le contrat du 16 juin, tu te souviens ? Il fait super beau !",
+            "Minh : J’arrive ! Garde-moi une glace au chocolat. Après l’écrit, c’est le plus beau mot du monde : vacances… euh non, l’ORAL la semaine prochaine.",
+            "Anna : Minh ! On a dit « pas ce soir » ! Ce soir : les glaces, le parc, les amis. Le boulot de juin peut attendre demain.",
+            "Linh : Rendez-vous au grand arbre. Salut les champions !"
+          ],
+          "annotations": {
+            "a-vivant": {
+              "fr": "vivant / vivante",
+              "en": "alive",
+              "vi": "còn sống",
+              "note": null
+            },
+            "a-tes": {
+              "fr": "t’es où ?",
+              "en": "informal “where are you?” — spoken register in writing",
+              "vi": "“cậu ở đâu?” thân mật — văn nói viết ra",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w34d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "register",
+            "prompt": {
+              "en": "The group chat’s register is…",
+              "vi": "Mức trang trọng của nhóm chat là…"
+            },
+            "options": [
+              "Formal — vous and Cordialement",
+              "Mixed",
+              "Informal — tu, t’es, salut, boulot"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Jeans from the first line.",
+              "vi": "Quần jean ngay từ dòng đầu."
+            },
+            "optionsVi": [
+              "Trang trọng — vous và Cordialement",
+              "Lẫn lộn",
+              "Thân mật — tu, t’es, salut, boulot"
+            ]
+          }
+        },
+        {
+          "id": "w34d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "exams",
+            "prompt": {
+              "en": "What happens at the park?",
+              "vi": "Có gì ở công viên?"
+            },
+            "options": [
+              "The oral exam",
+              "Ice creams with Bastien — the 16 June deal",
+              "A concert"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le contrat du 16 juin — the week-29 pact, paid in full, sunny evening included.",
+              "vi": "giao kèo ngày 16 tháng sáu — hiệp ước tuần 29, được thực hiện trọn vẹn, kèm buổi tối đầy nắng."
+            },
+            "optionsVi": [
+              "Bài thi nói",
+              "Kem với Bastien — giao kèo 16 tháng sáu",
+              "Một buổi hòa nhạc"
+            ]
+          }
+        },
+        {
+          "id": "w34d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "register",
+            "prompt": {
+              "en": "« T’es où ? » is…",
+              "vi": "« T’es où ? » là…"
+            },
+            "options": [
+              "spoken informal French written down",
+              "a formal question",
+              "a spelling mistake by Linh"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Heard everywhere, written only between friends.",
+              "vi": "Nghe khắp nơi, chỉ viết giữa bạn bè."
+            },
+            "optionsVi": [
+              "tiếng Pháp thân mật dạng nói được viết ra",
+              "câu hỏi trang trọng",
+              "lỗi chính tả của Linh"
+            ]
+          }
+        },
+        {
+          "id": "w34d03-r-q8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "exams",
+            "prompt": {
+              "en": "What is Anna’s rule for the evening?",
+              "vi": "Quy tắc buổi tối của Anna là gì?"
+            },
+            "options": [
+              "Revise for the oral",
+              "No exam talk — ice creams, park, friends",
+              "Go to bed at nine"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Le boulot de juin peut attendre demain.",
+              "vi": "Việc của tháng sáu có thể đợi đến mai."
+            },
+            "optionsVi": [
+              "Ôn cho bài thi nói",
+              "Không nói chuyện thi — kem, công viên, bạn bè",
+              "Đi ngủ lúc chín giờ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w34d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-spot-register"
+      ],
+      "title": {
+        "en": "Writing: answer both messages",
+        "vi": "Viết: trả lời cả hai tin"
+      },
+      "steps": [
+        {
+          "id": "w34d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Two short replies (25–35 words each): 1. You are Mme Petit — answer Camille formally (thank her, confirm the start date, Cordialement). 2. You are in the group chat — answer Linh informally (you are coming, what ice cream you want).",
+            "vi": "Hai câu trả lời ngắn (mỗi câu 25–35 từ): 1. Bạn là bà Petit — trả lời Camille trang trọng (cảm ơn, xác nhận ngày bắt đầu, Cordialement). 2. Bạn ở trong nhóm chat — trả lời Linh thân mật (bạn đang đến, bạn muốn kem gì)."
+          },
+          "model": "Madame, Je vous remercie de votre message et de votre CV. Nous vous attendons le lundi 28 juin à 9 h au bureau. Bonne fin de semaine. Cordialement, A. Petit — Salut Linh ! J’arrive dans dix minutes, garde-moi une glace à la fraise ! T’es la meilleure. À tout de suite !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(madame|monsieur)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "The formal greeting.",
+                "vi": "Đã có lời chào trang trọng."
+              },
+              "miss": {
+                "en": "Open the formal reply: Madame, …",
+                "vi": "Mở đầu thư trang trọng: Madame, …"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])cordialement(?![a-zà-ÿœ])",
+              "label": {
+                "en": "The formal closing.",
+                "vi": "Đã có lời kết trang trọng."
+              },
+              "miss": {
+                "en": "Close with Cordialement.",
+                "vi": "Kết bằng Cordialement."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(salut|t[’\\x27]es|j[’\\x27]arrive)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "The informal reply.",
+                "vi": "Đã có câu trả lời thân mật."
+              },
+              "miss": {
+                "en": "Then the jeans: Salut… j’arrive…",
+                "vi": "Rồi đến quần jean: Salut… j’arrive…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Formal reply: Madame, vous, Cordialement.",
+              "vi": "Thư trang trọng: Madame, vous, Cordialement."
+            },
+            {
+              "en": "Informal reply: tu, salut.",
+              "vi": "Tin nhắn thân mật: tu, salut."
+            },
+            {
+              "en": "25–35 words each.",
+              "vi": "Mỗi phần 25–35 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w34d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-read-formal-mail"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w34d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "register",
+            "prompt": {
+              "en": "Which closing belongs in a professional email?",
+              "vi": "Lời kết nào thuộc về email công việc?"
+            },
+            "options": [
+              "Bises !",
+              "À plus !",
+              "Cordialement,"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Cordialement — the work closing.",
+              "vi": "Cordialement — lời kết công việc."
+            }
+          }
+        },
+        {
+          "id": "w34d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "work",
+            "prompt": {
+              "en": "Complete: Pour le poste, envoyez un CV et une lettre de ___.",
+              "vi": "Hoàn thành: Pour le poste, envoyez un CV et une lettre de ___."
+            },
+            "accepted": [
+              "motivation"
+            ],
+            "explanation": {
+              "en": "la lettre de motivation.",
+              "vi": "la lettre de motivation."
+            },
+            "frame": "Pour le poste, envoyez un CV et une lettre de ___."
+          }
+        },
+        {
+          "id": "w34d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Review from week 33: Le 16 juin est un jour … toute la classe se souviendra.",
+              "vi": "Ôn tuần 33: Ngày 16 tháng sáu là một ngày … cả lớp sẽ nhớ mãi."
+            },
+            "options": [
+              "que",
+              "dont",
+              "où"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "se souvenir de → dont.",
+              "vi": "se souvenir de → dont."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
