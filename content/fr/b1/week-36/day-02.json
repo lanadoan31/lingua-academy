@@ -1,0 +1,1122 @@
+{
+  "id": "fr-b1-w36-d02",
+  "language": "fr",
+  "level": "b1",
+  "week": 36,
+  "day": 2,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Hearing est/a/a été and audible feminine participles at the Institut Lumière (villa c. 1900 by Antoine Lumière, first film 1895 at the factory, rue du Premier-Film, cinématographe = camera + projector, fête des Lumières since 1852 unrelated to the brothers, born in Besançon — consistent with week 14). Review: an unnatural « le musée est fermé dans quinze minutes » made active; French-looking English options given optionsVi; IPA of projeter devoiced [pʁɔʃ.te]; answers rebalanced from 59%."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Hearing the passive at the Institut Lumière",
+    "vi": "Nghe thể bị động ở Viện Lumière"
+  },
+  "prerequisites": [
+    "fr-b1-w36-d01"
+  ],
+  "outcomes": [
+    {
+      "id": "o-hear-passive",
+      "en": "Hear the difference between est ouvert and a ouvert, and catch a été.",
+      "vi": "Nghe ra sự khác nhau giữa est ouvert và a ouvert, và nhận ra a été."
+    },
+    {
+      "id": "o-hear-agreement",
+      "en": "Hear feminine participles that end in a pronounced consonant (écrite, ouverte, construite).",
+      "vi": "Nghe ra những phân từ giống cái có phụ âm cuối được phát âm (écrite, ouverte, construite)."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-invention",
+      "fr": "invention",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "inventions",
+      "ipa": "ɛ̃.vɑ̃.sjɔ̃",
+      "en": "invention",
+      "vi": "phát minh",
+      "ex": {
+        "fr": "Le cinématographe est une invention lyonnaise.",
+        "en": "The cinématographe is a Lyon invention.",
+        "vi": "Máy chiếu bóng cinématographe là một phát minh của Lyon."
+      },
+      "note": {
+        "en": "From inventer (week 14).",
+        "vi": "Từ inventer (tuần 14)."
+      }
+    },
+    {
+      "id": "v-inventeur",
+      "fr": "inventeur / inventrice",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "inventeurs / inventrices",
+      "ipa": "ɛ̃.vɑ̃.tœʁ / ɛ̃.vɑ̃.tʁis",
+      "en": "inventor",
+      "vi": "nhà phát minh",
+      "ex": {
+        "fr": "Les frères Lumière sont les inventeurs du cinématographe.",
+        "en": "The Lumière brothers are the inventors of the cinématographe.",
+        "vi": "Anh em nhà Lumière là những người phát minh ra máy cinématographe."
+      },
+      "note": {
+        "en": "Like acteur / actrice: -teur → -trice.",
+        "vi": "Giống acteur / actrice: -teur → -trice."
+      }
+    },
+    {
+      "id": "v-camera",
+      "fr": "caméra",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "caméras",
+      "ipa": "ka.me.ʁa",
+      "en": "film camera, video camera",
+      "vi": "máy quay phim",
+      "ex": {
+        "fr": "Le cinématographe était une caméra et aussi une machine pour projeter les films.",
+        "en": "The cinématographe was a camera and also a machine to project the films.",
+        "vi": "Máy cinématographe vừa là máy quay vừa là máy để chiếu phim."
+      },
+      "note": {
+        "en": "A camera for photos is un appareil photo; la caméra films.",
+        "vi": "Máy chụp ảnh là un appareil photo; la caméra dùng để quay phim."
+      }
+    },
+    {
+      "id": "v-muet",
+      "fr": "muet / muette",
+      "pos": "adjective",
+      "ipa": "mɥɛ / mɥɛt",
+      "en": "silent (film); mute",
+      "vi": "câm (phim câm)",
+      "ex": {
+        "fr": "Les premiers films étaient muets et en noir et blanc.",
+        "en": "The first films were silent and in black and white.",
+        "vi": "Những bộ phim đầu tiên là phim câm và đen trắng."
+      },
+      "note": {
+        "en": "un film muet = a silent film.",
+        "vi": "un film muet = một bộ phim câm."
+      }
+    },
+    {
+      "id": "v-spectateur",
+      "fr": "spectateur / spectatrice",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "spectateurs / spectatrices",
+      "ipa": "spɛk.ta.tœʁ / spɛk.ta.tʁis",
+      "en": "spectator, member of the audience",
+      "vi": "khán giả",
+      "ex": {
+        "fr": "En 1895, les spectateurs ont eu peur du train sur l’écran — c’est la légende.",
+        "en": "In 1895 the audience was afraid of the train on the screen — so the legend says.",
+        "vi": "Năm 1895, khán giả sợ đoàn tàu trên màn ảnh — truyền thuyết kể vậy."
+      },
+      "note": null
+    },
+    {
+      "id": "v-tourner-film",
+      "fr": "tourner (un film)",
+      "pos": "verb",
+      "ipa": "tuʁ.ne",
+      "en": "to shoot (a film)",
+      "vi": "quay (phim)",
+      "ex": {
+        "fr": "Le premier film a été tourné à Lyon, devant l’usine.",
+        "en": "The first film was shot in Lyon, in front of the factory.",
+        "vi": "Bộ phim đầu tiên được quay ở Lyon, trước nhà máy."
+      },
+      "note": {
+        "en": "A new meaning of tourner (to turn, week 9).",
+        "vi": "Một nghĩa mới của tourner (rẽ, quay, tuần 9)."
+      }
+    },
+    {
+      "id": "v-projeter",
+      "fr": "projeter",
+      "pos": "verb",
+      "ipa": "pʁɔʃ.te",
+      "en": "to project, to screen (a film)",
+      "vi": "chiếu (phim)",
+      "ex": {
+        "fr": "Les vieux films sont projetés toutes les heures.",
+        "en": "The old films are screened every hour.",
+        "vi": "Những bộ phim cũ được chiếu mỗi giờ."
+      },
+      "note": {
+        "en": "Like appeler: je projette, nous projetons.",
+        "vi": "Giống appeler: je projette, nous projetons."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w36d02-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-hear-passive"
+      ],
+      "title": {
+        "en": "New words: the cinema is born",
+        "vi": "Từ mới: điện ảnh ra đời"
+      },
+      "words": [
+        "v-invention",
+        "v-inventeur",
+        "v-camera",
+        "v-muet",
+        "v-spectateur",
+        "v-tourner-film",
+        "v-projeter"
+      ],
+      "steps": [
+        {
+          "id": "w36d02-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "technology",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "l’invention",
+                {
+                  "en": "invention",
+                  "vi": "phát minh"
+                }
+              ],
+              [
+                "l’inventeur",
+                {
+                  "en": "inventor",
+                  "vi": "nhà phát minh"
+                }
+              ],
+              [
+                "la caméra",
+                {
+                  "en": "film camera",
+                  "vi": "máy quay phim"
+                }
+              ],
+              [
+                "muet",
+                {
+                  "en": "silent",
+                  "vi": "câm"
+                }
+              ],
+              [
+                "le spectateur",
+                {
+                  "en": "member of the audience",
+                  "vi": "khán giả"
+                }
+              ],
+              [
+                "tourner un film",
+                {
+                  "en": "to shoot a film",
+                  "vi": "quay phim"
+                }
+              ],
+              [
+                "projeter",
+                {
+                  "en": "to screen",
+                  "vi": "chiếu"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w36d02-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "technology",
+            "prompt": {
+              "en": "Un film sans paroles et sans musique est un film…",
+              "vi": "Một bộ phim không lời và không nhạc là phim…"
+            },
+            "options": [
+              "muet",
+              "tourné",
+              "projeté"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "un film muet.",
+              "vi": "un film muet — phim câm."
+            },
+            "optionsVi": [
+              "câm",
+              "được quay",
+              "được chiếu"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w36d02-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-hear-passive",
+        "o-hear-agreement"
+      ],
+      "title": {
+        "en": "Grammar by ear: est or a? été?",
+        "vi": "Ngữ pháp bằng tai: est hay a? été?"
+      },
+      "grammarTopic": {
+        "id": "g-passive-hear",
+        "level": "b1",
+        "title": {
+          "en": "Hearing the passive: est + participle vs a + participle; a été; audible feminine participles",
+          "vi": "Nghe thể bị động: est + phân từ và a + phân từ; a été; phân từ giống cái nghe được"
+        }
+      },
+      "steps": [
+        {
+          "id": "w36d02-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "One small vowel changes everything",
+            "vi": "Một nguyên âm nhỏ thay đổi tất cả"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "You hear",
+                  "vi": "Bạn nghe"
+                },
+                {
+                  "en": "It is",
+                  "vi": "Đó là"
+                },
+                {
+                  "en": "Meaning",
+                  "vi": "Nghĩa"
+                }
+              ],
+              "rows": [
+                [
+                  "il est ouvert [i.lɛ.tu.vɛʁ]",
+                  {
+                    "en": "passive or state",
+                    "vi": "bị động hoặc trạng thái"
+                  },
+                  {
+                    "en": "it is open / it is opened",
+                    "vi": "nó đang mở / nó được mở"
+                  }
+                ],
+                [
+                  "il a ouvert [i.la.u.vɛʁ]",
+                  {
+                    "en": "active, passé composé",
+                    "vi": "chủ động, passé composé"
+                  },
+                  {
+                    "en": "he opened (something)",
+                    "vi": "anh ấy đã mở (cái gì đó)"
+                  }
+                ],
+                [
+                  "il a été ouvert [i.la.e.te.u.vɛʁ]",
+                  {
+                    "en": "passive, passé composé",
+                    "vi": "bị động, passé composé"
+                  },
+                  {
+                    "en": "it was opened",
+                    "vi": "nó đã được mở"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Listen for three things. 1) [ɛ] est or [a] a. 2) The liaison: est‿ouvert [ɛ.tu], sont‿ouverts [sɔ̃.tu] — the t wakes up. 3) The three vowels of a été [a.e.te]. Then the ending: écrit [e.kʁi] / écrite [e.kʁit], ouvert / ouverte, construit / construite, fait / faite, pris / prise — when you hear the final consonant, the subject is feminine. With -é participles (inventé / inventée) you hear nothing: look at the subject.",
+                "vi": "Hãy nghe ba điều. 1) [ɛ] est hay [a] a. 2) Nối âm: est‿ouvert [ɛ.tu], sont‿ouverts [sɔ̃.tu] — chữ t thức dậy. 3) Ba nguyên âm của a été [a.e.te]. Sau đó nghe đuôi: écrit [e.kʁi] / écrite [e.kʁit], ouvert / ouverte, construit / construite, fait / faite, pris / prise — khi nghe thấy phụ âm cuối, chủ ngữ là giống cái. Với phân từ -é (inventé / inventée) thì không nghe ra gì: hãy nhìn chủ ngữ."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w36d02-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "passive",
+            "prompt": {
+              "en": "« Le musée est ouvert. » means…",
+              "vi": "« Le musée est ouvert. » nghĩa là…"
+            },
+            "options": [
+              "the museum is open",
+              "he opened the museum",
+              "the museum opened something"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "est + participle: a state (or a passive).",
+              "vi": "est + phân từ: trạng thái (hoặc bị động)."
+            },
+            "optionsVi": [
+              "bảo tàng đang mở cửa",
+              "anh ấy đã mở bảo tàng",
+              "bảo tàng đã mở cái gì đó"
+            ]
+          }
+        },
+        {
+          "id": "w36d02-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "passive",
+            "prompt": {
+              "en": "« La lettre a été écrite par Hugo. » — what do you hear at the end of écrite?",
+              "vi": "« La lettre a été écrite par Hugo. » — bạn nghe gì ở cuối écrite?"
+            },
+            "options": [
+              "nothing: [e.kʁi]",
+              "a [t]: [e.kʁit]",
+              "an [s]"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Feminine → the t is pronounced.",
+              "vi": "Giống cái → chữ t được phát âm."
+            },
+            "optionsVi": [
+              "không gì cả: [e.kʁi]",
+              "âm [t]: [e.kʁit]",
+              "âm [s]"
+            ]
+          }
+        },
+        {
+          "id": "w36d02-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "passive",
+            "prompt": {
+              "en": "Complete with construire: « La maison Lumière a été ___ vers 1900. »",
+              "vi": "Điền dạng đúng của construire: « La maison Lumière a été ___ vers 1900. »"
+            },
+            "accepted": [
+              "construite"
+            ],
+            "explanation": {
+              "en": "la maison (feminine) → construite, with a [t] you can hear.",
+              "vi": "la maison (giống cái) → construite, có âm [t] nghe được."
+            },
+            "frame": "La maison Lumière a été ___ vers 1900."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w36d02-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-hear-passive",
+        "o-hear-agreement"
+      ],
+      "title": {
+        "en": "Pronunciation: est‿ouvert, a été",
+        "vi": "Phát âm: est‿ouvert, a été"
+      },
+      "steps": [
+        {
+          "id": "w36d02-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Say them slowly, then fast",
+            "vi": "Đọc chậm, rồi đọc nhanh"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Le musée est‿ouvert [ɛ.tu.vɛʁ]. Les portes sont‿ouvertes [sɔ̃.tu.vɛʁt]. Le film a été tourné [a.e.te.tuʁ.ne]. Keep the three vowels of a été apart, like three small steps.",
+                "vi": "Le musée est‿ouvert [ɛ.tu.vɛʁ]. Les portes sont‿ouvertes [sɔ̃.tu.vɛʁt]. Le film a été tourné [a.e.te.tuʁ.ne]. Giữ ba nguyên âm của a été tách rời, như ba bước nhỏ."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w36d02-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "passive",
+            "prompt": {
+              "en": "Listen. What do you hear?",
+              "vi": "Nghe. Bạn nghe thấy gì?"
+            },
+            "options": [
+              "est ouverte",
+              "a été ouverte",
+              "a ouvert"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[a.e.te] — the passé composé passive.",
+              "vi": "[a.e.te] — bị động ở passé composé."
+            },
+            "audio": "La salle a été ouverte en 1895."
+          }
+        },
+        {
+          "id": "w36d02-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "passive",
+            "prompt": {
+              "en": "Listen. Active or passive?",
+              "vi": "Nghe. Chủ động hay bị động?"
+            },
+            "options": [
+              "Active: someone did it",
+              "Passive: it was done"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "« Hugo a ouvert la porte » — [a], no été: active.",
+              "vi": "« Hugo a ouvert la porte » — [a], không có été: chủ động."
+            },
+            "optionsVi": [
+              "Chủ động: có người đã làm",
+              "Bị động: việc đã được làm"
+            ],
+            "audio": "Hugo a ouvert la porte."
+          }
+        },
+        {
+          "id": "w36d02-p-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "passive",
+            "prompt": {
+              "en": "Listen. Active or passive?",
+              "vi": "Nghe. Chủ động hay bị động?"
+            },
+            "options": [
+              "Active: someone did it",
+              "Passive: it was done"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "« La porte est ouverte par Hugo » — [ɛ] + participle + par.",
+              "vi": "« La porte est ouverte par Hugo » — [ɛ] + phân từ + par."
+            },
+            "optionsVi": [
+              "Chủ động: có người đã làm",
+              "Bị động: việc đã được làm"
+            ],
+            "audio": "La porte est ouverte par Hugo."
+          }
+        },
+        {
+          "id": "w36d02-p-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "passive",
+            "prompt": {
+              "en": "Listen. Which subject goes with what you hear?",
+              "vi": "Nghe. Chủ ngữ nào hợp với điều bạn nghe?"
+            },
+            "options": [
+              "Le texte…",
+              "La lettre…"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "You hear [e.kʁit]: feminine — la lettre.",
+              "vi": "Bạn nghe [e.kʁit]: giống cái — la lettre."
+            },
+            "audio": "Elle a été écrite par Mei."
+          }
+        },
+        {
+          "id": "w36d02-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Le premier film a été tourné à Lyon."
+            ],
+            "explanation": {
+              "en": "a été: three vowels, three small steps.",
+              "vi": "a été: ba nguyên âm, ba bước nhỏ."
+            },
+            "audio": "Le premier film a été tourné à Lyon.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w36d02-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 16,
+        "60": 22
+      },
+      "outcomes": [
+        "o-hear-passive"
+      ],
+      "title": {
+        "en": "Listening: Hugo’s tour of the Institut Lumière",
+        "vi": "Nghe: Hugo dẫn tham quan Viện Lumière"
+      },
+      "steps": [
+        {
+          "id": "w36d02-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "« Pour les Lyonnais, le cinéma est né ici »",
+            "vi": "« Với người Lyon, điện ảnh ra đời ở đây »"
+          },
+          "context": {
+            "en": "Tuesday 29 June, 15 h. After the office, Linh joins Mei, Yuki and Minh. Hugo, who works in a cinema, shows them the Institut Lumière in Monplaisir — the Lumière family house, now a cinema museum.",
+            "vi": "Thứ ba, ngày 29 tháng sáu, 15 giờ. Sau giờ làm, Linh gặp Mei, Yuki và Minh. Hugo, người làm việc ở một rạp chiếu phim, dẫn họ thăm Viện Lumière ở khu Monplaisir — ngôi nhà của gia đình Lumière, nay là bảo tàng điện ảnh."
+          },
+          "lines": [
+            {
+              "sp": "Hugo",
+              "fr": "Voilà la maison de la famille Lumière. Elle a été construite par Antoine, le père d’Auguste et de Louis, vers 1900.",
+              "en": "Here is the Lumière family house. It was built by Antoine, Auguste and Louis’s father, around 1900.",
+              "vi": "Đây là ngôi nhà của gia đình Lumière. Nó được Antoine, cha của Auguste và Louis, xây vào khoảng năm 1900."
+            },
+            {
+              "sp": "Mei",
+              "fr": "Et le cinématographe a été inventé ici ?",
+              "en": "And the cinématographe was invented here?",
+              "vi": "Thế máy cinématographe được phát minh ở đây à?"
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Ici, à Lyon, en 1895. Et le premier film a été tourné juste là, devant l’usine de la famille. Aujourd’hui, la rue s’appelle « rue du Premier-Film ». Pour les Lyonnais, le cinéma est né ici !",
+              "en": "Here, in Lyon, in 1895. And the first film was shot right there, in front of the family factory. Today the street is called “rue du Premier-Film”. For the people of Lyon, cinema was born here!",
+              "vi": "Ở đây, tại Lyon, năm 1895. Và bộ phim đầu tiên được quay ngay chỗ kia, trước nhà máy của gia đình. Ngày nay, con phố mang tên « rue du Premier-Film ». Với người Lyon, điện ảnh ra đời ở đây!"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Et la caméra, elle a été inventée par qui ?",
+              "en": "And the camera, who invented it?",
+              "vi": "Còn máy quay, ai phát minh ra nó?"
+            },
+            {
+              "sp": "Hugo",
+              "fr": "C’est ça, le secret : le cinématographe était une caméra et aussi une machine pour projeter les films. Tout en un ! Les films étaient muets, en noir et blanc, et ils duraient moins d’une minute.",
+              "en": "That’s the secret: the cinématographe was a camera and also a machine to project the films. All in one! The films were silent, in black and white, and they lasted less than a minute.",
+              "vi": "Bí mật là ở đó: máy cinématographe vừa là máy quay vừa là máy chiếu phim. Tất cả trong một! Phim thì câm, đen trắng, và dài chưa đến một phút."
+            },
+            {
+              "sp": "Yuki",
+              "fr": "Et la fête des Lumières, le 8 décembre, c’est pour eux ?",
+              "en": "And the Festival of Lights, on 8 December, is it for them?",
+              "vi": "Còn lễ hội Ánh sáng, ngày 8 tháng mười hai, là để tưởng nhớ họ à?"
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Non, rien à voir ! C’est une tradition lyonnaise depuis 1852 : le 8 décembre, on allume des bougies aux fenêtres. Les frères Lumière, eux, sont nés à Besançon !",
+              "en": "No, nothing to do with them! It’s a Lyon tradition since 1852: on 8 December people light candles in their windows. The Lumière brothers themselves were born in Besançon!",
+              "vi": "Không, chẳng liên quan gì! Đó là truyền thống của Lyon từ năm 1852: ngày 8 tháng mười hai, người ta thắp nến bên cửa sổ. Còn anh em nhà Lumière thì sinh ra ở Besançon!"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Deux frères qui s’appellent « Lumière » et qui inventent le cinéma… c’est un nom parfait.",
+              "en": "Two brothers called “Light” who invent the cinema… it’s a perfect name.",
+              "vi": "Hai anh em tên là « Ánh sáng » và phát minh ra điện ảnh… đúng là cái tên hoàn hảo."
+            }
+          ],
+          "glossary": [
+            [
+              "le cinématographe",
+              {
+                "en": "the Lumière brothers’ machine (1895) — it gave us the word cinéma",
+                "vi": "cỗ máy của anh em Lumière (1895) — từ đó mà có chữ cinéma"
+              }
+            ],
+            [
+              "tout en un",
+              {
+                "en": "all in one",
+                "vi": "tất cả trong một"
+              }
+            ],
+            [
+              "rien à voir",
+              {
+                "en": "nothing to do with it",
+                "vi": "chẳng liên quan gì"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w36d02-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "passive",
+            "prompt": {
+              "en": "Who built the Lumière family house?",
+              "vi": "Ai đã xây ngôi nhà của gia đình Lumière?"
+            },
+            "options": [
+              "Auguste and Louis",
+              "Antoine, their father",
+              "The city of Lyon"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Elle a été construite par Antoine, le père — par names the builder.",
+              "vi": "Elle a été construite par Antoine, le père — par cho biết người xây."
+            },
+            "optionsVi": [
+              "Auguste và Louis",
+              "Antoine, cha của họ",
+              "Thành phố Lyon"
+            ]
+          }
+        },
+        {
+          "id": "w36d02-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "technology",
+            "prompt": {
+              "en": "Where was the first film shot?",
+              "vi": "Bộ phim đầu tiên được quay ở đâu?"
+            },
+            "options": [
+              "In Paris",
+              "In Besançon",
+              "In Lyon, in front of the family factory"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "devant l’usine de la famille — the street is now rue du Premier-Film.",
+              "vi": "trước nhà máy của gia đình — con phố nay là rue du Premier-Film."
+            },
+            "optionsVi": [
+              "Ở Paris",
+              "Ở Besançon",
+              "Ở Lyon, trước nhà máy của gia đình"
+            ]
+          }
+        },
+        {
+          "id": "w36d02-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "technology",
+            "prompt": {
+              "en": "What was special about the cinématographe?",
+              "vi": "Máy cinématographe có gì đặc biệt?"
+            },
+            "options": [
+              "It filmed and it also projected the films",
+              "It had sound",
+              "It was in colour"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "une caméra et aussi une machine pour projeter les films — tout en un.",
+              "vi": "vừa quay vừa chiếu phim — tất cả trong một."
+            },
+            "optionsVi": [
+              "Nó quay phim và cũng chiếu phim",
+              "Nó có âm thanh",
+              "Nó có màu"
+            ]
+          }
+        },
+        {
+          "id": "w36d02-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "technology",
+            "prompt": {
+              "en": "How long did the first films last?",
+              "vi": "Những bộ phim đầu tiên dài bao lâu?"
+            },
+            "options": [
+              "About an hour",
+              "Ten minutes",
+              "Less than a minute"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "moins d’une minute.",
+              "vi": "chưa đến một phút."
+            },
+            "optionsVi": [
+              "Khoảng một tiếng",
+              "Mười phút",
+              "Chưa đến một phút"
+            ]
+          }
+        },
+        {
+          "id": "w36d02-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "technology",
+            "prompt": {
+              "en": "The fête des Lumières on 8 December…",
+              "vi": "Lễ hội Ánh sáng ngày 8 tháng mười hai…"
+            },
+            "options": [
+              "celebrates the Lumière brothers",
+              "is a Lyon tradition since 1852, with candles in the windows",
+              "started in 1895"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Rien à voir with the brothers — candles in the windows since 1852.",
+              "vi": "Chẳng liên quan đến hai anh em — nến bên cửa sổ từ năm 1852."
+            },
+            "optionsVi": [
+              "tôn vinh anh em Lumière",
+              "là truyền thống của Lyon từ năm 1852, với nến bên cửa sổ",
+              "bắt đầu năm 1895"
+            ]
+          }
+        },
+        {
+          "id": "w36d02-l-d2",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Une annonce dans le musée",
+            "vi": "Một thông báo trong bảo tàng"
+          },
+          "context": {
+            "en": "17 h 45. A recorded announcement. Notices and announcements love the passive: nobody needs to know who screens the films.",
+            "vi": "17 giờ 45. Một thông báo được ghi âm. Thông báo và biển báo rất thích thể bị động: không ai cần biết ai chiếu phim."
+          },
+          "lines": [
+            {
+              "sp": "L’annonce",
+              "fr": "Mesdames et messieurs, le musée ferme dans quinze minutes. Les films de 1895 sont projetés une dernière fois dans la grande salle. Les photos avec flash sont interdites. Merci de votre visite !",
+              "en": "Ladies and gentlemen, the museum closes in fifteen minutes. The 1895 films are being screened one last time in the main room. Flash photography is not allowed. Thank you for your visit!",
+              "vi": "Thưa quý vị, bảo tàng sẽ đóng cửa trong mười lăm phút nữa. Những bộ phim năm 1895 được chiếu lần cuối trong phòng lớn. Cấm chụp ảnh có đèn flash. Cảm ơn quý vị đã đến thăm!"
+            }
+          ],
+          "glossary": [
+            [
+              "le flash",
+              {
+                "en": "camera flash",
+                "vi": "đèn flash"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w36d02-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "passive",
+            "prompt": {
+              "en": "Where are the 1895 films screened one last time?",
+              "vi": "Những bộ phim năm 1895 được chiếu lần cuối ở đâu?"
+            },
+            "options": [
+              "In the main room",
+              "In the street",
+              "In the garden"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "dans la grande salle.",
+              "vi": "trong phòng lớn."
+            },
+            "optionsVi": [
+              "Trong phòng lớn",
+              "Ngoài phố",
+              "Trong vườn"
+            ]
+          }
+        },
+        {
+          "id": "w36d02-l-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "passive",
+            "prompt": {
+              "en": "What is not allowed?",
+              "vi": "Điều gì bị cấm?"
+            },
+            "options": [
+              "Flash photography",
+              "Talking",
+              "Eating"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Les photos avec flash sont interdites.",
+              "vi": "Cấm chụp ảnh có đèn flash."
+            },
+            "optionsVi": [
+              "Chụp ảnh có đèn flash",
+              "Nói chuyện",
+              "Ăn uống"
+            ]
+          }
+        },
+        {
+          "id": "w36d02-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Les vieux films sont projetés dans la grande salle."
+            ],
+            "explanation": {
+              "en": "sont projetés: les films, masculine plural.",
+              "vi": "sont projetés: les films, giống đực số nhiều."
+            },
+            "audio": "Les vieux films sont projetés dans la grande salle.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w36d02-produce",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-hear-passive"
+      ],
+      "title": {
+        "en": "Speaking and writing: a place and its story",
+        "vi": "Nói và viết: một nơi và câu chuyện của nó"
+      },
+      "steps": [
+        {
+          "id": "w36d02-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "You are the guide. Present a famous place (in France or at home) in three sentences: when it was built or opened, by whom, and why people love it.",
+            "vi": "Bạn là hướng dẫn viên. Giới thiệu một địa điểm nổi tiếng (ở Pháp hoặc ở quê bạn) trong ba câu: được xây hoặc mở khi nào, bởi ai, và vì sao mọi người yêu thích nó."
+          },
+          "question": "Alors, monsieur le guide, qu’est-ce qu’on visite ?",
+          "reference": "On visite la tour Eiffel. Elle a été construite par l’entreprise de Gustave Eiffel pour l’Exposition universelle de 1889. Aujourd’hui, elle est visitée par des millions de personnes, parce que la vue sur Paris est magnifique."
+        },
+        {
+          "id": "w36d02-w1",
+          "kind": "write",
+          "skill": "writing",
+          "optional45": true,
+          "prompt": {
+            "en": "Write two sentences about an invention you use every day: what it is, and who it was invented by (or when).",
+            "vi": "Viết hai câu về một phát minh bạn dùng mỗi ngày: đó là gì, và nó được ai phát minh (hoặc khi nào)."
+          },
+          "model": "J’utilise mon téléphone tous les jours. Le premier téléphone a été inventé au XIXe siècle, et aujourd’hui il est utilisé par presque tout le monde.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(a|ont)\\s+été\\s+[a-zà-ÿœ]+",
+              "label": {
+                "en": "A passé composé passive: a été + participle.",
+                "vi": "Bị động passé composé: a été + phân từ."
+              },
+              "miss": {
+                "en": "Say when or by whom: … a été inventé…",
+                "vi": "Nói khi nào hoặc bởi ai: … a été inventé…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "a été + participle agreeing with the subject.",
+              "vi": "a été + phân từ hợp với chủ ngữ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w36d02-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 6
+      },
+      "outcomes": [
+        "o-hear-agreement"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w36d02-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "passive",
+            "prompt": {
+              "en": "Which participle has a final sound you can HEAR in the feminine?",
+              "vi": "Phân từ nào có âm cuối NGHE ĐƯỢC ở giống cái?"
+            },
+            "options": [
+              "inventée",
+              "tournée",
+              "ouverte"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "ouvert / ouverte [u.vɛʁ / u.vɛʁt]. -é / -ée sound the same.",
+              "vi": "ouvert / ouverte [u.vɛʁ / u.vɛʁt]. -é / -ée đọc giống nhau."
+            }
+          }
+        },
+        {
+          "id": "w36d02-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "technology",
+            "prompt": {
+              "en": "Les frères Lumière sont les… du cinématographe.",
+              "vi": "Anh em Lumière là những… của máy cinématographe."
+            },
+            "options": [
+              "spectateurs",
+              "inventeurs",
+              "caméras"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "les inventeurs.",
+              "vi": "những nhà phát minh."
+            }
+          }
+        },
+        {
+          "id": "w36d02-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "register",
+            "prompt": {
+              "en": "Review from week 34: in a museum, you ask a guard…",
+              "vi": "Ôn tuần 34: trong bảo tàng, bạn hỏi người bảo vệ…"
+            },
+            "options": [
+              "Salut, c’est où, la sortie ?",
+              "Hé, la sortie ?",
+              "Excusez-moi, monsieur, où est la sortie, s’il vous plaît ?"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "A stranger at work → vous, excusez-moi, s’il vous plaît.",
+              "vi": "Người lạ đang làm việc → vous, excusez-moi, s’il vous plaît."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

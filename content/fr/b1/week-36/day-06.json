@@ -1,0 +1,1101 @@
+{
+  "id": "fr-b1-w36-d06",
+  "language": "fr",
+  "level": "b1",
+  "week": 36,
+  "day": 6,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Review and checkpoint 33–36 (12 items) at the goodbye picnic: Tête d'Or opened 1857, Fourvière late 19th century, 14 July (Bastille 1789, parade, fireworks), the album; Mme Dubois's Brittany post (galette savoury / crêpe sweet, Mont-Saint-Michel in Normandy, « Chúc mừng các em », « thượng lộ bình an »). Review: herbes, continuer, album-in-exercises removed; an invented distractor (« est ouvrait ») and invented-form items (répondue, téléphonée) replaced; « cette erreur ne se fait pas » → « ne se pardonne pas »; a stilted agentless passive about her own work made active; hint regex fixed (bonnes vacances, -t participles)."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Review and checkpoint: a picnic before the plane",
+    "vi": "Ôn tập và kiểm tra: buổi dã ngoại trước chuyến bay"
+  },
+  "prerequisites": [
+    "fr-b1-w36-d05"
+  ],
+  "outcomes": [
+    {
+      "id": "o-w36-grammar",
+      "en": "Use the passive in four tenses and choose on or se + verb when French prefers them.",
+      "vi": "Dùng thể bị động ở bốn thì và chọn on hoặc se + động từ khi tiếng Pháp ưu tiên chúng."
+    },
+    {
+      "id": "o-w36-checkpoint",
+      "en": "Check weeks 33–36: dont, register, cause and concession, the passive.",
+      "vi": "Tự kiểm tra tuần 33–36: dont, mức trang trọng, nguyên nhân và nhượng bộ, thể bị động."
+    }
+  ],
+  "vocabulary": [],
+  "activities": [
+    {
+      "id": "w36d06-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-w36-grammar"
+      ],
+      "title": {
+        "en": "Week summary: who did it — and do we need to say?",
+        "vi": "Tổng kết tuần: ai đã làm — và có cần nói ra không?"
+      },
+      "grammarTopic": {
+        "id": "g-w36-review",
+        "level": "b1",
+        "title": {
+          "en": "Week 36 summary: the passive and its alternatives",
+          "vi": "Tổng kết tuần 36: thể bị động và các cách thay thế"
+        }
+      },
+      "steps": [
+        {
+          "id": "w36d06-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "The week on one card",
+            "vi": "Cả tuần trên một tấm thẻ"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Tool",
+                  "vi": "Công cụ"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                },
+                {
+                  "en": "Remember",
+                  "vi": "Ghi nhớ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "passive, present",
+                    "vi": "bị động, hiện tại"
+                  },
+                  "Le courrier est ouvert à 9 h.",
+                  {
+                    "en": "participle agrees with the subject",
+                    "vi": "phân từ hợp với chủ ngữ"
+                  }
+                ],
+                [
+                  {
+                    "en": "passive, passé composé",
+                    "vi": "bị động, passé composé"
+                  },
+                  "Le parc de la Tête d’Or a été ouvert en 1857.",
+                  {
+                    "en": "a été — été never changes",
+                    "vi": "a été — été không bao giờ đổi"
+                  }
+                ],
+                [
+                  {
+                    "en": "passive, future",
+                    "vi": "bị động, tương lai"
+                  },
+                  "L’attestation sera envoyée en septembre.",
+                  {
+                    "en": "notices and letters",
+                    "vi": "thông báo và thư từ"
+                  }
+                ],
+                [
+                  {
+                    "en": "passive, imparfait",
+                    "vi": "bị động, imparfait"
+                  },
+                  "Le Minitel était utilisé partout.",
+                  {
+                    "en": "recognise it",
+                    "vi": "nhận ra là đủ"
+                  }
+                ],
+                [
+                  "on + actif",
+                  "On ouvre le courrier à 9 h.",
+                  {
+                    "en": "the spoken choice",
+                    "vi": "lựa chọn khi nói"
+                  }
+                ],
+                [
+                  "se + verbe",
+                  "Ça ne se fait pas.",
+                  {
+                    "en": "how things are done; never with par",
+                    "vi": "cách làm mọi việc; không bao giờ đi với par"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "And the trap: verbs with à (téléphoner à, répondre à) have no passive — On a répondu à Camille.",
+                "vi": "Và cái bẫy: động từ đi với à (téléphoner à, répondre à) không có bị động — On a répondu à Camille."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w36d06-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "passive",
+            "prompt": {
+              "en": "Le parc de la Tête d’Or … en 1857.",
+              "vi": "Công viên Tête d’Or… năm 1857."
+            },
+            "options": [
+              "a ouvert",
+              "a été ouvert",
+              "a été ouverte"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "History → passé composé passive: a été ouvert.",
+              "vi": "Lịch sử → bị động passé composé: a été ouvert."
+            }
+          }
+        },
+        {
+          "id": "w36d06-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "passive",
+            "prompt": {
+              "en": "Complete with construire: « La basilique de Fourvière a été ___ à la fin du XIXe siècle. »",
+              "vi": "Điền dạng đúng của construire: « La basilique de Fourvière a été ___ à la fin du XIXe siècle. »"
+            },
+            "accepted": [
+              "construite"
+            ],
+            "explanation": {
+              "en": "la basilique (feminine) → construite.",
+              "vi": "la basilique (giống cái) → construite."
+            },
+            "frame": "La basilique de Fourvière a été ___ à la fin du XIXe siècle."
+          }
+        },
+        {
+          "id": "w36d06-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "passive",
+            "prompt": {
+              "en": "With friends, you say « Les photos sont postées par Mei » as…",
+              "vi": "Với bạn bè, câu « Les photos sont postées par Mei » sẽ được nói là…"
+            },
+            "options": [
+              "Mei poste les photos.",
+              "Les photos se postent par Mei.",
+              "On est posté les photos."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Speech prefers the active when you know the doer.",
+              "vi": "Khi nói, nếu biết người làm thì dùng câu chủ động."
+            }
+          }
+        },
+        {
+          "id": "w36d06-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "passive",
+            "prompt": {
+              "en": "Which sentence can become passive?",
+              "vi": "Câu nào chuyển sang bị động được?"
+            },
+            "options": [
+              "On a téléphoné à Linh.",
+              "On a envoyé la lettre.",
+              "On a parlé à Mme Petit."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "envoyer + direct object → La lettre a été envoyée. Verbs with à have no passive.",
+              "vi": "envoyer + tân ngữ trực tiếp → La lettre a été envoyée. Động từ đi với à không có bị động."
+            }
+          }
+        },
+        {
+          "id": "w36d06-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "passive",
+            "prompt": {
+              "en": "Future passive of envoyer: « Les photos ___ à Linh lundi. »",
+              "vi": "Bị động tương lai của envoyer: « Les photos ___ à Linh lundi. »"
+            },
+            "accepted": [
+              "seront envoyées"
+            ],
+            "explanation": {
+              "en": "les photos (feminine plural) → seront envoyées.",
+              "vi": "les photos (giống cái số nhiều) → seront envoyées."
+            },
+            "frame": "Les photos ___ à Linh lundi."
+          }
+        },
+        {
+          "id": "w36d06-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "passive",
+            "prompt": {
+              "en": "Put in order: “Phở is eaten very hot.”",
+              "vi": "Sắp xếp: “Phở được ăn khi còn rất nóng.”"
+            },
+            "tokens": [
+              "mange",
+              "chaud",
+              "Le",
+              "très",
+              "se",
+              "phở"
+            ],
+            "answer": [
+              "Le",
+              "phở",
+              "se",
+              "mange",
+              "très",
+              "chaud"
+            ],
+            "explanation": {
+              "en": "se + verb: how a dish is eaten.",
+              "vi": "se + động từ: cách một món được ăn."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w36d06-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-w36-grammar"
+      ],
+      "title": {
+        "en": "Listening: the goodbye picnic",
+        "vi": "Nghe: buổi dã ngoại chia tay"
+      },
+      "steps": [
+        {
+          "id": "w36d06-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "« Cet album a été fait pour toi »",
+            "vi": "« Cuốn album này được làm cho cậu »"
+          },
+          "context": {
+            "en": "Saturday 3 July, 17 h, parc de la Tête d’Or. Linh flies to Hanoi on Monday. The friends are on the grass by the lake; Max sleeps; Karim will come after work.",
+            "vi": "Thứ bảy, ngày 3 tháng bảy, 17 giờ, công viên Tête d’Or. Thứ hai Linh bay về Hà Nội. Nhóm bạn ngồi trên bãi cỏ bên hồ; Max ngủ; Karim sẽ đến sau giờ làm."
+          },
+          "lines": [
+            {
+              "sp": "Hugo",
+              "fr": "Petite leçon d’histoire : ce parc a été ouvert en 1857. Il est plus vieux que la tour Eiffel !",
+              "en": "Little history lesson: this park was opened in 1857. It’s older than the Eiffel Tower!",
+              "vi": "Bài học lịch sử nhỏ: công viên này được mở năm 1857. Nó còn lâu đời hơn cả tháp Eiffel!"
+            },
+            {
+              "sp": "Léa",
+              "fr": "Et toi, Linh, tu vas rater le 14 juillet ! La fête nationale : on fête la prise de la Bastille, en 1789. Le matin, il y a un grand défilé à Paris, sur les Champs-Élysées, et le soir, des feux d’artifice partout.",
+              "en": "And you, Linh, you’re going to miss 14 July! The national holiday: we celebrate the storming of the Bastille, in 1789. In the morning there’s a big parade in Paris, on the Champs-Élysées, and in the evening, fireworks everywhere.",
+              "vi": "Còn cậu, Linh, cậu sẽ lỡ mất ngày 14 tháng bảy! Ngày quốc khánh: người ta kỷ niệm sự kiện chiếm ngục Bastille năm 1789. Buổi sáng có cuộc diễu hành lớn ở Paris, trên đại lộ Champs-Élysées, và buổi tối, pháo hoa khắp nơi."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Je regarderai les photos. Et à Hanoï, le grand phở du retour m’attend — ma grand-mère dit qu’il a un secret de plus cette année.",
+              "en": "I’ll look at the photos. And in Hanoi, the big homecoming phở is waiting for me — my grandmother says it has one more secret this year.",
+              "vi": "Mình sẽ xem ảnh. Còn ở Hà Nội, bát phở mừng ngày về đang chờ mình — bà mình bảo năm nay nó có thêm một bí mật."
+            },
+            {
+              "sp": "Mei",
+              "fr": "Alors, avant le phở… ça. Cet album a été fait pour toi. Les photos ont été choisies par tout le monde, et chaque page a été écrite par un ami.",
+              "en": "So, before the phở… this. This album was made for you. The photos were chosen by everyone, and each page was written by a friend.",
+              "vi": "Vậy thì, trước bát phở… cái này. Cuốn album này được làm cho cậu. Ảnh do mọi người cùng chọn, và mỗi trang do một người bạn viết."
+            },
+            {
+              "sp": "Bastien",
+              "fr": "Et la dernière page est vide. Elle sera écrite par toi, à Hanoï — en français !",
+              "en": "And the last page is empty. It will be written by you, in Hanoi — in French!",
+              "vi": "Và trang cuối còn trống. Nó sẽ được cậu viết, ở Hà Nội — bằng tiếng Pháp!"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Je ne pleure pas… c’est le soleil. Merci. Une année entière dans un album. Promis : la dernière page sera écrite, et elle sera longue !",
+              "en": "I’m not crying… it’s the sun. Thank you. A whole year in one album. Promise: the last page will be written, and it will be long!",
+              "vi": "Mình không khóc đâu… tại nắng thôi. Cảm ơn mọi người. Cả một năm trong một cuốn album. Hứa đấy: trang cuối sẽ được viết, và sẽ dài lắm!"
+            }
+          ],
+          "glossary": [
+            [
+              "la prise de la Bastille",
+              {
+                "en": "the storming of the Bastille (14 July 1789)",
+                "vi": "sự kiện chiếm ngục Bastille (14/7/1789)"
+              }
+            ],
+            [
+              "le défilé",
+              {
+                "en": "the parade",
+                "vi": "cuộc diễu hành"
+              }
+            ],
+            [
+              "les feux d’artifice",
+              {
+                "en": "fireworks",
+                "vi": "pháo hoa"
+              }
+            ],
+            [
+              "un album",
+              {
+                "en": "a photo album",
+                "vi": "cuốn album ảnh"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w36d06-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "passive",
+            "prompt": {
+              "en": "When was the parc de la Tête d’Or opened?",
+              "vi": "Công viên Tête d’Or được mở khi nào?"
+            },
+            "options": [
+              "In 1789",
+              "In 1889",
+              "In 1857"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "ce parc a été ouvert en 1857 — older than the Eiffel Tower (1889).",
+              "vi": "công viên được mở năm 1857 — lâu đời hơn tháp Eiffel (1889)."
+            }
+          }
+        },
+        {
+          "id": "w36d06-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "What do the French celebrate on 14 July?",
+              "vi": "Người Pháp kỷ niệm gì vào ngày 14 tháng bảy?"
+            },
+            "options": [
+              "The storming of the Bastille, in 1789",
+              "The end of the school year",
+              "The fête de la musique"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "la prise de la Bastille, en 1789 — parade in the morning, fireworks at night.",
+              "vi": "sự kiện chiếm ngục Bastille năm 1789 — diễu hành buổi sáng, pháo hoa buổi tối."
+            },
+            "optionsVi": [
+              "Sự kiện chiếm ngục Bastille năm 1789",
+              "Kết thúc năm học",
+              "Lễ hội âm nhạc"
+            ]
+          }
+        },
+        {
+          "id": "w36d06-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "passive",
+            "prompt": {
+              "en": "Who chose the photos in the album?",
+              "vi": "Ai đã chọn ảnh trong album?"
+            },
+            "options": [
+              "Mei alone",
+              "Everyone",
+              "Linh"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Les photos ont été choisies par tout le monde.",
+              "vi": "Ảnh do mọi người cùng chọn."
+            },
+            "optionsVi": [
+              "Một mình Mei",
+              "Mọi người",
+              "Linh"
+            ]
+          }
+        },
+        {
+          "id": "w36d06-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "passive",
+            "prompt": {
+              "en": "« Elle sera écrite par toi » — the last page…",
+              "vi": "« Elle sera écrite par toi » — trang cuối…"
+            },
+            "options": [
+              "was written by Bastien",
+              "is already finished",
+              "will be written by Linh, in Hanoi"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Future passive: sera écrite — Linh’s homework for the summer.",
+              "vi": "Bị động tương lai: sera écrite — bài tập hè của Linh."
+            },
+            "optionsVi": [
+              "đã được Bastien viết",
+              "đã xong rồi",
+              "sẽ được Linh viết, ở Hà Nội"
+            ]
+          }
+        },
+        {
+          "id": "w36d06-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Chaque page a été écrite par un ami."
+            ],
+            "explanation": {
+              "en": "la page → écrite, with a [t] you can hear.",
+              "vi": "la page → écrite, có âm [t] nghe được."
+            },
+            "audio": "Chaque page a été écrite par un ami.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w36d06-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-w36-grammar"
+      ],
+      "title": {
+        "en": "Reading: news from Brittany",
+        "vi": "Đọc: tin từ Bretagne"
+      },
+      "steps": [
+        {
+          "id": "w36d06-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "Le blog de la classe — « Des nouvelles de Bretagne »",
+            "vi": "Blog của lớp — « Tin từ Bretagne »"
+          },
+          "words": 95,
+          "origin": "original",
+          "intro": {
+            "en": "Saturday morning. Mme Dubois has seen Friday night’s photo on the class blog and answers from her holiday.",
+            "vi": "Sáng thứ bảy. Cô Dubois đã xem tấm ảnh tối thứ sáu trên blog của lớp và trả lời từ kỳ nghỉ của cô."
+          },
+          "paras": [
+            "Chers étudiants,",
+            "Six sur six ! Votre photo a été vue ce matin, avec mon café et une crêpe. Je suis si fière de vous.",
+            "Ici, en Bretagne, j’apprends beaucoup : la crêpe se mange sucrée, mais la {{galette|a-galette}}, elle, se mange salée. Et attention : le Mont-Saint-Michel est en Normandie, pas en Bretagne ! Ici, cette erreur ne se pardonne pas !",
+            "J’étudie le vietnamien tous les matins, devant la mer. Alors : Chúc mừng các em !",
+            "Linh, bon voyage — {{thượng lộ bình an|a-thuong}}. Et en septembre, une nouvelle année commence : je la prépare déjà avec plaisir.",
+            "Claire Dubois"
+          ],
+          "annotations": {
+            "a-galette": {
+              "fr": "la galette (bretonne)",
+              "en": "savoury buckwheat pancake from Brittany",
+              "vi": "bánh galette mặn làm bằng bột kiều mạch của vùng Bretagne",
+              "note": null
+            },
+            "a-thuong": {
+              "fr": "thượng lộ bình an",
+              "en": "Vietnamese: “a safe journey” (a formal wish)",
+              "vi": "lời chúc đi đường bình an (trang trọng)",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w36d06-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "passive",
+            "prompt": {
+              "en": "« Votre photo a été vue ce matin » — who saw it?",
+              "vi": "« Votre photo a été vue ce matin » — ai đã xem nó?"
+            },
+            "options": [
+              "Mme Dubois",
+              "Linh",
+              "Karim"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Mme Dubois, with her coffee and a crêpe — the passive lets her start with the photo.",
+              "vi": "Cô Dubois, cùng ly cà phê và chiếc bánh crêpe — thể bị động giúp cô bắt đầu bằng tấm ảnh."
+            },
+            "optionsVi": [
+              "Cô Dubois",
+              "Linh",
+              "Karim"
+            ]
+          }
+        },
+        {
+          "id": "w36d06-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "technology",
+            "prompt": {
+              "en": "In Brittany, how is the galette eaten?",
+              "vi": "Ở Bretagne, bánh galette được ăn thế nào?"
+            },
+            "options": [
+              "Sweet",
+              "Savoury",
+              "Only at Christmas"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "la galette se mange salée; the crêpe, sweet.",
+              "vi": "galette ăn mặn; crêpe ăn ngọt."
+            },
+            "optionsVi": [
+              "Ngọt",
+              "Mặn",
+              "Chỉ vào dịp Giáng sinh"
+            ]
+          }
+        },
+        {
+          "id": "w36d06-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "technology",
+            "prompt": {
+              "en": "Where is the Mont-Saint-Michel?",
+              "vi": "Mont-Saint-Michel nằm ở đâu?"
+            },
+            "options": [
+              "In Brittany",
+              "In Paris",
+              "In Normandy"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "en Normandie — a classic mistake, and a sensitive one in Brittany.",
+              "vi": "ở Normandie — một lỗi kinh điển, và là chuyện nhạy cảm ở Bretagne."
+            },
+            "optionsVi": [
+              "Ở Bretagne",
+              "Ở Paris",
+              "Ở Normandie"
+            ]
+          }
+        },
+        {
+          "id": "w36d06-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "register",
+            "prompt": {
+              "en": "Mme Dubois writes « Chers étudiants » and signs « Claire Dubois ». Her tone is…",
+              "vi": "Cô Dubois viết « Chers étudiants » và ký « Claire Dubois ». Giọng văn của cô…"
+            },
+            "options": [
+              "cold and administrative",
+              "warm but still a teacher’s",
+              "slang"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Warm (fière, crêpe, Vietnamese) yet still a teacher’s letter: Chers étudiants, full signature.",
+              "vi": "Ấm áp (fière, crêpe, tiếng Việt) nhưng vẫn là thư của cô giáo: Chers étudiants, ký tên đầy đủ."
+            },
+            "optionsVi": [
+              "lạnh lùng, hành chính",
+              "ấm áp nhưng vẫn là giọng của cô giáo",
+              "tiếng lóng"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w36d06-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 10,
+        "60": 14
+      },
+      "outcomes": [
+        "o-w36-grammar"
+      ],
+      "title": {
+        "en": "Writing and speaking check",
+        "vi": "Kiểm tra viết và nói"
+      },
+      "steps": [
+        {
+          "id": "w36d06-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Writing check: you have a page in Linh’s album. Write 50–70 words: one memory of the year with the passive, one cause or concession, and a wish for her trip.",
+            "vi": "Kiểm tra viết: bạn có một trang trong album của Linh. Viết 50–70 từ: một kỷ niệm trong năm có dùng thể bị động, một nguyên nhân hoặc nhượng bộ, và một lời chúc cho chuyến đi của cô."
+          },
+          "model": "Chère Linh, mon souvenir préféré ? Le 21 juin, quand ton histoire a été lue sur la place du marché. Même si tu avais peur, ta voix était calme, et la place entière a applaudi. Comme tu pars lundi, Lyon sera un peu vide en juillet… Bon voyage, et embrasse ta grand-mère pour nous !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(a|ont|est|sont|sera|seront)\\s+(été\\s+)?[a-zà-ÿœ]+(é|ée|és|ées|t|te|tes|ts|is|ise|u|ue|us|ues)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A passive memory.",
+                "vi": "Một kỷ niệm ở thể bị động."
+              },
+              "miss": {
+                "en": "Tell the memory with the passive: … a été lue / choisie…",
+                "vi": "Kể kỷ niệm bằng thể bị động: … a été lue / choisie…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(comme|parce qu(e |[’'])|puisqu(e |[’'])|même si|même s[’']|malgré|bien qu(e |[’']))",
+              "label": {
+                "en": "A cause or a concession.",
+                "vi": "Một nguyên nhân hoặc nhượng bộ."
+              },
+              "miss": {
+                "en": "Add comme… / même si…",
+                "vi": "Thêm comme… / même si…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])bon(ne)?s?\\s+(voyage|vacances|été)",
+              "label": {
+                "en": "A wish.",
+                "vi": "Một lời chúc."
+              },
+              "miss": {
+                "en": "End with a wish: Bon voyage !",
+                "vi": "Kết thúc bằng lời chúc: Bon voyage !"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "The participle agrees (ton histoire → lue).",
+              "vi": "Phân từ hợp giống số (ton histoire → lue)."
+            },
+            {
+              "en": "tu to a friend.",
+              "vi": "Dùng tu với bạn."
+            },
+            {
+              "en": "50–70 words.",
+              "vi": "50–70 từ."
+            }
+          ]
+        },
+        {
+          "id": "w36d06-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Speaking check: present one French invention or monument from this week in four sentences — when, by whom (passive), why it matters (cause), and how it is used or seen today.",
+            "vi": "Kiểm tra nói: giới thiệu một phát minh hoặc công trình của Pháp trong tuần này bằng bốn câu — khi nào, bởi ai (bị động), vì sao nó quan trọng (nguyên nhân), và ngày nay nó được dùng hoặc nhìn nhận ra sao."
+          },
+          "question": "Alors, quelle invention française tu choisis ?",
+          "reference": "Je choisis le braille. Il a été inventé au XIXe siècle par Louis Braille, qui était aveugle depuis son enfance. C’est important parce que les aveugles peuvent lire seuls. Aujourd’hui, il est utilisé partout dans le monde."
+        }
+      ]
+    },
+    {
+      "id": "w36d06-check",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 8,
+        "60": 11
+      },
+      "outcomes": [
+        "o-w36-checkpoint"
+      ],
+      "title": {
+        "en": "Four-week checkpoint (weeks 33–36): 12 questions",
+        "vi": "Kiểm tra bốn tuần (tuần 33–36): 12 câu hỏi"
+      },
+      "steps": [
+        {
+          "id": "w36d06-c-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Before you start",
+            "vi": "Trước khi bắt đầu"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Twelve questions, three per week: dont (33), register and correspondence (34), cause, purpose and concession (35), the passive (36). This is a self-check to guide your revision — not a scored test, a certificate or a DELF result.",
+                "vi": "Mười hai câu hỏi, ba câu cho mỗi tuần: dont (33), mức trang trọng và thư từ (34), nguyên nhân, mục đích và nhượng bộ (35), thể bị động (36). Đây là bài tự kiểm tra để định hướng ôn tập — không phải bài thi có điểm, chứng chỉ hay kết quả DELF."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w36d06-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "1. C’est le voyage … je rêvais.",
+              "vi": "1. Đó là chuyến đi mà tôi hằng mơ."
+            },
+            "options": [
+              "que",
+              "dont",
+              "qui"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "rêver de → dont.",
+              "vi": "rêver de → dont."
+            }
+          }
+        },
+        {
+          "id": "w36d06-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "2. Voilà le collègue … Linh a besoin pour l’imprimante.",
+              "vi": "2. Đây là đồng nghiệp mà Linh cần đến khi máy in hỏng."
+            },
+            "options": [
+              "dont",
+              "que",
+              "où"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "avoir besoin de → dont.",
+              "vi": "avoir besoin de → dont."
+            }
+          }
+        },
+        {
+          "id": "w36d06-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "3. « Le phở est le plat ___ je suis le plus fière. » (être fière de)",
+              "vi": "3. « Le phở est le plat ___ je suis le plus fière. » (être fière de)"
+            },
+            "accepted": [
+              "dont"
+            ],
+            "explanation": {
+              "en": "fière de → dont.",
+              "vi": "fière de → dont."
+            },
+            "frame": "Le phở est le plat ___ je suis le plus fière."
+          }
+        },
+        {
+          "id": "w36d06-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "register",
+            "prompt": {
+              "en": "4. To Mme Petit, in a formal email, the best closing is…",
+              "vi": "4. Gửi bà Petit, trong email trang trọng, lời kết phù hợp nhất là…"
+            },
+            "options": [
+              "Bisous !",
+              "Cordialement,",
+              "À plus !"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Cordialement — the safe formal close.",
+              "vi": "Cordialement — lời kết trang trọng an toàn."
+            }
+          }
+        },
+        {
+          "id": "w36d06-c5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "register",
+            "prompt": {
+              "en": "5. Who may propose « On se tutoie ? » in an office?",
+              "vi": "5. Ở văn phòng, ai có thể đề nghị « On se tutoie ? »"
+            },
+            "options": [
+              "The intern, to the boss",
+              "Anyone, at any time",
+              "The senior person — or two colleagues of the same age, like Linh and Camille"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "tu is offered, never taken — the boss opens that door.",
+              "vi": "tu là thứ được mời, không phải tự lấy — người cấp trên mở cánh cửa đó."
+            },
+            "optionsVi": [
+              "Thực tập sinh, với sếp",
+              "Ai cũng được, lúc nào cũng được",
+              "Người cấp trên — hoặc hai đồng nghiệp cùng tuổi, như Linh và Camille"
+            ]
+          }
+        },
+        {
+          "id": "w36d06-c6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "register",
+            "prompt": {
+              "en": "6. Which is informal?",
+              "vi": "6. Câu nào là thân mật?"
+            },
+            "options": [
+              "T’as vu l’album ?",
+              "Avez-vous vu l’album ?",
+              "Je vous prie d’agréer…"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "t’as — spoken, informal; never in writing.",
+              "vi": "t’as — văn nói, thân mật; không bao giờ dùng khi viết."
+            }
+          }
+        },
+        {
+          "id": "w36d06-c7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "cause-consequence",
+            "prompt": {
+              "en": "7. … Linh part lundi, la fête est samedi.",
+              "vi": "7. … Linh đi vào thứ hai, nên bữa tiệc tổ chức thứ bảy."
+            },
+            "options": [
+              "Car",
+              "Comme",
+              "Donc"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Reason first → comme.",
+              "vi": "Lý do đứng đầu → comme."
+            }
+          }
+        },
+        {
+          "id": "w36d06-c8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "purpose-concession",
+            "prompt": {
+              "en": "8. Mei a fait un album pour que Linh … ses amis.",
+              "vi": "8. Mei làm một cuốn album để Linh… bạn bè."
+            },
+            "options": [
+              "n’oubliera pas",
+              "n’oublie pas",
+              "n’a pas oublié"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "pour que + subjonctif (oublier → qu’elle oublie).",
+              "vi": "pour que + subjonctif (oublier → qu’elle oublie)."
+            }
+          }
+        },
+        {
+          "id": "w36d06-c9",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "purpose-concession",
+            "prompt": {
+              "en": "9. … la pluie, le pique-nique continue.",
+              "vi": "9. … trời mưa, buổi dã ngoại vẫn tiếp tục."
+            },
+            "options": [
+              "Même si",
+              "Malgré",
+              "Bien que"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "+ noun → malgré.",
+              "vi": "+ danh từ → malgré."
+            }
+          }
+        },
+        {
+          "id": "w36d06-c10",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "passive",
+            "prompt": {
+              "en": "10. Cette photo … par Mei.",
+              "vi": "10. Tấm ảnh này… bởi Mei."
+            },
+            "options": [
+              "a été prise",
+              "a pris",
+              "a été pris"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "la photo (feminine) → a été prise, with a [z] you can hear.",
+              "vi": "la photo (giống cái) → a été prise, có âm [z] nghe được."
+            }
+          }
+        },
+        {
+          "id": "w36d06-c11",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "passive",
+            "prompt": {
+              "en": "11. se + verb: « Le café à l’œuf ___ lentement. » (boire)",
+              "vi": "11. se + động từ: « Le café à l’œuf ___ lentement. » (boire)"
+            },
+            "accepted": [
+              "se boit"
+            ],
+            "explanation": {
+              "en": "se boit — how it is (usually) drunk.",
+              "vi": "se boit — cách nó (thường) được uống."
+            },
+            "frame": "Le café à l’œuf ___ lentement."
+          }
+        },
+        {
+          "id": "w36d06-c12",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "passive",
+            "prompt": {
+              "en": "12. “Someone answered Camille.” In French:",
+              "vi": "12. “Có người đã trả lời Camille.” Tiếng Pháp là:"
+            },
+            "options": [
+              "Camille a répondu.",
+              "On a répondu Camille.",
+              "On a répondu à Camille."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "répondre à → no passive: on + à.",
+              "vi": "répondre à → không có bị động: on + à."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

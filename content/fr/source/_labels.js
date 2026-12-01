@@ -122,6 +122,9 @@ module.exports = {
     environment: L('Environment and society', 'Môi trường và xã hội'),
     'cause-consequence': L('Cause and consequence', 'Nguyên nhân và hệ quả'),
     'purpose-concession': L('Purpose and concession', 'Mục đích và nhượng bộ'),
+    passive: L('The passive voice', 'Thể bị động'),
+    culture: L('French culture and society', 'Văn hóa và xã hội Pháp'),
+    technology: L('Technology and daily life', 'Công nghệ và đời sống hằng ngày'),
   },
   pos: {
     determiner: L('determiner', 'từ hạn định'), verb: L('verb', 'động từ'), pronoun: L('pronoun', 'đại từ'),

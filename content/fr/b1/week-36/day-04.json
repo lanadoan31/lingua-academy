@@ -1,0 +1,1059 @@
+{
+  "id": "fr-b1-w36-d04",
+  "language": "fr",
+  "level": "b1",
+  "week": 36,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Alternatives to the passive: on + active, se + verb (ça se dit, ça ne se fait pas), verbs with à have no passive (with the rare pardonner à exception noted). Linh's handover guide; Bastien's video plan (5 h difference in summer); droit à la déconnexion context. Review: untaught words removed from the model and plan (nourrir, croquettes, balcon, plantes, frais, continuer); vidéo and cuillère glossed; installer removed from a prompt; an invented-form 'which is wrong' item (répondue) replaced by a real-form question; a typo-like distractor (est change) replaced; straight-apostrophe variant removed."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "On, se, or the passive? Linh’s guide for Camille",
+    "vi": "On, se, hay thể bị động? Cẩm nang Linh viết cho Camille"
+  },
+  "prerequisites": [
+    "fr-b1-w36-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-passive-alternatives",
+      "en": "Choose between the passive, on + active and se + verb, as a French speaker would.",
+      "vi": "Chọn giữa thể bị động, on + chủ động và se + động từ, như người Pháp."
+    },
+    {
+      "id": "o-write-guide",
+      "en": "Write a short practical guide for someone who replaces you.",
+      "vi": "Viết một cẩm nang ngắn, thiết thực cho người thay thế bạn."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-ranger",
+      "fr": "ranger",
+      "pos": "verb",
+      "ipa": "ʁɑ̃.ʒe",
+      "en": "to tidy, to put away",
+      "vi": "dọn dẹp, cất gọn",
+      "ex": {
+        "fr": "Les dossiers sont rangés dans le bureau de Mme Petit.",
+        "en": "The files are put away in Mme Petit’s office.",
+        "vi": "Hồ sơ được cất trong phòng làm việc của bà Petit."
+      },
+      "note": {
+        "en": "Like manger: nous rangeons.",
+        "vi": "Giống manger: nous rangeons."
+      }
+    },
+    {
+      "id": "v-supprimer",
+      "fr": "supprimer",
+      "pos": "verb",
+      "ipa": "sy.pʁi.me",
+      "en": "to delete, to remove",
+      "vi": "xóa, bỏ",
+      "ex": {
+        "fr": "On ne supprime jamais un fichier sans demander.",
+        "en": "You never delete a file without asking.",
+        "vi": "Không bao giờ xóa một tệp mà không hỏi trước."
+      },
+      "note": null
+    },
+    {
+      "id": "v-lien",
+      "fr": "lien",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "liens",
+      "ipa": "ljɛ̃",
+      "en": "link",
+      "vi": "đường dẫn, liên kết",
+      "ex": {
+        "fr": "Le lien est dans l’e-mail du service informatique.",
+        "en": "The link is in the IT service’s email.",
+        "vi": "Đường dẫn nằm trong email của bộ phận tin học."
+      },
+      "note": {
+        "en": "Also a bond between people: un lien d’amitié.",
+        "vi": "Cũng là sợi dây gắn bó giữa người với người: un lien d’amitié."
+      }
+    },
+    {
+      "id": "v-cliquer",
+      "fr": "cliquer",
+      "pos": "verb",
+      "ipa": "kli.ke",
+      "en": "to click",
+      "vi": "nhấp chuột, bấm",
+      "ex": {
+        "fr": "Clique sur le lien, puis attends deux minutes.",
+        "en": "Click on the link, then wait two minutes.",
+        "vi": "Bấm vào đường dẫn, rồi đợi hai phút."
+      },
+      "note": {
+        "en": "cliquer sur quelque chose.",
+        "vi": "cliquer sur + cái gì đó."
+      }
+    },
+    {
+      "id": "v-telecharger",
+      "fr": "télécharger",
+      "pos": "verb",
+      "ipa": "te.le.ʃaʁ.ʒe",
+      "en": "to download",
+      "vi": "tải xuống",
+      "ex": {
+        "fr": "Le fichier se télécharge en deux minutes.",
+        "en": "The file downloads in two minutes.",
+        "vi": "Tệp tải xuống trong hai phút."
+      },
+      "note": {
+        "en": "Like manger: nous téléchargeons.",
+        "vi": "Giống manger: nous téléchargeons."
+      }
+    },
+    {
+      "id": "v-mise-a-jour",
+      "fr": "mise à jour",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "mises à jour",
+      "ipa": "mi.za.ʒuʁ",
+      "en": "update",
+      "vi": "bản cập nhật",
+      "ex": {
+        "fr": "Une mise à jour est faite chaque mois.",
+        "en": "An update is done every month.",
+        "vi": "Mỗi tháng có một bản cập nhật."
+      },
+      "note": null
+    },
+    {
+      "id": "v-reseau",
+      "fr": "réseau",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "réseaux",
+      "ipa": "ʁe.zo",
+      "en": "network",
+      "vi": "mạng, mạng lưới",
+      "ex": {
+        "fr": "Le réseau du bureau est lent ce matin.",
+        "en": "The office network is slow this morning.",
+        "vi": "Mạng của văn phòng sáng nay chậm."
+      },
+      "note": {
+        "en": "-eau → -eaux in the plural, like le bureau → les bureaux.",
+        "vi": "-eau → -eaux ở số nhiều, giống le bureau → les bureaux."
+      }
+    },
+    {
+      "id": "v-transferer",
+      "fr": "transférer",
+      "pos": "verb",
+      "ipa": "tʁɑ̃s.fe.ʁe",
+      "en": "to transfer, to forward",
+      "vi": "chuyển (cuộc gọi, email)",
+      "ex": {
+        "fr": "Les appels urgents sont transférés à Mme Petit.",
+        "en": "Urgent calls are transferred to Mme Petit.",
+        "vi": "Các cuộc gọi khẩn được chuyển cho bà Petit."
+      },
+      "note": {
+        "en": "Like préférer: je transfère, nous transférons.",
+        "vi": "Giống préférer: je transfère, nous transférons."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w36d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-write-guide"
+      ],
+      "title": {
+        "en": "New words: click, download, put away",
+        "vi": "Từ mới: bấm, tải xuống, cất gọn"
+      },
+      "words": [
+        "v-ranger",
+        "v-supprimer",
+        "v-lien",
+        "v-cliquer",
+        "v-telecharger",
+        "v-mise-a-jour",
+        "v-reseau",
+        "v-transferer"
+      ],
+      "steps": [
+        {
+          "id": "w36d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "technology",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "ranger",
+                {
+                  "en": "to put away",
+                  "vi": "cất gọn"
+                }
+              ],
+              [
+                "supprimer",
+                {
+                  "en": "to delete",
+                  "vi": "xóa"
+                }
+              ],
+              [
+                "le lien",
+                {
+                  "en": "link",
+                  "vi": "đường dẫn"
+                }
+              ],
+              [
+                "cliquer",
+                {
+                  "en": "to click",
+                  "vi": "bấm"
+                }
+              ],
+              [
+                "télécharger",
+                {
+                  "en": "to download",
+                  "vi": "tải xuống"
+                }
+              ],
+              [
+                "la mise à jour",
+                {
+                  "en": "update",
+                  "vi": "bản cập nhật"
+                }
+              ],
+              [
+                "le réseau",
+                {
+                  "en": "network",
+                  "vi": "mạng"
+                }
+              ],
+              [
+                "transférer",
+                {
+                  "en": "to forward",
+                  "vi": "chuyển"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w36d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "technology",
+            "prompt": {
+              "en": "Pour télécharger la mise à jour, on clique sur le… dans l’e-mail.",
+              "vi": "Để tải bản cập nhật, ta bấm vào… trong email."
+            },
+            "options": [
+              "réseau",
+              "lien",
+              "fichier"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "cliquer sur le lien.",
+              "vi": "bấm vào đường dẫn."
+            },
+            "optionsVi": [
+              "mạng",
+              "đường dẫn",
+              "tệp"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w36d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-passive-alternatives"
+      ],
+      "title": {
+        "en": "Grammar: three ways not to say who",
+        "vi": "Ngữ pháp: ba cách không nói ai làm"
+      },
+      "grammarTopic": {
+        "id": "g-passive-alternatives",
+        "level": "b1",
+        "title": {
+          "en": "Alternatives to the passive: on + active, se + verb (ça se dit); verbs with à cannot be passive",
+          "vi": "Cách thay thế thể bị động: on + chủ động, se + động từ (ça se dit); động từ đi với à không thể bị động"
+        }
+      },
+      "steps": [
+        {
+          "id": "w36d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "French speakers prefer on",
+            "vi": "Người Pháp thích dùng on"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Tool",
+                  "vi": "Công cụ"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                },
+                {
+                  "en": "Where",
+                  "vi": "Dùng ở đâu"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "passive",
+                    "vi": "bị động"
+                  },
+                  "Le courrier est ouvert à 9 h.",
+                  {
+                    "en": "notices, history, news",
+                    "vi": "thông báo, lịch sử, tin tức"
+                  }
+                ],
+                [
+                  "on + actif",
+                  "On ouvre le courrier à 9 h.",
+                  {
+                    "en": "everyday speech — the most frequent",
+                    "vi": "lời nói hằng ngày — phổ biến nhất"
+                  }
+                ],
+                [
+                  "se + verbe",
+                  "Le mot de passe se change chaque mois.",
+                  {
+                    "en": "habits, rules, how things are done",
+                    "vi": "thói quen, quy tắc, cách làm mọi việc"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "You already know se + verb from week 1: Comment ça s’écrit ? It works with things, for what is usually done: Ça se dit (people say that) · Le saint-marcellin se mange avec du pain · Ce mot ne s’écrit pas comme ça. And one precious phrase of French savoir-vivre: Ça ne se fait pas — “that isn’t done”. Le téléphone sur la table pendant le dîner ? En France, ça ne se fait pas.",
+                "vi": "Bạn đã biết se + động từ từ tuần 1: Comment ça s’écrit ? Cấu trúc này dùng với đồ vật, cho những gì người ta thường làm: Ça se dit (người ta nói thế) · Le saint-marcellin se mange avec du pain · Ce mot ne s’écrit pas comme ça. Và một câu quý giá của phép lịch sự Pháp: Ça ne se fait pas — “không ai làm thế đâu”. Le téléphone sur la table pendant le dîner ? En France, ça ne se fait pas."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "A trap: only verbs with a direct object can be passive (rare exceptions such as pardonner à: vous êtes pardonné). téléphoner à, répondre à, parler à take à — so no passive: On a téléphoné à Camille (never « Camille a été téléphonée »). Use on.",
+                "vi": "Một cái bẫy: chỉ động từ có tân ngữ trực tiếp mới chuyển được sang bị động (trừ vài ngoại lệ hiếm như pardonner à: vous êtes pardonné). téléphoner à, répondre à, parler à đi với à — nên không có bị động: On a téléphoné à Camille (không bao giờ « Camille a été téléphonée »). Hãy dùng on."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Camille a été téléphonée.",
+                  "On a téléphoné à Camille.",
+                  {
+                    "en": "téléphoner à: no passive — use on.",
+                    "vi": "téléphoner à: không có bị động — dùng on."
+                  }
+                ],
+                [
+                  "Le fromage se mange par les Français.",
+                  "Les Français mangent le fromage avec du pain.",
+                  {
+                    "en": "se + verb never takes par: if you name the doer, use the active.",
+                    "vi": "se + động từ không bao giờ đi với par: nếu nêu người làm, hãy dùng câu chủ động."
+                  }
+                ],
+                [
+                  "On est ouvert le courrier.",
+                  "On ouvre le courrier.",
+                  {
+                    "en": "on + an ordinary active verb, no être.",
+                    "vi": "on + động từ chủ động bình thường, không có être."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w36d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "passive",
+            "prompt": {
+              "en": "Speaking to a friend, the most natural way to say « Le courrier est ouvert à 9 h » is…",
+              "vi": "Khi nói với bạn bè, cách tự nhiên nhất để nói « Le courrier est ouvert à 9 h » là…"
+            },
+            "options": [
+              "On ouvre le courrier à 9 h.",
+              "Le courrier a ouvert à 9 h.",
+              "On est ouvert le courrier."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "In speech, on + active.",
+              "vi": "Trong lời nói, on + chủ động."
+            }
+          }
+        },
+        {
+          "id": "w36d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "passive",
+            "prompt": {
+              "en": "Rewrite with on: « Les fichiers sont enregistrés le soir. » → « ___ les fichiers le soir. »",
+              "vi": "Viết lại với on: « Les fichiers sont enregistrés le soir. » → « ___ les fichiers le soir. »"
+            },
+            "accepted": [
+              "On enregistre"
+            ],
+            "explanation": {
+              "en": "on + enregistre (third person singular).",
+              "vi": "on + enregistre (ngôi thứ ba số ít)."
+            },
+            "frame": "___ les fichiers le soir."
+          }
+        },
+        {
+          "id": "w36d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "passive",
+            "prompt": {
+              "en": "« Le mot de passe … chaque mois. » (a habit, se + verb)",
+              "vi": "« Le mot de passe … chaque mois. » (thói quen, se + động từ)"
+            },
+            "options": [
+              "se change",
+              "se changent",
+              "se changer"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "se + verb in the present: se change.",
+              "vi": "se + động từ ở hiện tại: se change."
+            }
+          }
+        },
+        {
+          "id": "w36d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "passive",
+            "prompt": {
+              "en": "« On a répondu à Camille. » Can this sentence become passive?",
+              "vi": "« On a répondu à Camille. » Câu này có chuyển sang bị động được không?"
+            },
+            "options": [
+              "Yes, like any verb",
+              "Only in the future",
+              "No: répondre à has no direct object"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "répondre à → no passive; keep on.",
+              "vi": "répondre à → không có bị động; giữ on."
+            },
+            "optionsVi": [
+              "Được, như mọi động từ",
+              "Chỉ ở thì tương lai",
+              "Không: répondre à không có tân ngữ trực tiếp"
+            ]
+          }
+        },
+        {
+          "id": "w36d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "passive",
+            "prompt": {
+              "en": "Le téléphone sur la table au restaurant ? En France, ça ne se … pas.",
+              "vi": "Điện thoại trên bàn ở nhà hàng ư? Ở Pháp, không ai… thế."
+            },
+            "options": [
+              "dit",
+              "fait",
+              "mange"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Ça ne se fait pas = that isn’t done.",
+              "vi": "Ça ne se fait pas = không ai làm thế."
+            }
+          }
+        },
+        {
+          "id": "w36d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "passive",
+            "prompt": {
+              "en": "se + verb: « Ce mot ne ___ pas comme ça ! » (écrire)",
+              "vi": "se + động từ: « Ce mot ne ___ pas comme ça ! » (écrire)"
+            },
+            "accepted": [
+              "s’écrit"
+            ],
+            "explanation": {
+              "en": "ne s’écrit pas — like Comment ça s’écrit ?",
+              "vi": "ne s’écrit pas — giống Comment ça s’écrit ?"
+            },
+            "frame": "Ce mot ne ___ pas comme ça !"
+          }
+        },
+        {
+          "id": "w36d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "passive",
+            "prompt": {
+              "en": "Put in order: “Someone phoned Camille.”",
+              "vi": "Sắp xếp: “Có người đã gọi điện cho Camille.”"
+            },
+            "tokens": [
+              "à",
+              "Camille",
+              "téléphoné",
+              "On",
+              "a"
+            ],
+            "answer": [
+              "On",
+              "a",
+              "téléphoné",
+              "à",
+              "Camille"
+            ],
+            "explanation": {
+              "en": "téléphoner à → on, never the passive.",
+              "vi": "téléphoner à → on, không bao giờ bị động."
+            }
+          }
+        },
+        {
+          "id": "w36d04-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "« Comment ça se dit en vietnamien ? »",
+            "vi": "« Cái đó tiếng Việt nói thế nào? »"
+          },
+          "context": {
+            "en": "Thursday 1 July, 18 h, Karim’s café: the last Thursday exchange before Hanoi. Bastien has a plan for July.",
+            "vi": "Thứ năm, ngày 1 tháng bảy, 18 giờ, quán cà phê của Karim: buổi trao đổi thứ năm cuối cùng trước chuyến đi Hà Nội. Bastien có một kế hoạch cho tháng bảy."
+          },
+          "lines": [
+            {
+              "sp": "Bastien",
+              "fr": "Bon. Le jeudi, on garde notre rendez-vous, par vidéo. Ici, 18 h, ça fait 23 h chez toi : trop tard. Alors 13 h ici, 18 h à Hanoï ?",
+              "en": "Right. On Thursdays we carry on by video. Here, 6 p.m. is 11 p.m. for you: too late. So 1 p.m. here, 6 p.m. in Hanoi?",
+              "vi": "Được rồi. Các thứ năm, mình tiếp tục qua video. Ở đây 18 giờ là 23 giờ chỗ cậu: muộn quá. Vậy 13 giờ ở đây, 18 giờ ở Hà Nội nhé?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Parfait. En été, il y a cinq heures de décalage, pas six. Et toi, tu prépares quoi ?",
+              "en": "Perfect. In summer there are five hours’ difference, not six. And you, what are you preparing?",
+              "vi": "Hoàn hảo. Mùa hè chênh nhau năm tiếng, không phải sáu. Còn cậu, cậu chuẩn bị gì?"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "Une liste ! « Ce qui se mange à Hanoï ». Bún chả, phở, café à l’œuf… Ça se dit comment, « café à l’œuf », en vietnamien ?",
+              "en": "A list! “What gets eaten in Hanoi”. Bún chả, phở, egg coffee… How do you say “egg coffee” in Vietnamese?",
+              "vi": "Một danh sách! « Những món ăn ở Hà Nội ». Bún chả, phở, cà phê trứng… « Café à l’œuf » tiếng Việt nói thế nào?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Cà phê trứng. Et ça ne se boit pas vite : ça se boit lentement, avec une petite cuillère !",
+              "en": "Cà phê trứng. And it isn’t drunk fast: it’s drunk slowly, with a little spoon!",
+              "vi": "Cà phê trứng. Và nó không uống vội được: phải uống từ từ, bằng thìa nhỏ!"
+            }
+          ],
+          "glossary": [
+            [
+              "par vidéo",
+              {
+                "en": "by video call",
+                "vi": "qua cuộc gọi video"
+              }
+            ],
+            [
+              "une petite cuillère",
+              {
+                "en": "a teaspoon",
+                "vi": "thìa nhỏ, thìa cà phê"
+              }
+            ],
+            [
+              "le décalage horaire",
+              {
+                "en": "time difference (week 24)",
+                "vi": "chênh lệch múi giờ (tuần 24)"
+              }
+            ],
+            [
+              "ce qui se mange",
+              {
+                "en": "what gets eaten",
+                "vi": "những gì người ta ăn"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w36d04-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "technology",
+            "prompt": {
+              "en": "How will Linh and Bastien keep their Thursday exchange in July?",
+              "vi": "Linh và Bastien sẽ giữ buổi trao đổi thứ năm trong tháng bảy thế nào?"
+            },
+            "options": [
+              "By letter",
+              "By video, at 13 h in Lyon (18 h in Hanoi)",
+              "They stop until August"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "par vidéo, 13 h ici, 18 h à Hanoï — five hours’ difference in summer.",
+              "vi": "qua video, 13 giờ ở Lyon, 18 giờ ở Hà Nội — mùa hè chênh năm tiếng."
+            },
+            "optionsVi": [
+              "Bằng thư",
+              "Qua video, 13 giờ ở Lyon (18 giờ ở Hà Nội)",
+              "Họ dừng đến tháng tám"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w36d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-write-guide"
+      ],
+      "title": {
+        "en": "Model text: « Le petit guide de Camille »",
+        "vi": "Văn bản mẫu: « Cẩm nang nhỏ cho Camille »"
+      },
+      "steps": [
+        {
+          "id": "w36d04-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "Le petit guide de Camille",
+            "vi": "Cẩm nang nhỏ cho Camille"
+          },
+          "words": 127,
+          "origin": "original",
+          "intro": {
+            "en": "Thursday afternoon, before the exchange. Linh writes a one-page guide for July. Spot each tool: passive, on, se + verb.",
+            "vi": "Chiều thứ năm, trước buổi trao đổi. Linh viết một cẩm nang một trang cho tháng bảy. Hãy tìm từng công cụ: bị động, on, se + động từ."
+          },
+          "paras": [
+            "Camille, voici ton petit guide pour juillet.",
+            "Le matin : on dit bonjour à tout le monde — règle n° 1 ! Le courrier est ouvert à 9 h, et les lettres importantes sont données à Mme Petit.",
+            "Les appels : si c’est urgent, l’appel est transféré à Mme Petit. Sinon, on prend un message.",
+            "Le logiciel : le mot de passe se change chaque mois. Lundi, clique sur le lien dans l’e-mail du service informatique et télécharge la mise à jour.",
+            "L’imprimante : si elle est en panne, on appelle Thomas.",
+            "Le soir : tous les fichiers sont enregistrés deux fois. On ne supprime rien sans demander !",
+            "Et à midi, on déjeune loin de l’écran. Ici, manger devant son ordinateur, ça ne se fait pas.",
+            "Bon mois de juillet ! Linh"
+          ],
+          "annotations": {}
+        },
+        {
+          "id": "w36d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "passive",
+            "prompt": {
+              "en": "Which line uses se + verb?",
+              "vi": "Dòng nào dùng se + động từ?"
+            },
+            "options": [
+              "le mot de passe se change chaque mois",
+              "le courrier est ouvert à 9 h",
+              "on appelle Thomas"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "se change — a rule, how things are done.",
+              "vi": "se change — một quy tắc, cách làm mọi việc."
+            }
+          }
+        },
+        {
+          "id": "w36d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "work",
+            "prompt": {
+              "en": "What does Camille do if a call is not urgent?",
+              "vi": "Camille làm gì nếu cuộc gọi không khẩn?"
+            },
+            "options": [
+              "She transfers it to Mme Petit",
+              "She takes a message",
+              "She phones Thomas"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Sinon, on prend un message.",
+              "vi": "Nếu không, ta ghi lại lời nhắn."
+            },
+            "optionsVi": [
+              "Chuyển cho bà Petit",
+              "Ghi lại lời nhắn",
+              "Gọi cho Thomas"
+            ]
+          }
+        },
+        {
+          "id": "w36d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "technology",
+            "prompt": {
+              "en": "What must Camille do on Monday?",
+              "vi": "Thứ hai Camille phải làm gì?"
+            },
+            "options": [
+              "Delete the old files",
+              "Repair the printer",
+              "Click the link and download the update"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "clique sur le lien… et télécharge la mise à jour.",
+              "vi": "bấm vào đường dẫn… và tải bản cập nhật."
+            },
+            "optionsVi": [
+              "Xóa các tệp cũ",
+              "Sửa máy in",
+              "Bấm vào đường dẫn và tải bản cập nhật"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w36d04-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-write-guide",
+        "o-passive-alternatives"
+      ],
+      "title": {
+        "en": "Writing: your own « petit guide »",
+        "vi": "Viết: « cẩm nang nhỏ » của riêng bạn"
+      },
+      "steps": [
+        {
+          "id": "w36d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan your guide",
+            "vi": "Lập dàn ý cẩm nang"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Part",
+                  "vi": "Phần"
+                },
+                {
+                  "en": "Tool",
+                  "vi": "Công cụ"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "1. Who it is for",
+                    "vi": "1. Viết cho ai"
+                  },
+                  {
+                    "en": "voici…",
+                    "vi": "voici…"
+                  },
+                  "Léa, voici ton petit guide pour le week-end."
+                ],
+                [
+                  {
+                    "en": "2. Rules and habits",
+                    "vi": "2. Quy tắc và thói quen"
+                  },
+                  "on + actif",
+                  "Le matin, on ouvre les fenêtres."
+                ],
+                [
+                  {
+                    "en": "3. How it is done",
+                    "vi": "3. Mọi việc được làm thế nào"
+                  },
+                  {
+                    "en": "passive or se + verb",
+                    "vi": "bị động hoặc se + động từ"
+                  },
+                  "Les clés sont rangées dans la boîte. Le pain se garde dans le placard."
+                ],
+                [
+                  {
+                    "en": "4. Warm close",
+                    "vi": "4. Lời kết ấm áp"
+                  },
+                  {
+                    "en": "a wish",
+                    "vi": "một lời chúc"
+                  },
+                  "Bon week-end, et merci !"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w36d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Someone replaces you for a while — at work, or at home to look after your plants or your cat. Write a short guide (60–80 words) with at least one passive, one on + active and one se + verb.",
+            "vi": "Có người thay bạn một thời gian — ở chỗ làm, hoặc ở nhà để trông cây hay con mèo của bạn. Viết một cẩm nang ngắn (60–80 từ) có ít nhất một câu bị động, một câu on + chủ động và một câu se + động từ."
+          },
+          "model": "Léa, voici ton petit guide pour le week-end. Le matin, on ouvre les fenêtres, parce que le chat aime l’air du matin. Son repas est préparé à 8 h et à 19 h. Attention : le pain se garde dans le placard, sinon le chat le mange ! Les clés sont rangées dans la petite boîte, à côté de la porte. Le soir, on ferme bien les fenêtres. Merci mille fois, et bon week-end !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(est|sont|été)\\s+(souvent\\s+|toujours\\s+|bien\\s+)?[a-zà-ÿœ]+(é|ée|és|ées|t|te|tes|ts|is|ise|ises|u|ue|us|ues)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A passive.",
+                "vi": "Một câu bị động."
+              },
+              "miss": {
+                "en": "Add a passive: … est / sont + participle.",
+                "vi": "Thêm câu bị động: … est / sont + phân từ."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])on\\s+(ne\\s+|n[’']\\s*)?[a-zà-ÿœ]+",
+              "label": {
+                "en": "on + active.",
+                "vi": "on + chủ động."
+              },
+              "miss": {
+                "en": "Add a rule with on: On ferme…",
+                "vi": "Thêm quy tắc với on: On ferme…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(se|s[’'])\\s*[a-zà-ÿœ]+",
+              "label": {
+                "en": "se + verb.",
+                "vi": "se + động từ."
+              },
+              "miss": {
+                "en": "Add how it is done: … se garde / se mange…",
+                "vi": "Thêm cách làm: … se garde / se mange…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Passive participles agree.",
+              "vi": "Phân từ bị động hợp giống số."
+            },
+            {
+              "en": "No par after se + verb.",
+              "vi": "Không dùng par sau se + động từ."
+            },
+            {
+              "en": "60–80 words.",
+              "vi": "60–80 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w36d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-passive-alternatives"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w36d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "passive",
+            "prompt": {
+              "en": "« On a choisi Camille. » In a formal letter, this becomes…",
+              "vi": "« On a choisi Camille. » Trong thư trang trọng, câu này thành…"
+            },
+            "options": [
+              "Camille a choisi.",
+              "Camille se choisit.",
+              "Camille a été choisie."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Formal writing likes the passive: a été choisie.",
+              "vi": "Văn viết trang trọng thích thể bị động: a été choisie."
+            }
+          }
+        },
+        {
+          "id": "w36d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "technology",
+            "prompt": {
+              "en": "Complete: Les appels urgents sont ___ à Mme Petit. (forwarded)",
+              "vi": "Hoàn thành: Les appels urgents sont ___ à Mme Petit. (được chuyển)"
+            },
+            "accepted": [
+              "transférés"
+            ],
+            "explanation": {
+              "en": "transférer → transférés (les appels, masculine plural).",
+              "vi": "transférer → transférés (les appels, giống đực số nhiều)."
+            },
+            "frame": "Les appels urgents sont ___ à Mme Petit."
+          }
+        },
+        {
+          "id": "w36d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "correspondence",
+            "prompt": {
+              "en": "Review from week 34: Linh’s guide is for a colleague she says tu to. The best closing is…",
+              "vi": "Ôn tuần 34: cẩm nang của Linh viết cho đồng nghiệp xưng tu. Lời kết phù hợp nhất là…"
+            },
+            "options": [
+              "Je vous prie d’agréer…",
+              "Bon mois de juillet ! Linh",
+              "Cordialement, Mme Nguyen"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A friendly colleague → a warm, simple close.",
+              "vi": "Đồng nghiệp thân thiện → lời kết đơn giản, ấm áp."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

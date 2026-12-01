@@ -6,7 +6,7 @@ Legend: **[ ]** not started · **[~]** partly done · **[x]** done · *(owner)* 
 
 ## 1. Next up
 
-- [ ] **Week 36 onwards** — continue the content batches in section 2, starting with Week 36 (technology and daily life: the passive voice and active alternatives; four-week checkpoint 33–36). Apply the French-culture-first rule (CLAUDE.md). In-story due in week 36: Camille Roche’s training week at the office from Monday 28 June; the oral results by email Friday 2 July (planted week 35 — decide them honestly, no invented grades beyond what the story needs); Linh flies to Hanoi Monday 5 July (week 37 starts with her away or leaving).
+- [ ] **Week 37 onwards** — continue the content batches in section 2, starting with Week 37 (culture and travel: narration, cultural comparisons, extended descriptions). Apply the French-culture-first rule (CLAUDE.md). In-story: Linh is in Hanoi from Monday 5 July to 6 August (video exchanges with Bastien on Thursdays, 13 h Lyon / 18 h Hanoi; the album’s last page; the grandmother’s homecoming phở); Thu joins in Hanoi 2–20 August; Mme Dubois in Brittany; class resumes in September.
 
 ## 2. Content batches (Weeks 5–52)
 
@@ -19,7 +19,7 @@ Author in order, one week per batch, with the review pass. Focus per week is in 
 - [x] Week 11: plans and instructions (futur proche, faire and the weather, imperative, venir and invitations, arrangements).
 - [x] Week 12: **A1 milestone** (four-skill review and 24-item self-check of all of A1; scored assessments remain a separate feature).
 - [x] Weeks 13–24 (A2) — complete: past tenses with the week-16 checkpoint; reflexives; comparisons; travel; health and obligation with the week-20 checkpoint; object pronouns; futur simple; relative pronouns and linking words; integration and the **A2 milestone (24)** (24-item self-check; scored assessments remain a separate feature).
-- [~] Weeks 25–40 (B1) — Weeks 25–35 done (opinions; past narratives; conditionnel; si clauses + checkpoint; y/en; indirect speech; subjonctif intro; media + checkpoint 32; dont; register and professional correspondence; cause/consequence/purpose/concession — in-story: contest won 5 June; written exam 16 June; orals 21/23 June with results by email 2 July; the fête de la musique reading 21 June; the card for Mme Dubois given 23 June; Grenoble 26 June). Remaining: passive (checkpoint 36), culture, argument, independent expression, **B1 milestone (40)**.
+- [~] Weeks 25–40 (B1) — Weeks 25–36 done (opinions; past narratives; conditionnel; si clauses + checkpoint; y/en; indirect speech; subjonctif intro; media + checkpoint 32; dont; register and professional correspondence; cause/consequence/purpose/concession; the passive + checkpoint 36 — in-story: contest won 5 June; written exam 16 June; orals 21/23 June with results by email 2 July; the fête de la musique reading 21 June; the card for Mme Dubois given 23 June; Grenoble 26 June). Remaining: culture, argument, independent expression, **B1 milestone (40)**.
 - [ ] Weeks 41–48 (B2): complex argument, subjonctif vs indicatif, conditionnel passé, complex sentences (checkpoint 44), formal French, critical reading, persuasion, **B2 milestone (48)**.
 - [ ] Weeks 49–52: DELF B2 preparation (reading, listening, writing and speaking exam practice, full mock exam). Verify every DELF fact on france-education-international.fr first.
 
