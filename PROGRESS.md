@@ -4,12 +4,28 @@
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (603 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (5227 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–39 authored and AI-reviewed (A1 and A2 complete, B1 in progress) — 234 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
-- **Tests (last run 2026-12-01, after Week 39):** see the Week 39 entry below.
-- **Next:** Week 40 — the B1 milestone: whole-level review of B1 (weeks 25–39) with four-skill checks and a 24-item self-check (two per week, as in weeks 12 and 24). Culture-first. In-story: Week 40 is Monday 26 – Saturday 31 July 2027. Linh in Hanoi until her leave ends on 6 August (« Lettre de Hanoï » n° 5 due Saturday 31 July; Thursday video with Bastien 29 July, 13 h Lyon / 18 h Hanoi; the album’s last page in her LAST week, i.e. 2–6 August, not week 40); the grandmothers’ Sunday calls (9 h Grenoble / 14 h Hanoi; 25 July is the second); the médiathèque talks « Cinq minutes pour un joyau » on Tuesdays at 16 h in August (10 Yuki — Giverny; 17 Mei — Versailles; 24 Minh — Mont-Saint-Michel; 31 Bastien — gratin dauphinois; Marcel Roux promised to come on the 31st); Thu works in Paris until 30 July, in Hanoi 2–20 August; Mme Dubois in Brittany (class resumes in September); Sofia to Madrid in August; council vote in September.
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (615 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (5422 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–40 authored and AI-reviewed (A1, A2 and B1 complete) — 240 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
+- **Tests (last run 2026-12-01, after Week 40):** see the Week 40 entry below.
+- **Next:** Week 41 — B2 begins: complex opinions and debate (advanced argumentation, logical connectors, nuance). Culture-first. In-story: Week 41 is Monday 2 – Saturday 7 August 2027: Thu arrives in Hanoi on Monday 2 August (there until 20 August); Linh’s last week in Hanoi — she writes the friends’ album’s last page in French and flies back to Lyon on 6 August; the grandmothers’ third Sunday call is 1 August (9 h Grenoble / 14 h Hanoi); Sofia leaves for Madrid during August; the médiathèque talks start on Tuesday 10 August at 16 h (Yuki; Kenji may play Piaf afterwards, sound check 15 h 30), then 17 Mei, 24 Minh, 31 Bastien (Marcel Roux will come); Mme Dubois in Brittany until September; council vote in September.
 
 ## History (newest first)
+
+## 2026-12-01 — Week 40 complete (B1 integration and the B1 milestone)
+
+Done
+- Six sessions, Monday 26 – Saturday 31 July 2027, around Mme Dubois’s summer « défi du bilan »:
+  - **Day 1:** the B1 verb system in one picture (three pasts, futur, si + présent / si + imparfait) and its traps, at Karim’s café. Culture: « Avec des si, on mettrait Paris en bouteille », Lugdunum and the Roman theatre of Fourvière, Astérix, la rentrée.
+  - **Day 2:** hearing the B1 verb forms (with an honest note on regional [e]/[ɛ] merging) at the médiathèque’s sound check; French chanson — Piaf, Brel, Céline Dion, Stromae, Aznavour — and the francophone world.
+  - **Day 3:** reading like a B1 (who to whom, main idea, fact or opinion, intention; en, y, celui, dont): Mme Dubois in Saint-Malo (Jacques Cartier, the marinière and its legend), Thu at the Panthéon, the Petit Journal.
+  - **Day 4:** the B1 writer’s toolbox; Linh and Bastien on Montaigne’s Essais, the Hanoi Opera House and the Long Biên bridge myth; « Mon année de français » in four paragraphs.
+  - **Day 5:** the B1 interaction toolbox and the verb mettre (finally taught); a savoir-vivre debate at the flat-share (quart d’heure de politesse, chrysanthemums, bread on the cloth, « bon appétit », trinquer, cheese before dessert); bon‿appétit.
+  - **Day 6:** the B1 milestone — summary of weeks 25–39, listening and reading checks (« Lettre de Hanoï n° 5 : mon bilan »), a formal-email writing check, two speaking checks and the 24-item self-check (two per B1 strand, four listening items, the week-12/24 honesty wording).
+  - Totals: 40 new words, 158 exercises. New topic label: b1-review.
+- AI review pass by an independent second reader; corrections in `docs/REVIEW_LOG.md` (distractors that broke elision, an invented form, a model that contradicted its own reading, absolutes in the nuance lesson, Vietnamese stems that hid the tested word, a waiter giving away coffee, the pont du Gard not in Provence). Each day is stamped `published-ai-reviewed`.
+- `docs/CHARACTERS.md` updated (16 rows).
+
+Tests actually run: `npm run build` (0 errors; QA 240 days, 0 errors, 1 explained warning), `npm test` (22 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 240 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-12-01 — Week 39 complete (Independent expression: summaries, connected texts, short presentations)
 

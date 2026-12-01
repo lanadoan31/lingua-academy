@@ -1,0 +1,1400 @@
+{
+  "id": "fr-b1-w40-d01",
+  "language": "fr",
+  "level": "b1",
+  "week": 40,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "B1 milestone week, day 1: the B1 verb system (three pasts, futur, si + présent / si + imparfait) through Mme Dubois's « défi du bilan » at Karim's café (Monday 26 July). Culture: « Avec des si, on mettrait Paris en bouteille », Lugdunum (43 BC, capital of the Gauls), the Roman theatre of Fourvière, Astérix (1959), la rentrée. Review (incl. an independent second AI reader): « il a plu quand je suis sortie » is also correct French (rain starting), so the item now says « encore » and the mistakes row explains both; the proverb no longer said to be « built exactly like » the si rule; an impossible « je ne y » distractor replaced; « vos cafés vont fondre » → glaçons; Lyon as a place to visit for Lyon residents → la Bretagne; Vietnamese prompts without a blank given the French stem; si-hint now accepts s'il / s'ils."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "« Le défi du bilan » — telling, planning, imagining",
+    "vi": "« Thử thách tổng kết » — kể, dự định, tưởng tượng"
+  },
+  "prerequisites": [
+    "fr-b1-w39-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-b1-verbs",
+      "en": "Choose between passé composé, imparfait and plus-que-parfait, the futur, and the conditionnel in si sentences.",
+      "vi": "Chọn giữa passé composé, imparfait và plus-que-parfait, thì tương lai, và conditionnel trong câu với si."
+    },
+    {
+      "id": "o-b1-bilan",
+      "en": "Take stock of your learning: strong and weak points, plans, wishes.",
+      "vi": "Tổng kết việc học của bạn: điểm mạnh, điểm yếu, dự định, mong muốn."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-bilan",
+      "fr": "bilan",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "bilans",
+      "ipa": "bi.lɑ̃",
+      "en": "a review, an assessment (of what has been done)",
+      "vi": "sự tổng kết, bản đánh giá (những gì đã làm)",
+      "ex": {
+        "fr": "À la fin de l’année, on fait le bilan.",
+        "en": "At the end of the year, you take stock.",
+        "vi": "Cuối năm, người ta làm tổng kết."
+      },
+      "note": {
+        "en": "faire le bilan = to take stock. The French love a bilan: at the end of the year, of a holiday, of a job.",
+        "vi": "faire le bilan = tổng kết, nhìn lại. Người Pháp rất thích làm bilan: cuối năm, cuối kỳ nghỉ, cuối một công việc."
+      }
+    },
+    {
+      "id": "v-defi",
+      "fr": "défi",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "défis",
+      "ipa": "de.fi",
+      "en": "a challenge",
+      "vi": "thử thách",
+      "ex": {
+        "fr": "Le défi : écrire son bilan en français avant samedi.",
+        "en": "The challenge: write your review in French before Saturday.",
+        "vi": "Thử thách: viết bản tổng kết bằng tiếng Pháp trước thứ bảy."
+      },
+      "note": {
+        "en": "relever un défi = to take up a challenge.",
+        "vi": "relever un défi = nhận một thử thách."
+      }
+    },
+    {
+      "id": "v-parcours",
+      "fr": "parcours",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "parcours",
+      "ipa": "paʁ.kuʁ",
+      "en": "path, journey (also: someone’s course through life or studies)",
+      "vi": "chặng đường, hành trình (cũng: con đường học tập, sự nghiệp)",
+      "ex": {
+        "fr": "Raconte-moi ton parcours depuis octobre.",
+        "en": "Tell me about your journey since October.",
+        "vi": "Kể cho mình nghe chặng đường của bạn từ tháng mười."
+      },
+      "note": {
+        "en": "The final s is silent, and the plural is the same: un parcours, des parcours.",
+        "vi": "Chữ s cuối không đọc, và số nhiều giữ nguyên: un parcours, des parcours."
+      }
+    },
+    {
+      "id": "v-regretter",
+      "fr": "regretter",
+      "pos": "verb",
+      "ipa": "ʁə.ɡʁɛ.te",
+      "en": "to regret, to be sorry about",
+      "vi": "hối tiếc",
+      "ex": {
+        "fr": "Je ne regrette pas mon choix.",
+        "en": "I don’t regret my choice.",
+        "vi": "Tôi không hối tiếc về lựa chọn của mình."
+      },
+      "note": {
+        "en": "regretter + noun, or regretter de + infinitive: je regrette de partir.",
+        "vi": "regretter + danh từ, hoặc regretter de + nguyên thể: je regrette de partir."
+      }
+    },
+    {
+      "id": "v-progresser",
+      "fr": "progresser",
+      "pos": "verb",
+      "ipa": "pʁɔ.ɡʁɛ.se",
+      "en": "to make progress, to improve",
+      "vi": "tiến bộ",
+      "ex": {
+        "fr": "Elle a beaucoup progressé à l’oral.",
+        "en": "She has made a lot of progress in speaking.",
+        "vi": "Cô ấy đã tiến bộ nhiều ở phần nói."
+      },
+      "note": {
+        "en": "progresser = faire des progrès (week 24).",
+        "vi": "progresser = faire des progrès (tuần 24)."
+      }
+    },
+    {
+      "id": "v-point-fort",
+      "fr": "point fort",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "points forts",
+      "ipa": "pwɛ̃ fɔʁ",
+      "en": "strong point, strength",
+      "vi": "điểm mạnh",
+      "ex": {
+        "fr": "Mon point fort, c’est l’écoute.",
+        "en": "My strong point is listening.",
+        "vi": "Điểm mạnh của tôi là nghe."
+      },
+      "note": null
+    },
+    {
+      "id": "v-point-faible",
+      "fr": "point faible",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "points faibles",
+      "ipa": "pwɛ̃ fɛbl",
+      "en": "weak point, weakness",
+      "vi": "điểm yếu",
+      "ex": {
+        "fr": "Mon point faible, c’est le genre des mots.",
+        "en": "My weak point is the gender of words.",
+        "vi": "Điểm yếu của tôi là giống của từ."
+      },
+      "note": {
+        "en": "le genre = grammatical gender (masculine / feminine).",
+        "vi": "le genre = giống ngữ pháp (đực / cái)."
+      }
+    },
+    {
+      "id": "v-rentree",
+      "fr": "rentrée",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "rentrées",
+      "ipa": "ʁɑ̃.tʁe",
+      "en": "the start of the new school / working year (September)",
+      "vi": "mùa tựu trường, đầu năm học / năm làm việc mới (tháng chín)",
+      "ex": {
+        "fr": "À la rentrée, les cours recommencent.",
+        "en": "In September, classes start again.",
+        "vi": "Vào đầu năm học mới, các lớp học bắt đầu lại."
+      },
+      "note": {
+        "en": "A French institution: after the summer, the whole country « rentre » in early September — schools, offices, politics, even new novels (la rentrée littéraire).",
+        "vi": "Một nét đặc trưng của Pháp: sau mùa hè, cả nước « rentre » vào đầu tháng chín — trường học, văn phòng, chính trị, cả tiểu thuyết mới (la rentrée littéraire)."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w40d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-b1-bilan"
+      ],
+      "title": {
+        "en": "New words: taking stock",
+        "vi": "Từ mới: tổng kết"
+      },
+      "words": [
+        "v-bilan",
+        "v-defi",
+        "v-parcours",
+        "v-regretter",
+        "v-progresser",
+        "v-point-fort",
+        "v-point-faible",
+        "v-rentree"
+      ],
+      "steps": [
+        {
+          "id": "w40d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "b1-review",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le bilan",
+                {
+                  "en": "a review, taking stock",
+                  "vi": "sự tổng kết"
+                }
+              ],
+              [
+                "le défi",
+                {
+                  "en": "a challenge",
+                  "vi": "thử thách"
+                }
+              ],
+              [
+                "le parcours",
+                {
+                  "en": "a journey, a path",
+                  "vi": "chặng đường"
+                }
+              ],
+              [
+                "regretter",
+                {
+                  "en": "to regret",
+                  "vi": "hối tiếc"
+                }
+              ],
+              [
+                "progresser",
+                {
+                  "en": "to improve",
+                  "vi": "tiến bộ"
+                }
+              ],
+              [
+                "le point faible",
+                {
+                  "en": "a weakness",
+                  "vi": "điểm yếu"
+                }
+              ],
+              [
+                "la rentrée",
+                {
+                  "en": "the September restart",
+                  "vi": "mùa tựu trường"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w40d01-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "b1-review",
+            "prompt": {
+              "en": "« Mon point …, c’est l’oral : je parle facilement. »",
+              "vi": "« Điểm … của tôi là phần nói: tôi nói dễ dàng. »"
+            },
+            "options": [
+              "faible",
+              "fort",
+              "défi"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Speaking easily is a strength: un point fort.",
+              "vi": "Nói dễ dàng là một điểm mạnh: un point fort."
+            }
+          }
+        },
+        {
+          "id": "w40d01-v-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "b1-review",
+            "prompt": {
+              "en": "In France, « la rentrée » is…",
+              "vi": "Ở Pháp, « la rentrée » là…"
+            },
+            "options": [
+              "the last day of school in July",
+              "the end of the summer sales",
+              "the start of the school and working year, in early September"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Schools, offices and even publishers « rentrent » in September.",
+              "vi": "Trường học, văn phòng và cả nhà xuất bản đều « rentrer » vào tháng chín."
+            },
+            "optionsVi": [
+              "ngày học cuối cùng trong tháng bảy",
+              "cuối mùa giảm giá hè",
+              "đầu năm học và năm làm việc, đầu tháng chín"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w40d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 13,
+        "60": 17
+      },
+      "outcomes": [
+        "o-b1-verbs"
+      ],
+      "title": {
+        "en": "Grammar: the three times of a bilan",
+        "vi": "Ngữ pháp: ba thời của một bản tổng kết"
+      },
+      "grammarTopic": {
+        "id": "g-b1-verb-system",
+        "level": "b1",
+        "title": {
+          "en": "The B1 verb system: telling (passé composé, imparfait, plus-que-parfait), planning (futur), imagining (si + imparfait → conditionnel)",
+          "vi": "Hệ thống động từ B1: kể (passé composé, imparfait, plus-que-parfait), dự định (tương lai), tưởng tượng (si + imparfait → conditionnel)"
+        }
+      },
+      "steps": [
+        {
+          "id": "w40d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Tell, plan, imagine",
+            "vi": "Kể, dự định, tưởng tượng"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "This is the B1 milestone week: no new grammar, but every B1 tool in one place. Today, the verbs. A bilan asks three questions — what happened, what next, and what if — and each question has its tenses.",
+                "vi": "Đây là tuần mốc B1: không có ngữ pháp mới, nhưng mọi công cụ B1 ở cùng một chỗ. Hôm nay là động từ. Một bản tổng kết đặt ba câu hỏi — đã xảy ra gì, tiếp theo là gì, và nếu như — và mỗi câu hỏi có các thì của nó."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Question",
+                  "vi": "Câu hỏi"
+                },
+                {
+                  "en": "Tense",
+                  "vi": "Thì"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "Telling: the scene, the habit",
+                    "vi": "Kể: khung cảnh, thói quen"
+                  },
+                  "imparfait",
+                  "En octobre, je ne comprenais rien au marché."
+                ],
+                [
+                  {
+                    "en": "Telling: the event",
+                    "vi": "Kể: sự việc"
+                  },
+                  "passé composé",
+                  "Samedi, j’ai discuté dix minutes avec la marchande."
+                ],
+                [
+                  {
+                    "en": "Telling: the earlier past",
+                    "vi": "Kể: quá khứ xảy ra trước"
+                  },
+                  "plus-que-parfait",
+                  "Quand je suis arrivé, le cours avait déjà commencé."
+                ],
+                [
+                  {
+                    "en": "Planning",
+                    "vi": "Dự định"
+                  },
+                  {
+                    "en": "futur (or aller + infinitive)",
+                    "vi": "tương lai (hoặc aller + nguyên thể)"
+                  },
+                  "À la rentrée, je recommencerai les cours."
+                ],
+                [
+                  {
+                    "en": "A real condition",
+                    "vi": "Điều kiện có thật"
+                  },
+                  {
+                    "en": "si + présent → futur",
+                    "vi": "si + hiện tại → tương lai"
+                  },
+                  "S’il fait beau samedi, on ira au parc."
+                ],
+                [
+                  {
+                    "en": "Imagining",
+                    "vi": "Tưởng tượng"
+                  },
+                  {
+                    "en": "si + imparfait → conditionnel",
+                    "vi": "si + imparfait → conditionnel"
+                  },
+                  "Si je pouvais recommencer, je parlerais plus."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Culture inside the grammar: when someone builds too many hypotheses, the French answer with a proverb — « Avec des si, on mettrait Paris en bouteille. » (With ifs, you could put Paris in a bottle.) It echoes the rule: des si (ifs), then a conditionnel, mettrait (from mettre, to put). In other words: the past cannot be changed — but the rentrée can.",
+                "vi": "Văn hóa trong ngữ pháp: khi ai đó đặt ra quá nhiều giả thiết, người Pháp đáp bằng một câu tục ngữ — « Avec des si, on mettrait Paris en bouteille. » (Với những chữ « nếu », người ta có thể bỏ cả Paris vào chai.) Nó gợi lại quy tắc: des si (những chữ « nếu »), rồi một conditionnel, mettrait (của mettre, đặt vào). Nói cách khác: không thể thay đổi quá khứ — nhưng có thể thay đổi năm học mới."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Si j’aurais le temps, je lirais plus.",
+                  "Si j’avais le temps, je lirais plus.",
+                  {
+                    "en": "Never the conditionnel right after si: si + imparfait.",
+                    "vi": "Không bao giờ dùng conditionnel ngay sau si: si + imparfait."
+                  }
+                ],
+                [
+                  "Il a plu encore quand je suis sorti.",
+                  "Il pleuvait encore quand je suis sorti.",
+                  {
+                    "en": "Rain already going on around the event is the scene → imparfait. (il a plu quand… = it started raining at that moment.)",
+                    "vi": "Mưa đã đang rơi quanh sự việc là khung cảnh → imparfait. (il a plu quand… = trời bắt đầu mưa đúng lúc đó.)"
+                  }
+                ],
+                [
+                  "J’ai perdu le livre que j’ai acheté la veille.",
+                  "J’ai perdu le livre que j’avais acheté la veille.",
+                  {
+                    "en": "Bought before losing → plus-que-parfait.",
+                    "vi": "Mua trước khi làm mất → plus-que-parfait."
+                  }
+                ],
+                [
+                  "Si il fait beau, on ira au parc.",
+                  "S’il fait beau, on ira au parc.",
+                  {
+                    "en": "si + il / ils → s’il, s’ils (but si elle, si on).",
+                    "vi": "si + il / ils → s’il, s’ils (nhưng si elle, si on)."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w40d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "Si j’… plus de temps, je lirais un roman par semaine.",
+              "vi": "Nếu tôi … nhiều thời gian hơn, tôi sẽ đọc mỗi tuần một cuốn tiểu thuyết."
+            },
+            "options": [
+              "aurais",
+              "avais",
+              "aurai"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "si + imparfait (avais) → conditionnel (lirais).",
+              "vi": "si + imparfait (avais) → conditionnel (lirais)."
+            }
+          }
+        },
+        {
+          "id": "w40d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "En octobre, je ne … rien au marché : les gens parlaient trop vite.",
+              "vi": "Hồi tháng mười, tôi không … gì ở chợ: mọi người nói nhanh quá."
+            },
+            "options": [
+              "comprenais",
+              "ai compris",
+              "comprendrai"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A lasting situation in the past → imparfait.",
+              "vi": "Một tình trạng kéo dài trong quá khứ → imparfait."
+            }
+          }
+        },
+        {
+          "id": "w40d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "narration",
+            "prompt": {
+              "en": "Complete with avoir (plus-que-parfait): « Quand je suis arrivé, le cours ___ déjà commencé. »",
+              "vi": "Hoàn thành với avoir (plus-que-parfait): « Quand je suis arrivé, le cours ___ déjà commencé. »"
+            },
+            "accepted": [
+              "avait"
+            ],
+            "explanation": {
+              "en": "The lesson started before I arrived → avait commencé.",
+              "vi": "Buổi học bắt đầu trước khi tôi đến → avait commencé."
+            },
+            "frame": "Quand je suis arrivé, le cours ___ déjà commencé."
+          }
+        },
+        {
+          "id": "w40d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "À la rentrée, nous … les cours avec Mme Dubois.",
+              "vi": "Vào năm học mới, chúng tôi … các buổi học với cô Dubois."
+            },
+            "options": [
+              "recommencerons",
+              "recommencerions",
+              "recommencions"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A plan → futur: nous recommencerons.",
+              "vi": "Một dự định → tương lai: nous recommencerons."
+            }
+          }
+        },
+        {
+          "id": "w40d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "S’il fait beau samedi, on … au parc de la Tête d’Or.",
+              "vi": "Nếu thứ bảy trời đẹp, chúng ta … công viên Tête d’Or."
+            },
+            "options": [
+              "irait",
+              "ira",
+              "allait"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A real possibility: si + présent → futur.",
+              "vi": "Một khả năng có thật: si + hiện tại → tương lai."
+            }
+          }
+        },
+        {
+          "id": "w40d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "Put in order: “If I could start again, I would speak more.”",
+              "vi": "Sắp xếp: “Nếu tôi có thể bắt đầu lại, tôi sẽ nói nhiều hơn.”"
+            },
+            "tokens": [
+              "parlerais",
+              "Si",
+              "plus",
+              "je",
+              "recommencer,",
+              "pouvais",
+              "je"
+            ],
+            "answer": [
+              "Si",
+              "je",
+              "pouvais",
+              "recommencer,",
+              "je",
+              "parlerais",
+              "plus"
+            ],
+            "explanation": {
+              "en": "si + imparfait, then the conditionnel.",
+              "vi": "si + imparfait, rồi conditionnel."
+            }
+          }
+        },
+        {
+          "id": "w40d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "b1-review",
+            "prompt": {
+              "en": "Match each tense with its job in a story or a bilan.",
+              "vi": "Nối mỗi thì với chức năng của nó trong câu chuyện hay bản tổng kết."
+            },
+            "pairs": [
+              [
+                "l’imparfait",
+                {
+                  "en": "the scene, the habit",
+                  "vi": "khung cảnh, thói quen"
+                }
+              ],
+              [
+                "le passé composé",
+                {
+                  "en": "the event",
+                  "vi": "sự việc"
+                }
+              ],
+              [
+                "le plus-que-parfait",
+                {
+                  "en": "the earlier past",
+                  "vi": "quá khứ xảy ra trước"
+                }
+              ],
+              [
+                "le futur",
+                {
+                  "en": "the plan",
+                  "vi": "dự định"
+                }
+              ],
+              [
+                "le conditionnel",
+                {
+                  "en": "the imagined result",
+                  "vi": "kết quả tưởng tượng"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Three pasts to tell, one future to plan, one conditionnel to imagine.",
+              "vi": "Ba thì quá khứ để kể, một thì tương lai để dự định, một conditionnel để tưởng tượng."
+            }
+          }
+        },
+        {
+          "id": "w40d01-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "Which sentence is correct?",
+              "vi": "Câu nào đúng?"
+            },
+            "options": [
+              "Si on avait une semaine de plus, on visiterait la Bretagne.",
+              "Si on aurait une semaine de plus, on visiterait la Bretagne.",
+              "Si on avait une semaine de plus, on visitera la Bretagne."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "si + imparfait → conditionnel: avait… visiterait.",
+              "vi": "si + imparfait → conditionnel: avait… visiterait."
+            }
+          }
+        },
+        {
+          "id": "w40d01-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Hier, il … encore quand je suis sortie du cinéma.",
+              "vi": "Hôm qua, trời vẫn còn … khi tôi ra khỏi rạp phim."
+            },
+            "options": [
+              "a plu",
+              "pleuvait",
+              "pleuvra"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "encore: the rain was already going on → the background → imparfait.",
+              "vi": "encore: mưa đã đang rơi → bối cảnh → imparfait."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w40d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 11,
+        "60": 14
+      },
+      "outcomes": [
+        "o-b1-verbs",
+        "o-b1-bilan"
+      ],
+      "title": {
+        "en": "Listening: a challenge from Brittany",
+        "vi": "Nghe: một thử thách từ Bretagne"
+      },
+      "steps": [
+        {
+          "id": "w40d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "« Raconter, prévoir, imaginer »",
+            "vi": "« Kể, dự định, tưởng tượng »"
+          },
+          "context": {
+            "en": "Monday 26 July, 7 h 30, on the terrace of Karim’s café, open from 7 h in the summer heat. Minh and Hugo order iced coffees. Minh has an email from Mme Dubois, still on holiday in Brittany.",
+            "vi": "Thứ hai, ngày 26 tháng bảy, 7 giờ 30, trên sân hiên quán cà phê của Karim, mở cửa từ 7 giờ trong cái nóng mùa hè. Minh và Hugo gọi cà phê đá. Minh có một email của cô Dubois, cô vẫn đang nghỉ hè ở Bretagne."
+          },
+          "lines": [
+            {
+              "sp": "Karim",
+              "fr": "Salut, vous deux ! Deux cafés glacés, comme d’habitude ?",
+              "en": "Hi, you two! Two iced coffees, as usual?",
+              "vi": "Chào hai cậu! Hai cà phê đá như mọi khi hả?"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Oui, merci ! Écoutez ça : Mme Dubois nous a écrit hier soir, de Bretagne. C’est un défi.",
+              "en": "Yes, thanks! Listen to this: Mme Dubois wrote to us last night, from Brittany. It’s a challenge.",
+              "vi": "Ừ, cảm ơn! Nghe này: cô Dubois viết cho tụi mình tối qua, từ Bretagne. Một thử thách."
+            },
+            {
+              "sp": "Minh",
+              "fr": "« Chers tous, l’année est finie : c’est le moment de faire le bilan. Trois questions. Qu’est-ce que vous avez appris cette année ? Qu’est-ce que vous ferez à la rentrée ? Et si vous pouviez recommencer, qu’est-ce que vous changeriez ? Vos réponses sur le blog avant samedi. »",
+              "en": "“Dear all, the year is over: it’s time to take stock. Three questions. What have you learnt this year? What will you do in September? And if you could start again, what would you change? Your answers on the blog before Saturday.”",
+              "vi": "« Các em thân mến, năm học đã kết thúc: đến lúc tổng kết rồi. Ba câu hỏi. Năm nay các em đã học được gì? Vào năm học mới các em sẽ làm gì? Và nếu có thể bắt đầu lại, các em sẽ thay đổi điều gì? Câu trả lời đăng lên blog trước thứ bảy. »"
+            },
+            {
+              "sp": "Karim",
+              "fr": "Raconter, prévoir, imaginer… Trois questions, trois temps ! Elle est forte, votre prof.",
+              "en": "Telling, planning, imagining… Three questions, three tenses! She’s good, your teacher.",
+              "vi": "Kể, dự định, tưởng tượng… Ba câu hỏi, ba thì! Cô giáo của các cậu giỏi thật."
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Alors, Minh, ton bilan ? Tes points forts ?",
+              "en": "So, Minh, your bilan? Your strong points?",
+              "vi": "Vậy Minh, tổng kết của cậu thế nào? Điểm mạnh?"
+            },
+            {
+              "sp": "Minh",
+              "fr": "En octobre, je ne comprenais rien au marché : les gens parlaient trop vite. Samedi dernier, j’ai discuté dix minutes avec la marchande de fruits. Ça, c’est un progrès !",
+              "en": "In October I understood nothing at the market: people spoke too fast. Last Saturday I chatted for ten minutes with the fruit seller. Now that’s progress!",
+              "vi": "Hồi tháng mười, mình chẳng hiểu gì ở chợ: mọi người nói nhanh quá. Thứ bảy vừa rồi, mình đã trò chuyện mười phút với cô bán trái cây. Đó, tiến bộ đấy!"
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Et ton point faible ?",
+              "en": "And your weak point?",
+              "vi": "Còn điểm yếu?"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Le genre des mots ! Hier encore, j’ai dit « le table ».",
+              "en": "The gender of words! Only yesterday I said “le table”.",
+              "vi": "Giống của từ! Mới hôm qua mình còn nói « le table »."
+            },
+            {
+              "sp": "Karim",
+              "fr": "Des fautes ? Moi, je suis français, et j’en fais aussi !",
+              "en": "Mistakes? I’m French, and I make them too!",
+              "vi": "Lỗi á? Mình là người Pháp mà cũng mắc đấy!"
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Et la question trois ? Si tu pouvais recommencer ?",
+              "en": "And question three? If you could start again?",
+              "vi": "Còn câu ba? Nếu cậu có thể bắt đầu lại?"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Si je pouvais recommencer, je parlerais plus avec les Lyonnais, et j’aurais moins peur de faire des fautes.",
+              "en": "If I could start again, I’d speak more with people from Lyon, and I’d be less afraid of making mistakes.",
+              "vi": "Nếu có thể bắt đầu lại, mình sẽ nói chuyện nhiều hơn với người Lyon, và bớt sợ mắc lỗi hơn."
+            },
+            {
+              "sp": "Karim",
+              "fr": "Avec des si, on mettrait Paris en bouteille !",
+              "en": "With ifs, you could put Paris in a bottle!",
+              "vi": "Với chữ « nếu », người ta có thể bỏ cả Paris vào chai!"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Pardon ? Paris dans une bouteille ?",
+              "en": "Sorry? Paris in a bottle?",
+              "vi": "Gì cơ? Paris trong một cái chai?"
+            },
+            {
+              "sp": "Karim",
+              "fr": "C’est un proverbe. Autrement dit : on ne peut pas changer le passé. Mais on peut changer la rentrée !",
+              "en": "It’s a proverb. In other words: you can’t change the past. But you can change September!",
+              "vi": "Đó là một câu tục ngữ. Nói cách khác: không thể thay đổi quá khứ. Nhưng có thể thay đổi năm học mới!"
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Et ton plus beau souvenir ? Moi, je dis : le théâtre romain de Fourvière, en novembre, sous la pluie !",
+              "en": "And your best memory? I say: the Roman theatre at Fourvière, in November, in the rain!",
+              "vi": "Còn kỷ niệm đẹp nhất của cậu? Mình đoán: nhà hát La Mã ở Fourvière, tháng mười một, dưới mưa!"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Oui ! Avant, Lugdunum, pour moi, c’était un mot dans un livre. Là-haut, j’ai compris : deux mille ans d’histoire, sous mes pieds.",
+              "en": "Yes! Before, Lugdunum was just a word in a book for me. Up there, I understood: two thousand years of history, under my feet.",
+              "vi": "Đúng! Trước đó, Lugdunum với mình chỉ là một chữ trong sách. Trên đó, mình mới hiểu: hai nghìn năm lịch sử, dưới chân mình."
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Lugdunum, la capitale des Gaules… comme dans Astérix !",
+              "en": "Lugdunum, the capital of the Gauls… like in Asterix!",
+              "vi": "Lugdunum, thủ phủ xứ Gaule… như trong truyện Astérix!"
+            },
+            {
+              "sp": "Karim",
+              "fr": "« Ils sont fous, ces Romains ! » Bon, vos glaçons vont fondre. À la rentrée, alors !",
+              "en": "“These Romans are crazy!” Right, your ice cubes are going to melt. See you in September, then!",
+              "vi": "« Mấy người La Mã này điên thật! » Thôi, đá trong cà phê của các cậu sắp tan rồi. Hẹn năm học mới nhé!"
+            }
+          ],
+          "glossary": [
+            [
+              "prévoir",
+              {
+                "en": "to plan, to foresee",
+                "vi": "dự định, dự tính"
+              }
+            ],
+            [
+              "un café glacé",
+              {
+                "en": "an iced coffee",
+                "vi": "cà phê đá"
+              }
+            ],
+            [
+              "le genre des mots",
+              {
+                "en": "the gender of words (masculine / feminine)",
+                "vi": "giống của từ (đực / cái)"
+              }
+            ],
+            [
+              "un proverbe",
+              {
+                "en": "a proverb",
+                "vi": "câu tục ngữ"
+              }
+            ],
+            [
+              "mettre en bouteille",
+              {
+                "en": "to put in a bottle (mettrait = conditionnel of mettre)",
+                "vi": "cho vào chai (mettrait = conditionnel của mettre)"
+              }
+            ],
+            [
+              "le théâtre romain",
+              {
+                "en": "the Roman theatre (on Fourvière hill, Lyon)",
+                "vi": "nhà hát La Mã (trên đồi Fourvière, Lyon)"
+              }
+            ],
+            [
+              "Lugdunum",
+              {
+                "en": "Lyon’s Roman name; the city was founded in 43 BC and became the capital of the Gauls",
+                "vi": "tên La Mã của Lyon; thành phố được lập năm 43 trước Công nguyên và trở thành thủ phủ xứ Gaule"
+              }
+            ],
+            [
+              "là-haut",
+              {
+                "en": "up there",
+                "vi": "trên đó"
+              }
+            ],
+            [
+              "sous mes pieds",
+              {
+                "en": "under my feet",
+                "vi": "dưới chân tôi"
+              }
+            ],
+            [
+              "Astérix",
+              {
+                "en": "the comic about a village of Gauls resisting the Romans (Goscinny and Uderzo, 1959); « Ils sont fous, ces Romains ! » is Obélix’s famous line",
+                "vi": "truyện tranh về một ngôi làng người Gaule chống lại người La Mã (Goscinny và Uderzo, 1959); « Ils sont fous, ces Romains ! » là câu nói nổi tiếng của Obélix"
+              }
+            ],
+            [
+              "un glaçon",
+              {
+                "en": "an ice cube",
+                "vi": "viên đá"
+              }
+            ],
+            [
+              "fondre",
+              {
+                "en": "to melt",
+                "vi": "tan chảy"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w40d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "b1-review",
+            "prompt": {
+              "en": "What is Mme Dubois’s challenge?",
+              "vi": "Thử thách của cô Dubois là gì?"
+            },
+            "options": [
+              "To visit Brittany",
+              "To read a novel before September",
+              "To answer three questions about the year on the blog before Saturday"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Trois questions… Vos réponses sur le blog avant samedi.",
+              "vi": "Ba câu hỏi… Câu trả lời đăng lên blog trước thứ bảy."
+            },
+            "optionsVi": [
+              "Đi thăm Bretagne",
+              "Đọc một cuốn tiểu thuyết trước tháng chín",
+              "Trả lời ba câu hỏi về năm học trên blog trước thứ bảy"
+            ]
+          }
+        },
+        {
+          "id": "w40d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "b1-review",
+            "prompt": {
+              "en": "« Trois questions, trois temps » — which three?",
+              "vi": "« Ba câu hỏi, ba thì » — những thì nào?"
+            },
+            "options": [
+              "Telling (past), planning (future), imagining (conditionnel)",
+              "Present, past, present",
+              "Three kinds of past"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Raconter, prévoir, imaginer.",
+              "vi": "Kể, dự định, tưởng tượng."
+            },
+            "optionsVi": [
+              "Kể (quá khứ), dự định (tương lai), tưởng tượng (conditionnel)",
+              "Hiện tại, quá khứ, hiện tại",
+              "Ba loại quá khứ"
+            ]
+          }
+        },
+        {
+          "id": "w40d01-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "What progress does Minh describe?",
+              "vi": "Minh kể về tiến bộ nào?"
+            },
+            "options": [
+              "He now understands films without subtitles",
+              "In October he understood nothing at the market; last Saturday he chatted ten minutes with the fruit seller",
+              "He passed a second exam"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "je ne comprenais rien (imparfait: the old situation)… j’ai discuté (passé composé: the event).",
+              "vi": "je ne comprenais rien (imparfait: tình trạng cũ)… j’ai discuté (passé composé: sự việc)."
+            },
+            "optionsVi": [
+              "Giờ cậu ấy hiểu phim không cần phụ đề",
+              "Tháng mười cậu ấy chẳng hiểu gì ở chợ; thứ bảy vừa rồi cậu ấy trò chuyện mười phút với cô bán trái cây",
+              "Cậu ấy đỗ một kỳ thi thứ hai"
+            ]
+          }
+        },
+        {
+          "id": "w40d01-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "b1-review",
+            "prompt": {
+              "en": "What is Minh’s weak point?",
+              "vi": "Điểm yếu của Minh là gì?"
+            },
+            "options": [
+              "The futur",
+              "The numbers",
+              "The gender of words"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Le genre des mots ! … « le table ».",
+              "vi": "Giống của từ! … « le table »."
+            },
+            "optionsVi": [
+              "Thì tương lai",
+              "Các con số",
+              "Giống của từ"
+            ]
+          }
+        },
+        {
+          "id": "w40d01-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Avec des si, on mettrait Paris en bouteille » means…",
+              "vi": "« Avec des si, on mettrait Paris en bouteille » nghĩa là…"
+            },
+            "options": [
+              "Paris is a small city",
+              "With « ifs », anything is possible — but the past cannot be changed",
+              "You should drink less"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Karim: on ne peut pas changer le passé.",
+              "vi": "Karim: không thể thay đổi quá khứ."
+            },
+            "optionsVi": [
+              "Paris là một thành phố nhỏ",
+              "Với chữ « nếu », cái gì cũng có thể — nhưng không thể thay đổi quá khứ",
+              "Nên uống ít lại"
+            ]
+          }
+        },
+        {
+          "id": "w40d01-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "What was Lugdunum?",
+              "vi": "Lugdunum là gì?"
+            },
+            "options": [
+              "A Roman emperor",
+              "Lyon’s Roman name, the capital of the Gauls",
+              "A character in Astérix"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Lugdunum, la capitale des Gaules — today Lyon.",
+              "vi": "Lugdunum, thủ phủ xứ Gaule — ngày nay là Lyon."
+            },
+            "optionsVi": [
+              "Một hoàng đế La Mã",
+              "Tên La Mã của Lyon, thủ phủ xứ Gaule",
+              "Một nhân vật trong Astérix"
+            ]
+          }
+        },
+        {
+          "id": "w40d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Si je pouvais recommencer, je parlerais plus."
+            ],
+            "explanation": {
+              "en": "pouvais [pu.vɛ] after si; parlerais [paʁ.lə.ʁɛ] — the conditionnel.",
+              "vi": "pouvais [pu.vɛ] sau si; parlerais [paʁ.lə.ʁɛ] — conditionnel."
+            },
+            "audio": "Si je pouvais recommencer, je parlerais plus.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w40d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 8,
+        "60": 12
+      },
+      "outcomes": [
+        "o-b1-verbs",
+        "o-b1-bilan"
+      ],
+      "title": {
+        "en": "Writing and speaking: your own bilan",
+        "vi": "Viết và nói: bản tổng kết của bạn"
+      },
+      "steps": [
+        {
+          "id": "w40d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Answer Mme Dubois’s three questions (60–90 words): what you have learnt (a past situation in the imparfait and an event in the passé composé), what you will do next (futur), and what you would change if you could start again (si + imparfait → conditionnel).",
+            "vi": "Trả lời ba câu hỏi của cô Dubois (60–90 từ): bạn đã học được gì (một tình trạng trong quá khứ dùng imparfait và một sự việc dùng passé composé), bạn sẽ làm gì tiếp theo (tương lai), và bạn sẽ thay đổi gì nếu có thể bắt đầu lại (si + imparfait → conditionnel)."
+          },
+          "model": "En octobre, je ne comprenais pas les annonces dans le métro. Hier, j’ai écouté la radio pendant une heure, et j’ai presque tout compris ! Mon point faible, c’est encore le genre des mots. À la rentrée, je recommencerai les cours, et je lirai un roman en français. Si je pouvais recommencer l’année, je parlerais plus avec mes voisins, et j’aurais moins peur des fautes.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(ai|as|a|avons|avez|ont|suis|es|est|sommes|êtes|sont) [a-zà-ÿœ]+(é|i|u|is|it|ert)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "An event in the passé composé.",
+                "vi": "Một sự việc ở passé composé."
+              },
+              "miss": {
+                "en": "Tell one event in the passé composé (j’ai…, je suis…).",
+                "vi": "Kể một sự việc ở passé composé (j’ai…, je suis…)."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(je|j[’']|nous|on)\\s?[a-zà-ÿœ]+(rai|rons|ra)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A plan in the futur.",
+                "vi": "Một dự định ở thì tương lai."
+              },
+              "miss": {
+                "en": "Add a plan in the futur: je recommencerai, je lirai…",
+                "vi": "Thêm một dự định ở thì tương lai: je recommencerai, je lirai…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(si (je|j[’']|tu|il|elle|on|nous|vous)|s[’']ils?)\\s?[a-zà-ÿœ]+(ais|ait|ions|iez|aient)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "si + imparfait.",
+                "vi": "si + imparfait."
+              },
+              "miss": {
+                "en": "Imagine with si + imparfait, then the conditionnel.",
+                "vi": "Tưởng tượng với si + imparfait, rồi conditionnel."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Three parts: the past, the plan, the imagined.",
+              "vi": "Ba phần: quá khứ, dự định, điều tưởng tượng."
+            },
+            {
+              "en": "After si: imparfait, never the conditionnel.",
+              "vi": "Sau si: imparfait, không bao giờ là conditionnel."
+            },
+            {
+              "en": "60–90 words.",
+              "vi": "60–90 từ."
+            }
+          ]
+        },
+        {
+          "id": "w40d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "A friend asks what you would change if you could start your year of French again. Answer with si + imparfait and two ideas in the conditionnel.",
+            "vi": "Một người bạn hỏi bạn sẽ thay đổi gì nếu có thể bắt đầu lại năm học tiếng Pháp. Trả lời với si + imparfait và hai ý ở conditionnel."
+          },
+          "question": "Si tu pouvais recommencer ton année de français, qu’est-ce que tu changerais ?",
+          "reference": "Si je pouvais recommencer, je regarderais plus de films en français, et je parlerais plus souvent avec des Français. Mais je ne regrette rien !"
+        },
+        {
+          "id": "w40d01-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Tell your best memory of the year in three sentences: the scene in the imparfait, the event in the passé composé.",
+            "vi": "Kể kỷ niệm đẹp nhất trong năm bằng ba câu: khung cảnh ở imparfait, sự việc ở passé composé."
+          },
+          "question": "Et ton plus beau souvenir de l’année ?",
+          "reference": "C’était un dimanche de juin. Il faisait beau, et nous étions au parc avec des amis. Tout à coup, un inconnu m’a parlé en français, et j’ai répondu sans réfléchir !"
+        }
+      ]
+    },
+    {
+      "id": "w40d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-b1-verbs"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w40d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Review from week 25: Je trouve que ce défi … une bonne idée.",
+              "vi": "Ôn tuần 25: Tôi thấy thử thách này … một ý hay."
+            },
+            "options": [
+              "est",
+              "soit",
+              "être"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "trouver que + indicative: je trouve que c’est…",
+              "vi": "trouver que + thức trần thuật: je trouve que c’est…"
+            }
+          }
+        },
+        {
+          "id": "w40d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "b1-review",
+            "prompt": {
+              "en": "Complete: « Mon point ___, c’est l’écoute : je comprends presque tout. »",
+              "vi": "Hoàn thành: « Điểm ___ của tôi là nghe: tôi hiểu gần như mọi thứ. »"
+            },
+            "accepted": [
+              "fort"
+            ],
+            "explanation": {
+              "en": "Understanding almost everything is a strength: un point fort.",
+              "vi": "Hiểu gần như mọi thứ là một điểm mạnh: un point fort."
+            },
+            "frame": "Mon point ___, c’est l’écoute."
+          }
+        },
+        {
+          "id": "w40d01-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Review from week 21: Ton choix ? Non, je ne … regrette pas.",
+              "vi": "Ôn tuần 21: Ton choix ? Non, je ne … regrette pas. (Lựa chọn của bạn? Không, tôi không hối tiếc về nó.)"
+            },
+            "options": [
+              "le",
+              "lui",
+              "la"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "regretter quelque chose: a direct object → le.",
+              "vi": "regretter quelque chose: bổ ngữ trực tiếp → le."
+            }
+          }
+        },
+        {
+          "id": "w40d01-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Review from week 29: Des fautes ? Tout le monde … fait !",
+              "vi": "Ôn tuần 29: Des fautes ? Tout le monde … fait ! (Lỗi á? Ai cũng mắc!)"
+            },
+            "options": [
+              "y",
+              "les",
+              "en"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "faire des fautes → en faire: tout le monde en fait.",
+              "vi": "faire des fautes → en faire: tout le monde en fait."
+            }
+          }
+        },
+        {
+          "id": "w40d01-c-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Mon point faible, c’est le genre des mots."
+            ],
+            "explanation": {
+              "en": "point faible [pwɛ̃ fɛbl]; genre [ʒɑ̃ʁ].",
+              "vi": "point faible [pwɛ̃ fɛbl]; genre [ʒɑ̃ʁ]."
+            },
+            "audio": "Mon point faible, c’est le genre des mots.",
+            "dictation": true
+          }
+        }
+      ]
+    }
+  ]
+}
