@@ -4,12 +4,20 @@
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (442 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (3101 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–23 authored and AI-reviewed (A1 complete, A2 in progress) — 138 of 312 sessions, 2762 graded exercises, 984 words, 138 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-11-30, after Week 23):** unit 22/22; content QA 138 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 138 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 24 (A2 integration and the A2 milestone assessment — a fuller day-6 like week 12’s A1 milestone).
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (452 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (3232 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–24 authored and AI-reviewed (**A1 and A2 complete**) — 144 of 312 sessions, 2887 graded exercises, 1024 words, 144 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-12-01, after Week 24):** unit 22/22; content QA 144 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 144 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 25 — B1 begins (opinions: giving, asking for and reacting to them; see `docs/FRENCH_CURRICULUM.md`). The B1 arc runs to the week-40 milestone; note the grammar sequence (plus-que-parfait, conditionnel, si clauses at the week-28 checkpoint, y/en, indirect speech, subjonctif intro, media at the week-32 checkpoint…).
 
 ## History (newest first)
+
+## 2026-12-01 — Week 24 complete (A2 integration and the A2 milestone) — A2 DONE
+
+Done
+- Six integration sessions with no big new rule, everything working together: managing a conversation (reactions, returning the ball, tense choice) in Mme Dubois’s “conversation is a match” game, where the June exam is announced (a written test and a ten-minute conversation); the long Hanoi phone call (voicemails, phone French, all tenses — Nam is 1 m 80 now); reading correspondence side by side (Thu’s informal email — the cousins will overlap in Hanoi in August — vs the school’s formal letter fixing the written exam for Wednesday 16 June, orals the week of 21 June); writing the full personal letter with the five-question reread method (Linh’s posted letter to her grandmother); the language-café evening (tu/vous and the on peut se tutoyer ? bridge; Omar joins the cast); and the A2 milestone day: four-skill checks plus the 24-item self-check, two per week 13–24 with three listening items, honesty wording as in week 12. 40 new words, 125 exercises. New topic label (conversation).
+- AI review pass with corrections in `docs/REVIEW_LOG.md` (a timeline fix — the passé composé began in January, not February; a canon guard — an exercise line that married Linh off made anonymous; couramment caught as a week-2 duplicate by the build; untaught words and two more B1-clitic idioms removed); each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated (8 characters + new row for Omar).
+
+Tests actually run: `npm run build` (0 errors; QA 144 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 144 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-11-30 — Week 23 complete (Connecting ideas: qui, que, où and linking words)
 

@@ -346,3 +346,16 @@ Rules checked and found accurate: imparfait from the nous stem with -ais, -ais, 
 | 6 Week 23 review and check | 26 | Yuki’s le plus beau quartier que je connais kept indicative (subjunctive after superlatives is B1; the colloquial indicative suits a learner). que Léa a préparées stays recognition-only agreement, as in week 21. |
 
 **Recurring risks:** (1) untaught words slip into models through natural idiom (couru and réunion have now each been caught twice) — every model sentence gets a word-by-word pass against VOCABULARY_INDEX before QA; (2) “playful self-corrections” keep creeping into dialogues and reference answers — they are now cleaned everywhere except where a character corrects to the right form for a pedagogical reason, and that exception was not used this week.
+
+## Week 24 — A2 integration and the A2 milestone (2026-12-01)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 Managing a conversation | 18 | **Canon guard:** an exercise line married Linh off in June — made anonymous (character names in exercise prompts create facts). The June exam is announced only as “a written test and a conversation”, matching day 3’s school letter. |
+| 2 The Hanoi phone call | 20 | Bisous, répondeur/bip, occupé, centimètre (untaught) replaced; an invented Nam-writes-French fact swapped for Linh’s established letter habit. Time-zone check: April = summer time, Hanoi +5, so 9 a.m. / 2 p.m. is right and squares with week 5’s “six hours in winter”. je t’enverrai left as comprehension-only exposure. |
+| 3 Reading correspondence | 18 | Another j’en suis self-correction caught (en is B1); retrouvé simplified; e-mail spelling fixed. **New canon, verified before writing:** written exam Wednesday 16 June 2027 18 h 30 salle 15 (a real Wednesday and a class day), orals the week of 21 June; Thu in Hanoi 2–20 August, Linh 5 July–~8 August, so the cousins overlap. |
+| 4 The full letter; the five-question reread | 15 | Mixed-language options made French-only. The model letter re-checked against canon (5 July ticket; the week-16 airport tears; the week-21 card box). |
+| 5 The language café | 17 | couramment was already taught in week 2 — caught by the build’s duplicate-ID check, replaced with faire des progrès. Omar (one-scene, Rabat) added to the allow list and CHARACTERS.md. |
+| 6 A2 milestone | 37 | **Timeline fix:** the passé composé began in January (week 13), not February. An admirer self-correction and lui-même (untaught) cleaned. The 24-item check covers two items per week 13–24 (three listening); the intro repeats the week-12 honesty wording (self-check, not a scored test, certificate or DELF result). Linh’s «Six mois» reuses her week-16 arrival story exactly. |
+
+**Recurring risks:** (1) exercise prompts and vocab examples quietly mint canon when they borrow character names — new rule: established names appear only with established or deliberately-new facts, otherwise the line goes anonymous (two catches this week); (2) the B1 clitic y and en keep trying to enter through idioms (j’en suis sûre this week, j’y pense last week) — grep models for « j’en », « j’y », « on en » before QA.

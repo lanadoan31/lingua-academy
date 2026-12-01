@@ -1,0 +1,910 @@
+{
+  "id": "fr-a2-w24-d04",
+  "language": "fr",
+  "level": "a2",
+  "week": 24,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Mixed-language options (Both:/No mistake) made French-only; j'ai couru avoided this time. The model letter checked against canon: ticket for 5 July and stay to early August matches day 3's reply to Thu; the airport tears are Linh's week-16 story; the grandmother's card box is week 21."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Draft, reread, send: the whole letter",
+    "vi": "Nháp, đọc lại, gửi: trọn vẹn lá thư"
+  },
+  "prerequisites": [
+    "fr-a2-w24-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-letter",
+      "en": "Write a complete personal letter: opening, news in the past, plans in the future, a memory, a warm closing.",
+      "vi": "Viết một lá thư cá nhân hoàn chỉnh: mở đầu, tin mới ở quá khứ, dự định ở tương lai, một kỷ niệm, kết thư ấm áp."
+    },
+    {
+      "id": "o-self-correct",
+      "en": "Reread your own text with a checklist: tenses, agreements, si and quand, qui / que / où, accents.",
+      "vi": "Tự đọc lại bài viết với danh sách kiểm tra: thì, hòa hợp, si và quand, qui / que / où, dấu."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-brouillon",
+      "fr": "brouillon",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "brouillons",
+      "ipa": "bʁu.jɔ̃",
+      "en": "draft, rough copy",
+      "vi": "bản nháp",
+      "ex": {
+        "fr": "D’abord un brouillon, ensuite la lettre.",
+        "en": "First a draft, then the letter.",
+        "vi": "Trước tiên là bản nháp, sau đó mới là lá thư."
+      },
+      "note": null
+    },
+    {
+      "id": "v-relire",
+      "fr": "relire",
+      "pos": "verb",
+      "ipa": "ʁə.liʁ",
+      "en": "to reread",
+      "vi": "đọc lại",
+      "ex": {
+        "fr": "Relis ta lettre avant de la poster !",
+        "en": "Reread your letter before posting it!",
+        "vi": "Hãy đọc lại lá thư trước khi gửi!"
+      },
+      "note": {
+        "en": "re- + lire (week 13): je relis, nous relisons. You met nous relirons in week 22.",
+        "vi": "re- + lire (tuần 13): je relis, nous relisons. Bạn đã gặp nous relirons ở tuần 22."
+      }
+    },
+    {
+      "id": "v-corriger",
+      "fr": "corriger",
+      "pos": "verb",
+      "ipa": "kɔ.ʁi.ʒe",
+      "en": "to correct",
+      "vi": "sửa (lỗi)",
+      "ex": {
+        "fr": "Mme Dubois corrige nos textes chaque semaine.",
+        "en": "Mme Dubois corrects our texts every week.",
+        "vi": "Cô Dubois sửa bài viết của chúng tôi mỗi tuần."
+      },
+      "note": {
+        "en": "You met on te corrige in Bastien’s card (week 21).",
+        "vi": "Bạn đã gặp on te corrige trong tấm thiệp của Bastien (tuần 21)."
+      }
+    },
+    {
+      "id": "v-faute",
+      "fr": "faute",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "fautes",
+      "ipa": "fot",
+      "en": "mistake (in writing)",
+      "vi": "lỗi (khi viết)",
+      "ex": {
+        "fr": "Deux fautes d’accent — je les corrige !",
+        "en": "Two accent mistakes — I’m correcting them!",
+        "vi": "Hai lỗi dấu — tôi sửa ngay!"
+      },
+      "note": {
+        "en": "une faute d’accent, une faute de temps (tense).",
+        "vi": "une faute d’accent (lỗi dấu), une faute de temps (lỗi thì)."
+      }
+    },
+    {
+      "id": "v-verifier",
+      "fr": "vérifier",
+      "pos": "verb",
+      "ipa": "ve.ʁi.fje",
+      "en": "to check",
+      "vi": "kiểm tra",
+      "ex": {
+        "fr": "Vérifie les temps : hier → passé composé !",
+        "en": "Check the tenses: yesterday → passé composé!",
+        "vi": "Kiểm tra các thì: hier → passé composé!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-dictionnaire",
+      "fr": "dictionnaire",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "dictionnaires",
+      "ipa": "dik.sjɔ.nɛʁ",
+      "en": "dictionary",
+      "vi": "từ điển",
+      "ex": {
+        "fr": "Un mot inconnu ? Le dictionnaire est ton ami.",
+        "en": "An unknown word? The dictionary is your friend.",
+        "vi": "Một từ lạ? Từ điển là bạn của bạn."
+      },
+      "note": null
+    },
+    {
+      "id": "v-a-la-main",
+      "fr": "à la main",
+      "pos": "phrase",
+      "ipa": "a la mɛ̃",
+      "en": "by hand",
+      "vi": "bằng tay, viết tay",
+      "ex": {
+        "fr": "Une lettre à la main fait toujours plaisir.",
+        "en": "A handwritten letter always brings joy.",
+        "vi": "Một lá thư viết tay luôn làm người nhận vui."
+      },
+      "note": {
+        "en": "faire plaisir = to please, to bring joy.",
+        "vi": "faire plaisir = làm vui lòng."
+      }
+    },
+    {
+      "id": "v-ameliorer",
+      "fr": "améliorer",
+      "pos": "verb",
+      "ipa": "a.me.ljɔ.ʁe",
+      "en": "to improve",
+      "vi": "cải thiện",
+      "ex": {
+        "fr": "Relire et corriger : c’est comme ça qu’on améliore son français.",
+        "en": "Rereading and correcting: that’s how you improve your French.",
+        "vi": "Đọc lại và sửa lỗi: đó là cách cải thiện tiếng Pháp của bạn."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w24d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-self-correct"
+      ],
+      "title": {
+        "en": "New words: the writer’s tools",
+        "vi": "Từ mới: đồ nghề của người viết"
+      },
+      "words": [
+        "v-brouillon",
+        "v-relire",
+        "v-corriger",
+        "v-faute",
+        "v-verifier",
+        "v-dictionnaire",
+        "v-a-la-main",
+        "v-ameliorer"
+      ],
+      "steps": [
+        {
+          "id": "w24d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "conversation",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le brouillon",
+                {
+                  "en": "the draft",
+                  "vi": "bản nháp"
+                }
+              ],
+              [
+                "relire",
+                {
+                  "en": "to reread",
+                  "vi": "đọc lại"
+                }
+              ],
+              [
+                "corriger",
+                {
+                  "en": "to correct",
+                  "vi": "sửa lỗi"
+                }
+              ],
+              [
+                "la faute",
+                {
+                  "en": "the mistake",
+                  "vi": "lỗi"
+                }
+              ],
+              [
+                "vérifier",
+                {
+                  "en": "to check",
+                  "vi": "kiểm tra"
+                }
+              ],
+              [
+                "améliorer",
+                {
+                  "en": "to improve",
+                  "vi": "cải thiện"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w24d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "conversation",
+            "prompt": {
+              "en": "Avant la lettre, on écrit un…",
+              "vi": "Trước lá thư, người ta viết một…"
+            },
+            "options": [
+              "dictionnaire",
+              "brouillon",
+              "timbre"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "First the draft, then the letter.",
+              "vi": "Nháp trước, thư sau."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w24d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 12,
+        "60": 15
+      },
+      "outcomes": [
+        "o-self-correct"
+      ],
+      "title": {
+        "en": "Grammar: the five-question reread",
+        "vi": "Ngữ pháp: đọc lại với năm câu hỏi"
+      },
+      "grammarTopic": {
+        "id": "g-self-correct",
+        "level": "a2",
+        "title": {
+          "en": "Rereading and correcting your own French",
+          "vi": "Tự đọc lại và sửa tiếng Pháp của mình"
+        }
+      },
+      "steps": [
+        {
+          "id": "w24d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Be your own teacher",
+            "vi": "Hãy là giáo viên của chính mình"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "In June, nobody will correct your draft — you will. Five questions to ask every text you write.",
+                "vi": "Tháng sáu, sẽ không ai sửa bản nháp cho bạn — chính bạn sẽ làm. Năm câu hỏi để hỏi mọi bài viết của bạn."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Question",
+                  "vi": "Câu hỏi"
+                },
+                {
+                  "en": "Example of the mistake → the fix",
+                  "vi": "Ví dụ lỗi → cách sửa"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "1. The tenses match the time words?",
+                    "vi": "1. Các thì khớp với từ chỉ thời gian?"
+                  },
+                  "Hier je mange → Hier j’ai mangé"
+                ],
+                [
+                  {
+                    "en": "2. Adjectives agree?",
+                    "vi": "2. Tính từ hòa hợp?"
+                  },
+                  "une grande maison ✓ · une grand maison ✗"
+                ],
+                [
+                  {
+                    "en": "3. si + present? quand + future?",
+                    "vi": "3. si + hiện tại? quand + tương lai?"
+                  },
+                  "Si j’aurai → Si j’ai"
+                ],
+                [
+                  {
+                    "en": "4. qui + verb, que + subject, où for places?",
+                    "vi": "4. qui + động từ, que + chủ ngữ, où cho nơi chốn?"
+                  },
+                  "la ville que j’habite → la ville où j’habite"
+                ],
+                [
+                  {
+                    "en": "5. Accents and apostrophes?",
+                    "vi": "5. Dấu và dấu lược?"
+                  },
+                  "ou / où · a / à · que on → qu’on"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Read your text aloud, slowly. Your ear often finds the faute before your eyes do.",
+                "vi": "Đọc to bài viết, thật chậm. Đôi tai thường tìm ra lỗi trước đôi mắt."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w24d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Find the correct sentence:",
+              "vi": "Tìm câu đúng:"
+            },
+            "options": [
+              "La semaine dernière, je visite Paris.",
+              "La semaine dernière, j’ai visité Paris."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Question 1: la semaine dernière → passé composé.",
+              "vi": "Câu hỏi 1: la semaine dernière → passé composé."
+            }
+          }
+        },
+        {
+          "id": "w24d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "adjectives",
+            "prompt": {
+              "en": "Find the correct sentence:",
+              "vi": "Tìm câu đúng:"
+            },
+            "options": [
+              "J’habite dans une petite ville.",
+              "J’habite dans un petite ville."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Question 2: ville (f) → une petite ville.",
+              "vi": "Câu hỏi 2: ville (giống cái) → une petite ville."
+            }
+          }
+        },
+        {
+          "id": "w24d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "Correct the faute: « Si j’aurai le temps, je t’écrirai. »",
+              "vi": "Sửa lỗi: « Si j’aurai le temps, je t’écrirai. »"
+            },
+            "options": [
+              "Si j’ai le temps, je t’écrirai.",
+              "Si j’avais le temps, je t’écrirai.",
+              "Quand j’ai le temps, je t’écrirai."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Question 3: si + present.",
+              "vi": "Câu hỏi 3: si + hiện tại."
+            }
+          }
+        },
+        {
+          "id": "w24d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Correct the faute — complete: la ville ___ j’habite.",
+              "vi": "Sửa lỗi — hoàn thành: la ville ___ j’habite."
+            },
+            "accepted": [
+              "où"
+            ],
+            "explanation": {
+              "en": "Question 4: you live THERE → où.",
+              "vi": "Câu hỏi 4: bạn sống Ở ĐÓ → où."
+            },
+            "frame": "la ville ___ j’habite"
+          }
+        },
+        {
+          "id": "w24d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "conversation",
+            "prompt": {
+              "en": "Which word needs its accent? « Le cafe ou je travaille »",
+              "vi": "Từ nào cần dấu? « Le cafe ou je travaille »"
+            },
+            "options": [
+              "les deux : café et où",
+              "seulement café",
+              "seulement ou"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Question 5: le café où je travaille.",
+              "vi": "Câu hỏi 5: le café où je travaille."
+            }
+          }
+        },
+        {
+          "id": "w24d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "conversation",
+            "prompt": {
+              "en": "Complete with relire: Avant de poster, je ___ tout une dernière fois.",
+              "vi": "Hoàn thành với relire: Avant de poster, je ___ tout une dernière fois."
+            },
+            "accepted": [
+              "relis"
+            ],
+            "explanation": {
+              "en": "relire, like lire: je relis.",
+              "vi": "relire, như lire: je relis."
+            },
+            "frame": "Avant de poster, je ___ tout une dernière fois."
+          }
+        },
+        {
+          "id": "w24d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "One more faute to catch: « Quand j’étais petit, j’ai détesté le fromage tous les jours. »",
+              "vi": "Thêm một lỗi cần bắt: « Quand j’étais petit, j’ai détesté le fromage tous les jours. »"
+            },
+            "options": [
+              "j’ai détesté → je détestais",
+              "j’étais → j’ai été",
+              "pas de faute"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A childhood habit → imparfait: je détestais.",
+              "vi": "Thói quen tuổi thơ → imparfait: je détestais."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w24d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-letter"
+      ],
+      "title": {
+        "en": "A model letter: to Hanoi, by air",
+        "vi": "Thư mẫu: gửi Hà Nội, bằng máy bay"
+      },
+      "steps": [
+        {
+          "id": "w24d04-r-model",
+          "kind": "reading",
+          "heading": {
+            "en": "La lettre de Linh à sa grand-mère",
+            "vi": "Lá thư Linh gửi bà"
+          },
+          "words": 125,
+          "origin": "original",
+          "intro": {
+            "en": "A real letter, by hand, with a stamp — read it before writing yours.",
+            "vi": "Một lá thư thật, viết tay, có dán tem — hãy đọc trước khi viết thư của bạn."
+          },
+          "paras": [
+            "Chère grand-mère,",
+            "Une lettre à la main, pour toi — avec un vrai timbre ! Grande nouvelle : j’ai acheté mon billet. J’arriverai à Hanoï le 5 juillet, après mon examen, et je resterai jusqu’au début août.",
+            "Maman m’a dit que tu prépareras le grand phở du retour. Moi, j’apporterai du fromage — oui, j’aime le fromage maintenant ! La France m’a changée.",
+            "Tu te souviens du jour où j’ai pleuré à l’aéroport ? La petite fille qui pleurait parle français aujourd’hui. Quand je serai à la maison, je te raconterai tout : la classe, mes amis, le café où on parle français et vietnamien.",
+            "Garde mes cartes dans ta boîte — cette lettre arrive en avion !",
+            "Je t’embrasse très fort,",
+            "Ta Linh"
+          ],
+          "annotations": {}
+        },
+        {
+          "id": "w24d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "conversation",
+            "prompt": {
+              "en": "What is Linh’s big news?",
+              "vi": "Tin lớn của Linh là gì?"
+            },
+            "options": [
+              "She bought her ticket for 5 July",
+              "She passed the exam",
+              "She likes cheese"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "j’ai acheté mon billet. J’arriverai le 5 juillet.",
+              "vi": "j’ai acheté mon billet. J’arriverai le 5 juillet."
+            },
+            "optionsVi": [
+              "Cô ấy đã mua vé cho ngày 5 tháng bảy",
+              "Cô ấy đã thi đỗ",
+              "Cô ấy thích phô mai"
+            ]
+          }
+        },
+        {
+          "id": "w24d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "relatives",
+            "prompt": {
+              "en": "« La petite fille qui pleurait parle français aujourd’hui » — the two tenses show…",
+              "vi": "« La petite fille qui pleurait parle français aujourd’hui » — hai thì cho thấy…"
+            },
+            "options": [
+              "then vs now",
+              "two futures",
+              "two pasts"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "imparfait (then) against present (now).",
+              "vi": "imparfait (xưa) và hiện tại (nay)."
+            },
+            "optionsVi": [
+              "xưa và nay",
+              "hai thì tương lai",
+              "hai thì quá khứ"
+            ]
+          }
+        },
+        {
+          "id": "w24d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "conversation",
+            "prompt": {
+              "en": "How does the letter close?",
+              "vi": "Lá thư kết thúc thế nào?"
+            },
+            "options": [
+              "Cordialement",
+              "Je t’embrasse très fort",
+              "Au revoir madame"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Family → an affectionate closing.",
+              "vi": "Gia đình → kết thư trìu mến."
+            },
+            "optionsVi": [
+              "Cordialement",
+              "Je t’embrasse très fort",
+              "Au revoir madame"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w24d04-write",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 14,
+        "60": 19
+      },
+      "outcomes": [
+        "o-letter",
+        "o-self-correct"
+      ],
+      "title": {
+        "en": "Writing: your letter home",
+        "vi": "Viết: lá thư về nhà của bạn"
+      },
+      "steps": [
+        {
+          "id": "w24d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan, then draft, then reread",
+            "vi": "Dàn ý, rồi nháp, rồi đọc lại"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Part",
+                  "vi": "Phần"
+                },
+                {
+                  "en": "Useful French",
+                  "vi": "Tiếng Pháp hữu ích"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "Opening",
+                    "vi": "Mở đầu"
+                  },
+                  "Chère… / Cher…"
+                ],
+                [
+                  {
+                    "en": "News (past)",
+                    "vi": "Tin mới (quá khứ)"
+                  },
+                  "Grande nouvelle : j’ai…"
+                ],
+                [
+                  {
+                    "en": "Plans (future)",
+                    "vi": "Dự định (tương lai)"
+                  },
+                  "J’arriverai… / Nous irons…"
+                ],
+                [
+                  {
+                    "en": "A memory",
+                    "vi": "Một kỷ niệm"
+                  },
+                  "Tu te souviens du jour où… ?"
+                ],
+                [
+                  {
+                    "en": "Closing + signature",
+                    "vi": "Kết thư + chữ ký"
+                  },
+                  "Je t’embrasse, / Bises, + ton prénom"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w24d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write a letter (80–100 words) to someone you love far away: one piece of news in the passé composé, your summer plan in the futur simple, one memory with le jour où, and the full letter shape. Then reread it with the five questions!",
+            "vi": "Viết một lá thư (80–100 từ) cho một người thân ở xa: một tin mới ở passé composé, dự định mùa hè ở futur simple, một kỷ niệm với le jour où, và đầy đủ cấu trúc lá thư. Sau đó đọc lại với năm câu hỏi!"
+          },
+          "model": "Chère maman,\nGrande nouvelle : j’ai trouvé un petit travail pour l’été, dans un café près de chez moi. Je commencerai le 1er juillet, et avec cet argent, je viendrai te voir en septembre — c’est promis.\nTu te souviens du jour où j’ai cuisiné pour vingt personnes ? Le café cherche quelqu’un qui aime la cuisine, alors… c’est moi !\nIci, tout va bien. Il pleut souvent, pourtant la ville reste belle.\nÉcris-moi vite — une vraie lettre, à la main !\nJe t’embrasse très fort,\nMai",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(chère|cher) [a-zà-ÿœ]+",
+              "label": {
+                "en": "An opening.",
+                "vi": "Đã có mở đầu."
+              },
+              "miss": {
+                "en": "Open: Chère maman, …",
+                "vi": "Mở đầu: Chère maman, …"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(ai|as|a|avons|avez|ont) [a-zéèêâîôç]+(é|u|i|t|s)(?![a-zà-ÿœ])|(?<![a-zà-ÿœ])(suis|es|est|sommes|êtes|sont) [a-zà-ÿœ]+(é|ée|és|ées)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "News in the past.",
+                "vi": "Đã có tin mới ở quá khứ."
+              },
+              "miss": {
+                "en": "Give news: j’ai trouvé…",
+                "vi": "Báo tin: j’ai trouvé…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])[a-zà-ÿœ]+r(ai|as|a|ons|ez|ont)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A plan in the future.",
+                "vi": "Đã có dự định ở tương lai."
+              },
+              "miss": {
+                "en": "A plan: je viendrai…",
+                "vi": "Một dự định: je viendrai…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(jour|soir|année) où(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A memory with où.",
+                "vi": "Đã có kỷ niệm với où."
+              },
+              "miss": {
+                "en": "A memory: tu te souviens du jour où… ?",
+                "vi": "Một kỷ niệm: tu te souviens du jour où… ?"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(bises|amitiés|je t['’]embrasse)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A warm closing.",
+                "vi": "Đã có kết thư ấm áp."
+              },
+              "miss": {
+                "en": "Close: Je t’embrasse, …",
+                "vi": "Kết thư: Je t’embrasse, …"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "The five reread questions: tenses, agreement, si/quand, qui/que/où, accents.",
+              "vi": "Năm câu hỏi đọc lại: thì, hòa hợp, si/quand, qui/que/où, dấu."
+            },
+            {
+              "en": "80 to 100 words.",
+              "vi": "Từ 80 đến 100 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w24d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 9
+      },
+      "outcomes": [
+        "o-self-correct"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w24d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "conversation",
+            "prompt": {
+              "en": "Relire ou corriger ? « J’ai trouvé trois fautes : maintenant, je les … »",
+              "vi": "Relire hay corriger? « J’ai trouvé trois fautes : maintenant, je les … »"
+            },
+            "options": [
+              "relis",
+              "corrige",
+              "vérifie"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Found → now correct them.",
+              "vi": "Tìm thấy rồi → giờ sửa chúng."
+            }
+          }
+        },
+        {
+          "id": "w24d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "conversation",
+            "prompt": {
+              "en": "Complete with améliorer: Chaque lettre ___ ton français.",
+              "vi": "Hoàn thành với améliorer: Chaque lettre ___ ton français."
+            },
+            "accepted": [
+              "améliore"
+            ],
+            "explanation": {
+              "en": "chaque lettre (singular) → améliore.",
+              "vi": "chaque lettre (số ít) → améliore."
+            },
+            "frame": "Chaque lettre ___ ton français."
+          }
+        },
+        {
+          "id": "w24d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "Review from week 21: Ta lettre ? Je … ai postée ce matin !",
+              "vi": "Ôn tuần 21: Ta lettre ? Je … ai postée ce matin !"
+            },
+            "options": [
+              "lui",
+              "la",
+              "l’"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "la lettre → la → l’ before ai.",
+              "vi": "la lettre → la → l’ trước ai."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

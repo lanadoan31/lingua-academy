@@ -1,0 +1,946 @@
+{
+  "id": "fr-a2-w24-d05",
+  "language": "fr",
+  "level": "a2",
+  "week": 24,
+  "day": 5,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "couramment was already taught in week 2 — the build's duplicate-ID check caught it; replaced with faire des progrès. Omar (one-scene character, from Rabat) added to the allow list; answers rebalanced from 67%."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Two minutes with a stranger: the full conversation",
+    "vi": "Hai phút với người lạ: cuộc trò chuyện trọn vẹn"
+  },
+  "prerequisites": [
+    "fr-a2-w24-d04"
+  ],
+  "outcomes": [
+    {
+      "id": "o-full-conversation",
+      "en": "Hold a whole first conversation: introduce yourself, ask, react, tell, plan, close.",
+      "vi": "Giữ trọn một cuộc trò chuyện đầu tiên: tự giới thiệu, hỏi, hưởng ứng, kể, lên kế hoạch, kết thúc."
+    },
+    {
+      "id": "o-tu-vous",
+      "en": "Choose tu or vous — and switch politely with On peut se tutoyer ?",
+      "vi": "Chọn tu hay vous — và chuyển đổi lịch sự với On peut se tutoyer ?"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-se-presenter",
+      "fr": "se présenter",
+      "pos": "verb",
+      "ipa": "sə pʁe.zɑ̃.te",
+      "en": "to introduce oneself",
+      "vi": "tự giới thiệu",
+      "ex": {
+        "fr": "Je me présente : Linh, de Hanoï.",
+        "en": "Let me introduce myself: Linh, from Hanoi.",
+        "vi": "Tôi xin tự giới thiệu: Linh, đến từ Hà Nội."
+      },
+      "note": {
+        "en": "Reflexive — you met présenter (someone) in week 1.",
+        "vi": "Phản thân — bạn đã gặp présenter (ai đó) ở tuần 1."
+      }
+    },
+    {
+      "id": "v-faire-connaissance",
+      "fr": "faire connaissance",
+      "pos": "phrase",
+      "ipa": "fɛʁ kɔ.nɛ.sɑ̃s",
+      "en": "to get to know each other",
+      "vi": "làm quen",
+      "ex": {
+        "fr": "On a fait connaissance au café des langues.",
+        "en": "We got to know each other at the language café.",
+        "vi": "Chúng tôi làm quen ở quán cà phê ngôn ngữ."
+      },
+      "note": {
+        "en": "From connaître (this unit’s week 23).",
+        "vi": "Từ connaître (tuần 23)."
+      }
+    },
+    {
+      "id": "v-tutoyer",
+      "fr": "tutoyer",
+      "pos": "verb",
+      "ipa": "ty.twa.je",
+      "en": "to say tu (to someone)",
+      "vi": "xưng hô thân mật (dùng tu)",
+      "ex": {
+        "fr": "On peut se tutoyer ?",
+        "en": "Shall we say tu to each other?",
+        "vi": "Mình xưng hô thân mật nhé?"
+      },
+      "note": {
+        "en": "The magic question that turns vous into tu.",
+        "vi": "Câu hỏi màu nhiệm biến vous thành tu."
+      }
+    },
+    {
+      "id": "v-vouvoyer",
+      "fr": "vouvoyer",
+      "pos": "verb",
+      "ipa": "vu.vwa.je",
+      "en": "to say vous (to someone)",
+      "vi": "xưng hô trang trọng (dùng vous)",
+      "ex": {
+        "fr": "Je vouvoie toujours Mme Dubois.",
+        "en": "I always say vous to Mme Dubois.",
+        "vi": "Tôi luôn dùng vous với cô Dubois."
+      },
+      "note": null
+    },
+    {
+      "id": "v-oser",
+      "fr": "oser",
+      "pos": "verb",
+      "ipa": "o.ze",
+      "en": "to dare",
+      "vi": "dám",
+      "ex": {
+        "fr": "Ose parler ! Les fautes ne sont pas graves.",
+        "en": "Dare to speak! Mistakes are not serious.",
+        "vi": "Hãy mạnh dạn nói! Lỗi sai không nghiêm trọng đâu."
+      },
+      "note": {
+        "en": "oser + infinitive: j’ose demander.",
+        "vi": "oser + nguyên mẫu: j’ose demander."
+      }
+    },
+    {
+      "id": "v-hesiter",
+      "fr": "hésiter",
+      "pos": "verb",
+      "ipa": "e.zi.te",
+      "en": "to hesitate",
+      "vi": "ngập ngừng, do dự",
+      "ex": {
+        "fr": "N’hésite pas à poser des questions.",
+        "en": "Don’t hesitate to ask questions.",
+        "vi": "Đừng ngại đặt câu hỏi."
+      },
+      "note": {
+        "en": "hésiter à + infinitive.",
+        "vi": "hésiter à + nguyên mẫu."
+      }
+    },
+    {
+      "id": "v-poli",
+      "fr": "poli / polie",
+      "pos": "adjective",
+      "ipa": "pɔ.li",
+      "en": "polite",
+      "vi": "lịch sự",
+      "ex": {
+        "fr": "Avec un adulte inconnu, vous est plus poli.",
+        "en": "With an unknown adult, vous is more polite.",
+        "vi": "Với người lớn chưa quen, dùng vous lịch sự hơn."
+      },
+      "note": {
+        "en": "inconnu = unknown; the opposite of connu (connaître).",
+        "vi": "inconnu = chưa quen biết; trái nghĩa với connu (connaître)."
+      }
+    },
+    {
+      "id": "v-progres",
+      "fr": "faire des progrès",
+      "pos": "phrase",
+      "ipa": "fɛʁ de pʁɔ.ɡʁɛ",
+      "en": "to make progress",
+      "vi": "tiến bộ",
+      "ex": {
+        "fr": "Tu as fait des progrès incroyables cette année !",
+        "en": "You have made incredible progress this year!",
+        "vi": "Năm nay bạn đã tiến bộ vượt bậc!"
+      },
+      "note": {
+        "en": "le progrès — with the accent and the silent s.",
+        "vi": "le progrès — có dấu sắc và chữ s câm."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w24d05-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-tu-vous"
+      ],
+      "title": {
+        "en": "New words: daring to speak",
+        "vi": "Từ mới: mạnh dạn cất lời"
+      },
+      "words": [
+        "v-se-presenter",
+        "v-faire-connaissance",
+        "v-tutoyer",
+        "v-vouvoyer",
+        "v-oser",
+        "v-hesiter",
+        "v-poli",
+        "v-progres"
+      ],
+      "steps": [
+        {
+          "id": "w24d05-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "conversation",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "se présenter",
+                {
+                  "en": "to introduce oneself",
+                  "vi": "tự giới thiệu"
+                }
+              ],
+              [
+                "faire connaissance",
+                {
+                  "en": "to get to know each other",
+                  "vi": "làm quen"
+                }
+              ],
+              [
+                "tutoyer",
+                {
+                  "en": "to say tu",
+                  "vi": "dùng tu"
+                }
+              ],
+              [
+                "oser",
+                {
+                  "en": "to dare",
+                  "vi": "dám"
+                }
+              ],
+              [
+                "hésiter",
+                {
+                  "en": "to hesitate",
+                  "vi": "ngập ngừng"
+                }
+              ],
+              [
+                "faire des progrès",
+                {
+                  "en": "to make progress",
+                  "vi": "tiến bộ"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w24d05-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "conversation",
+            "prompt": {
+              "en": "Avec Mme Dubois, les étudiants…",
+              "vi": "Với cô Dubois, các học viên…"
+            },
+            "options": [
+              "la tutoient",
+              "hésitent",
+              "la vouvoient"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "A teacher → vous: ils la vouvoient.",
+              "vi": "Giáo viên → vous: ils la vouvoient."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w24d05-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-tu-vous",
+        "o-full-conversation"
+      ],
+      "title": {
+        "en": "Grammar: tu, vous, and the bridge between them",
+        "vi": "Ngữ pháp: tu, vous, và cây cầu giữa chúng"
+      },
+      "grammarTopic": {
+        "id": "g-tu-vous-switch",
+        "level": "a2",
+        "title": {
+          "en": "Choosing and switching between tu and vous",
+          "vi": "Chọn và chuyển giữa tu và vous"
+        }
+      },
+      "steps": [
+        {
+          "id": "w24d05-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "The oldest question in French",
+            "vi": "Câu hỏi lâu đời nhất của tiếng Pháp"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Situation",
+                  "vi": "Tình huống"
+                },
+                {
+                  "en": "Say…",
+                  "vi": "Dùng…"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "an unknown adult, a teacher, a shop, an office",
+                    "vi": "người lớn chưa quen, giáo viên, cửa hàng, văn phòng"
+                  },
+                  "vous — Vous êtes d’ici ?"
+                ],
+                [
+                  {
+                    "en": "a friend, a child, family",
+                    "vi": "bạn bè, trẻ em, gia đình"
+                  },
+                  "tu — Tu es d’ici ?"
+                ],
+                [
+                  {
+                    "en": "a person your age at a party or a language café",
+                    "vi": "người cùng tuổi ở buổi tiệc hoặc quán cà phê ngôn ngữ"
+                  },
+                  {
+                    "en": "start with vous or tu — then ask!",
+                    "vi": "bắt đầu với vous hoặc tu — rồi hỏi!"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "The bridge: On peut se tutoyer ? — Oui, bien sûr ! After the yes, everything changes: Vous habitez où ? → Tu habites où ? If someone says tu to you first, you can safely answer with tu.",
+                "vi": "Cây cầu: On peut se tutoyer ? — Oui, bien sûr ! Sau tiếng « có », mọi thứ đổi: Vous habitez où ? → Tu habites où ? Nếu ai đó dùng tu với bạn trước, bạn có thể yên tâm đáp lại bằng tu."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "In doubt, vous. Nobody is ever upset by too much politeness — they will offer the tu themselves.",
+                "vi": "Khi phân vân, hãy dùng vous. Không ai phật lòng vì quá lịch sự — họ sẽ tự mời bạn dùng tu."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w24d05-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "conversation",
+            "prompt": {
+              "en": "Au café des langues, tu rencontres un étudiant de ton âge. Tu commences :",
+              "vi": "Ở quán cà phê ngôn ngữ, bạn gặp một sinh viên cùng tuổi. Bạn mở đầu:"
+            },
+            "options": [
+              "Bonsoir monsieur, vous allez bien ?",
+              "Salut ! Moi, c’est Linh. Et toi ?",
+              "Allô ?"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Same age, relaxed place → tu works from the start.",
+              "vi": "Cùng tuổi, nơi thoải mái → có thể dùng tu ngay."
+            }
+          }
+        },
+        {
+          "id": "w24d05-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "conversation",
+            "prompt": {
+              "en": "La conversation est agréable. Pour passer de vous à tu :",
+              "vi": "Cuộc trò chuyện dễ chịu. Để chuyển từ vous sang tu:"
+            },
+            "options": [
+              "On peut se tutoyer ?",
+              "Tu ! Tu ! Tu !",
+              "Au revoir."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Ask the bridge question.",
+              "vi": "Hỏi câu bắc cầu."
+            }
+          }
+        },
+        {
+          "id": "w24d05-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "conversation",
+            "prompt": {
+              "en": "After the switch, transform: « Vous habitez où ? » → « Tu ___ où ? »",
+              "vi": "Sau khi chuyển, biến đổi: « Vous habitez où ? » → « Tu ___ où ? »"
+            },
+            "accepted": [
+              "habites"
+            ],
+            "explanation": {
+              "en": "tu + -es: tu habites.",
+              "vi": "tu + -es: tu habites."
+            },
+            "frame": "Tu ___ où ?"
+          }
+        },
+        {
+          "id": "w24d05-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "conversation",
+            "prompt": {
+              "en": "Tu rencontres le directeur de l’école. Tu dis :",
+              "vi": "Bạn gặp giám đốc của trường. Bạn nói:"
+            },
+            "options": [
+              "Salut ! Quoi de neuf ?",
+              "On se tutoie ?",
+              "Bonjour monsieur. Enchanté de faire votre connaissance."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "A director → vous and the polite formula.",
+              "vi": "Giám đốc → vous và câu chào lịch sự."
+            }
+          }
+        },
+        {
+          "id": "w24d05-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "conversation",
+            "prompt": {
+              "en": "Put the first conversation in order.",
+              "vi": "Sắp xếp cuộc trò chuyện đầu tiên theo thứ tự."
+            },
+            "tokens": [
+              "— Vous êtes étudiante ?",
+              "— Bonsoir ! Je me présente : Omar.",
+              "— Bien sûr ! Tu étudies quoi ?",
+              "— Enchantée ! Moi, c’est Linh.",
+              "— Oui… on peut se tutoyer ?"
+            ],
+            "answer": [
+              "— Bonsoir ! Je me présente : Omar.",
+              "— Enchantée ! Moi, c’est Linh.",
+              "— Vous êtes étudiante ?",
+              "— Oui… on peut se tutoyer ?",
+              "— Bien sûr ! Tu étudies quoi ?"
+            ],
+            "explanation": {
+              "en": "Introduce → react → ask → bridge → tu.",
+              "vi": "Giới thiệu → đáp → hỏi → bắc cầu → tu."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w24d05-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-full-conversation"
+      ],
+      "title": {
+        "en": "Pronunciation: sound confident",
+        "vi": "Phát âm: nghe thật tự tin"
+      },
+      "steps": [
+        {
+          "id": "w24d05-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "The music of a question",
+            "vi": "Giai điệu của câu hỏi"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "A friendly question rises at the end: Tu habites où ↗ ? A statement lands: J’habite à Lyon ↘. And the fillers buy you time without silence: Euh… / Alors… / Attends… — every French speaker uses them.",
+                "vi": "Câu hỏi thân thiện lên giọng ở cuối: Tu habites où ↗ ? Câu kể hạ giọng: J’habite à Lyon ↘. Và các từ đệm giúp bạn có thời gian mà không im lặng: Euh… / Alors… / Attends… — người Pháp nào cũng dùng."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Say the ladder, rising: où ? · habites où ? · tu habites où ?",
+                "vi": "Đọc chuỗi, lên giọng: où ? · habites où ? · tu habites où ?"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w24d05-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "conversation",
+            "prompt": {
+              "en": "Listen. Question or statement?",
+              "vi": "Nghe. Câu hỏi hay câu kể?"
+            },
+            "options": [
+              "A question — it rises",
+              "A statement — it lands"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The voice rises at the end.",
+              "vi": "Giọng lên ở cuối câu."
+            },
+            "audio": "Tu viens souvent ici ?",
+            "optionsVi": [
+              "Câu hỏi — lên giọng",
+              "Câu kể — hạ giọng"
+            ]
+          }
+        },
+        {
+          "id": "w24d05-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "conversation",
+            "prompt": {
+              "en": "Listen. Question or statement?",
+              "vi": "Nghe. Câu hỏi hay câu kể?"
+            },
+            "options": [
+              "A question — it rises",
+              "A statement — it lands"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The voice lands: a statement.",
+              "vi": "Giọng hạ xuống: câu kể."
+            },
+            "audio": "Je viens ici tous les vendredis.",
+            "optionsVi": [
+              "Câu hỏi — lên giọng",
+              "Câu kể — hạ giọng"
+            ]
+          }
+        },
+        {
+          "id": "w24d05-p-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "conversation",
+            "prompt": {
+              "en": "Listen. What buys the speaker time?",
+              "vi": "Nghe. Điều gì giúp người nói có thêm thời gian?"
+            },
+            "options": [
+              "Alors… euh…",
+              "Silence",
+              "Speaking faster"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Fillers keep the conversation alive.",
+              "vi": "Từ đệm giữ cuộc trò chuyện sống động."
+            },
+            "audio": "Alors… euh… je dirai : le phở, bien sûr !",
+            "optionsVi": [
+              "Alors… euh…",
+              "Im lặng",
+              "Nói nhanh hơn"
+            ]
+          }
+        },
+        {
+          "id": "w24d05-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "On peut se tutoyer ? — Oui, bien sûr !"
+            ],
+            "explanation": {
+              "en": "The bridge question and its answer.",
+              "vi": "Câu hỏi bắc cầu và câu trả lời."
+            },
+            "audio": "On peut se tutoyer ? — Oui, bien sûr !",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w24d05-speak",
+      "type": "speaking",
+      "skill": "speaking",
+      "minutes": {
+        "45": 16,
+        "60": 21
+      },
+      "outcomes": [
+        "o-full-conversation",
+        "o-tu-vous"
+      ],
+      "title": {
+        "en": "Speaking: the language café",
+        "vi": "Nói: quán cà phê ngôn ngữ"
+      },
+      "steps": [
+        {
+          "id": "w24d05-s-model",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Vendredi soir, Café des Langues",
+            "vi": "Tối thứ sáu, Café des Langues"
+          },
+          "context": {
+            "en": "Friday 9 April. Mme Dubois sent the class to the language café: “two minutes per person — dare!” Linh sits down opposite a new face.",
+            "vi": "Thứ sáu, ngày 9 tháng tư. Cô Dubois cử cả lớp đến quán cà phê ngôn ngữ: “mỗi người hai phút — mạnh dạn lên!” Linh ngồi xuống đối diện một gương mặt mới."
+          },
+          "lines": [
+            {
+              "sp": "Omar",
+              "fr": "Bonsoir ! Je me présente : Omar. C’est ma première fois ici.",
+              "en": "Good evening! Let me introduce myself: Omar. It’s my first time here.",
+              "vi": "Chào buổi tối! Tôi xin tự giới thiệu: Omar. Đây là lần đầu tôi đến đây."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Enchantée ! Moi, c’est Linh. Vous êtes… euh… on peut se tutoyer ?",
+              "en": "Nice to meet you! I’m Linh. You are… er… shall we say tu?",
+              "vi": "Rất vui được gặp! Tôi là Linh. Bạn là… ơ… mình xưng hô thân mật nhé?"
+            },
+            {
+              "sp": "Omar",
+              "fr": "Bien sûr ! Alors… tu es d’où, Linh ?",
+              "en": "Of course! So… where are you from, Linh?",
+              "vi": "Tất nhiên! Vậy… cậu đến từ đâu, Linh?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "De Hanoï. Je suis arrivée en octobre — le jour où il pleuvait tellement ! Et toi ?",
+              "en": "From Hanoi. I arrived in October — the day it rained so much! And you?",
+              "vi": "Từ Hà Nội. Tớ đến vào tháng mười — cái ngày trời mưa tầm tã! Còn cậu?"
+            },
+            {
+              "sp": "Omar",
+              "fr": "De Rabat. Je travaille dans un restaurant qui est juste à côté. Un jour, j’ouvrirai mon propre restaurant — c’est mon rêve.",
+              "en": "From Rabat. I work in a restaurant that is right next door. One day I’ll open my own restaurant — it’s my dream.",
+              "vi": "Từ Rabat. Tớ làm ở một nhà hàng ngay bên cạnh. Một ngày nào đó, tớ sẽ mở nhà hàng của riêng mình — đó là ước mơ của tớ."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Ah bon ? Mon ami Minh a le même rêve — un café près de la mer ! Vous… tu devrais lui parler !",
+              "en": "Oh really? My friend Minh has the same dream — a café by the sea! You… you should talk to him!",
+              "vi": "Ồ, vậy à? Bạn tớ, Minh, cũng có ước mơ y hệt — một quán cà phê gần biển! Cậu… cậu nên nói chuyện với cậu ấy!"
+            },
+            {
+              "sp": "Omar",
+              "fr": "Avec plaisir ! Tu vois, je n’osais pas venir… pourtant, en deux minutes, j’ai déjà deux amis.",
+              "en": "With pleasure! You see, I didn’t dare come… and yet in two minutes I already have two friends.",
+              "vi": "Rất sẵn lòng! Cậu thấy không, tớ đã không dám đến… vậy mà trong hai phút, tớ đã có hai người bạn."
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "On change de table ! Et n’oubliez pas : en juin, la conversation durera dix minutes — mais vous parlerez couramment !",
+              "en": "Change tables! And don’t forget: in June the conversation will last ten minutes — but you will be speaking fluently!",
+              "vi": "Đổi bàn nào! Và đừng quên: tháng sáu, cuộc trò chuyện sẽ kéo dài mười phút — nhưng các bạn sẽ nói trôi chảy!"
+            }
+          ],
+          "glossary": [
+            [
+              "juste à côté",
+              {
+                "en": "right next door (week 9)",
+                "vi": "ngay bên cạnh (tuần 9)"
+              }
+            ],
+            [
+              "tu devrais",
+              {
+                "en": "you should (week 20)",
+                "vi": "cậu nên (tuần 20)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w24d05-s-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "conversation",
+            "prompt": {
+              "en": "How does Linh move from vous to tu?",
+              "vi": "Linh chuyển từ vous sang tu bằng cách nào?"
+            },
+            "options": [
+              "She asks: on peut se tutoyer ?",
+              "She just starts saying tu",
+              "Omar asks first"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The bridge question, mid-sentence!",
+              "vi": "Câu hỏi bắc cầu, ngay giữa câu!"
+            },
+            "optionsVi": [
+              "Cô ấy hỏi: on peut se tutoyer ?",
+              "Cô ấy tự nhiên dùng tu",
+              "Omar hỏi trước"
+            ]
+          }
+        },
+        {
+          "id": "w24d05-s-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "conversation",
+            "prompt": {
+              "en": "What do Omar and Minh have in common?",
+              "vi": "Omar và Minh có điểm gì chung?"
+            },
+            "options": [
+              "The same city",
+              "The same class",
+              "The same dream of their own place"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Un restaurant / un café à soi — the same dream.",
+              "vi": "Một nhà hàng / quán cà phê của riêng mình — cùng một ước mơ."
+            },
+            "optionsVi": [
+              "Cùng thành phố",
+              "Cùng lớp học",
+              "Cùng ước mơ có quán của riêng mình"
+            ]
+          }
+        },
+        {
+          "id": "w24d05-s-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "connectors",
+            "prompt": {
+              "en": "« Je n’osais pas venir… pourtant j’ai déjà deux amis » — pourtant marks…",
+              "vi": "« Je n’osais pas venir… pourtant j’ai déjà deux amis » — pourtant đánh dấu…"
+            },
+            "options": [
+              "a cause",
+              "a happy surprise-contrast",
+              "a plan"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "He was afraid, yet it went wonderfully.",
+              "vi": "Anh ấy đã sợ, vậy mà mọi thứ tuyệt vời."
+            },
+            "optionsVi": [
+              "nguyên nhân",
+              "sự tương phản vui bất ngờ",
+              "một kế hoạch"
+            ]
+          }
+        },
+        {
+          "id": "w24d05-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Your two minutes: introduce yourself to a stranger — name, where you are from, one past fact (j’ai… / je suis arrivé…), one dream (futur simple), and a question back.",
+            "vi": "Hai phút của bạn: tự giới thiệu với một người lạ — tên, quê quán, một sự việc quá khứ (j’ai… / je suis arrivé…), một ước mơ (futur simple), và một câu hỏi lại."
+          },
+          "question": "Bonsoir ! C’est votre première fois ici ?",
+          "reference": "Bonsoir ! Oui — je me présente : Mai. Je suis arrivée en France il y a deux ans, pour mes études. Un jour, je travaillerai dans la musique… c’est mon rêve ! Et vous — euh, on peut se tutoyer ? Tu viens souvent ici ?"
+        },
+        {
+          "id": "w24d05-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Keep it going: your partner says something interesting. React (Ah bon ?), ask a past question, then connect it to a plan.",
+            "vi": "Giữ nhịp: người đối diện nói điều thú vị. Hãy hưởng ứng (Ah bon ?), hỏi một câu về quá khứ, rồi nối nó với một kế hoạch."
+          },
+          "question": "Moi, j’ai habité trois ans au Japon.",
+          "reference": "Ah bon ? Trois ans ! Tu habitais où, exactement ? … Un jour, je visiterai le Japon — alors tu me donneras tes bonnes adresses !"
+        },
+        {
+          "id": "w24d05-s3",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Close the conversation warmly: say it was a pleasure, propose a next time, say goodbye.",
+            "vi": "Kết thúc cuộc trò chuyện ấm áp: nói rằng rất vui, đề xuất lần sau, chào tạm biệt."
+          },
+          "question": "On change de table, désolé !",
+          "reference": "C’était un plaisir ! On continuera vendredi prochain, d’accord ? Je serai là. Bonne soirée — et bon courage pour le français !"
+        }
+      ]
+    },
+    {
+      "id": "w24d05-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-tu-vous"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w24d05-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "conversation",
+            "prompt": {
+              "en": "Oser ou hésiter ? « Ne … pas : parle ! »",
+              "vi": "Oser hay hésiter? « Ne … pas : parle ! »"
+            },
+            "options": [
+              "ose",
+              "hésite",
+              "tutoie"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "n’hésite pas = don’t hesitate.",
+              "vi": "n’hésite pas = đừng ngần ngại."
+            }
+          }
+        },
+        {
+          "id": "w24d05-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "Review from week 22: Un jour, vous ___ couramment français ! (parler)",
+              "vi": "Ôn tuần 22: Un jour, vous ___ couramment français ! (parler)"
+            },
+            "accepted": [
+              "parlerez"
+            ],
+            "explanation": {
+              "en": "un jour → futur simple: vous parlerez.",
+              "vi": "un jour → futur simple: vous parlerez."
+            },
+            "frame": "Un jour, vous ___ couramment français !"
+          }
+        },
+        {
+          "id": "w24d05-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Review from week 23: Omar travaille dans un restaurant … est juste à côté.",
+              "vi": "Ôn tuần 23: Omar travaille dans un restaurant … est juste à côté."
+            },
+            "options": [
+              "que",
+              "où",
+              "qui"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "A verb follows → qui.",
+              "vi": "Theo sau là động từ → qui."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

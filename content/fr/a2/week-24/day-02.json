@@ -1,0 +1,1025 @@
+{
+  "id": "fr-a2-w24-d02",
+  "language": "fr",
+  "level": "a2",
+  "week": 24,
+  "day": 2,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Bisous (untaught) → Bises; répondeur/bip, occupé, centimètres and an invented Nam-writes-French fact replaced; a tỏa sáng metaphor dropped from the Vietnamese; answers rebalanced from 60%. Time check: April = summer time, Hanoi is five hours ahead of Lyon, so 9 a.m. / 2 p.m. is right and consistent with the week-5 'six hours in winter' fact. je t'enverrai (envoyer's irregular future, untaught) kept in a voicemail as comprehension-only exposure."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Hello Hanoi: one call, every tense",
+    "vi": "Alô Hà Nội: một cuộc gọi, đủ mọi thì"
+  },
+  "prerequisites": [
+    "fr-a2-w24-d01"
+  ],
+  "outcomes": [
+    {
+      "id": "o-phone",
+      "en": "Handle a phone call: Allô ?, c’est…, je t’entends mal, ne raccroche pas, je te rappelle.",
+      "vi": "Xử lý một cuộc gọi: Allô ?, c’est…, je t’entends mal, ne raccroche pas, je te rappelle."
+    },
+    {
+      "id": "o-follow-long",
+      "en": "Follow a long, real conversation that moves between past, present and future.",
+      "vi": "Theo dõi một cuộc trò chuyện dài, thực tế, chuyển giữa quá khứ, hiện tại và tương lai."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-allo",
+      "fr": "Allô ?",
+      "pos": "expression",
+      "ipa": "a.lo",
+      "en": "Hello? (on the phone only)",
+      "vi": "Alô?",
+      "ex": {
+        "fr": "Allô ? Maman ? Je t’entends très bien !",
+        "en": "Hello? Mum? I can hear you very well!",
+        "vi": "Alô? Mẹ à? Con nghe rất rõ!"
+      },
+      "note": {
+        "en": "Only on the phone — never in the street.",
+        "vi": "Chỉ dùng trên điện thoại — không bao giờ dùng ngoài đường."
+      }
+    },
+    {
+      "id": "v-voix",
+      "fr": "voix",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "voix",
+      "ipa": "vwa",
+      "en": "voice",
+      "vi": "giọng nói",
+      "ex": {
+        "fr": "Ça fait du bien d’entendre ta voix !",
+        "en": "It feels good to hear your voice!",
+        "vi": "Nghe giọng con thật dễ chịu!"
+      },
+      "note": {
+        "en": "Same spelling in the plural: les voix.",
+        "vi": "Số nhiều viết y hệt: les voix."
+      }
+    },
+    {
+      "id": "v-grandir",
+      "fr": "grandir",
+      "pos": "verb",
+      "ipa": "ɡʁɑ̃.diʁ",
+      "en": "to grow (up)",
+      "vi": "lớn lên, cao lên",
+      "ex": {
+        "fr": "Nam a encore grandi : un mètre quatre-vingts !",
+        "en": "Nam has grown again: one metre eighty!",
+        "vi": "Nam lại cao thêm: một mét tám!"
+      },
+      "note": {
+        "en": "Like finir: il grandit, ils grandissent.",
+        "vi": "Chia như finir: il grandit, ils grandissent."
+      }
+    },
+    {
+      "id": "v-tellement",
+      "fr": "tellement",
+      "pos": "adverb",
+      "ipa": "tɛl.mɑ̃",
+      "en": "so, so much",
+      "vi": "quá, đến thế",
+      "ex": {
+        "fr": "Tu nous manques tellement !",
+        "en": "We miss you so much!",
+        "vi": "Cả nhà nhớ con quá!"
+      },
+      "note": {
+        "en": "tellement + adjective or after a verb: il parle tellement vite !",
+        "vi": "tellement + tính từ hoặc sau động từ: il parle tellement vite !"
+      }
+    },
+    {
+      "id": "v-nouvelles-de",
+      "fr": "avoir des nouvelles (de)",
+      "pos": "phrase",
+      "ipa": "a.vwaʁ de nu.vɛl",
+      "en": "to hear from (someone)",
+      "vi": "có tin tức (của ai)",
+      "ex": {
+        "fr": "Tu as des nouvelles de Thu ?",
+        "en": "Have you heard from Thu?",
+        "vi": "Con có tin tức gì của Thu không?"
+      },
+      "note": {
+        "en": "From la nouvelle (week 21): news of a person this time.",
+        "vi": "Từ la nouvelle (tuần 21): lần này là tin tức về một người."
+      }
+    },
+    {
+      "id": "v-de-temps-en-temps",
+      "fr": "de temps en temps",
+      "pos": "phrase",
+      "ipa": "də tɑ̃.zɑ̃ tɑ̃",
+      "en": "from time to time",
+      "vi": "thỉnh thoảng",
+      "ex": {
+        "fr": "De temps en temps, Linh écrit de vraies lettres.",
+        "en": "From time to time, Linh writes real letters.",
+        "vi": "Thỉnh thoảng, Linh viết những lá thư thật."
+      },
+      "note": {
+        "en": "Between parfois and souvent on the frequency ladder (week 6).",
+        "vi": "Nằm giữa parfois và souvent trên thang tần suất (tuần 6)."
+      }
+    },
+    {
+      "id": "v-raccrocher",
+      "fr": "raccrocher",
+      "pos": "verb",
+      "ipa": "ʁa.kʁɔ.ʃe",
+      "en": "to hang up",
+      "vi": "cúp máy",
+      "ex": {
+        "fr": "Ne raccroche pas, ta grand-mère veut te parler !",
+        "en": "Don’t hang up, your grandmother wants to talk to you!",
+        "vi": "Đừng cúp máy, bà muốn nói chuyện với con!"
+      },
+      "note": {
+        "en": "The opposite of rappeler (week 12) is easy to confuse — rappeler = to call back.",
+        "vi": "Dễ nhầm với rappeler (tuần 12) — rappeler = gọi lại."
+      }
+    },
+    {
+      "id": "v-decalage",
+      "fr": "décalage horaire",
+      "pos": "phrase",
+      "ipa": "de.ka.laʒ ɔ.ʁɛʁ",
+      "en": "time difference, jet lag",
+      "vi": "chênh lệch múi giờ",
+      "ex": {
+        "fr": "Avec le décalage horaire, il est déjà 16 h à Hanoï.",
+        "en": "With the time difference, it is already 4 p.m. in Hanoi.",
+        "vi": "Với chênh lệch múi giờ, ở Hà Nội đã 16 giờ."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w24d02-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-phone"
+      ],
+      "title": {
+        "en": "New words: on the line",
+        "vi": "Từ mới: trên đường dây"
+      },
+      "words": [
+        "v-allo",
+        "v-voix",
+        "v-grandir",
+        "v-tellement",
+        "v-nouvelles-de",
+        "v-de-temps-en-temps",
+        "v-raccrocher",
+        "v-decalage"
+      ],
+      "steps": [
+        {
+          "id": "w24d02-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "conversation",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "Allô ?",
+                {
+                  "en": "Hello? (phone)",
+                  "vi": "Alô?"
+                }
+              ],
+              [
+                "la voix",
+                {
+                  "en": "the voice",
+                  "vi": "giọng nói"
+                }
+              ],
+              [
+                "grandir",
+                {
+                  "en": "to grow",
+                  "vi": "lớn lên"
+                }
+              ],
+              [
+                "tellement",
+                {
+                  "en": "so much",
+                  "vi": "quá, đến thế"
+                }
+              ],
+              [
+                "raccrocher",
+                {
+                  "en": "to hang up",
+                  "vi": "cúp máy"
+                }
+              ],
+              [
+                "le décalage horaire",
+                {
+                  "en": "the time difference",
+                  "vi": "chênh lệch múi giờ"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w24d02-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "conversation",
+            "prompt": {
+              "en": "À la fin d’un appel, on…",
+              "vi": "Cuối cuộc gọi, người ta…"
+            },
+            "options": [
+              "raccroche",
+              "rappelle",
+              "grandit"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "raccrocher = to hang up; rappeler = to call back.",
+              "vi": "raccrocher = cúp máy; rappeler = gọi lại."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w24d02-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-phone"
+      ],
+      "title": {
+        "en": "Grammar: the phone toolbox",
+        "vi": "Ngữ pháp: bộ đồ nghề điện thoại"
+      },
+      "grammarTopic": {
+        "id": "g-phone",
+        "level": "a2",
+        "title": {
+          "en": "Telephone French",
+          "vi": "Tiếng Pháp trên điện thoại"
+        }
+      },
+      "steps": [
+        {
+          "id": "w24d02-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "From allô to bisous",
+            "vi": "Từ allô đến bisous"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Moment",
+                  "vi": "Thời điểm"
+                },
+                {
+                  "en": "Say…",
+                  "vi": "Hãy nói…"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "opening",
+                    "vi": "mở đầu"
+                  },
+                  "Allô ? — Allô, c’est Linh !"
+                ],
+                [
+                  {
+                    "en": "checking the line",
+                    "vi": "kiểm tra đường truyền"
+                  },
+                  "Je t’entends mal. / Tu m’entends ?"
+                ],
+                [
+                  {
+                    "en": "keeping someone on",
+                    "vi": "giữ máy"
+                  },
+                  "Ne raccroche pas ! / Attends, je te passe Nam."
+                ],
+                [
+                  {
+                    "en": "closing",
+                    "vi": "kết thúc"
+                  },
+                  "Je dois raccrocher. Je te rappelle dimanche. Bises !"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "je te passe X = I’m handing the phone to X. And the week-21 pronouns shine on the phone: je t’entends, tu me manques, je te rappelle.",
+                "vi": "je te passe X = mẹ/tớ chuyển máy cho X. Và đại từ tuần 21 rất hữu ích trên điện thoại: je t’entends, tu me manques, je te rappelle."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w24d02-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "conversation",
+            "prompt": {
+              "en": "Le téléphone sonne. Tu réponds :",
+              "vi": "Điện thoại reo. Bạn trả lời:"
+            },
+            "options": [
+              "Allô ?",
+              "Bonjour madame !",
+              "Quoi de neuf ?"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "On the phone: Allô ?",
+              "vi": "Trên điện thoại: Allô ?"
+            }
+          }
+        },
+        {
+          "id": "w24d02-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "conversation",
+            "prompt": {
+              "en": "Complete: Attends, je te ___ ta grand-mère !",
+              "vi": "Hoàn thành: Attends, je te ___ ta grand-mère !"
+            },
+            "accepted": [
+              "passe"
+            ],
+            "explanation": {
+              "en": "je te passe X = I hand the phone to X.",
+              "vi": "je te passe X = chuyển máy cho X."
+            },
+            "frame": "Attends, je te ___ ta grand-mère !"
+          }
+        },
+        {
+          "id": "w24d02-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "object-pronouns",
+            "prompt": {
+              "en": "La ligne est mauvaise : « Je … entends mal ! »",
+              "vi": "Đường truyền kém: « Je … entends mal ! »"
+            },
+            "options": [
+              "te",
+              "t’",
+              "toi"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "te + entends → t’entends.",
+              "vi": "te + entends → t’entends."
+            }
+          }
+        },
+        {
+          "id": "w24d02-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "conversation",
+            "prompt": {
+              "en": "Tu dois partir. Tu dis :",
+              "vi": "Bạn phải đi. Bạn nói:"
+            },
+            "options": [
+              "Je raccroche sans parler.",
+              "Je dois raccrocher — je te rappelle demain !",
+              "Ne m’appelle pas."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Close warmly and promise the next call.",
+              "vi": "Kết thúc ấm áp và hứa cuộc gọi sau."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w24d02-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 16,
+        "60": 21
+      },
+      "outcomes": [
+        "o-follow-long"
+      ],
+      "title": {
+        "en": "Listening: Saturday morning, Hanoi calling",
+        "vi": "Nghe: sáng thứ bảy, Hà Nội gọi đến"
+      },
+      "steps": [
+        {
+          "id": "w24d02-l-a1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "conversation",
+            "prompt": {
+              "en": "Voicemail 1. When did Thu call?",
+              "vi": "Tin nhắn thoại 1. Thu đã gọi khi nào?"
+            },
+            "options": [
+              "This morning",
+              "Last week",
+              "Yesterday evening"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "je t’ai appelée hier soir.",
+              "vi": "je t’ai appelée hier soir."
+            },
+            "audio": "Salut Linh, c’est Thu ! Je t’ai appelée hier soir, mais tu ne réponds pas. Rappelle-moi !",
+            "optionsVi": [
+              "Sáng nay",
+              "Tuần trước",
+              "Tối hôm qua"
+            ]
+          }
+        },
+        {
+          "id": "w24d02-l-a2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "future",
+            "prompt": {
+              "en": "Voicemail 2. What will Bastien send tonight?",
+              "vi": "Tin nhắn thoại 2. Tối nay Bastien sẽ gửi gì?"
+            },
+            "options": [
+              "The Grenoble plan",
+              "A photo",
+              "His homework"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "je t’enverrai le plan de Grenoble ce soir.",
+              "vi": "je t’enverrai le plan de Grenoble ce soir."
+            },
+            "audio": "C’est Bastien ! Pour cet été : je t’enverrai le plan de Grenoble ce soir. Dis-moi si juillet marche pour toi !",
+            "optionsVi": [
+              "Kế hoạch Grenoble",
+              "Một tấm ảnh",
+              "Bài tập của cậu ấy"
+            ]
+          }
+        },
+        {
+          "id": "w24d02-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Allô, ma fille !",
+            "vi": "Alô, con gái!"
+          },
+          "context": {
+            "en": "Saturday 10 April, 9 a.m. in Lyon — 2 p.m. in Hanoi. Linh’s mother calls; the whole family is home.",
+            "vi": "Thứ bảy, ngày 10 tháng tư, 9 giờ sáng ở Lyon — 14 giờ ở Hà Nội. Mẹ của Linh gọi; cả nhà đang ở nhà."
+          },
+          "lines": [
+            {
+              "sp": "Linh",
+              "fr": "Allô ? Maman ! Ça fait du bien d’entendre ta voix.",
+              "en": "Hello? Mum! It feels good to hear your voice.",
+              "vi": "Alô? Mẹ! Nghe giọng mẹ thật dễ chịu."
+            },
+            {
+              "sp": "La mère",
+              "fr": "Ma fille ! Ici, il est déjà deux heures de l’après-midi — ce décalage horaire ! Alors, quoi de neuf à Lyon ?",
+              "en": "My girl! Here it’s already two in the afternoon — this time difference! So, what’s new in Lyon?",
+              "vi": "Con gái! Ở đây đã hai giờ chiều rồi — cái chênh lệch múi giờ này! Nào, ở Lyon có gì mới?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Dimanche dernier, on a visité le Vieux-Lyon avec un guide : Hugo ! C’était le plus beau quartier que je connais. Et toi, maman ? Tu as des nouvelles de Thu ?",
+              "en": "Last Sunday we visited Old Lyon with a guide: Hugo! It was the most beautiful neighbourhood I know. And you, mum? Have you heard from Thu?",
+              "vi": "Chủ nhật tuần trước, bọn con thăm Vieux-Lyon với một hướng dẫn viên: Hugo! Đó là khu phố đẹp nhất con biết. Còn mẹ? Mẹ có tin gì của Thu không?"
+            },
+            {
+              "sp": "La mère",
+              "fr": "Oui ! Elle viendra à Hanoï en août. Et Nam a encore grandi — un mètre quatre-vingts ! Il joue tellement bien au football maintenant…",
+              "en": "Yes! She’ll come to Hanoi in August. And Nam has grown again — one metre eighty! He plays football so well now…",
+              "vi": "Có! Tháng tám con bé sẽ về Hà Nội. Còn Nam lại cao thêm — một mét tám! Giờ nó đá bóng giỏi lắm…"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Un mètre quatre-vingts ? Quand je suis partie, il était plus petit que moi !",
+              "en": "One metre eighty?! When I left, he was smaller than me!",
+              "vi": "Một mét tám á?! Hồi con đi, nó còn thấp hơn con mà!"
+            },
+            {
+              "sp": "La mère",
+              "fr": "Les enfants grandissent, ma fille. Et ton examen ? Tu seras prête en juin ?",
+              "en": "Children grow, my girl. And your exam? Will you be ready in June?",
+              "vi": "Trẻ con lớn mà, con gái. Thế kỳ thi của con? Tháng sáu con sẽ sẵn sàng chứ?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Je révise de temps en temps… bon, d’accord : je réviserai tous les jours ! Et après l’examen, je viendrai trois semaines. Promis.",
+              "en": "I revise from time to time… OK, fine: I will revise every day! And after the exam, I’ll come for three weeks. Promise.",
+              "vi": "Con thỉnh thoảng ôn bài… thôi được: con sẽ ôn mỗi ngày! Và sau kỳ thi, con sẽ về ba tuần. Hứa đấy."
+            },
+            {
+              "sp": "La mère",
+              "fr": "Ne raccroche pas ! Je te passe ta grand-mère — elle a fait du phở et elle veut te raconter.",
+              "en": "Don’t hang up! I’m handing you to your grandmother — she made phở and she wants to tell you about it.",
+              "vi": "Đừng cúp máy! Mẹ chuyển máy cho bà — bà vừa nấu phở và muốn kể cho con."
+            },
+            {
+              "sp": "La grand-mère",
+              "fr": "Ma petite Linh ! Tu nous manques tellement. En juillet, je ferai le grand phở du retour — et tu me raconteras tout, en français !",
+              "en": "My little Linh! We miss you so much. In July I’ll make the great homecoming phở — and you’ll tell me everything, in French!",
+              "vi": "Linh bé của bà! Cả nhà nhớ con quá. Tháng bảy bà sẽ nấu nồi phở mừng con về — và con sẽ kể bà nghe mọi chuyện, bằng tiếng Pháp nhé!"
+            }
+          ],
+          "glossary": [
+            [
+              "Ça fait du bien",
+              {
+                "en": "it feels good",
+                "vi": "thật dễ chịu"
+              }
+            ],
+            [
+              "prêt / prête",
+              {
+                "en": "ready (week 17)",
+                "vi": "sẵn sàng (tuần 17)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w24d02-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "conversation",
+            "prompt": {
+              "en": "What time is it in Hanoi during the call?",
+              "vi": "Lúc gọi, ở Hà Nội là mấy giờ?"
+            },
+            "options": [
+              "9 a.m.",
+              "8 p.m.",
+              "2 p.m."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "il est déjà deux heures de l’après-midi.",
+              "vi": "il est déjà deux heures de l’après-midi."
+            },
+            "optionsVi": [
+              "9 giờ sáng",
+              "20 giờ",
+              "14 giờ"
+            ]
+          }
+        },
+        {
+          "id": "w24d02-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "conversation",
+            "prompt": {
+              "en": "What is the news about Nam?",
+              "vi": "Tin mới về Nam là gì?"
+            },
+            "options": [
+              "He has grown to 1 m 80",
+              "He passed an exam",
+              "He is coming to Lyon"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Nam a encore grandi — un mètre quatre-vingts.",
+              "vi": "Nam a encore grandi — un mètre quatre-vingts."
+            },
+            "optionsVi": [
+              "Cậu bé đã cao 1 m 80",
+              "Cậu bé đỗ một kỳ thi",
+              "Cậu bé sắp sang Lyon"
+            ]
+          }
+        },
+        {
+          "id": "w24d02-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "future",
+            "prompt": {
+              "en": "What does Linh promise?",
+              "vi": "Linh hứa gì?"
+            },
+            "options": [
+              "To call Thu",
+              "To make phở",
+              "To revise every day and come for three weeks"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "je réviserai tous les jours… je viendrai trois semaines.",
+              "vi": "je réviserai tous les jours… je viendrai trois semaines."
+            },
+            "optionsVi": [
+              "Gọi cho Thu",
+              "Nấu phở",
+              "Ôn bài mỗi ngày và về ba tuần"
+            ]
+          }
+        },
+        {
+          "id": "w24d02-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "« Quand je suis partie, il était plus petit que moi » — the two tenses are…",
+              "vi": "« Quand je suis partie, il était plus petit que moi » — hai thì là…"
+            },
+            "options": [
+              "passé composé + imparfait",
+              "futur + présent",
+              "two futures"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "An event (je suis partie) against a background (il était).",
+              "vi": "Một sự việc (je suis partie) trên một bối cảnh (il était)."
+            },
+            "optionsVi": [
+              "passé composé + imparfait",
+              "tương lai + hiện tại",
+              "hai thì tương lai"
+            ]
+          }
+        },
+        {
+          "id": "w24d02-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Ne raccroche pas, je te passe ta grand-mère !"
+            ],
+            "explanation": {
+              "en": "Phone commands with pronouns.",
+              "vi": "Mệnh lệnh trên điện thoại với đại từ."
+            },
+            "audio": "Ne raccroche pas, je te passe ta grand-mère !",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w24d02-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-follow-long"
+      ],
+      "title": {
+        "en": "Pronunciation: hear the tense in one syllable",
+        "vi": "Phát âm: nghe ra thì trong một âm tiết"
+      },
+      "steps": [
+        {
+          "id": "w24d02-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "[ʒə], [ʒe], [ʒi.ʁe]",
+            "vi": "[ʒə], [ʒe], [ʒi.ʁe]"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "The first beat often tells the tense: je mange [ʒə] (present) · j’ai mangé [ʒe] (past) · je mangerai […ʁe at the end] (future). Train your ear on the first and last syllables.",
+                "vi": "Nhịp đầu tiên thường cho biết thì: je mange [ʒə] (hiện tại) · j’ai mangé [ʒe] (quá khứ) · je mangerai ([…ʁe] ở cuối) (tương lai). Hãy luyện tai với âm tiết đầu và cuối."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w24d02-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Listen. Present or past?",
+              "vi": "Nghe. Hiện tại hay quá khứ?"
+            },
+            "options": [
+              "je téléphone (present)",
+              "j’ai téléphoné (past)"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[ʒe] + [te.le.fɔ.ne]: the past.",
+              "vi": "[ʒe] + [te.le.fɔ.ne]: quá khứ."
+            },
+            "audio": "J’ai téléphoné à ma mère ce matin.",
+            "optionsVi": [
+              "je téléphone (hiện tại)",
+              "j’ai téléphoné (quá khứ)"
+            ]
+          }
+        },
+        {
+          "id": "w24d02-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "future",
+            "prompt": {
+              "en": "Listen. Present or future?",
+              "vi": "Nghe. Hiện tại hay tương lai?"
+            },
+            "options": [
+              "je viens (present)",
+              "je viendrai (future)"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[vjɛ̃.dʁe]: the future of venir.",
+              "vi": "[vjɛ̃.dʁe]: tương lai của venir."
+            },
+            "audio": "Après l’examen, je viendrai trois semaines.",
+            "optionsVi": [
+              "je viens (hiện tại)",
+              "je viendrai (tương lai)"
+            ]
+          }
+        },
+        {
+          "id": "w24d02-p-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "pc-imparfait",
+            "prompt": {
+              "en": "Listen. One event or a background?",
+              "vi": "Nghe. Một sự việc hay một bối cảnh?"
+            },
+            "options": [
+              "An event — il a grandi",
+              "A background — il grandissait"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[a ɡʁɑ̃.di]: passé composé, a completed change.",
+              "vi": "[a ɡʁɑ̃.di]: passé composé, một thay đổi đã hoàn thành."
+            },
+            "audio": "Nam a beaucoup grandi cette année !",
+            "optionsVi": [
+              "Một sự việc — il a grandi",
+              "Một bối cảnh — il grandissait"
+            ]
+          }
+        },
+        {
+          "id": "w24d02-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Tu nous manques tellement !"
+            ],
+            "explanation": {
+              "en": "manquer works backwards: YOU are missed BY us.",
+              "vi": "manquer hoạt động ngược: CON được CẢ NHÀ nhớ."
+            },
+            "audio": "Tu nous manques tellement !",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w24d02-produce",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-phone"
+      ],
+      "title": {
+        "en": "Speaking: leave a voicemail",
+        "vi": "Nói: để lại tin nhắn thoại"
+      },
+      "steps": [
+        {
+          "id": "w24d02-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Leave a voicemail for a friend: who you are, why you called (past), one plan (future), and ask them to call back.",
+            "vi": "Để lại tin nhắn thoại cho một người bạn: bạn là ai, vì sao bạn gọi (quá khứ), một dự định (tương lai), và nhờ họ gọi lại."
+          },
+          "question": "Léa ne répond pas. Laissez votre message !",
+          "reference": "Allô Léa, c’est moi ! Je t’ai appelée parce que j’ai deux places de cinéma pour samedi. On ira à la séance de 20 h, et après, on mangera quelque part. Rappelle-moi ce soir — bises !"
+        },
+        {
+          "id": "w24d02-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "The line is bad. Say aloud: you can’t hear well, don’t hang up, you will call back in five minutes.",
+            "vi": "Đường truyền kém. Hãy nói to: bạn nghe không rõ, đừng cúp máy, bạn sẽ gọi lại sau năm phút."
+          },
+          "question": "Allô ? Allô ? Tu es là ?",
+          "reference": "Allô ? Je t’entends très mal… Ne raccroche pas ! Bon — je te rappelle dans cinq minutes, d’accord ?"
+        }
+      ]
+    },
+    {
+      "id": "w24d02-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-follow-long"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w24d02-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "conversation",
+            "prompt": {
+              "en": "Rappeler ou raccrocher ? « Je suis au travail, je te … dans une heure. »",
+              "vi": "Rappeler hay raccrocher? « Je suis au travail, je te … dans une heure. »"
+            },
+            "options": [
+              "raccroche",
+              "passe",
+              "rappelle"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Calling back later → rappeler.",
+              "vi": "Gọi lại sau → rappeler."
+            }
+          }
+        },
+        {
+          "id": "w24d02-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "conversation",
+            "prompt": {
+              "en": "Complete with grandir: Les enfants ___ tellement vite !",
+              "vi": "Hoàn thành với grandir: Les enfants ___ tellement vite !"
+            },
+            "accepted": [
+              "grandissent"
+            ],
+            "explanation": {
+              "en": "Like finir: ils grandissent.",
+              "vi": "Như finir: ils grandissent."
+            },
+            "frame": "Les enfants ___ tellement vite !"
+          }
+        },
+        {
+          "id": "w24d02-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "Review from week 22: Quand Linh … à Hanoï, sa grand-mère fera le grand phở. (arriver)",
+              "vi": "Ôn tuần 22: Quand Linh … à Hanoï, sa grand-mère fera le grand phở. (arriver)"
+            },
+            "options": [
+              "arrive",
+              "est arrivée",
+              "arrivera"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "quand + future in both halves.",
+              "vi": "quand + tương lai ở cả hai vế."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
