@@ -6,7 +6,7 @@ Legend: **[ ]** not started · **[~]** partly done · **[x]** done · *(owner)* 
 
 ## 1. Next up
 
-- [ ] **Week 35 onwards** — continue the content batches in section 2, starting with Week 35 (environment and society: cause, consequence, purpose, introductory concession). In-story pay-offs due in week 35: the orals (week of 21 June), the fête de la musique reading Monday 21 June 21 h place du marché (Linh, Mei, Marcel Roux), the Grenoble trip with Omar Saturday 26 June (9 h 15 train, le grand phở, cornes de gazelle), Camille’s training week at the office from Monday 28 June; the secret thank-you card for Mme Dubois (week 31) waits for the end of classes; Linh flies to Hanoi 5 July (week 36).
+- [ ] **Week 36 onwards** — continue the content batches in section 2, starting with Week 36 (technology and daily life: the passive voice and active alternatives; four-week checkpoint 33–36). Apply the French-culture-first rule (CLAUDE.md). In-story due in week 36: Camille Roche’s training week at the office from Monday 28 June; the oral results by email Friday 2 July (planted week 35 — decide them honestly, no invented grades beyond what the story needs); Linh flies to Hanoi Monday 5 July (week 37 starts with her away or leaving).
 
 ## 2. Content batches (Weeks 5–52)
 
@@ -19,11 +19,13 @@ Author in order, one week per batch, with the review pass. Focus per week is in 
 - [x] Week 11: plans and instructions (futur proche, faire and the weather, imperative, venir and invitations, arrangements).
 - [x] Week 12: **A1 milestone** (four-skill review and 24-item self-check of all of A1; scored assessments remain a separate feature).
 - [x] Weeks 13–24 (A2) — complete: past tenses with the week-16 checkpoint; reflexives; comparisons; travel; health and obligation with the week-20 checkpoint; object pronouns; futur simple; relative pronouns and linking words; integration and the **A2 milestone (24)** (24-item self-check; scored assessments remain a separate feature).
-- [~] Weeks 25–40 (B1) — Weeks 25–34 done (opinions; past narratives; conditionnel; si clauses + checkpoint; y/en; indirect speech; subjonctif intro; media + checkpoint 32; dont; register and professional correspondence — in-story: Linh and Mei won the contest 5 June; the written exam 16 June is sat and the pact’s ice creams paid; orals + fête de la musique reading 21 June and Grenoble 26 June land in week 35). Remaining: cause/consequence (35), passive (checkpoint 36), culture, argument, independent expression, **B1 milestone (40)**.
+- [~] Weeks 25–40 (B1) — Weeks 25–35 done (opinions; past narratives; conditionnel; si clauses + checkpoint; y/en; indirect speech; subjonctif intro; media + checkpoint 32; dont; register and professional correspondence; cause/consequence/purpose/concession — in-story: contest won 5 June; written exam 16 June; orals 21/23 June with results by email 2 July; the fête de la musique reading 21 June; the card for Mme Dubois given 23 June; Grenoble 26 June). Remaining: passive (checkpoint 36), culture, argument, independent expression, **B1 milestone (40)**.
 - [ ] Weeks 41–48 (B2): complex argument, subjonctif vs indicatif, conditionnel passé, complex sentences (checkpoint 44), formal French, critical reading, persuasion, **B2 milestone (48)**.
 - [ ] Weeks 49–52: DELF B2 preparation (reading, listening, writing and speaking exam practice, full mock exam). Verify every DELF fact on france-education-international.fr first.
 
 From about Week 20 on, reading and listening texts get longer; keep each session within the 45/60-minute budgets. The single-file build grows with the whole course; check its size near the end of B1 (published pages are limited to 16 MB) and drop it if needed, since the split build has no such limit.
+
+- [ ] **Culture corners for Weeks 1–34** *(owner-approved 2026-12-01; do AFTER Week 52)*. Add, don't rewrite: append to every existing day a short « Coin culture » step (a French culture note at that week's level — history, landmarks, regions, food, fashion and beauty, lifestyle, savoir-vivre, the French mindset — plus 1–2 graded questions) with NEW step IDs; delete or reword nothing, so learner progress, flashcards and mistakes stay intact. Keep 45/60-minute budgets by trimming minutes from the longest activity. Re-run the AI review on each touched day (note it in `provenance.aiReview.notes`) and log it in `docs/REVIEW_LOG.md`. Facts must be well established.
 
 ## 3. Features not built yet
 

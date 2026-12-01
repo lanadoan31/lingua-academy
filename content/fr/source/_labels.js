@@ -119,6 +119,9 @@ module.exports = {
     register: L('Register: formal and informal', 'Mức trang trọng: trang trọng và thân mật'),
     work: L('Work and professional life', 'Công việc và đời sống nghề nghiệp'),
     correspondence: L('Letters and emails', 'Thư và email'),
+    environment: L('Environment and society', 'Môi trường và xã hội'),
+    'cause-consequence': L('Cause and consequence', 'Nguyên nhân và hệ quả'),
+    'purpose-concession': L('Purpose and concession', 'Mục đích và nhượng bộ'),
   },
   pos: {
     determiner: L('determiner', 'từ hạn định'), verb: L('verb', 'động từ'), pronoun: L('pronoun', 'đại từ'),

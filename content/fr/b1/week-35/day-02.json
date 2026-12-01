@@ -1,0 +1,987 @@
+{
+  "id": "fr-b1-w35-d02",
+  "language": "fr",
+  "level": "b1",
+  "week": 35,
+  "day": 2,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Negation fix: « je n'ai jamais vu une fête » → « de fête ». servir (untaught) removed from a vocabulary example; a dictation note mentioning jette fixed to the sentence's actual words; Eugène Poubelle dated 1883–1884 (decree, application) rather than a single year; the baguette's 2022 UNESCO listing named precisely as intangible heritage; the yellow bin hedged as 'often' (it varies by town). Marcel Roux, Linh and Mei read in that order; answers rebalanced from 73%."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "The longest day, heard again",
+    "vi": "Nghe lại ngày dài nhất"
+  },
+  "prerequisites": [
+    "fr-b1-w35-d01"
+  ],
+  "outcomes": [
+    {
+      "id": "o-consequence-ladder",
+      "en": "Choose the consequence word for the situation: du coup (friends), donc (everywhere), c’est pourquoi / si bien que (formal).",
+      "vi": "Chọn từ chỉ hệ quả hợp với tình huống: du coup (bạn bè), donc (mọi nơi), c’est pourquoi / si bien que (trang trọng)."
+    },
+    {
+      "id": "o-hear-cause-purpose",
+      "en": "Hear the difference between parce que (cause) and pour que / pour (purpose) at normal speed.",
+      "vi": "Nghe ra sự khác biệt giữa parce que (nguyên nhân) và pour que / pour (mục đích) ở tốc độ bình thường."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-gobelet",
+      "fr": "gobelet",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "gobelets",
+      "ipa": "ɡɔ.blɛ",
+      "en": "cup (plastic or paper, for drinks at events)",
+      "vi": "cốc (nhựa hoặc giấy, dùng ở sự kiện)",
+      "ex": {
+        "fr": "À la fête, on boit dans un gobelet, pas dans un verre.",
+        "en": "At the festival you drink from a cup, not a glass.",
+        "vi": "Ở lễ hội, người ta uống bằng cốc nhựa, không phải ly thủy tinh."
+      },
+      "note": null
+    },
+    {
+      "id": "v-reutilisable",
+      "fr": "réutilisable",
+      "pos": "adjective",
+      "ipa": "ʁe.y.ti.li.zabl",
+      "en": "reusable",
+      "vi": "tái sử dụng được",
+      "ex": {
+        "fr": "Un gobelet réutilisable, on le garde des années.",
+        "en": "A reusable cup, you keep it for years.",
+        "vi": "Một chiếc cốc tái sử dụng thì dùng được nhiều năm."
+      },
+      "note": {
+        "en": "ré- (again) + utilisable — like refaire, relire.",
+        "vi": "ré- (lại) + utilisable — giống refaire, relire."
+      }
+    },
+    {
+      "id": "v-jeter",
+      "fr": "jeter",
+      "pos": "verb",
+      "ipa": "ʒə.te",
+      "en": "to throw (away)",
+      "vi": "vứt, ném",
+      "ex": {
+        "fr": "Ne jette pas ton gobelet : rapporte-le !",
+        "en": "Don’t throw your cup away: bring it back!",
+        "vi": "Đừng vứt cốc của bạn: hãy mang trả lại!"
+      },
+      "note": {
+        "en": "Double t when the e is heard: je jette, tu jettes, ils jettent — but nous jetons, vous jetez.",
+        "vi": "Gấp đôi t khi âm e được đọc: je jette, tu jettes, ils jettent — nhưng nous jetons, vous jetez."
+      }
+    },
+    {
+      "id": "v-poubelle",
+      "fr": "poubelle",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "poubelles",
+      "ipa": "pu.bɛl",
+      "en": "bin, rubbish bin",
+      "vi": "thùng rác",
+      "ex": {
+        "fr": "En France, la poubelle jaune, c’est souvent pour le recyclage.",
+        "en": "In France the yellow bin is often for recycling.",
+        "vi": "Ở Pháp, thùng rác màu vàng thường là để tái chế."
+      },
+      "note": {
+        "en": "Named after Eugène Poubelle, the Paris prefect who made bins compulsory in 1883–1884.",
+        "vi": "Mang tên Eugène Poubelle, vị tỉnh trưởng Paris đã bắt buộc dùng thùng rác vào năm 1883–1884."
+      }
+    },
+    {
+      "id": "v-trier",
+      "fr": "trier",
+      "pos": "verb",
+      "ipa": "tʁi.je",
+      "en": "to sort (waste)",
+      "vi": "phân loại (rác)",
+      "ex": {
+        "fr": "En France, on trie : le verre d’un côté, le papier de l’autre.",
+        "en": "In France people sort: glass on one side, paper on the other.",
+        "vi": "Ở Pháp, người ta phân loại rác: thủy tinh một bên, giấy một bên."
+      },
+      "note": null
+    },
+    {
+      "id": "v-foule",
+      "fr": "foule",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "foules",
+      "ipa": "ful",
+      "en": "crowd",
+      "vi": "đám đông",
+      "ex": {
+        "fr": "Le 21 juin, il y a une foule dans toutes les rues.",
+        "en": "On 21 June there’s a crowd in every street.",
+        "vi": "Ngày 21 tháng sáu, phố nào cũng đông nghịt người."
+      },
+      "note": null
+    },
+    {
+      "id": "v-du-coup",
+      "fr": "du coup",
+      "pos": "phrase",
+      "ipa": "dy.ku",
+      "en": "so, as a result (informal)",
+      "vi": "thế nên, vậy là (thân mật)",
+      "ex": {
+        "fr": "Il pleuvait, du coup on est restés à la maison.",
+        "en": "It was raining, so we stayed home.",
+        "vi": "Trời mưa, thế là bọn mình ở nhà."
+      },
+      "note": {
+        "en": "Very frequent in speech; avoid it in a formal letter or the written exam — use donc.",
+        "vi": "Rất hay gặp trong văn nói; tránh dùng trong thư trang trọng hoặc bài thi viết — hãy dùng donc."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w35d02-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-consequence-ladder"
+      ],
+      "title": {
+        "en": "New words: a clean party",
+        "vi": "Từ mới: một lễ hội sạch sẽ"
+      },
+      "words": [
+        "v-gobelet",
+        "v-reutilisable",
+        "v-jeter",
+        "v-poubelle",
+        "v-trier",
+        "v-foule",
+        "v-du-coup"
+      ],
+      "steps": [
+        {
+          "id": "w35d02-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "environment",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le gobelet",
+                {
+                  "en": "the cup",
+                  "vi": "cái cốc"
+                }
+              ],
+              [
+                "réutilisable",
+                {
+                  "en": "reusable",
+                  "vi": "tái sử dụng được"
+                }
+              ],
+              [
+                "jeter",
+                {
+                  "en": "to throw away",
+                  "vi": "vứt"
+                }
+              ],
+              [
+                "la poubelle",
+                {
+                  "en": "the bin",
+                  "vi": "thùng rác"
+                }
+              ],
+              [
+                "trier",
+                {
+                  "en": "to sort",
+                  "vi": "phân loại"
+                }
+              ],
+              [
+                "la foule",
+                {
+                  "en": "the crowd",
+                  "vi": "đám đông"
+                }
+              ],
+              [
+                "du coup",
+                {
+                  "en": "so (informal)",
+                  "vi": "thế nên (thân mật)"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w35d02-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "environment",
+            "prompt": {
+              "en": "Le verre, le papier, le plastique : en France, on les…",
+              "vi": "Thủy tinh, giấy, nhựa: ở Pháp, người ta… chúng."
+            },
+            "options": [
+              "jette ensemble",
+              "boit",
+              "trie"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "trier — each in its bin.",
+              "vi": "phân loại — mỗi thứ một thùng."
+            },
+            "optionsVi": [
+              "vứt chung",
+              "uống",
+              "phân loại"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w35d02-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-consequence-ladder"
+      ],
+      "title": {
+        "en": "Grammar: the consequence ladder",
+        "vi": "Ngữ pháp: nấc thang hệ quả"
+      },
+      "grammarTopic": {
+        "id": "g-consequence-register",
+        "level": "b1",
+        "title": {
+          "en": "Consequence by register: du coup, donc, c’est pourquoi, si bien que",
+          "vi": "Hệ quả theo mức trang trọng: du coup, donc, c’est pourquoi, si bien que"
+        }
+      },
+      "steps": [
+        {
+          "id": "w35d02-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Last week’s two outfits, now for « so »",
+            "vi": "Hai bộ trang phục của tuần trước, giờ dành cho « vì thế »"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Jeans",
+                  "vi": "Quần jean"
+                },
+                {
+                  "en": "Everyday",
+                  "vi": "Hằng ngày"
+                },
+                {
+                  "en": "Sunday shirt",
+                  "vi": "Áo sơ mi ngày chủ nhật"
+                }
+              ],
+              "rows": [
+                [
+                  "du coup",
+                  "donc · alors",
+                  "c’est pourquoi · si bien que"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Listen to young French people for one evening and you will hear du coup in every second sentence — it has become a verbal habit, and many French people tease each other about it. Understand it, use it with friends, but write donc in the exam.",
+                "vi": "Hãy nghe người Pháp trẻ nói chuyện một buổi tối, bạn sẽ nghe du coup ở gần như mọi câu — nó đã thành một thói quen khi nói, và nhiều người Pháp hay trêu nhau về điều đó. Hãy hiểu nó, dùng với bạn bè, nhưng trong bài thi hãy viết donc."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w35d02-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "cause-consequence",
+            "prompt": {
+              "en": "Text message to a friend: « Le tram est en panne, … j’arrive à pied ! »",
+              "vi": "Tin nhắn cho bạn: « Le tram est en panne, … j’arrive à pied ! »"
+            },
+            "options": [
+              "si bien que",
+              "du coup",
+              "c’est pourquoi"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Friends, informal → du coup.",
+              "vi": "Bạn bè, thân mật → du coup."
+            }
+          }
+        },
+        {
+          "id": "w35d02-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "cause-consequence",
+            "prompt": {
+              "en": "In the written exam: « Les villes ont plus de vélos, … l’air est meilleur. »",
+              "vi": "Trong bài thi viết: « Les villes ont plus de vélos, … l’air est meilleur. »"
+            },
+            "options": [
+              "si bien que",
+              "du coup",
+              "puisque"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Formal writing → si bien que (or donc).",
+              "vi": "Văn viết trang trọng → si bien que (hoặc donc)."
+            }
+          }
+        },
+        {
+          "id": "w35d02-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "cause-consequence",
+            "prompt": {
+              "en": "Make it neutral: « Il pleuvait, du coup on est restés. » → « Il pleuvait, ___ on est restés. »",
+              "vi": "Chuyển sang trung tính: « Il pleuvait, du coup on est restés. » → « Il pleuvait, ___ on est restés. »"
+            },
+            "accepted": [
+              "donc",
+              "alors"
+            ],
+            "explanation": {
+              "en": "donc (or alors in speech).",
+              "vi": "donc (hoặc alors khi nói)."
+            },
+            "frame": "Il pleuvait, ___ on est restés."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w35d02-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-hear-cause-purpose"
+      ],
+      "title": {
+        "en": "Pronunciation: parce que or pour que?",
+        "vi": "Phát âm: parce que hay pour que?"
+      },
+      "steps": [
+        {
+          "id": "w35d02-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Two little words, two different worlds",
+            "vi": "Hai từ nhỏ, hai thế giới khác nhau"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "parce que [paʁs.kə] gives a CAUSE (why it happened). pour que [puʁ.kə] gives a PURPOSE (what we want) — you will study it on Thursday. At speed, parce que shrinks to [pas.kə]: hear it, don’t write it. The key sound: [paʁs] has an a and an s; [puʁ] has ou and no s. Same trap with puisque [pɥis.kə]: a gliding [ɥi], like in huit.",
+                "vi": "parce que [paʁs.kə] nêu NGUYÊN NHÂN (vì sao điều đó xảy ra). pour que [puʁ.kə] nêu MỤC ĐÍCH (điều ta muốn) — bạn sẽ học vào thứ năm. Khi nói nhanh, parce que rút gọn thành [pas.kə]: nghe thì hiểu, đừng viết như vậy. Âm then chốt: [paʁs] có a và s; [puʁ] có ou và không có s. Cũng cái bẫy đó với puisque [pɥis.kə]: âm [ɥi] lướt, như trong huit."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w35d02-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "cause-consequence",
+            "prompt": {
+              "en": "Listen. Cause or purpose?",
+              "vi": "Nghe. Nguyên nhân hay mục đích?"
+            },
+            "options": [
+              "Cause (parce que)",
+              "Purpose (pour)"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "parce qu’il fait beau — a cause.",
+              "vi": "parce qu’il fait beau — một nguyên nhân."
+            },
+            "audio": "On mange dehors parce qu’il fait beau.",
+            "optionsVi": [
+              "Nguyên nhân (parce que)",
+              "Mục đích (pour)"
+            ]
+          }
+        },
+        {
+          "id": "w35d02-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "purpose-concession",
+            "prompt": {
+              "en": "Listen. Cause or purpose?",
+              "vi": "Nghe. Nguyên nhân hay mục đích?"
+            },
+            "options": [
+              "Cause (parce que)",
+              "Purpose (pour)"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "pour garder la place propre — a purpose.",
+              "vi": "pour garder la place propre — một mục đích."
+            },
+            "audio": "Prenez un gobelet réutilisable pour garder la place propre.",
+            "optionsVi": [
+              "Nguyên nhân (parce que)",
+              "Mục đích (pour)"
+            ]
+          }
+        },
+        {
+          "id": "w35d02-p-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "cause-consequence",
+            "prompt": {
+              "en": "Which word do you hear?",
+              "vi": "Bạn nghe thấy từ nào?"
+            },
+            "options": [
+              "parce que",
+              "puisque",
+              "pour que"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[pɥis.kə] — the gliding [ɥi].",
+              "vi": "[pɥis.kə] — âm [ɥi] lướt."
+            },
+            "audio": "Puisque tu es là, tu peux m’aider."
+          }
+        },
+        {
+          "id": "w35d02-p-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "cause-consequence",
+            "prompt": {
+              "en": "« du coup » sounds like…",
+              "vi": "« du coup » nghe như…"
+            },
+            "options": [
+              "[dy.ku]",
+              "[dy.kup]",
+              "[du.ku]"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[dy.ku] — the final p is silent.",
+              "vi": "[dy.ku] — chữ p cuối câm."
+            }
+          }
+        },
+        {
+          "id": "w35d02-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Je trie mes déchets parce que j’aime ma ville."
+            ],
+            "explanation": {
+              "en": "trier, parce que: the week’s sounds.",
+              "vi": "trier, parce que: các âm của tuần."
+            },
+            "audio": "Je trie mes déchets parce que j’aime ma ville.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w35d02-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 14,
+        "60": 19
+      },
+      "outcomes": [
+        "o-consequence-ladder",
+        "o-hear-cause-purpose"
+      ],
+      "title": {
+        "en": "Listening: the place du marché, Monday 21 h",
+        "vi": "Nghe: quảng trường chợ, thứ hai 21 giờ"
+      },
+      "steps": [
+        {
+          "id": "w35d02-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "La soirée des histoires — le téléphone de Mei",
+            "vi": "Buổi tối của những câu chuyện — bản ghi âm của Mei"
+          },
+          "context": {
+            "en": "Tuesday 22 June. Mei recorded last night’s reading on her phone; the group listens again at Karim’s café. First the librarian, then the retired baker Marcel Roux.",
+            "vi": "Thứ ba, ngày 22 tháng sáu. Mei đã ghi âm buổi đọc tối qua bằng điện thoại; cả nhóm nghe lại ở quán cà phê của Karim. Đầu tiên là cô thủ thư, rồi đến bác thợ làm bánh về hưu Marcel Roux."
+          },
+          "lines": [
+            {
+              "sp": "La bibliothécaire",
+              "fr": "Bonsoir à tous ! Quelle foule ! Avant les histoires, un petit mot : ce soir, les gobelets sont réutilisables. Vous payez un euro, et quand vous rapportez le gobelet, on vous rend votre euro. Ne jetez rien : la place du marché est à nous tous.",
+              "en": "Good evening, everyone! What a crowd! Before the stories, a quick word: tonight the cups are reusable. You pay one euro, and when you bring the cup back, you get your euro back. Throw nothing away: the market square belongs to all of us.",
+              "vi": "Chào mọi người! Đông quá! Trước khi đọc truyện, xin nói ngắn: tối nay cốc là loại tái sử dụng. Quý vị trả một euro, và khi mang cốc trả lại, quý vị được hoàn lại một euro. Đừng vứt gì cả: quảng trường chợ là của tất cả chúng ta."
+            },
+            {
+              "sp": "Marcel Roux",
+              "fr": "Bonsoir. Je m’appelle Marcel, et j’ai fait du pain pendant soixante ans. Comme je me levais à trois heures du matin, je n’ai jamais vu de fête de la musique. Jamais ! C’est pourquoi ce soir… c’est ma première.",
+              "en": "Good evening. My name is Marcel, and I made bread for sixty years. Since I got up at three in the morning, I never saw a fête de la musique. Never! That’s why tonight… is my first.",
+              "vi": "Chào quý vị. Tôi tên là Marcel, và tôi đã làm bánh mì suốt sáu mươi năm. Vì tôi dậy lúc ba giờ sáng, tôi chưa bao giờ được xem lễ hội âm nhạc. Chưa bao giờ! Vì thế tối nay… là lần đầu tiên của tôi."
+            },
+            {
+              "sp": "Marcel Roux",
+              "fr": "Vous savez, la baguette n’est pas seulement du pain. En 2022, l’UNESCO a inscrit le savoir-faire de la baguette au patrimoine immatériel de l’humanité. Du coup, les boulangers comme moi sont un peu… des artistes !",
+              "en": "You know, the baguette isn’t just bread. In 2022 UNESCO added the craft of the baguette to humanity’s intangible heritage. So bakers like me are a bit… artists!",
+              "vi": "Quý vị biết đấy, bánh mì baguette không chỉ là bánh mì. Năm 2022, UNESCO đã ghi danh nghề làm bánh baguette vào di sản phi vật thể của nhân loại. Thế nên những thợ làm bánh như tôi cũng là… nghệ sĩ một chút!"
+            },
+            {
+              "sp": "Karim",
+              "fr": "(au café) Il a dit « du coup » ? Même les grands-pères disent « du coup » maintenant !",
+              "en": "(at the café) Did he say “du coup”? Even grandfathers say “du coup” now!",
+              "vi": "(ở quán cà phê) Ông ấy nói « du coup » à? Bây giờ đến các ông cũng nói « du coup »!"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Et après Marcel, c’était moi… J’avais le trac, parce que la foule était énorme. Mais quand j’ai vu Bastien et Minh au premier rang, j’ai lu sans trembler.",
+              "en": "And after Marcel, it was me… I had stage fright, because the crowd was huge. But when I saw Bastien and Minh in the front row, I read without shaking.",
+              "vi": "Và sau bác Marcel là đến em… Em run lắm, vì đám đông rất lớn. Nhưng khi thấy Bastien và Minh ở hàng đầu, em đã đọc mà không hề run."
+            },
+            {
+              "sp": "Mei",
+              "fr": "Moi, j’ai lu en dernier, à 22 h, sous les lumières. Les gens écoutaient en silence, si bien qu’on entendait les guitares de la rue d’à côté !",
+              "en": "I read last, at 10 p.m., under the lights. People listened in silence, so much so that you could hear the guitars from the next street!",
+              "vi": "Còn em đọc cuối cùng, lúc 22 giờ, dưới ánh đèn. Mọi người lắng nghe trong im lặng, đến mức nghe được cả tiếng đàn ghi-ta từ con phố bên cạnh!"
+            }
+          ],
+          "glossary": [
+            [
+              "rapporter",
+              {
+                "en": "to bring back",
+                "vi": "mang trả lại"
+              }
+            ],
+            [
+              "le savoir-faire",
+              {
+                "en": "know-how, craft",
+                "vi": "bí quyết, tay nghề"
+              }
+            ],
+            [
+              "le patrimoine immatériel de l’humanité",
+              {
+                "en": "humanity’s intangible heritage",
+                "vi": "di sản phi vật thể của nhân loại"
+              }
+            ],
+            [
+              "au premier rang",
+              {
+                "en": "in the front row",
+                "vi": "ở hàng đầu"
+              }
+            ],
+            [
+              "la guitare",
+              {
+                "en": "the guitar",
+                "vi": "đàn ghi-ta"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w35d02-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "environment",
+            "prompt": {
+              "en": "How do the reusable cups work?",
+              "vi": "Cốc tái sử dụng hoạt động thế nào?"
+            },
+            "options": [
+              "They are free",
+              "You pay one euro and get it back when you return the cup",
+              "You keep them"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Un euro, rendu quand vous rapportez le gobelet — a French deposit system (la consigne).",
+              "vi": "Một euro, được hoàn lại khi mang trả cốc — hệ thống đặt cọc kiểu Pháp (la consigne)."
+            },
+            "optionsVi": [
+              "Miễn phí",
+              "Trả một euro và được hoàn lại khi trả cốc",
+              "Được giữ luôn"
+            ]
+          }
+        },
+        {
+          "id": "w35d02-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "cause-consequence",
+            "prompt": {
+              "en": "Why had Marcel never seen a fête de la musique?",
+              "vi": "Vì sao bác Marcel chưa bao giờ xem lễ hội âm nhạc?"
+            },
+            "options": [
+              "He hated music",
+              "He lived abroad",
+              "He got up at 3 a.m. to make bread"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Comme je me levais à trois heures du matin… — a baker’s life.",
+              "vi": "Vì tôi dậy lúc ba giờ sáng… — cuộc đời thợ làm bánh."
+            },
+            "optionsVi": [
+              "Bác ghét âm nhạc",
+              "Bác sống ở nước ngoài",
+              "Bác dậy lúc 3 giờ sáng để làm bánh"
+            ]
+          }
+        },
+        {
+          "id": "w35d02-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "environment",
+            "prompt": {
+              "en": "What happened to the baguette in 2022?",
+              "vi": "Điều gì xảy ra với bánh baguette năm 2022?"
+            },
+            "options": [
+              "UNESCO added its craft to the heritage of humanity",
+              "Its price doubled",
+              "It became sweet"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Le savoir-faire de la baguette — UNESCO intangible heritage since 2022.",
+              "vi": "Nghề làm bánh baguette — di sản phi vật thể UNESCO từ năm 2022."
+            },
+            "optionsVi": [
+              "UNESCO ghi danh nghề làm bánh vào di sản nhân loại",
+              "Giá tăng gấp đôi",
+              "Nó trở nên ngọt"
+            ]
+          }
+        },
+        {
+          "id": "w35d02-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "cause-consequence",
+            "prompt": {
+              "en": "Karim laughs because Marcel says…",
+              "vi": "Karim cười vì bác Marcel nói…"
+            },
+            "options": [
+              "« donc »",
+              "« si bien que »",
+              "« du coup »"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "du coup — the informal word everyone uses, even grandfathers.",
+              "vi": "du coup — từ thân mật ai cũng dùng, kể cả các ông."
+            }
+          }
+        },
+        {
+          "id": "w35d02-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "emotions",
+            "prompt": {
+              "en": "Why did Linh have stage fright?",
+              "vi": "Vì sao Linh bị run?"
+            },
+            "options": [
+              "The crowd was huge",
+              "She forgot her text",
+              "Bastien was late"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "parce que la foule était énorme — but her friends in the front row helped.",
+              "vi": "vì đám đông rất lớn — nhưng bạn bè ở hàng đầu đã giúp cô."
+            },
+            "optionsVi": [
+              "Đám đông rất lớn",
+              "Cô quên bài",
+              "Bastien đến muộn"
+            ]
+          }
+        },
+        {
+          "id": "w35d02-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "cause-consequence",
+            "prompt": {
+              "en": "Mei: « Les gens écoutaient en silence, si bien qu’on entendait les guitares… » — si bien que gives…",
+              "vi": "Mei: « Les gens écoutaient en silence, si bien qu’on entendait les guitares… » — si bien que nêu…"
+            },
+            "options": [
+              "the cause",
+              "the consequence",
+              "a wish"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Silence → (result) you could hear the guitars.",
+              "vi": "Im lặng → (kết quả) nghe được tiếng đàn."
+            },
+            "optionsVi": [
+              "nguyên nhân",
+              "hệ quả",
+              "một mong muốn"
+            ]
+          }
+        },
+        {
+          "id": "w35d02-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Ne jetez rien : la place du marché est à nous tous."
+            ],
+            "explanation": {
+              "en": "The librarian’s rule of the evening.",
+              "vi": "Quy tắc của cô thủ thư tối hôm đó."
+            },
+            "audio": "Ne jetez rien : la place du marché est à nous tous.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w35d02-produce",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-consequence-ladder"
+      ],
+      "title": {
+        "en": "Speaking: tell it twice",
+        "vi": "Nói: kể lại hai lần"
+      },
+      "steps": [
+        {
+          "id": "w35d02-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Tell a friend about a festival or party you went to: one cause, one consequence with du coup. Then say the consequence again, formally, with c’est pourquoi.",
+            "vi": "Kể cho một người bạn về một lễ hội hoặc bữa tiệc bạn đã đi: một nguyên nhân, một hệ quả với du coup. Rồi nói lại hệ quả đó một cách trang trọng với c’est pourquoi."
+          },
+          "question": "Alors, cette fête de la musique ?",
+          "reference": "C’était génial ! Il y avait une foule énorme parce que tout le monde était dehors. Du coup, on a écouté trois groupes dans trois rues. — Version formelle : la soirée était très populaire, c’est pourquoi les rues étaient pleines jusqu’à minuit."
+        }
+      ]
+    },
+    {
+      "id": "w35d02-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-consequence-ladder"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w35d02-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "cause-consequence",
+            "prompt": {
+              "en": "Which « so » belongs in a formal email?",
+              "vi": "« Vì thế » nào hợp với email trang trọng?"
+            },
+            "options": [
+              "du coup",
+              "c’est pourquoi"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "c’est pourquoi — du coup stays with friends.",
+              "vi": "c’est pourquoi — du coup chỉ dùng với bạn bè."
+            }
+          }
+        },
+        {
+          "id": "w35d02-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "environment",
+            "prompt": {
+              "en": "Complete: Ne ___ pas ton gobelet, rapporte-le ! (jeter, tu)",
+              "vi": "Hoàn thành: Ne ___ pas ton gobelet, rapporte-le ! (jeter, tu)"
+            },
+            "accepted": [
+              "jette"
+            ],
+            "explanation": {
+              "en": "Imperative of jeter: jette — with a double t.",
+              "vi": "Mệnh lệnh của jeter: jette — với hai chữ t."
+            },
+            "frame": "Ne ___ pas ton gobelet, rapporte-le !"
+          }
+        },
+        {
+          "id": "w35d02-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "environment",
+            "prompt": {
+              "en": "Eugène Poubelle gave his name to…",
+              "vi": "Eugène Poubelle đã đặt tên cho…"
+            },
+            "options": [
+              "the bin",
+              "the baguette",
+              "the cup"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "la poubelle — Paris, 1883–1884.",
+              "vi": "thùng rác — Paris, 1883–1884."
+            },
+            "optionsVi": [
+              "thùng rác",
+              "bánh baguette",
+              "cái cốc"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

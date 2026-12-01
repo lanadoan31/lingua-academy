@@ -51,6 +51,7 @@ Rules:
 - **Typography in French strings:** space before ? ! : ; and inside « », typographic apostrophe ’, no straight quotes. QA enforces this.
 - **Answers:** list every correct variant in `accepted` (e.g. both `vingt et un` and `vingt-et-un`; with and without optional words). Vary the correct option’s position; QA warns above 55% in one position.
 - **Level:** exercises use only grammar taught so far. Later structures may appear in examples only if glossed.
+- **French culture first (owner’s request, from Week 35):** each session carries real French cultural content — history, regions and landmarks, heritage, food, fashion and beauty, lifestyle and the art de vivre, traditions, savoir-vivre, the French way of thinking and talking — inside the texts and exercises themselves. Facts must be well established and verified; when unsure, leave them out. Record each week’s cultural anchors in its REVIEW_LOG section.
 - **Realism:** natural French, realistic situations, correct register (adults use vous with strangers, staff and teachers use vous with adult learners), plausible numbers and places.
 - **Audio:** the app reads French with the device’s text-to-speech; write audio prompts that TTS reads well (e.g. `la lettre J` rather than `J`). Don’t build exercises that depend on intonation the TTS may not produce.
 - **Writing tasks:** the model answer must pass every hint regex (QA checks); include a learner checklist.

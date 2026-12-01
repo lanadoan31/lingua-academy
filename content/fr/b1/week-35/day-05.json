@@ -1,0 +1,907 @@
+{
+  "id": "fr-b1-w35-d05",
+  "language": "fr",
+  "level": "b1",
+  "week": 35,
+  "day": 5,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "French debate culture (concede, then counter; attack the idea, not the person; râler) taught as the speaking skill; maquillage added as vocabulary for the owner-requested beauty/lifestyle content (the 'natural French look' presented explicitly as a cliché to debate; Grasse as perfume capital). The 2016 plastic-bag ban described as a ban on single-use bags at checkouts, not 'free' bags; se disputer, N'importe quoi, pénible and tissu (untaught) removed from references and options; a self-contradicting pronunciation note on certes rewritten ([sɛʁt], s silent)."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Speaking: disagree like the French",
+    "vi": "Nói: bất đồng kiểu Pháp"
+  },
+  "prerequisites": [
+    "fr-b1-w35-d04"
+  ],
+  "outcomes": [
+    {
+      "id": "o-concede-counter",
+      "en": "Concede a point, then counter it: c’est vrai que… mais, certes… mais, je comprends, pourtant…",
+      "vi": "Thừa nhận một ý rồi phản bác: c’est vrai que… mais, certes… mais, je comprends, pourtant…"
+    },
+    {
+      "id": "o-debate-culture",
+      "en": "Take part in a friendly French-style debate — firm on ideas, warm with people.",
+      "vi": "Tham gia một cuộc tranh luận thân thiện kiểu Pháp — cứng rắn về ý tưởng, ấm áp với con người."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-certes",
+      "fr": "certes",
+      "pos": "adverb",
+      "ipa": "sɛʁt",
+      "en": "admittedly, of course (… but)",
+      "vi": "đành rằng, quả thật (… nhưng)",
+      "ex": {
+        "fr": "Certes, le marché est plus cher, mais les produits sont meilleurs.",
+        "en": "Admittedly, the market is dearer, but the produce is better.",
+        "vi": "Đành rằng chợ đắt hơn, nhưng sản phẩm ngon hơn."
+      },
+      "note": {
+        "en": "Always waits for its mais. One syllable, [sɛʁt]: the final s is silent.",
+        "vi": "Luôn chờ chữ mais đi kèm. Một âm tiết, [sɛʁt]: chữ s cuối câm."
+      }
+    },
+    {
+      "id": "v-convaincre",
+      "fr": "convaincre",
+      "pos": "verb",
+      "ipa": "kɔ̃.vɛ̃kʁ",
+      "en": "to convince",
+      "vi": "thuyết phục",
+      "ex": {
+        "fr": "Tu ne me convaincs pas… mais continue, j’écoute !",
+        "en": "You’re not convincing me… but go on, I’m listening!",
+        "vi": "Cậu chưa thuyết phục được mình… nhưng cứ nói tiếp, mình nghe đây!"
+      },
+      "note": {
+        "en": "je convaincs, il convainc, nous convainquons; être convaincu(e) = to be convinced.",
+        "vi": "je convaincs, il convainc, nous convainquons; être convaincu(e) = bị thuyết phục, tin chắc."
+      }
+    },
+    {
+      "id": "v-partager",
+      "fr": "partager",
+      "pos": "verb",
+      "ipa": "paʁ.ta.ʒe",
+      "en": "to share",
+      "vi": "chia sẻ",
+      "ex": {
+        "fr": "Je partage ton avis sur un point.",
+        "en": "I share your view on one point.",
+        "vi": "Mình đồng ý với cậu ở một điểm."
+      },
+      "note": {
+        "en": "Like manger: nous partageons.",
+        "vi": "Giống manger: nous partageons."
+      }
+    },
+    {
+      "id": "v-plastique",
+      "fr": "plastique",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "plastiques",
+      "ipa": "plas.tik",
+      "en": "plastic",
+      "vi": "nhựa",
+      "ex": {
+        "fr": "Depuis 2016, en France, plus de sacs en plastique aux caisses.",
+        "en": "Since 2016 in France, no more plastic bags at the checkout.",
+        "vi": "Từ năm 2016, ở Pháp không còn túi nhựa ở quầy thu ngân nữa."
+      },
+      "note": {
+        "en": "un sac en plastique — material after en.",
+        "vi": "un sac en plastique — chất liệu đứng sau en."
+      }
+    },
+    {
+      "id": "v-recycler",
+      "fr": "recycler",
+      "pos": "verb",
+      "ipa": "ʁə.si.kle",
+      "en": "to recycle",
+      "vi": "tái chế",
+      "ex": {
+        "fr": "On recycle le verre depuis longtemps en France.",
+        "en": "Glass has long been recycled in France.",
+        "vi": "Ở Pháp người ta tái chế thủy tinh từ lâu rồi."
+      },
+      "note": null
+    },
+    {
+      "id": "v-maquillage",
+      "fr": "maquillage",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "maquillages",
+      "ipa": "ma.ki.jaʒ",
+      "en": "make-up",
+      "vi": "đồ trang điểm, việc trang điểm",
+      "ex": {
+        "fr": "Un maquillage léger, une chemise blanche : le style « naturel » à la française.",
+        "en": "Light make-up, a white shirt: the French “natural” style.",
+        "vi": "Trang điểm nhẹ, một chiếc sơ mi trắng: phong cách « tự nhiên » kiểu Pháp."
+      },
+      "note": {
+        "en": "The verb: se maquiller (je me maquille). Paris and its region are home to world-famous beauty and perfume houses — Grasse, near Nice, has been the perfume capital since the 1700s.",
+        "vi": "Động từ: se maquiller (je me maquille). Paris và vùng lân cận là nơi có những hãng mỹ phẩm và nước hoa nổi tiếng thế giới — Grasse, gần Nice, là thủ đô nước hoa từ thế kỷ 18."
+      }
+    },
+    {
+      "id": "v-raler",
+      "fr": "râler",
+      "pos": "verb",
+      "ipa": "ʁɑ.le",
+      "en": "to grumble, to moan (informal)",
+      "vi": "càu nhàu, phàn nàn (thân mật)",
+      "ex": {
+        "fr": "Les Français râlent beaucoup… mais ils restent à table !",
+        "en": "The French grumble a lot… but they stay at the table!",
+        "vi": "Người Pháp càu nhàu nhiều lắm… nhưng họ vẫn ngồi lại bàn ăn!"
+      },
+      "note": {
+        "en": "Grumbling is almost a national sport — said with a smile, it is a way of talking, not anger.",
+        "vi": "Càu nhàu gần như là môn thể thao quốc gia — nói kèm nụ cười, đó là một cách trò chuyện, không phải giận dữ."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w35d05-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 4,
+        "60": 6
+      },
+      "outcomes": [
+        "o-concede-counter"
+      ],
+      "title": {
+        "en": "New words: the debater’s kit",
+        "vi": "Từ mới: bộ đồ nghề tranh luận"
+      },
+      "words": [
+        "v-certes",
+        "v-convaincre",
+        "v-partager",
+        "v-plastique",
+        "v-recycler",
+        "v-maquillage",
+        "v-raler"
+      ],
+      "steps": [
+        {
+          "id": "w35d05-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "purpose-concession",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "certes",
+                {
+                  "en": "admittedly",
+                  "vi": "đành rằng"
+                }
+              ],
+              [
+                "convaincre",
+                {
+                  "en": "to convince",
+                  "vi": "thuyết phục"
+                }
+              ],
+              [
+                "partager",
+                {
+                  "en": "to share",
+                  "vi": "chia sẻ"
+                }
+              ],
+              [
+                "le plastique",
+                {
+                  "en": "plastic",
+                  "vi": "nhựa"
+                }
+              ],
+              [
+                "recycler",
+                {
+                  "en": "to recycle",
+                  "vi": "tái chế"
+                }
+              ],
+              [
+                "le maquillage",
+                {
+                  "en": "make-up",
+                  "vi": "trang điểm"
+                }
+              ],
+              [
+                "râler",
+                {
+                  "en": "to grumble",
+                  "vi": "càu nhàu"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w35d05-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "purpose-concession",
+            "prompt": {
+              "en": "« Encore la pluie ! Et le tram est en retard ! » — Il…",
+              "vi": "« Lại mưa! Và tàu điện lại trễ! » — Anh ấy…"
+            },
+            "options": [
+              "râle",
+              "recycle",
+              "partage"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "He grumbles — very French, very normal.",
+              "vi": "Anh ấy càu nhàu — rất Pháp, rất bình thường."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w35d05-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 11
+      },
+      "outcomes": [
+        "o-concede-counter",
+        "o-debate-culture"
+      ],
+      "title": {
+        "en": "Grammar for interaction: yes… but",
+        "vi": "Ngữ pháp để giao tiếp: đúng… nhưng"
+      },
+      "grammarTopic": {
+        "id": "g-concede-counter",
+        "level": "b1",
+        "title": {
+          "en": "Conceding and countering in debate",
+          "vi": "Thừa nhận và phản bác trong tranh luận"
+        }
+      },
+      "steps": [
+        {
+          "id": "w35d05-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Give a little, then take it back",
+            "vi": "Nhường một chút, rồi lấy lại"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Concede",
+                  "vi": "Thừa nhận"
+                },
+                {
+                  "en": "Counter",
+                  "vi": "Phản bác"
+                },
+                {
+                  "en": "Register",
+                  "vi": "Mức trang trọng"
+                }
+              ],
+              "rows": [
+                [
+                  "C’est vrai que le train est cher…",
+                  "… mais il pollue beaucoup moins.",
+                  {
+                    "en": "everyday",
+                    "vi": "hằng ngày"
+                  }
+                ],
+                [
+                  "Tu as raison sur un point :…",
+                  "… pourtant, je ne suis pas convaincu.",
+                  {
+                    "en": "everyday",
+                    "vi": "hằng ngày"
+                  }
+                ],
+                [
+                  "Je comprends ton idée…",
+                  "… mais je vois les choses autrement.",
+                  {
+                    "en": "polite",
+                    "vi": "lịch sự"
+                  }
+                ],
+                [
+                  "Certes, le marché est plus cher…",
+                  "… mais les produits sont de saison.",
+                  {
+                    "en": "careful, oral exam",
+                    "vi": "cẩn thận, thi nói"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "The French mindset: at a French dinner table, disagreeing is a pleasure, not a fight. People interrupt, raise their voices a little, grumble (râler)… and then pass the cheese. The golden rule: attack the idea, never the person. Saying « je ne suis pas d’accord » to a friend is perfectly polite — as long as you give a reason (parce que…) and concede one point first.",
+                "vi": "Tư duy kiểu Pháp: ở bàn ăn của người Pháp, bất đồng là một niềm vui, không phải một cuộc cãi vã. Người ta ngắt lời nhau, hơi cao giọng, càu nhàu (râler)… rồi chuyền đĩa phô mai cho nhau. Quy tắc vàng: phản bác ý tưởng, không bao giờ công kích con người. Nói « je ne suis pas d’accord » với bạn bè hoàn toàn lịch sự — miễn là bạn đưa ra lý do (parce que…) và thừa nhận trước một điểm."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Tu as tort, c’est tout.",
+                  "Je comprends, mais je ne suis pas d’accord, parce que…",
+                  {
+                    "en": "No reason, no concession: in French it sounds like a door slammed.",
+                    "vi": "Không lý do, không nhượng bộ: trong tiếng Pháp nghe như đóng sầm cửa."
+                  }
+                ],
+                [
+                  "Certes, c’est cher.",
+                  "Certes, c’est cher, mais c’est bon.",
+                  {
+                    "en": "certes always calls for its mais.",
+                    "vi": "certes luôn cần chữ mais đi kèm."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w35d05-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "purpose-concession",
+            "prompt": {
+              "en": "« Certes, Paris est cher, … »",
+              "vi": "« Certes, Paris est cher, … »"
+            },
+            "options": [
+              "donc j’y vais.",
+              "mais c’est la plus belle ville du monde !",
+              "parce que c’est cher."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "certes… mais — concede, then counter.",
+              "vi": "certes… mais — thừa nhận, rồi phản bác."
+            }
+          }
+        },
+        {
+          "id": "w35d05-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "purpose-concession",
+            "prompt": {
+              "en": "The most polite way to disagree with a friend:",
+              "vi": "Cách lịch sự nhất để bất đồng với một người bạn:"
+            },
+            "options": [
+              "Tu as tort.",
+              "Non. C’est tout.",
+              "Je comprends ton idée, mais je vois les choses autrement."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Concede, counter, keep the friend.",
+              "vi": "Thừa nhận, phản bác, giữ người bạn."
+            }
+          }
+        },
+        {
+          "id": "w35d05-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "purpose-concession",
+            "prompt": {
+              "en": "Complete: « C’est ___ que le train est cher, mais il pollue moins. »",
+              "vi": "Hoàn thành: « C’est ___ que le train est cher, mais il pollue moins. »"
+            },
+            "accepted": [
+              "vrai"
+            ],
+            "explanation": {
+              "en": "C’est vrai que… mais — the everyday concession.",
+              "vi": "C’est vrai que… mais — cách nhượng bộ hằng ngày."
+            },
+            "frame": "C’est ___ que le train est cher, mais il pollue moins."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w35d05-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-concede-counter"
+      ],
+      "title": {
+        "en": "Pronunciation: the joins of concession",
+        "vi": "Phát âm: những chỗ nối của sự nhượng bộ"
+      },
+      "steps": [
+        {
+          "id": "w35d05-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Say them as one word",
+            "vi": "Đọc liền như một từ"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "même s’il [mɛm.sil] · bien qu’il [bjɛ̃.kil] · malgré tout [mal.ɡʁe.tu] · certes [sɛʁt] — one syllable, the s is silent. Say each three times, then the full sentence: « Certes, il pleut, mais même s’il pleut, on part ! »",
+                "vi": "même s’il [mɛm.sil] · bien qu’il [bjɛ̃.kil] · malgré tout [mal.ɡʁe.tu] · certes [sɛʁt] — một âm tiết, chữ s câm. Đọc mỗi cụm ba lần, rồi cả câu: « Certes, il pleut, mais même s’il pleut, on part ! »"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w35d05-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "purpose-concession",
+            "prompt": {
+              "en": "« certes » sounds like…",
+              "vi": "« certes » nghe như…"
+            },
+            "options": [
+              "[sɛʁ.tɛs]",
+              "[sɛʁt]",
+              "[sɛʁ.te]"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "One syllable: [sɛʁt].",
+              "vi": "Một âm tiết: [sɛʁt]."
+            }
+          }
+        },
+        {
+          "id": "w35d05-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "purpose-concession",
+            "prompt": {
+              "en": "Listen. Which tool do you hear?",
+              "vi": "Nghe. Bạn nghe thấy công cụ nào?"
+            },
+            "options": [
+              "même si",
+              "malgré",
+              "bien que"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[mɛm.sil] — même s’il.",
+              "vi": "[mɛm.sil] — même s’il."
+            },
+            "audio": "Même s’il fait chaud, on va marcher."
+          }
+        },
+        {
+          "id": "w35d05-p-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "purpose-concession",
+            "prompt": {
+              "en": "Listen. Which tool do you hear?",
+              "vi": "Nghe. Bạn nghe thấy công cụ nào?"
+            },
+            "options": [
+              "même si",
+              "malgré",
+              "bien que"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "[bjɛ̃.kil] — bien qu’il.",
+              "vi": "[bjɛ̃.kil] — bien qu’il."
+            },
+            "audio": "Bien qu’il soit tard, le café est encore ouvert."
+          }
+        },
+        {
+          "id": "w35d05-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Certes, c’est plus cher, mais c’est meilleur pour la planète."
+            ],
+            "explanation": {
+              "en": "The concession in one breath.",
+              "vi": "Sự nhượng bộ trong một hơi thở."
+            },
+            "audio": "Certes, c’est plus cher, mais c’est meilleur pour la planète.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w35d05-speak",
+      "type": "speaking",
+      "skill": "speaking",
+      "minutes": {
+        "45": 20,
+        "60": 26
+      },
+      "outcomes": [
+        "o-concede-counter",
+        "o-debate-culture"
+      ],
+      "title": {
+        "en": "Speaking: the great cup debate",
+        "vi": "Nói: cuộc tranh luận lớn về chiếc cốc"
+      },
+      "steps": [
+        {
+          "id": "w35d05-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Vingt centimes pour une tasse",
+            "vi": "Hai mươi xu cho một chiếc cốc"
+          },
+          "context": {
+            "en": "Friday 25 June, Karim’s café, the evening before Grenoble. Karim brings news from his boss — and a debate starts, French-style.",
+            "vi": "Thứ sáu, ngày 25 tháng sáu, quán cà phê của Karim, tối trước chuyến Grenoble. Karim mang tin từ ông chủ — và một cuộc tranh luận bắt đầu, theo kiểu Pháp."
+          },
+          "lines": [
+            {
+              "sp": "Karim",
+              "fr": "Nouvelle règle du patron : si vous apportez votre propre tasse pour un café à emporter, vous payez vingt centimes de moins. C’est pour réduire les gobelets en plastique.",
+              "en": "New rule from the boss: if you bring your own cup for a takeaway coffee, you pay twenty cents less. It’s to reduce plastic cups.",
+              "vi": "Quy định mới của ông chủ: nếu mang cốc riêng khi mua cà phê mang đi, bạn trả ít hơn hai mươi xu. Để giảm cốc nhựa."
+            },
+            {
+              "sp": "Léa",
+              "fr": "Vingt centimes ? Certes, c’est une bonne idée, mais c’est trop peu ! Personne ne va porter une tasse dans son sac pour vingt centimes.",
+              "en": "Twenty cents? Admittedly it’s a good idea, but it’s too little! Nobody will carry a cup in their bag for twenty cents.",
+              "vi": "Hai mươi xu á? Đành rằng ý hay, nhưng ít quá! Chẳng ai mang cốc trong túi chỉ vì hai mươi xu đâu."
+            },
+            {
+              "sp": "Omar",
+              "fr": "Je comprends, Léa, mais je ne suis pas d’accord. Au restaurant, on voit des clients changer d’habitude pour moins que ça. Ce n’est pas l’argent : c’est le geste.",
+              "en": "I understand, Léa, but I don’t agree. At the restaurant we see customers change habits for less than that. It isn’t the money: it’s the gesture.",
+              "vi": "Tôi hiểu, Léa, nhưng tôi không đồng ý. Ở nhà hàng, chúng tôi thấy khách thay đổi thói quen vì ít hơn thế. Không phải chuyện tiền: mà là cử chỉ."
+            },
+            {
+              "sp": "Bastien",
+              "fr": "Tu as raison sur un point, Léa : c’est peu. Pourtant, avec une gourde et une tasse, je ne jette plus rien. Bon… je râle quand je l’oublie !",
+              "en": "You’re right on one point, Léa: it’s not much. Yet with a water bottle and a cup, I throw nothing away any more. Well… I grumble when I forget it!",
+              "vi": "Cậu đúng ở một điểm, Léa: đúng là ít. Thế nhưng với một bình nước và một chiếc cốc, mình không vứt gì nữa. Thôi thì… mình càu nhàu khi quên mang!"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Et demain, pas de râleur : rendez-vous à 8 h 45 à la Part-Dieu, pour que personne ne rate le train de 9 h 15. Bastien, même si tu es toujours en retard…",
+              "en": "And tomorrow, no grumblers: meet at 8:45 at Part-Dieu, so that nobody misses the 9:15 train. Bastien, even if you’re always late…",
+              "vi": "Và ngày mai, không ai được càu nhàu: hẹn 8 giờ 45 ở ga Part-Dieu, để không ai lỡ chuyến tàu 9 giờ 15. Bastien, dù cậu lúc nào cũng trễ…"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "… demain, je serai le premier. C’est écrit depuis le mois de mai ! Et Omar apporte les cornes de gazelle de sa mère — donc personne ne va râler.",
+              "en": "… tomorrow I’ll be the first. It’s been in writing since May! And Omar is bringing his mother’s cornes de gazelle — so nobody is going to grumble.",
+              "vi": "… ngày mai mình sẽ là người đầu tiên. Đã viết thành văn từ tháng năm rồi! Và Omar mang bánh sừng linh dương của mẹ cậu ấy — nên chẳng ai càu nhàu đâu."
+            }
+          ],
+          "glossary": [
+            [
+              "le centime",
+              {
+                "en": "cent (1/100 euro)",
+                "vi": "xu (1/100 euro)"
+              }
+            ],
+            [
+              "à emporter",
+              {
+                "en": "takeaway",
+                "vi": "mang đi"
+              }
+            ],
+            [
+              "le râleur / la râleuse",
+              {
+                "en": "grumbler",
+                "vi": "người hay càu nhàu"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w35d05-s-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "environment",
+            "prompt": {
+              "en": "What is the boss’s new rule?",
+              "vi": "Quy định mới của ông chủ là gì?"
+            },
+            "options": [
+              "Twenty cents off with your own cup",
+              "No more takeaway coffee",
+              "Free coffee on Fridays"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "vingt centimes de moins avec votre propre tasse.",
+              "vi": "giảm hai mươi xu nếu mang cốc riêng."
+            },
+            "optionsVi": [
+              "Giảm hai mươi xu khi mang cốc riêng",
+              "Không bán cà phê mang đi nữa",
+              "Cà phê miễn phí thứ sáu"
+            ]
+          }
+        },
+        {
+          "id": "w35d05-s-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "purpose-concession",
+            "prompt": {
+              "en": "How does Omar disagree with Léa?",
+              "vi": "Omar bất đồng với Léa thế nào?"
+            },
+            "options": [
+              "He says she is wrong, full stop",
+              "He leaves the café",
+              "Je comprends… mais — and gives a reason from his restaurant"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Concede, counter, reason — the French way.",
+              "vi": "Thừa nhận, phản bác, lý do — kiểu Pháp."
+            },
+            "optionsVi": [
+              "Anh nói cô sai, hết",
+              "Anh rời quán",
+              "Je comprends… mais — và đưa lý do từ nhà hàng của anh"
+            ]
+          }
+        },
+        {
+          "id": "w35d05-s-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "purpose-concession",
+            "prompt": {
+              "en": "Why meet at 8:45 at Part-Dieu?",
+              "vi": "Vì sao hẹn 8 giờ 45 ở Part-Dieu?"
+            },
+            "options": [
+              "So that nobody misses the 9:15 train",
+              "To buy breakfast",
+              "Because Bastien asked"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "pour que personne ne rate le train de 9 h 15.",
+              "vi": "để không ai lỡ chuyến tàu 9 giờ 15."
+            },
+            "optionsVi": [
+              "Để không ai lỡ chuyến tàu 9 giờ 15",
+              "Để mua bữa sáng",
+              "Vì Bastien yêu cầu"
+            ]
+          }
+        },
+        {
+          "id": "w35d05-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Join the cup debate: concede one point to Léa with certes or c’est vrai que, then counter with mais and a reason.",
+            "vi": "Tham gia cuộc tranh luận về chiếc cốc: thừa nhận một ý của Léa với certes hoặc c’est vrai que, rồi phản bác với mais và một lý do."
+          },
+          "question": "Vingt centimes, c’est trop peu ! Tu n’es pas d’accord ?",
+          "reference": "Certes, vingt centimes, ce n’est pas beaucoup. Mais si cent clients apportent leur tasse chaque jour, ça fait cent gobelets de moins à la poubelle. Donc pour moi, c’est une très bonne idée."
+        },
+        {
+          "id": "w35d05-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "A French cliché, debated: « La Parisienne se maquille peu : la beauté française, c’est le naturel. » Say what part you accept and what part you don’t.",
+            "vi": "Tranh luận về một định kiến Pháp: « Phụ nữ Paris trang điểm rất ít: vẻ đẹp Pháp là sự tự nhiên. » Nói phần nào bạn đồng ý và phần nào không."
+          },
+          "question": "Le style « naturel » à la française, c’est vrai ou c’est un cliché ?",
+          "reference": "C’est vrai que beaucoup de Françaises aiment un maquillage léger et un style simple : une belle chemise, un jean, et c’est tout. Mais c’est aussi un cliché, parce que chaque femme est différente. Et puis, même si le style a l’air simple, il demande souvent beaucoup de temps !"
+        },
+        {
+          "id": "w35d05-s3",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "A friend grumbles (râle) about the 2016 ban on single-use plastic bags at French checkouts. Answer: understand, concede, counter.",
+            "vi": "Một người bạn càu nhàu (râle) về lệnh cấm túi nhựa dùng một lần ở quầy thu ngân Pháp từ năm 2016. Trả lời: thông cảm, thừa nhận, phản bác."
+          },
+          "question": "Plus de sacs en plastique au supermarché ! C’est nul, non ?",
+          "reference": "Je comprends, c’est difficile quand on oublie son sac. C’est vrai aussi qu’il faut changer ses habitudes. Pourtant, avant, on jetait des millions de sacs en plastique. Maintenant, j’ai toujours un sac réutilisable — et je ne râle plus !"
+        },
+        {
+          "id": "w35d05-s4",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Explain to a friend from home, in French, why the French love to debate at the table — and why it is not rude.",
+            "vi": "Giải thích cho một người bạn ở quê nhà, bằng tiếng Pháp, vì sao người Pháp thích tranh luận ở bàn ăn — và vì sao điều đó không bất lịch sự."
+          },
+          "question": "Pourquoi les Français ne sont jamais d’accord à table ? C’est poli ?",
+          "reference": "Ce n’est pas grave, c’est un débat ! En France, on aime parler des idées, de la politique, du cinéma. On n’est pas d’accord, on râle un peu, mais on reste amis, parce qu’on critique l’idée, pas la personne. Et à la fin, on partage le fromage !"
+        }
+      ]
+    },
+    {
+      "id": "w35d05-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-concede-counter"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w35d05-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "purpose-concession",
+            "prompt": {
+              "en": "certes always waits for…",
+              "vi": "certes luôn chờ…"
+            },
+            "options": [
+              "donc",
+              "mais",
+              "parce que"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "certes… mais.",
+              "vi": "certes… mais."
+            }
+          }
+        },
+        {
+          "id": "w35d05-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "purpose-concession",
+            "prompt": {
+              "en": "In a French debate, you attack…",
+              "vi": "Trong tranh luận kiểu Pháp, bạn phản bác…"
+            },
+            "options": [
+              "the person",
+              "the idea",
+              "nobody — you stay silent"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The idea, never the person.",
+              "vi": "Ý tưởng, không bao giờ con người."
+            },
+            "optionsVi": [
+              "con người",
+              "ý tưởng",
+              "không ai — bạn im lặng"
+            ]
+          }
+        },
+        {
+          "id": "w35d05-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "purpose-concession",
+            "prompt": {
+              "en": "Review from day 4: Je t’appelle pour que tu … le plan.",
+              "vi": "Ôn ngày 4: Je t’appelle pour que tu … le plan."
+            },
+            "options": [
+              "connais",
+              "connaisses",
+              "connaître"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "pour que + subjonctif: tu connaisses.",
+              "vi": "pour que + subjonctif: tu connaisses."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
