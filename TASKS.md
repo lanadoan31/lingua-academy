@@ -6,7 +6,7 @@ Legend: **[ ]** not started · **[~]** partly done · **[x]** done · *(owner)* 
 
 ## 1. Next up
 
-- [ ] **Week 30 onwards** — continue the content batches in section 2, starting with Week 30 (introduction to indirect speech; mind Pentecôte Monday 17 May 2027 in the story calendar).
+- [ ] **Week 31 onwards** — continue the content batches in section 2, starting with Week 31 (introductory subjonctif after frequent expressions).
 
 ## 2. Content batches (Weeks 5–52)
 
@@ -19,7 +19,7 @@ Author in order, one week per batch, with the review pass. Focus per week is in 
 - [x] Week 11: plans and instructions (futur proche, faire and the weather, imperative, venir and invitations, arrangements).
 - [x] Week 12: **A1 milestone** (four-skill review and 24-item self-check of all of A1; scored assessments remain a separate feature).
 - [x] Weeks 13–24 (A2) — complete: past tenses with the week-16 checkpoint; reflexives; comparisons; travel; health and obligation with the week-20 checkpoint; object pronouns; futur simple; relative pronouns and linking words; integration and the **A2 milestone (24)** (24-item self-check; scored assessments remain a separate feature).
-- [~] Weeks 25–40 (B1) — Weeks 25–29 done (opinions; past narratives and plus-que-parfait; conditionnel présent; si clauses with the 25–28 checkpoint; y/en — the contest closed at 42 entries in-story, results 5 June, Grenoble confirmed for 26 June). Remaining: indirect speech, subjonctif intro, media (checkpoint 32), dont, register, cause/consequence, passive (checkpoint 36), culture, argument, independent expression, **B1 milestone (40)**.
+- [~] Weeks 25–40 (B1) — Weeks 25–30 done (opinions; past narratives; conditionnel; si clauses with the 25–28 checkpoint; y/en; indirect speech — in-story: 42 contest entries await the 5 June results, Grenoble is set for 26 June with Omar joining). Remaining: indirect speech, subjonctif intro, media (checkpoint 32), dont, register, cause/consequence, passive (checkpoint 36), culture, argument, independent expression, **B1 milestone (40)**.
 - [ ] Weeks 41–48 (B2): complex argument, subjonctif vs indicatif, conditionnel passé, complex sentences (checkpoint 44), formal French, critical reading, persuasion, **B2 milestone (48)**.
 - [ ] Weeks 49–52: DELF B2 preparation (reading, listening, writing and speaking exam practice, full mock exam). Verify every DELF fact on france-education-international.fr first.
 

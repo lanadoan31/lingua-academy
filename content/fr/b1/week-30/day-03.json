@@ -1,0 +1,823 @@
+{
+  "id": "fr-b1-w30-d03",
+  "language": "fr",
+  "level": "b1",
+  "week": 30,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "article proposed as new but taught in week 16 — removed. A canon slip caught: Thu's email made Nam seventeen, but he was fifteen in week 5 — rewritten age-neutral (à cet âge-là). The paper's facts recap the contest canon exactly (42 texts, 150 words, 5 June, three winners on 21 June). magnifique now properly annotated instead of used raw."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "They say that…: reported speech in print",
+    "vi": "Người ta nói rằng…: câu gián tiếp trên mặt báo"
+  },
+  "prerequisites": [
+    "fr-b1-w30-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-read-reported",
+      "en": "Read texts that mix quotes and reported speech, and tell who really said what.",
+      "vi": "Đọc văn bản trộn trích dẫn và câu gián tiếp, và nhận ra ai thật sự nói gì."
+    },
+    {
+      "id": "o-family-relay",
+      "en": "Follow a relayed family conversation (Maman demande si…, Grand-mère dit que…).",
+      "vi": "Theo dõi một cuộc trò chuyện gia đình được truyền đạt lại (Maman demande si…, Grand-mère dit que…)."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-journaliste",
+      "fr": "journaliste",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "journalistes",
+      "ipa": "ʒuʁ.na.list",
+      "en": "journalist",
+      "vi": "nhà báo",
+      "ex": {
+        "fr": "La journaliste pose trois questions à la bibliothécaire.",
+        "en": "The journalist asks the librarian three questions.",
+        "vi": "Nhà báo đặt ba câu hỏi cho cô thủ thư."
+      },
+      "note": {
+        "en": "Same word for men and women: le / la journaliste.",
+        "vi": "Nam nữ dùng cùng một từ: le / la journaliste."
+      }
+    },
+    {
+      "id": "v-lecture",
+      "fr": "lecture",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "lectures",
+      "ipa": "lɛk.tyʁ",
+      "en": "reading",
+      "vi": "việc đọc",
+      "ex": {
+        "fr": "Trois semaines de lecture pour le jury.",
+        "en": "Three weeks of reading for the jury.",
+        "vi": "Ba tuần đọc cho ban giám khảo."
+      },
+      "note": {
+        "en": "From lire — the thing, not the action verb.",
+        "vi": "Từ lire — danh từ, không phải động từ."
+      }
+    },
+    {
+      "id": "v-publier",
+      "fr": "publier",
+      "pos": "verb",
+      "ipa": "py.bli.je",
+      "en": "to publish",
+      "vi": "đăng, xuất bản",
+      "ex": {
+        "fr": "Le journal publie les résultats le 5 juin.",
+        "en": "The paper publishes the results on 5 June.",
+        "vi": "Tờ báo đăng kết quả ngày 5 tháng sáu."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w30d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-read-reported"
+      ],
+      "title": {
+        "en": "New words: ink and voices",
+        "vi": "Từ mới: mực in và những giọng nói"
+      },
+      "words": [
+        "v-journaliste",
+        "v-lecture",
+        "v-publier"
+      ],
+      "steps": [
+        {
+          "id": "w30d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le journaliste",
+                {
+                  "en": "the journalist",
+                  "vi": "nhà báo"
+                }
+              ],
+              [
+                "la lecture",
+                {
+                  "en": "reading",
+                  "vi": "việc đọc"
+                }
+              ],
+              [
+                "publier",
+                {
+                  "en": "to publish",
+                  "vi": "đăng báo"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w30d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Une personne qui écrit des articles est un…",
+              "vi": "Người viết các bài báo là một…"
+            },
+            "options": [
+              "journaliste",
+              "messager",
+              "perdant"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le / la journaliste.",
+              "vi": "le / la journaliste."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w30d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-read-reported"
+      ],
+      "title": {
+        "en": "Grammar: quotes and frames on the page",
+        "vi": "Ngữ pháp: trích dẫn và khung trên trang giấy"
+      },
+      "grammarTopic": {
+        "id": "g-indirect-reading",
+        "level": "b1",
+        "title": {
+          "en": "Reading reported speech: who said what?",
+          "vi": "Đọc câu gián tiếp: ai nói gì?"
+        }
+      },
+      "steps": [
+        {
+          "id": "w30d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "A reader’s two questions",
+            "vi": "Hai câu hỏi của người đọc"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Journalists mix two voices: the quote « … » (the person’s exact words) and the frame — elle dit que, il explique que, elle annonce que (the journalist’s retelling). When you read, ask: whose words am I reading, and who carried them to me? A good article answers both; a rumour answers neither.",
+                "vi": "Nhà báo trộn hai giọng: trích dẫn « … » (lời chính xác của nhân vật) và khung — elle dit que, il explique que, elle annonce que (lời kể lại của nhà báo). Khi đọc, hãy hỏi: tôi đang đọc lời của ai, và ai mang chúng đến cho tôi? Một bài báo tốt trả lời cả hai; một tin đồn không trả lời câu nào."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "More frames you will meet: répondre que, annoncer que, expliquer que, demander si — all old verbs, new job.",
+                "vi": "Những khung bạn sẽ gặp: répondre que, annoncer que, expliquer que, demander si — toàn động từ cũ, nhiệm vụ mới."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w30d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "« La bibliothécaire explique que le jury lit chaque histoire deux fois. » — whose exact words?",
+              "vi": "« La bibliothécaire explique que le jury lit chaque histoire deux fois. » — lời chính xác của ai?"
+            },
+            "options": [
+              "The librarian’s exact words",
+              "The journalist’s retelling of her words",
+              "The jury’s words"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "explique que = the frame: a retelling.",
+              "vi": "explique que = khung: một lời kể lại."
+            },
+            "optionsVi": [
+              "Lời chính xác của thủ thư",
+              "Lời kể lại của nhà báo",
+              "Lời của ban giám khảo"
+            ]
+          }
+        },
+        {
+          "id": "w30d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "« Le niveau est très bon », dit-elle. — whose exact words?",
+              "vi": "« Le niveau est très bon », dit-elle. — lời chính xác của ai?"
+            },
+            "options": [
+              "Hers — the quotes keep them exact",
+              "The journalist’s",
+              "Nobody’s"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Quotes « … » = the person’s own words.",
+              "vi": "Ngoặc kép « … » = lời của chính nhân vật."
+            },
+            "optionsVi": [
+              "Của bà ấy — ngoặc kép giữ nguyên lời",
+              "Của nhà báo",
+              "Không của ai"
+            ]
+          }
+        },
+        {
+          "id": "w30d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Complete: La journaliste demande ___ les résultats arrivent bien le 5 juin.",
+              "vi": "Hoàn thành: La journaliste demande ___ les résultats arrivent bien le 5 juin."
+            },
+            "accepted": [
+              "si"
+            ],
+            "explanation": {
+              "en": "A yes/no check → si.",
+              "vi": "Kiểm tra có/không → si."
+            },
+            "frame": "La journaliste demande ___ les résultats arrivent bien le 5 juin."
+          }
+        },
+        {
+          "id": "w30d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "« Nam dit que tu lui manques. » Qui manque à qui ?",
+              "vi": "« Nam dit que tu lui manques. » Ai nhớ ai?"
+            },
+            "options": [
+              "You miss Nam",
+              "Nam misses you",
+              "Nobody misses anybody"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "tu lui manques = he misses you (week 21’s backwards manquer, inside a frame).",
+              "vi": "tu lui manques = cậu ấy nhớ bạn (manquer ngược của tuần 21, trong một khung)."
+            },
+            "optionsVi": [
+              "Bạn nhớ Nam",
+              "Nam nhớ bạn",
+              "Không ai nhớ ai"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w30d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 18,
+        "60": 24
+      },
+      "outcomes": [
+        "o-read-reported",
+        "o-family-relay"
+      ],
+      "title": {
+        "en": "Reading: the article and the family relay",
+        "vi": "Đọc: bài báo và lời nhắn gia đình"
+      },
+      "steps": [
+        {
+          "id": "w30d03-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "« Quarante-deux histoires vraies » — Le Petit Journal de la Croix-Rousse",
+            "vi": "« Bốn mươi hai câu chuyện có thật » — Le Petit Journal de la Croix-Rousse"
+          },
+          "words": 126,
+          "origin": "original",
+          "intro": {
+            "en": "The neighbourhood paper covers the contest. Watch the two voices: quotes and frames.",
+            "vi": "Tờ báo khu phố đưa tin về cuộc thi. Hãy quan sát hai giọng: trích dẫn và khung."
+          },
+          "paras": [
+            "La médiathèque du quartier a fermé samedi son concours « Histoires vraies » : quarante-deux textes, cent cinquante mots au maximum.",
+            "La bibliothécaire explique que le jury — trois lecteurs et une libraire — lit chaque histoire deux fois. Elle dit que le niveau est très bon cette année, et que beaucoup de textes viennent d’étudiants en français.",
+            "« Il y a des histoires drôles, des histoires douces, et deux ou trois mystères », dit-elle avec un sourire. Elle ne donne aucun nom : « Le jury travaille, moi je me tais ! »",
+            "Le journal publiera les résultats le samedi 5 juin. Les trois meilleures histoires seront lues le 21 juin, à la fête de la musique, place du marché.",
+            "La bibliothécaire demande une seule chose aux habitants : venir nombreux ce soir-là — « les histoires aiment les oreilles »."
+          ],
+          "annotations": {
+            "a-libraire": {
+              "fr": "le / la libraire",
+              "en": "the bookseller — not the library!",
+              "vi": "người bán sách — không phải thư viện!",
+              "note": null
+            },
+            "a-se-taire": {
+              "fr": "se taire (je me tais)",
+              "en": "to keep quiet",
+              "vi": "giữ im lặng",
+              "note": null
+            },
+            "a-nombreux": {
+              "fr": "venir nombreux",
+              "en": "to come in large numbers",
+              "vi": "đến thật đông",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w30d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Who is on the jury?",
+              "vi": "Ban giám khảo gồm những ai?"
+            },
+            "options": [
+              "The journalists",
+              "The students",
+              "Three readers and a bookseller"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "trois lecteurs et une libraire.",
+              "vi": "trois lecteurs et une libraire."
+            },
+            "optionsVi": [
+              "Các nhà báo",
+              "Các học viên",
+              "Ba độc giả và một người bán sách"
+            ]
+          }
+        },
+        {
+          "id": "w30d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "« Elle dit que le niveau est très bon » — this is…",
+              "vi": "« Elle dit que le niveau est très bon » — đây là…"
+            },
+            "options": [
+              "her exact words in quotes",
+              "the journalist’s frame around her words",
+              "the jury speaking"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A frame: dit que.",
+              "vi": "Một khung: dit que."
+            },
+            "optionsVi": [
+              "lời chính xác trong ngoặc kép",
+              "khung của nhà báo quanh lời bà ấy",
+              "ban giám khảo đang nói"
+            ]
+          }
+        },
+        {
+          "id": "w30d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Why does she give no names?",
+              "vi": "Vì sao bà ấy không nêu tên ai?"
+            },
+            "options": [
+              "She forgot them",
+              "The jury is working — she keeps quiet",
+              "There are no names"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "« Le jury travaille, moi je me tais ! »",
+              "vi": "« Le jury travaille, moi je me tais ! »"
+            },
+            "optionsVi": [
+              "Bà ấy quên",
+              "Ban giám khảo đang làm việc — bà ấy giữ im lặng",
+              "Không có tên nào"
+            ]
+          }
+        },
+        {
+          "id": "w30d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "What does she ask the neighbourhood?",
+              "vi": "Bà ấy đề nghị gì với khu phố?"
+            },
+            "options": [
+              "To write more stories",
+              "To come in large numbers on 21 June",
+              "To call the paper"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "venir nombreux ce soir-là.",
+              "vi": "venir nombreux ce soir-là."
+            },
+            "optionsVi": [
+              "Viết thêm truyện",
+              "Đến thật đông ngày 21 tháng sáu",
+              "Gọi cho tòa báo"
+            ]
+          }
+        },
+        {
+          "id": "w30d03-r-text2",
+          "kind": "reading",
+          "heading": {
+            "en": "L’email de Thu : des nouvelles de Hanoï",
+            "vi": "Email của Thu: tin tức từ Hà Nội"
+          },
+          "words": 126,
+          "origin": "original",
+          "intro": {
+            "en": "Thu phoned the family in Hanoi — and relays everything to Linh, voice by voice.",
+            "vi": "Thu đã gọi cho gia đình ở Hà Nội — và truyền đạt lại tất cả cho Linh, từng giọng một."
+          },
+          "paras": [
+            "Chère Linh,",
+            "J’ai téléphoné à Hanoï hier soir — trente minutes, quatre voix ! Je rapporte tout, mot à mot ou presque.",
+            "Ta mère demande si tu manges bien et si tu dors assez. (J’ai répondu que oui — j’espère que c’est vrai !)",
+            "Ton père dit que le jardin est magnifique en ce moment et que les mangues arrivent.",
+            "Nam dit que tu lui manques, mais chut — il dit aussi que ce n’est pas vrai. À cet âge-là, le cœur chuchote et la bouche dit le contraire.",
+            "Et ta grand-mère ? Elle annonce que le grand phở du retour aura un secret de plus cette année. Elle demande si tu arrives bien le 5 juillet. Je lui dis que oui — et moi, le 2 août !",
+            "Bisous, Thu"
+          ],
+          "annotations": {
+            "a-chut": {
+              "fr": "chut !",
+              "en": "shh!",
+              "vi": "suỵt!",
+              "note": null
+            },
+            "a-contraire": {
+              "fr": "le contraire",
+              "en": "the opposite",
+              "vi": "điều ngược lại",
+              "note": null
+            },
+            "a-magnifique": {
+              "fr": "magnifique",
+              "en": "magnificent, beautiful",
+              "vi": "tuyệt đẹp",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w30d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "What does Linh’s mother ask?",
+              "vi": "Mẹ của Linh hỏi gì?"
+            },
+            "options": [
+              "If Linh won the contest",
+              "If Linh eats well and sleeps enough",
+              "If Thu is coming"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "demande si tu manges bien et si tu dors assez.",
+              "vi": "demande si tu manges bien et si tu dors assez."
+            },
+            "optionsVi": [
+              "Linh có thắng cuộc thi không",
+              "Linh có ăn ngon ngủ đủ không",
+              "Thu có về không"
+            ]
+          }
+        },
+        {
+          "id": "w30d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "« Nam dit que tu lui manques, mais il dit aussi que ce n’est pas vrai » — Nam…",
+              "vi": "« Nam dit que tu lui manques, mais il dit aussi que ce n’est pas vrai » — Nam…"
+            },
+            "options": [
+              "misses her but won’t admit it",
+              "does not miss her",
+              "is angry"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "At that age, the heart whispers and the mouth says the opposite.",
+              "vi": "Ở tuổi ấy, trái tim thì thầm còn cái miệng nói ngược lại."
+            },
+            "optionsVi": [
+              "nhớ chị nhưng không chịu nhận",
+              "không nhớ chị",
+              "đang giận"
+            ]
+          }
+        },
+        {
+          "id": "w30d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "What does the grandmother announce?",
+              "vi": "Bà thông báo điều gì?"
+            },
+            "options": [
+              "She is coming to Lyon",
+              "The garden is beautiful",
+              "The phở will have one more secret this year"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "le grand phở du retour aura un secret de plus.",
+              "vi": "le grand phở du retour aura un secret de plus."
+            },
+            "optionsVi": [
+              "Bà sẽ sang Lyon",
+              "Khu vườn đang đẹp",
+              "Nồi phở sẽ có thêm một bí mật năm nay"
+            ]
+          }
+        },
+        {
+          "id": "w30d03-r-q8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Count the frames in Thu’s email: demande si, dit que, annonce que… Why so many?",
+              "vi": "Đếm các khung trong email của Thu: demande si, dit que, annonce que… Vì sao nhiều vậy?"
+            },
+            "options": [
+              "Thu is relaying four voices from one phone call",
+              "Thu likes grammar",
+              "It is a news article"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Quatre voix, un seul email — the family relay.",
+              "vi": "Bốn giọng nói, một email — cuộc chuyển lời gia đình."
+            },
+            "optionsVi": [
+              "Thu truyền đạt bốn giọng nói từ một cuộc gọi",
+              "Thu thích ngữ pháp",
+              "Đây là bài báo"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w30d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-family-relay"
+      ],
+      "title": {
+        "en": "Writing: your family relay",
+        "vi": "Viết: lời nhắn gia đình của bạn"
+      },
+      "steps": [
+        {
+          "id": "w30d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Imagine you phoned home yesterday. Relay THREE voices to a friend (50–70 words): one dit que…, one demande si…, one annonce que… — different people, different news.",
+            "vi": "Hình dung hôm qua bạn gọi về nhà. Truyền đạt BA giọng nói cho một người bạn (50–70 từ): một dit que…, một demande si…, một annonce que… — người khác nhau, tin khác nhau."
+          },
+          "model": "J’ai téléphoné chez moi hier ! Ma mère demande si je porte assez de vêtements chauds — en mai ! Mon père dit que le chat dort maintenant dans ma chambre, sur mon lit. Et ma petite sœur annonce qu’elle a gagné son match de football, trois à zéro. Une famille, trois nouvelles !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(dit|disent) qu(e |[’\\x27])",
+              "label": {
+                "en": "A dit que voice.",
+                "vi": "Đã có giọng dit que."
+              },
+              "miss": {
+                "en": "Report one: il dit que…",
+                "vi": "Truyền đạt một giọng: il dit que…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])demande (si|s[’\\x27])",
+              "label": {
+                "en": "A demande si voice.",
+                "vi": "Đã có giọng demande si."
+              },
+              "miss": {
+                "en": "Report a question: elle demande si…",
+                "vi": "Truyền đạt một câu hỏi: elle demande si…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])annonce qu(e |[’\\x27])",
+              "label": {
+                "en": "An annonce que voice.",
+                "vi": "Đã có giọng annonce que."
+              },
+              "miss": {
+                "en": "A piece of news: il annonce que…",
+                "vi": "Một tin mới: il annonce que…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Three people, three frames.",
+              "vi": "Ba người, ba khung."
+            },
+            {
+              "en": "50 to 70 words.",
+              "vi": "Từ 50 đến 70 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w30d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-read-reported"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w30d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Le journal … les résultats le 5 juin.",
+              "vi": "Tờ báo … kết quả ngày 5 tháng sáu."
+            },
+            "options": [
+              "publiera",
+              "chuchotera",
+              "pèsera"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "publier, in the futur: publiera.",
+              "vi": "publier, ở futur: publiera."
+            }
+          }
+        },
+        {
+          "id": "w30d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Complete: La bibliothécaire dit ___ le niveau est très bon.",
+              "vi": "Hoàn thành: La bibliothécaire dit ___ le niveau est très bon."
+            },
+            "accepted": [
+              "que"
+            ],
+            "explanation": {
+              "en": "dit que + statement.",
+              "vi": "dit que + câu kể."
+            },
+            "frame": "La bibliothécaire dit ___ le niveau est très bon."
+          }
+        },
+        {
+          "id": "w30d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "travel",
+            "prompt": {
+              "en": "Review from week 29: Hanoï ? Les mangues ___ arrivent en ce moment, dit le père de Linh.",
+              "vi": "Ôn tuần 29: Hà Nội ư? Xoài đang về, bố của Linh nói vậy. Les mangues ___ arrivent…"
+            },
+            "options": [
+              "y",
+              "en",
+              "les"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "arriver à Hanoï → y arriver: the mangoes arrive there.",
+              "vi": "arriver à Hà Nội → y arriver: xoài về đến đó."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

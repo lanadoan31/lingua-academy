@@ -424,3 +424,16 @@ Rules checked and found accurate: imparfait from the nous stem with -ais, -ais, 
 | 6 Review and check | 26 | savoir in a reference (je sais que) — sixth catch; summary-table cells with English text and bare semicolons made bilingual (typography check). New canon: 42 entries, 4 from the group; jury reads three weeks; evening results-talk banned until 5 June. New topic label exams. |
 
 **Recurring risks:** (1) mettre is now the most-caught untaught verb (five times) — it is on the pre-QA grep list with couru and réunion; (2) self-corrections have found two new hiding places this month: inside audio strings and with English words embedded — the grep now runs over audio: fields too; (3) duplicate checking must include PHRASES (à l’étranger, week 14), not only single words — vocabcheck catches ids, but the French-form check needs the whole expression searched.
+
+## Week 30 — Reporting information: indirect speech (2026-12-01)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 dire que, demander si; the telephone game | 18 | magnifique and catastrophe (repeat offenders) removed; **a hint regex whose lookahead rejected its own model (qu’elle) caught by QA’s model-passes-hints rule**. Pentecôte (real 2027 holiday) explains the moved class in-story. |
+| 2 Taking phone messages | 21 | rappeler proposed as new but taught in week 12 — removed, recycled as known; Mme Royer allowed. Ear items contrast je vs the frame, never intonation. Office canon respected. |
+| 3 Reported speech in print; the family relay | 17 | article was week-16 vocabulary — removed. **Canon fix: Thu’s email made Nam seventeen; he was fifteen in week 5 — rewritten age-neutral.** The paper recaps the contest canon to the digit. |
+| 4 dire de + infinitive; ce que; the relay email | 14 | A Vietnamese fragment (-uire) rewritten with whole forms; a wrong hyphen (Réponds-vite) fixed; hủy caught a third time. The negative order (de ne pas + inf) tested. Omar’s invitation pays off week 28. |
+| 5 The live messenger | 16 | **First sanctioned use of the self-correction device since its retirement:** the reference shows the messenger catching a relay error — the taught skill itself; logged as the week-23 pedagogical exception. email → e-mail; an invented fragment (ildiqu’) removed; rebalanced from 92%, the record. |
+| 6 Review and check | 26 | **A tense backshift (a dit que tu avais…) rewritten into a present frame — concordance des temps stays untaught at this level**; a decorative self-correction and Tant pis (untaught) removed. Karim’s correction confirms his file: two sisters, no brothers. |
+
+**Recurring risks:** (1) hint regexes with trailing lookaheads after an alternation that can end on an apostrophe — the lookahead then reads the next letter and rejects the model; pattern to prefer: qu(e |[’']); (2) tense backshift after past reporting frames will keep trying to enter from natural French — until it is taught, every reporting frame in content stays in the present; (3) one-scene callers and quiz authors need allow-list entries at drafting time (Royer), not at QA time.

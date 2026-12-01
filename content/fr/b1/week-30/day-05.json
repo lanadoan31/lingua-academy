@@ -1,0 +1,797 @@
+{
+  "id": "fr-b1-w30-d05",
+  "language": "fr",
+  "level": "b1",
+  "week": 30,
+  "day": 5,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "One self-correction kept deliberately in the s1 reference — the messenger catches a relay error and fixes it, which is the taught skill of the day (c'est bien ça ?); logged as the first use of the week-23 pedagogical exception since the device was retired. email → e-mail (the week-24 spelling); an invented fragment (ildiqu') removed from the pronunciation note; answers rebalanced from 92%, the worst imbalance so far. New canon: Omar says yes to Grenoble and will bring his mother's cornes de gazelle."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "The live messenger: say it for me",
+    "vi": "Người đưa tin trực tiếp: nói giúp mình nhé"
+  },
+  "prerequisites": [
+    "fr-b1-w30-d04"
+  ],
+  "outcomes": [
+    {
+      "id": "o-relay-live",
+      "en": "Relay messages live: on the phone (ne quittez pas, de la part de), between people, across languages.",
+      "vi": "Chuyển lời trực tiếp: trên điện thoại (ne quittez pas, de la part de), giữa người với người, giữa hai ngôn ngữ."
+    },
+    {
+      "id": "o-avoid-malentendu",
+      "en": "Check and confirm to avoid misunderstandings: Il a bien dit que… ? Tu es sûr qu’il a dit ça ?",
+      "vi": "Kiểm tra và xác nhận để tránh hiểu lầm: Il a bien dit que… ? Tu es sûr qu’il a dit ça ?"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-interprete",
+      "fr": "interprète",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "interprètes",
+      "ipa": "ɛ̃.tɛʁ.pʁɛt",
+      "en": "interpreter",
+      "vi": "phiên dịch viên",
+      "ex": {
+        "fr": "Entre sa grand-mère et ses amis, Linh joue l’interprète.",
+        "en": "Between her grandmother and her friends, Linh plays interpreter.",
+        "vi": "Giữa bà và các bạn, Linh đóng vai phiên dịch viên."
+      },
+      "note": {
+        "en": "Same word for men and women: l’interprète.",
+        "vi": "Nam nữ dùng cùng một từ: l’interprète."
+      }
+    },
+    {
+      "id": "v-ne-quittez-pas",
+      "fr": "Ne quittez pas !",
+      "pos": "phrase",
+      "ipa": "nə ki.te pɑ",
+      "en": "hold the line!",
+      "vi": "xin giữ máy!",
+      "ex": {
+        "fr": "Un instant, ne quittez pas — je vous la passe.",
+        "en": "One moment, hold the line — I’ll put her on.",
+        "vi": "Xin chờ một lát, giữ máy nhé — tôi chuyển máy cho chị ấy."
+      },
+      "note": {
+        "en": "je vous le / la passe = I’ll put him / her on.",
+        "vi": "je vous le / la passe = tôi chuyển máy cho anh/chị ấy."
+      }
+    },
+    {
+      "id": "v-malentendu",
+      "fr": "malentendu",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "malentendus",
+      "ipa": "ma.lɑ̃.tɑ̃.dy",
+      "en": "misunderstanding",
+      "vi": "sự hiểu lầm",
+      "ex": {
+        "fr": "Un message mal rapporté, et voilà un malentendu !",
+        "en": "One badly relayed message, and there is a misunderstanding!",
+        "vi": "Một tin nhắn truyền sai, và thế là có hiểu lầm!"
+      },
+      "note": {
+        "en": "mal + entendu: badly heard.",
+        "vi": "mal + entendu: nghe không rõ."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w30d05-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-relay-live"
+      ],
+      "title": {
+        "en": "New words: between two voices",
+        "vi": "Từ mới: giữa hai giọng nói"
+      },
+      "words": [
+        "v-interprete",
+        "v-ne-quittez-pas",
+        "v-malentendu"
+      ],
+      "steps": [
+        {
+          "id": "w30d05-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "l’interprète",
+                {
+                  "en": "the interpreter",
+                  "vi": "phiên dịch viên"
+                }
+              ],
+              [
+                "Ne quittez pas !",
+                {
+                  "en": "hold the line!",
+                  "vi": "xin giữ máy!"
+                }
+              ],
+              [
+                "le malentendu",
+                {
+                  "en": "the misunderstanding",
+                  "vi": "sự hiểu lầm"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w30d05-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Il traduit entre deux personnes qui ne parlent pas la même langue : c’est un…",
+              "vi": "Anh ấy dịch giữa hai người không nói cùng ngôn ngữ: anh ấy là…"
+            },
+            "options": [
+              "journaliste",
+              "interprète",
+              "marchand"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "l’interprète — the living bridge.",
+              "vi": "l’interprète — cây cầu sống."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w30d05-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 11
+      },
+      "outcomes": [
+        "o-avoid-malentendu"
+      ],
+      "title": {
+        "en": "Grammar: check before you carry",
+        "vi": "Ngữ pháp: kiểm tra trước khi mang đi"
+      },
+      "grammarTopic": {
+        "id": "g-relay-check",
+        "level": "b1",
+        "title": {
+          "en": "Confirming a message: il a bien dit que… ?",
+          "vi": "Xác nhận một tin nhắn: il a bien dit que… ?"
+        }
+      },
+      "steps": [
+        {
+          "id": "w30d05-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "The messenger’s safety net",
+            "vi": "Tấm lưới an toàn của người đưa tin"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Move",
+                  "vi": "Nước đi"
+                },
+                {
+                  "en": "Say",
+                  "vi": "Hãy nói"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "check you heard right",
+                    "vi": "kiểm tra mình nghe đúng"
+                  },
+                  "Il a bien dit que c’était samedi ?"
+                ],
+                [
+                  {
+                    "en": "ask for a repeat",
+                    "vi": "xin nhắc lại"
+                  },
+                  "Vous pouvez répéter ? J’écris le message."
+                ],
+                [
+                  {
+                    "en": "confirm before relaying",
+                    "vi": "xác nhận trước khi chuyển"
+                  },
+                  "Donc : 26 juin, train de 9 h 15 — c’est bien ça ?"
+                ],
+                [
+                  {
+                    "en": "pass the phone instead",
+                    "vi": "chuyển máy luôn"
+                  },
+                  "Un instant, ne quittez pas — je vous le passe !"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "bien inside the question = “really / correctly”: Il a bien dit 9 h 15 ? C’est bien ça ? — the two-gram glue of every good messenger.",
+                "vi": "bien trong câu hỏi = “đúng là / thật sự”: Il a bien dit 9 h 15 ? C’est bien ça ? — chất keo hai từ của mọi người đưa tin giỏi."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w30d05-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Tu n’es pas sûr du jour. Tu demandes :",
+              "vi": "Bạn không chắc về ngày. Bạn hỏi:"
+            },
+            "options": [
+              "Il dit samedi !",
+              "Samedi, c’est tout.",
+              "Il a bien dit que c’était samedi ?"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Check first, relay after.",
+              "vi": "Kiểm tra trước, chuyển lời sau."
+            }
+          }
+        },
+        {
+          "id": "w30d05-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Au téléphone, avant de passer l’appareil :",
+              "vi": "Trên điện thoại, trước khi chuyển máy:"
+            },
+            "options": [
+              "Allez-y !",
+              "Ne quittez pas !",
+              "J’en ai assez !"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Ne quittez pas — je vous le passe.",
+              "vi": "Ne quittez pas — je vous le passe."
+            }
+          }
+        },
+        {
+          "id": "w30d05-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Complete: Donc, le train est à 9 h 15 — c’est ___ ça ?",
+              "vi": "Hoàn thành: Donc, le train est à 9 h 15 — c’est ___ ça ?"
+            },
+            "accepted": [
+              "bien"
+            ],
+            "explanation": {
+              "en": "c’est bien ça ? = the confirming bien.",
+              "vi": "c’est bien ça ? = chữ bien xác nhận."
+            },
+            "frame": "Donc, le train est à 9 h 15 — c’est ___ ça ?"
+          }
+        },
+        {
+          "id": "w30d05-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Un malentendu commence souvent par…",
+              "vi": "Một sự hiểu lầm thường bắt đầu bằng…"
+            },
+            "options": [
+              "une question de trop",
+              "un message mal rapporté",
+              "un dictionnaire"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Badly relayed words — the rumour machine.",
+              "vi": "Lời truyền sai — cỗ máy tin đồn."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w30d05-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-relay-live"
+      ],
+      "title": {
+        "en": "Pronunciation: the melody of relaying",
+        "vi": "Phát âm: giai điệu của việc chuyển lời"
+      },
+      "steps": [
+        {
+          "id": "w30d05-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Flat frame, living content",
+            "vi": "Khung phẳng, nội dung sống"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "When you relay, the frame is quick and flat — il dit que, said as one little run — and the content carries the information: Il dit qu’il-ARRIVE-à-DIX-heures. Practise: keep dit que light, land on the facts. And the check question rises at the end: c’est bien ça ↗ ?",
+                "vi": "Khi chuyển lời, phần khung nhanh và phẳng — il dit que, đọc liền một hơi — còn nội dung mang thông tin: Il dit qu’il-ARRIVE-à-DIX-heures. Luyện: giữ dit que thật nhẹ, nhấn vào thông tin. Và câu hỏi xác nhận lên giọng ở cuối: c’est bien ça ↗ ?"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w30d05-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Listen. Which number does the message land on?",
+              "vi": "Nghe. Tin nhắn nhấn vào con số nào?"
+            },
+            "options": [
+              "9 h 15",
+              "10 h 15",
+              "9 h 50"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "neuf heures quinze.",
+              "vi": "neuf heures quinze."
+            },
+            "audio": "Il dit que le train part à neuf heures quinze.",
+            "optionsVi": [
+              "9 h 15",
+              "10 h 15",
+              "9 h 50"
+            ]
+          }
+        },
+        {
+          "id": "w30d05-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Listen. Is she checking or telling?",
+              "vi": "Nghe. Cô ấy đang xác nhận hay thông báo?"
+            },
+            "options": [
+              "Telling — c’est ça.",
+              "Checking — c’est bien ça ?"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The rising check.",
+              "vi": "Câu xác nhận lên giọng."
+            },
+            "audio": "Vingt-six juin, train de neuf heures quinze — c’est bien ça ?",
+            "optionsVi": [
+              "Thông báo — c’est ça.",
+              "Xác nhận — c’est bien ça ?"
+            ]
+          }
+        },
+        {
+          "id": "w30d05-p-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Listen. What should the caller do?",
+              "vi": "Nghe. Người gọi nên làm gì?"
+            },
+            "options": [
+              "Hold the line",
+              "Call back later",
+              "Leave a message"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Ne quittez pas !",
+              "vi": "Ne quittez pas !"
+            },
+            "audio": "Un instant, ne quittez pas — je vous la passe.",
+            "optionsVi": [
+              "Giữ máy",
+              "Gọi lại sau",
+              "Để lại lời nhắn"
+            ]
+          }
+        },
+        {
+          "id": "w30d05-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Il a bien dit que le train partait à neuf heures quinze ?"
+            ],
+            "explanation": {
+              "en": "The careful messenger’s question.",
+              "vi": "Câu hỏi của người đưa tin cẩn thận."
+            },
+            "audio": "Il a bien dit que le train partait à neuf heures quinze ?",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w30d05-speak",
+      "type": "speaking",
+      "skill": "speaking",
+      "minutes": {
+        "45": 19,
+        "60": 25
+      },
+      "outcomes": [
+        "o-relay-live",
+        "o-avoid-malentendu"
+      ],
+      "title": {
+        "en": "Speaking: Omar’s answer travels back",
+        "vi": "Nói: câu trả lời của Omar quay về"
+      },
+      "steps": [
+        {
+          "id": "w30d05-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Le oui d’Omar",
+            "vi": "Lời đồng ý của Omar"
+          },
+          "context": {
+            "en": "Saturday 22 May. Omar phones Linh after reading her relay email — and sends his own message back along the chain.",
+            "vi": "Thứ bảy, ngày 22 tháng năm. Omar gọi cho Linh sau khi đọc email chuyển lời — và gửi lời nhắn của mình ngược theo chuỗi."
+          },
+          "lines": [
+            {
+              "sp": "Omar",
+              "fr": "Linh ! J’ai lu ton e-mail trois fois — quelle invitation ! Alors, message pour Bastien, mot à mot : dis-lui que je viens, bien sûr que je viens !",
+              "en": "Linh! I read your email three times — what an invitation! So, message for Bastien, word for word: tell him I’m coming, of course I’m coming!",
+              "vi": "Linh! Mình đọc email của cậu ba lần — lời mời tuyệt quá! Vậy, tin nhắn cho Bastien, từng từ một: nhắn cậu ấy là mình đi, tất nhiên là mình đi!"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Il sera si content ! Et ses deux questions ? Tu es libre le 26, et tu aimes manger… quoi ?",
+              "en": "He’ll be so pleased! And his two questions? You’re free on the 26th, and you like eating… what?",
+              "vi": "Cậu ấy sẽ vui lắm! Còn hai câu hỏi của cậu ấy? Cậu rảnh ngày 26, và cậu thích ăn… gì?"
+            },
+            {
+              "sp": "Omar",
+              "fr": "Libre, oui — mon patron me donne le samedi. Et dis à sa grand-mère que j’aime tout, vraiment tout. Mais demande-lui si je peux apporter un dessert de Rabat : les cornes de gazelle de ma mère. On ne refuse pas un dessert de ma mère !",
+              "en": "Free, yes — my boss is giving me the Saturday. And tell his grandmother that I like everything, really everything. But ask her if I can bring a dessert from Rabat: my mother’s gazelle horns. Nobody refuses my mother’s dessert!",
+              "vi": "Rảnh — ông chủ cho mình nghỉ thứ bảy. Và nhắn với bà của cậu ấy là mình ăn gì cũng thích, thật sự là tất cả. Nhưng hỏi bà xem mình có thể mang một món tráng miệng từ Rabat không: bánh sừng linh dương của mẹ mình. Không ai từ chối món tráng miệng của mẹ mình đâu!"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Donc : tu viens, tu aimes tout, et tu demandes si tu peux apporter les cornes de gazelle de ta mère — c’est bien ça ?",
+              "en": "So: you’re coming, you like everything, and you’re asking if you can bring your mother’s gazelle horns — is that right?",
+              "vi": "Vậy: cậu đi, cậu ăn gì cũng thích, và cậu hỏi liệu có thể mang bánh sừng linh dương của mẹ cậu — đúng chứ?"
+            },
+            {
+              "sp": "Omar",
+              "fr": "Exact, madame l’interprète ! Et… merci, Linh. Grâce à toi et à Minh, Lyon devient une deuxième maison.",
+              "en": "Exactly, madam interpreter! And… thank you, Linh. Thanks to you and Minh, Lyon is becoming a second home.",
+              "vi": "Chính xác, thưa cô phiên dịch! Và… cảm ơn Linh. Nhờ cậu và Minh, Lyon đang trở thành ngôi nhà thứ hai."
+            }
+          ],
+          "glossary": [
+            [
+              "les cornes de gazelle",
+              {
+                "en": "gazelle horns — a Moroccan almond pastry",
+                "vi": "bánh sừng linh dương — bánh hạnh nhân Ma-rốc"
+              }
+            ],
+            [
+              "si content",
+              {
+                "en": "so pleased (si = so before an adjective)",
+                "vi": "vui đến thế (si = “đến thế” trước tính từ)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w30d05-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "What is Omar’s message for Bastien?",
+              "vi": "Tin nhắn của Omar cho Bastien là gì?"
+            },
+            "options": [
+              "He is coming, of course",
+              "He will think about it",
+              "He cannot come"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "dis-lui que je viens, bien sûr que je viens !",
+              "vi": "dis-lui que je viens, bien sûr que je viens !"
+            },
+            "optionsVi": [
+              "Anh ấy đi, tất nhiên rồi",
+              "Anh ấy sẽ suy nghĩ",
+              "Anh ấy không đi được"
+            ]
+          }
+        },
+        {
+          "id": "w30d05-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "What must Linh ASK the grandmother?",
+              "vi": "Linh phải HỎI bà điều gì?"
+            },
+            "options": [
+              "If the train is at 9:15",
+              "If Omar can pay",
+              "If Omar can bring a dessert from Rabat"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "demande-lui si je peux apporter un dessert de Rabat.",
+              "vi": "demande-lui si je peux apporter un dessert de Rabat."
+            },
+            "optionsVi": [
+              "Tàu có chạy lúc 9 h 15 không",
+              "Omar có thể trả tiền không",
+              "Omar có thể mang món tráng miệng từ Rabat không"
+            ]
+          }
+        },
+        {
+          "id": "w30d05-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Why does Linh repeat everything at the end?",
+              "vi": "Vì sao cuối cùng Linh nhắc lại tất cả?"
+            },
+            "options": [
+              "To check before relaying — c’est bien ça ?",
+              "She forgot the message",
+              "To tease Omar"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The messenger’s safety net.",
+              "vi": "Tấm lưới an toàn của người đưa tin."
+            },
+            "optionsVi": [
+              "Để xác nhận trước khi chuyển — c’est bien ça ?",
+              "Cô ấy quên tin nhắn",
+              "Để trêu Omar"
+            ]
+          }
+        },
+        {
+          "id": "w30d05-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Now relay Omar’s answer to Bastien aloud: il dit que…, il demande si… — all of it, accurately.",
+            "vi": "Giờ hãy chuyển to câu trả lời của Omar cho Bastien: il dit que…, il demande si… — đầy đủ và chính xác."
+          },
+          "question": "Alors, Omar a répondu ?",
+          "reference": "Oui ! Il dit qu’il vient, bien sûr. Il dit que son patron lui donne le samedi, et qu’il aime tout manger. Et il demande si sa mère peut… non, pardon : il demande s’il peut apporter un dessert de sa mère, les cornes de gazelle. Tu vas adorer !"
+        },
+        {
+          "id": "w30d05-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Phone role-play: answer, say who you are, take a message for a flatmate (de la part de qui ? c’est noté), and promise to pass it on.",
+            "vi": "Nhập vai điện thoại: nghe máy, xưng danh, ghi lời nhắn cho bạn cùng nhà (de la part de qui ? c’est noté), và hứa chuyển lời."
+          },
+          "question": "Allô, bonjour — est-ce que Paul est là ?",
+          "reference": "Bonjour ! Non, Paul n’est pas là ce matin. Je peux prendre un message ? … C’est de la part de qui ? … C’est noté : vous êtes le fleuriste du marché, et ses herbes sont arrivées. Je lui dis de passer avant midi. Bonne journée !"
+        },
+        {
+          "id": "w30d05-s3",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Interpreter role-play: your friend speaks no French. The baker asks: « Vous voulez le pain coupé ? Et avec ça ? » Relay in French what your friend answers (il dit que… il demande si…).",
+            "vi": "Nhập vai phiên dịch: bạn của bạn không nói tiếng Pháp. Người bán bánh hỏi: « Vous voulez le pain coupé ? Et avec ça ? » Hãy chuyển bằng tiếng Pháp câu trả lời của bạn ấy (il dit que… il demande si…)."
+          },
+          "question": "Vous voulez le pain coupé ? Et avec ça ?",
+          "reference": "Il dit que oui, coupé, merci. Et il demande si les croissants sont encore chauds… Il dit qu’il en prend trois, alors. Et moi, j’en prends un aussi — être interprète, ça donne faim !"
+        },
+        {
+          "id": "w30d05-s4",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Clear up a misunderstanding: your friend heard « samedi 27 ». Check (il a bien dit… ?) and correct gently (non, il a dit que…).",
+            "vi": "Giải quyết một hiểu lầm: bạn của bạn nghe thành « thứ bảy 27 ». Hãy kiểm tra (il a bien dit… ?) và sửa nhẹ nhàng (non, il a dit que…)."
+          },
+          "question": "Donc, rendez-vous samedi 27, non ?",
+          "reference": "Attends — il a bien dit le 27 ? Non, non : il a dit que c’était le samedi 26, train de 9 h 15. Vérifie dans l’e-mail de Linh… Tu vois ? Le 26. Un petit malentendu — réglé !"
+        }
+      ]
+    },
+    {
+      "id": "w30d05-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-relay-live"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w30d05-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Ton ami comprend « 27 » au lieu de « 26 » : c’est un…",
+              "vi": "Bạn của bạn nghe « 27 » thay vì « 26 »: đó là một…"
+            },
+            "options": [
+              "mystère",
+              "malentendu",
+              "ordre"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "un malentendu — caught in time!",
+              "vi": "một sự hiểu lầm — may mà phát hiện kịp!"
+            }
+          }
+        },
+        {
+          "id": "w30d05-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Complete: Un instant, ne ___ pas — je vous le passe !",
+              "vi": "Hoàn thành: Un instant, ne ___ pas — je vous le passe !"
+            },
+            "accepted": [
+              "quittez"
+            ],
+            "explanation": {
+              "en": "Ne quittez pas = hold the line.",
+              "vi": "Ne quittez pas = xin giữ máy."
+            },
+            "frame": "Un instant, ne ___ pas — je vous le passe !"
+          }
+        },
+        {
+          "id": "w30d05-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "connectors",
+            "prompt": {
+              "en": "Review from week 28: « … à toi et à Minh, Lyon devient une deuxième maison. » (Omar)",
+              "vi": "Ôn tuần 28: « … à toi et à Minh, Lyon devient une deuxième maison. » (Omar)"
+            },
+            "options": [
+              "À cause",
+              "Grâce",
+              "Selon"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A positive cause → grâce à.",
+              "vi": "Nguyên nhân tích cực → grâce à."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

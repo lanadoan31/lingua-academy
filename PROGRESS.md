@@ -4,12 +4,20 @@
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (500 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (3871 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–29 authored and AI-reviewed (A1 and A2 complete, B1 in progress) — 174 of 312 sessions, 3446 graded exercises, 1201 words, 174 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-12-01, after Week 29):** unit 22/22; content QA 174 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 174 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 30 — reporting information: introduction to indirect speech. Note: Monday 17 May 2027 is Pentecôte (public holiday), so the Monday class moves in-story. Then 31 (subjonctif intro), 32 (media + checkpoint).
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (510 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (3994 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–30 authored and AI-reviewed (A1 and A2 complete, B1 in progress) — 180 of 312 sessions, 3558 graded exercises, 1222 words, 180 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-12-01, after Week 30):** unit 22/22; content QA 180 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 180 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 31 — relationships and emotions: introductory subjonctif after frequent expressions (il faut que, je veux que, avant que…). In-story: the last full study week of May; results 5 June, exam 16 June.
 
 ## History (newest first)
+
+## 2026-12-01 — Week 30 complete (Reporting information: indirect speech)
+
+Done
+- Six sessions on carrying words without breaking them, with present-tense reporting frames only (tense backshift deliberately deferred): dire que and demander si introduced through the class telephone game, where « Karim adore les fraises » becomes twelve brothers in thirty seconds (pronoun and possessive shifts; que or quotes, never both); taking phone messages at Mme Petit’s office (le répondeur, urgent, occupé, la réunion, le dossier) and relaying them — Linh earns « meilleure messagère du bureau »; reading reported speech in print (the fictional Petit Journal de la Croix-Rousse covers the contest, quotes vs frames) and in Thu’s four-voice family relay from Hanoi; reported commands (dire/demander de + infinitive, de ne pas…) and ce que, with the relay-email writing task that carries Bastien’s Grenoble invitation to Omar; the live messenger day (de la part de, ne quittez pas, c’est bien ça ?, le malentendu) in which Omar says yes and offers his mother’s cornes de gazelle; and the review day where the rumour dies by accurate reporting and the 10-item check. 21 new words, 112 exercises. New topic label (reported-speech).
+- AI review pass with corrections in `docs/REVIEW_LOG.md` (a hint regex that rejected its own model, caught by QA; a canon fix — Thu’s email had aged Nam from fifteen to seventeen; a tense backshift rewritten; rappeler and article caught as duplicates; the first sanctioned pedagogical self-correction since the device’s retirement, logged); each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated (10 characters).
+
+Tests actually run: `npm run build` (0 errors; QA 180 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 180 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-12-01 — Week 29 complete (Pronoun development: y and en)
 

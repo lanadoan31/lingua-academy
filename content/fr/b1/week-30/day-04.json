@@ -1,0 +1,834 @@
+{
+  "id": "fr-b1-w30-d04",
+  "language": "fr",
+  "level": "b1",
+  "week": 30,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "A Vietnamese fragment (-uire) in a conjugation note rewritten with whole forms; Réponds-vite lost its wrong hyphen; hủy caught again in an option. The negative reported order (de ne pas + infinitive) is taught and tested. The relay task pays off week 28's wish: Omar's invitation travels through Linh."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Tell him to come: reported requests",
+    "vi": "Nhắn anh ấy đến nhé: truyền đạt lời đề nghị"
+  },
+  "prerequisites": [
+    "fr-b1-w30-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-dire-de",
+      "en": "Report commands and requests with dire / demander à quelqu’un DE + infinitive: Dis-lui de venir !",
+      "vi": "Truyền đạt mệnh lệnh và lời đề nghị với dire / demander à ai đó DE + nguyên mẫu: Dis-lui de venir !"
+    },
+    {
+      "id": "o-ce-que",
+      "en": "Report what-questions with ce que: « Qu’est-ce que tu fais ? » → Il demande ce que je fais.",
+      "vi": "Truyền đạt câu hỏi “cái gì” với ce que: « Qu’est-ce que tu fais ? » → Il demande ce que je fais."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-traduire",
+      "fr": "traduire",
+      "pos": "verb",
+      "ipa": "tʁa.dɥiʁ",
+      "en": "to translate",
+      "vi": "dịch",
+      "ex": {
+        "fr": "Linh traduit le message en vietnamien pour sa mère.",
+        "en": "Linh translates the message into Vietnamese for her mother.",
+        "vi": "Linh dịch tin nhắn sang tiếng Việt cho mẹ."
+      },
+      "note": {
+        "en": "je traduis, nous traduisons, participle traduit.",
+        "vi": "Chia: je traduis, nous traduisons, phân từ traduit."
+      }
+    },
+    {
+      "id": "v-demande",
+      "fr": "demande",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "demandes",
+      "ipa": "də.mɑ̃d",
+      "en": "request",
+      "vi": "lời đề nghị, yêu cầu",
+      "ex": {
+        "fr": "Une demande polie ouvre les portes.",
+        "en": "A polite request opens doors.",
+        "vi": "Một lời đề nghị lịch sự mở ra những cánh cửa."
+      },
+      "note": {
+        "en": "The noun of demander — faire une demande.",
+        "vi": "Danh từ của demander — faire une demande."
+      }
+    },
+    {
+      "id": "v-ordre",
+      "fr": "ordre",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "ordres",
+      "ipa": "ɔʁdʁ",
+      "en": "order, command",
+      "vi": "mệnh lệnh",
+      "ex": {
+        "fr": "« Viens ! », c’est un ordre ; « Tu peux venir ? », c’est une demande.",
+        "en": "“Come!” is an order; “Can you come?” is a request.",
+        "vi": "« Viens ! » là mệnh lệnh; « Tu peux venir ? » là lời đề nghị."
+      },
+      "note": {
+        "en": "Also “order” as in tidiness: en ordre.",
+        "vi": "Cũng có nghĩa “trật tự”: en ordre."
+      }
+    },
+    {
+      "id": "v-de-la-part-de",
+      "fr": "de la part de",
+      "pos": "phrase",
+      "ipa": "də la paʁ də",
+      "en": "from, on behalf of",
+      "vi": "thay mặt, từ (ai gửi)",
+      "ex": {
+        "fr": "Un message pour toi, de la part de Bastien !",
+        "en": "A message for you, from Bastien!",
+        "vi": "Một tin nhắn cho bạn, từ Bastien!"
+      },
+      "note": {
+        "en": "On the phone: C’est de la part de qui ? = who is calling?",
+        "vi": "Trên điện thoại: C’est de la part de qui ? = ai đang gọi vậy ạ?"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w30d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-dire-de"
+      ],
+      "title": {
+        "en": "New words: requests in transit",
+        "vi": "Từ mới: những lời đề nghị đang trên đường"
+      },
+      "words": [
+        "v-traduire",
+        "v-demande",
+        "v-ordre",
+        "v-de-la-part-de"
+      ],
+      "steps": [
+        {
+          "id": "w30d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "traduire",
+                {
+                  "en": "to translate",
+                  "vi": "dịch"
+                }
+              ],
+              [
+                "la demande",
+                {
+                  "en": "the request",
+                  "vi": "lời đề nghị"
+                }
+              ],
+              [
+                "l’ordre",
+                {
+                  "en": "the order",
+                  "vi": "mệnh lệnh"
+                }
+              ],
+              [
+                "de la part de",
+                {
+                  "en": "on behalf of",
+                  "vi": "thay mặt"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w30d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Au téléphone : « C’est de la … de qui ? »",
+              "vi": "Trên điện thoại: « C’est de la … de qui ? »"
+            },
+            "options": [
+              "part",
+              "demande",
+              "lecture"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "C’est de la part de qui ? = who is calling?",
+              "vi": "C’est de la part de qui ? = ai gọi đấy ạ?"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w30d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 13,
+        "60": 17
+      },
+      "outcomes": [
+        "o-dire-de",
+        "o-ce-que"
+      ],
+      "title": {
+        "en": "Grammar: carrying orders and what-questions",
+        "vi": "Ngữ pháp: mang mệnh lệnh và câu hỏi “cái gì”"
+      },
+      "grammarTopic": {
+        "id": "g-indirect-commands",
+        "level": "b1",
+        "title": {
+          "en": "Reported commands (dire de) and questions (ce que, où, quand)",
+          "vi": "Truyền đạt mệnh lệnh (dire de) và câu hỏi (ce que, où, quand)"
+        }
+      },
+      "steps": [
+        {
+          "id": "w30d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Three more pieces for the messenger",
+            "vi": "Ba mảnh ghép nữa cho người đưa tin"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Direct",
+                  "vi": "Trực tiếp"
+                },
+                {
+                  "en": "Reported",
+                  "vi": "Gián tiếp"
+                },
+                {
+                  "en": "Tool",
+                  "vi": "Công cụ"
+                }
+              ],
+              "rows": [
+                [
+                  "« Viens samedi ! »",
+                  "Il me dit de venir samedi.",
+                  "dire à quelqu’un DE + infinitif"
+                ],
+                [
+                  "« Répondez vite, s’il vous plaît. »",
+                  "Elle nous demande de répondre vite.",
+                  "demander à quelqu’un DE + infinitif"
+                ],
+                [
+                  "« Qu’est-ce que tu fais ? »",
+                  "Il demande ce que je fais.",
+                  "qu’est-ce que → CE QUE"
+                ],
+                [
+                  "« Où es-tu ? Quand arrives-tu ? »",
+                  "Elle demande où je suis et quand j’arrive.",
+                  {
+                    "en": "où, quand, pourquoi, comment stay",
+                    "vi": "où, quand, pourquoi, comment giữ nguyên"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "An order loses its imperative and becomes an infinitive: Viens ! → de venir. A what-question loses its est-ce: qu’est-ce que → ce que. The other question words travel unchanged — but the question mark never survives.",
+                "vi": "Mệnh lệnh mất dạng mệnh lệnh thức và thành nguyên mẫu: Viens ! → de venir. Câu hỏi “cái gì” mất est-ce: qu’est-ce que → ce que. Các từ để hỏi khác đi nguyên vẹn — nhưng dấu chấm hỏi thì không bao giờ sống sót."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Il me dit que viens samedi.",
+                  "Il me dit de venir samedi.",
+                  {
+                    "en": "An order → de + infinitive, never que + imperative.",
+                    "vi": "Mệnh lệnh → de + nguyên mẫu, không bao giờ là que + mệnh lệnh thức."
+                  }
+                ],
+                [
+                  "Elle demande qu’est-ce que je fais.",
+                  "Elle demande ce que je fais.",
+                  {
+                    "en": "est-ce disappears: ce que.",
+                    "vi": "est-ce biến mất: ce que."
+                  }
+                ],
+                [
+                  "Il demande où je suis ?",
+                  "Il demande où je suis.",
+                  {
+                    "en": "No question mark in a report.",
+                    "vi": "Không có dấu chấm hỏi trong câu tường thuật."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w30d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "« Rappelle-moi ce soir ! » → Elle me demande…",
+              "vi": "« Rappelle-moi ce soir ! » → Elle me demande…"
+            },
+            "options": [
+              "que je la rappelle ce soir.",
+              "si je la rappelle ce soir.",
+              "de la rappeler ce soir."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "An order → de + infinitive.",
+              "vi": "Mệnh lệnh → de + nguyên mẫu."
+            }
+          }
+        },
+        {
+          "id": "w30d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Complete: « Qu’est-ce que tu manges ? » → Nam demande ___ ___ je mange.",
+              "vi": "Hoàn thành: « Qu’est-ce que tu manges ? » → Nam demande ___ ___ je mange."
+            },
+            "accepted": [
+              "ce que"
+            ],
+            "explanation": {
+              "en": "qu’est-ce que → ce que.",
+              "vi": "qu’est-ce que → ce que."
+            },
+            "frame": "« Qu’est-ce que tu manges ? » → Nam demande ___ ___ je mange."
+          }
+        },
+        {
+          "id": "w30d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "« Où est le dossier ? » → Il demande…",
+              "vi": "« Où est le dossier ? » → Il demande…"
+            },
+            "options": [
+              "où est le dossier.",
+              "ce que le dossier est.",
+              "si où est le dossier."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "où travels unchanged.",
+              "vi": "où đi nguyên vẹn."
+            }
+          }
+        },
+        {
+          "id": "w30d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "« Apportez un dessert ! » → La grand-mère nous dit…",
+              "vi": "« Apportez un dessert ! » → Bà bảo chúng tôi…"
+            },
+            "options": [
+              "que nous apportons un dessert.",
+              "d’apporter un dessert.",
+              "si nous apportons un dessert."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "dire de + infinitive: d’apporter.",
+              "vi": "dire de + nguyên mẫu: d’apporter."
+            }
+          }
+        },
+        {
+          "id": "w30d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Put the words in order: “Bastien asks Omar to reply quickly.”",
+              "vi": "Sắp xếp các từ: “Bastien nhờ Omar trả lời nhanh.”"
+            },
+            "tokens": [
+              "répondre",
+              "Bastien",
+              "de",
+              "à",
+              "demande",
+              "vite",
+              "Omar"
+            ],
+            "answer": [
+              "Bastien",
+              "demande",
+              "à",
+              "Omar",
+              "de",
+              "répondre",
+              "vite"
+            ],
+            "explanation": {
+              "en": "demander à quelqu’un de + infinitive.",
+              "vi": "demander à ai đó de + nguyên mẫu."
+            }
+          }
+        },
+        {
+          "id": "w30d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Quelle phrase est correcte ?",
+              "vi": "Câu nào đúng?"
+            },
+            "options": [
+              "Elle demande qu’est-ce que tu fais.",
+              "Elle demande ce que tu fais.",
+              "Elle demande ce que fais-tu."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "ce que + normal word order.",
+              "vi": "ce que + trật tự câu thường."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w30d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-dire-de"
+      ],
+      "title": {
+        "en": "Reading: the voicemail to relay",
+        "vi": "Đọc: tin nhắn thoại cần chuyển"
+      },
+      "steps": [
+        {
+          "id": "w30d04-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "Le message de Bastien (vendredi 21 mai)",
+            "vi": "Tin nhắn của Bastien (thứ sáu, 21 tháng năm)"
+          },
+          "words": 102,
+          "origin": "original",
+          "intro": {
+            "en": "Bastien leaves Linh a voicemail — mission: relay it to Omar, who has no number for Bastien yet.",
+            "vi": "Bastien để lại cho Linh một tin nhắn thoại — nhiệm vụ: chuyển cho Omar, người chưa có số của Bastien."
+          },
+          "paras": [
+            "Salut Linh, c’est Bastien ! Un service, s’il te plaît — c’est pour Grenoble.",
+            "Tu peux parler à Omar ? Dis-lui que le voyage est le samedi 26 juin, train de 9 h 15, et que ma grand-mère invite tout le groupe — lui aussi, bien sûr !",
+            "Demande-lui s’il est libre ce jour-là, et ce qu’il aime manger — ma grand-mère pose toujours cette question.",
+            "Ah, et dis-lui de ne pas apporter d’argent : c’est la maison qui invite. Mais demande-lui d’apporter sa bonne humeur… et son numéro de téléphone pour moi !",
+            "Merci Linh — tu es la meilleure messagère de Lyon. À jeudi !"
+          ],
+          "annotations": {
+            "a-service": {
+              "fr": "un service",
+              "en": "a favour (rendre service)",
+              "vi": "một việc nhờ vả",
+              "note": null
+            },
+            "a-bonne-humeur": {
+              "fr": "la bonne humeur",
+              "en": "good mood, good spirits",
+              "vi": "tâm trạng vui vẻ",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w30d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "What must Linh TELL Omar (dis-lui que…)?",
+              "vi": "Linh phải NÓI gì với Omar (dis-lui que…)?"
+            },
+            "options": [
+              "The trip date, the train, and that he is invited",
+              "That the trip is cancelled",
+              "That Bastien is ill"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le 26 juin, train de 9 h 15, ma grand-mère invite tout le groupe.",
+              "vi": "le 26 juin, train de 9 h 15, ma grand-mère invite tout le groupe."
+            },
+            "optionsVi": [
+              "Ngày đi, chuyến tàu, và anh ấy được mời",
+              "Chuyến đi bị bỏ",
+              "Bastien bị ốm"
+            ]
+          }
+        },
+        {
+          "id": "w30d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "What must Linh ASK Omar?",
+              "vi": "Linh phải HỎI gì Omar?"
+            },
+            "options": [
+              "If he has a car",
+              "What he thinks of Lyon",
+              "If he is free that day, and what he likes to eat"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "demande-lui s’il est libre… et ce qu’il aime manger.",
+              "vi": "demande-lui s’il est libre… et ce qu’il aime manger."
+            },
+            "optionsVi": [
+              "Anh ấy có ô tô không",
+              "Anh ấy nghĩ gì về Lyon",
+              "Anh ấy có rảnh hôm đó không, và thích ăn gì"
+            ]
+          }
+        },
+        {
+          "id": "w30d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "« Dis-lui de ne pas apporter d’argent » — the reported negative order is…",
+              "vi": "« Dis-lui de ne pas apporter d’argent » — mệnh lệnh phủ định được truyền đạt là…"
+            },
+            "options": [
+              "que ne pas apporter",
+              "de ne pas + infinitive",
+              "si pas d’argent"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "de NE PAS apporter: both parts before the infinitive.",
+              "vi": "de NE PAS apporter: cả hai phần đứng trước nguyên mẫu."
+            },
+            "optionsVi": [
+              "que ne pas apporter",
+              "de ne pas + nguyên mẫu",
+              "si pas d’argent"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w30d04-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 12,
+        "60": 17
+      },
+      "outcomes": [
+        "o-dire-de",
+        "o-ce-que"
+      ],
+      "title": {
+        "en": "Writing: the relay email to Omar",
+        "vi": "Viết: email chuyển lời cho Omar"
+      },
+      "steps": [
+        {
+          "id": "w30d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan the relay",
+            "vi": "Lập dàn ý chuyển lời"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Step",
+                  "vi": "Bước"
+                },
+                {
+                  "en": "Language",
+                  "vi": "Ngôn ngữ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "1. Who it is from",
+                    "vi": "1. Tin từ ai"
+                  },
+                  "J’ai un message pour toi, de la part de Bastien."
+                ],
+                [
+                  {
+                    "en": "2. The facts",
+                    "vi": "2. Các thông tin"
+                  },
+                  "Il dit que… (date, train, invitation)"
+                ],
+                [
+                  {
+                    "en": "3. The questions",
+                    "vi": "3. Các câu hỏi"
+                  },
+                  "Il demande si… et ce que…"
+                ],
+                [
+                  {
+                    "en": "4. The requests",
+                    "vi": "4. Các lời nhờ"
+                  },
+                  "Il te demande de… et de ne pas…"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w30d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write Linh’s email to Omar (60–80 words), relaying the whole voicemail: de la part de, il dit que…, il demande si…, ce que…, il te demande de… (and the negative one!).",
+            "vi": "Viết email của Linh gửi Omar (60–80 từ), chuyển toàn bộ tin nhắn thoại: de la part de, il dit que…, il demande si…, ce que…, il te demande de… (và cả lời nhờ phủ định!)."
+          },
+          "model": "Salut Omar ! Un message pour toi, de la part de Bastien. Il dit que le voyage à Grenoble est le samedi 26 juin, train de 9 h 15, et que sa grand-mère t’invite aussi. Il demande si tu es libre ce jour-là, et ce que tu aimes manger. Il te demande d’apporter ta bonne humeur et ton numéro — et de ne pas apporter d’argent : la maison invite ! Réponds vite — bisous, Linh.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])de la part de(?![a-zà-ÿœ])",
+              "label": {
+                "en": "Who it is from.",
+                "vi": "Đã nói tin từ ai."
+              },
+              "miss": {
+                "en": "Open with: de la part de Bastien.",
+                "vi": "Mở đầu: de la part de Bastien."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(dit|disent) qu(e |[’\\x27])",
+              "label": {
+                "en": "The facts with dit que.",
+                "vi": "Đã có thông tin với dit que."
+              },
+              "miss": {
+                "en": "The facts: il dit que…",
+                "vi": "Thông tin: il dit que…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])demande (si|s[’\\x27])|(?<![a-zà-ÿœ])ce que(?![a-zà-ÿœ])",
+              "label": {
+                "en": "The questions with si / ce que.",
+                "vi": "Đã có câu hỏi với si / ce que."
+              },
+              "miss": {
+                "en": "The questions: il demande si…, ce que…",
+                "vi": "Câu hỏi: il demande si…, ce que…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])demande (de|d[’\\x27])|(?<![a-zà-ÿœ])de ne pas [a-zà-ÿœ]+",
+              "label": {
+                "en": "A request with de + infinitive.",
+                "vi": "Đã có lời nhờ với de + nguyên mẫu."
+              },
+              "miss": {
+                "en": "The requests: il te demande de… / de ne pas…",
+                "vi": "Lời nhờ: il te demande de… / de ne pas…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "All four tools: que, si, ce que, de + infinitive.",
+              "vi": "Cả bốn công cụ: que, si, ce que, de + nguyên mẫu."
+            },
+            {
+              "en": "60 to 80 words.",
+              "vi": "Từ 60 đến 80 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w30d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-ce-que"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w30d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "« Qu’est-ce que vous faites dimanche ? » → Elle demande … nous faisons dimanche.",
+              "vi": "« Qu’est-ce que vous faites dimanche ? » → Elle demande … nous faisons dimanche."
+            },
+            "options": [
+              "ce que",
+              "qu’est-ce que",
+              "si"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "qu’est-ce que → ce que.",
+              "vi": "qu’est-ce que → ce que."
+            }
+          }
+        },
+        {
+          "id": "w30d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Complete: « Ne sois pas en retard ! » → Linh dit à Bastien de ne pas ___ en retard.",
+              "vi": "Hoàn thành: « Ne sois pas en retard ! » → Linh dit à Bastien de ne pas ___ en retard."
+            },
+            "accepted": [
+              "être"
+            ],
+            "explanation": {
+              "en": "The order becomes an infinitive: de ne pas être.",
+              "vi": "Mệnh lệnh thành nguyên mẫu: de ne pas être."
+            },
+            "frame": "« Ne sois pas en retard ! » → Linh dit à Bastien de ne pas ___ en retard."
+          }
+        },
+        {
+          "id": "w30d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "conditionnel",
+            "prompt": {
+              "en": "Review from week 27: Vous … traduire cette phrase, s’il vous plaît ? (poli)",
+              "vi": "Ôn tuần 27: Vous … traduire cette phrase, s’il vous plaît ? (lịch sự)"
+            },
+            "options": [
+              "pouvez",
+              "pourriez",
+              "pouviez"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The polite conditional: pourriez.",
+              "vi": "Conditionnel lịch sự: pourriez."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
