@@ -1,0 +1,933 @@
+{
+  "id": "fr-b1-w27-d03",
+  "language": "fr",
+  "level": "b1",
+  "week": 27,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "« un petit pas par jour » used pas as an untaught noun — rephrased with une petite question après l'autre. elle ne sait pas (savoir still untaught) annotated honestly instead of replaced, as the idiom is unavoidable in this letter. merveilleuse annotation removed once the word moved to day 1. Qu'est-ce que je devrais faire ? used instead of inversion with je (only vous-inversion is taught)."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "The advice column: would, could, should",
+    "vi": "Mục hỏi đáp: những lời khuyên nhẹ như lông vũ"
+  },
+  "prerequisites": [
+    "fr-b1-w27-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-read-advice",
+      "en": "Read letters asking for advice and replies full of softened conditionals (vous devriez, vous pourriez, à votre place).",
+      "vi": "Đọc thư xin lời khuyên và thư trả lời đầy conditionnel dịu dàng (vous devriez, vous pourriez, à votre place)."
+    },
+    {
+      "id": "o-tone-scale",
+      "en": "Tell an order from advice and from a suggestion by its tone.",
+      "vi": "Phân biệt mệnh lệnh, lời khuyên và gợi ý qua giọng điệu."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-deranger",
+      "fr": "déranger",
+      "pos": "verb",
+      "ipa": "de.ʁɑ̃.ʒe",
+      "en": "to disturb, to bother",
+      "vi": "làm phiền",
+      "ex": {
+        "fr": "Excusez-moi de vous déranger…",
+        "en": "Sorry to disturb you…",
+        "vi": "Xin lỗi vì đã làm phiền anh/chị…"
+      },
+      "note": {
+        "en": "The classic polite opener, before a question to a stranger.",
+        "vi": "Câu mở đầu lịch sự kinh điển, trước khi hỏi một người lạ."
+      }
+    },
+    {
+      "id": "v-gene",
+      "fr": "gêné / gênée",
+      "pos": "adjective",
+      "ipa": "ʒɛ.ne",
+      "en": "embarrassed, awkward",
+      "vi": "ngại, ngượng",
+      "ex": {
+        "fr": "Elle est gênée quand elle parle français.",
+        "en": "She is embarrassed when she speaks French.",
+        "vi": "Cô ấy ngại khi nói tiếng Pháp."
+      },
+      "note": {
+        "en": "From gêner = to bother; ê sounds [ɛ].",
+        "vi": "Từ gêner = làm phiền; ê đọc là [ɛ]."
+      }
+    },
+    {
+      "id": "v-confiance",
+      "fr": "confiance",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "confiances",
+      "ipa": "kɔ̃.fjɑ̃s",
+      "en": "confidence, trust",
+      "vi": "sự tự tin, lòng tin",
+      "ex": {
+        "fr": "La confiance vient avec le temps.",
+        "en": "Confidence comes with time.",
+        "vi": "Sự tự tin đến cùng thời gian."
+      },
+      "note": {
+        "en": "avoir confiance = to trust, to feel confident.",
+        "vi": "avoir confiance = tin tưởng, cảm thấy tự tin."
+      }
+    },
+    {
+      "id": "v-erreur",
+      "fr": "erreur",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "erreurs",
+      "ipa": "ɛ.ʁœʁ",
+      "en": "mistake, error",
+      "vi": "lỗi, sai lầm",
+      "ex": {
+        "fr": "Faire des erreurs, c’est apprendre.",
+        "en": "Making mistakes is learning.",
+        "vi": "Mắc lỗi chính là học."
+      },
+      "note": {
+        "en": "faire une erreur — or se tromper (week 17).",
+        "vi": "faire une erreur — hoặc se tromper (tuần 17)."
+      }
+    },
+    {
+      "id": "v-honte",
+      "fr": "honte",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "hontes",
+      "ipa": "ɔ̃t",
+      "en": "shame, embarrassment",
+      "vi": "sự xấu hổ",
+      "ex": {
+        "fr": "J’avais honte de mes erreurs — c’est fini !",
+        "en": "I was ashamed of my mistakes — not any more!",
+        "vi": "Tôi từng xấu hổ vì lỗi sai của mình — giờ thì hết rồi!"
+      },
+      "note": {
+        "en": "avoir honte de… The h blocks elision: LA honte (like le héros).",
+        "vi": "avoir honte de… Âm h chặn sự nuốt âm: LA honte (như le héros)."
+      }
+    },
+    {
+      "id": "v-inconnu",
+      "fr": "inconnu / inconnue",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "inconnus",
+      "ipa": "ɛ̃.kɔ.ny",
+      "en": "stranger",
+      "vi": "người lạ",
+      "ex": {
+        "fr": "Parler à un inconnu, quelle aventure !",
+        "en": "Talking to a stranger — what an adventure!",
+        "vi": "Nói chuyện với một người lạ — thật là một cuộc phiêu lưu!"
+      },
+      "note": {
+        "en": "Also an adjective: un mot inconnu = an unknown word.",
+        "vi": "Cũng là tính từ: un mot inconnu = một từ chưa biết."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w27d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-read-advice"
+      ],
+      "title": {
+        "en": "New words: small fears, big steps",
+        "vi": "Từ mới: nỗi sợ nhỏ, bước tiến lớn"
+      },
+      "words": [
+        "v-deranger",
+        "v-gene",
+        "v-confiance",
+        "v-erreur",
+        "v-honte",
+        "v-inconnu"
+      ],
+      "steps": [
+        {
+          "id": "w27d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "polite-phrases",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "déranger",
+                {
+                  "en": "to disturb",
+                  "vi": "làm phiền"
+                }
+              ],
+              [
+                "gêné",
+                {
+                  "en": "embarrassed",
+                  "vi": "ngại ngượng"
+                }
+              ],
+              [
+                "la confiance",
+                {
+                  "en": "confidence",
+                  "vi": "sự tự tin"
+                }
+              ],
+              [
+                "l’erreur",
+                {
+                  "en": "the mistake",
+                  "vi": "lỗi sai"
+                }
+              ],
+              [
+                "la honte",
+                {
+                  "en": "shame",
+                  "vi": "sự xấu hổ"
+                }
+              ],
+              [
+                "l’inconnu",
+                {
+                  "en": "the stranger",
+                  "vi": "người lạ"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w27d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "polite-phrases",
+            "prompt": {
+              "en": "Avant une question à un inconnu : « Excusez-moi de vous… »",
+              "vi": "Trước khi hỏi một người lạ: « Excusez-moi de vous… »"
+            },
+            "options": [
+              "déranger",
+              "répondre",
+              "regarder"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Excusez-moi de vous déranger — doors open.",
+              "vi": "Excusez-moi de vous déranger — mọi cánh cửa mở ra."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w27d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-tone-scale"
+      ],
+      "title": {
+        "en": "Grammar: the tone ladder",
+        "vi": "Ngữ pháp: chiếc thang giọng điệu"
+      },
+      "grammarTopic": {
+        "id": "g-tone-ladder",
+        "level": "b1",
+        "title": {
+          "en": "Order, advice or suggestion: reading the tone",
+          "vi": "Mệnh lệnh, lời khuyên hay gợi ý: đọc giọng điệu"
+        }
+      },
+      "steps": [
+        {
+          "id": "w27d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "From strong to soft",
+            "vi": "Từ mạnh đến dịu"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Tone",
+                  "vi": "Giọng điệu"
+                },
+                {
+                  "en": "Form",
+                  "vi": "Hình thức"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "order",
+                    "vi": "mệnh lệnh"
+                  },
+                  {
+                    "en": "imperative (week 11)",
+                    "vi": "mệnh lệnh thức (tuần 11)"
+                  },
+                  "Parlez à vos voisins !"
+                ],
+                [
+                  {
+                    "en": "strong advice",
+                    "vi": "lời khuyên mạnh"
+                  },
+                  "vous devez / il faut (week 20)",
+                  "Vous devez parler à vos voisins."
+                ],
+                [
+                  {
+                    "en": "gentle advice",
+                    "vi": "lời khuyên dịu"
+                  },
+                  "vous devriez",
+                  "Vous devriez parler à vos voisins."
+                ],
+                [
+                  {
+                    "en": "suggestion",
+                    "vi": "gợi ý"
+                  },
+                  "vous pourriez",
+                  "Vous pourriez parler du temps."
+                ],
+                [
+                  {
+                    "en": "a friend’s advice",
+                    "vi": "lời khuyên của bạn bè"
+                  },
+                  "à votre place, je + conditionnel",
+                  "À votre place, je préparerais une question."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Same idea, five temperatures. In an advice column, the conditionnel is everywhere: it advises without giving orders. When you read, the ending tells you the tone: devez = you must; devriez = you should, if you want.",
+                "vi": "Cùng một ý, năm nhiệt độ. Trong mục hỏi đáp, conditionnel có mặt khắp nơi: nó khuyên mà không ra lệnh. Khi đọc, cái đuôi cho bạn biết giọng điệu: devez = bạn phải; devriez = bạn nên, nếu bạn muốn."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w27d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "obligation",
+            "prompt": {
+              "en": "« Vous devriez sortir un peu. » — c’est…",
+              "vi": "« Vous devriez sortir un peu. » — đây là…"
+            },
+            "options": [
+              "an order",
+              "gentle advice",
+              "a dream"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "devriez = softened devoir.",
+              "vi": "devriez = devoir được làm dịu."
+            },
+            "optionsVi": [
+              "một mệnh lệnh",
+              "một lời khuyên dịu dàng",
+              "một giấc mơ"
+            ]
+          }
+        },
+        {
+          "id": "w27d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "obligation",
+            "prompt": {
+              "en": "La version la plus douce de « Fermez la fenêtre ! » :",
+              "vi": "Phiên bản dịu nhất của « Fermez la fenêtre ! »:"
+            },
+            "options": [
+              "Vous devez fermer la fenêtre.",
+              "Il faut fermer la fenêtre.",
+              "Vous pourriez fermer la fenêtre ?"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "pourriez + question = the softest.",
+              "vi": "pourriez + câu hỏi = dịu nhất."
+            }
+          }
+        },
+        {
+          "id": "w27d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "obligation",
+            "prompt": {
+              "en": "Complete with préparer: À votre place, je ___ ma question avant de sortir. (conditionnel)",
+              "vi": "Hoàn thành với préparer: À votre place, je ___ ma question avant de sortir. (conditionnel)"
+            },
+            "accepted": [
+              "préparerais"
+            ],
+            "explanation": {
+              "en": "à votre place + je + conditionnel: a friend’s advice.",
+              "vi": "à votre place + je + conditionnel: lời khuyên của một người bạn."
+            },
+            "frame": "À votre place, je ___ ma question avant de sortir."
+          }
+        },
+        {
+          "id": "w27d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "obligation",
+            "prompt": {
+              "en": "Which sentence is the STRONGEST?",
+              "vi": "Câu nào MẠNH nhất?"
+            },
+            "options": [
+              "Vous pourriez parler plus fort ?",
+              "Vous devriez parler plus fort.",
+              "Parlez plus fort !"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "The bare imperative sits at the top of the ladder.",
+              "vi": "Mệnh lệnh thức trần đứng đầu thang."
+            },
+            "optionsVi": [
+              "Vous pourriez parler plus fort ?",
+              "Vous devriez parler plus fort.",
+              "Parlez plus fort !"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w27d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 18,
+        "60": 24
+      },
+      "outcomes": [
+        "o-read-advice",
+        "o-tone-scale"
+      ],
+      "title": {
+        "en": "Reading: the readers’ letters",
+        "vi": "Đọc: thư bạn đọc"
+      },
+      "steps": [
+        {
+          "id": "w27d03-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "« Gênée devant mes voisins » — le courrier des lecteurs de Bonjour Matin",
+            "vi": "« Ngại trước hàng xóm » — mục thư bạn đọc của Bonjour Matin"
+          },
+          "words": 141,
+          "origin": "original",
+          "intro": {
+            "en": "The magazine Bonjour Matin answers its readers every week. First letter: a reader who hides behind her own door.",
+            "vi": "Tạp chí Bonjour Matin trả lời bạn đọc mỗi tuần. Lá thư đầu tiên: một bạn đọc trốn sau cánh cửa nhà mình."
+          },
+          "paras": [
+            "Bonjour ! J’habite en France depuis huit mois et je comprends bien le français maintenant. Mais avec mes voisins, je suis trop gênée pour parler. J’ai honte de mes erreurs, alors je dis seulement « bonjour » et je regarde mes chaussures. Pourtant, mes voisins sont gentils. Qu’est-ce que je devrais faire ? — Paula, 31 ans, Lyon",
+            "Chère Paula,",
+            "Tout le monde fait des erreurs — même les Français ! Vous devriez commencer petit : une petite question chaque jour. Vous pourriez parler du temps : en France, la pluie et le soleil ouvrent toutes les conversations. À votre place, je {{préparerais|a-preparerais}} ma question avant de sortir — et je n’oublierais pas le sourire.",
+            "Un jour, un voisin vous posera une question — et là, vous serez prête. La confiance viendrait vite, une petite question après l’autre. Et rappelez-vous : une erreur ne dérange personne. Le silence, si."
+          ],
+          "annotations": {
+            "a-preparerais": {
+              "fr": "je préparerais",
+              "en": "I would prepare (the columnist’s advice, in the conditionnel)",
+              "vi": "tôi sẽ chuẩn bị (lời khuyên của người phụ trách mục, ở conditionnel)",
+              "note": null
+            },
+            "a-prete": {
+              "fr": "prêt / prête",
+              "en": "ready",
+              "vi": "sẵn sàng",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w27d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "polite-phrases",
+            "prompt": {
+              "en": "What is Paula’s problem?",
+              "vi": "Vấn đề của Paula là gì?"
+            },
+            "options": [
+              "Her neighbours are unfriendly",
+              "She is too embarrassed to speak to her neighbours",
+              "She does not understand French"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "trop gênée pour parler… j’ai honte de mes erreurs.",
+              "vi": "trop gênée pour parler… j’ai honte de mes erreurs."
+            },
+            "optionsVi": [
+              "Hàng xóm không thân thiện",
+              "Cô ấy quá ngại để nói chuyện với hàng xóm",
+              "Cô ấy không hiểu tiếng Pháp"
+            ]
+          }
+        },
+        {
+          "id": "w27d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "polite-phrases",
+            "prompt": {
+              "en": "What topic does the magazine suggest for a first conversation?",
+              "vi": "Tạp chí gợi ý chủ đề gì cho cuộc trò chuyện đầu tiên?"
+            },
+            "options": [
+              "Work",
+              "The weather",
+              "Food"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "la pluie et le soleil ouvrent toutes les conversations.",
+              "vi": "la pluie et le soleil ouvrent toutes les conversations."
+            },
+            "optionsVi": [
+              "Công việc",
+              "Thời tiết",
+              "Đồ ăn"
+            ]
+          }
+        },
+        {
+          "id": "w27d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "obligation",
+            "prompt": {
+              "en": "« À votre place, je préparerais ma question » — the tone is…",
+              "vi": "« À votre place, je préparerais ma question » — giọng điệu là…"
+            },
+            "options": [
+              "an order",
+              "a friend’s gentle advice",
+              "a complaint"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "à votre place + conditionnel: advice from beside you, not above you.",
+              "vi": "à votre place + conditionnel: lời khuyên từ bên cạnh, không phải từ trên cao."
+            },
+            "optionsVi": [
+              "một mệnh lệnh",
+              "lời khuyên dịu dàng của một người bạn",
+              "một lời than phiền"
+            ]
+          }
+        },
+        {
+          "id": "w27d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "polite-phrases",
+            "prompt": {
+              "en": "« Une erreur ne dérange personne. Le silence, si. » means…",
+              "vi": "« Une erreur ne dérange personne. Le silence, si. » nghĩa là…"
+            },
+            "options": [
+              "Mistakes bother everyone",
+              "Silence is golden",
+              "Mistakes are fine — staying silent is the real problem"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "si contradicts the negative (week 7): silence DOES bother.",
+              "vi": "si phản bác câu phủ định (tuần 7): sự im lặng THÌ CÓ làm phiền."
+            },
+            "optionsVi": [
+              "Lỗi sai làm phiền mọi người",
+              "Im lặng là vàng",
+              "Lỗi sai không sao — im lặng mới là vấn đề thật"
+            ]
+          }
+        },
+        {
+          "id": "w27d03-r-text2",
+          "kind": "reading",
+          "heading": {
+            "en": "« Mon amie est toujours en retard »",
+            "vi": "« Bạn tôi lúc nào cũng trễ »"
+          },
+          "words": 125,
+          "origin": "original",
+          "intro": {
+            "en": "Second letter: a very punctual reader, a very late friend. Watch the conditionals in the reply.",
+            "vi": "Lá thư thứ hai: một bạn đọc rất đúng giờ, một người bạn rất hay trễ. Hãy để ý các conditionnel trong câu trả lời."
+          },
+          "paras": [
+            "Bonjour ! Mon amie est merveilleuse, mais elle arrive toujours trente minutes en retard. La semaine dernière, je l’ai attendue une heure devant le cinéma — nous avons raté le début du film. Je ne voudrais pas la perdre, mais je commence à être fatiguée. — Nora, 24 ans, Villeurbanne",
+            "Chère Nora,",
+            "D’abord, vous devriez parler franchement avec elle : elle ne sait peut-être pas que cela vous dérange. Ensuite, un petit secret : vous pourriez donner rendez-vous quinze minutes plus tôt — un mensonge utile que beaucoup d’amis utilisent ! À votre place, je choisirais aussi des lieux agréables pour attendre : un café plutôt qu’une rue froide.",
+            "Et pour le cinéma ? Les billets, c’est elle qui devrait les acheter — la prochaine fois, elle arriverait peut-être la première !"
+          ],
+          "annotations": {
+            "a-utile": {
+              "fr": "utile",
+              "en": "useful",
+              "vi": "hữu ích",
+              "note": null
+            },
+            "a-sait": {
+              "fr": "elle ne sait pas",
+              "en": "she doesn’t know",
+              "vi": "cô ấy không biết",
+              "note": {
+                "en": "From savoir — you will study this verb properly later; read it as “to know”.",
+                "vi": "Từ savoir — bạn sẽ học kỹ động từ này sau; tạm hiểu là “biết”."
+              }
+            }
+          }
+        },
+        {
+          "id": "w27d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "polite-phrases",
+            "prompt": {
+              "en": "What happened last week?",
+              "vi": "Tuần trước đã xảy ra chuyện gì?"
+            },
+            "options": [
+              "They missed the start of a film",
+              "Her friend forgot her birthday",
+              "They argued at a café"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "nous avons raté le début du film (rater, week 13).",
+              "vi": "nous avons raté le début du film (rater, tuần 13)."
+            },
+            "optionsVi": [
+              "Họ lỡ đoạn đầu bộ phim",
+              "Bạn cô ấy quên sinh nhật",
+              "Họ cãi nhau ở quán cà phê"
+            ]
+          }
+        },
+        {
+          "id": "w27d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "obligation",
+            "prompt": {
+              "en": "What is the magazine’s “useful lie”?",
+              "vi": "“Lời nói dối hữu ích” của tạp chí là gì?"
+            },
+            "options": [
+              "Saying the film starts later",
+              "Giving a meeting time fifteen minutes early",
+              "Pretending to be late too"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "donner rendez-vous quinze minutes plus tôt.",
+              "vi": "donner rendez-vous quinze minutes plus tôt."
+            },
+            "optionsVi": [
+              "Nói phim bắt đầu muộn hơn",
+              "Hẹn sớm hơn mười lăm phút",
+              "Giả vờ cũng đến trễ"
+            ]
+          }
+        },
+        {
+          "id": "w27d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "obligation",
+            "prompt": {
+              "en": "Count the advice tools in the reply to Nora: devriez, pourriez, à votre place…",
+              "vi": "Đếm các công cụ khuyên trong thư trả lời Nora: devriez, pourriez, à votre place…"
+            },
+            "options": [
+              "One tool, repeated",
+              "Three different tools",
+              "No advice at all"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "vous devriez…, vous pourriez…, à votre place je choisirais — the full ladder.",
+              "vi": "vous devriez…, vous pourriez…, à votre place je choisirais — cả chiếc thang."
+            },
+            "optionsVi": [
+              "Một công cụ, lặp lại",
+              "Ba công cụ khác nhau",
+              "Không có lời khuyên nào"
+            ]
+          }
+        },
+        {
+          "id": "w27d03-r-q8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "polite-phrases",
+            "prompt": {
+              "en": "« Je ne voudrais pas la perdre » — Nora uses the conditionnel because…",
+              "vi": "« Je ne voudrais pas la perdre » — Nora dùng conditionnel vì…"
+            },
+            "options": [
+              "she is giving an order",
+              "it softens a delicate feeling",
+              "it is about the future"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "je ne voudrais pas = softer than je ne veux pas.",
+              "vi": "je ne voudrais pas = dịu hơn je ne veux pas."
+            },
+            "optionsVi": [
+              "cô ấy đang ra lệnh",
+              "nó làm dịu một cảm xúc tế nhị",
+              "nó nói về tương lai"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w27d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-read-advice"
+      ],
+      "title": {
+        "en": "Writing: your letter to the column",
+        "vi": "Viết: lá thư của bạn gửi mục hỏi đáp"
+      },
+      "steps": [
+        {
+          "id": "w27d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write YOUR letter to the courrier des lecteurs (40–60 words): a real small problem, how you feel (gêné, honte, peur…), and the question « Qu’est-ce que je devrais faire ? »",
+            "vi": "Viết lá thư CỦA BẠN gửi mục thư bạn đọc (40–60 từ): một vấn đề nhỏ có thật, cảm xúc của bạn (gêné, honte, peur…), và câu hỏi « Qu’est-ce que je devrais faire ? »"
+          },
+          "model": "Bonjour ! J’apprends le français depuis six mois. En classe, tout va bien, mais au téléphone, j’ai peur : je ne comprends pas tout, et je suis gêné. Alors je n’ose pas téléphoner — même pour réserver une table ! Qu’est-ce que je devrais faire ? — Un lecteur de Lyon",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])devrais(?![a-zà-ÿœ])",
+              "label": {
+                "en": "The question « je devrais ».",
+                "vi": "Đã có câu hỏi « je devrais »."
+              },
+              "miss": {
+                "en": "End with: Qu’est-ce que je devrais faire ?",
+                "vi": "Kết thúc bằng: Qu’est-ce que je devrais faire ?"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(gêné|gênée|honte|peur|confiance)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A feeling.",
+                "vi": "Đã có cảm xúc."
+              },
+              "miss": {
+                "en": "Say how you feel: je suis gêné(e), j’ai honte…",
+                "vi": "Nói cảm xúc của bạn: je suis gêné(e), j’ai honte…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "A small, real problem.",
+              "vi": "Một vấn đề nhỏ, có thật."
+            },
+            {
+              "en": "40 to 60 words.",
+              "vi": "Từ 40 đến 60 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w27d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-tone-scale"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w27d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "obligation",
+            "prompt": {
+              "en": "Un ami (pas un patron !) te dit :",
+              "vi": "Một người bạn (không phải ông chủ!) nói với bạn:"
+            },
+            "options": [
+              "Tu dois finir ce soir.",
+              "Finis ce soir !",
+              "À ta place, je finirais ce soir."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "The friend’s tool: à ta place + conditionnel.",
+              "vi": "Công cụ của bạn bè: à ta place + conditionnel."
+            }
+          }
+        },
+        {
+          "id": "w27d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "obligation",
+            "prompt": {
+              "en": "Complete with devoir: Vous ___ parler franchement avec elle. (conditionnel)",
+              "vi": "Hoàn thành với devoir: Vous ___ parler franchement avec elle. (conditionnel)"
+            },
+            "accepted": [
+              "devriez"
+            ],
+            "explanation": {
+              "en": "vous devrez → vous devriez.",
+              "vi": "vous devrez → vous devriez."
+            },
+            "frame": "Vous ___ parler franchement avec elle."
+          }
+        },
+        {
+          "id": "w27d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "polite-phrases",
+            "prompt": {
+              "en": "Après une erreur en public, on peut avoir…",
+              "vi": "Sau một lỗi sai trước mọi người, ta có thể cảm thấy…"
+            },
+            "options": [
+              "honte",
+              "confiance",
+              "liberté"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "avoir honte — but remember: une erreur ne dérange personne !",
+              "vi": "avoir honte — nhưng hãy nhớ: une erreur ne dérange personne!"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

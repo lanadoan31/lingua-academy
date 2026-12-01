@@ -1,0 +1,943 @@
+{
+  "id": "fr-b1-w27-d04",
+  "language": "fr",
+  "level": "b1",
+  "week": 27,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "son offre (offre untaught) → ce travail in the model reply. Answer positions rebalanced from 67%. à louer / à vendre glossed as the small-ad formula; le mien annotated as not-yet-taught. Omar–Minh meeting pays off the week-24 promise; Omar's facts (restaurant job, Rabat, the dream) match his file."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "The advice toolbox: Omar’s big dream",
+    "vi": "Hộp công cụ lời khuyên: giấc mơ lớn của Omar"
+  },
+  "prerequisites": [
+    "fr-b1-w27-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-advice-tools",
+      "en": "Give advice five ways: tu devrais, tu pourrais, il faudrait, je te conseille de, à ta place je + conditionnel.",
+      "vi": "Khuyên theo năm cách: tu devrais, tu pourrais, il faudrait, je te conseille de, à ta place je + conditionnel."
+    },
+    {
+      "id": "o-advice-reply",
+      "en": "Write a warm reply to a friend asking for advice: react, advise, warn (sinon), encourage.",
+      "vi": "Viết thư trả lời ấm áp cho một người bạn xin lời khuyên: phản hồi, khuyên, cảnh báo (sinon), động viên."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-patron",
+      "fr": "patron / patronne",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "patrons",
+      "ipa": "pa.tʁɔ̃",
+      "en": "boss, owner",
+      "vi": "ông chủ / bà chủ",
+      "ex": {
+        "fr": "Omar voudrait parler avec son patron.",
+        "en": "Omar would like to talk with his boss.",
+        "vi": "Omar muốn nói chuyện với ông chủ của mình."
+      },
+      "note": {
+        "en": "Feminine: la patronne [pa.tʁɔn].",
+        "vi": "Giống cái: la patronne [pa.tʁɔn]."
+      }
+    },
+    {
+      "id": "v-economiser",
+      "fr": "économiser",
+      "pos": "verb",
+      "ipa": "e.kɔ.nɔ.mi.ze",
+      "en": "to save (money)",
+      "vi": "tiết kiệm (tiền)",
+      "ex": {
+        "fr": "Il économise cinquante euros chaque mois.",
+        "en": "He saves fifty euros every month.",
+        "vi": "Anh ấy tiết kiệm năm mươi euro mỗi tháng."
+      },
+      "note": null
+    },
+    {
+      "id": "v-prudent",
+      "fr": "prudent / prudente",
+      "pos": "adjective",
+      "ipa": "pʁy.dɑ̃",
+      "en": "careful, cautious",
+      "vi": "thận trọng",
+      "ex": {
+        "fr": "Sois prudent : garde ton travail pour le moment.",
+        "en": "Be careful: keep your job for now.",
+        "vi": "Hãy thận trọng: tạm thời cứ giữ công việc của bạn."
+      },
+      "note": {
+        "en": "Feminine prudente [pʁy.dɑ̃t].",
+        "vi": "Giống cái prudente [pʁy.dɑ̃t]."
+      }
+    },
+    {
+      "id": "v-etape",
+      "fr": "étape",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "étapes",
+      "ipa": "e.tap",
+      "en": "step, stage",
+      "vi": "bước, chặng",
+      "ex": {
+        "fr": "La première étape ? Parler avec son patron.",
+        "en": "The first step? Talking with his boss.",
+        "vi": "Bước đầu tiên ư? Nói chuyện với ông chủ."
+      },
+      "note": {
+        "en": "une étape après l’autre = one step at a time.",
+        "vi": "une étape après l’autre = từng bước một."
+      }
+    },
+    {
+      "id": "v-courage",
+      "fr": "courage",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "courages",
+      "ipa": "ku.ʁaʒ",
+      "en": "courage",
+      "vi": "can đảm, dũng khí",
+      "ex": {
+        "fr": "Bon courage pour ton projet !",
+        "en": "Good luck with your project!",
+        "vi": "Chúc bạn vững vàng với dự định của mình!"
+      },
+      "note": {
+        "en": "Bon courage ! = the French cheer for any hard task.",
+        "vi": "Bon courage ! = lời cổ vũ kiểu Pháp cho mọi việc khó."
+      }
+    },
+    {
+      "id": "v-decision",
+      "fr": "décision",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "décisions",
+      "ipa": "de.si.zjɔ̃",
+      "en": "decision",
+      "vi": "quyết định",
+      "ex": {
+        "fr": "C’est une grande décision — prends ton temps.",
+        "en": "It’s a big decision — take your time.",
+        "vi": "Đó là một quyết định lớn — cứ từ từ."
+      },
+      "note": {
+        "en": "prendre une décision = to make a decision (from décider, week 22).",
+        "vi": "prendre une décision = đưa ra quyết định (từ décider, tuần 22)."
+      }
+    },
+    {
+      "id": "v-louer",
+      "fr": "louer",
+      "pos": "verb",
+      "ipa": "lwe",
+      "en": "to rent",
+      "vi": "thuê",
+      "ex": {
+        "fr": "Louer un restaurant coûte cher à Lyon.",
+        "en": "Renting a restaurant is expensive in Lyon.",
+        "vi": "Thuê một nhà hàng ở Lyon thì đắt đỏ."
+      },
+      "note": {
+        "en": "What you pay is le loyer (week 18).",
+        "vi": "Số tiền phải trả là le loyer (tuần 18)."
+      }
+    },
+    {
+      "id": "v-sinon",
+      "fr": "sinon",
+      "pos": "conjunction",
+      "ipa": "si.nɔ̃",
+      "en": "otherwise, or else",
+      "vi": "nếu không thì",
+      "ex": {
+        "fr": "Pars maintenant, sinon tu vas être en retard !",
+        "en": "Leave now, or else you’ll be late!",
+        "vi": "Đi ngay đi, nếu không bạn sẽ trễ đấy!"
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w27d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-advice-tools"
+      ],
+      "title": {
+        "en": "New words: the project kit",
+        "vi": "Từ mới: bộ đồ nghề cho dự định"
+      },
+      "words": [
+        "v-patron",
+        "v-economiser",
+        "v-prudent",
+        "v-etape",
+        "v-courage",
+        "v-decision",
+        "v-louer",
+        "v-sinon"
+      ],
+      "steps": [
+        {
+          "id": "w27d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "obligation",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le patron",
+                {
+                  "en": "the boss",
+                  "vi": "ông chủ"
+                }
+              ],
+              [
+                "économiser",
+                {
+                  "en": "to save money",
+                  "vi": "tiết kiệm"
+                }
+              ],
+              [
+                "prudent",
+                {
+                  "en": "careful",
+                  "vi": "thận trọng"
+                }
+              ],
+              [
+                "l’étape",
+                {
+                  "en": "the step",
+                  "vi": "bước, chặng"
+                }
+              ],
+              [
+                "la décision",
+                {
+                  "en": "the decision",
+                  "vi": "quyết định"
+                }
+              ],
+              [
+                "louer",
+                {
+                  "en": "to rent",
+                  "vi": "thuê"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w27d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "obligation",
+            "prompt": {
+              "en": "Avant un grand projet, il est… de garder son travail.",
+              "vi": "Trước một dự định lớn, giữ công việc hiện tại là điều…"
+            },
+            "options": [
+              "prudent",
+              "imaginaire",
+              "gêné"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "prudent = careful — the friend of big dreams.",
+              "vi": "prudent = thận trọng — người bạn của những giấc mơ lớn."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w27d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 13,
+        "60": 17
+      },
+      "outcomes": [
+        "o-advice-tools"
+      ],
+      "title": {
+        "en": "Grammar: five ways to say “you should”",
+        "vi": "Ngữ pháp: năm cách nói “bạn nên”"
+      },
+      "grammarTopic": {
+        "id": "g-advice-toolbox",
+        "level": "b1",
+        "title": {
+          "en": "The advice toolbox in the conditionnel",
+          "vi": "Hộp công cụ lời khuyên với conditionnel"
+        }
+      },
+      "steps": [
+        {
+          "id": "w27d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Pick your tool",
+            "vi": "Chọn công cụ của bạn"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "In week 20 you learned strong advice: il faut, tu dois, the imperative. Today, the gentle versions — the ones friends actually use.",
+                "vi": "Ở tuần 20 bạn đã học lời khuyên mạnh: il faut, tu dois, mệnh lệnh thức. Hôm nay là các phiên bản dịu dàng — thứ bạn bè thật sự dùng."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Tool",
+                  "vi": "Công cụ"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                },
+                {
+                  "en": "Feel",
+                  "vi": "Cảm giác"
+                }
+              ],
+              "rows": [
+                [
+                  "tu devrais / vous devriez + infinitif",
+                  "Tu devrais parler avec ton patron.",
+                  {
+                    "en": "gentle advice",
+                    "vi": "lời khuyên dịu"
+                  }
+                ],
+                [
+                  "tu pourrais / vous pourriez + infinitif",
+                  "Tu pourrais économiser un peu chaque mois.",
+                  {
+                    "en": "a possibility, an idea",
+                    "vi": "một khả năng, một ý tưởng"
+                  }
+                ],
+                [
+                  "il faudrait + infinitif",
+                  "Il faudrait être prudent.",
+                  {
+                    "en": "general, soft il faut",
+                    "vi": "il faut phiên bản mềm, chung chung"
+                  }
+                ],
+                [
+                  "je te conseille de + infinitif (week 20)",
+                  "Je te conseille de prendre ton temps.",
+                  {
+                    "en": "direct but kind",
+                    "vi": "thẳng mà vẫn tử tế"
+                  }
+                ],
+                [
+                  "à ta place, je + conditionnel",
+                  "À ta place, je demanderais les prix.",
+                  {
+                    "en": "“if I were you”",
+                    "vi": "“nếu tôi là bạn”"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Tu devrais vas voir ton patron.",
+                  "Tu devrais aller voir ton patron.",
+                  {
+                    "en": "After devrais: the infinitive, always.",
+                    "vi": "Sau devrais: luôn là động từ nguyên mẫu."
+                  }
+                ],
+                [
+                  "À ta place, je prends mon temps.",
+                  "À ta place, je prendrais mon temps.",
+                  {
+                    "en": "à ta place opens an imagined world → conditionnel.",
+                    "vi": "à ta place mở ra một thế giới tưởng tượng → conditionnel."
+                  }
+                ],
+                [
+                  "Tu devais parler avec elle. (advice)",
+                  "Tu devrais parler avec elle.",
+                  {
+                    "en": "devais = imparfait (past); the advice form keeps the r: devrais.",
+                    "vi": "devais = imparfait (quá khứ); dạng lời khuyên giữ chữ r: devrais."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w27d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "obligation",
+            "prompt": {
+              "en": "Conseil doux : « Tu … parler avec ta patronne. »",
+              "vi": "Lời khuyên dịu: « Tu … parler avec ta patronne. »"
+            },
+            "options": [
+              "devais",
+              "devrais",
+              "dois"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "devrais — the r makes it advice, not past.",
+              "vi": "devrais — chữ r biến nó thành lời khuyên, không phải quá khứ."
+            }
+          }
+        },
+        {
+          "id": "w27d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "obligation",
+            "prompt": {
+              "en": "Complete with demander: À ta place, je ___ d’abord les prix. (conditionnel)",
+              "vi": "Hoàn thành với demander: À ta place, je ___ d’abord les prix. (conditionnel)"
+            },
+            "accepted": [
+              "demanderais"
+            ],
+            "explanation": {
+              "en": "à ta place + je + conditionnel.",
+              "vi": "à ta place + je + conditionnel."
+            },
+            "frame": "À ta place, je ___ d’abord les prix."
+          }
+        },
+        {
+          "id": "w27d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "obligation",
+            "prompt": {
+              "en": "Quelle phrase est correcte ?",
+              "vi": "Câu nào đúng?"
+            },
+            "options": [
+              "Tu devrais vas au marché.",
+              "Tu devrais allé au marché.",
+              "Tu devrais aller au marché."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "devrais + infinitive: aller.",
+              "vi": "devrais + nguyên mẫu: aller."
+            }
+          }
+        },
+        {
+          "id": "w27d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "obligation",
+            "prompt": {
+              "en": "Complete with falloir: Il ___ être prudent avec ce loyer. (conditionnel)",
+              "vi": "Hoàn thành với falloir: Il ___ être prudent avec ce loyer. (conditionnel)"
+            },
+            "accepted": [
+              "faudrait"
+            ],
+            "explanation": {
+              "en": "il faut → il faudrait: the soft version.",
+              "vi": "il faut → il faudrait: phiên bản mềm."
+            },
+            "frame": "Il ___ être prudent avec ce loyer."
+          }
+        },
+        {
+          "id": "w27d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "obligation",
+            "prompt": {
+              "en": "« Je te conseille … prendre ton temps. »",
+              "vi": "« Je te conseille … prendre ton temps. »"
+            },
+            "options": [
+              "à",
+              "de",
+              "pour"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "conseiller DE + infinitive (week 20).",
+              "vi": "conseiller DE + nguyên mẫu (tuần 20)."
+            }
+          }
+        },
+        {
+          "id": "w27d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "obligation",
+            "prompt": {
+              "en": "Put the words in order: “You could save a little every month.”",
+              "vi": "Sắp xếp các từ: “Bạn có thể tiết kiệm một chút mỗi tháng.”"
+            },
+            "tokens": [
+              "économiser",
+              "Tu",
+              "chaque",
+              "un",
+              "pourrais",
+              "mois",
+              "peu"
+            ],
+            "answer": [
+              "Tu",
+              "pourrais",
+              "économiser",
+              "un",
+              "peu",
+              "chaque",
+              "mois"
+            ],
+            "explanation": {
+              "en": "pourrais + infinitive: the idea tool.",
+              "vi": "pourrais + nguyên mẫu: công cụ gợi ý."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w27d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-advice-reply"
+      ],
+      "title": {
+        "en": "Reading: Omar’s message",
+        "vi": "Đọc: tin nhắn của Omar"
+      },
+      "steps": [
+        {
+          "id": "w27d04-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "Le message d’Omar (jeudi soir)",
+            "vi": "Tin nhắn của Omar (tối thứ năm)"
+          },
+          "words": 107,
+          "origin": "original",
+          "intro": {
+            "en": "Thursday 29 April. At the exchange evening, Linh finally introduced Omar to Minh — two restaurant dreams at one table. Later that night, Omar writes to them both.",
+            "vi": "Thứ năm, ngày 29 tháng tư. Ở buổi trao đổi ngôn ngữ, Linh cuối cùng đã giới thiệu Omar với Minh — hai giấc mơ nhà hàng ở cùng một bàn. Đêm đó, Omar nhắn cho cả hai."
+          },
+          "paras": [
+            "Chers Linh et Minh, merci pour cette soirée !",
+            "Minh, ton rêve de café près de la mer est très beau — et tu as compris le mien. Voilà ma question. Mon patron veut me donner plus d’heures au restaurant : plus de travail, plus d’argent. Mais mon rêve, c’est MA cuisine : les plats de ma mère, comme à Rabat.",
+            "Un petit restaurant est à louer dans mon quartier, pas cher. Alors, qu’est-ce que vous feriez ? Est-ce que je devrais dire non à mon patron ? Est-ce que je devrais louer tout de suite ?",
+            "J’ai besoin de vos conseils — et d’un peu de courage.",
+            "Omar"
+          ],
+          "annotations": {
+            "a-le-mien": {
+              "fr": "le mien",
+              "en": "mine (= my dream)",
+              "vi": "cái của tôi (= giấc mơ của tôi)",
+              "note": {
+                "en": "A possessive pronoun — you will study these later; here, just read it.",
+                "vi": "Đại từ sở hữu — bạn sẽ học sau; ở đây chỉ cần hiểu khi đọc."
+              }
+            },
+            "a-a-louer": {
+              "fr": "à louer",
+              "en": "for rent",
+              "vi": "cho thuê",
+              "note": {
+                "en": "The little ad formula: à louer, à vendre.",
+                "vi": "Công thức rao vặt: à louer (cho thuê), à vendre (cần bán)."
+              }
+            }
+          }
+        },
+        {
+          "id": "w27d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "obligation",
+            "prompt": {
+              "en": "What does Omar’s boss offer?",
+              "vi": "Ông chủ của Omar đề nghị gì?"
+            },
+            "options": [
+              "A holiday",
+              "More hours and more money",
+              "A new restaurant"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "plus d’heures… plus de travail, plus d’argent.",
+              "vi": "plus d’heures… plus de travail, plus d’argent."
+            },
+            "optionsVi": [
+              "Một kỳ nghỉ",
+              "Thêm giờ làm và thêm tiền",
+              "Một nhà hàng mới"
+            ]
+          }
+        },
+        {
+          "id": "w27d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "obligation",
+            "prompt": {
+              "en": "What makes the decision urgent?",
+              "vi": "Điều gì khiến quyết định trở nên gấp?"
+            },
+            "options": [
+              "A small restaurant is for rent in his neighbourhood",
+              "His boss is angry",
+              "His mother is arriving"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Un petit restaurant est à louer dans son quartier.",
+              "vi": "Un petit restaurant est à louer dans son quartier."
+            },
+            "optionsVi": [
+              "Một nhà hàng nhỏ đang cho thuê trong khu phố",
+              "Ông chủ đang giận",
+              "Mẹ anh ấy sắp đến"
+            ]
+          }
+        },
+        {
+          "id": "w27d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "obligation",
+            "prompt": {
+              "en": "« Qu’est-ce que vous feriez ? » — Omar asks…",
+              "vi": "« Qu’est-ce que vous feriez ? » — Omar hỏi…"
+            },
+            "options": [
+              "what they did yesterday",
+              "what they will do in June",
+              "what they would do in his place"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "feriez: the conditionnel invites them into his situation.",
+              "vi": "feriez: conditionnel mời họ bước vào tình huống của anh ấy."
+            },
+            "optionsVi": [
+              "họ đã làm gì hôm qua",
+              "họ sẽ làm gì vào tháng sáu",
+              "họ sẽ làm gì nếu ở vị trí anh ấy"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w27d04-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 12,
+        "60": 17
+      },
+      "outcomes": [
+        "o-advice-reply"
+      ],
+      "title": {
+        "en": "Writing: your reply to Omar",
+        "vi": "Viết: thư trả lời Omar của bạn"
+      },
+      "steps": [
+        {
+          "id": "w27d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan your reply",
+            "vi": "Lập dàn ý thư trả lời"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Step",
+                  "vi": "Bước"
+                },
+                {
+                  "en": "Language",
+                  "vi": "Ngôn ngữ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "1. React to the dream",
+                    "vi": "1. Phản hồi về giấc mơ"
+                  },
+                  "Quelle belle idée ! · Ton rêve est très beau."
+                ],
+                [
+                  {
+                    "en": "2. Three pieces of advice, three different tools",
+                    "vi": "2. Ba lời khuyên, ba công cụ khác nhau"
+                  },
+                  "tu devrais… · tu pourrais… · il faudrait… · à ta place, je…"
+                ],
+                [
+                  {
+                    "en": "3. One warning",
+                    "vi": "3. Một lời cảnh báo"
+                  },
+                  "sinon, …"
+                ],
+                [
+                  {
+                    "en": "4. Encourage",
+                    "vi": "4. Động viên"
+                  },
+                  "Bon courage ! · Une étape après l’autre."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w27d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Answer Omar (60–80 words): react to his dream, give three pieces of advice using three DIFFERENT tools, add one warning with sinon, and encourage him.",
+            "vi": "Trả lời Omar (60–80 từ): phản hồi về giấc mơ, cho ba lời khuyên bằng ba công cụ KHÁC NHAU, thêm một cảnh báo với sinon, và động viên anh ấy."
+          },
+          "model": "Cher Omar, quelle belle idée — et quelle grande décision ! D’abord, tu ne devrais pas dire non à ton patron tout de suite : ce travail paie le loyer. Ensuite, tu pourrais économiser pendant six mois et visiter ce petit restaurant avec nous. À ta place, je demanderais aussi tous les prix ; sinon, les premiers mois seraient trop difficiles. Une étape après l’autre — bon courage, Omar !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(devrais|devriez|pourrais|pourriez|faudrait)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "An advice tool in the conditionnel.",
+                "vi": "Đã có công cụ khuyên ở conditionnel."
+              },
+              "miss": {
+                "en": "Use: tu devrais…, tu pourrais…, il faudrait…",
+                "vi": "Dùng: tu devrais…, tu pourrais…, il faudrait…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(à ta place|à votre place|je te conseille|je vous conseille)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A friend’s tool.",
+                "vi": "Đã có công cụ của bạn bè."
+              },
+              "miss": {
+                "en": "Add: à ta place, je… or je te conseille de…",
+                "vi": "Thêm: à ta place, je… hoặc je te conseille de…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])sinon(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A warning with sinon.",
+                "vi": "Đã có cảnh báo với sinon."
+              },
+              "miss": {
+                "en": "Warn him: …, sinon les premiers mois seraient difficiles.",
+                "vi": "Cảnh báo: …, sinon les premiers mois seraient difficiles."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(courage|étape)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "Encouragement.",
+                "vi": "Đã có lời động viên."
+              },
+              "miss": {
+                "en": "Close warmly: bon courage ! Une étape après l’autre.",
+                "vi": "Kết thúc ấm áp: bon courage! Une étape après l’autre."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Three different advice tools.",
+              "vi": "Ba công cụ khuyên khác nhau."
+            },
+            {
+              "en": "One sinon warning, one encouragement.",
+              "vi": "Một cảnh báo sinon, một lời động viên."
+            },
+            {
+              "en": "60 to 80 words.",
+              "vi": "Từ 60 đến 80 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w27d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-advice-tools"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w27d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "obligation",
+            "prompt": {
+              "en": "Note le rendez-vous, … tu vas l’oublier !",
+              "vi": "Note le rendez-vous, … tu vas l’oublier !"
+            },
+            "options": [
+              "sinon",
+              "pourtant",
+              "ensuite"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "sinon = otherwise.",
+              "vi": "sinon = nếu không thì."
+            }
+          }
+        },
+        {
+          "id": "w27d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "obligation",
+            "prompt": {
+              "en": "Complete with pouvoir: Tu ___ parler de ton projet à Karim — il connaît les cafés ! (conditionnel)",
+              "vi": "Hoàn thành với pouvoir: Tu ___ parler de ton projet à Karim — il connaît les cafés ! (conditionnel)"
+            },
+            "accepted": [
+              "pourrais"
+            ],
+            "explanation": {
+              "en": "tu pourras → tu pourrais: the idea tool.",
+              "vi": "tu pourras → tu pourrais: công cụ gợi ý."
+            },
+            "frame": "Tu ___ parler de ton projet à Karim — il connaît les cafés !"
+          }
+        },
+        {
+          "id": "w27d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "conditionnel",
+            "prompt": {
+              "en": "Review from day 1: Dans un monde idéal, mon patron, ce … moi !",
+              "vi": "Ôn ngày 1: Dans un monde idéal, mon patron, ce … moi !"
+            },
+            "options": [
+              "sera",
+              "serait",
+              "était"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The dream ending — like Karim at the radio.",
+              "vi": "Cái đuôi giấc mơ — như Karim trên đài."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

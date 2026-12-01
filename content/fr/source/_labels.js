@@ -108,6 +108,7 @@ module.exports = {
     relatives: L('Relative pronouns (qui, que, où)', 'Đại từ quan hệ (qui, que, où)'),
     connectors: L('Linking words', 'Từ nối'),
     conversation: L('Managing a conversation', 'Điều khiển cuộc trò chuyện'),
+    conditionnel: L('The conditional (conditionnel)', 'Thức điều kiện (conditionnel)'),
   },
   pos: {
     determiner: L('determiner', 'từ hạn định'), verb: L('verb', 'động từ'), pronoun: L('pronoun', 'đại từ'),

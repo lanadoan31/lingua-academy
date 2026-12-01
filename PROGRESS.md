@@ -4,12 +4,20 @@
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (471 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (3491 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–26 authored and AI-reviewed (A1 and A2 complete, B1 in progress) — 156 of 312 sessions, 3108 graded exercises, 1104 words, 156 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-12-01, after Week 26):** unit 22/22; content QA 156 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 156 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 27 — advice and hypothetical situations: the conditionnel présent (politeness, recommendations). Then Week 28 (si clauses + four-week checkpoint 25–28), 29 (y / en), 30 (indirect speech), 31 (subjonctif intro), 32 (media + checkpoint).
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (481 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (3625 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–27 authored and AI-reviewed (A1 and A2 complete, B1 in progress) — 162 of 312 sessions, 3220 graded exercises, 1139 words, 162 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-12-01, after Week 27):** unit 22/22; content QA 162 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 162 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 28 — conditions and consequences: basic si clauses, plus the four-week checkpoint covering weeks 25–28. Then 29 (y / en), 30 (indirect speech), 31 (subjonctif intro), 32 (media + checkpoint).
 
 ## History (newest first)
+
+## 2026-12-01 — Week 27 complete (Advice and hypothetical situations: the conditionnel présent)
+
+Done
+- Six sessions on the conditionnel présent, from « je voudrais » outwards: formation (futur stem + imparfait endings) with politeness and dreams, taught through the class’s conditional dream round (Minh’s seaside café, Anna’s no-Mondays wish, Linh hoping to win the contest); hearing futur vs conditionnel on reliable il/ils contrasts (sera/serait, feront/feraient) with an honest note on the je merger, around the radio game « Trois questions pour rêver » (Léa would take Max and a knife to the island and open a house for old dogs; Karim would buy his café — « le patron, ce serait moi »); reading an advice column (le courrier des lecteurs of Bonjour Matin) with the tone ladder from order to à votre place; the five-tool advice toolbox (devrais, pourrais, il faudrait, je te conseille de, à ta place + conditionnel) and the writing task answering Omar — who met Minh at last on Thursday 29 April and asked whether to leave his job for a restaurant for rent; polite requests and suggestions (tu pourrais ?, est-ce que je pourrais ?, on pourrait) around Bastien’s Grenoble voicemail — the group counters his July idea with Saturday 26 June, before Linh’s 5 July flight to Hanoi; weekly review on Saturday 1 May with the muguet of the fête du Travail (it porte bonheur — results on 5 June) and the 10-item check. 35 new words, 112 exercises. New topic label (conditionnel). No si clauses (week 28), no y/en (week 29), no subjunctive (week 31).
+- AI review pass with corrections in `docs/REVIEW_LOG.md` (the clitic en caught again, this time inside « en avoir besoin »; poliment caught as a week-25 duplicate; pas-as-noun, servir, dès, offre removed as untaught; stem fragments replaced with whole forms; two days’ answer positions rebalanced); each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated (10 characters).
+
+Tests actually run: `npm run build` (0 errors; QA 162 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 162 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-12-01 — Week 26 complete (Past narratives and the plus-que-parfait)
 
