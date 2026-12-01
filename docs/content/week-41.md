@@ -149,7 +149,7 @@ Glossary: un titre = a headline, a title; la place de la Bastille = a square in 
 - **w41d01-l-q1** (mcq, listening, topic: culture) — Who started the first café philo, and where?
   - Answer: **Marc Sautet, in a café on the place de la Bastille in Paris** (option 3 of 3: A teacher, in Lyon · Socrates, in Athens · Marc Sautet, in a café on the place de la Bastille in Paris)
   - Explanation: En 1992, un philosophe, Marc Sautet… un café de la place de la Bastille.
-- **w41d01-l-q2** (mcq, listening, topic: connectors) — Karim says « D’ailleurs, … presque tous les élèves ont des cours de philo ». What does d’ailleurs do here?
+- **w41d01-l-q2** (mcq, listening, topic: connectors) — Karim says « D’ailleurs, … beaucoup d’élèves ont des cours de philo ». What does d’ailleurs do here?
   - Answer: **It adds an argument: debating is part of French life** (option 1 of 3: It adds an argument: debating is part of French life · It opposes what he just said · It ends the conversation)
   - Explanation: He supports his point (« on débat ») with a second fact.
 - **w41d01-l-q3** (mcq, listening, topic: debate) — What is the condition for holding the café philo at the café?

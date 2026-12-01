@@ -1,0 +1,1477 @@
+{
+  "id": "fr-b2-w42-d02",
+  "language": "fr",
+  "level": "b2",
+  "week": 42,
+  "day": 2,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "il semble que + subjunctive vs il me semble que + indicative vs il paraît que; hearing audible subjunctives. Story: Tuesday 10 August — sound check at 15 h 30, Yuki's Giverny talk (full room in the storm), Kenji's « La Vie en rose », Bastien reads Linh's album last page (the planned scene, written for consistency with her letters). Culture: Monet in Giverny 1883–1926, water lilies for nearly thirty years, the 1923 cataract operation, the offer to the State after the 1918 armistice (deed signed 1922) with Clemenceau, the Orangerie rooms (1927). Review: the garden years (« toutes ces années », then « plus de quarante ans ») overstated — the water garden dates from 1893; the 1922 deed of gift added; « opéré des yeux » → de la cataracte; me / te / lui = that person's opinion, and il ne me semble pas que + subjunctive added; Vietnamese prompt that translated away the il semble / il me semble contrast now keeps the French; Minh's vous to his friend Yuki in the Q&A given to a stranger; distractors jouait (also correct) and an odd « micro fatigué » example replaced; haut-parleur (untaught) removed from a reference; Yuki answers the elderly lady with cháu; answers rebalanced."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "« Il semble que… » — hearing doubt at Yuki’s talk",
+    "vi": "« Il semble que… » — nghe ra sự nghi ngờ trong bài nói của Yuki"
+  },
+  "prerequisites": [
+    "fr-b2-w42-d01"
+  ],
+  "outcomes": [
+    {
+      "id": "o-semble",
+      "en": "Tell il semble que + subjunctive (an appearance, not certain) from il me semble que + indicative (my opinion) and il paraît que + indicative (hearsay).",
+      "vi": "Phân biệt il semble que + subjonctif (vẻ bề ngoài, không chắc) với il me semble que + trần thuật (ý kiến của tôi) và il paraît que + trần thuật (nghe nói)."
+    },
+    {
+      "id": "o-hear-mood",
+      "en": "Hear the difference between indicative and subjunctive on the verbs where it is audible.",
+      "vi": "Nghe ra sự khác biệt giữa trần thuật và subjonctif ở những động từ nghe được."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-sembler",
+      "fr": "sembler",
+      "pos": "verb",
+      "ipa": "sɑ̃.ble",
+      "en": "to seem",
+      "vi": "có vẻ, dường như",
+      "ex": {
+        "fr": "Linh semble fatiguée.",
+        "en": "Linh seems tired.",
+        "vi": "Linh có vẻ mệt."
+      },
+      "note": {
+        "en": "il semble que + subjunctive (it seems — not sure); il me semble que + indicative (I think — week 41).",
+        "vi": "il semble que + subjonctif (có vẻ — không chắc); il me semble que + trần thuật (tôi thấy — tuần 41)."
+      }
+    },
+    {
+      "id": "v-bassin",
+      "fr": "bassin",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "bassins",
+      "ipa": "ba.sɛ̃",
+      "en": "pond, ornamental pool",
+      "vi": "hồ nước (trong vườn)",
+      "ex": {
+        "fr": "Il y a des nénuphars sur le bassin.",
+        "en": "There are water lilies on the pond.",
+        "vi": "Có hoa súng trên mặt hồ."
+      },
+      "note": null
+    },
+    {
+      "id": "v-reflet",
+      "fr": "reflet",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "reflets",
+      "ipa": "ʁə.flɛ",
+      "en": "reflection (in water, in a mirror)",
+      "vi": "bóng phản chiếu",
+      "ex": {
+        "fr": "Monet peint le ciel dans le reflet de l’eau.",
+        "en": "Monet paints the sky in the reflection of the water.",
+        "vi": "Monet vẽ bầu trời trong bóng phản chiếu trên mặt nước."
+      },
+      "note": null
+    },
+    {
+      "id": "v-emouvant",
+      "fr": "émouvant / émouvante",
+      "pos": "adjective",
+      "ipa": "e.mu.vɑ̃",
+      "en": "moving, touching",
+      "vi": "cảm động",
+      "ex": {
+        "fr": "C’était un moment très émouvant.",
+        "en": "It was a very moving moment.",
+        "vi": "Đó là một khoảnh khắc rất cảm động."
+      },
+      "note": {
+        "en": "Family of émotion (week 31).",
+        "vi": "Cùng họ với émotion (tuần 31)."
+      }
+    },
+    {
+      "id": "v-armistice",
+      "fr": "armistice",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "armistices",
+      "ipa": "aʁ.mis.tis",
+      "en": "armistice (end of the fighting in a war)",
+      "vi": "hiệp định đình chiến",
+      "ex": {
+        "fr": "L’armistice de 1918 est signé le 11 novembre.",
+        "en": "The 1918 armistice is signed on 11 November.",
+        "vi": "Hiệp định đình chiến năm 1918 được ký ngày 11 tháng mười một."
+      },
+      "note": {
+        "en": "Masculine, despite the -e. 11 November is a public holiday in France.",
+        "vi": "Giống đực, dù tận cùng bằng -e. Ngày 11 tháng mười một là ngày nghỉ lễ ở Pháp."
+      }
+    },
+    {
+      "id": "v-faire-don",
+      "fr": "faire don de",
+      "pos": "expression",
+      "ipa": "fɛʁ dɔ̃ də",
+      "en": "to donate, to give as a gift",
+      "vi": "hiến tặng",
+      "ex": {
+        "fr": "Monet a fait don de ses Nymphéas à l’État.",
+        "en": "Monet donated his Water Lilies to the State.",
+        "vi": "Monet đã hiến tặng bộ tranh Hoa súng cho Nhà nước."
+      },
+      "note": {
+        "en": "un don = a gift, a donation. l’État (capital É) = the State.",
+        "vi": "un don = món quà, sự hiến tặng. l’État (É viết hoa) = Nhà nước."
+      }
+    },
+    {
+      "id": "v-operer",
+      "fr": "opérer",
+      "pos": "verb",
+      "ipa": "ɔ.pe.ʁe",
+      "en": "to operate on (a patient)",
+      "vi": "phẫu thuật, mổ",
+      "ex": {
+        "fr": "Il a été opéré de la cataracte en 1923.",
+        "en": "He had a cataract operation in 1923.",
+        "vi": "Ông được mổ đục thủy tinh thể năm 1923."
+      },
+      "note": {
+        "en": "Often passive: être opéré (de) — week 36.",
+        "vi": "Thường ở thể bị động: être opéré (de) — tuần 36."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w42d02-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-semble"
+      ],
+      "title": {
+        "en": "New words: a garden, a gift, a seeming",
+        "vi": "Từ mới: một khu vườn, một món quà, một vẻ bề ngoài"
+      },
+      "words": [
+        "v-sembler",
+        "v-bassin",
+        "v-reflet",
+        "v-emouvant",
+        "v-armistice",
+        "v-faire-don",
+        "v-operer"
+      ],
+      "steps": [
+        {
+          "id": "w42d02-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "sembler",
+                {
+                  "en": "to seem",
+                  "vi": "có vẻ"
+                }
+              ],
+              [
+                "le bassin",
+                {
+                  "en": "the pond",
+                  "vi": "hồ nước"
+                }
+              ],
+              [
+                "le reflet",
+                {
+                  "en": "the reflection",
+                  "vi": "bóng phản chiếu"
+                }
+              ],
+              [
+                "émouvant",
+                {
+                  "en": "moving",
+                  "vi": "cảm động"
+                }
+              ],
+              [
+                "l’armistice",
+                {
+                  "en": "the armistice",
+                  "vi": "hiệp định đình chiến"
+                }
+              ],
+              [
+                "faire don de",
+                {
+                  "en": "to donate",
+                  "vi": "hiến tặng"
+                }
+              ],
+              [
+                "opérer",
+                {
+                  "en": "to operate on",
+                  "vi": "phẫu thuật"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w42d02-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« L’armistice » of 11 November 1918 is…",
+              "vi": "« L’armistice » ngày 11 tháng mười một năm 1918 là…"
+            },
+            "options": [
+              "the end of the fighting of the First World War",
+              "a painting by Monet",
+              "the opening of the Orangerie"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "11 November is still a public holiday in France.",
+              "vi": "Ngày 11 tháng mười một vẫn là ngày nghỉ lễ ở Pháp."
+            },
+            "optionsVi": [
+              "sự chấm dứt giao tranh của Thế chiến thứ nhất",
+              "một bức tranh của Monet",
+              "ngày khai trương bảo tàng Orangerie"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w42d02-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-semble"
+      ],
+      "title": {
+        "en": "Grammar: it seems, I think, people say",
+        "vi": "Ngữ pháp: có vẻ, tôi thấy, nghe nói"
+      },
+      "grammarTopic": {
+        "id": "g-il-semble",
+        "level": "b2",
+        "title": {
+          "en": "il semble que + subjunctive vs il me semble que + indicative vs il paraît que + indicative",
+          "vi": "il semble que + subjonctif, il me semble que + trần thuật, il paraît que + trần thuật"
+        }
+      },
+      "steps": [
+        {
+          "id": "w42d02-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Three ways to be not quite sure",
+            "vi": "Ba cách nói « không hoàn toàn chắc »"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Phrase",
+                  "vi": "Cách nói"
+                },
+                {
+                  "en": "What it says",
+                  "vi": "Ý nghĩa"
+                },
+                {
+                  "en": "Mood",
+                  "vi": "Thức"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  "il me semble que",
+                  {
+                    "en": "my opinion, said softly (week 41)",
+                    "vi": "ý kiến của tôi, nói nhẹ nhàng (tuần 41)"
+                  },
+                  {
+                    "en": "indicative",
+                    "vi": "trần thuật"
+                  },
+                  "Il me semble que le son est trop fort."
+                ],
+                [
+                  "il semble que",
+                  {
+                    "en": "what the situation looks like — not certain",
+                    "vi": "tình hình có vẻ như thế — không chắc"
+                  },
+                  {
+                    "en": "usually subjunctive",
+                    "vi": "thường là subjonctif"
+                  },
+                  "Il semble que le micro ne marche pas bien."
+                ],
+                [
+                  "il paraît que",
+                  {
+                    "en": "what people say (week 41)",
+                    "vi": "người ta nói (tuần 41)"
+                  },
+                  {
+                    "en": "indicative",
+                    "vi": "trần thuật"
+                  },
+                  "Il paraît que Monet était presque aveugle."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Without me, il semble que describes an appearance you do not guarantee, so it usually takes the subjunctive. With me (or te, lui…), you give the opinion of that person: indicative. But in the negative or a question, doubt returns: « Il ne me semble pas que ce soit vrai » (subjunctive). In « Il semble que le micro ne marche pas bien », marche is also a subjunctive — for -er verbs you cannot see it; with être, avoir, pouvoir or savoir you can: Il semble qu’il y ait un problème.",
+                "vi": "Không có me, il semble que mô tả một vẻ bề ngoài mà bạn không đảm bảo, nên thường đi với subjonctif. Có me (hoặc te, lui…), đó là ý kiến của người ấy: trần thuật. Nhưng ở thể phủ định hay câu hỏi, sự nghi ngờ quay lại: « Il ne me semble pas que ce soit vrai » (subjonctif). Trong « Il semble que le micro ne marche pas bien », marche cũng là subjonctif — với động từ -er bạn không thấy được; với être, avoir, pouvoir hay savoir thì thấy: Il semble qu’il y ait un problème."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Il me semble que tu sois fatiguée.",
+                  "Il me semble que tu es fatiguée.",
+                  {
+                    "en": "il me semble que + indicative.",
+                    "vi": "il me semble que + trần thuật."
+                  }
+                ],
+                [
+                  "Il semble qu’il y a un problème avec le son.",
+                  "Il semble qu’il y ait un problème avec le son.",
+                  {
+                    "en": "il semble que (no me) → usually the subjunctive.",
+                    "vi": "il semble que (không có me) → thường là subjonctif."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w42d02-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "« Il me semble que Yuki … prête. »",
+              "vi": "« Il me semble que Yuki … prête. » (Mình thấy Yuki đã sẵn sàng.)"
+            },
+            "options": [
+              "soit",
+              "être",
+              "est"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "il me semble que = my opinion → indicative: est.",
+              "vi": "il me semble que = ý kiến của tôi → trần thuật: est."
+            }
+          }
+        },
+        {
+          "id": "w42d02-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "« Il semble qu’il y … un problème avec l’écran. »",
+              "vi": "« Il semble qu’il y … un problème avec l’écran. » (Có vẻ có vấn đề với màn hình.)"
+            },
+            "options": [
+              "a",
+              "aura",
+              "ait"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "il semble que (no me) → subjunctive: il y ait.",
+              "vi": "il semble que (không có me) → subjonctif: il y ait."
+            }
+          }
+        },
+        {
+          "id": "w42d02-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "nuance",
+            "prompt": {
+              "en": "« Il paraît que Monet … plus de deux cents estampes japonaises. »",
+              "vi": "« Il paraît que Monet … plus de deux cents estampes japonaises. » (Nghe nói Monet có hơn hai trăm bức tranh khắc gỗ Nhật.)"
+            },
+            "options": [
+              "ait eu",
+              "ait",
+              "avait"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "il paraît que = hearsay → indicative: avait.",
+              "vi": "il paraît que = nghe nói → trần thuật: avait."
+            }
+          }
+        },
+        {
+          "id": "w42d02-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "nuance",
+            "prompt": {
+              "en": "Match each phrase with what it says.",
+              "vi": "Nối mỗi cách nói với ý nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "il me semble que",
+                {
+                  "en": "I think (softly)",
+                  "vi": "tôi thấy (nói nhẹ)"
+                }
+              ],
+              [
+                "il semble que",
+                {
+                  "en": "it looks as if (not certain)",
+                  "vi": "có vẻ như (không chắc)"
+                }
+              ],
+              [
+                "il paraît que",
+                {
+                  "en": "people say",
+                  "vi": "nghe nói"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "me = my opinion; no me = an appearance; paraît = hearsay.",
+              "vi": "me = ý kiến của tôi; không có me = vẻ bề ngoài; paraît = nghe nói."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w42d02-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 16,
+        "60": 21
+      },
+      "outcomes": [
+        "o-semble",
+        "o-hear-mood"
+      ],
+      "title": {
+        "en": "Listening: « Cinq minutes pour un joyau » — Giverny",
+        "vi": "Nghe: « Năm phút cho một báu vật » — Giverny"
+      },
+      "steps": [
+        {
+          "id": "w42d02-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "15 h 30: the sound check",
+            "vi": "15 giờ 30: thử âm thanh"
+          },
+          "context": {
+            "en": "Tuesday 10 August, 15 h 30, at the médiathèque. Outside, the sky is grey. The librarian, Kenji at the piano, Yuki with her notes, Mei.",
+            "vi": "Thứ ba, ngày 10 tháng tám, 15 giờ 30, ở thư viện. Bên ngoài, trời xám. Cô thủ thư, Kenji ngồi bên đàn piano, Yuki cầm ghi chú, Mei."
+          },
+          "lines": [
+            {
+              "sp": "La bibliothécaire",
+              "fr": "Yuki, dites quelques mots dans le micro, s’il vous plaît.",
+              "en": "Yuki, say a few words into the microphone, please.",
+              "vi": "Yuki, em nói vài câu vào micro nhé."
+            },
+            {
+              "sp": "Yuki",
+              "fr": "Bonjour à tous… Euh, il semble que le micro ne marche pas.",
+              "en": "Hello everyone… Er, it seems the microphone isn’t working.",
+              "vi": "Xin chào mọi người… Ờ, có vẻ micro không hoạt động."
+            },
+            {
+              "sp": "Kenji",
+              "fr": "Il me semble qu’il n’est pas allumé. Le petit bouton, là !",
+              "en": "I think it isn’t switched on. The little button, there!",
+              "vi": "Mình thấy là nó chưa bật. Cái nút nhỏ, kia kìa!"
+            },
+            {
+              "sp": "Yuki",
+              "fr": "Ah ! Bonjour à tous ! … Ça marche. Mais j’ai peur que ma voix soit trop faible.",
+              "en": "Ah! Hello everyone! … It works. But I’m afraid my voice is too weak.",
+              "vi": "A! Xin chào mọi người! … Được rồi. Nhưng mình sợ giọng mình nhỏ quá."
+            },
+            {
+              "sp": "La bibliothécaire",
+              "fr": "Non, il me semble que c’est parfait. Kenji, le piano ?",
+              "en": "No, I think it’s perfect. Kenji, the piano?",
+              "vi": "Không, cô thấy thế là hoàn hảo. Kenji, còn đàn piano?"
+            },
+            {
+              "sp": "Kenji",
+              "fr": "Il semble qu’une note soit un peu fausse… mais pour Piaf, ça ira !",
+              "en": "It seems one note is a little out of tune… but for Piaf, it’ll do!",
+              "vi": "Có vẻ có một nốt hơi lệch… nhưng chơi Piaf thì được thôi!"
+            },
+            {
+              "sp": "Mei",
+              "fr": "Il paraît qu’il va pleuvoir à seize heures. Je ne pense pas que les gens aient envie de sortir…",
+              "en": "They say it’s going to rain at four. I don’t think people will feel like going out…",
+              "vi": "Nghe nói bốn giờ sẽ mưa. Mình không nghĩ là mọi người muốn ra ngoài đâu…"
+            },
+            {
+              "sp": "La bibliothécaire",
+              "fr": "Au contraire ! Quand il pleut, les gens viennent à la médiathèque. Il est même possible que nous manquions de chaises !",
+              "en": "On the contrary! When it rains, people come to the médiathèque. We may even run out of chairs!",
+              "vi": "Ngược lại chứ! Khi trời mưa, người ta đến thư viện. Có khi còn thiếu ghế ấy chứ!"
+            }
+          ],
+          "glossary": [
+            [
+              "allumé",
+              {
+                "en": "switched on",
+                "vi": "đã bật"
+              }
+            ],
+            [
+              "le bouton",
+              {
+                "en": "the button",
+                "vi": "cái nút"
+              }
+            ],
+            [
+              "faible",
+              {
+                "en": "weak",
+                "vi": "yếu, nhỏ"
+              }
+            ],
+            [
+              "une note fausse",
+              {
+                "en": "a note out of tune",
+                "vi": "một nốt lệch"
+              }
+            ],
+            [
+              "ça ira",
+              {
+                "en": "it will do",
+                "vi": "thế là được"
+              }
+            ],
+            [
+              "manquer de",
+              {
+                "en": "to run short of",
+                "vi": "thiếu"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w42d02-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "nuance",
+            "prompt": {
+              "en": "Yuki: « Il semble que le micro ne marche pas. » Kenji: « Il me semble qu’il n’est pas allumé. » Who gives a personal opinion?",
+              "vi": "Yuki: « Il semble que le micro ne marche pas. » Kenji: « Il me semble qu’il n’est pas allumé. » Ai nêu ý kiến cá nhân?"
+            },
+            "options": [
+              "Yuki",
+              "Neither",
+              "Kenji"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "il ME semble = my opinion (indicative: n’est pas). Yuki describes an appearance.",
+              "vi": "il ME semble = ý kiến của tôi (trần thuật: n’est pas). Yuki mô tả một vẻ bề ngoài."
+            },
+            "optionsVi": [
+              "Yuki",
+              "Không ai cả",
+              "Kenji"
+            ]
+          }
+        },
+        {
+          "id": "w42d02-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Kenji: « Il semble qu’une note soit un peu fausse. » Why soit?",
+              "vi": "Kenji: « Il semble qu’une note soit un peu fausse. » Vì sao dùng soit?"
+            },
+            "options": [
+              "il semble que without me → subjunctive",
+              "soit is the future of être",
+              "Kenji makes a mistake"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "An appearance, not a certainty → soit.",
+              "vi": "Một vẻ bề ngoài, không phải chắc chắn → soit."
+            },
+            "optionsVi": [
+              "il semble que không có me → subjonctif",
+              "soit là thì tương lai của être",
+              "Kenji nói sai"
+            ]
+          }
+        },
+        {
+          "id": "w42d02-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "What does the librarian say about rainy days?",
+              "vi": "Cô thủ thư nói gì về những ngày mưa?"
+            },
+            "options": [
+              "People come to the médiathèque — they may run out of chairs",
+              "Nobody comes",
+              "The médiathèque closes"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Quand il pleut, les gens viennent à la médiathèque. Il est même possible que nous manquions de chaises !",
+              "vi": "Khi trời mưa, người ta đến thư viện. Có khi còn thiếu ghế!"
+            },
+            "optionsVi": [
+              "Người ta đến thư viện — có khi thiếu ghế",
+              "Không ai đến",
+              "Thư viện đóng cửa"
+            ]
+          }
+        },
+        {
+          "id": "w42d02-l-d2",
+          "kind": "dialogue",
+          "heading": {
+            "en": "16 h 05: Yuki’s talk — the end and the questions",
+            "vi": "16 giờ 05: bài nói của Yuki — phần kết và câu hỏi"
+          },
+          "context": {
+            "en": "The room is full; it is raining outside. Yuki shows her one picture: the pond with the water lilies. Linh arrived just before 16 h; Bastien and Minh are in the first row.",
+            "vi": "Phòng kín chỗ; bên ngoài trời mưa. Yuki chiếu bức ảnh duy nhất của mình: hồ nước với hoa súng. Linh đến ngay trước 16 giờ; Bastien và Minh ngồi hàng đầu."
+          },
+          "lines": [
+            {
+              "sp": "Yuki",
+              "fr": "Pour conclure : Monet a vécu à Giverny de 1883 à sa mort, en 1926. Il a peint son jardin pendant de longues années, et ses nénuphars, avec le ciel dans leurs reflets, pendant près de trente ans. Merci de votre attention !",
+              "en": "To conclude: Monet lived in Giverny from 1883 until his death in 1926. He painted his garden for many years, and his water lilies, with the sky in their reflections, for nearly thirty years. Thank you for your attention!",
+              "vi": "Để kết luận: Monet sống ở Giverny từ năm 1883 đến khi qua đời, năm 1926. Ông vẽ khu vườn của mình suốt nhiều năm, và vẽ hoa súng, cùng bầu trời trong bóng phản chiếu, suốt gần ba mươi năm. Cảm ơn quý vị đã lắng nghe!"
+            },
+            {
+              "sp": "Une dame",
+              "fr": "Merci beaucoup. Il paraît que Monet était presque aveugle à la fin de sa vie. C’est vrai ?",
+              "en": "Thank you very much. They say Monet was almost blind at the end of his life. Is that true?",
+              "vi": "Cảm ơn cháu nhiều. Nghe nói cuối đời Monet gần như bị mù. Có thật không?"
+            },
+            {
+              "sp": "Yuki",
+              "fr": "Il est vrai qu’il avait une maladie des yeux, la cataracte, et il a été opéré en 1923. Mais je ne pense pas qu’on puisse dire qu’il était aveugle : il a peint jusqu’à la fin.",
+              "en": "It’s true he had an eye disease, cataracts, and he had an operation in 1923. But I don’t think you can say he was blind: he painted until the end.",
+              "vi": "Đúng là ông bị bệnh mắt, bệnh đục thủy tinh thể, và được mổ năm 1923. Nhưng cháu không nghĩ có thể nói là ông bị mù: ông vẽ đến tận cuối đời."
+            },
+            {
+              "sp": "Bastien",
+              "fr": "Et les grands Nymphéas de l’Orangerie, comment sont-ils arrivés à Paris ?",
+              "en": "And the big Water Lilies at the Orangerie, how did they get to Paris?",
+              "vi": "Còn bộ tranh Hoa súng lớn ở bảo tàng Orangerie, chúng đến Paris bằng cách nào?"
+            },
+            {
+              "sp": "Yuki",
+              "fr": "Juste après l’armistice de 1918, Monet a voulu faire un cadeau à la France, pour la paix. Son ami Georges Clemenceau l’a beaucoup aidé, et en 1922, Monet a fait don de ces grands tableaux à l’État. Les salles de l’Orangerie ont ouvert en 1927, quelques mois après sa mort.",
+              "en": "Just after the 1918 armistice, Monet wanted to give France a present, for the peace. His friend Georges Clemenceau helped him a lot, and in 1922 Monet donated these large paintings to the State. The Orangerie rooms opened in 1927, a few months after his death.",
+              "vi": "Ngay sau hiệp định đình chiến năm 1918, Monet muốn tặng nước Pháp một món quà, mừng hòa bình. Người bạn Georges Clemenceau đã giúp ông rất nhiều, và năm 1922, Monet đã hiến tặng những bức tranh lớn này cho Nhà nước. Các phòng trưng bày ở Orangerie mở cửa năm 1927, vài tháng sau khi ông mất."
+            },
+            {
+              "sp": "Un monsieur",
+              "fr": "Une dernière question : vous êtes déjà allée à Giverny ?",
+              "en": "One last question: have you already been to Giverny?",
+              "vi": "Một câu hỏi cuối: cô đã đến Giverny bao giờ chưa?"
+            },
+            {
+              "sp": "Yuki",
+              "fr": "Pas encore ! Il est possible que j’y aille au printemps… Non : je suis sûre que j’irai au printemps ! Les nénuphars m’attendent.",
+              "en": "Not yet! I may go in the spring… No: I’m sure I’ll go in the spring! The water lilies are waiting for me.",
+              "vi": "Chưa ạ! Có thể tôi sẽ đi vào mùa xuân… Không: tôi chắc chắn sẽ đi vào mùa xuân! Hoa súng đang chờ tôi."
+            },
+            {
+              "sp": "La bibliothécaire",
+              "fr": "Merci, Yuki ! Et maintenant, une surprise : Kenji, au piano, avec Édith Piaf.",
+              "en": "Thank you, Yuki! And now, a surprise: Kenji, at the piano, with Édith Piaf.",
+              "vi": "Cảm ơn Yuki! Và bây giờ, một bất ngờ: Kenji, bên đàn piano, với Édith Piaf."
+            }
+          ],
+          "glossary": [
+            [
+              "une maladie",
+              {
+                "en": "an illness, a disease (from malade)",
+                "vi": "bệnh tật (từ malade)"
+              }
+            ],
+            [
+              "la cataracte",
+              {
+                "en": "cataracts (an eye disease that clouds the vision)",
+                "vi": "bệnh đục thủy tinh thể"
+              }
+            ],
+            [
+              "jusqu’à la fin",
+              {
+                "en": "until the end",
+                "vi": "đến tận cuối"
+              }
+            ],
+            [
+              "Georges Clemenceau",
+              {
+                "en": "head of the French government at the end of the First World War",
+                "vi": "người đứng đầu chính phủ Pháp cuối Thế chiến thứ nhất"
+              }
+            ],
+            [
+              "attendre",
+              {
+                "en": "to wait for",
+                "vi": "chờ đợi"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w42d02-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "How long did Monet live in Giverny?",
+              "vi": "Monet sống ở Giverny bao lâu?"
+            },
+            "options": [
+              "From 1874 to 1918",
+              "From 1883 until his death in 1926",
+              "Only in summer"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Monet a vécu à Giverny de 1883 à sa mort, en 1926 — more than forty years.",
+              "vi": "Monet sống ở Giverny từ năm 1883 đến khi qua đời năm 1926 — hơn bốn mươi năm."
+            },
+            "optionsVi": [
+              "Từ năm 1874 đến 1918",
+              "Từ năm 1883 đến khi qua đời năm 1926",
+              "Chỉ vào mùa hè"
+            ]
+          }
+        },
+        {
+          "id": "w42d02-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "nuance",
+            "prompt": {
+              "en": "The lady: « Il paraît que Monet était presque aveugle. » What is Yuki’s answer?",
+              "vi": "Bà khán giả: « Nghe nói Monet gần như bị mù. » Yuki trả lời thế nào?"
+            },
+            "options": [
+              "She agrees completely",
+              "She says it is a legend from the newspapers",
+              "She concedes the eye disease and the 1923 operation, but doubts you can call him blind"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Il est vrai que… Mais je ne pense pas qu’on puisse dire… — a concession, then a doubt in the subjunctive.",
+              "vi": "Il est vrai que… Mais je ne pense pas qu’on puisse dire… — nhượng bộ, rồi nghi ngờ ở subjonctif."
+            },
+            "optionsVi": [
+              "Cô hoàn toàn đồng ý",
+              "Cô nói đó là chuyện bịa của báo chí",
+              "Cô thừa nhận bệnh mắt và ca mổ năm 1923, nhưng nghi ngờ việc gọi ông là mù"
+            ]
+          }
+        },
+        {
+          "id": "w42d02-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "When did Monet want to give France the large Water Lilies?",
+              "vi": "Monet muốn tặng nước Pháp bộ tranh Hoa súng lớn khi nào?"
+            },
+            "options": [
+              "Just after the armistice of 1918",
+              "In 1883",
+              "After his death, in 1927"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Juste après l’armistice de 1918; the gift was signed in 1922 and the rooms opened in 1927, after his death.",
+              "vi": "Ngay sau hiệp định đình chiến năm 1918; việc hiến tặng được ký năm 1922 và các phòng mở cửa năm 1927, sau khi ông mất."
+            },
+            "optionsVi": [
+              "Ngay sau hiệp định đình chiến năm 1918",
+              "Năm 1883",
+              "Sau khi ông mất, năm 1927"
+            ]
+          }
+        },
+        {
+          "id": "w42d02-l-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Yuki: « Je suis sûre que j’irai au printemps. » Which mood follows je suis sûre que?",
+              "vi": "Yuki: « Je suis sûre que j’irai au printemps. » Sau je suis sûre que là thức nào?"
+            },
+            "options": [
+              "subjunctive",
+              "indicative (here the future)",
+              "infinitive"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Certainty → indicative: j’irai.",
+              "vi": "Chắc chắn → trần thuật: j’irai."
+            },
+            "optionsVi": [
+              "subjonctif",
+              "trần thuật (ở đây là tương lai)",
+              "nguyên mẫu"
+            ]
+          }
+        },
+        {
+          "id": "w42d02-l-d3",
+          "kind": "dialogue",
+          "heading": {
+            "en": "16 h 30: the last page of the album",
+            "vi": "16 giờ 30: trang cuối của cuốn album"
+          },
+          "context": {
+            "en": "Kenji has played « La Vie en rose ». Karim has just arrived from work. Mei gives the album to Bastien: Linh wanted him to read her last page, here, with everyone.",
+            "vi": "Kenji đã chơi « La Vie en rose ». Karim vừa đi làm về tới. Mei đưa cuốn album cho Bastien: Linh muốn anh đọc trang cuối của cô, ở đây, cùng mọi người."
+          },
+          "lines": [
+            {
+              "sp": "Bastien",
+              "fr": "« Hanoï, le 5 août. Chers amis, j’écris cette page à la table de ma grand-mère. Elle me demande à qui j’écris. Je lui réponds : à ma deuxième famille. »",
+              "en": "“Hanoi, 5 August. Dear friends, I am writing this page at my grandmother’s table. She asks me who I am writing to. I answer: to my second family.”",
+              "vi": "« Hà Nội, ngày 5 tháng tám. Các bạn thân mến, mình viết trang này bên bàn của bà. Bà hỏi mình viết cho ai. Mình trả lời: « Cho gia đình thứ hai của cháu ạ. ». »"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "« Quand je suis arrivée à Lyon, j’avais peur de parler. Vous m’avez écoutée, corrigée, invitée. Vous n’avez jamais ri de mes fautes… sauf Minh, mais avec gentillesse. »",
+              "en": "“When I arrived in Lyon, I was afraid to speak. You listened to me, corrected me, invited me. You never laughed at my mistakes… except Minh, but kindly.”",
+              "vi": "« Khi mình mới đến Lyon, mình sợ nói. Các bạn đã lắng nghe mình, sửa lỗi cho mình, mời mình. Các bạn chưa bao giờ cười lỗi của mình… trừ Minh, nhưng một cách tử tế. »"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "« Il est possible qu’un jour j’oublie une règle de grammaire. Mais je ne crois pas que vous puissiez sortir de mon cœur. Merci pour les cafés du matin, les débats et les gâteaux de Léa. À très bientôt à Lyon. Linh »",
+              "en": "“One day I may forget a grammar rule. But I don’t believe you can ever leave my heart. Thank you for the morning coffees, the debates and Léa’s cakes. See you very soon in Lyon. Linh”",
+              "vi": "« Có thể một ngày nào đó mình quên một quy tắc ngữ pháp. Nhưng mình không tin là các bạn có thể rời khỏi trái tim mình. Cảm ơn những ly cà phê buổi sáng, những cuộc tranh luận và những chiếc bánh của Léa. Hẹn sớm gặp lại ở Lyon. Linh »"
+            },
+            {
+              "sp": "Mei",
+              "fr": "C’est très émouvant…",
+              "en": "It’s very moving…",
+              "vi": "Cảm động quá…"
+            },
+            {
+              "sp": "Minh",
+              "fr": "« Sauf Minh » ! Il est évident que tu m’aimes bien, Linh.",
+              "en": "“Except Minh”! It’s obvious you like me, Linh.",
+              "vi": "« Trừ Minh » ! Rõ ràng là cậu quý mình lắm, Linh."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Je doute que ce soit si évident… Mais oui !",
+              "en": "I doubt it’s that obvious… But yes!",
+              "vi": "Mình không chắc là chuyện đó rõ đến thế… Nhưng mà đúng vậy!"
+            },
+            {
+              "sp": "Karim",
+              "fr": "Je suis arrivé pour Piaf et je repars avec les yeux mouillés. Il semble que ce soit une journée pleine d’émotions !",
+              "en": "I came for Piaf and I’m leaving with wet eyes. It seems to be a day full of emotions!",
+              "vi": "Mình đến để nghe Piaf mà ra về với đôi mắt ướt. Có vẻ hôm nay là một ngày đầy cảm xúc!"
+            }
+          ],
+          "glossary": [
+            [
+              "corriger",
+              {
+                "en": "to correct",
+                "vi": "sửa lỗi"
+              }
+            ],
+            [
+              "rire de",
+              {
+                "en": "to laugh at",
+                "vi": "cười nhạo"
+              }
+            ],
+            [
+              "avec gentillesse",
+              {
+                "en": "kindly",
+                "vi": "một cách tử tế"
+              }
+            ],
+            [
+              "sortir de mon cœur",
+              {
+                "en": "to leave my heart",
+                "vi": "rời khỏi trái tim mình"
+              }
+            ],
+            [
+              "mouillé",
+              {
+                "en": "wet",
+                "vi": "ướt"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w42d02-l-q8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "Who does Linh call her « deuxième famille »?",
+              "vi": "Linh gọi ai là « gia đình thứ hai » của mình?"
+            },
+            "options": [
+              "Her cousin Thu",
+              "Her friends in Lyon",
+              "Her colleagues at the office"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Elle me demande à qui j’écris. Je lui réponds : à ma deuxième famille — the friends of the album.",
+              "vi": "Bà hỏi mình viết cho ai. Mình trả lời: cho gia đình thứ hai — những người bạn của cuốn album."
+            },
+            "optionsVi": [
+              "Em họ Thu",
+              "Những người bạn ở Lyon",
+              "Đồng nghiệp ở văn phòng"
+            ]
+          }
+        },
+        {
+          "id": "w42d02-l-q9",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "« Je ne crois pas que vous puissiez sortir de mon cœur. » What does Linh mean?",
+              "vi": "« Je ne crois pas que vous puissiez sortir de mon cœur. » Linh muốn nói gì?"
+            },
+            "options": [
+              "She will never forget her friends",
+              "She doubts her friends will visit Hanoi",
+              "She will forget the grammar"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A doubt (je ne crois pas que + puissiez) used to say something very sure: they will stay in her heart.",
+              "vi": "Một mối nghi (je ne crois pas que + puissiez) dùng để nói một điều rất chắc: họ sẽ ở mãi trong tim cô."
+            },
+            "optionsVi": [
+              "Cô sẽ không bao giờ quên bạn bè",
+              "Cô không tin là bạn bè sẽ đến thăm Hà Nội",
+              "Cô sẽ quên ngữ pháp"
+            ]
+          }
+        },
+        {
+          "id": "w42d02-l-q10",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "nuance",
+            "prompt": {
+              "en": "Karim: « Il semble que ce soit une journée pleine d’émotions ! » This is…",
+              "vi": "Karim: « Il semble que ce soit une journée pleine d’émotions ! » Đây là…"
+            },
+            "options": [
+              "a fact he is sure of, in the indicative",
+              "what the situation looks like, in the subjunctive",
+              "hearsay"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "il semble que + soit: an appearance.",
+              "vi": "il semble que + soit: một vẻ bề ngoài."
+            },
+            "optionsVi": [
+              "một sự thật anh chắc chắn, ở trần thuật",
+              "tình hình trông như thế nào, ở subjonctif",
+              "tin nghe nói"
+            ]
+          }
+        },
+        {
+          "id": "w42d02-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Il me semble que c’est parfait."
+            ],
+            "explanation": {
+              "en": "il me semble que + indicative: c’est. In fast speech: [im sɑ̃bl].",
+              "vi": "il me semble que + trần thuật: c’est. Khi nói nhanh: [im sɑ̃bl]."
+            },
+            "audio": "Il me semble que c’est parfait.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w42d02-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-hear-mood"
+      ],
+      "title": {
+        "en": "Pronunciation: indicative or subjunctive?",
+        "vi": "Phát âm: trần thuật hay subjonctif?"
+      },
+      "steps": [
+        {
+          "id": "w42d02-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Pairs you can hear",
+            "vi": "Những cặp nghe được"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Indicative",
+                  "vi": "Trần thuật"
+                },
+                {
+                  "en": "Subjunctive",
+                  "vi": "Subjonctif"
+                }
+              ],
+              "rows": [
+                [
+                  "il va [va]",
+                  "qu’il aille [aj]"
+                ],
+                [
+                  "il fait [fɛ]",
+                  "qu’il fasse [fas]"
+                ],
+                [
+                  "il a [a]",
+                  "qu’il ait [ɛ]"
+                ],
+                [
+                  "il vient [vjɛ̃]",
+                  "qu’il vienne [vjɛn]"
+                ],
+                [
+                  "il finit [fi.ni]",
+                  "qu’il finisse [fi.nis]"
+                ],
+                [
+                  "nous allons [a.lɔ̃]",
+                  "que nous allions [a.ljɔ̃]"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Two tips: listen for an extra consonant at the end (vienne, finisse, puisse) and, with nous and vous, for the [j] of -ions / -iez. And in fast speech, « il me semble » often sounds like [im sɑ̃bl]: the e of me falls.",
+                "vi": "Hai mẹo: nghe phụ âm cuối dư ra (vienne, finisse, puisse) và, với nous và vous, nghe âm [j] của -ions / -iez. Khi nói nhanh, « il me semble » thường nghe như [im sɑ̃bl]: chữ e của me rơi mất."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w42d02-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Listen. Which verb form do you hear?",
+              "vi": "Nghe. Bạn nghe thấy dạng động từ nào?"
+            },
+            "options": [
+              "il vient",
+              "qu’il vienne"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[vjɛn]: a final [n] → subjunctive.",
+              "vi": "[vjɛn]: âm [n] cuối → subjonctif."
+            },
+            "audio": "Je ne pense pas qu’il vienne."
+          }
+        },
+        {
+          "id": "w42d02-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Listen. Which verb form do you hear?",
+              "vi": "Nghe. Bạn nghe thấy dạng động từ nào?"
+            },
+            "options": [
+              "nous allons",
+              "que nous allions"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[a.lɔ̃], no [j]: the indicative, after je crois que.",
+              "vi": "[a.lɔ̃], không có [j]: trần thuật, sau je crois que."
+            },
+            "audio": "Je crois que nous allons à Giverny."
+          }
+        },
+        {
+          "id": "w42d02-p-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Listen. Which verb form do you hear?",
+              "vi": "Nghe. Bạn nghe thấy dạng động từ nào?"
+            },
+            "options": [
+              "il fait",
+              "qu’il fasse"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[fas]: subjunctive of faire.",
+              "vi": "[fas]: subjonctif của faire."
+            },
+            "audio": "Il est possible qu’il fasse beau demain."
+          }
+        },
+        {
+          "id": "w42d02-p-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "nuance",
+            "prompt": {
+              "en": "Listen. Do you hear « il semble » or « il me semble »?",
+              "vi": "Nghe. Bạn nghe « il semble » hay « il me semble »?"
+            },
+            "options": [
+              "il semble",
+              "il me semble"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[im sɑ̃bl] — the m is there: my opinion → est (indicative).",
+              "vi": "[im sɑ̃bl] — có âm m: ý kiến của tôi → est (trần thuật)."
+            },
+            "audio": "Il me semble que c’est fini."
+          }
+        },
+        {
+          "id": "w42d02-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Il semble qu’il y ait un problème avec le son.",
+              "Il semble qu’il y ait un problème avec le son !"
+            ],
+            "explanation": {
+              "en": "il y ait [il.ja.ɛ] or [i.ljɛ]: the subjunctive of il y a.",
+              "vi": "il y ait [il.ja.ɛ] hoặc [i.ljɛ]: subjonctif của il y a."
+            },
+            "audio": "Il semble qu’il y ait un problème avec le son.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w42d02-produce",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-semble"
+      ],
+      "title": {
+        "en": "Speaking: questions after a talk",
+        "vi": "Nói: câu hỏi sau một bài nói"
+      },
+      "steps": [
+        {
+          "id": "w42d02-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Someone in the audience repeats something people say. Concede what is true, then express a doubt in the subjunctive.",
+            "vi": "Một khán giả nhắc lại một điều người ta hay nói. Thừa nhận phần đúng, rồi bày tỏ nghi ngờ ở subjonctif."
+          },
+          "question": "Il paraît que Monet ne voyait plus rien à la fin de sa vie ?",
+          "reference": "Il est vrai qu’il avait une maladie des yeux. Mais je ne pense pas qu’on puisse dire qu’il ne voyait rien : il a peint jusqu’à la fin."
+        },
+        {
+          "id": "w42d02-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Before a talk, the sound is strange. Describe the problem with il semble que, then give your opinion with il me semble que.",
+            "vi": "Trước một bài nói, âm thanh có vấn đề. Mô tả vấn đề với il semble que, rồi nêu ý kiến của bạn với il me semble que."
+          },
+          "question": "Tu entends ? Il y a un bruit bizarre.",
+          "reference": "Oui, il semble qu’il y ait un problème avec le micro. Il me semble qu’il est trop près du piano."
+        }
+      ]
+    },
+    {
+      "id": "w42d02-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-semble",
+        "o-hear-mood"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w42d02-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "« Il semble que le public … content. »",
+              "vi": "« Il semble que le public … content. » (Có vẻ khán giả hài lòng.)"
+            },
+            "options": [
+              "est",
+              "soit",
+              "sera"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "il semble que → subjunctive: soit. (The indicative also exists when the fact feels real, but the subjunctive is the norm.)",
+              "vi": "il semble que → subjonctif: soit. (Trần thuật cũng có khi sự việc được cảm nhận là thật, nhưng subjonctif là chuẩn.)"
+            }
+          }
+        },
+        {
+          "id": "w42d02-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "« Il me semble que Kenji … un peu fatigué. »",
+              "vi": "« Il me semble que Kenji … un peu fatigué. » (Mình thấy Kenji hơi mệt.)"
+            },
+            "options": [
+              "soit",
+              "est",
+              "être"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "il me semble que = my opinion → indicative: est.",
+              "vi": "il me semble que = ý kiến của tôi → trần thuật: est."
+            }
+          }
+        },
+        {
+          "id": "w42d02-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "In which year did the Orangerie rooms with the Water Lilies open? (digits)",
+              "vi": "Các phòng trưng bày Hoa súng ở Orangerie mở cửa năm nào? (chữ số)"
+            },
+            "accepted": [
+              "1927"
+            ],
+            "explanation": {
+              "en": "1927, a few months after Monet’s death (1926).",
+              "vi": "Năm 1927, vài tháng sau khi Monet mất (1926)."
+            }
+          }
+        },
+        {
+          "id": "w42d02-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Which friend helped Monet with his gift to the State?",
+              "vi": "Người bạn nào đã giúp Monet trao món quà cho Nhà nước?"
+            },
+            "options": [
+              "Édith Piaf",
+              "Georges Clemenceau",
+              "Montaigne"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Georges Clemenceau, head of the government at the end of the First World War.",
+              "vi": "Georges Clemenceau, người đứng đầu chính phủ cuối Thế chiến thứ nhất."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -4,12 +4,28 @@
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (615 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (5422 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–41 authored and AI-reviewed (A1, A2 and B1 complete; B2 begun) — 246 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
-- **Tests (last run 2026-12-01, after Week 41):** see the Week 41 entry below.
-- **Next:** Week 42 — subjonctif vs indicatif (certainty, doubt, judgement: je pense que / je ne pense pas que, il est possible que, douter que, il semble que vs il me semble que — flagged in week 41 as « week 42 »). Culture-first. In-story: Week 42 is Monday 9 – Saturday 14 August 2027: Linh is back in Lyon (since Saturday 7 August); Sofia in Madrid since Sunday 8 August; the grandmothers' fourth Sunday call on 8 August (9 h Grenoble / 14 h Hanoi); Thu in Hanoi until 20 August; **Tuesday 10 August, 16 h: Yuki's talk on Giverny at the médiathèque (Kenji may play Piaf afterwards, sound check 15 h 30), then the friends read the album's last page, written by Linh in French (planned scene — its text is not yet written)**; Kenji's Obon in mid-August; Mei's talk on 17 August; the next café philo is Friday 3 September (« Peut-on être heureux sans les autres ? »); Mme Dubois in Brittany until September.
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (640 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (5818 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–42 authored and AI-reviewed (A1, A2 and B1 complete; B2 begun) — 252 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
+- **Tests (last run 2026-12-01, after Week 42):** see the Week 42 entry below.
+- **Next:** Week 43 — conditionnel passé and advanced si clauses (si + plus-que-parfait → conditionnel passé; regrets and reproaches: j'aurais dû, tu aurais pu; mixed si clauses). Culture-first. In-story: Week 43 is Monday 16 – Saturday 21 August 2027: **Tuesday 17 August, 16 h: Mei's talk on Versailles** (Marcel Roux promised to come; Mei carries a four-leaf clover); Thu leaves Hanoi on 20 August; Kenji's Obon (mid-August); the bakery on the square reopens on 23 August (fermeture annuelle 2–22 August); Minh's talk (Mont-Saint-Michel, « présenté d'en bas ») on 24 August; Bastien's gratin talk on 31 August; next café philo Friday 3 September (« Peut-on être heureux sans les autres ? »); the grandmothers' Sunday calls continue (sixth on 22 August); Mme Dubois in Brittany until September; Sofia in Madrid.
 
 ## History (newest first)
+
+## 2026-12-01 — Week 42 complete (Advanced modality: subjonctif versus indicatif)
+
+Done
+- Six sessions, Monday 9 – Saturday 14 August 2027:
+  - **Day 1:** certainty → indicative vs doubt and possibility → subjunctive; puisse, sache, pleuve; the same-subject infinitive (a style preference except with vouloir). Linh's first day back at work; culture: « Que sais-je ? » (1941), the fermeture annuelle, the Saint-Médard saying.
+  - **Day 2:** il semble que + subjunctive vs il me semble que + indicative vs il paraît que; hearing audible subjunctives. Yuki's Giverny talk (Monet 1883–1926, the cataract operation of 1923, the Nymphéas offered after the 1918 armistice, deed 1922, the Orangerie 1927), Kenji's Piaf, and **Bastien reads Linh's album last page** (the planned scene).
+  - **Day 3:** the past subjunctive and reading a writer's stance; Mme Dubois's « Des nouvelles de Bretagne n° 4 » (Brocéliande, Merlin, Barenton, Wace), the Petit Journal, Thu on the Hoàn Kiếm legend.
+  - **Day 4:** judgement + subjunctive vs certainty + indicative; de + infinitive; the French spelling debate (the 1990 rectifications, the Académie française, the 2016 storm, Pivot's championships) and a reader's letter.
+  - **Day 5:** reacting with doubt (ça m'étonnerait que, j'en doute, je n'y crois pas); superstitions on Friday 13 August at the flat-share (French, Japanese, Chinese, the Vietnamese xông đất).
+  - **Day 6:** review, Marcel Roux and Hugo on the eve of 15 August (Bison Futé), Hugo's blog « Une semaine de doutes », writing and speaking checks, 10-item self-check.
+  - Totals: 39 new words, 148 exercises. New topic label: certainty.
+- AI review pass by an independent second reader; corrections in `docs/REVIEW_LOG.md` (a same-subject rule stated too strongly, Vietnamese « ngờ là » meaning the opposite of douter, invented compound distractors, an overstated Monet chronology and the 1922 deed, a bakery-closure contradiction, a backshift in the blog, IPA of « je n'y »). Each day is stamped `published-ai-reviewed`. Also fixed in Week 41: w41d01-l-q2 now quotes the corrected dialogue (« beaucoup d'élèves »).
+- `docs/CHARACTERS.md` updated (16 rows).
+
+Tests actually run: `npm run build` (0 errors; QA 252 days, 0 errors, 1 explained warning), `npm test` (22 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 252 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-12-01 — Week 41 complete (Complex opinions and debate — B2 begins)
 

@@ -1,0 +1,1507 @@
+{
+  "id": "fr-b2-w42-d01",
+  "language": "fr",
+  "level": "b2",
+  "week": 42,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Indicative after certainty (je pense que, je suis sûr que, il est évident / probable que, j'espère que) vs subjunctive after doubt and possibility (je ne pense pas que, je doute que, il est possible que, il se peut que); new forms puisse, sache, pleuve; the same-subject infinitive. Story: Monday 9 August at Karim's café, Linh's jet lag and first day back at work, Yuki's nerves. Culture: the « Que sais-je ? » collection (1941, Montaigne's motto), the fermeture annuelle, the Saint-Médard saying. Review (incl. an independent second AI reader): the same-subject rule was stated too strongly (« que je puisse » is possible but heavy; only vouloir-type verbs forbid it) — rule, error table, MCQ distractor (now « que je peux ») and Linh's correction rewritten; « demander à Mme Petit de partir » (= ask her to leave) → si je peux partir; distractor parle (present-for-future is correct) → parlait; feedback notes that the future is heard after a negated opinion in speech; negated certainty → subjunctive added; Vietnamese « ngờ là » (= suspect that, the opposite of douter) replaced; untaught abri and an absolute (« tout le quartier ») removed from the model; answers rebalanced."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "« Je ne pense pas que… » — certainty, doubt and the subjunctive",
+    "vi": "« Je ne pense pas que… » — chắc chắn, nghi ngờ và subjonctif"
+  },
+  "prerequisites": [
+    "fr-b2-w41-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-cert-indic",
+      "en": "Choose the indicative after certainty and probability (je pense que, je suis sûr que, il est évident que, il est probable que) and the subjunctive after doubt and possibility (je ne pense pas que, je doute que, il est possible que, il se peut que).",
+      "vi": "Chọn lối trần thuật sau sự chắc chắn và khả năng cao (je pense que, je suis sûr que, il est évident que, il est probable que) và subjonctif sau sự nghi ngờ và khả năng (je ne pense pas que, je doute que, il est possible que, il se peut que)."
+    },
+    {
+      "id": "o-subj-new",
+      "en": "Use three new subjunctive forms — puisse (pouvoir), sache (savoir), pleuve (pleuvoir) — and the infinitive when both subjects are the same.",
+      "vi": "Dùng ba dạng subjonctif mới — puisse (pouvoir), sache (savoir), pleuve (pleuvoir) — và động từ nguyên mẫu khi hai chủ ngữ trùng nhau."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-certitude",
+      "fr": "certitude",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "certitudes",
+      "ipa": "sɛʁ.ti.tyd",
+      "en": "certainty",
+      "vi": "sự chắc chắn",
+      "ex": {
+        "fr": "Je n’ai aucune certitude : on verra demain.",
+        "en": "I have no certainty: we’ll see tomorrow.",
+        "vi": "Mình không chắc chắn gì cả: mai sẽ biết."
+      },
+      "note": {
+        "en": "The noun of certain (week 41: certainement).",
+        "vi": "Danh từ của certain (tuần 41: certainement)."
+      }
+    },
+    {
+      "id": "v-doute-nom",
+      "fr": "doute",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "doutes",
+      "ipa": "dut",
+      "en": "doubt",
+      "vi": "sự nghi ngờ, mối nghi",
+      "ex": {
+        "fr": "J’ai un doute : la boulangerie est peut-être fermée.",
+        "en": "I have a doubt: the bakery may be closed.",
+        "vi": "Mình hơi nghi: có thể tiệm bánh đóng cửa."
+      },
+      "note": {
+        "en": "Masculine: le doute. You know it from sans doute (probably) and sans aucun doute (certainly).",
+        "vi": "Giống đực: le doute. Bạn đã gặp trong sans doute (có lẽ) và sans aucun doute (chắc chắn)."
+      }
+    },
+    {
+      "id": "v-persuade",
+      "fr": "persuadé / persuadée (que)",
+      "pos": "adjective",
+      "ipa": "pɛʁ.sɥa.de",
+      "en": "convinced (that)",
+      "vi": "tin chắc (rằng)",
+      "ex": {
+        "fr": "Je suis persuadée que la salle sera pleine.",
+        "en": "I’m convinced the room will be full.",
+        "vi": "Mình tin chắc là phòng sẽ kín chỗ."
+      },
+      "note": {
+        "en": "Certainty → the indicative: persuadé que + indicatif.",
+        "vi": "Sự chắc chắn → lối trần thuật: persuadé que + indicatif."
+      }
+    },
+    {
+      "id": "v-probable",
+      "fr": "probable",
+      "pos": "adjective",
+      "ipa": "pʁɔ.babl",
+      "en": "likely, probable",
+      "vi": "có khả năng xảy ra, nhiều khả năng",
+      "ex": {
+        "fr": "Il est probable qu’il y aura du monde.",
+        "en": "It is likely there will be quite a crowd.",
+        "vi": "Nhiều khả năng là sẽ đông người."
+      },
+      "note": {
+        "en": "Il est probable que + indicative (the speaker leans towards yes). But il est peu probable que + subjunctive.",
+        "vi": "Il est probable que + lối trần thuật (người nói nghiêng về « có »). Nhưng il est peu probable que + subjonctif."
+      }
+    },
+    {
+      "id": "v-evident",
+      "fr": "évident / évidente",
+      "pos": "adjective",
+      "ipa": "e.vi.dɑ̃",
+      "en": "obvious",
+      "vi": "hiển nhiên, rõ ràng",
+      "ex": {
+        "fr": "Il est évident que Yuki connaît son sujet.",
+        "en": "It’s obvious that Yuki knows her topic.",
+        "vi": "Rõ ràng là Yuki nắm vững chủ đề của mình."
+      },
+      "note": {
+        "en": "You know évidemment (of course). Il est évident que + indicative.",
+        "vi": "Bạn đã biết évidemment (tất nhiên). Il est évident que + lối trần thuật."
+      }
+    },
+    {
+      "id": "v-il-se-peut-que",
+      "fr": "il se peut que",
+      "pos": "expression",
+      "ipa": "il sə pø kə",
+      "en": "it may be that, it is possible that",
+      "vi": "có thể là",
+      "ex": {
+        "fr": "Il se peut qu’il pleuve demain.",
+        "en": "It may rain tomorrow.",
+        "vi": "Có thể mai trời mưa."
+      },
+      "note": {
+        "en": "A synonym of il est possible que, a little more careful. Always + subjunctive.",
+        "vi": "Đồng nghĩa với il est possible que, trang trọng hơn một chút. Luôn đi với subjonctif."
+      }
+    },
+    {
+      "id": "v-prevision",
+      "fr": "prévision",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "prévisions",
+      "ipa": "pʁe.vi.zjɔ̃",
+      "en": "forecast",
+      "vi": "dự báo",
+      "ex": {
+        "fr": "Les prévisions annoncent un orage mardi.",
+        "en": "The forecast says there will be a storm on Tuesday.",
+        "vi": "Dự báo nói thứ ba sẽ có giông."
+      },
+      "note": {
+        "en": "Often plural: les prévisions météo.",
+        "vi": "Thường dùng số nhiều: les prévisions météo."
+      }
+    },
+    {
+      "id": "v-dicton",
+      "fr": "dicton",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "dictons",
+      "ipa": "dik.tɔ̃",
+      "en": "saying, popular saying (often about the weather)",
+      "vi": "câu tục ngữ dân gian (thường về thời tiết)",
+      "ex": {
+        "fr": "Mon grand-père connaissait tous les dictons de la météo.",
+        "en": "My grandfather knew all the weather sayings.",
+        "vi": "Ông mình thuộc hết các câu tục ngữ về thời tiết."
+      },
+      "note": null
+    },
+    {
+      "id": "v-fermeture-annuelle",
+      "fr": "fermeture annuelle",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "fermetures annuelles",
+      "ipa": "fɛʁ.mə.tyʁ a.nɥɛl",
+      "en": "annual closure (a shop’s holiday)",
+      "vi": "đợt đóng cửa nghỉ hằng năm (của cửa hàng)",
+      "ex": {
+        "fr": "Sur la porte : « Fermeture annuelle du 2 au 22 août ».",
+        "en": "On the door: “Annual closure from 2 to 22 August.”",
+        "vi": "Trên cửa: « Nghỉ hằng năm từ ngày 2 đến 22 tháng tám »."
+      },
+      "note": {
+        "en": "From fermer (to close). In summer you see this sign on many small shops in France.",
+        "vi": "Từ fermer (đóng). Vào mùa hè, bạn thấy tấm biển này trên nhiều cửa hàng nhỏ ở Pháp."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w42d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-cert-indic"
+      ],
+      "title": {
+        "en": "New words: sure, not sure",
+        "vi": "Từ mới: chắc, không chắc"
+      },
+      "words": [
+        "v-certitude",
+        "v-doute-nom",
+        "v-persuade",
+        "v-probable",
+        "v-evident",
+        "v-il-se-peut-que",
+        "v-prevision",
+        "v-dicton",
+        "v-fermeture-annuelle"
+      ],
+      "steps": [
+        {
+          "id": "w42d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "certainty",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "la certitude",
+                {
+                  "en": "certainty",
+                  "vi": "sự chắc chắn"
+                }
+              ],
+              [
+                "le doute",
+                {
+                  "en": "doubt",
+                  "vi": "sự nghi ngờ"
+                }
+              ],
+              [
+                "persuadé",
+                {
+                  "en": "convinced",
+                  "vi": "tin chắc"
+                }
+              ],
+              [
+                "évident",
+                {
+                  "en": "obvious",
+                  "vi": "hiển nhiên"
+                }
+              ],
+              [
+                "la prévision",
+                {
+                  "en": "forecast",
+                  "vi": "dự báo"
+                }
+              ],
+              [
+                "le dicton",
+                {
+                  "en": "popular saying",
+                  "vi": "tục ngữ dân gian"
+                }
+              ],
+              [
+                "la fermeture annuelle",
+                {
+                  "en": "annual closure",
+                  "vi": "đợt nghỉ hằng năm"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w42d01-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "certainty",
+            "prompt": {
+              "en": "« Il se peut que… » means…",
+              "vi": "« Il se peut que… » nghĩa là…"
+            },
+            "options": [
+              "it is certain that",
+              "it is forbidden that",
+              "it may be that"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "il se peut que = il est possible que.",
+              "vi": "il se peut que = il est possible que."
+            },
+            "optionsVi": [
+              "chắc chắn là",
+              "cấm là",
+              "có thể là"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w42d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-cert-indic",
+        "o-subj-new"
+      ],
+      "title": {
+        "en": "Grammar: the head decides the mood",
+        "vi": "Ngữ pháp: mức độ chắc chắn quyết định thức"
+      },
+      "grammarTopic": {
+        "id": "g-subj-doubt",
+        "level": "b2",
+        "title": {
+          "en": "Indicative after certainty, subjunctive after doubt and possibility; puisse, sache, pleuve; the same-subject infinitive",
+          "vi": "Lối trần thuật sau sự chắc chắn, subjonctif sau sự nghi ngờ và khả năng; puisse, sache, pleuve; nguyên mẫu khi cùng chủ ngữ"
+        }
+      },
+      "steps": [
+        {
+          "id": "w42d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "One question: do I present it as real?",
+            "vi": "Một câu hỏi: mình có trình bày điều đó như sự thật không?"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "In week 31 the subjunctive followed wishes, needs and feelings, and you saw that je pense que and je suis sûr que take the indicative. At B2 you complete the picture: when you present a fact as real or very likely, use the indicative; when you doubt it, deny it or only call it possible, use the subjunctive.",
+                "vi": "Ở tuần 31, subjonctif đi sau mong muốn, nhu cầu và cảm xúc, và bạn đã thấy je pense que và je suis sûr que đi với lối trần thuật. Ở B2 bạn hoàn thiện bức tranh: khi trình bày một điều là thật hoặc rất có khả năng, dùng lối trần thuật; khi nghi ngờ, phủ nhận, hay chỉ cho là có thể, dùng subjonctif."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "I present it as real or likely → indicative",
+                  "vi": "Trình bày là thật / nhiều khả năng → trần thuật"
+                },
+                {
+                  "en": "I doubt it or call it only possible → subjunctive",
+                  "vi": "Nghi ngờ / chỉ cho là có thể → subjonctif"
+                }
+              ],
+              "rows": [
+                [
+                  "je pense que · je crois que · je trouve que",
+                  "je ne pense pas que · je ne crois pas que"
+                ],
+                [
+                  "je suis sûr(e) / certain(e) / persuadé(e) que",
+                  "je ne suis pas sûr(e) que · je doute que"
+                ],
+                [
+                  "il est sûr / certain / évident / vrai que",
+                  "il est possible que · il se peut que"
+                ],
+                [
+                  "il est probable que · il me semble que",
+                  "il est peu probable que · il est impossible que"
+                ],
+                [
+                  "j’espère que (!)",
+                  "—"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Compare: « Je pense que la boulangerie est ouverte » (I present it as true) — « Je ne pense pas que la boulangerie soit ouverte » (I doubt it). The negation turns an opinion into a doubt, so the mood changes. Watch out for j’espère que: it looks like a wish, but it takes the indicative (J’espère qu’il fera beau).",
+                "vi": "So sánh: « Je pense que la boulangerie est ouverte » (mình trình bày như sự thật) — « Je ne pense pas que la boulangerie soit ouverte » (mình nghi ngờ). Phủ định biến ý kiến thành nghi ngờ, nên thức thay đổi. Cẩn thận với j’espère que: trông giống mong muốn, nhưng đi với lối trần thuật (J’espère qu’il fera beau)."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Three new forms",
+                  "vi": "Ba dạng mới"
+                },
+                {
+                  "en": "Subjunctive",
+                  "vi": "Subjonctif"
+                }
+              ],
+              "rows": [
+                [
+                  "pouvoir",
+                  "que je puisse · que tu puisses · qu’il puisse · que nous puissions · que vous puissiez · qu’ils puissent"
+                ],
+                [
+                  "savoir",
+                  "que je sache · que tu saches · qu’il sache · que nous sachions · que vous sachiez · qu’ils sachent"
+                ],
+                [
+                  "pleuvoir",
+                  "qu’il pleuve"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Same subject? The infinitive is lighter and more elegant: « Je ne pense pas pouvoir venir », « Je ne suis pas sûre d’avoir le temps ». « Je ne pense pas que je puisse venir » is possible, but heavy. With vouloir (week 31) the infinitive is compulsory: « Je veux venir », never « je veux que je vienne ». Negated certainty also becomes doubt: « Il n’est pas certain que ce soit vrai » (subjunctive).",
+                "vi": "Cùng chủ ngữ? Nguyên mẫu nhẹ nhàng và thanh lịch hơn: « Je ne pense pas pouvoir venir », « Je ne suis pas sûre d’avoir le temps ». « Je ne pense pas que je puisse venir » vẫn được, nhưng nặng nề. Với vouloir (tuần 31), bắt buộc dùng nguyên mẫu: « Je veux venir », không bao giờ « je veux que je vienne ». Sự chắc chắn bị phủ định cũng thành nghi ngờ: « Il n’est pas certain que ce soit vrai » (subjonctif)."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Culture inside the grammar: the French like a well-placed doubt. Montaigne’s motto « Que sais-je ? » (week 40) gave its name to a famous collection of small books, published since 1941: each one sums up a subject — Monet, the Middle Ages, the weather — for curious readers. Doubting is not being negative: it is checking before you believe.",
+                "vi": "Văn hóa trong ngữ pháp: người Pháp thích một mối nghi ngờ đúng chỗ. Châm ngôn của Montaigne « Que sais-je ? » (tuần 40) đã đặt tên cho một bộ sách nhỏ nổi tiếng, xuất bản từ năm 1941: mỗi cuốn tóm tắt một chủ đề — Monet, thời Trung cổ, thời tiết — cho độc giả ham hiểu biết. Nghi ngờ không phải là bi quan: đó là kiểm tra trước khi tin."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Je ne pense pas que la boulangerie est ouverte.",
+                  "Je ne pense pas que la boulangerie soit ouverte.",
+                  {
+                    "en": "Negative opinion = doubt → subjunctive.",
+                    "vi": "Ý kiến phủ định = nghi ngờ → subjonctif."
+                  }
+                ],
+                [
+                  "Je pense qu’elle soit fermée.",
+                  "Je pense qu’elle est fermée.",
+                  {
+                    "en": "Positive opinion → indicative.",
+                    "vi": "Ý kiến khẳng định → trần thuật."
+                  }
+                ],
+                [
+                  "J’espère qu’il fasse beau.",
+                  "J’espère qu’il fera beau.",
+                  {
+                    "en": "espérer que + indicative.",
+                    "vi": "espérer que + trần thuật."
+                  }
+                ],
+                [
+                  "Je ne pense pas que je peux venir.",
+                  "Je ne pense pas pouvoir venir.",
+                  {
+                    "en": "Not the indicative after a doubt; with the same subject, the infinitive is lighter.",
+                    "vi": "Không dùng trần thuật sau sự nghi ngờ; khi cùng chủ ngữ, nguyên mẫu nhẹ nhàng hơn."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w42d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "« Je ne pense pas que la boulangerie … ouverte en août. »",
+              "vi": "« Je ne pense pas que la boulangerie … ouverte en août. » (Mình không nghĩ là tiệm bánh mở cửa vào tháng tám.)"
+            },
+            "options": [
+              "est",
+              "sera",
+              "soit"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "je ne pense pas que = doubt → subjunctive: soit. (In speech you will also hear the future, sera; in writing and at the DELF, prefer the subjunctive.)",
+              "vi": "je ne pense pas que = nghi ngờ → subjonctif: soit. (Khi nói bạn cũng sẽ nghe thì tương lai, sera; khi viết và khi thi DELF, nên dùng subjonctif.)"
+            }
+          }
+        },
+        {
+          "id": "w42d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "« Je suis sûre que Yuki … très bien demain. »",
+              "vi": "« Je suis sûre que Yuki … très bien demain. » (Mình chắc là mai Yuki sẽ nói rất hay.)"
+            },
+            "options": [
+              "parlait",
+              "parlera",
+              "parlerait"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Certainty → indicative; demain → the future: parlera.",
+              "vi": "Chắc chắn → trần thuật; demain → thì tương lai: parlera."
+            }
+          }
+        },
+        {
+          "id": "w42d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Complete with pouvoir: « Il est possible que Karim ne ___ pas venir à 16 h. »",
+              "vi": "Hoàn thành với pouvoir: « Il est possible que Karim ne ___ pas venir à 16 h. » (Có thể Karim không đến được lúc 16 giờ.)"
+            },
+            "accepted": [
+              "puisse"
+            ],
+            "explanation": {
+              "en": "il est possible que + subjunctive: qu’il puisse.",
+              "vi": "il est possible que + subjonctif: qu’il puisse."
+            },
+            "frame": "Il est possible que Karim ne ___ pas venir à 16 h."
+          }
+        },
+        {
+          "id": "w42d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "« Je doute que Kenji … déjà quelle chanson jouer. »",
+              "vi": "« Je doute que Kenji … déjà quelle chanson jouer. » (Mình không chắc là Kenji đã biết sẽ chơi bài nào.)"
+            },
+            "options": [
+              "sache",
+              "sait",
+              "saura"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "douter que + subjunctive: savoir → qu’il sache.",
+              "vi": "douter que + subjonctif: savoir → qu’il sache."
+            }
+          }
+        },
+        {
+          "id": "w42d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "« Il est probable qu’il y … du monde mardi. »",
+              "vi": "« Il est probable qu’il y … du monde mardi. » (Nhiều khả năng thứ ba sẽ đông người.)"
+            },
+            "options": [
+              "ait",
+              "aura",
+              "avoir"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "il est probable que leans towards yes → indicative: il y aura.",
+              "vi": "il est probable que nghiêng về « có » → trần thuật: il y aura."
+            }
+          }
+        },
+        {
+          "id": "w42d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Complete with pleuvoir: « Il se peut qu’il ___ demain après-midi. »",
+              "vi": "Hoàn thành với pleuvoir: « Il se peut qu’il ___ demain après-midi. » (Có thể chiều mai trời mưa.)"
+            },
+            "accepted": [
+              "pleuve"
+            ],
+            "explanation": {
+              "en": "pleuvoir → qu’il pleuve.",
+              "vi": "pleuvoir → qu’il pleuve."
+            },
+            "frame": "Il se peut qu’il ___ demain après-midi."
+          }
+        },
+        {
+          "id": "w42d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "« J’espère qu’il … beau mardi. »",
+              "vi": "« J’espère qu’il … beau mardi. » (Mình hy vọng thứ ba trời đẹp.)"
+            },
+            "options": [
+              "fasse",
+              "fera",
+              "faire"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The trap: espérer que + indicative.",
+              "vi": "Cái bẫy: espérer que + trần thuật."
+            }
+          }
+        },
+        {
+          "id": "w42d01-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Which sentence is correct?",
+              "vi": "Câu nào đúng?"
+            },
+            "options": [
+              "Je ne pense pas que je peux venir.",
+              "Je ne pense pas pouvoir venir.",
+              "Je ne pense pas de pouvoir venir."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Same subject (je… je) → the infinitive, with no de after penser. (que je puisse would also be correct, but heavier; que je peux is wrong.)",
+              "vi": "Cùng chủ ngữ (je… je) → nguyên mẫu, không có de sau penser. (que je puisse cũng đúng, nhưng nặng nề hơn; que je peux thì sai.)"
+            }
+          }
+        },
+        {
+          "id": "w42d01-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Match each beginning with its mood.",
+              "vi": "Nối mỗi phần đầu câu với thức phù hợp."
+            },
+            "pairs": [
+              [
+                "Il est évident que…",
+                {
+                  "en": "indicative",
+                  "vi": "trần thuật"
+                }
+              ],
+              [
+                "Il est peu probable que…",
+                {
+                  "en": "subjunctive",
+                  "vi": "subjonctif"
+                }
+              ],
+              [
+                "Je crois que…",
+                {
+                  "en": "indicative",
+                  "vi": "trần thuật"
+                }
+              ],
+              [
+                "Je ne suis pas sûr que…",
+                {
+                  "en": "subjunctive",
+                  "vi": "subjonctif"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Real or likely → indicative; doubtful or only possible → subjunctive.",
+              "vi": "Thật hoặc nhiều khả năng → trần thuật; đáng ngờ hoặc chỉ có thể → subjonctif."
+            }
+          }
+        },
+        {
+          "id": "w42d01-g-e10",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Put in order: “I don’t think that Yuki is worried.”",
+              "vi": "Sắp xếp: “Mình không nghĩ là Yuki lo lắng.”"
+            },
+            "tokens": [
+              "soit",
+              "inquiète.",
+              "que Yuki",
+              "Je ne pense pas"
+            ],
+            "answer": [
+              "Je ne pense pas",
+              "que Yuki",
+              "soit",
+              "inquiète."
+            ],
+            "explanation": {
+              "en": "Negative opinion → subjunctive: soit.",
+              "vi": "Ý kiến phủ định → subjonctif: soit."
+            }
+          }
+        },
+        {
+          "id": "w42d01-g-e11",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Complete with savoir (nous): « Il est possible que nous ne ___ pas la fin de l’histoire. »",
+              "vi": "Hoàn thành với savoir (nous): « Il est possible que nous ne ___ pas la fin de l’histoire. » (Có thể chúng ta không biết kết thúc của câu chuyện.)"
+            },
+            "accepted": [
+              "sachions"
+            ],
+            "explanation": {
+              "en": "savoir → que nous sachions.",
+              "vi": "savoir → que nous sachions."
+            },
+            "frame": "Il est possible que nous ne ___ pas la fin de l’histoire."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w42d01-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-subj-new"
+      ],
+      "title": {
+        "en": "Pronunciation: hearing the mood",
+        "vi": "Phát âm: nghe ra thức của động từ"
+      },
+      "steps": [
+        {
+          "id": "w42d01-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "When the mood is audible",
+            "vi": "Khi nghe được thức của động từ"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Indicative",
+                  "vi": "Trần thuật"
+                },
+                {
+                  "en": "Subjunctive",
+                  "vi": "Subjonctif"
+                },
+                {
+                  "en": "Listen for",
+                  "vi": "Nghe gì"
+                }
+              ],
+              "rows": [
+                [
+                  "il peut [pø]",
+                  "qu’il puisse [pɥis]",
+                  {
+                    "en": "[ɥi] + [s]",
+                    "vi": "[ɥi] + [s]"
+                  }
+                ],
+                [
+                  "il sait [sɛ]",
+                  "qu’il sache [saʃ]",
+                  {
+                    "en": "[a] + [ʃ]",
+                    "vi": "[a] + [ʃ]"
+                  }
+                ],
+                [
+                  "il pleut [plø]",
+                  "qu’il pleuve [plœv]",
+                  {
+                    "en": "a final [v]",
+                    "vi": "âm [v] cuối"
+                  }
+                ],
+                [
+                  "elle est [ɛ]",
+                  "qu’elle soit [swa]",
+                  {
+                    "en": "[swa]",
+                    "vi": "[swa]"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "For most -er verbs you cannot hear the difference (qu’il parle = il parle). With these verbs you can — so they are the ones to practise.",
+                "vi": "Với phần lớn động từ -er bạn không nghe ra khác biệt (qu’il parle = il parle). Với những động từ này thì nghe được — nên hãy luyện chúng."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w42d01-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Listen. Which form do you hear?",
+              "vi": "Nghe. Bạn nghe thấy dạng nào?"
+            },
+            "options": [
+              "il peut",
+              "qu’il puisse"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[pɥis]: the subjunctive of pouvoir.",
+              "vi": "[pɥis]: subjonctif của pouvoir."
+            },
+            "audio": "Il est possible qu’il puisse venir."
+          }
+        },
+        {
+          "id": "w42d01-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Listen. Which form do you hear?",
+              "vi": "Nghe. Bạn nghe thấy dạng nào?"
+            },
+            "options": [
+              "il sait",
+              "qu’il sache"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[sɛ]: the indicative — after je suis sûre que.",
+              "vi": "[sɛ]: lối trần thuật — sau je suis sûre que."
+            },
+            "audio": "Je suis sûre qu’il sait la réponse."
+          }
+        },
+        {
+          "id": "w42d01-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Je ne pense pas qu’il pleuve demain."
+            ],
+            "explanation": {
+              "en": "pleuve [plœv]: the subjunctive of pleuvoir after a negative opinion.",
+              "vi": "pleuve [plœv]: subjonctif của pleuvoir sau một ý kiến phủ định."
+            },
+            "audio": "Je ne pense pas qu’il pleuve demain.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w42d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-cert-indic",
+        "o-subj-new"
+      ],
+      "title": {
+        "en": "Listening: Monday morning doubts",
+        "vi": "Nghe: những mối nghi sáng thứ hai"
+      },
+      "steps": [
+        {
+          "id": "w42d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "« Je ne pense pas que ce soit une bonne idée… »",
+            "vi": "« Mình không nghĩ đó là ý hay… »"
+          },
+          "context": {
+            "en": "Monday 9 August, 7 h 30, on the terrace of Karim’s café. Linh has been back in Lyon since Saturday and goes back to the office today. Yuki’s talk on Giverny is tomorrow at 16 h. Hugo has a small book; Karim is working.",
+            "vi": "Thứ hai, ngày 9 tháng tám, 7 giờ 30, trên sân hiên quán cà phê của Karim. Linh đã về Lyon từ thứ bảy và hôm nay đi làm lại. Bài nói của Yuki về Giverny diễn ra chiều mai lúc 16 giờ. Hugo cầm một cuốn sách nhỏ; Karim đang làm việc."
+          },
+          "lines": [
+            {
+              "sp": "Karim",
+              "fr": "Linh ! Tu es revenue ! Alors, ce décalage horaire ?",
+              "en": "Linh! You’re back! So, how’s the jet lag?",
+              "vi": "Linh! Cậu về rồi! Thế, lệch múi giờ sao rồi?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Terrible. Je me réveille à quatre heures : pour mon corps, il est déjà neuf heures à Hanoï ! Je ne pense pas pouvoir rester au bureau jusqu’à dix-huit heures.",
+              "en": "Terrible. I wake up at four: for my body, it’s already nine in Hanoi! I don’t think I can stay at the office until six.",
+              "vi": "Kinh khủng. Mình thức dậy lúc bốn giờ: với cơ thể mình, ở Hà Nội đã chín giờ rồi! Mình không nghĩ là mình trụ được ở văn phòng đến sáu giờ chiều."
+            },
+            {
+              "sp": "Yuki",
+              "fr": "Et demain, tu viendras à seize heures ?",
+              "en": "And tomorrow, will you come at four?",
+              "vi": "Còn mai, cậu có đến lúc bốn giờ chiều không?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Bien sûr ! Je vais demander à Mme Petit si je peux partir à quinze heures trente. Je ne crois pas qu’elle dise non.",
+              "en": "Of course! I’ll ask Mme Petit if I can leave at half past three. I don’t think she’ll say no.",
+              "vi": "Tất nhiên! Mình sẽ xin chị Petit cho về lúc ba rưỡi. Mình không nghĩ là chị ấy từ chối đâu."
+            },
+            {
+              "sp": "Yuki",
+              "fr": "Moi, j’ai un doute : en août, beaucoup de gens sont en vacances. Il est possible que la salle soit vide.",
+              "en": "I have a doubt: in August, a lot of people are on holiday. The room may be empty.",
+              "vi": "Mình thì hơi lo: tháng tám nhiều người đi nghỉ. Có thể phòng sẽ trống."
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Vide ? Je suis persuadé que les gens viendront. La bibliothécaire a mis des affiches dans le quartier !",
+              "en": "Empty? I’m convinced people will come. The librarian has put up posters in the neighbourhood!",
+              "vi": "Trống á? Mình tin chắc là mọi người sẽ đến. Cô thủ thư đã dán áp phích trong khu phố rồi!"
+            },
+            {
+              "sp": "Karim",
+              "fr": "Les prévisions annoncent un orage mardi. Il se peut qu’il pleuve à quatre heures. Mais vous serez à l’intérieur !",
+              "en": "The forecast says there’ll be a storm on Tuesday. It may rain at four. But you’ll be inside!",
+              "vi": "Dự báo nói thứ ba có giông. Có thể bốn giờ trời mưa. Nhưng các cậu ở trong nhà mà!"
+            },
+            {
+              "sp": "Karim",
+              "fr": "Et moi, je finis à seize heures. Je ne pense pas arriver avant la fin… mais je serai là pour Kenji et Piaf !",
+              "en": "As for me, I finish at four. I don’t think I’ll get there before the end… but I’ll be there for Kenji and Piaf!",
+              "vi": "Còn mình, bốn giờ mình mới hết ca. Mình không nghĩ là đến kịp trước khi kết thúc… nhưng mình sẽ có mặt nghe Kenji chơi Piaf!"
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Yuki, regarde : je t’ai acheté un « Que sais-je ? » sur les impressionnistes.",
+              "en": "Yuki, look: I bought you a “Que sais-je?” on the Impressionists.",
+              "vi": "Yuki, nhìn này: mình mua cho cậu một cuốn « Que sais-je ? » về các họa sĩ ấn tượng."
+            },
+            {
+              "sp": "Yuki",
+              "fr": "Merci ! Mais je ne suis pas sûre que j’aie le temps de le lire avant demain…",
+              "en": "Thank you! But I’m not sure I’ll have time to read it before tomorrow…",
+              "vi": "Cảm ơn! Nhưng mình không chắc là có thời gian đọc trước ngày mai…"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Plus simple, Yuki : « je ne suis pas sûre d’avoir le temps ». Même personne, infinitif !",
+              "en": "Simpler, Yuki: “je ne suis pas sûre d’avoir le temps”. Same person, infinitive!",
+              "vi": "Đơn giản hơn nè, Yuki: « je ne suis pas sûre d’avoir le temps ». Cùng một người, dùng nguyên mẫu!"
+            },
+            {
+              "sp": "Yuki",
+              "fr": "Il est évident que tu as révisé dans l’avion !",
+              "en": "It’s obvious you revised on the plane!",
+              "vi": "Rõ ràng là cậu đã ôn bài trên máy bay!"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Au fait, la boulangerie de la place est fermée : « Fermeture annuelle du 2 au 22 août ». Pas de croissants !",
+              "en": "By the way, the bakery on the square is closed: “Annual closure from 2 to 22 August.” No croissants!",
+              "vi": "À mà này, tiệm bánh ở quảng trường đóng cửa rồi: « Nghỉ hằng năm từ ngày 2 đến 22 tháng tám ». Không có bánh sừng bò đâu!"
+            },
+            {
+              "sp": "Karim",
+              "fr": "Mon grand-père disait : « Quand il pleut à la Saint-Médard, il pleut quarante jours plus tard. » Moi, je doute que ce soit vrai… mais je prends toujours mon parapluie !",
+              "en": "My grandfather used to say: “When it rains on Saint Médard’s day, it rains for forty days after.” Personally, I doubt it’s true… but I always take my umbrella!",
+              "vi": "Ông mình hay nói: « Mưa ngày Thánh Médard, bốn mươi ngày sau còn mưa. » Mình thì không tin là chuyện đó đúng… nhưng mình lúc nào cũng mang ô!"
+            }
+          ],
+          "glossary": [
+            [
+              "le corps",
+              {
+                "en": "the body",
+                "vi": "cơ thể"
+              }
+            ],
+            [
+              "dise",
+              {
+                "en": "subjunctive of dire (ils disent → que je dise)",
+                "vi": "subjonctif của dire (ils disent → que je dise)"
+              }
+            ],
+            [
+              "à l’intérieur",
+              {
+                "en": "inside",
+                "vi": "ở trong nhà"
+              }
+            ],
+            [
+              "« Que sais-je ? »",
+              {
+                "en": "a collection of small books on one subject each (since 1941), named after Montaigne’s motto",
+                "vi": "một bộ sách nhỏ, mỗi cuốn một chủ đề (từ năm 1941), đặt theo châm ngôn của Montaigne"
+              }
+            ],
+            [
+              "la Saint-Médard",
+              {
+                "en": "8 June, Saint Médard’s day in the calendar",
+                "vi": "ngày 8 tháng sáu, ngày Thánh Médard trong lịch"
+              }
+            ],
+            [
+              "réviser",
+              {
+                "en": "to revise, to study again",
+                "vi": "ôn bài"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w42d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "certainty",
+            "prompt": {
+              "en": "Why does Linh wake up at four in the morning?",
+              "vi": "Vì sao Linh thức dậy lúc bốn giờ sáng?"
+            },
+            "options": [
+              "She has an early meeting",
+              "Jet lag: for her body, it is already nine in Hanoi",
+              "The café opens at four"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Pour mon corps, il est déjà neuf heures à Hanoï : Hanoi is five hours ahead in summer.",
+              "vi": "Với cơ thể mình, ở Hà Nội đã chín giờ: mùa hè Hà Nội đi trước năm tiếng."
+            },
+            "optionsVi": [
+              "Cô có cuộc họp sớm",
+              "Lệch múi giờ: với cơ thể cô, ở Hà Nội đã chín giờ",
+              "Quán cà phê mở cửa lúc bốn giờ"
+            ]
+          }
+        },
+        {
+          "id": "w42d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "certainty",
+            "prompt": {
+              "en": "How sure is Linh that Mme Petit will let her leave early?",
+              "vi": "Linh chắc chắn đến mức nào rằng chị Petit sẽ cho cô về sớm?"
+            },
+            "options": [
+              "She thinks Mme Petit will refuse",
+              "She has no idea",
+              "Fairly sure: « Je ne crois pas qu’elle dise non »"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "A doubt about a « no » = she expects a yes. Note the subjunctive: dise.",
+              "vi": "Nghi ngờ về một lời « không » = cô nghĩ sẽ được đồng ý. Chú ý subjonctif: dise."
+            },
+            "optionsVi": [
+              "Cô nghĩ chị Petit sẽ từ chối",
+              "Cô không biết gì cả",
+              "Khá chắc: « Je ne crois pas qu’elle dise non »"
+            ]
+          }
+        },
+        {
+          "id": "w42d01-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Hugo: « Je suis persuadé que les gens viendront. » Why the indicative (viendront)?",
+              "vi": "Hugo: « Je suis persuadé que les gens viendront. » Vì sao dùng trần thuật (viendront)?"
+            },
+            "options": [
+              "He presents it as certain",
+              "persuadé is a feeling",
+              "It is a mistake"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "persuadé que = certainty → indicative (here the future).",
+              "vi": "persuadé que = chắc chắn → trần thuật (ở đây là tương lai)."
+            },
+            "optionsVi": [
+              "Anh trình bày điều đó như chắc chắn",
+              "persuadé là một cảm xúc",
+              "Đó là một lỗi"
+            ]
+          }
+        },
+        {
+          "id": "w42d01-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "certainty",
+            "prompt": {
+              "en": "What does the weather forecast say about Tuesday?",
+              "vi": "Dự báo thời tiết nói gì về thứ ba?"
+            },
+            "options": [
+              "Sunshine all day",
+              "A storm; it may rain at four",
+              "Snow"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Les prévisions annoncent un orage mardi. Il se peut qu’il pleuve à quatre heures.",
+              "vi": "Dự báo nói thứ ba có giông. Có thể bốn giờ trời mưa."
+            },
+            "optionsVi": [
+              "Nắng cả ngày",
+              "Có giông; có thể bốn giờ trời mưa",
+              "Tuyết rơi"
+            ]
+          }
+        },
+        {
+          "id": "w42d01-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Yuki says « je ne suis pas sûre que j’aie le temps ». What does Linh suggest?",
+              "vi": "Yuki nói « je ne suis pas sûre que j’aie le temps ». Linh gợi ý gì?"
+            },
+            "options": [
+              "Same subject for both verbs: de + infinitive is lighter",
+              "aie should be ai",
+              "sûre should be sûr"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "je… je → je ne suis pas sûre d’avoir le temps: simpler, though Yuki’s sentence was not wrong.",
+              "vi": "je… je → je ne suis pas sûre d’avoir le temps: đơn giản hơn, dù câu của Yuki không sai."
+            },
+            "optionsVi": [
+              "Cùng chủ ngữ cho cả hai động từ: de + nguyên mẫu nhẹ nhàng hơn",
+              "aie phải là ai",
+              "sûre phải là sûr"
+            ]
+          }
+        },
+        {
+          "id": "w42d01-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "What is on the bakery door?",
+              "vi": "Trên cửa tiệm bánh có gì?"
+            },
+            "options": [
+              "« Ouvert tout l’été »",
+              "« Fermeture annuelle du 2 au 22 août »",
+              "« Fermé le lundi »"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Many small shops close for a few weeks in summer: la fermeture annuelle.",
+              "vi": "Nhiều cửa hàng nhỏ đóng cửa vài tuần vào mùa hè: la fermeture annuelle."
+            }
+          }
+        },
+        {
+          "id": "w42d01-l-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "What does Karim think of his grandfather’s saying about Saint Médard?",
+              "vi": "Karim nghĩ gì về câu tục ngữ ngày Thánh Médard của ông mình?"
+            },
+            "options": [
+              "He doubts it is true, but he still takes his umbrella",
+              "He is sure it is true",
+              "He has never heard it"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Je doute que ce soit vrai… mais je prends toujours mon parapluie ! A doubt — and the subjunctive soit.",
+              "vi": "Mình không tin là chuyện đó đúng… nhưng lúc nào cũng mang ô! Một mối nghi — và subjonctif soit."
+            },
+            "optionsVi": [
+              "Anh không tin là nó đúng, nhưng vẫn mang ô",
+              "Anh chắc nó đúng",
+              "Anh chưa bao giờ nghe câu đó"
+            ]
+          }
+        },
+        {
+          "id": "w42d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Il est possible que la salle soit vide."
+            ],
+            "explanation": {
+              "en": "il est possible que + subjunctive: soit [swa].",
+              "vi": "il est possible que + subjonctif: soit [swa]."
+            },
+            "audio": "Il est possible que la salle soit vide.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w42d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-cert-indic",
+        "o-subj-new"
+      ],
+      "title": {
+        "en": "Writing and speaking: sure or not sure?",
+        "vi": "Viết và nói: chắc hay không chắc?"
+      },
+      "steps": [
+        {
+          "id": "w42d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Yuki is nervous about tomorrow. Write her a short message (4–5 sentences): one thing you are sure of (je suis sûr(e) que + indicative), one thing that is possible (il est possible que / il se peut que + subjunctive), one doubt (je ne pense pas que / je doute que + subjunctive) and one hope (j’espère que + indicative).",
+            "vi": "Yuki đang lo cho ngày mai. Viết cho cô một tin nhắn ngắn (4–5 câu): một điều bạn chắc chắn (je suis sûr(e) que + trần thuật), một điều có thể xảy ra (il est possible que / il se peut que + subjonctif), một mối nghi (je ne pense pas que / je doute que + subjonctif) và một hy vọng (j’espère que + trần thuật)."
+          },
+          "model": "Yuki, je suis sûre que ton exposé sera passionnant. Il est possible qu’il pleuve, mais qui a peur de la pluie ? Je ne pense pas que la salle soit vide : la bibliothécaire a mis des affiches dans le quartier. Et je doute que quelqu’un sache mieux que toi l’histoire de Giverny. J’espère que tu dormiras bien ce soir. À demain !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(sûre?|certaine?|persuadée?) qu",
+              "label": {
+                "en": "A certainty.",
+                "vi": "Một điều chắc chắn."
+              },
+              "miss": {
+                "en": "Say what you are sure of: je suis sûr(e) que…",
+                "vi": "Nói điều bạn chắc chắn: je suis sûr(e) que…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(il est possible qu|il se peut qu)",
+              "label": {
+                "en": "A possibility.",
+                "vi": "Một khả năng."
+              },
+              "miss": {
+                "en": "Add a possibility: il est possible que / il se peut que + subjunctive.",
+                "vi": "Thêm một khả năng: il est possible que / il se peut que + subjonctif."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(ne pense pas qu|ne crois pas qu|doute qu)",
+              "label": {
+                "en": "A doubt.",
+                "vi": "Một mối nghi."
+              },
+              "miss": {
+                "en": "Add a doubt: je ne pense pas que / je doute que + subjunctive.",
+                "vi": "Thêm một mối nghi: je ne pense pas que / je doute que + subjonctif."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])j[’']espère qu",
+              "label": {
+                "en": "A hope.",
+                "vi": "Một hy vọng."
+              },
+              "miss": {
+                "en": "End with a hope: j’espère que + indicative.",
+                "vi": "Kết thúc bằng một hy vọng: j’espère que + trần thuật."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Certainty and hope → indicative; doubt and possibility → subjunctive.",
+              "vi": "Chắc chắn và hy vọng → trần thuật; nghi ngờ và khả năng → subjonctif."
+            },
+            {
+              "en": "Same subject? Use the infinitive.",
+              "vi": "Cùng chủ ngữ? Dùng nguyên mẫu."
+            }
+          ]
+        },
+        {
+          "id": "w42d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "A friend is sure of something you doubt. Answer with a doubt in the subjunctive, then give a reason.",
+            "vi": "Một người bạn chắc chắn về một điều bạn nghi ngờ. Trả lời bằng một mối nghi ở subjonctif, rồi nêu lý do."
+          },
+          "question": "La boulangerie est sûrement ouverte, on y va ?",
+          "reference": "Je ne pense pas qu’elle soit ouverte : c’est la fermeture annuelle jusqu’au 22 août. Il est possible que le supermarché ait des croissants."
+        }
+      ]
+    },
+    {
+      "id": "w42d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 4,
+        "60": 6
+      },
+      "outcomes": [
+        "o-cert-indic",
+        "o-subj-new"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w42d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "« Il est évident que tu … raison. »",
+              "vi": "« Il est évident que tu … raison. » (Rõ ràng là cậu đúng.)"
+            },
+            "options": [
+              "aies",
+              "as",
+              "avoir"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "il est évident que → indicative: tu as.",
+              "vi": "il est évident que → trần thuật: tu as."
+            }
+          }
+        },
+        {
+          "id": "w42d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "« Il est peu probable que Minh … à l’heure. »",
+              "vi": "« Il est peu probable que Minh … à l’heure. » (Ít có khả năng Minh đến đúng giờ.)"
+            },
+            "options": [
+              "vient",
+              "viendra",
+              "vienne"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "peu probable = doubtful → subjunctive: vienne.",
+              "vi": "peu probable = đáng ngờ → subjonctif: vienne."
+            }
+          }
+        },
+        {
+          "id": "w42d01-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Review from week 31: « Il faut que je … à Mme Petit. » (parler)",
+              "vi": "Ôn tuần 31: « Il faut que je … à Mme Petit. » (parler) (Mình phải nói với chị Petit.)"
+            },
+            "options": [
+              "parle",
+              "parlerai",
+              "parlais"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "il faut que + subjunctive; for -er verbs, que je parle looks like the present.",
+              "vi": "il faut que + subjonctif; với động từ -er, que je parle trông giống thì hiện tại."
+            }
+          }
+        },
+        {
+          "id": "w42d01-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Since which year has the « Que sais-je ? » collection been published? (digits)",
+              "vi": "Bộ sách « Que sais-je ? » được xuất bản từ năm nào? (chữ số)"
+            },
+            "accepted": [
+              "1941"
+            ],
+            "explanation": {
+              "en": "Since 1941; the name comes from Montaigne’s motto.",
+              "vi": "Từ năm 1941; cái tên lấy từ châm ngôn của Montaigne."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

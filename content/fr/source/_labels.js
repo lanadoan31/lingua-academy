@@ -136,6 +136,7 @@ module.exports = {
     technology: L('Technology and daily life', 'Công nghệ và đời sống hằng ngày'),
     nuance: L('Nuancing an opinion', 'Nói có sắc thái'),
     debate: L('Debating', 'Tranh luận'),
+    certainty: L('Certainty and doubt', 'Chắc chắn và nghi ngờ'),
   },
   pos: {
     determiner: L('determiner', 'từ hạn định'), verb: L('verb', 'động từ'), pronoun: L('pronoun', 'đại từ'),

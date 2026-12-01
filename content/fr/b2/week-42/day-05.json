@@ -1,0 +1,1370 @@
+{
+  "id": "fr-b2-w42-d05",
+  "language": "fr",
+  "level": "b2",
+  "week": 42,
+  "day": 5,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Reacting with doubt or certainty (sans aucun doute → ça se peut → j'en doute → ça m'étonnerait que + subjunctive → je n'y crois pas; Tu crois que… ? vs Crois-tu que… ?). Story: Friday 13 August apéro at the Croix-Rousse flat-share (Paul at work, Sofia in Madrid). Culture: French superstitions (ladder, Friday 13th lucky or unlucky, the Loto), the number 4 in Japanese and Chinese, the Beijing Olympics opening (8 August 2008, 20 h 08), the Vietnamese xông đất. Review: IPA [ʃni] for « je n'y » was wrong (no devoicing before [n]) → [ʒni], plus casual « J'y crois pas »; Vietnamese prompts now keep the French cue (croire aux / un chat noir) the answer depends on; fantôme glossed; Kenji's Vietnamese line no longer means the opposite (« nghi là »); Mei's four-leaf clover now appears in the dialogue (day 6 quotes it); « quoi que ce soit » (untaught) removed; more time formats accepted."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "« Ça m’étonnerait ! » — doubting and being sure in conversation",
+    "vi": "« Ça m’étonnerait ! » — nghi ngờ và chắc chắn khi trò chuyện"
+  },
+  "prerequisites": [
+    "fr-b2-w42-d04"
+  ],
+  "outcomes": [
+    {
+      "id": "o-react-doubt",
+      "en": "React in conversation with the right strength of doubt or certainty: sans aucun doute, sûrement, ça se peut, tu crois ?, je n’en suis pas si sûr(e), j’en doute, ça m’étonnerait (que + subjunctive), je n’y crois pas.",
+      "vi": "Phản ứng khi trò chuyện với mức độ nghi ngờ hay chắc chắn phù hợp: sans aucun doute, sûrement, ça se peut, tu crois ?, je n’en suis pas si sûr(e), j’en doute, ça m’étonnerait (que + subjonctif), je n’y crois pas."
+    },
+    {
+      "id": "o-superstitions",
+      "en": "Talk about superstitions in France and elsewhere, and say how much you believe in them.",
+      "vi": "Nói về những điều mê tín ở Pháp và nơi khác, và nói bạn tin vào chúng đến mức nào."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-superstition",
+      "fr": "superstition",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "superstitions",
+      "ipa": "sy.pɛʁ.sti.sjɔ̃",
+      "en": "superstition",
+      "vi": "sự mê tín",
+      "ex": {
+        "fr": "Chaque pays a ses superstitions.",
+        "en": "Every country has its superstitions.",
+        "vi": "Nước nào cũng có những điều mê tín của mình."
+      },
+      "note": null
+    },
+    {
+      "id": "v-superstitieux",
+      "fr": "superstitieux / superstitieuse",
+      "pos": "adjective",
+      "ipa": "sy.pɛʁ.sti.sjø",
+      "en": "superstitious",
+      "vi": "mê tín",
+      "ex": {
+        "fr": "Je ne suis pas superstitieuse… mais je touche du bois.",
+        "en": "I’m not superstitious… but I knock on wood.",
+        "vi": "Mình không mê tín đâu… nhưng mình vẫn gõ vào gỗ."
+      },
+      "note": {
+        "en": "In superstitieux, the t sounds like s: [sjø].",
+        "vi": "Trong superstitieux, chữ t đọc như s: [sjø]."
+      }
+    },
+    {
+      "id": "v-porter-malheur",
+      "fr": "porter malheur",
+      "pos": "expression",
+      "ipa": "pɔʁ.te ma.lœʁ",
+      "en": "to bring bad luck",
+      "vi": "mang lại xui xẻo",
+      "ex": {
+        "fr": "On dit que passer sous une échelle porte malheur.",
+        "en": "They say walking under a ladder brings bad luck.",
+        "vi": "Người ta bảo đi dưới cái thang thì xui."
+      },
+      "note": {
+        "en": "The opposite of porter bonheur (week 27). le malheur = misfortune.",
+        "vi": "Trái nghĩa với porter bonheur (tuần 27). le malheur = điều bất hạnh."
+      }
+    },
+    {
+      "id": "v-echelle",
+      "fr": "échelle",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "échelles",
+      "ipa": "e.ʃɛl",
+      "en": "ladder",
+      "vi": "cái thang",
+      "ex": {
+        "fr": "Le peintre travaille sur une échelle.",
+        "en": "The painter is working on a ladder.",
+        "vi": "Người thợ sơn đang làm việc trên thang."
+      },
+      "note": null
+    },
+    {
+      "id": "v-toucher-du-bois",
+      "fr": "toucher du bois",
+      "pos": "expression",
+      "ipa": "tu.ʃe dy bwa",
+      "en": "to knock on wood, touch wood",
+      "vi": "gõ vào gỗ (cầu may)",
+      "ex": {
+        "fr": "Je n’ai jamais été malade cette année — je touche du bois !",
+        "en": "I haven’t been ill once this year — touch wood!",
+        "vi": "Năm nay mình chưa ốm lần nào — gõ gỗ cầu may!"
+      },
+      "note": {
+        "en": "You touch a wooden object so that your good luck continues.",
+        "vi": "Người ta chạm vào một vật bằng gỗ để vận may tiếp tục."
+      }
+    },
+    {
+      "id": "v-croiser-les-doigts",
+      "fr": "croiser les doigts",
+      "pos": "expression",
+      "ipa": "kʁwa.ze le dwa",
+      "en": "to cross your fingers",
+      "vi": "bắt chéo ngón tay (cầu may)",
+      "ex": {
+        "fr": "Je croise les doigts pour ton exposé !",
+        "en": "I’m keeping my fingers crossed for your talk!",
+        "vi": "Mình bắt chéo ngón tay cầu may cho bài nói của cậu!"
+      },
+      "note": {
+        "en": "le doigt [dwa]: the g and t are silent.",
+        "vi": "le doigt [dwa]: chữ g và t câm."
+      }
+    },
+    {
+      "id": "v-ca-metonnerait",
+      "fr": "ça m’étonnerait (que)",
+      "pos": "expression",
+      "ipa": "sa me.tɔn.ʁɛ",
+      "en": "I’d be surprised (if), I doubt it",
+      "vi": "mình sẽ ngạc nhiên lắm (nếu), mình nghi lắm",
+      "ex": {
+        "fr": "Ça m’étonnerait qu’il pleuve ce soir.",
+        "en": "I’d be surprised if it rained tonight.",
+        "vi": "Tối nay mà mưa thì mình ngạc nhiên lắm."
+      },
+      "note": {
+        "en": "The conditionnel of étonner (to surprise). Alone, it means « I doubt it ». With que: + subjunctive.",
+        "vi": "Conditionnel của étonner (làm ngạc nhiên). Đứng một mình, nghĩa là « mình nghi lắm ». Với que: + subjonctif."
+      }
+    },
+    {
+      "id": "v-trefle",
+      "fr": "trèfle à quatre feuilles",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "trèfles à quatre feuilles",
+      "ipa": "tʁɛfl a katʁ fœj",
+      "en": "four-leaf clover",
+      "vi": "cỏ bốn lá",
+      "ex": {
+        "fr": "Un trèfle à quatre feuilles porte bonheur.",
+        "en": "A four-leaf clover brings good luck.",
+        "vi": "Cỏ bốn lá mang lại may mắn."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w42d05-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-superstitions"
+      ],
+      "title": {
+        "en": "New words: luck and bad luck",
+        "vi": "Từ mới: may và xui"
+      },
+      "words": [
+        "v-superstition",
+        "v-superstitieux",
+        "v-porter-malheur",
+        "v-echelle",
+        "v-toucher-du-bois",
+        "v-croiser-les-doigts",
+        "v-ca-metonnerait",
+        "v-trefle"
+      ],
+      "steps": [
+        {
+          "id": "w42d05-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Match each expression with its meaning.",
+              "vi": "Nối mỗi cách nói với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "porter malheur",
+                {
+                  "en": "to bring bad luck",
+                  "vi": "mang lại xui xẻo"
+                }
+              ],
+              [
+                "toucher du bois",
+                {
+                  "en": "to knock on wood",
+                  "vi": "gõ vào gỗ"
+                }
+              ],
+              [
+                "croiser les doigts",
+                {
+                  "en": "to cross your fingers",
+                  "vi": "bắt chéo ngón tay"
+                }
+              ],
+              [
+                "l’échelle",
+                {
+                  "en": "the ladder",
+                  "vi": "cái thang"
+                }
+              ],
+              [
+                "ça m’étonnerait",
+                {
+                  "en": "I doubt it",
+                  "vi": "mình nghi lắm"
+                }
+              ],
+              [
+                "le trèfle à quatre feuilles",
+                {
+                  "en": "the four-leaf clover",
+                  "vi": "cỏ bốn lá"
+                }
+              ],
+              [
+                "superstitieux",
+                {
+                  "en": "superstitious",
+                  "vi": "mê tín"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w42d05-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Before an exam, a French friend says « Je croise les doigts pour toi ! » She…",
+              "vi": "Trước kỳ thi, một người bạn Pháp nói « Je croise les doigts pour toi ! » Cô ấy…"
+            },
+            "options": [
+              "is wishing you luck",
+              "thinks you will fail",
+              "is angry"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "croiser les doigts = to wish for luck.",
+              "vi": "croiser les doigts = cầu chúc may mắn."
+            },
+            "optionsVi": [
+              "đang chúc bạn may mắn",
+              "nghĩ bạn sẽ trượt",
+              "đang giận"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w42d05-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-react-doubt"
+      ],
+      "title": {
+        "en": "Grammar for interaction: the doubt thermometer",
+        "vi": "Ngữ pháp giao tiếp: nhiệt kế của sự nghi ngờ"
+      },
+      "grammarTopic": {
+        "id": "g-react-doubt",
+        "level": "b2",
+        "title": {
+          "en": "Reacting with doubt or certainty: sans aucun doute → ça se peut → j’en doute → ça m’étonnerait (que + subjunctive) → je n’y crois pas; Tu crois que… ? vs Crois-tu que… ?",
+          "vi": "Phản ứng bằng nghi ngờ hay chắc chắn: sans aucun doute → ça se peut → j’en doute → ça m’étonnerait (que + subjonctif) → je n’y crois pas; Tu crois que… ? và Crois-tu que… ?"
+        }
+      },
+      "steps": [
+        {
+          "id": "w42d05-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "From « sure » to « not at all »",
+            "vi": "Từ « chắc chắn » đến « không hề »"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Strength",
+                  "vi": "Mức độ"
+                },
+                {
+                  "en": "Short answer",
+                  "vi": "Trả lời ngắn"
+                },
+                {
+                  "en": "With a sentence",
+                  "vi": "Với cả câu"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "sure",
+                    "vi": "chắc chắn"
+                  },
+                  "Sans aucun doute ! · Évidemment !",
+                  "Je suis sûr(e) que c’est vrai."
+                ],
+                [
+                  {
+                    "en": "probably",
+                    "vi": "có lẽ"
+                  },
+                  "Sûrement. · Sans doute.",
+                  "Il est probable que c’est vrai."
+                ],
+                [
+                  {
+                    "en": "maybe",
+                    "vi": "có thể"
+                  },
+                  "Ça se peut. · C’est possible.",
+                  "Il se peut que ce soit vrai."
+                ],
+                [
+                  {
+                    "en": "not convinced",
+                    "vi": "chưa tin"
+                  },
+                  "Tu crois ? · Je n’en suis pas si sûr(e).",
+                  "Je ne suis pas sûr(e) que ce soit vrai."
+                ],
+                [
+                  {
+                    "en": "doubtful",
+                    "vi": "nghi ngờ"
+                  },
+                  "J’en doute. · Ça m’étonnerait !",
+                  "Ça m’étonnerait que ce soit vrai."
+                ],
+                [
+                  {
+                    "en": "no",
+                    "vi": "không"
+                  },
+                  "Je n’y crois pas du tout.",
+                  "Je ne crois pas du tout que ce soit vrai."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Small words do big work: j’en doute (en = de cela: douter de), je n’y crois pas (y = à cela: croire à). Ça m’étonnerait is a polite, very French way to say « no »: it sounds like surprise, not attack.",
+                "vi": "Từ nhỏ làm việc lớn: j’en doute (en = de cela: douter de), je n’y crois pas (y = à cela: croire à). Ça m’étonnerait là cách nói « không » lịch sự, rất Pháp: nghe như ngạc nhiên, không như tấn công."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Asking: in everyday speech, « Tu crois que c’est vrai ? » takes the indicative. In a careful question with inversion, the subjunctive is possible: « Croyez-vous que ce soit vrai ? » — you will hear and read both; use the first in conversation.",
+                "vi": "Khi hỏi: trong lời nói hằng ngày, « Tu crois que c’est vrai ? » đi với trần thuật. Trong câu hỏi trang trọng có đảo ngữ, có thể dùng subjonctif: « Croyez-vous que ce soit vrai ? » — bạn sẽ nghe và đọc cả hai; khi trò chuyện hãy dùng cách thứ nhất."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Ça m’étonnerait qu’il vient.",
+                  "Ça m’étonnerait qu’il vienne.",
+                  {
+                    "en": "ça m’étonnerait que + subjunctive.",
+                    "vi": "ça m’étonnerait que + subjonctif."
+                  }
+                ],
+                [
+                  "J’y doute.",
+                  "J’en doute.",
+                  {
+                    "en": "douter DE → en.",
+                    "vi": "douter DE → en."
+                  }
+                ],
+                [
+                  "Je n’en crois pas.",
+                  "Je n’y crois pas.",
+                  {
+                    "en": "croire À → y.",
+                    "vi": "croire À → y."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w42d05-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "« Ça m’étonnerait que Minh … superstitieux. »",
+              "vi": "« Ça m’étonnerait que Minh … superstitieux. » (Minh mà mê tín thì mình ngạc nhiên lắm.)"
+            },
+            "options": [
+              "est",
+              "soit",
+              "sera"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "ça m’étonnerait que + subjunctive: soit.",
+              "vi": "ça m’étonnerait que + subjonctif: soit."
+            }
+          }
+        },
+        {
+          "id": "w42d05-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "pronouns",
+            "prompt": {
+              "en": "« Un chat noir porte malheur ? » — « J’… doute ! »",
+              "vi": "« Un chat noir porte malheur ? » (Mèo đen mang lại xui xẻo à?) — « J’… doute ! »"
+            },
+            "options": [
+              "y",
+              "en",
+              "le"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "douter de cela → j’en doute.",
+              "vi": "douter de cela → j’en doute."
+            }
+          }
+        },
+        {
+          "id": "w42d05-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "pronouns",
+            "prompt": {
+              "en": "« Tu crois aux fantômes ? » (fantôme = ghost) — « Non, je n’… crois pas. »",
+              "vi": "« Tu crois aux fantômes ? » (Cậu tin vào ma à?) — « Non, je n’… crois pas. »"
+            },
+            "options": [
+              "y",
+              "en",
+              "les"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "croire à cela → je n’y crois pas.",
+              "vi": "croire à cela → je n’y crois pas."
+            }
+          }
+        },
+        {
+          "id": "w42d05-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "nuance",
+            "prompt": {
+              "en": "Which answer is the most doubtful?",
+              "vi": "Câu trả lời nào nghi ngờ nhiều nhất?"
+            },
+            "options": [
+              "Ça se peut.",
+              "Sûrement.",
+              "Ça m’étonnerait."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Ça m’étonnerait = I doubt it, politely. Ça se peut = maybe; sûrement = probably.",
+              "vi": "Ça m’étonnerait = mình nghi lắm, nói lịch sự. Ça se peut = có thể; sûrement = có lẽ."
+            }
+          }
+        },
+        {
+          "id": "w42d05-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Complete with aller: « Ça m’étonnerait que Kenji ___ au Japon cet été. »",
+              "vi": "Hoàn thành với aller: « Ça m’étonnerait que Kenji ___ au Japon cet été. » (Kenji mà về Nhật hè này thì mình ngạc nhiên lắm.)"
+            },
+            "accepted": [
+              "aille"
+            ],
+            "explanation": {
+              "en": "aller → qu’il aille (star of week 31).",
+              "vi": "aller → qu’il aille (ngôi sao của tuần 31)."
+            },
+            "frame": "Ça m’étonnerait que Kenji ___ au Japon cet été."
+          }
+        },
+        {
+          "id": "w42d05-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "nuance",
+            "prompt": {
+              "en": "Put in order: “I’m not so sure.”",
+              "vi": "Sắp xếp: “Mình không chắc đến thế đâu.”"
+            },
+            "tokens": [
+              "si sûre.",
+              "pas",
+              "n’en suis",
+              "Je"
+            ],
+            "answer": [
+              "Je",
+              "n’en suis",
+              "pas",
+              "si sûre."
+            ],
+            "explanation": {
+              "en": "en = de cela (sûr de); si = so.",
+              "vi": "en = de cela (sûr de); si = đến thế."
+            }
+          }
+        },
+        {
+          "id": "w42d05-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "nuance",
+            "prompt": {
+              "en": "Match each reaction with its strength.",
+              "vi": "Nối mỗi phản ứng với mức độ của nó."
+            },
+            "pairs": [
+              [
+                "Sans aucun doute !",
+                {
+                  "en": "sure",
+                  "vi": "chắc chắn"
+                }
+              ],
+              [
+                "Ça se peut.",
+                {
+                  "en": "maybe",
+                  "vi": "có thể"
+                }
+              ],
+              [
+                "J’en doute.",
+                {
+                  "en": "doubtful",
+                  "vi": "nghi ngờ"
+                }
+              ],
+              [
+                "Je n’y crois pas du tout.",
+                {
+                  "en": "no",
+                  "vi": "không"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Use the thermometer: say exactly how sure you are.",
+              "vi": "Dùng nhiệt kế: nói chính xác bạn chắc chắn đến đâu."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w42d05-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-react-doubt"
+      ],
+      "title": {
+        "en": "Pronunciation: the short words of doubt",
+        "vi": "Phát âm: những từ ngắn của sự nghi ngờ"
+      },
+      "steps": [
+        {
+          "id": "w42d05-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Fast and natural",
+            "vi": "Nhanh và tự nhiên"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Written",
+                  "vi": "Viết"
+                },
+                {
+                  "en": "Said",
+                  "vi": "Đọc"
+                },
+                {
+                  "en": "Watch out",
+                  "vi": "Chú ý"
+                }
+              ],
+              "rows": [
+                [
+                  "J’en doute.",
+                  "[ʒɑ̃ dut]",
+                  {
+                    "en": "two syllables; final t pronounced: [dut]",
+                    "vi": "hai âm tiết; t cuối được đọc: [dut]"
+                  }
+                ],
+                [
+                  "Ça m’étonnerait.",
+                  "[sa me.tɔn.ʁɛ]",
+                  {
+                    "en": "the e of -ne- falls: four syllables",
+                    "vi": "chữ e của -ne- rơi: bốn âm tiết"
+                  }
+                ],
+                [
+                  "Je n’y crois pas.",
+                  "[ʒə ni kʁwa pa] → [ʒni kʁwa pa]",
+                  {
+                    "en": "in fast speech the e falls; in casual speech you also hear J’y crois pas [ʒi kʁwa pa], without ne",
+                    "vi": "khi nói nhanh, chữ e rơi; trong lời nói thân mật còn nghe J’y crois pas [ʒi kʁwa pa], không có ne"
+                  }
+                ],
+                [
+                  "Ça se peut.",
+                  "[sas pø]",
+                  {
+                    "en": "the e of se falls",
+                    "vi": "chữ e của se rơi"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w42d05-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "sounds",
+            "prompt": {
+              "en": "How many syllables do you hear in « Ça m’étonnerait »?",
+              "vi": "Bạn nghe thấy bao nhiêu âm tiết trong « Ça m’étonnerait »?"
+            },
+            "options": [
+              "four",
+              "five",
+              "six"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[sa me.tɔn.ʁɛ]: the e of -ne- is silent.",
+              "vi": "[sa me.tɔn.ʁɛ]: chữ e của -ne- câm."
+            },
+            "audio": "Ça m’étonnerait.",
+            "optionsVi": [
+              "bốn",
+              "năm",
+              "sáu"
+            ]
+          }
+        },
+        {
+          "id": "w42d05-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "sounds",
+            "prompt": {
+              "en": "Listen. Which reaction do you hear?",
+              "vi": "Nghe. Bạn nghe thấy phản ứng nào?"
+            },
+            "options": [
+              "J’en doute.",
+              "Sans doute."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[ʒɑ̃ dut] = I doubt it. Sans doute [sɑ̃ dut] = probably — careful, they sound close!",
+              "vi": "[ʒɑ̃ dut] = mình nghi lắm. Sans doute [sɑ̃ dut] = có lẽ — cẩn thận, hai cụm nghe gần giống nhau!"
+            },
+            "audio": "J’en doute."
+          }
+        },
+        {
+          "id": "w42d05-p-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "sounds",
+            "prompt": {
+              "en": "Listen. Which reaction do you hear?",
+              "vi": "Nghe. Bạn nghe thấy phản ứng nào?"
+            },
+            "options": [
+              "J’en doute.",
+              "Sans doute."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[sɑ̃ dut] = probably: the opposite direction!",
+              "vi": "[sɑ̃ dut] = có lẽ: theo hướng ngược lại!"
+            },
+            "audio": "Sans doute."
+          }
+        },
+        {
+          "id": "w42d05-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Ça m’étonnerait qu’il pleuve ce soir."
+            ],
+            "explanation": {
+              "en": "ça m’étonnerait que + subjunctive: pleuve.",
+              "vi": "ça m’étonnerait que + subjonctif: pleuve."
+            },
+            "audio": "Ça m’étonnerait qu’il pleuve ce soir.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w42d05-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-react-doubt",
+        "o-superstitions"
+      ],
+      "title": {
+        "en": "Listening: Friday the 13th at the flat-share",
+        "vi": "Nghe: thứ sáu ngày 13 ở căn hộ chung"
+      },
+      "steps": [
+        {
+          "id": "w42d05-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "« Vendredi 13 ! »",
+            "vi": "« Thứ sáu ngày 13! »"
+          },
+          "context": {
+            "en": "Friday 13 August, 18 h, in the Croix-Rousse flat-share. Kenji and Mei have invited Yuki, Linh and Minh for an apéro. Paul is working at the restaurant; Sofia is in Madrid.",
+            "vi": "Thứ sáu, ngày 13 tháng tám, 18 giờ, ở căn hộ chung khu Croix-Rousse. Kenji và Mei mời Yuki, Linh và Minh đến uống khai vị. Paul đang làm ở nhà hàng; Sofia đang ở Madrid."
+          },
+          "lines": [
+            {
+              "sp": "Minh",
+              "fr": "Vous savez quoi ? En venant, je suis passé sous une échelle. Un peintre travaillait sur la façade.",
+              "en": "You know what? On the way here, I walked under a ladder. A painter was working on the front of the building.",
+              "vi": "Các cậu biết gì không? Trên đường đến đây, mình đi dưới một cái thang. Có một thợ sơn đang làm ở mặt tiền."
+            },
+            {
+              "sp": "Mei",
+              "fr": "Un vendredi 13 ! Il paraît que ça porte malheur.",
+              "en": "On a Friday the 13th! They say it brings bad luck.",
+              "vi": "Vào thứ sáu ngày 13! Nghe nói thế là xui đấy."
+            },
+            {
+              "sp": "Minh",
+              "fr": "Ça m’étonnerait que ce soit scientifique !",
+              "en": "I’d be surprised if that was scientific!",
+              "vi": "Chuyện đó mà khoa học thì mình ngạc nhiên lắm!"
+            },
+            {
+              "sp": "Kenji",
+              "fr": "En France, le vendredi 13, c’est bizarre : pour certains, il porte malheur ; pour d’autres, il porte bonheur. Certains jouent même au Loto ce jour-là !",
+              "en": "In France, Friday the 13th is strange: for some people it brings bad luck; for others, good luck. Some people even play the lottery that day!",
+              "vi": "Ở Pháp, thứ sáu ngày 13 lạ lắm: với một số người, nó mang lại xui xẻo; với người khác, nó mang lại may mắn. Có người còn chơi xổ số vào ngày đó!"
+            },
+            {
+              "sp": "Yuki",
+              "fr": "Chez nous, au Japon, c’est le chiffre 4 : il se prononce parfois comme le mot « mort ». Dans certains hôtels, il n’y a pas de chambre 4.",
+              "en": "In Japan, it’s the number 4: it is sometimes pronounced like the word “death”. In some hotels there is no room 4.",
+              "vi": "Ở Nhật chúng mình, đó là số 4: đôi khi nó được đọc giống chữ « chết ». Ở một số khách sạn không có phòng số 4."
+            },
+            {
+              "sp": "Mei",
+              "fr": "En chinois aussi ! Le 4 ressemble au mot « mort ». Mais le 8 porte bonheur. D’ailleurs, les Jeux olympiques de Pékin ont commencé le 8 août 2008, à 20 h 08.",
+              "en": "In Chinese too! 4 sounds like the word “death”. But 8 brings good luck. In fact, the Beijing Olympic Games began on 8 August 2008, at 8.08 p.m.",
+              "vi": "Tiếng Trung cũng vậy! Số 4 nghe giống chữ « chết ». Nhưng số 8 mang lại may mắn. Mà Thế vận hội Bắc Kinh khai mạc ngày 8 tháng 8 năm 2008, lúc 20 giờ 08 đấy."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Chez nous, au Têt, on fait attention à la première personne qui entre dans la maison après minuit : il paraît qu’elle apporte la chance… ou pas, pour toute l’année.",
+              "en": "In Vietnam, at Tết, we pay attention to the first person who comes into the house after midnight: they say that person brings luck… or not, for the whole year.",
+              "vi": "Ở nước mình, dịp Tết, người ta để ý người đầu tiên bước vào nhà sau giao thừa: nghe nói người đó mang lại may mắn… hoặc không, cho cả năm."
+            },
+            {
+              "sp": "Minh",
+              "fr": "Le xông đất ! Ma mère choisit toujours quelqu’un de gentil et qui a de la chance.",
+              "en": "The xông đất! My mother always chooses someone kind and lucky.",
+              "vi": "Xông đất! Mẹ mình lúc nào cũng chọn một người tốt tính và may mắn."
+            },
+            {
+              "sp": "Kenji",
+              "fr": "Et toi, Minh, tu y crois ?",
+              "en": "And you, Minh, do you believe in it?",
+              "vi": "Còn cậu, Minh, cậu có tin không?"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Je n’en suis pas si sûr… Mais je ne passerai plus sous une échelle. On ne sait jamais !",
+              "en": "I’m not so sure… But I won’t walk under a ladder again. You never know!",
+              "vi": "Mình không chắc lắm… Nhưng mình sẽ không đi dưới thang nữa. Ai mà biết được!"
+            },
+            {
+              "sp": "Mei",
+              "fr": "Je croise les doigts pour mon exposé mardi. Et je touche du bois : la table est en bois ! J’ai même un trèfle à quatre feuilles dans mon sac.",
+              "en": "I’m crossing my fingers for my talk on Tuesday. And I’m touching wood: the table is wooden! I even have a four-leaf clover in my bag.",
+              "vi": "Mình bắt chéo ngón tay cầu may cho bài nói thứ ba. Và mình gõ gỗ: bàn này bằng gỗ mà! Mình còn có cỏ bốn lá trong túi nữa."
+            },
+            {
+              "sp": "Kenji",
+              "fr": "Ça m’étonnerait que tu en aies besoin : il est évident que tu connais Versailles par cœur.",
+              "en": "I doubt you’ll need it: it’s obvious you know Versailles by heart.",
+              "vi": "Cậu mà cần may mắn thì mình ngạc nhiên lắm: rõ ràng là cậu thuộc lòng Versailles rồi."
+            }
+          ],
+          "glossary": [
+            [
+              "en venant",
+              {
+                "en": "on the way here (gérondif, week 37)",
+                "vi": "trên đường đến (gérondif, tuần 37)"
+              }
+            ],
+            [
+              "le Loto",
+              {
+                "en": "the national lottery game",
+                "vi": "trò xổ số quốc gia"
+              }
+            ],
+            [
+              "le chiffre",
+              {
+                "en": "the number, the digit",
+                "vi": "chữ số, con số"
+              }
+            ],
+            [
+              "Pékin",
+              {
+                "en": "Beijing",
+                "vi": "Bắc Kinh"
+              }
+            ],
+            [
+              "le Têt",
+              {
+                "en": "the Vietnamese New Year (Tết)",
+                "vi": "Tết Nguyên đán"
+              }
+            ],
+            [
+              "le xông đất",
+              {
+                "en": "the custom of the first visitor at Tết",
+                "vi": "tục xông đất ngày Tết"
+              }
+            ],
+            [
+              "on ne sait jamais",
+              {
+                "en": "you never know",
+                "vi": "ai mà biết được"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w42d05-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "What did Minh do on the way?",
+              "vi": "Minh đã làm gì trên đường đến?"
+            },
+            "options": [
+              "He broke a mirror",
+              "He walked under a ladder",
+              "He saw a black cat"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "je suis passé sous une échelle.",
+              "vi": "mình đi dưới một cái thang."
+            },
+            "optionsVi": [
+              "Anh làm vỡ gương",
+              "Anh đi dưới một cái thang",
+              "Anh thấy một con mèo đen"
+            ]
+          }
+        },
+        {
+          "id": "w42d05-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "According to Kenji, what is strange about Friday the 13th in France?",
+              "vi": "Theo Kenji, thứ sáu ngày 13 ở Pháp có gì lạ?"
+            },
+            "options": [
+              "Shops close",
+              "Nobody knows the date",
+              "For some it brings bad luck, for others good luck"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "pour certains, il porte malheur ; pour d’autres, il porte bonheur — some even play the Loto.",
+              "vi": "với một số người, nó mang lại xui xẻo; với người khác, may mắn — có người còn chơi xổ số."
+            },
+            "optionsVi": [
+              "Các cửa hàng đóng cửa",
+              "Không ai biết ngày",
+              "Với người này nó xui, với người kia nó may"
+            ]
+          }
+        },
+        {
+          "id": "w42d05-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "What do Japanese and Chinese have in common, according to Yuki and Mei?",
+              "vi": "Theo Yuki và Mei, tiếng Nhật và tiếng Trung có điểm gì chung?"
+            },
+            "options": [
+              "The number 4 can sound like the word for « death »",
+              "The number 13 brings bad luck",
+              "The number 8 brings bad luck"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The 4 sounds like « mort » in both languages; in Chinese, 8 brings luck.",
+              "vi": "Số 4 nghe giống « chết » trong cả hai ngôn ngữ; trong tiếng Trung, số 8 mang lại may mắn."
+            },
+            "optionsVi": [
+              "Số 4 có thể nghe giống chữ « chết »",
+              "Số 13 mang lại xui xẻo",
+              "Số 8 mang lại xui xẻo"
+            ]
+          }
+        },
+        {
+          "id": "w42d05-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "At what time did the Beijing Olympic Games open on 8 August 2008? (write it the French way, e.g. 9 h 15)",
+              "vi": "Thế vận hội Bắc Kinh khai mạc lúc mấy giờ ngày 8 tháng 8 năm 2008? (viết kiểu Pháp, ví dụ 9 h 15)"
+            },
+            "accepted": [
+              "20 h 08",
+              "20h08",
+              "20 h 8",
+              "20h8",
+              "20 heures 08",
+              "20 heures 8"
+            ],
+            "explanation": {
+              "en": "à 20 h 08 — four eights.",
+              "vi": "lúc 20 giờ 08 — bốn số tám."
+            }
+          }
+        },
+        {
+          "id": "w42d05-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "What is the xông đất that Linh and Minh describe?",
+              "vi": "Tục xông đất mà Linh và Minh kể là gì?"
+            },
+            "options": [
+              "A New Year dish",
+              "The first person who enters the house after midnight at Tết, said to bring luck or not",
+              "A game for children"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "la première personne qui entre dans la maison après minuit… pour toute l’année.",
+              "vi": "người đầu tiên bước vào nhà sau giao thừa… cho cả năm."
+            },
+            "optionsVi": [
+              "Một món ăn ngày Tết",
+              "Người đầu tiên vào nhà sau giao thừa ngày Tết, được cho là mang may mắn hoặc không",
+              "Một trò chơi trẻ em"
+            ]
+          }
+        },
+        {
+          "id": "w42d05-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "nuance",
+            "prompt": {
+              "en": "Minh: « Je n’en suis pas si sûr… Mais je ne passerai plus sous une échelle. » What does he mean?",
+              "vi": "Minh: « Mình không chắc lắm… Nhưng mình sẽ không đi dưới thang nữa. » Anh muốn nói gì?"
+            },
+            "options": [
+              "He is sure it brings bad luck",
+              "He doubts it, but prefers to be careful",
+              "He will become a painter"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A doubt, then prudence: « On ne sait jamais ! »",
+              "vi": "Một mối nghi, rồi sự thận trọng: « Ai mà biết được! »"
+            },
+            "optionsVi": [
+              "Anh chắc là nó mang lại xui xẻo",
+              "Anh nghi ngờ, nhưng thích cẩn thận hơn",
+              "Anh sẽ trở thành thợ sơn"
+            ]
+          }
+        },
+        {
+          "id": "w42d05-l-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Kenji: « Ça m’étonnerait que tu en aies besoin. » Mei…",
+              "vi": "Kenji: « Ça m’étonnerait que tu en aies besoin. » Mei…"
+            },
+            "options": [
+              "probably doesn’t need luck: she knows her topic",
+              "needs a lot of luck",
+              "should cancel her talk"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "ça m’étonnerait que + subjunctive (aies) = I doubt it; then a certainty: il est évident que tu connais (indicative).",
+              "vi": "ça m’étonnerait que + subjonctif (aies) = mình nghi lắm; rồi một điều chắc chắn: il est évident que tu connais (trần thuật)."
+            },
+            "optionsVi": [
+              "có lẽ không cần may mắn: cô nắm vững chủ đề",
+              "cần rất nhiều may mắn",
+              "nên hủy bài nói"
+            ]
+          }
+        },
+        {
+          "id": "w42d05-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Je n’en suis pas si sûr.",
+              "Je n’en suis pas si sûre."
+            ],
+            "explanation": {
+              "en": "en = de cela; si sûr = so sure.",
+              "vi": "en = de cela; si sûr = chắc đến thế."
+            },
+            "audio": "Je n’en suis pas si sûr.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w42d05-speak",
+      "type": "speaking",
+      "skill": "speaking",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-react-doubt",
+        "o-superstitions"
+      ],
+      "title": {
+        "en": "Speaking: how sure are you?",
+        "vi": "Nói: bạn chắc chắn đến đâu?"
+      },
+      "steps": [
+        {
+          "id": "w42d05-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "A friend states a superstition as a fact. React politely with ça m’étonnerait que + subjunctive, then give a reason.",
+            "vi": "Một người bạn nói một điều mê tín như sự thật. Phản ứng lịch sự với ça m’étonnerait que + subjonctif, rồi nêu lý do."
+          },
+          "question": "Casser un miroir, ça donne sept ans de malheur. C’est connu !",
+          "reference": "Ça m’étonnerait que ce soit vrai : j’ai cassé un miroir l’année dernière, et cette année a été très bonne !"
+        },
+        {
+          "id": "w42d05-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Someone tells you a rumour. Say you are not so sure, then ask a question to check the source.",
+            "vi": "Ai đó kể cho bạn một tin đồn. Nói rằng bạn không chắc đến thế, rồi đặt câu hỏi để kiểm tra nguồn."
+          },
+          "question": "Il paraît que la boulangerie ne va jamais rouvrir !",
+          "reference": "Je n’en suis pas si sûre. Sur la porte, c’est écrit « Fermeture annuelle du 2 au 22 août ». Qui t’a dit ça ?"
+        },
+        {
+          "id": "w42d05-s3",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "A friend is nervous before a talk. Be sure for her: one certainty in the indicative, one doubt about her fear in the subjunctive, and a gesture of luck.",
+            "vi": "Một người bạn lo lắng trước bài nói. Hãy tự tin thay cô ấy: một điều chắc chắn ở trần thuật, một mối nghi về nỗi sợ của cô ở subjonctif, và một cử chỉ cầu may."
+          },
+          "question": "Mardi, c’est mon exposé sur Versailles. Et si j’oubliais tout ?",
+          "reference": "Je suis sûr que tu connais ton sujet. Ça m’étonnerait que tu oublies ton plan ! Et je croise les doigts pour toi."
+        },
+        {
+          "id": "w42d05-s4",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Tell your group about a superstition from your country, then say how much you believe in it, with the doubt thermometer.",
+            "vi": "Kể cho nhóm về một điều mê tín ở nước bạn, rồi nói bạn tin vào nó đến đâu, dùng nhiệt kế nghi ngờ."
+          },
+          "question": "Et chez toi, quelles sont les superstitions ?",
+          "reference": "Chez nous, au Têt, on fait attention à la première personne qui entre dans la maison. Moi, je n’y crois pas vraiment… mais ma grand-mère, sans aucun doute !"
+        }
+      ]
+    },
+    {
+      "id": "w42d05-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-react-doubt"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w42d05-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "« Ça m’étonnerait que Paul … venir ce soir : il travaille. » (pouvoir)",
+              "vi": "« Ça m’étonnerait que Paul … venir ce soir : il travaille. » (pouvoir) (Paul mà đến được tối nay thì mình ngạc nhiên lắm: anh ấy đi làm.)"
+            },
+            "options": [
+              "peut",
+              "puisse",
+              "pourra"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "ça m’étonnerait que → subjunctive: qu’il puisse.",
+              "vi": "ça m’étonnerait que → subjonctif: qu’il puisse."
+            }
+          }
+        },
+        {
+          "id": "w42d05-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Je touche du bois » means…",
+              "vi": "« Je touche du bois » nghĩa là…"
+            },
+            "options": [
+              "I hope my good luck continues",
+              "I am a carpenter",
+              "I am sure I will fail"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "toucher du bois = knock on wood.",
+              "vi": "toucher du bois = gõ gỗ cầu may."
+            },
+            "optionsVi": [
+              "Mình mong vận may tiếp tục",
+              "Mình là thợ mộc",
+              "Mình chắc là sẽ thất bại"
+            ]
+          }
+        },
+        {
+          "id": "w42d05-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "nuance",
+            "prompt": {
+              "en": "« Sans doute » and « J’en doute » are…",
+              "vi": "« Sans doute » và « J’en doute » là…"
+            },
+            "options": [
+              "synonyms",
+              "almost opposites: probably vs I doubt it",
+              "both rude"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Sans doute = probably; j’en doute = I doubt it.",
+              "vi": "Sans doute = có lẽ; j’en doute = mình nghi lắm."
+            },
+            "optionsVi": [
+              "từ đồng nghĩa",
+              "gần như trái nghĩa: có lẽ và mình nghi lắm",
+              "đều bất lịch sự"
+            ]
+          }
+        },
+        {
+          "id": "w42d05-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Review (Monday): « Je suis sûre qu’il … beau demain. »",
+              "vi": "Ôn (thứ hai): « Je suis sûre qu’il … beau demain. » (Mình chắc mai trời đẹp.)"
+            },
+            "options": [
+              "fasse",
+              "fera",
+              "faire"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Certainty → indicative: il fera.",
+              "vi": "Chắc chắn → trần thuật: il fera."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
