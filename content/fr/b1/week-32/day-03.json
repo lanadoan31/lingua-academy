@@ -1,0 +1,847 @@
+{
+  "id": "fr-b1-w32-d03",
+  "language": "fr",
+  "level": "b1",
+  "week": 32,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Fête de la musique facts verified: created 1982 by the ministère de la Culture, 21 June = longest day, free concerts open to all. des dizaines de annotated (was bare). lues par leurs auteurs kept as glossed participial exposure, not an exercise. Answer positions rebalanced from 100%."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Page four, culture: reading a feature",
+    "vi": "Trang bốn, mục văn hóa: đọc một bài phóng sự"
+  },
+  "prerequisites": [
+    "fr-b1-w32-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-read-feature",
+      "en": "Read a cultural feature from a daily: sections, facts, sources and quotes together.",
+      "vi": "Đọc một bài văn hóa trên nhật báo: chuyên mục, sự kiện, nguồn và trích dẫn cùng nhau."
+    },
+    {
+      "id": "o-navigate-paper",
+      "en": "Find your way in a paper by its sections (rubriques).",
+      "vi": "Định vị trong một tờ báo theo các chuyên mục (rubriques)."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-quotidien",
+      "fr": "quotidien",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "quotidiens",
+      "ipa": "kɔ.ti.djɛ̃",
+      "en": "daily paper",
+      "vi": "nhật báo",
+      "ex": {
+        "fr": "Un quotidien sort tous les jours — c’est son nom !",
+        "en": "A daily comes out every day — hence its name!",
+        "vi": "Nhật báo ra hằng ngày — đúng như tên gọi!"
+      },
+      "note": {
+        "en": "Also an adjective: la vie quotidienne = daily life.",
+        "vi": "Cũng là tính từ: la vie quotidienne = đời sống hằng ngày."
+      }
+    },
+    {
+      "id": "v-rubrique",
+      "fr": "rubrique",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "rubriques",
+      "ipa": "ʁy.bʁik",
+      "en": "section, column",
+      "vi": "chuyên mục",
+      "ex": {
+        "fr": "La rubrique culture est en page quatre.",
+        "en": "The culture section is on page four.",
+        "vi": "Chuyên mục văn hóa ở trang bốn."
+      },
+      "note": null
+    },
+    {
+      "id": "v-avoir-lieu",
+      "fr": "avoir lieu",
+      "pos": "phrase",
+      "ipa": "a.vwaʁ ljø",
+      "en": "to take place",
+      "vi": "diễn ra",
+      "ex": {
+        "fr": "La fête aura lieu le 21 juin, partout en ville.",
+        "en": "The festival will take place on 21 June, all over town.",
+        "vi": "Lễ hội sẽ diễn ra ngày 21 tháng sáu, khắp thành phố."
+      },
+      "note": {
+        "en": "avoir + lieu (week 23: le lieu) — the events verb of every programme.",
+        "vi": "avoir + lieu (tuần 23: le lieu) — động từ sự kiện của mọi chương trình."
+      }
+    },
+    {
+      "id": "v-musicien",
+      "fr": "musicien / musicienne",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "musiciens",
+      "ipa": "my.zi.sjɛ̃",
+      "en": "musician",
+      "vi": "nhạc công",
+      "ex": {
+        "fr": "Le 21 juin, tous les musiciens jouent dehors.",
+        "en": "On 21 June, all the musicians play outside.",
+        "vi": "Ngày 21 tháng sáu, mọi nhạc công chơi nhạc ngoài trời."
+      },
+      "note": {
+        "en": "You met it in Mei’s story (week 26) — now it is yours.",
+        "vi": "Bạn đã gặp từ này trong truyện của Mei (tuần 26) — giờ nó là của bạn."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w32d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-navigate-paper"
+      ],
+      "title": {
+        "en": "New words: inside the paper",
+        "vi": "Từ mới: bên trong tờ báo"
+      },
+      "words": [
+        "v-quotidien",
+        "v-rubrique",
+        "v-avoir-lieu",
+        "v-musicien"
+      ],
+      "steps": [
+        {
+          "id": "w32d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "media",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le quotidien",
+                {
+                  "en": "the daily paper",
+                  "vi": "nhật báo"
+                }
+              ],
+              [
+                "la rubrique",
+                {
+                  "en": "the section",
+                  "vi": "chuyên mục"
+                }
+              ],
+              [
+                "avoir lieu",
+                {
+                  "en": "to take place",
+                  "vi": "diễn ra"
+                }
+              ],
+              [
+                "le musicien",
+                {
+                  "en": "the musician",
+                  "vi": "nhạc công"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w32d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "media",
+            "prompt": {
+              "en": "Un journal qui sort tous les jours est un…",
+              "vi": "Tờ báo ra hằng ngày là một…"
+            },
+            "options": [
+              "bulletin",
+              "quotidien",
+              "reportage"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le quotidien — daily by name.",
+              "vi": "nhật báo — hằng ngày như tên gọi."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w32d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-navigate-paper"
+      ],
+      "title": {
+        "en": "Grammar: a map of the paper",
+        "vi": "Ngữ pháp: bản đồ của tờ báo"
+      },
+      "grammarTopic": {
+        "id": "g-paper-map",
+        "level": "b1",
+        "title": {
+          "en": "Sections and the feature’s anatomy",
+          "vi": "Các chuyên mục và cấu trúc một bài báo"
+        }
+      },
+      "steps": [
+        {
+          "id": "w32d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Rubriques, then anatomy",
+            "vi": "Chuyên mục, rồi đến cấu trúc"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "A paper is a house with rooms: la une (front), actualité du quartier, culture, sports, le courrier des lecteurs (you lived there in week 27!). Inside a feature, the order is fixed: the title → the first paragraph answers who-what-when-where → then details and quotes → the last line opens a door (a date, a question).",
+                "vi": "Tờ báo là một ngôi nhà có nhiều phòng: la une (trang nhất), thời sự khu phố, văn hóa, thể thao, mục thư bạn đọc (bạn đã sống ở đó tuần 27!). Bên trong một bài báo, trật tự cố định: tít → đoạn đầu trả lời ai-gì-khi nào-ở đâu → rồi chi tiết và trích dẫn → câu cuối mở một cánh cửa (một ngày hẹn, một câu hỏi)."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Exam trick: the first paragraph of a feature is nearly a résumé already. Tomorrow we write them.",
+                "vi": "Mẹo thi: đoạn đầu của một bài báo gần như đã là một bản tóm tắt. Ngày mai chúng ta sẽ viết chúng."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w32d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "Le courrier des lecteurs est…",
+              "vi": "Mục thư bạn đọc là…"
+            },
+            "options": [
+              "une rubrique",
+              "un quotidien",
+              "une source"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A room in the paper’s house.",
+              "vi": "Một căn phòng trong ngôi nhà của tờ báo."
+            }
+          }
+        },
+        {
+          "id": "w32d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "Qui-quoi-quand-où : on trouve ces réponses…",
+              "vi": "Ai-gì-khi nào-ở đâu: ta tìm thấy các câu trả lời này…"
+            },
+            "options": [
+              "dans la une seulement",
+              "dans la météo",
+              "dans le premier paragraphe"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "The feature’s anatomy: facts first.",
+              "vi": "Cấu trúc bài báo: sự kiện trước."
+            },
+            "optionsVi": [
+              "chỉ trên trang nhất",
+              "trong mục thời tiết",
+              "trong đoạn đầu tiên"
+            ]
+          }
+        },
+        {
+          "id": "w32d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "Complete: Un article sur un concert est dans la rubrique ___.",
+              "vi": "Hoàn thành: Bài viết về một buổi hòa nhạc nằm trong chuyên mục ___."
+            },
+            "accepted": [
+              "culture"
+            ],
+            "explanation": {
+              "en": "Culture: music, books, stories.",
+              "vi": "Văn hóa: âm nhạc, sách, những câu chuyện."
+            },
+            "frame": "Un article sur un concert est dans la rubrique ___."
+          }
+        },
+        {
+          "id": "w32d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "La dernière ligne d’un bon article…",
+              "vi": "Dòng cuối của một bài báo hay…"
+            },
+            "options": [
+              "répète le titre",
+              "ouvre une porte : une date, une question",
+              "donne la météo"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "…like “rendez-vous le 21 juin”.",
+              "vi": "…như “hẹn gặp ngày 21 tháng sáu”."
+            },
+            "optionsVi": [
+              "lặp lại tít",
+              "mở một cánh cửa: một ngày hẹn, một câu hỏi",
+              "đưa tin thời tiết"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w32d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 18,
+        "60": 24
+      },
+      "outcomes": [
+        "o-read-feature"
+      ],
+      "title": {
+        "en": "Reading: the feature and the brief",
+        "vi": "Đọc: bài phóng sự và tin vắn"
+      },
+      "steps": [
+        {
+          "id": "w32d03-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "« Le 21 juin, la musique descend dans la rue » — rubrique culture",
+            "vi": "« Ngày 21 tháng sáu, âm nhạc xuống phố » — chuyên mục văn hóa"
+          },
+          "words": 131,
+          "origin": "original",
+          "intro": {
+            "en": "The Petit Journal explains the fête de la musique to its readers — facts, sources, quotes: the full anatomy.",
+            "vi": "Tờ Petit Journal giải thích lễ hội âm nhạc cho độc giả — sự kiện, nguồn, trích dẫn: cấu trúc đầy đủ."
+          },
+          "paras": [
+            "Le lundi 21 juin, comme chaque année depuis 1982, la fête de la musique aura lieu dans toute la France. Le principe n’a pas changé : des concerts gratuits, partout, pour tous — et chacun peut jouer, du grand musicien au débutant.",
+            "Créée en 1982 par le ministère de la Culture, la fête a choisi le 21 juin, le jour le plus long de l’année. Aujourd’hui, des dizaines de pays la célèbrent.",
+            "Dans notre quartier, la place du marché sera la grande scène. D’après la mairie, les concerts commenceront à 18 heures. Et à 21 heures, moment très attendu : les trois histoires du concours de la médiathèque, lues par leurs auteurs.",
+            "« La musique ouvre la soirée, les histoires ouvrent les cœurs », déclare la bibliothécaire. Rendez-vous le 21 juin — et d’ici là, samedi, les trois noms."
+          ],
+          "annotations": {
+            "a-principe": {
+              "fr": "le principe",
+              "en": "the principle, the idea",
+              "vi": "nguyên tắc, ý tưởng",
+              "note": null
+            },
+            "a-dizaines": {
+              "fr": "des dizaines de",
+              "en": "dozens of (literally: tens of)",
+              "vi": "hàng chục",
+              "note": null
+            },
+            "a-debutant": {
+              "fr": "le débutant / la débutante",
+              "en": "the beginner",
+              "vi": "người mới bắt đầu",
+              "note": null
+            },
+            "a-ministere": {
+              "fr": "le ministère de la Culture",
+              "en": "the Ministry of Culture",
+              "vi": "Bộ Văn hóa",
+              "note": null
+            },
+            "a-scene": {
+              "fr": "la scène",
+              "en": "the stage",
+              "vi": "sân khấu",
+              "note": null
+            },
+            "a-auteur": {
+              "fr": "l’auteur / l’autrice",
+              "en": "the author",
+              "vi": "tác giả",
+              "note": null
+            },
+            "a-celebrer": {
+              "fr": "célébrer",
+              "en": "to celebrate (like fêter)",
+              "vi": "kỷ niệm, tổ chức mừng (như fêter)",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w32d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "media",
+            "prompt": {
+              "en": "Since when has the fête de la musique existed?",
+              "vi": "Lễ hội âm nhạc có từ khi nào?"
+            },
+            "options": [
+              "1982",
+              "1992",
+              "2002"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "comme chaque année depuis 1982.",
+              "vi": "như mỗi năm từ 1982."
+            },
+            "optionsVi": [
+              "1982",
+              "1992",
+              "2002"
+            ]
+          }
+        },
+        {
+          "id": "w32d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "media",
+            "prompt": {
+              "en": "What is the principle?",
+              "vi": "Nguyên tắc của lễ hội là gì?"
+            },
+            "options": [
+              "Only professionals",
+              "Paid concerts in theatres",
+              "Free concerts, everywhere, for everyone — anyone may play"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "des concerts gratuits, partout, pour tous.",
+              "vi": "hòa nhạc miễn phí, khắp nơi, cho tất cả."
+            },
+            "optionsVi": [
+              "Chỉ dành cho chuyên nghiệp",
+              "Hòa nhạc thu phí trong nhà hát",
+              "Hòa nhạc miễn phí, khắp nơi, cho mọi người — ai cũng được chơi"
+            ]
+          }
+        },
+        {
+          "id": "w32d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "media",
+            "prompt": {
+              "en": "Why 21 June?",
+              "vi": "Vì sao lại là 21 tháng sáu?"
+            },
+            "options": [
+              "The librarian’s birthday",
+              "The longest day of the year",
+              "The school year ends"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le jour le plus long de l’année.",
+              "vi": "ngày dài nhất trong năm."
+            },
+            "optionsVi": [
+              "Sinh nhật cô thủ thư",
+              "Ngày dài nhất trong năm",
+              "Năm học kết thúc"
+            ]
+          }
+        },
+        {
+          "id": "w32d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "media",
+            "prompt": {
+              "en": "What happens at 21 h on the market square?",
+              "vi": "Lúc 21 giờ ở quảng trường chợ có gì?"
+            },
+            "options": [
+              "The three contest stories, read by their authors",
+              "The fireworks",
+              "The market opens"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "les trois histoires du concours, lues par leurs auteurs.",
+              "vi": "ba câu chuyện của cuộc thi, do chính tác giả đọc."
+            },
+            "optionsVi": [
+              "Ba câu chuyện của cuộc thi, do tác giả đọc",
+              "Pháo hoa",
+              "Chợ mở cửa"
+            ]
+          }
+        },
+        {
+          "id": "w32d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "media",
+            "prompt": {
+              "en": "« La musique ouvre la soirée, les histoires ouvrent les cœurs » — whose exact words?",
+              "vi": "« La musique ouvre la soirée, les histoires ouvrent les cœurs » — lời chính xác của ai?"
+            },
+            "options": [
+              "The mayor’s",
+              "The journalist’s",
+              "The librarian’s — quotes + déclare"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "…déclare la bibliothécaire.",
+              "vi": "…déclare la bibliothécaire."
+            },
+            "optionsVi": [
+              "Của thị trưởng",
+              "Của nhà báo",
+              "Của cô thủ thư — ngoặc kép + déclare"
+            ]
+          }
+        },
+        {
+          "id": "w32d03-r-text2",
+          "kind": "reading",
+          "heading": {
+            "en": "En bref — trois petites nouvelles du quartier",
+            "vi": "Tin vắn — ba mẩu tin của khu phố"
+          },
+          "words": 62,
+          "origin": "original",
+          "intro": {
+            "en": "The small-news column: one fact each. Find who-what-when in each.",
+            "vi": "Cột tin vắn: mỗi tin một sự kiện. Tìm ai-gì-khi nào trong từng tin."
+          },
+          "paras": [
+            "Marché. D’après les marchands, la saison des fraises durera jusqu’à la fin juin. Les cerises, elles, arrivent par paniers entiers.",
+            "Médiathèque. Samedi 5 juin, 11 heures : les trois noms du concours « Histoires vraies ». La radio du quartier sera en direct.",
+            "Transports. La mairie annonce que la place du marché sera fermée aux voitures le 21 juin, de 17 heures à minuit — place aux musiciens !"
+          ],
+          "annotations": {
+            "a-entiers": {
+              "fr": "entier / entière",
+              "en": "whole, entire",
+              "vi": "nguyên cả, trọn",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w32d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "media",
+            "prompt": {
+              "en": "How long will strawberry season last, according to the stallholders?",
+              "vi": "Mùa dâu kéo dài đến khi nào, theo những người bán hàng?"
+            },
+            "options": [
+              "Until Saturday",
+              "Until the end of June",
+              "All summer"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "jusqu’à la fin juin.",
+              "vi": "đến cuối tháng sáu."
+            },
+            "optionsVi": [
+              "Đến thứ bảy",
+              "Đến cuối tháng sáu",
+              "Cả mùa hè"
+            ]
+          }
+        },
+        {
+          "id": "w32d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "media",
+            "prompt": {
+              "en": "What does the town announce for 21 June?",
+              "vi": "Tòa thị chính thông báo gì cho ngày 21 tháng sáu?"
+            },
+            "options": [
+              "The square closes to cars from 17 h to midnight",
+              "The market closes all day",
+              "Free parking"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "fermée aux voitures… place aux musiciens !",
+              "vi": "đóng với ô tô… nhường chỗ cho các nhạc công!"
+            },
+            "optionsVi": [
+              "Quảng trường cấm ô tô từ 17 giờ đến nửa đêm",
+              "Chợ đóng cả ngày",
+              "Đỗ xe miễn phí"
+            ]
+          }
+        },
+        {
+          "id": "w32d03-r-q8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "media",
+            "prompt": {
+              "en": "Which brief repeats a fact you already know by heart?",
+              "vi": "Tin vắn nào lặp lại một sự kiện bạn đã thuộc lòng?"
+            },
+            "options": [
+              "Marché",
+              "Transports",
+              "Médiathèque: Saturday 5 June, 11 h, three names"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Your Saturday, confirmed by one more source.",
+              "vi": "Ngày thứ bảy của bạn, được một nguồn nữa xác nhận."
+            },
+            "optionsVi": [
+              "Chợ",
+              "Giao thông",
+              "Thư viện: thứ bảy 5 tháng sáu, 11 giờ, ba cái tên"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w32d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-read-feature"
+      ],
+      "title": {
+        "en": "Writing: your “en bref” column",
+        "vi": "Viết: cột “tin vắn” của bạn"
+      },
+      "steps": [
+        {
+          "id": "w32d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write three briefs about YOUR life this week (one line each): a topic word, then who-what-when, with one source (d’après…) and one avoir lieu.",
+            "vi": "Viết ba tin vắn về cuộc sống CỦA BẠN tuần này (mỗi tin một dòng): một từ chủ đề, rồi ai-gì-khi nào, với một nguồn (d’après…) và một avoir lieu."
+          },
+          "model": "Cuisine. Dimanche, un grand phở aura lieu dans ma cuisine — invités : mes voisins. Études. D’après mon professeur, mes verbes vont mieux ; l’examen approche. Sport. Le vélo du matin a gagné : vingt minutes par jour, même sous la pluie.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(d[’\\x27]après|selon)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A source.",
+                "vi": "Đã có nguồn."
+              },
+              "miss": {
+                "en": "Add one: d’après…",
+                "vi": "Thêm một nguồn: d’après…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(aura|a|auront) lieu(?![a-zà-ÿœ])",
+              "label": {
+                "en": "An avoir lieu.",
+                "vi": "Đã có avoir lieu."
+              },
+              "miss": {
+                "en": "An event: X aura lieu…",
+                "vi": "Một sự kiện: X aura lieu…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Three briefs, one fact each.",
+              "vi": "Ba tin vắn, mỗi tin một sự kiện."
+            },
+            {
+              "en": "Topic word first, like the paper.",
+              "vi": "Từ chủ đề đứng đầu, như trên báo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w32d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-navigate-paper"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w32d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "media",
+            "prompt": {
+              "en": "Le 21 juin, du grand musicien au débutant,…",
+              "vi": "Ngày 21 tháng sáu, từ nhạc công lớn đến người mới học,…"
+            },
+            "options": [
+              "seuls les professionnels jouent",
+              "tout le monde peut jouer",
+              "on paie les concerts"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The principle since 1982.",
+              "vi": "Nguyên tắc từ 1982."
+            },
+            "optionsVi": [
+              "chỉ dân chuyên nghiệp chơi",
+              "ai cũng được chơi nhạc",
+              "phải trả tiền xem"
+            ]
+          }
+        },
+        {
+          "id": "w32d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "Complete: Les concerts ___ lieu place du marché, à 18 heures.",
+              "vi": "Hoàn thành: Các buổi hòa nhạc ___ diễn ra ở quảng trường chợ, lúc 18 giờ."
+            },
+            "accepted": [
+              "auront",
+              "ont"
+            ],
+            "explanation": {
+              "en": "avoir lieu, in the futur: auront lieu.",
+              "vi": "avoir lieu, ở futur: auront lieu."
+            },
+            "frame": "Les concerts ___ lieu place du marché, à 18 heures."
+          }
+        },
+        {
+          "id": "w32d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Review from week 30: La mairie annonce … la place sera fermée aux voitures.",
+              "vi": "Ôn tuần 30: Tòa thị chính thông báo … quảng trường sẽ cấm ô tô."
+            },
+            "options": [
+              "que",
+              "si",
+              "de"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "annoncer que + statement.",
+              "vi": "annoncer que + câu kể."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

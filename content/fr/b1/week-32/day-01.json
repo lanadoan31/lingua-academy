@@ -1,0 +1,976 @@
+{
+  "id": "fr-b1-w32-d01",
+  "language": "fr",
+  "level": "b1",
+  "week": 32,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "An untaught passive (les trois histoires seront choisies) removed from the dialogue, an explanation and a dictation — rewritten active (le jury choisira). hủy (correct Vietnamese, Hunspell gap) allow-listed. la pile reused from its week-31 annotation; la mairie glossed on first use. Answer positions rebalanced from 75%."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Who says so? Reading the news",
+    "vi": "Ai nói vậy? Đọc tin tức"
+  },
+  "prerequisites": [
+    "fr-b1-w31-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-news-sources",
+      "en": "Spot the source of every piece of news: selon, d’après, déclare, annonce que.",
+      "vi": "Nhận ra nguồn của mỗi tin: selon, d’après, déclare, annonce que."
+    },
+    {
+      "id": "o-headline-style",
+      "en": "Decode headline style: short, no small words, big nouns.",
+      "vi": "Giải mã phong cách tít báo: ngắn, bỏ từ nhỏ, danh từ lớn."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-medias",
+      "fr": "médias",
+      "pos": "noun",
+      "gender": "m",
+      "article": "les",
+      "plural": "médias",
+      "ipa": "me.dja",
+      "en": "the media",
+      "vi": "truyền thông",
+      "ex": {
+        "fr": "Radio, journaux, sites : les médias racontent le monde.",
+        "en": "Radio, papers, websites: the media tell the world.",
+        "vi": "Đài, báo, trang web: truyền thông kể về thế giới."
+      },
+      "note": {
+        "en": "Usually plural: les médias.",
+        "vi": "Thường ở số nhiều: les médias."
+      }
+    },
+    {
+      "id": "v-information",
+      "fr": "information",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "informations",
+      "ipa": "ɛ̃.fɔʁ.ma.sjɔ̃",
+      "en": "piece of news, information",
+      "vi": "tin tức, thông tin",
+      "ex": {
+        "fr": "Les informations de huit heures — les infos, pour les amis.",
+        "en": "The eight-o’clock news — les infos, among friends.",
+        "vi": "Bản tin tám giờ — les infos, theo cách gọi thân mật."
+      },
+      "note": null
+    },
+    {
+      "id": "v-actualite",
+      "fr": "actualité",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "actualités",
+      "ipa": "ak.tɥa.li.te",
+      "en": "current events, the news",
+      "vi": "thời sự",
+      "ex": {
+        "fr": "L’actualité du quartier tient en une page.",
+        "en": "The neighbourhood’s news fits on one page.",
+        "vi": "Thời sự của khu phố gói gọn trong một trang."
+      },
+      "note": null
+    },
+    {
+      "id": "v-source",
+      "fr": "source",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "sources",
+      "ipa": "suʁs",
+      "en": "source",
+      "vi": "nguồn (tin)",
+      "ex": {
+        "fr": "Pas de source, pas de confiance !",
+        "en": "No source, no trust!",
+        "vi": "Không có nguồn thì không có lòng tin!"
+      },
+      "note": {
+        "en": "Also a water spring — news flows too.",
+        "vi": "Cũng có nghĩa là mạch nước — tin tức cũng chảy như nước."
+      }
+    },
+    {
+      "id": "v-declarer",
+      "fr": "déclarer",
+      "pos": "verb",
+      "ipa": "de.kla.ʁe",
+      "en": "to declare, to state",
+      "vi": "tuyên bố",
+      "ex": {
+        "fr": "« Le niveau est très bon », déclare la bibliothécaire.",
+        "en": "“The level is very good,” the librarian declares.",
+        "vi": "« Trình độ rất tốt », cô thủ thư tuyên bố."
+      },
+      "note": {
+        "en": "The press’s formal cousin of dire.",
+        "vi": "Người anh trang trọng của dire trong báo chí."
+      }
+    },
+    {
+      "id": "v-dapres",
+      "fr": "d’après",
+      "pos": "phrase",
+      "ipa": "da.pʁɛ",
+      "en": "according to",
+      "vi": "theo (nguồn)",
+      "ex": {
+        "fr": "D’après le journal, les résultats arrivent samedi.",
+        "en": "According to the paper, the results come on Saturday.",
+        "vi": "Theo tờ báo, kết quả sẽ có vào thứ bảy."
+      },
+      "note": {
+        "en": "A twin of selon (week 28).",
+        "vi": "Anh em sinh đôi của selon (tuần 28)."
+      }
+    },
+    {
+      "id": "v-la-une",
+      "fr": "la une",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "unes",
+      "ipa": "la yn",
+      "en": "the front page",
+      "vi": "trang nhất",
+      "ex": {
+        "fr": "Le concours est à la une du journal du quartier !",
+        "en": "The contest is on the neighbourhood paper’s front page!",
+        "vi": "Cuộc thi lên trang nhất của tờ báo khu phố!"
+      },
+      "note": {
+        "en": "From page une — no elision: la une.",
+        "vi": "Từ page une — không nuốt âm: la une."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w32d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-news-sources"
+      ],
+      "title": {
+        "en": "New words: the newsroom",
+        "vi": "Từ mới: phòng tin tức"
+      },
+      "words": [
+        "v-medias",
+        "v-information",
+        "v-actualite",
+        "v-source",
+        "v-declarer",
+        "v-dapres",
+        "v-la-une"
+      ],
+      "steps": [
+        {
+          "id": "w32d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "media",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "les médias",
+                {
+                  "en": "the media",
+                  "vi": "truyền thông"
+                }
+              ],
+              [
+                "l’information",
+                {
+                  "en": "the news item",
+                  "vi": "tin tức"
+                }
+              ],
+              [
+                "l’actualité",
+                {
+                  "en": "current events",
+                  "vi": "thời sự"
+                }
+              ],
+              [
+                "la source",
+                {
+                  "en": "the source",
+                  "vi": "nguồn tin"
+                }
+              ],
+              [
+                "déclarer",
+                {
+                  "en": "to declare",
+                  "vi": "tuyên bố"
+                }
+              ],
+              [
+                "la une",
+                {
+                  "en": "the front page",
+                  "vi": "trang nhất"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w32d01-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "media",
+            "prompt": {
+              "en": "Une information sans … ne vaut rien.",
+              "vi": "Một tin tức không có … thì vô giá trị."
+            },
+            "options": [
+              "rubrique",
+              "une",
+              "source"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Pas de source, pas de confiance.",
+              "vi": "Không nguồn, không lòng tin."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w32d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 15,
+        "60": 19
+      },
+      "outcomes": [
+        "o-news-sources",
+        "o-headline-style"
+      ],
+      "title": {
+        "en": "Grammar: the reader’s two reflexes",
+        "vi": "Ngữ pháp: hai phản xạ của người đọc"
+      },
+      "grammarTopic": {
+        "id": "g-news-reading",
+        "level": "b1",
+        "title": {
+          "en": "News language: sources and headline style",
+          "vi": "Ngôn ngữ báo chí: nguồn tin và phong cách tít"
+        }
+      },
+      "steps": [
+        {
+          "id": "w32d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Reflex 1: find the source",
+            "vi": "Phản xạ 1: tìm nguồn"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "A B1 reader asks two questions of every news item: WHO says this, and WHAT really happened? Week 30 gave you the frames — the press adds its own.",
+                "vi": "Người đọc trình độ B1 hỏi hai câu với mỗi tin: AI nói điều này, và điều gì THẬT SỰ xảy ra? Tuần 30 cho bạn các khung — báo chí thêm khung của riêng nó."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Source tool",
+                  "vi": "Công cụ nguồn"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  "selon / d’après + source",
+                  "D’après la médiathèque, il y a 42 textes."
+                ],
+                [
+                  "X déclare / annonce / explique que…",
+                  "La bibliothécaire déclare que le niveau est très bon."
+                ],
+                [
+                  "« … », dit / déclare X",
+                  "« Venez nombreux ! », déclare-t-elle."
+                ],
+                [
+                  {
+                    "en": "no source at all",
+                    "vi": "không có nguồn nào"
+                  },
+                  {
+                    "en": "⚠ a rumour, not news (week 30!)",
+                    "vi": "⚠ một tin đồn, không phải tin tức (tuần 30!)"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Reflex 2: headlines are French on a diet — no articles, no small verbs: « Quarante-deux histoires pour un concours » · « Résultats samedi ». Your job: put the fat back to understand (Il y a quarante-deux histoires…; les résultats arrivent samedi).",
+                "vi": "Phản xạ 2: tít báo là tiếng Pháp ăn kiêng — bỏ mạo từ, bỏ động từ nhỏ: « Quarante-deux histoires pour un concours » · « Résultats samedi ». Việc của bạn: thêm “mỡ” trở lại để hiểu (Il y a quarante-deux histoires…; les résultats arrivent samedi)."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "« On dit que le café va fermer. »",
+                  "D’après le patron, le café reste ouvert.",
+                  {
+                    "en": "on dit que = no source — rumour fuel.",
+                    "vi": "on dit que = không nguồn — nhiên liệu của tin đồn."
+                  }
+                ],
+                [
+                  {
+                    "en": "Reading « Fête samedi » as a full sentence",
+                    "vi": "Đọc « Fête samedi » như câu đầy đủ"
+                  },
+                  "La fête a lieu samedi.",
+                  {
+                    "en": "Headlines drop the small words — put them back.",
+                    "vi": "Tít báo bỏ từ nhỏ — hãy thêm lại."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w32d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "La phrase la plus sûre :",
+              "vi": "Câu đáng tin nhất:"
+            },
+            "options": [
+              "On dit que le marché ferme.",
+              "D’après la mairie, le marché ferme en août.",
+              "Le marché ferme, c’est sûr."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A named source beats on dit que.",
+              "vi": "Nguồn được nêu tên thắng on dit que."
+            }
+          }
+        },
+        {
+          "id": "w32d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "Complete: ___ le journal, les résultats arrivent samedi à onze heures.",
+              "vi": "Hoàn thành: ___ tờ báo, kết quả sẽ có thứ bảy lúc mười một giờ."
+            },
+            "accepted": [
+              "D’après",
+              "Selon",
+              "d’après",
+              "selon"
+            ],
+            "explanation": {
+              "en": "d’après / selon + the source.",
+              "vi": "d’après / selon + nguồn tin."
+            },
+            "frame": "___ le journal, les résultats arrivent samedi à onze heures."
+          }
+        },
+        {
+          "id": "w32d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "« Le niveau est très bon », … la bibliothécaire.",
+              "vi": "« Le niveau est très bon », … cô thủ thư."
+            },
+            "options": [
+              "déclare",
+              "demande",
+              "traduit"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A statement to the press → déclarer.",
+              "vi": "Một phát biểu với báo chí → déclarer."
+            }
+          }
+        },
+        {
+          "id": "w32d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "Titre : « Résultats samedi à la médiathèque ». La phrase complète :",
+              "vi": "Tít: « Résultats samedi à la médiathèque ». Câu đầy đủ:"
+            },
+            "options": [
+              "La médiathèque a des samedis.",
+              "Samedi est un résultat.",
+              "Les résultats arrivent samedi à la médiathèque."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Put the small words back.",
+              "vi": "Thêm các từ nhỏ trở lại."
+            }
+          }
+        },
+        {
+          "id": "w32d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "Quelle phrase est une RUMEUR ?",
+              "vi": "Câu nào là TIN ĐỒN?"
+            },
+            "options": [
+              "Selon Mme Petit, le bureau ferme en août.",
+              "On dit que le professeur part à Paris.",
+              "D’après le site, le concert commence à 19 h."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "on dit que — no source.",
+              "vi": "on dit que — không có nguồn."
+            }
+          }
+        },
+        {
+          "id": "w32d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "Put the words in order: “According to the paper, the contest is on the front page.”",
+              "vi": "Sắp xếp các từ: “Theo tờ báo, cuộc thi lên trang nhất.”"
+            },
+            "tokens": [
+              "concours",
+              "D’après",
+              "la",
+              "le",
+              "est",
+              "journal,",
+              "à",
+              "une",
+              "le"
+            ],
+            "answer": [
+              "D’après",
+              "le",
+              "journal,",
+              "le",
+              "concours",
+              "est",
+              "à",
+              "la",
+              "une"
+            ],
+            "explanation": {
+              "en": "d’après + source, then the fact.",
+              "vi": "d’après + nguồn, rồi đến sự kiện."
+            }
+          }
+        },
+        {
+          "id": "w32d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "Complete with annoncer: La médiathèque ___ que les résultats arrivent samedi. (présent)",
+              "vi": "Hoàn thành với annoncer: Thư viện ___ rằng kết quả sẽ có thứ bảy. (hiện tại)"
+            },
+            "accepted": [
+              "annonce"
+            ],
+            "explanation": {
+              "en": "annoncer que — a week-19 verb with its week-30 frame.",
+              "vi": "annoncer que — động từ tuần 19 với khung tuần 30."
+            },
+            "frame": "La médiathèque ___ que les résultats arrivent samedi."
+          }
+        },
+        {
+          "id": "w32d01-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "Titre : « Fraises : une très bonne saison ». Il s’agit…",
+              "vi": "Tít: « Fraises : une très bonne saison ». Bài nói về…"
+            },
+            "options": [
+              "du marché et des fruits",
+              "d’un concours",
+              "d’un match"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Headlines name the topic first.",
+              "vi": "Tít báo nêu chủ đề trước."
+            },
+            "optionsVi": [
+              "chợ và trái cây",
+              "một cuộc thi",
+              "một trận đấu"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w32d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-news-sources"
+      ],
+      "title": {
+        "en": "Listening: the front page",
+        "vi": "Nghe: trang nhất"
+      },
+      "steps": [
+        {
+          "id": "w32d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "À la une du quartier",
+            "vi": "Trang nhất của khu phố"
+          },
+          "context": {
+            "en": "Monday 31 May. Mei arrives in class waving the neighbourhood paper — the contest is front-page news.",
+            "vi": "Thứ hai, ngày 31 tháng năm. Mei đến lớp, vẫy tờ báo khu phố — cuộc thi lên trang nhất."
+          },
+          "lines": [
+            {
+              "sp": "Mei",
+              "fr": "Regardez la une du Petit Journal : « Quarante-deux histoires vraies : le quartier attend samedi » ! Nous sommes dans le journal !",
+              "en": "Look at the Petit Journal’s front page: “Forty-two true stories: the neighbourhood awaits Saturday”! We are in the paper!",
+              "vi": "Nhìn trang nhất của Petit Journal này: « Bốn mươi hai câu chuyện có thật: khu phố chờ thứ bảy »! Chúng ta lên báo rồi!"
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Parfaite entrée en matière ! Cette semaine, nous lisons les médias. Première question de lecteur : qui parle, dans cet article ?",
+              "en": "A perfect way in! This week we read the media. First reader’s question: who speaks in this article?",
+              "vi": "Mở đề hoàn hảo! Tuần này chúng ta đọc truyền thông. Câu hỏi đầu tiên của người đọc: ai đang nói trong bài báo này?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "D’après l’article… la bibliothécaire. Elle déclare que le jury lit la dernière pile cette semaine, et qu’il choisira les trois histoires vendredi soir — mais elle ne donnera aucun nom avant samedi !",
+              "en": "According to the article… the librarian. She declares that the jury is reading the last pile this week, and that it will choose the three stories on Friday evening — but she will give no names before Saturday!",
+              "vi": "Theo bài báo… là cô thủ thư. Cô ấy tuyên bố ban giám khảo đang đọc chồng bài cuối trong tuần này, và sẽ chọn ba câu chuyện vào tối thứ sáu — nhưng cô ấy sẽ không nêu tên nào trước thứ bảy!"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Et là, en bas : « On dit que deux gagnants habitent le quartier… » On dit que ? C’est qui, « on » ?",
+              "en": "And there, at the bottom: “It is said that two winners live in the neighbourhood…” It is said? Who is “on”?",
+              "vi": "Và kia, ở cuối: « Nghe nói hai người thắng sống trong khu phố… » Nghe nói? « On » là ai?"
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Excellente question, Minh ! « On dit que » n’a pas de source : c’est le parfum de la rumeur. La semaine du téléphone vous a appris ça. Samedi, la seule source sûre sera la page de la médiathèque — à onze heures.",
+              "en": "Excellent question, Minh! “On dit que” has no source: it is the perfume of rumour. The telephone week taught you that. On Saturday, the only safe source will be the library’s page — at eleven.",
+              "vi": "Câu hỏi xuất sắc, Minh! « On dit que » không có nguồn: đó là mùi hương của tin đồn. Tuần trò chơi điện thoại đã dạy các em điều đó. Thứ bảy, nguồn chắc chắn duy nhất sẽ là trang của thư viện — lúc mười một giờ."
+            },
+            {
+              "sp": "Yuki",
+              "fr": "Alors d’après moi, il faut que samedi arrive très vite. Source : mon cœur.",
+              "en": "Then according to me, Saturday must come very fast. Source: my heart.",
+              "vi": "Vậy theo tôi, thứ bảy phải đến thật nhanh. Nguồn: trái tim tôi."
+            }
+          ],
+          "glossary": [
+            [
+              "l’entrée en matière",
+              {
+                "en": "the way into a topic, the opener",
+                "vi": "phần dẫn nhập"
+              }
+            ],
+            [
+              "le parfum",
+              {
+                "en": "the scent, perfume (week 10)",
+                "vi": "mùi hương (tuần 10)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w32d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "media",
+            "prompt": {
+              "en": "What is on the front page?",
+              "vi": "Trang nhất có gì?"
+            },
+            "options": [
+              "The June exam",
+              "The weather",
+              "The contest: the neighbourhood awaits Saturday"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "« Quarante-deux histoires vraies : le quartier attend samedi ».",
+              "vi": "« Quarante-deux histoires vraies : le quartier attend samedi »."
+            },
+            "optionsVi": [
+              "Kỳ thi tháng sáu",
+              "Thời tiết",
+              "Cuộc thi: khu phố chờ thứ bảy"
+            ]
+          }
+        },
+        {
+          "id": "w32d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "media",
+            "prompt": {
+              "en": "What does the librarian declare?",
+              "vi": "Cô thủ thư tuyên bố gì?"
+            },
+            "options": [
+              "The contest is cancelled",
+              "The jury reads its last pile and will choose the three stories Friday — no names yet",
+              "There are new entries"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le jury lit la dernière pile… il choisira les trois histoires vendredi.",
+              "vi": "ban giám khảo đọc chồng cuối… sẽ chọn ba truyện vào thứ sáu."
+            },
+            "optionsVi": [
+              "Cuộc thi bị hủy",
+              "Ban giám khảo đọc chồng bài cuối và sẽ chọn ba truyện vào thứ sáu — chưa có tên",
+              "Có bài dự thi mới"
+            ]
+          }
+        },
+        {
+          "id": "w32d01-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "media",
+            "prompt": {
+              "en": "Why is « On dit que deux gagnants habitent le quartier » suspicious?",
+              "vi": "Vì sao « On dit que… » đáng ngờ?"
+            },
+            "options": [
+              "It has no source — the perfume of rumour",
+              "It is too short",
+              "It is in the wrong rubric"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "« On dit que » n’a pas de source.",
+              "vi": "« On dit que » không có nguồn."
+            },
+            "optionsVi": [
+              "Không có nguồn — mùi hương của tin đồn",
+              "Quá ngắn",
+              "Sai chuyên mục"
+            ]
+          }
+        },
+        {
+          "id": "w32d01-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "media",
+            "prompt": {
+              "en": "What will be the only safe source on Saturday?",
+              "vi": "Nguồn chắc chắn duy nhất vào thứ bảy là gì?"
+            },
+            "options": [
+              "The radio",
+              "The café",
+              "The library’s page at eleven"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "la page de la médiathèque — à onze heures.",
+              "vi": "trang của thư viện — lúc mười một giờ."
+            },
+            "optionsVi": [
+              "Đài phát thanh",
+              "Quán cà phê",
+              "Trang của thư viện lúc mười một giờ"
+            ]
+          }
+        },
+        {
+          "id": "w32d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "D’après le journal, le jury choisira les trois histoires vendredi soir."
+            ],
+            "explanation": {
+              "en": "The week’s first front page, dictated.",
+              "vi": "Trang nhất đầu tiên của tuần, qua chính tả."
+            },
+            "audio": "D’après le journal, le jury choisira les trois histoires vendredi soir.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w32d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-news-sources",
+        "o-headline-style"
+      ],
+      "title": {
+        "en": "Writing and speaking: your mini front page",
+        "vi": "Viết và nói: trang nhất mini của bạn"
+      },
+      "steps": [
+        {
+          "id": "w32d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write your week as a mini front page: one headline (no small words!), then two news lines with sources (d’après…, X déclare que…).",
+            "vi": "Viết tuần của bạn như một trang nhất mini: một tít (bỏ từ nhỏ!), rồi hai dòng tin có nguồn (d’après…, X déclare que…)."
+          },
+          "model": "EXAMEN DANS DEUX SEMAINES : QUARTIER TRÈS CALME. D’après mes voisins, on entend seulement des verbes au subjonctif derrière ma porte. Mon professeur déclare que je suis prête — et ma grand-mère annonce que le grand phở attend déjà, source très sûre.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(d[’\\x27]après|selon)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A source with d’après / selon.",
+                "vi": "Đã có nguồn với d’après / selon."
+              },
+              "miss": {
+                "en": "Name a source: d’après…",
+                "vi": "Nêu một nguồn: d’après…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(déclare|annonce) qu(e |[’\\x27])",
+              "label": {
+                "en": "A declaring frame.",
+                "vi": "Đã có khung tuyên bố."
+              },
+              "miss": {
+                "en": "Add: X déclare que…",
+                "vi": "Thêm: X déclare que…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "A headline without small words.",
+              "vi": "Một tít không có từ nhỏ."
+            },
+            {
+              "en": "Every fact has a source.",
+              "vi": "Mọi sự kiện đều có nguồn."
+            }
+          ]
+        },
+        {
+          "id": "w32d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Read your front page aloud like a newsreader: headline first, slowly; then the news, with sources.",
+            "vi": "Đọc to trang nhất của bạn như phát thanh viên: tít trước, chậm rãi; rồi đến tin, kèm nguồn."
+          },
+          "question": "Les titres de ce soir ?",
+          "reference": "Les titres de ce soir. Grande nouvelle au marché : d’après la marchande, les cerises arrivent par dix paniers samedi. Et à la médiathèque, la bibliothécaire déclare que tout est prêt pour les résultats. C’était les infos — bonne soirée !"
+        }
+      ]
+    },
+    {
+      "id": "w32d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-news-sources"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w32d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "Le contraire d’une rumeur : une information avec…",
+              "vi": "Trái với tin đồn: một tin tức có…"
+            },
+            "options": [
+              "un titre",
+              "une source",
+              "une photo"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A source makes the difference.",
+              "vi": "Nguồn tin tạo nên khác biệt."
+            }
+          }
+        },
+        {
+          "id": "w32d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "Complete: « Venez nombreux le 21 juin ! », ___ la bibliothécaire.",
+              "vi": "Hoàn thành: « Hãy đến thật đông ngày 21 tháng sáu! », ___ cô thủ thư."
+            },
+            "accepted": [
+              "déclare"
+            ],
+            "explanation": {
+              "en": "The quote + déclare X: press style.",
+              "vi": "Trích dẫn + déclare X: phong cách báo chí."
+            },
+            "frame": "« Venez nombreux le 21 juin ! », ___ la bibliothécaire."
+          }
+        },
+        {
+          "id": "w32d01-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Review from week 31: Il faut que samedi … vite ! (venir)",
+              "vi": "Ôn tuần 31: Il faut que samedi … vite ! (venir)"
+            },
+            "options": [
+              "vienne",
+              "vient",
+              "viendra"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "il faut que → vienne.",
+              "vi": "il faut que → vienne."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

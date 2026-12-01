@@ -1,0 +1,797 @@
+{
+  "id": "fr-b1-w32-d04",
+  "language": "fr",
+  "level": "b1",
+  "week": 32,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Résumé contract (own words, no opinions, a quarter length) checked against the model, which satisfies all three hint regexes. The summarised article is week 30 day 3's own text — facts re-checked against it (42 texts, jury of three readers + a bookseller, each story read twice, results 5 June). Answer positions rebalanced from 80%."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Keep the essential: the art of the résumé",
+    "vi": "Giữ điều cốt yếu: nghệ thuật tóm tắt"
+  },
+  "prerequisites": [
+    "fr-b1-w32-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-resume-method",
+      "en": "Summarise a text in four moves: topic, who-what-when, the key fact with its source, the open door.",
+      "vi": "Tóm tắt một văn bản theo bốn bước: chủ đề, ai-gì-khi nào, sự kiện chính kèm nguồn, cánh cửa mở."
+    },
+    {
+      "id": "o-resume-write",
+      "en": "Write a four-sentence résumé of a real article, in your own words.",
+      "vi": "Viết một bản tóm tắt bốn câu cho một bài báo thật, bằng lời của chính bạn."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-resume",
+      "fr": "résumé",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "résumés",
+      "ipa": "ʁe.zy.me",
+      "en": "summary",
+      "vi": "bản tóm tắt",
+      "ex": {
+        "fr": "Un bon résumé tient en quatre phrases.",
+        "en": "A good summary fits in four sentences.",
+        "vi": "Một bản tóm tắt tốt gói gọn trong bốn câu."
+      },
+      "note": null
+    },
+    {
+      "id": "v-resumer",
+      "fr": "résumer",
+      "pos": "verb",
+      "ipa": "ʁe.zy.me",
+      "en": "to summarise",
+      "vi": "tóm tắt",
+      "ex": {
+        "fr": "Résume l’article en trois lignes.",
+        "en": "Summarise the article in three lines.",
+        "vi": "Hãy tóm tắt bài báo trong ba dòng."
+      },
+      "note": null
+    },
+    {
+      "id": "v-essentiel",
+      "fr": "essentiel",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "essentiels",
+      "ipa": "e.sɑ̃.sjɛl",
+      "en": "the essential, the main point",
+      "vi": "điều cốt yếu",
+      "ex": {
+        "fr": "Garde l’essentiel, coupe le reste.",
+        "en": "Keep the essential, cut the rest.",
+        "vi": "Giữ điều cốt yếu, cắt phần còn lại."
+      },
+      "note": {
+        "en": "Also an adjective: une information essentielle.",
+        "vi": "Cũng là tính từ: une information essentielle."
+      }
+    },
+    {
+      "id": "v-en-bref",
+      "fr": "en bref",
+      "pos": "phrase",
+      "ipa": "ɑ̃ bʁɛf",
+      "en": "in short",
+      "vi": "nói ngắn gọn",
+      "ex": {
+        "fr": "En bref : trois noms samedi, une fête le 21 juin.",
+        "en": "In short: three names on Saturday, a festival on 21 June.",
+        "vi": "Nói ngắn gọn: ba cái tên vào thứ bảy, một lễ hội ngày 21 tháng sáu."
+      },
+      "note": {
+        "en": "The summariser’s opening word.",
+        "vi": "Từ mở đầu của người tóm tắt."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w32d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-resume-method"
+      ],
+      "title": {
+        "en": "New words: the summariser’s knife",
+        "vi": "Từ mới: con dao của người tóm tắt"
+      },
+      "words": [
+        "v-resume",
+        "v-resumer",
+        "v-essentiel",
+        "v-en-bref"
+      ],
+      "steps": [
+        {
+          "id": "w32d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "media",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le résumé",
+                {
+                  "en": "the summary",
+                  "vi": "bản tóm tắt"
+                }
+              ],
+              [
+                "résumer",
+                {
+                  "en": "to summarise",
+                  "vi": "tóm tắt"
+                }
+              ],
+              [
+                "l’essentiel",
+                {
+                  "en": "the main point",
+                  "vi": "điều cốt yếu"
+                }
+              ],
+              [
+                "en bref",
+                {
+                  "en": "in short",
+                  "vi": "nói ngắn gọn"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w32d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "media",
+            "prompt": {
+              "en": "Pour résumer, on garde…",
+              "vi": "Để tóm tắt, ta giữ lại…"
+            },
+            "options": [
+              "l’essentiel",
+              "les détails",
+              "la météo"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Garde l’essentiel, coupe le reste.",
+              "vi": "Giữ điều cốt yếu, cắt phần còn lại."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w32d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 13,
+        "60": 17
+      },
+      "outcomes": [
+        "o-resume-method"
+      ],
+      "title": {
+        "en": "Grammar: four moves, no opinions",
+        "vi": "Ngữ pháp: bốn bước, không ý kiến"
+      },
+      "grammarTopic": {
+        "id": "g-resume-method",
+        "level": "b1",
+        "title": {
+          "en": "The résumé method",
+          "vi": "Phương pháp tóm tắt"
+        }
+      },
+      "steps": [
+        {
+          "id": "w32d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "The summariser’s contract",
+            "vi": "Bản giao kèo của người tóm tắt"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Move",
+                  "vi": "Bước"
+                },
+                {
+                  "en": "Tool",
+                  "vi": "Công cụ"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "1. the topic, in one line",
+                    "vi": "1. chủ đề, một dòng"
+                  },
+                  "L’article parle de… · Il s’agit de…",
+                  "L’article parle de la fête de la musique."
+                ],
+                [
+                  {
+                    "en": "2. who-what-when-where",
+                    "vi": "2. ai-gì-khi nào-ở đâu"
+                  },
+                  {
+                    "en": "the first paragraph’s facts",
+                    "vi": "các sự kiện của đoạn đầu"
+                  },
+                  "Elle aura lieu le 21 juin, partout en France."
+                ],
+                [
+                  {
+                    "en": "3. the key fact + its source",
+                    "vi": "3. sự kiện chính + nguồn"
+                  },
+                  "d’après… · X déclare que…",
+                  "D’après la mairie, les concerts commenceront à 18 h."
+                ],
+                [
+                  {
+                    "en": "4. the open door",
+                    "vi": "4. cánh cửa mở"
+                  },
+                  "en bref… · rendez-vous le…",
+                  "En bref : rendez-vous le 21 juin."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Three contract rules: your own words (no copying whole sentences); no opinions (a résumé reports, week 25 taught you the difference); and shorter — a quarter of the original is a good size.",
+                "vi": "Ba điều khoản: lời của chính bạn (không chép nguyên câu); không ý kiến (một bản tóm tắt chỉ tường thuật, tuần 25 đã dạy bạn sự khác biệt); và ngắn hơn — bằng một phần tư bản gốc là đẹp."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  {
+                    "en": "Copying the article’s sentences",
+                    "vi": "Chép nguyên câu của bài báo"
+                  },
+                  {
+                    "en": "Your own words, shorter",
+                    "vi": "Lời của bạn, ngắn hơn"
+                  },
+                  {
+                    "en": "A résumé is a retelling, not a photocopy.",
+                    "vi": "Tóm tắt là kể lại, không phải bản photo."
+                  }
+                ],
+                [
+                  "Je trouve cette fête magnifique !",
+                  "La fête est gratuite et ouverte à tous.",
+                  {
+                    "en": "No opinions in a résumé.",
+                    "vi": "Không ý kiến trong bản tóm tắt."
+                  }
+                ],
+                [
+                  {
+                    "en": "Keeping every detail",
+                    "vi": "Giữ mọi chi tiết"
+                  },
+                  {
+                    "en": "Keep the essential only",
+                    "vi": "Chỉ giữ điều cốt yếu"
+                  },
+                  {
+                    "en": "Cut the rest — bravely.",
+                    "vi": "Cắt phần còn lại — một cách dũng cảm."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w32d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "La première phrase d’un résumé :",
+              "vi": "Câu đầu của một bản tóm tắt:"
+            },
+            "options": [
+              "La météo sera belle.",
+              "Je trouve la fête super.",
+              "L’article parle de la fête de la musique."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Move 1: the topic.",
+              "vi": "Bước 1: chủ đề."
+            }
+          }
+        },
+        {
+          "id": "w32d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "Dans un résumé, « Je pense que c’est une bonne idée » est…",
+              "vi": "Trong bản tóm tắt, « Je pense que c’est une bonne idée » là…"
+            },
+            "options": [
+              "obligatoire",
+              "interdit : c’est une opinion",
+              "le titre"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A résumé reports; it does not judge.",
+              "vi": "Bản tóm tắt tường thuật; nó không phán xét."
+            },
+            "optionsVi": [
+              "bắt buộc",
+              "bị cấm: đó là ý kiến",
+              "là cái tít"
+            ]
+          }
+        },
+        {
+          "id": "w32d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "Complete: Il s’___ d’un article sur le concours de la médiathèque.",
+              "vi": "Hoàn thành: Il s’___ d’un article sur cuộc thi của thư viện."
+            },
+            "accepted": [
+              "agit"
+            ],
+            "explanation": {
+              "en": "il s’agit de = it is about — the résumé’s opener.",
+              "vi": "il s’agit de = nói về — câu mở của bản tóm tắt."
+            },
+            "frame": "Il s’___ d’un article sur le concours de la médiathèque."
+          }
+        },
+        {
+          "id": "w32d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "Un article de 200 mots → un résumé d’environ…",
+              "vi": "Một bài 200 từ → bản tóm tắt khoảng…"
+            },
+            "options": [
+              "50 mots",
+              "150 mots",
+              "200 mots"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A quarter of the original.",
+              "vi": "Một phần tư bản gốc."
+            }
+          }
+        },
+        {
+          "id": "w32d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "Put the words in order: “In short: three names on Saturday.”",
+              "vi": "Sắp xếp các từ: “Nói ngắn gọn: ba cái tên vào thứ bảy.”"
+            },
+            "tokens": [
+              "noms",
+              "En",
+              "samedi",
+              "bref",
+              "trois",
+              ":"
+            ],
+            "answer": [
+              "En",
+              "bref",
+              ":",
+              "trois",
+              "noms",
+              "samedi"
+            ],
+            "explanation": {
+              "en": "en bref opens the last move.",
+              "vi": "en bref mở bước cuối."
+            }
+          }
+        },
+        {
+          "id": "w32d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "Quelle phrase garde la source ?",
+              "vi": "Câu nào giữ được nguồn?"
+            },
+            "options": [
+              "Les concerts commencent à 18 h.",
+              "Les concerts, c’est bien.",
+              "D’après la mairie, les concerts commencent à 18 h."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Move 3: fact + source.",
+              "vi": "Bước 3: sự kiện + nguồn."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w32d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-resume-method"
+      ],
+      "title": {
+        "en": "Reading: a résumé done right",
+        "vi": "Đọc: một bản tóm tắt chuẩn"
+      },
+      "steps": [
+        {
+          "id": "w32d04-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "Le résumé de Linh (devoir du jeudi)",
+            "vi": "Bản tóm tắt của Linh (bài tập thứ năm)"
+          },
+          "words": 67,
+          "origin": "original",
+          "intro": {
+            "en": "Mme Dubois asked for a résumé of yesterday’s feature. Here is Linh’s — four moves, sixty-some words.",
+            "vi": "Cô Dubois yêu cầu tóm tắt bài báo hôm qua. Đây là bài của Linh — bốn bước, hơn sáu mươi từ."
+          },
+          "paras": [
+            "L’article de la rubrique culture parle de la fête de la musique.",
+            "Créée en 1982, elle aura lieu le lundi 21 juin, avec des concerts gratuits partout en France, ouverts à tous.",
+            "D’après la mairie, les concerts du quartier commenceront à 18 heures, place du marché ; la bibliothécaire déclare que les trois histoires du concours seront lues à 21 heures.",
+            "En bref : une grande soirée gratuite — rendez-vous le 21 juin."
+          ],
+          "annotations": {}
+        },
+        {
+          "id": "w32d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "media",
+            "prompt": {
+              "en": "Which move is the first sentence?",
+              "vi": "Câu đầu là bước nào?"
+            },
+            "options": [
+              "The source",
+              "The topic",
+              "The open door"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "L’article parle de… — move 1.",
+              "vi": "L’article parle de… — bước 1."
+            },
+            "optionsVi": [
+              "Nguồn",
+              "Chủ đề",
+              "Cánh cửa mở"
+            ]
+          }
+        },
+        {
+          "id": "w32d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "media",
+            "prompt": {
+              "en": "How many sources does Linh keep?",
+              "vi": "Linh giữ mấy nguồn?"
+            },
+            "options": [
+              "Two: the town and the librarian",
+              "None",
+              "Five"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "d’après la mairie… la bibliothécaire déclare que…",
+              "vi": "d’après la mairie… la bibliothécaire déclare que…"
+            },
+            "optionsVi": [
+              "Hai: tòa thị chính và cô thủ thư",
+              "Không nguồn nào",
+              "Năm"
+            ]
+          }
+        },
+        {
+          "id": "w32d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "media",
+            "prompt": {
+              "en": "What is missing — correctly! — from this résumé?",
+              "vi": "Điều gì vắng mặt — một cách đúng đắn! — trong bản tóm tắt này?"
+            },
+            "options": [
+              "The place",
+              "The date",
+              "Linh’s opinion"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "No opinions: the contract respected.",
+              "vi": "Không ý kiến: bản giao kèo được tôn trọng."
+            },
+            "optionsVi": [
+              "Địa điểm",
+              "Ngày",
+              "Ý kiến của Linh"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w32d04-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 12,
+        "60": 17
+      },
+      "outcomes": [
+        "o-resume-write"
+      ],
+      "title": {
+        "en": "Writing: now you",
+        "vi": "Viết: đến lượt bạn"
+      },
+      "steps": [
+        {
+          "id": "w32d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Your article to summarise",
+            "vi": "Bài báo để bạn tóm tắt"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Summarise the week-30 article « Quarante-deux histoires vraies » (you read it in week 30, day 3): the jury of three readers and a bookseller reads every story twice; the level is very good; results in the paper on 5 June; the three best stories read at the fête de la musique; the librarian asks the neighbourhood to come.",
+                "vi": "Hãy tóm tắt bài báo của tuần 30 « Quarante-deux histoires vraies » (bạn đã đọc ở tuần 30, ngày 3): ban giám khảo gồm ba độc giả và một người bán sách đọc mỗi truyện hai lần; trình độ rất tốt; kết quả đăng báo ngày 5 tháng sáu; ba truyện hay nhất được đọc ở lễ hội âm nhạc; cô thủ thư mời khu phố đến dự."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w32d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write the résumé (45–60 words): the four moves, your own words, at least one source, no opinions.",
+            "vi": "Viết bản tóm tắt (45–60 từ): bốn bước, lời của bạn, ít nhất một nguồn, không ý kiến."
+          },
+          "model": "L’article parle du concours « Histoires vraies » de la médiathèque. Quarante-deux textes sont arrivés, et le jury — trois lecteurs et une libraire — lit chaque histoire deux fois. D’après la bibliothécaire, le niveau est très bon cette année. Les résultats arrivent le 5 juin ; les trois meilleures histoires seront lues à la fête de la musique. En bref : rendez-vous le 21 juin.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(parle (du|de la|de l[’\\x27]|des)|il s[’\\x27]agit)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "Move 1: the topic.",
+                "vi": "Bước 1: chủ đề."
+              },
+              "miss": {
+                "en": "Open: L’article parle de…",
+                "vi": "Mở đầu: L’article parle de…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(d[’\\x27]après|selon)(?![a-zà-ÿœ])|(?<![a-zà-ÿœ])(déclare|annonce) qu(e |[’\\x27])",
+              "label": {
+                "en": "A fact with its source.",
+                "vi": "Đã có sự kiện kèm nguồn."
+              },
+              "miss": {
+                "en": "Keep a source: d’après…",
+                "vi": "Giữ một nguồn: d’après…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])en bref(?![a-zà-ÿœ])|(?<![a-zà-ÿœ])rendez-vous(?![a-zà-ÿœ])",
+              "label": {
+                "en": "Move 4: the open door.",
+                "vi": "Bước 4: cánh cửa mở."
+              },
+              "miss": {
+                "en": "Close: en bref…, rendez-vous le…",
+                "vi": "Kết: en bref…, rendez-vous le…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "45 to 60 words — cut bravely.",
+              "vi": "Từ 45 đến 60 từ — cắt một cách dũng cảm."
+            },
+            {
+              "en": "No opinions, no copied sentences.",
+              "vi": "Không ý kiến, không chép nguyên câu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w32d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-resume-method"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w32d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "Un résumé est…",
+              "vi": "Một bản tóm tắt là…"
+            },
+            "options": [
+              "plus long, avec des opinions",
+              "plus court que l’article, sans opinion",
+              "une copie de l’article"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Shorter, factual, yours.",
+              "vi": "Ngắn hơn, đúng sự kiện, bằng lời của bạn."
+            },
+            "optionsVi": [
+              "dài hơn, có ý kiến",
+              "ngắn hơn bài báo, không ý kiến",
+              "một bản sao của bài báo"
+            ]
+          }
+        },
+        {
+          "id": "w32d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "Complete: Garde l’___, coupe le reste !",
+              "vi": "Hoàn thành: Giữ điều ___, cắt phần còn lại!"
+            },
+            "accepted": [
+              "essentiel"
+            ],
+            "explanation": {
+              "en": "l’essentiel — the summariser’s law.",
+              "vi": "l’essentiel — luật của người tóm tắt."
+            },
+            "frame": "Garde l’___, coupe le reste !"
+          }
+        },
+        {
+          "id": "w32d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "quantities",
+            "prompt": {
+              "en": "Review from week 29: Des détails ? Coupe — il y … a toujours trop !",
+              "vi": "Ôn tuần 29: Chi tiết ư? Cắt đi — lúc nào cũng thừa! Il y … a toujours trop !"
+            },
+            "options": [
+              "en",
+              "y",
+              "les"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "il y en a trop.",
+              "vi": "il y en a trop."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

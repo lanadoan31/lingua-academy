@@ -1,15 +1,23 @@
 # Progress
 
-## Current status (2026-11-30)
+## Current status (2026-12-01)
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (520 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (4112 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–31 authored and AI-reviewed (A1 and A2 complete, B1 in progress) — 186 of 312 sessions, 3670 graded exercises, 1244 words, 186 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-12-01, after Week 31):** unit 22/22; content QA 186 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 186 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 32 — media and information, plus the four-week checkpoint covering weeks 29–32. In-story: the contest results arrive on Saturday 5 June (checkpoint day) — the arc planted in week 26 pays off.
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (529 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (4236 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–32 authored and AI-reviewed (A1 and A2 complete, B1 in progress) — 192 of 312 sessions, 3785 graded exercises, 1266 words, 192 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-12-01, after Week 32):** unit 22/22; content QA 192 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 192 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 33 — relative pronoun dont (B1). In-story: the week after the results — exam two weeks away (Wednesday 16 June), the fête de la musique reading on 21 June still ahead.
 
 ## History (newest first)
+
+## 2026-12-01 — Week 32 complete (Media and information; four-week checkpoint 29–32; the results)
+
+Done
+- Six sessions on reading, hearing and making the news, closing the contest arc planted in week 26: sources and headline style (selon/d’après, X déclare que, « on dit que » = the perfume of rumour; headlines as French on a diet — put the small words back) as the contest hits the Petit Journal’s front page; the radio bulletin’s fixed train (titles → reports → small news → weather) with numbers at radio speed anchored to the story’s own dates; the culture feature on the fête de la musique (real facts: created 1982 by the ministère de la Culture, 21 June = the longest day, free and open to all) plus an « En bref » briefs column; the résumé method in four moves (topic, who-what-when, fact + source, open door; own words, no opinions, a quarter the length) applied to the week-30 article; the press-review speaking game (thirty seconds, one news item, one quotation) on the eve of the results; and checkpoint Saturday 5 June — Operation 5 June runs exactly as planned in week 31, and the winners are Linh («La petite fille de l’aéroport»), Mei («Le piano de minuit») and a new one-off character, retired baker Marcel Roux («Soixante ans de pain»); Yuki loses and pays off her own week-31 line (« Il ne faut pas que tu gagnes. Il faut que tu sois fière »), Karim jokes and hosts the win-or-lose lunch, and the 21 June 21 h reading at the place du marché is announced. 12-item checkpoint over weeks 29–32 (y/en, reported speech, subjonctif, media). 22 new words, 115 exercises, 6 grammar topics.
+- AI review pass with corrections in `docs/REVIEW_LOG.md` (an untaught passive removed from a dialogue, an explanation and a dictation; exposé, colocataire, rang and ménage caught as untaught in examples and speaking references; « Moi ?! » fixed to « Moi ? Moi ? »; the results line simplified to the active voice; canon details of Operation 5 June all honoured; answers rebalanced from 75–100%); each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated (8 characters plus new rows for Marcel Roux and la bibliothécaire).
+
+Tests actually run: `npm run build` (0 errors; QA 192 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 192 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-12-01 — Week 31 complete (Relationships and emotions: the introductory subjonctif)
 
