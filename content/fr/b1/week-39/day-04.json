@@ -1,0 +1,1189 @@
+{
+  "id": "fr-b1-w39-d04",
+  "language": "fr",
+  "level": "b1",
+  "week": 39,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Connected writing: en ce qui concerne, quant à, non seulement… mais aussi, ainsi, and la reprise (pronoun, ce + noun, celui), through Linh and Bastien's Thursday video (13 h Lyon / 18 h Hanoi) and his rewritten « Le gratin dauphinois ». Culture: the Dauphiné (French in 1349; the title Dauphin), the gratin without cheese, Boileau (1674). Review: the writing model, which asked for three paragraphs but was one, split into three; « des milliers d'îles » → près de deux mille; a non-sequitur ainsi fixed; visiteurs and an untaught légende / créé sentence removed; région → province; « every French pupil knows » and « not an insult » softened; the Vietnamese « cổ » for a dish → lâu đời."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "« Le gratin… le gratin… le gratin » — writing without repeating",
+    "vi": "« Gratin… gratin… gratin » — viết mà không lặp lại"
+  },
+  "prerequisites": [
+    "fr-b1-w39-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-connect-text",
+      "en": "Build a connected text: open topics with en ce qui concerne and quant à, add with non seulement… mais aussi, conclude with ainsi.",
+      "vi": "Xây dựng văn bản mạch lạc: mở chủ đề với en ce qui concerne và quant à, thêm ý với non seulement… mais aussi, kết luận với ainsi."
+    },
+    {
+      "id": "o-reprise",
+      "en": "Avoid repeating a noun: a pronoun, ce + another noun, or celui.",
+      "vi": "Tránh lặp một danh từ: dùng đại từ, ce + danh từ khác, hoặc celui."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-gratin",
+      "fr": "gratin",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "gratins",
+      "ipa": "ɡʁa.tɛ̃",
+      "en": "gratin (a dish baked in the oven with a golden top)",
+      "vi": "món gratin (món nướng lò, mặt vàng giòn)",
+      "ex": {
+        "fr": "Le gratin dauphinois vient de la région de Grenoble.",
+        "en": "Gratin dauphinois comes from the Grenoble area.",
+        "vi": "Món gratin dauphinois đến từ vùng Grenoble."
+      },
+      "note": null
+    },
+    {
+      "id": "v-creme",
+      "fr": "crème",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "crèmes",
+      "ipa": "kʁɛm",
+      "en": "cream",
+      "vi": "kem sữa",
+      "ex": {
+        "fr": "On cuit les pommes de terre dans le lait et la crème.",
+        "en": "You cook the potatoes in milk and cream.",
+        "vi": "Người ta nấu khoai tây trong sữa và kem sữa."
+      },
+      "note": {
+        "en": "la crème fraîche: the thick cream of French cooking.",
+        "vi": "la crème fraîche: kem sữa đặc của ẩm thực Pháp."
+      }
+    },
+    {
+      "id": "v-ail",
+      "fr": "ail",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "ails",
+      "ipa": "aj",
+      "en": "garlic",
+      "vi": "tỏi",
+      "ex": {
+        "fr": "Un peu d’ail, pas plus !",
+        "en": "A little garlic, no more!",
+        "vi": "Một chút tỏi thôi, không hơn!"
+      },
+      "note": {
+        "en": "One sound: [aj]. une gousse d’ail = a clove of garlic.",
+        "vi": "Một âm: [aj]. une gousse d’ail = một tép tỏi."
+      }
+    },
+    {
+      "id": "v-recette",
+      "fr": "recette",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "recettes",
+      "ipa": "ʁə.sɛt",
+      "en": "recipe",
+      "vi": "công thức nấu ăn",
+      "ex": {
+        "fr": "Ma grand-mère a noté la recette en français.",
+        "en": "My grandmother wrote down the recipe in French.",
+        "vi": "Bà tôi đã ghi lại công thức bằng tiếng Pháp."
+      },
+      "note": null
+    },
+    {
+      "id": "v-paysan",
+      "fr": "paysan / paysanne",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "paysans",
+      "ipa": "pe.i.zɑ̃ / pe.i.zan",
+      "en": "peasant, small farmer",
+      "vi": "người nông dân",
+      "ex": {
+        "fr": "Le gratin est d’abord un plat de paysans.",
+        "en": "Gratin is first of all a peasants’ dish.",
+        "vi": "Gratin trước hết là món ăn của nông dân."
+      },
+      "note": {
+        "en": "Usually not an insult in French: la cuisine paysanne = simple country cooking, often a compliment.",
+        "vi": "Thường không phải lời chê trong tiếng Pháp: la cuisine paysanne = món ăn quê đơn giản, thường là lời khen."
+      }
+    },
+    {
+      "id": "v-en-ce-qui-concerne",
+      "fr": "en ce qui concerne",
+      "pos": "expression",
+      "ipa": "ɑ̃ s(ə).ki kɔ̃.sɛʁn",
+      "en": "as regards, as for",
+      "vi": "về (vấn đề), liên quan đến",
+      "ex": {
+        "fr": "En ce qui concerne la recette, elle est simple.",
+        "en": "As regards the recipe, it is simple.",
+        "vi": "Về công thức, nó đơn giản."
+      },
+      "note": {
+        "en": "+ noun. Opens a new topic in a paragraph.",
+        "vi": "+ danh từ. Mở ra một chủ đề mới trong đoạn văn."
+      }
+    },
+    {
+      "id": "v-quant-a",
+      "fr": "quant à",
+      "pos": "expression",
+      "ipa": "kɑ̃.ta",
+      "en": "as for",
+      "vi": "còn về, còn",
+      "ex": {
+        "fr": "Quant au fromage, il n’y en a pas !",
+        "en": "As for cheese, there isn’t any!",
+        "vi": "Còn phô mai thì không có!"
+      },
+      "note": {
+        "en": "à contracts: quant au, quant aux. Quant à moi = as for me. Liaison: [kɑ̃.ta].",
+        "vi": "à rút gọn: quant au, quant aux. Quant à moi = còn tôi. Nối âm: [kɑ̃.ta]."
+      }
+    },
+    {
+      "id": "v-non-seulement",
+      "fr": "non seulement… mais aussi",
+      "pos": "expression",
+      "ipa": "nɔ̃ sœl.mɑ̃ mɛ o.si",
+      "en": "not only… but also",
+      "vi": "không chỉ… mà còn",
+      "ex": {
+        "fr": "Ce plat est non seulement simple, mais aussi délicieux.",
+        "en": "This dish is not only simple but also delicious.",
+        "vi": "Món này không chỉ đơn giản mà còn ngon tuyệt."
+      },
+      "note": null
+    },
+    {
+      "id": "v-ainsi",
+      "fr": "ainsi",
+      "pos": "adverb",
+      "ipa": "ɛ̃.si",
+      "en": "thus, so, in this way",
+      "vi": "như vậy, do đó",
+      "ex": {
+        "fr": "Ainsi, un plat de paysans est devenu un classique.",
+        "en": "So a peasants’ dish became a classic.",
+        "vi": "Như vậy, một món ăn nông dân đã trở thành món kinh điển."
+      },
+      "note": {
+        "en": "At the start of a sentence, it draws a result or a conclusion from what comes before.",
+        "vi": "Ở đầu câu, nó rút ra một kết quả hay kết luận từ điều nói trước."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w39d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-connect-text"
+      ],
+      "title": {
+        "en": "New words: a recipe and its connectors",
+        "vi": "Từ mới: một công thức và các từ nối"
+      },
+      "words": [
+        "v-gratin",
+        "v-creme",
+        "v-ail",
+        "v-recette",
+        "v-paysan",
+        "v-en-ce-qui-concerne",
+        "v-quant-a",
+        "v-non-seulement",
+        "v-ainsi"
+      ],
+      "steps": [
+        {
+          "id": "w39d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "la crème",
+                {
+                  "en": "cream",
+                  "vi": "kem sữa"
+                }
+              ],
+              [
+                "l’ail",
+                {
+                  "en": "garlic",
+                  "vi": "tỏi"
+                }
+              ],
+              [
+                "la recette",
+                {
+                  "en": "recipe",
+                  "vi": "công thức"
+                }
+              ],
+              [
+                "le paysan",
+                {
+                  "en": "peasant, small farmer",
+                  "vi": "nông dân"
+                }
+              ],
+              [
+                "quant à",
+                {
+                  "en": "as for",
+                  "vi": "còn về"
+                }
+              ],
+              [
+                "ainsi",
+                {
+                  "en": "thus, so",
+                  "vi": "như vậy"
+                }
+              ],
+              [
+                "en ce qui concerne",
+                {
+                  "en": "as regards",
+                  "vi": "về"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w39d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Pommes de terre, lait, crème, … : voilà le gratin dauphinois.",
+              "vi": "Khoai tây, sữa, kem sữa, … : đó là món gratin dauphinois."
+            },
+            "options": [
+              "ail",
+              "recette",
+              "paysan"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "l’ail = garlic, the fourth ingredient.",
+              "vi": "l’ail = tỏi, nguyên liệu thứ tư."
+            },
+            "optionsVi": [
+              "tỏi",
+              "công thức",
+              "nông dân"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w39d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-connect-text",
+        "o-reprise"
+      ],
+      "title": {
+        "en": "Grammar: a text that holds together",
+        "vi": "Ngữ pháp: một văn bản gắn kết"
+      },
+      "grammarTopic": {
+        "id": "g-connected-text",
+        "level": "b1",
+        "title": {
+          "en": "A connected text: en ce qui concerne, quant à, non seulement… mais aussi, ainsi; la reprise (pronoun, ce + noun, celui)",
+          "vi": "Văn bản mạch lạc: en ce qui concerne, quant à, non seulement… mais aussi, ainsi; phép thế (đại từ, ce + danh từ, celui)"
+        }
+      },
+      "steps": [
+        {
+          "id": "w39d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Four connectors, three ways not to repeat",
+            "vi": "Bốn từ nối, ba cách để không lặp lại"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Job",
+                  "vi": "Việc"
+                },
+                {
+                  "en": "Tool",
+                  "vi": "Công cụ"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "Open a topic",
+                    "vi": "Mở một chủ đề"
+                  },
+                  {
+                    "en": "en ce qui concerne + noun",
+                    "vi": "en ce qui concerne + danh từ"
+                  },
+                  "En ce qui concerne la recette, elle est simple."
+                ],
+                [
+                  {
+                    "en": "Turn to another topic or person",
+                    "vi": "Chuyển sang chủ đề hay người khác"
+                  },
+                  {
+                    "en": "quant à (au, aux) + noun / pronoun",
+                    "vi": "quant à (au, aux) + danh từ / đại từ"
+                  },
+                  "Quant au fromage, il n’y en a pas. Quant à moi, …"
+                ],
+                [
+                  {
+                    "en": "Add, with force",
+                    "vi": "Thêm ý, nhấn mạnh"
+                  },
+                  "non seulement… mais (aussi)…",
+                  "Ce plat est non seulement simple, mais aussi très ancien."
+                ],
+                [
+                  {
+                    "en": "Draw a conclusion",
+                    "vi": "Rút ra kết luận"
+                  },
+                  "ainsi, …",
+                  "Ainsi, un plat de paysans est devenu un classique."
+                ]
+              ]
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "La reprise: to avoid…",
+                  "vi": "Phép thế: để tránh…"
+                },
+                {
+                  "en": "use…",
+                  "vi": "dùng…"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  "le gratin… le gratin",
+                  {
+                    "en": "a pronoun",
+                    "vi": "một đại từ"
+                  },
+                  "Le gratin vient de Grenoble. Il est très ancien."
+                ],
+                [
+                  "le gratin… le gratin",
+                  {
+                    "en": "ce / cette + another noun",
+                    "vi": "ce / cette + danh từ khác"
+                  },
+                  "Ce plat est simple. Cette recette est facile."
+                ],
+                [
+                  "le gratin de… le gratin de…",
+                  {
+                    "en": "celui de / que (day 1)",
+                    "vi": "celui de / que (ngày 1)"
+                  },
+                  "Le meilleur gratin ? Celui de ma grand-mère."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Culture: in 1674 the poet Nicolas Boileau wrote two lines that French pupils often learn: « Ce que l’on conçoit bien s’énonce clairement, / Et les mots pour le dire arrivent aisément. » — What you understand well, you say clearly, and the words come easily. A connected text starts in the head: one clear plan, then the connectors.",
+                "vi": "Văn hóa: năm 1674, nhà thơ Nicolas Boileau viết hai câu mà học sinh Pháp thường được học: « Ce que l’on conçoit bien s’énonce clairement, / Et les mots pour le dire arrivent aisément. » — Điều gì hiểu rõ thì nói ra mạch lạc, và lời lẽ để diễn đạt sẽ đến dễ dàng. Một văn bản mạch lạc bắt đầu từ trong đầu: một dàn ý rõ ràng, rồi mới đến từ nối."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Quant à le fromage, …",
+                  "Quant au fromage, …",
+                  {
+                    "en": "à + le = au, as always.",
+                    "vi": "à + le = au, như mọi khi."
+                  }
+                ],
+                [
+                  "En ce qui concerne, la recette est simple.",
+                  "En ce qui concerne la recette, elle est simple.",
+                  {
+                    "en": "en ce qui concerne + noun, then the sentence.",
+                    "vi": "en ce qui concerne + danh từ, rồi mới đến câu."
+                  }
+                ],
+                [
+                  "Non seulement il est simple, mais il est simple aussi.",
+                  "Non seulement il est simple, mais il est aussi délicieux.",
+                  {
+                    "en": "The second part must add something new.",
+                    "vi": "Vế thứ hai phải thêm điều mới."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w39d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "… fromage, il n’y en a pas dans la recette traditionnelle.",
+              "vi": "… phô mai, công thức truyền thống không có."
+            },
+            "options": [
+              "Quant au",
+              "Quant à le",
+              "Quant"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "quant à + le → quant au.",
+              "vi": "quant à + le → quant au."
+            }
+          }
+        },
+        {
+          "id": "w39d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "Complete: « Non seulement ce plat est simple, ___ il est aussi très ancien. » (one word)",
+              "vi": "Hoàn thành: « Non seulement ce plat est simple, ___ il est aussi très ancien. » (một từ)"
+            },
+            "accepted": [
+              "mais"
+            ],
+            "explanation": {
+              "en": "non seulement… mais aussi.",
+              "vi": "non seulement… mais aussi."
+            },
+            "frame": "Non seulement ce plat est simple, ___ il est aussi très ancien."
+          }
+        },
+        {
+          "id": "w39d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "Le gratin dauphinois vient de Grenoble. … plat est très ancien.",
+              "vi": "Món gratin dauphinois đến từ Grenoble. Món … có từ rất lâu đời."
+            },
+            "options": [
+              "Ce",
+              "Celui",
+              "Cette"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "ce + another noun (plat, m.): a reprise without repeating « gratin ».",
+              "vi": "ce + danh từ khác (plat, giống đực): phép thế không lặp lại « gratin »."
+            }
+          }
+        },
+        {
+          "id": "w39d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "Which sentence draws a conclusion?",
+              "vi": "Câu nào rút ra kết luận?"
+            },
+            "options": [
+              "En ce qui concerne la recette, elle est simple.",
+              "Ainsi, ce plat de paysans est devenu un classique.",
+              "Quant à moi, j’adore l’ail."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "ainsi = thus: a result of what came before.",
+              "vi": "ainsi = như vậy: kết quả của điều nói trước."
+            }
+          }
+        },
+        {
+          "id": "w39d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "Put in order: “As regards the recipe, it is simple.”",
+              "vi": "Sắp xếp: “Về công thức, nó đơn giản.”"
+            },
+            "tokens": [
+              "simple",
+              "recette,",
+              "qui",
+              "En",
+              "est",
+              "concerne",
+              "elle",
+              "la",
+              "ce"
+            ],
+            "answer": [
+              "En",
+              "ce",
+              "qui",
+              "concerne",
+              "la",
+              "recette,",
+              "elle",
+              "est",
+              "simple"
+            ],
+            "explanation": {
+              "en": "en ce qui concerne + noun, then a pronoun takes it up: elle.",
+              "vi": "en ce qui concerne + danh từ, rồi đại từ thế lại: elle."
+            }
+          }
+        },
+        {
+          "id": "w39d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "« Mes amis aiment Versailles. …, je préfère Giverny. »",
+              "vi": "« Bạn tôi thích Versailles. …, tôi thích Giverny hơn. »"
+            },
+            "options": [
+              "Quant à moi",
+              "En ce qui concerne",
+              "Non seulement"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "quant à moi = as for me: turning to another person.",
+              "vi": "quant à moi = còn tôi: chuyển sang người khác."
+            }
+          }
+        },
+        {
+          "id": "w39d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "demonstratives",
+            "prompt": {
+              "en": "Le meilleur gratin ? … de ma grand-mère !",
+              "vi": "Món gratin ngon nhất? … của bà tôi!"
+            },
+            "options": [
+              "Celle",
+              "Celui",
+              "Ceux"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le gratin (m. sing.) → celui de.",
+              "vi": "le gratin (giống đực số ít) → celui de."
+            }
+          }
+        },
+        {
+          "id": "w39d04-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "Which sentence is correct?",
+              "vi": "Câu nào đúng?"
+            },
+            "options": [
+              "En ce qui concerne, le prix est bas.",
+              "En ce qui concerne le prix, il est bas.",
+              "En ce qui concerne de prix, il est bas."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "en ce qui concerne + noun, then the sentence.",
+              "vi": "en ce qui concerne + danh từ, rồi mới đến câu."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w39d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-connect-text",
+        "o-reprise"
+      ],
+      "title": {
+        "en": "Reading: from a draft to a connected text",
+        "vi": "Đọc: từ bản nháp đến văn bản mạch lạc"
+      },
+      "steps": [
+        {
+          "id": "w39d04-r-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "« Ton texte, c’est un gratin de gratins ! »",
+            "vi": "« Bài của cậu là một nồi gratin của gratin! »"
+          },
+          "context": {
+            "en": "Thursday 22 July, 13 h in Lyon, 18 h in Hanoi: Linh and Bastien’s weekly video exchange.",
+            "vi": "Thứ năm, ngày 22 tháng bảy, 13 giờ ở Lyon, 18 giờ ở Hà Nội: buổi trao đổi video hằng tuần của Linh và Bastien."
+          },
+          "lines": [
+            {
+              "sp": "Linh",
+              "fr": "Dimanche, nos grands-mères ont parlé pendant une heure ! La tienne a expliqué le gratin dauphinois, et la mienne a noté la recette… en français !",
+              "en": "On Sunday our grandmothers talked for an hour! Yours explained gratin dauphinois, and mine wrote down the recipe… in French!",
+              "vi": "Chủ nhật, hai bà của chúng ta nói chuyện cả tiếng đồng hồ! Bà của cậu giải thích món gratin dauphinois, còn bà của mình ghi lại công thức… bằng tiếng Pháp!"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "Je sais, c’est elle qui m’a donné l’idée de mon exposé. Mais écoute mon brouillon… « Le gratin vient de Grenoble. Le gratin est très ancien. Le gratin n’a pas de fromage. » Il y a un problème, non ?",
+              "en": "I know, she’s the one who gave me the idea for my talk. But listen to my draft… “Gratin comes from Grenoble. Gratin is very old. Gratin has no cheese.” There’s a problem, isn’t there?",
+              "vi": "Mình biết, chính bà đã cho mình ý tưởng thuyết trình. Nhưng nghe bản nháp của mình nhé… « Gratin đến từ Grenoble. Gratin có từ rất lâu đời. Gratin không có phô mai. » Có vấn đề, đúng không?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Ton texte, c’est un gratin de gratins ! Change le deuxième « gratin » : « Ce plat est très ancien. » Et pour le troisième : « Quant au fromage, il n’y en a pas. »",
+              "en": "Your text is a gratin of gratins! Change the second “gratin”: “This dish is very old.” And for the third: “As for cheese, there isn’t any.”",
+              "vi": "Bài của cậu là một nồi gratin của gratin! Đổi chữ « gratin » thứ hai: « Món này có từ rất lâu đời. » Còn chữ thứ ba: « Còn phô mai thì không có. »"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "Pas de fromage, j’insiste : c’est la recette traditionnelle. Ma grand-mère est très sérieuse là-dessus !",
+              "en": "No cheese, I insist: that’s the traditional recipe. My grandmother is very serious about it!",
+              "vi": "Không phô mai, mình nhấn mạnh: đó là công thức truyền thống. Bà mình rất nghiêm túc về chuyện này!"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Ma grand-mère dit que le gratin, c’est le phở de Grenoble : un plat simple, mais chaque famille a le sien !",
+              "en": "My grandmother says gratin is the phở of Grenoble: a simple dish, but every family has its own!",
+              "vi": "Bà mình bảo gratin là phở của Grenoble: một món đơn giản, nhưng nhà nào cũng có cách nấu riêng!"
+            }
+          ],
+          "glossary": [
+            [
+              "la tienne / la mienne",
+              {
+                "en": "yours / mine (here: your grandmother / my grandmother)",
+                "vi": "của cậu / của mình (ở đây: bà của cậu / bà của mình)"
+              }
+            ],
+            [
+              "un brouillon",
+              {
+                "en": "a draft",
+                "vi": "bản nháp"
+              }
+            ],
+            [
+              "là-dessus",
+              {
+                "en": "about that",
+                "vi": "về chuyện đó"
+              }
+            ],
+            [
+              "chaque famille a le sien",
+              {
+                "en": "every family has its own",
+                "vi": "nhà nào cũng có món riêng"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w39d04-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "Bastien’s new version — « Le gratin dauphinois, un joyau qui se mange »",
+            "vi": "Phiên bản mới của Bastien — « Gratin dauphinois, một viên ngọc ăn được »"
+          },
+          "words": 120,
+          "origin": "original",
+          "intro": {
+            "en": "That evening Bastien sends Linh his rewritten text. She replies with one word: « Parfait ! »",
+            "vi": "Tối đó Bastien gửi Linh bài đã viết lại. Cô trả lời bằng một chữ: « Hoàn hảo! »"
+          },
+          "paras": [
+            "Je vais vous présenter un joyau qui se mange : le gratin dauphinois. Ce plat vient du Dauphiné, l’ancienne province de Grenoble. En 1349, cette région devient française, et à partir de ce moment, le fils aîné du roi {{porte le titre|a-titre}} de « Dauphin ».",
+            "En ce qui concerne la recette, elle est simple : des pommes de terre, du lait, de la crème et un peu d’ail. Non seulement ce gratin est simple, mais il est aussi très ancien : on le connaît déjà au XVIIIe siècle. Quant au fromage, attention : dans la recette traditionnelle, il n’y en a pas !",
+            "Ainsi, un plat de paysans est devenu un classique des tables françaises. Quant à moi, je préfère celui de ma grand-mère."
+          ],
+          "annotations": {
+            "a-titre": {
+              "fr": "porter le titre de",
+              "en": "to bear the title of",
+              "vi": "mang tước hiệu",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w39d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "Why was the king’s eldest son called « le Dauphin »?",
+              "vi": "Vì sao con trai cả của vua được gọi là « le Dauphin »?"
+            },
+            "options": [
+              "Because of the Dauphiné, the Grenoble region, French from 1349",
+              "Because he liked dolphins",
+              "Because of a dish"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "En 1349, cette région devient française, et… le fils aîné du roi porte le titre de « Dauphin ».",
+              "vi": "Năm 1349, vùng này thuộc về Pháp, và… con trai cả của vua mang tước hiệu « Dauphin »."
+            },
+            "optionsVi": [
+              "Vì vùng Dauphiné, quanh Grenoble, thuộc Pháp từ năm 1349",
+              "Vì ông thích cá heo",
+              "Vì một món ăn"
+            ]
+          }
+        },
+        {
+          "id": "w39d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "In paragraph 2, « elle » (elle est simple) replaces…",
+              "vi": "Ở đoạn 2, « elle » (elle est simple) thay cho…"
+            },
+            "options": [
+              "la crème",
+              "la recette",
+              "la région"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "En ce qui concerne la recette, elle est simple.",
+              "vi": "En ce qui concerne la recette, elle est simple."
+            }
+          }
+        },
+        {
+          "id": "w39d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "What is NOT in the traditional gratin dauphinois?",
+              "vi": "Món gratin dauphinois truyền thống KHÔNG có gì?"
+            },
+            "options": [
+              "Garlic",
+              "Cream",
+              "Cheese"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Quant au fromage… il n’y en a pas !",
+              "vi": "Còn phô mai… thì không có!"
+            },
+            "optionsVi": [
+              "Tỏi",
+              "Kem sữa",
+              "Phô mai"
+            ]
+          }
+        },
+        {
+          "id": "w39d04-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "In the last sentence, « celui de ma grand-mère » means…",
+              "vi": "Ở câu cuối, « celui de ma grand-mère » có nghĩa là…"
+            },
+            "options": [
+              "my grandmother’s gratin",
+              "my grandmother’s recipe book",
+              "my grandmother’s region"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "celui (m.) = le gratin.",
+              "vi": "celui (giống đực) = le gratin."
+            },
+            "optionsVi": [
+              "món gratin của bà tôi",
+              "sổ công thức của bà tôi",
+              "vùng quê của bà tôi"
+            ]
+          }
+        },
+        {
+          "id": "w39d04-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "Which word opens Bastien’s conclusion?",
+              "vi": "Từ nào mở đầu phần kết luận của Bastien?"
+            },
+            "options": [
+              "Quant à",
+              "En ce qui concerne",
+              "Ainsi"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Ainsi, un plat de paysans est devenu un classique.",
+              "vi": "Ainsi, một món ăn nông dân đã trở thành món kinh điển."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w39d04-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-connect-text",
+        "o-reprise"
+      ],
+      "title": {
+        "en": "Writing: your jewel in three paragraphs",
+        "vi": "Viết: viên ngọc của bạn trong ba đoạn"
+      },
+      "steps": [
+        {
+          "id": "w39d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan before you write",
+            "vi": "Lập dàn ý trước khi viết"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Paragraph",
+                  "vi": "Đoạn"
+                },
+                {
+                  "en": "Tool",
+                  "vi": "Công cụ"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "1. What and where",
+                    "vi": "1. Cái gì, ở đâu"
+                  },
+                  {
+                    "en": "Je vais vous présenter… · ce + noun",
+                    "vi": "Je vais vous présenter… · ce + danh từ"
+                  },
+                  "Je vais vous présenter le comté. Ce fromage vient du Jura."
+                ],
+                [
+                  {
+                    "en": "2. Two points",
+                    "vi": "2. Hai điểm"
+                  },
+                  "en ce qui concerne… · non seulement… mais aussi",
+                  "En ce qui concerne son goût, il change avec les saisons."
+                ],
+                [
+                  {
+                    "en": "3. Conclusion",
+                    "vi": "3. Kết luận"
+                  },
+                  "ainsi… · quant à moi…",
+                  "Ainsi, … Quant à moi, …"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w39d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write a connected text (90–120 words) about a « joyau » of France or of your country — a place, a dish or a tradition — in three paragraphs. Use en ce qui concerne or quant à, non seulement… mais aussi, ainsi, and at least two reprises (a pronoun, ce + noun, celui).",
+            "vi": "Viết một văn bản mạch lạc (90–120 từ) về một « viên ngọc » của Pháp hoặc của nước bạn — một nơi, một món ăn hay một truyền thống — trong ba đoạn. Dùng en ce qui concerne hoặc quant à, non seulement… mais aussi, ainsi, và ít nhất hai phép thế (đại từ, ce + danh từ, celui)."
+          },
+          "model": "Je vais vous présenter un joyau de mon pays : la baie d’Halong, au Viêt Nam. Ce lieu est célèbre dans le monde entier.\n\nEn ce qui concerne le paysage, il est unique : près de deux mille îles sortent de la mer. Non seulement la baie est belle, mais elle est aussi très calme le matin. Quant aux touristes, ils peuvent y passer la nuit, au milieu des îles.\n\nAinsi, c’est un des grands joyaux du Viêt Nam. Quant à moi, je la préfère en hiver, quand il y a moins de monde.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(en ce qui concerne|quant (à|au|aux))(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A topic opener.",
+                "vi": "Một từ mở chủ đề."
+              },
+              "miss": {
+                "en": "Open a topic with en ce qui concerne or quant à.",
+                "vi": "Mở một chủ đề với en ce qui concerne hoặc quant à."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])non seulement(?![a-zà-ÿœ])",
+              "label": {
+                "en": "non seulement… mais aussi",
+                "vi": "non seulement… mais aussi"
+              },
+              "miss": {
+                "en": "Add a point with non seulement… mais aussi.",
+                "vi": "Thêm một ý với non seulement… mais aussi."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])ainsi(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A conclusion with ainsi.",
+                "vi": "Kết luận với ainsi."
+              },
+              "miss": {
+                "en": "Conclude with Ainsi, …",
+                "vi": "Kết luận với Ainsi, …"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Three paragraphs: what and where, two points, conclusion.",
+              "vi": "Ba đoạn: cái gì và ở đâu, hai điểm, kết luận."
+            },
+            {
+              "en": "The main noun appears only once or twice.",
+              "vi": "Danh từ chính chỉ xuất hiện một hoặc hai lần."
+            },
+            {
+              "en": "90–120 words.",
+              "vi": "90–120 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w39d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-connect-text"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w39d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "… aux enfants, ils peuvent entrer gratuitement le dimanche.",
+              "vi": "… trẻ em, các em có thể vào cửa miễn phí ngày chủ nhật."
+            },
+            "options": [
+              "Ainsi",
+              "Quant",
+              "Non seulement"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "quant aux enfants = as for the children.",
+              "vi": "quant aux enfants = còn trẻ em."
+            }
+          }
+        },
+        {
+          "id": "w39d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "Non seulement le Mont est beau, … il est aussi très ancien.",
+              "vi": "Mont không chỉ đẹp, … còn có từ rất lâu đời."
+            },
+            "options": [
+              "mais",
+              "donc",
+              "car"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "non seulement… mais aussi.",
+              "vi": "non seulement… mais aussi."
+            }
+          }
+        },
+        {
+          "id": "w39d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Complete: le gratin ___ (from the Dauphiné)",
+              "vi": "Hoàn thành: le gratin ___ (của vùng Dauphiné)"
+            },
+            "accepted": [
+              "dauphinois"
+            ],
+            "explanation": {
+              "en": "le Dauphiné → dauphinois.",
+              "vi": "le Dauphiné → dauphinois."
+            },
+            "frame": "le gratin ___"
+          }
+        },
+        {
+          "id": "w39d04-c-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Quant au fromage, il n’y en a pas."
+            ],
+            "explanation": {
+              "en": "quant‿au [kɑ̃.to]; il n’y en a pas [il.njɑ̃.na.pa].",
+              "vi": "quant‿au [kɑ̃.to]; il n’y en a pas [il.njɑ̃.na.pa]."
+            },
+            "audio": "Quant au fromage, il n’y en a pas.",
+            "dictation": true
+          }
+        }
+      ]
+    }
+  ]
+}

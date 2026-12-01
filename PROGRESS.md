@@ -4,12 +4,28 @@
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (592 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (5063 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–38 authored and AI-reviewed (A1 and A2 complete, B1 in progress) — 228 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
-- **Tests (last run 2026-12-01, after Week 38):** see the Week 38 entry below.
-- **Next:** Week 39 — independent expression: connected essays, summaries, short presentations (B1). Culture-first. In-story: Week 39 is Monday 19 – Saturday 24 July 2027. Linh in Hanoi until 6 August (« Lettre de Hanoï » n° 4 due Saturday 24 July; Thursday video exchanges with Bastien, 13 h Lyon / 18 h Hanoi; the album’s last page to be written in her last week); the two grandmothers’ first Sunday video call was Sunday 18 July (9 h Grenoble / 14 h Hanoi); the neighbourhood council votes in September (forty proposals; the friends’ letter asks for a fountain and benches first, trees at the Sainte-Catherine); the médiathèque opens all afternoon in August; Thu in Paris until 30 July, in Hanoi 2–20 August; Mme Dubois in Brittany; Sofia to Madrid in August.
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (603 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (5227 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–39 authored and AI-reviewed (A1 and A2 complete, B1 in progress) — 234 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
+- **Tests (last run 2026-12-01, after Week 39):** see the Week 39 entry below.
+- **Next:** Week 40 — the B1 milestone: whole-level review of B1 (weeks 25–39) with four-skill checks and a 24-item self-check (two per week, as in weeks 12 and 24). Culture-first. In-story: Week 40 is Monday 26 – Saturday 31 July 2027. Linh in Hanoi until her leave ends on 6 August (« Lettre de Hanoï » n° 5 due Saturday 31 July; Thursday video with Bastien 29 July, 13 h Lyon / 18 h Hanoi; the album’s last page in her LAST week, i.e. 2–6 August, not week 40); the grandmothers’ Sunday calls (9 h Grenoble / 14 h Hanoi; 25 July is the second); the médiathèque talks « Cinq minutes pour un joyau » on Tuesdays at 16 h in August (10 Yuki — Giverny; 17 Mei — Versailles; 24 Minh — Mont-Saint-Michel; 31 Bastien — gratin dauphinois; Marcel Roux promised to come on the 31st); Thu works in Paris until 30 July, in Hanoi 2–20 August; Mme Dubois in Brittany (class resumes in September); Sofia to Madrid in August; council vote in September.
 
 ## History (newest first)
+
+## 2026-12-01 — Week 39 complete (Independent expression: summaries, connected texts, short presentations)
+
+Done
+- Six sessions, Monday 19 – Saturday 24 July 2027, around the médiathèque’s August talk series « Cinq minutes pour un joyau »:
+  - **Day 1:** celui / celle / ceux / celles (+ de, qui, que, où, -ci / -là) and autrement dit, as the friends choose their jewels (Versailles, Giverny, the Mont-Saint-Michel, the gratin dauphinois). Culture: le patrimoine, Pascal’s « celle-ci plus longue ».
+  - **Day 2:** the spoken plan of a talk and compulsory vs forbidden liaisons, with Mei’s Versailles rehearsal (1682, Le Nôtre, the Hall of Mirrors, the 1919 treaty) and the bac’s Grand oral.
+  - **Day 3:** main idea vs examples and summarising: the Mont-Saint-Michel, Mme Dubois’s « Des nouvelles de Bretagne n° 2 » (Carnac, the fest-noz, the Couesnon) and Minh’s two drafts.
+  - **Day 4:** connected writing (en ce qui concerne, quant à, non seulement… mais aussi, ainsi; la reprise): Linh helps Bastien rewrite « Le gratin dauphinois » (the Dauphiné and the Dauphin; no cheese). Culture: Boileau.
+  - **Day 5:** handling questions after a talk, Monet / Manet: Yuki’s Giverny rehearsal at Karim’s café (the Japanese prints, the Nymphéas, « Impression, soleil levant » and the 1874 critic).
+  - **Day 6:** the programme (Tuesdays at 16 h, 10–31 August), « Lettre de Hanoï n° 4 » written as a summary, and the 10-item check.
+  - Totals: 41 new words, 132 exercises. New topic labels: presentations, summary, cohesion.
+- AI review pass by an independent second reader. Corrections are in `docs/REVIEW_LOG.md`: a past reporting frame with a present clause; the grandmothers’ « first » talk contradicting week 37; five lines vs four lines across days; a rule about question marks contradicting the lesson’s own examples; a three-paragraph task with a one-paragraph model; invented forms (ce-ci, châteaus); a fest-noz agreement slip. Each day is stamped `published-ai-reviewed`.
+- `docs/CHARACTERS.md` updated (14 rows).
+
+Tests actually run: `npm run build` (0 errors; QA 234 days, 0 errors, 1 explained warning), `npm test` (22 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 234 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-12-01 — Week 38 complete (Problems and solutions: organising arguments, proposing and justifying solutions)
 
