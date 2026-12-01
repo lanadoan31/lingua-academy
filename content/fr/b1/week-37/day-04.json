@@ -1,0 +1,1100 @@
+{
+  "id": "fr-b1-w37-d04",
+  "language": "fr",
+  "level": "b1",
+  "week": 37,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Adjectives that change meaning with position (ancien, cher, grand, propre, dernier, pauvre) and rich description: Karim's « Ma ville, Marseille » (Greek foundation c. 2,600 years ago, Vieux-Port, le Panier, la Bonne Mère, calanques national park 2012, pétanque, bouillabaisse, savon de Marseille); Provence lavender; first Thursday exchange by video with both grandmothers. Review: fleurir, à peine, visiteurs, lanternes, colorées removed; fondée, marins grecs, pétanque, bouillabaisse annotated; a convoluted item replaced; an implausible mistakes row (« un restaurant très cher ami ») replaced; an ambiguous ordering item made unique; canon: the restaurant is Karim's parents'; « ma propre ville de cœur » removed; the grand homme rule nuanced (une grande femme = tall)."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Describing a place: where the adjective goes",
+    "vi": "Miêu tả một nơi: tính từ đứng ở đâu"
+  },
+  "prerequisites": [
+    "fr-b1-w37-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-adj-meaning",
+      "en": "Know the adjectives that change meaning with their place: ancien, cher, grand, propre, dernier, pauvre.",
+      "vi": "Biết những tính từ đổi nghĩa theo vị trí: ancien, cher, grand, propre, dernier, pauvre."
+    },
+    {
+      "id": "o-describe-place",
+      "en": "Write a rich description of a place: adjectives before and after, a relative clause, a contrast.",
+      "vi": "Viết một đoạn miêu tả phong phú về một nơi: tính từ trước và sau, một mệnh đề quan hệ, một phép đối lập."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-calanque",
+      "fr": "calanque",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "calanques",
+      "ipa": "ka.lɑ̃k",
+      "en": "calanque (a narrow rocky inlet of the Mediterranean)",
+      "vi": "vịnh hẹp đá vôi (ven Địa Trung Hải)",
+      "ex": {
+        "fr": "Entre Marseille et Cassis, les calanques sont un parc national depuis 2012.",
+        "en": "Between Marseille and Cassis, the calanques have been a national park since 2012.",
+        "vi": "Giữa Marseille và Cassis, các vịnh calanque là vườn quốc gia từ năm 2012."
+      },
+      "note": null
+    },
+    {
+      "id": "v-savon",
+      "fr": "savon",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "savons",
+      "ipa": "sa.vɔ̃",
+      "en": "soap",
+      "vi": "xà phòng",
+      "ex": {
+        "fr": "Le savon de Marseille est traditionnellement fait avec de l’huile d’olive.",
+        "en": "Marseille soap is traditionally made with olive oil.",
+        "vi": "Xà phòng Marseille được làm từ dầu ô liu."
+      },
+      "note": null
+    },
+    {
+      "id": "v-lavande",
+      "fr": "lavande",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "lavandes",
+      "ipa": "la.vɑ̃d",
+      "en": "lavender",
+      "vi": "hoa oải hương",
+      "ex": {
+        "fr": "En juillet, la Provence est violette de lavande.",
+        "en": "In July, Provence is purple with lavender.",
+        "vi": "Vào tháng bảy, Provence tím ngắt màu oải hương."
+      },
+      "note": null
+    },
+    {
+      "id": "v-champ",
+      "fr": "champ",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "champs",
+      "ipa": "ʃɑ̃",
+      "en": "field",
+      "vi": "cánh đồng",
+      "ex": {
+        "fr": "Les champs de lavande sont violets en juillet.",
+        "en": "The lavender fields are purple in July.",
+        "vi": "Những cánh đồng oải hương tím ngắt vào tháng bảy."
+      },
+      "note": {
+        "en": "The p is silent: [ʃɑ̃]. Same sound as chant (song).",
+        "vi": "Chữ p câm: [ʃɑ̃]. Đọc giống chant (bài hát)."
+      }
+    },
+    {
+      "id": "v-anime",
+      "fr": "animé / animée",
+      "pos": "adjective",
+      "ipa": "a.ni.me",
+      "en": "lively, busy (place)",
+      "vi": "nhộn nhịp, sôi động",
+      "ex": {
+        "fr": "Le Vieux-Port est très animé le soir.",
+        "en": "The Old Port is very lively in the evening.",
+        "vi": "Cảng Cũ rất nhộn nhịp vào buổi tối."
+      },
+      "note": null
+    },
+    {
+      "id": "v-etroit",
+      "fr": "étroit / étroite",
+      "pos": "adjective",
+      "ipa": "e.tʁwa / e.tʁwat",
+      "en": "narrow",
+      "vi": "hẹp",
+      "ex": {
+        "fr": "Dans le Panier, les rues sont étroites et pleines de couleurs.",
+        "en": "In the Panier the streets are narrow and colourful.",
+        "vi": "Ở khu Panier, những con phố hẹp và rực rỡ sắc màu."
+      },
+      "note": null
+    },
+    {
+      "id": "v-pittoresque",
+      "fr": "pittoresque",
+      "pos": "adjective",
+      "ipa": "pi.tɔ.ʁɛsk",
+      "en": "picturesque",
+      "vi": "đẹp như tranh",
+      "ex": {
+        "fr": "C’est un petit port pittoresque.",
+        "en": "It’s a picturesque little harbour.",
+        "vi": "Đó là một bến cảng nhỏ đẹp như tranh."
+      },
+      "note": {
+        "en": "After the noun, like most long adjectives.",
+        "vi": "Đứng sau danh từ, như phần lớn tính từ dài."
+      }
+    },
+    {
+      "id": "v-ruelle",
+      "fr": "ruelle",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "ruelles",
+      "ipa": "ʁɥɛl",
+      "en": "alley, narrow street",
+      "vi": "ngõ nhỏ, hẻm",
+      "ex": {
+        "fr": "On se perd dans les ruelles du Panier.",
+        "en": "You get lost in the alleys of the Panier.",
+        "vi": "Người ta dễ lạc trong những con hẻm của khu Panier."
+      },
+      "note": {
+        "en": "A little rue: rue + -elle.",
+        "vi": "Một con phố nhỏ: rue + -elle."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w37d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-describe-place"
+      ],
+      "title": {
+        "en": "New words: Marseille and Provence",
+        "vi": "Từ mới: Marseille và Provence"
+      },
+      "words": [
+        "v-calanque",
+        "v-savon",
+        "v-lavande",
+        "v-champ",
+        "v-anime",
+        "v-etroit",
+        "v-pittoresque",
+        "v-ruelle"
+      ],
+      "steps": [
+        {
+          "id": "w37d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "description",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "la calanque",
+                {
+                  "en": "rocky sea inlet",
+                  "vi": "vịnh đá hẹp"
+                }
+              ],
+              [
+                "le savon",
+                {
+                  "en": "soap",
+                  "vi": "xà phòng"
+                }
+              ],
+              [
+                "la lavande",
+                {
+                  "en": "lavender",
+                  "vi": "oải hương"
+                }
+              ],
+              [
+                "le champ",
+                {
+                  "en": "field",
+                  "vi": "cánh đồng"
+                }
+              ],
+              [
+                "animé",
+                {
+                  "en": "lively",
+                  "vi": "nhộn nhịp"
+                }
+              ],
+              [
+                "étroit",
+                {
+                  "en": "narrow",
+                  "vi": "hẹp"
+                }
+              ],
+              [
+                "pittoresque",
+                {
+                  "en": "picturesque",
+                  "vi": "đẹp như tranh"
+                }
+              ],
+              [
+                "la ruelle",
+                {
+                  "en": "alley",
+                  "vi": "hẻm"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w37d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "description",
+            "prompt": {
+              "en": "Un endroit plein de gens et de bruit, le soir, est…",
+              "vi": "Một nơi đầy người và tiếng ồn vào buổi tối thì…"
+            },
+            "options": [
+              "étroit",
+              "animé",
+              "propre"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "animé = lively.",
+              "vi": "animé = nhộn nhịp."
+            },
+            "optionsVi": [
+              "hẹp",
+              "nhộn nhịp",
+              "sạch"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w37d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-adj-meaning"
+      ],
+      "title": {
+        "en": "Grammar: adjectives that change meaning",
+        "vi": "Ngữ pháp: những tính từ đổi nghĩa"
+      },
+      "grammarTopic": {
+        "id": "g-adj-position-meaning",
+        "level": "b1",
+        "title": {
+          "en": "Adjectives that change meaning with position (ancien, cher, grand, propre, dernier, pauvre); building a rich description",
+          "vi": "Tính từ đổi nghĩa theo vị trí (ancien, cher, grand, propre, dernier, pauvre); xây dựng đoạn miêu tả phong phú"
+        }
+      },
+      "steps": [
+        {
+          "id": "w37d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Before = a feeling or a status; after = a plain fact",
+            "vi": "Đứng trước = cảm xúc hoặc vị thế; đứng sau = sự thật đơn thuần"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "You know the rule from week 5: most adjectives go after the noun, a few short ones before (beau, petit, grand, vieux…). A handful change meaning when they move.",
+                "vi": "Bạn đã biết quy tắc từ tuần 5: phần lớn tính từ đứng sau danh từ, một vài tính từ ngắn đứng trước (beau, petit, grand, vieux…). Một số ít đổi nghĩa khi đổi chỗ."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Before the noun",
+                  "vi": "Đứng trước danh từ"
+                },
+                {
+                  "en": "After the noun",
+                  "vi": "Đứng sau danh từ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "mon ancien collègue — my former colleague",
+                    "vi": "mon ancien collègue — đồng nghiệp cũ (trước đây)"
+                  },
+                  {
+                    "en": "une maison ancienne — an old house",
+                    "vi": "une maison ancienne — ngôi nhà cổ"
+                  }
+                ],
+                [
+                  {
+                    "en": "mon cher Karim — dear Karim",
+                    "vi": "mon cher Karim — Karim thân mến"
+                  },
+                  {
+                    "en": "un restaurant cher — an expensive restaurant",
+                    "vi": "un restaurant cher — nhà hàng đắt"
+                  }
+                ],
+                [
+                  {
+                    "en": "un grand homme — a great man (mainly with homme: une grande femme is usually tall)",
+                    "vi": "un grand homme — một vĩ nhân (chủ yếu với homme: une grande femme thường là người phụ nữ cao)"
+                  },
+                  {
+                    "en": "un homme grand — a tall man",
+                    "vi": "un homme grand — một người đàn ông cao"
+                  }
+                ],
+                [
+                  {
+                    "en": "ma propre chambre — my own room",
+                    "vi": "ma propre chambre — phòng riêng của tôi"
+                  },
+                  {
+                    "en": "une chambre propre — a clean room",
+                    "vi": "une chambre propre — căn phòng sạch"
+                  }
+                ],
+                [
+                  {
+                    "en": "la dernière semaine — the final week",
+                    "vi": "la dernière semaine — tuần cuối cùng"
+                  },
+                  {
+                    "en": "la semaine dernière — last week",
+                    "vi": "la semaine dernière — tuần trước"
+                  }
+                ],
+                [
+                  {
+                    "en": "le pauvre Minh ! — poor Minh (I feel sorry)",
+                    "vi": "le pauvre Minh ! — tội nghiệp Minh"
+                  },
+                  {
+                    "en": "une famille pauvre — a poor family (no money)",
+                    "vi": "une famille pauvre — một gia đình nghèo"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "A rich description stacks tools: Marseille est une ville ancienne et animée, que les Marseillais appellent « la plus belle du monde », alors que beaucoup de touristes ne la connaissent pas. Adjective + relative clause + contrast. Culture inside the grammar: Marseille was founded by Greek sailors about 2,600 years ago, which makes it one of the oldest cities in France; its basilica on the hill, Notre-Dame-de-la-Garde, is called « la Bonne Mère ».",
+                "vi": "Một đoạn miêu tả phong phú xếp chồng nhiều công cụ: Marseille est une ville ancienne et animée, que les Marseillais appellent « la plus belle du monde », alors que beaucoup de touristes ne la connaissent pas. Tính từ + mệnh đề quan hệ + đối lập. Văn hóa trong ngữ pháp: Marseille được những thủy thủ Hy Lạp lập nên khoảng 2.600 năm trước, nên là một trong những thành phố lâu đời nhất nước Pháp; vương cung thánh đường trên đồi, Notre-Dame-de-la-Garde, được gọi là « la Bonne Mère »."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "un cher restaurant",
+                  "un restaurant cher",
+                  {
+                    "en": "For things, cher after the noun = expensive. (With people, un ami cher can still mean a dear friend.)",
+                    "vi": "Với đồ vật, cher đứng sau danh từ = đắt. (Với người, un ami cher vẫn có thể là một người bạn thân thiết.)"
+                  }
+                ],
+                [
+                  "J’ai vu Karim la dernière semaine.",
+                  "J’ai vu Karim la semaine dernière.",
+                  {
+                    "en": "Last week (just past) = la semaine dernière.",
+                    "vi": "Tuần trước = la semaine dernière."
+                  }
+                ],
+                [
+                  {
+                    "en": "une ancienne maison (for a very old house)",
+                    "vi": "une ancienne maison (để nói ngôi nhà rất cổ)"
+                  },
+                  "une maison ancienne",
+                  {
+                    "en": "ancienne before the noun = former.",
+                    "vi": "ancienne đứng trước danh từ = trước đây, cũ."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w37d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "description",
+            "prompt": {
+              "en": "« Mon … collègue » = my former colleague.",
+              "vi": "« Mon … collègue » = đồng nghiệp cũ của tôi."
+            },
+            "options": [
+              "ancien",
+              "cher",
+              "pauvre"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "ancien before the noun = former.",
+              "vi": "ancien đứng trước danh từ = trước đây, cũ."
+            }
+          }
+        },
+        {
+          "id": "w37d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "description",
+            "prompt": {
+              "en": "« Un restaurant … » = an expensive restaurant.",
+              "vi": "« Un restaurant … » = một nhà hàng đắt."
+            },
+            "options": [
+              "cher restaurant",
+              "restaurant cher"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "After the noun: expensive.",
+              "vi": "Sau danh từ: đắt."
+            },
+            "optionsVi": [
+              "cher restaurant",
+              "restaurant cher"
+            ]
+          }
+        },
+        {
+          "id": "w37d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "description",
+            "prompt": {
+              "en": "« J’ai enfin … ! » = I finally have my own room!",
+              "vi": "« J’ai enfin … ! » = Cuối cùng tôi đã có phòng riêng!"
+            },
+            "options": [
+              "ma propre chambre",
+              "ma chambre propre",
+              "ma chambre ancienne"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "propre before = own.",
+              "vi": "propre đứng trước = riêng."
+            }
+          }
+        },
+        {
+          "id": "w37d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "description",
+            "prompt": {
+              "en": "“last week” = « la semaine ___ »",
+              "vi": "“tuần trước” = « la semaine ___ »"
+            },
+            "accepted": [
+              "dernière"
+            ],
+            "explanation": {
+              "en": "la semaine dernière (after) = just past.",
+              "vi": "la semaine dernière (đứng sau) = vừa qua."
+            },
+            "frame": "la semaine ___"
+          }
+        },
+        {
+          "id": "w37d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "description",
+            "prompt": {
+              "en": "Victor Hugo was « un grand homme ». This means he was…",
+              "vi": "Victor Hugo là « un grand homme ». Nghĩa là ông…"
+            },
+            "options": [
+              "tall",
+              "old",
+              "great, important"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "grand before homme = great.",
+              "vi": "grand đứng trước homme = vĩ đại."
+            },
+            "optionsVi": [
+              "cao",
+              "già",
+              "vĩ đại, quan trọng"
+            ]
+          }
+        },
+        {
+          "id": "w37d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "description",
+            "prompt": {
+              "en": "« Le … Minh ! Il a perdu son téléphone. »",
+              "vi": "« … Minh! Cậu ấy mất điện thoại rồi. »"
+            },
+            "options": [
+              "pauvre",
+              "propre",
+              "ancien"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "pauvre before = poor thing (sympathy).",
+              "vi": "pauvre đứng trước = tội nghiệp (cảm thông)."
+            }
+          }
+        },
+        {
+          "id": "w37d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "description",
+            "prompt": {
+              "en": "Put in order: “It’s a lively little town.”",
+              "vi": "Sắp xếp: “Đó là một thị trấn nhỏ nhộn nhịp.”"
+            },
+            "tokens": [
+              "animée",
+              "ville",
+              "C’est",
+              "petite",
+              "une"
+            ],
+            "answer": [
+              "C’est",
+              "une",
+              "petite",
+              "ville",
+              "animée"
+            ],
+            "explanation": {
+              "en": "petit before, animé after.",
+              "vi": "petit đứng trước, animé đứng sau."
+            }
+          }
+        },
+        {
+          "id": "w37d04-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Premier jeudi par vidéo",
+            "vi": "Thứ năm đầu tiên qua video"
+          },
+          "context": {
+            "en": "Thursday 8 July, 13 h in Lyon, 18 h in Hanoi: the first Thursday exchange by video. Bastien is in Grenoble at his grandmother’s.",
+            "vi": "Thứ năm, ngày 8 tháng bảy, 13 giờ ở Lyon, 18 giờ ở Hà Nội: buổi trao đổi thứ năm đầu tiên qua video. Bastien đang ở nhà bà tại Grenoble."
+          },
+          "lines": [
+            {
+              "sp": "Bastien",
+              "fr": "Ma grand-mère est là. Elle dit : « Montre-moi la cuisine de ta grand-mère ! »",
+              "en": "My grandmother is here. She says: “Show me your grandmother’s kitchen!”",
+              "vi": "Bà mình ở đây. Bà bảo: « Cho bà xem bếp của bà cháu nào! »"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Voilà : une petite cuisine étroite, une vieille marmite énorme… et ma propre grand-mère, qui ne veut pas sortir de l’image !",
+              "en": "Here: a narrow little kitchen, a huge old pot… and my very own grandmother, who won’t get out of the picture!",
+              "vi": "Đây: một gian bếp nhỏ hẹp, một cái nồi to tướng cũ kỹ… và chính bà của mình, người nhất định không chịu ra khỏi khung hình!"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "Deux grands-mères, deux phở, une vidéo… C’est un grand moment !",
+              "en": "Two grandmothers, two phở, one video… It’s a great moment!",
+              "vi": "Hai bà, hai nồi phở, một cuộc gọi video… Đúng là một khoảnh khắc đáng nhớ!"
+            }
+          ],
+          "glossary": [
+            [
+              "une marmite",
+              {
+                "en": "a big cooking pot",
+                "vi": "cái nồi lớn"
+              }
+            ],
+            [
+              "énorme",
+              {
+                "en": "huge",
+                "vi": "khổng lồ"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w37d04-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "description",
+            "prompt": {
+              "en": "« C’est un grand moment ! » — grand here means…",
+              "vi": "« C’est un grand moment ! » — grand ở đây nghĩa là…"
+            },
+            "options": [
+              "long",
+              "important, memorable",
+              "tall"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "grand before the noun = great, memorable.",
+              "vi": "grand đứng trước danh từ = lớn lao, đáng nhớ."
+            },
+            "optionsVi": [
+              "dài",
+              "quan trọng, đáng nhớ",
+              "cao"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w37d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-describe-place"
+      ],
+      "title": {
+        "en": "Model text: « Ma ville, Marseille »",
+        "vi": "Văn bản mẫu: « Thành phố của tôi, Marseille »"
+      },
+      "steps": [
+        {
+          "id": "w37d04-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "Le blog de la classe — Karim : « Ma ville, Marseille »",
+            "vi": "Blog của lớp — Karim: « Thành phố của tôi, Marseille »"
+          },
+          "words": 125,
+          "origin": "original",
+          "intro": {
+            "en": "Karim is on holiday at his parents’ in Marseille this week. For the class blog, he describes his city. Spot the adjectives, before and after the noun.",
+            "vi": "Tuần này Karim về nghỉ ở nhà bố mẹ tại Marseille. Anh miêu tả thành phố của mình cho blog của lớp. Hãy tìm các tính từ, trước và sau danh từ."
+          },
+          "paras": [
+            "Mes chers amis,",
+            "Marseille est une ville ancienne : elle a été {{fondée|a-fondee}} par des {{marins grecs|a-marins}} il y a environ 2 600 ans. Au centre, il y a le Vieux-Port, très animé le soir, où mon père cuisine depuis trente ans dans le petit restaurant de mes parents.",
+            "Derrière le port, le Panier, le plus vieux quartier de la ville, a des ruelles étroites et pleines de couleurs. Et sur la colline, la {{Bonne Mère|a-bonnemere}} regarde la mer.",
+            "Contrairement à Lyon, ici, on vit dehors : on joue à la {{pétanque|a-petanque}}, on se baigne dans les calanques, on mange une {{bouillabaisse|a-bouill}}… qui n’est pas un plat bon marché !",
+            "Lyon, c’est ma ville de cœur. Mais Marseille, c’est ma ville à moi, ma propre ville.",
+            "Karim"
+          ],
+          "annotations": {
+            "a-fondee": {
+              "fr": "fonder",
+              "en": "to found (a city)",
+              "vi": "thành lập, lập nên",
+              "note": null
+            },
+            "a-marins": {
+              "fr": "des marins grecs",
+              "en": "Greek sailors",
+              "vi": "các thủy thủ Hy Lạp",
+              "note": null
+            },
+            "a-bonnemere": {
+              "fr": "la Bonne Mère",
+              "en": "Notre-Dame-de-la-Garde, the basilica above the city",
+              "vi": "Vương cung thánh đường Notre-Dame-de-la-Garde trên đồi",
+              "note": null
+            },
+            "a-petanque": {
+              "fr": "la pétanque",
+              "en": "pétanque, the Provençal game of boules",
+              "vi": "trò chơi ném bi sắt của vùng Provence",
+              "note": null
+            },
+            "a-bouill": {
+              "fr": "la bouillabaisse",
+              "en": "Marseille’s famous fish soup",
+              "vi": "súp cá nổi tiếng của Marseille",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w37d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "description",
+            "prompt": {
+              "en": "How old is Marseille, according to Karim?",
+              "vi": "Theo Karim, Marseille bao nhiêu tuổi?"
+            },
+            "options": [
+              "About 2,600 years",
+              "About 260 years",
+              "About 1,000 years"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "fondée par des marins grecs il y a environ 2 600 ans.",
+              "vi": "được các thủy thủ Hy Lạp lập nên khoảng 2.600 năm trước."
+            },
+            "optionsVi": [
+              "Khoảng 2.600 năm",
+              "Khoảng 260 năm",
+              "Khoảng 1.000 năm"
+            ]
+          }
+        },
+        {
+          "id": "w37d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "description",
+            "prompt": {
+              "en": "What is the Panier?",
+              "vi": "Panier là gì?"
+            },
+            "options": [
+              "A restaurant",
+              "A beach",
+              "The oldest neighbourhood, with narrow streets"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "le plus vieux quartier de la ville, a des ruelles étroites.",
+              "vi": "khu phố lâu đời nhất thành phố, có những con hẻm hẹp."
+            },
+            "optionsVi": [
+              "Một nhà hàng",
+              "Một bãi biển",
+              "Khu phố lâu đời nhất, với những con phố hẹp"
+            ]
+          }
+        },
+        {
+          "id": "w37d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "description",
+            "prompt": {
+              "en": "« Marseille, c’est ma propre ville. » propre means…",
+              "vi": "« Marseille, c’est ma propre ville. » propre nghĩa là…"
+            },
+            "options": [
+              "clean",
+              "own",
+              "new"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Before the noun: my own city — where he comes from.",
+              "vi": "Đứng trước danh từ: thành phố của chính tôi — nơi anh sinh ra."
+            },
+            "optionsVi": [
+              "sạch",
+              "của riêng mình",
+              "mới"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w37d04-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-describe-place"
+      ],
+      "title": {
+        "en": "Writing: a place you love",
+        "vi": "Viết: một nơi bạn yêu"
+      },
+      "steps": [
+        {
+          "id": "w37d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan your description",
+            "vi": "Lập dàn ý đoạn miêu tả"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Part",
+                  "vi": "Phần"
+                },
+                {
+                  "en": "Tool",
+                  "vi": "Công cụ"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "1. The place in one line",
+                    "vi": "1. Nơi đó trong một dòng"
+                  },
+                  {
+                    "en": "two adjectives",
+                    "vi": "hai tính từ"
+                  },
+                  "Hội An est une petite ville ancienne."
+                ],
+                [
+                  {
+                    "en": "2. A detail",
+                    "vi": "2. Một chi tiết"
+                  },
+                  {
+                    "en": "a relative clause (qui, que, où, dont)",
+                    "vi": "mệnh đề quan hệ (qui, que, où, dont)"
+                  },
+                  "Il y a un vieux pont où les touristes prennent des photos."
+                ],
+                [
+                  {
+                    "en": "3. A contrast",
+                    "vi": "3. Một phép đối lập"
+                  },
+                  "alors que / contrairement à",
+                  "Le jour, c’est calme, alors que le soir, c’est très animé."
+                ],
+                [
+                  {
+                    "en": "4. Your feeling",
+                    "vi": "4. Cảm xúc của bạn"
+                  },
+                  {
+                    "en": "an adjective that changes meaning",
+                    "vi": "một tính từ đổi nghĩa"
+                  },
+                  "Pour moi, c’est un grand souvenir."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w37d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "For the class blog, describe a place you love (70–90 words): at least four adjectives (some before, some after the noun), one relative clause and one contrast.",
+            "vi": "Cho blog của lớp, miêu tả một nơi bạn yêu (70–90 từ): ít nhất bốn tính từ (có cái trước, có cái sau danh từ), một mệnh đề quan hệ và một phép đối lập."
+          },
+          "model": "Mon endroit préféré, c’est Hội An, une petite ville ancienne au centre du Vietnam. Il y a un vieux pont japonais où tous les touristes prennent des photos, et des ruelles étroites pleines de lumières jaunes. Le jour, c’est calme, alors que le soir, la ville est très animée. On y mange des plats délicieux qui ne sont pas chers. C’est un endroit pittoresque, et pour moi, c’est un grand souvenir.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(qui|que|qu[’']|où|dont)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A relative clause.",
+                "vi": "Một mệnh đề quan hệ."
+              },
+              "miss": {
+                "en": "Add a detail with qui, que, où or dont.",
+                "vi": "Thêm một chi tiết với qui, que, où hoặc dont."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(alors qu(e |[’'])|tandis qu(e |[’'])|contrairement (à|aux?)|par rapport (à|aux?))",
+              "label": {
+                "en": "A contrast.",
+                "vi": "Một phép đối lập."
+              },
+              "miss": {
+                "en": "Add a contrast: alors que… / contrairement à…",
+                "vi": "Thêm phép đối lập: alors que… / contrairement à…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Adjectives agree with their nouns.",
+              "vi": "Tính từ hợp giống số với danh từ."
+            },
+            {
+              "en": "One adjective whose place matters (ancien, propre, grand, cher…).",
+              "vi": "Một tính từ mà vị trí quan trọng (ancien, propre, grand, cher…)."
+            },
+            {
+              "en": "70–90 words.",
+              "vi": "70–90 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w37d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-adj-meaning"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w37d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "description",
+            "prompt": {
+              "en": "« Une maison ancienne » is…",
+              "vi": "« Une maison ancienne » là…"
+            },
+            "options": [
+              "an old house",
+              "a former house",
+              "an expensive house"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "ancienne after = old.",
+              "vi": "ancienne đứng sau = cổ, cũ."
+            },
+            "optionsVi": [
+              "ngôi nhà cổ",
+              "ngôi nhà trước đây",
+              "ngôi nhà đắt"
+            ]
+          }
+        },
+        {
+          "id": "w37d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "description",
+            "prompt": {
+              "en": "Complete: En juillet, les champs de ___ sont violets en Provence. (lavender)",
+              "vi": "Hoàn thành: En juillet, les champs de ___ sont violets en Provence. (oải hương)"
+            },
+            "accepted": [
+              "lavande"
+            ],
+            "explanation": {
+              "en": "la lavande.",
+              "vi": "la lavande."
+            },
+            "frame": "En juillet, les champs de ___ sont violets en Provence."
+          }
+        },
+        {
+          "id": "w37d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "contrast",
+            "prompt": {
+              "en": "Review from day 3: … Lyon, ici, on vit dehors.",
+              "vi": "Ôn ngày 3: … Lyon, ở đây người ta sống ngoài trời."
+            },
+            "options": [
+              "Alors que",
+              "Tandis que",
+              "Contrairement à"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "+ noun → contrairement à.",
+              "vi": "+ danh từ → contrairement à."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

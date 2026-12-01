@@ -124,6 +124,9 @@ module.exports = {
     'purpose-concession': L('Purpose and concession', 'Mục đích và nhượng bộ'),
     passive: L('The passive voice', 'Thể bị động'),
     culture: L('French culture and society', 'Văn hóa và xã hội Pháp'),
+    gerondif: L('The gérondif (en + -ant)', 'Gérondif (en + -ant)'),
+    contrast: L('Contrast and comparison', 'Đối lập và so sánh'),
+    description: L('Describing places', 'Miêu tả địa điểm'),
     technology: L('Technology and daily life', 'Công nghệ và đời sống hằng ngày'),
   },
   pos: {
