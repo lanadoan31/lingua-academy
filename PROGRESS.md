@@ -5,11 +5,27 @@
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
 - **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (615 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (5422 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–40 authored and AI-reviewed (A1, A2 and B1 complete) — 240 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
-- **Tests (last run 2026-12-01, after Week 40):** see the Week 40 entry below.
-- **Next:** Week 41 — B2 begins: complex opinions and debate (advanced argumentation, logical connectors, nuance). Culture-first. In-story: Week 41 is Monday 2 – Saturday 7 August 2027: Thu arrives in Hanoi on Monday 2 August (there until 20 August); Linh’s last week in Hanoi — she writes the friends’ album’s last page in French and flies back to Lyon on 6 August; the grandmothers’ third Sunday call is 1 August (9 h Grenoble / 14 h Hanoi); Sofia leaves for Madrid during August; the médiathèque talks start on Tuesday 10 August at 16 h (Yuki; Kenji may play Piaf afterwards, sound check 15 h 30), then 17 Mei, 24 Minh, 31 Bastien (Marcel Roux will come); Mme Dubois in Brittany until September; council vote in September.
+- **Content:** Weeks 1–41 authored and AI-reviewed (A1, A2 and B1 complete; B2 begun) — 246 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
+- **Tests (last run 2026-12-01, after Week 41):** see the Week 41 entry below.
+- **Next:** Week 42 — subjonctif vs indicatif (certainty, doubt, judgement: je pense que / je ne pense pas que, il est possible que, douter que, il semble que vs il me semble que — flagged in week 41 as « week 42 »). Culture-first. In-story: Week 42 is Monday 9 – Saturday 14 August 2027: Linh is back in Lyon (since Saturday 7 August); Sofia in Madrid since Sunday 8 August; the grandmothers' fourth Sunday call on 8 August (9 h Grenoble / 14 h Hanoi); Thu in Hanoi until 20 August; **Tuesday 10 August, 16 h: Yuki's talk on Giverny at the médiathèque (Kenji may play Piaf afterwards, sound check 15 h 30), then the friends read the album's last page, written by Linh in French (planned scene — its text is not yet written)**; Kenji's Obon in mid-August; Mei's talk on 17 August; the next café philo is Friday 3 September (« Peut-on être heureux sans les autres ? »); Mme Dubois in Brittany until September.
 
 ## History (newest first)
+
+## 2026-12-01 — Week 41 complete (Complex opinions and debate — B2 begins)
+
+Done
+- Six sessions, Monday 2 – Saturday 7 August 2027, around the group's first café philo (« Faut-il toujours dire la vérité ? ») and Linh's last week in Hanoi:
+  - **Day 1:** cependant, toutefois, néanmoins, or, d'ailleurs, il est vrai que… cependant; everyday vs careful register. Culture: Marc Sautet's café philo (1992), the bac philo, the Socrates syllogism.
+  - **Day 2:** the ladder of agreement (tout à fait → pas du tout, en partie, dans une certaine mesure, pas forcément, il me semble que); franc / franche, certain / certaine. Culture: Molière's Le Misanthrope (1666), honne and tatemae.
+  - **Day 3:** degrees of certainty (sans aucun doute, probablement, sans doute = probably, apparemment, il paraît que, prétendre). « Lettre de Hanoï n° 6 » (the Panthéon dinner debate, the grandmother's synthesis), the sentence Voltaire never wrote (E. B. Hall, 1906), the eighteenth-century salons.
+  - **Day 4:** the five moves of a nuanced argument (par conséquent, en somme, il n'en reste pas moins que); Linh's last Thursday video with Bastien (the album's last page written, to be read in Lyon); Constant and Kant on lying (1797); a three-paragraph essay.
+  - **Day 5:** debating at B2 (je te l'accorde, si je te suis bien, qu'est-ce qui te fait dire ça ?, revenons à nos moutons) and the dropped e in fast speech; the café philo at Karim's café. Culture: La Farce de maître Pathelin, the 1974 TV debate, the 2002 patients' rights law.
+  - **Day 6:** review, Linh back in Lyon, Hugo's blog post, writing and speaking checks, 10-item self-check.
+  - Totals: 43 new words, 147 exercises. New topic labels: nuance, debate.
+- AI review pass by an independent second reader; corrections in `docs/REVIEW_LOG.md` (a false claim about the bac philo, a Thu-arrival timeline contradiction, false rules about d'autre part and en partie, a misquoted « Voltaire » sentence, Philinte misrepresented, Vietnamese certainty labels and a gloss that collided with a distractor, a duplicate vocabulary ID). Each day is stamped `published-ai-reviewed`.
+- `docs/CHARACTERS.md` updated (14 rows).
+
+Tests actually run: `npm run build` (0 errors; QA 246 days, 0 errors, 1 explained warning), `npm test` (22 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 246 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-12-01 — Week 40 complete (B1 integration and the B1 milestone)
 

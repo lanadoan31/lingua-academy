@@ -1,0 +1,1223 @@
+{
+  "id": "fr-b2-w41-d04",
+  "language": "fr",
+  "level": "b2",
+  "week": 41,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "The five moves of a nuanced argument (reasons with d'une part… d'autre part — reviewed from week 38 —, concession, counter, addition, conclusion with par conséquent, en somme, il n'en reste pas moins que) through Linh's last Thursday video with Bastien (5 August, 13 h Lyon / 18 h Hanoi; the album's last page written that morning, to be read in Lyon) and Bastien's paragraph on Benjamin Constant and Kant (1797). Review: a false rule (« no et before d'autre part ») replaced; the duplicate vocabulary ID v-dune-part (taught in week 38) removed; the writing model lengthened to the asked 150–190 words and its second paragraph made to counter instead of supporting the concession; Bastien's ad-populum inference replaced (« dire la vérité à l'assassin, c'est l'aider »), Constant now criticises the rule; Philinte no longer misattributed; méchant, créer (untaught) replaced; critiquer and « un mensonge en appelle un autre » glossed; the plan aligned with the five moves; IPA of pieux mensonge fixed; Vietnamese prompts keep the French sentence."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "« Il n’en reste pas moins que… » — writing a nuanced argument",
+    "vi": "« Dù sao thì… » — viết một lập luận có sắc thái"
+  },
+  "prerequisites": [
+    "fr-b2-w41-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-five-moves",
+      "en": "Build an argument in five moves: give your reasons, concede, counter, add, conclude — with careful connectors.",
+      "vi": "Xây dựng lập luận theo năm bước: nêu lý do, nhượng bộ, phản bác, bổ sung, kết luận — với các từ nối trang trọng."
+    },
+    {
+      "id": "o-essay-truth",
+      "en": "Write a three-paragraph argument on a debate question.",
+      "vi": "Viết một bài lập luận ba đoạn về một câu hỏi tranh luận."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-par-consequent",
+      "fr": "par conséquent",
+      "pos": "expression",
+      "ipa": "paʁ kɔ̃.se.kɑ̃",
+      "en": "consequently, therefore",
+      "vi": "do đó, vì vậy",
+      "ex": {
+        "fr": "La règle a des exceptions ; par conséquent, elle n’est pas absolue.",
+        "en": "The rule has exceptions; therefore it is not absolute.",
+        "vi": "Quy tắc có ngoại lệ; do đó, nó không tuyệt đối."
+      },
+      "note": {
+        "en": "A careful « donc » (week 35: donc, c’est pourquoi, si bien que).",
+        "vi": "Một cách nói trang trọng của « donc » (tuần 35: donc, c’est pourquoi, si bien que)."
+      }
+    },
+    {
+      "id": "v-en-somme",
+      "fr": "en somme",
+      "pos": "expression",
+      "ipa": "ɑ̃ sɔm",
+      "en": "in short, all in all",
+      "vi": "tóm lại, nói chung",
+      "ex": {
+        "fr": "En somme, la vérité est une règle, pas une loi.",
+        "en": "In short, truth is a rule, not a law.",
+        "vi": "Tóm lại, sự thật là một quy tắc, không phải một luật lệ."
+      },
+      "note": {
+        "en": "Opens a conclusion, like bref (spoken) or pour conclure.",
+        "vi": "Mở đầu phần kết luận, giống bref (văn nói) hoặc pour conclure."
+      }
+    },
+    {
+      "id": "v-il-nen-reste",
+      "fr": "il n’en reste pas moins que",
+      "pos": "expression",
+      "ipa": "il nɑ̃ ʁɛst pa mwɛ̃ kə",
+      "en": "the fact remains that, even so",
+      "vi": "dù sao thì vẫn, điều vẫn đúng là",
+      "ex": {
+        "fr": "Il est vrai que c’est difficile. Il n’en reste pas moins que c’est nécessaire.",
+        "en": "It is true that it is difficult. The fact remains that it is necessary.",
+        "vi": "Đúng là điều đó khó. Dù sao thì nó vẫn cần thiết."
+      },
+      "note": {
+        "en": "A strong, careful way to come back to your main point after a concession. Followed by the indicative.",
+        "vi": "Một cách mạnh và trang trọng để quay lại ý chính sau khi nhượng bộ. Theo sau là thức trần thuật."
+      }
+    },
+    {
+      "id": "v-objection",
+      "fr": "objection",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "objections",
+      "ipa": "ɔb.ʒɛk.sjɔ̃",
+      "en": "objection",
+      "vi": "sự phản bác, ý phản đối",
+      "ex": {
+        "fr": "On peut faire une objection à cet argument.",
+        "en": "One can raise an objection to this argument.",
+        "vi": "Có thể đưa ra một ý phản bác đối với lý lẽ này."
+      },
+      "note": {
+        "en": "faire / répondre à une objection.",
+        "vi": "faire / répondre à une objection = đưa ra / trả lời một ý phản bác."
+      }
+    },
+    {
+      "id": "v-refuter",
+      "fr": "réfuter",
+      "pos": "verb",
+      "ipa": "ʁe.fy.te",
+      "en": "to refute, to argue against (and show it is wrong)",
+      "vi": "bác bỏ",
+      "ex": {
+        "fr": "Pour réfuter un argument, il faut des exemples.",
+        "en": "To refute an argument, you need examples.",
+        "vi": "Để bác bỏ một lý lẽ, cần có ví dụ."
+      },
+      "note": null
+    },
+    {
+      "id": "v-pieux-mensonge",
+      "fr": "pieux mensonge",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "pieux mensonges",
+      "ipa": "pjø mɑ̃.sɔ̃ʒ",
+      "en": "a white lie (a lie told to be kind)",
+      "vi": "lời nói dối vô hại (nói dối vì tốt bụng)",
+      "ex": {
+        "fr": "Dire « c’est délicieux » à sa grand-mère, c’est un pieux mensonge.",
+        "en": "Saying “it’s delicious” to your grandmother is a white lie.",
+        "vi": "Nói « ngon lắm » với bà là một lời nói dối vô hại."
+      },
+      "note": {
+        "en": "pieux = pious; here, a lie told with a good intention.",
+        "vi": "pieux = ngoan đạo; ở đây là lời nói dối với ý tốt."
+      }
+    },
+    {
+      "id": "v-absolu",
+      "fr": "absolu / absolue",
+      "pos": "adjective",
+      "ipa": "ap.sɔ.ly",
+      "en": "absolute",
+      "vi": "tuyệt đối",
+      "ex": {
+        "fr": "Pour Kant, l’interdiction de mentir est absolue.",
+        "en": "For Kant, the ban on lying is absolute.",
+        "vi": "Với Kant, việc cấm nói dối là tuyệt đối."
+      },
+      "note": {
+        "en": "b before s is said [p]: [ap.sɔ.ly].",
+        "vi": "b đứng trước s đọc là [p]: [ap.sɔ.ly]."
+      }
+    },
+    {
+      "id": "v-exception",
+      "fr": "exception",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "exceptions",
+      "ipa": "ɛk.sɛp.sjɔ̃",
+      "en": "exception",
+      "vi": "ngoại lệ",
+      "ex": {
+        "fr": "Mentir doit rester une exception.",
+        "en": "Lying must remain an exception.",
+        "vi": "Nói dối phải là ngoại lệ."
+      },
+      "note": {
+        "en": "à quelques exceptions près = with a few exceptions.",
+        "vi": "à quelques exceptions près = trừ một vài ngoại lệ."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w41d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-five-moves"
+      ],
+      "title": {
+        "en": "New words: the builder’s tools",
+        "vi": "Từ mới: đồ nghề của người xây dựng lập luận"
+      },
+      "words": [
+        "v-par-consequent",
+        "v-en-somme",
+        "v-il-nen-reste",
+        "v-objection",
+        "v-refuter",
+        "v-pieux-mensonge",
+        "v-absolu",
+        "v-exception"
+      ],
+      "steps": [
+        {
+          "id": "w41d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "argument",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "par conséquent",
+                {
+                  "en": "therefore",
+                  "vi": "do đó"
+                }
+              ],
+              [
+                "en somme",
+                {
+                  "en": "in short",
+                  "vi": "tóm lại"
+                }
+              ],
+              [
+                "il n’en reste pas moins que",
+                {
+                  "en": "the fact remains that",
+                  "vi": "dù sao thì vẫn"
+                }
+              ],
+              [
+                "réfuter",
+                {
+                  "en": "to refute",
+                  "vi": "bác bỏ"
+                }
+              ],
+              [
+                "une objection",
+                {
+                  "en": "an objection",
+                  "vi": "ý phản bác"
+                }
+              ],
+              [
+                "un pieux mensonge",
+                {
+                  "en": "a white lie",
+                  "vi": "lời nói dối vô hại"
+                }
+              ],
+              [
+                "une exception",
+                {
+                  "en": "an exception",
+                  "vi": "ngoại lệ"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w41d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "argument",
+            "prompt": {
+              "en": "Feminine: une règle ___ (absolute)",
+              "vi": "Giống cái: une règle ___ (tuyệt đối)"
+            },
+            "accepted": [
+              "absolue"
+            ],
+            "explanation": {
+              "en": "absolu → absolue: add -e.",
+              "vi": "absolu → absolue: thêm -e."
+            },
+            "frame": "une règle ___"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w41d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 13,
+        "60": 17
+      },
+      "outcomes": [
+        "o-five-moves"
+      ],
+      "title": {
+        "en": "Grammar: an argument in five moves",
+        "vi": "Ngữ pháp: lập luận theo năm bước"
+      },
+      "grammarTopic": {
+        "id": "g-five-moves",
+        "level": "b2",
+        "title": {
+          "en": "A nuanced argument in five moves: give reasons (d’une part… d’autre part), concede (il est vrai que, certes), counter (cependant, toutefois, or), add (d’ailleurs, de plus), conclude (par conséquent, en somme, il n’en reste pas moins que)",
+          "vi": "Lập luận có sắc thái theo năm bước: nêu lý do (d’une part… d’autre part), nhượng bộ (il est vrai que, certes), phản bác (cependant, toutefois, or), bổ sung (d’ailleurs, de plus), kết luận (par conséquent, en somme, il n’en reste pas moins que)"
+        }
+      },
+      "steps": [
+        {
+          "id": "w41d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Five moves, one paragraph",
+            "vi": "Năm bước, một đoạn văn"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "In week 38 you organised a problem and its solutions (with d’une part… d’autre part, de plus, en effet). A B2 argument goes further: you give your reasons, you accept the best objection, you answer it, and you come back to your point — stronger. Each move has its connectors.",
+                "vi": "Ở tuần 38 bạn đã tổ chức một vấn đề và các giải pháp (với d’une part… d’autre part, de plus, en effet). Một lập luận B2 đi xa hơn: bạn nêu lý do, chấp nhận ý phản bác mạnh nhất, trả lời nó, rồi quay lại quan điểm của mình — vững hơn. Mỗi bước có các từ nối riêng."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Move",
+                  "vi": "Bước"
+                },
+                {
+                  "en": "Connectors",
+                  "vi": "Từ nối"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "1. give your reasons",
+                    "vi": "1. nêu lý do"
+                  },
+                  "d’une part… d’autre part",
+                  "D’une part, la vérité donne confiance ; d’autre part, un mensonge en appelle un autre."
+                ],
+                [
+                  {
+                    "en": "2. concede the objection",
+                    "vi": "2. thừa nhận ý phản bác"
+                  },
+                  "il est vrai que · certes",
+                  "Il est vrai que la vérité peut blesser."
+                ],
+                [
+                  {
+                    "en": "3. counter it",
+                    "vi": "3. phản bác lại"
+                  },
+                  "cependant · toutefois · or",
+                  "Cependant, un pieux mensonge reste un mensonge."
+                ],
+                [
+                  {
+                    "en": "4. add support",
+                    "vi": "4. bổ sung"
+                  },
+                  "d’ailleurs · de plus · en outre",
+                  "D’ailleurs, on peut être franc sans blesser."
+                ],
+                [
+                  {
+                    "en": "5. conclude",
+                    "vi": "5. kết luận"
+                  },
+                  "par conséquent · en somme · il n’en reste pas moins que",
+                  "Il n’en reste pas moins que mentir doit rester une exception."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Il n’en reste pas moins que is the B2 signature: after a concession, it says « even so, my point stands ». Par conséquent draws a logical result; en somme sums up.",
+                "vi": "Il n’en reste pas moins que là dấu ấn của trình độ B2: sau khi nhượng bộ, nó nói « dù vậy, quan điểm của tôi vẫn đứng vững ». Par conséquent rút ra một kết quả logic; en somme tóm tắt lại."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "D’un côté, c’est utile ; d’autre part, c’est agréable.",
+                  "D’une part…, d’autre part… / D’un côté…, de l’autre…",
+                  {
+                    "en": "Keep the pairs together.",
+                    "vi": "Giữ đúng các cặp với nhau."
+                  }
+                ],
+                [
+                  "Il n’en reste pas moins que ce soit nécessaire.",
+                  "Il n’en reste pas moins que c’est nécessaire.",
+                  {
+                    "en": "Indicative after il n’en reste pas moins que.",
+                    "vi": "Thức trần thuật sau il n’en reste pas moins que."
+                  }
+                ],
+                [
+                  "Par conséquence, …",
+                  "Par conséquent, … / En conséquence, …",
+                  {
+                    "en": "par conséquent (with -ent).",
+                    "vi": "par conséquent (với -ent)."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w41d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "argument",
+            "prompt": {
+              "en": "« D’une part, la vérité donne confiance ; …, un mensonge en appelle souvent un autre. »",
+              "vi": "« D’une part, la vérité donne confiance ; …, un mensonge en appelle souvent un autre. » (Một mặt, sự thật tạo ra lòng tin; …, một lời nói dối thường kéo theo lời nói dối khác.)"
+            },
+            "options": [
+              "d’autre part",
+              "par conséquent",
+              "or"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "d’une part… d’autre part: two reasons.",
+              "vi": "d’une part… d’autre part: hai lý do."
+            }
+          }
+        },
+        {
+          "id": "w41d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "argument",
+            "prompt": {
+              "en": "Which move is « Il est vrai que la vérité peut blesser »?",
+              "vi": "« Il est vrai que la vérité peut blesser » là bước nào?"
+            },
+            "options": [
+              "giving a reason",
+              "conceding the objection",
+              "concluding"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "il est vrai que = you accept a point of the other side.",
+              "vi": "il est vrai que = bạn chấp nhận một điểm của phía bên kia."
+            },
+            "optionsVi": [
+              "nêu lý do",
+              "thừa nhận ý phản bác",
+              "kết luận"
+            ]
+          }
+        },
+        {
+          "id": "w41d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "argument",
+            "prompt": {
+              "en": "« La règle a des exceptions ; …, elle n’est pas absolue. »",
+              "vi": "« La règle a des exceptions ; …, elle n’est pas absolue. » (Quy tắc có ngoại lệ; …, nó không tuyệt đối.)"
+            },
+            "options": [
+              "d’ailleurs",
+              "cependant",
+              "par conséquent"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "A logical result → par conséquent.",
+              "vi": "Một kết quả logic → par conséquent."
+            }
+          }
+        },
+        {
+          "id": "w41d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "argument",
+            "prompt": {
+              "en": "Complete with four words: « C’est difficile. Il n’en ___ ___ ___ ___ c’est nécessaire. »",
+              "vi": "Hoàn thành bằng bốn từ: « C’est difficile. Il n’en ___ ___ ___ ___ c’est nécessaire. » (Nó khó. Dù sao thì nó vẫn cần thiết.)"
+            },
+            "accepted": [
+              "reste pas moins que"
+            ],
+            "explanation": {
+              "en": "il n’en reste pas moins que = the fact remains that.",
+              "vi": "il n’en reste pas moins que = dù sao thì vẫn."
+            },
+            "frame": "Il n’en ___ c’est nécessaire."
+          }
+        },
+        {
+          "id": "w41d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "argument",
+            "prompt": {
+              "en": "Put the five moves in order.",
+              "vi": "Sắp xếp năm bước theo thứ tự."
+            },
+            "tokens": [
+              "Cependant…",
+              "En somme…",
+              "D’une part…",
+              "D’ailleurs…",
+              "Il est vrai que…"
+            ],
+            "answer": [
+              "D’une part…",
+              "Il est vrai que…",
+              "Cependant…",
+              "D’ailleurs…",
+              "En somme…"
+            ],
+            "explanation": {
+              "en": "reasons → concession → counter → support → conclusion.",
+              "vi": "lý do → nhượng bộ → phản bác → bổ sung → kết luận."
+            }
+          }
+        },
+        {
+          "id": "w41d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "argument",
+            "prompt": {
+              "en": "Il n’en reste pas moins que mentir … une exception.",
+              "vi": "Il n’en reste pas moins que mentir … une exception. (Dù sao thì nói dối vẫn phải là ngoại lệ.)"
+            },
+            "options": [
+              "doive rester",
+              "doit rester",
+              "devoir rester"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Indicative: doit.",
+              "vi": "Thức trần thuật: doit."
+            }
+          }
+        },
+        {
+          "id": "w41d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "argument",
+            "prompt": {
+              "en": "Match each connector with its move.",
+              "vi": "Nối mỗi từ nối với bước của nó."
+            },
+            "pairs": [
+              [
+                "certes",
+                {
+                  "en": "concede",
+                  "vi": "nhượng bộ"
+                }
+              ],
+              [
+                "or",
+                {
+                  "en": "counter with a new fact",
+                  "vi": "phản bác bằng dữ kiện mới"
+                }
+              ],
+              [
+                "en outre",
+                {
+                  "en": "add",
+                  "vi": "bổ sung"
+                }
+              ],
+              [
+                "en somme",
+                {
+                  "en": "conclude",
+                  "vi": "kết luận"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Each move has careful connectors.",
+              "vi": "Mỗi bước có các từ nối trang trọng."
+            }
+          }
+        },
+        {
+          "id": "w41d04-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "argument",
+            "prompt": {
+              "en": "Which conclusion is nuanced, not absolute?",
+              "vi": "Kết luận nào có sắc thái, không tuyệt đối?"
+            },
+            "options": [
+              "En somme, il ne faut jamais mentir, jamais.",
+              "En somme, il faut toujours mentir pour être poli.",
+              "En somme, la vérité est la règle ; le pieux mensonge, une exception."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "A rule with an exception: that is nuance.",
+              "vi": "Một quy tắc với ngoại lệ: đó là sắc thái."
+            }
+          }
+        },
+        {
+          "id": "w41d04-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "argument",
+            "prompt": {
+              "en": "« Il est vrai que la vérité peut blesser. … on peut être franc sans blesser. » (counter)",
+              "vi": "« Il est vrai que la vérité peut blesser. … on peut être franc sans blesser. » (Đúng là sự thật có thể làm tổn thương. … người ta có thể thẳng thắn mà không làm tổn thương. (phản bác))"
+            },
+            "options": [
+              "Toutefois,",
+              "D’une part,",
+              "Par conséquent,"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "After a concession, counter: toutefois.",
+              "vi": "Sau khi nhượng bộ, phản bác: toutefois."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w41d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-five-moves"
+      ],
+      "title": {
+        "en": "Reading: a last Thursday video, and Bastien’s paragraph",
+        "vi": "Đọc: cuộc gọi video thứ năm cuối cùng, và đoạn văn của Bastien"
+      },
+      "steps": [
+        {
+          "id": "w41d04-r-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "« Tu la liras à Lyon »",
+            "vi": "« Cậu sẽ đọc nó ở Lyon »"
+          },
+          "context": {
+            "en": "Thursday 5 August, 13 h in Lyon — 18 h in Hanoi. Their last Thursday video before Linh flies back. Her suitcase is open behind her.",
+            "vi": "Thứ năm, ngày 5 tháng tám, 13 giờ ở Lyon — 18 giờ ở Hà Nội. Cuộc gọi video thứ năm cuối cùng trước khi Linh bay về. Chiếc vali để mở phía sau cô."
+          },
+          "lines": [
+            {
+              "sp": "Bastien",
+              "fr": "Alors, la dernière page de l’album ?",
+              "en": "So, the last page of the album?",
+              "vi": "Thế, trang cuối của cuốn album sao rồi?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Écrite ce matin, en français. Mais je ne te la lis pas : tu la liras à Lyon, avec les autres !",
+              "en": "Written this morning, in French. But I’m not reading it to you: you’ll read it in Lyon, with the others!",
+              "vi": "Viết xong sáng nay, bằng tiếng Pháp. Nhưng mình không đọc cho cậu đâu: cậu sẽ đọc nó ở Lyon, cùng mọi người!"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "D’accord. Alors écoute mon paragraphe pour le café philo de demain. Ma conclusion : « Donc, mentir, c’est parfois bien. »",
+              "en": "OK. Then listen to my paragraph for tomorrow’s philosophy café. My conclusion: “So lying is sometimes good.”",
+              "vi": "Được rồi. Vậy nghe đoạn văn của mình cho buổi cà phê triết học ngày mai nhé. Kết luận của mình: « Vậy nên, nói dối đôi khi là tốt. »"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Ta conclusion est trop simple. Tu as fait une concession ; maintenant, reviens à ton idée : « Il n’en reste pas moins que mentir doit rester une exception. »",
+              "en": "Your conclusion is too simple. You made a concession; now come back to your idea: “The fact remains that lying must remain an exception.”",
+              "vi": "Kết luận của cậu đơn giản quá. Cậu đã nhượng bộ; giờ hãy quay lại ý của mình: « Dù sao thì nói dối vẫn phải là ngoại lệ. »"
+            },
+            {
+              "sp": "Bastien",
+              "fr": "C’est beaucoup mieux. Merci, professeur !",
+              "en": "That’s much better. Thank you, teacher!",
+              "vi": "Hay hơn nhiều. Cảm ơn cô giáo!"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Attends, Grand-mère veut te dire quelque chose… Elle dit : « Bonjour, Bastien ! » Et, en vietnamien, que dimanche elle appelle ta grand-mère, comme d’habitude.",
+              "en": "Wait, Grandmother wants to tell you something… She says: “Bonjour, Bastien!” And, in Vietnamese, that on Sunday she’s calling your grandmother, as usual.",
+              "vi": "Chờ chút, Bà muốn nói với cậu điều gì đó… Bà nói: « Bonjour, Bastien! » Và, bằng tiếng Việt, rằng chủ nhật bà sẽ gọi cho bà cậu, như thường lệ."
+            }
+          ],
+          "glossary": [
+            [
+              "une concession",
+              {
+                "en": "a concession (in an argument)",
+                "vi": "sự nhượng bộ (trong lập luận)"
+              }
+            ],
+            [
+              "comme d’habitude",
+              {
+                "en": "as usual",
+                "vi": "như thường lệ"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w41d04-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "Bastien’s paragraph — « Faut-il toujours dire la vérité ? »",
+            "vi": "Đoạn văn của Bastien — « Có nên luôn nói thật không? »"
+          },
+          "words": 102,
+          "origin": "original",
+          "intro": {
+            "en": "Bastien’s final version, with Linh’s conclusion. He remembers the example from his philosophy class at the lycée.",
+            "vi": "Bản cuối của Bastien, với kết luận của Linh. Anh nhớ ví dụ từ giờ triết học ở trường trung học."
+          },
+          "paras": [
+            "D’une part, la vérité donne confiance ; d’autre part, {{un mensonge en appelle souvent un autre|a-appelle}}. Il est vrai que la vérité peut blesser. Pour le philosophe allemand Kant, on ne doit jamais mentir. En 1797, l’écrivain Benjamin Constant {{a critiqué|a-critiquer}} cette règle avec un exemple célèbre : un {{assassin|a-assassin}} vous demande où se cache votre ami. Faut-il lui dire la vérité ? Kant a répondu oui, la même année. Or, dire la vérité à l’assassin, c’est l’aider. Par conséquent, la règle n’est sans doute pas absolue. Il n’en reste pas moins que mentir doit rester une exception."
+          ],
+          "annotations": {
+            "a-critiquer": {
+              "fr": "critiquer",
+              "en": "to criticise",
+              "vi": "phê phán",
+              "note": null
+            },
+            "a-appelle": {
+              "fr": "un mensonge en appelle un autre",
+              "en": "one lie leads to another",
+              "vi": "lời nói dối này kéo theo lời nói dối khác",
+              "note": null
+            },
+            "a-assassin": {
+              "fr": "un assassin",
+              "en": "a murderer",
+              "vi": "kẻ sát nhân",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w41d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "argument",
+            "prompt": {
+              "en": "What does Linh change in Bastien’s paragraph?",
+              "vi": "Linh thay đổi gì trong đoạn văn của Bastien?"
+            },
+            "options": [
+              "His conclusion: from « lying is sometimes good » to « lying must remain an exception »",
+              "His first sentence",
+              "Nothing"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "After the concession, come back to the main idea: il n’en reste pas moins que…",
+              "vi": "Sau khi nhượng bộ, quay lại ý chính: il n’en reste pas moins que…"
+            },
+            "optionsVi": [
+              "Kết luận: từ « nói dối đôi khi là tốt » thành « nói dối vẫn phải là ngoại lệ »",
+              "Câu đầu tiên",
+              "Không gì cả"
+            ]
+          }
+        },
+        {
+          "id": "w41d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "In Constant’s example (1797), who asks the question?",
+              "vi": "Trong ví dụ của Constant (1797), ai đặt câu hỏi?"
+            },
+            "options": [
+              "A teacher",
+              "A murderer looking for your friend",
+              "Your grandmother"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "un assassin vous demande où se cache votre ami.",
+              "vi": "một kẻ sát nhân hỏi bạn của bạn trốn ở đâu."
+            },
+            "optionsVi": [
+              "Một giáo viên",
+              "Một kẻ sát nhân đang tìm bạn của bạn",
+              "Bà của bạn"
+            ]
+          }
+        },
+        {
+          "id": "w41d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "What was Kant’s answer?",
+              "vi": "Câu trả lời của Kant là gì?"
+            },
+            "options": [
+              "You may lie to save a friend",
+              "It depends on the friend",
+              "You must never lie, even then"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "pour lui, on ne doit jamais mentir.",
+              "vi": "với ông, không bao giờ được nói dối."
+            },
+            "optionsVi": [
+              "Được nói dối để cứu bạn",
+              "Còn tùy người bạn",
+              "Không bao giờ được nói dối, kể cả khi đó"
+            ]
+          }
+        },
+        {
+          "id": "w41d04-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "argument",
+            "prompt": {
+              "en": "Which sentence is the concession in the paragraph?",
+              "vi": "Câu nào là câu nhượng bộ trong đoạn văn?"
+            },
+            "options": [
+              "Il est vrai que la vérité peut blesser.",
+              "D’une part, la vérité donne confiance.",
+              "Par conséquent, la règle n’est sans doute pas absolue."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "il est vrai que: he accepts the objection before answering it.",
+              "vi": "il est vrai que: anh chấp nhận ý phản bác trước khi trả lời nó."
+            }
+          }
+        },
+        {
+          "id": "w41d04-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "nuance",
+            "prompt": {
+              "en": "What will Linh’s grandmother do on Sunday?",
+              "vi": "Chủ nhật, bà của Linh sẽ làm gì?"
+            },
+            "options": [
+              "Fly to Lyon",
+              "Call Bastien’s grandmother, as usual",
+              "Read the album"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "dimanche elle appelle ta grand-mère, comme d’habitude.",
+              "vi": "chủ nhật bà sẽ gọi cho bà cậu, như thường lệ."
+            },
+            "optionsVi": [
+              "Bay sang Lyon",
+              "Gọi cho bà của Bastien, như thường lệ",
+              "Đọc cuốn album"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w41d04-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-essay-truth",
+        "o-five-moves"
+      ],
+      "title": {
+        "en": "Writing: « Faut-il toujours dire la vérité ? » in three paragraphs",
+        "vi": "Viết: « Có nên luôn nói thật không? » trong ba đoạn"
+      },
+      "steps": [
+        {
+          "id": "w41d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan before you write",
+            "vi": "Lập dàn ý trước khi viết"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Paragraph",
+                  "vi": "Đoạn"
+                },
+                {
+                  "en": "Content",
+                  "vi": "Nội dung"
+                },
+                {
+                  "en": "Tools",
+                  "vi": "Công cụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "1. Your reasons",
+                    "vi": "1. Lý do của bạn"
+                  },
+                  {
+                    "en": "two reasons for your position",
+                    "vi": "hai lý do cho quan điểm của bạn"
+                  },
+                  "d’une part… d’autre part"
+                ],
+                [
+                  {
+                    "en": "2. The objection and your answer",
+                    "vi": "2. Ý phản bác và câu trả lời"
+                  },
+                  {
+                    "en": "the best objection, then your counter",
+                    "vi": "ý phản bác mạnh nhất, rồi phản bác lại"
+                  },
+                  "il est vrai que · certes · cependant · toutefois · or · d’ailleurs"
+                ],
+                [
+                  {
+                    "en": "3. Conclusion",
+                    "vi": "3. Kết luận"
+                  },
+                  {
+                    "en": "a nuanced position",
+                    "vi": "một quan điểm có sắc thái"
+                  },
+                  "en somme · par conséquent · il n’en reste pas moins que"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w41d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write your answer to « Faut-il toujours dire la vérité ? » (150–190 words) in three paragraphs, following the plan. Use d’une part… d’autre part, one concession (il est vrai que or certes), one careful counter (cependant, toutefois, néanmoins or or), and conclude with en somme, par conséquent or il n’en reste pas moins que.",
+            "vi": "Viết câu trả lời cho « Có nên luôn nói thật không? » (150–190 từ) trong ba đoạn, theo dàn ý. Dùng d’une part… d’autre part, một câu nhượng bộ (il est vrai que hoặc certes), một phản bác trang trọng (cependant, toutefois, néanmoins hoặc or), và kết luận với en somme, par conséquent hoặc il n’en reste pas moins que."
+          },
+          "model": "À mon avis, il faut dire la vérité, mais pas à n’importe quel prix. D’une part, la vérité donne confiance : un ami qui ment une fois, on le croit moins ensuite. D’autre part, un mensonge en appelle souvent un autre, et il faut se souvenir de tout !\n\nIl est vrai que la vérité peut blesser. Si ma grand-mère me prépare un plat que je n’aime pas, je ne vais pas lui dire qu’il est mauvais : ce pieux mensonge ne cache rien de grave. Cependant, tous les mensonges ne sont pas pieux. Quand on cache un problème important à un ami, il ne peut pas le résoudre. D’ailleurs, il l’apprendra probablement un jour, et il sera déçu.\n\nEn somme, être franc, ce n’est pas blesser : on peut choisir ses mots et le bon moment. Il n’en reste pas moins que mentir doit rester une exception, et la vérité, la règle.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])d[’']une part(?![a-zà-ÿœ])[\\s\\S]*d[’']autre part",
+              "label": {
+                "en": "d’une part… d’autre part",
+                "vi": "d’une part… d’autre part"
+              },
+              "miss": {
+                "en": "Give two reasons with d’une part… d’autre part.",
+                "vi": "Nêu hai lý do với d’une part… d’autre part."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(il est vrai qu|certes(?![a-zà-ÿœ]))",
+              "label": {
+                "en": "A concession.",
+                "vi": "Một câu nhượng bộ."
+              },
+              "miss": {
+                "en": "Concede the objection: il est vrai que… / certes…",
+                "vi": "Thừa nhận ý phản bác: il est vrai que… / certes…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(cependant|toutefois|néanmoins|or,)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A careful counter.",
+                "vi": "Một phản bác trang trọng."
+              },
+              "miss": {
+                "en": "Counter with cependant, toutefois, néanmoins or « Or, ».",
+                "vi": "Phản bác với cependant, toutefois, néanmoins hoặc « Or, »."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(en somme|par conséquent|il n[’']en reste pas moins)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A careful conclusion.",
+                "vi": "Một kết luận trang trọng."
+              },
+              "miss": {
+                "en": "Conclude with en somme, par conséquent or il n’en reste pas moins que.",
+                "vi": "Kết luận với en somme, par conséquent hoặc il n’en reste pas moins que."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Three paragraphs, one job each.",
+              "vi": "Ba đoạn, mỗi đoạn một chức năng."
+            },
+            {
+              "en": "The objection is accepted before it is answered.",
+              "vi": "Ý phản bác được thừa nhận trước khi được trả lời."
+            },
+            {
+              "en": "No absolute without nuance in the conclusion.",
+              "vi": "Không có khẳng định tuyệt đối thiếu sắc thái trong kết luận."
+            },
+            {
+              "en": "150–190 words.",
+              "vi": "150–190 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w41d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 9
+      },
+      "outcomes": [
+        "o-five-moves"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w41d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "argument",
+            "prompt": {
+              "en": "Which connector concludes?",
+              "vi": "Từ nối nào dùng để kết luận?"
+            },
+            "options": [
+              "d’autre part",
+              "en somme",
+              "certes"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "en somme = in short.",
+              "vi": "en somme = tóm lại."
+            }
+          }
+        },
+        {
+          "id": "w41d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "nuance",
+            "prompt": {
+              "en": "Review from day 3: « Kant a … raison sur un point. » (probably)",
+              "vi": "Ôn ngày 3: « Kant a … raison sur un point. » (có lẽ)"
+            },
+            "options": [
+              "sans doute",
+              "sans aucun doute",
+              "à tort"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "sans doute = probably.",
+              "vi": "sans doute = có lẽ."
+            }
+          }
+        },
+        {
+          "id": "w41d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "nuance",
+            "prompt": {
+              "en": "Review from day 2: « Je suis … d’accord avec Bastien. » (partly)",
+              "vi": "Ôn ngày 2: « Je suis … d’accord avec Bastien. » (một phần)"
+            },
+            "options": [
+              "pas du tout",
+              "tout à fait",
+              "en partie"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "en partie = partly.",
+              "vi": "en partie = một phần."
+            }
+          }
+        },
+        {
+          "id": "w41d04-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Complete: « Pour Kant, on ne doit ___ mentir. » (never)",
+              "vi": "Hoàn thành: « Pour Kant, on ne doit ___ mentir. » (không bao giờ)"
+            },
+            "accepted": [
+              "jamais"
+            ],
+            "explanation": {
+              "en": "ne… jamais: for Kant, the rule has no exception.",
+              "vi": "ne… jamais: với Kant, quy tắc không có ngoại lệ."
+            },
+            "frame": "Pour Kant, on ne doit ___ mentir."
+          }
+        },
+        {
+          "id": "w41d04-c5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Il n’en reste pas moins que mentir doit rester une exception."
+            ],
+            "explanation": {
+              "en": "il n’en reste [il nɑ̃ ʁɛst]; exception [ɛk.sɛp.sjɔ̃].",
+              "vi": "il n’en reste [il nɑ̃ ʁɛst]; exception [ɛk.sɛp.sjɔ̃]."
+            },
+            "audio": "Il n’en reste pas moins que mentir doit rester une exception.",
+            "dictation": true
+          }
+        }
+      ]
+    }
+  ]
+}
