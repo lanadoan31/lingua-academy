@@ -1,0 +1,912 @@
+{
+  "id": "fr-b1-w28-d04",
+  "language": "fr",
+  "level": "b1",
+  "week": 28,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "grâce à + il → lui covered as a mistakes row; du/des contractions stated. The accepted answer for the à-gap reduced to à alone (no bare a). The 9 h 15 train echoes Linh's January ticket (week 12/14 canon); the one-day stay follows from the June exams. Answer positions rebalanced from 70%."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Because of, thanks to: causes and consequences",
+    "vi": "Tại vì, nhờ có: nguyên nhân và hệ quả"
+  },
+  "prerequisites": [
+    "fr-b1-w28-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-cause-tools",
+      "en": "Express causes (parce que, grâce à, à cause de) and consequences (donc, alors, c’est pourquoi).",
+      "vi": "Diễn đạt nguyên nhân (parce que, grâce à, à cause de) và hệ quả (donc, alors, c’est pourquoi)."
+    },
+    {
+      "id": "o-plan-dream-text",
+      "en": "Write about a project twice: the real plan (si + présent → futur) and the dream version (si + imparfait → conditionnel).",
+      "vi": "Viết về một dự định theo hai cách: kế hoạch thật (si + présent → futur) và phiên bản giấc mơ (si + imparfait → conditionnel)."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-grace-a",
+      "fr": "grâce à",
+      "pos": "phrase",
+      "ipa": "ɡʁɑs a",
+      "en": "thanks to",
+      "vi": "nhờ có",
+      "ex": {
+        "fr": "Grâce à ma grand-mère, le voyage est confirmé.",
+        "en": "Thanks to my grandmother, the trip is confirmed.",
+        "vi": "Nhờ có bà, chuyến đi đã được xác nhận."
+      },
+      "note": {
+        "en": "A positive cause: you could thank the noun after it.",
+        "vi": "Nguyên nhân tích cực: bạn có thể cảm ơn danh từ đứng sau nó."
+      }
+    },
+    {
+      "id": "v-cause",
+      "fr": "cause",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "causes",
+      "ipa": "koz",
+      "en": "cause",
+      "vi": "nguyên nhân",
+      "ex": {
+        "fr": "Quelle est la cause du retard ?",
+        "en": "What is the cause of the delay?",
+        "vi": "Nguyên nhân của sự chậm trễ là gì?"
+      },
+      "note": {
+        "en": "à cause de = because of — for negative causes.",
+        "vi": "à cause de = tại vì — cho nguyên nhân tiêu cực."
+      }
+    },
+    {
+      "id": "v-consequence",
+      "fr": "conséquence",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "conséquences",
+      "ipa": "kɔ̃.se.kɑ̃s",
+      "en": "consequence",
+      "vi": "hệ quả",
+      "ex": {
+        "fr": "Pas de train ? Conséquence : pas de voyage.",
+        "en": "No train? Consequence: no trip.",
+        "vi": "Không có tàu? Hệ quả: không có chuyến đi."
+      },
+      "note": {
+        "en": "donc and alors (week 23) introduce consequences.",
+        "vi": "donc và alors (tuần 23) dẫn vào hệ quả."
+      }
+    },
+    {
+      "id": "v-positif",
+      "fr": "positif / positive",
+      "pos": "adjective",
+      "ipa": "po.zi.tif",
+      "en": "positive",
+      "vi": "tích cực",
+      "ex": {
+        "fr": "Une conséquence positive : nous parlons mieux.",
+        "en": "A positive consequence: we speak better.",
+        "vi": "Một hệ quả tích cực: chúng ta nói giỏi hơn."
+      },
+      "note": {
+        "en": "Feminine positive [po.zi.tiv], like sportif / sportive.",
+        "vi": "Giống cái positive [po.zi.tiv], như sportif / sportive."
+      }
+    },
+    {
+      "id": "v-negatif",
+      "fr": "négatif / négative",
+      "pos": "adjective",
+      "ipa": "ne.ɡa.tif",
+      "en": "negative",
+      "vi": "tiêu cực",
+      "ex": {
+        "fr": "Le loyer est cher : c’est le côté négatif.",
+        "en": "The rent is expensive: that is the negative side.",
+        "vi": "Tiền thuê nhà đắt: đó là mặt tiêu cực."
+      },
+      "note": null
+    },
+    {
+      "id": "v-confirmer",
+      "fr": "confirmer",
+      "pos": "verb",
+      "ipa": "kɔ̃.fiʁ.me",
+      "en": "to confirm",
+      "vi": "xác nhận",
+      "ex": {
+        "fr": "Bastien confirme : le 26 juin, nous irons à Grenoble !",
+        "en": "Bastien confirms: on 26 June we are going to Grenoble!",
+        "vi": "Bastien xác nhận: ngày 26 tháng sáu, chúng ta sẽ đi Grenoble!"
+      },
+      "note": {
+        "en": "C’est confirmé ! = it’s official.",
+        "vi": "C’est confirmé ! = chính thức rồi."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w28d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-cause-tools"
+      ],
+      "title": {
+        "en": "New words: why and so",
+        "vi": "Từ mới: vì sao và cho nên"
+      },
+      "words": [
+        "v-grace-a",
+        "v-cause",
+        "v-consequence",
+        "v-positif",
+        "v-negatif",
+        "v-confirmer"
+      ],
+      "steps": [
+        {
+          "id": "w28d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "connectors",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "grâce à",
+                {
+                  "en": "thanks to",
+                  "vi": "nhờ có"
+                }
+              ],
+              [
+                "la cause",
+                {
+                  "en": "the cause",
+                  "vi": "nguyên nhân"
+                }
+              ],
+              [
+                "la conséquence",
+                {
+                  "en": "the consequence",
+                  "vi": "hệ quả"
+                }
+              ],
+              [
+                "positif",
+                {
+                  "en": "positive",
+                  "vi": "tích cực"
+                }
+              ],
+              [
+                "négatif",
+                {
+                  "en": "negative",
+                  "vi": "tiêu cực"
+                }
+              ],
+              [
+                "confirmer",
+                {
+                  "en": "to confirm",
+                  "vi": "xác nhận"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w28d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "connectors",
+            "prompt": {
+              "en": "Le voyage est sûr maintenant : Bastien l’a…",
+              "vi": "Chuyến đi giờ đã chắc chắn: Bastien đã… nó."
+            },
+            "options": [
+              "confirmé",
+              "compté",
+              "risqué"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "confirmer — c’est confirmé !",
+              "vi": "confirmer — c’est confirmé !"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w28d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 13,
+        "60": 17
+      },
+      "outcomes": [
+        "o-cause-tools"
+      ],
+      "title": {
+        "en": "Grammar: the why-and-so toolbox",
+        "vi": "Ngữ pháp: hộp công cụ vì-sao-cho-nên"
+      },
+      "grammarTopic": {
+        "id": "g-cause-consequence",
+        "level": "b1",
+        "title": {
+          "en": "Cause and consequence: grâce à, à cause de, donc",
+          "vi": "Nguyên nhân và hệ quả: grâce à, à cause de, donc"
+        }
+      },
+      "steps": [
+        {
+          "id": "w28d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Four causes, three consequences",
+            "vi": "Bốn nguyên nhân, ba hệ quả"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Tool",
+                  "vi": "Công cụ"
+                },
+                {
+                  "en": "Takes",
+                  "vi": "Đi với"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  "parce que / car (week 23)",
+                  {
+                    "en": "a sentence",
+                    "vi": "một mệnh đề"
+                  },
+                  "Je révise parce que l’examen arrive."
+                ],
+                [
+                  {
+                    "en": "grâce à — positive cause",
+                    "vi": "grâce à — nguyên nhân tích cực"
+                  },
+                  {
+                    "en": "a noun or name",
+                    "vi": "một danh từ hoặc tên"
+                  },
+                  "Grâce à mes amis, je parle mieux."
+                ],
+                [
+                  {
+                    "en": "à cause de — negative cause",
+                    "vi": "à cause de — nguyên nhân tiêu cực"
+                  },
+                  {
+                    "en": "a noun or name",
+                    "vi": "một danh từ hoặc tên"
+                  },
+                  "À cause de la pluie, le match est annulé."
+                ],
+                [
+                  {
+                    "en": "si — condition as cause",
+                    "vi": "si — điều kiện như nguyên nhân"
+                  },
+                  {
+                    "en": "présent or imparfait",
+                    "vi": "présent hoặc imparfait"
+                  },
+                  "Si tu viens, la fête sera plus belle."
+                ],
+                [
+                  "donc · alors · c’est pourquoi",
+                  {
+                    "en": "introduce the consequence",
+                    "vi": "dẫn vào hệ quả"
+                  },
+                  "Il pleut, donc nous restons chez Léa."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "grâce à and à cause de carry feelings: grâce au soleil (merci, le soleil !) but à cause de la pluie (pas merci). Both take de + le = du and de + les = des: à cause du bruit, grâce aux amis.",
+                "vi": "grâce à và à cause de mang cảm xúc: grâce au soleil (cảm ơn mặt trời!) nhưng à cause de la pluie (không cảm ơn đâu). Cả hai đều có de + le = du và de + les = des: à cause du bruit, grâce aux amis."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Grâce à la pluie, le pique-nique est annulé.",
+                  "À cause de la pluie, le pique-nique est annulé.",
+                  {
+                    "en": "Negative result → à cause de.",
+                    "vi": "Kết quả tiêu cực → à cause de."
+                  }
+                ],
+                [
+                  "À cause de Mme Dubois, je parle bien français.",
+                  "Grâce à Mme Dubois, je parle bien français.",
+                  {
+                    "en": "Positive result → grâce à — say thank you!",
+                    "vi": "Kết quả tích cực → grâce à — hãy nói cảm ơn!"
+                  }
+                ],
+                [
+                  "Grâce à il, tout va bien.",
+                  "Grâce à lui, tout va bien.",
+                  {
+                    "en": "After à: lui / elle, never il.",
+                    "vi": "Sau à: lui / elle, không bao giờ là il."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w28d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "connectors",
+            "prompt": {
+              "en": "… mes amis, mon français fait des progrès.",
+              "vi": "… mes amis, mon français fait des progrès."
+            },
+            "options": [
+              "Grâce à",
+              "À cause de",
+              "Sinon"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A positive cause → grâce à.",
+              "vi": "Nguyên nhân tích cực → grâce à."
+            }
+          }
+        },
+        {
+          "id": "w28d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "connectors",
+            "prompt": {
+              "en": "… du bruit, je dors mal.",
+              "vi": "… du bruit, je dors mal."
+            },
+            "options": [
+              "À cause",
+              "Grâce",
+              "Parce"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Negative → à cause du bruit.",
+              "vi": "Tiêu cực → à cause du bruit."
+            }
+          }
+        },
+        {
+          "id": "w28d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "connectors",
+            "prompt": {
+              "en": "Complete: Il pleut, ___ nous resterons chez Léa. (consequence, one word)",
+              "vi": "Hoàn thành: Il pleut, ___ nous resterons chez Léa. (hệ quả, một từ)"
+            },
+            "accepted": [
+              "donc",
+              "alors"
+            ],
+            "explanation": {
+              "en": "donc / alors introduce the consequence.",
+              "vi": "donc / alors dẫn vào hệ quả."
+            },
+            "frame": "Il pleut, ___ nous resterons chez Léa."
+          }
+        },
+        {
+          "id": "w28d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "connectors",
+            "prompt": {
+              "en": "Choisissez la phrase correcte :",
+              "vi": "Chọn câu đúng:"
+            },
+            "options": [
+              "Grâce à il, le voyage est confirmé.",
+              "Grâce à lui, le voyage est confirmé.",
+              "Grâce il, le voyage est confirmé."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "grâce à + lui / elle / eux.",
+              "vi": "grâce à + lui / elle / eux."
+            }
+          }
+        },
+        {
+          "id": "w28d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "connectors",
+            "prompt": {
+              "en": "Put the words in order: “Because of the exams, we will stay one day.”",
+              "vi": "Sắp xếp các từ: “Vì kỳ thi, chúng ta sẽ ở lại một ngày.”"
+            },
+            "tokens": [
+              "examens,",
+              "À",
+              "resterons",
+              "cause",
+              "un",
+              "des",
+              "nous",
+              "jour"
+            ],
+            "answer": [
+              "À",
+              "cause",
+              "des",
+              "examens,",
+              "nous",
+              "resterons",
+              "un",
+              "jour"
+            ],
+            "explanation": {
+              "en": "à cause de + les = à cause des.",
+              "vi": "à cause de + les = à cause des."
+            }
+          }
+        },
+        {
+          "id": "w28d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "Cause en si : « Si Hoa réussit son examen, elle … peut-être à Lyon. » (venir, réel)",
+              "vi": "Nguyên nhân bằng si: « Si Hoa réussit son examen, elle … peut-être à Lyon. » (venir, thật)"
+            },
+            "options": [
+              "venait",
+              "viendrait",
+              "viendra"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Real machine: si + présent → futur (viendra).",
+              "vi": "Cỗ máy thật: si + présent → futur (viendra)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w28d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-cause-tools"
+      ],
+      "title": {
+        "en": "Reading: it’s confirmed!",
+        "vi": "Đọc: chính thức rồi!"
+      },
+      "steps": [
+        {
+          "id": "w28d04-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "Le message de Bastien au groupe (jeudi 6 mai)",
+            "vi": "Tin nhắn của Bastien gửi cả nhóm (thứ năm, 6 tháng năm)"
+          },
+          "words": 98,
+          "origin": "original",
+          "intro": {
+            "en": "Thursday evening, after the exchange: Bastien has news — full of causes and consequences.",
+            "vi": "Tối thứ năm, sau buổi trao đổi: Bastien có tin mới — đầy nguyên nhân và hệ quả."
+          },
+          "paras": [
+            "Mes amis, grande nouvelle du jeudi soir : c’est confirmé !",
+            "Grâce à ma grand-mère — et à son grand cœur — le voyage à Grenoble est officiel : samedi 26 juin. Si tout va bien, nous prendrons le train de 9 h 15, comme Linh en janvier.",
+            "À cause des examens, nous resterons un seul jour — mais quel jour ! Le téléphérique de la Bastille, la vieille ville, et le grand phở de ma grand-mère. Conséquence : personne ne fait la cuisine le 26 juin.",
+            "Donc, réservez votre samedi — et merci de répondre avant dimanche !",
+            "Bastien (à l’heure, pour une fois, dans le train de 9 h 15)"
+          ],
+          "annotations": {
+            "a-coeur": {
+              "fr": "le cœur",
+              "en": "the heart (you met it in Mei’s story, week 26)",
+              "vi": "trái tim (bạn đã gặp trong truyện của Mei, tuần 26)",
+              "note": null
+            },
+            "a-telepherique": {
+              "fr": "le téléphérique",
+              "en": "the cable car (Linh rode it in January, week 14)",
+              "vi": "cáp treo (Linh đã đi hồi tháng một, tuần 14)",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w28d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "connectors",
+            "prompt": {
+              "en": "Thanks to whom is the trip confirmed?",
+              "vi": "Nhờ ai mà chuyến đi được xác nhận?"
+            },
+            "options": [
+              "Mme Dubois",
+              "Bastien’s grandmother",
+              "The SNCF"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Grâce à ma grand-mère — et à son grand cœur.",
+              "vi": "Grâce à ma grand-mère — et à son grand cœur."
+            },
+            "optionsVi": [
+              "Cô Dubois",
+              "Bà của Bastien",
+              "Hãng tàu SNCF"
+            ]
+          }
+        },
+        {
+          "id": "w28d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "connectors",
+            "prompt": {
+              "en": "Why will they stay only one day?",
+              "vi": "Vì sao họ chỉ ở lại một ngày?"
+            },
+            "options": [
+              "Because of the exams",
+              "Thanks to the train",
+              "Because of the phở"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "À cause des examens — a negative cause.",
+              "vi": "À cause des examens — nguyên nhân tiêu cực."
+            },
+            "optionsVi": [
+              "Vì kỳ thi",
+              "Nhờ chuyến tàu",
+              "Vì món phở"
+            ]
+          }
+        },
+        {
+          "id": "w28d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "connectors",
+            "prompt": {
+              "en": "« Conséquence : personne ne fait la cuisine le 26 juin. » — why?",
+              "vi": "« Conséquence : personne ne fait la cuisine le 26 juin. » — vì sao?"
+            },
+            "options": [
+              "The kitchen is closed",
+              "They will eat on the train",
+              "The grandmother’s big phở feeds everyone"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "le grand phở de ma grand-mère — the happy consequence.",
+              "vi": "nồi phở lớn của bà — hệ quả hạnh phúc."
+            },
+            "optionsVi": [
+              "Bếp đóng cửa",
+              "Họ sẽ ăn trên tàu",
+              "Nồi phở lớn của bà đủ cho tất cả"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w28d04-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 12,
+        "60": 17
+      },
+      "outcomes": [
+        "o-plan-dream-text"
+      ],
+      "title": {
+        "en": "Writing: your project, real and dreamed",
+        "vi": "Viết: dự định của bạn, bản thật và bản mơ"
+      },
+      "steps": [
+        {
+          "id": "w28d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan your text",
+            "vi": "Lập dàn ý"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Step",
+                  "vi": "Bước"
+                },
+                {
+                  "en": "Language",
+                  "vi": "Ngôn ngữ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "1. Your project",
+                    "vi": "1. Dự định của bạn"
+                  },
+                  "Mon projet, c’est…"
+                ],
+                [
+                  {
+                    "en": "2. The real plan",
+                    "vi": "2. Kế hoạch thật"
+                  },
+                  "Si + présent, … futur. Grâce à…"
+                ],
+                [
+                  {
+                    "en": "3. One difficulty",
+                    "vi": "3. Một khó khăn"
+                  },
+                  "À cause de…, donc…"
+                ],
+                [
+                  {
+                    "en": "4. The dream version",
+                    "vi": "4. Phiên bản giấc mơ"
+                  },
+                  "Et si + imparfait, … conditionnel !"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w28d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write about one project of yours (60–80 words): the real plan with si + présent → futur and one grâce à; one difficulty with à cause de; then the dream version with si + imparfait → conditionnel.",
+            "vi": "Viết về một dự định của bạn (60–80 từ): kế hoạch thật với si + présent → futur và một grâce à; một khó khăn với à cause de; rồi phiên bản giấc mơ với si + imparfait → conditionnel."
+          },
+          "model": "Mon projet, c’est l’examen de juin. Si je continue comme ça, je passerai l’examen sans peur : grâce à Mme Dubois et à mes amis, je parle un peu mieux chaque semaine. À cause de mon travail, je n’ai pas beaucoup de temps le soir, donc je révise le matin, avec un café. Et si j’avais une année libre ? J’habiterais un mois à Lyon, un mois à Hanoï — et je lirais tous les livres de la médiathèque !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])grâce (à|au|aux)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A positive cause with grâce à.",
+                "vi": "Đã có nguyên nhân tích cực với grâce à."
+              },
+              "miss": {
+                "en": "Thank someone: grâce à…",
+                "vi": "Cảm ơn ai đó: grâce à…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])à cause (de|du|des|d’)",
+              "label": {
+                "en": "A difficulty with à cause de.",
+                "vi": "Đã có khó khăn với à cause de."
+              },
+              "miss": {
+                "en": "Name the difficulty: à cause de…",
+                "vi": "Nêu khó khăn: à cause de…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])[a-zà-ÿœ]+r(ai|as|a|ons|ont)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A real result in the futur.",
+                "vi": "Đã có kết quả thật ở futur."
+              },
+              "miss": {
+                "en": "The real plan: si je continue, je passerai…",
+                "vi": "Kế hoạch thật: si je continue, je passerai…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])[a-zà-ÿœ]+r(ais|ait|ions|aient)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A dreamed result in the conditionnel.",
+                "vi": "Đã có kết quả mơ ở conditionnel."
+              },
+              "miss": {
+                "en": "The dream: si j’avais…, j’habiterais…",
+                "vi": "Giấc mơ: si j’avais…, j’habiterais…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Real machine first, dream machine last.",
+              "vi": "Cỗ máy thật trước, cỗ máy mơ sau."
+            },
+            {
+              "en": "One grâce à, one à cause de.",
+              "vi": "Một grâce à, một à cause de."
+            },
+            {
+              "en": "60 to 80 words.",
+              "vi": "Từ 60 đến 80 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w28d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-cause-tools"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w28d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "connectors",
+            "prompt": {
+              "en": "… au muguet de Bastien, la semaine a bien commencé !",
+              "vi": "… au muguet de Bastien, la semaine a bien commencé !"
+            },
+            "options": [
+              "À cause",
+              "Grâce",
+              "Selon"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Positive → grâce au muguet.",
+              "vi": "Tích cực → grâce au muguet."
+            }
+          }
+        },
+        {
+          "id": "w28d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "connectors",
+            "prompt": {
+              "en": "Complete: ___ cause du loyer, Omar reste prudent. (one word)",
+              "vi": "Hoàn thành: ___ cause du loyer, Omar reste prudent. (một từ)"
+            },
+            "accepted": [
+              "à"
+            ],
+            "explanation": {
+              "en": "à cause du loyer.",
+              "vi": "à cause du loyer."
+            },
+            "frame": "___ cause du loyer, Omar reste prudent."
+          }
+        },
+        {
+          "id": "w28d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "Review from day 1: Si nous avions un jardin, nous … un grand pique-nique. (faire)",
+              "vi": "Ôn ngày 1: Si nous avions un jardin, nous … un grand pique-nique. (faire)"
+            },
+            "options": [
+              "ferons",
+              "ferions",
+              "faisions"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Imagined machine: avions → ferions.",
+              "vi": "Cỗ máy tưởng tượng: avions → ferions."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

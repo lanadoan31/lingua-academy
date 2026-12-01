@@ -109,6 +109,7 @@ module.exports = {
     connectors: L('Linking words', 'Từ nối'),
     conversation: L('Managing a conversation', 'Điều khiển cuộc trò chuyện'),
     conditionnel: L('The conditional (conditionnel)', 'Thức điều kiện (conditionnel)'),
+    'si-clauses': L('Si clauses (conditions)', 'Câu điều kiện với si'),
   },
   pos: {
     determiner: L('determiner', 'từ hạn định'), verb: L('verb', 'động từ'), pronoun: L('pronoun', 'đại từ'),

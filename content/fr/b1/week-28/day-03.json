@@ -1,0 +1,908 @@
+{
+  "id": "fr-b1-w28-d03",
+  "language": "fr",
+  "level": "b1",
+  "week": 28,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "découverte and spectateurs (untaught) replaced; refuser kept out of day 3 (it is taught day 5) by using je dirais non. Scoring and profiles are internally consistent (a=3…c=1; 7–9 / 5–6 / 3–4 covers all results of three questions). The week-19 callback (Linh refused the 6:30 train) matches her file. Answer positions rebalanced from 57%."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Careful or adventurous? Reading the quiz",
+    "vi": "Thận trọng hay ưa phiêu lưu? Đọc bài trắc nghiệm"
+  },
+  "prerequisites": [
+    "fr-b1-w28-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-read-quiz",
+      "en": "Read a magazine quiz built on si questions and conditional answers, and follow its scoring.",
+      "vi": "Đọc một bài trắc nghiệm tạp chí xây trên câu hỏi si và câu trả lời ở conditionnel, và hiểu cách tính điểm."
+    },
+    {
+      "id": "o-apply-profiles",
+      "en": "Match answers and people to the right profile (selon le test…).",
+      "vi": "Nối câu trả lời và con người với đúng hồ sơ tính cách (selon le test…)."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-caractere",
+      "fr": "caractère",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "caractères",
+      "ipa": "ka.ʁak.tɛʁ",
+      "en": "character, personality",
+      "vi": "tính cách",
+      "ex": {
+        "fr": "Chaque réponse montre un peu de votre caractère.",
+        "en": "Each answer shows a little of your character.",
+        "vi": "Mỗi câu trả lời cho thấy một chút tính cách của bạn."
+      },
+      "note": {
+        "en": "avoir bon caractère = to be easy-going.",
+        "vi": "avoir bon caractère = dễ tính."
+      }
+    },
+    {
+      "id": "v-aventurier",
+      "fr": "aventurier / aventurière",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "aventuriers",
+      "ipa": "a.vɑ̃.ty.ʁje",
+      "en": "adventurer",
+      "vi": "người ưa phiêu lưu",
+      "ex": {
+        "fr": "Une aventurière dirait oui tout de suite.",
+        "en": "An adventurer would say yes at once.",
+        "vi": "Một người ưa phiêu lưu sẽ nói có ngay lập tức."
+      },
+      "note": {
+        "en": "From l’aventure (week 27).",
+        "vi": "Từ l’aventure (tuần 27)."
+      }
+    },
+    {
+      "id": "v-curieux",
+      "fr": "curieux / curieuse",
+      "pos": "adjective",
+      "ipa": "ky.ʁjø",
+      "en": "curious",
+      "vi": "tò mò, ham tìm hiểu",
+      "ex": {
+        "fr": "Prudent mais curieux : le meilleur des caractères ?",
+        "en": "Careful but curious: the best of characters?",
+        "vi": "Thận trọng nhưng tò mò: tính cách tuyệt nhất chăng?"
+      },
+      "note": {
+        "en": "Feminine curieuse [ky.ʁjøz], like sérieux / sérieuse.",
+        "vi": "Giống cái curieuse [ky.ʁjøz], như sérieux / sérieuse."
+      }
+    },
+    {
+      "id": "v-risque",
+      "fr": "risque",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "risques",
+      "ipa": "ʁisk",
+      "en": "risk",
+      "vi": "rủi ro",
+      "ex": {
+        "fr": "Sans petit risque, pas de grande histoire.",
+        "en": "No small risk, no great story.",
+        "vi": "Không có chút rủi ro thì chẳng có câu chuyện lớn nào."
+      },
+      "note": null
+    },
+    {
+      "id": "v-risquer",
+      "fr": "risquer",
+      "pos": "verb",
+      "ipa": "ʁis.ke",
+      "en": "to risk",
+      "vi": "liều, mạo hiểm",
+      "ex": {
+        "fr": "Pourquoi risquer un bon dîner ? — Pour l’aventure !",
+        "en": "Why risk a good dinner? — For the adventure!",
+        "vi": "Sao lại liều một bữa tối ngon? — Vì sự phiêu lưu!"
+      },
+      "note": {
+        "en": "risquer de + infinitive = to risk doing.",
+        "vi": "risquer de + nguyên mẫu = có nguy cơ làm gì."
+      }
+    },
+    {
+      "id": "v-securite",
+      "fr": "sécurité",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "sécurités",
+      "ipa": "se.ky.ʁi.te",
+      "en": "safety, security",
+      "vi": "sự an toàn",
+      "ex": {
+        "fr": "Vous préférez la sécurité ou l’aventure ?",
+        "en": "Do you prefer safety or adventure?",
+        "vi": "Bạn thích sự an toàn hay sự phiêu lưu?"
+      },
+      "note": null
+    },
+    {
+      "id": "v-test",
+      "fr": "test",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "tests",
+      "ipa": "tɛst",
+      "en": "test, quiz",
+      "vi": "bài trắc nghiệm",
+      "ex": {
+        "fr": "Faites le test — trois questions, trois minutes.",
+        "en": "Take the quiz — three questions, three minutes.",
+        "vi": "Hãy làm bài trắc nghiệm — ba câu hỏi, ba phút."
+      },
+      "note": null
+    },
+    {
+      "id": "v-selon",
+      "fr": "selon",
+      "pos": "preposition",
+      "ipa": "sə.lɔ̃",
+      "en": "according to",
+      "vi": "theo, dựa theo",
+      "ex": {
+        "fr": "Selon le test, Léa est une aventurière.",
+        "en": "According to the quiz, Léa is an adventurer.",
+        "vi": "Theo bài trắc nghiệm, Léa là người ưa phiêu lưu."
+      },
+      "note": {
+        "en": "selon moi = in my view — a cousin of à mon avis (week 25).",
+        "vi": "selon moi = theo tôi — họ hàng của à mon avis (tuần 25)."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w28d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-read-quiz"
+      ],
+      "title": {
+        "en": "New words: the quiz kit",
+        "vi": "Từ mới: bộ đồ nghề trắc nghiệm"
+      },
+      "words": [
+        "v-caractere",
+        "v-aventurier",
+        "v-curieux",
+        "v-risque",
+        "v-risquer",
+        "v-securite",
+        "v-test",
+        "v-selon"
+      ],
+      "steps": [
+        {
+          "id": "w28d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "personality",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le caractère",
+                {
+                  "en": "the character",
+                  "vi": "tính cách"
+                }
+              ],
+              [
+                "l’aventurier",
+                {
+                  "en": "the adventurer",
+                  "vi": "người ưa phiêu lưu"
+                }
+              ],
+              [
+                "curieux",
+                {
+                  "en": "curious",
+                  "vi": "tò mò"
+                }
+              ],
+              [
+                "le risque",
+                {
+                  "en": "the risk",
+                  "vi": "rủi ro"
+                }
+              ],
+              [
+                "la sécurité",
+                {
+                  "en": "safety",
+                  "vi": "sự an toàn"
+                }
+              ],
+              [
+                "selon",
+                {
+                  "en": "according to",
+                  "vi": "theo"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w28d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "personality",
+            "prompt": {
+              "en": "Le contraire du risque, c’est…",
+              "vi": "Trái nghĩa với rủi ro là…"
+            },
+            "options": [
+              "la sécurité",
+              "le caractère",
+              "le test"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le risque ↔ la sécurité.",
+              "vi": "le risque ↔ la sécurité."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w28d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-read-quiz"
+      ],
+      "title": {
+        "en": "Grammar: how a quiz talks to you",
+        "vi": "Ngữ pháp: bài trắc nghiệm nói với bạn thế nào"
+      },
+      "grammarTopic": {
+        "id": "g-si-reading",
+        "level": "b1",
+        "title": {
+          "en": "Reading si questions and conditional answers",
+          "vi": "Đọc câu hỏi si và câu trả lời ở conditionnel"
+        }
+      },
+      "steps": [
+        {
+          "id": "w28d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "The quiz formula",
+            "vi": "Công thức của bài trắc nghiệm"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Magazine quizzes love the imagined machine: Si un ami proposait…, qu’est-ce que vous feriez ? Every answer is a conditionnel (je dirais, je demanderais), because nothing has really happened — you are only trying on a situation, like a jacket. The profiles then use selon: selon le test, vous êtes…",
+                "vi": "Trắc nghiệm tạp chí rất thích cỗ máy tưởng tượng: Si un ami proposait…, qu’est-ce que vous feriez ? Mọi câu trả lời đều ở conditionnel (je dirais, je demanderais), vì chưa có gì thật sự xảy ra — bạn chỉ đang ướm thử một tình huống, như thử một chiếc áo. Phần hồ sơ sau đó dùng selon: selon le test, vous êtes…"
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Reader’s reflex: when you see si + imparfait at the start of a question, expect -rais / -rait answers below it.",
+                "vi": "Phản xạ của người đọc: thấy si + imparfait ở đầu câu hỏi, hãy chờ các câu trả lời -rais / -rait bên dưới."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w28d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "« Si un ami proposait un voyage demain… » — the situation is…",
+              "vi": "« Si un ami proposait un voyage demain… » — tình huống này…"
+            },
+            "options": [
+              "really planned",
+              "imagined, to test your character",
+              "in the past"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "proposait: the imagined machine — a fitting room for situations.",
+              "vi": "proposait: cỗ máy tưởng tượng — phòng thử tình huống."
+            },
+            "optionsVi": [
+              "đã được lên kế hoạch thật",
+              "tưởng tượng, để thử tính cách bạn",
+              "trong quá khứ"
+            ]
+          }
+        },
+        {
+          "id": "w28d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "Complete with dire: Une aventurière ___ oui tout de suite. (conditionnel)",
+              "vi": "Hoàn thành với dire: Une aventurière ___ oui tout de suite. (conditionnel)"
+            },
+            "accepted": [
+              "dirait"
+            ],
+            "explanation": {
+              "en": "dire → je dirai (futur) → elle dirait.",
+              "vi": "dire → je dirai (futur) → elle dirait."
+            },
+            "frame": "Une aventurière ___ oui tout de suite."
+          }
+        },
+        {
+          "id": "w28d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "Pourquoi le quiz n’écrit-il PAS « Si un ami propose un voyage, qu’est-ce que vous ferez ? »",
+              "vi": "Vì sao bài trắc nghiệm KHÔNG viết « Si un ami propose un voyage, qu’est-ce que vous ferez ? »"
+            },
+            "options": [
+              "That sentence is wrong French",
+              "The real machine would make it a real plan, not a thought game",
+              "ferez does not exist"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Both machines are correct French — but the quiz plays with imagined worlds.",
+              "vi": "Cả hai cỗ máy đều đúng ngữ pháp — nhưng trắc nghiệm chơi với thế giới tưởng tượng."
+            },
+            "optionsVi": [
+              "Câu đó sai tiếng Pháp",
+              "Cỗ máy thật sẽ biến nó thành kế hoạch thật, không còn là trò chơi tư duy",
+              "Không có dạng ferez"
+            ]
+          }
+        },
+        {
+          "id": "w28d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "personality",
+            "prompt": {
+              "en": "« Selon le test, vous êtes prudent. » — selon veut dire…",
+              "vi": "« Selon le test, vous êtes prudent. » — selon nghĩa là…"
+            },
+            "options": [
+              "according to",
+              "against",
+              "without"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "selon = according to.",
+              "vi": "selon = theo."
+            },
+            "optionsVi": [
+              "theo",
+              "chống lại",
+              "không có"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w28d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 18,
+        "60": 24
+      },
+      "outcomes": [
+        "o-read-quiz",
+        "o-apply-profiles"
+      ],
+      "title": {
+        "en": "Reading: the quiz and the profiles",
+        "vi": "Đọc: bài trắc nghiệm và các hồ sơ"
+      },
+      "steps": [
+        {
+          "id": "w28d03-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "« Prudent ou aventurier ? » — le test de Bonjour Matin",
+            "vi": "« Thận trọng hay ưa phiêu lưu? » — bài trắc nghiệm của Bonjour Matin"
+          },
+          "words": 135,
+          "origin": "original",
+          "intro": {
+            "en": "Léa cut this quiz out of Bonjour Matin for the group. Three questions — count your points.",
+            "vi": "Léa cắt bài trắc nghiệm này từ Bonjour Matin cho cả nhóm. Ba câu hỏi — hãy đếm điểm của bạn."
+          },
+          "paras": [
+            "Prudent ou aventurier ? Faites le test — et comptez vos points : a = 3, b = 2, c = 1.",
+            "1. Un ami vous téléphone : « Et si on partait demain à la mer ? » — a) Je dirais oui tout de suite ! b) Je demanderais d’abord le prix et la météo. c) Je dirais non, poliment : j’aime mes week-ends tranquilles.",
+            "2. Au restaurant, quel plat est-ce que vous choisiriez ? — a) Le plat que je ne connais pas : quelle aventure ! b) Un plat nouveau, mais pas trop étrange. c) Mon plat préféré, comme toujours. Pourquoi risquer un bon dîner ?",
+            "3. Si vous gagniez un billet d’avion pour demain matin… — a) Je ferais ma valise ce soir ! b) Je regarderais d’abord la destination. c) Je donnerais le billet à un ami plus courageux.",
+            "Vos points sont prêts ? Les trois caractères sont à la page suivante."
+          ],
+          "annotations": {
+            "a-destination": {
+              "fr": "la destination",
+              "en": "the destination (week 12: à destination de)",
+              "vi": "điểm đến (tuần 12: à destination de)",
+              "note": null
+            },
+            "a-courageux": {
+              "fr": "courageux / courageuse",
+              "en": "brave — from le courage (week 27)",
+              "vi": "can đảm — từ le courage (tuần 27)",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w28d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "personality",
+            "prompt": {
+              "en": "How do you count the points?",
+              "vi": "Tính điểm thế nào?"
+            },
+            "options": [
+              "a = 1, b = 2, c = 3",
+              "a = 3, b = 2, c = 1",
+              "Every answer = 1 point"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "a = 3, b = 2, c = 1.",
+              "vi": "a = 3, b = 2, c = 1."
+            },
+            "optionsVi": [
+              "a = 1, b = 2, c = 3",
+              "a = 3, b = 2, c = 1",
+              "Mỗi câu trả lời = 1 điểm"
+            ]
+          }
+        },
+        {
+          "id": "w28d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "« Quel plat est-ce que vous choisiriez ? » — choisiriez, because…",
+              "vi": "« Quel plat est-ce que vous choisiriez ? » — choisiriez, vì…"
+            },
+            "options": [
+              "the dinner is imagined, not real",
+              "the quiz is impolite",
+              "it happened yesterday"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The whole quiz lives in the imagined machine.",
+              "vi": "Cả bài trắc nghiệm sống trong cỗ máy tưởng tượng."
+            },
+            "optionsVi": [
+              "bữa tối là tưởng tượng, không có thật",
+              "bài trắc nghiệm bất lịch sự",
+              "việc đó xảy ra hôm qua"
+            ]
+          }
+        },
+        {
+          "id": "w28d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "personality",
+            "prompt": {
+              "en": "Which answer in question 2 avoids ALL risk?",
+              "vi": "Câu trả lời nào ở câu 2 tránh MỌI rủi ro?"
+            },
+            "options": [
+              "a — the unknown dish",
+              "b — new but not too strange",
+              "c — the usual favourite"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Mon plat préféré, comme toujours.",
+              "vi": "Mon plat préféré, comme toujours."
+            },
+            "optionsVi": [
+              "a — món chưa biết",
+              "b — món mới nhưng không quá lạ",
+              "c — món ưa thích như mọi khi"
+            ]
+          }
+        },
+        {
+          "id": "w28d03-r-text2",
+          "kind": "reading",
+          "heading": {
+            "en": "Vos résultats : trois caractères",
+            "vi": "Kết quả của bạn: ba kiểu tính cách"
+          },
+          "words": 105,
+          "origin": "original",
+          "intro": {
+            "en": "The profiles page. Which one are you — and which one is Bastien?",
+            "vi": "Trang hồ sơ tính cách. Bạn là kiểu nào — và Bastien là kiểu nào?"
+          },
+          "paras": [
+            "7 à 9 points — L’aventurier, l’aventurière. Si la vie proposait un voyage par jour, vous diriez toujours oui. Vous adorez le risque et les plats inconnus. Petit conseil : la météo existe, regardez-la de temps en temps !",
+            "5 à 6 points — Curieux, mais prudent. Vous aimeriez tout essayer — après une ou deux questions. Avec vous, les voyages sont beaux ET bien organisés. Le groupe idéal ? Un aventurier, et vous.",
+            "3 à 4 points — L’ami de la sécurité. Pour vous, le bonheur est une chose tranquille : une maison chaude, un plat préféré, des amis connus. Petit conseil : une fois par mois, dites oui à une petite aventure. Vous seriez surpris !"
+          ],
+          "annotations": {
+            "a-essayer": {
+              "fr": "essayer",
+              "en": "to try (week 10: trying on clothes)",
+              "vi": "thử (tuần 10: thử quần áo)",
+              "note": null
+            },
+            "a-organise": {
+              "fr": "organisé / organisée",
+              "en": "organised — from organiser (week 11)",
+              "vi": "có tổ chức — từ organiser (tuần 11)",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w28d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "personality",
+            "prompt": {
+              "en": "With 8 points, selon le test, you are…",
+              "vi": "Với 8 điểm, selon le test, bạn là…"
+            },
+            "options": [
+              "the safety friend",
+              "curious but careful",
+              "the adventurer"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "7 à 9 points — l’aventurier.",
+              "vi": "7 à 9 points — l’aventurier."
+            },
+            "optionsVi": [
+              "người bạn của sự an toàn",
+              "tò mò nhưng thận trọng",
+              "người ưa phiêu lưu"
+            ]
+          }
+        },
+        {
+          "id": "w28d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "personality",
+            "prompt": {
+              "en": "What advice does the quiz give the safety friend?",
+              "vi": "Bài trắc nghiệm khuyên gì người bạn của sự an toàn?"
+            },
+            "options": [
+              "Stay home more",
+              "Say yes to a small adventure once a month",
+              "Buy a plane ticket"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "une fois par mois, dites oui à une petite aventure.",
+              "vi": "une fois par mois, dites oui à une petite aventure."
+            },
+            "optionsVi": [
+              "Ở nhà nhiều hơn",
+              "Mỗi tháng một lần nói có với một cuộc phiêu lưu nhỏ",
+              "Mua vé máy bay"
+            ]
+          }
+        },
+        {
+          "id": "w28d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "personality",
+            "prompt": {
+              "en": "« Vous aimeriez tout essayer — après une ou deux questions » describes…",
+              "vi": "« Vous aimeriez tout essayer — après une ou deux questions » mô tả…"
+            },
+            "options": [
+              "curious but careful",
+              "the adventurer",
+              "the safety friend"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The 5–6 point profile: questions first, then yes.",
+              "vi": "Hồ sơ 5–6 điểm: hỏi trước, rồi mới đồng ý."
+            },
+            "optionsVi": [
+              "tò mò nhưng thận trọng",
+              "người ưa phiêu lưu",
+              "người bạn của sự an toàn"
+            ]
+          }
+        },
+        {
+          "id": "w28d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "personality",
+            "prompt": {
+              "en": "Think of week 19: Linh compared prices and refused the 6:30 train. Selon le test, elle est plutôt…",
+              "vi": "Nhớ lại tuần 19: Linh so sánh giá và từ chối chuyến tàu 6 h 30. Selon le test, cô ấy thiên về kiểu…"
+            },
+            "options": [
+              "aventurière",
+              "curieuse mais prudente",
+              "amie de la sécurité"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Questions first, then a well-organised trip — the middle profile.",
+              "vi": "Hỏi trước, rồi một chuyến đi được tổ chức tốt — hồ sơ ở giữa."
+            },
+            "optionsVi": [
+              "ưa phiêu lưu",
+              "tò mò nhưng thận trọng",
+              "bạn của sự an toàn"
+            ]
+          }
+        },
+        {
+          "id": "w28d03-r-q8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "« Si la vie proposait un voyage par jour, vous diriez toujours oui. » — which machine?",
+              "vi": "« Si la vie proposait un voyage par jour, vous diriez toujours oui. » — cỗ máy nào?"
+            },
+            "options": [
+              "Real (présent → futur)",
+              "Imagined (imparfait → conditionnel)"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "proposait… diriez: fully imagined.",
+              "vi": "proposait… diriez: hoàn toàn tưởng tượng."
+            },
+            "optionsVi": [
+              "Thật (présent → futur)",
+              "Tưởng tượng (imparfait → conditionnel)"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w28d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-read-quiz"
+      ],
+      "title": {
+        "en": "Writing: your own quiz question",
+        "vi": "Viết: câu trắc nghiệm của riêng bạn"
+      },
+      "steps": [
+        {
+          "id": "w28d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write ONE quiz question of your own: a si + imparfait situation, then three answers a) b) c) in the conditionnel, from adventurous to careful.",
+            "vi": "Viết MỘT câu trắc nghiệm của riêng bạn: một tình huống si + imparfait, rồi ba câu trả lời a) b) c) ở conditionnel, từ liều lĩnh đến thận trọng."
+          },
+          "model": "Si un ami vous proposait de chanter avec lui à la fête de la musique… — a) Je dirais oui et je commencerais ce soir ! b) Je demanderais d’abord la chanson — et le nombre de personnes dans le public. c) Je resterais dans le public, avec un grand sourire.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])si [a-zà-ÿœ’ ]{0,28}(ait|aient|iez)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A si + imparfait situation.",
+                "vi": "Đã có tình huống si + imparfait."
+              },
+              "miss": {
+                "en": "Open with: Si un ami vous proposait…",
+                "vi": "Mở đầu: Si un ami vous proposait…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])[a-zà-ÿœ]+r(ais|ait|ions|aient)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "Conditional answers.",
+                "vi": "Đã có câu trả lời ở conditionnel."
+              },
+              "miss": {
+                "en": "Answer in the conditionnel: je dirais…, je resterais…",
+                "vi": "Trả lời ở conditionnel: je dirais…, je resterais…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Three answers, three temperatures: adventurous → careful.",
+              "vi": "Ba câu trả lời, ba nhiệt độ: liều lĩnh → thận trọng."
+            },
+            {
+              "en": "Conditionnel in every answer.",
+              "vi": "Conditionnel trong mọi câu trả lời."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w28d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-apply-profiles"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w28d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "personality",
+            "prompt": {
+              "en": "Il demande toujours le programme avant de dire oui : il est…",
+              "vi": "Anh ấy luôn hỏi lịch trình trước khi đồng ý: anh ấy…"
+            },
+            "options": [
+              "curieux mais prudent",
+              "aventurier",
+              "perdant"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Questions first — the middle profile.",
+              "vi": "Hỏi trước — hồ sơ ở giữa."
+            }
+          }
+        },
+        {
+          "id": "w28d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "Complete with choisir: Au restaurant, qu’est-ce que tu ___ ? (conditionnel)",
+              "vi": "Hoàn thành với choisir: Au restaurant, qu’est-ce que tu ___ ? (conditionnel)"
+            },
+            "accepted": [
+              "choisirais"
+            ],
+            "explanation": {
+              "en": "choisir → je choisirai → tu choisirais.",
+              "vi": "choisir → je choisirai → tu choisirais."
+            },
+            "frame": "Au restaurant, qu’est-ce que tu ___ ?"
+          }
+        },
+        {
+          "id": "w28d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Review from week 25: …, cette ville est plus belle au printemps. (in my view)",
+              "vi": "Ôn tuần 25: …, cette ville est plus belle au printemps. (theo tôi)"
+            },
+            "options": [
+              "Selon moi",
+              "Chez moi",
+              "Sans moi"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "selon moi = à mon avis.",
+              "vi": "selon moi = à mon avis."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

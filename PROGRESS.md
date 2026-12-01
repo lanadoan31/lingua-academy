@@ -4,12 +4,20 @@
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (481 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (3625 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–27 authored and AI-reviewed (A1 and A2 complete, B1 in progress) — 162 of 312 sessions, 3220 graded exercises, 1139 words, 162 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-12-01, after Week 27):** unit 22/22; content QA 162 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 162 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 28 — conditions and consequences: basic si clauses, plus the four-week checkpoint covering weeks 25–28. Then 29 (y / en), 30 (indirect speech), 31 (subjonctif intro), 32 (media + checkpoint).
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (491 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (3755 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–28 authored and AI-reviewed (A1 and A2 complete, B1 in progress) — 168 of 312 sessions, 3334 graded exercises, 1173 words, 168 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-12-01, after Week 28):** unit 22/22; content QA 168 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 168 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 29 — pronoun development: y and en (at last unbanned), object-pronoun combinations kept light. Then 30 (indirect speech), 31 (subjonctif intro), 32 (media + checkpoint).
 
 ## History (newest first)
+
+## 2026-12-01 — Week 28 complete (Conditions and consequences: si clauses; four-week checkpoint)
+
+Done
+- Six sessions on the two « si machines »: si + présent → futur (real, revising week 22) and the new si + imparfait → conditionnel (imagined), launched in class by « Si vous gagniez le concours… ? » with the golden rule — after si, never the conditional; hearing real vs imagined si (gagnes/gagnais, fait/faisait) around Léa’s café game « Et si… ? » (Et si on + imparfait as a friendly suggestion; the evening’s champion is the French language); reading the Bonjour Matin personality quiz « Prudent ou aventurier ? » with si questions, conditional answers, scoring and three profiles; cause and consequence (grâce à vs à cause de, du/des contractions, donc/alors) with Bastien’s confirmation message — Grenoble is official for Saturday 26 June, grâce à his grandmother, one day only à cause des examens — and the plan-vs-dream writing task; negotiating with conditions (accept à une condition, the three-part polite refusal, changer d’avis) around the 8 May picnic plan with its week-22 plan-B echo; and the four-week checkpoint on the Victory-day picnic itself (8 May 1945 explained; Ascension verified as Thursday 6 May 2027), with a 12-item check, three per week 25–28. 34 new words, 114 exercises. New topic label (si-clauses). Still no y/en (week 29) and no subjunctive (week 31).
+- AI review pass with corrections in `docs/REVIEW_LOG.md` (a passive slipped into a prompt — week 36 material — rewritten; the untaught verb pique-niquer caught behind its taught noun; découverte, spectateurs, voler, mettre, savoir removed; five days’ answer positions rebalanced; two Vietnamese dictionary gaps handled); each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated (11 characters).
+
+Tests actually run: `npm run build` (0 errors; QA 168 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 168 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-12-01 — Week 27 complete (Advice and hypothetical situations: the conditionnel présent)
 
