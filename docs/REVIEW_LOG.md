@@ -359,3 +359,16 @@ Rules checked and found accurate: imparfait from the nous stem with -ais, -ais, 
 | 6 A2 milestone | 37 | **Timeline fix:** the passé composé began in January (week 13), not February. An admirer self-correction and lui-même (untaught) cleaned. The 24-item check covers two items per week 13–24 (three listening); the intro repeats the week-12 honesty wording (self-check, not a scored test, certificate or DELF result). Linh’s «Six mois» reuses her week-16 arrival story exactly. |
 
 **Recurring risks:** (1) exercise prompts and vocab examples quietly mint canon when they borrow character names — new rule: established names appear only with established or deliberately-new facts, otherwise the line goes anonymous (two catches this week); (2) the B1 clitic y and en keep trying to enter through idioms (j’en suis sûre this week, j’y pense last week) — grep models for « j’en », « j’y », « on en » before QA.
+
+## Week 25 — Opinions and preferences (B1 begins) (2026-12-01)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 penser / trouver / croire que | 18 | avoir tort caught by vocabcheck as a week-18 duplicate → replaced with la vérité. The subjunctive after je ne pense pas que is signposted to week 31; all exercises keep opinions affirmative. droit (untaught) replaced. |
+| 2 Agreeing and disagreeing; the radio | 17 | **Canon fix:** Sofia has no car (week 1) — her call now argues from the night bus; attaquer (untaught) and a pour-mais coinage rephrased; minutes budget trimmed to 45/60. |
+| 3 Online reviews; fact vs opinion | 18 | cuit annotated; je sais de quoi je parle (savoir untaught) and **another y self-correction** rewritten. New canon: Le Petit Hanoï, 4,2/5, Romain’s 40-minute wait, the owner’s reply. |
+| 4 Structuring an opinion | 15 | erreurs / sans le savoir / me va très bien replaced with taught language; **another y self-correction** removed; one stray pattern caused 16 typography errors, fixed in bulk. |
+| 5 The class debate | 17 | énergie removed from a reference; bánh mì allowed; debate casting restricted to the four established class members. |
+| 6 Review and check | 26 | **The clitic en slipped in as a self-correction (qu’est-ce que tu en…)** — removed; an English word in a French table cell fixed. Day 6 pays off day 3 to the digit: ten-minute wait, two waitresses, twelve-euro dish. |
+
+**Recurring risk, now confirmed as the top B1 hazard:** y and en keep entering through natural idiom, always disguised as “playful self-corrections” (three catches this week, five in three weeks). New rule applied from week 26: grep every source file for « j’y », « j’en », « tu en », « n’y », « en… » self-corrections before the first QA run, and write no self-corrections at all — the device is retired until y/en are taught (week 29).

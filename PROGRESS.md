@@ -4,12 +4,20 @@
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (452 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (3232 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–24 authored and AI-reviewed (**A1 and A2 complete**) — 144 of 312 sessions, 2887 graded exercises, 1024 words, 144 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-12-01, after Week 24):** unit 22/22; content QA 144 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 144 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 25 — B1 begins (opinions: giving, asking for and reacting to them; see `docs/FRENCH_CURRICULUM.md`). The B1 arc runs to the week-40 milestone; note the grammar sequence (plus-que-parfait, conditionnel, si clauses at the week-28 checkpoint, y/en, indirect speech, subjonctif intro, media at the week-32 checkpoint…).
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (461 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (3360 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–25 authored and AI-reviewed (A1 and A2 complete, B1 in progress) — 150 of 312 sessions, 2998 graded exercises, 1064 words, 150 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-12-01, after Week 25):** unit 22/22; content QA 150 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 150 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 26 — past narratives: consolidating the past tenses and introducing the plus-que-parfait.
 
 ## History (newest first)
+
+## 2026-12-01 — Week 25 complete (Opinions and preferences — B1 begins)
+
+Done
+- Six sessions opening B1, framed in-story as training for the June oral: opinion verbs (penser / trouver / croire que, à mon avis — subjunctive explicitly deferred to week 31) with the class’s Lyon-or-Paris debate; the agreement scale (absolument → pas du tout) and the radio phone-in « Pour ou contre » (Hugo wins the vote against city-centre cars; Sofia calls in for night workers); reading online reviews of the new fictional restaurant Le Petit Hanoï with the fact-vs-opinion reader’s skill; structuring an opinion (d’un côté / de l’autre, par contre, en plus, c’est pourquoi) with Minh’s class-or-solo model and the learner’s five-floor opinion piece; the sweet-vs-savoury breakfast debate (polite floor management: vous avez la parole, laisse-moi finir, chacun ses goûts); weekly review — the group takes Yuki to Le Petit Hanoï, which fixed its service after the day-3 review, and posts an honest facts-then-opinions review — plus the 10-item check. 40 new words, 111 exercises.
+- AI review pass with corrections in `docs/REVIEW_LOG.md` (avoir tort caught as a week-18 duplicate; a Sofia-has-no-car canon fix; three more y/en self-correction slips — the device is now retired until week 29); each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated (9 characters).
+
+Tests actually run: `npm run build` (0 errors; QA 150 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 150 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-12-01 — Week 24 complete (A2 integration and the A2 milestone) — A2 DONE
 

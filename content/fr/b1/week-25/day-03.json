@@ -1,0 +1,991 @@
+{
+  "id": "fr-b1-w25-d03",
+  "language": "fr",
+  "level": "b1",
+  "week": 25,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "cuit (cuire, untaught) annotated in the review text; a je sais de quoi je parle idiom (savoir untaught) and another y-slip self-correction rewritten; the restaurant storyline is new canon: Le Petit Hanoï (fictional), 4,2/5, Romain's 40-minute wait and the owner's reply, which day 6 pays off."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Four stars: reading other people’s opinions",
+    "vi": "Bốn sao: đọc quan điểm của người khác"
+  },
+  "prerequisites": [
+    "fr-b1-w25-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-read-reviews",
+      "en": "Read online reviews: the rating, the praise, the complaint, the reply.",
+      "vi": "Đọc đánh giá trên mạng: điểm số, lời khen, lời phàn nàn, lời hồi đáp."
+    },
+    {
+      "id": "o-fact-opinion",
+      "en": "Tell a fact from an opinion — the reader’s first B1 skill.",
+      "vi": "Phân biệt sự thật và quan điểm — kỹ năng B1 đầu tiên của người đọc."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-note",
+      "fr": "note",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "notes",
+      "ipa": "nɔt",
+      "en": "mark, rating",
+      "vi": "điểm, mức đánh giá",
+      "ex": {
+        "fr": "Ce restaurant a une très bonne note : 4,6 sur 5.",
+        "en": "This restaurant has a very good rating: 4.6 out of 5.",
+        "vi": "Nhà hàng này có điểm rất cao: 4,6 trên 5."
+      },
+      "note": {
+        "en": "sur 5 = out of 5.",
+        "vi": "sur 5 = trên thang 5."
+      }
+    },
+    {
+      "id": "v-commentaire",
+      "fr": "commentaire",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "commentaires",
+      "ipa": "kɔ.mɑ̃.tɛʁ",
+      "en": "comment",
+      "vi": "bình luận",
+      "ex": {
+        "fr": "Lis les commentaires avant de choisir !",
+        "en": "Read the comments before choosing!",
+        "vi": "Hãy đọc bình luận trước khi chọn!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-decu",
+      "fr": "déçu / déçue",
+      "pos": "adjective",
+      "ipa": "de.sy",
+      "en": "disappointed",
+      "vi": "thất vọng",
+      "ex": {
+        "fr": "Franchement, je suis déçu : j’ai attendu quarante minutes.",
+        "en": "Frankly, I’m disappointed: I waited forty minutes.",
+        "vi": "Thật lòng mà nói, tôi thất vọng: tôi đã đợi bốn mươi phút."
+      },
+      "note": {
+        "en": "From décevoir (to disappoint).",
+        "vi": "Từ décevoir (làm thất vọng)."
+      }
+    },
+    {
+      "id": "v-excellent",
+      "fr": "excellent / excellente",
+      "pos": "adjective",
+      "ipa": "ɛk.se.lɑ̃",
+      "en": "excellent",
+      "vi": "xuất sắc, tuyệt hảo",
+      "ex": {
+        "fr": "Le phở était excellent — comme à Hanoï !",
+        "en": "The phở was excellent — like in Hanoi!",
+        "vi": "Phở xuất sắc — như ở Hà Nội!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-moyen",
+      "fr": "moyen / moyenne",
+      "pos": "adjective",
+      "ipa": "mwa.jɛ̃",
+      "en": "average, so-so",
+      "vi": "trung bình, tàm tạm",
+      "ex": {
+        "fr": "Trois étoiles : un restaurant moyen.",
+        "en": "Three stars: an average restaurant.",
+        "vi": "Ba sao: một nhà hàng trung bình."
+      },
+      "note": {
+        "en": "In a review, moyen is polite for “not great”.",
+        "vi": "Trong bài đánh giá, moyen là cách nói lịch sự cho “không hay lắm”."
+      }
+    },
+    {
+      "id": "v-service",
+      "fr": "service",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "services",
+      "ipa": "sɛʁ.vis",
+      "en": "service",
+      "vi": "dịch vụ, sự phục vụ",
+      "ex": {
+        "fr": "Le service était lent, mais très poli.",
+        "en": "The service was slow but very polite.",
+        "vi": "Phục vụ chậm nhưng rất lịch sự."
+      },
+      "note": null
+    },
+    {
+      "id": "v-ambiance",
+      "fr": "ambiance",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "ambiances",
+      "ipa": "ɑ̃.bjɑ̃s",
+      "en": "atmosphere",
+      "vi": "không khí, bầu không khí",
+      "ex": {
+        "fr": "Une ambiance calme, avec de la musique douce.",
+        "en": "A calm atmosphere, with soft music.",
+        "vi": "Không khí yên tĩnh, với nhạc nhẹ."
+      },
+      "note": {
+        "en": "douce / doux = soft, gentle.",
+        "vi": "douce / doux = nhẹ nhàng, êm."
+      }
+    },
+    {
+      "id": "v-accueil",
+      "fr": "accueil",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "accueils",
+      "ipa": "a.kœj",
+      "en": "welcome, reception",
+      "vi": "sự đón tiếp",
+      "ex": {
+        "fr": "L’accueil est excellent : on se sent chez soi.",
+        "en": "The welcome is excellent: you feel at home.",
+        "vi": "Đón tiếp tuyệt vời: bạn thấy như ở nhà."
+      },
+      "note": {
+        "en": "se sentir chez soi = to feel at home.",
+        "vi": "se sentir chez soi = cảm thấy như ở nhà."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w25d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-read-reviews"
+      ],
+      "title": {
+        "en": "New words: the reviewer’s stars",
+        "vi": "Từ mới: những ngôi sao của người đánh giá"
+      },
+      "words": [
+        "v-note",
+        "v-commentaire",
+        "v-decu",
+        "v-excellent",
+        "v-moyen",
+        "v-service",
+        "v-ambiance",
+        "v-accueil"
+      ],
+      "steps": [
+        {
+          "id": "w25d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "la note",
+                {
+                  "en": "the rating",
+                  "vi": "điểm đánh giá"
+                }
+              ],
+              [
+                "le commentaire",
+                {
+                  "en": "the comment",
+                  "vi": "bình luận"
+                }
+              ],
+              [
+                "déçu",
+                {
+                  "en": "disappointed",
+                  "vi": "thất vọng"
+                }
+              ],
+              [
+                "moyen",
+                {
+                  "en": "average",
+                  "vi": "trung bình"
+                }
+              ],
+              [
+                "l’ambiance",
+                {
+                  "en": "the atmosphere",
+                  "vi": "không khí"
+                }
+              ],
+              [
+                "l’accueil",
+                {
+                  "en": "the welcome",
+                  "vi": "sự đón tiếp"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w25d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Cinq étoiles = un restaurant…",
+              "vi": "Năm sao = một nhà hàng…"
+            },
+            "options": [
+              "moyen",
+              "excellent",
+              "déçu"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Five stars → excellent.",
+              "vi": "Năm sao → xuất sắc."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w25d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-fact-opinion"
+      ],
+      "title": {
+        "en": "Grammar: fact or opinion?",
+        "vi": "Ngữ pháp: sự thật hay quan điểm?"
+      },
+      "grammarTopic": {
+        "id": "g-fact-opinion",
+        "level": "b1",
+        "title": {
+          "en": "Telling facts from opinions in a text",
+          "vi": "Phân biệt sự thật và quan điểm trong văn bản"
+        }
+      },
+      "steps": [
+        {
+          "id": "w25d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "The reader’s glasses",
+            "vi": "Cặp kính của người đọc"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Type",
+                  "vi": "Loại"
+                },
+                {
+                  "en": "You can check it?",
+                  "vi": "Kiểm chứng được?"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "a fact",
+                    "vi": "sự thật"
+                  },
+                  {
+                    "en": "yes — numbers, dates, events",
+                    "vi": "có — con số, ngày tháng, sự việc"
+                  },
+                  "Le phở coûte douze euros. J’ai attendu 40 minutes."
+                ],
+                [
+                  {
+                    "en": "an opinion",
+                    "vi": "quan điểm"
+                  },
+                  {
+                    "en": "no — someone’s feeling or judgement",
+                    "vi": "không — cảm nhận hoặc đánh giá của ai đó"
+                  },
+                  "C’est trop cher. Le service est excellent."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Opinion signs: je trouve / je pense / à mon avis, judgement adjectives (excellent, moyen, trop cher), and feelings (je suis déçu). A good review mixes both — a good reader separates them.",
+                "vi": "Dấu hiệu quan điểm: je trouve / je pense / à mon avis, tính từ đánh giá (excellent, moyen, trop cher), và cảm xúc (je suis déçu). Một bài đánh giá tốt trộn cả hai — một người đọc giỏi tách chúng ra."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "The intensity ladder on adjectives: assez bon (quite) < très bon < excellent — and on the other side: moyen < mauvais. trop = too much, always a complaint.",
+                "vi": "Thang cường độ của tính từ: assez bon (khá) < très bon < excellent — và phía bên kia: moyen < mauvais. trop = quá, luôn là lời phàn nàn."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w25d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Fact or opinion? « Le restaurant ouvre à 19 h. »",
+              "vi": "Sự thật hay quan điểm? « Le restaurant ouvre à 19 h. »"
+            },
+            "options": [
+              "A fact",
+              "An opinion"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Checkable: the opening time.",
+              "vi": "Kiểm chứng được: giờ mở cửa."
+            },
+            "optionsVi": [
+              "Sự thật",
+              "Quan điểm"
+            ]
+          }
+        },
+        {
+          "id": "w25d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Fact or opinion? « L’ambiance est trop bruyante. »",
+              "vi": "Sự thật hay quan điểm? « L’ambiance est trop bruyante. »"
+            },
+            "options": [
+              "A fact",
+              "An opinion"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "trop + a judgement adjective → an opinion.",
+              "vi": "trop + tính từ đánh giá → quan điểm."
+            },
+            "optionsVi": [
+              "Sự thật",
+              "Quan điểm"
+            ]
+          }
+        },
+        {
+          "id": "w25d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Fact or opinion? « J’ai attendu quarante minutes. »",
+              "vi": "Sự thật hay quan điểm? « J’ai attendu quarante minutes. »"
+            },
+            "options": [
+              "A fact",
+              "An opinion"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A checkable event — even inside an angry review.",
+              "vi": "Một sự việc kiểm chứng được — kể cả trong bài đánh giá bực bội."
+            },
+            "optionsVi": [
+              "Sự thật",
+              "Quan điểm"
+            ]
+          }
+        },
+        {
+          "id": "w25d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Assez bon, très bon, excellent — which is the warmest?",
+              "vi": "Assez bon, très bon, excellent — từ nào ấm nhất?"
+            },
+            "options": [
+              "assez bon",
+              "très bon",
+              "excellent"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "The top of the ladder.",
+              "vi": "Đỉnh của chiếc thang."
+            }
+          }
+        },
+        {
+          "id": "w25d03-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Complete the complaint: C’est ___ cher pour une soupe ! (too)",
+              "vi": "Hoàn thành lời phàn nàn: C’est ___ cher pour une soupe ! (quá)"
+            },
+            "accepted": [
+              "trop"
+            ],
+            "explanation": {
+              "en": "trop = too — always a complaint.",
+              "vi": "trop = quá — luôn là lời phàn nàn."
+            },
+            "frame": "C’est ___ cher pour une soupe !"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w25d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 17,
+        "60": 23
+      },
+      "outcomes": [
+        "o-read-reviews",
+        "o-fact-opinion"
+      ],
+      "title": {
+        "en": "Reading: three reviews and a reply",
+        "vi": "Đọc: ba bài đánh giá và một lời hồi đáp"
+      },
+      "steps": [
+        {
+          "id": "w25d03-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "« Le Petit Hanoï » — avis des clients (4,2 sur 5)",
+            "vi": "« Le Petit Hanoï » — đánh giá của khách (4,2 trên 5)"
+          },
+          "words": 121,
+          "origin": "original",
+          "intro": {
+            "en": "The friends want to take Yuki out for Vietnamese food. Minh reads the reviews of a little restaurant — carefully.",
+            "vi": "Cả nhóm muốn đưa Yuki đi ăn món Việt. Minh đọc các bài đánh giá về một nhà hàng nhỏ — một cách cẩn thận."
+          },
+          "paras": [
+            "Mai. ★★★★★ — Le meilleur phở de Lyon — et ma mère est de Hanoï ! Le bouillon {{cuit|a-cuire}} toute la nuit, comme chez nous. L’accueil est excellent : on se sent chez soi. Moi, j’ai déjà réservé pour samedi prochain !",
+            "Romain. ★★ — Déçu. Les plats sont bons, pourtant j’ai attendu quarante minutes un samedi soir. Le service était lent et la salle, trop bruyante. À mon avis, il y a trop de tables pour une seule serveuse.",
+            "Claire. ★★★★ — Très bonne adresse. L’ambiance est agréable, les prix sont moyens pour le quartier (douze euros le plat), et les assiettes sont bien pleines. Je trouve que le thé glacé maison est excellent. Petit détail : on ne peut pas réserver par téléphone, seulement en ligne."
+          ],
+          "annotations": {
+            "a-bouillon": {
+              "fr": "le bouillon",
+              "en": "the broth",
+              "vi": "nước dùng",
+              "note": null
+            },
+            "a-cuire": {
+              "fr": "cuire (il cuit)",
+              "en": "to cook (it simmers)",
+              "vi": "ninh, nấu",
+              "note": null
+            },
+            "a-serveuse": {
+              "fr": "le serveur / la serveuse",
+              "en": "the waiter / waitress",
+              "vi": "người phục vụ",
+              "note": null
+            },
+            "a-the-glace": {
+              "fr": "le thé glacé",
+              "en": "iced tea",
+              "vi": "trà đá",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w25d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "opinions",
+            "prompt": {
+              "en": "What is the restaurant’s overall rating?",
+              "vi": "Điểm tổng của nhà hàng là bao nhiêu?"
+            },
+            "options": [
+              "4.2 out of 5",
+              "2 out of 5",
+              "5 out of 5"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "4,2 sur 5 — the French write the comma.",
+              "vi": "4,2 trên 5 — tiếng Pháp viết dấu phẩy."
+            },
+            "optionsVi": [
+              "4,2 trên 5",
+              "2 trên 5",
+              "5 trên 5"
+            ]
+          }
+        },
+        {
+          "id": "w25d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Fact or opinion? Romain writes: « J’ai attendu quarante minutes un samedi soir. »",
+              "vi": "Sự thật hay quan điểm? Romain viết: « J’ai attendu quarante minutes un samedi soir. »"
+            },
+            "options": [
+              "A fact he reports",
+              "An opinion"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "An event you could check — his strongest point.",
+              "vi": "Một sự việc có thể kiểm chứng — điểm mạnh nhất của anh ấy."
+            },
+            "optionsVi": [
+              "Sự thật anh ấy thuật lại",
+              "Quan điểm"
+            ]
+          }
+        },
+        {
+          "id": "w25d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Which review gives a checkable price?",
+              "vi": "Bài đánh giá nào nêu mức giá kiểm chứng được?"
+            },
+            "options": [
+              "Mai’s",
+              "Romain’s",
+              "Claire’s"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "douze euros le plat — a fact in Claire’s review.",
+              "vi": "douze euros le plat — một sự thật trong bài của Claire."
+            },
+            "optionsVi": [
+              "Của Mai",
+              "Của Romain",
+              "Của Claire"
+            ]
+          }
+        },
+        {
+          "id": "w25d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "opinions",
+            "prompt": {
+              "en": "« À mon avis, il y a trop de tables pour une seule serveuse » — this sentence is…",
+              "vi": "« À mon avis, il y a trop de tables pour une seule serveuse » — câu này là…"
+            },
+            "options": [
+              "a fact",
+              "an opinion with a reason behind the slow service",
+              "a reservation"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "à mon avis + trop: his explanation of the delay.",
+              "vi": "à mon avis + trop: cách anh ấy lý giải sự chậm trễ."
+            },
+            "optionsVi": [
+              "sự thật",
+              "quan điểm kèm lý do cho sự phục vụ chậm",
+              "một lượt đặt bàn"
+            ]
+          }
+        },
+        {
+          "id": "w25d03-r-text2",
+          "kind": "reading",
+          "heading": {
+            "en": "Réponse du restaurant",
+            "vi": "Hồi đáp của nhà hàng"
+          },
+          "words": 73,
+          "origin": "original",
+          "intro": {
+            "en": "Under Romain’s two stars, the owner replies.",
+            "vi": "Bên dưới hai sao của Romain, chủ quán hồi đáp."
+          },
+          "paras": [
+            "Bonjour Romain, et merci pour votre commentaire.",
+            "Vous avez raison : samedi dernier, vous avez trop attendu, et nous sommes désolés. C’était une soirée très pleine, et notre deuxième serveuse était malade.",
+            "Depuis, nous avons changé les choses : une personne de plus le week-end, et moins de tables dans la salle.",
+            "Nous espérons vous revoir — le thé glacé sera pour nous. Votre avis nous aide à faire mieux.",
+            "L’équipe du Petit Hanoï"
+          ],
+          "annotations": {
+            "a-revoir": {
+              "fr": "revoir",
+              "en": "to see again",
+              "vi": "gặp lại",
+              "note": {
+                "en": "re- + voir, like relire (week 24).",
+                "vi": "re- + voir, như relire (tuần 24)."
+              }
+            }
+          }
+        },
+        {
+          "id": "w25d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "opinions",
+            "prompt": {
+              "en": "How does the owner begin the reply?",
+              "vi": "Chủ quán mở đầu lời hồi đáp thế nào?"
+            },
+            "options": [
+              "By disagreeing",
+              "By agreeing and apologising",
+              "By asking for a better rating"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Vous avez raison… nous sommes désolés.",
+              "vi": "Vous avez raison… nous sommes désolés."
+            },
+            "optionsVi": [
+              "Bằng cách phản đối",
+              "Bằng cách đồng ý và xin lỗi",
+              "Bằng cách xin điểm cao hơn"
+            ]
+          }
+        },
+        {
+          "id": "w25d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "opinions",
+            "prompt": {
+              "en": "What explains the slow evening?",
+              "vi": "Điều gì lý giải buổi tối chậm trễ?"
+            },
+            "options": [
+              "The second waitress was ill",
+              "The kitchen was closed",
+              "Romain came too late"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "notre deuxième serveuse était malade.",
+              "vi": "notre deuxième serveuse était malade."
+            },
+            "optionsVi": [
+              "Người phục vụ thứ hai bị ốm",
+              "Bếp đóng cửa",
+              "Romain đến quá muộn"
+            ]
+          }
+        },
+        {
+          "id": "w25d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "opinions",
+            "prompt": {
+              "en": "« Le thé glacé sera pour nous » means…",
+              "vi": "« Le thé glacé sera pour nous » nghĩa là…"
+            },
+            "options": [
+              "the iced tea will be free for him",
+              "they will drink it themselves",
+              "the tea is finished"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "“On us” — a friendly gesture to win him back.",
+              "vi": "“Chúng tôi mời” — một cử chỉ thân thiện để giữ khách."
+            },
+            "optionsVi": [
+              "trà đá sẽ miễn phí cho anh ấy",
+              "họ sẽ tự uống",
+              "hết trà rồi"
+            ]
+          }
+        },
+        {
+          "id": "w25d03-r-q8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "connectors",
+            "prompt": {
+              "en": "What did the restaurant change since?",
+              "vi": "Nhà hàng đã thay đổi gì từ đó?"
+            },
+            "options": [
+              "New prices",
+              "One more person at weekends and fewer tables",
+              "A new cook"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "une personne de plus le week-end, et moins de tables.",
+              "vi": "une personne de plus le week-end, et moins de tables."
+            },
+            "optionsVi": [
+              "Giá mới",
+              "Thêm một người cuối tuần và bớt bàn",
+              "Một đầu bếp mới"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w25d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 8,
+        "60": 11
+      },
+      "outcomes": [
+        "o-read-reviews",
+        "o-fact-opinion"
+      ],
+      "title": {
+        "en": "Writing: your review",
+        "vi": "Viết: bài đánh giá của bạn"
+      },
+      "steps": [
+        {
+          "id": "w25d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write a fair review (50–70 words) of a real place you know: your rating out of 5, one checkable fact (a price, a time), one opinion with je trouve que, and one improvement idea.",
+            "vi": "Viết một bài đánh giá công bằng (50–70 từ) về một nơi có thật bạn biết: điểm trên 5, một sự thật kiểm chứng được (giá, thời gian), một quan điểm với je trouve que, và một ý tưởng cải thiện."
+          },
+          "model": "Ma note : 4 sur 5. Je viens dans ce café depuis deux ans. Un café coûte deux euros, et le matin, il y a de la place pour tout le monde. Je trouve que l’accueil est excellent et l’ambiance très calme. Un petit problème : le week-end, le service est lent. Avec une personne de plus le samedi, ce sera parfait !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])[0-5],?5? sur 5(?![0-9])|(?<![a-zà-ÿœ])note(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A rating.",
+                "vi": "Đã có điểm đánh giá."
+              },
+              "miss": {
+                "en": "Give a rating: 4 sur 5…",
+                "vi": "Cho điểm: 4 sur 5…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(coûte|euros?|heures?|minutes?)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A checkable fact.",
+                "vi": "Đã có sự thật kiểm chứng được."
+              },
+              "miss": {
+                "en": "Add a fact: a price, a time…",
+                "vi": "Thêm một sự thật: giá, thời gian…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(trouve|pense|crois) que(?![a-zà-ÿœ])",
+              "label": {
+                "en": "An opinion verb.",
+                "vi": "Đã có động từ quan điểm."
+              },
+              "miss": {
+                "en": "Give your view: je trouve que…",
+                "vi": "Nêu quan điểm: je trouve que…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Facts and opinions both present — and separable.",
+              "vi": "Có cả sự thật lẫn quan điểm — và tách bạch được."
+            },
+            {
+              "en": "Fair tone: attack the problem, not the people.",
+              "vi": "Giọng công bằng: phê bình vấn đề, không công kích con người."
+            },
+            {
+              "en": "50 to 70 words.",
+              "vi": "Từ 50 đến 70 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w25d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-fact-opinion"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w25d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Un client qui a attendu une heure est…",
+              "vi": "Một khách hàng đã đợi một tiếng thì…"
+            },
+            "options": [
+              "déçu",
+              "excellent",
+              "moyen"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "déçu = disappointed.",
+              "vi": "déçu = thất vọng."
+            }
+          }
+        },
+        {
+          "id": "w25d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Complete: L’___ est excellent : on se sent chez soi.",
+              "vi": "Hoàn thành: L’___ est excellent : on se sent chez soi."
+            },
+            "accepted": [
+              "accueil"
+            ],
+            "explanation": {
+              "en": "l’accueil = the welcome.",
+              "vi": "l’accueil = sự đón tiếp."
+            },
+            "frame": "L’___ est excellent : on se sent chez soi."
+          }
+        },
+        {
+          "id": "w25d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Review from week 23: C’est le restaurant … Minh veut emmener Yuki.",
+              "vi": "Ôn tuần 23: C’est le restaurant … Minh veut emmener Yuki."
+            },
+            "options": [
+              "que",
+              "où",
+              "qui"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "He wants to take her THERE → où.",
+              "vi": "Cậu ấy muốn đưa cô ấy đến ĐÓ → où."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

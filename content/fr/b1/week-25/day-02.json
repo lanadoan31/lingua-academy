@@ -1,0 +1,1059 @@
+{
+  "id": "fr-b1-w25-d02",
+  "language": "fr",
+  "level": "b1",
+  "week": 25,
+  "day": 2,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Canon fix: Sofia has no car (established week 1) — her radio call now argues from the night bus alone; an on n'attaque pas prompt (attaquer untaught) and an invented pour-mais compound rephrased; a stretched Ouiii spelling flagged by both spellcheckers rewritten as ou-i-i; minutes budget trimmed from 46/61 to 45/60."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "For or against: hearing who agrees",
+    "vi": "Ủng hộ hay phản đối: nghe ra ai đồng tình"
+  },
+  "prerequisites": [
+    "fr-b1-w25-d01"
+  ],
+  "outcomes": [
+    {
+      "id": "o-hear-stance",
+      "en": "Hear whether a speaker agrees, disagrees or hesitates — from the first words.",
+      "vi": "Nghe ra người nói đồng tình, phản đối hay lưỡng lự — từ những từ đầu tiên."
+    },
+    {
+      "id": "o-agree-disagree",
+      "en": "Agree and disagree with nuance: absolument, tout à fait, pas du tout, je ne suis pas d’accord.",
+      "vi": "Đồng tình và phản đối có sắc thái: absolument, tout à fait, pas du tout, je ne suis pas d’accord."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-contre",
+      "fr": "contre",
+      "pos": "preposition",
+      "ipa": "kɔ̃tʁ",
+      "en": "against",
+      "vi": "chống lại, phản đối",
+      "ex": {
+        "fr": "Le débat du soir : pour ou contre le téléphone en classe ?",
+        "en": "Tonight’s debate: for or against phones in class?",
+        "vi": "Tranh luận tối nay: ủng hộ hay phản đối điện thoại trong lớp?"
+      },
+      "note": {
+        "en": "être pour / être contre = to be for / against something.",
+        "vi": "être pour / être contre = ủng hộ / phản đối điều gì."
+      }
+    },
+    {
+      "id": "v-absolument",
+      "fr": "absolument",
+      "pos": "adverb",
+      "ipa": "ap.sɔ.ly.mɑ̃",
+      "en": "absolutely",
+      "vi": "tuyệt đối, hoàn toàn",
+      "ex": {
+        "fr": "— Tu es d’accord ? — Absolument !",
+        "en": "“Do you agree?” “Absolutely!”",
+        "vi": "— Cậu đồng ý chứ? — Hoàn toàn!"
+      },
+      "note": {
+        "en": "You met it in Thu’s email (week 24).",
+        "vi": "Bạn đã gặp từ này trong email của Thu (tuần 24)."
+      }
+    },
+    {
+      "id": "v-exactement",
+      "fr": "exactement",
+      "pos": "adverb",
+      "ipa": "ɛɡ.zak.tə.mɑ̃",
+      "en": "exactly",
+      "vi": "chính xác",
+      "ex": {
+        "fr": "Exactement ! C’est ce que je pense aussi.",
+        "en": "Exactly! That’s what I think too.",
+        "vi": "Chính xác! Tớ cũng nghĩ đúng như vậy."
+      },
+      "note": null
+    },
+    {
+      "id": "v-tout-a-fait",
+      "fr": "tout à fait",
+      "pos": "phrase",
+      "ipa": "tu.ta.fɛ",
+      "en": "quite, entirely (strong yes)",
+      "vi": "hoàn toàn (đồng ý mạnh)",
+      "ex": {
+        "fr": "— C’est une bonne idée ? — Tout à fait.",
+        "en": "“Is it a good idea?” “Entirely.”",
+        "vi": "— Đó là ý hay chứ? — Hoàn toàn."
+      },
+      "note": {
+        "en": "A polite, strong yes — very common on the radio.",
+        "vi": "Một tiếng “có” mạnh và lịch sự — rất hay nghe trên đài."
+      }
+    },
+    {
+      "id": "v-argument",
+      "fr": "argument",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "arguments",
+      "ipa": "aʁ.ɡy.mɑ̃",
+      "en": "argument (a reason)",
+      "vi": "lập luận, lý lẽ",
+      "ex": {
+        "fr": "Donne un argument, pas seulement une opinion !",
+        "en": "Give an argument, not just an opinion!",
+        "vi": "Hãy đưa ra lập luận, không chỉ quan điểm!"
+      },
+      "note": {
+        "en": "A reason in a debate — not a dispute.",
+        "vi": "Một lý lẽ trong tranh luận — không phải cãi nhau."
+      }
+    },
+    {
+      "id": "v-defendre",
+      "fr": "défendre",
+      "pos": "verb",
+      "ipa": "de.fɑ̃dʁ",
+      "en": "to defend",
+      "vi": "bảo vệ (quan điểm)",
+      "ex": {
+        "fr": "Sofia défend son point de vue avec de bons arguments.",
+        "en": "Sofia defends her point of view with good arguments.",
+        "vi": "Sofia bảo vệ quan điểm của mình bằng những lập luận tốt."
+      },
+      "note": {
+        "en": "Like attendre: je défends, nous défendons.",
+        "vi": "Chia như attendre: je défends, nous défendons."
+      }
+    },
+    {
+      "id": "v-majorite",
+      "fr": "majorité",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "majorités",
+      "ipa": "ma.ʒɔ.ʁi.te",
+      "en": "majority",
+      "vi": "đa số",
+      "ex": {
+        "fr": "La majorité des auditeurs est pour.",
+        "en": "The majority of listeners are for it.",
+        "vi": "Đa số thính giả ủng hộ."
+      },
+      "note": null
+    },
+    {
+      "id": "v-voter",
+      "fr": "voter",
+      "pos": "verb",
+      "ipa": "vɔ.te",
+      "en": "to vote",
+      "vi": "bỏ phiếu, bình chọn",
+      "ex": {
+        "fr": "À la fin, les auditeurs votent par téléphone.",
+        "en": "At the end, the listeners vote by phone.",
+        "vi": "Cuối chương trình, thính giả bình chọn qua điện thoại."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w25d02-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-agree-disagree"
+      ],
+      "title": {
+        "en": "New words: the debater’s kit",
+        "vi": "Từ mới: đồ nghề của người tranh luận"
+      },
+      "words": [
+        "v-contre",
+        "v-absolument",
+        "v-exactement",
+        "v-tout-a-fait",
+        "v-argument",
+        "v-defendre",
+        "v-majorite",
+        "v-voter"
+      ],
+      "steps": [
+        {
+          "id": "w25d02-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "contre",
+                {
+                  "en": "against",
+                  "vi": "phản đối"
+                }
+              ],
+              [
+                "absolument",
+                {
+                  "en": "absolutely",
+                  "vi": "tuyệt đối"
+                }
+              ],
+              [
+                "l’argument",
+                {
+                  "en": "the argument (reason)",
+                  "vi": "lập luận"
+                }
+              ],
+              [
+                "défendre",
+                {
+                  "en": "to defend",
+                  "vi": "bảo vệ"
+                }
+              ],
+              [
+                "la majorité",
+                {
+                  "en": "the majority",
+                  "vi": "đa số"
+                }
+              ],
+              [
+                "voter",
+                {
+                  "en": "to vote",
+                  "vi": "bỏ phiếu"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w25d02-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Le contraire d’être pour :",
+              "vi": "Trái nghĩa với être pour:"
+            },
+            "options": [
+              "être contre",
+              "être d’accord",
+              "voter"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "pour ↔ contre.",
+              "vi": "pour ↔ contre."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w25d02-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-agree-disagree"
+      ],
+      "title": {
+        "en": "Grammar: the agreement thermometer",
+        "vi": "Ngữ pháp: nhiệt kế đồng tình"
+      },
+      "grammarTopic": {
+        "id": "g-agree-scale",
+        "level": "b1",
+        "title": {
+          "en": "Agreeing and disagreeing, from hot to cold",
+          "vi": "Đồng tình và phản đối, từ nóng đến lạnh"
+        }
+      },
+      "steps": [
+        {
+          "id": "w25d02-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "From absolument to pas du tout",
+            "vi": "Từ absolument đến pas du tout"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Heat",
+                  "vi": "Nhiệt độ"
+                },
+                {
+                  "en": "Say…",
+                  "vi": "Hãy nói…"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "100% yes",
+                    "vi": "100% đồng ý"
+                  },
+                  "Absolument ! / Tout à fait. / Exactement !"
+                ],
+                [
+                  {
+                    "en": "yes, but…",
+                    "vi": "đồng ý, nhưng…"
+                  },
+                  "Oui, mais… / C’est vrai, pourtant…"
+                ],
+                [
+                  {
+                    "en": "soft no",
+                    "vi": "phản đối nhẹ"
+                  },
+                  "Je ne suis pas sûr(e)… / Je ne suis pas d’accord."
+                ],
+                [
+                  {
+                    "en": "100% no",
+                    "vi": "100% phản đối"
+                  },
+                  "Pas du tout ! / Absolument pas !"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "In a French debate, you attack the idea, never the person: Je ne suis pas d’accord avec cette idée — and then your argument.",
+                "vi": "Trong tranh luận kiểu Pháp, bạn phản bác ý tưởng, không bao giờ công kích con người: Je ne suis pas d’accord avec cette idée — rồi đưa ra lập luận của bạn."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w25d02-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Tu es 100 % d’accord. Tu dis :",
+              "vi": "Bạn đồng ý 100%. Bạn nói:"
+            },
+            "options": [
+              "Pas du tout !",
+              "Tout à fait !",
+              "Je ne suis pas sûr…"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Strong yes → tout à fait.",
+              "vi": "Đồng ý mạnh → tout à fait."
+            }
+          }
+        },
+        {
+          "id": "w25d02-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Tu es 100 % contre. Tu dis :",
+              "vi": "Bạn phản đối 100%. Bạn nói:"
+            },
+            "options": [
+              "Absolument !",
+              "Oui, mais…",
+              "Absolument pas !"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Strong no → absolument pas / pas du tout.",
+              "vi": "Phản đối mạnh → absolument pas / pas du tout."
+            }
+          }
+        },
+        {
+          "id": "w25d02-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Complete with défendre: Dans un débat, chaque équipe ___ une idée.",
+              "vi": "Hoàn thành với défendre: Dans un débat, chaque équipe ___ une idée."
+            },
+            "accepted": [
+              "défend"
+            ],
+            "explanation": {
+              "en": "Like attendre: elle défend.",
+              "vi": "Như attendre: elle défend."
+            },
+            "frame": "Dans un débat, chaque équipe ___ une idée."
+          }
+        },
+        {
+          "id": "w25d02-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Dans un débat à la française, on n’est jamais contre…",
+              "vi": "Trong tranh luận kiểu Pháp, không bao giờ phản đối…"
+            },
+            "options": [
+              "l’idée",
+              "la personne",
+              "l’argument"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Attack ideas, never people.",
+              "vi": "Phản bác ý tưởng, không bao giờ công kích con người."
+            }
+          }
+        },
+        {
+          "id": "w25d02-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Complete: Oui, mais… donne-moi un ___, pas seulement une opinion !",
+              "vi": "Hoàn thành: Oui, mais… donne-moi un ___, pas seulement une opinion !"
+            },
+            "accepted": [
+              "argument"
+            ],
+            "explanation": {
+              "en": "An argument = a reason that supports the view.",
+              "vi": "Một lập luận = một lý lẽ chống đỡ quan điểm."
+            },
+            "frame": "Donne-moi un ___, pas seulement une opinion !"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w25d02-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 16,
+        "60": 21
+      },
+      "outcomes": [
+        "o-hear-stance"
+      ],
+      "title": {
+        "en": "Listening: « Pour ou contre » on the radio",
+        "vi": "Nghe: « Pour ou contre » trên đài"
+      },
+      "steps": [
+        {
+          "id": "w25d02-l-a1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Caller 1 — for or against?",
+              "vi": "Người gọi 1 — ủng hộ hay phản đối?"
+            },
+            "options": [
+              "For",
+              "Against",
+              "Hesitating"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "pas du tout d’accord — strongly against.",
+              "vi": "pas du tout d’accord — phản đối mạnh."
+            },
+            "audio": "Moi, je ne suis pas du tout d’accord avec cette idée. Pas du tout !",
+            "optionsVi": [
+              "Ủng hộ",
+              "Phản đối",
+              "Lưỡng lự"
+            ]
+          }
+        },
+        {
+          "id": "w25d02-l-a2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Caller 2 — for or against?",
+              "vi": "Người gọi 2 — ủng hộ hay phản đối?"
+            },
+            "options": [
+              "For",
+              "Against",
+              "Hesitating"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "absolument pour.",
+              "vi": "absolument pour."
+            },
+            "audio": "Excellente idée ! Je suis absolument pour — et la majorité de mes amis aussi.",
+            "optionsVi": [
+              "Ủng hộ",
+              "Phản đối",
+              "Lưỡng lự"
+            ]
+          }
+        },
+        {
+          "id": "w25d02-l-a3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Caller 3 — for or against?",
+              "vi": "Người gọi 3 — ủng hộ hay phản đối?"
+            },
+            "options": [
+              "For",
+              "Against",
+              "Hesitating"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "je ne suis pas sûre… oui, mais… — hesitation.",
+              "vi": "je ne suis pas sûre… oui, mais… — lưỡng lự."
+            },
+            "audio": "Euh… je ne suis pas sûre. Oui, mais… il y a aussi un problème, non ?",
+            "optionsVi": [
+              "Ủng hộ",
+              "Phản đối",
+              "Lưỡng lự"
+            ]
+          }
+        },
+        {
+          "id": "w25d02-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Le grand débat du mardi",
+            "vi": "Cuộc tranh luận lớn ngày thứ ba"
+          },
+          "context": {
+            "en": "Tuesday evening. The radio show debates: for or against cars in the city centre? Hugo and Sofia both call in.",
+            "vi": "Tối thứ ba. Chương trình phát thanh tranh luận: ủng hộ hay phản đối ô tô trong trung tâm thành phố? Hugo và Sofia đều gọi đến."
+          },
+          "lines": [
+            {
+              "sp": "L’animateur",
+              "fr": "Bonsoir ! Le débat du mardi : pour ou contre les voitures au centre-ville ? Premier auditeur… Hugo, de Lyon — encore vous !",
+              "en": "Good evening! Tuesday’s debate: for or against cars in the city centre? First listener… Hugo, from Lyon — you again!",
+              "vi": "Xin chào! Tranh luận ngày thứ ba: ủng hộ hay phản đối ô tô trong trung tâm? Thính giả đầu tiên… Hugo, đến từ Lyon — lại là bạn!"
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Bonsoir ! Moi, je suis contre les voitures au centre. Mon argument : un centre sans voitures est plus agréable — on marche, on respire, on entend la ville.",
+              "en": "Good evening! Me, I am against cars in the centre. My argument: a centre without cars is more pleasant — you walk, you breathe, you hear the city.",
+              "vi": "Xin chào! Tôi phản đối ô tô trong trung tâm. Lập luận của tôi: trung tâm không ô tô dễ chịu hơn — ta đi bộ, ta hít thở, ta nghe thấy thành phố."
+            },
+            {
+              "sp": "L’animateur",
+              "fr": "Merci ! Deuxième appel : Sofia, infirmière. Vous êtes d’accord avec Hugo ?",
+              "en": "Thank you! Second call: Sofia, a nurse. Do you agree with Hugo?",
+              "vi": "Cảm ơn! Cuộc gọi thứ hai: Sofia, y tá. Bạn có đồng ý với Hugo không?"
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Oui, mais pas complètement. Je suis d’accord pour moins de voitures — tout à fait. Pourtant, je travaille la nuit à l’hôpital : sans le bus de nuit, je ne peux pas rentrer. Il faut penser à nous !",
+              "en": "Yes, but not completely. I agree with fewer cars — entirely. Yet I work nights at the hospital: without the night bus, I can’t get home. You have to think of us!",
+              "vi": "Có, nhưng không hoàn toàn. Tôi đồng ý giảm bớt ô tô — hoàn toàn. Tuy nhiên, tôi làm đêm ở bệnh viện: không có xe buýt đêm, tôi không về nhà được. Phải nghĩ đến chúng tôi chứ!"
+            },
+            {
+              "sp": "L’animateur",
+              "fr": "Un argument contre, un argument « oui, mais »… Votez, chers auditeurs ! Et à la fin de l’émission, la majorité décidera.",
+              "en": "One argument against, one “yes, but”… Vote, dear listeners! At the end of the show, the majority will decide.",
+              "vi": "Một lập luận phản đối, một “đồng ý nhưng”… Hãy bình chọn, quý thính giả! Cuối chương trình, đa số sẽ quyết định."
+            },
+            {
+              "sp": "L’animateur",
+              "fr": "Les votes sont là : soixante-deux pour cent sont contre les voitures au centre. La majorité a parlé — bonne soirée à tous !",
+              "en": "The votes are in: sixty-two percent are against cars in the centre. The majority has spoken — good evening everyone!",
+              "vi": "Kết quả bình chọn đây: sáu mươi hai phần trăm phản đối ô tô trong trung tâm. Đa số đã lên tiếng — chúc mọi người buổi tối tốt lành!"
+            }
+          ],
+          "glossary": [
+            [
+              "respirer",
+              {
+                "en": "to breathe",
+                "vi": "hít thở"
+              }
+            ],
+            [
+              "pour cent",
+              {
+                "en": "percent",
+                "vi": "phần trăm"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w25d02-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Hugo is…",
+              "vi": "Hugo…"
+            },
+            "options": [
+              "for cars in the centre",
+              "against cars in the centre",
+              "hesitating"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "je suis contre les voitures au centre.",
+              "vi": "je suis contre les voitures au centre."
+            },
+            "optionsVi": [
+              "ủng hộ ô tô trong trung tâm",
+              "phản đối ô tô trong trung tâm",
+              "lưỡng lự"
+            ]
+          }
+        },
+        {
+          "id": "w25d02-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Sofia’s position is…",
+              "vi": "Lập trường của Sofia là…"
+            },
+            "options": [
+              "yes, but — she needs a way home at night",
+              "completely against",
+              "no opinion"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Oui, mais… je travaille la nuit.",
+              "vi": "Oui, mais… je travaille la nuit."
+            },
+            "optionsVi": [
+              "đồng ý, nhưng — cô ấy cần đường về nhà ban đêm",
+              "hoàn toàn phản đối",
+              "không có ý kiến"
+            ]
+          }
+        },
+        {
+          "id": "w25d02-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "opinions",
+            "prompt": {
+              "en": "What was the final vote?",
+              "vi": "Kết quả bình chọn cuối cùng?"
+            },
+            "options": [
+              "62% against cars",
+              "62% for cars",
+              "26% against cars"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "soixante-deux pour cent sont contre.",
+              "vi": "soixante-deux pour cent sont contre."
+            },
+            "optionsVi": [
+              "62% phản đối ô tô",
+              "62% ủng hộ ô tô",
+              "26% phản đối ô tô"
+            ]
+          }
+        },
+        {
+          "id": "w25d02-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "opinions",
+            "prompt": {
+              "en": "« Je suis d’accord pour moins de voitures — tout à fait. Pourtant… » — pourtant announces…",
+              "vi": "« Je suis d’accord pour moins de voitures — tout à fait. Pourtant… » — pourtant báo hiệu…"
+            },
+            "options": [
+              "a stronger yes",
+              "her “but” side",
+              "the end of the call"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Agreement first, then the objection (week 23).",
+              "vi": "Đồng ý trước, rồi đến điều phản bác (tuần 23)."
+            },
+            "optionsVi": [
+              "một tiếng “có” mạnh hơn",
+              "vế “nhưng” của cô ấy",
+              "kết thúc cuộc gọi"
+            ]
+          }
+        },
+        {
+          "id": "w25d02-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Je suis d’accord avec toi, mais donne-moi un argument !"
+            ],
+            "explanation": {
+              "en": "Agreement + the demand for a reason.",
+              "vi": "Đồng tình + yêu cầu một lý lẽ."
+            },
+            "audio": "Je suis d’accord avec toi, mais donne-moi un argument !",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w25d02-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-hear-stance"
+      ],
+      "title": {
+        "en": "Pronunciation: the sound of yes and no",
+        "vi": "Phát âm: âm thanh của đồng ý và phản đối"
+      },
+      "steps": [
+        {
+          "id": "w25d02-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Tone tells the truth",
+            "vi": "Ngữ điệu nói lên sự thật"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "The same oui can agree or hesitate. A flat, quick oui agrees. A long, rising ou-i-i… hesitates. And Oui, mais… prepares a no. Listen to the melody, not only the words.",
+                "vi": "Cùng một tiếng oui có thể là đồng ý hoặc lưỡng lự. oui nhanh, phẳng là đồng ý. ou-i-i… kéo dài, lên giọng là lưỡng lự. Và Oui, mais… chuẩn bị cho một lời từ chối. Hãy nghe giai điệu, không chỉ từ ngữ."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Say the ladder: pour · je suis pour · je suis absolument pour ! — louder and warmer each step.",
+                "vi": "Đọc chuỗi: pour · je suis pour · je suis absolument pour ! — mỗi bậc to hơn và ấm hơn."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w25d02-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Listen to the oui. Agreement or hesitation?",
+              "vi": "Nghe tiếng oui. Đồng ý hay lưỡng lự?"
+            },
+            "options": [
+              "Agreement",
+              "Hesitation"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Long and rising, then mais: a no is coming.",
+              "vi": "Kéo dài và lên giọng, rồi mais: một lời từ chối đang đến."
+            },
+            "audio": "Oui… mais je ne suis pas sûre, franchement.",
+            "optionsVi": [
+              "Đồng ý",
+              "Lưỡng lự"
+            ]
+          }
+        },
+        {
+          "id": "w25d02-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Listen. Which word carries the stress?",
+              "vi": "Nghe. Từ nào được nhấn mạnh?"
+            },
+            "options": [
+              "absolument",
+              "je",
+              "suis"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The adverb carries the heat.",
+              "vi": "Trạng từ mang sức nóng."
+            },
+            "audio": "Je suis absolument contre !",
+            "optionsVi": [
+              "absolument",
+              "je",
+              "suis"
+            ]
+          }
+        },
+        {
+          "id": "w25d02-p-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Listen. pour or contre?",
+              "vi": "Nghe. pour hay contre?"
+            },
+            "options": [
+              "pour",
+              "contre"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[puʁ] — one clean syllable.",
+              "vi": "[puʁ] — một âm tiết gọn."
+            },
+            "audio": "Nous, on est pour — tout à fait pour !"
+          }
+        },
+        {
+          "id": "w25d02-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "La majorité des auditeurs est contre cette idée."
+            ],
+            "explanation": {
+              "en": "majorité + est (singular).",
+              "vi": "majorité + est (số ít)."
+            },
+            "audio": "La majorité des auditeurs est contre cette idée.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w25d02-produce",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-agree-disagree"
+      ],
+      "title": {
+        "en": "Speaking: call the show",
+        "vi": "Nói: gọi đến chương trình"
+      },
+      "steps": [
+        {
+          "id": "w25d02-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Call the radio debate (for or against homework every day): your position, one argument, one example.",
+            "vi": "Gọi đến tranh luận trên đài (ủng hộ hay phản đối bài tập về nhà mỗi ngày): lập trường của bạn, một lập luận, một ví dụ."
+          },
+          "question": "Et notre prochain auditeur… c’est vous ! Pour ou contre les devoirs tous les jours ?",
+          "reference": "Bonsoir ! Moi, je suis pour — mais des petits devoirs ! Mon argument : dix minutes par jour, c’est mieux que deux heures le dimanche. Par exemple, moi, je révise mon français un peu chaque matin, et ça marche !"
+        },
+        {
+          "id": "w25d02-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Disagree politely with a friend’s strong opinion: soften, give your argument, find one shared point.",
+            "vi": "Phản đối lịch sự một quan điểm mạnh của bạn mình: làm dịu, đưa lập luận, tìm một điểm chung."
+          },
+          "question": "Les films au cinéma, c’est fini ! Tout le monde regarde à la maison maintenant.",
+          "reference": "Je ne suis pas d’accord… enfin, pas complètement ! C’est vrai qu’on regarde beaucoup à la maison. Pourtant, un film sur grand écran, avec cent personnes qui rient ensemble — c’est différent ! Mais tout à fait d’accord sur le prix : c’est trop cher !"
+        }
+      ]
+    },
+    {
+      "id": "w25d02-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 4,
+        "60": 6
+      },
+      "outcomes": [
+        "o-agree-disagree"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w25d02-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "opinions",
+            "prompt": {
+              "en": "La … des auditeurs a voté contre.",
+              "vi": "La … des auditeurs a voté contre."
+            },
+            "options": [
+              "majorité",
+              "voix",
+              "raison"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "la majorité = the majority.",
+              "vi": "la majorité = đa số."
+            }
+          }
+        },
+        {
+          "id": "w25d02-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Complete with voter: À la fin, les auditeurs ___ par téléphone.",
+              "vi": "Hoàn thành với voter: À la fin, les auditeurs ___ par téléphone."
+            },
+            "accepted": [
+              "votent"
+            ],
+            "explanation": {
+              "en": "ils votent.",
+              "vi": "ils votent."
+            },
+            "frame": "À la fin, les auditeurs ___ par téléphone."
+          }
+        },
+        {
+          "id": "w25d02-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Review from day 1: Je … que ce débat était très intéressant. (trouver)",
+              "vi": "Ôn ngày 1: Je … que ce débat était très intéressant. (trouver)"
+            },
+            "options": [
+              "trouve",
+              "trouvez",
+              "pense à"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "je trouve que + the sentence.",
+              "vi": "je trouve que + mệnh đề."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
