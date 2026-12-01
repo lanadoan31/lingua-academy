@@ -4,12 +4,20 @@
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (529 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (4236 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–32 authored and AI-reviewed (A1 and A2 complete, B1 in progress) — 192 of 312 sessions, 3785 graded exercises, 1266 words, 192 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-12-01, after Week 32):** unit 22/22; content QA 192 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 192 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 33 — relative pronoun dont (B1). In-story: the week after the results — exam two weeks away (Wednesday 16 June), the fête de la musique reading on 21 June still ahead.
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (539 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (4362 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–33 authored and AI-reviewed (A1 and A2 complete, B1 in progress) — 198 of 312 sessions, 3891 graded exercises, 1297 words, 198 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-12-01, after Week 33):** unit 22/22; content QA 198 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 198 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 34 — work and professional life: formal and informal register, professional correspondence (B1). In-story: exam week — the written exam Wednesday 16 June pays off (18 h 30, salle 15, 1 h 30), the pact’s ice creams afterwards; orals begin the week of 21 June (week 35).
 
 ## History (newest first)
+
+## 2026-12-01 — Week 33 complete (Education and learning: the relative pronoun dont)
+
+Done
+- Six sessions on dont and structured explanation, set in the week between the contest results and the written exam (Monday 7 – Saturday 12 June): dont for de-complements taught in-story as « une petite clé » — deliberately not a new door, so week 31’s « last grammar door » canon holds (parler/rêver/avoir besoin/avoir peur/se souvenir de, fier/content de, with the de-quoi test); hearing dont [dɔ̃] vs donc [dɔ̃k] (the key vs the arrow) and the dont-on liaison at Karim’s Tuesday revision game; a reading day on learning at every age (the médiathèque’s evening-classes flyer, and Mme Dubois’s blog post « La prof qui apprend aussi » paying off her verified week-22 promise — she has been learning Vietnamese since April); dont + article for “whose” and ce dont, plus the explainer’s toolbox (d’abord/ensuite/enfin, c’est-à-dire, par exemple) and Bastien’s three-step card method as card seventeen is written at the last Thursday exchange; the speaking day on describing a missing word (c’est une chose qui/qu’on/dont…, ça veut dire, autrement) through Karim’s Friday definitions game, where Yuki forgets a word and wins — the oral’s survival skill, with the real « Merde ! » tradition glossed for register; and the Saturday review in the médiathèque’s back room with the 10-item check. 31 new words, 106 exercises. New topic labels (education, explaining); the relatives label now includes dont.
+- AI review pass with corrections in `docs/REVIEW_LOG.md` (a wrong accepted answer — qu’ before j- — removed; Karim made « le patron » twice by flattering dialogue, both fixed against his waiter file; the flyer’s three-winners-from-the-workshop claim cut to the one canon winner, Mei; guitare caught twice; patient glossed against the week-17 hospital noun; answers rebalanced from 56% and 70%); each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated (10 characters).
+
+Tests actually run: `npm run build` (0 errors; QA 198 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 198 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-12-01 — Week 32 complete (Media and information; four-week checkpoint 29–32; the results)
 

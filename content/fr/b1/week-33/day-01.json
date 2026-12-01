@@ -1,0 +1,983 @@
+{
+  "id": "fr-b1-w33-d01",
+  "language": "fr",
+  "level": "b1",
+  "week": 33,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "An accepted answer that elided que before j’ (qu’) removed — que does not elide before a consonant sound; a vocab example that miscounted the canon grammar cards made generic; the model’s untaught entier and a bare noun progrès rewritten (lire un vrai livre; parler sans peur). Dont framed in-story as « une petite clé », explicitly honouring week 31’s canon that the subjonctif was the last big door. The de-test (de quoi ? de qui ?) stated and drilled on parler/besoin/peur/souvenir/rêver/fier, all taught de-expressions."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Dont: the little key",
+    "vi": "Dont: chiếc chìa khóa nhỏ"
+  },
+  "prerequisites": [
+    "fr-b1-w32-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-dont-verbs",
+      "en": "Use dont for de-complements: le concours dont on parle, les fiches dont j’ai besoin.",
+      "vi": "Dùng dont cho bổ ngữ với de: le concours dont on parle, les fiches dont j’ai besoin."
+    },
+    {
+      "id": "o-dont-choose",
+      "en": "Choose between qui, que, où and dont by asking which word the verb needs.",
+      "vi": "Chọn giữa qui, que, où và dont bằng cách hỏi động từ cần từ nào."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-apprendre",
+      "fr": "apprendre",
+      "pos": "verb",
+      "ipa": "a.pʁɑ̃dʁ",
+      "en": "to learn",
+      "vi": "học",
+      "ex": {
+        "fr": "On apprend une langue tous les jours, pas la veille de l’examen.",
+        "en": "You learn a language every day, not the night before the exam.",
+        "vi": "Người ta học một ngôn ngữ mỗi ngày, chứ không phải vào đêm trước kỳ thi."
+      },
+      "note": {
+        "en": "Conjugated like prendre (week 8): j’apprends, nous apprenons, ils apprennent; past participle appris.",
+        "vi": "Chia như prendre (tuần 8): j’apprends, nous apprenons, ils apprennent; quá khứ phân từ appris."
+      }
+    },
+    {
+      "id": "v-comprendre",
+      "fr": "comprendre",
+      "pos": "verb",
+      "ipa": "kɔ̃.pʁɑ̃dʁ",
+      "en": "to understand",
+      "vi": "hiểu",
+      "ex": {
+        "fr": "Je comprends enfin la différence entre qui et que !",
+        "en": "I finally understand the difference between qui and que!",
+        "vi": "Cuối cùng tôi đã hiểu sự khác nhau giữa qui và que!"
+      },
+      "note": {
+        "en": "You have said « Je ne comprends pas » since week 1 — here is the whole verb, a brother of prendre and apprendre.",
+        "vi": "Bạn đã nói « Je ne comprends pas » từ tuần 1 — đây là cả động từ, anh em của prendre và apprendre."
+      }
+    },
+    {
+      "id": "v-universite",
+      "fr": "université",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "universités",
+      "ipa": "y.ni.vɛʁ.si.te",
+      "en": "university",
+      "vi": "trường đại học",
+      "ex": {
+        "fr": "Linh étudie l’informatique à l’université.",
+        "en": "Linh studies computer science at university.",
+        "vi": "Linh học ngành tin học ở trường đại học."
+      },
+      "note": null
+    },
+    {
+      "id": "v-matiere",
+      "fr": "matière",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "matières",
+      "ipa": "ma.tjɛʁ",
+      "en": "school subject",
+      "vi": "môn học",
+      "ex": {
+        "fr": "Ma matière préférée ? Le français, bien sûr !",
+        "en": "My favourite subject? French, of course!",
+        "vi": "Môn học yêu thích của tôi ư? Tiếng Pháp, tất nhiên rồi!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-lecon",
+      "fr": "leçon",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "leçons",
+      "ipa": "lə.sɔ̃",
+      "en": "lesson",
+      "vi": "bài học",
+      "ex": {
+        "fr": "La leçon de ce soir est une petite clé, pas une grande porte.",
+        "en": "Tonight’s lesson is a little key, not a big door.",
+        "vi": "Bài học tối nay là một chiếc chìa khóa nhỏ, không phải một cánh cửa lớn."
+      },
+      "note": null
+    },
+    {
+      "id": "v-eleve",
+      "fr": "élève",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "élèves",
+      "ipa": "e.lɛv",
+      "en": "pupil, student (any age, school)",
+      "vi": "học sinh, học viên",
+      "ex": {
+        "fr": "Un bon élève pose des questions.",
+        "en": "A good pupil asks questions.",
+        "vi": "Một học viên giỏi thì hay đặt câu hỏi."
+      },
+      "note": {
+        "en": "Masculine or feminine with the same form: un élève, une élève. étudiant (week 1) is for university; élève works for any class — yours too.",
+        "vi": "Giống đực hoặc giống cái cùng một dạng: un élève, une élève. étudiant (tuần 1) dành cho đại học; élève dùng cho mọi lớp học — kể cả lớp của bạn."
+      }
+    },
+    {
+      "id": "v-grammaire",
+      "fr": "grammaire",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "grammaires",
+      "ipa": "ɡʁa.mɛʁ",
+      "en": "grammar",
+      "vi": "ngữ pháp",
+      "ex": {
+        "fr": "Pour l’examen, nous révisons la grammaire avec des fiches.",
+        "en": "For the exam, we revise grammar with cards.",
+        "vi": "Để chuẩn bị cho kỳ thi, chúng tôi ôn ngữ pháp bằng các tấm thẻ."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w33d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-dont-verbs"
+      ],
+      "title": {
+        "en": "New words: the classroom family",
+        "vi": "Từ mới: gia đình lớp học"
+      },
+      "words": [
+        "v-apprendre",
+        "v-comprendre",
+        "v-universite",
+        "v-matiere",
+        "v-lecon",
+        "v-eleve",
+        "v-grammaire"
+      ],
+      "steps": [
+        {
+          "id": "w33d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "education",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "apprendre",
+                {
+                  "en": "to learn",
+                  "vi": "học"
+                }
+              ],
+              [
+                "comprendre",
+                {
+                  "en": "to understand",
+                  "vi": "hiểu"
+                }
+              ],
+              [
+                "la matière",
+                {
+                  "en": "the school subject",
+                  "vi": "môn học"
+                }
+              ],
+              [
+                "la leçon",
+                {
+                  "en": "the lesson",
+                  "vi": "bài học"
+                }
+              ],
+              [
+                "l’élève",
+                {
+                  "en": "the pupil",
+                  "vi": "học sinh, học viên"
+                }
+              ],
+              [
+                "la grammaire",
+                {
+                  "en": "grammar",
+                  "vi": "ngữ pháp"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w33d01-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "education",
+            "prompt": {
+              "en": "Linh étudie l’informatique à…",
+              "vi": "Linh học tin học ở…"
+            },
+            "options": [
+              "l’université",
+              "la matière",
+              "la leçon"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "à l’université — the place where students study.",
+              "vi": "à l’université — nơi sinh viên học."
+            }
+          }
+        },
+        {
+          "id": "w33d01-v-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "education",
+            "prompt": {
+              "en": "J’écoute, je lis, je répète… bref, j’… le français.",
+              "vi": "Tôi nghe, tôi đọc, tôi nhắc lại… tóm lại, tôi… tiếng Pháp."
+            },
+            "options": [
+              "comprends",
+              "apprends",
+              "oublie"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "apprendre — to learn. comprendre is to understand.",
+              "vi": "apprendre — học. comprendre là hiểu."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w33d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 15,
+        "60": 19
+      },
+      "outcomes": [
+        "o-dont-verbs",
+        "o-dont-choose"
+      ],
+      "title": {
+        "en": "Grammar: dont, the key for de",
+        "vi": "Ngữ pháp: dont, chìa khóa cho de"
+      },
+      "grammarTopic": {
+        "id": "g-dont-intro",
+        "level": "b1",
+        "title": {
+          "en": "The relative pronoun dont: verbs and adjectives with de",
+          "vi": "Đại từ quan hệ dont: động từ và tính từ đi với de"
+        }
+      },
+      "steps": [
+        {
+          "id": "w33d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Not a new door — a little key",
+            "vi": "Không phải cửa mới — một chiếc chìa khóa nhỏ"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "In week 23 you learned to glue two sentences with qui, que and où. But some verbs carry de with them: parler DE, avoir besoin DE, se souvenir DE, rêver DE, avoir peur DE. For those, French has a fourth little word: dont.",
+                "vi": "Ở tuần 23, bạn đã học cách dán hai câu bằng qui, que và où. Nhưng một số động từ mang theo de: parler DE, avoir besoin DE, se souvenir DE, rêver DE, avoir peur DE. Với chúng, tiếng Pháp có từ nhỏ thứ tư: dont."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Two sentences",
+                  "vi": "Hai câu"
+                },
+                {
+                  "en": "One sentence with dont",
+                  "vi": "Một câu với dont"
+                }
+              ],
+              "rows": [
+                [
+                  "Voilà le concours. Tout le monde parle DE ce concours.",
+                  "Voilà le concours dont tout le monde parle."
+                ],
+                [
+                  "Voilà les fiches. J’ai besoin DE ces fiches.",
+                  "Voilà les fiches dont j’ai besoin."
+                ],
+                [
+                  "C’est un voyage. Linh rêve DE ce voyage.",
+                  "C’est le voyage dont Linh rêve."
+                ],
+                [
+                  "C’est une histoire. Mei est fière DE cette histoire.",
+                  "C’est l’histoire dont Mei est fière."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "The test: say the small sentence alone. « Tout le monde parle… de quoi ? » If the verb asks de quoi or de qui, the key is dont. Adjectives play too: fier de, content de → dont. And the good news for your ears: dont never changes — no agreement, one form.",
+                "vi": "Phép thử: nói riêng câu nhỏ. « Tout le monde parle… de quoi ? » Nếu động từ hỏi de quoi hay de qui, chìa khóa là dont. Tính từ cũng tham gia: fier de, content de → dont. Và tin vui cho đôi tai của bạn: dont không bao giờ đổi dạng — không hợp giống, chỉ một dạng."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "le livre que j’ai besoin",
+                  "le livre dont j’ai besoin",
+                  {
+                    "en": "avoir besoin DE → dont, not que.",
+                    "vi": "avoir besoin DE → dont, không phải que."
+                  }
+                ],
+                [
+                  "la ville dont j’habite",
+                  "la ville où j’habite",
+                  {
+                    "en": "habiter asks où, not de quoi — no de, no dont.",
+                    "vi": "habiter hỏi où, không hỏi de quoi — không có de thì không dùng dont."
+                  }
+                ],
+                [
+                  "le film dont j’ai vu",
+                  "le film que j’ai vu",
+                  {
+                    "en": "voir takes a direct object → que.",
+                    "vi": "voir có bổ ngữ trực tiếp → que."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w33d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Voilà l’examen … tout le monde parle.",
+              "vi": "Đây là kỳ thi … mọi người đều nói đến."
+            },
+            "options": [
+              "que",
+              "dont",
+              "qui"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "parler DE → dont.",
+              "vi": "parler DE → dont."
+            }
+          }
+        },
+        {
+          "id": "w33d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Les fiches … j’ai besoin sont sur la table.",
+              "vi": "Những tấm thẻ … tôi cần đang ở trên bàn."
+            },
+            "options": [
+              "dont",
+              "que",
+              "où"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "avoir besoin DE → dont.",
+              "vi": "avoir besoin DE → dont."
+            }
+          }
+        },
+        {
+          "id": "w33d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Join with dont: « Voilà la grand-mère. Bastien parle souvent de cette grand-mère. » → Voilà la grand-mère ___ Bastien parle souvent.",
+              "vi": "Nối bằng dont: « Voilà la grand-mère. Bastien parle souvent de cette grand-mère. » → Voilà la grand-mère ___ Bastien parle souvent."
+            },
+            "accepted": [
+              "dont"
+            ],
+            "explanation": {
+              "en": "parler de quelqu’un → dont.",
+              "vi": "parler de ai đó → dont."
+            },
+            "frame": "Voilà la grand-mère ___ Bastien parle souvent."
+          }
+        },
+        {
+          "id": "w33d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "C’est l’histoire … Mei est si fière.",
+              "vi": "Đó là câu chuyện … Mei rất tự hào."
+            },
+            "options": [
+              "qui",
+              "où",
+              "dont"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "être fier DE → dont.",
+              "vi": "être fier DE → dont."
+            }
+          }
+        },
+        {
+          "id": "w33d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Which sentence is correct?",
+              "vi": "Câu nào đúng?"
+            },
+            "options": [
+              "le café dont je vais le jeudi",
+              "le café où je vais le jeudi",
+              "le café que je vais le jeudi"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "aller asks où — no de, so no dont.",
+              "vi": "aller hỏi où — không có de nên không dùng dont."
+            }
+          }
+        },
+        {
+          "id": "w33d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Put the words in order: “Here is the trip Linh dreams about.”",
+              "vi": "Sắp xếp các từ: “Đây là chuyến đi mà Linh mơ đến.”"
+            },
+            "tokens": [
+              "dont",
+              "voyage",
+              "Voilà",
+              "rêve",
+              "le",
+              "Linh"
+            ],
+            "answer": [
+              "Voilà",
+              "le",
+              "voyage",
+              "dont",
+              "Linh",
+              "rêve"
+            ],
+            "explanation": {
+              "en": "rêver DE → dont.",
+              "vi": "rêver DE → dont."
+            }
+          }
+        },
+        {
+          "id": "w33d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Le 5 juin est un jour … on se souviendra longtemps.",
+              "vi": "Ngày 5 tháng sáu là một ngày … người ta sẽ nhớ mãi."
+            },
+            "options": [
+              "dont",
+              "qui",
+              "que"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "se souvenir DE → dont — even for a day.",
+              "vi": "se souvenir DE → dont — kể cả với một ngày."
+            }
+          }
+        },
+        {
+          "id": "w33d01-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Complete with qui, que or dont: La grammaire est une matière ___ j’apprends avec plaisir.",
+              "vi": "Hoàn thành với qui, que hoặc dont: La grammaire est une matière ___ j’apprends avec plaisir."
+            },
+            "accepted": [
+              "que"
+            ],
+            "explanation": {
+              "en": "apprendre takes a direct object → que. No de here!",
+              "vi": "apprendre có bổ ngữ trực tiếp → que. Không có de ở đây!"
+            },
+            "frame": "La grammaire est une matière ___ j’apprends avec plaisir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w33d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-dont-verbs"
+      ],
+      "title": {
+        "en": "Listening: back to work",
+        "vi": "Nghe: trở lại với việc học"
+      },
+      "steps": [
+        {
+          "id": "w33d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "La petite clé du lundi",
+            "vi": "Chiếc chìa khóa nhỏ của thứ hai"
+          },
+          "context": {
+            "en": "Monday 7 June, in class. Two days after the results, nine days before the exam — Mme Dubois brings the class back to earth, gently.",
+            "vi": "Thứ hai, ngày 7 tháng sáu, trong lớp. Hai ngày sau khi có kết quả, chín ngày trước kỳ thi — cô Dubois nhẹ nhàng đưa cả lớp trở lại mặt đất."
+          },
+          "lines": [
+            {
+              "sp": "Mme Dubois",
+              "fr": "Bonsoir, les champions ! Oui, parlons une minute du concours dont toute la ville parle… et puis au travail : l’examen est dans neuf jours.",
+              "en": "Good evening, champions! Yes, let’s talk for one minute about the contest the whole town is talking about… and then to work: the exam is in nine days.",
+              "vi": "Chào buổi tối, các nhà vô địch! Được, chúng ta nói một phút về cuộc thi mà cả thành phố đang bàn tán… rồi bắt tay vào việc: còn chín ngày nữa là thi."
+            },
+            {
+              "sp": "Minh",
+              "fr": "Madame, le subjonctif était la dernière grande porte, non ? Alors ce soir, pas de grammaire ?",
+              "en": "Madam, the subjunctive was the last big door, wasn’t it? So tonight, no grammar?",
+              "vi": "Thưa cô, subjonctif là cánh cửa lớn cuối cùng rồi mà? Vậy tối nay không học ngữ pháp ạ?"
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Bien essayé, Minh ! La dernière porte, oui. Mais ce soir je vous donne une petite clé : dont. Ce n’est pas une porte nouvelle — elle ouvre des phrases que vous connaissez déjà.",
+              "en": "Nice try, Minh! The last door, yes. But tonight I am giving you a little key: dont. It is not a new door — it opens sentences you already know.",
+              "vi": "Cố gắng tốt lắm, Minh! Cánh cửa cuối cùng, đúng vậy. Nhưng tối nay cô tặng các em một chiếc chìa khóa nhỏ: dont. Nó không phải cửa mới — nó mở những câu các em đã biết."
+            },
+            {
+              "sp": "Sofia",
+              "fr": "Une clé ? Montrez, madame !",
+              "en": "A key? Show us, madam!",
+              "vi": "Một chiếc chìa khóa ư? Cô cho xem đi ạ!"
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Vous dites : « J’ai besoin de mes fiches. » Et aussi : « Mes fiches sont à la maison. » Avec la clé : « Les fiches dont j’ai besoin sont à la maison. » Parler de, rêver de, avoir besoin de — tous les verbes avec de prennent dont.",
+              "en": "You say: “I need my cards.” And also: “My cards are at home.” With the key: “The cards I need are at home.” Parler de, rêver de, avoir besoin de — all the verbs with de take dont.",
+              "vi": "Các em nói: « J’ai besoin de mes fiches. » Và: « Mes fiches sont à la maison. » Với chiếc chìa khóa: « Les fiches dont j’ai besoin sont à la maison. » Parler de, rêver de, avoir besoin de — mọi động từ đi với de đều dùng dont."
+            },
+            {
+              "sp": "Anna",
+              "fr": "Alors je peux dire : le lundi est un jour dont j’ai peur ?",
+              "en": "So I can say: Monday is a day I am afraid of?",
+              "vi": "Vậy em có thể nói: thứ hai là một ngày mà em sợ?"
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Parfait, Anna — avoir peur de ! Mais cette semaine, courage : même le lundi travaille pour vous.",
+              "en": "Perfect, Anna — avoir peur de! But this week, courage: even Monday is working for you.",
+              "vi": "Hoàn hảo, Anna — avoir peur de! Nhưng tuần này, can đảm lên: ngay cả thứ hai cũng đang làm việc cho các em."
+            }
+          ],
+          "glossary": [
+            [
+              "la clé",
+              {
+                "en": "the key (week 3) — tonight, a grammar key",
+                "vi": "chìa khóa (tuần 3) — tối nay là chìa khóa ngữ pháp"
+              }
+            ],
+            [
+              "le champion / la championne",
+              {
+                "en": "the champion",
+                "vi": "nhà vô địch"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w33d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "relatives",
+            "prompt": {
+              "en": "How does Mme Dubois present dont?",
+              "vi": "Cô Dubois giới thiệu dont như thế nào?"
+            },
+            "options": [
+              "A little key, not a new door",
+              "The last big door",
+              "A new exam"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "une petite clé — pas une porte nouvelle.",
+              "vi": "une petite clé — không phải cửa mới."
+            },
+            "optionsVi": [
+              "Một chiếc chìa khóa nhỏ, không phải cửa mới",
+              "Cánh cửa lớn cuối cùng",
+              "Một kỳ thi mới"
+            ]
+          }
+        },
+        {
+          "id": "w33d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Which verbs take the key dont?",
+              "vi": "Những động từ nào dùng chìa khóa dont?"
+            },
+            "options": [
+              "Verbs with à",
+              "Verbs with de",
+              "All verbs"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "tous les verbes avec de prennent dont.",
+              "vi": "mọi động từ đi với de đều dùng dont."
+            },
+            "optionsVi": [
+              "Động từ đi với à",
+              "Động từ đi với de",
+              "Mọi động từ"
+            ]
+          }
+        },
+        {
+          "id": "w33d01-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "exams",
+            "prompt": {
+              "en": "When is the exam, selon Mme Dubois?",
+              "vi": "Kỳ thi khi nào, theo cô Dubois?"
+            },
+            "options": [
+              "In nine days",
+              "Tomorrow",
+              "In a month"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "l’examen est dans neuf jours — Wednesday 16 June.",
+              "vi": "l’examen est dans neuf jours — thứ tư 16 tháng sáu."
+            },
+            "optionsVi": [
+              "Chín ngày nữa",
+              "Ngày mai",
+              "Một tháng nữa"
+            ]
+          }
+        },
+        {
+          "id": "w33d01-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Anna’s sentence « le lundi est un jour dont j’ai peur » works because…",
+              "vi": "Câu của Anna « le lundi est un jour dont j’ai peur » đúng vì…"
+            },
+            "options": [
+              "avoir peur de → dont",
+              "lundi is masculine",
+              "peur is a verb"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "avoir peur DE quelque chose → dont.",
+              "vi": "avoir peur DE điều gì đó → dont."
+            },
+            "optionsVi": [
+              "avoir peur de → dont",
+              "lundi là giống đực",
+              "peur là động từ"
+            ]
+          }
+        },
+        {
+          "id": "w33d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Les fiches dont j’ai besoin sont à la maison."
+            ],
+            "explanation": {
+              "en": "The key sentence of the evening.",
+              "vi": "Câu chìa khóa của buổi tối."
+            },
+            "audio": "Les fiches dont j’ai besoin sont à la maison.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w33d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-dont-verbs"
+      ],
+      "title": {
+        "en": "Writing and speaking: your dont sentences",
+        "vi": "Viết và nói: những câu dont của bạn"
+      },
+      "steps": [
+        {
+          "id": "w33d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write four sentences about your learning with dont — one with parler de, one with avoir besoin de, one with être fier/fière de, one with rêver de.",
+            "vi": "Viết bốn câu về việc học của bạn với dont — một câu với parler de, một với avoir besoin de, một với être fier/fière de, một với rêver de."
+          },
+          "model": "Le français est la matière dont je parle tout le temps. Le dictionnaire est l’ami dont j’ai besoin chaque soir. Parler sans peur, c’est la chose dont je suis le plus fier. Et le voyage dont je rêve ? Lire un vrai livre en français !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])dont(?![a-zà-ÿœ])",
+              "label": {
+                "en": "dont, the key.",
+                "vi": "Đã có dont, chiếc chìa khóa."
+              },
+              "miss": {
+                "en": "Use dont: la matière dont je parle…",
+                "vi": "Dùng dont: la matière dont je parle…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(parle|besoin|fier|fière|rêve)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A de-verb or de-adjective.",
+                "vi": "Đã có động từ hoặc tính từ đi với de."
+              },
+              "miss": {
+                "en": "parler de, avoir besoin de, fier de, rêver de…",
+                "vi": "parler de, avoir besoin de, fier de, rêver de…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Four sentences, each with dont.",
+              "vi": "Bốn câu, câu nào cũng có dont."
+            },
+            {
+              "en": "Four different de-expressions.",
+              "vi": "Bốn cách diễn đạt khác nhau với de."
+            }
+          ]
+        },
+        {
+          "id": "w33d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Say aloud: the thing you need most this week, with dont.",
+            "vi": "Nói to: điều bạn cần nhất tuần này, với dont."
+          },
+          "question": "Qu’est-ce qu’il te faut pour bien réviser cette semaine ?",
+          "reference": "La chose dont j’ai besoin cette semaine, c’est le calme. Et mes fiches, bien sûr — les fiches dont je suis très fier. Le soir, il faut que je dorme — c’est le conseil dont tout le monde parle !"
+        }
+      ]
+    },
+    {
+      "id": "w33d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 8
+      },
+      "outcomes": [
+        "o-dont-choose"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w33d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Grenoble est la ville … habitent les grands-parents de Bastien.",
+              "vi": "Grenoble là thành phố … ông bà của Bastien sinh sống."
+            },
+            "options": [
+              "dont",
+              "où",
+              "que"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "habiter → où. The key dont only opens de.",
+              "vi": "habiter → où. Chìa khóa dont chỉ mở de."
+            }
+          }
+        },
+        {
+          "id": "w33d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Complete: Le concours ___ on parle encore a trois gagnants.",
+              "vi": "Hoàn thành: Le concours ___ on parle encore a trois gagnants."
+            },
+            "accepted": [
+              "dont"
+            ],
+            "explanation": {
+              "en": "parler DE → dont.",
+              "vi": "parler DE → dont."
+            },
+            "frame": "Le concours ___ on parle encore a trois gagnants."
+          }
+        },
+        {
+          "id": "w33d01-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Review from week 31: Il faut que je … ma dernière fiche. (faire)",
+              "vi": "Ôn tuần 31: Il faut que je … tấm thẻ cuối cùng của mình. (faire)"
+            },
+            "options": [
+              "fais",
+              "fasse",
+              "ferai"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "il faut que → subjunctive: fasse.",
+              "vi": "il faut que → subjonctif: fasse."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

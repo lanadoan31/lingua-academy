@@ -1,0 +1,886 @@
+{
+  "id": "fr-b1-w33-d03",
+  "language": "fr",
+  "level": "b1",
+  "week": 33,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Canon guard: the flyer claimed three contest winners came out of the médiathèque workshop — only Mei is canon (week 13), rewritten as une gagnante; Mme Dubois’s text pays off her verified week-22 promise to learn Vietnamese (started April, new canon); patient glossed as adjective to avoid clashing with the week-17 hospital noun; untaught patience, maximum, guitare, tour (round), échelle, publique, se servir rewritten from taught words; surprendre and se tromper glossed as reading exposure."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Reading: learning at every age",
+    "vi": "Đọc: học ở mọi lứa tuổi"
+  },
+  "prerequisites": [
+    "fr-b1-w33-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-read-education",
+      "en": "Read practical texts about courses and learning, and find what each dont points back to.",
+      "vi": "Đọc các văn bản thực tế về khóa học và việc học, và tìm xem mỗi dont chỉ về từ nào."
+    },
+    {
+      "id": "o-education-ladder",
+      "en": "Know the French school ladder and the words for courses, training and enrolment.",
+      "vi": "Biết nấc thang trường học Pháp và các từ về khóa học, đào tạo, ghi danh."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-education",
+      "fr": "éducation",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "éducations",
+      "ipa": "e.dy.ka.sjɔ̃",
+      "en": "education",
+      "vi": "giáo dục",
+      "ex": {
+        "fr": "En France, l’éducation est gratuite pour tous les enfants.",
+        "en": "In France, education is free for all children.",
+        "vi": "Ở Pháp, giáo dục miễn phí cho mọi trẻ em."
+      },
+      "note": null
+    },
+    {
+      "id": "v-formation",
+      "fr": "formation",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "formations",
+      "ipa": "fɔʁ.ma.sjɔ̃",
+      "en": "training, course of study",
+      "vi": "khóa đào tạo",
+      "ex": {
+        "fr": "La médiathèque propose une formation d’informatique pour adultes.",
+        "en": "The library offers a computer course for adults.",
+        "vi": "Thư viện mở một khóa đào tạo tin học cho người lớn."
+      },
+      "note": null
+    },
+    {
+      "id": "v-enseigner",
+      "fr": "enseigner",
+      "pos": "verb",
+      "ipa": "ɑ̃.sɛ.ɲe",
+      "en": "to teach",
+      "vi": "dạy, giảng dạy",
+      "ex": {
+        "fr": "Mme Dubois enseigne le français depuis dix ans à Lyon.",
+        "en": "Mme Dubois has been teaching French in Lyon for ten years.",
+        "vi": "Cô Dubois đã dạy tiếng Pháp ở Lyon được mười năm."
+      },
+      "note": null
+    },
+    {
+      "id": "v-lycee",
+      "fr": "lycée",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "lycées",
+      "ipa": "li.se",
+      "en": "secondary school (15–18)",
+      "vi": "trường trung học phổ thông",
+      "ex": {
+        "fr": "En France, après le collège, on va au lycée.",
+        "en": "In France, after middle school you go to the lycée.",
+        "vi": "Ở Pháp, sau trung học cơ sở, người ta vào trường trung học phổ thông."
+      },
+      "note": {
+        "en": "The French ladder: l’école primaire (week 15) → le collège → le lycée → l’université.",
+        "vi": "Nấc thang trường học Pháp: l’école primaire (tuần 15) → le collège → le lycée → l’université."
+      }
+    },
+    {
+      "id": "v-connaissance",
+      "fr": "connaissance",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "connaissances",
+      "ipa": "kɔ.nɛ.sɑ̃s",
+      "en": "knowledge",
+      "vi": "kiến thức",
+      "ex": {
+        "fr": "Une langue, c’est une connaissance dont on a besoin toute la vie.",
+        "en": "A language is knowledge you need all your life.",
+        "vi": "Một ngôn ngữ là kiến thức mà ta cần suốt đời."
+      },
+      "note": null
+    },
+    {
+      "id": "v-sinscrire",
+      "fr": "s’inscrire",
+      "pos": "verb",
+      "ipa": "sɛ̃s.kʁiʁ",
+      "en": "to register, to enrol",
+      "vi": "đăng ký, ghi danh",
+      "ex": {
+        "fr": "On peut s’inscrire aux cours du soir à partir de septembre.",
+        "en": "You can enrol in the evening classes from September.",
+        "vi": "Có thể đăng ký các lớp buổi tối từ tháng chín."
+      },
+      "note": {
+        "en": "The verb of l’inscription (week 7): je m’inscris, tu t’inscris, ils s’inscrivent.",
+        "vi": "Động từ của l’inscription (tuần 7): je m’inscris, tu t’inscris, ils s’inscrivent."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w33d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-education-ladder"
+      ],
+      "title": {
+        "en": "New words: the world of learning",
+        "vi": "Từ mới: thế giới của việc học"
+      },
+      "words": [
+        "v-education",
+        "v-formation",
+        "v-enseigner",
+        "v-lycee",
+        "v-connaissance",
+        "v-sinscrire"
+      ],
+      "steps": [
+        {
+          "id": "w33d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "education",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "l’éducation",
+                {
+                  "en": "education",
+                  "vi": "giáo dục"
+                }
+              ],
+              [
+                "la formation",
+                {
+                  "en": "training, a course",
+                  "vi": "khóa đào tạo"
+                }
+              ],
+              [
+                "enseigner",
+                {
+                  "en": "to teach",
+                  "vi": "dạy"
+                }
+              ],
+              [
+                "le lycée",
+                {
+                  "en": "secondary school",
+                  "vi": "trường trung học phổ thông"
+                }
+              ],
+              [
+                "la connaissance",
+                {
+                  "en": "knowledge",
+                  "vi": "kiến thức"
+                }
+              ],
+              [
+                "s’inscrire",
+                {
+                  "en": "to enrol",
+                  "vi": "đăng ký"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w33d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "education",
+            "prompt": {
+              "en": "Apprendre, c’est pour l’élève ; …, c’est pour le professeur.",
+              "vi": "Apprendre là của học viên; … là của giáo viên."
+            },
+            "options": [
+              "s’inscrire",
+              "enseigner",
+              "comprendre"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "enseigner — to teach.",
+              "vi": "enseigner — dạy."
+            }
+          }
+        },
+        {
+          "id": "w33d03-v-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "education",
+            "prompt": {
+              "en": "En France : l’école primaire, le collège, …, l’université.",
+              "vi": "Ở Pháp: l’école primaire, le collège, …, l’université."
+            },
+            "options": [
+              "le lycée",
+              "la formation",
+              "la leçon"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le lycée, between middle school and university.",
+              "vi": "le lycée, giữa trung học cơ sở và đại học."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w33d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-read-education"
+      ],
+      "title": {
+        "en": "Grammar for reading: what does dont point to?",
+        "vi": "Ngữ pháp để đọc: dont chỉ về đâu?"
+      },
+      "grammarTopic": {
+        "id": "g-dont-reading",
+        "level": "b1",
+        "title": {
+          "en": "Finding the antecedent of dont while reading",
+          "vi": "Tìm từ đứng trước của dont khi đọc"
+        }
+      },
+      "steps": [
+        {
+          "id": "w33d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Read backwards one step",
+            "vi": "Đọc lùi một bước"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "When you meet dont in a text, look one step back: the word just before it is what the de belongs to. « Les cours dont nous parlons » → we talk about THE COURSES. « Une prof dont les élèves sont contents » → the pupils OF THE TEACHER. Then read on — the sentence opens by itself.",
+                "vi": "Khi gặp dont trong văn bản, hãy nhìn lùi một bước: từ ngay trước nó chính là thứ mà de thuộc về. « Les cours dont nous parlons » → chúng ta nói về CÁC KHÓA HỌC. « Une prof dont les élèves sont contents » → học viên CỦA CÔ GIÁO. Rồi đọc tiếp — câu sẽ tự mở ra."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "New pattern in today’s second text: dont + le/la/les + noun means “whose”: une langue dont la musique est douce = a language WHOSE music is soft. Tomorrow we practise building it; today, just recognise it.",
+                "vi": "Mẫu câu mới trong văn bản thứ hai hôm nay: dont + le/la/les + danh từ nghĩa là “mà… của nó”: une langue dont la musique est douce = một ngôn ngữ MÀ âm nhạc CỦA NÓ dịu dàng. Ngày mai chúng ta tập đặt câu; hôm nay chỉ cần nhận ra."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w33d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "« Les cours dont tout le monde parle sont gratuits. » Dont points to…",
+              "vi": "« Les cours dont tout le monde parle sont gratuits. » Dont chỉ về…"
+            },
+            "options": [
+              "les cours",
+              "tout le monde",
+              "gratuits"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "One step back: les cours — people talk about the courses.",
+              "vi": "Lùi một bước: les cours — người ta nói về các khóa học."
+            }
+          }
+        },
+        {
+          "id": "w33d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "« Une prof dont les élèves font des progrès » — whose pupils?",
+              "vi": "« Une prof dont les élèves font des progrès » — học viên của ai?"
+            },
+            "options": [
+              "The teacher’s",
+              "The school’s",
+              "The parents’"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "dont = de la prof: her pupils.",
+              "vi": "dont = de la prof: học viên của cô ấy."
+            },
+            "optionsVi": [
+              "Của cô giáo",
+              "Của trường",
+              "Của phụ huynh"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w33d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 19,
+        "60": 26
+      },
+      "outcomes": [
+        "o-read-education",
+        "o-education-ladder"
+      ],
+      "title": {
+        "en": "Reading: two texts about learning",
+        "vi": "Đọc: hai văn bản về việc học"
+      },
+      "steps": [
+        {
+          "id": "w33d03-r-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Strategy: read the practical text twice",
+            "vi": "Chiến lược: đọc văn bản thực tế hai lần"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "First pass: what is it, who is it for, how much, when? Second pass: the details — and every dont. A flyer answers questions; make the questions first.",
+                "vi": "Lượt một: đây là gì, dành cho ai, giá bao nhiêu, khi nào? Lượt hai: các chi tiết — và mọi chữ dont. Một tờ quảng cáo trả lời các câu hỏi; hãy đặt câu hỏi trước."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w33d03-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "« Apprendre à tout âge » — le dépliant de la médiathèque",
+            "vi": "« Học ở mọi lứa tuổi » — tờ quảng cáo của thư viện"
+          },
+          "words": 120,
+          "origin": "original",
+          "intro": {
+            "en": "A flyer on the médiathèque’s notice board, next to the contest results.",
+            "vi": "Một tờ quảng cáo trên bảng tin của thư viện, cạnh kết quả cuộc thi."
+          },
+          "paras": [
+            "APPRENDRE À TOUT ÂGE — Les cours du soir de la médiathèque",
+            "On n’arrête jamais d’apprendre ! En septembre, la médiathèque ouvre ses cours du soir pour adultes. Nos professeurs enseignent avec le sourire, et les groupes restent petits : douze élèves, pas plus.",
+            "Au programme : français pour adultes (trois niveaux), informatique (débutants), piano, et un atelier d’écriture — l’atelier dont une gagnante du concours est sortie cette année !",
+            "Les cours ont lieu le mardi ou le jeudi, de 19 h à 20 h 30. La formation d’informatique est gratuite ; les autres cours coûtent 40 € par an.",
+            "On s’inscrit à l’accueil à partir du 1er septembre. Attention : l’atelier d’écriture est le cours dont tout le quartier parle — inscrivez-vous tôt !"
+          ],
+          "annotations": {
+            "a-depliant": {
+              "fr": "le dépliant",
+              "en": "the flyer, the leaflet",
+              "vi": "tờ quảng cáo, tờ gấp",
+              "note": null
+            },
+            "a-atelier": {
+              "fr": "l’atelier",
+              "en": "the workshop (week 13: Mei’s writing workshop)",
+              "vi": "xưởng, lớp thực hành (tuần 13: lớp viết của Mei)",
+              "note": null
+            },
+            "a-accueil": {
+              "fr": "l’accueil",
+              "en": "the reception desk",
+              "vi": "quầy tiếp đón",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w33d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "education",
+            "prompt": {
+              "en": "Who are the evening classes for?",
+              "vi": "Các lớp buổi tối dành cho ai?"
+            },
+            "options": [
+              "Children",
+              "Adults",
+              "Teachers"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "les cours du soir pour adultes.",
+              "vi": "các lớp buổi tối cho người lớn."
+            },
+            "optionsVi": [
+              "Trẻ em",
+              "Người lớn",
+              "Giáo viên"
+            ]
+          }
+        },
+        {
+          "id": "w33d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "education",
+            "prompt": {
+              "en": "Which course is free?",
+              "vi": "Khóa học nào miễn phí?"
+            },
+            "options": [
+              "French",
+              "Guitar",
+              "The computer course"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "La formation d’informatique est gratuite.",
+              "vi": "La formation d’informatique est gratuite."
+            },
+            "optionsVi": [
+              "Tiếng Pháp",
+              "Ghi-ta",
+              "Khóa tin học"
+            ]
+          }
+        },
+        {
+          "id": "w33d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "relatives",
+            "prompt": {
+              "en": "« l’atelier dont une gagnante est sortie » — dont points to…",
+              "vi": "« l’atelier dont une gagnante est sortie » — dont chỉ về…"
+            },
+            "options": [
+              "the winner",
+              "the writing workshop",
+              "the library"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "One step back: l’atelier — the winner came out OF the workshop.",
+              "vi": "Lùi một bước: l’atelier — người thắng cuộc bước ra TỪ xưởng viết."
+            },
+            "optionsVi": [
+              "người thắng cuộc",
+              "lớp viết",
+              "thư viện"
+            ]
+          }
+        },
+        {
+          "id": "w33d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "education",
+            "prompt": {
+              "en": "How do you enrol?",
+              "vi": "Đăng ký thế nào?"
+            },
+            "options": [
+              "At the reception desk, from 1 September",
+              "By phone, in June",
+              "Online, in August"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "On s’inscrit à l’accueil à partir du 1er septembre.",
+              "vi": "On s’inscrit à l’accueil à partir du 1er septembre."
+            },
+            "optionsVi": [
+              "Ở quầy tiếp đón, từ ngày 1 tháng chín",
+              "Qua điện thoại, trong tháng sáu",
+              "Trên mạng, trong tháng tám"
+            ]
+          }
+        },
+        {
+          "id": "w33d03-r-text2",
+          "kind": "reading",
+          "heading": {
+            "en": "« La prof qui apprend aussi » — le billet de Mme Dubois",
+            "vi": "« Cô giáo cũng đi học » — bài viết của cô Dubois"
+          },
+          "words": 144,
+          "origin": "original",
+          "intro": {
+            "en": "On the class blog, Wednesday 9 June — the teacher keeps a promise from March.",
+            "vi": "Trên blog lớp, thứ tư ngày 9 tháng sáu — cô giáo giữ một lời hứa từ tháng ba."
+          },
+          "paras": [
+            "En mars, pendant la leçon des rêves, j’ai fait une promesse : apprendre le vietnamien. En avril, j’ai commencé. Ce soir, votre professeure vous écrit… comme élève.",
+            "J’apprends avec un petit livre, trente minutes par jour, et j’écoute des chansons dont je ne comprends pas encore toutes les paroles. Le vietnamien est une langue dont la musique me surprend chaque matin : six tons, comme six notes !",
+            "Être élève, c’est une leçon dont un professeur a besoin. Maintenant, quand vous cherchez un mot, je me souviens de mes propres silences. Lundi, Minh m’a appris à dire « xin chào » — et il était patient, comme un vrai prof.",
+            "Alors, avant votre examen, un secret : moi aussi, j’ai peur de me tromper. Et c’est normal. On apprend avec des erreurs — c’est le chemin dont personne ne se souvient sans sourire."
+          ],
+          "annotations": {
+            "a-paroles": {
+              "fr": "les paroles",
+              "en": "the words, the lyrics (of a song)",
+              "vi": "lời (bài hát)",
+              "note": null
+            },
+            "a-ton": {
+              "fr": "le ton",
+              "en": "the tone (of a language or a voice)",
+              "vi": "thanh điệu; giọng",
+              "note": null
+            },
+            "a-surprendre": {
+              "fr": "surprendre",
+              "en": "to surprise",
+              "vi": "làm ngạc nhiên",
+              "note": {
+                "en": "Conjugated like prendre.",
+                "vi": "Chia như prendre."
+              }
+            },
+            "a-patient": {
+              "fr": "patient / patiente",
+              "en": "patient (adjective — not the hospital noun from week 17)",
+              "vi": "kiên nhẫn (tính từ — không phải “bệnh nhân” của tuần 17)",
+              "note": null
+            },
+            "a-se-tromper": {
+              "fr": "se tromper",
+              "en": "to make a mistake, to get it wrong",
+              "vi": "nhầm lẫn, làm sai",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w33d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "education",
+            "prompt": {
+              "en": "What promise did Mme Dubois keep?",
+              "vi": "Cô Dubois giữ lời hứa gì?"
+            },
+            "options": [
+              "To learn Vietnamese",
+              "To visit Hanoi",
+              "To stop teaching"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The March promise from the dream round — j’ai commencé en avril.",
+              "vi": "Lời hứa tháng ba từ vòng chia sẻ ước mơ — cô đã bắt đầu từ tháng tư."
+            },
+            "optionsVi": [
+              "Học tiếng Việt",
+              "Thăm Hà Nội",
+              "Nghỉ dạy"
+            ]
+          }
+        },
+        {
+          "id": "w33d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "relatives",
+            "prompt": {
+              "en": "« une langue dont la musique me surprend » — whose music?",
+              "vi": "« une langue dont la musique me surprend » — âm nhạc của cái gì?"
+            },
+            "options": [
+              "The language’s",
+              "The radio’s",
+              "The class’s"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "dont la musique = the music OF the language — the “whose” pattern.",
+              "vi": "dont la musique = âm nhạc CỦA ngôn ngữ ấy — mẫu “mà… của nó”."
+            },
+            "optionsVi": [
+              "Của ngôn ngữ ấy",
+              "Của đài phát thanh",
+              "Của lớp học"
+            ]
+          }
+        },
+        {
+          "id": "w33d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "education",
+            "prompt": {
+              "en": "Who taught her to say « xin chào »?",
+              "vi": "Ai dạy cô nói « xin chào »?"
+            },
+            "options": [
+              "Linh",
+              "Minh",
+              "A book"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Minh m’a appris à dire « xin chào » — patient, comme un vrai prof.",
+              "vi": "Minh đã dạy cô nói « xin chào » — kiên nhẫn như một thầy giáo thật sự."
+            },
+            "optionsVi": [
+              "Linh",
+              "Minh",
+              "Một cuốn sách"
+            ]
+          }
+        },
+        {
+          "id": "w33d03-r-q8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "education",
+            "prompt": {
+              "en": "Her secret for the class before the exam:",
+              "vi": "Bí mật cô dành cho lớp trước kỳ thi:"
+            },
+            "options": [
+              "She never makes mistakes",
+              "She too is afraid of getting it wrong — and that is normal",
+              "The exam is cancelled"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "moi aussi, j’ai peur de me tromper. Et c’est normal.",
+              "vi": "cô cũng sợ làm sai. Và điều đó là bình thường."
+            },
+            "optionsVi": [
+              "Cô không bao giờ sai",
+              "Cô cũng sợ làm sai — và điều đó là bình thường",
+              "Kỳ thi bị hủy"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w33d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-read-education"
+      ],
+      "title": {
+        "en": "Writing: a comment under the post",
+        "vi": "Viết: một bình luận dưới bài viết"
+      },
+      "steps": [
+        {
+          "id": "w33d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write a comment (40–60 words) under Mme Dubois’s post: react to her secret, tell her one thing YOU learned this year with dont (la chose dont je suis fier/fière…), and wish her luck with Vietnamese.",
+            "vi": "Viết một bình luận (40–60 từ) dưới bài của cô Dubois: phản hồi bí mật của cô, kể một điều BẠN đã học năm nay với dont (la chose dont je suis fier/fière…), và chúc cô may mắn với tiếng Việt."
+          },
+          "model": "Merci pour ce billet, madame ! Votre secret me donne du courage : alors, les erreurs sont nos amies. Cette année, la chose dont je suis le plus fier, c’est ma première histoire en français. Bon courage avec le vietnamien — c’est une langue dont vous aimerez la musique !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])dont(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A dont sentence.",
+                "vi": "Đã có câu với dont."
+              },
+              "miss": {
+                "en": "Use dont: la chose dont je suis fier…",
+                "vi": "Dùng dont: la chose dont je suis fier…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(courage|bonne chance)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A wish for the teacher.",
+                "vi": "Đã có lời chúc cho cô giáo."
+              },
+              "miss": {
+                "en": "Wish her luck: bon courage, bonne chance…",
+                "vi": "Chúc cô may mắn: bon courage, bonne chance…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "A reaction to her secret.",
+              "vi": "Một phản hồi về bí mật của cô."
+            },
+            {
+              "en": "One dont sentence about your year.",
+              "vi": "Một câu dont về năm học của bạn."
+            },
+            {
+              "en": "A wish.",
+              "vi": "Một lời chúc."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w33d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-education-ladder"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w33d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "education",
+            "prompt": {
+              "en": "Avant l’université, les Français de 15 à 18 ans vont…",
+              "vi": "Trước đại học, người Pháp từ 15 đến 18 tuổi học ở…"
+            },
+            "options": [
+              "au lycée",
+              "à l’école primaire",
+              "à la formation"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le lycée — the last step before university.",
+              "vi": "le lycée — nấc cuối trước đại học."
+            }
+          }
+        },
+        {
+          "id": "w33d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Complete: L’atelier d’écriture est le cours ___ tout le quartier parle.",
+              "vi": "Hoàn thành: L’atelier d’écriture est le cours ___ tout le quartier parle."
+            },
+            "accepted": [
+              "dont"
+            ],
+            "explanation": {
+              "en": "parler de → dont.",
+              "vi": "parler de → dont."
+            },
+            "frame": "L’atelier d’écriture est le cours ___ tout le quartier parle."
+          }
+        },
+        {
+          "id": "w33d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "Review from week 28: Si je … plus de temps, j’apprendrais le piano.",
+              "vi": "Ôn tuần 28: Si je … nhiều thời gian hơn, tôi sẽ học đàn piano."
+            },
+            "options": [
+              "ai",
+              "avais",
+              "aurais"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "si + imparfait → conditionnel: after si, never the conditional.",
+              "vi": "si + imparfait → conditionnel: sau si, không bao giờ dùng conditionnel."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

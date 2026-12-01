@@ -105,7 +105,7 @@ module.exports = {
     problems: L('Everyday problems', 'Sự cố thường ngày'),
     'object-pronouns': L('Object pronouns', 'Đại từ tân ngữ'),
     future: L('The future', 'Thì tương lai'),
-    relatives: L('Relative pronouns (qui, que, où)', 'Đại từ quan hệ (qui, que, où)'),
+    relatives: L('Relative pronouns (qui, que, où, dont)', 'Đại từ quan hệ (qui, que, où, dont)'),
     connectors: L('Linking words', 'Từ nối'),
     conversation: L('Managing a conversation', 'Điều khiển cuộc trò chuyện'),
     conditionnel: L('The conditional (conditionnel)', 'Thức điều kiện (conditionnel)'),
@@ -114,6 +114,8 @@ module.exports = {
     'reported-speech': L('Reported speech', 'Câu gián tiếp'),
     subjonctif: L('The subjunctive (subjonctif)', 'Thức subjonctif'),
     emotions: L('Feelings and emotions', 'Cảm xúc'),
+    education: L('Education and learning', 'Giáo dục và việc học'),
+    explaining: L('Explaining and defining', 'Giải thích và định nghĩa'),
   },
   pos: {
     determiner: L('determiner', 'từ hạn định'), verb: L('verb', 'động từ'), pronoun: L('pronoun', 'đại từ'),
