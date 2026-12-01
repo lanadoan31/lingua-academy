@@ -1,0 +1,810 @@
+{
+  "id": "fr-b1-w31-d05",
+  "language": "fr",
+  "level": "b1",
+  "week": 31,
+  "day": 5,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Chloé returns after ten weeks, consistent with her file (mother nearby, loves flowers — now yellow ones, a new harmless fact); the Hanoi time difference (+5 in summer) matches week 24's check. The florist's single-flower-photo-call idea keeps the story offline. Answers rebalanced from 83%."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Don’t worry, I want you to rest: caring out loud",
+    "vi": "Đừng lo, mình muốn bạn nghỉ ngơi: quan tâm thành lời"
+  },
+  "prerequisites": [
+    "fr-b1-w31-d04"
+  ],
+  "outcomes": [
+    {
+      "id": "o-reassure",
+      "en": "Reassure someone: ne t’inquiète pas, n’aie pas peur, il faut que tu respires.",
+      "vi": "Trấn an ai đó: ne t’inquiète pas, n’aie pas peur, il faut que tu respires."
+    },
+    {
+      "id": "o-care-wishes",
+      "en": "Express care and wishes aloud: je veux que tu te reposes; je suis content que tu sois là.",
+      "vi": "Bày tỏ sự quan tâm và mong muốn thành lời: je veux que tu te reposes; je suis content que tu sois là."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-bouquet",
+      "fr": "bouquet",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "bouquets",
+      "ipa": "bu.kɛ",
+      "en": "bouquet",
+      "vi": "bó hoa",
+      "ex": {
+        "fr": "Un bouquet pour la fête des Mères, s’il vous plaît !",
+        "en": "A bouquet for Mothers’ Day, please!",
+        "vi": "Một bó hoa cho ngày của Mẹ, xin vui lòng!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-maman",
+      "fr": "maman",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "mamans",
+      "ipa": "ma.mɑ̃",
+      "en": "mum",
+      "vi": "mẹ (thân mật)",
+      "ex": {
+        "fr": "Bonne fête, maman !",
+        "en": "Happy Mothers’ Day, mum!",
+        "vi": "Chúc mừng ngày của Mẹ, mẹ ơi!"
+      },
+      "note": {
+        "en": "The warm word for mère; its twin is papa.",
+        "vi": "Từ thân mật của mère; anh em sinh đôi của nó là papa."
+      }
+    },
+    {
+      "id": "v-gater",
+      "fr": "gâter",
+      "pos": "verb",
+      "ipa": "ɡɑ.te",
+      "en": "to spoil (someone)",
+      "vi": "chiều chuộng",
+      "ex": {
+        "fr": "Dimanche, on gâte les mamans !",
+        "en": "On Sunday, we spoil the mums!",
+        "vi": "Chủ nhật, chúng ta chiều các bà mẹ!"
+      },
+      "note": null
+    },
+    {
+      "id": "v-fete-des-meres",
+      "fr": "la fête des Mères",
+      "pos": "phrase",
+      "ipa": "la fɛt de mɛʁ",
+      "en": "Mothers’ Day",
+      "vi": "ngày của Mẹ",
+      "ex": {
+        "fr": "En France, la fête des Mères est fin mai ou début juin.",
+        "en": "In France, Mothers’ Day is in late May or early June.",
+        "vi": "Ở Pháp, ngày của Mẹ vào cuối tháng năm hoặc đầu tháng sáu."
+      },
+      "note": {
+        "en": "This year in the story: Sunday 30 May.",
+        "vi": "Năm nay trong câu chuyện: chủ nhật 30 tháng năm."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w31d05-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-care-wishes"
+      ],
+      "title": {
+        "en": "New words: Sunday is for mums",
+        "vi": "Từ mới: chủ nhật dành cho mẹ"
+      },
+      "words": [
+        "v-bouquet",
+        "v-maman",
+        "v-gater",
+        "v-fete-des-meres"
+      ],
+      "steps": [
+        {
+          "id": "w31d05-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "traditions",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le bouquet",
+                {
+                  "en": "the bouquet",
+                  "vi": "bó hoa"
+                }
+              ],
+              [
+                "maman",
+                {
+                  "en": "mum",
+                  "vi": "mẹ"
+                }
+              ],
+              [
+                "gâter",
+                {
+                  "en": "to spoil",
+                  "vi": "chiều chuộng"
+                }
+              ],
+              [
+                "la fête des Mères",
+                {
+                  "en": "Mothers’ Day",
+                  "vi": "ngày của Mẹ"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w31d05-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "traditions",
+            "prompt": {
+              "en": "Dimanche 30 mai, en France, on…",
+              "vi": "Chủ nhật 30 tháng năm, ở Pháp, người ta…"
+            },
+            "options": [
+              "vend du muguet",
+              "gâte les mamans",
+              "fête la victoire"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "la fête des Mères — flowers, calls, and cake.",
+              "vi": "ngày của Mẹ — hoa, những cuộc gọi, và bánh ngọt."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w31d05-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 11
+      },
+      "outcomes": [
+        "o-reassure"
+      ],
+      "title": {
+        "en": "Grammar: the caring toolbox",
+        "vi": "Ngữ pháp: hộp công cụ quan tâm"
+      },
+      "grammarTopic": {
+        "id": "g-caring-toolbox",
+        "level": "b1",
+        "title": {
+          "en": "Reassuring and caring: imperatives and subjunctives together",
+          "vi": "Trấn an và quan tâm: mệnh lệnh và subjonctif cùng nhau"
+        }
+      },
+      "steps": [
+        {
+          "id": "w31d05-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Four caring moves",
+            "vi": "Bốn nước đi quan tâm"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Move",
+                  "vi": "Nước đi"
+                },
+                {
+                  "en": "Say",
+                  "vi": "Hãy nói"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "calm the fear",
+                    "vi": "xoa dịu nỗi sợ"
+                  },
+                  "Ne t’inquiète pas. · N’aie pas peur. · Respire profondément."
+                ],
+                [
+                  {
+                    "en": "give the necessity",
+                    "vi": "nêu điều cần làm"
+                  },
+                  "Il faut que tu dormes. · Il faut que tu manges quelque chose."
+                ],
+                [
+                  {
+                    "en": "say the wish",
+                    "vi": "nói mong muốn"
+                  },
+                  "Je veux que tu te reposes. · J’aimerais que tu souries."
+                ],
+                [
+                  {
+                    "en": "say the feeling",
+                    "vi": "nói cảm xúc"
+                  },
+                  "Je suis content(e) que tu sois là. · On est fiers de toi !"
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "N’aie pas peur uses the imperative of avoir (aie — it borrows the subjunctive form). Two gifts in one: learn it as a block.",
+                "vi": "N’aie pas peur dùng mệnh lệnh của avoir (aie — mượn dạng subjonctif). Hai món quà trong một: học nguyên khối."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w31d05-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "emotions",
+            "prompt": {
+              "en": "Ton ami tremble avant l’oral. Tu dis :",
+              "vi": "Bạn của bạn run trước bài thi nói. Bạn nói:"
+            },
+            "options": [
+              "Dépêche-toi !",
+              "C’est de la part de qui ?",
+              "N’aie pas peur, respire."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Calm first.",
+              "vi": "Xoa dịu trước."
+            }
+          }
+        },
+        {
+          "id": "w31d05-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Complete with se reposer: Je veux que tu te ___ ce week-end.",
+              "vi": "Hoàn thành với se reposer: Je veux que tu te ___ cuối tuần này."
+            },
+            "accepted": [
+              "reposes"
+            ],
+            "explanation": {
+              "en": "que tu te reposes — a reflexive in the subjunctive.",
+              "vi": "que tu te reposes — phản thân ở subjonctif."
+            },
+            "frame": "Je veux que tu te ___ ce week-end."
+          }
+        },
+        {
+          "id": "w31d05-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Il faut que maman … un vrai dimanche sans cuisine ! (avoir)",
+              "vi": "Il faut que maman … một chủ nhật đúng nghĩa không bếp núc! (avoir)"
+            },
+            "options": [
+              "a",
+              "ait",
+              "aura"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "avoir → qu’elle ait.",
+              "vi": "avoir → qu’elle ait."
+            }
+          }
+        },
+        {
+          "id": "w31d05-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "emotions",
+            "prompt": {
+              "en": "Pour dire ta joie :",
+              "vi": "Để nói niềm vui của bạn:"
+            },
+            "options": [
+              "Il faut que tu partes.",
+              "Je suis content que tu sois là.",
+              "Je veux que tu travailles plus."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The feeling move.",
+              "vi": "Nước đi cảm xúc."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w31d05-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-reassure"
+      ],
+      "title": {
+        "en": "Pronunciation: the voice that calms",
+        "vi": "Phát âm: giọng nói biết xoa dịu"
+      },
+      "steps": [
+        {
+          "id": "w31d05-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Low, slow, warm",
+            "vi": "Trầm, chậm, ấm"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Reassurance has its own music: low and slow, like week 26’s mystery voice — but warm. Say the ladder, softer each time: Ne t’inquiète pas. · N’aie pas peur. · Je suis là. · Respire… voilà. The [ɛ] of n’aie [nɛ] is short and gentle.",
+                "vi": "Lời trấn an có âm nhạc riêng: trầm và chậm, như giọng bí ẩn của tuần 26 — nhưng ấm. Đọc chuỗi, mỗi lần dịu hơn: Ne t’inquiète pas. · N’aie pas peur. · Je suis là. · Respire… voilà. Âm [ɛ] của n’aie [nɛ] ngắn và nhẹ."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w31d05-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "emotions",
+            "prompt": {
+              "en": "Listen. What is the speaker doing?",
+              "vi": "Nghe. Người nói đang làm gì?"
+            },
+            "options": [
+              "Reassuring someone",
+              "Giving an order angrily",
+              "Asking a question"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Low, slow, warm: reassurance.",
+              "vi": "Trầm, chậm, ấm: trấn an."
+            },
+            "audio": "Ne t’inquiète pas… respire… je suis là.",
+            "optionsVi": [
+              "Trấn an ai đó",
+              "Ra lệnh giận dữ",
+              "Đặt câu hỏi"
+            ]
+          }
+        },
+        {
+          "id": "w31d05-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Listen. Which do you hear?",
+              "vi": "Nghe. Bạn nghe thấy dạng nào?"
+            },
+            "options": [
+              "que tu aies",
+              "que tu es"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[ɛ] after tu, inside il faut que: aies.",
+              "vi": "[ɛ] sau tu, trong il faut que: aies."
+            },
+            "audio": "Il faut que tu aies confiance en toi."
+          }
+        },
+        {
+          "id": "w31d05-p-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "emotions",
+            "prompt": {
+              "en": "Listen. Is the wish for the speaker or for someone else?",
+              "vi": "Nghe. Mong muốn dành cho người nói hay người khác?"
+            },
+            "options": [
+              "For someone else — que tu te reposes",
+              "For the speaker — se reposer"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "que tu…: the wish crosses to another person.",
+              "vi": "que tu…: mong muốn hướng sang người khác."
+            },
+            "audio": "Dimanche, je veux que tu te reposes vraiment.",
+            "optionsVi": [
+              "Cho người khác — que tu te reposes",
+              "Cho người nói — se reposer"
+            ]
+          }
+        },
+        {
+          "id": "w31d05-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "N’aie pas peur : je suis là, et je veux que tu respires."
+            ],
+            "explanation": {
+              "en": "The caring voice, written down.",
+              "vi": "Giọng nói quan tâm, viết ra giấy."
+            },
+            "audio": "N’aie pas peur : je suis là, et je veux que tu respires.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w31d05-speak",
+      "type": "speaking",
+      "skill": "speaking",
+      "minutes": {
+        "45": 19,
+        "60": 25
+      },
+      "outcomes": [
+        "o-reassure",
+        "o-care-wishes"
+      ],
+      "title": {
+        "en": "Speaking: flowers near and far",
+        "vi": "Nói: những bó hoa gần và xa"
+      },
+      "steps": [
+        {
+          "id": "w31d05-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Vendredi, chez la fleuriste",
+            "vi": "Thứ sáu, ở tiệm hoa"
+          },
+          "context": {
+            "en": "Friday 28 May. The muguet florist again — this time for Sunday’s bouquets, near and far.",
+            "vi": "Thứ sáu, ngày 28 tháng năm. Lại là tiệm hoa hồi tháng năm — lần này cho những bó hoa của chủ nhật, gần và xa."
+          },
+          "lines": [
+            {
+              "sp": "Chloé",
+              "fr": "Un bouquet pour dimanche, s’il vous plaît — c’est pour ma mère, elle habite à côté. Elle adore les fleurs jaunes !",
+              "en": "A bouquet for Sunday, please — it’s for my mother, she lives nearby. She loves yellow flowers!",
+              "vi": "Một bó hoa cho chủ nhật ạ — tặng mẹ tôi, mẹ sống ngay gần đây. Mẹ mê hoa vàng!"
+            },
+            {
+              "sp": "La fleuriste",
+              "fr": "Très bon choix. Et pour vous, mademoiselle ? — Moi, ma maman est à Hanoï… Un bouquet ne peut pas voyager si loin.",
+              "en": "Very good choice. And for you, miss? — Me, my mum is in Hanoi… A bouquet cannot travel that far.",
+              "vi": "Lựa chọn rất hay. Còn cô? — Tôi thì mẹ ở Hà Nội… Một bó hoa không thể đi xa đến thế."
+            },
+            {
+              "sp": "La fleuriste",
+              "fr": "Alors faites comme beaucoup de mes clients : une seule fleur, une photo, et un appel. La fleur reste chez vous, mais le message voyage, lui.",
+              "en": "Then do what many of my customers do: a single flower, a photo, and a call. The flower stays with you, but the message travels.",
+              "vi": "Vậy hãy làm như nhiều khách của tôi: một bông hoa, một tấm ảnh, và một cuộc gọi. Bông hoa ở lại với cô, nhưng lời nhắn thì du hành."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Une rose jaune, alors — maman adore le jaune aussi. Dimanche, il faut que je l’appelle tôt : avec les cinq heures de différence, le matin ici, c’est déjà l’après-midi là-bas.",
+              "en": "A yellow rose, then — mum loves yellow too. On Sunday I must call her early: with the five-hour difference, morning here is already afternoon over there.",
+              "vi": "Vậy một bông hồng vàng — mẹ tôi cũng mê màu vàng. Chủ nhật tôi phải gọi sớm: lệch năm tiếng, sáng ở đây đã là chiều bên đó."
+            },
+            {
+              "sp": "Chloé",
+              "fr": "Et il faut que tu lui dises une chose importante : « Maman, je veux que tu te reposes dimanche. » Les mamans n’écoutent jamais — mais elles sont contentes qu’on le dise !",
+              "en": "And you must tell her one important thing: “Mum, I want you to rest on Sunday.” Mums never listen — but they are glad we say it!",
+              "vi": "Và cậu phải nói với mẹ một điều quan trọng: « Mẹ, con muốn mẹ nghỉ ngơi chủ nhật. » Các bà mẹ chẳng bao giờ nghe — nhưng họ vui vì ta nói ra!"
+            }
+          ],
+          "glossary": [
+            [
+              "la rose",
+              {
+                "en": "the rose",
+                "vi": "bông hồng"
+              }
+            ],
+            [
+              "la différence",
+              {
+                "en": "the difference (here: time difference)",
+                "vi": "sự chênh lệch (ở đây: lệch múi giờ)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w31d05-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "traditions",
+            "prompt": {
+              "en": "Who gets Chloé’s bouquet?",
+              "vi": "Bó hoa của Chloé dành cho ai?"
+            },
+            "options": [
+              "Mme Dubois",
+              "Her father in Paris",
+              "Her mother, who lives nearby"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "ma mère, elle habite à côté — her week-5 canon.",
+              "vi": "mẹ cô ấy, sống ngay gần — đúng hồ sơ tuần 5."
+            },
+            "optionsVi": [
+              "Cô Dubois",
+              "Bố cô ấy ở Paris",
+              "Mẹ cô ấy, sống gần đó"
+            ]
+          }
+        },
+        {
+          "id": "w31d05-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "traditions",
+            "prompt": {
+              "en": "What is the florist’s idea for faraway mums?",
+              "vi": "Ý tưởng của cô bán hoa cho những người mẹ ở xa?"
+            },
+            "options": [
+              "A plane ticket",
+              "A single flower, a photo, and a call",
+              "Nothing"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "la fleur reste, le message voyage.",
+              "vi": "bông hoa ở lại, lời nhắn du hành."
+            },
+            "optionsVi": [
+              "Một vé máy bay",
+              "Một bông hoa, một tấm ảnh, và một cuộc gọi",
+              "Không gì cả"
+            ]
+          }
+        },
+        {
+          "id": "w31d05-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Why must Linh call early on Sunday?",
+              "vi": "Vì sao Linh phải gọi sớm vào chủ nhật?"
+            },
+            "options": [
+              "The five-hour time difference with Hanoi",
+              "The shop closes",
+              "Her mother works"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le matin ici, c’est déjà l’après-midi là-bas (summer time: +5, as in week 24).",
+              "vi": "sáng ở đây đã là chiều bên đó (giờ mùa hè: +5, như tuần 24)."
+            },
+            "optionsVi": [
+              "Lệch năm tiếng với Hà Nội",
+              "Cửa hàng đóng cửa",
+              "Mẹ cô ấy đi làm"
+            ]
+          }
+        },
+        {
+          "id": "w31d05-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Rehearse your Sunday call aloud: the wish (bonne fête !), a feeling (je suis content/e que…), a caring order (je veux que tu te reposes), and one piece of news.",
+            "vi": "Tập to cuộc gọi chủ nhật: lời chúc (bonne fête!), một cảm xúc (je suis content/e que…), một mệnh lệnh quan tâm (je veux que tu te reposes), và một tin mới."
+          },
+          "question": "Allô ? Oh, c’est toi !",
+          "reference": "Bonne fête, maman ! Je suis si contente que tu sois à la maison — je voulais entendre ta voix. Écoute : aujourd’hui, je veux que tu te reposes, et que papa fasse la cuisine ! Moi ? Tout va bien. Samedi prochain, j’ai une grande nouvelle à te raconter… non, tu attendras dimanche !"
+        },
+        {
+          "id": "w31d05-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Reassure a nervous friend before results day: calm (ne t’inquiète pas), necessity (il faut que), feeling (je suis sûr/e que + indicative!).",
+            "vi": "Trấn an một người bạn bồn chồn trước ngày kết quả: xoa dịu (ne t’inquiète pas), điều cần làm (il faut que), cảm xúc (je suis sûr/e que + trần thuật!)."
+          },
+          "question": "Et si mon histoire est la plus mauvaise des quarante-deux ?",
+          "reference": "Ne t’inquiète pas — et n’aie pas peur des quarante et une autres ! Il faut que tu dormes bien vendredi, et que tu viennes au café avec nous. Gagnante ou pas, je suis sûr que ton histoire a déjà réussi : elle t’a fait écrire en français !"
+        },
+        {
+          "id": "w31d05-s3",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "At the florist’s: order a bouquet for Sunday, say who it is for and what she loves, ask for advice politely.",
+            "vi": "Ở tiệm hoa: đặt một bó cho chủ nhật, nói tặng ai và bà ấy thích gì, hỏi xin lời khuyên lịch sự."
+          },
+          "question": "Bonjour ! Qu’est-ce qu’il vous faut ?",
+          "reference": "Bonjour ! Je voudrais un bouquet pour dimanche — c’est la fête des Mères. C’est pour ma grand-mère : elle adore les fleurs douces, pas trop grandes. Qu’est-ce que vous me conseillez ? … Parfait, je le prends. Et une petite carte, s’il vous plaît !"
+        },
+        {
+          "id": "w31d05-s4",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "The group round: say one wish for each friend before June — je veux que + a different star verb each time.",
+            "vi": "Vòng của nhóm: nói một mong muốn cho mỗi người bạn trước tháng sáu — je veux que + mỗi lần một động từ ngôi sao khác."
+          },
+          "question": "Un vœu pour chaque ami — vas-y !",
+          "reference": "Je veux que Yuki soit fière de son histoire. Je veux que Minh fasse ses seize fiches — et qu’il dorme ! Je veux qu’Omar vienne à Grenoble avec ses gâteaux. Et je veux que nous ayons un très bel été, tous ensemble."
+        }
+      ]
+    },
+    {
+      "id": "w31d05-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-care-wishes"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w31d05-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "traditions",
+            "prompt": {
+              "en": "Pour la fête des Mères, Chloé achète un…",
+              "vi": "Cho ngày của Mẹ, Chloé mua một…"
+            },
+            "options": [
+              "dossier",
+              "brin de muguet",
+              "bouquet"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "un bouquet de fleurs jaunes.",
+              "vi": "một bó hoa vàng."
+            }
+          }
+        },
+        {
+          "id": "w31d05-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Complete with se reposer: « Maman, je veux que tu te ___ dimanche ! »",
+              "vi": "Hoàn thành với se reposer: « Mẹ, con muốn mẹ ___ chủ nhật! »"
+            },
+            "accepted": [
+              "reposes"
+            ],
+            "explanation": {
+              "en": "que tu te reposes.",
+              "vi": "que tu te reposes."
+            },
+            "frame": "« Maman, je veux que tu te ___ dimanche ! »"
+          }
+        },
+        {
+          "id": "w31d05-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "reported-speech",
+            "prompt": {
+              "en": "Review from week 30: Chloé dit à Linh … appeler sa mère tôt.",
+              "vi": "Ôn tuần 30: Chloé bảo Linh … gọi mẹ sớm."
+            },
+            "options": [
+              "qu’",
+              "d’",
+              "si"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "An advice-order → dire de + infinitive.",
+              "vi": "Một lời khuyên-mệnh lệnh → dire de + nguyên mẫu."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

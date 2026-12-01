@@ -112,6 +112,8 @@ module.exports = {
     'si-clauses': L('Si clauses (conditions)', 'Câu điều kiện với si'),
     exams: L('Exams and revision', 'Thi cử và ôn tập'),
     'reported-speech': L('Reported speech', 'Câu gián tiếp'),
+    subjonctif: L('The subjunctive (subjonctif)', 'Thức subjonctif'),
+    emotions: L('Feelings and emotions', 'Cảm xúc'),
   },
   pos: {
     determiner: L('determiner', 'từ hạn định'), verb: L('verb', 'động từ'), pronoun: L('pronoun', 'đại từ'),

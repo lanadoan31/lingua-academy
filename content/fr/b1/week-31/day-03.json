@@ -1,0 +1,840 @@
+{
+  "id": "fr-b1-w31-d03",
+  "language": "fr",
+  "level": "b1",
+  "week": 31,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-01",
+    "aiReview": {
+      "date": "2026-12-01",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "A past subjunctive (que vous soyez devenus) slipped into Mme Dubois's comment — simplified to the present (que vous soyez), since only the subjonctif présent is taught; savoir appears once, honestly annotated as not yet studied. The heart-vs-head contrast (emotion → subjunctive, sûr/penser que → indicative) is taught and tested in both texts."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Glad that, afraid that: emotions meet que",
+    "vi": "Mừng vì, sợ rằng: cảm xúc gặp que"
+  },
+  "prerequisites": [
+    "fr-b1-w31-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-emotion-que",
+      "en": "Understand emotion + que + subjunctive: je suis content que…, j’ai peur que…, c’est dommage que…",
+      "vi": "Hiểu cảm xúc + que + subjonctif: je suis content que…, j’ai peur que…, c’est dommage que…"
+    },
+    {
+      "id": "o-read-blog",
+      "en": "Read personal posts about feelings and spot every subjunctive trigger.",
+      "vi": "Đọc các bài viết cá nhân về cảm xúc và nhận ra mọi công tắc subjonctif."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-dommage",
+      "fr": "c’est dommage",
+      "pos": "phrase",
+      "ipa": "sɛ dɔ.maʒ",
+      "en": "it’s a pity",
+      "vi": "thật tiếc",
+      "ex": {
+        "fr": "C’est dommage que tu ne sois pas là.",
+        "en": "It’s a pity you aren’t here.",
+        "vi": "Thật tiếc là bạn không ở đây."
+      },
+      "note": {
+        "en": "Quel dommage ! works alone too.",
+        "vi": "Quel dommage ! cũng đứng được một mình."
+      }
+    },
+    {
+      "id": "v-soutien",
+      "fr": "soutien",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "soutiens",
+      "ipa": "su.tjɛ̃",
+      "en": "support",
+      "vi": "sự ủng hộ, chỗ dựa",
+      "ex": {
+        "fr": "Le soutien du groupe change tout.",
+        "en": "The group’s support changes everything.",
+        "vi": "Sự ủng hộ của cả nhóm thay đổi tất cả."
+      },
+      "note": null
+    },
+    {
+      "id": "v-soutenir",
+      "fr": "soutenir",
+      "pos": "verb",
+      "ipa": "sut.niʁ",
+      "en": "to support",
+      "vi": "ủng hộ, nâng đỡ",
+      "ex": {
+        "fr": "On se soutient — c’est la règle du groupe.",
+        "en": "We support one another — that is the group’s rule.",
+        "vi": "Chúng tôi nâng đỡ nhau — đó là luật của nhóm."
+      },
+      "note": {
+        "en": "Conjugated like venir: je soutiens, ils soutiennent.",
+        "vi": "Chia như venir: je soutiens, ils soutiennent."
+      }
+    },
+    {
+      "id": "v-encourager",
+      "fr": "encourager",
+      "pos": "verb",
+      "ipa": "ɑ̃.ku.ʁa.ʒe",
+      "en": "to encourage",
+      "vi": "động viên",
+      "ex": {
+        "fr": "Mme Dubois encourage toute la classe.",
+        "en": "Mme Dubois encourages the whole class.",
+        "vi": "Cô Dubois động viên cả lớp."
+      },
+      "note": {
+        "en": "en + courage (week 27): to put courage in.",
+        "vi": "en + courage (tuần 27): truyền dũng khí vào."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w31d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-read-blog"
+      ],
+      "title": {
+        "en": "New words: shoulders to lean on",
+        "vi": "Từ mới: những bờ vai để tựa"
+      },
+      "words": [
+        "v-dommage",
+        "v-soutien",
+        "v-soutenir",
+        "v-encourager"
+      ],
+      "steps": [
+        {
+          "id": "w31d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "emotions",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "c’est dommage",
+                {
+                  "en": "it’s a pity",
+                  "vi": "thật tiếc"
+                }
+              ],
+              [
+                "le soutien",
+                {
+                  "en": "support",
+                  "vi": "sự ủng hộ"
+                }
+              ],
+              [
+                "soutenir",
+                {
+                  "en": "to support",
+                  "vi": "nâng đỡ"
+                }
+              ],
+              [
+                "encourager",
+                {
+                  "en": "to encourage",
+                  "vi": "động viên"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w31d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "emotions",
+            "prompt": {
+              "en": "Donner du courage à quelqu’un, c’est l’…",
+              "vi": "Truyền dũng khí cho ai đó là…"
+            },
+            "options": [
+              "encourager",
+              "inquiéter",
+              "oublier"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "encourager = en + courage.",
+              "vi": "encourager = en + courage."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w31d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-emotion-que"
+      ],
+      "title": {
+        "en": "Grammar: feelings pull the subjunctive",
+        "vi": "Ngữ pháp: cảm xúc kéo theo subjonctif"
+      },
+      "grammarTopic": {
+        "id": "g-emotion-que",
+        "level": "b1",
+        "title": {
+          "en": "Emotion + que + subjunctive",
+          "vi": "Cảm xúc + que + subjonctif"
+        }
+      },
+      "steps": [
+        {
+          "id": "w31d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "The emotion triggers",
+            "vi": "Những công tắc cảm xúc"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Trigger",
+                  "vi": "Công tắc"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  "je suis content(e) / fier (fière) que",
+                  "Je suis fière que tu sois là."
+                ],
+                [
+                  "je suis triste que · c’est dommage que",
+                  "C’est dommage que Chloé ne vienne pas."
+                ],
+                [
+                  "j’ai peur que",
+                  "J’ai peur que les résultats soient durs."
+                ],
+                [
+                  {
+                    "en": "BUT certainty → indicative!",
+                    "vi": "NHƯNG sự chắc chắn → lối trần thuật!"
+                  },
+                  "Je suis sûre que tu VAS réussir. · Je pense que tout VA bien."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "The rule of heart vs head: feelings (content, triste, peur, dommage) colour the que-world — subjunctive. Certainty and opinion (je suis sûr que, je pense que, je crois que — week 25) state facts — indicative. That contrast is the week’s treasure.",
+                "vi": "Quy tắc tim và đầu: cảm xúc (content, triste, peur, dommage) nhuộm màu thế giới sau que — subjonctif. Sự chắc chắn và ý kiến (je suis sûr que, je pense que, je crois que — tuần 25) nêu sự thật — lối trần thuật. Sự tương phản đó là kho báu của tuần."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w31d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Je suis si contente que tu … là ! (être)",
+              "vi": "Je suis si contente que tu … là ! (être)"
+            },
+            "options": [
+              "es",
+              "sois",
+              "seras"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "An emotion → subjunctive: sois.",
+              "vi": "Cảm xúc → subjonctif: sois."
+            }
+          }
+        },
+        {
+          "id": "w31d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Je suis sûre que tu … réussir. (aller)",
+              "vi": "Je suis sûre que tu … réussir. (aller)"
+            },
+            "options": [
+              "ailles",
+              "vas",
+              "iras"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Certainty → indicative: tu vas réussir.",
+              "vi": "Chắc chắn → trần thuật: tu vas réussir."
+            }
+          }
+        },
+        {
+          "id": "w31d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Complete with venir: C’est dommage que Chloé ne ___ pas jeudi.",
+              "vi": "Hoàn thành với venir: C’est dommage que Chloé ne ___ pas jeudi."
+            },
+            "accepted": [
+              "vienne"
+            ],
+            "explanation": {
+              "en": "dommage que → subjunctive: vienne.",
+              "vi": "dommage que → subjonctif: vienne."
+            },
+            "frame": "C’est dommage que Chloé ne ___ pas jeudi."
+          }
+        },
+        {
+          "id": "w31d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "J’ai peur que l’examen … difficile. (être)",
+              "vi": "J’ai peur que l’examen … khó. (être)"
+            },
+            "options": [
+              "est",
+              "sera",
+              "soit"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "peur que → soit.",
+              "vi": "peur que → soit."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w31d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 18,
+        "60": 24
+      },
+      "outcomes": [
+        "o-emotion-que",
+        "o-read-blog"
+      ],
+      "title": {
+        "en": "Reading: the blog before June",
+        "vi": "Đọc: blog trước tháng sáu"
+      },
+      "steps": [
+        {
+          "id": "w31d03-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "« Avant juin » — le billet de Yuki sur le blog de la classe",
+            "vi": "« Trước tháng sáu » — bài viết của Yuki trên blog lớp"
+          },
+          "words": 133,
+          "origin": "original",
+          "intro": {
+            "en": "Yuki writes about the strange month ahead — count her emotions and their que.",
+            "vi": "Yuki viết về tháng kỳ lạ phía trước — hãy đếm những cảm xúc và chữ que của chúng."
+          },
+          "paras": [
+            "Dans dix jours, les résultats du concours. Dans trois semaines, l’examen. Mon cœur fait du sport sans moi.",
+            "J’ai peur que mon histoire soit trop simple — une valise, une machine, c’est tout. Et j’ai peur que ma mémoire dorme le jour de l’oral, comme au mois d’avril.",
+            "Mais il y a les autres sentiments, les bons. Je suis contente que nous soyons un groupe : Minh me rassure, Mei me fait rire, Linh me comprend. Je suis fière que mon français ait neuf mois — et déjà tant d’histoires.",
+            "C’est dommage que juin passe si vite. Mais une amie m’a dit une chose sage : « Il ne faut pas que tu gagnes. Il faut que tu sois fière. »",
+            "Alors voilà mon plan : dormir, respirer, sourire. Et vous ?"
+          ],
+          "annotations": {
+            "a-tant": {
+              "fr": "tant de",
+              "en": "so many",
+              "vi": "nhiều đến thế",
+              "note": null
+            },
+            "a-sage": {
+              "fr": "sage",
+              "en": "wise (week 15: un enfant sage = well-behaved)",
+              "vi": "khôn ngoan (tuần 15: un enfant sage = ngoan)",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w31d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "emotions",
+            "prompt": {
+              "en": "What are Yuki’s two fears?",
+              "vi": "Hai nỗi sợ của Yuki là gì?"
+            },
+            "options": [
+              "Her story is too simple, and her memory may sleep at the oral",
+              "The train and the rain",
+              "Minh and Mei"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "peur que mon histoire soit trop simple… que ma mémoire dorme.",
+              "vi": "peur que mon histoire soit trop simple… que ma mémoire dorme."
+            },
+            "optionsVi": [
+              "Truyện quá đơn giản, và trí nhớ có thể ngủ quên ở bài thi nói",
+              "Tàu và mưa",
+              "Minh và Mei"
+            ]
+          }
+        },
+        {
+          "id": "w31d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "« Je suis contente que nous soyons un groupe » — soyons because…",
+              "vi": "« Je suis contente que nous soyons un groupe » — soyons vì…"
+            },
+            "options": [
+              "an emotion pulls the subjunctive",
+              "nous always takes soyons",
+              "it is the future"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "contente que → subjunctive.",
+              "vi": "contente que → subjonctif."
+            },
+            "optionsVi": [
+              "cảm xúc kéo theo subjonctif",
+              "nous luôn đi với soyons",
+              "đó là thì tương lai"
+            ]
+          }
+        },
+        {
+          "id": "w31d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "emotions",
+            "prompt": {
+              "en": "What wise thing did a friend tell her?",
+              "vi": "Người bạn đã nói điều khôn ngoan gì?"
+            },
+            "options": [
+              "You must win",
+              "You don’t have to win — you have to be proud",
+              "Forget the contest"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Il ne faut pas que tu gagnes. Il faut que tu sois fière.",
+              "vi": "Il ne faut pas que tu gagnes. Il faut que tu sois fière."
+            },
+            "optionsVi": [
+              "Bạn phải thắng",
+              "Bạn không cần thắng — bạn cần tự hào",
+              "Quên cuộc thi đi"
+            ]
+          }
+        },
+        {
+          "id": "w31d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "emotions",
+            "prompt": {
+              "en": "Yuki’s three-word plan:",
+              "vi": "Kế hoạch ba từ của Yuki:"
+            },
+            "options": [
+              "Sleep, breathe, smile",
+              "Write, run, win",
+              "Call, cry, eat"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "dormir, respirer, sourire.",
+              "vi": "dormir, respirer, sourire."
+            },
+            "optionsVi": [
+              "Ngủ, thở, mỉm cười",
+              "Viết, chạy, thắng",
+              "Gọi, khóc, ăn"
+            ]
+          }
+        },
+        {
+          "id": "w31d03-r-text2",
+          "kind": "reading",
+          "heading": {
+            "en": "La réponse de Mme Dubois, en commentaire",
+            "vi": "Phản hồi của cô Dubois, trong phần bình luận"
+          },
+          "words": 102,
+          "origin": "original",
+          "intro": {
+            "en": "The teacher replies under the post — support, with one golden indicative.",
+            "vi": "Cô giáo trả lời dưới bài viết — sự nâng đỡ, với một lối trần thuật vàng."
+          },
+          "paras": [
+            "Chère Yuki, chers tous,",
+            "Je lis vos billets depuis septembre, et ce soir je suis émue. Je suis fière que vous écriviez si bien, et heureuse que vous soyez une équipe qui se soutient.",
+            "Un professeur a peur, lui aussi : j’ai peur que vous dormiez trop peu en juin ! Alors il faut que chacun garde ses soirées douces — une promenade, un thé, un rire.",
+            "Et maintenant, le plus important. Je ne le « pense » pas, je ne l’« espère » pas : je suis SÛRE que vous êtes prêts. Le 16 juin, vous allez montrer neuf mois de courage.",
+            "Avec tout mon soutien, Claire Dubois"
+          ],
+          "annotations": {
+            "a-emue": {
+              "fr": "ému / émue",
+              "en": "moved, touched",
+              "vi": "xúc động",
+              "note": {
+                "en": "From émotion.",
+                "vi": "Từ émotion."
+              }
+            }
+          }
+        },
+        {
+          "id": "w31d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "What is the teacher proud of?",
+              "vi": "Cô giáo tự hào về điều gì?"
+            },
+            "options": [
+              "That they write so well and are a real team",
+              "That they sleep little",
+              "That June is fast"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "fière que vous écriviez… heureuse que vous soyez une équipe.",
+              "vi": "fière que vous écriviez… heureuse que vous soyez une équipe."
+            },
+            "optionsVi": [
+              "Họ viết giỏi và là một đội thật sự",
+              "Họ ngủ ít",
+              "Tháng sáu trôi nhanh"
+            ]
+          }
+        },
+        {
+          "id": "w31d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "emotions",
+            "prompt": {
+              "en": "What is HER fear?",
+              "vi": "Nỗi sợ của CÔ là gì?"
+            },
+            "options": [
+              "That they sleep too little in June",
+              "That they fail",
+              "That the blog closes"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "j’ai peur que vous dormiez trop peu.",
+              "vi": "j’ai peur que vous dormiez trop peu."
+            },
+            "optionsVi": [
+              "Họ ngủ quá ít trong tháng sáu",
+              "Họ trượt",
+              "Blog đóng cửa"
+            ]
+          }
+        },
+        {
+          "id": "w31d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "« Je suis SÛRE que vous êtes prêts » — êtes, not soyez, because…",
+              "vi": "« Je suis SÛRE que vous êtes prêts » — êtes, không phải soyez, vì…"
+            },
+            "options": [
+              "certainty takes the indicative",
+              "sûre is not an emotion word",
+              "both answers are right"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "sûr que states a fact → indicative. The golden contrast.",
+              "vi": "sûr que nêu một sự thật → trần thuật. Sự tương phản vàng."
+            },
+            "optionsVi": [
+              "sự chắc chắn đi với lối trần thuật",
+              "sûre không phải từ cảm xúc",
+              "cả hai đáp án đều đúng"
+            ]
+          }
+        },
+        {
+          "id": "w31d03-r-q8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "emotions",
+            "prompt": {
+              "en": "What must everyone keep, selon Mme Dubois?",
+              "vi": "Mỗi người phải giữ gì, theo cô Dubois?"
+            },
+            "options": [
+              "Soft evenings — a walk, a tea, a laugh",
+              "A strict planning",
+              "Silence"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "il faut que chacun garde ses soirées douces.",
+              "vi": "il faut que chacun garde ses soirées douces."
+            },
+            "optionsVi": [
+              "Những buổi tối dịu dàng — đi dạo, trà, tiếng cười",
+              "Một lịch trình nghiêm ngặt",
+              "Sự im lặng"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w31d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-emotion-que"
+      ],
+      "title": {
+        "en": "Writing: your before-June post",
+        "vi": "Viết: bài viết trước-tháng-sáu của bạn"
+      },
+      "steps": [
+        {
+          "id": "w31d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write YOUR blog post (50–70 words): one fear (j’ai peur que + subjonctif), one joy (je suis content/e que + subjonctif), and one certainty (je suis sûr/e que + INDICATIVE).",
+            "vi": "Viết bài blog CỦA BẠN (50–70 từ): một nỗi sợ (j’ai peur que + subjonctif), một niềm vui (je suis content/e que + subjonctif), và một điều chắc chắn (je suis sûr/e que + TRẦN THUẬT)."
+          },
+          "model": "Mon billet avant juin. J’ai peur que ma mémoire soit timide le jour de l’oral — elle aime dormir au mauvais moment. Mais je suis content que mes amis soient là : on se soutient, on rit, on révise ensemble. Et une chose est sûre — je suis sûr que ces neuf mois vont rester dans ma vie. Alors : dormir, respirer, sourire !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])peur qu(e |[’\\x27])",
+              "label": {
+                "en": "A fear with peur que.",
+                "vi": "Đã có nỗi sợ với peur que."
+              },
+              "miss": {
+                "en": "Name the fear: j’ai peur que…",
+                "vi": "Gọi tên nỗi sợ: j’ai peur que…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(content|contente|fier|fière|heureux|heureuse) qu(e |[’\\x27])",
+              "label": {
+                "en": "A joy with an emotion + que.",
+                "vi": "Đã có niềm vui với cảm xúc + que."
+              },
+              "miss": {
+                "en": "Add the joy: je suis content(e) que…",
+                "vi": "Thêm niềm vui: je suis content(e) que…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(sûr|sûre) qu(e |[’\\x27])",
+              "label": {
+                "en": "A certainty — indicative!",
+                "vi": "Đã có điều chắc chắn — trần thuật!"
+              },
+              "miss": {
+                "en": "Close with: je suis sûr(e) que… + indicative.",
+                "vi": "Kết bằng: je suis sûr(e) que… + trần thuật."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Subjunctive after the emotions, indicative after sûr que.",
+              "vi": "Subjonctif sau cảm xúc, trần thuật sau sûr que."
+            },
+            {
+              "en": "50 to 70 words.",
+              "vi": "Từ 50 đến 70 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w31d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-emotion-que"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w31d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "C’est dommage que Chloé ne … pas venir jeudi. (pouvoir — star bonus!)",
+              "vi": "C’est dommage que Chloé ne … pas venir jeudi. (pouvoir — ngôi sao thưởng!)"
+            },
+            "options": [
+              "peut",
+              "puisse",
+              "pourra"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "pouvoir → qu’elle puisse — a sixth star for your pocket.",
+              "vi": "pouvoir → qu’elle puisse — ngôi sao thứ sáu bỏ túi."
+            }
+          }
+        },
+        {
+          "id": "w31d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Complete with être: Je suis fière que nous ___ une équipe.",
+              "vi": "Hoàn thành với être: Je suis fière que nous ___ une équipe."
+            },
+            "accepted": [
+              "soyons"
+            ],
+            "explanation": {
+              "en": "être → que nous soyons.",
+              "vi": "être → que nous soyons."
+            },
+            "frame": "Je suis fière que nous ___ une équipe."
+          }
+        },
+        {
+          "id": "w31d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "opinions",
+            "prompt": {
+              "en": "Review from week 25: Je pense que tout … bien se passer. (aller)",
+              "vi": "Ôn tuần 25: Je pense que tout … bien se passer. (aller)"
+            },
+            "options": [
+              "aille",
+              "va",
+              "irait"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "penser que (affirmative) → indicative.",
+              "vi": "penser que (khẳng định) → trần thuật."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

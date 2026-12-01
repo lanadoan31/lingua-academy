@@ -4,12 +4,20 @@
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (510 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (3994 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–30 authored and AI-reviewed (A1 and A2 complete, B1 in progress) — 180 of 312 sessions, 3558 graded exercises, 1222 words, 180 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-12-01, after Week 30):** unit 22/22; content QA 180 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 180 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 31 — relationships and emotions: introductory subjonctif after frequent expressions (il faut que, je veux que, avant que…). In-story: the last full study week of May; results 5 June, exam 16 June.
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (520 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (4112 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–31 authored and AI-reviewed (A1 and A2 complete, B1 in progress) — 186 of 312 sessions, 3670 graded exercises, 1244 words, 186 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-12-01, after Week 31):** unit 22/22; content QA 186 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 186 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 32 — media and information, plus the four-week checkpoint covering weeks 29–32. In-story: the contest results arrive on Saturday 5 June (checkpoint day) — the arc planted in week 26 pays off.
 
 ## History (newest first)
+
+## 2026-12-01 — Week 31 complete (Relationships and emotions: the introductory subjonctif)
+
+Done
+- Six sessions opening the last grammar door of the B1 year, three in-story weeks before the exam: formation (ils-stem + -e endings) and il faut que with the five stars sois, aie, aille, fasse, vienne (il faut + infinitive = general, il faut que = personal); hearing the subjunctive on audible star pairs (vient/vienne, va/aille, est/soit, fait/fasse — with the honest -er note) around Karim’s « Opération samedi 5 juin » (café at 10:30, Mei’s computer, Minh reassures Yuki, lunch at noon whatever happens); emotion + que on the class blog (Yuki’s « Avant juin », Mme Dubois’s comment) with the heart-vs-head rule — emotions take the subjunctive, sûr/penser que take the indicative; vouloir que and the same-subject infinitive rule, with the secret thank-you card and the encouragement-note writing task; caring out loud (ne t’inquiète pas, n’aie pas peur, je veux que tu te reposes) as the group prepares Mothers’ Day — Chloé returns, and faraway mums get one flower, a photo and a call; the review day on the eve (Léa to Annecy with Max, the weekend no-contest rule) with the 10-item check. 22 new words, 112 exercises. New topic labels (subjonctif, emotions).
+- AI review pass with corrections in `docs/REVIEW_LOG.md` (a past subjunctive simplified to the present; quoi qu’il arrive, a pronominal passive and stem fragments removed; a French line that cited a course week number rewritten; answers rebalanced from 83%); each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated (11 characters).
+
+Tests actually run: `npm run build` (0 errors; QA 186 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 186 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-12-01 — Week 30 complete (Reporting information: indirect speech)
 

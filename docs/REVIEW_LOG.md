@@ -437,3 +437,16 @@ Rules checked and found accurate: imparfait from the nous stem with -ais, -ais, 
 | 6 Review and check | 26 | **A tense backshift (a dit que tu avais…) rewritten into a present frame — concordance des temps stays untaught at this level**; a decorative self-correction and Tant pis (untaught) removed. Karim’s correction confirms his file: two sisters, no brothers. |
 
 **Recurring risks:** (1) hint regexes with trailing lookaheads after an alternation that can end on an apostrophe — the lookahead then reads the next letter and rejects the model; pattern to prefer: qu(e |[’']); (2) tense backshift after past reporting frames will keep trying to enter from natural French — until it is taught, every reporting frame in content stays in the present; (3) one-scene callers and quiz authors need allow-list entries at drafting time (Royer), not at QA time.
+
+## Week 31 — Relationships and emotions: the introductory subjonctif (2026-12-01)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 Formation; il faut que | 18 | Stem fragments in the formation table rewritten as whole forms (the week-22 rule, caught again); an unverified gloss attribution dropped; a French reference that named a course week number rewritten. il faut + infinitive vs il faut que + subjunctive contrasted explicitly. |
+| 2 Hearing the stars; operation results day | 21 | Ear items restricted to audible star pairs (vient/vienne, va/aille, est/soit, fait/fasse); the -er honesty note repeated. New canon: the 5 June plan (café 10:30, Mei’s computer, lunch at noon whatever happens). |
+| 3 Emotion + que; the blog | 17 | **A past subjunctive (que vous soyez devenus) simplified to the present — only the subjonctif présent is taught**; savoir annotated honestly in the card text. The heart-vs-head contrast (emotion → subjunctive; sûr/penser que → indicative) is the day’s tested core. |
+| 4 vouloir que; the infinitive rule | 14 | quoi qu’il arrive and toucher removed from the model; je veux que je réussisse banned in a mistakes row; the subj abbreviation spelled out after both spellcheckers flagged it. The secret card plants a quiet post-exam arc. |
+| 5 Caring out loud; Mothers’ Day | 16 | Chloé returns consistent with her file; the +5 Hanoi summer gap matches week 24; answers rebalanced from 83%. N’aie pas peur taught as a block (the imperative of avoir borrowing the subjunctive form). |
+| 6 Review and check | 26 | A pronominal passive (s’apprend — week 36 material) rewritten; Léa’s Annecy-with-Max trip and Karim’s twenty-seven years of « mange plus » both match their files. Check covers formation, triggers, the indicative trap and the infinitive rule. |
+
+**Recurring risks:** (1) advanced subjunctive forms (past subjunctive, quoi que) leak in as soon as the mood is unlocked — the pre-QA grep now covers « soyez devenu », « quoi qu », « bien que », « pour que » until each is taught; (2) learner-facing French must never cite course week numbers — those live in notes and explanations only; (3) pronominal passives (ça s’apprend, ça se dit) are week-36 material and keep arriving through natural idiom.
