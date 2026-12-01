@@ -372,3 +372,16 @@ Rules checked and found accurate: imparfait from the nous stem with -ais, -ais, 
 | 6 Review and check | 26 | **The clitic en slipped in as a self-correction (qu’est-ce que tu en…)** — removed; an English word in a French table cell fixed. Day 6 pays off day 3 to the digit: ten-minute wait, two waitresses, twelve-euro dish. |
 
 **Recurring risk, now confirmed as the top B1 hazard:** y and en keep entering through natural idiom, always disguised as “playful self-corrections” (three catches this week, five in three weeks). New rule applied from week 26: grep every source file for « j’y », « j’en », « tu en », « n’y », « en… » self-corrections before the first QA run, and write no self-corrections at all — the device is retired until y/en are taught (week 29).
+
+## Week 26 — Past narratives and the plus-que-parfait (2026-12-01)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 The plus-que-parfait; the contest | 18 | four, catastrophe (untaught) replaced before QA. Contest canon set: true stories, 150 words, fête de la musique. |
+| 2 Hearing the three pasts; the rehearsal | 19 | pressée / dedans replaced. The wallet retelling matches week 16 to the detail; the exaggerations are withdrawn in-scene (teaching exagérer / avouer). |
+| 3 Mei’s story; the rules | 17 | **Real French error caught: jouait de piano → jouait du piano** (annotated). cœur, musicien, avancer, colocataires handled. New canon: Mozart the cat; deadline 15 May, results 5 June, reading 21 June. |
+| 4 Shaping the story; the entry | 14 | gants, sel, recette, reprendre replaced; venir de + infinitive avoided; rebalanced from 78%. Linh’s model is her week-16 arrival, fact-checked line by line. |
+| 5 Telling it aloud; repairs | 16 | couru nearly returned (third catch) — removed; English parentheticals inside French table cells fixed; rebalanced from 83%. The repair skill (pardon, je recommence; describe with qui/que) is the day’s topic — distinct from the retired decorative device. |
+| 6 Review and check | 26 | The retired self-correction device tried to return twice (dedans… pardon; la mienne…) — cleaned, la mienne being an untaught possessive; était déjà removed from a distractor set as defensibly correct. |
+
+**Recurring risks:** (1) the retired “self-correction” habit keeps resurfacing under new disguises — the pre-QA grep now also covers « … pardon », « — enfin », « euh, » in models and references; (2) kitchen and household nouns (four, sel, recette, gants, feuille) are a systematic untaught-vocabulary gap — check VOCABULARY_INDEX for every concrete noun in a model, not just the rare-looking ones.

@@ -4,12 +4,20 @@
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (461 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (3360 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–25 authored and AI-reviewed (A1 and A2 complete, B1 in progress) — 150 of 312 sessions, 2998 graded exercises, 1064 words, 150 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-12-01, after Week 25):** unit 22/22; content QA 150 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 150 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 26 — past narratives: consolidating the past tenses and introducing the plus-que-parfait.
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (471 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (3491 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–26 authored and AI-reviewed (A1 and A2 complete, B1 in progress) — 156 of 312 sessions, 3108 graded exercises, 1104 words, 156 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-12-01, after Week 26):** unit 22/22; content QA 156 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 156 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 27 — advice and hypothetical situations: the conditionnel présent (politeness, recommendations). Then Week 28 (si clauses + four-week checkpoint 25–28), 29 (y / en), 30 (indirect speech), 31 (subjonctif intro), 32 (media + checkpoint).
 
 ## History (newest first)
+
+## 2026-12-01 — Week 26 complete (Past narratives and the plus-que-parfait)
+
+Done
+- Six sessions built around the médiathèque’s true-stories contest (150 words, deadline 15 May, results 5 June, winners read at the fête de la musique on 21 June): the plus-que-parfait as “the past before the past” (imparfait helper + participle — all parts already owned); hearing the three pasts (a vs avait, est vs était) while Karim rehearses his week-16 wallet story and gets caught exaggerating (exagérer, mentir, avouer); reading Mei’s full 148-word entry «Le piano de minuit» (the cat, now named Mozart, on Kenji’s piano) plus the contest rules; shaping and writing the learner’s own 150-word entry with the five-step story shape (Linh’s model: her week-16 arrival with its backstory); telling it aloud at the story evening with repair skills (pardon, je recommence; describing a missing word with qui/que; stage-fright first aid); weekly review (the stories handed in) and 10-item check. 40 new words, 110 exercises.
+- AI review pass with corrections in `docs/REVIEW_LOG.md` (a real French error — jouait de piano → du piano; couru caught a third time; the retired self-correction device blocked twice more; kitchen-noun vocabulary gap noted as systematic); each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated (10 characters; Mozart the cat).
+
+Tests actually run: `npm run build` (0 errors; QA 156 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 156 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-12-01 — Week 25 complete (Opinions and preferences — B1 begins)
 
