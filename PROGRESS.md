@@ -4,12 +4,20 @@
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (432 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (2978 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–22 authored and AI-reviewed (A1 complete, A2 in progress) — 132 of 312 sessions, 2645 graded exercises, 944 words, 132 grammar topics. Teacher-reviewed: 0.
-- **Tests (last run 2026-11-30, after Week 22):** unit 22/22; content QA 132 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 132 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
-- **Next:** Week 23 (relative pronouns qui / que / où; linking and sequencing).
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (442 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (3101 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–23 authored and AI-reviewed (A1 complete, A2 in progress) — 138 of 312 sessions, 2762 graded exercises, 984 words, 138 grammar topics. Teacher-reviewed: 0.
+- **Tests (last run 2026-11-30, after Week 23):** unit 22/22; content QA 138 days, 0 errors, 0 warnings (Hunspell active); `flow.py` passed on both builds at both viewports; `week.py` played all 138 days with their answer keys, 0 wrong grades, 0 page errors; `loading.py` and `data.py` passed.
+- **Next:** Week 24 (A2 integration and the A2 milestone assessment — a fuller day-6 like week 12’s A1 milestone).
 
 ## History (newest first)
+
+## 2026-11-30 — Week 23 complete (Connecting ideas: qui, que, où and linking words)
+
+Done
+- Six sessions threaded by a very French week of 2027: Easter Monday (29 March, férié — riddles with chocolate eggs at Karim’s café) introduces qui vs que and connaître; the radio quiz « Qui suis-je ? » (Hugo wins with Saint-Exupéry — two tickets for the cinema where he works) trains qui / qu’il / qu’elle / qu’on by ear; the relative où (place and time) through Sofia’s « Le quartier où j’habite » and Hugo’s « Le cinéma où je travaille »; linking words (parce que / car, donc / alors, pourtant, finalement) through Linh’s poisson d’avril story (Thursday 1 April); describing and recommending on the Vieux-Lyon tour for Yuki (traboules, Saint-Jean — paying off Mei’s week-20 proposal); weekly review (the flat-share debrief, Linh’s email to Chloé) and 10-item check. 40 new words, 117 exercises. New topic labels (relatives, connectors).
+- AI review pass with corrections in `docs/REVIEW_LOG.md` (a timeline fix — the paper fish dated before 1 April; untaught y inside a model; couru and réunion caught again; self-corrections cleaned; Easter and Saint-Exupéry facts verified); each day stamped `published-ai-reviewed`. `docs/CHARACTERS.md` updated (10 characters).
+
+Tests actually run: `npm run build` (0 errors; QA 138 days, 0 errors, 0 warnings), `npm test` (22 passed), `npm run test:e2e` (flow.py on both builds, week.py all 138 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-11-30 — Week 22 complete (Future plans: the futur simple)
 

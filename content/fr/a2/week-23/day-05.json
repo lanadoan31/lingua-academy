@@ -1,0 +1,927 @@
+{
+  "id": "fr-a2-w23-d05",
+  "language": "fr",
+  "level": "a2",
+  "week": 23,
+  "day": 5,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "pétanque (untaught, culture-heavy) removed from a gap-fill; two playful self-corrections cleaned from reference answers; the Saint-Jean glossary now says cathedral, not quarter. The tour pays off Mei's week-20 Vieux-Lyon proposal; traboules and the cathedral's eight centuries are real Lyon facts."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "The guide: show someone your city",
+    "vi": "Hướng dẫn viên: dẫn ai đó thăm thành phố của bạn"
+  },
+  "prerequisites": [
+    "fr-a2-w23-d04"
+  ],
+  "outcomes": [
+    {
+      "id": "o-guide",
+      "en": "Guide and describe out loud: Voici le quartier où…, un bâtiment qui…, l’endroit que je préfère.",
+      "vi": "Hướng dẫn và miêu tả thành tiếng: Voici le quartier où…, un bâtiment qui…, l’endroit que je préfère."
+    },
+    {
+      "id": "o-recommend",
+      "en": "Recommend with relatives: je te recommande un café qui…, un plat que…",
+      "vi": "Gợi ý với đại từ quan hệ: je te recommande un café qui…, un plat que…"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-recommander",
+      "fr": "recommander",
+      "pos": "verb",
+      "ipa": "ʁə.kɔ.mɑ̃.de",
+      "en": "to recommend",
+      "vi": "giới thiệu, gợi ý",
+      "ex": {
+        "fr": "Je te recommande ce petit café.",
+        "en": "I recommend this little café to you.",
+        "vi": "Tớ gợi ý cho cậu quán cà phê nhỏ này."
+      },
+      "note": {
+        "en": "recommander quelque chose à quelqu’un — like conseiller (week 20).",
+        "vi": "recommander quelque chose à quelqu’un — như conseiller (tuần 20)."
+      }
+    },
+    {
+      "id": "v-decrire",
+      "fr": "décrire",
+      "pos": "verb",
+      "ipa": "de.kʁiʁ",
+      "en": "to describe",
+      "vi": "miêu tả",
+      "ex": {
+        "fr": "Décris-moi le quartier où tu habites !",
+        "en": "Describe the neighbourhood where you live!",
+        "vi": "Hãy miêu tả cho tớ khu phố nơi cậu sống!"
+      },
+      "note": {
+        "en": "Like écrire (week 13): je décris, nous décrivons.",
+        "vi": "Chia như écrire (tuần 13): je décris, nous décrivons."
+      }
+    },
+    {
+      "id": "v-eglise",
+      "fr": "église",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "églises",
+      "ipa": "e.ɡliz",
+      "en": "church",
+      "vi": "nhà thờ",
+      "ex": {
+        "fr": "C’est une église qui a huit cents ans.",
+        "en": "It’s a church that is eight hundred years old.",
+        "vi": "Đó là nhà thờ đã tám trăm năm tuổi."
+      },
+      "note": null
+    },
+    {
+      "id": "v-batiment",
+      "fr": "bâtiment",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "bâtiments",
+      "ipa": "bɑ.ti.mɑ̃",
+      "en": "building",
+      "vi": "tòa nhà",
+      "ex": {
+        "fr": "Bastien dessine des bâtiments — c’est son métier.",
+        "en": "Bastien draws buildings — it’s his job.",
+        "vi": "Bastien vẽ các tòa nhà — đó là nghề của cậu ấy."
+      },
+      "note": null
+    },
+    {
+      "id": "v-siecle",
+      "fr": "siècle",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "siècles",
+      "ipa": "sjɛkl",
+      "en": "century",
+      "vi": "thế kỷ",
+      "ex": {
+        "fr": "Ces maisons ont cinq siècles.",
+        "en": "These houses are five centuries old.",
+        "vi": "Những ngôi nhà này đã năm thế kỷ tuổi."
+      },
+      "note": null
+    },
+    {
+      "id": "v-mur",
+      "fr": "mur",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "murs",
+      "ipa": "myʁ",
+      "en": "wall",
+      "vi": "bức tường",
+      "ex": {
+        "fr": "Les murs du Vieux-Lyon sont roses et jaunes.",
+        "en": "The walls of Old Lyon are pink and yellow.",
+        "vi": "Những bức tường của khu Lyon cổ màu hồng và vàng."
+      },
+      "note": null
+    },
+    {
+      "id": "v-pierre",
+      "fr": "pierre",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "pierres",
+      "ipa": "pjɛʁ",
+      "en": "stone",
+      "vi": "đá, viên đá",
+      "ex": {
+        "fr": "Chaque pierre raconte le passé.",
+        "en": "Every stone tells the past.",
+        "vi": "Mỗi viên đá kể về quá khứ."
+      },
+      "note": null
+    },
+    {
+      "id": "v-passe",
+      "fr": "passé",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "passés",
+      "ipa": "pɑ.se",
+      "en": "the past",
+      "vi": "quá khứ",
+      "ex": {
+        "fr": "Ce quartier aime son passé.",
+        "en": "This neighbourhood loves its past.",
+        "vi": "Khu phố này yêu quá khứ của mình."
+      },
+      "note": {
+        "en": "The same word as the tense: le passé composé.",
+        "vi": "Cùng từ với tên thì: le passé composé."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w23d05-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-guide"
+      ],
+      "title": {
+        "en": "New words: old stones",
+        "vi": "Từ mới: những viên đá cổ"
+      },
+      "words": [
+        "v-recommander",
+        "v-decrire",
+        "v-eglise",
+        "v-batiment",
+        "v-siecle",
+        "v-mur",
+        "v-pierre",
+        "v-passe"
+      ],
+      "steps": [
+        {
+          "id": "w23d05-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "recommander",
+                {
+                  "en": "to recommend",
+                  "vi": "gợi ý"
+                }
+              ],
+              [
+                "décrire",
+                {
+                  "en": "to describe",
+                  "vi": "miêu tả"
+                }
+              ],
+              [
+                "l’église",
+                {
+                  "en": "the church",
+                  "vi": "nhà thờ"
+                }
+              ],
+              [
+                "le bâtiment",
+                {
+                  "en": "the building",
+                  "vi": "tòa nhà"
+                }
+              ],
+              [
+                "le siècle",
+                {
+                  "en": "the century",
+                  "vi": "thế kỷ"
+                }
+              ],
+              [
+                "le mur",
+                {
+                  "en": "the wall",
+                  "vi": "bức tường"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w23d05-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Cent ans = un…",
+              "vi": "Một trăm năm = một…"
+            },
+            "options": [
+              "siècle",
+              "passé",
+              "moment"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "un siècle = a hundred years.",
+              "vi": "un siècle = một trăm năm."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w23d05-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-recommend"
+      ],
+      "title": {
+        "en": "Grammar: the recommending machine",
+        "vi": "Ngữ pháp: cỗ máy gợi ý"
+      },
+      "grammarTopic": {
+        "id": "g-recommend-relatives",
+        "level": "a2",
+        "title": {
+          "en": "Recommending with qui, que, où",
+          "vi": "Gợi ý với qui, que, où"
+        }
+      },
+      "steps": [
+        {
+          "id": "w23d05-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Three sentences every guide needs",
+            "vi": "Ba câu mọi hướng dẫn viên cần"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "To…",
+                  "vi": "Để…"
+                },
+                {
+                  "en": "Say…",
+                  "vi": "Hãy nói…"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "present",
+                    "vi": "giới thiệu"
+                  },
+                  "Voici le quartier où je suis né. / C’est une église qui a huit siècles."
+                ],
+                [
+                  {
+                    "en": "recommend",
+                    "vi": "gợi ý"
+                  },
+                  "Je te recommande un café qui fait le meilleur chocolat chaud. / un plat que tout le monde aime."
+                ],
+                [
+                  {
+                    "en": "give your favourite",
+                    "vi": "nêu món ruột"
+                  },
+                  "L’endroit que je préfère, c’est… / C’est ici que je viens le dimanche."
+                ]
+              ]
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Mix week 18 in: le quartier le plus ancien de la ville, l’église la plus célèbre… superlative + relative = a real guide’s sentence.",
+                "vi": "Trộn thêm tuần 18: le quartier le plus ancien de la ville, l’église la plus célèbre… so sánh nhất + đại từ quan hệ = câu nói của hướng dẫn viên thực thụ."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w23d05-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Je vous recommande le café … est au coin de la rue.",
+              "vi": "Tôi gợi ý quán cà phê … ở góc phố."
+            },
+            "options": [
+              "que",
+              "qui",
+              "où"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A verb follows → qui.",
+              "vi": "Theo sau là động từ → qui."
+            }
+          }
+        },
+        {
+          "id": "w23d05-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Complete: Voici la place ___ les enfants jouent le dimanche.",
+              "vi": "Hoàn thành: Voici la place ___ les enfants jouent le dimanche."
+            },
+            "accepted": [
+              "où"
+            ],
+            "explanation": {
+              "en": "They play THERE → où.",
+              "vi": "Họ chơi Ở ĐÓ → où."
+            },
+            "frame": "Voici la place ___ les enfants jouent le dimanche."
+          }
+        },
+        {
+          "id": "w23d05-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "L’endroit … je préfère, c’est le pont la nuit.",
+              "vi": "Nơi … tôi thích nhất là cây cầu lúc đêm."
+            },
+            "options": [
+              "qui",
+              "où",
+              "que"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "je (a subject) follows → que.",
+              "vi": "Theo sau là je (chủ ngữ) → que."
+            }
+          }
+        },
+        {
+          "id": "w23d05-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Complete with décrire: Yuki ___ son quartier de Tokyo à Mei.",
+              "vi": "Hoàn thành với décrire: Yuki ___ son quartier de Tokyo à Mei."
+            },
+            "accepted": [
+              "décrit"
+            ],
+            "explanation": {
+              "en": "décrire, like écrire: elle décrit.",
+              "vi": "décrire, như écrire: elle décrit."
+            },
+            "frame": "Yuki ___ son quartier de Tokyo à Mei."
+          }
+        },
+        {
+          "id": "w23d05-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Le Vieux-Lyon est le quartier le … ancien de la ville.",
+              "vi": "Vieux-Lyon là khu phố … cổ nhất thành phố."
+            },
+            "options": [
+              "très",
+              "plus",
+              "aussi"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le plus ancien = the oldest (week 18).",
+              "vi": "le plus ancien = cổ nhất (tuần 18)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w23d05-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-guide"
+      ],
+      "title": {
+        "en": "Pronunciation: one long ribbon",
+        "vi": "Phát âm: một dải lụa dài"
+      },
+      "steps": [
+        {
+          "id": "w23d05-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "C’est‿un‿endroit‿où…",
+            "vi": "C’est‿un‿endroit‿où…"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Guides speak in ribbons: C’est‿un‿endroit [sɛ.tœ̃.nɑ̃.dʁwa], les‿habitants [le.za.bi.tɑ̃], huit‿siècles [ɥi.sjɛkl — the t goes quiet]. Link the words; the sentence walks like a visitor, without stopping.",
+                "vi": "Hướng dẫn viên nói thành dải: C’est‿un‿endroit [sɛ.tœ̃.nɑ̃.dʁwa], les‿habitants [le.za.bi.tɑ̃], huit‿siècles [ɥi.sjɛkl — âm t im lặng]. Hãy nối các từ; câu văn bước đi như một du khách, không dừng lại."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Say the ladder: un endroit · c’est un endroit · c’est un endroit où on mange bien !",
+                "vi": "Đọc chuỗi: un endroit · c’est un endroit · c’est un endroit où on mange bien !"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w23d05-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "liaison",
+            "prompt": {
+              "en": "Listen. Do you hear the liaison in « les habitants »?",
+              "vi": "Nghe. Bạn có nghe nối âm trong « les habitants » không?"
+            },
+            "options": [
+              "Yes — [le.za]",
+              "No — [le a]"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "les‿habitants: the z glides in.",
+              "vi": "les‿habitants: âm z lướt vào."
+            },
+            "audio": "Les habitants du quartier se connaissent tous.",
+            "optionsVi": [
+              "Có — [le.za]",
+              "Không — [le a]"
+            ]
+          }
+        },
+        {
+          "id": "w23d05-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "liaison",
+            "prompt": {
+              "en": "Listen. How many centuries?",
+              "vi": "Nghe. Bao nhiêu thế kỷ?"
+            },
+            "options": [
+              "Eight",
+              "Two",
+              "Ten"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "huit siècles [ɥi.sjɛkl].",
+              "vi": "huit siècles [ɥi.sjɛkl]."
+            },
+            "audio": "Cette église a huit siècles.",
+            "optionsVi": [
+              "Tám",
+              "Hai",
+              "Mười"
+            ]
+          }
+        },
+        {
+          "id": "w23d05-p-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Listen. qui or qu’il?",
+              "vi": "Nghe. qui hay qu’il?"
+            },
+            "options": [
+              "un mur qui a cinq siècles",
+              "un mur qu’il a vu"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[ki a]: qui + a (verb).",
+              "vi": "[ki a]: qui + a (động từ)."
+            },
+            "audio": "Regardez : un mur qui a cinq siècles !"
+          }
+        },
+        {
+          "id": "w23d05-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "C’est un endroit où on mange très bien."
+            ],
+            "explanation": {
+              "en": "c’est‿un‿endroit‿où: one ribbon.",
+              "vi": "c’est‿un‿endroit‿où: một dải liền."
+            },
+            "audio": "C’est un endroit où on mange très bien.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w23d05-speak",
+      "type": "speaking",
+      "skill": "speaking",
+      "minutes": {
+        "45": 15,
+        "60": 20
+      },
+      "outcomes": [
+        "o-guide",
+        "o-recommend"
+      ],
+      "title": {
+        "en": "Speaking: the Vieux-Lyon tour",
+        "vi": "Nói: chuyến thăm Vieux-Lyon"
+      },
+      "steps": [
+        {
+          "id": "w23d05-s-model",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Guide : Hugo",
+            "vi": "Hướng dẫn viên: Hugo"
+          },
+          "context": {
+            "en": "Sunday 4 April. The Vieux-Lyon visit Mei proposed in week 20 finally happens — Hugo guides Yuki, Mei and Linh.",
+            "vi": "Chủ nhật, ngày 4 tháng tư. Chuyến thăm Vieux-Lyon mà Mei đề xuất ở tuần 20 cuối cùng cũng diễn ra — Hugo dẫn Yuki, Mei và Linh."
+          },
+          "lines": [
+            {
+              "sp": "Hugo",
+              "fr": "Bienvenue dans le Vieux-Lyon ! C’est le quartier le plus ancien de la ville — un quartier que les touristes adorent, mais que les habitants connaissent mieux.",
+              "en": "Welcome to Old Lyon! It’s the oldest neighbourhood in the city — a neighbourhood tourists love, but locals know better.",
+              "vi": "Chào mừng đến Vieux-Lyon! Đây là khu phố cổ nhất thành phố — khu phố mà khách du lịch yêu thích, nhưng cư dân còn hiểu rõ hơn."
+            },
+            {
+              "sp": "Yuki",
+              "fr": "Ces bâtiments sont très beaux ! Ils ont quel âge ?",
+              "en": "These buildings are very beautiful! How old are they?",
+              "vi": "Những tòa nhà này đẹp quá! Chúng bao nhiêu tuổi rồi?"
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Beaucoup ont cinq siècles. Regardez ces murs roses et jaunes : chaque pierre raconte le passé.",
+              "en": "Many are five centuries old. Look at these pink and yellow walls: every stone tells the past.",
+              "vi": "Nhiều tòa đã năm thế kỷ tuổi. Nhìn những bức tường hồng và vàng này: mỗi viên đá kể về quá khứ."
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Et voici une {{traboule|a-traboule}} — un petit chemin qui passe sous les maisons. Avant, c’était le chemin que les habitants prenaient quand il pleuvait.",
+              "en": "And here is a traboule — a little path that passes under the houses. In the old days, it was the way locals took when it rained.",
+              "vi": "Và đây là một traboule — lối đi nhỏ xuyên dưới những ngôi nhà. Ngày xưa, đó là con đường cư dân đi khi trời mưa."
+            },
+            {
+              "sp": "Yuki",
+              "fr": "Au Japon aussi, il y a des petites rues qu’on ne trouve pas sur les cartes !",
+              "en": "In Japan too, there are little streets you can’t find on the maps!",
+              "vi": "Ở Nhật cũng có những con phố nhỏ không tìm thấy trên bản đồ!"
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Dernière chose : l’église Saint-Jean, une église où Lyon fête ses grands moments depuis huit siècles.",
+              "en": "Last thing: Saint-Jean, a church where Lyon has celebrated its big moments for eight centuries.",
+              "vi": "Điều cuối cùng: nhà thờ Saint-Jean, nơi Lyon tổ chức những khoảnh khắc lớn suốt tám thế kỷ."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Et maintenant, je vous recommande l’endroit que je préfère ici : le petit café qui fait le meilleur chocolat chaud du quartier !",
+              "en": "And now I recommend my favourite place here: the little café that makes the best hot chocolate in the neighbourhood!",
+              "vi": "Và bây giờ tớ gợi ý nơi tớ thích nhất ở đây: quán cà phê nhỏ pha sô-cô-la nóng ngon nhất khu!"
+            },
+            {
+              "sp": "Mei",
+              "fr": "Tu vois, Yuki : à Lyon, chaque visite finit avec quelque chose à manger.",
+              "en": "You see, Yuki: in Lyon, every visit ends with something to eat.",
+              "vi": "Thấy chưa Yuki: ở Lyon, chuyến thăm nào cũng kết thúc bằng một món ăn."
+            }
+          ],
+          "glossary": [
+            [
+              "une traboule",
+              {
+                "en": "a covered passageway through buildings, typical of Lyon",
+                "vi": "lối đi có mái che xuyên qua các tòa nhà, đặc trưng của Lyon"
+              }
+            ],
+            [
+              "Saint-Jean",
+              {
+                "en": "Lyon’s medieval cathedral",
+                "vi": "nhà thờ chính tòa thời trung cổ của Lyon"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w23d05-s-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "relatives",
+            "prompt": {
+              "en": "« Un quartier que les touristes adorent » — que replaces…",
+              "vi": "« Un quartier que les touristes adorent » — que thay thế…"
+            },
+            "options": [
+              "the tourists",
+              "the neighbourhood",
+              "the locals"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The tourists adore IT, the neighbourhood.",
+              "vi": "Khách du lịch yêu thích NÓ, khu phố."
+            },
+            "optionsVi": [
+              "khách du lịch",
+              "khu phố",
+              "cư dân"
+            ]
+          }
+        },
+        {
+          "id": "w23d05-s-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "relatives",
+            "prompt": {
+              "en": "What was a traboule for, in the old days?",
+              "vi": "Ngày xưa traboule dùng để làm gì?"
+            },
+            "options": [
+              "Hiding from tourists",
+              "Walking under cover when it rained",
+              "Selling stones"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le chemin que les habitants prenaient quand il pleuvait.",
+              "vi": "le chemin que les habitants prenaient quand il pleuvait."
+            },
+            "optionsVi": [
+              "Trốn khách du lịch",
+              "Đi có mái che khi trời mưa",
+              "Bán đá"
+            ]
+          }
+        },
+        {
+          "id": "w23d05-s-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "relatives",
+            "prompt": {
+              "en": "What does Linh recommend?",
+              "vi": "Linh gợi ý gì?"
+            },
+            "options": [
+              "A view of the river",
+              "A bookshop",
+              "A café with the best hot chocolate"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "le petit café qui fait le meilleur chocolat chaud du quartier.",
+              "vi": "le petit café qui fait le meilleur chocolat chaud du quartier."
+            },
+            "optionsVi": [
+              "Một góc ngắm sông",
+              "Một hiệu sách",
+              "Quán cà phê có sô-cô-la nóng ngon nhất"
+            ]
+          }
+        },
+        {
+          "id": "w23d05-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "You are the guide: present your own town or neighbourhood in three sentences — one qui, one que, one où.",
+            "vi": "Bạn là hướng dẫn viên: giới thiệu thành phố hoặc khu phố của bạn trong ba câu — một qui, một que, một où."
+          },
+          "question": "Alors, cette visite ? On commence où ?",
+          "reference": "Bienvenue ! Voici la rue où je suis née, un marché qui est là depuis cent ans, et le plat que tout le monde mange ici : le phở du coin !"
+        },
+        {
+          "id": "w23d05-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "A visitor has one free day in your city. Recommend three things aloud: je vous recommande… (a place qui…, a dish que…, an endroit où…).",
+            "vi": "Một du khách có một ngày rảnh ở thành phố của bạn. Hãy gợi ý to ba điều: je vous recommande… (một nơi qui…, một món que…, một endroit où…)."
+          },
+          "question": "J’ai une journée ici — qu’est-ce que vous me recommandez ?",
+          "reference": "Je vous recommande d’abord le vieux quartier, qui est très beau le matin. À midi, mangez le plat que les habitants préfèrent. Et le soir, montez sur la colline, un endroit où la vue est très, très belle !"
+        },
+        {
+          "id": "w23d05-s3",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Describe aloud a building you love — its age, its walls, one memory (le jour où…).",
+            "vi": "Miêu tả to một tòa nhà bạn yêu thích — tuổi của nó, những bức tường, một kỷ niệm (le jour où…)."
+          },
+          "question": "Décris-moi un bâtiment que tu aimes.",
+          "reference": "C’est une vieille maison qui a peut-être un siècle. Ses murs sont jaunes, et il y a un petit jardin. Je me souviens du jour où je l’ai vue : il pleuvait, pourtant elle était belle."
+        }
+      ]
+    },
+    {
+      "id": "w23d05-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-recommend"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w23d05-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Saint-Jean est une église … a huit siècles.",
+              "vi": "Saint-Jean là nhà thờ … đã tám thế kỷ."
+            },
+            "options": [
+              "que",
+              "qui",
+              "où"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A verb follows → qui.",
+              "vi": "Theo sau là động từ → qui."
+            }
+          }
+        },
+        {
+          "id": "w23d05-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Complete: Je te recommande le marché ___ Sofia achète ses légumes.",
+              "vi": "Hoàn thành: Je te recommande le marché ___ Sofia achète ses légumes."
+            },
+            "accepted": [
+              "où"
+            ],
+            "explanation": {
+              "en": "She buys them THERE → où.",
+              "vi": "Cô ấy mua Ở ĐÓ → où."
+            },
+            "frame": "Je te recommande le marché ___ Sofia achète ses légumes."
+          }
+        },
+        {
+          "id": "w23d05-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "connectors",
+            "prompt": {
+              "en": "Review from day 4: Il pleuvait, … la traboule était parfaite !",
+              "vi": "Ôn ngày 4: Il pleuvait, … la traboule était parfaite !"
+            },
+            "options": [
+              "donc",
+              "parce que",
+              "pourtant"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The rain is the cause; the traboule is the result → donc.",
+              "vi": "Mưa là nguyên nhân; traboule là kết quả → donc."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

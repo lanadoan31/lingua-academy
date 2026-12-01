@@ -105,6 +105,8 @@ module.exports = {
     problems: L('Everyday problems', 'Sự cố thường ngày'),
     'object-pronouns': L('Object pronouns', 'Đại từ tân ngữ'),
     future: L('The future', 'Thì tương lai'),
+    relatives: L('Relative pronouns (qui, que, où)', 'Đại từ quan hệ (qui, que, où)'),
+    connectors: L('Linking words', 'Từ nối'),
   },
   pos: {
     determiner: L('determiner', 'từ hạn định'), verb: L('verb', 'động từ'), pronoun: L('pronoun', 'đại từ'),

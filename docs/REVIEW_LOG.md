@@ -333,3 +333,16 @@ Rules checked and found accurate: imparfait from the nous stem with -ais, -ais, 
 | 6 Week 22 review and check | 26 | **Continuity fix:** Carmen is Sofia’s sister, not her friend, and the day-1 dream was to visit Japan, not live there — the blog text now says « Sofia visitera le Japon avec sa sœur Carmen ». Invented distractors allera / voirai replaced with real forms. Sunday 28 March 2027 verified as a Sunday; the picnic matches day 2 in every detail (20°, evening storm, leave before 19 h, plan B chez Léa, Yuki with Mei). |
 
 **Recurring risks:** (1) marked answers can be ungrammatical in ways the answer-key grader cannot see (visiter + en France this week) — reread every mcq answer in its full sentence; (2) morphology talk (stems, endings) must use whole words in EN/VI explanation text, or the spellcheckers flag the fragments — write “plantera, ferez, seront” rather than “-ra / -rez”.
+
+## Week 23 — Connecting ideas: qui, que, où and the linking words (2026-11-30)
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 qui and que; Easter Monday riddles | 19 | Karim’s férié/fériée self-correction simplified to the correct form. Easter 2027 verified (Sunday 28 March → Monday 29 March férié, no class — consistent with the Monday/Wednesday schedule). vocabcheck came back clean this week. |
+| 2 qui, qu’il, qu’elle by ear; the radio quiz | 21 | Saint-Exupéry facts verified (born Lyon 1900; Le Petit Prince). herbes (untaught) removed from a riddle; a self-correction cleaned from a reference answer; họa (họa sĩ) added to the Vietnamese allow list. |
+| 3 The relative où; two blog texts | 18 | **The model used y (B1, week 25+) inside a self-correction** — rewritten with penser à. saison (untaught) replaced with le moment. Sofia’s and Hugo’s texts are built from their established files (market, night shifts, Mei’s bakery; the vanished grandfather cinema, the actor anecdote) — all checked. |
+| 4 Linking words; the April-fool story | 16 | **Timeline fix:** the paper fish on Minh’s back was dated lundi — three days before 1 April; now aujourd’hui. j’ai couru and réunion (both flagged in earlier weeks) caught again in the model; réfléchir, croire, promenade, se presser (untaught) replaced; space-before-comma typography fixed. |
+| 5 The Vieux-Lyon tour; recommending | 17 | pétanque (untaught) removed from a gap-fill; two playful self-corrections cleaned; the Saint-Jean glossary corrected from “quarter” to “cathedral”. The tour pays off Mei’s week-20 proposal; traboules and the cathedral’s age are real Lyon facts. |
+| 6 Week 23 review and check | 26 | Yuki’s le plus beau quartier que je connais kept indicative (subjunctive after superlatives is B1; the colloquial indicative suits a learner). que Léa a préparées stays recognition-only agreement, as in week 21. |
+
+**Recurring risks:** (1) untaught words slip into models through natural idiom (couru and réunion have now each been caught twice) — every model sentence gets a word-by-word pass against VOCABULARY_INDEX before QA; (2) “playful self-corrections” keep creeping into dialogues and reference answers — they are now cleaned everywhere except where a character corrects to the right form for a pedagogical reason, and that exception was not used this week.

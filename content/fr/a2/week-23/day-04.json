@@ -1,0 +1,984 @@
+{
+  "id": "fr-a2-w23-d04",
+  "language": "fr",
+  "level": "a2",
+  "week": 23,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Timeline fix: the paper fish on Minh's back dated lundi — before 1 April; now aujourd'hui (Thursday 1 April, Linh's established exchange day). j'ai couru and Réunion (both previously flagged as untaught) caught again in the model and replaced; réfléchir (glossed only) removed from an order exercise; croire, promenade, se presser, tranquillement (untaught) replaced; space-before-comma typography fixed."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Therefore, and yet: linking a story",
+    "vi": "Vì vậy, vậy mà: nối một câu chuyện"
+  },
+  "prerequisites": [
+    "fr-a2-w23-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-connectors",
+      "en": "Link cause and result: parce que / car for the cause, donc / alors for the result, pourtant for surprise.",
+      "vi": "Nối nguyên nhân và kết quả: parce que / car cho nguyên nhân, donc / alors cho kết quả, pourtant cho sự ngạc nhiên."
+    },
+    {
+      "id": "o-sequence-story",
+      "en": "Tell a story in order: d’abord, ensuite, puis, enfin — and finalement for the end.",
+      "vi": "Kể chuyện theo trình tự: d’abord, ensuite, puis, enfin — và finalement cho đoạn kết."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-donc",
+      "fr": "donc",
+      "pos": "conjunction",
+      "ipa": "dɔ̃k",
+      "en": "so, therefore",
+      "vi": "vì vậy, do đó",
+      "ex": {
+        "fr": "Il pleut, donc je prends un parapluie.",
+        "en": "It’s raining, so I’m taking an umbrella.",
+        "vi": "Trời mưa, vì vậy tôi mang ô."
+      },
+      "note": {
+        "en": "Result after a cause: cause, donc result.",
+        "vi": "Kết quả sau nguyên nhân: nguyên nhân, donc kết quả."
+      }
+    },
+    {
+      "id": "v-alors",
+      "fr": "alors",
+      "pos": "conjunction",
+      "ipa": "a.lɔʁ",
+      "en": "so, then (speech)",
+      "vi": "thế là, vậy thì",
+      "ex": {
+        "fr": "J’étais fatiguée, alors je suis restée chez moi.",
+        "en": "I was tired, so I stayed home.",
+        "vi": "Tôi mệt, thế là tôi ở nhà."
+      },
+      "note": {
+        "en": "You have heard it since week 1: Alors… — it opens sentences in speech too.",
+        "vi": "Bạn đã nghe nó từ tuần 1: Alors… — nó cũng mở đầu câu trong văn nói."
+      }
+    },
+    {
+      "id": "v-car",
+      "fr": "car",
+      "pos": "conjunction",
+      "ipa": "kaʁ",
+      "en": "because, for (written style)",
+      "vi": "vì, bởi vì (văn viết)",
+      "ex": {
+        "fr": "Je révise, car l’examen est en juin.",
+        "en": "I’m revising, because the exam is in June.",
+        "vi": "Tôi ôn bài, vì kỳ thi vào tháng sáu."
+      },
+      "note": {
+        "en": "= parce que, but more written. To answer Pourquoi ?, use parce que, never car.",
+        "vi": "= parce que, nhưng thiên về văn viết. Trả lời Pourquoi ? dùng parce que, không bao giờ dùng car."
+      }
+    },
+    {
+      "id": "v-pourtant",
+      "fr": "pourtant",
+      "pos": "conjunction",
+      "ipa": "puʁ.tɑ̃",
+      "en": "yet, and yet",
+      "vi": "vậy mà, thế nhưng",
+      "ex": {
+        "fr": "Il est minuit ; pourtant, Minh regarde encore un film.",
+        "en": "It’s midnight; and yet Minh is still watching a film.",
+        "vi": "Đã nửa đêm; vậy mà Minh vẫn đang xem phim."
+      },
+      "note": {
+        "en": "Stronger than mais: it says “surprising, but true”.",
+        "vi": "Mạnh hơn mais: nó nói “đáng ngạc nhiên, nhưng có thật”."
+      }
+    },
+    {
+      "id": "v-finalement",
+      "fr": "finalement",
+      "pos": "adverb",
+      "ipa": "fi.nal.mɑ̃",
+      "en": "in the end",
+      "vi": "cuối cùng thì, rốt cuộc",
+      "ex": {
+        "fr": "Finalement, j’ai ri aussi.",
+        "en": "In the end, I laughed too.",
+        "vi": "Cuối cùng thì tôi cũng cười."
+      },
+      "note": {
+        "en": "From final; cousin of enfin (week 13).",
+        "vi": "Từ final; họ hàng với enfin (tuần 13)."
+      }
+    },
+    {
+      "id": "v-raison",
+      "fr": "raison",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "raisons",
+      "ipa": "ʁɛ.zɔ̃",
+      "en": "reason",
+      "vi": "lý do",
+      "ex": {
+        "fr": "Quelle est la raison de ton retard ?",
+        "en": "What is the reason for your lateness?",
+        "vi": "Lý do cậu đến muộn là gì?"
+      },
+      "note": {
+        "en": "Also avoir raison = to be right: Tu as raison !",
+        "vi": "Còn có avoir raison = nói đúng: Tu as raison !"
+      }
+    },
+    {
+      "id": "v-expliquer",
+      "fr": "expliquer",
+      "pos": "verb",
+      "ipa": "ɛks.pli.ke",
+      "en": "to explain",
+      "vi": "giải thích",
+      "ex": {
+        "fr": "Bastien m’a expliqué la tradition.",
+        "en": "Bastien explained the tradition to me.",
+        "vi": "Bastien đã giải thích truyền thống đó cho tôi."
+      },
+      "note": {
+        "en": "expliquer quelque chose à quelqu’un.",
+        "vi": "expliquer quelque chose à quelqu’un (giải thích điều gì cho ai)."
+      }
+    },
+    {
+      "id": "v-coller",
+      "fr": "coller",
+      "pos": "verb",
+      "ipa": "kɔ.le",
+      "en": "to stick, to glue",
+      "vi": "dán",
+      "ex": {
+        "fr": "Le 1er avril, les enfants collent des poissons dans le dos des gens.",
+        "en": "On 1 April, children stick fish on people’s backs.",
+        "vi": "Ngày 1 tháng tư, trẻ em dán cá lên lưng người khác."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w23d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-connectors"
+      ],
+      "title": {
+        "en": "New words: the glue of French",
+        "vi": "Từ mới: chất keo của tiếng Pháp"
+      },
+      "words": [
+        "v-donc",
+        "v-alors",
+        "v-car",
+        "v-pourtant",
+        "v-finalement",
+        "v-raison",
+        "v-expliquer",
+        "v-coller"
+      ],
+      "steps": [
+        {
+          "id": "w23d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "connectors",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "donc",
+                {
+                  "en": "so, therefore",
+                  "vi": "vì vậy"
+                }
+              ],
+              [
+                "car",
+                {
+                  "en": "because (written)",
+                  "vi": "vì (văn viết)"
+                }
+              ],
+              [
+                "pourtant",
+                {
+                  "en": "and yet",
+                  "vi": "vậy mà"
+                }
+              ],
+              [
+                "finalement",
+                {
+                  "en": "in the end",
+                  "vi": "cuối cùng thì"
+                }
+              ],
+              [
+                "la raison",
+                {
+                  "en": "the reason",
+                  "vi": "lý do"
+                }
+              ],
+              [
+                "expliquer",
+                {
+                  "en": "to explain",
+                  "vi": "giải thích"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w23d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "connectors",
+            "prompt": {
+              "en": "Tu as … : la réponse est « qui » ! (you are right)",
+              "vi": "Tu as … : đáp án là « qui »! (bạn nói đúng)"
+            },
+            "options": [
+              "raison",
+              "réponse",
+              "question"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "avoir raison = to be right.",
+              "vi": "avoir raison = nói đúng."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w23d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 13,
+        "60": 17
+      },
+      "outcomes": [
+        "o-connectors",
+        "o-sequence-story"
+      ],
+      "title": {
+        "en": "Grammar: cause, result, surprise",
+        "vi": "Ngữ pháp: nguyên nhân, kết quả, ngạc nhiên"
+      },
+      "grammarTopic": {
+        "id": "g-connectors",
+        "level": "a2",
+        "title": {
+          "en": "Linking words: parce que / car, donc / alors, pourtant; sequencing",
+          "vi": "Từ nối: parce que / car, donc / alors, pourtant; trình tự"
+        }
+      },
+      "steps": [
+        {
+          "id": "w23d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Four directions",
+            "vi": "Bốn hướng đi"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "By the end of this lesson your sentences hold hands: cause, result, contrast, and a story in order.",
+                "vi": "Cuối bài, các câu của bạn nắm tay nhau: nguyên nhân, kết quả, tương phản, và một câu chuyện theo trình tự."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Job",
+                  "vi": "Nhiệm vụ"
+                },
+                {
+                  "en": "Words",
+                  "vi": "Từ"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "the cause",
+                    "vi": "nguyên nhân"
+                  },
+                  "parce que · car",
+                  "Je révise parce que l’examen arrive. / Je révise, car l’examen arrive."
+                ],
+                [
+                  {
+                    "en": "the result",
+                    "vi": "kết quả"
+                  },
+                  "donc · alors",
+                  "L’examen arrive, donc je révise. / …, alors je révise."
+                ],
+                [
+                  {
+                    "en": "the surprise",
+                    "vi": "sự ngạc nhiên"
+                  },
+                  "pourtant",
+                  "Il a révisé une heure ; pourtant, c’était un jour férié."
+                ],
+                [
+                  {
+                    "en": "the order",
+                    "vi": "trình tự"
+                  },
+                  "d’abord · ensuite · puis · enfin / finalement",
+                  "D’abord le café, ensuite le travail, enfin le repos."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "parce que and car give the same information; car is more at home in writing, and only parce que can answer Pourquoi ? on its own. donc and alors both give the result; alors is the one you hear in speech.",
+                "vi": "parce que và car cho cùng một thông tin; car hợp với văn viết hơn, và chỉ parce que có thể một mình trả lời Pourquoi ?. donc và alors đều chỉ kết quả; alors là từ bạn nghe trong văn nói."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Pourquoi tu ris ? — Car c’est drôle !",
+                  "Pourquoi tu ris ? — Parce que c’est drôle !",
+                  {
+                    "en": "An answer to pourquoi starts with parce que.",
+                    "vi": "Câu trả lời cho pourquoi bắt đầu bằng parce que."
+                  }
+                ],
+                [
+                  "Il pleut, parce que je prends un parapluie.",
+                  "Il pleut, donc je prends un parapluie.",
+                  {
+                    "en": "The umbrella is the result → donc.",
+                    "vi": "Cái ô là kết quả → donc."
+                  }
+                ],
+                [
+                  "D’abord… d’abord… d’abord…",
+                  "D’abord… ensuite… enfin…",
+                  {
+                    "en": "Change the signpost at each step.",
+                    "vi": "Đổi từ chỉ dẫn ở mỗi bước."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w23d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "connectors",
+            "prompt": {
+              "en": "L’examen est en juin, … nous révisons déjà.",
+              "vi": "L’examen est en juin, … nous révisons déjà."
+            },
+            "options": [
+              "parce que",
+              "donc",
+              "car"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The revision is the result → donc.",
+              "vi": "Việc ôn bài là kết quả → donc."
+            }
+          }
+        },
+        {
+          "id": "w23d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "connectors",
+            "prompt": {
+              "en": "Je reste chez moi … je suis malade.",
+              "vi": "Je reste chez moi … je suis malade."
+            },
+            "options": [
+              "parce que",
+              "donc",
+              "pourtant"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Being ill is the cause → parce que.",
+              "vi": "Bị ốm là nguyên nhân → parce que."
+            }
+          }
+        },
+        {
+          "id": "w23d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "connectors",
+            "prompt": {
+              "en": "Il a quatre-vingt-dix ans ; …, il fait du vélo tous les jours.",
+              "vi": "Il a quatre-vingt-dix ans ; …, il fait du vélo tous les jours."
+            },
+            "options": [
+              "car",
+              "donc",
+              "pourtant"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Surprising but true → pourtant.",
+              "vi": "Đáng ngạc nhiên nhưng có thật → pourtant."
+            }
+          }
+        },
+        {
+          "id": "w23d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "connectors",
+            "prompt": {
+              "en": "Complete with one word: Pourquoi tu restes ? — ___ j’aime cet endroit !",
+              "vi": "Hoàn thành bằng một từ: Pourquoi tu restes ? — ___ j’aime cet endroit !"
+            },
+            "accepted": [
+              "Parce que",
+              "parce que"
+            ],
+            "explanation": {
+              "en": "Answering pourquoi → parce que (never car).",
+              "vi": "Trả lời pourquoi → parce que (không bao giờ dùng car)."
+            },
+            "frame": "— ___ j’aime cet endroit !"
+          }
+        },
+        {
+          "id": "w23d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "connectors",
+            "prompt": {
+              "en": "Put the story in order: “First I read the clue, then I looked for the answer, finally I answered.”",
+              "vi": "Sắp xếp câu chuyện: “Trước tiên tôi đọc gợi ý, sau đó tôi tìm câu trả lời, cuối cùng tôi trả lời.”"
+            },
+            "tokens": [
+              "ensuite",
+              "j’ai répondu",
+              "D’abord",
+              "enfin",
+              "j’ai cherché la réponse,",
+              "j’ai lu l’indice,"
+            ],
+            "answer": [
+              "D’abord",
+              "j’ai lu l’indice,",
+              "ensuite",
+              "j’ai cherché la réponse,",
+              "enfin",
+              "j’ai répondu"
+            ],
+            "explanation": {
+              "en": "d’abord → ensuite → enfin.",
+              "vi": "d’abord → ensuite → enfin."
+            }
+          }
+        },
+        {
+          "id": "w23d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "connectors",
+            "prompt": {
+              "en": "More written than parce que:",
+              "vi": "Thiên về văn viết hơn parce que:"
+            },
+            "options": [
+              "alors",
+              "car",
+              "donc"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "car = because, in writing.",
+              "vi": "car = vì, trong văn viết."
+            }
+          }
+        },
+        {
+          "id": "w23d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "connectors",
+            "prompt": {
+              "en": "Complete with finalement: Tout le monde riait ; ___, j’ai ri aussi.",
+              "vi": "Hoàn thành với finalement: Tout le monde riait ; ___, j’ai ri aussi."
+            },
+            "accepted": [
+              "finalement"
+            ],
+            "explanation": {
+              "en": "finalement = in the end.",
+              "vi": "finalement = cuối cùng thì."
+            },
+            "frame": "Tout le monde riait ; ___, j’ai ri aussi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w23d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-sequence-story"
+      ],
+      "title": {
+        "en": "A model story: the paper fish",
+        "vi": "Bài mẫu: chú cá giấy"
+      },
+      "steps": [
+        {
+          "id": "w23d04-r-model",
+          "kind": "reading",
+          "heading": {
+            "en": "Mon premier poisson d’avril (par Linh)",
+            "vi": "Mon premier poisson d’avril (của Linh)"
+          },
+          "words": 127,
+          "origin": "original",
+          "intro": {
+            "en": "Linh’s story for the class blog — Thursday 1 April at the café. Watch the linking words do their work.",
+            "vi": "Câu chuyện của Linh cho blog của lớp — thứ năm, ngày 1 tháng tư ở quán cà phê. Hãy quan sát các từ nối làm việc."
+          },
+          "paras": [
+            "Jeudi 1er avril, je suis arrivée au café pour mon échange avec Bastien. D’abord, tout était normal. Ensuite, Bastien m’a dit, très sérieux : « Mme Dubois a téléphoné. L’examen de juin est… demain matin ! »",
+            "Alors j’ai sorti mes cahiers, car je voulais réviser tout de suite. Pourtant, quelque chose était bizarre : Karim riait dans son coin. Puis Bastien a crié : « Poisson d’avril ! »",
+            "Il m’a expliqué la tradition : le 1er avril, en France, on fait des blagues, et les enfants collent des poissons {{en papier|a-papier}} dans le dos des gens. C’est donc pour cette raison que Minh avait un poisson sur le dos aujourd’hui !",
+            "Finalement, j’ai ri aussi — mais j’ai révisé une heure, parce qu’on ne sait jamais."
+          ],
+          "annotations": {
+            "a-papier": {
+              "fr": "en papier",
+              "en": "made of paper",
+              "vi": "bằng giấy",
+              "note": null
+            },
+            "a-poisson-avril": {
+              "fr": "Poisson d’avril !",
+              "en": "April fool!",
+              "vi": "Cá tháng Tư! (lời hô khi đùa ngày 1/4)",
+              "note": {
+                "en": "France’s 1 April tradition: jokes, and paper fish stuck on backs.",
+                "vi": "Truyền thống ngày 1 tháng tư ở Pháp: những trò đùa, và cá giấy dán sau lưng."
+              }
+            }
+          }
+        },
+        {
+          "id": "w23d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "connectors",
+            "prompt": {
+              "en": "What was Bastien’s joke?",
+              "vi": "Trò đùa của Bastien là gì?"
+            },
+            "options": [
+              "The exam is tomorrow morning",
+              "The café is closed",
+              "Mme Dubois is leaving"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "« L’examen de juin est… demain matin ! »",
+              "vi": "« L’examen de juin est… demain matin ! »"
+            },
+            "optionsVi": [
+              "Kỳ thi là sáng mai",
+              "Quán cà phê đóng cửa",
+              "Cô Dubois sắp chuyển đi"
+            ]
+          }
+        },
+        {
+          "id": "w23d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "connectors",
+            "prompt": {
+              "en": "« Alors j’ai sorti mes cahiers » — alors introduces…",
+              "vi": "« Alors j’ai sorti mes cahiers » — alors dẫn vào…"
+            },
+            "options": [
+              "the cause",
+              "the result",
+              "a surprise"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The joke is the cause; taking out the notebooks is the result.",
+              "vi": "Trò đùa là nguyên nhân; lấy vở ra là kết quả."
+            },
+            "optionsVi": [
+              "nguyên nhân",
+              "kết quả",
+              "sự ngạc nhiên"
+            ]
+          }
+        },
+        {
+          "id": "w23d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "connectors",
+            "prompt": {
+              "en": "« Pourtant, quelque chose était bizarre » — what was it?",
+              "vi": "« Pourtant, quelque chose était bizarre » — đó là gì?"
+            },
+            "options": [
+              "Karim was laughing in his corner",
+              "The café was empty",
+              "Minh had a fish"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Karim riait dans son coin.",
+              "vi": "Karim riait dans son coin."
+            },
+            "optionsVi": [
+              "Karim đang cười trong góc",
+              "Quán cà phê vắng",
+              "Minh có một con cá"
+            ]
+          }
+        },
+        {
+          "id": "w23d04-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "connectors",
+            "prompt": {
+              "en": "Why did Linh still revise for an hour?",
+              "vi": "Vì sao Linh vẫn ôn bài một tiếng?"
+            },
+            "options": [
+              "The exam was real",
+              "Because you never know",
+              "Bastien asked her to"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "parce qu’on ne sait jamais — just in case!",
+              "vi": "parce qu’on ne sait jamais — đề phòng thôi!"
+            },
+            "optionsVi": [
+              "Kỳ thi là thật",
+              "Vì biết đâu đấy",
+              "Bastien nhờ cô ấy"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w23d04-write",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 13,
+        "60": 17
+      },
+      "outcomes": [
+        "o-connectors",
+        "o-sequence-story"
+      ],
+      "title": {
+        "en": "Writing: your linked story",
+        "vi": "Viết: câu chuyện có từ nối của bạn"
+      },
+      "steps": [
+        {
+          "id": "w23d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan your story",
+            "vi": "Lên dàn ý"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Step",
+                  "vi": "Bước"
+                },
+                {
+                  "en": "Useful French",
+                  "vi": "Tiếng Pháp hữu ích"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "The setting",
+                    "vi": "Bối cảnh"
+                  },
+                  "D’abord, tout était normal…"
+                ],
+                [
+                  {
+                    "en": "The event",
+                    "vi": "Sự việc"
+                  },
+                  "Ensuite… / Puis…"
+                ],
+                [
+                  {
+                    "en": "Cause and result",
+                    "vi": "Nguyên nhân và kết quả"
+                  },
+                  "…parce que / car… · …donc / alors…"
+                ],
+                [
+                  {
+                    "en": "The end",
+                    "vi": "Kết thúc"
+                  },
+                  "Finalement, … / Enfin, …"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w23d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Tell a small true (or almost true) story (60–80 words): a joke, a surprise or a misunderstanding. Use d’abord / ensuite, one cause (parce que or car), one result (donc or alors), and close with finalement.",
+            "vi": "Kể một câu chuyện nhỏ có thật (hoặc gần như thật) (60–80 từ): một trò đùa, một bất ngờ hoặc một sự hiểu lầm. Dùng d’abord / ensuite, một nguyên nhân (parce que hoặc car), một kết quả (donc hoặc alors), và kết bằng finalement."
+          },
+          "model": "D’abord, samedi matin, j’ai trouvé un message : « Rendez-vous important à 8 h ». Je suis partie très vite au bureau, car je ne voulais pas être en retard. Ensuite, devant la porte, j’ai vu le problème : le bureau était fermé, parce que c’était samedi ! Le message était vieux d’une semaine. Alors je suis rentrée à pied, lentement. Finalement, j’ai aimé marcher — pourtant, je préfère dormir le samedi.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])d['’]abord(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A d’abord.",
+                "vi": "Đã có d’abord."
+              },
+              "miss": {
+                "en": "Start the story: d’abord…",
+                "vi": "Mở đầu câu chuyện: d’abord…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(parce qu['’e]|car )",
+              "label": {
+                "en": "A cause.",
+                "vi": "Đã có nguyên nhân."
+              },
+              "miss": {
+                "en": "Give a cause: parce que… or car…",
+                "vi": "Nêu nguyên nhân: parce que… hoặc car…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(donc|alors)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A result.",
+                "vi": "Đã có kết quả."
+              },
+              "miss": {
+                "en": "Give the result: donc… or alors…",
+                "vi": "Nêu kết quả: donc… hoặc alors…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])finalement(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A finalement.",
+                "vi": "Đã có finalement."
+              },
+              "miss": {
+                "en": "Close the story: finalement…",
+                "vi": "Kết thúc câu chuyện: finalement…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Past story: passé composé for events, imparfait for the scene (week 16).",
+              "vi": "Chuyện quá khứ: passé composé cho sự việc, imparfait cho bối cảnh (tuần 16)."
+            },
+            {
+              "en": "parce que / car = cause; donc / alors = result.",
+              "vi": "parce que / car = nguyên nhân; donc / alors = kết quả."
+            },
+            {
+              "en": "60 to 80 words.",
+              "vi": "Từ 60 đến 80 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w23d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 9
+      },
+      "outcomes": [
+        "o-connectors"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w23d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "connectors",
+            "prompt": {
+              "en": "Minh avait un poisson sur le dos ; …, il ne savait rien !",
+              "vi": "Minh có một con cá sau lưng; …, cậu ấy không hề biết gì!"
+            },
+            "options": [
+              "pourtant",
+              "car",
+              "parce que"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Surprising but true → pourtant.",
+              "vi": "Đáng ngạc nhiên nhưng có thật → pourtant."
+            }
+          }
+        },
+        {
+          "id": "w23d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Review from day 3: Le 1er avril est un jour ___ il ne faut pas écouter ses amis !",
+              "vi": "Ôn ngày 3: Le 1er avril est un jour ___ il ne faut pas écouter ses amis !"
+            },
+            "accepted": [
+              "où"
+            ],
+            "explanation": {
+              "en": "After le jour → où.",
+              "vi": "Sau le jour → où."
+            },
+            "frame": "Le 1er avril est un jour ___ il ne faut pas écouter ses amis !"
+          }
+        },
+        {
+          "id": "w23d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "connectors",
+            "prompt": {
+              "en": "Je n’ai pas répondu … je ne connaissais pas la réponse.",
+              "vi": "Je n’ai pas répondu … je ne connaissais pas la réponse."
+            },
+            "options": [
+              "donc",
+              "parce que",
+              "pourtant"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Not knowing is the cause → parce que.",
+              "vi": "Không biết là nguyên nhân → parce que."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

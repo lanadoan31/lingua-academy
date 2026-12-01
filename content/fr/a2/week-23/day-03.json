@@ -1,0 +1,990 @@
+{
+  "id": "fr-a2-w23-d03",
+  "language": "fr",
+  "level": "a2",
+  "week": 23,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "The model used y (B1, week 25+) inside a self-correction — rewritten as je pense à ce café. saison (untaught) replaced with le moment in a gap-fill. Sofia's text checked against her file: Croix-Rousse flat-share, Saturday market, night shifts, Mei's bakery closed on Mondays, la Saône as rivière — all consistent. Hugo's text reuses his week-13 job, week-15 grandfather cinema and week-16 actor anecdote faithfully."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "The place where, the day when: où",
+    "vi": "Nơi mà, ngày mà: où"
+  },
+  "prerequisites": [
+    "fr-a2-w23-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-ou-place",
+      "en": "Describe places with où: le quartier où j’habite, la rue où il y a une boulangerie.",
+      "vi": "Miêu tả nơi chốn với où: le quartier où j’habite, la rue où il y a une boulangerie."
+    },
+    {
+      "id": "o-ou-time",
+      "en": "Describe moments with où: le jour où je suis arrivé, le soir où il est venu.",
+      "vi": "Miêu tả thời điểm với où: le jour où je suis arrivé, le soir où il est venu."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-touriste",
+      "fr": "touriste",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "touristes",
+      "ipa": "tu.ʁist",
+      "en": "tourist",
+      "vi": "khách du lịch",
+      "ex": {
+        "fr": "En été, les touristes montent à Fourvière.",
+        "en": "In summer, tourists go up to Fourvière.",
+        "vi": "Mùa hè, khách du lịch lên đồi Fourvière."
+      },
+      "note": {
+        "en": "un / une touriste.",
+        "vi": "un / une touriste."
+      }
+    },
+    {
+      "id": "v-guide",
+      "fr": "guide",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "guides",
+      "ipa": "ɡid",
+      "en": "guide (person or book)",
+      "vi": "hướng dẫn viên; sách hướng dẫn",
+      "ex": {
+        "fr": "Le guide raconte l’histoire du quartier.",
+        "en": "The guide tells the story of the neighbourhood.",
+        "vi": "Hướng dẫn viên kể câu chuyện của khu phố."
+      },
+      "note": null
+    },
+    {
+      "id": "v-ile",
+      "fr": "île",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "îles",
+      "ipa": "il",
+      "en": "island",
+      "vi": "hòn đảo",
+      "ex": {
+        "fr": "C’est une île où il n’y a pas de voitures.",
+        "en": "It’s an island where there are no cars.",
+        "vi": "Đó là hòn đảo không có ô tô."
+      },
+      "note": null
+    },
+    {
+      "id": "v-riviere",
+      "fr": "rivière",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "rivières",
+      "ipa": "ʁi.vjɛʁ",
+      "en": "river",
+      "vi": "con sông",
+      "ex": {
+        "fr": "La Saône est la rivière qui traverse Lyon.",
+        "en": "The Saône is the river that crosses Lyon.",
+        "vi": "Saône là con sông chảy qua Lyon."
+      },
+      "note": {
+        "en": "A river that flows to the sea is un fleuve (week 18): le Rhône.",
+        "vi": "Sông lớn đổ ra biển là un fleuve (tuần 18): sông Rhône."
+      }
+    },
+    {
+      "id": "v-vue",
+      "fr": "vue",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "vues",
+      "ipa": "vy",
+      "en": "view",
+      "vi": "tầm nhìn, quang cảnh",
+      "ex": {
+        "fr": "De la colline, la vue est très belle.",
+        "en": "From the hill, the view is very beautiful.",
+        "vi": "Từ ngọn đồi, quang cảnh rất đẹp."
+      },
+      "note": {
+        "en": "From voir: une chambre avec vue.",
+        "vi": "Từ voir: une chambre avec vue (phòng có tầm nhìn đẹp)."
+      }
+    },
+    {
+      "id": "v-seance",
+      "fr": "séance",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "séances",
+      "ipa": "se.ɑ̃s",
+      "en": "showing, screening (cinema)",
+      "vi": "suất chiếu",
+      "ex": {
+        "fr": "La dernière séance commence à 22 h.",
+        "en": "The last showing starts at 10 p.m.",
+        "vi": "Suất chiếu cuối bắt đầu lúc 22 giờ."
+      },
+      "note": null
+    },
+    {
+      "id": "v-lieu",
+      "fr": "lieu",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "lieux",
+      "ipa": "ljø",
+      "en": "place",
+      "vi": "nơi chốn, địa điểm",
+      "ex": {
+        "fr": "C’est un lieu que les touristes ne connaissent pas.",
+        "en": "It’s a place tourists don’t know.",
+        "vi": "Đó là nơi khách du lịch không biết."
+      },
+      "note": {
+        "en": "Plural in -x: les lieux. A close cousin of l’endroit (week 18).",
+        "vi": "Số nhiều với -x: les lieux. Gần nghĩa với l’endroit (tuần 18)."
+      }
+    },
+    {
+      "id": "v-habitant",
+      "fr": "habitant / habitante",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "habitants",
+      "ipa": "a.bi.tɑ̃",
+      "en": "inhabitant, local",
+      "vi": "cư dân, người dân",
+      "ex": {
+        "fr": "Les habitants du quartier se connaissent tous.",
+        "en": "The locals of the neighbourhood all know each other.",
+        "vi": "Cư dân trong khu phố đều quen biết nhau."
+      },
+      "note": {
+        "en": "From habiter (week 3).",
+        "vi": "Từ habiter (tuần 3)."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w23d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-ou-place"
+      ],
+      "title": {
+        "en": "New words: places and views",
+        "vi": "Từ mới: nơi chốn và quang cảnh"
+      },
+      "words": [
+        "v-touriste",
+        "v-guide",
+        "v-ile",
+        "v-riviere",
+        "v-vue",
+        "v-seance",
+        "v-lieu",
+        "v-habitant"
+      ],
+      "steps": [
+        {
+          "id": "w23d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le touriste",
+                {
+                  "en": "the tourist",
+                  "vi": "khách du lịch"
+                }
+              ],
+              [
+                "l’île",
+                {
+                  "en": "the island",
+                  "vi": "hòn đảo"
+                }
+              ],
+              [
+                "la rivière",
+                {
+                  "en": "the river",
+                  "vi": "con sông"
+                }
+              ],
+              [
+                "la vue",
+                {
+                  "en": "the view",
+                  "vi": "quang cảnh"
+                }
+              ],
+              [
+                "la séance",
+                {
+                  "en": "the showing (cinema)",
+                  "vi": "suất chiếu"
+                }
+              ],
+              [
+                "l’habitant",
+                {
+                  "en": "the local",
+                  "vi": "cư dân"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w23d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "relatives",
+            "prompt": {
+              "en": "La Saône traverse Lyon : c’est une… (week 18 reminder!)",
+              "vi": "Saône chảy qua Lyon: đó là một… (gợi nhớ tuần 18!)"
+            },
+            "options": [
+              "rivière",
+              "île",
+              "vue"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The Saône is a rivière; the Rhône, which flows to the sea, is a fleuve.",
+              "vi": "Saône là rivière; sông Rhône đổ ra biển là fleuve."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w23d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-ou-place",
+        "o-ou-time"
+      ],
+      "title": {
+        "en": "Grammar: où, for places and for days",
+        "vi": "Ngữ pháp: où, cho nơi chốn và ngày tháng"
+      },
+      "grammarTopic": {
+        "id": "g-ou-relative",
+        "level": "a2",
+        "title": {
+          "en": "The relative pronoun où (place and time)",
+          "vi": "Đại từ quan hệ où (nơi chốn và thời gian)"
+        }
+      },
+      "steps": [
+        {
+          "id": "w23d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "One word, two jobs",
+            "vi": "Một từ, hai nhiệm vụ"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "où after…",
+                  "vi": "où sau…"
+                },
+                {
+                  "en": "Meaning",
+                  "vi": "Nghĩa"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "a place",
+                    "vi": "một nơi chốn"
+                  },
+                  {
+                    "en": "where",
+                    "vi": "nơi mà"
+                  },
+                  "le quartier où j’habite · la rue où il y a un marché"
+                ],
+                [
+                  {
+                    "en": "a time word (jour, soir, moment, année…)",
+                    "vi": "một từ chỉ thời gian (jour, soir, moment, année…)"
+                  },
+                  {
+                    "en": "when",
+                    "vi": "khi mà"
+                  },
+                  "le jour où je suis arrivée · le soir où il est venu"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "After a noun, French says où, never quand: le jour où je suis arrivé (not le jour quand). And don’t confuse où (where/when, with the accent) and ou (or, without it): Thé ou café ?",
+                "vi": "Sau danh từ, tiếng Pháp dùng où, không bao giờ dùng quand: le jour où je suis arrivé (không phải le jour quand). Và đừng nhầm où (nơi/khi, có dấu) với ou (hoặc, không dấu): Thé ou café ?"
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "le jour quand je suis arrivé",
+                  "le jour où je suis arrivé",
+                  {
+                    "en": "After a noun → où.",
+                    "vi": "Sau danh từ → où."
+                  }
+                ],
+                [
+                  "la ville que j’habite",
+                  "la ville où j’habite",
+                  {
+                    "en": "You live IN the city (a place) → où.",
+                    "vi": "Bạn sống TRONG thành phố (nơi chốn) → où."
+                  }
+                ],
+                [
+                  "le café ou je travaille",
+                  "le café où je travaille",
+                  {
+                    "en": "où takes the accent; ou means “or”.",
+                    "vi": "où có dấu huyền; ou nghĩa là “hoặc”."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w23d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "La Croix-Rousse est le quartier … Sofia habite.",
+              "vi": "Croix-Rousse là khu phố … Sofia sống."
+            },
+            "options": [
+              "que",
+              "où",
+              "qui"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "She lives IN the neighbourhood → où.",
+              "vi": "Cô ấy sống TRONG khu phố → où."
+            }
+          }
+        },
+        {
+          "id": "w23d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Je me souviens du jour … je suis arrivée à Lyon.",
+              "vi": "Tôi nhớ cái ngày … tôi đến Lyon."
+            },
+            "options": [
+              "quand",
+              "que",
+              "où"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "After le jour → où, never quand.",
+              "vi": "Sau le jour → où, không bao giờ dùng quand."
+            }
+          }
+        },
+        {
+          "id": "w23d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Complete: C’est le café ___ Karim travaille.",
+              "vi": "Hoàn thành: C’est le café ___ Karim travaille."
+            },
+            "accepted": [
+              "où"
+            ],
+            "explanation": {
+              "en": "He works THERE → où (with the accent).",
+              "vi": "Anh ấy làm việc Ở ĐÓ → où (có dấu)."
+            },
+            "frame": "C’est le café ___ Karim travaille."
+          }
+        },
+        {
+          "id": "w23d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "C’est une ville … les touristes adorent.",
+              "vi": "Đó là thành phố … khách du lịch yêu thích."
+            },
+            "options": [
+              "où",
+              "qui",
+              "que"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "les touristes (a subject) follows → que: they love IT.",
+              "vi": "Theo sau là les touristes (chủ ngữ) → que: họ yêu thích NÓ."
+            }
+          }
+        },
+        {
+          "id": "w23d03-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Complete: Le matin est le moment ___ la ville est calme.",
+              "vi": "Hoàn thành: Le matin est le moment ___ la ville est calme."
+            },
+            "accepted": [
+              "où"
+            ],
+            "explanation": {
+              "en": "A time word (le moment) → où.",
+              "vi": "Từ chỉ thời gian (le moment) → où."
+            },
+            "frame": "Le matin est le moment ___ la ville est calme."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w23d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 18,
+        "60": 24
+      },
+      "outcomes": [
+        "o-ou-place",
+        "o-ou-time"
+      ],
+      "title": {
+        "en": "Reading: two favourite places",
+        "vi": "Đọc: hai nơi yêu thích"
+      },
+      "steps": [
+        {
+          "id": "w23d03-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "Le quartier où j’habite (par Sofia)",
+            "vi": "Le quartier où j’habite (của Sofia)"
+          },
+          "words": 111,
+          "origin": "original",
+          "intro": {
+            "en": "This week on the class blog: “the place you love”. Sofia begins.",
+            "vi": "Tuần này trên blog của lớp: “nơi bạn yêu thích”. Sofia mở đầu."
+          },
+          "paras": [
+            "J’habite à la Croix-Rousse, une colline qui regarde la ville. C’est un quartier où les rues montent et descendent toute la journée — ici, tout le monde a de bonnes jambes !",
+            "Le samedi matin, je vais au marché où les habitants achètent leurs légumes. Tout près, il y a la Saône, la rivière où les habitants se promènent le dimanche. Et au coin de ma rue, il y a la boulangerie où Mei achète son pain — fermée le lundi, bien sûr.",
+            "Je travaille la nuit, alors j’aime les lieux tranquilles. La Croix-Rousse est l’endroit que je préfère à Lyon : une très belle vue, et le calme du matin."
+          ],
+          "annotations": {
+            "a-regarder-ville": {
+              "fr": "une colline qui regarde la ville",
+              "en": "a hill that looks over the city",
+              "vi": "ngọn đồi nhìn xuống thành phố",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w23d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "relatives",
+            "prompt": {
+              "en": "« Un quartier où les rues montent et descendent » — why do locals have good legs?",
+              "vi": "« Un quartier où les rues montent et descendent » — vì sao cư dân có đôi chân khỏe?"
+            },
+            "options": [
+              "The hill: streets go up and down",
+              "There is no metro",
+              "They all run"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "La Croix-Rousse is a hill.",
+              "vi": "Croix-Rousse là một ngọn đồi."
+            },
+            "optionsVi": [
+              "Ngọn đồi: đường phố lên xuống liên tục",
+              "Không có tàu điện ngầm",
+              "Họ đều chạy bộ"
+            ]
+          }
+        },
+        {
+          "id": "w23d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Where do the locals walk on Sundays?",
+              "vi": "Cư dân đi dạo ở đâu vào chủ nhật?"
+            },
+            "options": [
+              "At the market",
+              "In the bakery",
+              "Along the Saône"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "la rivière où les habitants se promènent le dimanche.",
+              "vi": "la rivière où les habitants se promènent le dimanche."
+            },
+            "optionsVi": [
+              "Ở chợ",
+              "Trong tiệm bánh",
+              "Dọc sông Saône"
+            ]
+          }
+        },
+        {
+          "id": "w23d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Why does Sofia love quiet places?",
+              "vi": "Vì sao Sofia thích những nơi yên tĩnh?"
+            },
+            "options": [
+              "She works at night",
+              "She is a tourist",
+              "She hates music"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Je travaille la nuit, alors j’aime les lieux tranquilles.",
+              "vi": "Je travaille la nuit, alors j’aime les lieux tranquilles."
+            },
+            "optionsVi": [
+              "Cô ấy làm việc ban đêm",
+              "Cô ấy là khách du lịch",
+              "Cô ấy ghét âm nhạc"
+            ]
+          }
+        },
+        {
+          "id": "w23d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "relatives",
+            "prompt": {
+              "en": "« La boulangerie où Mei achète son pain » — où refers to…",
+              "vi": "« La boulangerie où Mei achète son pain » — où chỉ…"
+            },
+            "options": [
+              "a time",
+              "a place",
+              "a person"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The bakery: she buys her bread THERE.",
+              "vi": "Tiệm bánh: cô ấy mua bánh mì Ở ĐÓ."
+            },
+            "optionsVi": [
+              "thời gian",
+              "nơi chốn",
+              "con người"
+            ]
+          }
+        },
+        {
+          "id": "w23d03-r-text2",
+          "kind": "reading",
+          "heading": {
+            "en": "Le cinéma où je travaille (par Hugo)",
+            "vi": "Le cinéma où je travaille (của Hugo)"
+          },
+          "words": 121,
+          "origin": "original",
+          "intro": {
+            "en": "A guest post by Hugo — a place, and two evenings he will never forget.",
+            "vi": "Bài viết của khách mời Hugo — một nơi chốn, và hai buổi tối cậu ấy không bao giờ quên."
+          },
+          "paras": [
+            "Le soir, je travaille dans un petit cinéma du centre-ville. C’est moi qui vends les billets — et parfois, c’est moi qui choisis la musique de l’entrée !",
+            "J’aime la dernière séance, quand les clients sortent avec des étoiles dans les yeux. Je me souviens du soir où un acteur très célèbre est venu : il a attendu avec tout le monde et il a acheté un billet pour son propre film. Ce soir-là, je n’ai pas pu parler !",
+            "Quand j’étais petit, il y avait un cinéma de quartier où j’allais avec mon grand-père, le samedi après-midi. Ce cinéma est fermé depuis longtemps. Mais le jour où j’ai trouvé ce travail, j’ai pensé à lui."
+          ],
+          "annotations": {
+            "a-cest-moi-qui": {
+              "fr": "c’est moi qui…",
+              "en": "I’m the one who…",
+              "vi": "chính tôi là người…",
+              "note": {
+                "en": "c’est + person + qui puts the spotlight on them.",
+                "vi": "c’est + người + qui để nhấn mạnh người đó."
+              }
+            }
+          }
+        },
+        {
+          "id": "w23d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "relatives",
+            "prompt": {
+              "en": "What is Hugo’s job at the cinema?",
+              "vi": "Công việc của Hugo ở rạp phim là gì?"
+            },
+            "options": [
+              "He chooses the films",
+              "He sells the tickets",
+              "He makes the coffee"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "C’est moi qui vends les billets.",
+              "vi": "C’est moi qui vends les billets."
+            },
+            "optionsVi": [
+              "Cậu ấy chọn phim",
+              "Cậu ấy bán vé",
+              "Cậu ấy pha cà phê"
+            ]
+          }
+        },
+        {
+          "id": "w23d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "relatives",
+            "prompt": {
+              "en": "« Le soir où un acteur célèbre est venu » — what did the actor do?",
+              "vi": "« Le soir où un acteur célèbre est venu » — diễn viên đã làm gì?"
+            },
+            "options": [
+              "He came in without paying",
+              "He bought a ticket for his own film",
+              "He chose the music"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "il a acheté un billet pour son propre film (the week-16 story).",
+              "vi": "il a acheté un billet pour son propre film (câu chuyện tuần 16)."
+            },
+            "optionsVi": [
+              "Ông ấy vào không trả tiền",
+              "Ông ấy mua vé xem chính bộ phim của mình",
+              "Ông ấy chọn nhạc"
+            ]
+          }
+        },
+        {
+          "id": "w23d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "relatives",
+            "prompt": {
+              "en": "The cinema where Hugo went as a child…",
+              "vi": "Rạp phim nơi Hugo đến hồi nhỏ…"
+            },
+            "options": [
+              "is closed now",
+              "is where he works now",
+              "is in Annecy"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Ce cinéma est fermé depuis longtemps.",
+              "vi": "Ce cinéma est fermé depuis longtemps."
+            },
+            "optionsVi": [
+              "giờ đã đóng cửa",
+              "là nơi cậu ấy làm việc bây giờ",
+              "ở Annecy"
+            ]
+          }
+        },
+        {
+          "id": "w23d03-r-q8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "relatives",
+            "prompt": {
+              "en": "« Le jour où j’ai trouvé ce travail » — où refers to…",
+              "vi": "« Le jour où j’ai trouvé ce travail » — où chỉ…"
+            },
+            "options": [
+              "a place",
+              "a person",
+              "a time"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "After le jour, où means “when”.",
+              "vi": "Sau le jour, où nghĩa là “khi mà”."
+            },
+            "optionsVi": [
+              "nơi chốn",
+              "con người",
+              "thời gian"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w23d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 10
+      },
+      "outcomes": [
+        "o-ou-place",
+        "o-ou-time"
+      ],
+      "title": {
+        "en": "Writing: the place you love",
+        "vi": "Viết: nơi bạn yêu thích"
+      },
+      "steps": [
+        {
+          "id": "w23d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Your turn on the class blog (4–5 sentences): describe the place you love with one où (place), one où after a time word (le jour où…), and one qui or que.",
+            "vi": "Đến lượt bạn trên blog của lớp (4–5 câu): miêu tả nơi bạn yêu thích với một où (nơi chốn), một où sau từ chỉ thời gian (le jour où…), và một qui hoặc que."
+          },
+          "model": "L’endroit que je préfère est un petit café près de chez moi. C’est un lieu où on peut lire pendant des heures, avec une table qui regarde la rue. Je me souviens du jour où je l’ai trouvé : il pleuvait, et je suis entrée pour attendre. Maintenant, je pense à ce café même le dimanche, quand il est fermé.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])où [a-zà-ÿœ’ ]+",
+              "label": {
+                "en": "An où.",
+                "vi": "Đã có où."
+              },
+              "miss": {
+                "en": "A place with où: le quartier où j’habite…",
+                "vi": "Một nơi với où: le quartier où j’habite…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(jour|soir|matin|moment|année|saison) où(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A time + où.",
+                "vi": "Đã có thời gian + où."
+              },
+              "miss": {
+                "en": "A moment: le jour où…, le soir où…",
+                "vi": "Một thời điểm: le jour où…, le soir où…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(qui |que |qu['’])[a-zà-ÿœ]+",
+              "label": {
+                "en": "A qui or que.",
+                "vi": "Đã có qui hoặc que."
+              },
+              "miss": {
+                "en": "Add a qui or a que: une table qui…, un plat que…",
+                "vi": "Thêm qui hoặc que: une table qui…, un plat que…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "où after places AND after time words (le jour où).",
+              "vi": "où sau nơi chốn VÀ sau từ chỉ thời gian (le jour où)."
+            },
+            {
+              "en": "Never le jour quand.",
+              "vi": "Không bao giờ dùng le jour quand."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w23d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-ou-time"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w23d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Hué est la ville … Minh est né.",
+              "vi": "Huế là thành phố … Minh sinh ra."
+            },
+            "options": [
+              "que",
+              "qui",
+              "où"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "He was born THERE → où.",
+              "vi": "Cậu ấy sinh ra Ở ĐÓ → où."
+            }
+          }
+        },
+        {
+          "id": "w23d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Complete: Je n’oublierai jamais le jour ___ j’ai parlé français pour la première fois.",
+              "vi": "Hoàn thành: Je n’oublierai jamais le jour ___ j’ai parlé français pour la première fois."
+            },
+            "accepted": [
+              "où"
+            ],
+            "explanation": {
+              "en": "After le jour → où.",
+              "vi": "Sau le jour → où."
+            },
+            "frame": "Je n’oublierai jamais le jour ___ j’ai parlé français pour la première fois."
+          }
+        },
+        {
+          "id": "w23d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "Review from week 22: Cet été, Bastien nous … le quartier de sa grand-mère. (montrer)",
+              "vi": "Ôn tuần 22: Cet été, Bastien nous … le quartier de sa grand-mère. (montrer)"
+            },
+            "options": [
+              "montre",
+              "montrera",
+              "a montré"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "This summer, still to come: il montrera.",
+              "vi": "Mùa hè này, còn ở phía trước: il montrera."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

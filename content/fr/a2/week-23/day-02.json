@@ -1,0 +1,1050 @@
+{
+  "id": "fr-a2-w23-d02",
+  "language": "fr",
+  "level": "a2",
+  "week": 23,
+  "day": 2,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-11-30",
+    "aiReview": {
+      "date": "2026-11-30",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Saint-Exupéry facts verified (born Lyon, 29 June 1900; Le Petit Prince). herbes (untaught) removed from a riddle; a tour-Eiffel self-correction cleaned from a reference answer; the auditeur explanation rewritten. Exupéry was already in the allow list; họa (họa sĩ) added for the Vietnamese spellchecker."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Who am I? qui and que by ear",
+    "vi": "Tôi là ai? Nghe ra qui và que"
+  },
+  "prerequisites": [
+    "fr-a2-w23-d01"
+  ],
+  "outcomes": [
+    {
+      "id": "o-hear-relatives",
+      "en": "Hear the difference between qui [ki], qu’il [kil], qu’elle [kɛl] and qu’on [kɔ̃].",
+      "vi": "Nghe ra sự khác biệt giữa qui [ki], qu’il [kil], qu’elle [kɛl] và qu’on [kɔ̃]."
+    },
+    {
+      "id": "o-quiz",
+      "en": "Follow a radio quiz: clues built with qui and que.",
+      "vi": "Theo dõi trò chơi trên đài: các gợi ý dùng qui và que."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-emission",
+      "fr": "émission",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "émissions",
+      "ipa": "e.mi.sjɔ̃",
+      "en": "programme, show (radio, TV)",
+      "vi": "chương trình (phát thanh, truyền hình)",
+      "ex": {
+        "fr": "C’est une émission que j’écoute tous les matins.",
+        "en": "It’s a programme I listen to every morning.",
+        "vi": "Đó là chương trình tôi nghe mỗi sáng."
+      },
+      "note": null
+    },
+    {
+      "id": "v-chanteur",
+      "fr": "chanteur / chanteuse",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "chanteurs",
+      "ipa": "ʃɑ̃.tœʁ",
+      "en": "singer",
+      "vi": "ca sĩ",
+      "ex": {
+        "fr": "C’est un chanteur que tout le monde connaît.",
+        "en": "He’s a singer everyone knows.",
+        "vi": "Đó là ca sĩ mà ai cũng biết."
+      },
+      "note": {
+        "en": "From chanter (week 4); -eur → -euse.",
+        "vi": "Từ chanter (tuần 4); -eur → -euse."
+      }
+    },
+    {
+      "id": "v-peintre",
+      "fr": "peintre",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "peintres",
+      "ipa": "pɛ̃tʁ",
+      "en": "painter",
+      "vi": "họa sĩ",
+      "ex": {
+        "fr": "C’est un peintre qui aimait les jardins.",
+        "en": "He’s a painter who loved gardens.",
+        "vi": "Đó là họa sĩ yêu những khu vườn."
+      },
+      "note": {
+        "en": "un / une peintre.",
+        "vi": "un / une peintre."
+      }
+    },
+    {
+      "id": "v-gagnant",
+      "fr": "gagnant / gagnante",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "gagnants",
+      "ipa": "ɡa.ɲɑ̃",
+      "en": "winner",
+      "vi": "người thắng cuộc",
+      "ex": {
+        "fr": "Le gagnant aura un petit cadeau.",
+        "en": "The winner will get a little present.",
+        "vi": "Người thắng sẽ có một món quà nhỏ."
+      },
+      "note": {
+        "en": "From gagner (week 13).",
+        "vi": "Từ gagner (tuần 13)."
+      }
+    },
+    {
+      "id": "v-auditeur",
+      "fr": "auditeur / auditrice",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "auditeurs",
+      "ipa": "o.di.tœʁ",
+      "en": "(radio) listener",
+      "vi": "thính giả",
+      "ex": {
+        "fr": "Un auditeur téléphone et donne la réponse.",
+        "en": "A listener phones in and gives the answer.",
+        "vi": "Một thính giả gọi điện và đưa ra câu trả lời."
+      },
+      "note": null
+    },
+    {
+      "id": "v-indice",
+      "fr": "indice",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "indices",
+      "ipa": "ɛ̃.dis",
+      "en": "clue",
+      "vi": "gợi ý, manh mối",
+      "ex": {
+        "fr": "Un indice : c’est une tour qui est à Paris.",
+        "en": "A clue: it’s a tower that is in Paris.",
+        "vi": "Một gợi ý: đó là tòa tháp ở Paris."
+      },
+      "note": null
+    },
+    {
+      "id": "v-participer",
+      "fr": "participer (à)",
+      "pos": "verb",
+      "ipa": "paʁ.ti.si.pe",
+      "en": "to take part (in)",
+      "vi": "tham gia",
+      "ex": {
+        "fr": "Vous voulez participer au jeu ? Téléphonez-nous !",
+        "en": "You want to take part in the game? Call us!",
+        "vi": "Bạn muốn tham gia trò chơi? Hãy gọi cho chúng tôi!"
+      },
+      "note": {
+        "en": "participer à + the thing.",
+        "vi": "participer à + sự việc."
+      }
+    },
+    {
+      "id": "v-candidat",
+      "fr": "candidat / candidate",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "candidats",
+      "ipa": "kɑ̃.di.da",
+      "en": "contestant, candidate",
+      "vi": "thí sinh, ứng viên",
+      "ex": {
+        "fr": "Les candidats ont une minute pour répondre.",
+        "en": "The contestants have one minute to answer.",
+        "vi": "Các thí sinh có một phút để trả lời."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w23d02-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-quiz"
+      ],
+      "title": {
+        "en": "New words: on the air",
+        "vi": "Từ mới: trên sóng"
+      },
+      "words": [
+        "v-emission",
+        "v-chanteur",
+        "v-peintre",
+        "v-gagnant",
+        "v-auditeur",
+        "v-indice",
+        "v-participer",
+        "v-candidat"
+      ],
+      "steps": [
+        {
+          "id": "w23d02-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "l’émission",
+                {
+                  "en": "the programme",
+                  "vi": "chương trình"
+                }
+              ],
+              [
+                "le chanteur",
+                {
+                  "en": "the singer",
+                  "vi": "ca sĩ"
+                }
+              ],
+              [
+                "le peintre",
+                {
+                  "en": "the painter",
+                  "vi": "họa sĩ"
+                }
+              ],
+              [
+                "le gagnant",
+                {
+                  "en": "the winner",
+                  "vi": "người thắng cuộc"
+                }
+              ],
+              [
+                "l’indice",
+                {
+                  "en": "the clue",
+                  "vi": "gợi ý"
+                }
+              ],
+              [
+                "participer",
+                {
+                  "en": "to take part",
+                  "vi": "tham gia"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w23d02-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "relatives",
+            "prompt": {
+              "en": "À la radio, les personnes qui écoutent sont…",
+              "vi": "Trên đài, những người nghe là…"
+            },
+            "options": [
+              "les auditeurs",
+              "les candidats",
+              "les gagnants"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "un auditeur = the person who listens.",
+              "vi": "un auditeur = người nghe đài."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w23d02-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-hear-relatives"
+      ],
+      "title": {
+        "en": "Grammar: four little sounds",
+        "vi": "Ngữ pháp: bốn âm nho nhỏ"
+      },
+      "grammarTopic": {
+        "id": "g-relatives-ear",
+        "level": "a2",
+        "title": {
+          "en": "qui, qu’il, qu’elle, qu’on in fast speech",
+          "vi": "qui, qu’il, qu’elle, qu’on trong lời nói nhanh"
+        }
+      },
+      "steps": [
+        {
+          "id": "w23d02-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "[ki], [kil], [kɛl], [kɔ̃]",
+            "vi": "[ki], [kil], [kɛl], [kɔ̃]"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "You hear",
+                  "vi": "Bạn nghe"
+                },
+                {
+                  "en": "It is",
+                  "vi": "Đó là"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  "[ki]",
+                  "qui",
+                  "un ami qui chante"
+                ],
+                [
+                  "[kil]",
+                  "qu’il",
+                  "la chanson qu’il préfère"
+                ],
+                [
+                  "[kɛl]",
+                  "qu’elle",
+                  "le livre qu’elle lit"
+                ],
+                [
+                  "[kɔ̃]",
+                  "qu’on",
+                  "le café qu’on aime"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "qu’il, qu’elle and qu’on are just que + a subject, glued by the apostrophe. So [kil] tells you two things at once: the pronoun is que, and the subject is il.",
+                "vi": "qu’il, qu’elle và qu’on chỉ là que + chủ ngữ, dính nhau bằng dấu lược. Vậy [kil] cho bạn biết hai điều cùng lúc: đại từ là que, và chủ ngữ là il."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w23d02-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "La chanson … il préfère :",
+              "vi": "Bài hát … cậu ấy thích:"
+            },
+            "options": [
+              "qui",
+              "qu’",
+              "que"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "que + il → qu’il.",
+              "vi": "que + il → qu’il."
+            }
+          }
+        },
+        {
+          "id": "w23d02-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Complete: C’est le jeu ___ on écoute à 18 h.",
+              "vi": "Hoàn thành: C’est le jeu ___ on écoute à 18 h."
+            },
+            "accepted": [
+              "qu’"
+            ],
+            "explanation": {
+              "en": "que + on → qu’on.",
+              "vi": "que + on → qu’on."
+            },
+            "frame": "C’est le jeu ___ on écoute à 18 h."
+          }
+        },
+        {
+          "id": "w23d02-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "C’est une auditrice … téléphone tous les jours.",
+              "vi": "Đó là một thính giả … gọi điện mỗi ngày."
+            },
+            "options": [
+              "qu’elle",
+              "que",
+              "qui"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "A verb follows → qui.",
+              "vi": "Theo sau là động từ → qui."
+            }
+          }
+        },
+        {
+          "id": "w23d02-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Le cadeau … elle gagnera :",
+              "vi": "Món quà … cô ấy sẽ thắng:"
+            },
+            "options": [
+              "qu’",
+              "qui",
+              "quoi"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "que + elle → qu’elle.",
+              "vi": "que + elle → qu’elle."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w23d02-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 15,
+        "60": 20
+      },
+      "outcomes": [
+        "o-quiz",
+        "o-hear-relatives"
+      ],
+      "title": {
+        "en": "Listening: « Qui suis-je ? »",
+        "vi": "Nghe: « Qui suis-je ? »"
+      },
+      "steps": [
+        {
+          "id": "w23d02-l-a1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Quiz 1. Listen to the clue. The answer is…",
+              "vi": "Câu đố 1. Nghe gợi ý. Đáp án là…"
+            },
+            "options": [
+              "La tour Eiffel",
+              "Le métro",
+              "Un café"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "un monument qui est à Paris… que tout le monde connaît.",
+              "vi": "un monument qui est à Paris… que tout le monde connaît."
+            },
+            "audio": "Première question : c’est un monument qui est à Paris et que tout le monde connaît. Qui suis-je ?",
+            "optionsVi": [
+              "Tháp Eiffel",
+              "Tàu điện ngầm",
+              "Một quán cà phê"
+            ]
+          }
+        },
+        {
+          "id": "w23d02-l-a2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Quiz 2. Listen to the clue. The answer is…",
+              "vi": "Câu đố 2. Nghe gợi ý. Đáp án là…"
+            },
+            "options": [
+              "Le croissant",
+              "La baguette",
+              "Le fromage"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "une chose qu’on mange… longue… de la boulangerie.",
+              "vi": "une chose qu’on mange… dài… từ tiệm bánh."
+            },
+            "audio": "Deuxième question : c’est une chose qu’on mange, qui est longue, et qui vient de la boulangerie. Qui suis-je ?",
+            "optionsVi": [
+              "Bánh sừng bò",
+              "Bánh mì baguette",
+              "Phô mai"
+            ]
+          }
+        },
+        {
+          "id": "w23d02-l-a3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Quiz 3. Listen to the clue. The answer is…",
+              "vi": "Câu đố 3. Nghe gợi ý. Đáp án là…"
+            },
+            "options": [
+              "Un professeur",
+              "Un boulanger",
+              "Une infirmière"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "une personne qui travaille la nuit dans un hôpital.",
+              "vi": "une personne qui travaille la nuit dans un hôpital."
+            },
+            "audio": "Troisième question : c’est une personne qui travaille la nuit dans un hôpital. Qui suis-je ?",
+            "optionsVi": [
+              "Một giáo viên",
+              "Một người làm bánh",
+              "Một y tá"
+            ]
+          }
+        },
+        {
+          "id": "w23d02-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "À la radio : le grand jeu",
+            "vi": "Trên đài: trò chơi lớn"
+          },
+          "context": {
+            "en": "Wednesday evening. Hugo phones in to the radio quiz — Linh and Minh listen live at the café.",
+            "vi": "Tối thứ tư. Hugo gọi đến trò chơi trên đài — Linh và Minh nghe trực tiếp ở quán cà phê."
+          },
+          "lines": [
+            {
+              "sp": "L’animateur",
+              "fr": "Bonsoir ! C’est « Qui suis-je ? », le jeu des auditeurs. Ce soir, le gagnant aura deux places de cinéma ! Notre candidat : Hugo, de Lyon.",
+              "en": "Good evening! This is “Who am I?”, the listeners’ game. Tonight the winner will get two cinema tickets! Our contestant: Hugo, from Lyon.",
+              "vi": "Xin chào! Đây là « Qui suis-je ? », trò chơi của thính giả. Tối nay người thắng sẽ có hai vé xem phim! Thí sinh của chúng ta: Hugo, đến từ Lyon."
+            },
+            {
+              "sp": "L’animateur",
+              "fr": "Premier indice : je suis un écrivain qui est né à Lyon en 1900.",
+              "en": "First clue: I am a writer who was born in Lyon in 1900.",
+              "vi": "Gợi ý thứ nhất: tôi là nhà văn sinh ra ở Lyon năm 1900."
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Un écrivain de Lyon… Je réfléchis… Un deuxième indice, s’il vous plaît !",
+              "en": "A writer from Lyon… I’m thinking… A second clue, please!",
+              "vi": "Một nhà văn ở Lyon… Để tôi nghĩ… Xin gợi ý thứ hai ạ!"
+            },
+            {
+              "sp": "L’animateur",
+              "fr": "Deuxième indice : j’ai écrit un petit livre que les enfants et les adultes adorent — l’histoire d’un petit garçon qui vient des étoiles.",
+              "en": "Second clue: I wrote a little book that children and adults love — the story of a little boy who comes from the stars.",
+              "vi": "Gợi ý thứ hai: tôi đã viết một cuốn sách nhỏ mà trẻ em và người lớn đều yêu thích — câu chuyện về một cậu bé đến từ những vì sao."
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Je sais ! C’est Saint-Exupéry ! Et le livre, c’est « Le Petit Prince » — un livre que je connais bien !",
+              "en": "I know! It’s Saint-Exupéry! And the book is “The Little Prince” — a book I know well!",
+              "vi": "Tôi biết rồi! Là Saint-Exupéry! Và cuốn sách là « Hoàng tử bé » — cuốn sách tôi biết rõ!"
+            },
+            {
+              "sp": "L’animateur",
+              "fr": "Bonne réponse ! Hugo, vous êtes notre gagnant : deux places de cinéma !",
+              "en": "Right answer! Hugo, you are our winner: two cinema tickets!",
+              "vi": "Chính xác! Hugo, bạn là người thắng cuộc: hai vé xem phim!"
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Merci ! Deux places… pour mon propre cinéma, peut-être ?",
+              "en": "Thank you! Two tickets… for my own cinema, maybe?",
+              "vi": "Cảm ơn! Hai vé… cho chính rạp của tôi, biết đâu đấy?"
+            }
+          ],
+          "glossary": [
+            [
+              "réfléchir",
+              {
+                "en": "to think it over (like finir)",
+                "vi": "suy nghĩ (chia như finir)"
+              }
+            ],
+            [
+              "être né",
+              {
+                "en": "to be born (week 14)",
+                "vi": "sinh ra (tuần 14)"
+              }
+            ],
+            [
+              "Saint-Exupéry",
+              {
+                "en": "Antoine de Saint-Exupéry (1900–1944), author of Le Petit Prince",
+                "vi": "Antoine de Saint-Exupéry (1900–1944), tác giả Hoàng tử bé"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w23d02-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "relatives",
+            "prompt": {
+              "en": "What will tonight’s winner get?",
+              "vi": "Người thắng tối nay sẽ nhận gì?"
+            },
+            "options": [
+              "Two cinema tickets",
+              "A book",
+              "A chocolate egg"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le gagnant aura deux places de cinéma.",
+              "vi": "le gagnant aura deux places de cinéma."
+            },
+            "optionsVi": [
+              "Hai vé xem phim",
+              "Một cuốn sách",
+              "Một quả trứng sô-cô-la"
+            ]
+          }
+        },
+        {
+          "id": "w23d02-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "relatives",
+            "prompt": {
+              "en": "« Un écrivain qui est né à Lyon en 1900 » — who is it?",
+              "vi": "« Un écrivain qui est né à Lyon en 1900 » — là ai?"
+            },
+            "options": [
+              "Hugo",
+              "Saint-Exupéry",
+              "The host"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Saint-Exupéry, author of Le Petit Prince.",
+              "vi": "Saint-Exupéry, tác giả Hoàng tử bé."
+            },
+            "optionsVi": [
+              "Hugo",
+              "Saint-Exupéry",
+              "Người dẫn chương trình"
+            ]
+          }
+        },
+        {
+          "id": "w23d02-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "relatives",
+            "prompt": {
+              "en": "« Un petit livre que les enfants adorent » — que replaces…",
+              "vi": "« Un petit livre que les enfants adorent » — que thay thế…"
+            },
+            "options": [
+              "the children",
+              "the writer",
+              "the book"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "The children adore the book → que = the book (object).",
+              "vi": "Trẻ em yêu thích cuốn sách → que = cuốn sách (tân ngữ)."
+            },
+            "optionsVi": [
+              "trẻ em",
+              "nhà văn",
+              "cuốn sách"
+            ]
+          }
+        },
+        {
+          "id": "w23d02-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Why does Hugo laugh about the prize?",
+              "vi": "Vì sao Hugo buồn cười về giải thưởng?"
+            },
+            "options": [
+              "He never goes to the cinema",
+              "He works in a cinema",
+              "He wanted a book"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Two tickets… for the cinema where he sells tickets himself!",
+              "vi": "Hai vé… cho chính rạp phim nơi cậu ấy bán vé!"
+            },
+            "optionsVi": [
+              "Cậu ấy không bao giờ đi xem phim",
+              "Cậu ấy làm việc ở rạp phim",
+              "Cậu ấy muốn một cuốn sách"
+            ]
+          }
+        },
+        {
+          "id": "w23d02-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "C’est un livre que tout le monde connaît."
+            ],
+            "explanation": {
+              "en": "que + tout le monde + connaît.",
+              "vi": "que + tout le monde + connaît."
+            },
+            "audio": "C’est un livre que tout le monde connaît.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w23d02-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-hear-relatives"
+      ],
+      "title": {
+        "en": "Pronunciation: qui, qu’il, qu’elle",
+        "vi": "Phát âm: qui, qu’il, qu’elle"
+      },
+      "steps": [
+        {
+          "id": "w23d02-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "One k, four doors",
+            "vi": "Một âm k, bốn cánh cửa"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Say the ladder: qui chante [ki] · qu’il chante [kil] · qu’elle chante [kɛl] · qu’on chante [kɔ̃]. Keep the k crisp; the vowel after it tells your listener everything.",
+                "vi": "Đọc chuỗi: qui chante [ki] · qu’il chante [kil] · qu’elle chante [kɛl] · qu’on chante [kɔ̃]. Giữ âm k gọn; nguyên âm phía sau nói cho người nghe tất cả."
+              }
+            },
+            {
+              "t": "tip",
+              "text": {
+                "en": "Before a vowel, qui keeps its i but links smoothly: qui‿aime [ki.ɛm] — do not say [kɛm] !",
+                "vi": "Trước nguyên âm, qui giữ chữ i và nối mượt: qui‿aime [ki.ɛm] — đừng đọc thành [kɛm]!"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w23d02-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Listen. What do you hear?",
+              "vi": "Nghe. Bạn nghe thấy gì?"
+            },
+            "options": [
+              "qu’elle adore",
+              "qui adore"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[kɛl]: qu’elle.",
+              "vi": "[kɛl]: qu’elle."
+            },
+            "audio": "C’est une chanson qu’elle adore."
+          }
+        },
+        {
+          "id": "w23d02-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Listen. What do you hear?",
+              "vi": "Nghe. Bạn nghe thấy gì?"
+            },
+            "options": [
+              "qui aime",
+              "qu’on aime"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[kɔ̃]: qu’on.",
+              "vi": "[kɔ̃]: qu’on."
+            },
+            "audio": "Voici le café qu’on aime."
+          }
+        },
+        {
+          "id": "w23d02-p-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Listen. What do you hear?",
+              "vi": "Nghe. Bạn nghe thấy gì?"
+            },
+            "options": [
+              "qui préfère",
+              "qu’il préfère"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[kil]: qu’il.",
+              "vi": "[kil]: qu’il."
+            },
+            "audio": "C’est le gâteau qu’il préfère."
+          }
+        },
+        {
+          "id": "w23d02-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "C’est une émission que les auditeurs adorent."
+            ],
+            "explanation": {
+              "en": "que + les auditeurs + adorent.",
+              "vi": "que + les auditeurs + adorent."
+            },
+            "audio": "C’est une émission que les auditeurs adorent.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w23d02-produce",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-quiz"
+      ],
+      "title": {
+        "en": "Speaking: you are the host",
+        "vi": "Nói: bạn là người dẫn chương trình"
+      },
+      "steps": [
+        {
+          "id": "w23d02-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Be the radio host: give two clues for a famous person or thing — one with qui, one with que — then reveal the answer.",
+            "vi": "Hãy làm người dẫn chương trình: đưa hai gợi ý về một người hoặc vật nổi tiếng — một với qui, một với que — rồi công bố đáp án."
+          },
+          "question": "À vous ! Premier indice ?",
+          "reference": "Premier indice : c’est une chose qui monte et qui descend toute la journée. Deuxième indice : c’est une chose que les touristes de Paris adorent… C’est l’ascenseur de la tour Eiffel !"
+        },
+        {
+          "id": "w23d02-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Answer the host’s riddle aloud, in a full sentence with que.",
+            "vi": "Trả lời to câu đố của người dẫn, bằng câu đầy đủ với que."
+          },
+          "question": "C’est un plat vietnamien qu’on mange très chaud, le matin ou le soir… Qui suis-je ?",
+          "reference": "C’est le phở ! Un plat que j’adore et que je fais le dimanche — enfin… un plat que ma grand-mère fait mieux que moi."
+        }
+      ]
+    },
+    {
+      "id": "w23d02-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-hear-relatives"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w23d02-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "future",
+            "prompt": {
+              "en": "Review from week 22: Le gagnant … deux places de cinéma. (avoir)",
+              "vi": "Ôn tuần 22: Le gagnant … deux places de cinéma. (avoir)"
+            },
+            "options": [
+              "a",
+              "aura",
+              "avait"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The prize is still to come: il aura.",
+              "vi": "Giải thưởng còn ở phía trước: il aura."
+            }
+          }
+        },
+        {
+          "id": "w23d02-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Complete: C’est une émission ___ pose des questions aux auditeurs.",
+              "vi": "Hoàn thành: C’est une émission ___ pose des questions aux auditeurs."
+            },
+            "accepted": [
+              "qui"
+            ],
+            "explanation": {
+              "en": "A verb follows → qui.",
+              "vi": "Theo sau là động từ → qui."
+            },
+            "frame": "C’est une émission ___ pose des questions aux auditeurs."
+          }
+        },
+        {
+          "id": "w23d02-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "comparisons",
+            "prompt": {
+              "en": "Review from week 18: C’est l’écrivain le … célèbre de Lyon.",
+              "vi": "Ôn tuần 18: C’est l’écrivain le … célèbre de Lyon."
+            },
+            "options": [
+              "plus",
+              "moins",
+              "aussi"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le plus célèbre = the most famous.",
+              "vi": "le plus célèbre = nổi tiếng nhất."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
