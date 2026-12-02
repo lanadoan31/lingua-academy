@@ -209,6 +209,14 @@
   }
 
   // ---------- DELF B2 readiness (internal targets, not official requirements) ----------
+  // ---------- Reading Library: text of the day ----------
+  /** The same text all day, a different one most days: candidates [{actId, week}] (sorted by the caller), date 'YYYY-MM-DD'. */
+  function textOfDay(candidates, dateKey) {
+    if (!candidates.length) return null;
+    let h = 0; for (const ch of String(dateKey)) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+    return candidates[h % candidates.length];
+  }
+
   // ---------- Calendar file (.ics) for study reminders ----------
   // RFC 5545. One weekly event on the study days at the chosen time, lasting the daily budget, with an alarm
   // 10 minutes before; times are "floating" (local time of the device), so 19:00 stays 19:00 across summer time.
@@ -388,7 +396,7 @@
 
   const api = { normalize, stripAccents, gradeText, gradeOrder, fsrsReview, previewIntervals, cardState, retention, intervalDays,
     localDateKey, LEVEL_START_WEEK, currentPosition, dayComplete, buildPlan, mergePlan, THRESHOLDS, competencySummary, DELF_TARGET, delfReadiness, DAY,
-    icsCalendar, assessmentScope, buildExtension, placementBand, placementResult, GRADED, MOCKS, MOCK_CRITERIA, DELF_RULE, mockPart, mockSelf, mockTotals,
+    textOfDay, icsCalendar, assessmentScope, buildExtension, placementBand, placementResult, GRADED, MOCKS, MOCK_CRITERIA, DELF_RULE, mockPart, mockSelf, mockTotals,
     ASSESS_PASS, assessmentWeeks, gradedItems, scoreAssessment, assessmentSummary,
     PROGRESS_FORMAT, exportState, readProgressFile };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.LinguaEngine = api;

@@ -6,11 +6,21 @@
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
 - **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (663 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (6164 KB) is the self-contained version. Learners can download and restore their progress as a file.
 - **Content:** Weeks 1–52 authored and AI-reviewed — the whole course, 312 of 312 sessions (A1, A2, B1, B2 and the DELF B2 preparation); Weeks 1–34 also have additive « Coin culture » steps. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
-- **Tests (last run 2026-12-02, after calendar reminders):** see the latest entry below.
+- **Tests (last run 2026-12-02, after the Reading Library):** see the latest entry below.
 - **Continuing in a new session:** the automatic session chain hit its depth limit; the owner can start a new session with the message in `docs/CONTINUE.md`.
-- **Next:** the features in `TASKS.md` §3 (scored assessments, DELF mock scoring and the placement test, extension weeks, offline use and calendar reminders done; next PWA, accessibility audit…). All content is AI-reviewed; teacher review needs a qualified human.
+- **Next:** the features in `TASKS.md` §3 (scored assessments, DELF mock scoring and the placement test, extension weeks, offline use, calendar reminders and the Reading Library done; next PWA, accessibility audit…). All content is AI-reviewed; teacher review needs a qualified human.
 
 ## History (newest first)
+
+## 2026-12-02 — Reading Library and corrected module coverage
+
+Done
+- `src/engine.js`: `textOfDay` (deterministic daily pick). 1 new unit test.
+- Reading page: « Text of the day » card (from the weeks the learner has reached; labelled as extra reading from the course, not news) and the Reading Library: all 159 reading texts grouped by level (Pre-A1 to B2) with « n of N read ».
+- Honesty fix: the coverage tables of five practice modules (« Coming in the curriculum ») still marked authored levels and topics « Not yet available ». Now « What the course covers », with « In the course », or « Introduced » for the French R and /y/–/u/ (checked against the pronunciation activity titles). New status `status.available`.
+- `tests/e2e/reading.py` (added to `npm run test:e2e`).
+
+Tests actually run: `npm run build` (0 errors; QA 312 days, 0 errors, 1 explained warning; i18n OK, 577 keys), `npm test` (34 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 312 days with 0 wrong grades and 0 page errors, loading.py, data.py, assess.py, mock.py, placement.py, pwa.py, ics.py, the new reading.py) — all passed, exit code 0.
 
 ## 2026-12-02 — Study reminders as a calendar file
 

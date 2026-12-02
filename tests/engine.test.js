@@ -286,3 +286,10 @@ test('calendar file: weekly study event, first study day, escaping, folding, exa
   assert.match(long, /DTSTART;VALUE=DATE:20271120\r\nDTEND;VALUE=DATE:20271121/);
   assert.equal(E.icsCalendar(Object.assign({}, base, { days: [] })), null);
 });
+test('text of the day: same all day, varies across days, null when empty', () => {
+  const c = Array.from({ length: 40 }, (_, i) => ({ actId: 'a' + i, week: i + 1 }));
+  assert.equal(E.textOfDay(c, '2026-12-02'), E.textOfDay(c, '2026-12-02'));
+  const days = Array.from({ length: 30 }, (_, i) => E.textOfDay(c, `2026-11-${String(i + 1).padStart(2, '0')}`).actId);
+  assert.ok(new Set(days).size >= 15, 'too little variety: ' + new Set(days).size);
+  assert.equal(E.textOfDay([], '2026-12-02'), null);
+});

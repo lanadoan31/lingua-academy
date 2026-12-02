@@ -34,7 +34,7 @@
     if (pr && Object.keys(pr.done || {}).length) return 'inprogress';
     return 'notstarted';
   }
-  const statusTag = st => `<span class="tag ${st === 'completed' ? 'ok' : st === 'unavailable' ? 'off' : st === 'revision' ? 'warn' : st === 'inprogress' ? 'gold' : ''}">${t('status.' + st)}</span>`;
+  const statusTag = st => `<span class="tag ${st === 'completed' || st === 'available' ? 'ok' : st === 'unavailable' ? 'off' : st === 'revision' ? 'warn' : st === 'inprogress' ? 'gold' : ''}">${t('status.' + st)}</span>`;
   function weekTitle(w) { return tu(w.title); }
   function lessonQueue(dayId) {
     const d = DAYS[dayId], done = (S().progress[dayId] || {}).done || {};
@@ -205,6 +205,29 @@
         <button class="btn" data-act="openAct" data-id="${act.id}">${done ? t('journey.revisit') : t('journey.open')}</button></div></div>`;
     }).join('') + (extraBtn || '');
   }
+  // Reading Library: the text of the day (a course text from the weeks already reached) and every text by level.
+  const READ_LEVELS = ['pre-a1', 'a1', 'a2', 'b1', 'b2'];
+  function readingLibrary() {
+    const all = actsOf('reading').sort((x, y) => x.day.week - y.day.week || x.day.day - y.day.day);
+    const pos = A.position(), reach = pos ? Math.max(pos.week, 1) : 99;
+    const pick = E.textOfDay(all.filter(x => x.day.week <= reach).map(x => ({ actId: x.act.id, week: x.day.week })), A.today());
+    let out = '';
+    if (pick) {
+      const x = ACT[pick.actId], done = ((S().progress[x.day.id] || {}).done || {})[x.act.id];
+      out += `<div class="card" style="border-color:var(--gold)"><div class="label">${t('read.today')}</div><h3 style="margin:.3rem 0">${h(tu(x.act.title))}</h3>
+        <p class="small muted">${t('journey.week', { n: x.day.week })} · ${t('journey.day', { n: x.day.day })} · ${LEVEL_LABEL[x.day.level] || ''} · ${t('fmt.min', { n: x.act.minutes[S().prefs.minutes] })}${done ? ' · ' + t('status.completed') : ''}</p>
+        <button class="btn primary" data-act="openAct" data-id="${x.act.id}">${done ? t('journey.revisit') : t('read.readNow')}</button><p class="small muted" style="margin-top:.6rem">${t('read.todayNote')}</p></div>`;
+    }
+    out += `<h2 class="section">${t('read.library')}</h2>`;
+    READ_LEVELS.forEach(lv => {
+      const list = all.filter(x => x.day.level === lv); if (!list.length) return;
+      const done = list.filter(x => ((S().progress[x.day.id] || {}).done || {})[x.act.id]).length;
+      out += `<details class="stage"><summary><h3 style="margin:0">${LEVEL_LABEL[lv]}</h3><span class="small muted">${t('read.count', { d: done, n: list.length })}</span></summary>
+        <ul class="plain" style="margin:.6rem 0 0;padding:0;list-style:none">${list.map(x => `<li class="spread" style="padding:.5rem 0;border-bottom:1px solid var(--line)"><span><span class="small muted">${t('journey.week', { n: x.day.week })} · ${t('journey.day', { n: x.day.day })}</span><br>${h(tu(x.act.title))}</span>
+        <button class="btn small" data-act="openAct" data-id="${x.act.id}">${((S().progress[x.day.id] || {}).done || {})[x.act.id] ? t('journey.revisit') : t('journey.open')}</button></li>`).join('')}</ul></details>`;
+    });
+    return out;
+  }
   function plannedList(items) {
     return `<h2 class="section">${t('mod.planned')}</h2><div class="scroll-x"><table><thead><tr><th>${t('mod.topic')}</th><th>${t('mod.availability')}</th></tr></thead><tbody>${items.map(([name, st]) => `<tr><td>${h(name)}</td><td>${statusTag(st)}</td></tr>`).join('')}</tbody></table></div>`;
   }
@@ -240,27 +263,29 @@
         <td>${t('vstate.' + E.cardState(r.c, n))}</td><td>${r.c.due <= n ? t('vocab.now') : A.fmtDate(r.c.due)}</td><td class="small muted">${r.k.startsWith('ann:') ? t('vocab.fromReading') : t('vocab.fromLesson')}</td></tr>`).join('')}</tbody></table></div>`;
     return out;
   }
-  const PRON_TOPICS = [['pron.alphabet', 'unavailable'], ['pron.oral', 'unavailable'], ['pron.nasal', 'partial'], ['pron.r', 'partial'], ['pron.yu', 'unavailable'], ['pron.openclosed', 'unavailable'],
-    ['pron.silent', 'partial'], ['pron.liaison', 'partial'], ['pron.elision', 'partial'], ['pron.enchainement', 'unavailable'], ['pron.rhythm', 'unavailable'], ['pron.intonation', 'unavailable'], ['pron.connected', 'unavailable']];
+  // Checked against the course's pronunciation activities (2026-12-02): « partial » where the sound is practised only
+  // inside other topics, with no activity of its own (the French R; /y/ and /u/).
+  const PRON_TOPICS = [['pron.alphabet', 'available'], ['pron.oral', 'available'], ['pron.nasal', 'available'], ['pron.r', 'partial'], ['pron.yu', 'partial'], ['pron.openclosed', 'available'],
+    ['pron.silent', 'available'], ['pron.liaison', 'available'], ['pron.elision', 'available'], ['pron.enchainement', 'available'], ['pron.rhythm', 'available'], ['pron.intonation', 'available'], ['pron.connected', 'available']];
   function viewModule(kind) {
     let out = pageHead(t('nav.' + kind), t('modintro.' + kind));
     if (kind === 'pronunciation') {
       out += audioStatus() + actList('pronunciation') + plannedList(PRON_TOPICS.map(([k, s]) => [t(k), s]));
     } else if (kind === 'reading') {
-      out += actList('reading');
+      out += readingLibrary();
       const hist = Object.entries(S().progress).flatMap(([id, p]) => Object.entries(p.done || {}).filter(([a]) => ACT[a] && ACT[a].act.type === 'reading').map(([a, at]) => ({ a, at })));
       out += `<h2 class="section">${t('read.history')}</h2>` + (hist.length ? `<ul>${hist.map(x => `<li>${h(tu(ACT[x.a].act.title))} — ${A.fmtDate(x.at)}</li>`).join('')}</ul>` : `<div class="empty">${t('read.noHistory')}</div>`);
-      out += plannedList([[t('levelplan.reading.a1'), 'partial'], [t('levelplan.reading.a2'), 'unavailable'], [t('levelplan.reading.b1'), 'unavailable']]);
+      out += plannedList([[t('levelplan.reading.a1'), 'available'], [t('levelplan.reading.a2'), 'available'], [t('levelplan.reading.b1'), 'available']]);
     } else if (kind === 'listening') {
-      out += audioStatus() + actList('listening') + plannedList([[t('levelplan.listen.1'), 'partial'], [t('levelplan.listen.2'), 'unavailable'], [t('levelplan.listen.3'), 'unavailable'], [t('levelplan.listen.4'), 'unavailable']]);
+      out += audioStatus() + actList('listening') + plannedList([[t('levelplan.listen.1'), 'available'], [t('levelplan.listen.2'), 'available'], [t('levelplan.listen.3'), 'available'], [t('levelplan.listen.4'), 'available']]);
     } else if (kind === 'writing') {
       out += actList('production');
       out += `<h2 class="section">${t('write.history')}</h2>` + (S().writing.length ? S().writing.slice().reverse().map(w => `<div class="card"><div class="small muted">${A.fmtDate(w.at, { hour: '2-digit', minute: '2-digit' })} · ${t('assess.self')}</div><p class="fr" lang="fr" style="margin:.4rem 0 0">${frt(w.text)}</p></div>`).join('') : `<div class="empty">${t('write.noHistory')}</div>`);
-      out += plannedList([[t('levelplan.write.a1'), 'partial'], [t('levelplan.write.a2'), 'unavailable'], [t('levelplan.write.b1'), 'unavailable'], [t('levelplan.write.b2'), 'unavailable']]);
+      out += plannedList([[t('levelplan.write.a1'), 'available'], [t('levelplan.write.a2'), 'available'], [t('levelplan.write.b1'), 'available'], [t('levelplan.write.b2'), 'available']]);
     } else if (kind === 'speaking') {
       out += audioStatus() + actList('production');
       out += `<h2 class="section">${t('speak.history')}</h2>` + (S().speaking.length ? `<ul>${S().speaking.slice().reverse().map(s => `<li>${A.fmtDate(s.at, { hour: '2-digit', minute: '2-digit' })} — ${t('speak.' + s.rating)} <span class="small muted">(${t('assess.self')})</span></li>`).join('')}</ul>` : `<div class="empty">${t('speak.noHistory')}</div>`);
-      out += plannedList([[t('levelplan.speak.a1'), 'partial'], [t('levelplan.speak.a2'), 'unavailable'], [t('levelplan.speak.b1'), 'unavailable'], [t('levelplan.speak.b2'), 'unavailable']]);
+      out += plannedList([[t('levelplan.speak.a1'), 'available'], [t('levelplan.speak.a2'), 'available'], [t('levelplan.speak.b1'), 'available'], [t('levelplan.speak.b2'), 'available']]);
     }
     return out;
   }
