@@ -2,10 +2,10 @@
   'use strict';
   const A = window.__LA;
   const { t, tu, tx, h, frt, icon, E, M, DAYS, ACT, STEP, VOCAB, LEVELS, LEVEL_LABEL, TOTAL_SESSIONS } = A;
-  const ROUTES = ['today', 'journey', 'study', 'practice', 'grammar', 'vocabulary', 'pronunciation', 'reading', 'listening', 'writing', 'speaking', 'mistakes', 'delf', 'progress', 'preferences', 'profile'];
-  const NAV = [['learn', ['today', 'journey', 'study']], ['practice', ['grammar', 'vocabulary', 'pronunciation', 'reading', 'listening', 'writing', 'speaking']], ['review', ['mistakes', 'progress']], ['exam', ['delf']], ['account', ['preferences']]];
+  const ROUTES = ['today', 'journey', 'study', 'practice', 'grammar', 'vocabulary', 'pronunciation', 'reading', 'listening', 'writing', 'speaking', 'mistakes', 'assess', 'delf', 'progress', 'preferences', 'profile'];
+  const NAV = [['learn', ['today', 'journey', 'study']], ['practice', ['grammar', 'vocabulary', 'pronunciation', 'reading', 'listening', 'writing', 'speaking']], ['review', ['mistakes', 'assess', 'progress']], ['exam', ['delf']], ['account', ['preferences']]];
   const TABS = ['today', 'journey', 'practice', 'progress', 'profile'];
-  const TAB_OF = { study: 'today', grammar: 'practice', vocabulary: 'practice', pronunciation: 'practice', reading: 'practice', listening: 'practice', writing: 'practice', speaking: 'practice', mistakes: 'practice', delf: 'profile', preferences: 'profile' };
+  const TAB_OF = { study: 'today', grammar: 'practice', vocabulary: 'practice', pronunciation: 'practice', reading: 'practice', listening: 'practice', writing: 'practice', speaking: 'practice', mistakes: 'practice', assess: 'progress', delf: 'profile', preferences: 'profile' };
   const DOW = [1, 2, 3, 4, 5, 6, 0];
   const S = () => A.S;
   const tz = () => (S().prefs && S().prefs.tz) || undefined;
@@ -48,7 +48,7 @@
     return out;
   }
   const totalMs = () => Object.values(S().log).reduce((a, b) => a + b, 0);
-  function readiness() { return E.delfReadiness({ level: levelOf(), b2MilestonePassed: false, mocks: [], external: S().external.map(e => ({ skill: e.skill, date: e.date })), now: Date.now() }); }
+  function readiness() { return E.delfReadiness({ level: levelOf(), b2MilestonePassed: !!(assessSum()[48] || {}).passed, mocks: [], external: S().external.map(e => ({ skill: e.skill, date: e.date })), now: Date.now() }); }
 
   // ---------------- Today ----------------
   function viewToday() {
@@ -72,9 +72,49 @@
         <div class="bar" style="margin:.6rem 0"><i style="width:${(completedDays() / TOTAL_SESSIONS * 100).toFixed(1)}%"></i></div><p class="small muted">${t('today.available', { n: availableDays() })}</p></div>
       <div class="card"><div class="label">${t('today.exam')}</div><h3 style="margin:.3rem 0">${t('ready.' + readiness())}</h3><p class="small muted">${t('today.examNote')}</p><a href="#delf" class="small">${t('today.openDelf')}</a></div>
       <div class="card"><div class="label">${t('today.revise')}</div>${reviseList()}</div>
-      <div class="card"><div class="label">${t('today.assessment')}</div><h3 style="margin:.3rem 0">${t('today.assessName')}</h3><p class="small muted">${t('status.unavailable')}</p></div>
+      ${nextAssessCard()}
       ${p.examDate ? `<div class="card"><div class="label">${t('today.countdown')}</div><div class="kpi">${Math.max(0, Math.ceil((new Date(p.examDate) - Date.now()) / 864e5))}</div><p class="small muted">${t('today.daysLeft', { d: A.fmtDate(new Date(p.examDate).getTime(), { year: 'numeric' }) })}</p></div>` : ''}
     </div>`;
+    return out;
+  }
+  // ---------------- Scored assessments ----------------
+  const assessSum = () => E.assessmentSummary(S().assessments);
+  const ASSESS = () => E.assessmentWeeks(M);
+  // A week's test opens once its days 1–5 are complete (or its day 6 already is).
+  const assessOpen = a => a.prepDays.every(id => S().completedDays[id]) || !!S().completedDays[a.dayId];
+  const pct = x => Math.round(x * 100) + '%';
+  function assessTitle(a) { return t('assess.weekTitle', { n: a.week, tag: t('tag.' + a.tag) }); }
+  function nextAssessCard() {
+    const sum = assessSum(), pos = A.position();
+    const next = ASSESS().find(a => !(sum[a.week] || {}).passed && (!pos || a.week >= pos.week || assessOpen(a)));
+    let body;
+    if (!next) body = `<h3 style="margin:.3rem 0">${t('assess.allPassed')}</h3>`;
+    else body = `<h3 style="margin:.3rem 0">${h(assessTitle(next))}</h3><p class="small muted">${assessOpen(next) ? t('assess.open') : t('assess.lockedShort', { n: next.week })}</p>`;
+    return `<div class="card"><div class="label">${t('today.assessment')}</div>${body}<a href="#assess" class="small">${t('assess.openPage')}</a></div>`;
+  }
+  function resultCard(r) {
+    const skills = Object.entries(r.skills);
+    return `<div class="card"><div class="spread"><h3 style="margin:0">${h(t('assess.weekTitle', { n: r.week, tag: t('tag.' + (ASSESS().find(a => a.week === r.week) || {}).tag) }))}</h3>
+      <span class="tag ${r.passed ? 'ok' : r.complete ? 'warn' : 'off'}">${r.passed ? t('assess.passed') : r.complete ? t('assess.notYet') : t('assess.incomplete')}</span></div>
+      <div class="kpi" style="margin:.6rem 0">${pct(r.pct)} <span class="small muted">${t('assess.items', { c: r.c, a: r.a })}</span></div>
+      <div class="scroll-x"><table><thead><tr><th>${t('prog.skill')}</th><th>${t('assess.score')}</th></tr></thead><tbody>${skills.map(([k, v]) => `<tr><td>${t('comp.' + k)}</td><td>${v.c}/${v.a} · ${pct(v.pct)}</td></tr>`).join('')}</tbody></table></div>
+      ${r.weak.length ? `<p style="margin:.8rem 0 .3rem">${t('assess.weak')}</p><ul style="margin:0 0 .6rem;padding-left:1.1rem">${r.weak.slice(0, 5).map(w => `<li>${h(t('topic.' + w.topic))} <span class="small muted">(${w.n})</span></li>`).join('')}</ul>
+        <p class="small muted">${t('assess.remedy')}</p><button class="btn small" data-act="startMistakes" ${A.openMistakes().length ? '' : 'disabled'}>${t('assess.reviewNow')}</button>` : ''}
+      <p class="small muted" style="margin-top:.8rem">${A.fmtDate(r.at, { year: 'numeric', hour: '2-digit', minute: '2-digit' })}</p></div>`;
+  }
+  function viewAssess() {
+    const sum = assessSum();
+    let out = pageHead(t('nav.assess'), t('assess.intro', { o: pct(E.ASSESS_PASS.overall), s: pct(E.ASSESS_PASS.perSkill) }));
+    out += `<h2 class="section">${t('assess.list')}</h2><div class="scroll-x"><table><thead><tr><th>${t('assess.test')}</th><th>${t('prog.status')}</th><th>${t('assess.best')}</th><th></th></tr></thead><tbody>`;
+    ASSESS().forEach(a => {
+      const sm = sum[a.week], open = assessOpen(a), authored = !!DAYS[a.dayId];
+      const st = !authored ? statusTag('unavailable') : sm && sm.passed ? `<span class="tag ok">${t('assess.passed')}</span>` : sm ? `<span class="tag warn">${t('assess.notYet')}</span>` : open ? `<span class="tag gold">${t('assess.open')}</span>` : `<span class="tag">${t('assess.locked')}</span>`;
+      const btn = authored && open ? `<button class="btn small ${sm ? '' : 'primary'}" data-act="takeAssess" data-w="${a.week}">${sm ? t('assess.retake') : t('assess.take')}</button>` : authored ? `<span class="small muted">${t('assess.lockedShort', { n: a.week })}</span>` : '';
+      out += `<tr><td>${h(assessTitle(a))}<br><span class="small muted">${h(tu(DAYS[a.dayId] ? DAYS[a.dayId].title : ''))}</span></td><td>${st}</td><td>${sm ? pct(sm.best.pct) + ' · ' + t('assess.tries', { n: sm.tries }) : '—'}</td><td>${btn}</td></tr>`;
+    });
+    out += `</tbody></table></div>`;
+    if (S().assessments.length) out += `<h2 class="section">${t('assess.history')}</h2>` + S().assessments.slice().reverse().slice(0, 12).map(resultCard).join('');
+    out += `<p class="notice plain small section">${t('assess.honesty')}</p>`;
     return out;
   }
   function statCard(label, kpi, foot) { return `<div class="card"><div class="label">${h(label)}</div><div class="kpi">${h(kpi)}</div><div style="margin-top:.5rem">${foot}</div></div>`; }
@@ -254,6 +294,7 @@
     out += `<h2 class="section">${t('prog.layers')}</h2><div class="grid g2">
       <div class="card"><h3>${t('prog.completion')}</h3><p>${t('prog.completionBody', { n: Object.values(S().progress).reduce((a, p) => a + Object.keys(p.done || {}).length, 0) })}</p></div>
       <div class="card"><h3>${t('prog.selfAssessed')}</h3><p>${t('prog.selfBody', { w: S().writing.length, s: S().speaking.length })}</p></div>
+      <div class="card"><h3>${t('prog.assessed')}</h3><p>${S().assessments.length ? t('prog.assessedBody', { n: S().assessments.length, p: Object.values(assessSum()).filter(x => x.passed).length }) : t('prog.assessedNone')}</p><a href="#assess" class="small">${t('assess.openPage')}</a></div>
       <div class="card"><h3>${t('prog.independent')}</h3><p>${S().external.length ? t('prog.indepBody', { n: S().external.length }) : t('prog.indepNone')}</p></div>
       <div class="card"><h3>${t('prog.official')}</h3><p>${t('prog.officialNone')}</p></div></div>`;
     out += `<h2 class="section">${t('prog.competency')}</h2><p class="small muted" style="max-width:66ch">${t('prog.compNote', { items: E.THRESHOLDS.minItems, sessions: E.THRESHOLDS.minSessions })}</p>
@@ -407,7 +448,7 @@
     switch (r) {
       case 'journey': return viewJourney(); case 'study': return viewStudy(); case 'practice': return viewPractice();
       case 'grammar': return viewGrammar(); case 'vocabulary': return viewVocabulary(); case 'mistakes': return viewMistakes();
-      case 'progress': return viewProgress(); case 'delf': return viewDelf(); case 'preferences': return viewPreferences(); case 'profile': return viewProfile();
+      case 'progress': return viewProgress(); case 'assess': return viewAssess(); case 'delf': return viewDelf(); case 'preferences': return viewPreferences(); case 'profile': return viewProfile();
       case 'pronunciation': case 'reading': case 'listening': case 'writing': case 'speaking': return viewModule(r);
       default: return viewToday();
     }
@@ -431,5 +472,5 @@
     document.title = 'Lingua Academy — ' + (A.P ? t('player.lesson') : !S().prefs ? 'French Edition' : t('nav.' + A.route));
   }
   A.render = render;
-  A.views = { lessonQueue, newOnb, dayName, DOW };
+  A.views = { ROUTES, lessonQueue, newOnb, dayName, DOW, resultCard, assessOpen };
 })();

@@ -160,6 +160,54 @@
     return { pct, status: enough ? (pct >= THRESHOLDS.mastery ? 'mastered' : 'developing') : 'provisional' };
   }
 
+  // ---------- Scored assessments (checkpoint and milestone weeks) ----------
+  // The scored test of a checkpoint or milestone week is its day-6 session. Only items the app can grade count
+  // (multiple choice, written answers, sentence order); each item counts once, on its first answer in the test.
+  // Writing and speaking stay self-assessed. The pass marks are internal targets, not official requirements.
+  const ASSESS_PASS = { overall: 0.75, perSkill: 0.6, minSkillItems: 3, coverage: 0.9 };
+  const GRADED = ['mcq', 'text', 'order'];
+  function assessmentWeeks(manifest) {
+    return manifest.weeks.filter(w => w.tag === 'checkpoint' || w.tag === 'milestone')
+      .map(w => ({ week: w.week, tag: w.tag, dayId: w.days[w.days.length - 1].id, prepDays: w.days.slice(0, -1).map(d => d.id) }));
+  }
+  function gradedItems(day) {
+    const out = [];
+    (day && day.activities || []).forEach(a => (a.steps || []).forEach(s => {
+      if (s.kind === 'ex' && s.ex && GRADED.indexOf(s.ex.type) !== -1) out.push({ id: s.id, competency: s.ex.competency, topic: s.ex.topic });
+    }));
+    return out;
+  }
+  /** items: [{id, competency, topic}]; answers: { [stepId]: true | false } (first answers given in the test). */
+  function scoreAssessment(items, answers) {
+    const skills = {}, weak = {}; let c = 0, a = 0;
+    items.forEach(it => {
+      if (!(it.id in answers)) return;
+      const ok = !!answers[it.id]; a++; if (ok) c++;
+      const sk = skills[it.competency] || (skills[it.competency] = { c: 0, a: 0 });
+      sk.a++; if (ok) sk.c++;
+      if (!ok) weak[it.topic] = (weak[it.topic] || 0) + 1;
+    });
+    const pct = a ? c / a : 0, coverage = items.length ? a / items.length : 0;
+    Object.values(skills).forEach(sk => { sk.pct = sk.c / sk.a; });
+    const skillsOk = Object.values(skills).every(sk => sk.a < ASSESS_PASS.minSkillItems || sk.pct >= ASSESS_PASS.perSkill);
+    const complete = coverage >= ASSESS_PASS.coverage;
+    return { c, a, total: items.length, pct, coverage, skills, complete,
+      passed: complete && pct >= ASSESS_PASS.overall && skillsOk,
+      weak: Object.entries(weak).sort((x, y) => y[1] - x[1]).map(([topic, n]) => ({ topic, n })) };
+  }
+  /** Latest and best result per assessment week, from the saved results list. */
+  function assessmentSummary(results) {
+    const by = {};
+    (results || []).forEach(r => {
+      const o = by[r.week] || (by[r.week] = { tries: 0, latest: null, best: null, passed: false });
+      o.tries++;
+      if (!o.latest || r.at > o.latest.at) o.latest = r;
+      if (!o.best || r.pct > o.best.pct) o.best = r;
+      if (r.passed) o.passed = true;
+    });
+    return by;
+  }
+
   // ---------- DELF B2 readiness (internal targets, not official requirements) ----------
   const DELF_TARGET = { total: 70, perSkill: 15, mocksNeeded: 2, independentWithinDays: 120 };
   function delfReadiness(o) {
@@ -179,7 +227,7 @@
   // ---------- Progress files (export / import) ----------
   const PROGRESS_FORMAT = 'lingua-academy-fr-progress', STATE_SCHEMA = 1;
   const OBJECT_FIELDS = ['progress', 'cards', 'stats', 'mistakes', 'plans', 'log', 'completedDays'];
-  const LIST_FIELDS = ['writing', 'speaking', 'external', 'reports', 'events'];
+  const LIST_FIELDS = ['writing', 'speaking', 'external', 'reports', 'events', 'assessments'];
   const isObj = x => !!x && typeof x === 'object' && !Array.isArray(x);
   /** The whole saved state as a downloadable file. An unfinished lesson (active) is left out. */
   function exportState(state, nowMs) {
@@ -211,6 +259,7 @@
 
   const api = { normalize, stripAccents, gradeText, gradeOrder, fsrsReview, previewIntervals, cardState, retention, intervalDays,
     localDateKey, LEVEL_START_WEEK, currentPosition, dayComplete, buildPlan, mergePlan, THRESHOLDS, competencySummary, DELF_TARGET, delfReadiness, DAY,
+    ASSESS_PASS, assessmentWeeks, gradedItems, scoreAssessment, assessmentSummary,
     PROGRESS_FORMAT, exportState, readProgressFile };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.LinguaEngine = api;
 })(this);

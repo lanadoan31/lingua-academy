@@ -49,7 +49,7 @@
 
   // ---------------- State & persistence ----------------
   let storageOK = true;
-  function blank() { return { schema: 1, prefs: null, progress: {}, cards: {}, stats: {}, mistakes: {}, plans: {}, log: {}, completedDays: {}, writing: [], speaking: [], external: [], reports: [], events: [], active: null }; }
+  function blank() { return { schema: 1, prefs: null, progress: {}, cards: {}, stats: {}, mistakes: {}, plans: {}, log: {}, completedDays: {}, writing: [], speaking: [], external: [], reports: [], events: [], assessments: [], active: null }; }
   function load() { try { const r = localStorage.getItem(KEY); if (r) return Object.assign(blank(), JSON.parse(r)); } catch (e) { storageOK = false; } return blank(); }
   let S = load();
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); storageOK = true; } catch (e) { storageOK = false; } }
@@ -73,7 +73,7 @@
 
   // ---------------- Icons ----------------
   const ICON = {
-    today: 'M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z', journey: 'M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zm0 0v14m6-12v14',
+    today: 'M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z', assess: 'M9 4h6v3H9zM7 5H5v16h14V5h-2M9 14l2 2 4-4', journey: 'M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zm0 0v14m6-12v14',
     study: 'M8 5v14l11-7z', practice: 'M4 4h7v7H4zm9 0h7v7h-7zM4 13h7v7H4zm9 0h7v7h-7z', grammar: 'M4 5h16M4 10h16M4 15h10M4 20h7',
     vocabulary: 'M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zm0 13a3 3 0 0 1 3-3h11', pronunciation: 'M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0M12 18v3',
     reading: 'M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zm20 0h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z', listening: 'M3 14v-2a9 9 0 0 1 18 0v2M3 14h3v6H3zm15 0h3v6h-3z',
@@ -171,6 +171,8 @@
     if (item.kind === 'difficult') return Object.entries(S.cards).filter(([, c]) => c.reps && (c.lapses > 0 || c.d >= 7)).slice(0, 20).map(([k]) => ({ t: 'flash', card: k }));
     if (item.kind === 'mistakes') return openMistakes().filter(m => STEP[m.id]).slice(0, 8).map(m => ({ t: 'redo', id: m.id }));
     const a = ACT[item.actId].act; let st = [];
+    // A scored test shows the day's own steps only: no flashcards, no mistake redos, no summary.
+    if (P && P.assess) return a.steps.map(s => ({ t: 'step', id: s.id }));
     if (a.words) st = a.words.map(w => ({ t: 'flash', card: w, learn: true }));
     if (a.type === 'consolidation') st = st.concat(openMistakes().filter(m => STEP[m.id] && STEP[m.id].dayId === item.dayId).slice(0, 6).map(m => ({ t: 'redo', id: m.id })));
     st = st.concat(a.steps.map(s => ({ t: 'step', id: s.id })));
@@ -178,17 +180,18 @@
     return st;
   }
   let loading = false, loadError = false;
-  function startPlayer(mode, queue) {
+  function startPlayer(mode, queue, extra) {
     queue = queue.filter(Boolean);
     if (!queue.length) return;
     const need = weeksForItems(queue).filter(n => n && WEEKS.has(n) && !LOADED.has(n));
     if (need.length) {
       loading = true; loadError = false; render();
-      ensureWeeks(need).then(() => { loading = false; startPlayer(mode, queue); }, () => { loading = false; loadError = true; render(); });
+      ensureWeeks(need).then(() => { loading = false; startPlayer(mode, queue, extra); }, () => { loading = false; loadError = true; render(); });
       return;
     }
     loadError = false;
-    P ={ mode, queue, qi: 0, si: 0, steps: null, ans: {}, startedAt: now(), date: today(), finished: false };
+    P = { mode, queue, qi: 0, si: 0, steps: null, ans: {}, startedAt: now(), date: today(), finished: false };
+    if (extra && extra.assess) P.assess = { week: extra.assess.week, dayId: extra.assess.dayId, answers: {}, resultId: null };
     P.steps = buildSteps(P.queue[0]);
     while (!P.steps.length && P.qi < P.queue.length - 1) { P.qi++; P.steps = buildSteps(P.queue[P.qi]); }
     if (!P.steps.length) { P = null; return; }
@@ -213,9 +216,17 @@
       if (P.qi < P.queue.length - 1) {
         P.qi++; P.si = 0; P.steps = buildSteps(curItem());
         if (!P.steps.length) return nextStep();
-      } else { P.finished = true; }
+      } else { P.finished = true; if (P.assess) saveAssessment(); }
     }
     persistP(); render(); focusMain();
+  }
+  // Scores a finished test from its first answers and stores the result. The missed items are already in the
+  // Mistake Notebook (recordAttempt), so the daily plan's mistake review picks them up.
+  function saveAssessment() {
+    const r = E.scoreAssessment(E.gradedItems(DAYS[P.assess.dayId]), P.assess.answers);
+    const res = Object.assign({ id: uid(), week: P.assess.week, dayId: P.assess.dayId, at: now() }, r);
+    S.assessments.push(res); P.assess.resultId = res.id;
+    logEvent('assessment_completed', { week: res.week, pct: res.pct, passed: res.passed });
   }
   function focusMain() { requestAnimationFrame(() => { const m = document.getElementById('main'); if (m) { m.focus({ preventScroll: true }); window.scrollTo(0, 0); } }); }
 
@@ -246,6 +257,7 @@
     if (res === 'empty') return;
     P.ans[k] = Object.assign(P.ans[k] || {}, { given, res, final: true });
     recordAttempt(step, res === 'correct', shown, desc.t === 'redo');
+    if (P.assess && STEP[desc.id].dayId === P.assess.dayId && !(desc.id in P.assess.answers)) P.assess.answers[desc.id] = res === 'correct';
     persistP(); render();
     requestAnimationFrame(() => { const f = document.querySelector('.fb'); if (f) f.focus(); });
   }

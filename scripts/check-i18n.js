@@ -4,7 +4,7 @@ global.window = {}; require('../src/i18n.js'); const T = window.LINGUA_I18N;
 const src = ['app.js', 'player.js', 'views.js', 'actions.js'].map(f => fs.readFileSync(path.join(__dirname, '../src', f), 'utf8')).join('\n');
 const keys = new Set([...src.matchAll(/\bt\('([a-zA-Z0-9._-]+)'/g)].map(m => m[1]).filter(k => !k.endsWith('.')));
 const fam = {
-  'nav.': ['today','journey','study','practice','grammar','vocabulary','pronunciation','reading','listening','writing','speaking','mistakes','delf','progress','preferences','profile'],
+  'nav.': ['today','journey','study','practice','grammar','vocabulary','pronunciation','reading','listening','writing','speaking','mistakes','assess','delf','progress','preferences','profile'],
   'navg.': ['learn','practice','review','exam','account'], 'tab.': ['today','journey','practice','progress','profile'],
   'comp.': ['vocabulary','grammar','listening','reading','pronunciation','writing','speaking','review'],
   'cstat.': ['none','provisional','developing','mastered','selfOnly'], 'focus.': ['new','listening','reading','writing','speaking','review'],

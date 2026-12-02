@@ -6,11 +6,24 @@
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
 - **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (663 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (6164 KB) is the self-contained version. Learners can download and restore their progress as a file.
 - **Content:** Weeks 1–52 authored and AI-reviewed — the whole course, 312 of 312 sessions (A1, A2, B1, B2 and the DELF B2 preparation); Weeks 1–34 also have additive « Coin culture » steps. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
-- **Tests (last run 2026-12-02, after the Coin culture corners):** see the latest entry below.
+- **Tests (last run 2026-12-02, after scored assessments):** see the latest entry below.
 - **Continuing in a new session:** the automatic session chain hit its depth limit; the owner can start a new session with the message in `docs/CONTINUE.md`.
-- **Next:** the features in `TASKS.md` §3 (placement test, scored assessments and an Assessment Center, DELF mock-exam scoring UI, PWA, accessibility audit…). All content is AI-reviewed; teacher review needs a qualified human.
+- **Next:** the features in `TASKS.md` §3 (scored assessments done; next DELF mock-exam scoring, placement test, PWA, accessibility audit…). All content is AI-reviewed; teacher review needs a qualified human.
 
 ## History (newest first)
+
+## 2026-12-02 — Scored assessments and the Assessment Center
+
+Done
+- `src/engine.js`: `ASSESS_PASS`, `assessmentWeeks`, `gradedItems`, `scoreAssessment`, `assessmentSummary`; progress files accept and validate `assessments`. 5 new unit tests.
+- `src/app.js`: `assessments: []` in the saved state (no migration needed; the default fills older saves); `startPlayer(mode, queue, extra)` runs a day in test mode (no redo or flashcard extras, first answers recorded); `saveAssessment()` scores it on finish.
+- `src/views.js`: new **Assessments** page (route `assess`, under Review): the 12 tests with lock state, best score, attempts, take / take again, results history with per-skill table and weak topics, honesty note (course targets, not official pass marks; writing and speaking stay self-assessed). Today’s “Upcoming assessment” card is now real; Progress has a “Scored course tests” card; DELF readiness uses a Week-48 result at target.
+- `src/player.js`: the finish screen of a test shows the result. `src/actions.js`: `takeAssess`; the hash router now uses the views’ route list (it had its own copy).
+- `src/i18n.js`: all new strings in English and Vietnamese. Icon `assess`.
+- `tests/e2e/assess.py` (added to `npm run test:e2e`): locked before study, opens after days 1–5, a run with the answer key reaches the target, a run with wrong first answers does not and adds to the Mistake Notebook, cards and summary update, no raw keys in en/vi.
+- Found, not fixed: the Progress page is 15 px wider than a 390 px screen (already so in the previous build); logged in `TASKS.md`.
+
+Tests actually run: `npm run build` (0 errors; QA 312 days, 0 errors, 1 explained warning; i18n OK, 517 keys), `npm test` (27 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 312 days with 0 wrong grades and 0 page errors, loading.py, data.py, the new assess.py) — all passed, exit code 0.
 
 ## 2026-12-02 — « Coin culture » for Weeks 1–34
 

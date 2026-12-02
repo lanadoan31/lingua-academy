@@ -52,6 +52,7 @@ Rendering is string templates: each state change calls `render()`, which rebuild
 | `writing`, `speaking` | Saved texts and self-ratings. |
 | `external` | Outside scores: skill, score /25, date, source. |
 | `reports` | Problem reports: step reference, note, time. |
+| `assessments` | Scored test results (added 2026-12-02; default `[]`, so older saves load unchanged): `id`, `week`, `dayId`, `at`, `c`/`a`/`total`, `pct`, `coverage`, per-skill `skills`, `complete`, `passed`, `weak` topics. Written by `saveAssessment()` in `src/app.js` from `E.scoreAssessment`. |
 | `events` | Last 1,500 events (attempts, reviews, completions) for analytics. |
 | `active` | The unfinished lesson, for resume. Not included in progress files. |
 

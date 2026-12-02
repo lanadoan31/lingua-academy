@@ -154,3 +154,48 @@ test('progress import also accepts a raw saved state copied from storage', () =>
   assert.strictEqual(r.summary.exportedAt, null);
   assert.strictEqual(r.state.active, null);
 });
+
+// ---------- Scored assessments ----------
+const w04d06 = require('../content/fr/a1/week-04/day-06.json');
+test('assessments: the twelve checkpoint and milestone weeks, each scored on its day 6', () => {
+  const list = E.assessmentWeeks(manifest);
+  assert.deepEqual(list.map(x => x.week), [4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48]);
+  assert.equal(list[0].dayId, 'fr-a1-w04-d06');
+  assert.equal(list[0].prepDays.length, 5);
+});
+test('assessments: only items the app can grade are scored', () => {
+  const items = E.gradedItems(w04d06);
+  assert.ok(items.length >= 10);
+  const types = new Set();
+  w04d06.activities.forEach(a => a.steps.forEach(s => { if (items.some(i => i.id === s.id)) types.add(s.ex.type); }));
+  types.forEach(x => assert.ok(['mcq', 'text', 'order'].includes(x)));
+});
+test('assessments: score, per-skill scores, pass rule and weak topics', () => {
+  const items = [
+    { id: 'a', competency: 'grammar', topic: 'x' }, { id: 'b', competency: 'grammar', topic: 'x' }, { id: 'c', competency: 'grammar', topic: 'y' },
+    { id: 'd', competency: 'reading', topic: 'z' }, { id: 'e', competency: 'reading', topic: 'z' }, { id: 'f', competency: 'reading', topic: 'z' },
+    { id: 'g', competency: 'vocabulary', topic: 'v' }, { id: 'h', competency: 'vocabulary', topic: 'v' }];
+  const all = Object.fromEntries(items.map(i => [i.id, true]));
+  const r1 = E.scoreAssessment(items, all);
+  assert.equal(r1.pct, 1); assert.equal(r1.passed, true); assert.deepEqual(r1.weak, []);
+  // 6/8 = 75 % overall, but reading at 1/3 is below the per-skill target → not passed.
+  const r2 = E.scoreAssessment(items, Object.assign({}, all, { d: false, e: false }));
+  assert.equal(r2.c, 6); assert.equal(r2.skills.reading.a, 3); assert.equal(r2.passed, false);
+  assert.deepEqual(r2.weak, [{ topic: 'z', n: 2 }]);
+  // A skill with fewer than three items never blocks a pass on its own.
+  const r3 = E.scoreAssessment(items, Object.assign({}, all, { g: false }));
+  assert.equal(r3.skills.vocabulary.pct, 0.5); assert.equal(r3.passed, true);
+  // An unfinished test (less than 90 % of items answered) is never a pass.
+  const part = { a: true, b: true, c: true, d: true, e: true, f: true };
+  const r4 = E.scoreAssessment(items, part);
+  assert.equal(r4.complete, false); assert.equal(r4.passed, false);
+});
+test('assessments: latest, best and passed per week', () => {
+  const s = E.assessmentSummary([{ week: 4, at: 1, pct: 0.5, passed: false }, { week: 4, at: 2, pct: 0.9, passed: true }, { week: 4, at: 3, pct: 0.7, passed: false }]);
+  assert.equal(s[4].tries, 3); assert.equal(s[4].latest.at, 3); assert.equal(s[4].best.pct, 0.9); assert.equal(s[4].passed, true);
+});
+test('progress files keep assessment results', () => {
+  const r = E.readProgressFile({ format: E.PROGRESS_FORMAT, schema: 1, data: { prefs: { minutes: 45 }, assessments: [{ week: 4 }] } });
+  assert.equal(r.ok, true); assert.equal(r.state.assessments.length, 1);
+  assert.equal(E.readProgressFile({ format: E.PROGRESS_FORMAT, schema: 1, data: { prefs: { minutes: 45 }, assessments: {} } }).ok, false);
+});

@@ -39,6 +39,11 @@
     openAct(el) { const x = ACT[el.dataset.id]; A.startPlayer('practice', [{ kind: 'lesson', dayId: x.day.id, actId: x.act.id }]); },
     startReview() { A.startPlayer('review', [{ kind: 'review', taskKey: 'review' }]); },
     startDifficult() { A.startPlayer('review', [{ kind: 'difficult' }]); },
+    takeAssess(el) {
+      const a = E.assessmentWeeks(A.M).find(x => x.week === +el.dataset.w);
+      if (!a || !A.DAYS[a.dayId] || !A.views.assessOpen(a)) return;
+      A.startPlayer('assessment', A.DAYS[a.dayId].activities.map(x => ({ kind: 'lesson', dayId: a.dayId, actId: x.id })), { assess: { week: a.week, dayId: a.dayId } });
+    },
     startMistakes() { A.startPlayer('mistakes', [{ kind: 'mistakes', taskKey: 'mistakes' }]); },
     exitPlayer() { A.recStop(); if (window.speechSynthesis) speechSynthesis.cancel(); A.persistP(); A.P = null; render(); A.focusMain(); },
     closePlayer(el) { A.P = null; S().active = null; A.save(); location.hash = el.dataset.to; A.route = el.dataset.to; render(); A.focusMain(); },
@@ -222,7 +227,7 @@
   function fromHash() {
     const r = (location.hash || '').replace('#', '');
     if (r === 'main') return;
-    A.route = ['today', 'journey', 'study', 'practice', 'grammar', 'vocabulary', 'pronunciation', 'reading', 'listening', 'writing', 'speaking', 'mistakes', 'delf', 'progress', 'preferences', 'profile'].indexOf(r) !== -1 ? r : 'today';
+    A.route = A.views.ROUTES.indexOf(r) !== -1 ? r : 'today';
   }
   addEventListener('hashchange', () => { const before = A.route; fromHash(); if (A.route !== before || !A.P) { render(); if (location.hash !== '#main') A.focusMain(); } });
   fromHash();
