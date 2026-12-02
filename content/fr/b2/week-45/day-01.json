@@ -1,0 +1,1315 @@
+{
+  "id": "fr-b2-w45-d01",
+  "language": "fr",
+  "level": "b2",
+  "week": 45,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-02",
+    "aiReview": {
+      "date": "2026-12-02",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Nominalisation (verb → noun: -tion, -ment, -ure, -age, -ée, zero ending; adjective → noun: -ité, -eur, -ise) for notes and minutes. Story: Linh writes the minutes of Mme Petit's weekly meeting (Monday 30 August); Camille's pot de départ. Culture: the office pot de départ, tarte aux pralines, Napoleon's Code civil (1804) and Stendhal's letter to Balzac (1840, quoted directly), Courteline's ronds-de-cuir (1893). Review (incl. an independent second AI reader): the de + noun rule called a subject a complement → object and subject both shown; two items had a second defensible noun (le décideur, l'entrant) → « the noun for the action »; reported speech with backshift (« Stendhal disait qu'il lisait ») → his own words in direct speech; -stion and -ssion exceptions added; a duplicate word (réunion, week 30) removed; Mme Petit is bà in Vietnamese narration; invented distractors replaced."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "« Réouverture le 23 août » — formal French and nominalisation",
+    "vi": "« Réouverture le 23 août » — tiếng Pháp trang trọng và danh từ hóa"
+  },
+  "prerequisites": [
+    "fr-b2-w44-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-nominal",
+      "en": "Turn verbs and adjectives into nouns (-tion, -ment, -ure, -age, -ée, -ité…) and use them in titles, notes and minutes.",
+      "vi": "Biến động từ và tính từ thành danh từ (-tion, -ment, -ure, -age, -ée, -ité…) và dùng chúng trong tiêu đề, ghi chú và biên bản."
+    },
+    {
+      "id": "o-formal-note",
+      "en": "Recognise and write the style of a short formal note: nouns, no tu, no familiar words.",
+      "vi": "Nhận ra và viết văn phong của một ghi chú trang trọng ngắn: danh từ, không « tu », không từ thân mật."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-compte-rendu",
+      "fr": "compte rendu",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "comptes rendus",
+      "ipa": "kɔ̃t ʁɑ̃.dy",
+      "en": "report, minutes (of a meeting)",
+      "vi": "biên bản, bản tường thuật",
+      "ex": {
+        "fr": "Linh rédige le compte rendu de la réunion.",
+        "en": "Linh is writing the minutes of the meeting.",
+        "vi": "Linh soạn biên bản cuộc họp."
+      },
+      "note": {
+        "en": "rédiger = to write (a formal text).",
+        "vi": "rédiger = soạn (một văn bản trang trọng)."
+      }
+    },
+    {
+      "id": "v-rediger",
+      "fr": "rédiger",
+      "pos": "verb",
+      "ipa": "ʁe.di.ʒe",
+      "en": "to write, to draft (a formal text)",
+      "vi": "soạn thảo",
+      "ex": {
+        "fr": "Pourriez-vous rédiger une note pour l’équipe ?",
+        "en": "Could you draft a note for the team?",
+        "vi": "Em có thể soạn một ghi chú cho cả nhóm không?"
+      },
+      "note": {
+        "en": "nous rédigeons: e after g before o.",
+        "vi": "nous rédigeons: thêm e sau g trước o."
+      }
+    },
+    {
+      "id": "v-administratif",
+      "fr": "administratif / administrative",
+      "pos": "adjective",
+      "ipa": "ad.mi.nis.tʁa.tif",
+      "en": "administrative",
+      "vi": "hành chính",
+      "ex": {
+        "fr": "Le français administratif utilise beaucoup de noms.",
+        "en": "Administrative French uses a lot of nouns.",
+        "vi": "Tiếng Pháp hành chính dùng rất nhiều danh từ."
+      },
+      "note": null
+    },
+    {
+      "id": "v-pot-de-depart",
+      "fr": "pot de départ",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "pots de départ",
+      "ipa": "po də de.paʁ",
+      "en": "leaving drinks (a small office party for a colleague who leaves)",
+      "vi": "tiệc chia tay (ở công sở)",
+      "ex": {
+        "fr": "Le pot de départ de Camille aura lieu mardi à 17 h.",
+        "en": "Camille’s leaving drinks will be on Tuesday at 5 p.m.",
+        "vi": "Tiệc chia tay Camille sẽ diễn ra thứ ba lúc 17 giờ."
+      },
+      "note": {
+        "en": "un pot = a drink, a small party (familiar).",
+        "vi": "un pot = một ly, một bữa tiệc nhỏ (thân mật)."
+      }
+    },
+    {
+      "id": "v-nominalisation",
+      "fr": "nominalisation",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "nominalisations",
+      "ipa": "nɔ.mi.na.li.za.sjɔ̃",
+      "en": "nominalisation (turning a verb or adjective into a noun)",
+      "vi": "danh từ hóa",
+      "ex": {
+        "fr": "« La fermeture » est la nominalisation de « fermer ».",
+        "en": "“La fermeture” is the nominalisation of “fermer”.",
+        "vi": "« La fermeture » là dạng danh từ hóa của « fermer »."
+      },
+      "note": null
+    },
+    {
+      "id": "v-reouverture",
+      "fr": "réouverture",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "réouvertures",
+      "ipa": "ʁe.u.vɛʁ.tyʁ",
+      "en": "reopening",
+      "vi": "sự mở cửa lại",
+      "ex": {
+        "fr": "Réouverture de la boulangerie le 23 août.",
+        "en": "The bakery reopens on 23 August.",
+        "vi": "Tiệm bánh mở cửa lại ngày 23 tháng tám."
+      },
+      "note": {
+        "en": "From rouvrir (week 42); the noun keeps ré-.",
+        "vi": "Từ rouvrir (tuần 42); danh từ giữ tiền tố ré-."
+      }
+    },
+    {
+      "id": "v-rond-de-cuir",
+      "fr": "rond-de-cuir",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "ronds-de-cuir",
+      "ipa": "ʁɔ̃ də kɥiʁ",
+      "en": "pen-pusher (a mocking word for an office clerk)",
+      "vi": "công chức bàn giấy (cách gọi chế giễu)",
+      "ex": {
+        "fr": "Courteline s’est moqué des ronds-de-cuir.",
+        "en": "Courteline made fun of pen-pushers.",
+        "vi": "Courteline đã chế giễu những công chức bàn giấy."
+      },
+      "note": {
+        "en": "Literally the round leather cushion on clerks’ chairs.",
+        "vi": "Nghĩa đen là tấm đệm da tròn trên ghế của nhân viên văn phòng."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w45d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-formal-note"
+      ],
+      "title": {
+        "en": "New words: the office",
+        "vi": "Từ mới: văn phòng"
+      },
+      "words": [
+        "v-compte-rendu",
+        "v-rediger",
+        "v-administratif",
+        "v-pot-de-depart",
+        "v-nominalisation",
+        "v-reouverture",
+        "v-rond-de-cuir"
+      ],
+      "steps": [
+        {
+          "id": "w45d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "work",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le compte rendu",
+                {
+                  "en": "minutes",
+                  "vi": "biên bản"
+                }
+              ],
+              [
+                "rédiger",
+                {
+                  "en": "to draft",
+                  "vi": "soạn thảo"
+                }
+              ],
+              [
+                "la réunion",
+                {
+                  "en": "meeting",
+                  "vi": "cuộc họp"
+                }
+              ],
+              [
+                "le pot de départ",
+                {
+                  "en": "leaving drinks",
+                  "vi": "tiệc chia tay"
+                }
+              ],
+              [
+                "la réouverture",
+                {
+                  "en": "reopening",
+                  "vi": "sự mở cửa lại"
+                }
+              ],
+              [
+                "le rond-de-cuir",
+                {
+                  "en": "pen-pusher",
+                  "vi": "công chức bàn giấy"
+                }
+              ],
+              [
+                "administratif",
+                {
+                  "en": "administrative",
+                  "vi": "hành chính"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w45d01-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "work",
+            "prompt": {
+              "en": "In a French office, « un pot de départ » is…",
+              "vi": "Ở công sở Pháp, « un pot de départ » là…"
+            },
+            "options": [
+              "a plant for the desk",
+              "a coffee machine",
+              "a small party for a colleague who leaves"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Drinks and snacks, often offered by the person who leaves.",
+              "vi": "Đồ uống và đồ ăn nhẹ, thường do người ra đi mời."
+            },
+            "optionsVi": [
+              "một chậu cây để bàn",
+              "một máy pha cà phê",
+              "một bữa tiệc nhỏ chia tay đồng nghiệp"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w45d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-nominal",
+        "o-formal-note"
+      ],
+      "title": {
+        "en": "Grammar: when verbs become nouns",
+        "vi": "Ngữ pháp: khi động từ thành danh từ"
+      },
+      "grammarTopic": {
+        "id": "g-nominalisation",
+        "level": "b2",
+        "title": {
+          "en": "Nominalisation: verb → noun (-tion, -ment, -ure, -age, -ée, zero ending), adjective → noun (-ité, -eur, -ise); the style of formal notes",
+          "vi": "Danh từ hóa: động từ → danh từ (-tion, -ment, -ure, -age, -ée, không đuôi), tính từ → danh từ (-ité, -eur, -ise); văn phong ghi chú trang trọng"
+        }
+      },
+      "steps": [
+        {
+          "id": "w45d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Formal French loves nouns",
+            "vi": "Tiếng Pháp trang trọng rất thích danh từ"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "A friend writes « La boulangerie ferme du 2 au 22 août et rouvre le 23. » A sign or an official note says « Fermeture du 2 au 22 août. Réouverture le 23 août. » Formal and written French often replaces a verb with a noun: it is shorter, more neutral, and it fits titles, notes and minutes.",
+                "vi": "Một người bạn viết « La boulangerie ferme du 2 au 22 août et rouvre le 23. » Biển báo hay ghi chú chính thức viết « Fermeture du 2 au 22 août. Réouverture le 23 août. » Tiếng Pháp trang trọng và văn viết thường thay động từ bằng danh từ: ngắn hơn, trung tính hơn, hợp với tiêu đề, ghi chú và biên bản."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Ending",
+                  "vi": "Đuôi"
+                },
+                {
+                  "en": "Examples",
+                  "vi": "Ví dụ"
+                },
+                {
+                  "en": "Gender",
+                  "vi": "Giống"
+                }
+              ],
+              "rows": [
+                [
+                  "-tion / -sion",
+                  "décider → la décision · réparer → la réparation · organiser → l’organisation",
+                  {
+                    "en": "feminine",
+                    "vi": "giống cái"
+                  }
+                ],
+                [
+                  "-ment",
+                  "changer → le changement · commencer → le commencement",
+                  {
+                    "en": "masculine",
+                    "vi": "giống đực"
+                  }
+                ],
+                [
+                  "-ure",
+                  "fermer → la fermeture · ouvrir → l’ouverture · signer → la signature",
+                  {
+                    "en": "feminine",
+                    "vi": "giống cái"
+                  }
+                ],
+                [
+                  "-age",
+                  "nettoyer → le nettoyage · laver → le lavage",
+                  {
+                    "en": "masculine",
+                    "vi": "giống đực"
+                  }
+                ],
+                [
+                  "-ée",
+                  "arriver → l’arrivée · entrer → l’entrée",
+                  {
+                    "en": "feminine",
+                    "vi": "giống cái"
+                  }
+                ],
+                [
+                  {
+                    "en": "no ending",
+                    "vi": "không đuôi"
+                  },
+                  "partir → le départ · visiter → la visite · finir → la fin",
+                  {
+                    "en": "learn each one",
+                    "vi": "học từng từ"
+                  }
+                ],
+                [
+                  {
+                    "en": "adjective → -ité / -eur / -ise",
+                    "vi": "tính từ → -ité / -eur / -ise"
+                  },
+                  "simple → la simplicité · long → la longueur · franc → la franchise (week 41)",
+                  {
+                    "en": "feminine",
+                    "vi": "giống cái"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "The verb’s object becomes de + noun: « on répare l’imprimante » → « la réparation de l’imprimante ». The subject also becomes de + noun, or a possessive: « Camille part le 31 » → « le départ de Camille / son départ, le 31 »; « Linh arrive » → « l’arrivée de Linh ».",
+                "vi": "Tân ngữ của động từ thành de + danh từ: « on répare l’imprimante » → « la réparation de l’imprimante ». Chủ ngữ cũng thành de + danh từ hoặc tính từ sở hữu: « Camille part le 31 » → « le départ de Camille / son départ, le 31 »; « Linh arrive » → « l’arrivée de Linh »."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Culture inside the grammar: French administrative style has a long history. Napoleon’s Code civil (1804) is famous for its clear, dry sentences — Stendhal wrote to Balzac that, while writing La Chartreuse de Parme, he read a few pages of it every morning « pour prendre le ton ». And in 1893, Georges Courteline laughed at office clerks in Messieurs les ronds-de-cuir.",
+                "vi": "Văn hóa trong ngữ pháp: văn phong hành chính Pháp có lịch sử lâu đời. Bộ luật Dân sự của Napoléon (1804) nổi tiếng vì những câu văn rõ ràng, khô khan — Stendhal viết cho Balzac rằng khi viết La Chartreuse de Parme, mỗi sáng ông đọc vài trang của nó « để lấy giọng văn ». Và năm 1893, Georges Courteline chế giễu nhân viên văn phòng trong Messieurs les ronds-de-cuir."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "le fermeture",
+                  "la fermeture",
+                  {
+                    "en": "-ure nouns are feminine.",
+                    "vi": "Danh từ đuôi -ure là giống cái."
+                  }
+                ],
+                [
+                  "la changement",
+                  "le changement",
+                  {
+                    "en": "-ment nouns are masculine.",
+                    "vi": "Danh từ đuôi -ment là giống đực."
+                  }
+                ],
+                [
+                  "l’arrivée à Camille",
+                  "l’arrivée de Camille",
+                  {
+                    "en": "The subject of the verb becomes de + noun.",
+                    "vi": "Chủ ngữ của động từ thành de + danh từ."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w45d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "nominalisation",
+            "prompt": {
+              "en": "The noun for the action of « décider » is…",
+              "vi": "Danh từ chỉ hành động của « décider » là…"
+            },
+            "options": [
+              "le décideur",
+              "décidément",
+              "la décision"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "décider → la décision (the action). le décideur = the decision-maker; décidément is an adverb.",
+              "vi": "décider → la décision (hành động). le décideur = người quyết định; décidément là trạng từ."
+            }
+          }
+        },
+        {
+          "id": "w45d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "nominalisation",
+            "prompt": {
+              "en": "« … annuelle du 2 au 22 août » (fermer)",
+              "vi": "« … annuelle du 2 au 22 août » (fermer)"
+            },
+            "options": [
+              "Fermement",
+              "Fermée",
+              "Fermeture"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "fermer → la fermeture (and fermement is an adverb: firmly).",
+              "vi": "fermer → la fermeture (còn fermement là trạng từ: một cách kiên quyết)."
+            }
+          }
+        },
+        {
+          "id": "w45d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "nominalisation",
+            "prompt": {
+              "en": "Turn into a note: « Camille part le 31 août. » → « ___ de Camille le 31 août. » (noun, with or without le)",
+              "vi": "Chuyển thành ghi chú: « Camille part le 31 août. » → « ___ de Camille le 31 août. » (danh từ, có hoặc không có le)"
+            },
+            "accepted": [
+              "Départ",
+              "Le départ"
+            ],
+            "explanation": {
+              "en": "partir → le départ.",
+              "vi": "partir → le départ."
+            },
+            "frame": "___ de Camille le 31 août."
+          }
+        },
+        {
+          "id": "w45d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "nominalisation",
+            "prompt": {
+              "en": "Which noun is masculine?",
+              "vi": "Danh từ nào là giống đực?"
+            },
+            "options": [
+              "le nettoyage",
+              "la réparation",
+              "l’arrivée"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "-age nouns are masculine: le nettoyage.",
+              "vi": "Danh từ đuôi -age là giống đực: le nettoyage."
+            }
+          }
+        },
+        {
+          "id": "w45d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "nominalisation",
+            "prompt": {
+              "en": "The noun of « simple » (with -ité): la ___",
+              "vi": "Danh từ của « simple » (với -ité): la ___"
+            },
+            "accepted": [
+              "simplicité"
+            ],
+            "explanation": {
+              "en": "simple → la simplicité.",
+              "vi": "simple → la simplicité."
+            },
+            "frame": "la ___"
+          }
+        },
+        {
+          "id": "w45d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "nominalisation",
+            "prompt": {
+              "en": "Match each verb with its noun.",
+              "vi": "Nối mỗi động từ với danh từ của nó."
+            },
+            "pairs": [
+              [
+                "arriver",
+                {
+                  "en": "l’arrivée",
+                  "vi": "l’arrivée"
+                }
+              ],
+              [
+                "changer",
+                {
+                  "en": "le changement",
+                  "vi": "le changement"
+                }
+              ],
+              [
+                "signer",
+                {
+                  "en": "la signature",
+                  "vi": "la signature"
+                }
+              ],
+              [
+                "visiter",
+                {
+                  "en": "la visite",
+                  "vi": "la visite"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "-ée, -ment, -ure, or no ending.",
+              "vi": "-ée, -ment, -ure, hoặc không đuôi."
+            }
+          }
+        },
+        {
+          "id": "w45d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "nominalisation",
+            "prompt": {
+              "en": "A formal note: which one is the most suitable?",
+              "vi": "Một ghi chú trang trọng: câu nào phù hợp nhất?"
+            },
+            "options": [
+              "On va réparer l’imprimante demain, c’est sûr !",
+              "L’imprimante, Thomas va la réparer, t’inquiète !",
+              "Réparation de l’imprimante : demain, 9 h."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Noun + colon + time: the style of an office note.",
+              "vi": "Danh từ + dấu hai chấm + thời gian: văn phong ghi chú công sở."
+            }
+          }
+        },
+        {
+          "id": "w45d01-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "nominalisation",
+            "prompt": {
+              "en": "Put in order: “Arrival of the new software on Monday.”",
+              "vi": "Sắp xếp: “Phần mềm mới về vào thứ hai.”"
+            },
+            "tokens": [
+              "lundi.",
+              "Arrivée",
+              "du nouveau logiciel"
+            ],
+            "answer": [
+              "Arrivée",
+              "du nouveau logiciel",
+              "lundi."
+            ],
+            "explanation": {
+              "en": "arriver → l’arrivée + de.",
+              "vi": "arriver → l’arrivée + de."
+            }
+          }
+        },
+        {
+          "id": "w45d01-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "nominalisation",
+            "prompt": {
+              "en": "The noun of « long » (with -eur): la ___",
+              "vi": "Danh từ của « long » (với -eur): la ___"
+            },
+            "accepted": [
+              "longueur"
+            ],
+            "explanation": {
+              "en": "long → la longueur.",
+              "vi": "long → la longueur."
+            },
+            "frame": "la ___"
+          }
+        },
+        {
+          "id": "w45d01-g-e10",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "nominalisation",
+            "prompt": {
+              "en": "« Linh organise la réunion » → « … de la réunion par Linh »",
+              "vi": "« Linh organise la réunion » → « … de la réunion par Linh »"
+            },
+            "options": [
+              "L’organisation",
+              "L’organisateur",
+              "L’organisme"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "organiser → l’organisation (the action). l’organisateur = the person; l’organisme = a body, an organisation.",
+              "vi": "organiser → l’organisation (hành động). l’organisateur = người tổ chức; l’organisme = cơ quan, tổ chức."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w45d01-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-nominal"
+      ],
+      "title": {
+        "en": "Pronunciation: the endings -tion, -sion, -ure",
+        "vi": "Phát âm: các đuôi -tion, -sion, -ure"
+      },
+      "steps": [
+        {
+          "id": "w45d01-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Three common endings",
+            "vi": "Ba đuôi thường gặp"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Ending",
+                  "vi": "Đuôi"
+                },
+                {
+                  "en": "Sound",
+                  "vi": "Âm"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  "-tion",
+                  {
+                    "en": "[sjɔ̃] — but -stion = [stjɔ̃]: la question [kɛs.tjɔ̃]",
+                    "vi": "[sjɔ̃] — nhưng -stion = [stjɔ̃]: la question [kɛs.tjɔ̃]"
+                  },
+                  "la réparation [ʁe.pa.ʁa.sjɔ̃]"
+                ],
+                [
+                  "-sion",
+                  {
+                    "en": "[zjɔ̃] after a vowel, [sjɔ̃] after a consonant; -ssion = [sjɔ̃]: la mission",
+                    "vi": "[zjɔ̃] sau nguyên âm, [sjɔ̃] sau phụ âm; -ssion = [sjɔ̃]: la mission"
+                  },
+                  "la décision [de.si.zjɔ̃] · la version [vɛʁ.sjɔ̃]"
+                ],
+                [
+                  "-ure",
+                  "[yʁ]",
+                  "la fermeture [fɛʁ.mə.tyʁ]"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w45d01-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "sounds",
+            "prompt": {
+              "en": "How is -sion pronounced in « décision »?",
+              "vi": "-sion trong « décision » đọc thế nào?"
+            },
+            "options": [
+              "[zjɔ̃]",
+              "[sjɔ̃]"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "s between two vowels → [z]: [de.si.zjɔ̃].",
+              "vi": "s giữa hai nguyên âm → [z]: [de.si.zjɔ̃]."
+            },
+            "audio": "la décision"
+          }
+        },
+        {
+          "id": "w45d01-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "sounds",
+            "prompt": {
+              "en": "How many syllables in « réouverture »?",
+              "vi": "« réouverture » có bao nhiêu âm tiết?"
+            },
+            "options": [
+              "three",
+              "four",
+              "five"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[ʁe.u.vɛʁ.tyʁ]: four.",
+              "vi": "[ʁe.u.vɛʁ.tyʁ]: bốn."
+            },
+            "audio": "réouverture",
+            "optionsVi": [
+              "ba",
+              "bốn",
+              "năm"
+            ]
+          }
+        },
+        {
+          "id": "w45d01-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Réouverture de la boulangerie le 23 août."
+            ],
+            "explanation": {
+              "en": "réouverture [ʁe.u.vɛʁ.tyʁ].",
+              "vi": "réouverture [ʁe.u.vɛʁ.tyʁ]."
+            },
+            "audio": "Réouverture de la boulangerie le 23 août.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w45d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-nominal",
+        "o-formal-note"
+      ],
+      "title": {
+        "en": "Listening: Monday at the office",
+        "vi": "Nghe: thứ hai ở văn phòng"
+      },
+      "steps": [
+        {
+          "id": "w45d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "« Pourriez-vous rédiger le compte rendu ? »",
+            "vi": "« Em có thể soạn biên bản được không? »"
+          },
+          "context": {
+            "en": "Monday 30 August, 9 h 30, at Mme Petit’s office, after the weekly meeting. Mme Petit uses vous with Linh; Linh and Camille use tu. Camille Roche leaves the office tomorrow.",
+            "vi": "Thứ hai, ngày 30 tháng tám, 9 giờ 30, ở văn phòng của bà Petit, sau cuộc họp tuần. Bà Petit xưng vous với Linh; Linh và Camille xưng tu. Ngày mai Camille Roche rời văn phòng."
+          },
+          "lines": [
+            {
+              "sp": "Mme Petit",
+              "fr": "Linh, pourriez-vous rédiger le compte rendu de la réunion ? Quatre points : le départ de Camille, l’arrivée du nouveau logiciel de comptabilité, la réparation de l’imprimante et la date de notre prochaine réunion.",
+              "en": "Linh, could you write the minutes of the meeting? Four points: Camille’s departure, the arrival of the new accounting software, the repair of the printer and the date of our next meeting.",
+              "vi": "Linh, em có thể soạn biên bản cuộc họp được không? Bốn điểm: việc Camille nghỉ, việc có phần mềm kế toán mới, việc sửa máy in và ngày họp lần tới."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Bien sûr, madame. J’écris des phrases complètes ?",
+              "en": "Of course, madame. Shall I write full sentences?",
+              "vi": "Dạ được ạ. Em viết câu hoàn chỉnh ạ?"
+            },
+            {
+              "sp": "Mme Petit",
+              "fr": "Non, des titres courts, avec des noms : « Départ de Camille Roche : mardi 31 août. » C’est plus rapide à lire. Et pas de « on », pas de mots familiers.",
+              "en": "No, short headings with nouns: “Departure of Camille Roche: Tuesday 31 August.” It’s quicker to read. And no “on”, no familiar words.",
+              "vi": "Không, tiêu đề ngắn, dùng danh từ: « Camille Roche nghỉ việc: thứ ba 31 tháng tám. » Đọc nhanh hơn. Và không dùng « on », không dùng từ thân mật."
+            },
+            {
+              "sp": "Camille",
+              "fr": "Et n’oublie pas le point le plus important : le pot de départ, demain à 17 h ! J’apporte une tarte aux pralines, de Lyon.",
+              "en": "And don’t forget the most important point: the leaving drinks, tomorrow at 5 p.m.! I’m bringing a praline tart, from Lyon.",
+              "vi": "Và đừng quên điểm quan trọng nhất: tiệc chia tay, chiều mai lúc 17 giờ! Mình mang bánh tarte aux pralines, đặc sản Lyon."
+            },
+            {
+              "sp": "Mme Petit",
+              "fr": "Dans un compte rendu, on écrira plutôt : « Pot de départ : mardi, 17 h, salle de réunion. » Mais la tarte, je ne l’oublierai pas.",
+              "en": "In minutes we would rather write: “Leaving drinks: Tuesday, 5 p.m., meeting room.” But the tart, I won’t forget.",
+              "vi": "Trong biên bản, ta sẽ viết: « Tiệc chia tay: thứ ba, 17 giờ, phòng họp. » Nhưng cái bánh thì chị không quên đâu."
+            },
+            {
+              "sp": "Thomas",
+              "fr": "Pour l’imprimante, notez : « Réparation effectuée ce matin par Thomas. » Comme d’habitude !",
+              "en": "For the printer, write: “Repair carried out this morning by Thomas.” As usual!",
+              "vi": "Về máy in, ghi giúp: « Đã sửa xong sáng nay, người sửa: Thomas. » Như mọi khi!"
+            },
+            {
+              "sp": "Linh",
+              "fr": "C’est drôle : en français administratif, les verbes disparaissent.",
+              "en": "It’s funny: in administrative French, the verbs disappear.",
+              "vi": "Buồn cười thật: trong tiếng Pháp hành chính, động từ biến mất."
+            },
+            {
+              "sp": "Mme Petit",
+              "fr": "Pas tous ! Mais c’est vrai, on aime les noms. Stendhal a écrit à Balzac : « Pour prendre le ton, je lisais chaque matin deux ou trois pages du Code civil. »",
+              "en": "Not all of them! But it’s true, we love nouns. Stendhal wrote to Balzac: “To find the right tone, I read two or three pages of the Code civil every morning.”",
+              "vi": "Không phải tất cả! Nhưng đúng là người ta thích danh từ. Stendhal đã viết cho Balzac: « Để tìm đúng giọng văn, mỗi sáng tôi đọc hai ba trang Bộ luật Dân sự. »"
+            }
+          ],
+          "glossary": [
+            [
+              "le logiciel de comptabilité",
+              {
+                "en": "accounting software",
+                "vi": "phần mềm kế toán"
+              }
+            ],
+            [
+              "la tarte aux pralines",
+              {
+                "en": "a Lyon speciality: a tart with pink sugared almonds",
+                "vi": "đặc sản Lyon: bánh tart hạnh nhân bọc đường hồng"
+              }
+            ],
+            [
+              "effectué(e)",
+              {
+                "en": "carried out (formal)",
+                "vi": "đã được thực hiện (trang trọng)"
+              }
+            ],
+            [
+              "disparaître",
+              {
+                "en": "to disappear",
+                "vi": "biến mất"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w45d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "work",
+            "prompt": {
+              "en": "How does Mme Petit want the minutes written?",
+              "vi": "Chị Petit muốn biên bản được viết thế nào?"
+            },
+            "options": [
+              "In full sentences with on",
+              "Short headings with nouns, no familiar words",
+              "In English"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "des titres courts, avec des noms… pas de mots familiers.",
+              "vi": "tiêu đề ngắn, dùng danh từ… không dùng từ thân mật."
+            },
+            "optionsVi": [
+              "Câu hoàn chỉnh dùng on",
+              "Tiêu đề ngắn dùng danh từ, không từ thân mật",
+              "Bằng tiếng Anh"
+            ]
+          }
+        },
+        {
+          "id": "w45d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "work",
+            "prompt": {
+              "en": "When is Camille’s leaving party?",
+              "vi": "Tiệc chia tay của Camille diễn ra khi nào?"
+            },
+            "options": [
+              "Tuesday 31 August, 17 h, meeting room",
+              "Friday 3 September, 18 h",
+              "Today at noon"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Pot de départ : mardi, 17 h, salle de réunion.",
+              "vi": "Tiệc chia tay: thứ ba, 17 giờ, phòng họp."
+            },
+            "optionsVi": [
+              "Thứ ba 31 tháng tám, 17 giờ, phòng họp",
+              "Thứ sáu 3 tháng chín, 18 giờ",
+              "Trưa nay"
+            ]
+          }
+        },
+        {
+          "id": "w45d01-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "What is Camille bringing, and where is it from?",
+              "vi": "Camille mang gì, và nó đến từ đâu?"
+            },
+            "options": [
+              "A tarte Tatin, from Lamotte-Beuvron",
+              "A tarte aux pralines, a Lyon speciality",
+              "Oysters from Cancale"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "une tarte aux pralines, de Lyon — with pink sugared almonds.",
+              "vi": "bánh tarte aux pralines, đặc sản Lyon — với hạnh nhân bọc đường hồng."
+            },
+            "optionsVi": [
+              "Bánh tarte Tatin, từ Lamotte-Beuvron",
+              "Bánh tarte aux pralines, đặc sản Lyon",
+              "Hàu Cancale"
+            ]
+          }
+        },
+        {
+          "id": "w45d01-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "nominalisation",
+            "prompt": {
+              "en": "Thomas: « Réparation effectuée ce matin. » This is…",
+              "vi": "Thomas: « Réparation effectuée ce matin. » Đây là…"
+            },
+            "options": [
+              "a formal note with a noun",
+              "a question",
+              "a familiar message"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "réparer → la réparation; effectuée = carried out (formal).",
+              "vi": "réparer → la réparation; effectuée = đã được thực hiện (trang trọng)."
+            },
+            "optionsVi": [
+              "một ghi chú trang trọng dùng danh từ",
+              "một câu hỏi",
+              "một tin nhắn thân mật"
+            ]
+          }
+        },
+        {
+          "id": "w45d01-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "Why did Stendhal read the Code civil, according to Mme Petit?",
+              "vi": "Theo bà Petit, vì sao Stendhal đọc Bộ luật Dân sự?"
+            },
+            "options": [
+              "To become a lawyer",
+              "To find a clear, natural tone",
+              "Because it was his job"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "« pour prendre le ton » — he wrote it to Balzac (1840).",
+              "vi": "« pour prendre le ton » — ông viết điều này cho Balzac (1840)."
+            },
+            "optionsVi": [
+              "Để thành luật sư",
+              "Để tìm giọng văn rõ ràng, tự nhiên",
+              "Vì đó là công việc của ông"
+            ]
+          }
+        },
+        {
+          "id": "w45d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Départ de Camille Roche : mardi 31 août."
+            ],
+            "explanation": {
+              "en": "A note: noun + colon + date.",
+              "vi": "Một ghi chú: danh từ + dấu hai chấm + ngày."
+            },
+            "audio": "Départ de Camille Roche : mardi 31 août.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w45d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-nominal",
+        "o-formal-note"
+      ],
+      "title": {
+        "en": "Writing and speaking: Linh’s minutes",
+        "vi": "Viết và nói: biên bản của Linh"
+      },
+      "steps": [
+        {
+          "id": "w45d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write Linh’s minutes: four short points with nouns (no tu, no on), one per line: Camille’s departure, the new software, the printer, the next meeting (Monday 6 September, 10 h).",
+            "vi": "Viết biên bản của Linh: bốn điểm ngắn dùng danh từ (không tu, không on), mỗi điểm một dòng: việc Camille nghỉ, phần mềm mới, máy in, cuộc họp tới (thứ hai 6 tháng chín, 10 giờ)."
+          },
+          "model": "Compte rendu de la réunion du 30 août\n1. Départ de Camille Roche : mardi 31 août. Pot de départ à 17 h, salle de réunion.\n2. Arrivée du nouveau logiciel de comptabilité : lundi 6 septembre.\n3. Réparation de l’imprimante : effectuée ce matin par Thomas.\n4. Prochaine réunion : lundi 6 septembre, 10 h.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(départ|arrivée|réparation|réunion|fermeture|ouverture|installation)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "Nouns instead of verbs.",
+                "vi": "Danh từ thay cho động từ."
+              },
+              "miss": {
+                "en": "Use nouns: départ, arrivée, réparation…",
+                "vi": "Dùng danh từ: départ, arrivée, réparation…"
+              }
+            },
+            {
+              "re": "^(?![\\s\\S]*(?<![a-zà-ÿœ])(tu|t[’']|on|sympa|boulot)(?![a-zà-ÿœ]))",
+              "label": {
+                "en": "No familiar words.",
+                "vi": "Không có từ thân mật."
+              },
+              "miss": {
+                "en": "Remove tu, on and familiar words.",
+                "vi": "Bỏ tu, on và từ thân mật."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "One point per line.",
+              "vi": "Mỗi dòng một điểm."
+            },
+            {
+              "en": "Check the gender of each noun.",
+              "vi": "Kiểm tra giống của từng danh từ."
+            }
+          ]
+        },
+        {
+          "id": "w45d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Your boss asks you, with vous, to do something formal. Answer politely and ask one practical question.",
+            "vi": "Sếp nhờ bạn, xưng vous, làm một việc trang trọng. Trả lời lịch sự và hỏi một câu thực tế."
+          },
+          "question": "Pourriez-vous rédiger le compte rendu avant midi ?",
+          "reference": "Bien sûr, madame. Je l’envoie à toute l’équipe, ou seulement à vous ?"
+        }
+      ]
+    },
+    {
+      "id": "w45d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 4,
+        "60": 6
+      },
+      "outcomes": [
+        "o-nominal"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w45d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "nominalisation",
+            "prompt": {
+              "en": "The noun for the action of « entrer » is…",
+              "vi": "Danh từ chỉ hành động của « entrer » là…"
+            },
+            "options": [
+              "l’entretien",
+              "l’entrée",
+              "l’entente"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "-ée: l’entrée (like l’arrivée). l’entretien = an interview, a conversation; l’entente = agreement (from entendre).",
+              "vi": "-ée: l’entrée (như l’arrivée). l’entretien = cuộc phỏng vấn, cuộc trò chuyện; l’entente = sự hòa hợp (từ entendre)."
+            }
+          }
+        },
+        {
+          "id": "w45d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "nominalisation",
+            "prompt": {
+              "en": "Which article? « … changement d’horaire »",
+              "vi": "Mạo từ nào? « … changement d’horaire »"
+            },
+            "options": [
+              "La",
+              "Le",
+              "L’"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "-ment → masculine: le changement.",
+              "vi": "-ment → giống đực: le changement."
+            }
+          }
+        },
+        {
+          "id": "w45d01-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "In which year was Napoleon’s Code civil published?",
+              "vi": "Bộ luật Dân sự của Napoléon được ban hành năm nào?"
+            },
+            "options": [
+              "1789",
+              "1804",
+              "1893"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "1804 — the same year Napoleon became emperor.",
+              "vi": "Năm 1804 — cùng năm Napoléon lên ngôi hoàng đế."
+            }
+          }
+        },
+        {
+          "id": "w45d01-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "Review (week 44): « C’est Thomas … répare toujours l’imprimante. »",
+              "vi": "Ôn (tuần 44): « C’est Thomas … répare toujours l’imprimante. »"
+            },
+            "options": [
+              "que",
+              "qui",
+              "dont"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "C’est… qui highlights the subject.",
+              "vi": "C’est… qui nhấn mạnh chủ ngữ."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -6,7 +6,7 @@ Legend: **[ ]** not started · **[~]** partly done · **[x]** done · *(owner)* 
 
 ## 1. Next up
 
-- [ ] **Week 45 onwards** — B2 continues (section 2): 45 formal French, 46 critical reading, 47 persuasion, B2 milestone 48. Apply the French-culture-first rule (CLAUDE.md). In-story: Week 45 = Monday 30 August – Saturday 4 September 2027; Bastien's gratin talk Tuesday 31 August 16 h; second café philo Friday 3 September 18 h.
+- [ ] **Week 46 onwards** — B2 continues (section 2): 46 critical reading, 47 persuasion, B2 milestone 48, then DELF preparation 49–52 (verify DELF facts on france-education-international.fr). Apply the French-culture-first rule (CLAUDE.md). In-story: Week 46 = Monday 6 – Saturday 11 September 2027; classes resume Monday 6 September; hôtel de ville visit Saturday 18 September 10 h. Week 45 (formal French) done 2026-12-02.
 
 ## 2. Content batches (Weeks 5–52)
 

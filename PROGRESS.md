@@ -5,12 +5,28 @@
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
 - **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (663 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (6164 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–44 authored and AI-reviewed (A1, A2 and B1 complete; B2 begun) — 264 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
-- **Tests (last run 2026-12-02, after Week 44):** see the Week 44 entry below.
+- **Content:** Weeks 1–45 authored and AI-reviewed (A1, A2 and B1 complete; B2 begun) — 270 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
+- **Tests (last run 2026-12-02, after Week 45):** see the Week 45 entry below.
 - **Continuing in a new session:** the automatic session chain hit its depth limit; the owner can start a new session with the message in `docs/CONTINUE.md`.
-- **Next:** Week 45 — formal French (register, administrative and academic writing, formal letters and speech). Culture-first (owner reminder 2026-12-02: history, fashion, cuisine, architecture, sights in every session). In-story: Week 45 is Monday 30 August – Saturday 4 September 2027: **Tuesday 31 August, 16 h: Bastien's gratin dauphinois talk** (no cheese; Marcel Roux has prepared questions; Mme Dubois will come; keep the Champollion joke for the end); Camille Roche's last day at Mme Petit's office is Tuesday 31 August; the rentrée — Mme Dubois's class resumes in September (salle 12), certificates of the end-of-year exam arrive by post in September; **Friday 3 September, 18 h: the second café philo at Karim's café, Yuki's topic « Peut-on être heureux sans les autres ? »**; the grandmothers' Sunday calls (29 August, 5 September); the class plans a visit for the Journées européennes du patrimoine (third weekend of September, 18–19 September 2027); the neighbourhood council votes in September; Sofia back from Madrid at some point in September (not yet fixed).
+- **Next:** Week 46 — critical reading and synthesis (comparing sources, summarising, distinguishing fact and opinion). Culture-first (history, fashion, cuisine, architecture, sights in every session). In-story: Week 46 is Monday 6 – Saturday 11 September 2027: **Monday 6 September: the class resumes (evening classes, salle 12, Mondays and Wednesdays)**; Linh has her attestation; **the visit of the hôtel de ville is confirmed for Saturday 18 September, 10 h** (nine people, small bags only, meet at 9 h 50 place des Terreaux) — the Journées européennes du patrimoine; Camille Roche has left Mme Petit's office (31 August); the next café philo topic will be chosen by the group; the grandmothers' Sunday calls (5, 12 September); the rentrée littéraire is under way (Goncourt in the autumn); the neighbourhood council votes in September; Sofia back from Madrid at some point in September (not yet fixed).
 
 ## History (newest first)
+
+## 2026-12-02 — Week 45 complete (Formal French)
+
+Done
+- Six sessions, Monday 30 August – Saturday 4 September 2027:
+  - **Day 1:** nominalisation for notes and minutes; Linh writes the minutes of Mme Petit's meeting; Camille's pot de départ; the Code civil (1804) and Stendhal, Courteline's ronds-de-cuir (1893).
+  - **Day 2:** the three registers (familier / courant / soutenu); Bastien's gratin dauphinois talk; UNESCO's « repas gastronomique des Français » (2010), Brillat-Savarin (1825).
+  - **Day 3:** administrative formulas; the school's letter (attestation, classes resume 6 September), the mairie's notice for the Journées du patrimoine, Villers-Cotterêts (1539) and the Cité internationale de la langue française (2023).
+  - **Day 4:** the formal letter; Linh writes to the mairie for a visit of the hôtel de ville; Madame de Sévigné.
+  - **Day 5:** formal speech in a debate; the second café philo « Peut-on être heureux sans les autres ? » (Rousseau, Montaigne and La Boétie, Sartre's Huis clos 1944).
+  - **Day 6:** weekly review; the mairie's reply; la rentrée littéraire and the Goncourt; Lyon's hôtel de ville, the Bartholdi fountain, Lyon on UNESCO's list (1998); 10-item self-check.
+  - Totals: 31 new words, 133 exercises. New topic label: nominalisation.
+- AI review pass by an independent second reader; corrections in `docs/REVIEW_LOG.md` (a false liaison rule, a misused « en vue de », a letter date contradiction, an outdated landmark fact, two-answer nominalisation items, invented distractors, duplicate vocabulary). Each day is stamped `published-ai-reviewed`.
+- `docs/CHARACTERS.md` updated (12 rows).
+
+Tests actually run: `npm run build` (0 errors; QA 270 days, 0 errors, 1 explained warning), `npm test` (22 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 270 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-12-02 — Week 44 complete (Complex sentences; four-week checkpoint 41–44)
 

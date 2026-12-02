@@ -139,6 +139,7 @@ module.exports = {
     nuance: L('Nuancing an opinion', 'Nói có sắc thái'),
     debate: L('Debating', 'Tranh luận'),
     certainty: L('Certainty and doubt', 'Chắc chắn và nghi ngờ'),
+    nominalisation: L('Nominalisation (verb → noun)', 'Danh từ hóa (động từ → danh từ)'),
   },
   pos: {
     determiner: L('determiner', 'từ hạn định'), verb: L('verb', 'động từ'), pronoun: L('pronoun', 'đại từ'),
