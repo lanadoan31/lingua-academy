@@ -111,6 +111,8 @@ module.exports = {
     conversation: L('Managing a conversation', 'Điều khiển cuộc trò chuyện'),
     conditionnel: L('The conditional (conditionnel)', 'Thức điều kiện (conditionnel)'),
     'si-clauses': L('Si clauses (conditions)', 'Câu điều kiện với si'),
+    hypothesis: L('Hypotheses', 'Giả định'),
+    regrets: L('Regrets and reproaches', 'Hối tiếc và trách móc'),
     exams: L('Exams and revision', 'Thi cử và ôn tập'),
     'reported-speech': L('Reported speech', 'Câu gián tiếp'),
     subjonctif: L('The subjunctive (subjonctif)', 'Thức subjonctif'),

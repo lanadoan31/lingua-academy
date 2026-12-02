@@ -1,0 +1,1189 @@
+{
+  "id": "fr-b2-w43-d04",
+  "language": "fr",
+  "level": "b2",
+  "week": 43,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-02",
+    "aiReview": {
+      "date": "2026-12-02",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Regrets and reproaches (j'aurais dû / pu / aimé, j'aurais mieux fait de, il aurait fallu; tu aurais pu). Story: Camille Roche's « esprit de l'escalier » at lunch with Linh. Culture: Diderot's Paradoxe sur le comédien, Dior's New Look (February 1947), YSL's smoking for women (1966), Chanel's « La mode se démode… » (attributed), Piaf. Review: a reproach item used an untaught backshift (« dire que tu venais ») → me prévenir avant de venir; Diderot's scene described accurately (no dinner; the bottom of the stairs); the model was under 150 words — lengthened; taille removed as new vocabulary (taught in week 10, glossed instead); créer, tenue, dépenser (untaught) replaced; plan-table cells made bilingual; esprit de l'escalier given a plural."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "« J’aurais dû… » — regrets, reproaches and fashion",
+    "vi": "« J’aurais dû… » — hối tiếc, trách móc và thời trang"
+  },
+  "prerequisites": [
+    "fr-b2-w43-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-regrets",
+      "en": "Express regrets and reproaches with the conditionnel passé: j’aurais dû, j’aurais pu, j’aurais aimé, j’aurais mieux fait de, il aurait fallu; tu aurais pu…",
+      "vi": "Diễn đạt hối tiếc và trách móc bằng conditionnel quá khứ: j’aurais dû, j’aurais pu, j’aurais aimé, j’aurais mieux fait de, il aurait fallu; tu aurais pu…"
+    },
+    {
+      "id": "o-regret-text",
+      "en": "Write a three-paragraph text about a choice you regret, or do not regret.",
+      "vi": "Viết một bài ba đoạn về một lựa chọn bạn hối tiếc, hoặc không hối tiếc."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-reproche",
+      "fr": "reproche",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "reproches",
+      "ipa": "ʁə.pʁɔʃ",
+      "en": "reproach, criticism",
+      "vi": "lời trách móc",
+      "ex": {
+        "fr": "« Tu aurais pu me prévenir ! » — c’est un reproche.",
+        "en": "“You could have warned me!” — that is a reproach.",
+        "vi": "« Lẽ ra cậu phải báo mình chứ! » — đó là một lời trách."
+      },
+      "note": {
+        "en": "The verb: reprocher quelque chose à quelqu’un.",
+        "vi": "Động từ: reprocher quelque chose à quelqu’un."
+      }
+    },
+    {
+      "id": "v-mieux-faire-de",
+      "fr": "j’aurais mieux fait de",
+      "pos": "expression",
+      "ipa": "ʒɔ.ʁɛ mjø fɛ də",
+      "en": "I would have done better to, I should have",
+      "vi": "lẽ ra mình nên… thì hơn",
+      "ex": {
+        "fr": "J’aurais mieux fait de rester à la maison !",
+        "en": "I would have done better to stay at home!",
+        "vi": "Lẽ ra mình ở nhà thì hơn!"
+      },
+      "note": {
+        "en": "Followed by de + infinitive.",
+        "vi": "Theo sau là de + nguyên mẫu."
+      }
+    },
+    {
+      "id": "v-esprit-escalier",
+      "fr": "esprit de l’escalier",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "esprits de l’escalier",
+      "ipa": "ɛs.pʁi də lɛs.ka.lje",
+      "en": "the perfect reply you think of too late",
+      "vi": "câu đáp hay nghĩ ra khi đã muộn",
+      "ex": {
+        "fr": "J’ai l’esprit de l’escalier : je trouve la bonne réponse le soir, dans mon lit.",
+        "en": "I always think of the right answer too late: in the evening, in bed.",
+        "vi": "Mình toàn nghĩ ra câu đáp hay khi đã muộn: buổi tối, trên giường."
+      },
+      "note": {
+        "en": "l’esprit = wit, mind. From Diderot: the reply comes to you on the stairs, once you have left.",
+        "vi": "l’esprit = sự dí dỏm, trí óc. Từ Diderot: câu đáp đến khi bạn đã ra cầu thang, lúc đã ra về."
+      }
+    },
+    {
+      "id": "v-elegant",
+      "fr": "élégant / élégante",
+      "pos": "adjective",
+      "ipa": "e.le.ɡɑ̃",
+      "en": "elegant, stylish",
+      "vi": "thanh lịch",
+      "ex": {
+        "fr": "Une robe simple peut être très élégante.",
+        "en": "A simple dress can be very elegant.",
+        "vi": "Một chiếc váy đơn giản có thể rất thanh lịch."
+      },
+      "note": {
+        "en": "The noun: l’élégance (f).",
+        "vi": "Danh từ: l’élégance (giống cái)."
+      }
+    },
+    {
+      "id": "v-smoking",
+      "fr": "smoking",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "smokings",
+      "ipa": "smɔ.kiŋ",
+      "en": "dinner jacket, tuxedo",
+      "vi": "bộ vest dạ tiệc",
+      "ex": {
+        "fr": "En 1966, Yves Saint Laurent invente un smoking pour les femmes.",
+        "en": "In 1966, Yves Saint Laurent creates a tuxedo for women.",
+        "vi": "Năm 1966, Yves Saint Laurent tạo ra bộ vest dạ tiệc cho phụ nữ."
+      },
+      "note": {
+        "en": "A false friend: in French, le smoking is a garment, not the habit.",
+        "vi": "Từ dễ nhầm: trong tiếng Pháp, le smoking là trang phục, không phải việc hút thuốc."
+      }
+    },
+    {
+      "id": "v-se-demoder",
+      "fr": "se démoder",
+      "pos": "verb",
+      "ipa": "sə de.mɔ.de",
+      "en": "to go out of fashion",
+      "vi": "lỗi mốt",
+      "ex": {
+        "fr": "La mode se démode, le style jamais.",
+        "en": "Fashion goes out of fashion; style never does.",
+        "vi": "Mốt thì lỗi thời, phong cách thì không bao giờ."
+      },
+      "note": {
+        "en": "This sentence is often credited to Coco Chanel (week 35).",
+        "vi": "Câu này thường được gán cho Coco Chanel (tuần 35)."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w43d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-regrets"
+      ],
+      "title": {
+        "en": "New words: regrets and style",
+        "vi": "Từ mới: hối tiếc và phong cách"
+      },
+      "words": [
+        "v-reproche",
+        "v-mieux-faire-de",
+        "v-esprit-escalier",
+        "v-elegant",
+        "v-smoking",
+        "v-se-demoder"
+      ],
+      "steps": [
+        {
+          "id": "w43d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le reproche",
+                {
+                  "en": "reproach",
+                  "vi": "lời trách"
+                }
+              ],
+              [
+                "l’esprit de l’escalier",
+                {
+                  "en": "a reply found too late",
+                  "vi": "câu đáp nghĩ ra quá muộn"
+                }
+              ],
+              [
+                "élégant",
+                {
+                  "en": "elegant",
+                  "vi": "thanh lịch"
+                }
+              ],
+              [
+                "le smoking",
+                {
+                  "en": "tuxedo",
+                  "vi": "bộ vest dạ tiệc"
+                }
+              ],
+              [
+                "se démoder",
+                {
+                  "en": "to go out of fashion",
+                  "vi": "lỗi mốt"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w43d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Il porte un smoking » means…",
+              "vi": "« Il porte un smoking » nghĩa là…"
+            },
+            "options": [
+              "he is smoking",
+              "he is wearing a dinner jacket",
+              "he is carrying a cigarette"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A false friend: le smoking = a tuxedo.",
+              "vi": "Từ dễ nhầm: le smoking = bộ vest dạ tiệc."
+            },
+            "optionsVi": [
+              "anh ấy đang hút thuốc",
+              "anh ấy mặc bộ vest dạ tiệc",
+              "anh ấy cầm một điếu thuốc"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w43d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 13,
+        "60": 17
+      },
+      "outcomes": [
+        "o-regrets"
+      ],
+      "title": {
+        "en": "Grammar: should have, could have",
+        "vi": "Ngữ pháp: lẽ ra nên, lẽ ra có thể"
+      },
+      "grammarTopic": {
+        "id": "g-regrets-reproches",
+        "level": "b2",
+        "title": {
+          "en": "Regrets and reproaches: j’aurais dû / pu / aimé + infinitive, j’aurais mieux fait de, il aurait fallu; tu aurais pu…",
+          "vi": "Hối tiếc và trách móc: j’aurais dû / pu / aimé + nguyên mẫu, j’aurais mieux fait de, il aurait fallu; tu aurais pu…"
+        }
+      },
+      "steps": [
+        {
+          "id": "w43d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Five ways to look back",
+            "vi": "Năm cách nhìn lại"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Phrase",
+                  "vi": "Cách nói"
+                },
+                {
+                  "en": "Meaning",
+                  "vi": "Nghĩa"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  "j’aurais dû + infinitive",
+                  {
+                    "en": "I should have (and I didn’t)",
+                    "vi": "lẽ ra mình phải (mà đã không)"
+                  },
+                  "J’aurais dû lui répondre."
+                ],
+                [
+                  "j’aurais pu + infinitive",
+                  {
+                    "en": "I could have (it was possible)",
+                    "vi": "lẽ ra mình đã có thể"
+                  },
+                  "J’aurais pu rester une semaine de plus."
+                ],
+                [
+                  "j’aurais aimé / voulu + infinitive",
+                  {
+                    "en": "I would have liked to",
+                    "vi": "mình đã muốn"
+                  },
+                  "J’aurais aimé voir le Mont."
+                ],
+                [
+                  "j’aurais mieux fait de + infinitive",
+                  {
+                    "en": "I would have done better to",
+                    "vi": "lẽ ra mình nên… thì hơn"
+                  },
+                  "J’aurais mieux fait de me taire."
+                ],
+                [
+                  {
+                    "en": "il aurait fallu + infinitive / que + subjunctive",
+                    "vi": "il aurait fallu + nguyên mẫu / que + subjonctif"
+                  },
+                  {
+                    "en": "it would have been necessary",
+                    "vi": "lẽ ra cần phải"
+                  },
+                  "Il aurait fallu partir plus tôt."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Turn it towards someone else and it becomes a reproach: « Tu aurais pu me prévenir ! » (You could have warned me!) — « Vous auriez dû appeler. » Careful: the infinitive after dû / pu is present: « j’aurais dû venir », not « j’aurais dû venu ».",
+                "vi": "Hướng về người khác thì nó thành lời trách: « Tu aurais pu me prévenir ! » (Lẽ ra cậu phải báo mình chứ!) — « Vous auriez dû appeler. » Cẩn thận: động từ sau dû / pu ở nguyên mẫu: « j’aurais dû venir », không phải « j’aurais dû venu »."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Culture inside the grammar: the French have a name for the perfect reply that comes too late — l’esprit de l’escalier. Denis Diderot described it in his Paradoxe sur le comédien: in a conversation in society, someone floors you with a remark, you have no answer, and the answer comes to you… at the bottom of the stairs, as you leave. Then all you can say is: « J’aurais dû lui répondre… ».",
+                "vi": "Văn hóa trong ngữ pháp: người Pháp có tên cho câu đáp hoàn hảo đến quá muộn — l’esprit de l’escalier (trí khôn ở cầu thang). Denis Diderot mô tả nó trong Paradoxe sur le comédien: trong một cuộc trò chuyện ở chốn xã giao, ai đó nói một câu khiến bạn cứng họng, và câu đáp đến với bạn… ở chân cầu thang, khi ra về. Lúc đó bạn chỉ còn nói: « J’aurais dû lui répondre… »."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "J’ai dû lui répondre. (= regret)",
+                  "J’aurais dû lui répondre.",
+                  {
+                    "en": "j’ai dû = I had to (and did). The regret is j’aurais dû.",
+                    "vi": "j’ai dû = mình đã phải (và đã làm). Hối tiếc là j’aurais dû."
+                  }
+                ],
+                [
+                  "Tu aurais pu me prévenu.",
+                  "Tu aurais pu me prévenir.",
+                  {
+                    "en": "After pu / dû: the infinitive.",
+                    "vi": "Sau pu / dû: nguyên mẫu."
+                  }
+                ],
+                [
+                  "J’aurais mieux fait rester.",
+                  "J’aurais mieux fait de rester.",
+                  {
+                    "en": "mieux faire DE + infinitive.",
+                    "vi": "mieux faire DE + nguyên mẫu."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w43d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "regrets",
+            "prompt": {
+              "en": "A regret: « Je … partir plus tôt : j’ai raté le train. » (devoir)",
+              "vi": "Một lời hối tiếc: « Je … partir plus tôt : j’ai raté le train. » (devoir) (Lẽ ra mình phải đi sớm hơn: mình đã lỡ tàu.)"
+            },
+            "options": [
+              "ai dû",
+              "aurais dû",
+              "devrais"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Should have (and didn’t) → j’aurais dû.",
+              "vi": "Lẽ ra phải (mà đã không) → j’aurais dû."
+            }
+          }
+        },
+        {
+          "id": "w43d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "regrets",
+            "prompt": {
+              "en": "A reproach to a friend: « Tu … me prévenir avant de venir ! » (pouvoir)",
+              "vi": "Trách một người bạn: « Tu … me prévenir avant de venir ! » (pouvoir) (Lẽ ra cậu phải báo mình trước khi đến chứ!)"
+            },
+            "options": [
+              "aurais pu",
+              "pourras",
+              "as pu"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "tu aurais pu = you could have — a reproach.",
+              "vi": "tu aurais pu = lẽ ra cậu đã có thể — một lời trách."
+            }
+          }
+        },
+        {
+          "id": "w43d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "regrets",
+            "prompt": {
+              "en": "Complete with one word: « J’aurais mieux fait ___ me taire. »",
+              "vi": "Hoàn thành bằng một từ: « J’aurais mieux fait ___ me taire. » (Lẽ ra mình im lặng thì hơn.)"
+            },
+            "accepted": [
+              "de"
+            ],
+            "explanation": {
+              "en": "mieux faire de + infinitive.",
+              "vi": "mieux faire de + nguyên mẫu."
+            },
+            "frame": "J’aurais mieux fait ___ me taire."
+          }
+        },
+        {
+          "id": "w43d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "regrets",
+            "prompt": {
+              "en": "« J’ai dû partir à midi » means…",
+              "vi": "« J’ai dû partir à midi » nghĩa là…"
+            },
+            "options": [
+              "I had to leave at noon (and I did)",
+              "I should have left at noon",
+              "I will have to leave at noon"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "passé composé of devoir = an obligation that happened. Compare j’aurais dû.",
+              "vi": "passé composé của devoir = một nghĩa vụ đã xảy ra. So sánh j’aurais dû."
+            },
+            "optionsVi": [
+              "Mình đã phải đi lúc trưa (và đã đi)",
+              "Lẽ ra mình phải đi lúc trưa",
+              "Mình sẽ phải đi lúc trưa"
+            ]
+          }
+        },
+        {
+          "id": "w43d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "regrets",
+            "prompt": {
+              "en": "« Il aurait fallu … plus tôt. »",
+              "vi": "« Il aurait fallu … plus tôt. » (Lẽ ra cần phải đặt chỗ sớm hơn.)"
+            },
+            "options": [
+              "réserver",
+              "réservé",
+              "réserve"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "il aurait fallu + infinitive.",
+              "vi": "il aurait fallu + nguyên mẫu."
+            }
+          }
+        },
+        {
+          "id": "w43d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "regrets",
+            "prompt": {
+              "en": "Put in order: “I would have liked to see the Hamlet.”",
+              "vi": "Sắp xếp: “Mình đã muốn được xem Hameau.”"
+            },
+            "tokens": [
+              "voir",
+              "le Hameau.",
+              "aimé",
+              "J’aurais"
+            ],
+            "answer": [
+              "J’aurais",
+              "aimé",
+              "voir",
+              "le Hameau."
+            ],
+            "explanation": {
+              "en": "j’aurais aimé + infinitive.",
+              "vi": "j’aurais aimé + nguyên mẫu."
+            }
+          }
+        },
+        {
+          "id": "w43d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "regrets",
+            "prompt": {
+              "en": "Match each sentence with its function.",
+              "vi": "Nối mỗi câu với chức năng của nó."
+            },
+            "pairs": [
+              [
+                "J’aurais dû venir.",
+                {
+                  "en": "a regret",
+                  "vi": "hối tiếc"
+                }
+              ],
+              [
+                "Tu aurais pu appeler !",
+                {
+                  "en": "a reproach",
+                  "vi": "trách móc"
+                }
+              ],
+              [
+                "Selon la radio, le train aurait eu du retard.",
+                {
+                  "en": "unconfirmed news",
+                  "vi": "tin chưa xác nhận"
+                }
+              ],
+              [
+                "Si j’avais su, je serais venu.",
+                {
+                  "en": "an imagined past",
+                  "vi": "quá khứ tưởng tượng"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "One form — the conditionnel passé — four jobs.",
+              "vi": "Một dạng — conditionnel quá khứ — bốn chức năng."
+            }
+          }
+        },
+        {
+          "id": "w43d04-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "regrets",
+            "prompt": {
+              "en": "Complete with devoir: « Vous ___ appeler avant de venir, madame. » (a polite reproach)",
+              "vi": "Hoàn thành với devoir: « Vous ___ appeler avant de venir, madame. » (một lời trách lịch sự) (Lẽ ra bà nên gọi điện trước khi đến.)"
+            },
+            "accepted": [
+              "auriez dû"
+            ],
+            "explanation": {
+              "en": "vous auriez dû + infinitive.",
+              "vi": "vous auriez dû + nguyên mẫu."
+            },
+            "frame": "Vous ___ appeler avant de venir, madame."
+          }
+        },
+        {
+          "id": "w43d04-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "regrets",
+            "prompt": {
+              "en": "Which sentence is correct?",
+              "vi": "Câu nào đúng?"
+            },
+            "options": [
+              "Tu aurais pu me prévenu.",
+              "Tu aurais pu me prévenir.",
+              "Tu aurais pu de me prévenir."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "pu + infinitive, no de.",
+              "vi": "pu + nguyên mẫu, không có de."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w43d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-regrets"
+      ],
+      "title": {
+        "en": "Reading: a reply found too late, and Chloé’s blog",
+        "vi": "Đọc: câu đáp nghĩ ra quá muộn, và blog của Chloé"
+      },
+      "steps": [
+        {
+          "id": "w43d04-r-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "« J’aurais dû lui répondre ! »",
+            "vi": "« Lẽ ra mình phải đáp lại! »"
+          },
+          "context": {
+            "en": "Thursday 19 August, 12 h 30, lunch break near Mme Petit’s office. Linh and Camille Roche, who covers for her colleagues until 31 August. They use tu.",
+            "vi": "Thứ năm, ngày 19 tháng tám, 12 giờ 30, giờ nghỉ trưa gần văn phòng của chị Petit. Linh và Camille Roche, người làm thay đồng nghiệp đến ngày 31 tháng tám. Hai người xưng « tu »."
+          },
+          "lines": [
+            {
+              "sp": "Camille",
+              "fr": "Ce matin, un client m’a dit au téléphone : « Vous êtes nouvelle ? Ça s’entend. » Je n’ai rien répondu.",
+              "en": "This morning a customer said to me on the phone: “Are you new? It shows.” I didn’t answer anything.",
+              "vi": "Sáng nay một khách hàng nói với mình qua điện thoại: « Cô mới vào à? Nghe là biết. » Mình chẳng đáp lại gì."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Et maintenant, tu as la réponse parfaite ?",
+              "en": "And now you have the perfect answer?",
+              "vi": "Thế giờ cậu nghĩ ra câu đáp hoàn hảo rồi à?"
+            },
+            {
+              "sp": "Camille",
+              "fr": "Évidemment ! J’aurais dû lui dire : « Oui, et c’est pour ça que je vérifie tout deux fois. » C’est l’esprit de l’escalier.",
+              "en": "Of course! I should have told him: “Yes, and that’s why I check everything twice.” It’s l’esprit de l’escalier.",
+              "vi": "Tất nhiên! Lẽ ra mình phải nói: « Vâng, và vì thế tôi kiểm tra mọi thứ hai lần. » Đúng là « trí khôn ở cầu thang »."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Tu aurais pu en parler à Mme Petit. Elle aurait su quoi dire.",
+              "en": "You could have talked to Mme Petit about it. She would have known what to say.",
+              "vi": "Lẽ ra cậu có thể kể với chị Petit. Chị ấy sẽ biết nói gì."
+            },
+            {
+              "sp": "Camille",
+              "fr": "Tu as raison. Mais j’aurais mieux fait de rire : c’était un client fatigué, pas un ennemi !",
+              "en": "You’re right. But I would have done better to laugh: he was a tired customer, not an enemy!",
+              "vi": "Cậu nói đúng. Nhưng lẽ ra mình cười cho qua thì hơn: đó là một khách hàng mệt mỏi, đâu phải kẻ thù!"
+            }
+          ],
+          "glossary": [
+            [
+              "Ça s’entend.",
+              {
+                "en": "You can hear it. It shows.",
+                "vi": "Nghe là biết."
+              }
+            ],
+            [
+              "vérifier",
+              {
+                "en": "to check",
+                "vi": "kiểm tra"
+              }
+            ],
+            [
+              "un ennemi",
+              {
+                "en": "an enemy",
+                "vi": "kẻ thù"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w43d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "regrets",
+            "prompt": {
+              "en": "What does Camille regret?",
+              "vi": "Camille hối tiếc điều gì?"
+            },
+            "options": [
+              "Taking the job",
+              "Not answering the customer at the time",
+              "Being rude to the customer"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Je n’ai rien répondu… J’aurais dû lui dire… — the reply came too late.",
+              "vi": "Mình chẳng đáp gì… Lẽ ra mình phải nói… — câu đáp đến quá muộn."
+            },
+            "optionsVi": [
+              "Nhận công việc này",
+              "Không đáp lại khách hàng lúc đó",
+              "Đã bất lịch sự với khách"
+            ]
+          }
+        },
+        {
+          "id": "w43d04-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "Le blog de Chloé — « Mes regrets de mode »",
+            "vi": "Blog của Chloé — « Những hối tiếc về thời trang của tôi »"
+          },
+          "words": 143,
+          "origin": "original",
+          "intro": {
+            "en": "Chloé works in a clothes shop in Lyon and writes a blog about fashion. Thursday 19 August.",
+            "vi": "Chloé làm ở một cửa hàng quần áo ở Lyon và viết blog về thời trang. Thứ năm, ngày 19 tháng tám."
+          },
+          "paras": [
+            "Quand on travaille dans une boutique, on voit passer beaucoup de modes. J’ai des regrets, je l’avoue. J’aurais dû garder la veste de ma grand-mère : je l’ai donnée à vingt ans, et c’était une veste de 1950, très élégante, avec la taille marquée. Le style du New Look, en somme.",
+            "Le New Look, c’est Christian Dior, en février 1947 : après les années de guerre, des jupes longues et {{amples|a-amples}}, une {{taille très fine|a-taille}}. Une journaliste américaine aurait trouvé le nom ce jour-là. Si j’étais née en 1930, j’aurais aimé voir ce défilé !",
+            "Et puis, en 1966, Yves Saint Laurent a inventé le smoking pour les femmes. Sans lui, nous n’aurions peut-être pas porté le pantalon aussi tôt dans les soirées chic.",
+            "Mon conseil ? Ne donnez pas les vêtements de vos grands-mères. La mode se démode ; le style, jamais."
+          ],
+          "annotations": {
+            "a-amples": {
+              "fr": "ample",
+              "en": "full, wide (a skirt)",
+              "vi": "rộng, phồng",
+              "note": null
+            },
+            "a-taille": {
+              "fr": "la taille (fine, marquée)",
+              "en": "the waist (small, emphasised) — la taille also means « size » (week 10)",
+              "vi": "vòng eo (nhỏ, được làm nổi) — la taille còn nghĩa là « cỡ » (tuần 10)",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w43d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "regrets",
+            "prompt": {
+              "en": "What does Chloé regret?",
+              "vi": "Chloé hối tiếc điều gì?"
+            },
+            "options": [
+              "Giving away her grandmother’s elegant 1950 jacket",
+              "Working in a shop",
+              "Buying a smoking"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "J’aurais dû garder la veste de ma grand-mère.",
+              "vi": "Lẽ ra mình phải giữ chiếc áo khoác của bà."
+            },
+            "optionsVi": [
+              "Đã cho đi chiếc áo khoác thanh lịch năm 1950 của bà",
+              "Làm việc trong cửa hàng",
+              "Mua một bộ vest dạ tiệc"
+            ]
+          }
+        },
+        {
+          "id": "w43d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "What was Dior’s New Look (1947)?",
+              "vi": "New Look của Dior (1947) là gì?"
+            },
+            "options": [
+              "Short, straight dresses",
+              "Long, full skirts and a very small waist, after the war years",
+              "A tuxedo for women"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "des jupes longues et {{amples|a-amples}}, une {{taille très fine|a-taille}}.",
+              "vi": "váy dài và rộng, vòng eo rất nhỏ."
+            },
+            "optionsVi": [
+              "Váy ngắn và thẳng",
+              "Váy dài, rộng và eo rất nhỏ, sau những năm chiến tranh",
+              "Bộ vest dạ tiệc cho phụ nữ"
+            ]
+          }
+        },
+        {
+          "id": "w43d04-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "conditionnel",
+            "prompt": {
+              "en": "« Une journaliste américaine aurait trouvé le nom ce jour-là. » Chloé…",
+              "vi": "« Une journaliste américaine aurait trouvé le nom ce jour-là. » Chloé…"
+            },
+            "options": [
+              "is sure of it",
+              "reports it without vouching for it",
+              "imagines it"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The conditionnel of caution.",
+              "vi": "Conditionnel thận trọng."
+            },
+            "optionsVi": [
+              "chắc chắn về điều đó",
+              "thuật lại mà không đảm bảo",
+              "tưởng tượng ra"
+            ]
+          }
+        },
+        {
+          "id": "w43d04-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "What did Yves Saint Laurent create in 1966?",
+              "vi": "Năm 1966, Yves Saint Laurent đã tạo ra gì?"
+            },
+            "options": [
+              "The New Look",
+              "The little black dress",
+              "A tuxedo for women"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "le smoking pour les femmes.",
+              "vi": "bộ vest dạ tiệc cho phụ nữ."
+            },
+            "optionsVi": [
+              "New Look",
+              "Chiếc váy đen nhỏ",
+              "Bộ vest dạ tiệc cho phụ nữ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w43d04-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-regret-text",
+        "o-regrets"
+      ],
+      "title": {
+        "en": "Writing: « Si c’était à refaire… »",
+        "vi": "Viết: « Nếu được làm lại… »"
+      },
+      "steps": [
+        {
+          "id": "w43d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan before you write",
+            "vi": "Lập dàn ý trước khi viết"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Paragraph",
+                  "vi": "Đoạn"
+                },
+                {
+                  "en": "Content",
+                  "vi": "Nội dung"
+                },
+                {
+                  "en": "Tools",
+                  "vi": "Công cụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "1. The choice",
+                    "vi": "1. Lựa chọn"
+                  },
+                  {
+                    "en": "what you did, when, why",
+                    "vi": "bạn đã làm gì, khi nào, vì sao"
+                  },
+                  {
+                    "en": "passé composé, imparfait",
+                    "vi": "passé composé, imparfait"
+                  }
+                ],
+                [
+                  {
+                    "en": "2. The other road",
+                    "vi": "2. Con đường kia"
+                  },
+                  {
+                    "en": "what would have happened otherwise",
+                    "vi": "điều lẽ ra đã xảy ra nếu khác đi"
+                  },
+                  {
+                    "en": "si + plus-que-parfait → conditionnel passé; sans + noun",
+                    "vi": "si + plus-que-parfait → conditionnel quá khứ; sans + danh từ"
+                  }
+                ],
+                [
+                  {
+                    "en": "3. Your verdict",
+                    "vi": "3. Kết luận của bạn"
+                  },
+                  {
+                    "en": "regret or no regret, and a lesson",
+                    "vi": "hối tiếc hay không, và một bài học"
+                  },
+                  {
+                    "en": "j’aurais dû / pu / mieux fait de; je ne regrette pas",
+                    "vi": "j’aurais dû / pu / mieux fait de; je ne regrette pas"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w43d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write a blog post « Si c’était à refaire… » about a real choice in your life (150–190 words, three paragraphs, following the plan). Use at least one si + plus-que-parfait → conditionnel passé, one regret or non-regret with j’aurais dû / pu / aimé / mieux fait de, and one hypothesis without si (sans, avec, à ma place).",
+            "vi": "Viết một bài blog « Nếu được làm lại… » về một lựa chọn thật trong đời bạn (150–190 từ, ba đoạn, theo dàn ý). Dùng ít nhất một câu si + plus-que-parfait → conditionnel quá khứ, một lời hối tiếc hoặc không hối tiếc với j’aurais dû / pu / aimé / mieux fait de, và một giả định không có si (sans, avec, à ma place)."
+          },
+          "model": "Il y a deux ans, j’ai quitté mon pays pour apprendre le français à Lyon. Mes parents étaient inquiets, et moi aussi : je ne connaissais personne, et je parlais très mal. Mais je voulais essayer. Ma grand-mère, elle, m’a seulement dit : « Vas-y, ma fille. »\n\nSi j’étais restée chez moi, j’aurais trouvé un travail plus vite, et j’aurais gardé mon argent. Sans ce départ, pourtant, je n’aurais jamais rencontré mes amis du café, je n’aurais jamais mangé une vraie tarte Tatin, et je n’aurais jamais vu le coucher de soleil sur la Saône.\n\nEst-ce que je regrette ? Un peu, parfois. J’aurais dû commencer le français plus tôt, au lycée : j’aurais eu moins peur les premiers mois. J’aurais aussi mieux fait de demander de l’aide au lieu de pleurer seule dans ma chambre. Mais si c’était à refaire, je referais le même choix. Comme dit la chanson d’Édith Piaf : « Non, je ne regrette rien. »",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])si (j[’']|tu |il |elle |on |nous |vous |ils |elles |je )?(n[’'])?(avais|avait|avions|aviez|avaient|étais|était|étions|étiez|étaient) [a-zà-ÿœ]+",
+              "label": {
+                "en": "si + plus-que-parfait.",
+                "vi": "si + plus-que-parfait."
+              },
+              "miss": {
+                "en": "Imagine the other road: si + plus-que-parfait → conditionnel passé.",
+                "vi": "Hình dung con đường kia: si + plus-que-parfait → conditionnel quá khứ."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(aurais|aurait|aurions|auriez|auraient) (dû|pu|aimé|voulu|mieux fait)",
+              "label": {
+                "en": "A regret.",
+                "vi": "Một lời hối tiếc."
+              },
+              "miss": {
+                "en": "Add j’aurais dû / pu / aimé / mieux fait de…",
+                "vi": "Thêm j’aurais dû / pu / aimé / mieux fait de…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(sans|avec|à ma place|à ta place|à votre place) ",
+              "label": {
+                "en": "A hypothesis without si.",
+                "vi": "Một giả định không có si."
+              },
+              "miss": {
+                "en": "Add sans / avec + noun, or à ma place.",
+                "vi": "Thêm sans / avec + danh từ, hoặc à ma place."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Never a conditionnel right after si.",
+              "vi": "Không bao giờ dùng conditionnel ngay sau si."
+            },
+            {
+              "en": "j’aurais dû + infinitive (not a participle).",
+              "vi": "j’aurais dû + nguyên mẫu (không phải phân từ)."
+            },
+            {
+              "en": "Three paragraphs; 150–190 words.",
+              "vi": "Ba đoạn; 150–190 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w43d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 9
+      },
+      "outcomes": [
+        "o-regrets"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w43d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "regrets",
+            "prompt": {
+              "en": "« J’… voir le Hameau, mais il était fermé. » (aimer, a regret)",
+              "vi": "« J’… voir le Hameau, mais il était fermé. » (aimer, hối tiếc) (Mình đã muốn xem Hameau, nhưng nó đóng cửa.)"
+            },
+            "options": [
+              "aimerai",
+              "aurais aimé",
+              "ai aimé"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "j’aurais aimé + infinitive = I would have liked to.",
+              "vi": "j’aurais aimé + nguyên mẫu = mình đã muốn."
+            }
+          }
+        },
+        {
+          "id": "w43d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« L’esprit de l’escalier » is…",
+              "vi": "« L’esprit de l’escalier » là…"
+            },
+            "options": [
+              "a ghost in old houses",
+              "the perfect reply you think of too late",
+              "a polite greeting"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Described by Diderot in his Paradoxe sur le comédien.",
+              "vi": "Được Diderot mô tả trong Paradoxe sur le comédien."
+            },
+            "optionsVi": [
+              "một bóng ma trong nhà cổ",
+              "câu đáp hoàn hảo nghĩ ra quá muộn",
+              "một lời chào lịch sự"
+            ]
+          }
+        },
+        {
+          "id": "w43d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "regrets",
+            "prompt": {
+              "en": "« Tu aurais pu appeler ! » expresses…",
+              "vi": "« Tu aurais pu appeler ! » thể hiện…"
+            },
+            "options": [
+              "a reproach",
+              "a future plan",
+              "a fact"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "tu aurais pu = you could have: a reproach.",
+              "vi": "tu aurais pu = lẽ ra cậu đã có thể: một lời trách."
+            },
+            "optionsVi": [
+              "một lời trách",
+              "một kế hoạch tương lai",
+              "một sự thật"
+            ]
+          }
+        },
+        {
+          "id": "w43d04-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "In which year did Dior present the New Look? (digits)",
+              "vi": "Dior giới thiệu New Look năm nào? (chữ số)"
+            },
+            "accepted": [
+              "1947"
+            ],
+            "explanation": {
+              "en": "February 1947, in Paris.",
+              "vi": "Tháng hai năm 1947, ở Paris."
+            }
+          }
+        },
+        {
+          "id": "w43d04-c5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "regrets",
+            "prompt": {
+              "en": "Review (Monday): « Si j’avais écouté Linh, je … mon train. » (ne pas rater)",
+              "vi": "Ôn (thứ hai): « Si j’avais écouté Linh, je … mon train. » (ne pas rater) (Nếu nghe lời Linh, mình đã không lỡ tàu.)"
+            },
+            "options": [
+              "n’aurais pas raté",
+              "ne rate pas",
+              "n’avais pas raté"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "si + plus-que-parfait → conditionnel passé.",
+              "vi": "si + plus-que-parfait → conditionnel quá khứ."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

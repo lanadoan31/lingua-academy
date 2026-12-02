@@ -1,0 +1,1396 @@
+{
+  "id": "fr-b2-w43-d01",
+  "language": "fr",
+  "level": "b2",
+  "week": 43,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-02",
+    "aiReview": {
+      "date": "2026-12-02",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "The conditionnel passé and the irréel du passé (si + plus-que-parfait → conditionnel passé), the three si patterns. Story: Monday 16 August at Karim's café, Mei's nerves before Versailles, Minh's tarte Tatin. Culture: Pascal's Cleopatra's nose, « Si j'avais su, j'aurais pas venu » (La Guerre des boutons, 1962), the tarte Tatin legend (Lamotte-Beuvron). Review (incl. an independent second AI reader): Linh's « one more week » could not have reached Thu's 20 August departure (she left Hanoi on 6 August) → deux semaines; a distractor (pourrait) was also correct for a future farewell → pourra; a plus-que-parfait after « on raconte que » → passé composé; IPA of je serais (both schwas dropped) corrected; Hugo added to the scene; tiède (untaught) replaced; answers balanced."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "« Si j’avais su… » — the conditionnel passé",
+    "vi": "« Si j’avais su… » — conditionnel quá khứ"
+  },
+  "prerequisites": [
+    "fr-b2-w42-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-cond-passe",
+      "en": "Form the conditionnel passé (aurais / serais + past participle) and use it for what would have happened.",
+      "vi": "Chia conditionnel quá khứ (aurais / serais + phân từ quá khứ) và dùng nó cho điều lẽ ra đã xảy ra."
+    },
+    {
+      "id": "o-si-irreel",
+      "en": "Imagine a different past with si + plus-que-parfait → conditionnel passé, and choose among the three si patterns.",
+      "vi": "Hình dung một quá khứ khác với si + plus-que-parfait → conditionnel quá khứ, và chọn đúng giữa ba mẫu câu si."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-regret",
+      "fr": "regret",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "regrets",
+      "ipa": "ʁə.ɡʁɛ",
+      "en": "regret",
+      "vi": "sự hối tiếc",
+      "ex": {
+        "fr": "Je n’ai qu’un regret : ne pas être venue plus tôt.",
+        "en": "I have only one regret: not coming earlier.",
+        "vi": "Mình chỉ tiếc một điều: không đến sớm hơn."
+      },
+      "note": {
+        "en": "The noun of regretter (week 40). The final t is silent.",
+        "vi": "Danh từ của regretter (tuần 40). Chữ t cuối câm."
+      }
+    },
+    {
+      "id": "v-hypothese",
+      "fr": "hypothèse",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "hypothèses",
+      "ipa": "i.pɔ.tɛz",
+      "en": "hypothesis, supposition",
+      "vi": "giả thuyết, giả định",
+      "ex": {
+        "fr": "C’est une hypothèse : on ne saura jamais.",
+        "en": "It’s a supposition: we’ll never know.",
+        "vi": "Đó là một giả định: sẽ không bao giờ biết được."
+      },
+      "note": {
+        "en": "Feminine; h and th are not pronounced as in English: [i.pɔ.tɛz].",
+        "vi": "Giống cái; h và th không đọc như tiếng Anh: [i.pɔ.tɛz]."
+      }
+    },
+    {
+      "id": "v-si-seulement",
+      "fr": "si seulement",
+      "pos": "expression",
+      "ipa": "si sœl.mɑ̃",
+      "en": "if only",
+      "vi": "giá mà",
+      "ex": {
+        "fr": "Si seulement j’avais su !",
+        "en": "If only I had known!",
+        "vi": "Giá mà mình biết trước!"
+      },
+      "note": {
+        "en": "With the imparfait for a present wish (si seulement j’avais le temps), with the plus-que-parfait for a past regret.",
+        "vi": "Với imparfait cho mong ước hiện tại (si seulement j’avais le temps), với plus-que-parfait cho tiếc nuối quá khứ."
+      }
+    },
+    {
+      "id": "v-occasion",
+      "fr": "occasion",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "occasions",
+      "ipa": "ɔ.ka.zjɔ̃",
+      "en": "opportunity, chance; occasion",
+      "vi": "cơ hội; dịp",
+      "ex": {
+        "fr": "J’ai raté une belle occasion.",
+        "en": "I missed a great opportunity.",
+        "vi": "Mình đã bỏ lỡ một cơ hội tốt."
+      },
+      "note": {
+        "en": "d’occasion = second-hand: une voiture d’occasion.",
+        "vi": "d’occasion = đồ cũ: une voiture d’occasion."
+      }
+    },
+    {
+      "id": "v-nez",
+      "fr": "nez",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "nez",
+      "ipa": "ne",
+      "en": "nose",
+      "vi": "cái mũi",
+      "ex": {
+        "fr": "Pascal parle du nez de Cléopâtre.",
+        "en": "Pascal talks about Cleopatra’s nose.",
+        "vi": "Pascal nói về cái mũi của Cléopâtre."
+      },
+      "note": {
+        "en": "Same form in the plural; z is silent: [ne].",
+        "vi": "Số nhiều giữ nguyên; chữ z câm: [ne]."
+      }
+    },
+    {
+      "id": "v-a-lenvers",
+      "fr": "à l’envers",
+      "pos": "expression",
+      "ipa": "a lɑ̃.vɛʁ",
+      "en": "upside down; inside out; the wrong way round",
+      "vi": "lộn ngược, trái chiều",
+      "ex": {
+        "fr": "Une tarte Tatin se cuit à l’envers.",
+        "en": "A tarte Tatin is baked upside down.",
+        "vi": "Bánh tarte Tatin được nướng lộn ngược."
+      },
+      "note": null
+    },
+    {
+      "id": "v-tarte-tatin",
+      "fr": "tarte Tatin",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "tartes Tatin",
+      "ipa": "taʁt ta.tɛ̃",
+      "en": "tarte Tatin (upside-down caramelised apple tart)",
+      "vi": "bánh tarte Tatin (bánh táo phủ caramel nướng lộn ngược)",
+      "ex": {
+        "fr": "On sert la tarte Tatin chaude, avec de la crème.",
+        "en": "Tarte Tatin is served warm, with cream.",
+        "vi": "Bánh tarte Tatin được dùng khi còn ấm, với kem."
+      },
+      "note": {
+        "en": "Named after the Tatin sisters, who ran a hotel in Lamotte-Beuvron, south of Orléans.",
+        "vi": "Mang tên hai chị em Tatin, chủ một khách sạn ở Lamotte-Beuvron, phía nam Orléans."
+      }
+    },
+    {
+      "id": "v-destin",
+      "fr": "destin",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "destins",
+      "ipa": "dɛs.tɛ̃",
+      "en": "fate, destiny",
+      "vi": "số phận",
+      "ex": {
+        "fr": "Un petit détail peut changer un destin.",
+        "en": "A small detail can change a destiny.",
+        "vi": "Một chi tiết nhỏ có thể thay đổi cả một số phận."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w43d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-si-irreel"
+      ],
+      "title": {
+        "en": "New words: if only…",
+        "vi": "Từ mới: giá mà…"
+      },
+      "words": [
+        "v-regret",
+        "v-hypothese",
+        "v-si-seulement",
+        "v-occasion",
+        "v-nez",
+        "v-a-lenvers",
+        "v-tarte-tatin",
+        "v-destin"
+      ],
+      "steps": [
+        {
+          "id": "w43d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "hypothesis",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le regret",
+                {
+                  "en": "regret",
+                  "vi": "sự hối tiếc"
+                }
+              ],
+              [
+                "l’hypothèse",
+                {
+                  "en": "supposition",
+                  "vi": "giả định"
+                }
+              ],
+              [
+                "si seulement",
+                {
+                  "en": "if only",
+                  "vi": "giá mà"
+                }
+              ],
+              [
+                "l’occasion",
+                {
+                  "en": "opportunity",
+                  "vi": "cơ hội"
+                }
+              ],
+              [
+                "à l’envers",
+                {
+                  "en": "upside down",
+                  "vi": "lộn ngược"
+                }
+              ],
+              [
+                "le destin",
+                {
+                  "en": "fate",
+                  "vi": "số phận"
+                }
+              ],
+              [
+                "le nez",
+                {
+                  "en": "nose",
+                  "vi": "cái mũi"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w43d01-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "hypothesis",
+            "prompt": {
+              "en": "« Une voiture d’occasion » is…",
+              "vi": "« Une voiture d’occasion » là…"
+            },
+            "options": [
+              "a second-hand car",
+              "a car for special occasions",
+              "a lucky car"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "d’occasion = second-hand.",
+              "vi": "d’occasion = đồ cũ."
+            },
+            "optionsVi": [
+              "một chiếc xe cũ",
+              "một chiếc xe cho dịp đặc biệt",
+              "một chiếc xe may mắn"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w43d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-cond-passe",
+        "o-si-irreel"
+      ],
+      "title": {
+        "en": "Grammar: rewriting the past",
+        "vi": "Ngữ pháp: viết lại quá khứ"
+      },
+      "grammarTopic": {
+        "id": "g-cond-passe",
+        "level": "b2",
+        "title": {
+          "en": "The conditionnel passé (aurais / serais + participle); si + plus-que-parfait → conditionnel passé; the three si patterns",
+          "vi": "Conditionnel quá khứ (aurais / serais + phân từ); si + plus-que-parfait → conditionnel quá khứ; ba mẫu câu si"
+        }
+      },
+      "steps": [
+        {
+          "id": "w43d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "What would have happened",
+            "vi": "Điều lẽ ra đã xảy ra"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "In week 28 you imagined the present: « Si j’avais le temps, je viendrais. » Now you imagine a past that did not happen: « Si j’avais eu le temps, je serais venu(e). » The French call it l’irréel du passé.",
+                "vi": "Ở tuần 28 bạn đã hình dung hiện tại: « Si j’avais le temps, je viendrais. » Giờ bạn hình dung một quá khứ đã không xảy ra: « Si j’avais eu le temps, je serais venu(e). » Người Pháp gọi là l’irréel du passé (giả định trái với quá khứ)."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Build it",
+                  "vi": "Cấu tạo"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "avoir in the conditionnel présent + participle",
+                    "vi": "avoir ở conditionnel hiện tại + phân từ"
+                  },
+                  "j’aurais aimé · tu aurais vu · il aurait pu · nous aurions su · vous auriez dû · ils auraient fait"
+                ],
+                [
+                  {
+                    "en": "être in the conditionnel présent + participle (same verbs as the passé composé)",
+                    "vi": "être ở conditionnel hiện tại + phân từ (cùng các động từ như passé composé)"
+                  },
+                  "je serais venu(e) · elle serait partie · nous serions restés · ils se seraient perdus"
+                ]
+              ]
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "si + …",
+                  "vi": "si + …"
+                },
+                {
+                  "en": "main clause",
+                  "vi": "mệnh đề chính"
+                },
+                {
+                  "en": "Meaning",
+                  "vi": "Nghĩa"
+                }
+              ],
+              "rows": [
+                [
+                  "si + présent",
+                  {
+                    "en": "futur (or présent, impératif)",
+                    "vi": "futur (hoặc hiện tại, mệnh lệnh)"
+                  },
+                  {
+                    "en": "real, possible: Si tu viens, je serai content.",
+                    "vi": "có thật, có thể: Si tu viens, je serai content."
+                  }
+                ],
+                [
+                  "si + imparfait",
+                  {
+                    "en": "conditionnel présent",
+                    "vi": "conditionnel hiện tại"
+                  },
+                  {
+                    "en": "imagined now: Si tu venais, je serais content.",
+                    "vi": "tưởng tượng ở hiện tại: Si tu venais, je serais content."
+                  }
+                ],
+                [
+                  "si + plus-que-parfait",
+                  {
+                    "en": "conditionnel passé",
+                    "vi": "conditionnel quá khứ"
+                  },
+                  {
+                    "en": "imagined past, too late: Si tu étais venu, j’aurais été content.",
+                    "vi": "quá khứ tưởng tượng, đã muộn: Si tu étais venu, j’aurais été content."
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "The golden rule does not change: never a conditionnel right after si. « Si j’aurais su » is a famous mistake — French children make it, and teachers correct it.",
+                "vi": "Quy tắc vàng không đổi: không bao giờ dùng conditionnel ngay sau si. « Si j’aurais su » là lỗi nổi tiếng — trẻ em Pháp hay mắc, và thầy cô luôn sửa."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Culture inside the grammar: the French love to rewrite history. Pascal (Pensées, seventeenth century) wrote that if Cleopatra’s nose had been shorter, the whole face of the earth would have changed. And a whole generation laughs at a line from the film La Guerre des boutons (1962), where little Gibus says: « Si j’avais su, j’aurais pas venu ! » — a child’s mistake (the correct form is « je ne serais pas venu »), which became a proverb.",
+                "vi": "Văn hóa trong ngữ pháp: người Pháp thích viết lại lịch sử. Pascal (Pensées, thế kỷ XVII) viết rằng nếu mũi của Cléopâtre ngắn hơn, cả bộ mặt trái đất đã thay đổi. Và cả một thế hệ bật cười với câu thoại trong phim La Guerre des boutons (Cuộc chiến cúc áo, 1962), khi cậu bé Gibus nói: « Si j’avais su, j’aurais pas venu ! » — một lỗi trẻ con (dạng đúng là « je ne serais pas venu »), đã trở thành câu cửa miệng."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Si j’aurais su, je serais venu.",
+                  "Si j’avais su, je serais venu.",
+                  {
+                    "en": "After si: the plus-que-parfait, never the conditionnel.",
+                    "vi": "Sau si: plus-que-parfait, không bao giờ dùng conditionnel."
+                  }
+                ],
+                [
+                  "Si j’avais su, j’aurais venu.",
+                  "Si j’avais su, je serais venu.",
+                  {
+                    "en": "venir takes être.",
+                    "vi": "venir đi với être."
+                  }
+                ],
+                [
+                  "Si elle était partie plus tôt, elle aurait arrivé à l’heure.",
+                  "Si elle était partie plus tôt, elle serait arrivée à l’heure.",
+                  {
+                    "en": "arriver takes être, and the participle agrees.",
+                    "vi": "arriver đi với être, và phân từ hợp giống số."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w43d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "« Si j’avais su, je … plus tôt. » (venir)",
+              "vi": "« Si j’avais su, je … plus tôt. » (venir) (Nếu biết trước, mình đã đến sớm hơn.)"
+            },
+            "options": [
+              "serais venu",
+              "aurais venu",
+              "viendrai"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "venir → être: je serais venu(e).",
+              "vi": "venir → être: je serais venu(e)."
+            }
+          }
+        },
+        {
+          "id": "w43d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "« Si la boulangerie … ouverte, Minh aurait acheté des croissants. »",
+              "vi": "« Si la boulangerie … ouverte, Minh aurait acheté des croissants. » (Nếu tiệm bánh mở cửa, Minh đã mua bánh sừng bò.)"
+            },
+            "options": [
+              "aurait été",
+              "avait été",
+              "serait"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "After si: the plus-que-parfait — avait été.",
+              "vi": "Sau si: plus-que-parfait — avait été."
+            }
+          }
+        },
+        {
+          "id": "w43d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "Complete with the auxiliary: « Si Mei avait choisi un petit sujet, elle ___ mieux dormi. »",
+              "vi": "Hoàn thành với trợ động từ: « Si Mei avait choisi un petit sujet, elle ___ mieux dormi. » (Nếu Mei chọn một chủ đề nhỏ, cô đã ngủ ngon hơn.)"
+            },
+            "accepted": [
+              "aurait"
+            ],
+            "explanation": {
+              "en": "dormir → avoir: elle aurait dormi.",
+              "vi": "dormir → avoir: elle aurait dormi."
+            },
+            "frame": "Si Mei avait choisi un petit sujet, elle ___ mieux dormi."
+          }
+        },
+        {
+          "id": "w43d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "Which si pattern speaks about a past that did not happen?",
+              "vi": "Mẫu câu si nào nói về một quá khứ đã không xảy ra?"
+            },
+            "options": [
+              "si + présent → futur",
+              "si + plus-que-parfait → conditionnel passé",
+              "si + imparfait → conditionnel présent"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Too late to change it: plus-que-parfait + conditionnel passé.",
+              "vi": "Đã muộn để thay đổi: plus-que-parfait + conditionnel quá khứ."
+            }
+          }
+        },
+        {
+          "id": "w43d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "« Si tu viens demain, je te … la tarte Tatin. » (garder)",
+              "vi": "« Si tu viens demain, je te … la tarte Tatin. » (garder) (Nếu mai cậu đến, mình sẽ để dành bánh tarte Tatin cho cậu.)"
+            },
+            "options": [
+              "garderais",
+              "aurais gardé",
+              "garderai"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Real and possible: si + présent → futur.",
+              "vi": "Có thật và có thể: si + hiện tại → futur."
+            }
+          }
+        },
+        {
+          "id": "w43d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "Put in order: “If you had come, you would have seen Kenji.”",
+              "vi": "Sắp xếp: “Nếu cậu đã đến, cậu đã gặp Kenji.”"
+            },
+            "tokens": [
+              "tu aurais",
+              "vu Kenji.",
+              "Si tu",
+              "étais venu,"
+            ],
+            "answer": [
+              "Si tu",
+              "étais venu,",
+              "tu aurais",
+              "vu Kenji."
+            ],
+            "explanation": {
+              "en": "si + plus-que-parfait, conditionnel passé.",
+              "vi": "si + plus-que-parfait, conditionnel quá khứ."
+            }
+          }
+        },
+        {
+          "id": "w43d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "Complete with the auxiliary: « Si nous étions partis à 7 h, nous ___ arrivés avant la pluie. »",
+              "vi": "Hoàn thành với trợ động từ: « Si nous étions partis à 7 h, nous ___ arrivés avant la pluie. » (Nếu chúng ta đi lúc 7 giờ, chúng ta đã đến trước cơn mưa.)"
+            },
+            "accepted": [
+              "serions"
+            ],
+            "explanation": {
+              "en": "arriver → être: nous serions arrivés.",
+              "vi": "arriver → être: nous serions arrivés."
+            },
+            "frame": "Si nous étions partis à 7 h, nous ___ arrivés avant la pluie."
+          }
+        },
+        {
+          "id": "w43d01-g-e8",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "Match each si clause with its main clause.",
+              "vi": "Nối mỗi mệnh đề si với mệnh đề chính của nó."
+            },
+            "pairs": [
+              [
+                "Si j’ai le temps,",
+                {
+                  "en": "je viendrai.",
+                  "vi": "je viendrai."
+                }
+              ],
+              [
+                "Si j’avais le temps,",
+                {
+                  "en": "je viendrais.",
+                  "vi": "je viendrais."
+                }
+              ],
+              [
+                "Si j’avais eu le temps,",
+                {
+                  "en": "je serais venu.",
+                  "vi": "je serais venu."
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "présent → futur; imparfait → conditionnel; plus-que-parfait → conditionnel passé.",
+              "vi": "hiện tại → futur; imparfait → conditionnel; plus-que-parfait → conditionnel quá khứ."
+            }
+          }
+        },
+        {
+          "id": "w43d01-g-e9",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "« Si Linh était restée deux semaines de plus à Hanoï, elle … dire au revoir à Thu à l’aéroport. »",
+              "vi": "« Si Linh était restée deux semaines de plus à Hanoï, elle … dire au revoir à Thu à l’aéroport. » (Nếu Linh ở Hà Nội thêm hai tuần, cô đã có thể tiễn Thu ở sân bay.)"
+            },
+            "options": [
+              "aurait pu",
+              "pourra",
+              "avait pu"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Past imagined → conditionnel passé of pouvoir: aurait pu.",
+              "vi": "Quá khứ tưởng tượng → conditionnel quá khứ của pouvoir: aurait pu."
+            }
+          }
+        },
+        {
+          "id": "w43d01-g-e10",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "Correct the famous mistake: « Si j’aurais su… » → « Si j’___ su… »",
+              "vi": "Sửa lỗi nổi tiếng: « Si j’aurais su… » → « Si j’___ su… »"
+            },
+            "accepted": [
+              "avais"
+            ],
+            "explanation": {
+              "en": "si + plus-que-parfait: si j’avais su.",
+              "vi": "si + plus-que-parfait: si j’avais su."
+            },
+            "frame": "Si j’___ su…"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w43d01-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-cond-passe"
+      ],
+      "title": {
+        "en": "Pronunciation: aurais, serais, avais",
+        "vi": "Phát âm: aurais, serais, avais"
+      },
+      "steps": [
+        {
+          "id": "w43d01-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Three auxiliaries that sound alike",
+            "vi": "Ba trợ động từ nghe giống nhau"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Form",
+                  "vi": "Dạng"
+                },
+                {
+                  "en": "Sound",
+                  "vi": "Âm"
+                },
+                {
+                  "en": "Listen for",
+                  "vi": "Nghe gì"
+                }
+              ],
+              "rows": [
+                [
+                  "j’avais",
+                  "[ʒa.vɛ]",
+                  {
+                    "en": "[v]: plus-que-parfait, after si",
+                    "vi": "[v]: plus-que-parfait, sau si"
+                  }
+                ],
+                [
+                  "j’aurais",
+                  "[ʒɔ.ʁɛ]",
+                  {
+                    "en": "[ʁ]: conditionnel passé",
+                    "vi": "[ʁ]: conditionnel quá khứ"
+                  }
+                ],
+                [
+                  "je serais",
+                  "[ʒə.sʁɛ] ou [ʃsə.ʁɛ]",
+                  {
+                    "en": "one of the two e’s may fall, never both",
+                    "vi": "một trong hai chữ e có thể rơi, không bao giờ cả hai"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "In si sentences, the [v] of avais/avait comes first, the [ʁ] of aurais/aurait comes second: « Si j’avais su, j’aurais… ».",
+                "vi": "Trong câu si, âm [v] của avais/avait đứng trước, âm [ʁ] của aurais/aurait đứng sau: « Si j’avais su, j’aurais… »."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w43d01-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "Listen. Which form do you hear?",
+              "vi": "Nghe. Bạn nghe thấy dạng nào?"
+            },
+            "options": [
+              "il avait vu",
+              "il aurait vu"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[ɔ.ʁɛ]: the conditionnel passé.",
+              "vi": "[ɔ.ʁɛ]: conditionnel quá khứ."
+            },
+            "audio": "Il aurait vu la mer."
+          }
+        },
+        {
+          "id": "w43d01-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "Listen. Which form do you hear?",
+              "vi": "Nghe. Bạn nghe thấy dạng nào?"
+            },
+            "options": [
+              "elle avait su",
+              "elle aurait su"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[a.vɛ]: the plus-que-parfait, after si.",
+              "vi": "[a.vɛ]: plus-que-parfait, sau si."
+            },
+            "audio": "Si elle avait su, elle serait venue."
+          }
+        },
+        {
+          "id": "w43d01-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Si j’avais su, je serais venue plus tôt.",
+              "Si j’avais su, je serais venu plus tôt."
+            ],
+            "explanation": {
+              "en": "avais [a.vɛ] after si; serais venue: être + agreement.",
+              "vi": "avais [a.vɛ] sau si; serais venue: être + hợp giống."
+            },
+            "audio": "Si j’avais su, je serais venue plus tôt.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w43d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-cond-passe",
+        "o-si-irreel"
+      ],
+      "title": {
+        "en": "Listening: « Avec des si… », again",
+        "vi": "Nghe: lại « Avec des si… »"
+      },
+      "steps": [
+        {
+          "id": "w43d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "« Si j’avais su… »",
+            "vi": "« Nếu biết trước… »"
+          },
+          "context": {
+            "en": "Monday 16 August, 7 h 30, on the terrace of Karim’s café. Mei gives her talk on Versailles tomorrow at 16 h. Linh starts work at 9 h; Hugo is there too. Minh brings a cake box; Karim is working.",
+            "vi": "Thứ hai, ngày 16 tháng tám, 7 giờ 30, trên sân hiên quán cà phê của Karim. Chiều mai lúc 16 giờ Mei có bài nói về Versailles. Linh vào làm lúc 9 giờ; Hugo cũng có mặt. Minh mang theo một hộp bánh; Karim đang làm việc."
+          },
+          "lines": [
+            {
+              "sp": "Mei",
+              "fr": "Je n’ai pas dormi. Si j’avais choisi un petit sujet, comme un pont ou une fontaine, j’aurais mieux dormi ! Versailles, c’est trop grand.",
+              "en": "I haven’t slept. If I had chosen a small topic, like a bridge or a fountain, I would have slept better! Versailles is too big.",
+              "vi": "Mình không ngủ được. Nếu mình chọn một chủ đề nhỏ, như một cây cầu hay một đài phun nước, mình đã ngủ ngon hơn! Versailles to quá."
+            },
+            {
+              "sp": "Karim",
+              "fr": "Comme dit le petit Gibus dans La Guerre des boutons : « Si j’avais su, j’aurais pas venu ! »",
+              "en": "As little Gibus says in La Guerre des boutons: “If I’d known, I wouldn’t have came!”",
+              "vi": "Như cậu bé Gibus nói trong phim La Guerre des boutons: « Biết thế, tớ đã chẳng thèm đến! »"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Karim, on dit : « je ne serais pas venu » !",
+              "en": "Karim, you say: “je ne serais pas venu”!",
+              "vi": "Karim, phải nói là: « je ne serais pas venu » chứ!"
+            },
+            {
+              "sp": "Karim",
+              "fr": "Je sais, je sais. C’est une réplique de film ; tous les Français la connaissent… enfin, beaucoup !",
+              "en": "I know, I know. It’s a film line; all the French know it… well, many!",
+              "vi": "Biết rồi, biết rồi. Đó là câu thoại trong phim; người Pháp ai cũng biết… à, nhiều người biết!"
+            },
+            {
+              "sp": "Minh",
+              "fr": "La boulangerie est encore fermée. Si elle avait été ouverte, j’aurais acheté des croissants. Alors j’ai fait une tarte Tatin hier soir.",
+              "en": "The bakery is still closed. If it had been open, I would have bought croissants. So I made a tarte Tatin last night.",
+              "vi": "Tiệm bánh vẫn đóng cửa. Nếu nó mở, mình đã mua bánh sừng bò. Thế nên tối qua mình làm một cái bánh tarte Tatin."
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Tu connais l’histoire ? On raconte que les sœurs Tatin ont fait une erreur : elles ont mis les pommes dans le moule sans la pâte. Si elles n’avaient pas fait cette erreur, nous n’aurions jamais mangé de tarte Tatin !",
+              "en": "Do you know the story? People say the Tatin sisters had made a mistake: they had put the apples in the tin without the pastry. If they hadn’t made that mistake, we would never have eaten tarte Tatin!",
+              "vi": "Cậu biết chuyện chưa? Người ta kể rằng chị em nhà Tatin đã nhầm: họ cho táo vào khuôn mà quên lớp bột. Nếu họ không nhầm, chúng ta đã chẳng bao giờ được ăn bánh tarte Tatin!"
+            },
+            {
+              "sp": "Mei",
+              "fr": "Une erreur qui change l’histoire… comme le nez de Cléopâtre !",
+              "en": "A mistake that changes history… like Cleopatra’s nose!",
+              "vi": "Một sai lầm làm thay đổi lịch sử… như cái mũi của Cléopâtre!"
+            },
+            {
+              "sp": "Hugo",
+              "fr": "Exactement. Pascal a écrit que si son nez avait été plus court, toute la face de la terre aurait changé.",
+              "en": "Exactly. Pascal wrote that if her nose had been shorter, the whole face of the earth would have changed.",
+              "vi": "Chính xác. Pascal viết rằng nếu mũi bà ngắn hơn, cả bộ mặt trái đất đã thay đổi."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Moi, si j’étais restée deux semaines de plus à Hanoï, j’aurais pu dire au revoir à Thu à l’aéroport, vendredi. Mais je n’ai pas de regret : je suis là pour Mei !",
+              "en": "As for me, if I had stayed two more weeks in Hanoi, I could have said goodbye to Thu at the airport on Friday. But I have no regret: I’m here for Mei!",
+              "vi": "Còn mình, nếu ở Hà Nội thêm hai tuần, mình đã có thể tiễn Thu ở sân bay hôm thứ sáu. Nhưng mình không tiếc: mình ở đây vì Mei!"
+            },
+            {
+              "sp": "Karim",
+              "fr": "Et moi, je finis à seize heures… Si j’avais pris ma journée, j’aurais tout entendu. Mais j’arriverai pour les questions !",
+              "en": "And I finish at four… If I had taken the day off, I would have heard everything. But I’ll arrive for the questions!",
+              "vi": "Còn mình bốn giờ mới hết ca… Nếu xin nghỉ cả ngày, mình đã nghe được hết. Nhưng mình sẽ đến kịp phần hỏi đáp!"
+            }
+          ],
+          "glossary": [
+            [
+              "La Guerre des boutons",
+              {
+                "en": "a 1962 French film (Yves Robert) about two village gangs of children",
+                "vi": "phim Pháp năm 1962 (Yves Robert) về hai băng trẻ con trong làng"
+              }
+            ],
+            [
+              "une réplique",
+              {
+                "en": "a line (in a film or play)",
+                "vi": "một câu thoại"
+              }
+            ],
+            [
+              "le moule",
+              {
+                "en": "the baking tin",
+                "vi": "cái khuôn bánh"
+              }
+            ],
+            [
+              "la pâte",
+              {
+                "en": "the pastry, the dough",
+                "vi": "lớp bột bánh"
+              }
+            ],
+            [
+              "prendre sa journée",
+              {
+                "en": "to take the day off",
+                "vi": "xin nghỉ cả ngày"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w43d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "Why didn’t Mei sleep?",
+              "vi": "Vì sao Mei không ngủ được?"
+            },
+            "options": [
+              "The café was noisy",
+              "Her topic, Versailles, feels too big",
+              "She was ill"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Si j’avais choisi un petit sujet… j’aurais mieux dormi ! Versailles, c’est trop grand.",
+              "vi": "Nếu mình chọn chủ đề nhỏ… mình đã ngủ ngon hơn! Versailles to quá."
+            },
+            "optionsVi": [
+              "Quán cà phê ồn",
+              "Chủ đề Versailles có vẻ quá lớn",
+              "Cô bị ốm"
+            ]
+          }
+        },
+        {
+          "id": "w43d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "What is « Si j’avais su, j’aurais pas venu » ?",
+              "vi": "« Si j’avais su, j’aurais pas venu » là gì?"
+            },
+            "options": [
+              "A famous film line, said by a child, with a mistake",
+              "A line from Pascal",
+              "A rule in a grammar book"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Little Gibus in La Guerre des boutons (1962). Correct French: je ne serais pas venu.",
+              "vi": "Cậu bé Gibus trong La Guerre des boutons (1962). Tiếng Pháp đúng: je ne serais pas venu."
+            },
+            "optionsVi": [
+              "Một câu thoại phim nổi tiếng, do một đứa trẻ nói, có lỗi sai",
+              "Một câu của Pascal",
+              "Một quy tắc trong sách ngữ pháp"
+            ]
+          }
+        },
+        {
+          "id": "w43d01-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "According to the story Hugo tells, how was the tarte Tatin born?",
+              "vi": "Theo câu chuyện Hugo kể, bánh tarte Tatin ra đời thế nào?"
+            },
+            "options": [
+              "A chef invented it for a king",
+              "The Tatin sisters put the apples in the tin without the pastry — a mistake",
+              "Minh invented it last night"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "On raconte que… — it is a story, told as a legend.",
+              "vi": "Người ta kể rằng… — đó là một câu chuyện, kể như truyền thuyết."
+            },
+            "optionsVi": [
+              "Một đầu bếp làm cho nhà vua",
+              "Chị em nhà Tatin cho táo vào khuôn mà quên lớp bột — một sự nhầm lẫn",
+              "Minh nghĩ ra tối qua"
+            ]
+          }
+        },
+        {
+          "id": "w43d01-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "What did Pascal write about Cleopatra’s nose?",
+              "vi": "Pascal đã viết gì về cái mũi của Cléopâtre?"
+            },
+            "options": [
+              "That it was beautiful",
+              "That if it had been shorter, the face of the earth would have changed",
+              "That nobody knows its size"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A small detail, an immense consequence: the irréel du passé.",
+              "vi": "Một chi tiết nhỏ, một hệ quả lớn: giả định trái với quá khứ."
+            },
+            "optionsVi": [
+              "Rằng nó đẹp",
+              "Rằng nếu nó ngắn hơn, bộ mặt trái đất đã thay đổi",
+              "Rằng không ai biết kích thước của nó"
+            ]
+          }
+        },
+        {
+          "id": "w43d01-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "Linh: « Si j’étais restée deux semaines de plus à Hanoï, j’aurais pu dire au revoir à Thu. » Did she stay?",
+              "vi": "Linh: « Si j’étais restée deux semaines de plus à Hanoï, j’aurais pu dire au revoir à Thu. » Cô có ở lại không?"
+            },
+            "options": [
+              "Yes, she stayed",
+              "No — it is an imagined past",
+              "She will stay next year"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "si + plus-que-parfait → the past did not happen. And she has no regret.",
+              "vi": "si + plus-que-parfait → quá khứ đã không xảy ra. Và cô không hối tiếc."
+            },
+            "optionsVi": [
+              "Có, cô ở lại",
+              "Không — đó là một quá khứ tưởng tượng",
+              "Cô sẽ ở lại vào năm sau"
+            ]
+          }
+        },
+        {
+          "id": "w43d01-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "When will Karim arrive at the médiathèque tomorrow?",
+              "vi": "Mai Karim sẽ đến thư viện lúc nào?"
+            },
+            "options": [
+              "At 15 h 30",
+              "For the questions, after his shift ends at 16 h",
+              "He will not come"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "je finis à seize heures… j’arriverai pour les questions.",
+              "vi": "bốn giờ mình hết ca… mình sẽ đến kịp phần hỏi đáp."
+            },
+            "optionsVi": [
+              "Lúc 15 giờ 30",
+              "Kịp phần hỏi đáp, sau khi hết ca lúc 16 giờ",
+              "Anh sẽ không đến"
+            ]
+          }
+        },
+        {
+          "id": "w43d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Si elle avait été ouverte, j’aurais acheté des croissants."
+            ],
+            "explanation": {
+              "en": "avait été after si; aurais acheté in the main clause.",
+              "vi": "avait été sau si; aurais acheté ở mệnh đề chính."
+            },
+            "audio": "Si elle avait été ouverte, j’aurais acheté des croissants.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w43d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-cond-passe",
+        "o-si-irreel"
+      ],
+      "title": {
+        "en": "Writing and speaking: if things had been different",
+        "vi": "Viết và nói: nếu mọi chuyện đã khác"
+      },
+      "steps": [
+        {
+          "id": "w43d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write 4–5 sentences about one small event in your life that changed many things. Use at least two sentences with si + plus-que-parfait → conditionnel passé, one with être (venir, partir, rester, arriver…) and one with avoir.",
+            "vi": "Viết 4–5 câu về một sự việc nhỏ trong đời bạn đã làm thay đổi nhiều điều. Dùng ít nhất hai câu với si + plus-que-parfait → conditionnel quá khứ, một câu với être (venir, partir, rester, arriver…) và một câu với avoir."
+          },
+          "model": "Il y a deux ans, j’ai vu une affiche pour un cours de français. Si je n’avais pas lu cette affiche, je ne serais pas venue à Lyon. Si j’étais restée chez moi, je n’aurais pas rencontré mes amis. Et si je n’avais pas goûté la tarte Tatin de Minh, je n’aurais jamais aimé les pommes cuites ! Un petit détail, et le destin change.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])si (j[’']|tu |il |elle |on |nous |vous |ils |elles |je )?(n[’'])?(avais|avait|avions|aviez|avaient|étais|était|étions|étiez|étaient) [a-zà-ÿœ]+[\\s\\S]*(?<![a-zà-ÿœ])si [\\s\\S]*(avais|avait|avions|aviez|avaient|étais|était|étions|étiez|étaient)",
+              "label": {
+                "en": "Two si + plus-que-parfait.",
+                "vi": "Hai câu si + plus-que-parfait."
+              },
+              "miss": {
+                "en": "Use si + plus-que-parfait twice.",
+                "vi": "Dùng si + plus-que-parfait hai lần."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(serais|serait|serions|seriez|seraient) [a-zà-ÿœ]+",
+              "label": {
+                "en": "A conditionnel passé with être.",
+                "vi": "Một conditionnel quá khứ với être."
+              },
+              "miss": {
+                "en": "Add one with être: je serais venu(e), elle serait restée…",
+                "vi": "Thêm một câu với être: je serais venu(e), elle serait restée…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(aurais|aurait|aurions|auriez|auraient) [a-zà-ÿœ]+",
+              "label": {
+                "en": "A conditionnel passé with avoir.",
+                "vi": "Một conditionnel quá khứ với avoir."
+              },
+              "miss": {
+                "en": "Add one with avoir: j’aurais vu, il aurait pu…",
+                "vi": "Thêm một câu với avoir: j’aurais vu, il aurait pu…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "No conditionnel right after si.",
+              "vi": "Không dùng conditionnel ngay sau si."
+            },
+            {
+              "en": "être verbs agree with the subject.",
+              "vi": "Động từ đi với être hợp giống số với chủ ngữ."
+            }
+          ]
+        },
+        {
+          "id": "w43d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "A friend complains about a missed opportunity. Answer with a sentence in si + plus-que-parfait → conditionnel passé, then cheer them up.",
+            "vi": "Một người bạn than phiền về một cơ hội đã bỏ lỡ. Trả lời bằng một câu si + plus-que-parfait → conditionnel quá khứ, rồi động viên bạn."
+          },
+          "question": "J’ai raté le train de 8 h, et j’ai manqué le début du concert.",
+          "reference": "Si tu étais parti un peu plus tôt, tu ne l’aurais pas raté… Mais tu as vu la fin, et c’était la meilleure partie !"
+        }
+      ]
+    },
+    {
+      "id": "w43d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 4,
+        "60": 6
+      },
+      "outcomes": [
+        "o-cond-passe",
+        "o-si-irreel"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w43d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "« Si vous étiez venus hier, vous … Kenji au piano. » (entendre)",
+              "vi": "« Si vous étiez venus hier, vous … Kenji au piano. » (entendre) (Nếu hôm qua các bạn đến, các bạn đã được nghe Kenji chơi piano.)"
+            },
+            "options": [
+              "entendriez",
+              "auriez entendu",
+              "aviez entendu"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Imagined past → conditionnel passé: auriez entendu.",
+              "vi": "Quá khứ tưởng tượng → conditionnel quá khứ: auriez entendu."
+            }
+          }
+        },
+        {
+          "id": "w43d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "Review from week 28: « Si j’avais plus de temps, je … le piano. » (apprendre)",
+              "vi": "Ôn tuần 28: « Si j’avais plus de temps, je … le piano. » (apprendre) (Nếu có nhiều thời gian hơn, mình sẽ học piano.)"
+            },
+            "options": [
+              "apprendrai",
+              "aurais appris",
+              "apprendrais"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Imagined now: si + imparfait → conditionnel présent.",
+              "vi": "Tưởng tượng ở hiện tại: si + imparfait → conditionnel hiện tại."
+            }
+          }
+        },
+        {
+          "id": "w43d01-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "A tarte Tatin is cooked…",
+              "vi": "Bánh tarte Tatin được nướng…"
+            },
+            "options": [
+              "upside down, then turned over",
+              "without apples",
+              "in a frying pan with cheese"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "à l’envers: the pastry on top, then you turn it over.",
+              "vi": "lộn ngược: lớp bột ở trên, rồi úp ngược lại."
+            },
+            "optionsVi": [
+              "lộn ngược, rồi úp lại",
+              "không có táo",
+              "trong chảo với phô mai"
+            ]
+          }
+        },
+        {
+          "id": "w43d01-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "In which year did the film La Guerre des boutons come out? (digits)",
+              "vi": "Phim La Guerre des boutons ra mắt năm nào? (chữ số)"
+            },
+            "accepted": [
+              "1962"
+            ],
+            "explanation": {
+              "en": "1962, directed by Yves Robert.",
+              "vi": "Năm 1962, đạo diễn Yves Robert."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

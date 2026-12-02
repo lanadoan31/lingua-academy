@@ -1,0 +1,1033 @@
+{
+  "id": "fr-b2-w43-d03",
+  "language": "fr",
+  "level": "b2",
+  "week": 43,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-02",
+    "aiReview": {
+      "date": "2026-12-02",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Hypothesis without si (sans / avec / à ta place + noun → conditionnel; au cas où + conditionnel) and the two conditionnels in a text. Texts: Mme Dubois's « Des nouvelles de Bretagne n° 5 » (Cancale oysters, the months with an r, the Mont seen across the bay), the Petit Journal on Mei's talk, Thu's farewell message from Hanoi. Review: **a false rule — en cas de usually takes the futur/présent**, the conditionnel only for an unlikely case — table, objective and explanation corrected; a Vietnamese prompt stated a fact instead of a hypothesis; a backshift (« on disait qu'il fallait ») rewritten; an odd collocation (coucher de soleil clair) rewritten; a Mme Petit cameo with backshift removed; assis, apercevoir, rappeler, cacher (untaught) replaced; marches, pointe glossed."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "« Sans le brouillard… » — hypotheses in what you read",
+    "vi": "« Sans le brouillard… » — giả định trong bài đọc"
+  },
+  "prerequisites": [
+    "fr-b2-w43-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-hyp-sans-si",
+      "en": "Express and understand a hypothesis without si: sans / avec / à ta place + noun → conditionnel; au cas où + conditionnel; en cas de + noun.",
+      "vi": "Diễn đạt và hiểu giả định không dùng si: sans / avec / à ta place + danh từ → conditionnel; au cas où + conditionnel; en cas de + danh từ."
+    },
+    {
+      "id": "o-read-cond",
+      "en": "While reading, tell the conditionnel of hypothesis from the conditionnel of caution (unconfirmed information).",
+      "vi": "Khi đọc, phân biệt conditionnel giả định với conditionnel thận trọng (thông tin chưa xác nhận)."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-huitre",
+      "fr": "huître",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "huîtres",
+      "ipa": "ɥitʁ",
+      "en": "oyster",
+      "vi": "con hàu",
+      "ex": {
+        "fr": "À Cancale, on mange les huîtres sur le port.",
+        "en": "In Cancale, people eat oysters on the harbour.",
+        "vi": "Ở Cancale, người ta ăn hàu ngay trên bến cảng."
+      },
+      "note": {
+        "en": "The h is mute: l’huître, les‿huîtres [le.z‿ɥitʁ].",
+        "vi": "Chữ h câm: l’huître, les‿huîtres [le.z‿ɥitʁ]."
+      }
+    },
+    {
+      "id": "v-brouillard",
+      "fr": "brouillard",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "brouillards",
+      "ipa": "bʁu.jaʁ",
+      "en": "fog",
+      "vi": "sương mù",
+      "ex": {
+        "fr": "Ce matin, il y avait du brouillard sur la baie.",
+        "en": "This morning there was fog over the bay.",
+        "vi": "Sáng nay, có sương mù trên vịnh."
+      },
+      "note": null
+    },
+    {
+      "id": "v-echalote",
+      "fr": "échalote",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "échalotes",
+      "ipa": "e.ʃa.lɔt",
+      "en": "shallot",
+      "vi": "hành tím",
+      "ex": {
+        "fr": "On sert les huîtres avec du citron ou du vinaigre à l’échalote.",
+        "en": "Oysters are served with lemon or shallot vinegar.",
+        "vi": "Hàu được dùng với chanh hoặc giấm hành tím."
+      },
+      "note": {
+        "en": "le vinaigre = vinegar.",
+        "vi": "le vinaigre = giấm."
+      }
+    },
+    {
+      "id": "v-jumelles-optique",
+      "fr": "jumelles",
+      "pos": "noun",
+      "gender": "f",
+      "article": "les",
+      "plural": "jumelles",
+      "ipa": "ʒy.mɛl",
+      "en": "binoculars",
+      "vi": "ống nhòm",
+      "ex": {
+        "fr": "Avec des jumelles, on voit le Mont depuis Cancale.",
+        "en": "With binoculars, you can see the Mont from Cancale.",
+        "vi": "Với ống nhòm, có thể thấy núi Mont từ Cancale."
+      },
+      "note": {
+        "en": "Always plural in this sense: des jumelles. You met jumeaux / jumelles (twins) in week 5 — same word!",
+        "vi": "Luôn ở số nhiều với nghĩa này: des jumelles. Bạn đã gặp jumeaux / jumelles (sinh đôi) ở tuần 5 — cùng một từ!"
+      }
+    },
+    {
+      "id": "v-au-cas-ou",
+      "fr": "au cas où",
+      "pos": "conjunction",
+      "ipa": "o ka u",
+      "en": "in case",
+      "vi": "phòng khi",
+      "ex": {
+        "fr": "Prends un parapluie, au cas où il pleuvrait.",
+        "en": "Take an umbrella, in case it rains.",
+        "vi": "Mang ô theo phòng khi trời mưa."
+      },
+      "note": {
+        "en": "Followed by the conditionnel (not the subjunctive): au cas où il pleuvrait.",
+        "vi": "Theo sau là conditionnel (không phải subjonctif): au cas où il pleuvrait."
+      }
+    },
+    {
+      "id": "v-coucher-soleil",
+      "fr": "coucher de soleil",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "couchers de soleil",
+      "ipa": "ku.ʃe də sɔ.lɛj",
+      "en": "sunset",
+      "vi": "hoàng hôn",
+      "ex": {
+        "fr": "Le coucher de soleil sur la baie est magnifique.",
+        "en": "The sunset over the bay is magnificent.",
+        "vi": "Hoàng hôn trên vịnh thật tuyệt đẹp."
+      },
+      "note": {
+        "en": "From se coucher (to go to bed, to set).",
+        "vi": "Từ se coucher (đi ngủ, lặn)."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w43d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-hyp-sans-si"
+      ],
+      "title": {
+        "en": "New words: a bay, a fog, an oyster",
+        "vi": "Từ mới: vịnh, sương mù, con hàu"
+      },
+      "words": [
+        "v-huitre",
+        "v-brouillard",
+        "v-echalote",
+        "v-jumelles-optique",
+        "v-au-cas-ou",
+        "v-coucher-soleil"
+      ],
+      "steps": [
+        {
+          "id": "w43d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "l’huître",
+                {
+                  "en": "oyster",
+                  "vi": "con hàu"
+                }
+              ],
+              [
+                "le brouillard",
+                {
+                  "en": "fog",
+                  "vi": "sương mù"
+                }
+              ],
+              [
+                "l’échalote",
+                {
+                  "en": "shallot",
+                  "vi": "hành tím"
+                }
+              ],
+              [
+                "les jumelles",
+                {
+                  "en": "binoculars",
+                  "vi": "ống nhòm"
+                }
+              ],
+              [
+                "au cas où",
+                {
+                  "en": "in case",
+                  "vi": "phòng khi"
+                }
+              ],
+              [
+                "le coucher de soleil",
+                {
+                  "en": "sunset",
+                  "vi": "hoàng hôn"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w43d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Des jumelles » can mean…",
+              "vi": "« Des jumelles » có thể nghĩa là…"
+            },
+            "options": [
+              "only twin sisters",
+              "only binoculars",
+              "twin sisters, or binoculars"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Same word, two meanings: context decides.",
+              "vi": "Cùng một từ, hai nghĩa: ngữ cảnh quyết định."
+            },
+            "optionsVi": [
+              "chỉ chị em sinh đôi",
+              "chỉ ống nhòm",
+              "chị em sinh đôi, hoặc ống nhòm"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w43d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-hyp-sans-si",
+        "o-read-cond"
+      ],
+      "title": {
+        "en": "Grammar: hypotheses without si",
+        "vi": "Ngữ pháp: giả định không dùng si"
+      },
+      "grammarTopic": {
+        "id": "g-hyp-sans-si",
+        "level": "b2",
+        "title": {
+          "en": "Hypothesis without si: sans / avec / à ta place + noun → conditionnel; au cas où + conditionnel; en cas de (usually + futur); two conditionnels in a text",
+          "vi": "Giả định không dùng si: sans / avec / à ta place + danh từ → conditionnel; au cas où + conditionnel; en cas de (thường + futur); hai loại conditionnel trong văn bản"
+        }
+      },
+      "steps": [
+        {
+          "id": "w43d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "A noun can do the work of a si clause",
+            "vi": "Một danh từ có thể thay cho mệnh đề si"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Without si",
+                  "vi": "Không có si"
+                },
+                {
+                  "en": "= with si",
+                  "vi": "= với si"
+                }
+              ],
+              "rows": [
+                [
+                  "Sans le brouillard, j’aurais vu le Mont.",
+                  "S’il n’y avait pas eu de brouillard, j’aurais vu le Mont."
+                ],
+                [
+                  "Avec des jumelles, je l’aurais vu.",
+                  "Si j’avais eu des jumelles, je l’aurais vu."
+                ],
+                [
+                  "À ta place, je mangerais des huîtres.",
+                  "Si j’étais toi, je mangerais des huîtres."
+                ],
+                [
+                  "En cas de pluie, la visite sera annulée.",
+                  "S’il pleut, la visite sera annulée."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "en cas de usually announces a real possibility (+ futur or présent); the conditionnel appears only if you present the case as unlikely. au cas où (in case) is followed by the conditionnel: « Prends des jumelles, au cas où le brouillard partirait. » — not the subjunctive, not the indicative.",
+                "vi": "en cas de thường nêu một khả năng có thật (+ futur hoặc hiện tại); chỉ dùng conditionnel khi bạn coi trường hợp đó là khó xảy ra. au cas où (phòng khi) đi với conditionnel: « Prends des jumelles, au cas où le brouillard partirait. » — không phải subjonctif, không phải trần thuật."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Reading tip: a conditionnel in a text does one of two jobs. If there is a condition (si, sans, avec, à ma place), it imagines. If there is a source (selon, d’après, on dit que), it reports without vouching: « Selon la bibliothécaire, soixante personnes seraient venues. »",
+                "vi": "Mẹo khi đọc: conditionnel trong văn bản làm một trong hai việc. Nếu có điều kiện (si, sans, avec, à ma place), nó tưởng tượng. Nếu có nguồn (selon, d’après, on dit que), nó thuật lại mà không đảm bảo: « Selon la bibliothécaire, soixante personnes seraient venues. »"
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Au cas où il pleuve, prends un parapluie.",
+                  "Au cas où il pleuvrait, prends un parapluie.",
+                  {
+                    "en": "au cas où + conditionnel.",
+                    "vi": "au cas où + conditionnel."
+                  }
+                ],
+                [
+                  "Sans le brouillard, j’ai vu le Mont.",
+                  "Sans le brouillard, j’aurais vu le Mont.",
+                  {
+                    "en": "sans + noun = a hidden condition → conditionnel.",
+                    "vi": "sans + danh từ = điều kiện ẩn → conditionnel."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w43d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "« Sans ton aide, je … jamais fini mon exposé. »",
+              "vi": "« Sans ton aide, je … jamais fini mon exposé. » (Không có cậu giúp, mình đã chẳng bao giờ xong bài nói.)"
+            },
+            "options": [
+              "n’ai",
+              "n’avais",
+              "n’aurais"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "sans + noun → conditionnel passé: je n’aurais jamais fini.",
+              "vi": "sans + danh từ → conditionnel quá khứ: je n’aurais jamais fini."
+            }
+          }
+        },
+        {
+          "id": "w43d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "« À ta place, je … le train : la route est longue. » (prendre)",
+              "vi": "« À ta place, je … le train : la route est longue. » (prendre) (Ở vị trí cậu, mình sẽ đi tàu: đường dài lắm.)"
+            },
+            "options": [
+              "prends",
+              "prendrais",
+              "prendrai"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "à ta place = si j’étais toi → conditionnel présent.",
+              "vi": "à ta place = si j’étais toi → conditionnel hiện tại."
+            }
+          }
+        },
+        {
+          "id": "w43d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "conditionnel",
+            "prompt": {
+              "en": "Complete with pleuvoir: « Prends ton parapluie, au cas où il ___. »",
+              "vi": "Hoàn thành với pleuvoir: « Prends ton parapluie, au cas où il ___. » (Mang ô theo phòng khi trời mưa.)"
+            },
+            "accepted": [
+              "pleuvrait"
+            ],
+            "explanation": {
+              "en": "au cas où + conditionnel: il pleuvrait.",
+              "vi": "au cas où + conditionnel: il pleuvrait."
+            },
+            "frame": "Prends ton parapluie, au cas où il ___."
+          }
+        },
+        {
+          "id": "w43d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "conditionnel",
+            "prompt": {
+              "en": "« Selon le guide, le phare serait fermé. » This conditionnel…",
+              "vi": "« Selon le guide, le phare serait fermé. » Conditionnel này…"
+            },
+            "options": [
+              "imagines a hypothesis",
+              "reports without vouching",
+              "gives an order"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A source (selon) → caution. (le phare = the lighthouse)",
+              "vi": "Có nguồn (selon) → thận trọng. (le phare = ngọn hải đăng)"
+            },
+            "optionsVi": [
+              "tưởng tượng một giả định",
+              "thuật lại không đảm bảo",
+              "ra lệnh"
+            ]
+          }
+        },
+        {
+          "id": "w43d03-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "Put in order: “With binoculars, I would have seen the Mont.”",
+              "vi": "Sắp xếp: “Nếu có ống nhòm, tôi đã thấy được núi Mont rồi.”"
+            },
+            "tokens": [
+              "le Mont.",
+              "Avec des jumelles,",
+              "j’aurais vu"
+            ],
+            "answer": [
+              "Avec des jumelles,",
+              "j’aurais vu",
+              "le Mont."
+            ],
+            "explanation": {
+              "en": "avec + noun → conditionnel passé.",
+              "vi": "avec + danh từ → conditionnel quá khứ."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w43d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 20,
+        "60": 27
+      },
+      "outcomes": [
+        "o-hyp-sans-si",
+        "o-read-cond"
+      ],
+      "title": {
+        "en": "Reading: oysters and fog, a queen’s hamlet, a goodbye to Hanoi",
+        "vi": "Đọc: hàu và sương mù, ngôi làng của hoàng hậu, lời tạm biệt Hà Nội"
+      },
+      "steps": [
+        {
+          "id": "w43d03-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "Le blog de la classe — « Des nouvelles de Bretagne n° 5 : Cancale »",
+            "vi": "Blog của lớp — « Tin từ Bretagne số 5: Cancale »"
+          },
+          "words": 160,
+          "origin": "original",
+          "intro": {
+            "en": "Wednesday 18 August. Mme Dubois writes from Cancale, a small port on the bay of the Mont-Saint-Michel.",
+            "vi": "Thứ tư, ngày 18 tháng tám. Cô Dubois viết từ Cancale, một cảng nhỏ bên vịnh Mont-Saint-Michel."
+          },
+          "paras": [
+            "Chers amis,",
+            "Je suis à Cancale, la ville des huîtres. Sur le port, des marchands vendent les huîtres de la baie, et on les mange tout de suite, sur les {{marches|a-marches}} du port, avec du citron ou du vinaigre à l’échalote. Autrefois, la règle était simple : on mangeait des huîtres seulement pendant les mois en « r », de septembre à avril. Aujourd’hui, on en trouve presque toute l’année.",
+            "Mais je vous écris surtout pour Minh. Depuis la {{pointe|a-pointe}} de Cancale, on voit le Mont-Saint-Michel, de l’autre côté de la baie. Enfin… on le voit quand il fait beau ! Ce matin, il y avait du brouillard. Sans ce brouillard, j’aurais pris une belle photo pour votre exposé, Minh. Avec des jumelles, je l’aurais peut-être vu. J’y retournerai demain soir, au cas où le ciel serait dégagé au coucher du soleil.",
+            "Mardi prochain, je penserai à vous à 16 h. Bon courage pour le Mont !",
+            "Cô Dubois"
+          ],
+          "annotations": {
+            "a-marches": {
+              "fr": "une marche",
+              "en": "a step (of a staircase)",
+              "vi": "bậc thềm, bậc thang",
+              "note": null
+            },
+            "a-pointe": {
+              "fr": "une pointe",
+              "en": "a point, a headland (land going into the sea)",
+              "vi": "mũi đất",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w43d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "How do people eat oysters on the harbour in Cancale, according to Mme Dubois?",
+              "vi": "Theo cô Dubois, người ta ăn hàu trên bến cảng Cancale thế nào?"
+            },
+            "options": [
+              "Cooked, with cheese",
+              "At once, on the harbour steps, with lemon or shallot vinegar",
+              "Only in restaurants"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "on les mange tout de suite, sur les marches du port, avec du citron ou du vinaigre à l’échalote.",
+              "vi": "người ta ăn ngay, trên bậc thềm của cảng, với chanh hoặc giấm hành tím."
+            },
+            "optionsVi": [
+              "Nấu chín, với phô mai",
+              "Ngay lập tức, trên bậc thềm của cảng, với chanh hoặc giấm hành tím",
+              "Chỉ trong nhà hàng"
+            ]
+          }
+        },
+        {
+          "id": "w43d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "What was the old rule about the months with an « r » ?",
+              "vi": "Quy tắc cũ về những tháng có chữ « r » là gì?"
+            },
+            "options": [
+              "Eat oysters only from September to April",
+              "Never eat oysters in winter",
+              "Eat oysters only in August"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "les mois en « r », de septembre à avril — today, almost all year.",
+              "vi": "những tháng có chữ « r », từ tháng chín đến tháng tư — ngày nay gần như quanh năm."
+            },
+            "optionsVi": [
+              "Chỉ ăn hàu từ tháng chín đến tháng tư",
+              "Không bao giờ ăn hàu vào mùa đông",
+              "Chỉ ăn hàu vào tháng tám"
+            ]
+          }
+        },
+        {
+          "id": "w43d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "« Sans ce brouillard, j’aurais pris une belle photo. » Did she take the photo?",
+              "vi": "« Sans ce brouillard, j’aurais pris une belle photo. » Cô có chụp được ảnh không?"
+            },
+            "options": [
+              "Yes",
+              "No — the fog was there",
+              "We don’t know"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "sans + noun = a condition that was not met: no photo.",
+              "vi": "sans + danh từ = một điều kiện không xảy ra: không có ảnh."
+            },
+            "optionsVi": [
+              "Có",
+              "Không — vì có sương mù",
+              "Không biết"
+            ]
+          }
+        },
+        {
+          "id": "w43d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "conditionnel",
+            "prompt": {
+              "en": "« J’y retournerai demain soir, au cas où le ciel serait dégagé au coucher du soleil. » What is her plan?",
+              "vi": "« J’y retournerai demain soir, au cas où le ciel serait dégagé au coucher du soleil. » Kế hoạch của cô là gì?"
+            },
+            "options": [
+              "To go back tomorrow evening in case the sky is clear at sunset",
+              "To leave Cancale",
+              "To stay at home if it rains"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "au cas où + conditionnel = in case.",
+              "vi": "au cas où + conditionnel = phòng khi."
+            },
+            "optionsVi": [
+              "Quay lại vào tối mai phòng khi trời quang lúc hoàng hôn",
+              "Rời Cancale",
+              "Ở nhà nếu trời mưa"
+            ]
+          }
+        },
+        {
+          "id": "w43d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "What can you see from the pointe de Cancale on a clear day?",
+              "vi": "Từ mũi Cancale, vào ngày trời quang, có thể thấy gì?"
+            },
+            "options": [
+              "The Eiffel Tower",
+              "The Mont-Saint-Michel, across the bay",
+              "Versailles"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "on voit le Mont-Saint-Michel, de l’autre côté de la baie.",
+              "vi": "thấy Mont-Saint-Michel, ở phía bên kia vịnh."
+            },
+            "optionsVi": [
+              "Tháp Eiffel",
+              "Mont-Saint-Michel, ở bên kia vịnh",
+              "Versailles"
+            ]
+          }
+        },
+        {
+          "id": "w43d03-r-text2",
+          "kind": "reading",
+          "heading": {
+            "en": "Le Petit Journal — « Versailles, côté hameau »",
+            "vi": "Le Petit Journal — « Versailles, phía ngôi làng »"
+          },
+          "words": 88,
+          "origin": "original",
+          "intro": {
+            "en": "The neighbourhood paper, Wednesday 18 August.",
+            "vi": "Tờ báo của khu phố, thứ tư ngày 18 tháng tám."
+          },
+          "paras": [
+            "Deuxième succès pour la série « Cinq minutes pour un joyau ». Selon la bibliothécaire, plus de soixante personnes seraient venues mardi écouter Mei présenter Versailles. L’étudiante n’a pas choisi la galerie des Glaces, mais le Hameau de la Reine, le petit village que Marie-Antoinette avait fait construire pour fuir la cour.",
+            "Un boulanger à la retraite a fait rire la salle : « Une brioche, c’est plus cher que le pain ! » Sans cette remarque, le public aurait moins ri.",
+            "Mardi 24 août, à 16 h : le Mont-Saint-Michel, présenté par Minh."
+          ],
+          "annotations": {}
+        },
+        {
+          "id": "w43d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "conditionnel",
+            "prompt": {
+              "en": "« Plus de soixante personnes seraient venues. » Why the conditionnel?",
+              "vi": "« Plus de soixante personnes seraient venues. » Vì sao dùng conditionnel?"
+            },
+            "options": [
+              "The journalist imagines it",
+              "The number comes from the librarian: not checked by the journalist",
+              "It is the future"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Selon la bibliothécaire → conditionnel of caution.",
+              "vi": "Selon la bibliothécaire → conditionnel thận trọng."
+            },
+            "optionsVi": [
+              "Nhà báo tưởng tượng ra",
+              "Con số do cô thủ thư đưa ra: nhà báo chưa kiểm chứng",
+              "Đó là thì tương lai"
+            ]
+          }
+        },
+        {
+          "id": "w43d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "« Sans cette remarque, le public aurait moins ri. » This conditionnel…",
+              "vi": "« Sans cette remarque, le public aurait moins ri. » Conditionnel này…"
+            },
+            "options": [
+              "reports a rumour",
+              "imagines what would have happened without Marcel’s remark",
+              "is a mistake"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "sans + noun = hypothesis.",
+              "vi": "sans + danh từ = giả định."
+            },
+            "optionsVi": [
+              "thuật lại một tin đồn",
+              "tưởng tượng điều gì lẽ ra xảy ra nếu không có lời nhận xét của Marcel",
+              "là một lỗi"
+            ]
+          }
+        },
+        {
+          "id": "w43d03-r-text3",
+          "kind": "reading",
+          "heading": {
+            "en": "A message from Hanoi",
+            "vi": "Một tin nhắn từ Hà Nội"
+          },
+          "words": 82,
+          "origin": "original",
+          "intro": {
+            "en": "Wednesday 18 August, 22 h in Hanoi (17 h in Lyon). Thu writes to Linh two days before flying back to Paris.",
+            "vi": "Thứ tư, ngày 18 tháng tám, 22 giờ ở Hà Nội (17 giờ ở Lyon). Thu nhắn cho Linh hai ngày trước khi bay về Paris."
+          },
+          "paras": [
+            "Linh, je pars vendredi. Si j’avais eu une semaine de plus, j’aurais appris à faire le phở avec Grand-mère. Elle m’a donné la recette… mais sans elle à côté de moi, je ne réussirais jamais le bouillon ! Hier soir, elle m’a demandé : « Et à Paris, il y a de bons phở ? » Je lui ai répondu : « Oui, mais pas les tiens. » Elle a ri. À ta place, je l’appellerais dimanche avec Bastien : elle adore vos appels. Bisous, Thu"
+          ],
+          "annotations": {}
+        },
+        {
+          "id": "w43d03-r-q8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "What would Thu have done with one more week?",
+              "vi": "Nếu có thêm một tuần, Thu đã làm gì?"
+            },
+            "options": [
+              "Visited Lyon",
+              "Learnt to make phở with Grandmother",
+              "Gone to Brittany"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Si j’avais eu une semaine de plus, j’aurais appris à faire le phở avec Grand-mère.",
+              "vi": "Nếu có thêm một tuần, chị đã học nấu phở với Bà."
+            },
+            "optionsVi": [
+              "Đến thăm Lyon",
+              "Học nấu phở với Bà",
+              "Đi Bretagne"
+            ]
+          }
+        },
+        {
+          "id": "w43d03-r-q9",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "« À ta place, je l’appellerais dimanche. » Thu…",
+              "vi": "« À ta place, je l’appellerais dimanche. » Thu…"
+            },
+            "options": [
+              "gives Linh advice",
+              "tells a rumour",
+              "describes the past"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "à ta place + conditionnel = advice.",
+              "vi": "à ta place + conditionnel = lời khuyên."
+            },
+            "optionsVi": [
+              "khuyên Linh",
+              "kể một tin đồn",
+              "mô tả quá khứ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w43d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-hyp-sans-si"
+      ],
+      "title": {
+        "en": "Writing: a missed view",
+        "vi": "Viết: một cảnh đẹp đã bỏ lỡ"
+      },
+      "steps": [
+        {
+          "id": "w43d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Like Mme Dubois, write a short message (60–90 words) about a place you visited where something went wrong (weather, time, a closed door…). Use one hypothesis without si (sans / avec + noun → conditionnel passé), one piece of advice with à ta place / à votre place, and au cas où + conditionnel.",
+            "vi": "Giống cô Dubois, viết một tin nhắn ngắn (60–90 từ) về một nơi bạn đã đến mà có trục trặc (thời tiết, giờ giấc, cửa đóng…). Dùng một giả định không có si (sans / avec + danh từ → conditionnel quá khứ), một lời khuyên với à ta place / à votre place, và au cas où + conditionnel."
+          },
+          "model": "L’été dernier, je suis allée voir le Mont-Saint-Michel depuis la plage de Genêts. Il pleuvait, et je n’avais pas de parapluie. Sans cette pluie, j’aurais marché dans la baie avec un guide. Avec un bon manteau, je serais restée plus longtemps ! À ta place, je regarderais la météo et les heures des marées avant de partir. Et je prendrais un parapluie, au cas où le ciel changerait.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(sans|avec) [^.!?]*(aurais|aurait|aurions|auriez|auraient|serais|serait|serions|seriez|seraient) [a-zà-ÿœ]+",
+              "label": {
+                "en": "A hypothesis without si.",
+                "vi": "Một giả định không có si."
+              },
+              "miss": {
+                "en": "Use sans / avec + noun → conditionnel passé.",
+                "vi": "Dùng sans / avec + danh từ → conditionnel quá khứ."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])à (ta|votre) place",
+              "label": {
+                "en": "Advice.",
+                "vi": "Một lời khuyên."
+              },
+              "miss": {
+                "en": "Give advice with à ta place / à votre place + conditionnel.",
+                "vi": "Khuyên với à ta place / à votre place + conditionnel."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])au cas où [^.!?]*(rais|rait|rions|riez|raient)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "au cas où + conditionnel.",
+                "vi": "au cas où + conditionnel."
+              },
+              "miss": {
+                "en": "Add au cas où + conditionnel.",
+                "vi": "Thêm au cas où + conditionnel."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "au cas où + conditionnel, never the subjunctive.",
+              "vi": "au cas où + conditionnel, không bao giờ subjonctif."
+            },
+            {
+              "en": "60–90 words.",
+              "vi": "60–90 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w43d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-hyp-sans-si",
+        "o-read-cond"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w43d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "« En cas de brouillard, le bateau … pas. » (partir)",
+              "vi": "« En cas de brouillard, le bateau … pas. » (partir) (Trong trường hợp có sương mù, tàu sẽ không khởi hành.)"
+            },
+            "options": [
+              "ne partirait",
+              "ne parte",
+              "n’est parti"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "en cas de: here the case is presented as unlikely → conditionnel (often you will also hear: ne partira pas).",
+              "vi": "en cas de: ở đây trường hợp được coi là khó xảy ra → conditionnel (cũng thường nghe: ne partira pas)."
+            }
+          }
+        },
+        {
+          "id": "w43d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "conditionnel",
+            "prompt": {
+              "en": "« D’après Thu, le phở de Paris serait moins bon. » This is…",
+              "vi": "« D’après Thu, le phở de Paris serait moins bon. » Đây là…"
+            },
+            "options": [
+              "Thu’s opinion, reported without vouching for it",
+              "a fact",
+              "a hypothesis with si"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "d’après + conditionnel = reported, not guaranteed.",
+              "vi": "d’après + conditionnel = thuật lại, không đảm bảo."
+            },
+            "optionsVi": [
+              "ý kiến của Thu, được thuật lại không đảm bảo",
+              "một sự thật",
+              "một giả định với si"
+            ]
+          }
+        },
+        {
+          "id": "w43d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Cancale, in Brittany, is famous for…",
+              "vi": "Cancale, ở Bretagne, nổi tiếng với…"
+            },
+            "options": [
+              "its oysters",
+              "its castle",
+              "its cheese"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "la ville des huîtres, on the bay of the Mont-Saint-Michel.",
+              "vi": "thành phố của hàu, bên vịnh Mont-Saint-Michel."
+            },
+            "optionsVi": [
+              "hàu",
+              "lâu đài",
+              "phô mai"
+            ]
+          }
+        },
+        {
+          "id": "w43d03-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "conditionnel",
+            "prompt": {
+              "en": "Complete: « Prends des jumelles, au cas où le brouillard ___. » (partir)",
+              "vi": "Hoàn thành: « Prends des jumelles, au cas où le brouillard ___. » (partir) (Mang ống nhòm theo phòng khi sương mù tan.)"
+            },
+            "accepted": [
+              "partirait"
+            ],
+            "explanation": {
+              "en": "au cas où + conditionnel.",
+              "vi": "au cas où + conditionnel."
+            },
+            "frame": "Prends des jumelles, au cas où le brouillard ___."
+          }
+        }
+      ]
+    }
+  ]
+}

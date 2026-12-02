@@ -4,13 +4,29 @@
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (640 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (5818 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–42 authored and AI-reviewed (A1, A2 and B1 complete; B2 begun) — 252 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
-- **Tests (last run 2026-12-01, after Week 42):** see the Week 42 entry below.
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (652 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (5998 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–43 authored and AI-reviewed (A1, A2 and B1 complete; B2 begun) — 258 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
+- **Tests (last run 2026-12-02, after Week 43):** see the Week 43 entry below.
 - **Continuing in a new session:** the automatic session chain hit its depth limit; the owner can start a new session with the message in `docs/CONTINUE.md`.
-- **Next:** Week 43 — conditionnel passé and advanced si clauses (si + plus-que-parfait → conditionnel passé; regrets and reproaches: j'aurais dû, tu aurais pu; mixed si clauses). Culture-first. In-story: Week 43 is Monday 16 – Saturday 21 August 2027: **Tuesday 17 August, 16 h: Mei's talk on Versailles** (Marcel Roux promised to come; Mei carries a four-leaf clover); Thu leaves Hanoi on 20 August; Kenji's Obon (mid-August); the bakery on the square reopens on 23 August (fermeture annuelle 2–22 August); Minh's talk (Mont-Saint-Michel, « présenté d'en bas ») on 24 August; Bastien's gratin talk on 31 August; next café philo Friday 3 September (« Peut-on être heureux sans les autres ? »); the grandmothers' Sunday calls continue (sixth on 22 August); Mme Dubois in Brittany until September; Sofia in Madrid.
+- **Next:** Week 44 — complex sentences (lequel / auquel / duquel; ce à quoi; participial structures; cohesion) and the four-week checkpoint (weeks 41–44) on day 6. Culture-first (owner reminder 2026-12-02: history, fashion, cuisine, architecture, sights in every session). In-story: Week 44 is Monday 23 – Saturday 28 August 2027: the boulangerie Garnier reopens on Monday 23 (Mme Garnier, artisan boulanger); **Tuesday 24 August, 16 h: Minh's talk on the Mont-Saint-Michel « présenté d'en bas »** (Marcel Roux promised to come); Bastien's gratin talk on Tuesday 31 August (no cheese); Thu back in Paris since 21 August; Mme Dubois returns from Brittany before the rentrée (class in September, salle 12); grandmothers' Sunday calls (seventh on 29 August); next café philo Friday 3 September (« Peut-on être heureux sans les autres ? »).
 
 ## History (newest first)
+
+## 2026-12-02 — Week 43 complete (Hypothetical reasoning: conditionnel passé and advanced si)
+
+Done
+- Six sessions, Monday 16 – Saturday 21 August 2027:
+  - **Day 1:** the conditionnel passé and the irréel du passé; the three si patterns. Culture: Pascal's Cleopatra's nose, « Si j'avais su… » (La Guerre des boutons, 1962), the tarte Tatin legend.
+  - **Day 2:** the conditionnel of unconfirmed information; avait / aurait by ear. Mei's Versailles talk: the Hameau de la Reine, Rose Bertin, the « brioche » sentence never proven, 6 October 1789.
+  - **Day 3:** hypothesis without si (sans, avec, à ta place, au cas où; en cas de + futur). Mme Dubois at Cancale (oysters, the Mont across the bay), the Petit Journal, Thu's farewell to Hanoi.
+  - **Day 4:** regrets and reproaches; Diderot's « esprit de l'escalier »; Chloé's fashion blog (Dior's New Look 1947, YSL's smoking 1966); a « Si c'était à refaire… » blog post.
+  - **Day 5:** mixed si clauses and the uchronia game (Renouvier 1876, the Eiffel Tower saved by the TSF, Waterloo 1815).
+  - **Day 6:** review, the Saturday market, Thu's email on Notre-Dame (2019 fire, December 2024 reopening), writing and speaking checks, 10-item self-check.
+  - Totals: 33 new words, 139 exercises. New topic labels: hypothesis, regrets.
+- AI review pass by an independent second reader; corrections in `docs/REVIEW_LOG.md` (a false rule about en cas de, supposons que + subjunctive, untaught backshifts, two-answer items, a Thu-departure timeline slip, Vietnamese đã for present results, models under length). Each day is stamped `published-ai-reviewed`.
+- `docs/CHARACTERS.md` updated (15 rows).
+
+Tests actually run: `npm run build` (0 errors; QA 258 days, 0 errors, 1 explained warning), `npm test` (22 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 258 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-12-01 — Week 42 complete (Advanced modality: subjonctif versus indicatif)
 
