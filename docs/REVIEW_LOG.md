@@ -818,3 +818,7 @@ QA: answer positions are balanced by the helper (no day above 55 %); proper name
 - Excluded items that need a reading or listening text, a recurring character's story, or meta-questions about grammar terms.
 - No lesson content changed. AI review only; not reviewed by a qualified teacher.
 
+## Interface wording: who awards the DELF (2026-12-02)
+
+Not lesson content, logged for traceability. `prog.officialNone` and `delf.intro` (en and vi) said France Éducation international « issues » DELF diplomas. FEI's candidate manual (quoted in `docs/DELF_B2_FACTS.md`): « C'est un diplôme officiel délivré par le ministère français de l'Éducation nationale »; FEI designs the exams. Both strings corrected. The lessons (Weeks 49–51) already said « the format of the DELF B2 described by France Éducation international » and needed no change. `delf.unverified` now cites the 2 December 2026 check instead of saying the figures were not re-verified. `topic.names` relabelled « Names in a text » (was « Comprehension »).
+

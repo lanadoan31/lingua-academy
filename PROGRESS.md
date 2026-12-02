@@ -6,11 +6,21 @@
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
 - **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (663 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (6164 KB) is the self-contained version. Learners can download and restore their progress as a file.
 - **Content:** Weeks 1–52 authored and AI-reviewed — the whole course, 312 of 312 sessions (A1, A2, B1, B2 and the DELF B2 preparation); Weeks 1–34 also have additive « Coin culture » steps. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
-- **Tests (last run 2026-12-02, after the keyboard-test fix):** see the latest entry below.
+- **Tests (last run 2026-12-02, after the small quality items):** see the latest entry below.
 - **Continuing in a new session:** the automatic session chain hit its depth limit; the owner can start a new session with the message in `docs/CONTINUE.md`.
-- **Next:** the features in `TASKS.md` §3 (scored assessments, DELF mock scoring and the placement test, extension weeks, offline use, calendar reminders, the Reading Library and the accessibility audit done; next PWA, accessibility audit…). All content is AI-reviewed; teacher review needs a qualified human.
+- **Next:** all planned features that need no decision from the owner are done (2026-12-02): scored assessments, DELF mock exams, placement test, review (extension) weeks, offline/installable app, calendar reminders, Reading Library, accessibility audit, small quality items. What remains needs the owner or a person — see `TASKS.md`: teacher review, real-device and screen-reader tests, the replanning decision, sending problem reports, push reminders/accounts/servers, the stack port, the original specification.
 
 ## History (newest first)
+
+## 2026-12-02 — Small quality items
+
+Done
+- DELF wording: two interface strings said France Éducation international « issues » DELF diplomas; per FEI's manual they are awarded by the French Ministry of Education (FEI designs the exams). Corrected in en/vi; the DELF page's note now cites the 2 December 2026 check against FEI instead of « not re-verified ». Logged in `docs/REVIEW_LOG.md`.
+- `topic.names` relabelled « Names in a text » (was « Comprehension »; the ID is unchanged).
+- `scripts/check-i18n.js` checks the topic and part-of-speech labels of every day, not only Week 1 Day 1 (580 → 724 keys checked; all present).
+- QA idea on invented verb distractors: confirmed already covered by spell-checking of French options (none allow-listed); TASKS updated.
+
+Tests actually run: `npm run build` (0 errors; QA 312 days, 0 errors, 1 explained warning; i18n OK, 724 keys), `npm test` (34 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 312 days with 0 wrong grades and 0 page errors, loading.py, data.py, assess.py, mock.py, placement.py, pwa.py, ics.py, reading.py, a11y.py with 0 axe violations) — all passed, exit code 0 (checked before committing).
 
 ## 2026-12-02 — Fix the flaky keyboard test (a11y.py)
 

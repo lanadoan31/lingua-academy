@@ -6,7 +6,8 @@ Legend: **[ ]** not started · **[~]** partly done · **[x]** done · *(owner)* 
 
 ## 1. Next up
 
-- [ ] **Features** — see §3. All 52 content weeks and the Weeks 1–34 culture corners are done (2026-12-02).
+- [x] **Features** — §3 done where no owner decision is needed (2026-12-02). All 52 content weeks and the Weeks 1–34 culture corners are done.
+- [ ] **Owner / person needed:** teacher review (§4), real-device and screen-reader tests (§3), the replanning decision and problem-report sending (§3–4), push reminders, accounts and the stack port (§5), the original specification (§4).
 
 ## 2. Content batches (Weeks 5–52)
 
@@ -46,12 +47,12 @@ From about Week 20 on, reading and listening texts get longer; keep each session
 
 - [ ] **Human teacher review** of Weeks 1–15 (and each later batch). Give the reviewer `docs/content/week-NN.md`; record sign-off in each day’s `provenance.humanReview` (name, date, scope) — only from a real reviewer. Add a “Teacher-reviewed” column to the coverage report (it already exists, at 0).
 - [ ] **Recover the original specification** (three parts) from the owner and save it in `docs/spec/`; reconcile `docs/PRODUCT_REQUIREMENTS.md` and acceptance criteria AC-01…AC-23 with it.
-- [ ] Verify DELF B2 figures (sections, timings, pass marks) against the official site and record the source URL and date in the app’s DELF strings.
-- [ ] Topic label `topic.names` in `src/i18n.js` reads “Comprehension” — rename the content topic or the label so they match.
-- [ ] `scripts/check-i18n.js` only scans Week 1 Day 1 for topic labels; content QA covers all days. Consider merging the two checks.
+- [x] DELF B2 figures verified against FEI (2026-12-02, `docs/DELF_B2_FACTS.md`); the DELF page now cites the check and its date instead of calling its figures unverified, and two strings that said FEI « issues » the diploma now say it is awarded by the French Ministry of Education (FEI designs the exams).
+- [x] Topic label `topic.names` now reads « Names in a text » (the topic ID is unchanged, so saved mistakes keep their topic).
+- [x] `scripts/check-i18n.js` now checks the topic and part-of-speech labels of every day (with the labels from `_labels.js`): 724 keys.
 - [ ] Decide on replanning after a finished day: “Rebuild today’s plan” then offers the next day’s lessons against a fresh budget, because `mergePlan` does not count minutes already done today. Either cap it (strict budget rule) or label the extra lessons as optional extra study.
 - [ ] Consider a cross-day continuity check (character facts) in QA; today it is manual against `docs/CHARACTERS.md`.
-- [ ] QA ideas from the A2 review passes: flag multiple-choice options on verb forms that are not in a conjugation table (invented distractors keep appearing: prendu, choisé, attendé, mangeions…), and gap-fills in past-tense weeks where the present would also be correct without a past context.
+- [~] QA ideas from the A2 review passes: invented verb-form distractors (prendu, choisé…) are already caught, because French options are spell-checked and none is in `qa-allow.txt` (checked 2026-12-02; the allow-list's odd forms such as « bureauxs » belong to plural-mistake exercises). Still manual: gap-fills where the present would also be correct without a past context.
 
 ## 5. Larger options *(owner)*
 

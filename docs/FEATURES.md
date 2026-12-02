@@ -13,7 +13,7 @@ State as of 2026-11-29 (MVP Alpha, Weeks 1–3 content). “Partial” means it 
 | Lesson player | Step types: info blocks (tables, conjugations, patterns, examples, common mistakes, tips, comparisons, reveal), flashcards with FSRS rating, multiple choice, typed answer with accent keyboard, word order, matching, dialogue with hideable transcript and translation, annotated reading with save-to-notebook, listen-and-repeat with recording, writing with key-word hints, model and checklist, speaking with recording and self-rating, day summary. Progress bar, back, skip (optional steps), save and exit, resume after reload, problem report. | `src/player.js` |
 | Grammar | Lessons available now, searchable roadmap of grammar topics by level. | `views.viewGrammar` |
 | Vocabulary | Counts by state, FSRS review of due words, practise difficult words, searchable notebook with next review dates. | `views.viewVocabulary` |
-| Pronunciation, Reading, Listening, Writing, Speaking | Activity lists by skill, history (reading, writing, speaking), audio and recording status, planned-topic tables marked available/partial/not yet available. | `views.viewModule` |
+| Pronunciation, Reading, Listening, Writing, Speaking | Activity lists by skill, history (reading, writing, speaking), audio and recording status, coverage tables (« What the course covers »). | `views.viewModule` |
 | Mistake Notebook | Every wrong answer with the learner’s answer, correct answer and explanation; targeted retry of up to 8; resolved tracking. | `views.viewMistakes` |
 | Progress | Study time, days studied, sessions; 28-day calendar; evidence layers (completed, self-assessed, independent, official); per-skill accuracy with provisional/developing/secure status. | `views.viewProgress` |
 | DELF B2 | Exam structure and pass rules (marked unverified), 7-step readiness ladder, internal targets, official links, entry of outside scores. | `views.viewDelf` |
@@ -25,21 +25,27 @@ State as of 2026-11-29 (MVP Alpha, Weeks 1–3 content). “Partial” means it 
 | Engine | Grading normaliser, FSRS-4.5, planner with deferral, replan merge, curriculum position, competency evidence, DELF readiness, time-zone-safe dates. 15 unit tests. | `src/engine.js`, `tests/engine.test.js` |
 | Content loading | `dist/index.html` loads each week’s lessons on demand from `dist/content/` (works from disk); `dist/lingua-academy-single.html` is the self-contained version. | `app.ensureWeeks`, `scripts/build-app.js` |
 | Content pipeline | Roadmap generation, validation, JSON packages, automated QA with spell-checking, readable lesson exports, coverage report, review log. | `scripts/` |
-| Content | Weeks 1–3: 18 sessions, 411 graded exercises, 155 words, 18 grammar topics, all AI-reviewed. | `content/fr/` |
+| Content | All 52 weeks: 312 sessions (Pre-A1 to DELF B2), AI-reviewed, not teacher-reviewed; « Coin culture » steps in Weeks 1–34. | `content/fr/` |
+| Scored assessments | Day 6 of weeks 4, 8 … 48 as scored tests (first answers to auto-graded items, per-skill scores, course targets), Assessments page, results history, Today and Progress cards. | `engine.scoreAssessment`, `views.viewAssess` |
+| Review (extension) weeks | Built from a test that missed its target: up to six sessions on weak topics/skills, listed in the Journey; optional, outside the roadmap. | `engine.buildExtension`, `app.makeExtension` |
+| DELF practice mocks | Two mocks from Weeks 51–52 tasks: listening/reading scored /25, writing/speaking self-scored on the FEI criteria, FEI rule and course target, history, readiness ladder. | `engine.mockTotals`, `views.viewDelf` |
+| Placement test | 8 grammar items per level, stops at the first level under 6/8, suggests the start week. | `engine.placementResult`, `content/fr/source/_placement.js` |
+| Offline / install | Manifest, icons, service worker precaching the whole course (split build over http(s) only). | `src/pwa/`, `scripts/build-app.js` |
+| Calendar reminders | `.ics` file of the study schedule (and exam date) from Preferences. | `engine.icsCalendar` |
+| Reading Library | Text of the day and all reading texts by level. | `views.readingLibrary` |
+| Accessibility | axe-core WCAG 2.2 AA + best practice and a keyboard pass in the test suite, 0 violations; see `docs/ACCESSIBILITY.md`. | `tests/e2e/a11y.py` |
 
 ## Partial
 
 | Area | Missing |
 |---|---|
-| Assessments | Weekly checks exist as day-6 lesson exercises; no scored checkpoint/milestone tests, no Assessment Center; the Today “Next assessment” card is a placeholder. |
-| Placement | “Not sure” starts at week 1; no placement test. |
-| Reminders | Only an explanation and the learner’s chosen study time; no notifications or calendar export. |
-| Problem reports | Saved on the device; included in the progress file (Preferences → Download my progress), but there is no way to send them to the owner. |
-| Progression thresholds | Coverage (90%) and minimum skill (75%) are defined but unused until scored assessments exist. |
-| Accessibility | Built with focus styles, labels, reduced motion, contrast in both themes; no formal WCAG audit yet. |
-| DELF facts | Summarised and flagged as unverified; not yet checked against the official site with a date. |
-| Content | 18 of 312 sessions. |
+| Problem reports | Saved on the device and in the progress file; no way to send them to the owner (needs an e-mail address or a server — owner decision). |
+| Reminders | Calendar file only; notifications sent by the app would need a server (owner decision). |
+| Placement | Grammar only; a listening section would make it fairer (content work). |
+| DELF mocks | Built from course tasks the learner may have seen; an unseen paper would be fairer (content work). |
+| Accessibility | No screen-reader pass with real assistive technology and no zoom checks yet (needs a person). |
+| Review | AI-reviewed only; no qualified teacher review yet. |
 
-## Planned (not started)
+## Planned (needs the owner or a person)
 
-Placement test; scored assessments and Assessment Center; extension weeks; DELF mock exams; daily Reading Library article (B1–B2); offline/PWA; reminders via calendar file; accessibility audit; real-device audio tests; human teacher review workflow; optional port to the target stack and optional accounts (owner approval). See `TASKS.md`.
+Teacher review; real-device tests of speech and recording; screen-reader tests; decision on replanning after a finished day; sending problem reports; push reminders, accounts and sync; port to the target stack; the original specification. See `TASKS.md`.
