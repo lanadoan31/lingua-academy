@@ -774,3 +774,20 @@ Cultural anchors, food and the art de vivre (each checked as well established; h
 | 6 Bilan | 24 | **The speaking reference used « il n'empêche que » to concede instead of maintaining the view**; the model short of its range; « seraient » removed; the formal-register key accepts more adjectives; Vietnamese cháu/bác. |
 
 **Recurring risks:** (1) **Clozes after an elided word** (c', l', qu') must not offer options that cannot follow it. (2) **« Maintaining » phrases** (il n'empêche que, il n'en reste pas moins que) must be followed by the speaker's own view, never by another concession. (3) **Check who owns what in the story** before writing a request on a character's behalf.
+
+## Week 52 — DELF B2 preparation: mock exam week and readiness self-report (2026-12-02)
+
+Monday 18 – Saturday 23 October 2027, the last week of the course. The B2 traps to check before handing in (day 1); a mock listening test (day 2); a mock reading test (day 3); a mock written production with a criteria checklist (day 4); the last mock oral with a checklist (day 5); the end of the course, a 20-item final self-check and the learner's readiness self-report (day 6). Every mock counts correct answers or uses a checklist; nothing gives a mark, a level or a predicted DELF result, and day 6 keeps apart lessons completed, results in exercises, self-assessment, independent assessment and official certification. DELF facts from `docs/DELF_B2_FACTS.md`. Reviewed by me and by an independent second AI reader with web checks; neither is a qualified human review.
+
+Cultural anchors, landmarks and heritage (each checked as well established; hedged where noted): the Sainte-Chapelle (Louis IX, the Crown of Thorns, consecrated 1248); Lascaux (discovered September 1940 by four teenagers near Montignac, closed 1963, Lascaux II 1983, Lascaux IV 2016, the Vézère caves on the UNESCO list since 1979); Notre-Dame (the fire of 15 April 2019, Viollet-le-Duc's spire, rebuilt identically, reopened December 2024); the Millau viaduct (2004, Virlogeux and Foster); the Parc national des Calanques (2012) and the free summer reservation for Sugiton since 2022; the theft of the Mona Lisa (21 August 1911, Peruggia, found in Florence in 1913); free national-museum collections for young EU residents; the tarte Tatin (the accident is told as a legend).
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 Les pièges du B2 | 20 | **« Seul le vrai examen délivre le diplôme »** (the ministry issues it; now « permet d'obtenir »); « semaine blanche » usually means a week without classes; « avant que le temps ne soit écoulé »; Vietnamese « lược âm » for elision; a pronunciation tip worded backwards. |
+| 2 Écoute blanche | 20 | A tense clash; « dix-neuf cent quarante » also correct; « bò đực » (bull), not « bò tót » (gaur); the Tuesday session presented as exceptional (class meets Monday and Wednesday). |
+| 3 Lecture blanche | 16 | **A tone item taught « rhetorical question = doubt » while Text 1 answers its own question**; two answer-carrying words annotated; an English answer variant removed from a French key. |
+| 4 Écrit blanc | 12 | **The 250-word model was 245 words at drafting** (now 259); « certains jours d'été »; « depuis + présent »; three untaught words annotated; hints widened. |
+| 5 Oral blanc | 19 | **« doive » was a second defensible answer after « sans aller jusqu'à dire que »**; reference answers no longer overstate; Vietnamese prompts keep the French claim. |
+| 6 Fin du cours | 30 | **« en temps réel » (live) used for « in real exam conditions »** → « en conditions réelles »; the status table now has the five statuses of CLAUDE.md; « si j'aurai » limited to conditions; explanations name sessions, not weekdays. |
+
+**Recurring risks:** (1) **Count the words of every model against its stated minimum**, especially the 250-word one. (2) **Honesty wording is a fact like any other**: who issues the diploma, what a self-count means. (3) **Refer to sessions by number in explanations**, not by weekday: the curriculum advances with completed activities, not the calendar.

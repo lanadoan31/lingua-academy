@@ -1,0 +1,802 @@
+{
+  "id": "fr-delf-b2-w52-d03",
+  "language": "fr",
+  "level": "b2",
+  "week": 52,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-02",
+    "aiReview": {
+      "date": "2026-12-02",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Day 3: a mock reading test, two texts with opposite stances. Culture: Notre-Dame (the fire of 15 April 2019, Viollet-le-Duc’s spire, rebuilt identically, reopened December 2024); the Millau viaduct (2004, Virlogeux and Foster). Review: **a tone item taught « a rhetorical question signals doubt » while Text 1 answers its own question** — the item now includes « On peut en douter » and warns to read what follows; two answer-carrying words annotated (s’effondrer, ouvrage); more opinion phrases accepted; a Vietnamese prompt kept in French; a duplicate word removed; reading lengths corrected."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Mock reading test — Notre-Dame and Millau",
+    "vi": "Thi thử phần đọc — Notre-Dame và Millau"
+  },
+  "prerequisites": [
+    "fr-delf-b2-w52-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-ce-blanc",
+      "en": "Take a mock reading test against the clock and count your correct answers.",
+      "vi": "Làm bài thi thử phần đọc có tính giờ và đếm số câu đúng."
+    },
+    {
+      "id": "o-comparer",
+      "en": "Compare two texts that defend opposite choices (rebuilding the old, building the new).",
+      "vi": "So sánh hai văn bản bảo vệ hai lựa chọn trái ngược (xây lại cái cũ, xây mới)."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-a-lidentique",
+      "fr": "à l’identique",
+      "pos": "expression",
+      "ipa": "a li.dɑ̃.tik",
+      "en": "identically, exactly as it was",
+      "vi": "y như cũ",
+      "ex": {
+        "fr": "La flèche a été reconstruite à l’identique.",
+        "en": "The spire was rebuilt exactly as it was.",
+        "vi": "Ngọn tháp nhọn được xây lại y như cũ."
+      },
+      "note": null
+    },
+    {
+      "id": "v-viaduc",
+      "fr": "viaduc",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "viaducs",
+      "ipa": "vja.dyk",
+      "en": "viaduct",
+      "vi": "cầu cạn",
+      "ex": {
+        "fr": "Le viaduc de Millau traverse la vallée du Tarn.",
+        "en": "The Millau viaduct crosses the Tarn valley.",
+        "vi": "Cầu cạn Millau bắc qua thung lũng sông Tarn."
+      },
+      "note": null
+    },
+    {
+      "id": "v-rouvrir",
+      "fr": "rouvrir",
+      "pos": "verb",
+      "ipa": "ʁu.vʁiʁ",
+      "en": "to reopen",
+      "vi": "mở cửa lại",
+      "ex": {
+        "fr": "La cathédrale a rouvert en décembre 2024.",
+        "en": "The cathedral reopened in December 2024.",
+        "vi": "Nhà thờ đã mở cửa lại vào tháng mười hai năm 2024."
+      },
+      "note": {
+        "en": "Like ouvrir: past participle rouvert; la réouverture = the reopening.",
+        "vi": "Chia như ouvrir: phân từ quá khứ rouvert; la réouverture = sự mở cửa lại."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w52d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-ce-blanc"
+      ],
+      "title": {
+        "en": "New words: rebuilding and building",
+        "vi": "Từ mới: xây lại và xây mới"
+      },
+      "words": [
+        "v-a-lidentique",
+        "v-viaduc",
+        "v-rouvrir"
+      ],
+      "steps": [
+        {
+          "id": "w52d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "à l’identique",
+                {
+                  "en": "exactly as it was",
+                  "vi": "y như cũ"
+                }
+              ],
+              [
+                "le viaduc",
+                {
+                  "en": "viaduct",
+                  "vi": "cầu cạn"
+                }
+              ],
+              [
+                "l’ingénieur",
+                {
+                  "en": "engineer (review)",
+                  "vi": "kỹ sư (ôn)"
+                }
+              ],
+              [
+                "rouvrir",
+                {
+                  "en": "to reopen",
+                  "vi": "mở cửa lại"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w52d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-ce-blanc"
+      ],
+      "title": {
+        "en": "The reader’s method, one last time",
+        "vi": "Phương pháp đọc, lần cuối"
+      },
+      "grammarTopic": {
+        "id": "g-ce-methode",
+        "level": "b2",
+        "title": {
+          "en": "The reader’s method for the mock test: share your time, questions first, underline, short precise answers (a date, a name, a nominal group), stance and tone (prises de position, ton)",
+          "vi": "Phương pháp đọc cho bài thi thử: chia thời gian, đọc câu hỏi trước, gạch dưới, trả lời ngắn và chính xác (ngày, tên, cụm danh từ), lập trường và giọng điệu"
+        }
+      },
+      "steps": [
+        {
+          "id": "w52d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "From the candidate manual",
+            "vi": "Từ sổ tay thí sinh"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "« Je partage équitablement mon temps entre les exercices. » « Pour chaque exercice, je lis d’abord les questions, puis le texte. » « Les questions sont dans l’ordre des documents. » « Je repère aussi les prises de position et le ton employé dans chaque texte. » Today: about ten minutes for each text.",
+                "vi": "« Je partage équitablement mon temps entre les exercices. » (chia đều thời gian) « Pour chaque exercice, je lis d’abord les questions, puis le texte. » (đọc câu hỏi trước) « Les questions sont dans l’ordre des documents. » (câu hỏi theo thứ tự) « Je repère aussi les prises de position et le ton employé dans chaque texte. » (nhận ra lập trường và giọng điệu) Hôm nay: khoảng mười phút cho mỗi văn bản."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w52d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "exams",
+            "prompt": {
+              "en": "A question asks « En quelle année la cathédrale a-t-elle rouvert ? ». The best answer is…",
+              "vi": "Câu hỏi: « En quelle année la cathédrale a-t-elle rouvert ? ». Câu trả lời tốt nhất là…"
+            },
+            "options": [
+              "« En 2024. »",
+              "« La cathédrale, après des années de travaux et beaucoup de discussions… »",
+              "« Je pense que c’est récent. »"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Short and precise (week 49).",
+              "vi": "Ngắn và chính xác (tuần 49)."
+            }
+          }
+        },
+        {
+          "id": "w52d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "« Fallait-il vraiment tout reconstruire à l’identique ? On peut en douter. » — the author…",
+              "vi": "« Fallait-il vraiment tout reconstruire à l’identique ? On peut en douter. » — tác giả…"
+            },
+            "options": [
+              "doubts the choice",
+              "gives a date",
+              "agrees totally"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Here the question and « On peut en douter » show doubt. Careful: an author may also ask a question and then answer it (Text 1: « Je le crois. »). Read what follows.",
+              "vi": "Ở đây câu hỏi và « On peut en douter » cho thấy sự nghi ngờ. Chú ý: tác giả cũng có thể đặt câu hỏi rồi tự trả lời (văn bản 1: « Je le crois. »). Hãy đọc phần tiếp theo."
+            },
+            "optionsVi": [
+              "nghi ngờ lựa chọn đó",
+              "đưa ra một ngày",
+              "hoàn toàn đồng ý"
+            ]
+          }
+        },
+        {
+          "id": "w52d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "nominalisation",
+            "prompt": {
+              "en": "Nominalise for a short answer: « rouvrir la cathédrale » → « la ___ de la cathédrale »",
+              "vi": "Danh từ hóa để trả lời ngắn: « rouvrir la cathédrale » → « la ___ de la cathédrale »"
+            },
+            "accepted": [
+              "réouverture"
+            ],
+            "explanation": {
+              "en": "rouvrir → la réouverture.",
+              "vi": "rouvrir → la réouverture."
+            },
+            "frame": "la ___ de la cathédrale"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w52d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 20,
+        "60": 27
+      },
+      "outcomes": [
+        "o-ce-blanc",
+        "o-comparer"
+      ],
+      "title": {
+        "en": "Mock reading test: two texts, eight questions",
+        "vi": "Thi thử đọc: hai văn bản, tám câu hỏi"
+      },
+      "steps": [
+        {
+          "id": "w52d03-r-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Instructions",
+            "vi": "Hướng dẫn"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Wednesday 20 October, salle 12. « Pour répondre aux questions, cochez la bonne réponse ou écrivez l’information demandée. » Read the questions first. Practice texts written for this course, not official papers.",
+                "vi": "Thứ tư, ngày 20 tháng mười, phòng 12. « Pour répondre aux questions, cochez la bonne réponse ou écrivez l’information demandée. » (đánh dấu câu đúng hoặc viết thông tin được hỏi) Hãy đọc câu hỏi trước. Văn bản luyện tập viết cho khóa học này, không phải đề thi chính thức."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w52d03-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "Text 1 — « Notre-Dame : le choix de la fidélité »",
+            "vi": "Văn bản 1 — « Notre-Dame: lựa chọn trung thành với cái cũ »"
+          },
+          "words": 95,
+          "origin": "original",
+          "intro": {
+            "en": "An opinion column.",
+            "vi": "Một bài bình luận."
+          },
+          "paras": [
+            "Le 15 avril 2019, le monde entier a vu brûler Notre-Dame de Paris. Le soir même, la flèche dessinée au XIXe siècle par Viollet-le-Duc {{s’est effondrée|a-effondrer}}.",
+            "Après de longs débats, on a choisi de la reconstruire à l’identique. Certains rêvaient d’une flèche moderne, en verre ou en acier. Fallait-il vraiment refaire le passé ?",
+            "Je le crois. Une cathédrale n’est pas un musée de l’architecture d’aujourd’hui : c’est une mémoire. En décembre 2024, quand elle a rouvert, des milliers de Parisiens ont retrouvé leur Notre-Dame. Visiblement, c’est ce qu’ils attendaient."
+          ],
+          "annotations": {
+            "a-effondrer": {
+              "fr": "s’effondrer",
+              "en": "to collapse",
+              "vi": "sụp đổ",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w52d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "1. What happened on 15 April 2019?",
+              "vi": "1. Điều gì xảy ra ngày 15 tháng tư năm 2019?"
+            },
+            "options": [
+              "Notre-Dame reopened",
+              "the spire was finished",
+              "a fire at Notre-Dame; the spire fell"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Paragraph 1.",
+              "vi": "Đoạn 1."
+            },
+            "optionsVi": [
+              "Notre-Dame mở cửa lại",
+              "ngọn tháp nhọn được hoàn thành",
+              "một vụ cháy ở Notre-Dame; ngọn tháp nhọn sụp đổ"
+            ]
+          }
+        },
+        {
+          "id": "w52d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "2. Who designed the spire that fell? (a name)",
+              "vi": "2. Ai đã thiết kế ngọn tháp nhọn bị sụp? (một cái tên)"
+            },
+            "accepted": [
+              "Viollet-le-Duc",
+              "viollet-le-duc",
+              "Viollet le Duc",
+              "Eugène Viollet-le-Duc"
+            ],
+            "explanation": {
+              "en": "« la flèche dessinée au XIXe siècle par Viollet-le-Duc » (week 50: Carcassonne).",
+              "vi": "« la flèche dessinée au XIXe siècle par Viollet-le-Duc » (tuần 50: Carcassonne)."
+            },
+            "frame": "___"
+          }
+        },
+        {
+          "id": "w52d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "argument",
+            "prompt": {
+              "en": "3. The author’s position is…",
+              "vi": "3. Lập trường của tác giả là…"
+            },
+            "options": [
+              "for a modern spire",
+              "for rebuilding identically: a cathedral is a memory",
+              "neutral"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "« Je le crois. Une cathédrale… c’est une mémoire. »",
+              "vi": "« Je le crois. Une cathédrale… c’est une mémoire. »"
+            },
+            "optionsVi": [
+              "ủng hộ ngọn tháp hiện đại",
+              "ủng hộ xây lại y như cũ: nhà thờ là ký ức",
+              "trung lập"
+            ]
+          }
+        },
+        {
+          "id": "w52d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "4. When did the cathedral reopen? (month and year, or the year)",
+              "vi": "4. Nhà thờ mở cửa lại khi nào? (tháng và năm, hoặc năm)"
+            },
+            "accepted": [
+              "décembre 2024",
+              "en décembre 2024",
+              "2024",
+              "en 2024"
+            ],
+            "explanation": {
+              "en": "Paragraph 3.",
+              "vi": "Đoạn 3."
+            },
+            "frame": "___"
+          }
+        },
+        {
+          "id": "w52d03-r-text2",
+          "kind": "reading",
+          "heading": {
+            "en": "Text 2 — « Millau : oser le neuf »",
+            "vi": "Văn bản 2 — « Millau: dám làm cái mới »"
+          },
+          "words": 84,
+          "origin": "original",
+          "intro": {
+            "en": "An article from a travel magazine.",
+            "vi": "Một bài báo từ tạp chí du lịch."
+          },
+          "paras": [
+            "Inauguré en 2004, le viaduc de Millau traverse la vallée du Tarn, dans l’Aveyron. Il a été conçu par l’ingénieur Michel Virlogeux et l’architecte Norman Foster.",
+            "Au début, beaucoup d’habitants s’inquiétaient : un {{ouvrage|a-ouvrage}} aussi haut allait-il {{défigurer|a-defigurer}} le paysage ? Aujourd’hui, les visiteurs viennent l’admirer, et le viaduc figure sur les cartes postales.",
+            "Le patrimoine de demain se construit aujourd’hui. Si nos ancêtres n’avaient construit que des copies, nous n’aurions ni cathédrales gothiques ni ponts audacieux."
+          ],
+          "annotations": {
+            "a-ouvrage": {
+              "fr": "un ouvrage (d’art)",
+              "en": "a large structure (bridge, viaduct)",
+              "vi": "công trình (cầu, cầu cạn)",
+              "note": null
+            },
+            "a-defigurer": {
+              "fr": "défigurer",
+              "en": "to disfigure, to spoil",
+              "vi": "làm biến dạng, làm xấu đi",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w52d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "5. Who designed the viaduct of Millau?",
+              "vi": "5. Ai thiết kế cầu cạn Millau?"
+            },
+            "options": [
+              "Viollet-le-Duc",
+              "the engineer Michel Virlogeux and the architect Norman Foster",
+              "Auguste Perret"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Paragraph 1.",
+              "vi": "Đoạn 1."
+            },
+            "optionsVi": [
+              "Viollet-le-Duc",
+              "kỹ sư Michel Virlogeux và kiến trúc sư Norman Foster",
+              "Auguste Perret"
+            ]
+          }
+        },
+        {
+          "id": "w52d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "6. What did many residents fear at first?",
+              "vi": "6. Lúc đầu nhiều cư dân lo sợ điều gì?"
+            },
+            "options": [
+              "that the viaduct would spoil the landscape",
+              "that it would be too short",
+              "that nobody would use it"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "« défigurer le paysage ».",
+              "vi": "« défigurer le paysage » (làm xấu cảnh quan)."
+            },
+            "optionsVi": [
+              "rằng cầu cạn sẽ làm xấu cảnh quan",
+              "rằng nó sẽ quá ngắn",
+              "rằng không ai dùng nó"
+            ]
+          }
+        },
+        {
+          "id": "w52d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "7. « Si nos ancêtres n’avaient construit que des copies, nous n’aurions ni cathédrales… » — this sentence…",
+              "vi": "7. « Si nos ancêtres n’avaient construit que des copies, nous n’aurions ni cathédrales… » — câu này…"
+            },
+            "options": [
+              "imagines an unreal past to defend new buildings",
+              "describes a real event",
+              "gives a date"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "si + plus-que-parfait, conditionnel présent: an unreal past with a present consequence.",
+              "vi": "si + plus-que-parfait, conditionnel présent: quá khứ không có thật với hệ quả ở hiện tại."
+            },
+            "optionsVi": [
+              "tưởng tượng một quá khứ không có thật để bảo vệ công trình mới",
+              "mô tả một sự kiện có thật",
+              "đưa ra một ngày"
+            ]
+          }
+        },
+        {
+          "id": "w52d03-r-q8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "argument",
+            "prompt": {
+              "en": "8. Compared with Text 1, Text 2…",
+              "vi": "8. So với văn bản 1, văn bản 2…"
+            },
+            "options": [
+              "defends the same choice",
+              "defends daring new buildings rather than copies",
+              "has no opinion"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Two opposite stances: memory (text 1) and daring (text 2).",
+              "vi": "Hai lập trường đối lập: ký ức (văn bản 1) và sự táo bạo (văn bản 2)."
+            },
+            "optionsVi": [
+              "bảo vệ cùng lựa chọn",
+              "bảo vệ những công trình mới táo bạo hơn là bản sao",
+              "không có ý kiến"
+            ]
+          }
+        },
+        {
+          "id": "w52d03-r-i2",
+          "kind": "info",
+          "heading": {
+            "en": "Count your answers",
+            "vi": "Đếm câu trả lời của bạn"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Count your correct answers out of 8. Note how long you took. This is practice information for you, not a DELF score and not a prediction.",
+                "vi": "Đếm số câu đúng trên 8. Ghi lại thời gian bạn đã dùng. Đây là thông tin luyện tập cho bạn, không phải điểm DELF và không phải dự đoán."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w52d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-comparer"
+      ],
+      "title": {
+        "en": "Writing: compare the two texts",
+        "vi": "Viết: so sánh hai văn bản"
+      },
+      "steps": [
+        {
+          "id": "w52d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "In 40–60 words, compare the two positions (alors que / tandis que / en revanche) and say which one convinces you more, with one reason.",
+            "vi": "Trong 40–60 từ, so sánh hai lập trường (alors que / tandis que / en revanche) và nói lập trường nào thuyết phục bạn hơn, với một lý do."
+          },
+          "model": "Le premier auteur défend la reconstruction de Notre-Dame à l’identique, car une cathédrale est une mémoire, alors que le second invite à oser des ouvrages modernes comme le viaduc de Millau. Pour ma part, je suis plus convaincu par le premier texte : un monument blessé doit d’abord retrouver son visage.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(alors que|tandis que|en revanche|au contraire|contrairement)",
+              "label": {
+                "en": "A contrast.",
+                "vi": "Một sự đối lập."
+              },
+              "miss": {
+                "en": "Contrast the texts: alors que / en revanche…",
+                "vi": "Đối lập hai văn bản: alors que / en revanche…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(pour ma part|à mon sens|selon moi|je pense|je trouve|je suis (plus )?convaincu|il me semble|personnellement|je préfère|me convainc|me paraît)",
+              "label": {
+                "en": "Your opinion.",
+                "vi": "Ý kiến của bạn."
+              },
+              "miss": {
+                "en": "Give your opinion: pour ma part…",
+                "vi": "Nêu ý kiến: pour ma part…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(car|parce qu|puisqu|en effet)",
+              "label": {
+                "en": "A reason.",
+                "vi": "Một lý do."
+              },
+              "miss": {
+                "en": "Justify: car… / parce que…",
+                "vi": "Giải thích: car… / parce que…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Both texts named.",
+              "vi": "Nêu cả hai văn bản."
+            },
+            {
+              "en": "A contrast connector.",
+              "vi": "Một từ nối đối lập."
+            },
+            {
+              "en": "40–60 words.",
+              "vi": "40–60 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w52d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-ce-blanc"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w52d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "exams",
+            "prompt": {
+              "en": "The DELF B2 reading test lasts…",
+              "vi": "Phần thi đọc DELF B2 kéo dài…"
+            },
+            "options": [
+              "30 minutes",
+              "1 hour",
+              "2 hours"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "1 heure (FEI).",
+              "vi": "1 tiếng (FEI)."
+            },
+            "optionsVi": [
+              "30 phút",
+              "1 tiếng",
+              "2 tiếng"
+            ]
+          }
+        },
+        {
+          "id": "w52d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "After the fire of 2019, the spire of Notre-Dame was…",
+              "vi": "Sau vụ cháy năm 2019, ngọn tháp nhọn của Notre-Dame được…"
+            },
+            "options": [
+              "replaced by a glass spire",
+              "rebuilt identically",
+              "never rebuilt"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "à l’identique.",
+              "vi": "y như cũ."
+            },
+            "optionsVi": [
+              "thay bằng một ngọn tháp kính",
+              "xây lại y như cũ",
+              "không bao giờ được xây lại"
+            ]
+          }
+        },
+        {
+          "id": "w52d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "passive",
+            "prompt": {
+              "en": "Review (Tuesday): « Le viaduc a été conçu par Michel Virlogeux. » The agent is introduced by…",
+              "vi": "Ôn (thứ Ba): « Le viaduc a été conçu par Michel Virlogeux. » Tác nhân được giới thiệu bằng…"
+            },
+            "options": [
+              "par",
+              "de",
+              "a été"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Passive + par + agent.",
+              "vi": "Bị động + par + tác nhân."
+            }
+          }
+        },
+        {
+          "id": "w52d03-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "Review (Monday): « La cathédrale que nous avons … était magnifique. » (visiter)",
+              "vi": "Ôn (thứ Hai): « La cathédrale que nous avons … était magnifique. » (visiter)"
+            },
+            "options": [
+              "visité",
+              "visitée",
+              "visités"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "que = la cathédrale (f.), before avoir.",
+              "vi": "que = la cathédrale (giống cái), đứng trước avoir."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

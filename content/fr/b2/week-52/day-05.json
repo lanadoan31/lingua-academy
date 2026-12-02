@@ -1,0 +1,991 @@
+{
+  "id": "fr-delf-b2-w52-d05",
+  "language": "fr",
+  "level": "b2",
+  "week": 52,
+  "day": 5,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-02",
+    "aiReview": {
+      "date": "2026-12-02",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Day 5: the last mock oral and a self-assessment checklist (not a mark); nuancing a strong claim (Sans aller jusqu’à dire que… ; Il me semble excessif de dire que… ; Je dirais plutôt que…). Culture: the theft of the Mona Lisa (21 August 1911, Peruggia, found in Florence in 1913); free admission to national museums’ permanent collections for young EU residents. Review: **« doive » was a second defensible answer after « sans aller jusqu’à dire que »** (distractor replaced, the explanation mentions both moods); the reference answers no longer overstate (« certains petits musées », « prix bas »); Vietnamese prompts keep the French claim to answer."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "The last mock oral — the stolen Mona Lisa",
+    "vi": "Buổi thi nói thử cuối cùng — bức Mona Lisa bị đánh cắp"
+  },
+  "prerequisites": [
+    "fr-delf-b2-w52-d04"
+  ],
+  "outcomes": [
+    {
+      "id": "o-po-blanc",
+      "en": "Go through a full mock oral and assess it with a checklist based on the manual’s criteria (not a mark).",
+      "vi": "Thực hiện một buổi thi nói thử trọn vẹn và tự đánh giá bằng bảng kiểm dựa trên tiêu chí của sổ tay (không phải điểm số)."
+    },
+    {
+      "id": "o-nuancer-fort",
+      "en": "Nuance a strong claim without giving up your view.",
+      "vi": "Làm dịu một nhận định mạnh mà không từ bỏ quan điểm."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-voler",
+      "fr": "voler",
+      "pos": "verb",
+      "ipa": "vɔ.le",
+      "en": "to steal (also: to fly)",
+      "vi": "ăn trộm (cũng có nghĩa: bay)",
+      "ex": {
+        "fr": "En 1911, on a volé la Joconde.",
+        "en": "In 1911, the Mona Lisa was stolen.",
+        "vi": "Năm 1911, bức Mona Lisa bị đánh cắp."
+      },
+      "note": {
+        "en": "le vol = the theft (also: the flight); le voleur = the thief.",
+        "vi": "le vol = vụ trộm (cũng có nghĩa: chuyến bay); le voleur = kẻ trộm."
+      }
+    },
+    {
+      "id": "v-gardien",
+      "fr": "gardien",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "gardiens",
+      "ipa": "ɡaʁ.djɛ̃",
+      "en": "guard, attendant (in a museum)",
+      "vi": "người bảo vệ, nhân viên trông coi (bảo tàng)",
+      "ex": {
+        "fr": "Le gardien a remarqué que le tableau avait disparu.",
+        "en": "The guard noticed that the painting had disappeared.",
+        "vi": "Người bảo vệ nhận ra bức tranh đã biến mất."
+      },
+      "note": {
+        "en": "Feminine gardienne.",
+        "vi": "Giống cái gardienne."
+      }
+    },
+    {
+      "id": "v-file-attente",
+      "fr": "file d’attente",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "files d’attente",
+      "ipa": "fil da.tɑ̃t",
+      "en": "queue, line",
+      "vi": "hàng người xếp chờ",
+      "ex": {
+        "fr": "La file d’attente devant le musée est très longue.",
+        "en": "The queue outside the museum is very long.",
+        "vi": "Hàng người chờ trước bảo tàng rất dài."
+      },
+      "note": null
+    },
+    {
+      "id": "v-excessif",
+      "fr": "excessif",
+      "pos": "adjective",
+      "ipa": "ɛk.se.sif",
+      "en": "excessive, going too far",
+      "vi": "quá mức, thái quá",
+      "ex": {
+        "fr": "Il me semble excessif de dire que l’art n’intéresse personne.",
+        "en": "It seems to me going too far to say that art interests nobody.",
+        "vi": "Tôi thấy thật quá đáng khi nói rằng nghệ thuật không ai quan tâm."
+      },
+      "note": {
+        "en": "Feminine excessive.",
+        "vi": "Giống cái excessive."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w52d05-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-po-blanc"
+      ],
+      "title": {
+        "en": "New words: at the museum",
+        "vi": "Từ mới: ở bảo tàng"
+      },
+      "words": [
+        "v-voler",
+        "v-gardien",
+        "v-file-attente",
+        "v-excessif"
+      ],
+      "steps": [
+        {
+          "id": "w52d05-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "voler",
+                {
+                  "en": "to steal",
+                  "vi": "ăn trộm"
+                }
+              ],
+              [
+                "le gardien",
+                {
+                  "en": "museum guard",
+                  "vi": "người bảo vệ"
+                }
+              ],
+              [
+                "la file d’attente",
+                {
+                  "en": "queue",
+                  "vi": "hàng người chờ"
+                }
+              ],
+              [
+                "excessif",
+                {
+                  "en": "going too far",
+                  "vi": "quá mức"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w52d05-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-nuancer-fort"
+      ],
+      "title": {
+        "en": "Toning down a strong claim",
+        "vi": "Làm dịu một nhận định mạnh"
+      },
+      "grammarTopic": {
+        "id": "g-nuancer-fort",
+        "level": "b2",
+        "title": {
+          "en": "Toning down a strong claim in the débat: Sans aller jusqu’à dire que…, je pense que… ; Il me semble excessif de dire que… ; Je dirais plutôt que… ; C’est vrai dans certains cas, mais…",
+          "vi": "Làm dịu một nhận định mạnh trong tranh luận: Sans aller jusqu’à dire que…, je pense que… ; Il me semble excessif de dire que… ; Je dirais plutôt que… ; C’est vrai dans certains cas, mais…"
+        }
+      },
+      "steps": [
+        {
+          "id": "w52d05-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Between yes and no",
+            "vi": "Giữa có và không"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Phrase",
+                  "vi": "Cách nói"
+                },
+                {
+                  "en": "Use",
+                  "vi": "Cách dùng"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  "Sans aller jusqu’à dire que…, …",
+                  {
+                    "en": "partly agree, but not completely",
+                    "vi": "đồng ý một phần, không hoàn toàn"
+                  },
+                  "Sans aller jusqu’à dire que les musées doivent être gratuits, je pense qu’ils doivent être abordables."
+                ],
+                [
+                  "Il me semble excessif de dire que…",
+                  {
+                    "en": "reject an exaggeration politely",
+                    "vi": "bác bỏ một sự phóng đại một cách lịch sự"
+                  },
+                  "Il me semble excessif de dire que les jeunes n’aiment pas l’art."
+                ],
+                [
+                  "Je dirais plutôt que…",
+                  {
+                    "en": "reformulate in your own terms",
+                    "vi": "diễn đạt lại theo cách của mình"
+                  },
+                  "Je dirais plutôt que les jeunes y vont autrement."
+                ],
+                [
+                  "C’est vrai dans certains cas, mais…",
+                  {
+                    "en": "limit the claim",
+                    "vi": "giới hạn nhận định"
+                  },
+                  "C’est vrai dans certains cas, mais pas au Louvre."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "The manual’s débat criteria include nuance, conceding and defending your view. These phrases are the course’s additions to the manual’s own suggestions.",
+                "vi": "Các tiêu chí tranh luận của sổ tay gồm nói có sắc thái, nhượng bộ và bảo vệ quan điểm. Những cách nói này là phần bổ sung của khóa học cho các gợi ý của sổ tay."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w52d05-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "debate",
+            "prompt": {
+              "en": "The examiner says: « Les jeunes ne vont jamais au musée. » You disagree politely:",
+              "vi": "Giám khảo nói: « Les jeunes ne vont jamais au musée. » Bạn phản đối lịch sự:"
+            },
+            "options": [
+              "C’est complètement idiot.",
+              "Il me semble excessif de dire qu’ils n’y vont jamais.",
+              "Oui, jamais."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Reject the exaggeration (« jamais ») politely.",
+              "vi": "Bác bỏ sự phóng đại (« jamais ») một cách lịch sự."
+            }
+          }
+        },
+        {
+          "id": "w52d05-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "debate",
+            "prompt": {
+              "en": "« Sans aller jusqu’à dire que tout … gratuit, je pense que… » (devoir, present)",
+              "vi": "« Sans aller jusqu’à dire que tout … gratuit, je pense que… » (devoir, hiện tại)"
+            },
+            "options": [
+              "doit être",
+              "doivent être",
+              "devoir être"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "dire que + indicative is the usual choice here: tout doit être gratuit (tout is singular). After this negative idea you will sometimes read the subjunctive (doive), but the indicative is never wrong.",
+              "vi": "dire que + indicatif là lựa chọn thông thường: tout doit être gratuit (tout là số ít). Sau ý phủ định này đôi khi cũng gặp subjonctif (doive), nhưng indicatif không bao giờ sai."
+            }
+          }
+        },
+        {
+          "id": "w52d05-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "debate",
+            "prompt": {
+              "en": "Complete: « Je ___ plutôt que les jeunes visitent les musées autrement. » (dire, conditionnel)",
+              "vi": "Điền: « Je ___ plutôt que les jeunes visitent les musées autrement. » (dire, conditionnel)"
+            },
+            "accepted": [
+              "dirais"
+            ],
+            "explanation": {
+              "en": "Je dirais plutôt que… = I would rather say that…",
+              "vi": "Je dirais plutôt que… = tôi muốn nói đúng hơn là…"
+            },
+            "frame": "Je ___ plutôt que…"
+          }
+        },
+        {
+          "id": "w52d05-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "debate",
+            "prompt": {
+              "en": "Which reaction keeps your view while limiting the claim?",
+              "vi": "Câu phản hồi nào giữ quan điểm trong khi giới hạn nhận định?"
+            },
+            "options": [
+              "C’est vrai dans certains cas, mais pas dans les grands musées.",
+              "Vous avez tout à fait raison.",
+              "Je ne sais pas."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A limited concession, then « mais ».",
+              "vi": "Một sự nhượng bộ có giới hạn, rồi « mais »."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w52d05-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-po-blanc"
+      ],
+      "title": {
+        "en": "Pronunciation: the manual’s three points",
+        "vi": "Phát âm: ba điểm của sổ tay"
+      },
+      "steps": [
+        {
+          "id": "w52d05-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Clear, natural, varied",
+            "vi": "Rõ ràng, tự nhiên, đa dạng"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "The manual’s grid for pronunciation says: « J’ai une prononciation plutôt claire. » « J’ai un débit de parole naturel, je ne parle ni trop vite ni trop lentement. » « Je peux varier mes intonations. » Today, record yourself and listen for these three points only.",
+                "vi": "Lưới chấm phát âm của sổ tay ghi: « J’ai une prononciation plutôt claire. » (phát âm khá rõ) « J’ai un débit de parole naturel, je ne parle ni trop vite ni trop lentement. » (tốc độ tự nhiên) « Je peux varier mes intonations. » (ngữ điệu đa dạng) Hôm nay, hãy ghi âm và chỉ nghe ba điểm này."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w52d05-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "intonation",
+            "prompt": {
+              "en": "Which is NOT one of the manual’s three pronunciation points?",
+              "vi": "Điều nào KHÔNG thuộc ba điểm phát âm của sổ tay?"
+            },
+            "options": [
+              "clear pronunciation",
+              "a natural pace",
+              "a perfect Parisian accent"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "No accent is required: clarity, pace, varied intonation.",
+              "vi": "Không yêu cầu giọng nào cả: rõ ràng, tốc độ, ngữ điệu đa dạng."
+            },
+            "optionsVi": [
+              "phát âm rõ ràng",
+              "tốc độ tự nhiên",
+              "giọng Paris hoàn hảo"
+            ]
+          }
+        },
+        {
+          "id": "w52d05-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "intonation",
+            "prompt": {
+              "en": "« Il me semble excessif de dire ça. » — the voice at the end…",
+              "vi": "« Il me semble excessif de dire ça. » — giọng ở cuối câu…"
+            },
+            "options": [
+              "rises, as in a question",
+              "falls: a statement",
+              "stays flat on every word"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A statement ends with a fall.",
+              "vi": "Câu khẳng định kết thúc bằng giọng xuống."
+            },
+            "optionsVi": [
+              "lên giọng như câu hỏi",
+              "xuống giọng: câu khẳng định",
+              "đều đều trên mọi từ"
+            ]
+          }
+        },
+        {
+          "id": "w52d05-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Il me semble excessif de dire que les jeunes n’aiment pas l’art."
+            ],
+            "explanation": {
+              "en": "A polite nuance; falling voice at the end.",
+              "vi": "Một sắc thái lịch sự; xuống giọng ở cuối."
+            },
+            "audio": "Il me semble excessif de dire que les jeunes n’aiment pas l’art.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w52d05-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-po-blanc",
+        "o-nuancer-fort"
+      ],
+      "title": {
+        "en": "Listening: Yuki’s mock oral",
+        "vi": "Nghe: buổi thi nói thử của Yuki"
+      },
+      "steps": [
+        {
+          "id": "w52d05-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "« Les musées doivent-ils être gratuits ? »",
+            "vi": "« Bảo tàng có nên miễn phí không? »"
+          },
+          "context": {
+            "en": "Friday 22 October, 18 h, at Karim’s café. Yuki drew two subjects and chose this one. Minh plays the examiner (vous); Linh keeps time.",
+            "vi": "Thứ sáu, ngày 22 tháng mười, 18 giờ, ở quán cà phê của Karim. Yuki đã bốc hai đề và chọn đề này. Minh đóng vai giám khảo (xưng vous); Linh bấm giờ."
+          },
+          "lines": [
+            {
+              "sp": "Yuki",
+              "fr": "Ce document traite du prix des musées. Il pose la question de l’accès de tous à l’art. Je commencerai par une histoire : le 21 août 1911, la Joconde a été volée au Louvre.",
+              "en": "This document deals with the price of museums. It raises the question of everyone’s access to art. I will start with a story: on 21 August 1911, the Mona Lisa was stolen from the Louvre.",
+              "vi": "Tài liệu này nói về giá vé bảo tàng. Nó đặt ra vấn đề mọi người được tiếp cận nghệ thuật. Tôi sẽ bắt đầu bằng một câu chuyện: ngày 21 tháng tám năm 1911, bức Mona Lisa bị đánh cắp ở bảo tàng Louvre."
+            },
+            {
+              "sp": "Yuki",
+              "fr": "Le voleur, Vincenzo Peruggia, un Italien qui avait travaillé au musée, l’a cachée pendant plus de deux ans. On l’a retrouvée à Florence en 1913. Pendant ce temps, les journaux du monde entier en ont parlé, et des gens faisaient la queue pour voir… le mur vide !",
+              "en": "The thief, Vincenzo Peruggia, an Italian who had worked at the museum, hid it for more than two years. It was found in Florence in 1913. Meanwhile newspapers all over the world talked about it, and people queued to see… the empty wall!",
+              "vi": "Kẻ trộm, Vincenzo Peruggia, một người Ý từng làm việc ở bảo tàng, đã giấu nó hơn hai năm. Người ta tìm thấy nó ở Florence năm 1913. Trong thời gian đó, báo chí khắp thế giới nói về nó, và người ta xếp hàng để xem… bức tường trống!"
+            },
+            {
+              "sp": "Yuki",
+              "fr": "Ce vol a rendu le tableau célèbre dans le monde entier. Cela montre que l’art attire tout le monde, quand on en parle. Aujourd’hui, en France, les collections permanentes des musées nationaux sont déjà gratuites pour les jeunes de moins de vingt-six ans qui résident dans l’Union européenne. Pour conclure, je pense qu’il faut aller plus loin.",
+              "en": "This theft made the painting famous all over the world. It shows that art attracts everyone when people talk about it. Today in France, the permanent collections of national museums are already free for young people under twenty-six who live in the European Union. To conclude, I think we should go further.",
+              "vi": "Vụ trộm này đã làm bức tranh nổi tiếng khắp thế giới. Điều đó cho thấy nghệ thuật thu hút mọi người khi người ta nói về nó. Ngày nay ở Pháp, các bộ sưu tập thường trực của các bảo tàng quốc gia đã miễn phí cho người trẻ dưới hai mươi sáu tuổi cư trú trong Liên minh châu Âu. Để kết luận, tôi nghĩ cần đi xa hơn nữa."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Cinq minutes quarante. C’est bon !",
+              "en": "Five minutes forty. That’s fine!",
+              "vi": "Năm phút bốn mươi giây. Ổn rồi!"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Merci. Mais si tout est gratuit, qui paiera les gardiens ? Les musées vont faire faillite !",
+              "en": "Thank you. But if everything is free, who will pay the guards? Museums will go bankrupt!",
+              "vi": "Cảm ơn. Nhưng nếu mọi thứ đều miễn phí, ai sẽ trả lương cho người bảo vệ? Các bảo tàng sẽ phá sản!"
+            },
+            {
+              "sp": "Yuki",
+              "fr": "Il me semble excessif de dire qu’ils vont faire faillite. Sans aller jusqu’à dire que tout doit être gratuit, je dirais plutôt qu’il faut des prix réduits pour ceux qui ont peu de moyens.",
+              "en": "It seems to me going too far to say they will go bankrupt. Without going as far as saying that everything must be free, I would rather say that we need reduced prices for those who have little money.",
+              "vi": "Tôi thấy thật quá đáng khi nói rằng các bảo tàng sẽ phá sản. Không đến mức nói rằng mọi thứ phải miễn phí, tôi muốn nói đúng hơn là cần giá vé giảm cho những người ít tiền."
+            }
+          ],
+          "glossary": [
+            [
+              "la Joconde",
+              {
+                "en": "the Mona Lisa (Leonardo da Vinci’s painting at the Louvre)",
+                "vi": "bức Mona Lisa (tranh của Leonardo da Vinci ở bảo tàng Louvre)"
+              }
+            ],
+            [
+              "faire la queue",
+              {
+                "en": "to queue",
+                "vi": "xếp hàng"
+              }
+            ],
+            [
+              "faire faillite",
+              {
+                "en": "to go bankrupt",
+                "vi": "phá sản"
+              }
+            ],
+            [
+              "avoir peu de moyens",
+              {
+                "en": "to have little money",
+                "vi": "có ít tiền"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w52d05-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "1. In which year was the Mona Lisa stolen? (number)",
+              "vi": "1. Bức Mona Lisa bị đánh cắp năm nào? (số)"
+            },
+            "accepted": [
+              "1911",
+              "en 1911"
+            ],
+            "explanation": {
+              "en": "« le 21 août 1911 ».",
+              "vi": "« le 21 août 1911 »."
+            },
+            "frame": "___"
+          }
+        },
+        {
+          "id": "w52d05-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "2. Who was the thief?",
+              "vi": "2. Kẻ trộm là ai?"
+            },
+            "options": [
+              "a French collector",
+              "Vincenzo Peruggia, an Italian who had worked at the museum",
+              "a museum guard from Florence"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "« un Italien qui avait travaillé au musée ».",
+              "vi": "« un Italien qui avait travaillé au musée »."
+            },
+            "optionsVi": [
+              "một nhà sưu tập người Pháp",
+              "Vincenzo Peruggia, một người Ý từng làm việc ở bảo tàng",
+              "một người bảo vệ bảo tàng ở Florence"
+            ]
+          }
+        },
+        {
+          "id": "w52d05-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "3. Where and when was the painting found?",
+              "vi": "3. Bức tranh được tìm thấy ở đâu và khi nào?"
+            },
+            "options": [
+              "in Florence, in 1913",
+              "in Paris, in 1911",
+              "in Rome, in 1920"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "« On l’a retrouvée à Florence en 1913. »",
+              "vi": "« On l’a retrouvée à Florence en 1913. »"
+            },
+            "optionsVi": [
+              "ở Florence, năm 1913",
+              "ở Paris, năm 1911",
+              "ở Rome, năm 1920"
+            ]
+          }
+        },
+        {
+          "id": "w52d05-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "4. What does Yuki conclude from the story of the theft?",
+              "vi": "4. Yuki rút ra điều gì từ câu chuyện vụ trộm?"
+            },
+            "options": [
+              "that museums need more guards",
+              "that art attracts everyone when people talk about it",
+              "that the painting is a copy"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "She uses the story as an example for her argument.",
+              "vi": "Cô dùng câu chuyện làm ví dụ cho lý lẽ của mình."
+            },
+            "optionsVi": [
+              "rằng bảo tàng cần thêm người bảo vệ",
+              "rằng nghệ thuật thu hút mọi người khi người ta nói về nó",
+              "rằng bức tranh là bản sao"
+            ]
+          }
+        },
+        {
+          "id": "w52d05-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "5. According to Yuki, who already has free access to the permanent collections of national museums in France?",
+              "vi": "5. Theo Yuki, ai đã được vào miễn phí các bộ sưu tập thường trực của bảo tàng quốc gia ở Pháp?"
+            },
+            "options": [
+              "everyone",
+              "young people under 26 who live in the EU",
+              "only students of art"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "« les jeunes de moins de vingt-six ans qui résident dans l’Union européenne ».",
+              "vi": "« les jeunes de moins de vingt-six ans qui résident dans l’Union européenne »."
+            },
+            "optionsVi": [
+              "tất cả mọi người",
+              "người trẻ dưới 26 tuổi cư trú trong EU",
+              "chỉ sinh viên mỹ thuật"
+            ]
+          }
+        },
+        {
+          "id": "w52d05-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "debate",
+            "prompt": {
+              "en": "6. How does Yuki answer the examiner’s « Les musées vont faire faillite ! »?",
+              "vi": "6. Yuki trả lời câu « Les musées vont faire faillite ! » của giám khảo thế nào?"
+            },
+            "options": [
+              "She gives up her view",
+              "She rejects the exaggeration, then nuances her own position",
+              "She asks for a rephrase"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "« Il me semble excessif… Sans aller jusqu’à dire… je dirais plutôt… »",
+              "vi": "« Il me semble excessif… Sans aller jusqu’à dire… je dirais plutôt… »"
+            },
+            "optionsVi": [
+              "Cô từ bỏ quan điểm",
+              "Cô bác bỏ sự phóng đại, rồi điều chỉnh lập trường của mình",
+              "Cô nhờ nói lại câu hỏi"
+            ]
+          }
+        },
+        {
+          "id": "w52d05-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Ce vol a rendu le tableau célèbre dans le monde entier."
+            ],
+            "explanation": {
+              "en": "rendre + noun + adjective: to make something famous.",
+              "vi": "rendre + danh từ + tính từ: làm cho cái gì trở nên nổi tiếng."
+            },
+            "audio": "Ce vol a rendu le tableau célèbre dans le monde entier.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w52d05-speak",
+      "type": "speaking",
+      "skill": "speaking",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-po-blanc",
+        "o-nuancer-fort"
+      ],
+      "title": {
+        "en": "Speaking: your last mock oral",
+        "vi": "Nói: buổi thi nói thử cuối cùng của bạn"
+      },
+      "steps": [
+        {
+          "id": "w52d05-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Part 1 (practise 3 minutes; 5 to 7 in the exam): « Les musées doivent-ils être gratuits ? » — theme, problématique, plan, two arguments with examples (the Mona Lisa, your own country), a conclusion.",
+            "vi": "Phần 1 (luyện 3 phút; trong kỳ thi là 5 đến 7 phút): « Bảo tàng có nên miễn phí không? » — chủ đề, vấn đề, dàn ý, hai lý lẽ có ví dụ (bức Mona Lisa, đất nước bạn), kết luận."
+          },
+          "question": "Présentez votre point de vue.",
+          "reference": "Ce document traite du prix des musées. Il pose la question de l’accès de tous à l’art. Je commencerai par les avantages des prix bas : par exemple, au Vietnam, beaucoup de musées sont bon marché et les familles y vont le week-end. J’en viens maintenant aux limites : un musée doit payer ses gardiens et protéger ses œuvres. Pour conclure, je pense que des prix réduits pour les jeunes sont un bon compromis."
+        },
+        {
+          "id": "w52d05-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Part 2: the examiner says « Personne ne va au musée s’il n’y a pas une œuvre célèbre comme la Joconde. » Nuance this claim with two of today’s phrases, then defend your view.",
+            "vi": "Phần 2: giám khảo nói « Không ai đến bảo tàng nếu không có một tác phẩm nổi tiếng như Mona Lisa. » Hãy làm dịu nhận định này bằng hai cách nói hôm nay, rồi bảo vệ quan điểm của bạn."
+          },
+          "question": "Personne ne va au musée s’il n’y a pas une œuvre célèbre.",
+          "reference": "Il me semble excessif de dire que personne n’y va. C’est vrai dans certains cas, mais certains petits musées sont pleins le week-end : je dirais plutôt que les gens cherchent une histoire, pas seulement une œuvre célèbre."
+        },
+        {
+          "id": "w52d05-s-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Your self-assessment checklist (not a mark)",
+            "vi": "Bảng tự đánh giá của bạn (không phải điểm số)"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Ask yourself",
+                  "vi": "Tự hỏi"
+                },
+                {
+                  "en": "Yes / not yet",
+                  "vi": "Có / chưa"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "Did I present the theme and a problématique, and announce a plan?",
+                    "vi": "Mình đã giới thiệu chủ đề, vấn đề và dàn ý chưa?"
+                  },
+                  "☐ / ☐"
+                ],
+                [
+                  {
+                    "en": "Did I give arguments with examples, and a conclusion?",
+                    "vi": "Mình đã đưa lý lẽ có ví dụ, và kết luận chưa?"
+                  },
+                  "☐ / ☐"
+                ],
+                [
+                  {
+                    "en": "In the débat, did I react, nuance, concede and defend my view?",
+                    "vi": "Trong tranh luận, mình đã phản hồi, làm dịu, nhượng bộ và bảo vệ quan điểm chưa?"
+                  },
+                  "☐ / ☐"
+                ],
+                [
+                  {
+                    "en": "Was my pronunciation clear, my pace natural, my intonation varied?",
+                    "vi": "Phát âm có rõ, tốc độ có tự nhiên, ngữ điệu có đa dạng không?"
+                  },
+                  "☐ / ☐"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "These questions follow the criteria named in the candidate manual. Only the examiners of a real session can give an official mark.",
+                "vi": "Những câu hỏi này theo các tiêu chí nêu trong sổ tay thí sinh. Chỉ giám khảo của kỳ thi thật mới có thể cho điểm chính thức."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w52d05-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-po-blanc"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w52d05-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "exams",
+            "prompt": {
+              "en": "The DELF B2 oral lasts…",
+              "vi": "Phần thi nói DELF B2 kéo dài…"
+            },
+            "options": [
+              "20 minutes, after 30 minutes of preparation",
+              "1 hour, without preparation",
+              "5 minutes"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "FEI: 20 minutes, 30 minutes of preparation.",
+              "vi": "FEI: 20 phút, 30 phút chuẩn bị."
+            },
+            "optionsVi": [
+              "20 phút, sau 30 phút chuẩn bị",
+              "1 tiếng, không chuẩn bị",
+              "5 phút"
+            ]
+          }
+        },
+        {
+          "id": "w52d05-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The Mona Lisa was found in 1913 in…",
+              "vi": "Năm 1913, bức Mona Lisa được tìm thấy ở…"
+            },
+            "options": [
+              "Florence",
+              "Londres",
+              "Lyon"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "In Florence.",
+              "vi": "Ở Florence."
+            }
+          }
+        },
+        {
+          "id": "w52d05-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "debate",
+            "prompt": {
+              "en": "« Il me semble excessif de dire que… » is used to…",
+              "vi": "« Il me semble excessif de dire que… » dùng để…"
+            },
+            "options": [
+              "reject an exaggeration politely",
+              "agree completely",
+              "ask a question"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A polite nuance.",
+              "vi": "Một sắc thái lịch sự."
+            },
+            "optionsVi": [
+              "bác bỏ sự phóng đại một cách lịch sự",
+              "hoàn toàn đồng ý",
+              "đặt câu hỏi"
+            ]
+          }
+        },
+        {
+          "id": "w52d05-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "argument",
+            "prompt": {
+              "en": "Review (Thursday): in the mock written test, 231 words is…",
+              "vi": "Ôn (thứ Năm): trong bài viết thử, 231 từ là…"
+            },
+            "options": [
+              "enough",
+              "not enough: 250 is a minimum",
+              "too many"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "« 250 mots minimum ».",
+              "vi": "« 250 mots minimum »."
+            },
+            "optionsVi": [
+              "đủ",
+              "chưa đủ: 250 là tối thiểu",
+              "quá nhiều"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

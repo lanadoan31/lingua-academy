@@ -5,12 +5,29 @@
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
 - **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (663 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (6164 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–51 authored and AI-reviewed (A1, A2, B1 and the B2 core complete; DELF B2 preparation under way) — 306 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
-- **Tests (last run 2026-12-02, after Week 51):** see the Week 51 entry below.
+- **Content:** Weeks 1–52 authored and AI-reviewed — the whole course, 312 of 312 sessions (A1, A2, B1, B2 and the DELF B2 preparation). Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
+- **Tests (last run 2026-12-02, after Week 52):** see the Week 52 entry below.
 - **Continuing in a new session:** the automatic session chain hit its depth limit; the owner can start a new session with the message in `docs/CONTINUE.md`.
-- **Next:** Week 52 — mock exam week and readiness self-report (drafted and reviewed in the scratchpad; to be integrated next). Then the additive « Coin culture » steps for Weeks 1–34 (all 204 notes drafted; independently reviewed in three batches).
+- **Next:** the additive « Coin culture » steps for Weeks 1–34 (all 204 notes drafted and independently reviewed; integration through `content/fr/source/_culture.js`, appended inside each day's consolidation activity so that no finished day becomes incomplete). Then the features in `TASKS.md` §3.
 
 ## History (newest first)
+
+## 2026-12-02 — Week 52 complete: the course content is complete (312 of 312 sessions)
+
+Done
+- Six sessions, Monday 18 – Saturday 23 October 2027:
+  - **Day 1:** the B2 traps to check before handing in; exam-day words; the Sainte-Chapelle.
+  - **Day 2:** a mock listening test with the steps of the format heard twice; dates said quickly; Lascaux.
+  - **Day 3:** a mock reading test; Notre-Dame rebuilt identically and the Millau viaduct.
+  - **Day 4:** a mock written production (at least 250 words) with a checklist based on the manual's criteria; the Calanques.
+  - **Day 5:** the last mock oral with a checklist; toning down a strong claim; the theft of the Mona Lisa.
+  - **Day 6:** the end-of-course party, a 20-item final self-check and the learner's readiness self-report, with the five statuses kept apart; the tarte Tatin.
+  - Totals: 22 new words, 117 exercises. No new topic labels.
+- Honesty: the mock tests count correct answers or use checklists; nothing gives a mark, a level or a predicted DELF result.
+- AI review pass by an independent second reader (with web checks); corrections in `docs/REVIEW_LOG.md`. Each day is stamped `published-ai-reviewed`.
+- `docs/CHARACTERS.md` updated (6 rows).
+
+Tests actually run: `npm run build` (0 errors; QA 312 days, 0 errors, 1 explained warning), `npm test` (22 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 312 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-12-02 — Week 51 complete (DELF B2 preparation: writing and speaking)
 

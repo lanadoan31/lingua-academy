@@ -1,0 +1,806 @@
+{
+  "id": "fr-delf-b2-w52-d04",
+  "language": "fr",
+  "level": "b2",
+  "week": 52,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-02",
+    "aiReview": {
+      "date": "2026-12-02",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Day 4: a mock written production (forum contribution, at least 250 words in one hour) with a self-assessment checklist based on the criteria named in the manual — not a mark. Culture: the Parc national des Calanques (2012) and the free summer reservation for Sugiton since 2022. Review: the model was under 250 words at drafting (extended to 259); « chaque jour d’été » → « certains jours d’été » (matches the reading); « depuis + présent »; the outcome now says « at least 250 words »; three untaught words annotated (sentier, atteinte, accueillir); hints accept more conclusions, examples and concessions; the order item in French."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Mock writing test — the Calanques",
+    "vi": "Thi thử phần viết — các vịnh đá Calanques"
+  },
+  "prerequisites": [
+    "fr-delf-b2-w52-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-pe-blanc",
+      "en": "Write a forum contribution of at least 250 words in one hour: plan, write, count, check.",
+      "vi": "Viết một bài đóng góp diễn đàn tối thiểu 250 từ trong một tiếng: lập dàn ý, viết, đếm từ, kiểm tra."
+    },
+    {
+      "id": "o-autoeval-pe",
+      "en": "Assess your own text with a checklist based on the manual’s criteria (not a mark).",
+      "vi": "Tự đánh giá bài viết của mình bằng bảng kiểm dựa trên tiêu chí của sổ tay (không phải điểm số)."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-surfrequentation",
+      "fr": "surfréquentation",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "surfréquentations",
+      "ipa": "syʁ.fʁe.kɑ̃.ta.sjɔ̃",
+      "en": "overcrowding (too many visitors)",
+      "vi": "tình trạng quá tải du khách",
+      "ex": {
+        "fr": "La surfréquentation menace les calanques.",
+        "en": "Overcrowding threatens the calanques.",
+        "vi": "Tình trạng quá tải du khách đe doạ các vịnh đá calanque."
+      },
+      "note": {
+        "en": "Also: le surtourisme (overtourism).",
+        "vi": "Cũng nói: le surtourisme (du lịch quá tải)."
+      }
+    },
+    {
+      "id": "v-quota",
+      "fr": "quota",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "quotas",
+      "ipa": "kɔ.ta",
+      "en": "quota, limit",
+      "vi": "hạn ngạch, giới hạn số lượng",
+      "ex": {
+        "fr": "Faut-il un quota de visiteurs ?",
+        "en": "Should there be a quota of visitors?",
+        "vi": "Có nên đặt hạn ngạch du khách không?"
+      },
+      "note": null
+    },
+    {
+      "id": "v-pietiner",
+      "fr": "piétiner",
+      "pos": "verb",
+      "ipa": "pje.ti.ne",
+      "en": "to trample",
+      "vi": "giẫm đạp",
+      "ex": {
+        "fr": "Les visiteurs piétinent la végétation.",
+        "en": "Visitors trample the vegetation.",
+        "vi": "Du khách giẫm đạp lên thảm thực vật."
+      },
+      "note": null
+    },
+    {
+      "id": "v-acces",
+      "fr": "accès",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "accès",
+      "ipa": "ak.sɛ",
+      "en": "access",
+      "vi": "lối vào, quyền tiếp cận",
+      "ex": {
+        "fr": "L’accès à la plage est gratuit, mais sur réservation.",
+        "en": "Access to the beach is free, but you must book.",
+        "vi": "Vào bãi biển miễn phí, nhưng phải đặt chỗ trước."
+      },
+      "note": {
+        "en": "Same form in the plural.",
+        "vi": "Số nhiều giữ nguyên."
+      }
+    },
+    {
+      "id": "v-ecosysteme",
+      "fr": "écosystème",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "écosystèmes",
+      "ipa": "e.ko.sis.tɛm",
+      "en": "ecosystem",
+      "vi": "hệ sinh thái",
+      "ex": {
+        "fr": "C’est un écosystème fragile.",
+        "en": "It is a fragile ecosystem.",
+        "vi": "Đó là một hệ sinh thái mong manh."
+      },
+      "note": {
+        "en": "Masculine despite the -e.",
+        "vi": "Giống đực dù tận cùng bằng -e."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w52d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-pe-blanc"
+      ],
+      "title": {
+        "en": "New words: too many visitors",
+        "vi": "Từ mới: quá nhiều du khách"
+      },
+      "words": [
+        "v-surfrequentation",
+        "v-quota",
+        "v-pietiner",
+        "v-acces",
+        "v-ecosysteme"
+      ],
+      "steps": [
+        {
+          "id": "w52d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "environment",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "la surfréquentation",
+                {
+                  "en": "overcrowding",
+                  "vi": "quá tải du khách"
+                }
+              ],
+              [
+                "le quota",
+                {
+                  "en": "quota",
+                  "vi": "hạn ngạch"
+                }
+              ],
+              [
+                "piétiner",
+                {
+                  "en": "to trample",
+                  "vi": "giẫm đạp"
+                }
+              ],
+              [
+                "l’accès",
+                {
+                  "en": "access",
+                  "vi": "lối vào"
+                }
+              ],
+              [
+                "l’écosystème",
+                {
+                  "en": "ecosystem",
+                  "vi": "hệ sinh thái"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w52d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 13,
+        "60": 17
+      },
+      "outcomes": [
+        "o-pe-blanc",
+        "o-autoeval-pe"
+      ],
+      "title": {
+        "en": "One hour, step by step — and how to check yourself",
+        "vi": "Một tiếng, từng bước — và cách tự kiểm tra"
+      },
+      "grammarTopic": {
+        "id": "g-pe-blanc",
+        "level": "b2",
+        "title": {
+          "en": "The mock written production: subject analysis (theme, type of text, key words), a plan on the draft paper, writing 250 words or more, counting, a final check with the trap list; self-assessment by the criteria named in the manual’s grid",
+          "vi": "Bài thi thử viết: phân tích đề (chủ đề, loại văn bản, từ khóa), dàn ý trên giấy nháp, viết 250 từ trở lên, đếm từ, kiểm tra cuối với bảng các cái bẫy; tự đánh giá theo các tiêu chí trong lưới chấm của sổ tay"
+        }
+      },
+      "steps": [
+        {
+          "id": "w52d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "The subject",
+            "vi": "Đề bài"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "« Sur le forum d’un magazine de voyage, on débat : faut-il limiter le nombre de visiteurs dans les sites naturels les plus célèbres ? Vous écrivez une contribution argumentée pour donner votre opinion. (250 mots minimum) » — a practice subject written for this course.",
+                "vi": "« Trên diễn đàn của một tạp chí du lịch, mọi người tranh luận: có nên giới hạn số du khách ở các thắng cảnh thiên nhiên nổi tiếng nhất không? Bạn viết một bài đóng góp có lập luận để nêu ý kiến. (tối thiểu 250 từ) » — đề luyện tập viết cho khóa học này."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Criterion in the manual’s grid",
+                  "vi": "Tiêu chí trong lưới chấm của sổ tay"
+                },
+                {
+                  "en": "Ask yourself",
+                  "vi": "Tự hỏi"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "task completion",
+                    "vi": "hoàn thành nhiệm vụ"
+                  },
+                  {
+                    "en": "Is it a forum contribution? Did I give my opinion? 250 words or more?",
+                    "vi": "Đây có phải bài đóng góp diễn đàn không? Mình đã nêu ý kiến chưa? 250 từ trở lên chưa?"
+                  }
+                ],
+                [
+                  {
+                    "en": "coherence and cohesion",
+                    "vi": "mạch lạc và liên kết"
+                  },
+                  {
+                    "en": "Introduction, development, conclusion? Varied connectors?",
+                    "vi": "Có mở bài, thân bài, kết luận không? Từ nối đa dạng không?"
+                  }
+                ],
+                [
+                  {
+                    "en": "sociolinguistic fit",
+                    "vi": "phù hợp văn phong"
+                  },
+                  {
+                    "en": "A register right for a forum: clear, polite, no slang?",
+                    "vi": "Văn phong phù hợp diễn đàn: rõ ràng, lịch sự, không tiếng lóng?"
+                  }
+                ],
+                [
+                  {
+                    "en": "vocabulary",
+                    "vi": "từ vựng"
+                  },
+                  {
+                    "en": "Precise words, few repetitions?",
+                    "vi": "Từ chính xác, ít lặp không?"
+                  }
+                ],
+                [
+                  {
+                    "en": "grammar",
+                    "vi": "ngữ pháp"
+                  },
+                  {
+                    "en": "Moods, si-clauses, agreements, elision checked?",
+                    "vi": "Đã kiểm tra thức, câu si, hợp giống, lược âm chưa?"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Only trained examiners can mark a DELF paper. This checklist helps you find what to improve; it does not give a score.",
+                "vi": "Chỉ giám khảo được đào tạo mới chấm được bài DELF. Bảng kiểm này giúp bạn tìm điều cần cải thiện; nó không cho điểm."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w52d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "exams",
+            "prompt": {
+              "en": "What type of text does the subject ask for?",
+              "vi": "Đề bài yêu cầu loại văn bản nào?"
+            },
+            "options": [
+              "a formal letter",
+              "a summary",
+              "a forum contribution"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "« une contribution argumentée » on a forum.",
+              "vi": "« une contribution argumentée » trên diễn đàn."
+            },
+            "optionsVi": [
+              "một lá thư trang trọng",
+              "một bản tóm tắt",
+              "một bài đóng góp diễn đàn"
+            ]
+          }
+        },
+        {
+          "id": "w52d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "exams",
+            "prompt": {
+              "en": "You count 231 words. You should…",
+              "vi": "Bạn đếm được 231 từ. Bạn nên…"
+            },
+            "options": [
+              "stop: it is close enough",
+              "add an argument or an example: 250 is a minimum",
+              "remove the conclusion"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "« je ne dois pas écrire moins » (manual).",
+              "vi": "« je ne dois pas écrire moins » (sổ tay: không được viết ít hơn)."
+            },
+            "optionsVi": [
+              "dừng lại: gần đủ rồi",
+              "thêm một lý lẽ hoặc ví dụ: 250 là tối thiểu",
+              "bỏ phần kết luận"
+            ]
+          }
+        },
+        {
+          "id": "w52d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "« Il faut que chacun … réserver gratuitement. » (pouvoir)",
+              "vi": "« Il faut que chacun … réserver gratuitement. » (pouvoir)"
+            },
+            "options": [
+              "peut",
+              "puisse",
+              "pourra"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "il faut que + subjunctive.",
+              "vi": "il faut que + subjonctif."
+            }
+          }
+        },
+        {
+          "id": "w52d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "argument",
+            "prompt": {
+              "en": "Put the steps of your hour in order (course advice).",
+              "vi": "Sắp xếp các bước trong một tiếng của bạn (lời khuyên của khóa học)."
+            },
+            "tokens": [
+              "rédiger le texte",
+              "relire avec la liste des pièges",
+              "analyser le sujet",
+              "compter les mots",
+              "faire un plan au brouillon"
+            ],
+            "answer": [
+              "analyser le sujet",
+              "faire un plan au brouillon",
+              "rédiger le texte",
+              "compter les mots",
+              "relire avec la liste des pièges"
+            ],
+            "explanation": {
+              "en": "Analyse → plan → write → count → check.",
+              "vi": "Phân tích → dàn ý → viết → đếm → kiểm tra."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w52d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-pe-blanc"
+      ],
+      "title": {
+        "en": "Reading: ideas for your arguments",
+        "vi": "Đọc: ý tưởng cho lý lẽ của bạn"
+      },
+      "steps": [
+        {
+          "id": "w52d04-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "« Sugiton : réserver pour se baigner »",
+            "vi": "« Sugiton: đặt chỗ để được tắm biển »"
+          },
+          "words": 87,
+          "origin": "original",
+          "intro": {
+            "en": "Thursday 21 October, médiathèque. Before writing, Linh reads a short article for examples. Practice text written for this course.",
+            "vi": "Thứ năm, ngày 21 tháng mười, thư viện. Trước khi viết, Linh đọc một bài báo ngắn để tìm ví dụ. Văn bản luyện tập viết cho khóa học này."
+          },
+          "paras": [
+            "Entre Marseille et Cassis, les calanques sont des {{criques|a-crique}} d’eau turquoise entre de hautes falaises blanches. Depuis 2012, elles forment un parc national.",
+            "Mais leur succès a un prix : certains jours d’été, des milliers de visiteurs piétinaient les {{sentiers|a-sentier}} de Sugiton, et la végétation disparaissait. Depuis 2022, en été, il faut réserver gratuitement pour y accéder par le chemin le plus direct.",
+            "Certains y voient une {{atteinte|a-atteinte}} à la liberté. D’autres répondent qu’un écosystème fragile ne peut pas {{accueillir|a-accueillir}} tout le monde en même temps."
+          ],
+          "annotations": {
+            "a-crique": {
+              "fr": "une crique",
+              "en": "a cove, a small inlet",
+              "vi": "một vịnh nhỏ",
+              "note": null
+            },
+            "a-sentier": {
+              "fr": "un sentier",
+              "en": "a footpath",
+              "vi": "đường mòn",
+              "note": null
+            },
+            "a-atteinte": {
+              "fr": "une atteinte à",
+              "en": "an attack on, an infringement of",
+              "vi": "sự xâm phạm",
+              "note": null
+            },
+            "a-accueillir": {
+              "fr": "accueillir",
+              "en": "to take in, to receive",
+              "vi": "đón nhận, tiếp nhận",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w52d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "1. Since when have the calanques formed a national park?",
+              "vi": "1. Các calanque trở thành vườn quốc gia từ năm nào?"
+            },
+            "options": [
+              "2012",
+              "2022",
+              "1979"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "« Depuis 2012 ».",
+              "vi": "« Depuis 2012 »."
+            }
+          }
+        },
+        {
+          "id": "w52d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "environment",
+            "prompt": {
+              "en": "2. What has been required in summer since 2022 to reach Sugiton by the most direct path?",
+              "vi": "2. Từ năm 2022, vào mùa hè cần làm gì để đến Sugiton bằng đường ngắn nhất?"
+            },
+            "options": [
+              "to pay a high fee",
+              "to book, free of charge",
+              "to come with a guide"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "« il faut réserver gratuitement ».",
+              "vi": "« il faut réserver gratuitement » (phải đặt chỗ miễn phí)."
+            },
+            "optionsVi": [
+              "trả một khoản phí cao",
+              "đặt chỗ, miễn phí",
+              "đi cùng hướng dẫn viên"
+            ]
+          }
+        },
+        {
+          "id": "w52d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "argument",
+            "prompt": {
+              "en": "3. The last paragraph…",
+              "vi": "3. Đoạn cuối…"
+            },
+            "options": [
+              "gives two opposite opinions",
+              "gives the author’s final decision",
+              "describes the landscape"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Certains… D’autres…: two positions — useful for your concession.",
+              "vi": "Certains… D’autres…: hai lập trường — hữu ích cho phần nhượng bộ."
+            },
+            "optionsVi": [
+              "đưa ra hai ý kiến trái ngược",
+              "đưa ra quyết định cuối cùng của tác giả",
+              "mô tả phong cảnh"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w52d04-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-pe-blanc",
+        "o-autoeval-pe"
+      ],
+      "title": {
+        "en": "Mock written production",
+        "vi": "Bài thi thử viết"
+      },
+      "steps": [
+        {
+          "id": "w52d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write your forum contribution: « Faut-il limiter le nombre de visiteurs dans les sites naturels les plus célèbres ? » — 250 words minimum, with an introduction, two or three arguments with examples, a concession and a conclusion. If you are short of time today, plan it fully and write at least the introduction and one argument; finish it later in one hour without help.",
+            "vi": "Viết bài đóng góp diễn đàn: « Có nên giới hạn số du khách ở các thắng cảnh thiên nhiên nổi tiếng nhất không? » — tối thiểu 250 từ, có mở bài, hai hoặc ba lý lẽ kèm ví dụ, một sự nhượng bộ và kết luận. Nếu hôm nay không đủ thời gian, hãy lập dàn ý đầy đủ và viết ít nhất phần mở bài và một lý lẽ; sau đó hoàn thành trong một tiếng mà không có trợ giúp."
+          },
+          "model": "Force est de constater que les plus beaux sites naturels attirent chaque année davantage de visiteurs. Grâce aux réseaux sociaux, une crique ou une falaise peut devenir célèbre en quelques jours. Faut-il pour autant limiter le nombre de visiteurs ? Nous verrons d’une part pourquoi cette limite paraît nécessaire, d’autre part ses inconvénients, avant de proposer une solution.\nTout d’abord, la surfréquentation abîme les paysages. Dans les calanques de Marseille, par exemple, des milliers de promeneurs piétinaient certains jours d’été les sentiers de Sugiton, et la végétation disparaissait. De plus, un site envahi perd ce qui faisait son charme : le calme, le silence, le sentiment d’être loin de tout. Enfin, les habitants souffrent eux aussi des embouteillages et des déchets : dans certains villages, on ne trouve même plus de place pour se garer.\nCertes, limiter l’accès peut sembler injuste. La nature appartient à tout le monde, et un système de réservation risque d’exclure ceux qui ne sont pas habitués à internet. Il n’empêche que, sans règles, il n’y aura bientôt plus rien à protéger.\nÀ mon sens, la meilleure solution est une limite souple : une réservation gratuite, seulement pendant les périodes les plus chargées, et accompagnée d’explications sur la fragilité de l’écosystème. C’est le choix que fait le parc national des Calanques depuis 2022, et il semble fonctionner.\nEn somme, limiter les visiteurs, ce n’est pas fermer la nature : c’est permettre à nos enfants de la découvrir à leur tour. Reste à savoir si les autres sites célèbres auront le courage de suivre cet exemple.",
+          "hints": [
+            {
+              "re": "\\?",
+              "label": {
+                "en": "A question in the introduction.",
+                "vi": "Một câu hỏi ở mở bài."
+              },
+              "miss": {
+                "en": "State the problem as a question.",
+                "vi": "Nêu vấn đề dưới dạng câu hỏi."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(tout d[’']abord|d[’']abord|premièrement|en premier lieu|d[’']une part)",
+              "label": {
+                "en": "A first argument announced.",
+                "vi": "Lý lẽ thứ nhất đã được giới thiệu."
+              },
+              "miss": {
+                "en": "Start the development: Tout d’abord…",
+                "vi": "Bắt đầu thân bài: Tout d’abord…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(par exemple|prenons l[’']exemple|ainsi,|comme le montre|c[’']est le cas|notamment|tel est le cas)",
+              "label": {
+                "en": "An example.",
+                "vi": "Một ví dụ."
+              },
+              "miss": {
+                "en": "Give an example: par exemple…",
+                "vi": "Đưa ví dụ: par exemple…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(certes|il est vrai qu|bien qu|même si|je reconnais|bien sûr|on (peut|pourrait) objecter|il faut reconnaître|j[’']admets)",
+              "label": {
+                "en": "A concession.",
+                "vi": "Một sự nhượng bộ."
+              },
+              "miss": {
+                "en": "Concede: Certes…, mais…",
+                "vi": "Nhượng bộ: Certes…, mais…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(en somme|pour conclure|en conclusion|en définitive|finalement|pour finir|pour terminer|en résumé|bref)",
+              "label": {
+                "en": "A conclusion.",
+                "vi": "Một kết luận."
+              },
+              "miss": {
+                "en": "Conclude: En somme…",
+                "vi": "Kết luận: En somme…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "250 words or more (write the number at the end).",
+              "vi": "250 từ trở lên (ghi số từ ở cuối)."
+            },
+            {
+              "en": "My opinion is clear.",
+              "vi": "Ý kiến của mình rõ ràng."
+            },
+            {
+              "en": "Checked with the trap list (mood, si, agreement, elision, register).",
+              "vi": "Đã kiểm tra bằng bảng các cái bẫy (thức, câu si, hợp giống, lược âm, văn phong)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w52d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 9
+      },
+      "outcomes": [
+        "o-autoeval-pe"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w52d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "exams",
+            "prompt": {
+              "en": "Who can mark a DELF written production officially?",
+              "vi": "Ai có thể chấm chính thức bài viết DELF?"
+            },
+            "options": [
+              "this app",
+              "trained examiners at an exam session",
+              "any French speaker"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "This course gives checklists, never official marks.",
+              "vi": "Khóa học này đưa ra bảng kiểm, không bao giờ cho điểm chính thức."
+            },
+            "optionsVi": [
+              "ứng dụng này",
+              "giám khảo được đào tạo trong kỳ thi",
+              "bất kỳ người nói tiếng Pháp nào"
+            ]
+          }
+        },
+        {
+          "id": "w52d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "environment",
+            "prompt": {
+              "en": "« la surfréquentation » means…",
+              "vi": "« la surfréquentation » nghĩa là…"
+            },
+            "options": [
+              "too many visitors",
+              "a lack of visitors",
+              "a free visit"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Overcrowding.",
+              "vi": "Quá tải du khách."
+            },
+            "optionsVi": [
+              "quá nhiều du khách",
+              "thiếu du khách",
+              "một chuyến tham quan miễn phí"
+            ]
+          }
+        },
+        {
+          "id": "w52d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "si-clauses",
+            "prompt": {
+              "en": "Review (Monday): « Si on ne … rien, il n’y aurait plus rien à protéger. » (faire)",
+              "vi": "Ôn (thứ Hai): « Si on ne … rien, il n’y aurait plus rien à protéger. » (faire)"
+            },
+            "options": [
+              "ferait",
+              "faisait",
+              "fasse"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "si + imparfait, conditionnel.",
+              "vi": "si + imparfait, conditionnel."
+            }
+          }
+        },
+        {
+          "id": "w52d04-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "argument",
+            "prompt": {
+              "en": "Review (week 51): « Reste à savoir si… » is…",
+              "vi": "Ôn (tuần 51): « Reste à savoir si… » là…"
+            },
+            "options": [
+              "an opening at the end of a conclusion",
+              "an accroche",
+              "a closing formula of a letter"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The ouverture.",
+              "vi": "Phần mở rộng."
+            },
+            "optionsVi": [
+              "câu mở rộng cuối phần kết luận",
+              "một câu dẫn",
+              "một công thức kết thư"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
