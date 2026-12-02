@@ -102,6 +102,10 @@ Weeks 1–34 were written before the culture-first rule, so each of their days h
 
 To change a corner, edit its entry in `culture/wNN.js`; never renumber its step IDs. Facts must be well established, as everywhere else.
 
+## Placement test items
+
+`content/fr/source/_placement.js` lists the step IDs of the placement test (8 multiple-choice items per level; pass mark 6). The build copies those steps into the page bundle. If you edit or reword one of these steps in a lesson, re-check it as a stand-alone question: with no lesson around it, only one option may be correct. Never change the list's IDs without logging it in `docs/REVIEW_LOG.md`; `tests/engine.test.js` checks that each ID exists, is multiple choice and belongs to its level's weeks.
+
 ## Helper scripts
 
 `scripts/authoring/` has the small tools used for this workflow: a plain-text dump of a week for the review pass, reading word counts, a duplicate-vocabulary check, the review stamp, and a one-command definition-of-done check. See `scripts/authoring/README.md`.

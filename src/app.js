@@ -22,6 +22,9 @@
     LOADED.add(n);
   }
   Object.keys(C.weekData || {}).forEach(registerWeek);
+  // Placement items travel in the page bundle (no week file needed); registering a week later replaces them with the same steps.
+  const PLACEMENT = C.placement || { passMark: 6, bands: [] };
+  PLACEMENT.bands.forEach(b => b.items.forEach(x => { if (!STEP[x.step.id]) STEP[x.step.id] = x; }));
   C.onWeek = registerWeek;
   function loadWeek(n) {
     if (LOADED.has(n) || !WEEKS.has(n)) return Promise.resolve();
@@ -49,7 +52,7 @@
 
   // ---------------- State & persistence ----------------
   let storageOK = true;
-  function blank() { return { schema: 1, prefs: null, progress: {}, cards: {}, stats: {}, mistakes: {}, plans: {}, log: {}, completedDays: {}, writing: [], speaking: [], external: [], reports: [], events: [], assessments: [], mocks: [], active: null }; }
+  function blank() { return { schema: 1, prefs: null, progress: {}, cards: {}, stats: {}, mistakes: {}, plans: {}, log: {}, completedDays: {}, writing: [], speaking: [], external: [], reports: [], events: [], assessments: [], mocks: [], placements: [], active: null }; }
   function load() { try { const r = localStorage.getItem(KEY); if (r) return Object.assign(blank(), JSON.parse(r)); } catch (e) { storageOK = false; } return blank(); }
   let S = load();
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); storageOK = true; } catch (e) { storageOK = false; } }
@@ -160,6 +163,7 @@
   function taskTitle(tk) {
     if (tk.kind === 'review') return t('task.review');
     if (tk.kind === 'mistakes') return t('task.mistakes');
+    if (tk.kind === 'placement') return t('place.band', { level: LEVEL_LABEL[PLACEMENT.bands[tk.band].level] });
     if (tk.kind === 'lesson') return tu(ACT[tk.actId].act.title);
     return t('task.unavailable');
   }
@@ -170,6 +174,7 @@
     if (item.kind === 'review') return cardsDue().slice(0, 20).map(([k]) => ({ t: 'flash', card: k }));
     if (item.kind === 'difficult') return Object.entries(S.cards).filter(([, c]) => c.reps && (c.lapses > 0 || c.d >= 7)).slice(0, 20).map(([k]) => ({ t: 'flash', card: k }));
     if (item.kind === 'mistakes') return openMistakes().filter(m => STEP[m.id]).slice(0, 8).map(m => ({ t: 'redo', id: m.id }));
+    if (item.kind === 'placement') return PLACEMENT.bands[item.band].items.map(x => ({ t: 'step', id: x.step.id }));
     const a = ACT[item.actId].act; let st = [];
     // A scored test shows the day's own steps only: no flashcards, no mistake redos, no summary.
     if (P && (P.assess || P.mock)) return a.steps.map(s => ({ t: 'step', id: s.id }));
@@ -193,6 +198,7 @@
     P = { mode, queue, qi: 0, si: 0, steps: null, ans: {}, startedAt: now(), date: today(), finished: false };
     if (extra && extra.assess) P.assess = { week: extra.assess.week, dayId: extra.assess.dayId, answers: {}, resultId: null };
     if (extra && extra.mock) P.mock = { id: extra.mock.id, answers: {}, resultId: null };
+    if (extra && extra.placement) P.placement = { answers: {}, resultId: null };
     P.steps = buildSteps(P.queue[0]);
     while (!P.steps.length && P.qi < P.queue.length - 1) { P.qi++; P.steps = buildSteps(P.queue[P.qi]); }
     if (!P.steps.length) { P = null; return; }
@@ -214,10 +220,12 @@
     if (P.si < P.steps.length - 1) { P.si++; }
     else {
       completeItem(curItem());
-      if (P.qi < P.queue.length - 1) {
+      // Placement stops at the first level not passed.
+      const stop = P.placement && curItem().kind === 'placement' && !E.placementBand(PLACEMENT.bands[curItem().band], PLACEMENT.passMark, P.placement.answers).passed;
+      if (P.qi < P.queue.length - 1 && !stop) {
         P.qi++; P.si = 0; P.steps = buildSteps(curItem());
         if (!P.steps.length) return nextStep();
-      } else { P.finished = true; if (P.assess) saveAssessment(); if (P.mock) saveMock(); }
+      } else { P.finished = true; if (P.assess) saveAssessment(); if (P.mock) saveMock(); if (P.placement) savePlacement(); }
     }
     persistP(); render(); focusMain();
   }
@@ -228,6 +236,11 @@
     const res = Object.assign({ id: uid(), week: P.assess.week, dayId: P.assess.dayId, at: now() }, r);
     S.assessments.push(res); P.assess.resultId = res.id;
     logEvent('assessment_completed', { week: res.week, pct: res.pct, passed: res.passed });
+  }
+  function savePlacement() {
+    const rec = Object.assign({ id: uid(), at: now() }, E.placementResult(PLACEMENT, P.placement.answers));
+    S.placements.push(rec); P.placement.resultId = rec.id;
+    logEvent('placement_completed', { level: rec.level });
   }
   // A practice mock exam: listening and reading scored from first answers; writing and speaking stay
   // empty until the learner self-scores them (actions.saveMockSelf).
@@ -267,7 +280,9 @@
     else if (ex.type === 'order') { res = E.gradeOrder(given, ex.answer); shown = given.join(' '); }
     if (res === 'empty') return;
     P.ans[k] = Object.assign(P.ans[k] || {}, { given, res, final: true });
-    recordAttempt(step, res === 'correct', shown, desc.t === 'redo');
+    // Placement answers are not lesson practice: they do not count as competency evidence or fill the Mistake Notebook.
+    if (!P.placement) recordAttempt(step, res === 'correct', shown, desc.t === 'redo');
+    else if (!(desc.id in P.placement.answers)) P.placement.answers[desc.id] = res === 'correct';
     if (P.assess && STEP[desc.id].dayId === P.assess.dayId && !(desc.id in P.assess.answers)) P.assess.answers[desc.id] = res === 'correct';
     if (P.mock && !(desc.id in P.mock.answers)) P.mock.answers[desc.id] = res === 'correct';
     persistP(); render();

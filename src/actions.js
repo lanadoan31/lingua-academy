@@ -44,6 +44,17 @@
       if (!a || !A.DAYS[a.dayId] || !A.views.assessOpen(a)) return;
       A.startPlayer('assessment', A.DAYS[a.dayId].activities.map(x => ({ kind: 'lesson', dayId: a.dayId, actId: x.id })), { assess: { week: a.week, dayId: a.dayId } });
     },
+    startPlacement() {
+      const P = A.C.placement; if (!P || !P.bands.length) return;
+      A.startPlayer('placement', P.bands.map((b, i) => ({ kind: 'placement', band: i })), { placement: true });
+    },
+    applyPlacement(el) {
+      const p = S().prefs, l = el.dataset.l; if (A.LEVELS.indexOf(l) === -1) return;
+      p.startLevel = l; p.placementRequested = false;
+      if (A.LEVELS.indexOf(p.target) < A.LEVELS.indexOf(l)) p.target = 'b2';
+      A.logEvent('placement_applied', { level: l });
+      A.getPlan(true); A.P = null; S().active = null; A.save(); location.hash = 'today'; A.route = 'today'; render(); A.focusMain();
+    },
     takeMock(el) {
       const m = E.MOCKS.find(x => x.id === el.dataset.m);
       if (!m || !A.views.mockOpen(m)) return;

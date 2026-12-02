@@ -223,3 +223,31 @@ test('mock exams point at existing DELF-format activities with graded items', ()
     else assert.ok(prod >= 1, actId + ' has no production step');
   }));
 });
+test('placement: levels in order, stop at the first not passed, suggest the last passed', () => {
+  const band = (level, p) => ({ level, items: Array.from({ length: 8 }, (_, i) => ({ step: { id: p + i } })) });
+  const PL = { passMark: 6, bands: [band('a1', 'a'), band('a2', 'b'), band('b1', 'c'), band('b2', 'd')] };
+  const ans = (p, n) => Object.fromEntries(Array.from({ length: 8 }, (_, i) => [p + i, i < n]));
+  assert.deepEqual(E.placementResult(PL, {}), { bands: [], level: 'pre-a1' });
+  let r = E.placementResult(PL, ans('a', 5));
+  assert.equal(r.level, 'pre-a1'); assert.equal(r.bands.length, 1); assert.equal(r.bands[0].passed, false);
+  r = E.placementResult(PL, Object.assign(ans('a', 8), ans('b', 6), ans('c', 2)));
+  assert.equal(r.level, 'a2'); assert.deepEqual(r.bands.map(b => b.passed), [true, true, false]);
+  // Answers to a later level after a failed one are ignored: the test stops there.
+  r = E.placementResult(PL, Object.assign(ans('a', 8), ans('b', 3), ans('c', 8)));
+  assert.equal(r.level, 'a1'); assert.equal(r.bands.length, 2);
+  r = E.placementResult(PL, Object.assign(ans('a', 8), ans('b', 8), ans('c', 8), ans('d', 6)));
+  assert.equal(r.level, 'b2');
+});
+test('placement content: every item is a bundled multiple-choice step of its level', () => {
+  const src = require('../content/fr/source/_placement.js');
+  const bandWeeks = { a1: [1, 12], a2: [13, 24], b1: [25, 40], b2: [41, 48] };
+  src.bands.forEach(b => {
+    assert.equal(b.items.length, 8, b.level);
+    b.items.forEach(id => {
+      const w = +id.slice(1, 3); assert.ok(w >= bandWeeks[b.level][0] && w <= bandWeeks[b.level][1], id + ' outside ' + b.level);
+      const day = require(`../content/fr/source/${id.slice(0, 6)}.js`);
+      const st = day.activities.flatMap(a => a.steps).find(s => s.id === id);
+      assert.ok(st && st.kind === 'ex' && st.ex.type === 'mcq', id);
+    });
+  });
+});

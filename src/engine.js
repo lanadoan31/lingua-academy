@@ -209,6 +209,27 @@
   }
 
   // ---------- DELF B2 readiness (internal targets, not official requirements) ----------
+  // ---------- Placement test ----------
+  /** One level's result: first answers to its items. A level counts as passed with passMark correct. */
+  function placementBand(band, passMark, answers) {
+    const ids = band.items.map(i => i.step.id);
+    const a = ids.filter(id => id in answers).length, c = ids.filter(id => answers[id] === true).length;
+    return { level: band.level, c, a, total: ids.length, passed: c >= passMark };
+  }
+  /** Levels are taken in order and the test stops at the first one not passed. The suggested starting level is the
+   *  last level passed ('pre-a1' if none): in LEVEL_START_WEEK terms, "I have completed this level". */
+  function placementResult(placement, answers) {
+    const bands = [];
+    for (const b of placement.bands) {
+      const r = placementBand(b, placement.passMark, answers);
+      if (!r.a) break;
+      bands.push(r);
+      if (!r.passed) break;
+    }
+    const passed = bands.filter(b => b.passed);
+    return { bands, level: passed.length ? passed[passed.length - 1].level : 'pre-a1' };
+  }
+
   // ---------- DELF B2 practice mock exams ----------
   // Built from DELF-format activities of Weeks 51 and 52. Listening and reading are auto-graded
   // (first answers) and scaled to /25; writing and speaking are self-scored by the learner on the
@@ -264,7 +285,7 @@
   // ---------- Progress files (export / import) ----------
   const PROGRESS_FORMAT = 'lingua-academy-fr-progress', STATE_SCHEMA = 1;
   const OBJECT_FIELDS = ['progress', 'cards', 'stats', 'mistakes', 'plans', 'log', 'completedDays'];
-  const LIST_FIELDS = ['writing', 'speaking', 'external', 'reports', 'events', 'assessments', 'mocks'];
+  const LIST_FIELDS = ['writing', 'speaking', 'external', 'reports', 'events', 'assessments', 'mocks', 'placements'];
   const isObj = x => !!x && typeof x === 'object' && !Array.isArray(x);
   /** The whole saved state as a downloadable file. An unfinished lesson (active) is left out. */
   function exportState(state, nowMs) {
@@ -296,7 +317,7 @@
 
   const api = { normalize, stripAccents, gradeText, gradeOrder, fsrsReview, previewIntervals, cardState, retention, intervalDays,
     localDateKey, LEVEL_START_WEEK, currentPosition, dayComplete, buildPlan, mergePlan, THRESHOLDS, competencySummary, DELF_TARGET, delfReadiness, DAY,
-    GRADED, MOCKS, MOCK_CRITERIA, DELF_RULE, mockPart, mockSelf, mockTotals,
+    placementBand, placementResult, GRADED, MOCKS, MOCK_CRITERIA, DELF_RULE, mockPart, mockSelf, mockTotals,
     ASSESS_PASS, assessmentWeeks, gradedItems, scoreAssessment, assessmentSummary,
     PROGRESS_FORMAT, exportState, readProgressFile };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.LinguaEngine = api;

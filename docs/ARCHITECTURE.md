@@ -54,6 +54,7 @@ Rendering is string templates: each state change calls `render()`, which rebuild
 | `reports` | Problem reports: step reference, note, time. |
 | `assessments` | Scored test results (added 2026-12-02; default `[]`, so older saves load unchanged): `id`, `week`, `dayId`, `at`, `c`/`a`/`total`, `pct`, `coverage`, per-skill `skills`, `complete`, `passed`, `weak` topics. Written by `saveAssessment()` in `src/app.js` from `E.scoreAssessment`. |
 | `mocks` | DELF practice mock results (added 2026-12-02; default `[]`): `id`, `mock` (`mock1`/`mock2`, see `E.MOCKS`), `at`, `listening`/`reading` `{c, a, total, score}` (/25 from first answers), `writing`/`speaking` `null` until self-scored, then `{score, criteria, self: true, at}`. Totals from `E.mockTotals`; complete mocks feed `E.delfReadiness`. |
+| `placements` | Placement test results (added 2026-12-02; default `[]`): `id`, `at`, `bands` (`{level, c, a, total, passed}` per level taken), `level` (suggested start, a `LEVEL_START_WEEK` key). Placement answers are not recorded in `stats` or `mistakes`. The items come from `LINGUA_CONTENT.placement`, built from `content/fr/source/_placement.js`. |
 | `events` | Last 1,500 events (attempts, reviews, completions) for analytics. |
 | `active` | The unfinished lesson, for resume. Not included in progress files. |
 

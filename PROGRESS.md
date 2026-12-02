@@ -6,11 +6,23 @@
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
 - **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (663 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (6164 KB) is the self-contained version. Learners can download and restore their progress as a file.
 - **Content:** Weeks 1–52 authored and AI-reviewed — the whole course, 312 of 312 sessions (A1, A2, B1, B2 and the DELF B2 preparation); Weeks 1–34 also have additive « Coin culture » steps. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
-- **Tests (last run 2026-12-02, after DELF mock exams):** see the latest entry below.
+- **Tests (last run 2026-12-02, after the placement test):** see the latest entry below.
 - **Continuing in a new session:** the automatic session chain hit its depth limit; the owner can start a new session with the message in `docs/CONTINUE.md`.
-- **Next:** the features in `TASKS.md` §3 (scored assessments and DELF mock scoring done; next the placement test, PWA, accessibility audit…). All content is AI-reviewed; teacher review needs a qualified human.
+- **Next:** the features in `TASKS.md` §3 (scored assessments, DELF mock scoring and the placement test done; next extension weeks, PWA, accessibility audit…). All content is AI-reviewed; teacher review needs a qualified human.
 
 ## History (newest first)
+
+## 2026-12-02 — Placement test
+
+Done
+- `content/fr/source/_placement.js`: 32 curated items (8 per level, existing reviewed lesson steps); selection notes in `docs/REVIEW_LOG.md`. `scripts/build-content.js` copies them into the bundle (`LINGUA_CONTENT.placement`) and fails the build if an ID is missing or not multiple choice.
+- `src/engine.js`: `placementBand`, `placementResult` (levels in order, stop at the first under the pass mark, suggest the last passed); progress files accept `placements`. 2 new unit tests.
+- `src/app.js`: `placements: []` in the saved state; placement items registered from the bundle; placement mode in the player (answers kept out of stats and the Mistake Notebook; stops at the first level not passed); `savePlacement()`.
+- Today card when the learner chose « Not sure »; Preferences shows the last result and a button; the result screen suggests the start week with « Start at Week N » / « Keep Week N ».
+- Onboarding notes corrected: choosing a level means having completed it (with the start weeks), and « Not sure » now leads to the test (they said lessons and placement were not available).
+- `tests/e2e/placement.py` (added to `npm run test:e2e`): three runs (all right → B2 applied; all wrong → stops after A1; A1 right, A2 wrong → A1), nothing in stats or mistakes, no week files loaded, en/vi strings, phone width.
+
+Tests actually run: `npm run build` (0 errors; QA 312 days, 0 errors, 1 explained warning; i18n OK, 550 keys), `npm test` (31 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 312 days with 0 wrong grades and 0 page errors, loading.py, data.py, assess.py, mock.py, the new placement.py) — all passed, exit code 0.
 
 ## 2026-12-02 — DELF practice mock exams
 

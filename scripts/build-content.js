@@ -117,7 +117,18 @@ const outline = d => ({ id: d.id, language: d.language, level: d.level, week: d.
 const vocabWeek = {};
 packages.forEach(p => p.vocabulary.forEach(v => { vocabWeek[v.id] = p.week; }));
 const weeks = [...new Set(packages.map(p => p.week))].sort((a, b) => a - b);
-const bundle = { manifest: titled, days: Object.fromEntries(packages.map(p => [p.id, outline(p)])), weeks, vocabWeek, weekData: {} };
+// Placement test: resolve the curated step IDs to the lessons' own steps (content/fr/source/_placement.js).
+const placementSrc = require('../content/fr/source/_placement.js');
+const stepIndex = {};
+packages.forEach(p => p.activities.forEach(a => a.steps.forEach(s => { stepIndex[s.id] = { dayId: p.id, actId: a.id, step: s }; })));
+const placement = { passMark: placementSrc.passMark, bands: placementSrc.bands.map(b => ({ level: b.level, items: b.items.map(id => {
+  const x = stepIndex[id];
+  if (!x) throw new Error(`placement: step ${id} not found`);
+  if (x.step.kind !== 'ex' || x.step.ex.type !== 'mcq') throw new Error(`placement: step ${id} must be a multiple-choice exercise`);
+  return x;
+}) })) };
+if (placement.bands.some(b => b.items.length < placement.passMark)) throw new Error('placement: a level has fewer items than the pass mark');
+const bundle = { manifest: titled, days: Object.fromEntries(packages.map(p => [p.id, outline(p)])), weeks, vocabWeek, weekData: {}, placement };
 const labels = require('../content/fr/source/_labels.js');
 const extraStrings = { en: {}, vi: {} };
 for (const [group, map] of Object.entries(labels)) for (const [k, v] of Object.entries(map)) { extraStrings.en[group + '.' + k] = v.en; extraStrings.vi[group + '.' + k] = v.vi; }

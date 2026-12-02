@@ -32,7 +32,7 @@ def play(pg, right):
         if c and c['t'] == 'flash':
             pg.click('[data-act="flip"]'); pg.click('[data-act="rate"][data-g="3"]'); continue
         if ex and not (c['ans'] or {}).get('final'):
-            answer(pg, ex, right)
+            answer(pg, ex, right(c['id']) if callable(right) else right)
             for _ in range(4):  # after a wrong first answer, finish the item the way a learner would
                 a = pg.evaluate(CUR)['ans'] or {}
                 if a.get('final') or not pg.locator('[data-act="nextStep"]').is_disabled(): break

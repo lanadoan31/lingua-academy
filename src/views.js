@@ -57,6 +57,7 @@
     const p = S().prefs;
     let out = `<section class="hero"><p class="hero-date" lang="fr">${h(fd)}</p><h1 lang="fr">Bonjour.</h1>
       <p class="muted">${t('today.sub', { level: LEVEL_LABEL[p.startLevel], target: LEVEL_LABEL[p.target], week: pos ? pos.week : '—' })}</p></section>`;
+    if (p.placementRequested && !S().placements.length && !S().active) out += `<div class="card" style="margin-top:1.4rem;border-color:var(--gold)"><div class="label">${t('place.label')}</div><h3 style="margin:.2rem 0">${t('place.title')}</h3><p class="small muted">${t('place.body')}</p><button class="btn primary" data-act="startPlacement">${t('place.start')}</button></div>`;
     if (S().active) {
       const act = S().active, item = act.queue[act.qi];
       out += `<div class="card" style="margin-top:1.4rem;border-color:var(--gold)"><div class="spread"><div><div class="label">${t('today.resumeLabel')}</div><h3 style="margin:.2rem 0 0">${h(A.taskTitle(item))}</h3><div class="small muted">${t('player.step', { a: act.si + 1, b: act.steps.length })}</div></div>
@@ -342,6 +343,19 @@
     return out;
   }
 
+  // ---------------- Placement ----------------
+  function placementLine() {
+    const last = S().placements[S().placements.length - 1];
+    return last ? t('place.last', { level: last.level === 'pre-a1' ? t('onb.lvl.beginner') : LEVEL_LABEL[last.level], w: E.LEVEL_START_WEEK[last.level], date: A.fmtDate(last.at, { year: 'numeric' }) }) : t('place.none');
+  }
+  function placementResultView(r) {
+    const cur = S().prefs.startLevel, lv = l => l === 'pre-a1' ? t('onb.lvl.beginner') : LEVEL_LABEL[l];
+    return `<div class="card"><div class="scroll-x"><table><thead><tr><th>${t('place.level')}</th><th>${t('assess.score')}</th><th>${t('prog.status')}</th></tr></thead><tbody>
+      ${r.bands.map(b => `<tr><td>${LEVEL_LABEL[b.level]}</td><td>${b.c} / ${b.total}</td><td><span class="tag ${b.passed ? 'ok' : 'warn'}">${b.passed ? t('place.passed') : t('place.notPassed')}</span></td></tr>`).join('')}</tbody></table></div>
+      <p style="margin-top:1rem">${t('place.suggest', { level: lv(r.level), w: E.LEVEL_START_WEEK[r.level] })}</p>
+      ${r.level === cur ? `<p class="small muted">${t('place.same')}</p>` : `<div class="row"><button class="btn primary" data-act="applyPlacement" data-l="${r.level}">${t('place.apply', { w: E.LEVEL_START_WEEK[r.level] })}</button><button class="btn" data-act="closePlayer" data-to="today">${t('place.keep', { w: E.LEVEL_START_WEEK[cur] })}</button></div>`}</div>`;
+  }
+
   // ---------------- DELF practice mock exams ----------------
   const mockOpen = m => { const pos = A.position(); return !pos || pos.week >= m.week; };
   const mockName = id => t('mock.name', { n: id.slice(4), w: E.MOCKS.find(m => m.id === id).week });
@@ -392,6 +406,7 @@
       <label class="field"><span>${t('pref.font')}</span>${sel('font', p.font || 1, [[0.9, '90%'], [1, '100%'], [1.15, '115%'], [1.3, '130%']])}</label>
       </div><div class="card">
       <label class="field"><span>${t('pref.start')}</span>${sel('startLevel', p.startLevel, LEVELS.map(l => [l, l === 'pre-a1' ? t('onb.lvl.beginner') : LEVEL_LABEL[l]]))}<span class="small muted">${t('pref.startNote')}</span></label>
+      <p class="small" style="margin:-.4rem 0 1rem">${placementLine()} <button class="btn small" data-act="startPlacement">${S().placements.length ? t('place.again') : t('place.start')}</button></p>
       <label class="field"><span>${t('pref.target')}</span>${sel('target', p.target, ['a1', 'a2', 'b1', 'b2'].map(l => [l, LEVEL_LABEL[l]]))}</label>
       <label class="field"><span>${t('pref.minutes')}</span>${sel('minutes', p.minutes, [[45, t('fmt.min', { n: 45 })], [60, t('fmt.min', { n: 60 })]])}</label>
       <fieldset class="field" style="border:0;padding:0;margin:0 0 1rem"><legend style="font-weight:500;margin-bottom:.35rem">${t('pref.days')}</legend><div class="daypick">${DOW.map(d => `<button class="choice" data-act="prefDay" data-d="${d}" aria-pressed="${p.days.indexOf(d) !== -1}">${h(dayName(d))}</button>`).join('')}</div></fieldset>
@@ -510,5 +525,5 @@
     document.title = 'Lingua Academy — ' + (A.P ? t('player.lesson') : !S().prefs ? 'French Edition' : t('nav.' + A.route));
   }
   A.render = render;
-  A.views = { ROUTES, lessonQueue, newOnb, dayName, DOW, resultCard, assessOpen, mockResultCard, dayOfAct, mockOpen };
+  A.views = { ROUTES, lessonQueue, newOnb, dayName, DOW, resultCard, assessOpen, mockResultCard, dayOfAct, mockOpen, placementResultView };
 })();

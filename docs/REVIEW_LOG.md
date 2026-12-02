@@ -808,3 +808,13 @@ Reviewed by three independent AI readers with web checks (Weeks 1–12, 13–24,
 QA: answer positions are balanced by the helper (no day above 55 %); proper names added to the dictionary allow-list.
 
 **Recurring risks:** (1) **Check every « current » fact for recent change** (dates of events, closures, legal ages). (2) **Quotations must be verifiable or presented as attributed**; never put invented words in a real person's mouth. (3) **French example sentences in early weeks must use only the grammar already taught.**
+
+## Placement test item selection (2026-12-02)
+
+`content/fr/source/_placement.js` reuses 32 existing, already-reviewed multiple-choice grammar steps (8 per level, from the day-1 grammar activities of Weeks 2–11, 13–23, 26–37 and 41–45). Each was re-read for a placement context, where the item is seen with no lesson around it: the answer must be the only correct one without the lesson's context.
+
+- Excluded `w22d01-g-e1/e3/e5` (futur simple): the present (« prenons », « vendent ») or the conditional (« habiterais ») is also correct French without a time context. Used `w17d01-g-e5` (pronominal verb) instead.
+- Excluded `w41d01-g-e1`: « Or » could be defended next to the key « Néanmoins ». Used `w41d01-g-e3` (« Or » in a syllogism), where only one option works.
+- Excluded items that need a reading or listening text, a recurring character's story, or meta-questions about grammar terms.
+- No lesson content changed. AI review only; not reviewed by a qualified teacher.
+
