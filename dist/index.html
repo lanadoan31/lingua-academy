@@ -290,7 +290,9 @@ window.LINGUA_I18N = {
     'journey.intro': 'The 52-week roadmap from your first bonjour to DELF B2 preparation. {avail} of {total} study sessions have lessons now; the others are planned and marked “Not yet available”.',
     'journey.weeks': 'Weeks {a}–{b}', 'journey.counts': '{av} available · {done} completed · {total} planned', 'journey.week': 'Week {n}', 'journey.day': 'Day {n}',
     'journey.open': 'Open', 'journey.revisit': 'Revisit', 'journey.extension': 'Personalised extension weeks', 'journey.extNone': 'None scheduled',
-    'journey.extBody': 'Extension weeks are added when an assessment shows you need more practice. They never replace or reorder the core roadmap. Assessments arrive with the Week 1 review content.',
+    'journey.extBody': 'When a scored test does not reach its target, you can build a personal review week from it: up to six short sessions, one per weak topic or skill, with questions from the weeks the test covered (the ones you missed first). They are optional extra study: they never replace or reorder the core roadmap, and your daily plan stays the same.', 'journey.extCount': '{n} review week(s)',
+    'ext.title': 'Review week after the Week {w} test', 'ext.progress': '{d} of {n} sessions done', 'ext.session': 'Review {n}: {focus}', 'ext.items': '{n} questions', 'ext.start': 'Start', 'ext.again': 'Again', 'ext.done': 'done',
+    'ext.build': 'Build a review week from these gaps', 'ext.open': 'Open your review week in the Journey', 'ext.none': 'There are not enough practice questions on these topics to build a review week.',
     'focus.new': 'New grammar and vocabulary', 'focus.listening': 'Listening and pronunciation', 'focus.reading': 'Reading in context', 'focus.writing': 'Grammar and writing', 'focus.speaking': 'Speaking and communication', 'focus.review': 'Review and weekly assessment',
     'tag.checkpoint': 'Four-week checkpoint', 'tag.milestone': 'Level milestone assessment',
     'status.notstarted': 'Not started', 'status.inprogress': 'In progress', 'status.completed': 'Completed', 'status.mastered': 'Mastered', 'status.revision': 'Revision recommended', 'status.unavailable': 'Not yet available', 'status.partial': 'Introduced',
@@ -492,7 +494,9 @@ window.LINGUA_I18N = {
     'journey.intro': 'Lộ trình 52 tuần từ tiếng bonjour đầu tiên đến luyện thi DELF B2. Hiện có {avail}/{total} buổi học; các buổi khác đã được lên kế hoạch và ghi “Chưa có”.',
     'journey.weeks': 'Tuần {a}–{b}', 'journey.counts': '{av} hiện có · {done} đã xong · {total} theo kế hoạch', 'journey.week': 'Tuần {n}', 'journey.day': 'Ngày {n}',
     'journey.open': 'Mở', 'journey.revisit': 'Học lại', 'journey.extension': 'Tuần học bổ sung cá nhân', 'journey.extNone': 'Chưa có',
-    'journey.extBody': 'Tuần học bổ sung được thêm khi bài đánh giá cho thấy bạn cần luyện thêm. Chúng không bao giờ thay thế hay đảo thứ tự lộ trình chính. Bài đánh giá sẽ có cùng nội dung ôn tập tuần 1.',
+    'journey.extBody': 'Khi một bài kiểm tra có chấm điểm chưa đạt mục tiêu, bạn có thể tạo một tuần ôn tập cá nhân từ bài đó: tối đa sáu buổi ngắn, mỗi buổi cho một chủ đề hoặc kỹ năng còn yếu, với câu hỏi từ các tuần mà bài kiểm tra bao quát (câu bạn làm sai được đưa lên trước). Đây là phần học thêm không bắt buộc: chúng không bao giờ thay thế hay đảo thứ tự lộ trình chính, và kế hoạch hằng ngày của bạn giữ nguyên.', 'journey.extCount': '{n} tuần ôn tập',
+    'ext.title': 'Tuần ôn tập sau bài kiểm tra Tuần {w}', 'ext.progress': 'Đã xong {d} trên {n} buổi', 'ext.session': 'Ôn tập {n}: {focus}', 'ext.items': '{n} câu hỏi', 'ext.start': 'Bắt đầu', 'ext.again': 'Làm lại', 'ext.done': 'đã xong',
+    'ext.build': 'Tạo tuần ôn tập từ những chỗ còn yếu', 'ext.open': 'Mở tuần ôn tập của bạn trong Lộ trình', 'ext.none': 'Không có đủ câu luyện tập về các chủ đề này để tạo tuần ôn tập.',
     'focus.new': 'Ngữ pháp và từ vựng mới', 'focus.listening': 'Nghe và phát âm', 'focus.reading': 'Đọc theo ngữ cảnh', 'focus.writing': 'Ngữ pháp và viết', 'focus.speaking': 'Nói và giao tiếp', 'focus.review': 'Ôn tập và đánh giá tuần',
     'tag.checkpoint': 'Kiểm tra định kỳ 4 tuần', 'tag.milestone': 'Bài đánh giá mốc trình độ',
     'status.notstarted': 'Chưa bắt đầu', 'status.inprogress': 'Đang học', 'status.completed': 'Đã hoàn thành', 'status.mastered': 'Đã thành thạo', 'status.revision': 'Nên ôn lại', 'status.unavailable': 'Chưa có', 'status.partial': 'Đã giới thiệu',
@@ -861,6 +865,37 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
   }
 
   // ---------- DELF B2 readiness (internal targets, not official requirements) ----------
+  // ---------- Personal extension (review) weeks ----------
+  // Built from a scored test that missed its target. Never part of the core roadmap or the daily plan.
+  const MILESTONE_SCOPE = { 12: 1, 24: 13, 40: 25, 48: 41 };
+  /** Weeks a scored test covers: a checkpoint its four weeks, a milestone its whole level. */
+  function assessmentScope(week, tag) {
+    const from = tag === 'milestone' && MILESTONE_SCOPE[week] ? MILESTONE_SCOPE[week] : Math.max(1, week - 3);
+    return Array.from({ length: week - from + 1 }, (_, i) => from + i);
+  }
+  /**
+   * Sessions for an extension week. items: graded steps of the covered weeks [{id, topic, comp, week}];
+   * open: ids of open mistakes. One session per weak topic (most missed first), then per weak skill (under the
+   * overall target); missed items first, then the most recent weeks. Sessions with fewer than 3 items are dropped.
+   */
+  function buildExtension(result, items, open, opts) {
+    const o = Object.assign({ sessions: 6, perSession: 12, minItems: 3 }, opts || {});
+    const isOpen = new Set(open || []);
+    const focus = (result.weak || []).map(w => ({ topic: w.topic }))
+      .concat(Object.entries(result.skills || {}).filter(([, v]) => v.a && v.pct < ASSESS_PASS.overall).sort((x, y) => x[1].pct - y[1].pct).map(([k]) => ({ comp: k })));
+    const out = [], used = new Set();
+    for (const f of focus) {
+      if (out.length >= o.sessions) break;
+      const pool = items.filter(it => !used.has(it.id) && (f.topic ? it.topic === f.topic : it.comp === f.comp))
+        .sort((a, b) => (isOpen.has(b.id) - isOpen.has(a.id)) || (b.week - a.week) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0))
+        .slice(0, o.perSession);
+      if (pool.length < o.minItems) continue;
+      pool.forEach(it => used.add(it.id));
+      out.push({ focus: f, ids: pool.map(it => it.id), done: null });
+    }
+    return out;
+  }
+
   // ---------- Placement test ----------
   /** One level's result: first answers to its items. A level counts as passed with passMark correct. */
   function placementBand(band, passMark, answers) {
@@ -937,7 +972,7 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
   // ---------- Progress files (export / import) ----------
   const PROGRESS_FORMAT = 'lingua-academy-fr-progress', STATE_SCHEMA = 1;
   const OBJECT_FIELDS = ['progress', 'cards', 'stats', 'mistakes', 'plans', 'log', 'completedDays'];
-  const LIST_FIELDS = ['writing', 'speaking', 'external', 'reports', 'events', 'assessments', 'mocks', 'placements'];
+  const LIST_FIELDS = ['writing', 'speaking', 'external', 'reports', 'events', 'assessments', 'mocks', 'placements', 'extensions'];
   const isObj = x => !!x && typeof x === 'object' && !Array.isArray(x);
   /** The whole saved state as a downloadable file. An unfinished lesson (active) is left out. */
   function exportState(state, nowMs) {
@@ -969,7 +1004,7 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
 
   const api = { normalize, stripAccents, gradeText, gradeOrder, fsrsReview, previewIntervals, cardState, retention, intervalDays,
     localDateKey, LEVEL_START_WEEK, currentPosition, dayComplete, buildPlan, mergePlan, THRESHOLDS, competencySummary, DELF_TARGET, delfReadiness, DAY,
-    placementBand, placementResult, GRADED, MOCKS, MOCK_CRITERIA, DELF_RULE, mockPart, mockSelf, mockTotals,
+    assessmentScope, buildExtension, placementBand, placementResult, GRADED, MOCKS, MOCK_CRITERIA, DELF_RULE, mockPart, mockSelf, mockTotals,
     ASSESS_PASS, assessmentWeeks, gradedItems, scoreAssessment, assessmentSummary,
     PROGRESS_FORMAT, exportState, readProgressFile };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.LinguaEngine = api;
@@ -1023,6 +1058,7 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
   function weeksForItems(queue) {
     return queue.flatMap(it => it.kind === 'lesson' ? [weekOfDay(it.dayId)]
       : it.kind === 'mistakes' ? openMistakes().map(m => weekOfStep(m.id))
+      : it.kind === 'ext' ? extSession(it).ids.map(weekOfStep)
       : it.kind === 'review' || it.kind === 'difficult' ? Object.keys(S.cards).map(weekOfCard) : []);
   }
   const TOTAL_SESSIONS = M.weeks.length * 6;
@@ -1031,7 +1067,7 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
 
   // ---------------- State & persistence ----------------
   let storageOK = true;
-  function blank() { return { schema: 1, prefs: null, progress: {}, cards: {}, stats: {}, mistakes: {}, plans: {}, log: {}, completedDays: {}, writing: [], speaking: [], external: [], reports: [], events: [], assessments: [], mocks: [], placements: [], active: null }; }
+  function blank() { return { schema: 1, prefs: null, progress: {}, cards: {}, stats: {}, mistakes: {}, plans: {}, log: {}, completedDays: {}, writing: [], speaking: [], external: [], reports: [], events: [], assessments: [], mocks: [], placements: [], extensions: [], active: null }; }
   function load() { try { const r = localStorage.getItem(KEY); if (r) return Object.assign(blank(), JSON.parse(r)); } catch (e) { storageOK = false; } return blank(); }
   let S = load();
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); storageOK = true; } catch (e) { storageOK = false; } }
@@ -1142,6 +1178,7 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
   function taskTitle(tk) {
     if (tk.kind === 'review') return t('task.review');
     if (tk.kind === 'mistakes') return t('task.mistakes');
+    if (tk.kind === 'ext') { const f = extSession(tk).focus; return t('ext.session', { n: tk.n + 1, focus: f.topic ? t('topic.' + f.topic) : t('comp.' + f.comp) }); }
     if (tk.kind === 'placement') return t('place.band', { level: LEVEL_LABEL[PLACEMENT.bands[tk.band].level] });
     if (tk.kind === 'lesson') return tu(ACT[tk.actId].act.title);
     return t('task.unavailable');
@@ -1153,6 +1190,7 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
     if (item.kind === 'review') return cardsDue().slice(0, 20).map(([k]) => ({ t: 'flash', card: k }));
     if (item.kind === 'difficult') return Object.entries(S.cards).filter(([, c]) => c.reps && (c.lapses > 0 || c.d >= 7)).slice(0, 20).map(([k]) => ({ t: 'flash', card: k }));
     if (item.kind === 'mistakes') return openMistakes().filter(m => STEP[m.id]).slice(0, 8).map(m => ({ t: 'redo', id: m.id }));
+    if (item.kind === 'ext') return extSession(item).ids.filter(id => STEP[id]).map(id => ({ t: S.mistakes[id] && !S.mistakes[id].resolved ? 'redo' : 'step', id }));
     if (item.kind === 'placement') return PLACEMENT.bands[item.band].items.map(x => ({ t: 'step', id: x.step.id }));
     const a = ACT[item.actId].act; let st = [];
     // A scored test shows the day's own steps only: no flashcards, no mistake redos, no summary.
@@ -1191,6 +1229,7 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
       pr.done[item.actId] = now();
       if (E.dayComplete(DAYS[item.dayId], S.progress) && !S.completedDays[item.dayId]) { S.completedDays[item.dayId] = now(); logEvent('day_completed', { dayId: item.dayId }); }
     }
+    if (item.kind === 'ext') extSession(item).done = now();
     const plan = S.plans[P.date];
     if (plan && item.taskKey) { const tk = plan.tasks.find(x => x.key === item.taskKey); if (tk) tk.done = true; }
     logEvent('activity_completed', { kind: item.kind, actId: item.actId || null });
@@ -1215,6 +1254,25 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
     const res = Object.assign({ id: uid(), week: P.assess.week, dayId: P.assess.dayId, at: now() }, r);
     S.assessments.push(res); P.assess.resultId = res.id;
     logEvent('assessment_completed', { week: res.week, pct: res.pct, passed: res.passed });
+  }
+  // Personal review weeks (E.buildExtension): built on request from a scored test that missed its target.
+  const extSession = it => { const x = S.extensions.find(e => e.id === it.ext); return (x && x.sessions[it.n]) || { ids: [], focus: {} }; };
+  function makeExtension(resultId) {
+    const r = S.assessments.find(x => x.id === resultId);
+    const a = r && E.assessmentWeeks(M).find(w => w.week === r.week);
+    if (!a) return Promise.resolve(null);
+    const scope = E.assessmentScope(r.week, a.tag);
+    return ensureWeeks(scope).then(() => {
+      const items = [];
+      Object.values(DAYS).forEach(d => { if (scope.indexOf(d.week) === -1 || d.outline) return;
+        d.activities.forEach(ac => ac.steps.forEach(s => { if (s.kind === 'ex' && E.GRADED.indexOf(s.ex.type) !== -1) items.push({ id: s.id, topic: s.ex.topic, comp: s.ex.competency, week: d.week }); })); });
+      const sessions = E.buildExtension(r, items, openMistakes().map(m => m.id));
+      if (!sessions.length) return null;
+      const rec = { id: uid(), from: r.id, week: r.week, at: now(), sessions };
+      S.extensions.push(rec); save();
+      logEvent('extension_created', { week: r.week, sessions: sessions.length });
+      return rec;
+    });
   }
   function savePlacement() {
     const rec = Object.assign({ id: uid(), at: now() }, E.placementResult(PLACEMENT, P.placement.answers));
@@ -1290,7 +1348,7 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
     get S() { return S; }, set S(v) { S = v; }, get P() { return P; }, set P(v) { P = v; }, get onb() { return onb; }, set onb(v) { onb = v; },
     get route() { return route; }, set route(v) { route = v; }, ui$, C, E, M, DAYS, STEP, ACT, VOCAB, LEVELS, LEVEL_LABEL, TOTAL_SESSIONS, AU, REC,
     get storageOK() { return storageOK; }, save, blank, uid, logEvent, t, tu, tx, h, frt, now, today, fmtMin, fmtDate, fmtDue, icon, audioBtns, audioRef, speak, pickVoice,
-    recStart, recStop, recUI, startWeek, cardsDue, openMistakes, getPlan, position, taskTitle, dkey, buildSteps, startPlayer, persistP, curItem,
+    recStart, recStop, recUI, startWeek, cardsDue, openMistakes, getPlan, position, taskTitle, dkey, buildSteps, startPlayer, persistP, curItem, makeExtension, extSession,
     nextStep, focusMain, recordAttempt, correctText, optText, submit, exLang, uiLang,
   };
   function render() { if (window.__LA.render) window.__LA.render(); }
@@ -1714,6 +1772,7 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
       <div class="scroll-x"><table><thead><tr><th>${t('prog.skill')}</th><th>${t('assess.score')}</th></tr></thead><tbody>${skills.map(([k, v]) => `<tr><td>${t('comp.' + k)}</td><td>${v.c}/${v.a} · ${pct(v.pct)}</td></tr>`).join('')}</tbody></table></div>
       ${r.weak.length ? `<p style="margin:.8rem 0 .3rem">${t('assess.weak')}</p><ul style="margin:0 0 .6rem;padding-left:1.1rem">${r.weak.slice(0, 5).map(w => `<li>${h(t('topic.' + w.topic))} <span class="small muted">(${w.n})</span></li>`).join('')}</ul>
         <p class="small muted">${t('assess.remedy')}</p><button class="btn small" data-act="startMistakes" ${A.openMistakes().length ? '' : 'disabled'}>${t('assess.reviewNow')}</button>` : ''}
+      ${!r.passed ? (S().extensions.some(x => x.from === r.id) ? `<p class="small" style="margin-top:.8rem"><a href="#journey">${t('ext.open')}</a></p>` : `<p style="margin-top:.8rem"><button class="btn small" data-act="buildExt" data-r="${r.id}">${t('ext.build')}</button> <span class="small" role="status" id="ext-msg-${r.id}"></span></p>`) : ''}
       <p class="small muted" style="margin-top:.8rem">${A.fmtDate(r.at, { year: 'numeric', hour: '2-digit', minute: '2-digit' })}</p></div>`;
   }
   function viewAssess() {
@@ -1793,7 +1852,11 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
       });
       out += `</div></details>`;
     });
-    out += `<details class="stage"><summary><h2>${t('journey.extension')}</h2><span class="small muted">${t('journey.extNone')}</span></summary><p class="muted" style="margin-top:.8rem;max-width:66ch">${t('journey.extBody')}</p></details>`;
+    const exts = S().extensions;
+    out += `<details class="stage" id="extensions" ${exts.length ? 'open' : ''}><summary><h2>${t('journey.extension')}</h2><span class="small muted">${exts.length ? t('journey.extCount', { n: exts.length }) : t('journey.extNone')}</span></summary><p class="muted" style="margin-top:.8rem;max-width:66ch">${t('journey.extBody')}</p>
+      ${exts.slice().reverse().map(x => `<div class="card" style="margin-top:.8rem"><h3 style="margin-top:0">${t('ext.title', { w: x.week })}</h3><p class="small muted">${A.fmtDate(x.at, { year: 'numeric' })} · ${t('ext.progress', { d: x.sessions.filter(s => s.done).length, n: x.sessions.length })}</p>
+        <ol class="plan">${x.sessions.map((s, n) => `<li class="${s.done ? 'done' : ''}"><span class="n" aria-hidden="true">${s.done ? '✓' : n + 1}</span><div><div>${h(A.taskTitle({ kind: 'ext', ext: x.id, n }))}</div><div class="small muted">${t('ext.items', { n: s.ids.length })}${s.done ? ' · ' + t('ext.done') : ''}</div></div>
+          <button class="btn small ${s.done ? '' : 'primary'}" data-act="startExt" data-x="${x.id}" data-n="${n}">${s.done ? t('ext.again') : t('ext.start')}</button></li>`).join('')}</ol></div>`).join('')}</details>`;
     return out;
   }
 
@@ -2189,6 +2252,14 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
       if (!a || !A.DAYS[a.dayId] || !A.views.assessOpen(a)) return;
       A.startPlayer('assessment', A.DAYS[a.dayId].activities.map(x => ({ kind: 'lesson', dayId: a.dayId, actId: x.id })), { assess: { week: a.week, dayId: a.dayId } });
     },
+    buildExt(el) {
+      const rid = el.dataset.r; el.disabled = true;
+      A.makeExtension(rid).then(rec => {
+        if (!rec) { el.disabled = false; const m = document.getElementById('ext-msg-' + rid); if (m) m.textContent = A.t('ext.none'); return; }
+        A.P = null; S().active = null; A.save(); location.hash = 'journey'; A.route = 'journey'; render(); A.focusMain();
+      }, () => { el.disabled = false; const m = document.getElementById('ext-msg-' + rid); if (m) m.textContent = A.t('load.failed'); });
+    },
+    startExt(el) { A.startPlayer('extension', [{ kind: 'ext', ext: el.dataset.x, n: +el.dataset.n }]); },
     startPlacement() {
       const P = A.C.placement; if (!P || !P.bands.length) return;
       A.startPlayer('placement', P.bands.map((b, i) => ({ kind: 'placement', band: i })), { placement: true });

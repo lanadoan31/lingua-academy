@@ -44,6 +44,14 @@
       if (!a || !A.DAYS[a.dayId] || !A.views.assessOpen(a)) return;
       A.startPlayer('assessment', A.DAYS[a.dayId].activities.map(x => ({ kind: 'lesson', dayId: a.dayId, actId: x.id })), { assess: { week: a.week, dayId: a.dayId } });
     },
+    buildExt(el) {
+      const rid = el.dataset.r; el.disabled = true;
+      A.makeExtension(rid).then(rec => {
+        if (!rec) { el.disabled = false; const m = document.getElementById('ext-msg-' + rid); if (m) m.textContent = A.t('ext.none'); return; }
+        A.P = null; S().active = null; A.save(); location.hash = 'journey'; A.route = 'journey'; render(); A.focusMain();
+      }, () => { el.disabled = false; const m = document.getElementById('ext-msg-' + rid); if (m) m.textContent = A.t('load.failed'); });
+    },
+    startExt(el) { A.startPlayer('extension', [{ kind: 'ext', ext: el.dataset.x, n: +el.dataset.n }]); },
     startPlacement() {
       const P = A.C.placement; if (!P || !P.bands.length) return;
       A.startPlayer('placement', P.bands.map((b, i) => ({ kind: 'placement', band: i })), { placement: true });

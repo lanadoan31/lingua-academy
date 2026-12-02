@@ -44,6 +44,7 @@
   function weeksForItems(queue) {
     return queue.flatMap(it => it.kind === 'lesson' ? [weekOfDay(it.dayId)]
       : it.kind === 'mistakes' ? openMistakes().map(m => weekOfStep(m.id))
+      : it.kind === 'ext' ? extSession(it).ids.map(weekOfStep)
       : it.kind === 'review' || it.kind === 'difficult' ? Object.keys(S.cards).map(weekOfCard) : []);
   }
   const TOTAL_SESSIONS = M.weeks.length * 6;
@@ -52,7 +53,7 @@
 
   // ---------------- State & persistence ----------------
   let storageOK = true;
-  function blank() { return { schema: 1, prefs: null, progress: {}, cards: {}, stats: {}, mistakes: {}, plans: {}, log: {}, completedDays: {}, writing: [], speaking: [], external: [], reports: [], events: [], assessments: [], mocks: [], placements: [], active: null }; }
+  function blank() { return { schema: 1, prefs: null, progress: {}, cards: {}, stats: {}, mistakes: {}, plans: {}, log: {}, completedDays: {}, writing: [], speaking: [], external: [], reports: [], events: [], assessments: [], mocks: [], placements: [], extensions: [], active: null }; }
   function load() { try { const r = localStorage.getItem(KEY); if (r) return Object.assign(blank(), JSON.parse(r)); } catch (e) { storageOK = false; } return blank(); }
   let S = load();
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); storageOK = true; } catch (e) { storageOK = false; } }
@@ -163,6 +164,7 @@
   function taskTitle(tk) {
     if (tk.kind === 'review') return t('task.review');
     if (tk.kind === 'mistakes') return t('task.mistakes');
+    if (tk.kind === 'ext') { const f = extSession(tk).focus; return t('ext.session', { n: tk.n + 1, focus: f.topic ? t('topic.' + f.topic) : t('comp.' + f.comp) }); }
     if (tk.kind === 'placement') return t('place.band', { level: LEVEL_LABEL[PLACEMENT.bands[tk.band].level] });
     if (tk.kind === 'lesson') return tu(ACT[tk.actId].act.title);
     return t('task.unavailable');
@@ -174,6 +176,7 @@
     if (item.kind === 'review') return cardsDue().slice(0, 20).map(([k]) => ({ t: 'flash', card: k }));
     if (item.kind === 'difficult') return Object.entries(S.cards).filter(([, c]) => c.reps && (c.lapses > 0 || c.d >= 7)).slice(0, 20).map(([k]) => ({ t: 'flash', card: k }));
     if (item.kind === 'mistakes') return openMistakes().filter(m => STEP[m.id]).slice(0, 8).map(m => ({ t: 'redo', id: m.id }));
+    if (item.kind === 'ext') return extSession(item).ids.filter(id => STEP[id]).map(id => ({ t: S.mistakes[id] && !S.mistakes[id].resolved ? 'redo' : 'step', id }));
     if (item.kind === 'placement') return PLACEMENT.bands[item.band].items.map(x => ({ t: 'step', id: x.step.id }));
     const a = ACT[item.actId].act; let st = [];
     // A scored test shows the day's own steps only: no flashcards, no mistake redos, no summary.
@@ -212,6 +215,7 @@
       pr.done[item.actId] = now();
       if (E.dayComplete(DAYS[item.dayId], S.progress) && !S.completedDays[item.dayId]) { S.completedDays[item.dayId] = now(); logEvent('day_completed', { dayId: item.dayId }); }
     }
+    if (item.kind === 'ext') extSession(item).done = now();
     const plan = S.plans[P.date];
     if (plan && item.taskKey) { const tk = plan.tasks.find(x => x.key === item.taskKey); if (tk) tk.done = true; }
     logEvent('activity_completed', { kind: item.kind, actId: item.actId || null });
@@ -236,6 +240,25 @@
     const res = Object.assign({ id: uid(), week: P.assess.week, dayId: P.assess.dayId, at: now() }, r);
     S.assessments.push(res); P.assess.resultId = res.id;
     logEvent('assessment_completed', { week: res.week, pct: res.pct, passed: res.passed });
+  }
+  // Personal review weeks (E.buildExtension): built on request from a scored test that missed its target.
+  const extSession = it => { const x = S.extensions.find(e => e.id === it.ext); return (x && x.sessions[it.n]) || { ids: [], focus: {} }; };
+  function makeExtension(resultId) {
+    const r = S.assessments.find(x => x.id === resultId);
+    const a = r && E.assessmentWeeks(M).find(w => w.week === r.week);
+    if (!a) return Promise.resolve(null);
+    const scope = E.assessmentScope(r.week, a.tag);
+    return ensureWeeks(scope).then(() => {
+      const items = [];
+      Object.values(DAYS).forEach(d => { if (scope.indexOf(d.week) === -1 || d.outline) return;
+        d.activities.forEach(ac => ac.steps.forEach(s => { if (s.kind === 'ex' && E.GRADED.indexOf(s.ex.type) !== -1) items.push({ id: s.id, topic: s.ex.topic, comp: s.ex.competency, week: d.week }); })); });
+      const sessions = E.buildExtension(r, items, openMistakes().map(m => m.id));
+      if (!sessions.length) return null;
+      const rec = { id: uid(), from: r.id, week: r.week, at: now(), sessions };
+      S.extensions.push(rec); save();
+      logEvent('extension_created', { week: r.week, sessions: sessions.length });
+      return rec;
+    });
   }
   function savePlacement() {
     const rec = Object.assign({ id: uid(), at: now() }, E.placementResult(PLACEMENT, P.placement.answers));
@@ -311,7 +334,7 @@
     get S() { return S; }, set S(v) { S = v; }, get P() { return P; }, set P(v) { P = v; }, get onb() { return onb; }, set onb(v) { onb = v; },
     get route() { return route; }, set route(v) { route = v; }, ui$, C, E, M, DAYS, STEP, ACT, VOCAB, LEVELS, LEVEL_LABEL, TOTAL_SESSIONS, AU, REC,
     get storageOK() { return storageOK; }, save, blank, uid, logEvent, t, tu, tx, h, frt, now, today, fmtMin, fmtDate, fmtDue, icon, audioBtns, audioRef, speak, pickVoice,
-    recStart, recStop, recUI, startWeek, cardsDue, openMistakes, getPlan, position, taskTitle, dkey, buildSteps, startPlayer, persistP, curItem,
+    recStart, recStop, recUI, startWeek, cardsDue, openMistakes, getPlan, position, taskTitle, dkey, buildSteps, startPlayer, persistP, curItem, makeExtension, extSession,
     nextStep, focusMain, recordAttempt, correctText, optText, submit, exLang, uiLang,
   };
   function render() { if (window.__LA.render) window.__LA.render(); }

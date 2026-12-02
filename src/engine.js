@@ -209,6 +209,37 @@
   }
 
   // ---------- DELF B2 readiness (internal targets, not official requirements) ----------
+  // ---------- Personal extension (review) weeks ----------
+  // Built from a scored test that missed its target. Never part of the core roadmap or the daily plan.
+  const MILESTONE_SCOPE = { 12: 1, 24: 13, 40: 25, 48: 41 };
+  /** Weeks a scored test covers: a checkpoint its four weeks, a milestone its whole level. */
+  function assessmentScope(week, tag) {
+    const from = tag === 'milestone' && MILESTONE_SCOPE[week] ? MILESTONE_SCOPE[week] : Math.max(1, week - 3);
+    return Array.from({ length: week - from + 1 }, (_, i) => from + i);
+  }
+  /**
+   * Sessions for an extension week. items: graded steps of the covered weeks [{id, topic, comp, week}];
+   * open: ids of open mistakes. One session per weak topic (most missed first), then per weak skill (under the
+   * overall target); missed items first, then the most recent weeks. Sessions with fewer than 3 items are dropped.
+   */
+  function buildExtension(result, items, open, opts) {
+    const o = Object.assign({ sessions: 6, perSession: 12, minItems: 3 }, opts || {});
+    const isOpen = new Set(open || []);
+    const focus = (result.weak || []).map(w => ({ topic: w.topic }))
+      .concat(Object.entries(result.skills || {}).filter(([, v]) => v.a && v.pct < ASSESS_PASS.overall).sort((x, y) => x[1].pct - y[1].pct).map(([k]) => ({ comp: k })));
+    const out = [], used = new Set();
+    for (const f of focus) {
+      if (out.length >= o.sessions) break;
+      const pool = items.filter(it => !used.has(it.id) && (f.topic ? it.topic === f.topic : it.comp === f.comp))
+        .sort((a, b) => (isOpen.has(b.id) - isOpen.has(a.id)) || (b.week - a.week) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0))
+        .slice(0, o.perSession);
+      if (pool.length < o.minItems) continue;
+      pool.forEach(it => used.add(it.id));
+      out.push({ focus: f, ids: pool.map(it => it.id), done: null });
+    }
+    return out;
+  }
+
   // ---------- Placement test ----------
   /** One level's result: first answers to its items. A level counts as passed with passMark correct. */
   function placementBand(band, passMark, answers) {
@@ -285,7 +316,7 @@
   // ---------- Progress files (export / import) ----------
   const PROGRESS_FORMAT = 'lingua-academy-fr-progress', STATE_SCHEMA = 1;
   const OBJECT_FIELDS = ['progress', 'cards', 'stats', 'mistakes', 'plans', 'log', 'completedDays'];
-  const LIST_FIELDS = ['writing', 'speaking', 'external', 'reports', 'events', 'assessments', 'mocks', 'placements'];
+  const LIST_FIELDS = ['writing', 'speaking', 'external', 'reports', 'events', 'assessments', 'mocks', 'placements', 'extensions'];
   const isObj = x => !!x && typeof x === 'object' && !Array.isArray(x);
   /** The whole saved state as a downloadable file. An unfinished lesson (active) is left out. */
   function exportState(state, nowMs) {
@@ -317,7 +348,7 @@
 
   const api = { normalize, stripAccents, gradeText, gradeOrder, fsrsReview, previewIntervals, cardState, retention, intervalDays,
     localDateKey, LEVEL_START_WEEK, currentPosition, dayComplete, buildPlan, mergePlan, THRESHOLDS, competencySummary, DELF_TARGET, delfReadiness, DAY,
-    placementBand, placementResult, GRADED, MOCKS, MOCK_CRITERIA, DELF_RULE, mockPart, mockSelf, mockTotals,
+    assessmentScope, buildExtension, placementBand, placementResult, GRADED, MOCKS, MOCK_CRITERIA, DELF_RULE, mockPart, mockSelf, mockTotals,
     ASSESS_PASS, assessmentWeeks, gradedItems, scoreAssessment, assessmentSummary,
     PROGRESS_FORMAT, exportState, readProgressFile };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.LinguaEngine = api;

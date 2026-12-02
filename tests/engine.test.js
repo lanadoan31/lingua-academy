@@ -251,3 +251,24 @@ test('placement content: every item is a bundled multiple-choice step of its lev
     });
   });
 });
+test('extension weeks: scope of a test, sessions from weak topics then weak skills', () => {
+  assert.deepEqual(E.assessmentScope(8, 'checkpoint'), [5, 6, 7, 8]);
+  assert.deepEqual(E.assessmentScope(24, 'milestone'), Array.from({ length: 12 }, (_, i) => 13 + i));
+  assert.deepEqual(E.assessmentScope(48, 'milestone').length, 8);
+  const items = [];
+  for (let w = 5; w <= 8; w++) for (let i = 0; i < 5; i++) {
+    items.push({ id: `w0${w}-art-${i}`, topic: 'articles', comp: 'grammar', week: w });
+    items.push({ id: `w0${w}-num-${i}`, topic: 'numbers', comp: 'vocabulary', week: w });
+  }
+  items.push({ id: 'w05-rare-0', topic: 'rare', comp: 'reading', week: 5 });
+  const result = { weak: [{ topic: 'articles', n: 3 }, { topic: 'rare', n: 1 }], skills: { grammar: { a: 10, pct: 0.5 }, vocabulary: { a: 10, pct: 0.6 }, reading: { a: 4, pct: 0.9 } } };
+  const s = E.buildExtension(result, items, ['w05-art-0']);
+  // articles (topic, 12 of 20), rare dropped (1 item), grammar (skill: the 8 article items left), vocabulary (skill).
+  assert.deepEqual(s.map(x => x.focus), [{ topic: 'articles' }, { comp: 'grammar' }, { comp: 'vocabulary' }]);
+  assert.equal(s[1].ids.length, 8);
+  assert.equal(s[0].ids.length, 12); assert.equal(s[0].ids[0], 'w05-art-0'); // the open mistake comes first
+  assert.equal(s[0].ids[1].slice(0, 3), 'w08');                              // then the most recent weeks
+  assert.equal(new Set(s.flatMap(x => x.ids)).size, s.reduce((n, x) => n + x.ids.length, 0)); // no item twice
+  assert.ok(s.every(x => x.done === null));
+  assert.deepEqual(E.buildExtension({ weak: [], skills: {} }, items, []), []);
+});

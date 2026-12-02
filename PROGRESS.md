@@ -6,11 +6,21 @@
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
 - **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (663 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (6164 KB) is the self-contained version. Learners can download and restore their progress as a file.
 - **Content:** Weeks 1–52 authored and AI-reviewed — the whole course, 312 of 312 sessions (A1, A2, B1, B2 and the DELF B2 preparation); Weeks 1–34 also have additive « Coin culture » steps. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
-- **Tests (last run 2026-12-02, after the placement test):** see the latest entry below.
+- **Tests (last run 2026-12-02, after extension weeks):** see the latest entry below.
 - **Continuing in a new session:** the automatic session chain hit its depth limit; the owner can start a new session with the message in `docs/CONTINUE.md`.
-- **Next:** the features in `TASKS.md` §3 (scored assessments, DELF mock scoring and the placement test done; next extension weeks, PWA, accessibility audit…). All content is AI-reviewed; teacher review needs a qualified human.
+- **Next:** the features in `TASKS.md` §3 (scored assessments, DELF mock scoring and the placement test and extension weeks done; next PWA, accessibility audit…). All content is AI-reviewed; teacher review needs a qualified human.
 
 ## History (newest first)
+
+## 2026-12-02 — Personal review (extension) weeks
+
+Done
+- `src/engine.js`: `assessmentScope` (weeks a test covers), `buildExtension` (sessions per weak topic then weak skill, missed items first, no item twice, sessions under 3 items dropped); progress files accept `extensions`. 1 new unit test.
+- `src/app.js`: `extensions: []` in the saved state; `makeExtension()` loads the covered weeks and builds the week; `ext` items in the player (open mistakes shown as notebook redos, so a right answer resolves them); sessions marked done.
+- Journey: the « Personalised extension weeks » section lists review weeks with their sessions (it was always empty, and its text promised assessments « with the Week 1 review content »; corrected). Assessment results that missed the target offer « Build a review week from these gaps ».
+- `tests/e2e/assess.py` now also builds a review week from the failed Week 4 attempt, checks its items come from Weeks 1–4, plays the first session and checks it is marked done and mistakes were resolved.
+
+Tests actually run: `npm run build` (0 errors; QA 312 days, 0 errors, 1 explained warning; i18n OK, 561 keys), `npm test` (32 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 312 days with 0 wrong grades and 0 page errors, loading.py, data.py, assess.py with the review-week flow, mock.py, placement.py) — all passed, exit code 0.
 
 ## 2026-12-02 — Placement test
 

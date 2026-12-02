@@ -101,6 +101,7 @@
       <div class="scroll-x"><table><thead><tr><th>${t('prog.skill')}</th><th>${t('assess.score')}</th></tr></thead><tbody>${skills.map(([k, v]) => `<tr><td>${t('comp.' + k)}</td><td>${v.c}/${v.a} · ${pct(v.pct)}</td></tr>`).join('')}</tbody></table></div>
       ${r.weak.length ? `<p style="margin:.8rem 0 .3rem">${t('assess.weak')}</p><ul style="margin:0 0 .6rem;padding-left:1.1rem">${r.weak.slice(0, 5).map(w => `<li>${h(t('topic.' + w.topic))} <span class="small muted">(${w.n})</span></li>`).join('')}</ul>
         <p class="small muted">${t('assess.remedy')}</p><button class="btn small" data-act="startMistakes" ${A.openMistakes().length ? '' : 'disabled'}>${t('assess.reviewNow')}</button>` : ''}
+      ${!r.passed ? (S().extensions.some(x => x.from === r.id) ? `<p class="small" style="margin-top:.8rem"><a href="#journey">${t('ext.open')}</a></p>` : `<p style="margin-top:.8rem"><button class="btn small" data-act="buildExt" data-r="${r.id}">${t('ext.build')}</button> <span class="small" role="status" id="ext-msg-${r.id}"></span></p>`) : ''}
       <p class="small muted" style="margin-top:.8rem">${A.fmtDate(r.at, { year: 'numeric', hour: '2-digit', minute: '2-digit' })}</p></div>`;
   }
   function viewAssess() {
@@ -180,7 +181,11 @@
       });
       out += `</div></details>`;
     });
-    out += `<details class="stage"><summary><h2>${t('journey.extension')}</h2><span class="small muted">${t('journey.extNone')}</span></summary><p class="muted" style="margin-top:.8rem;max-width:66ch">${t('journey.extBody')}</p></details>`;
+    const exts = S().extensions;
+    out += `<details class="stage" id="extensions" ${exts.length ? 'open' : ''}><summary><h2>${t('journey.extension')}</h2><span class="small muted">${exts.length ? t('journey.extCount', { n: exts.length }) : t('journey.extNone')}</span></summary><p class="muted" style="margin-top:.8rem;max-width:66ch">${t('journey.extBody')}</p>
+      ${exts.slice().reverse().map(x => `<div class="card" style="margin-top:.8rem"><h3 style="margin-top:0">${t('ext.title', { w: x.week })}</h3><p class="small muted">${A.fmtDate(x.at, { year: 'numeric' })} · ${t('ext.progress', { d: x.sessions.filter(s => s.done).length, n: x.sessions.length })}</p>
+        <ol class="plan">${x.sessions.map((s, n) => `<li class="${s.done ? 'done' : ''}"><span class="n" aria-hidden="true">${s.done ? '✓' : n + 1}</span><div><div>${h(A.taskTitle({ kind: 'ext', ext: x.id, n }))}</div><div class="small muted">${t('ext.items', { n: s.ids.length })}${s.done ? ' · ' + t('ext.done') : ''}</div></div>
+          <button class="btn small ${s.done ? '' : 'primary'}" data-act="startExt" data-x="${x.id}" data-n="${n}">${s.done ? t('ext.again') : t('ext.start')}</button></li>`).join('')}</ol></div>`).join('')}</details>`;
     return out;
   }
 
