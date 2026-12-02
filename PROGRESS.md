@@ -5,12 +5,28 @@
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
 - **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (663 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (6164 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–47 authored and AI-reviewed (A1, A2 and B1 complete; B2 begun) — 282 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
-- **Tests (last run 2026-12-02, after Week 47):** see the Week 47 entry below.
+- **Content:** Weeks 1–48 authored and AI-reviewed (A1, A2, B1 and the B2 core complete) — 288 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
+- **Tests (last run 2026-12-02, after Week 48):** see the Week 48 entry below.
 - **Continuing in a new session:** the automatic session chain hit its depth limit; the owner can start a new session with the message in `docs/CONTINUE.md`.
-- **Next:** Week 48 — **B2 milestone** (whole-level review of weeks 41–47 and the B2 strands, 24-item self-check with the honesty wording of weeks 12/24/40: a self-check, not a scored test, certificate or DELF result). Culture-first. In-story: Week 48 is Monday 20 – Saturday 25 September 2027: evening classes Monday and Wednesday (salle 12); Linh's essay and the class's letters returned by Mme Dubois; the market-square proposal has gone to the district town hall (works « avant l'hiver » if the mairie agrees); Hugo's blog post « Lyon, ville de fontaines »; the next café philo topic chosen by the group; the grandmothers' Sunday calls (19, 26 September); Sofia back from Madrid at some point in September (not yet fixed). Weeks 49–52 are DELF preparation: verify every DELF fact on france-education-international.fr.
+- **Next:** Week 49 — DELF B2 preparation: reading (timed reading, inference, argument structure). **Every DELF fact (sections, timings, word counts, scoring) must be verified on france-education-international.fr before it is written, or labelled unverified.** Culture-first. In-story: Week 49 is Monday 27 September – Saturday 2 October 2027: Monday 27 the class presents a lieu de mémoire of Lyon (Mme Dubois's homework); the market-square proposal awaits the mairie d'arrondissement; Linh's « Lettre à Hanoï »; the grandmothers' Sunday calls (26 September, 3 October); Sofia back from Madrid at some point (not yet fixed).
 
 ## History (newest first)
+
+## 2026-12-02 — Week 48 complete (B2 milestone)
+
+Done
+- Six sessions, Monday 20 – Saturday 25 September 2027:
+  - **Day 1:** the B2 sentence in one table and its traps; the canuts' revolt of 1831.
+  - **Day 2:** hearing B2 forms and registers; Guignol (Mourguet), the word « gone ».
+  - **Day 3:** the five questions of a B2 reader; Eugénie Brazier, Paul Bocuse, the bouchons.
+  - **Day 4:** the B2 writer's toolbox in a letter of support; Jean Moulin at Caluire (1943), the CHRD.
+  - **Day 5:** the B2 debate toolbox and liaison; café philo « Le progrès rend-il heureux ? » (Rousseau 1750, the Cinématographe).
+  - **Day 6:** B2 milestone: four-skill review of weeks 41–47, the traboules and the Cour des Voraces, Linh's letter to Hanoi, and the 24-item self-check (milestone honesty wording).
+  - Totals: 19 new words, 129 exercises. No new topic labels.
+- AI review pass by an independent second reader (with web checks); corrections in `docs/REVIEW_LOG.md`. Each day is stamped `published-ai-reviewed`.
+- `docs/CHARACTERS.md` updated (9 rows).
+
+Tests actually run: `npm run build` (0 errors; QA 288 days, 0 errors, 1 explained warning), `npm test` (22 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 288 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-12-02 — Week 47 complete (Persuasion)
 

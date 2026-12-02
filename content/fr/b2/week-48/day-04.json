@@ -1,0 +1,884 @@
+{
+  "id": "fr-b2-w48-d04",
+  "language": "fr",
+  "level": "b2",
+  "week": 48,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-02",
+    "aiReview": {
+      "date": "2026-12-02",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Integration day 4 (writing): the B2 writer's toolbox in a formal letter of support for the market-square project; traps malgré que, bien que + indicative, afin que with the same subject. Culture: Lyon and the Resistance — Jean Moulin arrested at Caluire on 21 June 1943; the CHRD (opened 1992). Review: Moulin « réunit les mouvements sous l'autorité de de Gaulle » (not « pour »); only the Croix-Rousse plateau is in the 4th arrondissement; « la Déportation » is not exile (lưu đày) in Vietnamese; the model had one nominalisation for a task asking two; English left in a French cell; Linh no longer presented as a Croix-Rousse resident (not canon); duplicate words mémoire, soutenir, malgré removed."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "The B2 writer’s toolbox: a letter of support",
+    "vi": "Hộp công cụ của người viết B2: một lá thư ủng hộ"
+  },
+  "prerequisites": [
+    "fr-b2-w48-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-ecrire-b2",
+      "en": "Write a formal letter that uses the B2 toolbox: formulas, nominalisation, concession, cohesion.",
+      "vi": "Viết một lá thư trang trọng dùng hộp công cụ B2: công thức, danh từ hóa, nhượng bộ, liên kết."
+    },
+    {
+      "id": "o-pieges-ecrit",
+      "en": "Avoid the classic written traps: malgré que, bien que + indicative, afin que / afin de.",
+      "vi": "Tránh các bẫy viết kinh điển: malgré que, bien que + trần thuật, afin que / afin de."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-resistance",
+      "fr": "Résistance",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "Résistance",
+      "ipa": "ʁe.zis.tɑ̃s",
+      "en": "the Resistance (1940–1944)",
+      "vi": "cuộc Kháng chiến (1940–1944)",
+      "ex": {
+        "fr": "Lyon a été une capitale de la Résistance.",
+        "en": "Lyon was a capital of the Resistance.",
+        "vi": "Lyon từng là một thủ phủ của cuộc Kháng chiến."
+      },
+      "note": {
+        "en": "With a capital R for the movement; un résistant / une résistante = a member.",
+        "vi": "Viết hoa R khi chỉ phong trào; un résistant / une résistante = một chiến sĩ kháng chiến."
+      }
+    },
+    {
+      "id": "v-arreter",
+      "fr": "arrêter",
+      "pos": "verb",
+      "ipa": "a.ʁe.te",
+      "en": "to arrest (also: to stop)",
+      "vi": "bắt giữ (cũng có nghĩa: dừng)",
+      "ex": {
+        "fr": "Jean Moulin a été arrêté à Caluire en 1943.",
+        "en": "Jean Moulin was arrested at Caluire in 1943.",
+        "vi": "Jean Moulin bị bắt ở Caluire năm 1943."
+      },
+      "note": {
+        "en": "The noun: l’arrestation (f.).",
+        "vi": "Danh từ: l’arrestation (giống cái)."
+      }
+    },
+    {
+      "id": "v-arrondissement",
+      "fr": "arrondissement",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "arrondissements",
+      "ipa": "a.ʁɔ̃.dis.mɑ̃",
+      "en": "district (of Paris, Lyon or Marseille)",
+      "vi": "quận (ở Paris, Lyon hoặc Marseille)",
+      "ex": {
+        "fr": "Le plateau de la Croix-Rousse est dans le 4e arrondissement.",
+        "en": "The Croix-Rousse plateau is in the 4th district.",
+        "vi": "Cao nguyên Croix-Rousse nằm ở quận 4."
+      },
+      "note": {
+        "en": "Lyon has nine arrondissements, each with its own mairie.",
+        "vi": "Lyon có chín quận, mỗi quận có tòa thị chính riêng."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w48d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-ecrire-b2"
+      ],
+      "title": {
+        "en": "New words: memory and support",
+        "vi": "Từ mới: ký ức và sự ủng hộ"
+      },
+      "words": [
+        "v-resistance",
+        "v-arreter",
+        "v-arrondissement"
+      ],
+      "steps": [
+        {
+          "id": "w48d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "la Résistance",
+                {
+                  "en": "the Resistance",
+                  "vi": "cuộc Kháng chiến"
+                }
+              ],
+              [
+                "arrêter",
+                {
+                  "en": "to arrest",
+                  "vi": "bắt giữ"
+                }
+              ],
+              [
+                "la mémoire",
+                {
+                  "en": "memory (of a people)",
+                  "vi": "ký ức"
+                }
+              ],
+              [
+                "soutenir",
+                {
+                  "en": "to support",
+                  "vi": "ủng hộ"
+                }
+              ],
+              [
+                "l’arrondissement",
+                {
+                  "en": "district",
+                  "vi": "quận"
+                }
+              ],
+              [
+                "malgré",
+                {
+                  "en": "despite",
+                  "vi": "mặc dù"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w48d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« le mémoire » (masculine) means…",
+              "vi": "« le mémoire » (giống đực) nghĩa là…"
+            },
+            "options": [
+              "memory",
+              "a dissertation",
+              "a museum"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "la mémoire = memory; le mémoire = a dissertation.",
+              "vi": "la mémoire = ký ức; le mémoire = luận văn."
+            },
+            "optionsVi": [
+              "ký ức",
+              "một bài luận văn",
+              "một bảo tàng"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w48d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 13,
+        "60": 17
+      },
+      "outcomes": [
+        "o-ecrire-b2",
+        "o-pieges-ecrit"
+      ],
+      "title": {
+        "en": "The B2 writer’s toolbox and its traps",
+        "vi": "Hộp công cụ của người viết B2 và các bẫy"
+      },
+      "grammarTopic": {
+        "id": "g-ecrivain-b2",
+        "level": "b2",
+        "title": {
+          "en": "B2 writing toolbox: formulas and nominalisation (45), cohesion (44), connectors and nuance (41), concession (35, 47); traps: malgré + noun, bien que + subjunctive, afin de / afin que + subjunctive",
+          "vi": "Hộp công cụ viết B2: công thức và danh từ hóa (45), liên kết (44), từ nối và sắc thái (41), nhượng bộ (35, 47); bẫy: malgré + danh từ, bien que + subjonctif, afin de / afin que + subjonctif"
+        }
+      },
+      "steps": [
+        {
+          "id": "w48d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Six tools for a B2 letter",
+            "vi": "Sáu công cụ cho một lá thư B2"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Tool",
+                  "vi": "Công cụ"
+                },
+                {
+                  "en": "Week",
+                  "vi": "Tuần"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "formulas",
+                    "vi": "công thức"
+                  },
+                  "45",
+                  "Je me permets de vous écrire afin de… · Dans l’attente de votre réponse…"
+                ],
+                [
+                  {
+                    "en": "nominalisation",
+                    "vi": "danh từ hóa"
+                  },
+                  "45",
+                  "l’installation d’une fontaine · la réparation des bancs"
+                ],
+                [
+                  {
+                    "en": "cohesion",
+                    "vi": "liên kết"
+                  },
+                  "44",
+                  "ce dernier · ce qui compte, c’est…"
+                ],
+                [
+                  {
+                    "en": "nuance",
+                    "vi": "sắc thái"
+                  },
+                  "41",
+                  "il est vrai que… ; cependant… · sans doute"
+                ],
+                [
+                  {
+                    "en": "concession",
+                    "vi": "nhượng bộ"
+                  },
+                  "35 · 47",
+                  "bien que + subjonctif · malgré + nom · avoir beau"
+                ],
+                [
+                  {
+                    "en": "purpose",
+                    "vi": "mục đích"
+                  },
+                  "35",
+                  "afin de + infinitif · afin que + subjonctif"
+                ]
+              ]
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Malgré que le projet coûte cher…",
+                  "Bien que le projet coûte cher… / Malgré son coût…",
+                  {
+                    "en": "malgré + noun; bien que + subjunctive. « Malgré que » is avoided in careful writing.",
+                    "vi": "malgré + danh từ; bien que + subjonctif. « Malgré que » nên tránh khi viết cẩn thận."
+                  }
+                ],
+                [
+                  "Bien que le projet est utile…",
+                  "Bien que le projet soit utile…",
+                  {
+                    "en": "bien que + subjunctive.",
+                    "vi": "bien que + subjonctif."
+                  }
+                ],
+                [
+                  "Je travaille afin que je puisse venir.",
+                  "Je travaille afin de pouvoir venir.",
+                  {
+                    "en": "Same subject (je… je) → afin de + infinitive.",
+                    "vi": "Cùng chủ ngữ (je… je) → afin de + nguyên mẫu."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w48d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "purpose-concession",
+            "prompt": {
+              "en": "« … son coût, ce projet est indispensable. »",
+              "vi": "« … son coût, ce projet est indispensable. »"
+            },
+            "options": [
+              "Afin de",
+              "Bien que",
+              "Malgré"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "malgré + noun.",
+              "vi": "malgré + danh từ."
+            }
+          }
+        },
+        {
+          "id": "w48d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "purpose-concession",
+            "prompt": {
+              "en": "« Bien que la place … petite, deux bancs suffiront. »",
+              "vi": "« Bien que la place … petite, deux bancs suffiront. »"
+            },
+            "options": [
+              "est",
+              "soit",
+              "sera"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "bien que + subjunctive.",
+              "vi": "bien que + subjonctif."
+            }
+          }
+        },
+        {
+          "id": "w48d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "purpose-concession",
+            "prompt": {
+              "en": "« Je vous écris afin … soutenir le projet. »",
+              "vi": "« Je vous écris afin … soutenir le projet. »"
+            },
+            "options": [
+              "pour",
+              "que",
+              "de"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Same subject → afin de + infinitive.",
+              "vi": "Cùng chủ ngữ → afin de + nguyên mẫu."
+            }
+          }
+        },
+        {
+          "id": "w48d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "purpose-concession",
+            "prompt": {
+              "en": "« Nous installerons des bancs afin que les personnes âgées … se reposer. »",
+              "vi": "« Nous installerons des bancs afin que les personnes âgées … se reposer. »"
+            },
+            "options": [
+              "peuvent",
+              "puissent",
+              "pourront"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Different subject → afin que + subjunctive.",
+              "vi": "Khác chủ ngữ → afin que + subjonctif."
+            }
+          }
+        },
+        {
+          "id": "w48d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "nominalisation",
+            "prompt": {
+              "en": "Nominalise: « installer une fontaine » → « l’___ d’une fontaine »",
+              "vi": "Danh từ hóa: « installer une fontaine » → « l’___ d’une fontaine »"
+            },
+            "accepted": [
+              "installation"
+            ],
+            "explanation": {
+              "en": "installer → l’installation (-tion).",
+              "vi": "installer → l’installation (-tion)."
+            },
+            "frame": "l’___ d’une fontaine"
+          }
+        },
+        {
+          "id": "w48d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "« J’ai écrit au maire et à son adjointe ; … m’a répondu. » (the second person named; une adjointe = a deputy)",
+              "vi": "« J’ai écrit au maire et à son adjointe ; … m’a répondu. » (người được nhắc đến sau; une adjointe = nữ phó thị trưởng)"
+            },
+            "options": [
+              "la première",
+              "ce dernier",
+              "cette dernière"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "ce dernier / cette dernière = the last one mentioned (week 44).",
+              "vi": "ce dernier / cette dernière = người được nhắc đến sau cùng (tuần 44)."
+            }
+          }
+        },
+        {
+          "id": "w48d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "correspondence",
+            "prompt": {
+              "en": "Put the letter’s parts in order.",
+              "vi": "Sắp xếp các phần của lá thư."
+            },
+            "tokens": [
+              "Dans l’attente de votre réponse,",
+              "je vous prie d’agréer…",
+              "Madame, Monsieur,",
+              "Je me permets de vous écrire afin de soutenir…"
+            ],
+            "answer": [
+              "Madame, Monsieur,",
+              "Je me permets de vous écrire afin de soutenir…",
+              "Dans l’attente de votre réponse,",
+              "je vous prie d’agréer…"
+            ],
+            "explanation": {
+              "en": "Greeting → opening → closing → formule de politesse (week 45).",
+              "vi": "Lời chào → mở đầu → kết thư → công thức lịch sự (tuần 45)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w48d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-ecrire-b2"
+      ],
+      "title": {
+        "en": "Reading: at the médiathèque",
+        "vi": "Đọc: ở thư viện"
+      },
+      "steps": [
+        {
+          "id": "w48d04-r-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "« Une lettre pour la fontaine »",
+            "vi": "« Một lá thư cho đài nước »"
+          },
+          "context": {
+            "en": "Thursday 23 September, 17 h, at the médiathèque. Linh writes a letter to the mairie d’arrondissement to support the market-square project. The librarian (vous) helps her and suggests a reading for the class.",
+            "vi": "Thứ năm, ngày 23 tháng chín, 17 giờ, ở thư viện. Linh viết thư gửi tòa thị chính quận để ủng hộ dự án quảng trường chợ. Cô thủ thư (xưng vous) giúp cô và gợi ý một bài đọc cho cả lớp."
+          },
+          "lines": [
+            {
+              "sp": "Linh",
+              "fr": "J’ai écrit : « Malgré que le projet coûte cher… ». C’est correct ?",
+              "en": "I wrote: “Malgré que le projet coûte cher…”. Is that correct?",
+              "vi": "Em đã viết: « Malgré que le projet coûte cher… ». Như vậy có đúng không ạ?"
+            },
+            {
+              "sp": "La bibliothécaire",
+              "fr": "On l’entend, mais dans une lettre, évitez-le. Écrivez « Bien que le projet coûte cher » ou « Malgré son coût ». Et pensez aux noms : « l’installation d’une fontaine », c’est plus élégant.",
+              "en": "You hear it, but in a letter, avoid it. Write “Bien que le projet coûte cher” or “Malgré son coût”. And think of nouns: “the installation of a fountain” is more elegant.",
+              "vi": "Người ta vẫn nghe thấy cách nói đó, nhưng trong thư thì nên tránh. Hãy viết « Bien que le projet coûte cher » hoặc « Malgré son coût ». Và hãy nghĩ đến danh từ: « việc lắp đặt một đài nước » thì thanh lịch hơn."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Merci. Mme Dubois nous a demandé de choisir un lieu de mémoire de Lyon pour lundi. Vous avez une idée ?",
+              "en": "Thank you. Mme Dubois asked us to choose a place of memory in Lyon for Monday. Do you have an idea?",
+              "vi": "Em cảm ơn. Cô Dubois yêu cầu chúng em chọn một địa điểm tưởng niệm ở Lyon cho thứ hai. Cô có ý tưởng nào không ạ?"
+            },
+            {
+              "sp": "La bibliothécaire",
+              "fr": "Le Centre d’histoire de la Résistance et de la Déportation, ouvert en 1992. Lyon a été une capitale de la Résistance : c’est à Caluire, tout près d’ici, que Jean Moulin a été arrêté, le 21 juin 1943. Ce dernier avait réuni les mouvements de résistance sous l’autorité du général de Gaulle.",
+              "en": "The Centre for the History of the Resistance and Deportation, opened in 1992. Lyon was a capital of the Resistance: it was at Caluire, very near here, that Jean Moulin was arrested, on 21 June 1943. He had brought the resistance movements together under General de Gaulle’s authority.",
+              "vi": "Trung tâm Lịch sử Kháng chiến và Lưu đày, mở cửa năm 1992. Lyon từng là một thủ phủ của cuộc Kháng chiến: chính ở Caluire, rất gần đây, Jean Moulin đã bị bắt, ngày 21 tháng sáu năm 1943. Ông là người đã thống nhất các phong trào kháng chiến dưới quyền tướng de Gaulle."
+            }
+          ],
+          "glossary": [
+            [
+              "un lieu de mémoire",
+              {
+                "en": "a place of memory, a memorial site",
+                "vi": "một địa điểm tưởng niệm"
+              }
+            ],
+            [
+              "la Déportation",
+              {
+                "en": "the deportation (to the Nazi camps)",
+                "vi": "sự đày đi trại tập trung (của phát xít)"
+              }
+            ],
+            [
+              "réunir",
+              {
+                "en": "to bring together",
+                "vi": "tập hợp"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w48d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "purpose-concession",
+            "prompt": {
+              "en": "What does the librarian advise instead of « malgré que »?",
+              "vi": "Cô thủ thư khuyên dùng gì thay cho « malgré que »?"
+            },
+            "options": [
+              "parce que",
+              "bien que + subjunctive, or malgré + noun",
+              "nothing: it is perfect"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "« Bien que le projet coûte cher » / « Malgré son coût ».",
+              "vi": "« Bien que le projet coûte cher » / « Malgré son coût »."
+            },
+            "optionsVi": [
+              "parce que",
+              "bien que + subjonctif, hoặc malgré + danh từ",
+              "không gì cả: như vậy là hoàn hảo"
+            ]
+          }
+        },
+        {
+          "id": "w48d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "Where and when was Jean Moulin arrested?",
+              "vi": "Jean Moulin bị bắt ở đâu và khi nào?"
+            },
+            "options": [
+              "At Caluire, on 21 June 1943",
+              "In Paris, in 1944",
+              "At the hôtel de ville, in 1940"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "« à Caluire… le 21 juin 1943 ».",
+              "vi": "« à Caluire… le 21 juin 1943 » (ở Caluire… ngày 21 tháng sáu năm 1943)."
+            },
+            "optionsVi": [
+              "Ở Caluire, ngày 21 tháng sáu năm 1943",
+              "Ở Paris, năm 1944",
+              "Ở tòa thị chính, năm 1940"
+            ]
+          }
+        },
+        {
+          "id": "w48d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "« Ce dernier avait unifié les mouvements… » — ce dernier refers to…",
+              "vi": "« Ce dernier avait unifié les mouvements… » — ce dernier chỉ…"
+            },
+            "options": [
+              "Jean Moulin",
+              "Caluire",
+              "the general"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The last person named before: Jean Moulin.",
+              "vi": "Người được nhắc đến sau cùng: Jean Moulin."
+            },
+            "optionsVi": [
+              "Jean Moulin",
+              "Caluire",
+              "vị tướng"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w48d04-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-ecrire-b2",
+        "o-pieges-ecrit"
+      ],
+      "title": {
+        "en": "Writing: your letter of support",
+        "vi": "Viết: lá thư ủng hộ của bạn"
+      },
+      "steps": [
+        {
+          "id": "w48d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write a formal letter (130–170 words, without addresses) to the mairie of your arrondissement to support a local project (a fountain, a bench, a plaque for a place of memory…). Use: the formulas of week 45, two nominalisations, bien que + subjunctive or malgré + noun, afin de or afin que, ce dernier or ce qui… c’est, and a nuance (il est vrai que… ; cependant…).",
+            "vi": "Viết một lá thư trang trọng (130–170 từ, không tính địa chỉ) gửi tòa thị chính quận của bạn để ủng hộ một dự án địa phương (một đài nước, một băng ghế, một tấm biển cho một địa điểm tưởng niệm…). Dùng: các công thức của tuần 45, hai danh từ hóa, bien que + subjonctif hoặc malgré + danh từ, afin de hoặc afin que, ce dernier hoặc ce qui… c’est, và một sắc thái (il est vrai que… ; cependant…)."
+          },
+          "model": "Objet : soutien au projet de la place du marché\n\nMadame, Monsieur,\n\nCliente fidèle du marché de la place, je me permets de vous écrire afin de soutenir le projet adopté par le conseil de quartier le 17 septembre : l’installation d’une fontaine et de bancs à l’ombre sur la place du marché.\n\nIl est vrai que ce projet a un coût ; cependant, la place est presque vide en été, faute d’ombre et d’eau. Bien que la place soit petite, deux bancs et une fontaine suffiraient à la rendre plus agréable. Ce qui compte, c’est que les enfants et les personnes âgées puissent y rester sans souffrir de la chaleur. Le marché du samedi attire chaque semaine de nombreux habitants : une fontaine serait utile à tous.\n\nJe vous serais donc reconnaissante d’examiner ce projet afin que la réalisation des travaux puisse débuter avant l’hiver.\n\nDans l’attente de votre réponse, je vous prie d’agréer, Madame, Monsieur, l’expression de mes salutations distinguées.\n\nLinh Nguyen",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(je me permets|suite à|dans l[’']attente|agréer)",
+              "label": {
+                "en": "Formulas (week 45).",
+                "vi": "Công thức (tuần 45)."
+              },
+              "miss": {
+                "en": "Use the formulas of a formal letter.",
+                "vi": "Dùng các công thức của thư trang trọng."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(bien qu|malgré )",
+              "label": {
+                "en": "Concession.",
+                "vi": "Nhượng bộ."
+              },
+              "miss": {
+                "en": "Add bien que + subjunctive or malgré + noun.",
+                "vi": "Thêm bien que + subjonctif hoặc malgré + danh từ."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])afin (de|d[’']|que|qu[’'])",
+              "label": {
+                "en": "Purpose.",
+                "vi": "Mục đích."
+              },
+              "miss": {
+                "en": "Add afin de / afin que.",
+                "vi": "Thêm afin de / afin que."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(ce dernier|cette dernière|ce qui [^.]*, c[’']est|ce que [^.]*, c[’']est)",
+              "label": {
+                "en": "Cohesion.",
+                "vi": "Liên kết."
+              },
+              "miss": {
+                "en": "Add ce dernier or ce qui…, c’est…",
+                "vi": "Thêm ce dernier hoặc ce qui…, c’est…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])il est vrai qu[\\s\\S]*(cependant|toutefois|néanmoins)",
+              "label": {
+                "en": "Nuance.",
+                "vi": "Sắc thái."
+              },
+              "miss": {
+                "en": "Concede and counter: il est vrai que… ; cependant…",
+                "vi": "Nhượng bộ rồi phản bác: il est vrai que… ; cependant…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Two nominalisations (l’installation, la réparation…).",
+              "vi": "Hai danh từ hóa (l’installation, la réparation…)."
+            },
+            {
+              "en": "130–170 words.",
+              "vi": "130–170 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w48d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 9
+      },
+      "outcomes": [
+        "o-pieges-ecrit"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w48d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "purpose-concession",
+            "prompt": {
+              "en": "Which sentence is best in a formal letter?",
+              "vi": "Câu nào tốt nhất trong thư trang trọng?"
+            },
+            "options": [
+              "Malgré son coût, ce projet est utile.",
+              "Malgré que ça coûte, c’est utile.",
+              "Ça coûte, mais bon, c’est utile."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "malgré + noun, formal vocabulary.",
+              "vi": "malgré + danh từ, từ vựng trang trọng."
+            }
+          }
+        },
+        {
+          "id": "w48d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "purpose-concession",
+            "prompt": {
+              "en": "« Bien qu’il … tard, la médiathèque est encore ouverte. »",
+              "vi": "« Bien qu’il … tard, la médiathèque est encore ouverte. »"
+            },
+            "options": [
+              "soit",
+              "est",
+              "sera"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "bien que + subjunctive.",
+              "vi": "bien que + subjonctif."
+            }
+          }
+        },
+        {
+          "id": "w48d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Jean Moulin was arrested in 1943 at…",
+              "vi": "Năm 1943, Jean Moulin bị bắt ở…"
+            },
+            "options": [
+              "Caluire, near Lyon",
+              "Marseille",
+              "the Louvre"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "21 June 1943.",
+              "vi": "Ngày 21 tháng sáu năm 1943."
+            },
+            "optionsVi": [
+              "Caluire, gần Lyon",
+              "Marseille",
+              "bảo tàng Louvre"
+            ]
+          }
+        },
+        {
+          "id": "w48d04-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "nominalisation",
+            "prompt": {
+              "en": "« réparer les bancs » → …",
+              "vi": "« réparer les bancs » → …"
+            },
+            "options": [
+              "la réparation des bancs",
+              "réparé les bancs",
+              "en réparant les bancs"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "-tion: la réparation (week 45).",
+              "vi": "-tion: la réparation (tuần 45)."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
