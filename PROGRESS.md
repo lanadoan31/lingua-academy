@@ -5,12 +5,29 @@
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
 - **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (663 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (6164 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–48 authored and AI-reviewed (A1, A2, B1 and the B2 core complete) — 288 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
-- **Tests (last run 2026-12-02, after Week 48):** see the Week 48 entry below.
+- **Content:** Weeks 1–49 authored and AI-reviewed (A1, A2, B1 and the B2 core complete; DELF B2 preparation under way) — 294 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
+- **Tests (last run 2026-12-02, after Week 49):** see the Week 49 entry below.
 - **Continuing in a new session:** the automatic session chain hit its depth limit; the owner can start a new session with the message in `docs/CONTINUE.md`.
-- **Next:** Week 49 — DELF B2 preparation: reading (timed reading, inference, argument structure). **Every DELF fact (sections, timings, word counts, scoring) must be verified on france-education-international.fr before it is written, or labelled unverified.** Culture-first. In-story: Week 49 is Monday 27 September – Saturday 2 October 2027: Monday 27 the class presents a lieu de mémoire of Lyon (Mme Dubois's homework); the market-square proposal awaits the mairie d'arrondissement; Linh's « Lettre à Hanoï »; the grandmothers' Sunday calls (26 September, 3 October); Sofia back from Madrid at some point (not yet fixed).
+- **Next:** Week 50 — DELF B2 preparation: listening (spoken markers, the format-2 procedure, note-taking, following a discussion). DELF facts only from `docs/DELF_B2_FACTS.md` (checked on FEI, 2 December 2026); anything else labelled unverified. Culture-first (architecture and landmarks: Chambord, Carcassonne, Chartres, the Pont du Gard, Strasbourg, Étretat). In-story: Week 50 is Monday 4 – Saturday 9 October 2027; drafts are being prepared.
 
 ## History (newest first)
+
+## 2026-12-02 — Week 49 complete (DELF B2 preparation: reading)
+
+Done
+- New `docs/DELF_B2_FACTS.md`: the DELF B2 facts checked on france-education-international.fr and in the July 2026 Manuel du candidat (sections, timings, scoring, the two formats in circulation, the oral, the manual's advice quoted word for word, and what is not verified).
+- Six sessions, Monday 27 September – Saturday 2 October 2027:
+  - **Day 1:** reading the implicit; the reader's method from the manual; Worth (1858) and Poiret.
+  - **Day 2:** degrees of certainty when listening; homophones; Paris Fashion Week, les petites mains, Hermès.
+  - **Day 3:** a timed reading in both FEI formats; Grasse (UNESCO 2018), Chanel N°5, Schiaparelli.
+  - **Day 4:** argument structure and the summary; Rose Bertin, friperies and fast fashion.
+  - **Day 5:** the oral test as the manual describes it; Linh's mock oral at Karim's café; the métiers d'art.
+  - **Day 6:** review; the Croix-Rousse silk workshops today; 10-item check with the DELF format facts.
+  - Totals: 22 new words, 118 exercises. No new topic labels.
+- AI review pass by an independent second reader (with web checks); corrections in `docs/REVIEW_LOG.md`. Each day is stamped `published-ai-reviewed`.
+- `docs/CHARACTERS.md` updated (6 rows).
+
+Tests actually run: `npm run build` (0 errors; QA 294 days, 0 errors, 1 explained warning), `npm test` (22 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 294 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-12-02 — Week 48 complete (B2 milestone)
 

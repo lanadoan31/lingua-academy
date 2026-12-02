@@ -1,0 +1,866 @@
+{
+  "id": "fr-delf-b2-w49-d04",
+  "language": "fr",
+  "level": "b2",
+  "week": 49,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-02",
+    "aiReview": {
+      "date": "2026-12-02",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Day 4: the structure of an argumentative article and the summary (author's order, own words, no opinion). Story: Thursday 30 September, Linh and Yuki at the médiathèque. Culture: Rose Bertin, « ministre des Modes »; friperies and la mode éphémère. Review: three untaught words in the article now annotated (ralentir, attentif à, à peine); the article is 124 words, so the 40-word task is a third — the rule now says so; Vietnamese « thời trang nhanh » for fast fashion; summary and concession hints accept more correct openings (d'après l'auteur, même si); typography in a cloze; English options given Vietnamese."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Thesis, arguments, examples — and the summary",
+    "vi": "Luận điểm, lý lẽ, ví dụ — và bản tóm tắt"
+  },
+  "prerequisites": [
+    "fr-delf-b2-w49-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-structure-texte",
+      "en": "Find the thesis, arguments, examples and concession of an argumentative article.",
+      "vi": "Tìm luận điểm, lý lẽ, ví dụ và sự nhượng bộ trong một bài báo nghị luận."
+    },
+    {
+      "id": "o-resume",
+      "en": "Write a faithful summary in your own words, without your opinion.",
+      "vi": "Viết một bản tóm tắt trung thành bằng lời của bạn, không kèm ý kiến riêng."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-seconde-main",
+      "fr": "de seconde main",
+      "pos": "expression",
+      "ipa": "də sə.ɡɔ̃d mɛ̃",
+      "en": "second-hand",
+      "vi": "đã qua sử dụng",
+      "ex": {
+        "fr": "J’achète mes vêtements de seconde main.",
+        "en": "I buy my clothes second-hand.",
+        "vi": "Tôi mua quần áo đã qua sử dụng."
+      },
+      "note": {
+        "en": "The c of seconde is pronounced [ɡ].",
+        "vi": "Chữ c trong seconde đọc là [ɡ]."
+      }
+    },
+    {
+      "id": "v-friperie",
+      "fr": "friperie",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "friperies",
+      "ipa": "fʁi.pʁi",
+      "en": "second-hand clothes shop",
+      "vi": "cửa hàng quần áo cũ",
+      "ex": {
+        "fr": "Il y a trois friperies dans ma rue.",
+        "en": "There are three second-hand clothes shops in my street.",
+        "vi": "Phố tôi có ba cửa hàng quần áo cũ."
+      },
+      "note": null
+    },
+    {
+      "id": "v-ephemere",
+      "fr": "éphémère",
+      "pos": "adjective",
+      "ipa": "e.fe.mɛʁ",
+      "en": "short-lived",
+      "vi": "chóng tàn, ngắn ngủi",
+      "ex": {
+        "fr": "La mode éphémère pousse à acheter sans cesse.",
+        "en": "Fast fashion pushes people to buy constantly.",
+        "vi": "Thời trang nhanh thúc đẩy người ta mua sắm liên tục."
+      },
+      "note": {
+        "en": "la mode éphémère = « fast fashion » (the English term is also used).",
+        "vi": "la mode éphémère = « fast fashion » (người Pháp cũng dùng từ tiếng Anh)."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w49d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-structure-texte"
+      ],
+      "title": {
+        "en": "New words: second-hand and summaries",
+        "vi": "Từ mới: đồ cũ và bản tóm tắt"
+      },
+      "words": [
+        "v-seconde-main",
+        "v-friperie",
+        "v-ephemere"
+      ],
+      "steps": [
+        {
+          "id": "w49d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "environment",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "résumer",
+                {
+                  "en": "to summarise",
+                  "vi": "tóm tắt"
+                }
+              ],
+              [
+                "de seconde main",
+                {
+                  "en": "second-hand",
+                  "vi": "đã qua sử dụng"
+                }
+              ],
+              [
+                "la friperie",
+                {
+                  "en": "second-hand clothes shop",
+                  "vi": "cửa hàng quần áo cũ"
+                }
+              ],
+              [
+                "éphémère",
+                {
+                  "en": "short-lived",
+                  "vi": "chóng tàn"
+                }
+              ],
+              [
+                "le gaspillage",
+                {
+                  "en": "waste",
+                  "vi": "sự lãng phí"
+                }
+              ],
+              [
+                "l’idée principale",
+                {
+                  "en": "main idea",
+                  "vi": "ý chính"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w49d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "environment",
+            "prompt": {
+              "en": "How is the c of « seconde » pronounced?",
+              "vi": "Chữ c trong « seconde » đọc thế nào?"
+            },
+            "options": [
+              "[k]",
+              "[ɡ]",
+              "[s]"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[sə.ɡɔ̃d].",
+              "vi": "[sə.ɡɔ̃d]."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w49d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 13,
+        "60": 17
+      },
+      "outcomes": [
+        "o-structure-texte",
+        "o-resume"
+      ],
+      "title": {
+        "en": "The skeleton of an argumentative text",
+        "vi": "Bộ khung của một văn bản nghị luận"
+      },
+      "grammarTopic": {
+        "id": "g-structure-resume",
+        "level": "b2",
+        "title": {
+          "en": "Argumentative structure (thèse, arguments, exemples, concession, conclusion) and its signals; the summary: same order, own words, about a quarter of the length, no « je », no new ideas",
+          "vi": "Cấu trúc nghị luận (luận điểm, lý lẽ, ví dụ, nhượng bộ, kết luận) và các dấu hiệu; bản tóm tắt: giữ thứ tự, dùng lời của mình, khoảng một phần tư độ dài, không « je », không thêm ý mới"
+        }
+      },
+      "steps": [
+        {
+          "id": "w49d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Find the skeleton, then write the summary",
+            "vi": "Tìm bộ khung, rồi viết bản tóm tắt"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Part",
+                  "vi": "Phần"
+                },
+                {
+                  "en": "Signals",
+                  "vi": "Dấu hiệu"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "thesis",
+                    "vi": "luận điểm"
+                  },
+                  {
+                    "en": "the first or last paragraph; il faut, nous devons, à mon sens",
+                    "vi": "đoạn đầu hoặc đoạn cuối; il faut, nous devons, à mon sens"
+                  }
+                ],
+                [
+                  {
+                    "en": "arguments",
+                    "vi": "lý lẽ"
+                  },
+                  "d’abord · ensuite · de plus · en outre · enfin"
+                ],
+                [
+                  {
+                    "en": "examples",
+                    "vi": "ví dụ"
+                  },
+                  "par exemple · ainsi · comme le montre…"
+                ],
+                [
+                  {
+                    "en": "concession",
+                    "vi": "nhượng bộ"
+                  },
+                  "certes… mais · il est vrai que… cependant · bien que"
+                ],
+                [
+                  {
+                    "en": "conclusion",
+                    "vi": "kết luận"
+                  },
+                  "en définitive · bref · c’est pourquoi"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "A summary keeps the author’s order and main ideas, in your own words, at about a quarter of the length (for a short text like today’s, up to a third), without « je », without your opinion and without examples unless they are essential. Week 46 taught the synthesis of two texts; a summary follows one text.",
+                "vi": "Bản tóm tắt giữ thứ tự và các ý chính của tác giả, bằng lời của bạn, khoảng một phần tư độ dài (với văn bản ngắn như bài hôm nay, có thể đến một phần ba), không dùng « je », không kèm ý kiến của bạn và không có ví dụ trừ khi chúng thiết yếu. Tuần 46 đã học tổng hợp hai văn bản; tóm tắt thì theo một văn bản."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Dans ce texte, je pense que l’auteur a raison.",
+                  "L’auteur affirme que…",
+                  {
+                    "en": "No opinion in a summary.",
+                    "vi": "Không nêu ý kiến trong bản tóm tắt."
+                  }
+                ],
+                [
+                  {
+                    "en": "(copying whole sentences)",
+                    "vi": "(chép nguyên câu)"
+                  },
+                  "Reformuler : « la mode éphémère pollue » → « ce type de mode nuit à l’environnement »",
+                  {
+                    "en": "Your own words, not the author’s sentences.",
+                    "vi": "Bằng lời của bạn, không chép câu của tác giả."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w49d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "argument",
+            "prompt": {
+              "en": "« Certes, ces vêtements sont bon marché ; mais ils durent peu. » This part of the text is…",
+              "vi": "« Certes, ces vêtements sont bon marché ; mais ils durent peu. » Phần này của văn bản là…"
+            },
+            "options": [
+              "an example",
+              "the conclusion",
+              "a concession"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "certes… mais.",
+              "vi": "certes… mais."
+            },
+            "optionsVi": [
+              "một ví dụ",
+              "phần kết luận",
+              "một sự nhượng bộ"
+            ]
+          }
+        },
+        {
+          "id": "w49d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "summary",
+            "prompt": {
+              "en": "A summary of a 320-word article should be about…",
+              "vi": "Bản tóm tắt của một bài báo 320 từ nên dài khoảng…"
+            },
+            "options": [
+              "300 words",
+              "80 words",
+              "10 words"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "About a quarter of the length.",
+              "vi": "Khoảng một phần tư độ dài."
+            },
+            "optionsVi": [
+              "300 từ",
+              "80 từ",
+              "10 từ"
+            ]
+          }
+        },
+        {
+          "id": "w49d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "summary",
+            "prompt": {
+              "en": "Which sentence belongs in a summary?",
+              "vi": "Câu nào thuộc về một bản tóm tắt?"
+            },
+            "options": [
+              "Par exemple, mon pull coûte dix euros.",
+              "Moi, j’adore les friperies !",
+              "L’auteur estime que la mode éphémère gaspille des ressources."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "The author as subject, own words, no opinion.",
+              "vi": "Tác giả làm chủ ngữ, lời của mình, không có ý kiến riêng."
+            }
+          }
+        },
+        {
+          "id": "w49d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "argument",
+            "prompt": {
+              "en": "Put the parts of the article in order.",
+              "vi": "Sắp xếp các phần của bài báo."
+            },
+            "tokens": [
+              "Certes, c’est bon marché ; mais…",
+              "En définitive, achetons moins.",
+              "Thèse : il faut ralentir.",
+              "D’abord, la planète…"
+            ],
+            "answer": [
+              "Thèse : il faut ralentir.",
+              "D’abord, la planète…",
+              "Certes, c’est bon marché ; mais…",
+              "En définitive, achetons moins."
+            ],
+            "explanation": {
+              "en": "Thesis → argument → concession → conclusion.",
+              "vi": "Luận điểm → lý lẽ → nhượng bộ → kết luận."
+            }
+          }
+        },
+        {
+          "id": "w49d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "summary",
+            "prompt": {
+              "en": "Reformulate in one word: « des vêtements qui ne durent pas longtemps » → « des vêtements ___ »",
+              "vi": "Diễn đạt lại bằng một từ: « những bộ quần áo không bền lâu » → « des vêtements ___ »"
+            },
+            "accepted": [
+              "éphémères"
+            ],
+            "explanation": {
+              "en": "éphémère, plural éphémères.",
+              "vi": "éphémère, số nhiều éphémères."
+            },
+            "frame": "des vêtements ___"
+          }
+        },
+        {
+          "id": "w49d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "connectors",
+            "prompt": {
+              "en": "Which connector adds a further argument?",
+              "vi": "Từ nối nào thêm một lý lẽ nữa?"
+            },
+            "options": [
+              "certes",
+              "en outre",
+              "bref"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "en outre = moreover.",
+              "vi": "en outre = hơn nữa."
+            }
+          }
+        },
+        {
+          "id": "w49d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "Review (Monday): « Le texte … que la mode a un coût caché. » (implies)",
+              "vi": "Ôn (thứ Hai): « Le texte … que la mode a un coût caché. » (ngụ ý)"
+            },
+            "options": [
+              "gaspille",
+              "résume",
+              "laisse entendre"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "laisser entendre que.",
+              "vi": "laisser entendre que."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w49d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-structure-texte"
+      ],
+      "title": {
+        "en": "Reading: an article to summarise",
+        "vi": "Đọc: một bài báo để tóm tắt"
+      },
+      "steps": [
+        {
+          "id": "w49d04-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "Le Petit Journal de la Croix-Rousse — « Et si la mode ralentissait ? »",
+            "vi": "Le Petit Journal de la Croix-Rousse — « Nếu thời trang chậm lại thì sao? »"
+          },
+          "words": 124,
+          "origin": "original",
+          "intro": {
+            "en": "Thursday 30 September at the médiathèque. Mme Dubois’s homework: summarise this article in about 40 words (about a third: the text is short).",
+            "vi": "Thứ năm, ngày 30 tháng chín, ở thư viện. Bài tập của cô Dubois: tóm tắt bài báo này trong khoảng 40 từ (khoảng một phần ba: văn bản ngắn)."
+          },
+          "paras": [
+            "Au XVIIIe siècle, Rose Bertin, la couturière de Marie-Antoinette, était surnommée « la ministre des Modes ». À l’époque, une robe se transmettait, se réparait, se transformait. Aujourd’hui, nous achetons des vêtements que nous portons {{à peine|a-a-peine}}.",
+            "Il faut {{ralentir|a-ralentir}}. D’abord, la mode éphémère gaspille des ressources : de l’eau, de l’énergie, du travail humain. En outre, elle nous rend moins {{attentifs|a-attentif}} à la qualité.",
+            "Certes, ces vêtements bon marché permettent à chacun de s’habiller à la mode. Mais il existe d’autres solutions : les friperies, la seconde main, la réparation. Dans notre quartier, d’anciens ateliers de canuts accueillent aujourd’hui des créateurs qui fabriquent sur place.",
+            "En définitive, acheter moins mais mieux, c’est retrouver le savoir-faire d’autrefois."
+          ],
+          "annotations": {
+            "a-ralentir": {
+              "fr": "ralentir",
+              "en": "to slow down",
+              "vi": "chậm lại",
+              "note": null
+            },
+            "a-attentif": {
+              "fr": "attentif à",
+              "en": "attentive to",
+              "vi": "chú ý đến",
+              "note": null
+            },
+            "a-a-peine": {
+              "fr": "à peine",
+              "en": "hardly, barely",
+              "vi": "hầu như không",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w49d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "argument",
+            "prompt": {
+              "en": "What is the author’s thesis?",
+              "vi": "Luận điểm của tác giả là gì?"
+            },
+            "options": [
+              "Fast fashion is good for everyone",
+              "We must slow down: buy less but better",
+              "Rose Bertin was a minister"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "« Il faut ralentir » + the conclusion.",
+              "vi": "« Il faut ralentir » + phần kết luận."
+            },
+            "optionsVi": [
+              "Thời trang nhanh tốt cho mọi người",
+              "Chúng ta phải chậm lại: mua ít nhưng chất lượng hơn",
+              "Rose Bertin là một bộ trưởng"
+            ]
+          }
+        },
+        {
+          "id": "w49d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "argument",
+            "prompt": {
+              "en": "« Certes, ces vêtements bon marché permettent à chacun de s’habiller à la mode. » This is…",
+              "vi": "« Certes, ces vêtements bon marché permettent à chacun de s’habiller à la mode. » Đây là…"
+            },
+            "options": [
+              "a concession to the other side",
+              "the thesis",
+              "an example from the eighteenth century"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "certes… mais: the author grants a point.",
+              "vi": "certes… mais: tác giả công nhận một điểm."
+            },
+            "optionsVi": [
+              "một sự nhượng bộ với phía bên kia",
+              "luận điểm",
+              "một ví dụ từ thế kỷ XVIII"
+            ]
+          }
+        },
+        {
+          "id": "w49d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "Who was called « la ministre des Modes »?",
+              "vi": "Ai được gọi là « bộ trưởng Thời trang »?"
+            },
+            "options": [
+              "Rose Bertin, Marie-Antoinette’s dressmaker",
+              "Marie-Antoinette herself",
+              "Coco Chanel"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A nickname, not a real ministry.",
+              "vi": "Một biệt danh, không phải bộ thật."
+            },
+            "optionsVi": [
+              "Rose Bertin, thợ may của Marie-Antoinette",
+              "Chính Marie-Antoinette",
+              "Coco Chanel"
+            ]
+          }
+        },
+        {
+          "id": "w49d04-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "Why does the author mention the old canut workshops?",
+              "vi": "Vì sao tác giả nhắc đến các xưởng dệt cũ của thợ dệt lụa?"
+            },
+            "options": [
+              "As a local example of the solution: designers who make things on site",
+              "To criticise the canuts",
+              "To sell an apartment"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "An example supporting the thesis.",
+              "vi": "Một ví dụ ủng hộ luận điểm."
+            },
+            "optionsVi": [
+              "Như một ví dụ địa phương cho giải pháp: các nhà thiết kế sản xuất tại chỗ",
+              "Để chỉ trích thợ dệt",
+              "Để bán một căn hộ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w49d04-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-resume"
+      ],
+      "title": {
+        "en": "Writing: your summary, then your opinion",
+        "vi": "Viết: bản tóm tắt, rồi ý kiến của bạn"
+      },
+      "steps": [
+        {
+          "id": "w49d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Part 1: summarise the article in 35–50 words (author’s order, your own words, no opinion). Part 2: give your opinion in 40–60 words, with a concession and an example.",
+            "vi": "Phần 1: tóm tắt bài báo trong 35–50 từ (giữ thứ tự của tác giả, lời của bạn, không có ý kiến riêng). Phần 2: nêu ý kiến của bạn trong 40–60 từ, có một sự nhượng bộ và một ví dụ."
+          },
+          "model": "Résumé : Selon l’auteur, autrefois, on gardait longtemps ses vêtements ; aujourd’hui, on les jette vite. Il estime qu’il faut ralentir, car cette mode gaspille des ressources et fait oublier la qualité. Il reconnaît qu’elle est bon marché, mais propose la seconde main et la réparation.\n\nMon avis : Je partage en grande partie son point de vue. Il est vrai que tout le monde n’a pas les moyens d’acheter des vêtements chers ; cependant, une friperie coûte souvent moins cher qu’un grand magasin. Par exemple, mon manteau d’hiver vient d’une friperie de la Croix-Rousse.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(selon l[’']auteur|d[’']après l[’']auteur|pour l[’']auteur|l[’']auteur (estime|affirme|souligne|pense|reconna|montre|explique))",
+              "label": {
+                "en": "The author as subject.",
+                "vi": "Tác giả làm chủ ngữ."
+              },
+              "miss": {
+                "en": "Start the summary with selon l’auteur / l’auteur estime…",
+                "vi": "Bắt đầu bản tóm tắt với selon l’auteur / l’auteur estime…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(il est vrai qu|certes|bien qu|même si)",
+              "label": {
+                "en": "A concession in your opinion.",
+                "vi": "Một sự nhượng bộ trong ý kiến của bạn."
+              },
+              "miss": {
+                "en": "Concede: il est vrai que… cependant…",
+                "vi": "Nhượng bộ: il est vrai que… cependant…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(par exemple|ainsi,)",
+              "label": {
+                "en": "An example.",
+                "vi": "Một ví dụ."
+              },
+              "miss": {
+                "en": "Give an example: par exemple…",
+                "vi": "Đưa ví dụ: par exemple…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Summary: no « je »; opinion: « je » welcome.",
+              "vi": "Tóm tắt: không « je »; ý kiến: có thể dùng « je »."
+            },
+            {
+              "en": "35–50 + 40–60 words.",
+              "vi": "35–50 + 40–60 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w49d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 9
+      },
+      "outcomes": [
+        "o-structure-texte",
+        "o-resume"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w49d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "summary",
+            "prompt": {
+              "en": "A summary must not contain…",
+              "vi": "Một bản tóm tắt không được chứa…"
+            },
+            "options": [
+              "your own opinion",
+              "the author’s main ideas",
+              "the author’s order"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "No opinion, no new ideas.",
+              "vi": "Không ý kiến riêng, không ý mới."
+            },
+            "optionsVi": [
+              "ý kiến riêng của bạn",
+              "các ý chính của tác giả",
+              "thứ tự của tác giả"
+            ]
+          }
+        },
+        {
+          "id": "w49d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "connectors",
+            "prompt": {
+              "en": "« ___, ces vêtements sont bon marché ; mais ils durent peu. »",
+              "vi": "« ___, ces vêtements sont bon marché ; mais ils durent peu. »"
+            },
+            "options": [
+              "Certes",
+              "En outre",
+              "Ainsi"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "certes… mais = concession.",
+              "vi": "certes… mais = nhượng bộ."
+            }
+          }
+        },
+        {
+          "id": "w49d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "environment",
+            "prompt": {
+              "en": "« la mode éphémère » is the French for…",
+              "vi": "« la mode éphémère » là cách nói tiếng Pháp của…"
+            },
+            "options": [
+              "fast fashion",
+              "haute couture",
+              "vintage"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "éphémère = short-lived.",
+              "vi": "éphémère = chóng tàn."
+            },
+            "optionsVi": [
+              "thời trang nhanh",
+              "thời trang cao cấp",
+              "đồ cổ điển (vintage)"
+            ]
+          }
+        },
+        {
+          "id": "w49d04-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "exams",
+            "prompt": {
+              "en": "Review (Wednesday): in the reading test, the candidate manual advises you to underline…",
+              "vi": "Ôn (thứ Tư): trong bài thi đọc, sổ tay thí sinh khuyên bạn gạch dưới…"
+            },
+            "options": [
+              "the essential information",
+              "every adjective",
+              "nothing"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "« je souligne les informations essentielles ».",
+              "vi": "« je souligne les informations essentielles »."
+            },
+            "optionsVi": [
+              "những thông tin quan trọng",
+              "mọi tính từ",
+              "không gì cả"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

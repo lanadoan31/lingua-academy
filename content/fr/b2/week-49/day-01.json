@@ -1,0 +1,1135 @@
+{
+  "id": "fr-delf-b2-w49-d01",
+  "language": "fr",
+  "level": "b2",
+  "week": 49,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-02",
+    "aiReview": {
+      "date": "2026-12-02",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "DELF B2 preparation (reading), day 1: reading the implicit (laisser entendre, sous-entendre, en déduire, sans le dire) and the reader's method quoted from the July 2026 candidate manual (questions first, then the text; questions in the order of the documents). Story: Monday 27 September, Linh presents the CHRD; Mme Dubois starts the DELF preparation and says the course does not award the diploma. Culture: Worth (Paris house 1858) and Poiret. Review (incl. an independent second AI reader with web checks): Poiret no longer presented as the only couturier who ended the corset (Vionnet named, « on présente souvent »); a hint regex rejected « laissé entendre »; the listening title promised a discussion that does not happen; prerequisites used the wrong stage prefix; every answer was in first position (rebalanced). The reviewer flagged the manual's advice as unverifiable; it is printed in the manual and is now quoted in docs/DELF_B2_FACTS.md."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Reading between the lines — the birth of haute couture",
+    "vi": "Đọc giữa các dòng chữ — sự ra đời của thời trang cao cấp"
+  },
+  "prerequisites": [
+    "fr-b2-w48-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-implicite",
+      "en": "Infer what a text implies without saying it: laisser entendre, sous-entendre, on peut en déduire.",
+      "vi": "Suy ra điều văn bản ngụ ý mà không nói ra: laisser entendre, sous-entendre, on peut en déduire."
+    },
+    {
+      "id": "o-methode-lecture",
+      "en": "Use the reader’s method of the DELF candidate manual: questions first, then the text, in order.",
+      "vi": "Dùng phương pháp đọc trong sổ tay thí sinh DELF: câu hỏi trước, rồi văn bản, theo thứ tự."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-laisser-entendre",
+      "fr": "laisser entendre",
+      "pos": "expression",
+      "ipa": "le.se ɑ̃.tɑ̃dʁ",
+      "en": "to imply, to hint",
+      "vi": "ngụ ý, ám chỉ",
+      "ex": {
+        "fr": "L’auteur laisse entendre que la mode était une prison.",
+        "en": "The author implies that fashion was a prison.",
+        "vi": "Tác giả ngụ ý rằng thời trang từng là một nhà tù."
+      },
+      "note": {
+        "en": "laisser entendre que + indicative.",
+        "vi": "laisser entendre que + thức trần thuật."
+      }
+    },
+    {
+      "id": "v-implicite",
+      "fr": "implicite",
+      "pos": "adjective",
+      "ipa": "ɛ̃.pli.sit",
+      "en": "implicit, unstated",
+      "vi": "ngầm, không nói ra",
+      "ex": {
+        "fr": "Le message est implicite : il faut lire entre les lignes.",
+        "en": "The message is implicit: you have to read between the lines.",
+        "vi": "Thông điệp được ngầm hiểu: phải đọc giữa các dòng chữ."
+      },
+      "note": {
+        "en": "The opposite: explicite. The noun: l’implicite (m.).",
+        "vi": "Trái nghĩa: explicite. Danh từ: l’implicite (giống đực)."
+      }
+    },
+    {
+      "id": "v-deduire",
+      "fr": "déduire",
+      "pos": "verb",
+      "ipa": "de.dɥiʁ",
+      "en": "to deduce, to infer",
+      "vi": "suy ra",
+      "ex": {
+        "fr": "On peut en déduire que Worth était très riche.",
+        "en": "We can infer from it that Worth was very rich.",
+        "vi": "Ta có thể suy ra rằng Worth rất giàu."
+      },
+      "note": {
+        "en": "Like conduire: je déduis, j’ai déduit. en déduire = to infer from it.",
+        "vi": "Chia như conduire: je déduis, j’ai déduit. en déduire = suy ra từ đó."
+      }
+    },
+    {
+      "id": "v-couturier",
+      "fr": "couturier",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "couturiers",
+      "ipa": "ku.ty.ʁje",
+      "en": "fashion designer (haute couture)",
+      "vi": "nhà thiết kế thời trang cao cấp",
+      "ex": {
+        "fr": "Worth est souvent présenté comme le premier grand couturier.",
+        "en": "Worth is often presented as the first great couturier.",
+        "vi": "Worth thường được xem là nhà thiết kế thời trang cao cấp lớn đầu tiên."
+      },
+      "note": {
+        "en": "A couturière is a dressmaker; une grande couturière (Chanel, Lanvin) is a designer.",
+        "vi": "Une couturière là thợ may; une grande couturière (Chanel, Lanvin) là nhà thiết kế."
+      }
+    },
+    {
+      "id": "v-corset",
+      "fr": "corset",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "corsets",
+      "ipa": "kɔʁ.sɛ",
+      "en": "corset",
+      "vi": "áo nịt ngực (corset)",
+      "ex": {
+        "fr": "On présente souvent Poiret comme celui qui a libéré les femmes du corset.",
+        "en": "Poiret is often presented as the man who freed women from the corset.",
+        "vi": "Poiret thường được xem là người đã giải phóng phụ nữ khỏi áo nịt ngực."
+      },
+      "note": null
+    },
+    {
+      "id": "v-consigne",
+      "fr": "consigne",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "consignes",
+      "ipa": "kɔ̃.siɲ",
+      "en": "instructions (of an exam task)",
+      "vi": "đề bài, hướng dẫn làm bài",
+      "ex": {
+        "fr": "Lisez bien la consigne avant de répondre.",
+        "en": "Read the instructions carefully before answering.",
+        "vi": "Hãy đọc kỹ đề bài trước khi trả lời."
+      },
+      "note": {
+        "en": "Also: a left-luggage office (la consigne d’une gare).",
+        "vi": "Cũng có nghĩa: nơi gửi hành lý (la consigne d’une gare)."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w49d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-implicite"
+      ],
+      "title": {
+        "en": "New words: reading the unsaid",
+        "vi": "Từ mới: đọc điều không nói ra"
+      },
+      "words": [
+        "v-laisser-entendre",
+        "v-implicite",
+        "v-deduire",
+        "v-couturier",
+        "v-corset",
+        "v-consigne"
+      ],
+      "steps": [
+        {
+          "id": "w49d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "laisser entendre",
+                {
+                  "en": "to imply",
+                  "vi": "ngụ ý"
+                }
+              ],
+              [
+                "implicite",
+                {
+                  "en": "implicit",
+                  "vi": "ngầm"
+                }
+              ],
+              [
+                "déduire",
+                {
+                  "en": "to infer",
+                  "vi": "suy ra"
+                }
+              ],
+              [
+                "le couturier",
+                {
+                  "en": "fashion designer",
+                  "vi": "nhà thiết kế thời trang"
+                }
+              ],
+              [
+                "le corset",
+                {
+                  "en": "corset",
+                  "vi": "áo nịt ngực"
+                }
+              ],
+              [
+                "la consigne",
+                {
+                  "en": "instructions",
+                  "vi": "đề bài"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w49d01-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "The opposite of « implicite » is…",
+              "vi": "Trái nghĩa của « implicite » là…"
+            },
+            "options": [
+              "impliqué",
+              "explicite",
+              "compliqué"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "implicite ≠ explicite.",
+              "vi": "implicite ≠ explicite."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w49d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-implicite",
+        "o-methode-lecture"
+      ],
+      "title": {
+        "en": "Grammar for reading: saying what a text does not say",
+        "vi": "Ngữ pháp cho việc đọc: nói điều văn bản không nói"
+      },
+      "grammarTopic": {
+        "id": "g-implicite",
+        "level": "b2",
+        "title": {
+          "en": "The implicit: laisser entendre que, sous-entendre que, on peut en déduire que, sans le dire; clues — a detail, a contrast, an adjective, a figure",
+          "vi": "Điều ngầm hiểu: laisser entendre que, sous-entendre que, on peut en déduire que, sans le dire; dấu hiệu — một chi tiết, một sự đối lập, một tính từ, một con số"
+        }
+      },
+      "steps": [
+        {
+          "id": "w49d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Explicit, implicit — and how to say it",
+            "vi": "Hiển ngôn, hàm ngôn — và cách nói ra"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "Answer « what does the author suggest? » by combining two clues of the text.",
+                "vi": "Trả lời câu hỏi « tác giả gợi ý điều gì? » bằng cách kết hợp hai dấu hiệu trong văn bản."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Tool",
+                  "vi": "Công cụ"
+                },
+                {
+                  "en": "Use",
+                  "vi": "Cách dùng"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  "laisser entendre que",
+                  {
+                    "en": "the author suggests it",
+                    "vi": "tác giả gợi ý"
+                  },
+                  "Le texte laisse entendre que Worth était un homme d’affaires."
+                ],
+                [
+                  "sous-entendre que",
+                  {
+                    "en": "it is hidden under the words",
+                    "vi": "ẩn dưới lời nói"
+                  },
+                  "Ce « enfin » sous-entend que l’attente a été longue."
+                ],
+                [
+                  "on peut en déduire que",
+                  {
+                    "en": "you, the reader, infer it",
+                    "vi": "bạn, người đọc, suy ra"
+                  },
+                  "On peut en déduire que les clientes étaient riches."
+                ],
+                [
+                  "sans le dire",
+                  {
+                    "en": "it is never stated",
+                    "vi": "không bao giờ nói thẳng"
+                  },
+                  "Sans le dire, l’auteur critique le corset."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "An inference needs a clue: a detail (« des clientes venues de toute l’Europe »), a contrast (« pourtant »), an adjective (« enfin libres »), a figure. The DELF candidate manual gives two tips that we will use all week: read the questions before the text, and know that the questions follow the order of the text.",
+                "vi": "Một suy luận cần một dấu hiệu: một chi tiết (« khách hàng đến từ khắp châu Âu »), một sự đối lập (« pourtant »), một tính từ (« enfin libres »), một con số. Sổ tay thí sinh DELF đưa ra hai lời khuyên mà chúng ta sẽ dùng suốt tuần: đọc câu hỏi trước văn bản, và biết rằng các câu hỏi đi theo thứ tự của văn bản."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Le texte laisse entendre que Worth soit riche.",
+                  "Le texte laisse entendre que Worth était riche.",
+                  {
+                    "en": "laisser entendre que + indicative.",
+                    "vi": "laisser entendre que + trần thuật."
+                  }
+                ],
+                [
+                  "On peut déduire que…",
+                  "On peut en déduire que…",
+                  {
+                    "en": "en = « from it » (from the text, from this detail).",
+                    "vi": "en = « từ đó » (từ văn bản, từ chi tiết này)."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w49d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "« Les femmes, enfin libres, pouvaient respirer. » This sentence…",
+              "vi": "« Les femmes, enfin libres, pouvaient respirer. » Câu này…"
+            },
+            "options": [
+              "gives a figure",
+              "says explicitly that the corset was banned",
+              "implies that the corset was a constraint"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "« enfin libres » + « respirer »: the clue.",
+              "vi": "« enfin libres » + « respirer »: dấu hiệu."
+            },
+            "optionsVi": [
+              "đưa ra một con số",
+              "nói thẳng rằng áo nịt ngực bị cấm",
+              "ngụ ý rằng áo nịt ngực từng là một sự gò bó"
+            ]
+          }
+        },
+        {
+          "id": "w49d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "« L’article … que le couturier était aussi un homme d’affaires. »",
+              "vi": "« L’article … que le couturier était aussi un homme d’affaires. »"
+            },
+            "options": [
+              "laisse entende",
+              "laisse entendre",
+              "entend laisser"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "laisser (conjugated) + entendre (infinitive).",
+              "vi": "laisser (chia) + entendre (nguyên mẫu)."
+            }
+          }
+        },
+        {
+          "id": "w49d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "One word: « On peut ___ déduire que les clientes étaient très riches. »",
+              "vi": "Một từ: « On peut ___ déduire que les clientes étaient très riches. »"
+            },
+            "accepted": [
+              "en"
+            ],
+            "explanation": {
+              "en": "en déduire = to infer from it.",
+              "vi": "en déduire = suy ra từ đó."
+            },
+            "frame": "On peut ___ déduire que les clientes étaient très riches."
+          }
+        },
+        {
+          "id": "w49d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "According to the DELF candidate manual, in the reading test you should…",
+              "vi": "Theo sổ tay thí sinh DELF, trong bài thi đọc bạn nên…"
+            },
+            "options": [
+              "answer the last question first",
+              "read the text three times before the questions",
+              "read the questions first, then the text"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "« Pour chaque exercice, je lis d’abord les questions, puis le texte. »",
+              "vi": "« Pour chaque exercice, je lis d’abord les questions, puis le texte. » (với mỗi bài, đọc câu hỏi trước rồi đến văn bản)"
+            },
+            "optionsVi": [
+              "trả lời câu hỏi cuối trước",
+              "đọc văn bản ba lần trước khi xem câu hỏi",
+              "đọc câu hỏi trước, rồi đến văn bản"
+            ]
+          }
+        },
+        {
+          "id": "w49d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "« Ce “enfin” … que l’attente avait été longue. »",
+              "vi": "« Ce “enfin” … que l’attente avait été longue. »"
+            },
+            "options": [
+              "souligne explicitement",
+              "sous-entend",
+              "nie"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "sous-entendre = to imply without saying.",
+              "vi": "sous-entendre = ngụ ý mà không nói ra."
+            }
+          }
+        },
+        {
+          "id": "w49d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "Put in order: “Without saying it, the author criticises the corset.”",
+              "vi": "Sắp xếp: “Không nói thẳng ra, tác giả chỉ trích áo nịt ngực.”"
+            },
+            "tokens": [
+              "critique",
+              "le corset.",
+              "Sans le dire,",
+              "l’auteur"
+            ],
+            "answer": [
+              "Sans le dire,",
+              "l’auteur",
+              "critique",
+              "le corset."
+            ],
+            "explanation": {
+              "en": "sans le dire, + the main clause.",
+              "vi": "sans le dire, + mệnh đề chính."
+            }
+          }
+        },
+        {
+          "id": "w49d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Review (week 42): « Je ne pense pas que l’auteur … objectif. »",
+              "vi": "Ôn (tuần 42): « Je ne pense pas que l’auteur … objectif. »"
+            },
+            "options": [
+              "sera",
+              "est",
+              "soit"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Negative opinion → subjunctive.",
+              "vi": "Ý kiến phủ định → subjonctif."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w49d01-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-implicite"
+      ],
+      "title": {
+        "en": "Pronunciation: -tion, -sion and -ssion in exam words",
+        "vi": "Phát âm: -tion, -sion và -ssion trong từ ngữ thi cử"
+      },
+      "steps": [
+        {
+          "id": "w49d01-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Words you will read and hear all week",
+            "vi": "Những từ bạn sẽ đọc và nghe cả tuần"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Exam instructions are full of these endings: la consigne [kɔ̃.siɲ], la compréhension [kɔ̃.pʁe.ɑ̃.sjɔ̃], la production [pʁɔ.dyk.sjɔ̃], l’expression [ɛks.pʁɛ.sjɔ̃]. -sion after a consonant and -ssion are [sjɔ̃]; -sion after a vowel is [zjɔ̃] (la décision).",
+                "vi": "Đề thi đầy những đuôi này: la consigne [kɔ̃.siɲ], la compréhension [kɔ̃.pʁe.ɑ̃.sjɔ̃], la production [pʁɔ.dyk.sjɔ̃], l’expression [ɛks.pʁɛ.sjɔ̃]. -sion sau phụ âm và -ssion đọc là [sjɔ̃]; -sion sau nguyên âm đọc là [zjɔ̃] (la décision)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w49d01-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "sounds",
+            "prompt": {
+              "en": "How is -sion pronounced in « compréhension »?",
+              "vi": "-sion trong « compréhension » đọc thế nào?"
+            },
+            "options": [
+              "[zjɔ̃]",
+              "[sjɔ̃]"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "After the consonant n: [sjɔ̃].",
+              "vi": "Sau phụ âm n: [sjɔ̃]."
+            },
+            "audio": "la compréhension des écrits"
+          }
+        },
+        {
+          "id": "w49d01-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "sounds",
+            "prompt": {
+              "en": "How is « consigne » pronounced?",
+              "vi": "« consigne » đọc thế nào?"
+            },
+            "options": [
+              "[kɔ̃.sin]",
+              "[kɔ̃.sig.ne]",
+              "[kɔ̃.siɲ]"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "gn = [ɲ] (week 46); the final e is silent.",
+              "vi": "gn = [ɲ] (tuần 46); chữ e cuối không đọc."
+            }
+          }
+        },
+        {
+          "id": "w49d01-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Lisez la consigne avant de répondre."
+            ],
+            "explanation": {
+              "en": "consigne [kɔ̃.siɲ].",
+              "vi": "consigne [kɔ̃.siɲ]."
+            },
+            "audio": "Lisez la consigne avant de répondre.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w49d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-methode-lecture",
+        "o-implicite"
+      ],
+      "title": {
+        "en": "Listening: « On commence le DELF ! »",
+        "vi": "Nghe: « Bắt đầu ôn DELF! »"
+      },
+      "steps": [
+        {
+          "id": "w49d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "The first DELF lesson",
+            "vi": "Buổi học DELF đầu tiên"
+          },
+          "context": {
+            "en": "Monday 27 September, evening class, salle 12, after the presentations of the lieux de mémoire (Linh chose the CHRD). Mme Dubois (vous) hands out a short article. Linh, Minh, Mei and Yuki are there.",
+            "vi": "Thứ hai, ngày 27 tháng chín, buổi học tối, phòng 12, sau các bài trình bày về địa điểm tưởng niệm (Linh chọn CHRD). Cô Dubois (xưng vous) phát một bài báo ngắn. Linh, Minh, Mei và Yuki có mặt."
+          },
+          "lines": [
+            {
+              "sp": "Mme Dubois",
+              "fr": "Merci pour vos présentations. À partir d’aujourd’hui, nous préparons le format du DELF B2. Attention : ce cours vous prépare, mais il ne délivre pas le diplôme. Le DELF est un diplôme officiel du ministère de l’Éducation nationale, et il est valable à vie.",
+              "en": "Thank you for your presentations. From today we are preparing the format of the DELF B2. Careful: this course prepares you, but it does not award the diploma. The DELF is an official diploma of the Ministry of Education, and it is valid for life.",
+              "vi": "Cảm ơn các em về các bài trình bày. Từ hôm nay, chúng ta chuẩn bị cho hình thức của DELF B2. Lưu ý: khóa học này chuẩn bị cho các em, nhưng không cấp văn bằng. DELF là văn bằng chính thức của Bộ Giáo dục Quốc gia Pháp, và có giá trị trọn đời."
+            },
+            {
+              "sp": "Mei",
+              "fr": "Combien de temps dure la compréhension des écrits ?",
+              "en": "How long does the reading test last?",
+              "vi": "Phần đọc hiểu kéo dài bao lâu ạ?"
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Une heure, selon le manuel du candidat. Et un conseil de ce manuel : lisez d’abord les questions, puis le texte. Les questions suivent l’ordre du document. Essayons avec cet article sur Charles Frederick Worth.",
+              "en": "One hour, according to the candidate manual. And a tip from that manual: read the questions first, then the text. The questions follow the order of the document. Let’s try with this article on Charles Frederick Worth.",
+              "vi": "Một tiếng, theo sổ tay thí sinh. Và một lời khuyên từ sổ tay đó: hãy đọc câu hỏi trước, rồi đến văn bản. Các câu hỏi đi theo thứ tự của tài liệu. Hãy thử với bài báo này về Charles Frederick Worth."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Ici, on lit : « Ses clientes venaient de toutes les cours d’Europe. » On peut en déduire qu’elles étaient très riches, non ?",
+              "en": "Here it says: “His clients came from all the courts of Europe.” We can infer they were very rich, can’t we?",
+              "vi": "Ở đây có viết: « Khách hàng của ông đến từ mọi triều đình châu Âu. » Ta có thể suy ra họ rất giàu, phải không ạ?"
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Exactement. Le texte ne le dit pas, il le laisse entendre. Worth, un Anglais installé à Paris, ouvre sa maison en 1858 et signe ses robes, comme un artiste signe un tableau. C’est pour cela qu’on le présente souvent comme le père de la haute couture.",
+              "en": "Exactly. The text doesn’t say it, it implies it. Worth, an Englishman settled in Paris, opens his house in 1858 and signs his dresses, as an artist signs a painting. That’s why he is often presented as the father of haute couture.",
+              "vi": "Chính xác. Văn bản không nói ra, nó ngụ ý điều đó. Worth, một người Anh sống ở Paris, mở hãng thời trang năm 1858 và ký tên lên những chiếc váy của mình, như một họa sĩ ký tên lên bức tranh. Vì thế ông thường được xem là cha đẻ của thời trang cao cấp."
+            },
+            {
+              "sp": "Yuki",
+              "fr": "Et le corset ? Le texte dit que, grâce à Paul Poiret, « les femmes, enfin libres, pouvaient respirer ».",
+              "en": "And the corset? The text says that thanks to Paul Poiret “women, at last free, could breathe”.",
+              "vi": "Còn áo nịt ngực thì sao ạ? Văn bản nói rằng nhờ Paul Poiret « phụ nữ, cuối cùng được tự do, đã có thể thở »."
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Voilà de l’implicite : « enfin » sous-entend que le corset était une prison. Au début du XXe siècle, Poiret dessine des robes sans corset. Sans le dire, l’auteur prend parti.",
+              "en": "There’s the implicit: “at last” implies that the corset was a prison. At the beginning of the twentieth century Poiret designs dresses without a corset. Without saying so, the author takes sides.",
+              "vi": "Đó chính là hàm ý: « cuối cùng » ngụ ý rằng áo nịt ngực từng là một nhà tù. Đầu thế kỷ XX, Poiret thiết kế những chiếc váy không cần áo nịt ngực. Không nói thẳng ra, tác giả đã đứng về một phía."
+            }
+          ],
+          "glossary": [
+            [
+              "délivrer un diplôme",
+              {
+                "en": "to award a diploma",
+                "vi": "cấp văn bằng"
+              }
+            ],
+            [
+              "la cour",
+              {
+                "en": "the (royal) court",
+                "vi": "triều đình"
+              }
+            ],
+            [
+              "une maison (de couture)",
+              {
+                "en": "a fashion house",
+                "vi": "một hãng thời trang"
+              }
+            ],
+            [
+              "prendre parti",
+              {
+                "en": "to take sides",
+                "vi": "đứng về một phía"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w49d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "exams",
+            "prompt": {
+              "en": "What does Mme Dubois say about the course and the DELF?",
+              "vi": "Cô Dubois nói gì về khóa học và kỳ thi DELF?"
+            },
+            "options": [
+              "The course awards the DELF B2",
+              "The course prepares the format, but it does not award the diploma",
+              "The DELF is not official"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "« ce cours vous prépare, mais il ne délivre pas le diplôme ».",
+              "vi": "« ce cours vous prépare, mais il ne délivre pas le diplôme » (khóa học chuẩn bị, nhưng không cấp văn bằng)."
+            },
+            "optionsVi": [
+              "Khóa học cấp văn bằng DELF B2",
+              "Khóa học chuẩn bị cho hình thức thi, nhưng không cấp văn bằng",
+              "DELF không phải là văn bằng chính thức"
+            ]
+          }
+        },
+        {
+          "id": "w49d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "exams",
+            "prompt": {
+              "en": "How long is the DELF B2 reading test, according to the manual?",
+              "vi": "Theo sổ tay, phần thi đọc DELF B2 kéo dài bao lâu?"
+            },
+            "options": [
+              "one hour",
+              "thirty minutes",
+              "two hours"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Compréhension des écrits: 1 heure (FEI, candidate manual).",
+              "vi": "Compréhension des écrits: 1 tiếng (FEI, sổ tay thí sinh)."
+            },
+            "optionsVi": [
+              "một tiếng",
+              "ba mươi phút",
+              "hai tiếng"
+            ]
+          }
+        },
+        {
+          "id": "w49d01-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "« Ses clientes venaient de toutes les cours d’Europe. » What can we infer?",
+              "vi": "« Ses clientes venaient de toutes les cours d’Europe. » Ta có thể suy ra điều gì?"
+            },
+            "options": [
+              "His clients were very rich",
+              "He travelled to every court",
+              "He was a king"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The text implies it without saying it.",
+              "vi": "Văn bản ngụ ý mà không nói ra."
+            },
+            "optionsVi": [
+              "Khách hàng của ông rất giàu",
+              "Ông đi đến mọi triều đình",
+              "Ông là một vị vua"
+            ]
+          }
+        },
+        {
+          "id": "w49d01-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "Why is Worth often called the father of haute couture?",
+              "vi": "Vì sao Worth thường được gọi là cha đẻ của thời trang cao cấp?"
+            },
+            "options": [
+              "He opened his Paris house in 1858 and signed his dresses like works of art",
+              "He invented the corset",
+              "He was French"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "An Englishman in Paris, 1858.",
+              "vi": "Một người Anh ở Paris, năm 1858."
+            },
+            "optionsVi": [
+              "Ông mở hãng ở Paris năm 1858 và ký tên lên váy như tác phẩm nghệ thuật",
+              "Ông phát minh ra áo nịt ngực",
+              "Ông là người Pháp"
+            ]
+          }
+        },
+        {
+          "id": "w49d01-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "« les femmes, enfin libres » — « enfin » implies…",
+              "vi": "« les femmes, enfin libres » — « enfin » ngụ ý…"
+            },
+            "options": [
+              "that the corset was felt as a prison",
+              "that Poiret was late",
+              "nothing"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "An adverb as a clue: the author takes sides.",
+              "vi": "Một trạng từ làm dấu hiệu: tác giả đứng về một phía."
+            },
+            "optionsVi": [
+              "rằng áo nịt ngực bị xem như một nhà tù",
+              "rằng Poiret đến muộn",
+              "không gì cả"
+            ]
+          }
+        },
+        {
+          "id": "w49d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Le texte ne le dit pas, il le laisse entendre."
+            ],
+            "explanation": {
+              "en": "le = it (the idea).",
+              "vi": "le = điều đó (ý tưởng)."
+            },
+            "audio": "Le texte ne le dit pas, il le laisse entendre.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w49d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-implicite"
+      ],
+      "title": {
+        "en": "Writing: make the implicit explicit",
+        "vi": "Viết: nói rõ điều được ngầm hiểu"
+      },
+      "steps": [
+        {
+          "id": "w49d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "A shop sign says: « Nos robes : coupées à Paris, cousues à la main, portées par des reines. » In 40–60 words, say what the sign says explicitly and what it implies. Use laisser entendre, on peut en déduire and sans le dire.",
+            "vi": "Một tấm biển của cửa hàng ghi: « Váy của chúng tôi: cắt ở Paris, khâu tay, được các nữ hoàng mặc. » Trong 40–60 từ, hãy nói tấm biển nói rõ điều gì và ngụ ý điều gì. Dùng laisser entendre, on peut en déduire và sans le dire."
+          },
+          "model": "Explicitement, la boutique dit que ses robes sont coupées à Paris et cousues à la main. Mais elle laisse entendre qu’elles sont chères : on peut en déduire qu’elles ne sont pas faites pour tout le monde. Sans le dire, elle promet aussi à la cliente qu’elle se sentira comme une reine.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])laiss[a-zà-ÿ]* entendre",
+              "label": {
+                "en": "laisser entendre.",
+                "vi": "laisser entendre."
+              },
+              "miss": {
+                "en": "Use laisser entendre que…",
+                "vi": "Dùng laisser entendre que…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])en déduire",
+              "label": {
+                "en": "en déduire.",
+                "vi": "en déduire."
+              },
+              "miss": {
+                "en": "Use on peut en déduire que…",
+                "vi": "Dùng on peut en déduire que…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])sans le dire",
+              "label": {
+                "en": "sans le dire.",
+                "vi": "sans le dire."
+              },
+              "miss": {
+                "en": "Use sans le dire…",
+                "vi": "Dùng sans le dire…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Separate what is said and what is implied.",
+              "vi": "Tách điều được nói ra và điều được ngụ ý."
+            },
+            {
+              "en": "40–60 words.",
+              "vi": "40–60 từ."
+            }
+          ]
+        },
+        {
+          "id": "w49d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Tell a friend one thing your favourite brand’s advertising implies without saying it.",
+            "vi": "Kể với một người bạn một điều mà quảng cáo của thương hiệu bạn thích ngụ ý mà không nói ra."
+          },
+          "question": "Elle dit quoi, cette pub ?",
+          "reference": "Elle ne dit rien sur le prix, mais elle laisse entendre que si tu achètes ce sac, tu seras élégante comme une Parisienne."
+        }
+      ]
+    },
+    {
+      "id": "w49d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 4,
+        "60": 6
+      },
+      "outcomes": [
+        "o-implicite",
+        "o-methode-lecture"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w49d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "« Le texte … que Worth était ambitieux. » (it suggests it)",
+              "vi": "« Le texte … que Worth était ambitieux. » (nó gợi ý điều đó)"
+            },
+            "options": [
+              "laisse entendre",
+              "nie",
+              "interdit"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "laisser entendre que.",
+              "vi": "laisser entendre que."
+            }
+          }
+        },
+        {
+          "id": "w49d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "exams",
+            "prompt": {
+              "en": "In the DELF reading test, the questions…",
+              "vi": "Trong bài thi đọc DELF, các câu hỏi…"
+            },
+            "options": [
+              "follow the order of the text",
+              "are in random order",
+              "come after a summary"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "« Les questions sont dans l’ordre des documents » (candidate manual).",
+              "vi": "« Les questions sont dans l’ordre des documents » (sổ tay thí sinh)."
+            },
+            "optionsVi": [
+              "đi theo thứ tự của văn bản",
+              "xếp ngẫu nhiên",
+              "đến sau một bản tóm tắt"
+            ]
+          }
+        },
+        {
+          "id": "w49d01-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Which couturier is often credited with freeing women from the corset in the early twentieth century?",
+              "vi": "Nhà thiết kế nào thường được cho là đã giải phóng phụ nữ khỏi áo nịt ngực đầu thế kỷ XX?"
+            },
+            "options": [
+              "Paul Poiret",
+              "Charles Frederick Worth",
+              "Victor Hugo"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Poiret designed dresses without a corset (others, such as Madeleine Vionnet, went the same way).",
+              "vi": "Poiret thiết kế váy không cần áo nịt ngực (những người khác, như Madeleine Vionnet, cũng đi theo hướng đó)."
+            }
+          }
+        },
+        {
+          "id": "w49d01-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "Review (week 46): « Il paraît que… » marks…",
+              "vi": "Ôn (tuần 46): « Il paraît que… » đánh dấu…"
+            },
+            "options": [
+              "a rumour",
+              "a fact",
+              "an inference"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Unverified.",
+              "vi": "Chưa kiểm chứng."
+            },
+            "optionsVi": [
+              "một tin đồn",
+              "một sự thật",
+              "một suy luận"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

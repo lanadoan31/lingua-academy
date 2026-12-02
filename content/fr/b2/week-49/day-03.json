@@ -1,0 +1,905 @@
+{
+  "id": "fr-delf-b2-w49-d03",
+  "language": "fr",
+  "level": "b2",
+  "week": 49,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-02",
+    "aiReview": {
+      "date": "2026-12-02",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Day 3: a timed reading in the two FEI formats (multiple choice and short written answers), nominalisation for short answers. Culture: the perfume know-how of the Pays de Grasse (UNESCO 2018), the nez, Chanel N°5 (1921); Schiaparelli's shocking pink and the lobster dress with Dalí (1937). Review: the UNESCO listing is of the know-how, not the town (question rewritten; « chimistes » → « spécialistes des matières premières »); the title « Rose choquante » read as a flower → « Rose shocking »; Vietnamese for parfumeur (nhà pha chế nước hoa); a hint required « » only; reading lengths corrected after counting."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Timed reading: perfume and pink",
+    "vi": "Đọc có tính giờ: nước hoa và sắc hồng"
+  },
+  "prerequisites": [
+    "fr-delf-b2-w49-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-lecture-chrono",
+      "en": "Read two articles within a set time and answer questions in the order of the text.",
+      "vi": "Đọc hai bài báo trong thời gian quy định và trả lời câu hỏi theo thứ tự văn bản."
+    },
+    {
+      "id": "o-reponse-ecrite",
+      "en": "Give short written answers using the words of the text.",
+      "vi": "Trả lời viết ngắn gọn bằng từ ngữ của văn bản."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-parfumeur",
+      "fr": "parfumeur",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "parfumeurs",
+      "ipa": "paʁ.fy.mœʁ",
+      "en": "perfumer",
+      "vi": "nhà pha chế nước hoa",
+      "ex": {
+        "fr": "On appelle souvent le parfumeur « le nez ».",
+        "en": "The perfumer is often called “the nose”.",
+        "vi": "Nhà pha chế nước hoa thường được gọi là « cái mũi »."
+      },
+      "note": {
+        "en": "Feminine parfumeuse.",
+        "vi": "Giống cái parfumeuse."
+      }
+    },
+    {
+      "id": "v-savoir-faire",
+      "fr": "savoir-faire",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "savoir-faire",
+      "ipa": "sa.vwaʁ fɛʁ",
+      "en": "know-how, craft skill",
+      "vi": "bí quyết nghề, tay nghề",
+      "ex": {
+        "fr": "Le savoir-faire des parfumeurs se transmet depuis des siècles.",
+        "en": "The perfumers’ know-how has been handed down for centuries.",
+        "vi": "Tay nghề của người làm nước hoa được truyền lại qua nhiều thế kỷ."
+      },
+      "note": {
+        "en": "Invariable: des savoir-faire. Compare savoir-vivre (manners).",
+        "vi": "Không đổi dạng: des savoir-faire. So sánh savoir-vivre (phép lịch sự)."
+      }
+    },
+    {
+      "id": "v-flacon",
+      "fr": "flacon",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "flacons",
+      "ipa": "fla.kɔ̃",
+      "en": "small bottle (of perfume)",
+      "vi": "lọ nhỏ (nước hoa)",
+      "ex": {
+        "fr": "Le flacon du N°5 est très simple.",
+        "en": "The N°5 bottle is very simple.",
+        "vi": "Lọ nước hoa N°5 rất đơn giản."
+      },
+      "note": null
+    },
+    {
+      "id": "v-audace",
+      "fr": "audace",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "audaces",
+      "ipa": "o.das",
+      "en": "boldness, daring",
+      "vi": "sự táo bạo",
+      "ex": {
+        "fr": "Schiaparelli a surpris Paris par son audace.",
+        "en": "Schiaparelli surprised Paris with her boldness.",
+        "vi": "Schiaparelli đã làm Paris bất ngờ bởi sự táo bạo của bà."
+      },
+      "note": {
+        "en": "The adjective: audacieux (week 46).",
+        "vi": "Tính từ: audacieux (tuần 46)."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w49d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-lecture-chrono"
+      ],
+      "title": {
+        "en": "New words: the world of perfume",
+        "vi": "Từ mới: thế giới nước hoa"
+      },
+      "words": [
+        "v-parfumeur",
+        "v-savoir-faire",
+        "v-flacon",
+        "v-audace"
+      ],
+      "steps": [
+        {
+          "id": "w49d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le parfumeur",
+                {
+                  "en": "perfumer",
+                  "vi": "nhà pha chế nước hoa"
+                }
+              ],
+              [
+                "le savoir-faire",
+                {
+                  "en": "know-how",
+                  "vi": "tay nghề"
+                }
+              ],
+              [
+                "le flacon",
+                {
+                  "en": "small bottle",
+                  "vi": "lọ nhỏ"
+                }
+              ],
+              [
+                "l’audace",
+                {
+                  "en": "boldness",
+                  "vi": "sự táo bạo"
+                }
+              ],
+              [
+                "souligner",
+                {
+                  "en": "to underline",
+                  "vi": "gạch dưới"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w49d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-lecture-chrono",
+        "o-reponse-ecrite"
+      ],
+      "title": {
+        "en": "Exam method: written answers",
+        "vi": "Phương pháp thi: trả lời viết"
+      },
+      "grammarTopic": {
+        "id": "g-reponse-ecrite",
+        "level": "b2",
+        "title": {
+          "en": "Answering reading questions: find the paragraph by the question’s key word; answer with the words of the text, in a short phrase; nominal answers (« la création du flacon ») and justifications (« Justifiez : … »)",
+          "vi": "Trả lời câu hỏi đọc hiểu: tìm đoạn văn nhờ từ khóa của câu hỏi; trả lời bằng từ ngữ của văn bản, trong một cụm ngắn; câu trả lời dạng danh từ (« la création du flacon ») và lời chứng minh (« Justifiez : … »)"
+        }
+      },
+      "steps": [
+        {
+          "id": "w49d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Four habits",
+            "vi": "Bốn thói quen"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Habit",
+                  "vi": "Thói quen"
+                },
+                {
+                  "en": "Why",
+                  "vi": "Vì sao"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "read the questions first",
+                    "vi": "đọc câu hỏi trước"
+                  },
+                  {
+                    "en": "candidate manual: « je lis d’abord les questions, puis le texte »",
+                    "vi": "sổ tay thí sinh: « je lis d’abord les questions, puis le texte »"
+                  }
+                ],
+                [
+                  {
+                    "en": "underline the essential information",
+                    "vi": "gạch dưới thông tin quan trọng"
+                  },
+                  {
+                    "en": "candidate manual: « je souligne les informations essentielles »",
+                    "vi": "sổ tay thí sinh: « je souligne les informations essentielles »"
+                  }
+                ],
+                [
+                  {
+                    "en": "share your time between exercises",
+                    "vi": "chia thời gian giữa các bài"
+                  },
+                  {
+                    "en": "candidate manual: « je partage équitablement mon temps »",
+                    "vi": "sổ tay thí sinh: « je partage équitablement mon temps »"
+                  }
+                ],
+                [
+                  {
+                    "en": "answer briefly with the text’s words",
+                    "vi": "trả lời ngắn gọn bằng từ của văn bản"
+                  },
+                  {
+                    "en": "a short phrase is enough; copying a whole paragraph is not an answer",
+                    "vi": "một cụm ngắn là đủ; chép cả đoạn văn không phải là câu trả lời"
+                  }
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Week 45’s nominalisation helps: to « Qu’est-ce qui a rendu Grasse célèbre ? » you can answer « la fabrication des parfums » rather than a full sentence.",
+                "vi": "Danh từ hóa của tuần 45 rất có ích: với câu « Điều gì làm Grasse nổi tiếng? », bạn có thể trả lời « la fabrication des parfums » thay vì một câu đầy đủ."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w49d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "exams",
+            "prompt": {
+              "en": "In the reading test, the candidate manual advises you to…",
+              "vi": "Trong bài thi đọc, sổ tay thí sinh khuyên bạn…"
+            },
+            "options": [
+              "spend most of the hour on the first text",
+              "share your time equally between the exercises",
+              "skip the questions"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "« Je partage équitablement mon temps entre les exercices. »",
+              "vi": "« Je partage équitablement mon temps entre les exercices. » (chia đều thời gian giữa các bài)"
+            },
+            "optionsVi": [
+              "dành gần hết một tiếng cho văn bản đầu",
+              "chia đều thời gian giữa các bài",
+              "bỏ qua các câu hỏi"
+            ]
+          }
+        },
+        {
+          "id": "w49d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "nominalisation",
+            "prompt": {
+              "en": "Nominalise for a short answer: « fabriquer des parfums » → « la ___ des parfums »",
+              "vi": "Danh từ hóa để trả lời ngắn: « fabriquer des parfums » → « la ___ des parfums »"
+            },
+            "accepted": [
+              "fabrication"
+            ],
+            "explanation": {
+              "en": "fabriquer → la fabrication.",
+              "vi": "fabriquer → la fabrication."
+            },
+            "frame": "la ___ des parfums"
+          }
+        },
+        {
+          "id": "w49d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "exams",
+            "prompt": {
+              "en": "Question: « Quand les savoir-faire liés au parfum en Pays de Grasse ont-ils été inscrits par l’UNESCO ? » The best answer is…",
+              "vi": "Câu hỏi: « Các bí quyết nghề nước hoa ở vùng Grasse được UNESCO ghi danh khi nào? » Câu trả lời tốt nhất là…"
+            },
+            "options": [
+              "Je ne sais pas.",
+              "Grasse est une ville où naissent les parfums depuis des siècles et…",
+              "En 2018."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Short and precise.",
+              "vi": "Ngắn gọn và chính xác."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w49d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 20,
+        "60": 27
+      },
+      "outcomes": [
+        "o-lecture-chrono",
+        "o-reponse-ecrite"
+      ],
+      "title": {
+        "en": "Reading: two articles, one timer",
+        "vi": "Đọc: hai bài báo, một đồng hồ"
+      },
+      "steps": [
+        {
+          "id": "w49d03-r-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Before you start",
+            "vi": "Trước khi bắt đầu"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Mme Dubois’s rule for tonight: about ten minutes per article. Read the questions of each article first. This is practice in the style of the exam, written for this course — not an official DELF paper, and not scored like one.",
+                "vi": "Quy tắc của cô Dubois tối nay: khoảng mười phút cho mỗi bài báo. Hãy đọc câu hỏi của từng bài trước. Đây là bài luyện tập theo phong cách bài thi, được viết cho khóa học này — không phải đề DELF chính thức, và không được chấm như đề chính thức."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w49d03-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "Article 1 — « Grasse, la ville où naissent les parfums »",
+            "vi": "Bài 1 — « Grasse, thành phố nơi nước hoa ra đời »"
+          },
+          "words": 112,
+          "origin": "original",
+          "intro": {
+            "en": "Wednesday 29 September, evening class. Mme Dubois hands out two articles.",
+            "vi": "Thứ tư, ngày 29 tháng chín, buổi học tối. Cô Dubois phát hai bài báo."
+          },
+          "paras": [
+            "Sur les collines au-dessus de Cannes, la petite ville de Grasse vit depuis des siècles au rythme des fleurs : rose, jasmin, {{tubéreuse|a-tubereuse}}. Ici, on cultive les plantes, on en {{extrait les essences|a-essences}} et on compose les parfums.",
+            "En 2018, ces savoir-faire ont été inscrits par l’UNESCO sur la liste du patrimoine culturel immatériel. Une reconnaissance qui récompense moins un produit de luxe qu’une chaîne de métiers : cultivateurs, spécialistes des matières premières et parfumeurs.",
+            "Le parfumeur, qu’on appelle « le nez », peut reconnaître des centaines d’odeurs. Certains parfums sont devenus des légendes, comme le N°5 de Chanel, créé en 1921, dont le flacon, d’une grande simplicité, n’a presque pas changé."
+          ],
+          "annotations": {
+            "a-tubereuse": {
+              "fr": "la tubéreuse",
+              "en": "tuberose (a very fragrant white flower)",
+              "vi": "hoa huệ (loài hoa trắng rất thơm)",
+              "note": null
+            },
+            "a-essences": {
+              "fr": "extraire les essences",
+              "en": "to extract the essential oils",
+              "vi": "chiết xuất tinh dầu",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w49d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "1. Where is Grasse?",
+              "vi": "1. Grasse ở đâu?"
+            },
+            "options": [
+              "Near Lyon",
+              "On the hills above Cannes",
+              "In Paris"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "« Sur les collines au-dessus de Cannes ».",
+              "vi": "« Sur les collines au-dessus de Cannes » (trên những ngọn đồi phía trên Cannes)."
+            },
+            "optionsVi": [
+              "Gần Lyon",
+              "Trên những ngọn đồi phía trên Cannes",
+              "Ở Paris"
+            ]
+          }
+        },
+        {
+          "id": "w49d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "reading",
+            "topic": "exams",
+            "prompt": {
+              "en": "2. In what year did UNESCO recognise the savoir-faire of Grasse? (figures)",
+              "vi": "2. UNESCO công nhận tay nghề của Grasse năm nào? (chữ số)"
+            },
+            "accepted": [
+              "2018",
+              "en 2018",
+              "En 2018"
+            ],
+            "explanation": {
+              "en": "Paragraph 2.",
+              "vi": "Đoạn 2."
+            },
+            "frame": "___"
+          }
+        },
+        {
+          "id": "w49d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "3. « Une reconnaissance qui récompense moins un produit de luxe qu’une chaîne de métiers » — the author suggests that…",
+              "vi": "3. « Une reconnaissance qui récompense moins un produit de luxe qu’une chaîne de métiers » — tác giả gợi ý rằng…"
+            },
+            "options": [
+              "UNESCO dislikes luxury",
+              "perfume is not a luxury",
+              "the honour is above all for the people and their skills"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "moins… que = less… than: the stress is on the trades.",
+              "vi": "moins… que = ít… hơn: nhấn mạnh vào các nghề."
+            },
+            "optionsVi": [
+              "UNESCO không thích hàng xa xỉ",
+              "nước hoa không phải hàng xa xỉ",
+              "vinh dự này trước hết dành cho con người và tay nghề của họ"
+            ]
+          }
+        },
+        {
+          "id": "w49d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "reading",
+            "topic": "exams",
+            "prompt": {
+              "en": "4. What nickname is given to the perfumer? (two words, from the text)",
+              "vi": "4. Người chế tạo nước hoa có biệt danh gì? (hai từ, trong văn bản)"
+            },
+            "accepted": [
+              "le nez",
+              "Le nez",
+              "« le nez »"
+            ],
+            "explanation": {
+              "en": "Paragraph 3.",
+              "vi": "Đoạn 3."
+            },
+            "frame": "___"
+          }
+        },
+        {
+          "id": "w49d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "5. What is said about the N°5 bottle?",
+              "vi": "5. Văn bản nói gì về lọ nước hoa N°5?"
+            },
+            "options": [
+              "It changes every year",
+              "It is very simple and has hardly changed since 1921",
+              "It was designed in Grasse in 2018"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "« d’une grande simplicité, n’a presque pas changé ».",
+              "vi": "« d’une grande simplicité, n’a presque pas changé » (rất đơn giản, gần như không thay đổi)."
+            },
+            "optionsVi": [
+              "Nó thay đổi mỗi năm",
+              "Nó rất đơn giản và gần như không thay đổi từ năm 1921",
+              "Nó được thiết kế ở Grasse năm 2018"
+            ]
+          }
+        },
+        {
+          "id": "w49d03-r-text2",
+          "kind": "reading",
+          "heading": {
+            "en": "Article 2 — « Rose shocking »",
+            "vi": "Bài 2 — « Hồng gây sốc »"
+          },
+          "words": 96,
+          "origin": "original",
+          "intro": {
+            "en": "The second article, from the same magazine.",
+            "vi": "Bài báo thứ hai, từ cùng tạp chí."
+          },
+          "paras": [
+            "Dans le Paris des années 1930, une couturière d’origine italienne fait parler d’elle : Elsa Schiaparelli. Là où d’autres recherchent l’élégance discrète, elle préfère surprendre.",
+            "En 1937, elle lance une couleur qui deviendra sa signature, un rose vif qu’elle appelle « shocking ». La même année, elle imagine avec le peintre Salvador Dalí une robe du soir blanche décorée d’un grand {{homard|a-homard}}.",
+            "Ses admirateurs y voyaient de l’art ; ses critiques, une simple provocation. Aujourd’hui, on lui reconnaît au moins une chose : elle a montré que la mode pouvait aussi faire rire et penser."
+          ],
+          "annotations": {
+            "a-homard": {
+              "fr": "un homard",
+              "en": "a lobster",
+              "vi": "con tôm hùm",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w49d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "6. « Là où d’autres recherchent l’élégance discrète, elle préfère surprendre. » This sentence…",
+              "vi": "6. « Là où d’autres recherchent l’élégance discrète, elle préfère surprendre. » Câu này…"
+            },
+            "options": [
+              "criticises her",
+              "says she copied the others",
+              "contrasts Schiaparelli with the other designers"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "là où… = a contrast.",
+              "vi": "là où… = một sự đối lập."
+            },
+            "optionsVi": [
+              "chỉ trích bà",
+              "nói bà sao chép người khác",
+              "đối lập Schiaparelli với các nhà thiết kế khác"
+            ]
+          }
+        },
+        {
+          "id": "w49d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "reading",
+            "topic": "exams",
+            "prompt": {
+              "en": "7. What name did Schiaparelli give to her bright pink? (one word)",
+              "vi": "7. Schiaparelli đặt tên gì cho màu hồng tươi của bà? (một từ)"
+            },
+            "accepted": [
+              "shocking",
+              "Shocking",
+              "« shocking »"
+            ],
+            "explanation": {
+              "en": "Paragraph 2.",
+              "vi": "Đoạn 2."
+            },
+            "frame": "___"
+          }
+        },
+        {
+          "id": "w49d03-r-q8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "8. With whom did she design the dress with a lobster?",
+              "vi": "8. Bà đã thiết kế chiếc váy có hình con tôm hùm cùng với ai?"
+            },
+            "options": [
+              "the painter Salvador Dalí",
+              "Coco Chanel",
+              "a perfumer from Grasse"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "« avec le peintre Salvador Dalí ».",
+              "vi": "« avec le peintre Salvador Dalí » (cùng họa sĩ Salvador Dalí)."
+            },
+            "optionsVi": [
+              "họa sĩ Salvador Dalí",
+              "Coco Chanel",
+              "một người làm nước hoa ở Grasse"
+            ]
+          }
+        },
+        {
+          "id": "w49d03-r-q9",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "9. What is the author’s final view?",
+              "vi": "9. Quan điểm cuối cùng của tác giả là gì?"
+            },
+            "options": [
+              "Whatever her critics said, she showed that fashion can make people laugh and think",
+              "She was only a provocateur",
+              "Her dresses were ugly"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "« on lui reconnaît au moins une chose » — a concession that ends on her side.",
+              "vi": "« on lui reconnaît au moins une chose » — một sự nhượng bộ kết thúc ở phía bà."
+            },
+            "optionsVi": [
+              "Dù giới phê bình nói gì, bà đã cho thấy thời trang có thể làm người ta cười và suy nghĩ",
+              "Bà chỉ là kẻ khiêu khích",
+              "Váy của bà xấu"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w49d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-reponse-ecrite"
+      ],
+      "title": {
+        "en": "Writing: justify an answer",
+        "vi": "Viết: chứng minh một câu trả lời"
+      },
+      "steps": [
+        {
+          "id": "w49d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "« Vrai ou faux ? Justifiez avec une phrase du texte : Schiaparelli recherchait avant tout l’élégance discrète. » Answer in 30–50 words: say true or false, quote the text, and explain in your own words.",
+            "vi": "« Đúng hay sai? Hãy chứng minh bằng một câu trong văn bản: Schiaparelli trước hết tìm kiếm sự thanh lịch kín đáo. » Trả lời trong 30–50 từ: nói đúng hay sai, trích văn bản, và giải thích bằng lời của bạn."
+          },
+          "model": "Faux. Le texte dit : « Là où d’autres recherchent l’élégance discrète, elle préfère surprendre. » Autrement dit, Schiaparelli cherchait au contraire à étonner, par exemple avec son rose « shocking » ou sa robe au homard.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(faux|vrai)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "True or false.",
+                "vi": "Đúng hay sai."
+              },
+              "miss": {
+                "en": "Start with vrai or faux.",
+                "vi": "Bắt đầu bằng vrai hoặc faux."
+              }
+            },
+            {
+              "re": "[«\"“]",
+              "label": {
+                "en": "A quotation.",
+                "vi": "Một trích dẫn."
+              },
+              "miss": {
+                "en": "Quote the text « … ».",
+                "vi": "Trích văn bản « … »."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(autrement dit|c[’']est-à-dire|en d[’']autres termes)",
+              "label": {
+                "en": "A reformulation.",
+                "vi": "Một sự diễn đạt lại."
+              },
+              "miss": {
+                "en": "Explain: autrement dit…",
+                "vi": "Giải thích: autrement dit…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Quote, then explain in your own words.",
+              "vi": "Trích dẫn, rồi giải thích bằng lời của bạn."
+            },
+            {
+              "en": "30–50 words.",
+              "vi": "30–50 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w49d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-lecture-chrono"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w49d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "In 2018, UNESCO recognised in Grasse…",
+              "vi": "Năm 2018, UNESCO đã công nhận ở Grasse…"
+            },
+            "options": [
+              "the savoir-faire of perfume",
+              "a cathedral",
+              "a fashion house"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Intangible cultural heritage.",
+              "vi": "Di sản văn hóa phi vật thể."
+            },
+            "optionsVi": [
+              "tay nghề làm nước hoa",
+              "một nhà thờ lớn",
+              "một hãng thời trang"
+            ]
+          }
+        },
+        {
+          "id": "w49d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "exams",
+            "prompt": {
+              "en": "A good written answer in a reading test is…",
+              "vi": "Một câu trả lời viết tốt trong bài thi đọc là…"
+            },
+            "options": [
+              "short, precise, with the words of the text",
+              "a copy of the whole paragraph",
+              "your personal opinion"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Short and precise.",
+              "vi": "Ngắn gọn và chính xác."
+            },
+            "optionsVi": [
+              "ngắn, chính xác, dùng từ của văn bản",
+              "chép lại cả đoạn văn",
+              "ý kiến cá nhân của bạn"
+            ]
+          }
+        },
+        {
+          "id": "w49d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Schiaparelli’s « shocking » colour is…",
+              "vi": "Màu « shocking » của Schiaparelli là…"
+            },
+            "options": [
+              "a bright pink",
+              "a dark blue",
+              "black"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Launched in 1937.",
+              "vi": "Ra mắt năm 1937."
+            },
+            "optionsVi": [
+              "một màu hồng tươi",
+              "một màu xanh đậm",
+              "màu đen"
+            ]
+          }
+        },
+        {
+          "id": "w49d03-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "certainty",
+            "prompt": {
+              "en": "Review (Tuesday): « sans doute » means…",
+              "vi": "Ôn (thứ Ba): « sans doute » nghĩa là…"
+            },
+            "options": [
+              "probably",
+              "certainly",
+              "never"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "sans aucun doute = certainly.",
+              "vi": "sans aucun doute = chắc chắn."
+            },
+            "optionsVi": [
+              "có lẽ",
+              "chắc chắn",
+              "không bao giờ"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
