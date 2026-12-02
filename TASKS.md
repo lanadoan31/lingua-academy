@@ -38,7 +38,8 @@ From about Week 20 on, reading and listening texts get longer; keep each session
 - [x] **Reminders without a server** (2026-12-02): Preferences → « Download calendar file (.ics) »: a weekly event on the study days at the chosen time, lasting the daily budget, alarm 10 minutes before (floating local time), plus the exam date if set (`E.icsCalendar`, RFC 5545).
 - [ ] Push reminders sent by the app would need a server *(owner)*.
 - [~] **Problem reports**: saved locally (`S.reports`) and included in the progress file since 2026-11-30. There is still no way to send them to the owner (that would need a server or an e-mail link; ask the owner).
-- [ ] **Accessibility audit** with axe-core (WCAG 2.2 AA target) and fixes; keyboard-only and screen-reader pass of the lesson player.
+- [x] **Accessibility audit** (2026-12-02): axe-core WCAG 2.2 AA + best practice on every page, onboarding and the player in both themes, plus a keyboard-only pass of the player — now `tests/e2e/a11y.py`, 0 violations. Fixes and details in `docs/ACCESSIBILITY.md`.
+- [ ] Screen-reader pass with real assistive technology (NVDA, VoiceOver, TalkBack) and 200–400 % zoom checks — needs a person *(with the real-device tests)*.
 - [ ] **Real-device test** of speech synthesis voices and microphone recording on iOS Safari, Android Chrome, desktop Chrome/Firefox/Safari.
 
 ## 4. Quality and review

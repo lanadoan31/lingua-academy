@@ -15,7 +15,7 @@
     const last = P.si === P.steps.length - 1 && P.qi === P.queue.length - 1;
     return `<div class="player">
       <header class="p-top"><div class="spread">
-        <div><div class="small muted">${h(totalSteps)}${t('player.step', { a: P.si + 1, b: P.steps.length })}</div><div class="fr" style="font-size:1.05rem">${h(title)}</div></div>
+        <div><div class="small muted">${h(totalSteps)}${t('player.step', { a: P.si + 1, b: P.steps.length })}</div><h1 class="fr p-title">${h(title)}</h1></div>
         <button class="btn small" data-act="exitPlayer">${t('player.saveExit')}</button></div>
         <div class="bar" role="progressbar" aria-label="${h(t('player.progress'))}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}"><i style="width:${pct}%"></i></div>
       </header>
@@ -25,7 +25,7 @@
         <span class="row">${skippable && !can ? `<button class="btn ghost" data-act="skipStep">${t('player.skip')}</button>` : ''}
         <button class="btn primary" data-act="nextStep" ${can ? '' : 'disabled'}>${last ? t('player.finish') : t('player.next')}</button></span>
       </div></nav>
-      <div class="disclaimer">${t('player.disclaimer')} ${reportUI(desc)}</div>
+      <footer class="disclaimer">${t('player.disclaimer')} ${reportUI(desc)}</footer>
     </div>`;
   }
   function audioNotice() {

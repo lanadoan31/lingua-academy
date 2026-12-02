@@ -102,7 +102,8 @@
     recStop() { A.recStop(); },
 
     // ---------- Flashcards ----------
-    flip() { ans(cur()).flipped = true; A.persistP(); render(); },
+    // After the flip, focus goes to the ratings (it would otherwise fall back to the page, far from the card).
+    flip() { ans(cur()).flipped = true; A.persistP(); render(); const r = document.querySelector('[data-act="rate"]'); if (r) r.focus(); },
     rate(el) {
       const d = cur(), g = +el.dataset.g, a = ans(d);
       if (a.rated) return;
@@ -274,7 +275,10 @@
     if (r === 'main') return;
     A.route = A.views.ROUTES.indexOf(r) !== -1 ? r : 'today';
   }
-  addEventListener('hashchange', () => { const before = A.route; fromHash(); if (A.route !== before || !A.P) { render(); if (location.hash !== '#main') A.focusMain(); } });
+  addEventListener('hashchange', () => {
+    // The skip link (#main) only moves focus: no re-render (which would drop the focus), and the route stays in the URL.
+    if (location.hash === '#main') { A.focusMain(); try { history.replaceState(null, '', '#' + A.route); } catch (e) { /* file:// */ } return; }
+    const before = A.route; fromHash(); if (A.route !== before || !A.P) { render(); if (location.hash !== '#main') A.focusMain(); } });
   fromHash();
   document.getElementById('app').innerHTML = `<p class="muted" role="status" style="padding:2rem">${A.t('load.content')}</p>`;
   A.ready.then(render);

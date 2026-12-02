@@ -107,7 +107,7 @@
   function viewAssess() {
     const sum = assessSum();
     let out = pageHead(t('nav.assess'), t('assess.intro', { o: pct(E.ASSESS_PASS.overall), s: pct(E.ASSESS_PASS.perSkill) }));
-    out += `<h2 class="section">${t('assess.list')}</h2><div class="scroll-x"><table><thead><tr><th>${t('assess.test')}</th><th>${t('prog.status')}</th><th>${t('assess.best')}</th><th></th></tr></thead><tbody>`;
+    out += `<h2 class="section">${t('assess.list')}</h2><div class="scroll-x"><table><thead><tr><th>${t('assess.test')}</th><th>${t('prog.status')}</th><th>${t('assess.best')}</th><th><span class="sr">${t('a11y.action')}</span></th></tr></thead><tbody>`;
     ASSESS().forEach(a => {
       const sm = sum[a.week], open = assessOpen(a), authored = !!DAYS[a.dayId];
       const st = !authored ? statusTag('unavailable') : sm && sm.passed ? `<span class="tag ok">${t('assess.passed')}</span>` : sm ? `<span class="tag warn">${t('assess.notYet')}</span>` : open ? `<span class="tag gold">${t('assess.open')}</span>` : `<span class="tag">${t('assess.locked')}</span>`;
@@ -409,7 +409,7 @@
     const tot = E.mockTotals(r);
     const row = k => `<tr><td>${t('comp.' + k)}</td><td>${r[k] ? sc(r[k].score) + ' / 25' : '—'}</td><td class="small muted">${k === 'listening' || k === 'reading' ? (r[k] ? t('assess.items', { c: r[k].c, a: r[k].total }) : '') : r[k] ? t('assess.self') : t('mock.selfPending')}</td></tr>`;
     return `<div class="card"><div class="spread"><h3 style="margin:0">${h(mockName(r.mock))}</h3><span class="small muted">${A.fmtDate(r.at, { year: 'numeric' })}</span></div>
-      <div class="scroll-x"><table><thead><tr><th>${t('delf.part')}</th><th>${t('delf.score')}</th><th></th></tr></thead><tbody>${['listening', 'reading', 'writing', 'speaking'].map(row).join('')}
+      <div class="scroll-x"><table><thead><tr><th>${t('delf.part')}</th><th>${t('delf.score')}</th><th><span class="sr">${t('a11y.notes')}</span></th></tr></thead><tbody>${['listening', 'reading', 'writing', 'speaking'].map(row).join('')}
       <tr><td><b>${t('delf.total')}</b></td><td><b>${tot.complete ? sc(tot.total) + ' / 100' : '—'}</b></td><td class="small">${tot.complete ? (tot.ruleMet ? t('mock.ruleMet') : t('mock.ruleNotMet')) + (tot.target ? ' · ' + t('mock.target') : '') : t('mock.incomplete')}</td></tr></tbody></table></div>
       ${['writing', 'speaking'].filter(k => !r[k]).map(k => selfForm(r, k)).join('')}</div>`;
   }
@@ -555,7 +555,29 @@
     for (const id in keep) { const el = document.getElementById(id); if (el && !el.readOnly && el.tagName !== 'TEXTAREA' && el.type !== 'search') el.value = keep[id]; }
     if (fid) { const el = document.getElementById(fid); if (el) { el.focus(); try { if (ss != null) el.setSelectionRange(ss, se); } catch (e) { /* ignore */ } } }
     document.title = 'Lingua Academy — ' + (A.P ? t('player.lesson') : !S().prefs ? 'French Edition' : t('nav.' + A.route));
+    a11yPass(app);
   }
+  // Accessibility touches after each render (accessibility audit 2026-12-02, axe-core):
+  //  - a table box that scrolls sideways becomes a labelled, focusable region, so keyboard users can scroll it (WCAG 2.1.1);
+  //  - heading levels never jump (h1 → h3): the visual tag stays, aria-level gives the outline level.
+  function a11yPass(root) {
+    root.querySelectorAll('.scroll-x').forEach(el => {
+      if (el.scrollWidth > el.clientWidth) {
+        const card = el.closest('.card'), hd = (card && card.querySelector('h2, h3')) || null;
+        let prev = el.previousElementSibling; while (prev && !/^H[1-6]$/.test(prev.tagName)) prev = prev.previousElementSibling;
+        el.tabIndex = 0; el.setAttribute('role', 'region'); el.setAttribute('aria-label', ((hd || prev) ? (hd || prev).textContent.trim() + ' — ' : '') + t('a11y.table'));
+      } else { el.removeAttribute('tabindex'); el.removeAttribute('role'); el.removeAttribute('aria-label'); }
+    });
+    let last = 0;
+    root.querySelectorAll('h1, h2, h3, h4').forEach(hd => {
+      if (hd.closest('[hidden]')) return;
+      const tag = +hd.tagName[1], lv = last ? Math.min(tag, last + 1) : tag;
+      if (lv !== tag) hd.setAttribute('aria-level', lv); else hd.removeAttribute('aria-level');
+      last = lv;
+    });
+  }
+  let rsz = null;
+  addEventListener('resize', () => { clearTimeout(rsz); rsz = setTimeout(() => { const app = document.getElementById('app'); if (app) a11yPass(app); }, 150); });
   A.render = render;
   A.views = { ROUTES, lessonQueue, newOnb, dayName, DOW, resultCard, assessOpen, mockResultCard, dayOfAct, mockOpen, placementResultView };
 })();

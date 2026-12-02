@@ -6,11 +6,21 @@
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
 - **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (663 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (6164 KB) is the self-contained version. Learners can download and restore their progress as a file.
 - **Content:** Weeks 1–52 authored and AI-reviewed — the whole course, 312 of 312 sessions (A1, A2, B1, B2 and the DELF B2 preparation); Weeks 1–34 also have additive « Coin culture » steps. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
-- **Tests (last run 2026-12-02, after the Reading Library):** see the latest entry below.
+- **Tests (last run 2026-12-02, after the accessibility audit):** see the latest entry below.
 - **Continuing in a new session:** the automatic session chain hit its depth limit; the owner can start a new session with the message in `docs/CONTINUE.md`.
-- **Next:** the features in `TASKS.md` §3 (scored assessments, DELF mock scoring and the placement test, extension weeks, offline use, calendar reminders and the Reading Library done; next PWA, accessibility audit…). All content is AI-reviewed; teacher review needs a qualified human.
+- **Next:** the features in `TASKS.md` §3 (scored assessments, DELF mock scoring and the placement test, extension weeks, offline use, calendar reminders, the Reading Library and the accessibility audit done; next PWA, accessibility audit…). All content is AI-reviewed; teacher review needs a qualified human.
 
 ## History (newest first)
+
+## 2026-12-02 — Accessibility audit and fixes
+
+Done (details and the full findings table in `docs/ACCESSIBILITY.md`)
+- `tests/e2e/a11y.py` (added to `npm run test:e2e`): axe-core 4.10.2 (test-only, fetched into the git-ignored `tests/.cache/`), WCAG 2.0–2.2 A/AA + best practice, on the landing page, onboarding, all 16 pages and the player, light and dark; keyboard-only pass of Day 1. 0 violations.
+- Fixes: keyboard access to sideways-scrolling tables (2.1.1); visible skip link (2.4.7) that keeps the focus it moves (2.4.1); focus to the ratings after a flashcard flip (2.4.3); hidden header text for two action/notes columns; heading levels normalised with `aria-level`; the player title is an `h1` and its disclaimer a `footer` (no visual change).
+
+Not done: screen-reader pass with real assistive technology and zoom checks (needs a person; in `TASKS.md`).
+
+Tests actually run: `npm run build` (0 errors; QA 312 days, 0 errors, 1 explained warning; i18n OK, 580 keys), `npm test` (34 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 312 days with 0 wrong grades and 0 page errors, loading.py, data.py, assess.py, mock.py, placement.py, pwa.py, ics.py, reading.py, the new a11y.py with 0 axe violations) — all passed, exit code 0.
 
 ## 2026-12-02 — Reading Library and corrected module coverage
 

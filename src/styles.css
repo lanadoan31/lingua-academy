@@ -39,9 +39,11 @@ img, svg { max-width: 100%; }
 button, input, select, textarea { font: inherit; color: inherit; }
 :focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; border-radius: 6px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.sr[href]:focus { position: fixed; top: .75rem; left: .75rem; z-index: 100; width: auto; height: auto; overflow: visible; clip: auto; padding: .6rem 1rem; background: var(--surface); color: var(--ink); border-radius: 8px; box-shadow: 0 2px 12px rgba(0,0,0,.18); }
 .muted { color: var(--muted); }
 .small { font-size: .875rem; }
 .fr { font-family: var(--serif); }
+.p-title { font-size: 1.05rem; font-weight: 400; line-height: inherit; letter-spacing: 0; margin: 0; }
 .ipa { font-family: 'Charis SIL', 'Doulos SIL', 'Gentium Plus', var(--sans); color: var(--muted); }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 
