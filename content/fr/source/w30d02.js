@@ -113,4 +113,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "rappeler proposed as new but taught in week 12 — vocabcheck caught it; the entry was removed and the word recycled as known. Mme Royer (one-scene caller) added to the allow list. Ear items contrast the speaker's je with the messenger's frame, never intonation. Linh's message-taking matches her internship canon (Mme Petit's office, Thomas's floor)." };
 
+require('./_culture')(day);
 module.exports = day;

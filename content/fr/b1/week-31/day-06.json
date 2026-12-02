@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A pronominal passive (ça s'apprend — week 36 material) rewritten with on peut apprendre; Léa's Annecy trip with Max for Mothers' Day fits her file (parents in Annecy, Max spoiled). Karim's « il faut que tu manges plus » depuis vingt-sept ans matches his age canon. The ten-item check covers formation, triggers, the indicative trap and the infinitive rule."
+      "notes": "A pronominal passive (ça s'apprend — week 36 material) rewritten with on peut apprendre; Léa's Annecy trip with Max for Mothers' Day fits her file (parents in Annecy, Max spoiled). Karim's « il faut que tu manges plus » depuis vingt-sept ans matches his age canon. The ten-item check covers formation, triggers, the indicative trap and the infinitive rule. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -43,7 +43,7 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 10,
+        "45": 8,
         "60": 13
       },
       "outcomes": [
@@ -693,7 +693,7 @@
       "skill": "writing",
       "minutes": {
         "45": 10,
-        "60": 14
+        "60": 12
       },
       "outcomes": [
         "o-w31-skills"
@@ -799,8 +799,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 8,
-        "60": 11
+        "45": 10,
+        "60": 13
       },
       "outcomes": [
         "o-w31-grammar",
@@ -1071,6 +1071,51 @@
               "ngày của Mẹ",
               "ngày Quốc tế Lao động",
               "lễ hội âm nhạc"
+            ]
+          }
+        },
+        {
+          "id": "w31d06-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the fires of Saint-Jean",
+            "vi": "Góc văn hóa: lửa đêm Thánh Jean"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Around 24 June, near the summer solstice, some towns and villages light big bonfires: « les feux de la Saint-Jean ». It is an old tradition, kept alive especially in rural areas, with dancing and music. Il faut qu’on y aille un jour !",
+                "vi": "Khoảng ngày 24 tháng sáu, gần ngày hạ chí, một số thị trấn và làng đốt những đống lửa lớn: « les feux de la Saint-Jean » (lửa đêm Thánh Jean). Đó là một truyền thống lâu đời, được giữ gìn nhất là ở vùng nông thôn, với nhảy múa và âm nhạc. Il faut qu’on y aille un jour ! (Một ngày nào đó chúng ta phải đến xem!)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w31d06-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Les feux de la Saint-Jean » are lit around…",
+              "vi": "« Les feux de la Saint-Jean » được đốt vào khoảng…"
+            },
+            "options": [
+              "1 January",
+              "25 December",
+              "24 June"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Near the summer solstice.",
+              "vi": "Gần ngày hạ chí."
+            },
+            "optionsVi": [
+              "1 tháng một",
+              "25 tháng mười hai",
+              "24 tháng sáu"
             ]
           }
         }

@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "découverte and spectateurs (untaught) replaced; refuser kept out of day 3 (it is taught day 5) by using je dirais non. Scoring and profiles are internally consistent (a=3…c=1; 7–9 / 5–6 / 3–4 covers all results of three questions). The week-19 callback (Linh refused the 6:30 train) matches her file. Answer positions rebalanced from 57%."
+      "notes": "découverte and spectateurs (untaught) replaced; refuser kept out of day 3 (it is taught day 5) by using je dirais non. Scoring and profiles are internally consistent (a=3…c=1; 7–9 / 5–6 / 3–4 covers all results of three questions). The week-19 callback (Linh refused the 6:30 train) matches her file. Answer positions rebalanced from 57%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -453,8 +453,8 @@
       "type": "reading",
       "skill": "reading",
       "minutes": {
-        "45": 18,
-        "60": 24
+        "45": 16,
+        "60": 22
       },
       "outcomes": [
         "o-read-quiz",
@@ -824,8 +824,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-apply-profiles"
@@ -899,6 +899,46 @@
             "explanation": {
               "en": "selon moi = à mon avis.",
               "vi": "selon moi = à mon avis."
+            }
+          }
+        },
+        {
+          "id": "w28d03-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the first ascent of Mont Blanc",
+            "vi": "Góc văn hóa: lần đầu chinh phục Mont Blanc"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "On 8 August 1786, Jacques Balmat and Michel-Gabriel Paccard, from Chamonix, became the first people known to reach the top of Mont Blanc. This exploit is often seen as the birth of mountaineering (« l’alpinisme »). Si tu étais aventureux, tu irais au sommet ?",
+                "vi": "Ngày 8 tháng tám năm 1786, Jacques Balmat và Michel-Gabriel Paccard, người Chamonix, trở thành những người đầu tiên được biết đến đã lên tới đỉnh Mont Blanc. Kỳ tích này thường được xem là sự ra đời của môn leo núi (« l’alpinisme »). Si tu étais aventureux, tu irais au sommet ? (Nếu bạn thích phiêu lưu, bạn có lên tới đỉnh không?)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w28d03-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The first known ascent of Mont Blanc was in…",
+              "vi": "Lần đầu tiên được biết đến lên đỉnh Mont Blanc là năm…"
+            },
+            "options": [
+              "1945",
+              "1903",
+              "1786"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Balmat and Paccard, from Chamonix.",
+              "vi": "Balmat và Paccard, người Chamonix."
             }
           }
         }

@@ -118,4 +118,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Continuity: Sofia works at the hospital every Thursday (day 1), so her night shifts are now Tuesday, Thursday and Friday and her free day Saturday. A non-word distractor (trois centes) replaced. Writing hint \\bà fixed (never matched). Word count corrected." };
 
+require('./_culture')(day);
 module.exports = day;

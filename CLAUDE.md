@@ -6,7 +6,7 @@ Persistent instructions for every Claude Code session. Read this file, then `PRO
 
 A free, ad-free, local-first web course in French from absolute beginner (Pre-A1) to DELF B2 readiness, for English- and Vietnamese-speaking adults. 52 core weeks × 6 sessions = 312 sessions of 45 or 60 minutes. The owner is an absolute beginner in French: they cannot check French themselves, so **you are responsible for linguistic accuracy**, and you must never overstate how well content has been checked.
 
-Current state: MVP Alpha. The app is complete and working, built from `src/` into `dist/index.html` (which loads each week’s lessons on demand from `dist/content/`) and a single-file version `dist/lingua-academy-single.html`. Content exists for Weeks 1–11 (66 sessions). The main work remaining is content for Weeks 12–52, plus the features listed in `TASKS.md`.
+Current state: MVP Alpha. The app is complete and working, built from `src/` into `dist/index.html` (which loads each week’s lessons on demand from `dist/content/`) and a single-file version `dist/lingua-academy-single.html`. Content exists for all 52 weeks (312 sessions, AI-reviewed, not yet teacher-reviewed), and Weeks 1–34 have additive « Coin culture » steps. The main work remaining is the features listed in `TASKS.md`.
 
 ## Ground rules
 

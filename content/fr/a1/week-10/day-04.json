@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Conjugation lines for vouloir and pouvoir made bilingual (same bug as day 3). The plan table used venir (later); replaced. A confusing mistakes row replaced (je veux to a waiter). The essayer note referred to “-yer verbs” in a way the spell-checker could not read; rewritten with payer. Word count corrected. Checked: vouloir / pouvoir forms and [vø] / [vœl], [pø] / [pœv]; + infinitive; je voudrais as the polite form; essayer j’essaie / j’essaye; Lyon silk."
+      "notes": "Conjugation lines for vouloir and pouvoir made bilingual (same bug as day 3). The plan table used venir (later); replaced. A confusing mistakes row replaced (je veux to a waiter). The essayer note referred to “-yer verbs” in a way the spell-checker could not read; rewritten with payer. Word count corrected. Checked: vouloir / pouvoir forms and [vø] / [vœl], [pø] / [pœv]; + infinitive; je voudrais as the polite form; essayer j’essaie / j’essaye; Lyon silk. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -818,8 +818,8 @@
       "type": "production",
       "skill": "writing",
       "minutes": {
-        "45": 15,
-        "60": 20
+        "45": 13,
+        "60": 18
       },
       "outcomes": [
         "o-write-plan",
@@ -963,8 +963,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 9
+        "45": 8,
+        "60": 11
       },
       "outcomes": [
         "o-vouloir-pouvoir"
@@ -1063,6 +1063,51 @@
               "vi": "je préfère — è."
             },
             "frame": "Je ___ le bleu."
+          }
+        },
+        {
+          "id": "w10d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: le béret",
+            "vi": "Góc văn hóa: mũ nồi « le béret »"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "The beret (« le béret ») is a round, flat cap of wool felt. It comes from the south-west of France, around the Béarn and the Basque Country. In films it is part of the cliché of the French with a baguette — but today you mostly see it as a fashion accessory or on soldiers.",
+                "vi": "Mũ nồi (« le béret ») là chiếc mũ tròn, dẹt bằng nỉ len. Nó bắt nguồn từ miền tây nam nước Pháp, quanh vùng Béarn và xứ Basque. Trong phim ảnh, nó là một phần của hình ảnh khuôn sáo về người Pháp cầm bánh mì baguette — nhưng ngày nay bạn chủ yếu thấy nó như một phụ kiện thời trang hoặc trên đầu binh lính."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w10d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The beret comes from…",
+              "vi": "Mũ nồi bắt nguồn từ…"
+            },
+            "options": [
+              "Paris",
+              "the south-west of France",
+              "Alsace"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Béarn and the Basque Country.",
+              "vi": "Vùng Béarn và xứ Basque."
+            },
+            "optionsVi": [
+              "Paris",
+              "miền tây nam nước Pháp",
+              "Alsace"
+            ]
           }
         }
       ]

@@ -10,13 +10,13 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — Dont: the little key
 
-ID `fr-b1-w33-d01` · level b1 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 7 new words
+ID `fr-b1-w33-d01` · level b1 · status `published-ai-reviewed` · 5 activities · 20 graded exercises · 7 new words
 
 Outcomes:
 - Use dont for de-complements: le concours dont on parle, les fiches dont j’ai besoin.
 - Choose between qui, que, où and dont by asking which word the verb needs.
 
-AI review notes: An accepted answer that elided que before j’ (qu’) removed — que does not elide before a consonant sound; a vocab example that miscounted the canon grammar cards made generic; the model’s untaught entier and a bare noun progrès rewritten (lire un vrai livre; parler sans peur). Dont framed in-story as « une petite clé », explicitly honouring week 31’s canon that the subjonctif was the last big door. The de-test (de quoi ? de qui ?) stated and drilled on parler/besoin/peur/souvenir/rêver/fier, all taught de-expressions.
+AI review notes: An accepted answer that elided que before j’ (qu’) removed — que does not elide before a consonant sound; a vocab example that miscounted the canon grammar cards made generic; the model’s untaught entier and a bare noun progrès rewritten (lire un vrai livre; parler sans peur). Dont framed in-story as « une petite clé », explicitly honouring week 31’s canon that the subjonctif was the last big door. The de-test (de quoi ? de qui ?) stated and drilled on parler/besoin/peur/souvenir/rêver/fier, all taught de-expressions. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -42,7 +42,7 @@ AI review notes: An accepted answer that elided que before j’ (qu’) removed 
   - Answer: **apprends** (option 2 of 3: comprends · apprends · oublie)
   - Explanation: apprendre — to learn. comprendre is to understand.
 
-### Grammar: dont, the key for de (grammar; 15 min / 19 min)
+### Grammar: dont, the key for de (grammar; 13 min / 17 min)
 
 Grammar topic: The relative pronoun dont: verbs and adjectives with de (`g-dont-intro`)
 
@@ -144,7 +144,7 @@ Prompt audio: Qu’est-ce qu’il te faut pour bien réviser cette semaine ?
 Model answer: La chose dont j’ai besoin cette semaine, c’est le calme. Et mes fiches, bien sûr — les fiches dont je suis très fier. Le soir, il faut que je dorme — c’est le conseil dont tout le monde parle !
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w33d01-c1** (mcq, grammar, topic: relatives) — Grenoble est la ville … habitent les grands-parents de Bastien.
   - Answer: **où** (option 2 of 3: dont · où · que)
@@ -155,18 +155,25 @@ Model answer: La chose dont j’ai besoin cette semaine, c’est le calme. Et me
 - **w33d01-c3** (mcq, grammar, topic: subjonctif) — Review from week 31: Il faut que je … ma dernière fiche. (faire)
   - Answer: **fasse** (option 2 of 3: fais · fasse · ferai)
   - Explanation: il faut que → subjunctive: fasse.
+#### Coin culture: the Collège de France
+
+Founded in 1530 under François Ier, the Collège de France in Paris offers lectures by great researchers that are free and open to everyone — no registration, no exam, no diploma. Its motto: « Docet omnia » (it teaches everything). C’est une institution dont les portes sont ouvertes à tous.
+
+- **w33d01-cc-q1** (mcq, vocabulary, topic: culture) — The lectures of the Collège de France are…
+  - Answer: **free and open to everyone** (option 3 of 3: very expensive · only for doctors · free and open to everyone)
+  - Explanation: No registration, no diploma.
 
 ---
 
 ## Day 2 — Dont or donc: train your ear
 
-ID `fr-b1-w33-d02` · level b1 · status `published-ai-reviewed` · 6 activities · 20 graded exercises · 7 new words
+ID `fr-b1-w33-d02` · level b1 · status `published-ai-reviewed` · 6 activities · 21 graded exercises · 7 new words
 
 Outcomes:
 - Hear the difference between dont [dɔ̃] and donc [dɔ̃k], and catch qui, que and dont in running speech.
 - Pronounce the dont liaison: dont on parle [dɔ̃.tɔ̃], dont il rêve [dɔ̃.til].
 
-AI review notes: Canon guard: Omar-style flattery almost made Karim the café’s owner and an invented coffee-contest fact — both rewritten (he is a waiter, week 1); the liaison comparison to petit ami (boyfriend connotation, untaught) dropped; l’examen approche (untaught verb) → arrive; sommeil added as a seventh word after it kept arriving on its own; dont/donc table tails cleaned; answers rebalanced from 56%. The dont-on liaison and the donc [k] rule stated honestly (almost always).
+AI review notes: Canon guard: Omar-style flattery almost made Karim the café’s owner and an invented coffee-contest fact — both rewritten (he is a waiter, week 1); the liaison comparison to petit ami (boyfriend connotation, untaught) dropped; l’examen approche (untaught verb) → arrive; sommeil added as a seventh word after it kept arriving on its own; dont/donc table tails cleaned; answers rebalanced from 56%. The dont-on liaison and the donc [k] rule stated honestly (almost always). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -220,7 +227,7 @@ Compare: « Le livre dont je parle est super. » (the book I am talking about) a
   - Answer: **dont** (option 1 of 3: dont · donc · où)
   - Explanation: se souvenir de → dont.
 
-### Listening: the Tuesday revision table (listening; 15 min / 20 min)
+### Listening: the Tuesday revision table (listening; 13 min / 18 min)
 
 - **w33d02-l-a1** (mcq, listening, topic: relatives) — Listen. Key or arrow? Audio: “Voilà la leçon dont je parlais hier.”.
   - Answer: **dont — the key** (option 1 of 2: dont — the key · donc — the arrow)
@@ -287,7 +294,7 @@ Prompt audio: Comment révises-tu le soir, en ce moment ?
 Model answer: Le soir, je relis la fiche dont j’ai besoin pour l’écrit — une fiche par soir. Après, je répète les phrases à voix haute, donc ma prononciation fait des progrès. Et à minuit, au lit : c’est la règle dont tout le monde parle au café !
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w33d02-c1** (mcq, grammar, topic: relatives) — J’ai sommeil, … je vais dormir.
   - Answer: **donc** (option 2 of 3: dont · donc · que)
@@ -298,18 +305,25 @@ Model answer: Le soir, je relis la fiche dont j’ai besoin pour l’écrit — 
 - **w33d02-c3** (mcq, grammar, topic: exams) — Review from week 30: Mme Dubois nous demande … nous dormons assez.
   - Answer: **si** (option 3 of 3: que · de · si)
   - Explanation: A yes/no question reported → demander si.
+#### Coin culture: the Sorbonne
+
+Around 1257, Robert de Sorbon founded a college for poor students of theology in Paris: the Sorbonne, whose name is now used for several Paris universities. It stands in the Latin Quarter, so called because students there once spoke Latin. Donc, quand on dit « la Sorbonne », on pense aux études.
+
+- **w33d02-cc-q1** (mcq, vocabulary, topic: culture) — The Latin Quarter in Paris is so called because…
+  - Answer: **students there once spoke Latin** (option 1 of 3: students there once spoke Latin · Romans live there · it sells Latin books only)
+  - Explanation: The language of medieval students.
 
 ---
 
 ## Day 3 — Reading: learning at every age
 
-ID `fr-b1-w33-d03` · level b1 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 6 new words
+ID `fr-b1-w33-d03` · level b1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 6 new words
 
 Outcomes:
 - Read practical texts about courses and learning, and find what each dont points back to.
 - Know the French school ladder and the words for courses, training and enrolment.
 
-AI review notes: Canon guard: the flyer claimed three contest winners came out of the médiathèque workshop — only Mei is canon (week 13), rewritten as une gagnante; Mme Dubois’s text pays off her verified week-22 promise to learn Vietnamese (started April, new canon); patient glossed as adjective to avoid clashing with the week-17 hospital noun; untaught patience, maximum, guitare, tour (round), échelle, publique, se servir rewritten from taught words; surprendre and se tromper glossed as reading exposure.
+AI review notes: Canon guard: the flyer claimed three contest winners came out of the médiathèque workshop — only Mei is canon (week 13), rewritten as une gagnante; Mme Dubois’s text pays off her verified week-22 promise to learn Vietnamese (started April, new canon); patient glossed as adjective to avoid clashing with the week-17 hospital noun; untaught patience, maximum, guitare, tour (round), échelle, publique, se servir rewritten from taught words; surprendre and se tromper glossed as reading exposure. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -351,7 +365,7 @@ When you meet dont in a text, look one step back: the word just before it is wha
   - Answer: **The teacher’s** (option 1 of 3: The teacher’s · The school’s · The parents’)
   - Explanation: dont = de la prof: her pupils.
 
-### Reading: two texts about learning (reading; 19 min / 26 min)
+### Reading: two texts about learning (reading; 17 min / 24 min)
 
 #### Strategy: read the practical text twice
 
@@ -423,7 +437,7 @@ Automatic hints check: A dont sentence; A wish for the teacher.
 Learner checklist: A reaction to her secret. One dont sentence about your year. A wish.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w33d03-c1** (mcq, vocabulary, topic: education) — Avant l’université, les Français de 15 à 18 ans vont…
   - Answer: **au lycée** (option 1 of 3: au lycée · à l’école primaire · à la formation)
@@ -434,18 +448,25 @@ Learner checklist: A reaction to her secret. One dont sentence about your year. 
 - **w33d03-c3** (mcq, grammar, topic: si-clauses) — Review from week 28: Si je … plus de temps, j’apprendrais le piano.
   - Answer: **avais** (option 2 of 3: ai · avais · aurais)
   - Explanation: si + imparfait → conditionnel: after si, never the conditional.
+#### Coin culture: the Alliance française
+
+The Alliance française was founded in Paris in 1883 to spread the French language around the world. Today there are hundreds of Alliances in many countries, where people of every age learn French and discover French-speaking culture.
+
+- **w33d03-cc-q1** (mcq, vocabulary, topic: culture) — The Alliance française was founded to…
+  - Answer: **spread the French language around the world** (option 3 of 3: organise the Tour de France · sell French wine · spread the French language around the world)
+  - Explanation: In 1883.
 
 ---
 
 ## Day 4 — Dont, part two — and the art of explaining
 
-ID `fr-b1-w33-d04` · level b1 · status `published-ai-reviewed` · 5 activities · 15 graded exercises · 7 new words
+ID `fr-b1-w33-d04` · level b1 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 7 new words
 
 Outcomes:
 - Use dont + le/la/les for “whose”: un ami dont la grand-mère habite à Grenoble; recognise ce dont.
 - Explain a method step by step with d’abord, ensuite, enfin, c’est-à-dire and par exemple.
 
-AI review notes: guitare slipped back into a vocab example → piano; redire (untaught) → répéter; carnet → cahier, plein and remplacer rewritten; se rappeler verified as taught (week 26). Card seventeen written as a bonus so the week-29 canon of sixteen cards stays true; dont + article (never a possessive) and ce dont each taught and tested; the writing task’s five hints all pass on the model.
+AI review notes: guitare slipped back into a vocab example → piano; redire (untaught) → répéter; carnet → cahier, plein and remplacer rewritten; se rappeler verified as taught (week 26). Card seventeen written as a bonus so the week-29 canon of sixteen cards stays true; dont + article (never a possessive) and ce dont each taught and tested; the writing task’s five hints all pass on the model. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -468,7 +489,7 @@ AI review notes: guitare slipped back into a vocab example → piano; redire (un
   - Answer: **c’est-à-dire** (option 2 of 3: par exemple · c’est-à-dire · enfin)
   - Explanation: c’est-à-dire — the same thing, said more clearly.
 
-### Grammar: dont for “whose”; ce dont (grammar; 13 min / 17 min)
+### Grammar: dont for “whose”; ce dont (grammar; 11 min / 17 min)
 
 Grammar topic: dont + le/la/les (possession); ce dont (`g-dont-whose`)
 
@@ -539,7 +560,7 @@ Annotations: retourner (la fiche) = to turn (the card) over; faire partie de = t
   - Answer: **Mistakes** (option 1 of 3: Mistakes · Coffee · Silence)
   - Explanation: l’erreur fait partie de la méthode — like Mme Dubois said.
 
-### Writing: explain YOUR method (production; 13 min / 18 min)
+### Writing: explain YOUR method (production; 13 min / 16 min)
 
 #### Plan your explanation
 
@@ -561,7 +582,7 @@ Automatic hints check: d’abord — step one; A next step; enfin — the last s
 Learner checklist: Three steps in order. One clarifier (c’est-à-dire / par exemple). One dont sentence. 60–80 words.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w33d04-c1** (mcq, grammar, topic: relatives) — Linh est l’étudiante … l’histoire a gagné le concours.
   - Answer: **dont** (option 3 of 3: que · qui · dont)
@@ -572,18 +593,25 @@ Learner checklist: Three steps in order. One clarifier (c’est-à-dire / par ex
 - **w33d04-c3** (mcq, grammar, topic: explaining) — Review from week 23: Je révise chaque soir, … je suis prêt.
   - Answer: **donc** (option 2 of 3: dont · donc · que)
   - Explanation: A consequence → donc.
+#### Coin culture: the Encyclopédie
+
+Between 1751 and 1772, Denis Diderot and Jean Le Rond d’Alembert published « l’Encyclopédie », a huge work explaining the sciences, arts and trades of their time, with many plates showing tools and workshops. It was a symbol of the Enlightenment (« les Lumières »), whose aim was to explain the world through reason.
+
+- **w33d04-cc-q1** (mcq, vocabulary, topic: culture) — Who directed « l’Encyclopédie »?
+  - Answer: **Diderot and d’Alembert** (option 3 of 3: Hugo and Zola · Molière and Racine · Diderot and d’Alembert)
+  - Explanation: 1751–1772, the Enlightenment.
 
 ---
 
 ## Day 5 — Speaking: say it another way
 
-ID `fr-b1-w33-d05` · level b1 · status `published-ai-reviewed` · 5 activities · 13 graded exercises · 4 new words
+ID `fr-b1-w33-d05` · level b1 · status `published-ai-reviewed` · 5 activities · 14 graded exercises · 4 new words
 
 Outcomes:
 - Explain a word you don’t have: c’est une chose qui…, c’est quelqu’un dont…, ça veut dire…
 - Ask for and give explanations politely: Qu’est-ce que ça veut dire ? Comment dit-on… ? Je vais le dire autrement.
 
-AI review notes: The patron slip caught here too (tu es le patron → tu travailles dans un café); se servir replaced with avoir besoin in the dictionary definition; quand même, doux, mystère, gratuitement (untaught) rewritten; « Merde ! » kept as the real pre-exam tradition with an explicit informal-register gloss; the s3 reference uses the sanctioned self-correction — it demonstrates the taught repair skill itself (week 26/30 exception); answers rebalanced from 70%.
+AI review notes: The patron slip caught here too (tu es le patron → tu travailles dans un café); se servir replaced with avoir besoin in the dictionary definition; quand même, doux, mystère, gratuitement (untaught) rewritten; « Merde ! » kept as the real pre-exam tradition with an explicit informal-register gloss; the s3 reference uses the sanctioned self-correction — it demonstrates the taught repair skill itself (week 26/30 exception); answers rebalanced from 70%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -649,7 +677,7 @@ Say these aloud, slowly, three times: « Qu’est-ce que ça veut dire ? » [kɛ
   - Answer: **Je vais le dire autrement, c’est plus simple.**
   - Explanation: The explainer’s favourite sentence.
 
-### Speaking: the definitions game (speaking; 20 min / 26 min)
+### Speaking: the definitions game (speaking; 18 min / 24 min)
 
 #### Dialogue: Le jeu des définitions
 
@@ -702,7 +730,7 @@ Prompt audio: Apprends-moi un mot de ta langue !
 Model answer: Voilà un mot que j’aime : « thương ». Ça veut dire « aimer », mais autrement : c’est l’amour dont on ne parle pas beaucoup — on le montre. Répète après moi : thương !
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w33d05-c1** (mcq, grammar, topic: explaining) — Un réveil ? C’est une chose … sonne le matin.
   - Answer: **qui** (option 1 of 3: qui · que · dont)
@@ -713,20 +741,27 @@ Model answer: Voilà un mot que j’aime : « thương ». Ça veut dire « aime
 - **w33d05-c3** (mcq, vocabulary, topic: explaining) — « Qu’est-ce que ça veut dire ? » — you are asking for…
   - Answer: **the meaning** (option 3 of 3: the price · the time · the meaning)
   - Explanation: ça veut dire = the meaning.
+#### Coin culture: le verlan
+
+« Le verlan » is a kind of slang that reverses the syllables of words: « l’envers » (backwards) becomes « verlan ». A few words have entered everyday informal French: « une meuf » (une femme), « relou » (lourd: annoying), « chelou » (louche: weird). Use them only with friends!
+
+- **w33d05-cc-q1** (mcq, vocabulary, topic: culture) — In verlan, « chelou » comes from « louche ». It means…
+  - Answer: **weird, shady** (option 3 of 3: expensive · happy · weird, shady)
+  - Explanation: Reversed syllables: lou-che → che-lou.
 
 ---
 
 ## Day 6 — Week 33 review: the key ring
 
-ID `fr-b1-w33-d06` · level b1 · status `published-ai-reviewed` · 5 activities · 23 graded exercises · 0 new words
+ID `fr-b1-w33-d06` · level b1 · status `published-ai-reviewed` · 5 activities · 24 graded exercises · 0 new words
 
 Outcomes:
 - Choose confidently between qui, que, où, dont and donc; use dont + article and ce dont.
 - Explain step by step, define a missing word, and talk about learning.
 
-AI review notes: Two explanation quotes updated after their dialogue lines changed (on se promène; une heure au parc); promenade (untaught noun) rewritten around se promener; en forme removed from the check; la salle silencieuse heading simplified; Minh quotes Mme Dubois’s week-31 soirées douces verbatim as canon. The 10-item check covers all three dont jobs, dont vs donc, c’est-à-dire and the education words, with the standard self-check honesty wording.
+AI review notes: Two explanation quotes updated after their dialogue lines changed (on se promène; une heure au parc); promenade (untaught noun) rewritten around se promener; en forme removed from the check; la salle silencieuse heading simplified; Minh quotes Mme Dubois’s week-31 soirées douces verbatim as canon. The 10-item check covers all three dont jobs, dont vs donc, c’est-à-dire and the education words, with the standard self-check honesty wording. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Grammar summary: the whole key ring (grammar; 10 min / 13 min)
+### Grammar summary: the whole key ring (grammar; 8 min / 13 min)
 
 Grammar topic: Week 33 summary: dont in the relative family (`g-w33-review`)
 
@@ -818,7 +853,7 @@ Annotations: amoureux / amoureuse (de) = in love (with)
   - Answer: **amoureux takes de** (option 1 of 3: amoureux takes de · mot is masculine · it is a question)
   - Explanation: amoureuse DE ce mot → dont.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w33d06-w1)
 
@@ -847,7 +882,7 @@ Prompt audio: Et demain dimanche, tu fais quoi ?
 Model answer: Demain, je révise seulement le matin, donc l’après-midi est libre. Je vais me promener au parc — c’est le calme dont j’ai besoin, sans fiches, sans téléphone. Le soir, un bon repas et au lit avant onze heures !
 
 
-### Weekly check: 10 questions (consolidation; 8 min / 11 min)
+### Weekly check: 10 questions (consolidation; 10 min / 13 min)
 
 #### Before you start
 
@@ -883,3 +918,10 @@ Ten questions on the week: dont in all three jobs, dont vs donc, the explainer�
 - **w33d06-c10** (mcq, grammar, topic: relatives) — 10. Du courage et du sommeil : voilà … nous avons besoin !
   - Answer: **ce dont** (option 3 of 3: ce que · ce qui · ce dont)
   - Explanation: avoir besoin de → ce dont.
+#### Coin culture: the dictée
+
+French spelling is famous for its difficulty, and the « dictée » is a national passion. From 1985, the journalist Bernard Pivot organised giant spelling competitions on television, with texts full of traps. La dictée dont tout le monde se souvient… et dont tout le monde a peur !
+
+- **w33d06-cc-q1** (mcq, vocabulary, topic: culture) — Bernard Pivot is famous for his televised…
+  - Answer: **spelling competitions** (option 3 of 3: football matches · cooking shows · spelling competitions)
+  - Explanation: From 1985.

@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "No factual or grammatical errors found. Checked: avoir + -é for all -er verbs, ne… pas around avoir, -é vs -er spelling rule, the warning about être verbs, il y a + duration = ago, pendant vs depuis, passer un examen (to take, not to pass), 11 January 2027 is a Monday; continuity with the W12 galette (Minh finds the charm, Kenji plays the piano)."
+      "notes": "No factual or grammatical errors found. Checked: avoir + -é for all -er verbs, ne… pas around avoir, -é vs -er spelling rule, the warning about être verbs, il y a + duration = ago, pendant vs depuis, passer un examen (to take, not to pass), 11 January 2027 is a Monday; continuity with the W12 galette (Minh finds the charm, Kenji plays the piano). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -310,8 +310,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 15,
-        "60": 19
+        "45": 13,
+        "60": 17
       },
       "outcomes": [
         "o-pc-avoir",
@@ -1082,8 +1082,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-pc-avoir"
@@ -1189,6 +1189,51 @@
               "en": "Still true now: depuis + present.",
               "vi": "Vẫn đúng bây giờ: depuis + hiện tại."
             }
+          }
+        },
+        {
+          "id": "w13d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Jules Verne",
+            "vi": "Góc văn hóa: Jules Verne"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Jules Verne, born in Nantes in 1828, imagined journeys that readers still love: « Vingt mille lieues sous les mers » (Twenty Thousand Leagues Under the Seas) and « Le Tour du monde en quatre-vingts jours » (Around the World in Eighty Days), first published in 1872. Il a beaucoup voyagé… surtout dans sa tête !",
+                "vi": "Jules Verne, sinh năm 1828 ở Nantes, đã tưởng tượng ra những chuyến phiêu lưu mà độc giả vẫn yêu thích: « Vingt mille lieues sous les mers » (Hai vạn dặm dưới đáy biển) và « Le Tour du monde en quatre-vingts jours » (Vòng quanh thế giới trong tám mươi ngày), xuất bản lần đầu năm 1872. Il a beaucoup voyagé… surtout dans sa tête ! (Ông đã du hành rất nhiều… chủ yếu trong trí tưởng tượng!)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w13d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "In Jules Verne’s novel, Phileas Fogg goes around the world in…",
+              "vi": "Trong tiểu thuyết của Jules Verne, Phileas Fogg đi vòng quanh thế giới trong…"
+            },
+            "options": [
+              "eighty years",
+              "eight days",
+              "eighty days"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "« quatre-vingts jours ».",
+              "vi": "« quatre-vingts jours » (tám mươi ngày)."
+            },
+            "optionsVi": [
+              "tám mươi năm",
+              "tám ngày",
+              "tám mươi ngày"
+            ]
           }
         }
       ]

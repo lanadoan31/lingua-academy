@@ -118,4 +118,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "The writing model used a si-clause; simplified. A size hint matched any one-letter word (l’); tightened. The summary line about asking for another colour rewritten. Word count corrected. Checked: the review summary, the official OL shirt price (about 90 €) as plausible, the shop FAQ (exchange with receipt within 30 days is the shop’s own policy, not a legal right)." };
 
+require('./_culture')(day);
 module.exports = day;

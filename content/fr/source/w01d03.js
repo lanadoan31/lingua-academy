@@ -211,4 +211,5 @@ const day = {
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-29', by: 'Claude (AI acting as French teacher) + automated QA', notes: 'Corrected un/une explanation (grammatical gender, not sex), clarified voici, rebalanced answer positions.' };
 
+require('./_culture')(day);
 module.exports = day;

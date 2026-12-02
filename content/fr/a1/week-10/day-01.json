@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A grammar item used connaître (not taught); rewritten (… ami s’appelle Hugo). The veste false-friend note now covers both UK (débardeur) and US (gilet) “vest”. A dictation note with “-tte” rewritten. Checked: ce / cet / cette / ces and pronunciation ([sə], [sɛt], [se]); cet before a vowel or silent h; un pantalon singular; -ci / -là."
+      "notes": "A grammar item used connaître (not taught); rewritten (… ami s’appelle Hugo). The veste false-friend note now covers both UK (débardeur) and US (gilet) “vest”. A dictation note with “-tte” rewritten. Checked: ce / cet / cette / ces and pronunciation ([sə], [sɛt], [se]); cet before a vowel or silent h; un pantalon singular; -ci / -là. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -315,8 +315,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 15,
-        "60": 19
+        "45": 13,
+        "60": 17
       },
       "outcomes": [
         "o-demonstratives"
@@ -994,8 +994,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-demonstratives"
@@ -1101,6 +1101,51 @@
               "en": "la gare → en face de la gare.",
               "vi": "la gare → en face de la gare."
             }
+          }
+        },
+        {
+          "id": "w10d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: les soldes",
+            "vi": "Góc văn hóa: mùa giảm giá « les soldes »"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In France, the big sales (« les soldes ») happen twice a year, in winter (January) and in summer (from late June), on dates fixed by the authorities. On the first day, some shoppers queue before the shops open.",
+                "vi": "Ở Pháp, mùa giảm giá lớn (« les soldes ») diễn ra hai lần mỗi năm, vào mùa đông (tháng một) và mùa hè (từ cuối tháng sáu), vào những ngày do nhà chức trách ấn định. Ngày đầu tiên, có người xếp hàng trước khi cửa hàng mở cửa."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w10d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "How many times a year are the official « soldes »?",
+              "vi": "Mỗi năm có mấy mùa « soldes » chính thức?"
+            },
+            "options": [
+              "once",
+              "every month",
+              "twice"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Winter and summer.",
+              "vi": "Mùa đông và mùa hè."
+            },
+            "optionsVi": [
+              "một lần",
+              "mỗi tháng",
+              "hai lần"
+            ]
           }
         }
       ]

@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A marriage line that borrowed Linh's name (inventing a canon fact) made anonymous; a ?! typography error fixed. The June exam format announced here (written test + conversation) is deliberately vague and matches the school letter of day 3."
+      "notes": "A marriage line that borrowed Linh's name (inventing a canon fact) made anonymous; a ?! typography error fixed. The June exam format announced here (written test + conversation) is deliberately vague and matches the school letter of day 3. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -286,8 +286,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-react",
@@ -928,8 +928,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-tense-choice"
@@ -1004,6 +1004,51 @@
               "en": "la nouvelle → la.",
               "vi": "la nouvelle → la."
             }
+          }
+        },
+        {
+          "id": "w24d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: rain and fine weather",
+            "vi": "Góc văn hóa: chuyện mưa nắng"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "To make small talk, French people « parlent de la pluie et du beau temps » (talk about the rain and the fine weather) — they chat about nothing important. At the table, food is a favourite topic: French people often talk about food… while eating!",
+                "vi": "Để chuyện trò xã giao, người Pháp « parlent de la pluie et du beau temps » (nói chuyện mưa nắng) — tán gẫu chuyện không quan trọng. Trên bàn ăn, đồ ăn là chủ đề được yêu thích: người Pháp thường nói về đồ ăn… ngay khi đang ăn!"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w24d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Parler de la pluie et du beau temps » means…",
+              "vi": "« Parler de la pluie et du beau temps » nghĩa là…"
+            },
+            "options": [
+              "to give a weather forecast",
+              "to make small talk",
+              "to complain"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "To chat about nothing important.",
+              "vi": "Tán gẫu chuyện không quan trọng."
+            },
+            "optionsVi": [
+              "dự báo thời tiết",
+              "chuyện trò xã giao",
+              "phàn nàn"
+            ]
           }
         }
       ]

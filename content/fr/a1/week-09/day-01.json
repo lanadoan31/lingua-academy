@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A writing hint used \\b before au/aux/à and so missed “à la” and “à l’” at the start of a word; fixed with letter look-arounds. The aller table’s English for il / elle / on va now includes “one”. Checked: aller forms and IPA; à + le = au, à + les = aux, à l’ before a silent h; à + town; hôpital/hôpitaux; librairie vs bibliothèque."
+      "notes": "A writing hint used \\b before au/aux/à and so missed “à la” and “à l’” at the start of a word; fixed with letter look-arounds. The aller table’s English for il / elle / on va now includes “one”. Checked: aller forms and IPA; à + le = au, à + les = aux, à l’ before a silent h; à + town; hôpital/hôpitaux; librairie vs bibliothèque. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -349,8 +349,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 15,
-        "60": 19
+        "45": 13,
+        "60": 17
       },
       "outcomes": [
         "o-aller",
@@ -1226,8 +1226,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 7
+        "45": 7,
+        "60": 9
       },
       "outcomes": [
         "o-aller",
@@ -1333,6 +1333,46 @@
             "explanation": {
               "en": "Countable, plural: des tomates.",
               "vi": "Đếm được, số nhiều: des tomates."
+            }
+          }
+        },
+        {
+          "id": "w09d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the Paris métro",
+            "vi": "Góc văn hóa: tàu điện ngầm Paris"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "The first line of the Paris métro opened in July 1900, during the Exposition universelle. Some stations still have the green Art nouveau entrances designed by Hector Guimard. Today the métro has many lines, numbered and coloured on the map.",
+                "vi": "Tuyến đầu tiên của tàu điện ngầm Paris mở cửa vào tháng bảy năm 1900, trong dịp Hội chợ Thế giới. Một số ga vẫn còn những lối vào màu xanh theo phong cách Art nouveau do Hector Guimard thiết kế. Ngày nay tàu điện ngầm có nhiều tuyến, được đánh số và tô màu trên bản đồ."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w09d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The first Paris métro line opened in…",
+              "vi": "Tuyến tàu điện ngầm đầu tiên của Paris mở cửa năm…"
+            },
+            "options": [
+              "1789",
+              "1950",
+              "1900"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "July 1900.",
+              "vi": "Tháng bảy năm 1900."
             }
           }
         }

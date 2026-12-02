@@ -10,13 +10,13 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — Who says so? Reading the news
 
-ID `fr-b1-w32-d01` · level b1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 7 new words
+ID `fr-b1-w32-d01` · level b1 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 7 new words
 
 Outcomes:
 - Spot the source of every piece of news: selon, d’après, déclare, annonce que.
 - Decode headline style: short, no small words, big nouns.
 
-AI review notes: An untaught passive (les trois histoires seront choisies) removed from the dialogue, an explanation and a dictation — rewritten active (le jury choisira). hủy (correct Vietnamese, Hunspell gap) allow-listed. la pile reused from its week-31 annotation; la mairie glossed on first use. Answer positions rebalanced from 75%.
+AI review notes: An untaught passive (les trois histoires seront choisies) removed from the dialogue, an explanation and a dictation — rewritten active (le jury choisira). hủy (correct Vietnamese, Hunspell gap) allow-listed. la pile reused from its week-31 annotation; la mairie glossed on first use. Answer positions rebalanced from 75%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -39,7 +39,7 @@ AI review notes: An untaught passive (les trois histoires seront choisies) remov
   - Answer: **source** (option 3 of 3: rubrique · une · source)
   - Explanation: Pas de source, pas de confiance.
 
-### Grammar: the reader’s two reflexes (grammar; 15 min / 19 min)
+### Grammar: the reader’s two reflexes (grammar; 13 min / 17 min)
 
 Grammar topic: News language: sources and headline style (`g-news-reading`)
 
@@ -139,7 +139,7 @@ Prompt audio: Les titres de ce soir ?
 Model answer: Les titres de ce soir. Grande nouvelle au marché : d’après la marchande, les cerises arrivent par dix paniers samedi. Et à la médiathèque, la bibliothécaire déclare que tout est prêt pour les résultats. C’était les infos — bonne soirée !
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w32d01-c1** (mcq, grammar, topic: media) — Le contraire d’une rumeur : une information avec…
   - Answer: **une source** (option 2 of 3: un titre · une source · une photo)
@@ -150,18 +150,25 @@ Model answer: Les titres de ce soir. Grande nouvelle au marché : d’après la 
 - **w32d01-c3** (mcq, grammar, topic: subjonctif) — Review from week 31: Il faut que samedi … vite ! (venir)
   - Answer: **vienne** (option 1 of 3: vienne · vient · viendra)
   - Explanation: il faut que → vienne.
+#### Coin culture: one of the first French newspapers
+
+In 1631, Théophraste Renaudot, a doctor, founded « La Gazette », one of the first newspapers in France, with the support of Cardinal Richelieu. A French literary prize created in 1926 by journalists, the « prix Renaudot », bears his name. Selon les historiens, c’est l’un des premiers hebdomadaires français.
+
+- **w32d01-cc-q1** (mcq, vocabulary, topic: culture) — « La Gazette » was founded in 1631 by…
+  - Answer: **Théophraste Renaudot** (option 1 of 3: Théophraste Renaudot · Victor Hugo · Émile Zola)
+  - Explanation: A doctor, supported by Richelieu.
 
 ---
 
 ## Day 2 — Five minutes of news: the radio bulletin
 
-ID `fr-b1-w32-d02` · level b1 · status `published-ai-reviewed` · 6 activities · 21 graded exercises · 4 new words
+ID `fr-b1-w32-d02` · level b1 · status `published-ai-reviewed` · 6 activities · 22 graded exercises · 4 new words
 
 Outcomes:
 - Follow a radio bulletin: headlines, reports, weather — and catch the numbers at speed.
 - Hear the sources inside spoken news: selon, d’après, déclare.
 
-AI review notes: Radio-speed number items checked TTS-safe (dix-huit/huit/vingt-huit all distinct words). la mairie glossed in the bulletin dialogue. Festival facts in the bulletin match day 3's feature (21 June, free, 18 h concerts). Answer positions rebalanced from 88%.
+AI review notes: Radio-speed number items checked TTS-safe (dix-huit/huit/vingt-huit all distinct words). la mairie glossed in the bulletin dialogue. Festival facts in the bulletin match day 3's feature (21 June, free, 18 h concerts). Answer positions rebalanced from 88%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -209,7 +216,7 @@ Grammar topic: The shape of a news bulletin (`g-bulletin-structure`)
   - Answer: **une petite nouvelle rapide** (option 1 of 3: une petite nouvelle rapide · un long reportage · une rumeur)
   - Explanation: The small-news wagon: one fact, fast.
 
-### Listening: Tuesday’s bulletin (listening; 15 min / 20 min)
+### Listening: Tuesday’s bulletin (listening; 13 min / 18 min)
 
 - **w32d02-l-a1** (mcq, listening, topic: media) — Listen. Which wagon is this? Audio: “Les titres de ce matin : les fraises du marché, les résultats de samedi, et la fête de la musique.”.
   - Answer: **The headlines** (option 3 of 3: The weather · A report · The headlines)
@@ -278,7 +285,7 @@ Prompt audio: Il est huit heures — à vous les titres !
 Model answer: Il est huit heures, voici les titres : l’examen de juin, le voyage à Grenoble, et la météo. D’abord, l’examen : d’après notre professeure, la classe est prête. Ensuite, Grenoble : le groupe part le vingt-six juin, train de neuf heures quinze. Et la météo : du soleil dans tous les cœurs. C’était le bulletin !
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w32d02-c1** (mcq, vocabulary, topic: media) — La personne qui lit les informations à la radio est…
   - Answer: **le présentateur** (option 2 of 3: le marchand · le présentateur · l’interprète)
@@ -289,18 +296,25 @@ Model answer: Il est huit heures, voici les titres : l’examen de juin, le voya
 - **w32d02-c3** (mcq, grammar, topic: subjonctif) — Review from week 31: Yuki veut que samedi … vite ! (venir)
   - Answer: **vienne** (option 1 of 3: vienne · viendra · vient)
   - Explanation: veut que → vienne.
+#### Coin culture: « Ici Londres »
+
+During the Second World War, French people listened in secret to the BBC’s French programme, which began « Ici Londres ! Les Français parlent aux Français ». It broadcast strange « messages personnels » — « Les sanglots longs des violons… » — which were coded signals for the Resistance.
+
+- **w32d02-cc-q1** (mcq, vocabulary, topic: culture) — The BBC’s « messages personnels » were…
+  - Answer: **coded signals for the Resistance** (option 2 of 3: advertisements · coded signals for the Resistance · weather forecasts)
+  - Explanation: Secret signals.
 
 ---
 
 ## Day 3 — Page four, culture: reading a feature
 
-ID `fr-b1-w32-d03` · level b1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 4 new words
+ID `fr-b1-w32-d03` · level b1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 4 new words
 
 Outcomes:
 - Read a cultural feature from a daily: sections, facts, sources and quotes together.
 - Find your way in a paper by its sections (rubriques).
 
-AI review notes: Fête de la musique facts verified: created 1982 by the ministère de la Culture, 21 June = longest day, free concerts open to all. des dizaines de annotated (was bare). lues par leurs auteurs kept as glossed participial exposure, not an exercise. Answer positions rebalanced from 100%.
+AI review notes: Fête de la musique facts verified: created 1982 by the ministère de la Culture, 21 June = longest day, free concerts open to all. des dizaines de annotated (was bare). lues par leurs auteurs kept as glossed participial exposure, not an exercise. Answer positions rebalanced from 100%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -343,7 +357,7 @@ A paper is a house with rooms: la une (front), actualité du quartier, culture, 
   - Answer: **ouvre une porte : une date, une question** (option 2 of 3: répète le titre · ouvre une porte : une date, une question · donne la météo)
   - Explanation: …like “rendez-vous le 21 juin”.
 
-### Reading: the feature and the brief (reading; 18 min / 24 min)
+### Reading: the feature and the brief (reading; 16 min / 22 min)
 
 #### Reading: « Le 21 juin, la musique descend dans la rue » — rubrique culture (131 words, original)
 
@@ -407,7 +421,7 @@ Automatic hints check: A source; An avoir lieu.
 Learner checklist: Three briefs, one fact each. Topic word first, like the paper.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w32d03-c1** (mcq, vocabulary, topic: media) — Le 21 juin, du grand musicien au débutant,…
   - Answer: **tout le monde peut jouer** (option 2 of 3: seuls les professionnels jouent · tout le monde peut jouer · on paie les concerts)
@@ -418,18 +432,25 @@ Learner checklist: Three briefs, one fact each. Topic word first, like the paper
 - **w32d03-c3** (mcq, grammar, topic: reported-speech) — Review from week 30: La mairie annonce … la place sera fermée aux voitures.
   - Answer: **que** (option 1 of 3: que · si · de)
   - Explanation: annoncer que + statement.
+#### Coin culture: the Centre Pompidou
+
+The Centre Pompidou, opened in 1977 in the heart of Paris, surprised everyone: its pipes, escalators and coloured tubes are on the outside. It houses a large museum of modern art and a public library. It closed in 2025 for a major renovation and is due to reopen around 2030. Some called it a « refinery »; today it is one of the city’s symbols.
+
+- **w32d03-cc-q1** (mcq, vocabulary, topic: culture) — What is unusual about the Centre Pompidou?
+  - Answer: **its pipes and escalators are on the outside** (option 3 of 3: it is made of gold · it is underground · its pipes and escalators are on the outside)
+  - Explanation: Opened in 1977.
 
 ---
 
 ## Day 4 — Keep the essential: the art of the résumé
 
-ID `fr-b1-w32-d04` · level b1 · status `published-ai-reviewed` · 5 activities · 14 graded exercises · 4 new words
+ID `fr-b1-w32-d04` · level b1 · status `published-ai-reviewed` · 5 activities · 15 graded exercises · 4 new words
 
 Outcomes:
 - Summarise a text in four moves: topic, who-what-when, the key fact with its source, the open door.
 - Write a four-sentence résumé of a real article, in your own words.
 
-AI review notes: Résumé contract (own words, no opinions, a quarter length) checked against the model, which satisfies all three hint regexes. The summarised article is week 30 day 3's own text — facts re-checked against it (42 texts, jury of three readers + a bookseller, each story read twice, results 5 June). Answer positions rebalanced from 80%.
+AI review notes: Résumé contract (own words, no opinions, a quarter length) checked against the model, which satisfies all three hint regexes. The summarised article is week 30 day 3's own text — facts re-checked against it (42 texts, jury of three readers + a bookseller, each story read twice, results 5 June). Answer positions rebalanced from 80%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -449,7 +470,7 @@ AI review notes: Résumé contract (own words, no opinions, a quarter length) ch
   - Answer: **l’essentiel** (option 1 of 3: l’essentiel · les détails · la météo)
   - Explanation: Garde l’essentiel, coupe le reste.
 
-### Grammar: four moves, no opinions (grammar; 13 min / 17 min)
+### Grammar: four moves, no opinions (grammar; 11 min / 15 min)
 
 Grammar topic: The résumé method (`g-resume-method`)
 
@@ -532,7 +553,7 @@ Automatic hints check: Move 1: the topic; A fact with its source; Move 4: the op
 Learner checklist: 45 to 60 words — cut bravely. No opinions, no copied sentences.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w32d04-c1** (mcq, grammar, topic: media) — Un résumé est…
   - Answer: **plus court que l’article, sans opinion** (option 2 of 3: plus long, avec des opinions · plus court que l’article, sans opinion · une copie de l’article)
@@ -543,18 +564,25 @@ Learner checklist: 45 to 60 words — cut bravely. No opinions, no copied senten
 - **w32d04-c3** (mcq, grammar, topic: quantities) — Review from week 29: Des détails ? Coupe — il y … a toujours trop !
   - Answer: **en** (option 1 of 3: en · y · les)
   - Explanation: il y en a trop.
+#### Coin culture: Montaigne’s Essays
+
+In 1580, Michel de Montaigne published his « Essais », in which he observes himself and the world with curiosity and doubt. His motto was « Que sais-je ? » (What do I know?). He invented the « essay » as a genre — the art of thinking freely in writing.
+
+- **w32d04-cc-q1** (mcq, vocabulary, topic: culture) — Montaigne’s motto was…
+  - Answer: **« Que sais-je ? »** (option 2 of 3: « Je pense, donc je suis. » · « Que sais-je ? » · « Liberté, Égalité, Fraternité »)
+  - Explanation: What do I know?
 
 ---
 
 ## Day 5 — Thirty seconds, one story: the press review
 
-ID `fr-b1-w32-d05` · level b1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 3 new words
+ID `fr-b1-w32-d05` · level b1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 3 new words
 
 Outcomes:
 - Present a piece of news aloud in thirty seconds: topic, facts, one quotation, the door.
 - Keep the week-26 speaking tools working under exam-style pressure.
 
-AI review notes: exposé (untaught) replaced in a vocab example and a prompt; mon colocataire (untaught, and no flatmate in Minh's canon) → mon voisin; an untaught grand ménage reference rewritten from taught words (sortir, sentir, couloir, recommencer). Mixed-language table cells made properly bilingual. Omar's news item checked against his week-27 advice canon (keep the job, save). Answer positions rebalanced from 100%.
+AI review notes: exposé (untaught) replaced in a vocab example and a prompt; mon colocataire (untaught, and no flatmate in Minh's canon) → mon voisin; an untaught grand ménage reference rewritten from taught words (sortir, sentir, couloir, recommencer). Mixed-language table cells made properly bilingual. Omar's news item checked against his week-27 advice canon (keep the job, save). Answer positions rebalanced from 100%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -620,7 +648,7 @@ Before a quotation, a tiny pause; during it, slower and a touch lower; after it,
   - Answer: **Je cite la bibliothécaire : « Les histoires aiment les oreilles. »**
   - Explanation: A quotation inside a dictation — two voices, one line.
 
-### Speaking: the eve of the names (speaking; 19 min / 25 min)
+### Speaking: the eve of the names (speaking; 17 min / 23 min)
 
 #### Dialogue: La revue de presse du vendredi soir
 
@@ -671,7 +699,7 @@ Prompt audio: Redis-moi le plan de demain ?
 Model answer: Le plan de demain, édition du soir : dix heures et demie, café de Karim — il faut que tu sois là. Onze heures : Mei lit la page de la médiathèque, en direct. Midi : grand déjeuner, gagnants ou pas. Et maintenant, dernière information : il faut que tu dormes. Bonne nuit !
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w32d05-c1** (mcq, vocabulary, topic: media) — Donner les mots exacts de quelqu’un, entre « … », c’est le…
   - Answer: **citer** (option 2 of 3: résumer · citer · traduire)
@@ -682,20 +710,27 @@ Model answer: Le plan de demain, édition du soir : dix heures et demie, café d
 - **w32d05-c3** (mcq, grammar, topic: narration) — Review from week 26: « Je lui avais appris ces mots la semaine dernière » — the teaching happened…
   - Answer: **before the customer’s order** (option 1 of 3: before the customer’s order · after it · tomorrow)
   - Explanation: avais appris: the earlier past.
+#### Coin culture: the Morris columns
+
+In Paris streets, green cylindrical columns covered with posters for plays and films are called « colonnes Morris », after the printer Gabriel Morris, who obtained the right to put them up in 1868. They are a small piece of Parisian street culture — like a press review in posters.
+
+- **w32d05-cc-q1** (mcq, vocabulary, topic: culture) — A « colonne Morris » is…
+  - Answer: **a street column for posters** (option 2 of 3: a Roman column · a street column for posters · a newspaper)
+  - Explanation: Since 1868, in Paris.
 
 ---
 
 ## Day 6 — Checkpoint: the day of the three names
 
-ID `fr-b1-w32-d06` · level b1 · status `published-ai-reviewed` · 5 activities · 28 graded exercises · 0 new words
+ID `fr-b1-w32-d06` · level b1 · status `published-ai-reviewed` · 5 activities · 29 graded exercises · 0 new words
 
 Outcomes:
 - Use together everything from weeks 29–32: y and en, reported speech, the subjonctif and the news toolkit.
 - Report real news in French: tell it, quote it, summarise it — and live it.
 
-AI review notes: Moi ?! fixed to « Moi ? Moi ? » (typography) with en/vi matched. The results line simplified from an inverted participial construction to active (le jury a choisi trois textes gagnants), also in the dictation. au premier rang (rang untaught) → tout près de vous. Context line now honours week-31 canon: Omar present (Karim had insisted), Minh reassuring Yuki as planned. Yuki's payoff quotes her week-31 line verbatim. Winners' titles verified against week 26. Answer positions rebalanced from 100%.
+AI review notes: Moi ?! fixed to « Moi ? Moi ? » (typography) with en/vi matched. The results line simplified from an inverted participial construction to active (le jury a choisi trois textes gagnants), also in the dictation. au premier rang (rang untaught) → tout près de vous. Context line now honours week-31 canon: Omar present (Karim had insisted), Minh reassuring Yuki as planned. Yuki's payoff quotes her week-31 line verbatim. Winners' titles verified against week 26. Answer positions rebalanced from 100%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: four weeks on one table (grammar; 10 min / 13 min)
+### Review: four weeks on one table (grammar; 8 min / 13 min)
 
 Grammar topic: Weeks 29–32 grammar review (`g-w32-checkpoint`)
 
@@ -803,7 +838,7 @@ Annotations: gagnante = winning (adjective, feminine)
   - Answer: **5 July: Linh lands in Hanoi with a winning story** (option 3 of 3: A new contest · The end of French classes · 5 July: Linh lands in Hanoi with a winning story)
   - Explanation: The next chapter: Hanoï, on 5 July.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w32d06-w1)
 
@@ -832,7 +867,7 @@ Prompt audio: À midi, au grand déjeuner — ton toast ?
 Model answer: Je suis fière que nous soyons ensemble aujourd’hui — gagnants ou pas. Des histoires, nous en avons écrit quatre, et les quatre sont vraies. Le 21 juin, j’y serai, place du marché, tout près de vous. À nous !
 
 
-### Checkpoint: weeks 29–32 (consolidation; 8 min / 11 min)
+### Checkpoint: weeks 29–32 (consolidation; 10 min / 13 min)
 
 #### Your checkpoint for weeks 29–32
 
@@ -874,3 +909,10 @@ Twelve questions — three per week. Aim for at least ten correct. This is a sel
 - **w32d06-c12** (mcq, reading, topic: media) — Week 32: « Le jury a choisi trois textes parmi quarante-deux » — fait ou opinion ?
   - Answer: **Un fait** (option 1 of 2: Un fait · Une opinion)
   - Explanation: Countable, checkable — a fact. Facts carry the news.
+#### Coin culture: Albert Camus
+
+Albert Camus, born in Algeria in 1913, wrote « L’Étranger » (The Stranger, 1942) and « La Peste » (The Plague, 1947). In 1957 he received the Nobel Prize in Literature; he was one of the youngest writers ever to win it. Il a dit, dans son discours, que l’écrivain devait servir la vérité et la liberté.
+
+- **w32d06-cc-q1** (mcq, vocabulary, topic: culture) — Albert Camus received the Nobel Prize in Literature in…
+  - Answer: **1957** (option 3 of 3: 2000 · 1900 · 1957)
+  - Explanation: 1957.

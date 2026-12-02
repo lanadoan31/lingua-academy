@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Chloé returns after ten weeks, consistent with her file (mother nearby, loves flowers — now yellow ones, a new harmless fact); the Hanoi time difference (+5 in summer) matches week 24's check. The florist's single-flower-photo-call idea keeps the story offline. Answers rebalanced from 83%."
+      "notes": "Chloé returns after ten weeks, consistent with her file (mother nearby, loves flowers — now yellow ones, a new harmless fact); the Hanoi time difference (+5 in summer) matches week 24's check. The florist's single-flower-photo-call idea keeps the story offline. Answers rebalanced from 83%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -518,8 +518,8 @@
       "type": "speaking",
       "skill": "speaking",
       "minutes": {
-        "45": 19,
-        "60": 25
+        "45": 17,
+        "60": 23
       },
       "outcomes": [
         "o-reassure",
@@ -726,8 +726,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-care-wishes"
@@ -802,6 +802,51 @@
               "en": "An advice-order → dire de + infinitive.",
               "vi": "Một lời khuyên-mệnh lệnh → dire de + nguyên mẫu."
             }
+          }
+        },
+        {
+          "id": "w31d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: les Restos du Cœur",
+            "vi": "Góc văn hóa: Nhà hàng của Trái tim"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In 1985, the comedian Coluche founded « les Restos du Cœur » (the Restaurants of the Heart) to give free meals to people in need. Tens of thousands of volunteers still help every winter: « Coluche voulait que personne n’ait faim. »",
+                "vi": "Năm 1985, danh hài Coluche thành lập « les Restos du Cœur » (Nhà hàng của Trái tim) để phát bữa ăn miễn phí cho người khó khăn. Hàng chục nghìn tình nguyện viên vẫn giúp đỡ mỗi mùa đông: « Coluche voulait que personne n’ait faim. » (Coluche muốn không ai phải đói.)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w31d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Who founded « les Restos du Cœur »?",
+              "vi": "Ai thành lập « les Restos du Cœur »?"
+            },
+            "options": [
+              "Édith Piaf",
+              "Napoléon",
+              "the comedian Coluche"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "In 1985.",
+              "vi": "Năm 1985."
+            },
+            "optionsVi": [
+              "Édith Piaf",
+              "Napoléon",
+              "danh hài Coluche"
+            ]
           }
         }
       ]

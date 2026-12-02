@@ -135,4 +135,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A non-word distractor (blance) and a doubtful one (marronnes) replaced. A Sofia line used an object pronoun (Vous l’avez en rouge ?); now “Elle existe en rouge ?”. The couleur note wrongly implied most -eur nouns are masculine; rewritten. porter introduced explicitly. Answers rebalanced (62% → 54%). Checked: colour agreement (blanc/blanche, violet/violette, gris/grise; marron and orange invariable), en + colour, the [ø] / [œ] rule and the -euse exception, IPA." };
 
+require('./_culture')(day);
 module.exports = day;

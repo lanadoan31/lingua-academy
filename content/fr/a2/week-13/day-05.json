@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A speaking reference used rire (ri, not taught) and a question used an imperative with a pronoun (Raconte-moi); both rewritten. Checked: ne… jamais position and de after jamais, pas encore vs jamais, dire forms (vous dites), c’était introduced as a fixed phrase; Paul’s vegetarianism."
+      "notes": "A speaking reference used rire (ri, not taught) and a question used an imperative with a pronoun (Raconte-moi); both rewritten. Checked: ne… jamais position and de after jamais, pas encore vs jamais, dire forms (vous dites), c’était introduced as a fixed phrase; Paul’s vegetarianism. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -835,8 +835,8 @@
       "type": "production",
       "skill": "speaking",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-experiences",
@@ -899,8 +899,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 7,
-        "60": 10
+        "45": 9,
+        "60": 12
       },
       "outcomes": [
         "o-experiences",
@@ -975,6 +975,51 @@
               "en": "trois fois = three times.",
               "vi": "trois fois = ba lần."
             }
+          }
+        },
+        {
+          "id": "w13d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: a beach in Paris",
+            "vi": "Góc văn hóa: bãi biển giữa Paris"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Since 2002, every summer, « Paris Plages » turns the banks of the Seine into a beach: sand, deckchairs, games and activities for people who stay in the city. Vous avez déjà vu Paris Plages ?",
+                "vi": "Từ năm 2002, mỗi mùa hè, « Paris Plages » biến bờ sông Seine thành bãi biển: cát, ghế xếp, trò chơi và hoạt động cho những người ở lại thành phố. Vous avez déjà vu Paris Plages ? (Bạn đã từng thấy Paris Plages chưa?)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w13d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Paris Plages » takes place…",
+              "vi": "« Paris Plages » diễn ra…"
+            },
+            "options": [
+              "in winter, in the mountains",
+              "in summer, on the banks of the Seine",
+              "at the seaside in Normandy"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Every summer since 2002.",
+              "vi": "Mỗi mùa hè từ năm 2002."
+            },
+            "optionsVi": [
+              "vào mùa đông, trên núi",
+              "vào mùa hè, bên bờ sông Seine",
+              "ở bờ biển Normandie"
+            ]
           }
         }
       ]

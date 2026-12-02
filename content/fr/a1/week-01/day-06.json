@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-29",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Character continuity (Linh is a student, not a nurse); Da Nang spelling; rebalanced answer positions (74% → 42% in one slot)."
+      "notes": "Character continuity (Linh is a student, not a nurse); Da Nang spelling; rebalanced answer positions (74% → 42% in one slot). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -53,8 +53,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 9,
-        "60": 12
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-w1-grammar"
@@ -1030,8 +1030,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 8,
-        "60": 11
+        "45": 10,
+        "60": 13
       },
       "outcomes": [
         "o-w1-greet",
@@ -1238,6 +1238,46 @@
             "explanation": {
               "en": "Several people: always vous.",
               "vi": "Nhiều người: luôn là vous."
+            }
+          }
+        },
+        {
+          "id": "w01d06-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the Eiffel Tower",
+            "vi": "Góc văn hóa: tháp Eiffel"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "La tour Eiffel was built by Gustave Eiffel’s company for the Exposition universelle (World’s Fair) of 1889 in Paris. It was meant to be temporary, and many artists criticised it at first. Today it is the symbol of Paris.",
+                "vi": "Tháp Eiffel (la tour Eiffel) được công ty của Gustave Eiffel xây dựng cho Hội chợ Thế giới (Exposition universelle) năm 1889 ở Paris. Ban đầu tháp chỉ định tồn tại tạm thời, và nhiều nghệ sĩ từng chỉ trích nó. Ngày nay, tháp là biểu tượng của Paris."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w01d06-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The Eiffel Tower was built for the World’s Fair of…",
+              "vi": "Tháp Eiffel được xây cho Hội chợ Thế giới năm…"
+            },
+            "options": [
+              "1789",
+              "1989",
+              "1889"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "1889.",
+              "vi": "1889."
             }
           }
         }

@@ -169,7 +169,7 @@ window.LINGUA_I18N = {
     'sum.kicker': 'End of session', 'sum.title': 'What you did today', 'sum.correct': 'Correct answers', 'sum.words': 'Words studied today', 'sum.mistakes': 'Open mistakes from this lesson',
     'sum.outcomes': 'This lesson covered', 'sum.note': 'Finishing a lesson is not the same as mastering it. Your mistakes and new words come back in later reviews.',
     'fin.kicker': 'Session saved', 'fin.title': 'Bien joué.', 'fin.body': 'You studied {m} today.', 'fin.progress': 'See my progress', 'fin.today': 'Back to today',
-    'topic.greetings': 'Greetings', 'topic.tu-vous': 'Tu or vous', 'topic.asking-names': 'Asking names', 'topic.s-appeler': 's’appeler', 'topic.etre': 'être', 'topic.elision': 'Elision',
+    'topic.culture': 'French culture and society', 'topic.greetings': 'Greetings', 'topic.tu-vous': 'Tu or vous', 'topic.asking-names': 'Asking names', 'topic.s-appeler': 's’appeler', 'topic.etre': 'être', 'topic.elision': 'Elision',
     'topic.nasal-o': 'Nasal vowel [ɔ̃]', 'topic.nasal-a': 'Nasal vowel [ɑ̃]', 'topic.silent-letters': 'Silent letters', 'topic.names': 'Comprehension', 'topic.dictation': 'Dictation', 'topic.agreement': 'Agreement',
   },
   vi: {
@@ -342,7 +342,7 @@ window.LINGUA_I18N = {
     'sum.kicker': 'Kết thúc buổi học', 'sum.title': 'Hôm nay bạn đã làm được', 'sum.correct': 'Câu trả lời đúng', 'sum.words': 'Từ đã học hôm nay', 'sum.mistakes': 'Lỗi chưa khắc phục trong bài này',
     'sum.outcomes': 'Bài học này đã bao gồm', 'sum.note': 'Hoàn thành bài học chưa có nghĩa là đã thành thạo. Lỗi sai và từ mới sẽ quay lại trong các lần ôn sau.',
     'fin.kicker': 'Đã lưu buổi học', 'fin.title': 'Bien joué.', 'fin.body': 'Hôm nay bạn đã học {m}.', 'fin.progress': 'Xem tiến độ', 'fin.today': 'Về trang hôm nay',
-    'topic.greetings': 'Lời chào', 'topic.tu-vous': 'Tu hay vous', 'topic.asking-names': 'Hỏi tên', 'topic.s-appeler': 's’appeler', 'topic.etre': 'être', 'topic.elision': 'Lược âm',
+    'topic.culture': 'Văn hóa và xã hội Pháp', 'topic.greetings': 'Lời chào', 'topic.tu-vous': 'Tu hay vous', 'topic.asking-names': 'Hỏi tên', 'topic.s-appeler': 's’appeler', 'topic.etre': 'être', 'topic.elision': 'Lược âm',
     'topic.nasal-o': 'Nguyên âm mũi [ɔ̃]', 'topic.nasal-a': 'Nguyên âm mũi [ɑ̃]', 'topic.silent-letters': 'Chữ không đọc', 'topic.names': 'Đọc hiểu', 'topic.dictation': 'Chính tả', 'topic.agreement': 'Hòa hợp',
   },
 };

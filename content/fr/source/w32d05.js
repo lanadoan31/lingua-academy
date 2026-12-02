@@ -106,4 +106,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "exposé (untaught) replaced in a vocab example and a prompt; mon colocataire (untaught, and no flatmate in Minh's canon) → mon voisin; an untaught grand ménage reference rewritten from taught words (sortir, sentir, couloir, recommencer). Mixed-language table cells made properly bilingual. Omar's news item checked against his week-27 advice canon (keep the job, save). Answer positions rebalanced from 100%." };
 
+require('./_culture')(day);
 module.exports = day;

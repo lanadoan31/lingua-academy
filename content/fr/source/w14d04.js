@@ -132,4 +132,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "An object pronoun (je suis allé les chercher, week 21) removed from the model and the plan table. An untaught verb (ranger) simplified. Answers rebalanced. Checked: the être list (movement or change of state), agreement with nous / vous / on, no agreement with avoir, la veille / le lendemain in past stories." };
 
+require('./_culture')(day);
 module.exports = day;

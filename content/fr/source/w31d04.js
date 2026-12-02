@@ -116,4 +116,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "quoi qu'il arrive and toucher (untaught) removed from the model; the same-subject infinitive rule gets its own mistakes row (je veux que je réussisse banned). The secret card for Mme Dubois is set up for after the exam — a quiet arc for week 33. The subj abbreviation in prompts spelled out after the spellcheckers flagged it." };
 
+require('./_culture')(day);
 module.exports = day;

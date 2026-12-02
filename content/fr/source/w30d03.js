@@ -116,4 +116,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "article proposed as new but taught in week 16 — removed. A canon slip caught: Thu's email made Nam seventeen, but he was fifteen in week 5 — rewritten age-neutral (à cet âge-là). The paper's facts recap the contest canon exactly (42 texts, 150 words, 5 June, three winners on 21 June). magnifique now properly annotated instead of used raw." };
 
+require('./_culture')(day);
 module.exports = day;

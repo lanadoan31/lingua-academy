@@ -123,4 +123,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "savoir slipped into a reference (je sais que) — removed, sixth catch. Summary-table cells with English semicolons made bilingual with proper spacing (the French typography check caught them). New topic label exams added for the revision items. New canon: forty-two entries in the closed contest, four from the group (Linh, Mei, Yuki, Karim); the jury reads for three weeks; the group bans evening results-talk until 5 June." };
 
+require('./_culture')(day);
 module.exports = day;

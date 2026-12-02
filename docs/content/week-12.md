@@ -10,14 +10,14 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — Who are you? The present tense and depuis
 
-ID `fr-a1-w12-d01` · level a1 · status `published-ai-reviewed` · 5 activities · 21 graded exercises · 9 new words
+ID `fr-a1-w12-d01` · level a1 · status `published-ai-reviewed` · 5 activities · 22 graded exercises · 9 new words
 
 Outcomes:
 - Use the present tense of the key verbs of A1 (être, avoir, aller, faire, venir, prendre, vouloir, pouvoir, -er verbs).
 - Say how long or since when with depuis + present.
 - Give personal information to fill in a form.
 
-AI review notes: A rule said -er verbs were taught in weeks 4–5 (week 4 only); fixed. “emprunter dix livres pour trois semaines” changed to the more natural “pendant trois semaines”. “vous dites” removed from a mistakes row (dire not taught). A distractor that was not a real address replaced. Answer added with the figure 3. Checked: the eight irregular verbs, depuis + present, the 69004 postcode for the Croix-Rousse, @ = arobase.
+AI review notes: A rule said -er verbs were taught in weeks 4–5 (week 4 only); fixed. “emprunter dix livres pour trois semaines” changed to the more natural “pendant trois semaines”. “vous dites” removed from a mistakes row (dire not taught). A distractor that was not a real address replaced. Answer added with the figure 3. Checked: the eight irregular verbs, depuis + present, the 69004 postcode for the Croix-Rousse, @ = arobase. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -42,7 +42,7 @@ AI review notes: A rule said -er verbs were taught in weeks 4–5 (week 4 only);
   - Answer: **arobase** (option 2 of 3: point · arobase · tiret)
   - Explanation: @ = arobase; the dot = point.
 
-### Grammar: the key verbs; depuis + present (grammar; 15 min / 19 min)
+### Grammar: the key verbs; depuis + present (grammar; 13 min / 17 min)
 
 Grammar topic: The present tense of the key A1 verbs; depuis + present (`g-present-depuis`)
 
@@ -175,7 +175,7 @@ Prompt audio: Vous habitez dans le quartier depuis quand ?
 Model answer: J’habite dans le quartier depuis deux ans.
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w12d01-c1** (match, grammar, topic: present-tense) — Match each infinitive with its ils form.
   - Answer: faire = ils font; aller = ils vont; avoir = ils ont; venir = ils viennent; vouloir = ils veulent
@@ -186,18 +186,25 @@ Model answer: J’habite dans le quartier depuis deux ans.
 - **w12d01-c3** (mcq, grammar, topic: depuis) — Tu étudies le français … combien de temps ?
   - Answer: **depuis** (option 2 of 3: pour · depuis · dans)
   - Explanation: Depuis combien de temps… ? = For how long (until now)?
+#### Coin culture: the Louvre
+
+The Louvre was a royal palace before it became a museum, opened to the public in 1793, during the Revolution. It is one of the most visited museums in the world. Its glass pyramid, by the architect I. M. Pei, was inaugurated in 1989.
+
+- **w12d01-cc-q1** (mcq, vocabulary, topic: culture) — Before it was a museum, the Louvre was…
+  - Answer: **a royal palace** (option 1 of 3: a royal palace · a railway station · a school)
+  - Explanation: A royal palace.
 
 ---
 
 ## Day 2 — Listen carefully: announcements, messages and the sounds of A1
 
-ID `fr-a1-w12-d02` · level a1 · status `published-ai-reviewed` · 6 activities · 22 graded exercises · 9 new words
+ID `fr-a1-w12-d02` · level a1 · status `published-ai-reviewed` · 6 activities · 23 graded exercises · 9 new words
 
 Outcomes:
 - Understand the key information in station announcements and phone messages: times, places, changes.
 - Hear and say the sounds of A1: u / ou, nasal vowels, le / les, silent endings and liaison.
 
-AI review notes: Over-absolute rule (“words in -age are masculine”) corrected with exceptions (la page, la plage, l’image). An example used partir (not taught); replaced. A gap-fill used an object pronoun (Je vous rappelle) before week 21; simplified. “À tout à l’heure” (not taught) replaced by “À bientôt”. Answers rebalanced. Checked: 3, 7 and 8 January 2027 dates, rappeler spelling (ll), phone numbers read in pairs, the five sound contrasts.
+AI review notes: Over-absolute rule (“words in -age are masculine”) corrected with exceptions (la page, la plage, l’image). An example used partir (not taught); replaced. A gap-fill used an object pronoun (Je vous rappelle) before week 21; simplified. “À tout à l’heure” (not taught) replaced by “À bientôt”. Answers rebalanced. Checked: 3, 7 and 8 January 2027 dates, rappeler spelling (ll), phone numbers read in pairs, the five sound contrasts. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -257,7 +264,7 @@ Announcements and phone messages follow a pattern. Before you listen, ask: Who? 
   - Answer: **rappelle**
   - Explanation: je rappelle — ll, the -e is silent.
 
-### Listening: at the station and on the phone (listening; 15 min / 20 min)
+### Listening: at the station and on the phone (listening; 13 min / 18 min)
 
 #### Dialogue: Gare de la Part-Dieu
 
@@ -372,7 +379,7 @@ Automatic hints check: A negative; A polite greeting.
 Learner checklist: vous register: Bonsoir madame, not Salut. pouvoir + infinitive: je ne peux pas venir.
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w12d02-c1** (mcq, vocabulary, topic: announcements) — “Le train à destination de Paris” is the train…
   - Answer: **going to Paris** (option 2 of 3: coming from Paris · going to Paris · cancelled in Paris)
@@ -384,18 +391,25 @@ Learner checklist: vous register: Bonsoir madame, not Salut. pouvoir + infinitiv
   - Answer: **Le train a dix minutes de retard**
   - Tokens shown: retard / a / minutes / Le / de / dix / train
   - Explanation: Le train a dix minutes de retard.
+#### Coin culture: the TGV
+
+The TGV (« train à grande vitesse », high-speed train) started service in 1981 between Paris and Lyon. Today it links many French cities at up to 320 km/h. In stations, listen for announcements such as « Le train à destination de Lyon partira voie 7 ».
+
+- **w12d02-cc-q1** (mcq, vocabulary, topic: culture) — The first TGV line linked Paris and…
+  - Answer: **Lyon** (option 1 of 3: Lyon · Marseille · Lille)
+  - Explanation: Paris–Lyon, 1981.
 
 ---
 
 ## Day 3 — Reading everyday documents: an email, small ads and a programme
 
-ID `fr-a1-w12-d03` · level a1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 9 new words
+ID `fr-a1-w12-d03` · level a1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 9 new words
 
 Outcomes:
 - Find the key information in short everyday documents: who, what, when, where, how much.
 - Write a small ad to sell an object.
 
-AI review notes: The Epiphany note now says it is celebrated in France on the Sunday between 2 and 8 January. IPA of “en bon état” corrected to [ɑ̃ bɔ.n‿e.ta] (liaison denasalises bon). A writing model signed by Linh, who is not moving, now signed by a one-off name. Two vocabulary examples rewritten (a passive and “Vive la reine”). Word counts corrected. Checked: fève, couronne, frangipane, 13 and 16 January 2027 are a Wednesday and a Saturday.
+AI review notes: The Epiphany note now says it is celebrated in France on the Sunday between 2 and 8 January. IPA of “en bon état” corrected to [ɑ̃ bɔ.n‿e.ta] (liaison denasalises bon). A writing model signed by Linh, who is not moving, now signed by a one-off name. Two vocabulary examples rewritten (a passive and “Vive la reine”). Word counts corrected. Checked: fève, couronne, frangipane, 13 and 16 January 2027 are a Wednesday and a Saturday. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -449,7 +463,7 @@ By the end of this lesson you can read an email, a small ad and a programme and 
   - Answer: **No** (option 2 of 2: Yes · No)
   - Explanation: du mardi au samedi: Tuesday to Saturday only.
 
-### Reading: three documents (reading; 20 min / 26 min)
+### Reading: three documents (reading; 18 min / 24 min)
 
 #### Reading strategy: the document first
 
@@ -535,7 +549,7 @@ Automatic hints check: à vendre; A price; A colour; A phone number.
 Learner checklist: Colours agree with the noun: une lampe blanche. Space before the colon in French: À vendre :
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w12d03-c1** (mcq, vocabulary, topic: traditions) — In the kings’ cake, the person who finds … is the king or queen.
   - Answer: **la fève** (option 2 of 3: la couronne · la fève · la frangipane)
@@ -547,18 +561,25 @@ Learner checklist: Colours agree with the noun: une lampe blanche. Space before 
   - Answer: **Fermé le dimanche et le lundi**
   - Tokens shown: lundi / et / Fermé / le / dimanche / le
   - Explanation: Fermé le dimanche et le lundi. (le + day = every…)
+#### Coin culture: la carte Vitale
+
+In France, the green « carte Vitale » proves that you are covered by public health insurance (« la Sécurité sociale »). You show it at the doctor’s and at the pharmacy, and part of the cost is reimbursed automatically.
+
+- **w12d03-cc-q1** (mcq, vocabulary, topic: culture) — You show « la carte Vitale »…
+  - Answer: **at the doctor’s and the pharmacy** (option 3 of 3: on the train · at the cinema · at the doctor’s and the pharmacy)
+  - Explanation: Health insurance card.
 
 ---
 
 ## Day 4 — Getting the small words right: the noun group and a postcard
 
-ID `fr-a1-w12-d04` · level a1 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
+ID `fr-a1-w12-d04` · level a1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
 
 Outcomes:
 - Build correct noun groups: article, noun and adjective agreeing in gender and number; possessives and demonstratives.
 - Write a postcard to a friend (40–60 words): place, weather, activities, a plan.
 
-AI review notes: Writing model rewritten: it gave Linh a sister she does not have and used untaught words (plage, vieille, glaces); now Sofia writing from Madrid, consistent with her Christmas there. A plural item no longer depends on des → de before an adjective (not taught). A demonstrative item used an untaught word (hôtel); replaced. Two exercise topics relabelled. Checked: beau / bel / belle, mon amie, adjective position.
+AI review notes: Writing model rewritten: it gave Linh a sister she does not have and used untaught words (plage, vieille, glaces); now Sofia writing from Madrid, consistent with her Christmas there. A plural item no longer depends on des → de before an adjective (not taught). A demonstrative item used an untaught word (hôtel); replaced. Two exercise topics relabelled. Checked: beau / bel / belle, mon amie, adjective position. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -582,7 +603,7 @@ AI review notes: Writing model rewritten: it gave Linh a sister she does not hav
   - Answer: **Bises !** (option 2 of 3: Cordialement · Bises ! · Madame, Monsieur,)
   - Explanation: Bises ! is friendly; Cordialement is for formal emails.
 
-### Grammar: the noun group from A to Z (grammar; 14 min / 18 min)
+### Grammar: the noun group from A to Z (grammar; 12 min / 16 min)
 
 Grammar topic: The noun group: articles, agreement, position, possessives, demonstratives (`g-noun-group`)
 
@@ -687,7 +708,7 @@ Automatic hints check: The weather; A plan with aller + infinitive; A greeting; 
 Learner checklist: Each adjective agrees with its noun (une mer bleue, des montagnes blanches). beau / belle / petit / grand before the noun; colours after it. Cher for a man, Chère for a woman. Count your words: 40 to 60.
 
 
-### Consolidation and review (consolidation; 6 min / 9 min)
+### Consolidation and review (consolidation; 8 min / 11 min)
 
 - **w12d04-c1** (match, grammar, topic: adjectives) — Match each noun with the right form of beau.
   - Answer: un … lac = beau; une … ville = belle; un … appartement = bel; de … montagnes = belles
@@ -698,18 +719,25 @@ Learner checklist: Each adjective agrees with its noun (une mer bleue, des monta
 - **w12d04-c3** (mcq, grammar, topic: demonstratives) — … appartement est très calme.
   - Answer: **Cet** (option 2 of 3: Ce · Cet · Cette)
   - Explanation: appartement is masculine and starts with a vowel: cet appartement.
+#### Coin culture: a postcard from Nice
+
+In Nice, on the Côte d’Azur, a long seafront walk runs along the Baie des Anges: « la promenade des Anglais », named after the English visitors who spent their winters there in the nineteenth century. In 2021, Nice was added to UNESCO’s World Heritage list as a winter resort town of the Riviera.
+
+- **w12d04-cc-q1** (mcq, vocabulary, topic: culture) — « La promenade des Anglais » is named after…
+  - Answer: **English winter visitors of the nineteenth century** (option 1 of 3: English winter visitors of the nineteenth century · an English king · an English football team)
+  - Explanation: The English who wintered in Nice.
 
 ---
 
 ## Day 5 — Speaking at A1: answer, ask, solve a situation
 
-ID `fr-a1-w12-d05` · level a1 · status `published-ai-reviewed` · 5 activities · 15 graded exercises · 8 new words
+ID `fr-a1-w12-d05` · level a1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
 
 Outcomes:
 - Answer simple personal questions and ask your own questions.
 - Buy a train ticket: destination, day, time, single or return, price.
 
-AI review notes: partir (not taught) removed from a mistakes row and a speaking prompt; an imperative with a pronoun (Parlez-moi) replaced. Vietnamese options added to a price question. Checked: billet vs ticket, aller simple / aller-retour, 17 January 2027 is a Sunday, a plausible Lyon–Grenoble time and price.
+AI review notes: partir (not taught) removed from a mistakes row and a speaking prompt; an imperative with a pronoun (Parlez-moi) replaced. Vietnamese options added to a price question. Checked: billet vs ticket, aller simple / aller-retour, 17 January 2027 is a Sunday, a plausible Lyon–Grenoble time and price. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -816,7 +844,7 @@ Glossary: l’agent = the (station) employee; c’est possible ? = is it possibl
 - Je peux poser une question ? [ʒə pø po.ze yn kɛs.tjɔ̃]
 
 
-### Speaking: three kinds of task (production; 14 min / 18 min)
+### Speaking: three kinds of task (production; 12 min / 16 min)
 
 #### Three kinds of speaking task
 
@@ -863,7 +891,7 @@ Prompt audio: Départ à neuf heures quarante-sept, voie D.
 Model answer: Pardon, vous pouvez répéter, s’il vous plaît ? Plus lentement ?
 
 
-### Consolidation and review (consolidation; 7 min / 10 min)
+### Consolidation and review (consolidation; 9 min / 12 min)
 
 - **w12d05-c1** (mcq, vocabulary, topic: transport) — You go to Grenoble and come back the same day. You buy…
   - Answer: **un aller-retour** (option 3 of 3: un aller simple · deux billets de bus · un aller-retour)
@@ -874,19 +902,29 @@ Model answer: Pardon, vous pouvez répéter, s’il vous plaît ? Plus lentement
 - **w12d05-c3** (mcq, grammar, topic: questions) — You didn’t understand. You say:
   - Answer: **Vous pouvez répéter, s’il vous plaît ?** (option 1 of 3: Vous pouvez répéter, s’il vous plaît ? · Je ne sais pas. · Pas de problème.)
   - Explanation: Ask for a repeat: Vous pouvez répéter ?
+#### Coin culture: public holidays
+
+France has eleven public holidays (« jours fériés ») — thirteen in Alsace-Moselle — including 1 January, Easter Monday, 1 May, 8 May (end of the Second World War in Europe), 14 July, 15 August, 1 November, 11 November (Armistice of 1918) and 25 December. When a holiday falls on a Thursday, some people « font le pont » (« make the bridge ») and take Friday off too.
+
+- **w12d05-cc-q1** (mcq, vocabulary, topic: culture) — « Faire le pont » means…
+  - Answer: **to take an extra day off between a holiday and the weekend** (option 3 of 3: to cross a river · to build a bridge · to take an extra day off between a holiday and the weekend)
+  - Explanation: A long weekend.
+- **w12d05-cc-q2** (mcq, vocabulary, topic: culture) — 11 November recalls…
+  - Answer: **the Armistice of 1918** (option 3 of 3: the first TGV · the storming of the Bastille · the Armistice of 1918)
+  - Explanation: The end of the fighting of the First World War.
 
 ---
 
 ## Day 6 — A1 milestone: what you can do after twelve weeks
 
-ID `fr-a1-w12-d06` · level a1 · status `published-ai-reviewed` · 5 activities · 39 graded exercises · 0 new words
+ID `fr-a1-w12-d06` · level a1 · status `published-ai-reviewed` · 5 activities · 41 graded exercises · 0 new words
 
 Outcomes:
 - Use the core grammar of A1 accurately: present tense, near future, imperative, negation, questions, articles and agreement.
 - Understand short everyday messages, conversations and texts.
 - Write a short message and speak about yourself and everyday situations.
 
-AI review notes: A speaking reference used an object pronoun (l’essayer); rewritten. Word count corrected. Checked: the self-check covers two items per week for weeks 1–12 and says clearly that it is not a scored test, certificate or DELF result; 6 and 11 January and 2 February 2027 (Chandeleur) weekdays; deuxième étage explained for UK, US and Vietnamese floor numbering.
+AI review notes: A speaking reference used an object pronoun (l’essayer); rewritten. Word count corrected. Checked: the self-check covers two items per week for weeks 1–12 and says clearly that it is not a scored test, certificate or DELF result; 6 and 11 January and 2 February 2027 (Chandeleur) weekdays; deuxième étage explained for UK, US and Vietnamese floor numbering. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Review: A1 grammar at a glance (grammar; 8 min / 10 min)
 
@@ -989,7 +1027,7 @@ Annotations: je vous rends les copies = I’ll give you back your papers; la Cha
   - Answer: **A crêpe evening at the school** (option 2 of 3: A test · A crêpe evening at the school · The kings’ cake)
   - Explanation: Soirée crêpes à l’école à 19 h.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 8 min / 12 min)
 
 #### Writing task (w12d06-w1)
 
@@ -1026,7 +1064,7 @@ Prompt audio: Bonjour ! Je peux vous aider ?
 Model answer: Bonjour, je voudrais ce pull en bleu, en M, s’il vous plaît. Est-ce que je peux essayer ce pull ? Il coûte combien ?
 
 
-### A1 milestone self-check (consolidation; 12 min / 16 min)
+### A1 milestone self-check (consolidation; 14 min / 18 min)
 
 #### Your A1 self-check: weeks 1–12
 
@@ -1104,3 +1142,13 @@ Twenty-four questions: two per week, including listening questions. Aim for at l
 - **w12d06-c24** (mcq, listening, topic: announcements) — Week 12: listen. What is the problem? Audio: “Le train pour Grenoble a vingt minutes de retard.”.
   - Answer: **The train is late** (option 1 of 3: The train is late · The train is cancelled · The platform has changed)
   - Explanation: vingt minutes de retard = twenty minutes late.
+#### Coin culture: twelve weeks of France
+
+After twelve weeks, you know some keys to France: la bise and the handshake, tu and vous, « Bonjour, madame », the 14th of July, the tricolour flag, the weekly market, the long Sunday lunch, and a dish for each region. In the next stages, you will discover French history, art and debates in French.
+
+- **w12d06-cc-q1** (mcq, vocabulary, topic: culture) — Which is a regional dish of Alsace?
+  - Answer: **la choucroute** (option 3 of 3: la bouillabaisse · les crêpes · la choucroute)
+  - Explanation: Week 8.
+- **w12d06-cc-q2** (mcq, vocabulary, topic: culture) — With an older stranger, you use…
+  - Answer: **vous** (option 1 of 2: vous · tu)
+  - Explanation: Week 1.

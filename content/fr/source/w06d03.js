@@ -157,4 +157,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Two words in the invitation (fêter, boisson) were not annotated; added. Reading word counts corrected (64 → 40, 62 → 48). Calendar checked: every weekday + date in the texts matches December 2026; Têt 2027 falls on 6 February." };
 
+require('./_culture')(day);
 module.exports = day;

@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "“billet” removed as a wrong option for a metro ticket (un billet de métro is also heard); the vocabulary note now says so. The woman Minh asks the way is now described as older, to match the Vietnamese cháu / bà. Checked: en + vehicle, à pied / à vélo (en vélo heard in speech); prendre le / la; un arrêt de bus vs une station de métro; bus [bys]; tramway [tʁam.wɛ]; perdu / perdue."
+      "notes": "“billet” removed as a wrong option for a metro ticket (un billet de métro is also heard); the vocabulary note now says so. The woman Minh asks the way is now described as older, to match the Vietnamese cháu / bà. Checked: en + vehicle, à pied / à vélo (en vélo heard in speech); prendre le / la; un arrêt de bus vs une station de métro; bus [bys]; tramway [tʁam.wɛ]; perdu / perdue. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -941,8 +941,8 @@
       "type": "production",
       "skill": "speaking",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-ask-way",
@@ -1005,8 +1005,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 7,
-        "60": 10
+        "45": 9,
+        "60": 12
       },
       "outcomes": [
         "o-transport"
@@ -1106,6 +1106,46 @@
             "explanation": {
               "en": "Asking if something exists: est-ce qu’il y a.",
               "vi": "Hỏi có cái gì không: est-ce qu’il y a."
+            }
+          }
+        },
+        {
+          "id": "w09d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: city bikes",
+            "vi": "Góc văn hóa: xe đạp thành phố"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Many French cities have self-service bikes: Lyon launched Vélo’v in 2005, and Paris launched Vélib’ in 2007. You take a bike at one station and leave it at another. Cycle lanes (« les pistes cyclables ») have multiplied in recent years.",
+                "vi": "Nhiều thành phố Pháp có xe đạp tự phục vụ: Lyon ra mắt Vélo’v năm 2005, và Paris ra mắt Vélib’ năm 2007. Bạn lấy xe ở một trạm và trả ở trạm khác. Làn đường dành cho xe đạp (« les pistes cyclables ») đã tăng nhanh trong những năm gần đây."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w09d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Vélo’v is the self-service bike system of…",
+              "vi": "Vélo’v là hệ thống xe đạp tự phục vụ của…"
+            },
+            "options": [
+              "Paris",
+              "Nice",
+              "Lyon"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Lyon, 2005; Paris has Vélib’ (2007).",
+              "vi": "Lyon, 2005; Paris có Vélib’ (2007)."
             }
           }
         }

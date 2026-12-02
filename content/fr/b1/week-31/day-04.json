@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "quoi qu'il arrive and toucher (untaught) removed from the model; the same-subject infinitive rule gets its own mistakes row (je veux que je réussisse banned). The secret card for Mme Dubois is set up for after the exam — a quiet arc for week 33. The subj abbreviation in prompts spelled out after the spellcheckers flagged it."
+      "notes": "quoi qu'il arrive and toucher (untaught) removed from the model; the same-subject infinitive rule gets its own mistakes row (je veux que je réussisse banned). The secret card for Mme Dubois is set up for after the exam — a quiet arc for week 33. The subj abbreviation in prompts spelled out after the spellcheckers flagged it. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -184,8 +184,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 13,
-        "60": 17
+        "45": 11,
+        "60": 15
       },
       "outcomes": [
         "o-vouloir-que",
@@ -712,8 +712,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-infinitive-rule"
@@ -788,6 +788,51 @@
               "en": "gagnait → serait: the imagined machine.",
               "vi": "gagnait → serait: cỗ máy tưởng tượng."
             }
+          }
+        },
+        {
+          "id": "w31d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: married at the mairie",
+            "vi": "Góc văn hóa: kết hôn ở tòa thị chính"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In France, only a civil marriage, celebrated by the mayor or a deputy mayor at the town hall, is legally valid, and it must take place before any religious ceremony. The mayor reads articles of the Civil Code to the couple. Je souhaite que vous soyez très heureux !",
+                "vi": "Ở Pháp, chỉ hôn lễ dân sự, do thị trưởng hoặc phó thị trưởng cử hành tại tòa thị chính, mới có giá trị pháp lý, và nó phải diễn ra trước mọi nghi lễ tôn giáo. Thị trưởng đọc các điều khoản của Bộ luật Dân sự cho đôi uyên ương. Je souhaite que vous soyez très heureux ! (Chúc hai bạn thật hạnh phúc!)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w31d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "In France, the legally valid marriage takes place…",
+              "vi": "Ở Pháp, hôn lễ có giá trị pháp lý diễn ra…"
+            },
+            "options": [
+              "at the town hall, before any religious ceremony",
+              "only in a church",
+              "on the beach"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Le mariage civil, à la mairie.",
+              "vi": "Hôn lễ dân sự, ở tòa thị chính."
+            },
+            "optionsVi": [
+              "ở tòa thị chính, trước mọi nghi lễ tôn giáo",
+              "chỉ trong nhà thờ",
+              "trên bãi biển"
+            ]
           }
         }
       ]

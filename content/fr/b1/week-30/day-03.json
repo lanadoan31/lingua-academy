@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "article proposed as new but taught in week 16 — removed. A canon slip caught: Thu's email made Nam seventeen, but he was fifteen in week 5 — rewritten age-neutral (à cet âge-là). The paper's facts recap the contest canon exactly (42 texts, 150 words, 5 June, three winners on 21 June). magnifique now properly annotated instead of used raw."
+      "notes": "article proposed as new but taught in week 16 — removed. A canon slip caught: Thu's email made Nam seventeen, but he was fifteen in week 5 — rewritten age-neutral (à cet âge-là). The paper's facts recap the contest canon exactly (42 texts, 150 words, 5 June, three winners on 21 June). magnifique now properly annotated instead of used raw. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -339,8 +339,8 @@
       "type": "reading",
       "skill": "reading",
       "minutes": {
-        "45": 18,
-        "60": 24
+        "45": 16,
+        "60": 22
       },
       "outcomes": [
         "o-read-reported",
@@ -739,8 +739,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-read-reported"
@@ -815,6 +815,51 @@
               "en": "arriver à Hanoï → y arriver: the mangoes arrive there.",
               "vi": "arriver à Hà Nội → y arriver: xoài về đến đó."
             }
+          }
+        },
+        {
+          "id": "w30d03-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: a newspaper that bites",
+            "vi": "Góc văn hóa: tờ báo biết cắn"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "« Le Canard enchaîné », a satirical weekly founded in 1915, has no advertising and is famous for its investigations and its puns (« canard » is slang for a newspaper). « Le Monde », a daily evening paper, was founded in 1944. On dit que le Canard sait tout…",
+                "vi": "« Le Canard enchaîné », tuần báo trào phúng thành lập năm 1915, không có quảng cáo và nổi tiếng với các cuộc điều tra cùng những câu chơi chữ (« canard » là tiếng lóng chỉ tờ báo). « Le Monde », nhật báo phát hành buổi chiều, ra đời năm 1944. On dit que le Canard sait tout… (Người ta nói tờ Canard biết hết mọi chuyện…)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w30d03-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Le Canard enchaîné » is…",
+              "vi": "« Le Canard enchaîné » là…"
+            },
+            "options": [
+              "a duck farm",
+              "a TV channel",
+              "a satirical weekly"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Since 1915, no advertising.",
+              "vi": "Từ năm 1915, không quảng cáo."
+            },
+            "optionsVi": [
+              "một trại nuôi vịt",
+              "một kênh truyền hình",
+              "một tuần báo trào phúng"
+            ]
           }
         }
       ]

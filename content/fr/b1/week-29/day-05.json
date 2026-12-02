@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "An intonation-only TTS item (On y va ? vs On y va !) replaced with a content question, per the audio rule. Ça y est's IPA tie character simplified. The c3 review item rebuilt: its prompt never established what en referred to. Canon: the librarian's site counts forty entries on the eve; Karim's story is among them (he submitted in April, week 26)."
+      "notes": "An intonation-only TTS item (On y va ? vs On y va !) replaced with a content question, per the audio rule. Ça y est's IPA tie character simplified. The c3 review item rebuilt: its prompt never established what en referred to. Canon: the librarian's site counts forty entries on the eve; Karim's story is among them (he submitted in April, week 26). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -507,8 +507,8 @@
       "type": "speaking",
       "skill": "speaking",
       "minutes": {
-        "45": 18,
-        "60": 24
+        "45": 16,
+        "60": 22
       },
       "outcomes": [
         "o-little-phrases",
@@ -721,8 +721,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-little-phrases"
@@ -797,6 +797,51 @@
               "en": "parler DE son problème → en: j’en parlerais (week 27’s advice tool, week 29’s pronoun).",
               "vi": "parler DE vấn đề → en: j’en parlerais (công cụ khuyên tuần 27, đại từ tuần 29)."
             }
+          }
+        },
+        {
+          "id": "w29d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: phrases that run France",
+            "vi": "Góc văn hóa: những câu nói vận hành nước Pháp"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Some little phrases are everywhere in daily French: « Ça marche ! » (OK, done!), « Pas de souci » (no problem), « Bon courage ! » (good luck, hang in there), « Bonne continuation ! » (all the best for what comes next). A waiter who says « Ça marche ! » has taken your order.",
+                "vi": "Một số câu ngắn có mặt khắp nơi trong tiếng Pháp hằng ngày: « Ça marche ! » (Được rồi!), « Pas de souci » (không vấn đề gì), « Bon courage ! » (cố lên nhé), « Bonne continuation ! » (chúc mọi việc tiếp theo suôn sẻ). Một người phục vụ nói « Ça marche ! » nghĩa là đã nhận món bạn gọi."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w29d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "A waiter says « Ça marche ! ». He means…",
+              "vi": "Người phục vụ nói « Ça marche ! ». Anh ấy muốn nói…"
+            },
+            "options": [
+              "The kitchen is closed",
+              "You must walk",
+              "OK, your order is taken"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Ça marche = OK, done.",
+              "vi": "Ça marche = được rồi."
+            },
+            "optionsVi": [
+              "bếp đã đóng cửa",
+              "bạn phải đi bộ",
+              "được rồi, đã nhận món"
+            ]
           }
         }
       ]

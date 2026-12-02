@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-29",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Checked prices, liaison with euros and brocante bargaining note; no corrections needed."
+      "notes": "Checked prices, liaison with euros and brocante bargaining note; no corrections needed. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -776,8 +776,8 @@
       "type": "production",
       "skill": "speaking",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-ask",
@@ -841,8 +841,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 7,
-        "60": 10
+        "45": 9,
+        "60": 12
       },
       "outcomes": [
         "o-shop",
@@ -921,6 +921,51 @@
             "optionsVi": [
               "trang trọng",
               "thân mật"
+            ]
+          }
+        },
+        {
+          "id": "w03d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the flea market of Saint-Ouen",
+            "vi": "Góc văn hóa: chợ đồ cũ Saint-Ouen"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Just north of Paris, the « Puces de Saint-Ouen » is one of the largest antique and second-hand markets in the world, open at weekends. At a flea market (« les puces »), you can try to bargain: « Vous me faites un prix ? » (Can you give me a better price?). In ordinary shops, prices are fixed.",
+                "vi": "Ngay phía bắc Paris, « Puces de Saint-Ouen » là một trong những chợ đồ cổ và đồ cũ lớn nhất thế giới, mở cửa vào cuối tuần. Ở chợ đồ cũ (« les puces »), bạn có thể thử mặc cả: « Vous me faites un prix ? » (Anh/chị bớt cho tôi được không?). Ở các cửa hàng bình thường, giá cố định."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w03d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Where can you try to bargain in France?",
+              "vi": "Ở Pháp, bạn có thể thử mặc cả ở đâu?"
+            },
+            "options": [
+              "at the pharmacy",
+              "in a supermarket",
+              "at a flea market"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Les puces: yes; ordinary shops: no.",
+              "vi": "Chợ đồ cũ: được; cửa hàng thường: không."
+            },
+            "optionsVi": [
+              "ở hiệu thuốc",
+              "ở siêu thị",
+              "ở chợ đồ cũ"
             ]
           }
         }

@@ -115,4 +115,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "All graded ear items use audible star contrasts (vient/vienne, fait/fasse, est/soit, va/aille); the -er-verbs-sound-identical fact is stated honestly, as in weeks 27–28. Karim's results-day plan sets next Saturday's canon: café at 10:30, Mei's computer, Minh reassures Yuki, lunch at noon whatever happens." };
 
+require('./_culture')(day);
 module.exports = day;

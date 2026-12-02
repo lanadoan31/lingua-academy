@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Glossary entry for a phrase that did not occur in the dialogue replaced; reading word count corrected. Checkpoint items cover weeks 1–4 evenly (three each)."
+      "notes": "Glossary entry for a phrase that did not occur in the dialogue replaced; reading word count corrected. Checkpoint items cover weeks 1–4 evenly (three each). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -53,7 +53,7 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 10,
+        "45": 8,
         "60": 13
       },
       "outcomes": [
@@ -740,7 +740,7 @@
       "skill": "writing",
       "minutes": {
         "45": 10,
-        "60": 14
+        "60": 12
       },
       "outcomes": [
         "o-cp1-produce"
@@ -854,8 +854,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 8,
-        "60": 11
+        "45": 10,
+        "60": 13
       },
       "outcomes": [
         "o-cp1-verbs",
@@ -1153,6 +1153,51 @@
               "en": "Nous regardons souvent la télévision. — souvent after the verb.",
               "vi": "Nous regardons souvent la télévision. — souvent sau động từ."
             }
+          }
+        },
+        {
+          "id": "w04d06-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: four weeks of savoir-vivre",
+            "vi": "Góc văn hóa: bốn tuần phép lịch sự"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "A small summary of French savoir-vivre (good manners): say « Bonjour » when you come in; choose tu or vous carefully; shake hands at work, « la bise » with friends; arrive a little late for dinner at someone’s home, but on time at work.",
+                "vi": "Tóm tắt nhỏ về phép lịch sự kiểu Pháp (savoir-vivre): chào « Bonjour » khi bước vào; chọn tu hay vous cẩn thận; bắt tay ở chỗ làm, « la bise » với bạn bè; đến muộn một chút khi ăn tối ở nhà người khác, nhưng đúng giờ ở chỗ làm."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w04d06-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Which is NOT French savoir-vivre?",
+              "vi": "Điều nào KHÔNG phải phép lịch sự kiểu Pháp?"
+            },
+            "options": [
+              "saying « Bonjour » in a shop",
+              "shaking hands at work",
+              "using tu with an older stranger"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Older strangers: vous.",
+              "vi": "Người lạ lớn tuổi: vous."
+            },
+            "optionsVi": [
+              "chào « Bonjour » trong cửa hàng",
+              "bắt tay ở chỗ làm",
+              "xưng tu với người lạ lớn tuổi"
+            ]
           }
         }
       ]

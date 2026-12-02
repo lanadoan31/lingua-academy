@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "lunettes proposed as new but taught in week 3; replaced with portable. Checked the pronoun position rules (before the verb, after ne, before an infinitive) and kept every sentence to a single pronoun — double pronouns are explicitly out of scope, and the dialogue even plays with the limit (je te le… euh, je le rends)."
+      "notes": "lunettes proposed as new but taught in week 3; replaced with portable. Checked the pronoun position rules (before the verb, after ne, before an infinitive) and kept every sentence to a single pronoun — double pronouns are explicitly out of scope, and the dialogue even plays with the limit (je te le… euh, je le rends). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -297,8 +297,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 15,
-        "60": 19
+        "45": 13,
+        "60": 17
       },
       "outcomes": [
         "o-cod",
@@ -968,8 +968,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-cod"
@@ -1068,6 +1068,51 @@
               "en": "tu dois.",
               "vi": "tu dois."
             }
+          }
+        },
+        {
+          "id": "w21d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: les dragées",
+            "vi": "Góc văn hóa: kẹo hạnh nhân « dragées »"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "At French baptisms and weddings, guests receive small bags of « dragées »: almonds covered in hard sugar, white, pink or blue. The town of Verdun, in Lorraine, has made them for centuries. On les offre aux invités — we offer them to the guests.",
+                "vi": "Ở lễ rửa tội và đám cưới của người Pháp, khách được tặng những túi nhỏ đựng « dragées »: hạt hạnh nhân bọc đường cứng, màu trắng, hồng hoặc xanh. Thị trấn Verdun, vùng Lorraine, đã làm loại kẹo này từ nhiều thế kỷ. On les offre aux invités — chúng tôi tặng chúng cho khách."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w21d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Dragées are offered at…",
+              "vi": "Kẹo dragées được tặng trong…"
+            },
+            "options": [
+              "exams",
+              "football matches",
+              "baptisms and weddings"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Sugared almonds for guests.",
+              "vi": "Hạnh nhân bọc đường cho khách."
+            },
+            "optionsVi": [
+              "kỳ thi",
+              "trận bóng đá",
+              "lễ rửa tội và đám cưới"
+            ]
           }
         }
       ]

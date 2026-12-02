@@ -120,4 +120,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "mettre tried to enter twice (j'en ai mis; Paul en met partout) — replaced with envoyer / demander, its fifth catch. An imperative with a double pronoun (achète-m'en) removed from a review item as too advanced for day 1. The people-vs-things rule deferred to day 4. Answer positions rebalanced from 64%. Linh's parcel line pays off the week-21 April-parcel canon." };
 
+require('./_culture')(day);
 module.exports = day;

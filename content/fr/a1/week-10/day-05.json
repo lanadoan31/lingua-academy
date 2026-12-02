@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A mistakes row (“C’est très grand pour moi, je ne peux pas”) was confusing; simplified. Answers rebalanced (78% → 44%). A vocabulary entry (sac) repeated a Week 3 word; replaced by caisse. Checked: faire du + size, la pointure for shoes, la taille au-dessus / en dessous, payer + object (no pour), je paie / je paye, par carte / en espèces, je le prends taught as a set phrase."
+      "notes": "A mistakes row (“C’est très grand pour moi, je ne peux pas”) was confusing; simplified. Answers rebalanced (78% → 44%). A vocabulary entry (sac) repeated a Week 3 word; replaced by caisse. Checked: faire du + size, la pointure for shoes, la taille au-dessus / en dessous, payer + object (no pour), je paie / je paye, par carte / en espèces, je le prends taught as a set phrase. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -854,8 +854,8 @@
       "type": "production",
       "skill": "speaking",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-shop-talk",
@@ -918,8 +918,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 7,
-        "60": 10
+        "45": 9,
+        "60": 12
       },
       "outcomes": [
         "o-shop-talk",
@@ -1024,6 +1024,51 @@
               "vi": "ils veulent."
             },
             "frame": "Ils ___ des chaussures."
+          }
+        },
+        {
+          "id": "w10d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: French sizes",
+            "vi": "Góc văn hóa: cỡ quần áo kiểu Pháp"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Clothes sizes in France are not the same as in the UK or the US: a women’s 38 in France is roughly a UK 10 or a US 6, and shoe sizes are European (38, 42…). In a shop, ask « Vous avez la taille au-dessus ? » (a size up) or « la taille en dessous » (a size down).",
+                "vi": "Cỡ quần áo ở Pháp không giống ở Anh hay Mỹ: cỡ 38 của nữ ở Pháp tương đương khoảng cỡ 10 của Anh hoặc cỡ 6 của Mỹ, và cỡ giày là cỡ châu Âu (38, 42…). Trong cửa hàng, hãy hỏi « Vous avez la taille au-dessus ? » (cỡ lớn hơn) hoặc « la taille en dessous » (cỡ nhỏ hơn)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w10d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« La taille au-dessus » is…",
+              "vi": "« La taille au-dessus » là…"
+            },
+            "options": [
+              "the same size",
+              "a smaller size",
+              "a bigger size"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "au-dessus = above.",
+              "vi": "au-dessus = ở trên."
+            },
+            "optionsVi": [
+              "cùng cỡ",
+              "cỡ nhỏ hơn",
+              "cỡ lớn hơn"
+            ]
           }
         }
       ]

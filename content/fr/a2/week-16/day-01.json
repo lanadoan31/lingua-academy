@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Checked the contrast rule, signal words and all answer keys. The pendant que exercise accepted two readings (ma sœur téléphonait is also correct); added trois fois to force the passé composé. Dates verified: Monday 1 February 2027, class now in room 15 as announced in week 12."
+      "notes": "Checked the contrast rule, signal words and all answer keys. The pendant que exercise accepted two readings (ma sœur téléphonait is also correct); added trois fois to force the passé composé. Dates verified: Monday 1 February 2027, class now in room 15 as announced in week 12. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -289,8 +289,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 15,
-        "60": 19
+        "45": 13,
+        "60": 17
       },
       "outcomes": [
         "o-pc-imp-contrast",
@@ -1027,8 +1027,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-pc-imp-contrast"
@@ -1103,6 +1103,51 @@
               "en": "voir → vu.",
               "vi": "voir → vu."
             }
+          }
+        },
+        {
+          "id": "w16d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: La Fontaine’s fables",
+            "vi": "Góc văn hóa: truyện ngụ ngôn La Fontaine"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Jean de La Fontaine published his « Fables » from 1668. Generations of French schoolchildren have learnt them by heart: in « Le Corbeau et le Renard », a fox flatters a crow to steal its cheese. Each fable ends with a lesson, « la morale »: « Tout flatteur vit aux dépens de celui qui l’écoute. »",
+                "vi": "Jean de La Fontaine xuất bản tập « Fables » (Truyện ngụ ngôn) từ năm 1668. Nhiều thế hệ học sinh Pháp đã học thuộc lòng những bài này: trong « Le Corbeau et le Renard » (Quạ và Cáo), một con cáo tâng bốc con quạ để cướp miếng phô mai. Mỗi bài ngụ ngôn kết thúc bằng một bài học, « la morale »: « Tout flatteur vit aux dépens de celui qui l’écoute. » (Kẻ nịnh hót sống nhờ người nghe nó.)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w16d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "In « Le Corbeau et le Renard », the fox wants…",
+              "vi": "Trong « Le Corbeau et le Renard », con cáo muốn…"
+            },
+            "options": [
+              "to sing",
+              "the crow’s nest",
+              "the crow’s cheese"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "It flatters the crow to get the cheese.",
+              "vi": "Nó tâng bốc con quạ để lấy phô mai."
+            },
+            "optionsVi": [
+              "hát",
+              "cái tổ của con quạ",
+              "miếng phô mai của con quạ"
+            ]
           }
         }
       ]

@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "sourire used as a verb (untaught — only the noun is taught) rewritten twice in the Bastien scene; costume reused from a day-1 gloss replaced with the locally glossed tablier; bienvenue (untaught) removed from an audio item; monsieur's pronunciation [mə.sjø] drilled against its spelling. Yuki's « Bonjour monsieur… euh, bonsoir monsieur ! » kept as a sanctioned self-correction: it demonstrates the drilled greeting-register skill (week 26/30 exception); answers rebalanced from 70%."
+      "notes": "sourire used as a verb (untaught — only the noun is taught) rewritten twice in the Bastien scene; costume reused from a day-1 gloss replaced with the locally glossed tablier; bienvenue (untaught) removed from an audio item; monsieur's pronunciation [mə.sjø] drilled against its spelling. Yuki's « Bonjour monsieur… euh, bonsoir monsieur ! » kept as a sanctioned self-correction: it demonstrates the drilled greeting-register skill (week 26/30 exception); answers rebalanced from 70%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -461,8 +461,8 @@
       "type": "speaking",
       "skill": "speaking",
       "minutes": {
-        "45": 20,
-        "60": 26
+        "45": 18,
+        "60": 24
       },
       "outcomes": [
         "o-mock-oral",
@@ -641,8 +641,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-greet-register"
@@ -722,6 +722,46 @@
             "explanation": {
               "en": "comprendre le sens DE cette forme → dont.",
               "vi": "hiểu ý nghĩa CỦA hình thức ấy → dont."
+            }
+          }
+        },
+        {
+          "id": "w34d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Bonjour, Salut, Coucou",
+            "vi": "Góc văn hóa: Bonjour, Salut, Coucou"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Three hellos, three registers: « Bonjour » works everywhere; « Salut » is for friends and colleagues you say tu to; « Coucou » is affectionate, for family and close friends. In the evening, « Bonsoir » replaces « Bonjour ». And never just « Salut » to your bank adviser!",
+                "vi": "Ba lời chào, ba văn phong: « Bonjour » dùng được ở mọi nơi; « Salut » dành cho bạn bè và đồng nghiệp mà bạn xưng tu; « Coucou » thân thương, dành cho gia đình và bạn thân. Buổi tối, « Bonsoir » thay cho « Bonjour ». Và đừng bao giờ chỉ nói « Salut » với nhân viên tư vấn ngân hàng của bạn!"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w34d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "You greet your bank adviser. You say…",
+              "vi": "Bạn chào nhân viên tư vấn ngân hàng. Bạn nói…"
+            },
+            "options": [
+              "Coucou !",
+              "Salut !",
+              "Bonjour, madame."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Bonjour works everywhere.",
+              "vi": "Bonjour dùng được ở mọi nơi."
             }
           }
         }

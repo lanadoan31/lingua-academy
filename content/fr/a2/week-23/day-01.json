@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Karim's férié/fériée self-correction simplified to the correct form (une journée fériée). The Easter facts verified: Easter Sunday 2027 is 28 March, so Monday 29 March is the lundi de Pâques holiday — no class, consistent with the Monday/Wednesday schedule. un œuf and poisson were already taught (week 8); only the expression and traditions are new."
+      "notes": "Karim's férié/fériée self-correction simplified to the correct form (une journée fériée). The Easter facts verified: Easter Sunday 2027 is 28 March, so Monday 29 March is the lundi de Pâques holiday — no class, consistent with the Monday/Wednesday schedule. un œuf and poisson were already taught (week 8); only the expression and traditions are new. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -300,8 +300,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 15,
-        "60": 19
+        "45": 13,
+        "60": 17
       },
       "outcomes": [
         "o-qui",
@@ -977,8 +977,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-que"
@@ -1052,6 +1052,46 @@
             "explanation": {
               "en": "les devinettes → les.",
               "vi": "les devinettes → les."
+            }
+          }
+        },
+        {
+          "id": "w23d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: The Thinker",
+            "vi": "Góc văn hóa: Người suy tư"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "« Le Penseur » (The Thinker) is a sculpture by Auguste Rodin: a man who thinks, chin on his hand. You can see it in the garden of the musée Rodin in Paris. C’est la statue que tout le monde connaît — the statue that everybody knows.",
+                "vi": "« Le Penseur » (Người suy tư) là tác phẩm điêu khắc của Auguste Rodin: một người đàn ông đang suy nghĩ, cằm tựa lên tay. Bạn có thể xem nó trong khu vườn của bảo tàng Rodin ở Paris. C’est la statue que tout le monde connaît — bức tượng mà ai cũng biết."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w23d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Who sculpted « Le Penseur »?",
+              "vi": "Ai đã tạc « Le Penseur »?"
+            },
+            "options": [
+              "Gustave Eiffel",
+              "Claude Monet",
+              "Auguste Rodin"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Rodin.",
+              "vi": "Rodin."
             }
           }
         }

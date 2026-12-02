@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Timeline fix: the passé composé began in January (week 13), not February — Mme Dubois's line and the review objective corrected. An admirer self-correction cleaned; lui-même (untaught) rephrased. The 24-item milestone check covers two items per week 13–24 with three listening items, and its intro repeats the honesty wording from week 12 (self-check, not a scored test, certificate or DELF result)."
+      "notes": "Timeline fix: the passé composé began in January (week 13), not February — Mme Dubois's line and the review objective corrected. An admirer self-correction cleaned; lui-même (untaught) rephrased. The 24-item milestone check covers two items per week 13–24 with three listening items, and its intro repeats the honesty wording from week 12 (self-check, not a scored test, certificate or DELF result). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -619,8 +619,8 @@
       "type": "production",
       "skill": "writing",
       "minutes": {
-        "45": 10,
-        "60": 14
+        "45": 8,
+        "60": 12
       },
       "outcomes": [
         "o-a2-skills"
@@ -719,8 +719,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 12,
-        "60": 16
+        "45": 14,
+        "60": 18
       },
       "outcomes": [
         "o-a2-grammar",
@@ -1297,6 +1297,74 @@
             "explanation": {
               "en": "Formal → Cordialement.",
               "vi": "Trang trọng → Cordialement."
+            }
+          }
+        },
+        {
+          "id": "w24d06-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: twenty-four weeks of France",
+            "vi": "Góc văn hóa: hai mươi bốn tuần về nước Pháp"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "At A2, France is no longer only greetings and baguettes: you have met Jules Verne and Saint-Exupéry, Napoléon and Joan of Arc, the TGV and the Paris métro, Cannes, Avignon and the beaches of Normandy. Next stage, B1: you will read and debate about France in French.",
+                "vi": "Ở trình độ A2, nước Pháp không còn chỉ là lời chào và bánh mì baguette: bạn đã gặp Jules Verne và Saint-Exupéry, Napoléon và Jeanne d’Arc, tàu TGV và tàu điện ngầm Paris, Cannes, Avignon và các bãi biển Normandie. Giai đoạn tiếp theo, B1: bạn sẽ đọc và tranh luận về nước Pháp bằng tiếng Pháp."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w24d06-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Where did the Allied landings of 6 June 1944 take place?",
+              "vi": "Cuộc đổ bộ của quân Đồng minh ngày 6 tháng sáu năm 1944 diễn ra ở đâu?"
+            },
+            "options": [
+              "in Normandy",
+              "in Provence",
+              "in Alsace"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Week 23.",
+              "vi": "Tuần 23."
+            },
+            "optionsVi": [
+              "ở Normandie",
+              "ở Provence",
+              "ở Alsace"
+            ]
+          }
+        },
+        {
+          "id": "w24d06-cc-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Who wrote « Le Tour du monde en quatre-vingts jours »?",
+              "vi": "Ai viết « Le Tour du monde en quatre-vingts jours »?"
+            },
+            "options": [
+              "Molière",
+              "Charles Perrault",
+              "Jules Verne"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Week 13.",
+              "vi": "Tuần 13."
             }
           }
         }

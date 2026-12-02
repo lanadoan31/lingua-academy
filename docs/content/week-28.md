@@ -10,13 +10,13 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — The two si machines: real and imagined
 
-ID `fr-b1-w28-d01` · level b1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
+ID `fr-b1-w28-d01` · level b1 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 8 new words
 
 Outcomes:
 - Build real conditions: si + présent → futur (Si Bastien confirme, nous irons à Grenoble).
 - Build imagined conditions: si + imparfait → conditionnel (Si je gagnais, je serais très content).
 
-AI review notes: The golden rule (never a conditional directly after si) is stated three ways and tested twice; s'il vs si elle covered. voler (untaught) removed from a gap-fill. Minh's café dream and Anna's no-Mondays wish reuse week-22/27 canon; the March futur-simple promise is cited correctly. fier / fière glossed on first use. Answer positions rebalanced from 67%.
+AI review notes: The golden rule (never a conditional directly after si) is stated three ways and tested twice; s'il vs si elle covered. voler (untaught) removed from a gap-fill. Minh's café dream and Anna's no-Mondays wish reuse week-22/27 canon; the March futur-simple promise is cited correctly. fier / fière glossed on first use. Answer positions rebalanced from 67%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -40,7 +40,7 @@ AI review notes: The golden rule (never a conditional directly after si) is stat
   - Answer: **le perdant** (option 2 of 3: le rêveur · le perdant · le champion)
   - Explanation: gagnant ↔ perdant.
 
-### Grammar: one word, two worlds (grammar; 15 min / 19 min)
+### Grammar: one word, two worlds (grammar; 13 min / 17 min)
 
 Grammar topic: Si clauses: si + présent → futur; si + imparfait → conditionnel (`g-si-imparfait`)
 
@@ -144,7 +144,7 @@ Prompt audio: Si vous gagniez le concours, qu’est-ce que vous feriez ?
 Model answer: Si je gagnais, je serais très content. Je lirais mon histoire à la fête de la musique, très lentement, avec des pauses. Et après, j’écrirais une deuxième histoire — plus longue !
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w28d01-c1** (mcq, grammar, topic: si-clauses) — « Si tu … d’avis, téléphone-moi ! » (changer, réel)
   - Answer: **changes** (option 1 of 3: changes · changeais · changerais)
@@ -155,18 +155,25 @@ Model answer: Si je gagnais, je serais très content. Je lirais mon histoire à 
 - **w28d01-c3** (mcq, grammar, topic: conditionnel) — Review from week 27: Tu … parler de ton rêve à Mme Dubois. (conseil doux)
   - Answer: **devrais** (option 1 of 3: devrais · dois · devais)
   - Explanation: Gentle advice: tu devrais.
+#### Coin culture: Paris in a bottle
+
+A French proverb mocks people who say « if only… »: « Avec des si, on mettrait Paris en bouteille » (with ifs, you could put Paris in a bottle). In other words: with enough « ifs », anything is possible — in theory. Notice the conditionnel « on mettrait »: the « if » is hidden in « avec des si ».
+
+- **w28d01-cc-q1** (mcq, vocabulary, topic: culture) — « Avec des si, on mettrait Paris en bouteille » means…
+  - Answer: **with enough « ifs », anything seems possible** (option 3 of 3: bottles are made in Paris · Paris is very small · with enough « ifs », anything seems possible)
+  - Explanation: A proverb against endless « ifs ».
 
 ---
 
 ## Day 2 — Real or imagined? The « Et si… ? » game
 
-ID `fr-b1-w28-d02` · level b1 · status `published-ai-reviewed` · 6 activities · 21 graded exercises · 6 new words
+ID `fr-b1-w28-d02` · level b1 · status `published-ai-reviewed` · 6 activities · 22 graded exercises · 6 new words
 
 Outcomes:
 - Hear whether a si sentence is real (si tu gagnes) or imagined (si tu gagnais).
 - Make friendly suggestions with Et si on + imparfait… ? and answer them.
 
-AI review notes: All ear items use contrasts an ear can really hear (gagnes/gagnais, fait/faisait, part/partait, ira/irait) — no je forms. Et si on + imparfait taught as a suggestion, not only a dream. Karim's Marseille answer reuses the bouillabaisse canon (week 18); Hoa's visit stays hypothetical (no new fact minted). cược added to the Vietnamese allow list (a real word missing from the dictionary).
+AI review notes: All ear items use contrasts an ear can really hear (gagnes/gagnais, fait/faisait, part/partait, ira/irait) — no je forms. Et si on + imparfait taught as a suggestion, not only a dream. Karim's Marseille answer reuses the bouillabaisse canon (week 18); Hoa's visit stays hypothetical (no new fact minted). cược added to the Vietnamese allow list (a real word missing from the dictionary). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -216,7 +223,7 @@ Grammar topic: Hearing real vs imagined si; Et si on… ? (`g-si-hearing`)
   - Answer: **Si Hoa venait cet été, Minh lui montrerait Lyon.** (option 2 of 2: Si Hoa vient cet été, Minh lui montrera Lyon. · Si Hoa venait cet été, Minh lui montrerait Lyon.)
   - Explanation: venait… montrerait: the imagined machine.
 
-### Listening: game night at the café (listening; 15 min / 20 min)
+### Listening: game night at the café (listening; 13 min / 18 min)
 
 - **w28d02-l-a1** (mcq, listening, topic: si-clauses) — Listen. Real or imagined? Audio: “Si tu gagnais, qu’est-ce que tu ferais ?”.
   - Answer: **Imagined — si tu gagnais** (option 2 of 2: Real — si tu gagnes · Imagined — si tu gagnais)
@@ -299,7 +306,7 @@ Automatic hints check: An Et si on… ? suggestion; Dreamed results.
 Learner checklist: Et si on + imparfait for the suggestion. Conditionnel in the answers.
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w28d02-c1** (mcq, vocabulary, topic: si-clauses) — « Une heure de jeu, zéro mot d’anglais » — le français est le…
   - Answer: **champion** (option 2 of 3: perdant · champion · rêveur)
@@ -310,18 +317,25 @@ Learner checklist: Et si on + imparfait for the suggestion. Conditionnel in the 
 - **w28d02-c3** (mcq, grammar, topic: narration) — Review from week 26: Quand Léa a compté les points, le jeu … déjà fini.
   - Answer: **avait** (option 1 of 3: avait · a · est)
   - Explanation: The earlier past → avait déjà fini.
+#### Coin culture: Waterloo
+
+On 18 June 1815, Napoléon was defeated at Waterloo, in present-day Belgium, by an allied army under Wellington and the Prussian army of Blücher. He was exiled to the island of Saint Helena, where he died in 1821. Si Napoléon revenait aujourd’hui, que penserait-il de la France ? A good « what if » game.
+
+- **w28d02-cc-q1** (mcq, vocabulary, topic: culture) — Waterloo, where Napoléon was defeated in 1815, is today in…
+  - Answer: **Belgium** (option 3 of 3: Germany · France · Belgium)
+  - Explanation: Present-day Belgium.
 
 ---
 
 ## Day 3 — Careful or adventurous? Reading the quiz
 
-ID `fr-b1-w28-d03` · level b1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
+ID `fr-b1-w28-d03` · level b1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
 
 Outcomes:
 - Read a magazine quiz built on si questions and conditional answers, and follow its scoring.
 - Match answers and people to the right profile (selon le test…).
 
-AI review notes: découverte and spectateurs (untaught) replaced; refuser kept out of day 3 (it is taught day 5) by using je dirais non. Scoring and profiles are internally consistent (a=3…c=1; 7–9 / 5–6 / 3–4 covers all results of three questions). The week-19 callback (Linh refused the 6:30 train) matches her file. Answer positions rebalanced from 57%.
+AI review notes: découverte and spectateurs (untaught) replaced; refuser kept out of day 3 (it is taught day 5) by using je dirais non. Scoring and profiles are internally consistent (a=3…c=1; 7–9 / 5–6 / 3–4 covers all results of three questions). The week-19 callback (Linh refused the 6:30 train) matches her file. Answer positions rebalanced from 57%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -368,7 +382,7 @@ Magazine quizzes love the imagined machine: Si un ami proposait…, qu’est-ce 
   - Answer: **according to** (option 1 of 3: according to · against · without)
   - Explanation: selon = according to.
 
-### Reading: the quiz and the profiles (reading; 18 min / 24 min)
+### Reading: the quiz and the profiles (reading; 16 min / 22 min)
 
 #### Reading: « Prudent ou aventurier ? » — le test de Bonjour Matin (135 words, original)
 
@@ -434,7 +448,7 @@ Automatic hints check: A si + imparfait situation; Conditional answers.
 Learner checklist: Three answers, three temperatures: adventurous → careful. Conditionnel in every answer.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w28d03-c1** (mcq, vocabulary, topic: personality) — Il demande toujours le programme avant de dire oui : il est…
   - Answer: **curieux mais prudent** (option 1 of 3: curieux mais prudent · aventurier · perdant)
@@ -445,18 +459,25 @@ Learner checklist: Three answers, three temperatures: adventurous → careful. C
 - **w28d03-c3** (mcq, grammar, topic: opinions) — Review from week 25: …, cette ville est plus belle au printemps. (in my view)
   - Answer: **Selon moi** (option 1 of 3: Selon moi · Chez moi · Sans moi)
   - Explanation: selon moi = à mon avis.
+#### Coin culture: the first ascent of Mont Blanc
+
+On 8 August 1786, Jacques Balmat and Michel-Gabriel Paccard, from Chamonix, became the first people known to reach the top of Mont Blanc. This exploit is often seen as the birth of mountaineering (« l’alpinisme »). Si tu étais aventureux, tu irais au sommet ?
+
+- **w28d03-cc-q1** (mcq, vocabulary, topic: culture) — The first known ascent of Mont Blanc was in…
+  - Answer: **1786** (option 3 of 3: 1945 · 1903 · 1786)
+  - Explanation: Balmat and Paccard, from Chamonix.
 
 ---
 
 ## Day 4 — Because of, thanks to: causes and consequences
 
-ID `fr-b1-w28-d04` · level b1 · status `published-ai-reviewed` · 5 activities · 14 graded exercises · 6 new words
+ID `fr-b1-w28-d04` · level b1 · status `published-ai-reviewed` · 5 activities · 15 graded exercises · 6 new words
 
 Outcomes:
 - Express causes (parce que, grâce à, à cause de) and consequences (donc, alors, c’est pourquoi).
 - Write about a project twice: the real plan (si + présent → futur) and the dream version (si + imparfait → conditionnel).
 
-AI review notes: grâce à + il → lui covered as a mistakes row; du/des contractions stated. The accepted answer for the à-gap reduced to à alone (no bare a). The 9 h 15 train echoes Linh's January ticket (week 12/14 canon); the one-day stay follows from the June exams. Answer positions rebalanced from 70%.
+AI review notes: grâce à + il → lui covered as a mistakes row; du/des contractions stated. The accepted answer for the à-gap reduced to à alone (no bare a). The 9 h 15 train echoes Linh's January ticket (week 12/14 canon); the one-day stay follows from the June exams. Answer positions rebalanced from 70%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -478,7 +499,7 @@ AI review notes: grâce à + il → lui covered as a mistakes row; du/des contra
   - Answer: **confirmé** (option 1 of 3: confirmé · compté · risqué)
   - Explanation: confirmer — c’est confirmé !
 
-### Grammar: the why-and-so toolbox (grammar; 13 min / 17 min)
+### Grammar: the why-and-so toolbox (grammar; 11 min / 15 min)
 
 Grammar topic: Cause and consequence: grâce à, à cause de, donc (`g-cause-consequence`)
 
@@ -569,7 +590,7 @@ Automatic hints check: A positive cause with grâce à; A difficulty with à cau
 Learner checklist: Real machine first, dream machine last. One grâce à, one à cause de. 60 to 80 words.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w28d04-c1** (mcq, grammar, topic: connectors) — … au muguet de Bastien, la semaine a bien commencé !
   - Answer: **Grâce** (option 2 of 3: À cause · Grâce · Selon)
@@ -580,18 +601,25 @@ Learner checklist: Real machine first, dream machine last. One grâce à, one à
 - **w28d04-c3** (mcq, grammar, topic: si-clauses) — Review from day 1: Si nous avions un jardin, nous … un grand pique-nique. (faire)
   - Answer: **ferions** (option 2 of 3: ferons · ferions · faisions)
   - Explanation: Imagined machine: avions → ferions.
+#### Coin culture: the causes of 1789
+
+Why did the French Revolution break out in 1789? Historians name several causes: the State’s huge debt, the high price of bread after bad harvests, and new ideas about equality and rights. Because of the crisis, Louis XVI called the États généraux, which opened at Versailles in May 1789 — and events moved very fast.
+
+- **w28d04-cc-q1** (mcq, vocabulary, topic: culture) — Which is one of the causes of the Revolution of 1789?
+  - Answer: **the high price of bread** (option 3 of 3: the First World War · the invention of the train · the high price of bread)
+  - Explanation: Also the State’s debt and new ideas.
 
 ---
 
 ## Day 5 — Yes, no, only if: negotiating plans
 
-ID `fr-b1-w28-d05` · level b1 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 6 new words
+ID `fr-b1-w28-d05` · level b1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 6 new words
 
 Outcomes:
 - Propose, accept with a condition, refuse politely with a reason and a counter-proposal.
 - Use both si machines naturally in conversation (s’il pleut… nous resterons; si on faisait… ?).
 
-AI review notes: Hủy (not in the Vietnamese dictionary, caught once before in week 19) replaced with Bỏ. The polite-refusal formula is taught as no + reason + counter-proposal. The picnic scene reuses the week-22 plan-B canon (chez Léa) and Hugo's weatherman role; 8 May 1945 facts are real. Answer positions rebalanced from 67%.
+AI review notes: Hủy (not in the Vietnamese dictionary, caught once before in week 19) replaced with Bỏ. The polite-refusal formula is taught as no + reason + counter-proposal. The picnic scene reuses the week-22 plan-B canon (chez Léa) and Hugo's weatherman role; 8 May 1945 facts are real. Answer positions rebalanced from 67%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -660,7 +688,7 @@ The real machine is short, the imagined one grows a syllable: s’il pleut [plø
   - Answer: **S’il pleut samedi, nous resterons chez Léa.**
   - Explanation: Plan B, in one sentence.
 
-### Speaking: the picnic negotiation (speaking; 18 min / 24 min)
+### Speaking: the picnic negotiation (speaking; 16 min / 22 min)
 
 #### Dialogue: Les messages du vendredi soir
 
@@ -716,7 +744,7 @@ Prompt audio: Tu viens au pique-nique demain ?
 Model answer: Avec plaisir ! Mais à une condition : si je viens, je choisis la musique. Et s’il pleut, on garde le plan B — chez Léa, au chaud !
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w28d05-c1** (mcq, vocabulary, topic: traditions) — Après la guerre, la… — et après le 8 mai, le pique-nique !
   - Answer: **paix** (option 1 of 3: paix · victoire · météo)
@@ -727,20 +755,27 @@ Model answer: Avec plaisir ! Mais à une condition : si je viens, je choisis la 
 - **w28d05-c3** (mcq, grammar, topic: connectors) — Review from day 4: … à Hugo et à sa météo, le groupe a acheté le pain ce soir.
   - Answer: **Grâce** (option 1 of 3: Grâce · À cause · Selon)
   - Explanation: Positive cause → grâce à Hugo.
+#### Coin culture: May 68
+
+In May 1968, student protests in Paris were followed by a huge general strike across France. The government, employers and unions negotiated the « accords de Grenelle », which raised the minimum wage. Slogans from the walls of 68 are still quoted: « Sous les pavés, la plage ! »
+
+- **w28d05-cc-q1** (mcq, vocabulary, topic: culture) — The « accords de Grenelle » (1968) were negotiated between…
+  - Answer: **the government, employers and unions** (option 3 of 3: two football clubs · France and Germany · the government, employers and unions)
+  - Explanation: They raised the minimum wage.
 
 ---
 
 ## Day 6 — Checkpoint: four weeks of B1
 
-ID `fr-b1-w28-d06` · level b1 · status `published-ai-reviewed` · 5 activities · 28 graded exercises · 0 new words
+ID `fr-b1-w28-d06` · level b1 · status `published-ai-reviewed` · 5 activities · 29 graded exercises · 0 new words
 
 Outcomes:
 - Use together everything from weeks 25–28: opinions, the three pasts, the conditionnel and both si machines.
 - Hold a B1 conversation: tell, compare, advise, imagine and negotiate.
 
-AI review notes: A passive (le pain était acheté — week 36 material) removed from an exercise prompt; the verb pique-niquer (untaught) replaced with faire un pique-nique; savoir removed from a reference answer. Ascension verified as Thursday 6 May 2027 (Easter 28 March + 39 days) and glossed; the 12-item checkpoint covers three items per week 25–28 with the usual honesty wording. Answer positions rebalanced from 68%.
+AI review notes: A passive (le pain était acheté — week 36 material) removed from an exercise prompt; the verb pique-niquer (untaught) replaced with faire un pique-nique; savoir removed from a reference answer. Ascension verified as Thursday 6 May 2027 (Easter 28 March + 39 days) and glossed; the 12-item checkpoint covers three items per week 25–28 with the usual honesty wording. Answer positions rebalanced from 68%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: the B1 toolbox so far (grammar; 10 min / 13 min)
+### Review: the B1 toolbox so far (grammar; 8 min / 13 min)
 
 Grammar topic: Weeks 25–28 grammar review (`g-w28-checkpoint`)
 
@@ -845,7 +880,7 @@ Annotations: au bord du lac = by the lake
   - Answer: **a hope, in the imagined machine** (option 3 of 3: confirmed · impossible · a hope, in the imagined machine)
   - Explanation: venait → serait: a wish, not yet a plan.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w28d06-w1)
 
@@ -874,7 +909,7 @@ Prompt audio: Alors, ces quatre semaines de B1 ?
 Model answer: À mon avis, le conditionnel est le plus beau temps du français. Avant, je ne pouvais pas rêver en français — maintenant, si ! En février, Karim avait trouvé un portefeuille, et cette histoire est devenue son texte de concours. À ta place, je participerais l’année prochaine. Et si nous gagnions tous ? Ce serait une belle fête de la musique !
 
 
-### Checkpoint: weeks 25–28 (consolidation; 8 min / 11 min)
+### Checkpoint: weeks 25–28 (consolidation; 10 min / 13 min)
 
 #### Your checkpoint for weeks 25–28
 
@@ -916,3 +951,10 @@ Twelve questions — three per week. Aim for at least ten correct. This is a sel
 - **w28d06-c12** (mcq, grammar, topic: connectors) — Week 28: « … la pluie, le match est annulé. »
   - Answer: **À cause de** (option 2 of 3: Grâce à · À cause de · Selon)
   - Explanation: Negative cause → à cause de.
+#### Coin culture: four weeks of B1
+
+B1 culture so far: a quotation wrongly attributed to Voltaire, Descartes and « cartésien », Hugo in exile, Maupassant’s twist, the postman’s palace, the Channel Tunnel, the Michelin stars and the « if » of Waterloo. With opinions, stories and hypotheses, you can now talk about France — not just about yourself.
+
+- **w28d06-cc-q1** (mcq, vocabulary, topic: culture) — Which famous sentence was really written by Descartes?
+  - Answer: **« Je pense, donc je suis. »** (option 3 of 3: « Un pour tous, tous pour un ! » · « Je ne suis pas d’accord avec ce que vous dites… » · « Je pense, donc je suis. »)
+  - Explanation: Week 25.

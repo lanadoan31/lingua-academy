@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Reading word count corrected (78 → 66); answer positions rebalanced (56% → 44%). No language corrections needed."
+      "notes": "Reading word count corrected (78 → 66); answer positions rebalanced (56% → 44%). No language corrections needed. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -864,8 +864,8 @@
       "type": "production",
       "skill": "writing",
       "minutes": {
-        "45": 15,
-        "60": 20
+        "45": 13,
+        "60": 18
       },
       "outcomes": [
         "o-week-text",
@@ -1003,8 +1003,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 9
+        "45": 8,
+        "60": 11
       },
       "outcomes": [
         "o-svo",
@@ -1079,6 +1079,79 @@
               "en": "avoir: nous avons.",
               "vi": "avoir: nous avons."
             }
+          }
+        },
+        {
+          "id": "w04d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the 35-hour week",
+            "vi": "Góc văn hóa: tuần làm việc 35 giờ"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In France, the legal working week is 35 hours, a rule introduced in 1998–2000 (the Aubry laws). Hours above it are paid as overtime or compensated with days off (« les RTT »). Employees also have at least five weeks of paid holiday a year (« les congés payés »).",
+                "vi": "Ở Pháp, thời gian làm việc theo luật là 35 giờ một tuần, quy định ra đời năm 1998–2000 (các luật Aubry). Số giờ vượt quá được trả như giờ làm thêm hoặc bù bằng ngày nghỉ (« les RTT »). Người lao động cũng có ít nhất năm tuần nghỉ phép có lương mỗi năm (« les congés payés »)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w04d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The legal working week in France is…",
+              "vi": "Thời gian làm việc theo luật ở Pháp là…"
+            },
+            "options": [
+              "30 hours",
+              "40 hours",
+              "35 hours"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "35 heures.",
+              "vi": "35 giờ."
+            },
+            "optionsVi": [
+              "30 giờ",
+              "40 giờ",
+              "35 giờ"
+            ]
+          }
+        },
+        {
+          "id": "w04d04-cc-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Les congés payés » are…",
+              "vi": "« Les congés payés » là…"
+            },
+            "options": [
+              "paid holidays",
+              "unpaid work",
+              "school exams"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "At least five weeks a year.",
+              "vi": "Ít nhất năm tuần mỗi năm."
+            },
+            "optionsVi": [
+              "kỳ nghỉ có lương",
+              "việc làm không lương",
+              "kỳ thi ở trường"
+            ]
           }
         }
       ]

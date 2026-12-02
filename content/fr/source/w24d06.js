@@ -135,4 +135,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Timeline fix: the passé composé began in January (week 13), not February — Mme Dubois's line and the review objective corrected. An admirer self-correction cleaned; lui-même (untaught) rephrased. The 24-item milestone check covers two items per week 13–24 with three listening items, and its intro repeats the honesty wording from week 12 (self-check, not a scored test, certificate or DELF result)." };
 
+require('./_culture')(day);
 module.exports = day;

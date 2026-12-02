@@ -123,4 +123,5 @@ const day = {
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-29', by: 'Claude (AI acting as French teacher) + automated QA', notes: 'Realism: the model email was from Linh to her Vietnamese mother in French; now to her friend Chloé, ending with Bisous and a register note; rebalanced answers (86% → 43%).' };
 
+require('./_culture')(day);
 module.exports = day;

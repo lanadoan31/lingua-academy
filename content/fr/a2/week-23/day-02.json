@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Saint-Exupéry facts verified (born Lyon, 29 June 1900; Le Petit Prince). herbes (untaught) removed from a riddle; a tour-Eiffel self-correction cleaned from a reference answer; the auditeur explanation rewritten. Exupéry was already in the allow list; họa (họa sĩ) added for the Vietnamese spellchecker."
+      "notes": "Saint-Exupéry facts verified (born Lyon, 29 June 1900; Le Petit Prince). herbes (untaught) removed from a riddle; a tour-Eiffel self-correction cleaned from a reference answer; the auditeur explanation rewritten. Exupéry was already in the allow list; họa (họa sĩ) added for the Vietnamese spellchecker. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -473,8 +473,8 @@
       "type": "listening",
       "skill": "listening",
       "minutes": {
-        "45": 15,
-        "60": 20
+        "45": 13,
+        "60": 18
       },
       "outcomes": [
         "o-quiz",
@@ -966,8 +966,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 7
+        "45": 7,
+        "60": 9
       },
       "outcomes": [
         "o-hear-relatives"
@@ -1042,6 +1042,51 @@
               "en": "le plus célèbre = the most famous.",
               "vi": "le plus célèbre = nổi tiếng nhất."
             }
+          }
+        },
+        {
+          "id": "w23d02-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the language of Molière",
+            "vi": "Góc văn hóa: ngôn ngữ của Molière"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "French is often called « la langue de Molière », after the seventeenth-century playwright and actor whose comedies — « Le Malade imaginaire », « L’Avare » (The Miser) — are still performed today. Qui suis-je ? Un auteur qui écrivait des comédies et qui jouait sur scène.",
+                "vi": "Tiếng Pháp thường được gọi là « la langue de Molière » (ngôn ngữ của Molière), theo tên nhà soạn kịch kiêm diễn viên thế kỷ XVII, người có những vở hài kịch — « Le Malade imaginaire » (Bệnh tưởng), « L’Avare » (Lão hà tiện) — vẫn được diễn đến ngày nay. Qui suis-je ? Un auteur qui écrivait des comédies et qui jouait sur scène. (Tôi là ai? Một tác giả viết hài kịch và diễn trên sân khấu.)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w23d02-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« La langue de Molière » means…",
+              "vi": "« La langue de Molière » nghĩa là…"
+            },
+            "options": [
+              "English",
+              "Latin",
+              "French"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "After the playwright Molière.",
+              "vi": "Theo tên nhà soạn kịch Molière."
+            },
+            "optionsVi": [
+              "tiếng Anh",
+              "tiếng Latin",
+              "tiếng Pháp"
+            ]
           }
         }
       ]

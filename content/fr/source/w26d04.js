@@ -130,4 +130,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "gants, sel, recette, reprendre (untaught) replaced in the model; answers rebalanced from 78%. Linh's model entry is her week-16 arrival retold with a pluperfect backstory — every detail (rain, taxi, two suitcases, fast speech, tears, next-day sun) checked against her file; venir de + infinitive (untaught) avoided." };
 
+require('./_culture')(day);
 module.exports = day;

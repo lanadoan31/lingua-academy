@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "je vis (vivre, untaught) replaced with je fais comme tout le monde. The survey is clearly framed as fictional; the sur dix language is taught before it is used. Moka as Paul's cat and the Croix-Rousse metro stop verified."
+      "notes": "je vis (vivre, untaught) replaced with je fais comme tout le monde. The survey is clearly framed as fictional; the sur dix language is taught before it is used. Moka as Paul's cat and the Croix-Rousse metro stop verified. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -441,8 +441,8 @@
       "type": "reading",
       "skill": "reading",
       "minutes": {
-        "45": 18,
-        "60": 24
+        "45": 16,
+        "60": 22
       },
       "outcomes": [
         "o-read-routines",
@@ -821,8 +821,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-read-routines"
@@ -897,6 +897,51 @@
               "en": "Description: l’hôpital était calme.",
               "vi": "Miêu tả: l’hôpital était calme."
             }
+          }
+        },
+        {
+          "id": "w17d03-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: a night without sleep",
+            "vi": "Góc văn hóa: một đêm không ngủ"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Since 2002, Paris has organised « Nuit Blanche » once a year: for one night (now in early June), museums, churches and streets host free contemporary art until morning. Ce soir-là, on ne se couche pas !",
+                "vi": "Từ năm 2002, mỗi năm một lần Paris tổ chức « Nuit Blanche » (Đêm trắng): trong một đêm (nay là đầu tháng sáu), bảo tàng, nhà thờ và đường phố trưng bày nghệ thuật đương đại miễn phí đến sáng. Ce soir-là, on ne se couche pas ! (Tối hôm đó, không ai đi ngủ!)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w17d03-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Nuit Blanche » in Paris is…",
+              "vi": "« Nuit Blanche » ở Paris là…"
+            },
+            "options": [
+              "a party for children only",
+              "a night when it snows",
+              "a night of free contemporary art"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Once a year, since 2002.",
+              "vi": "Mỗi năm một lần, từ năm 2002."
+            },
+            "optionsVi": [
+              "một bữa tiệc chỉ dành cho trẻ em",
+              "một đêm có tuyết rơi",
+              "một đêm nghệ thuật đương đại miễn phí"
+            ]
           }
         }
       ]

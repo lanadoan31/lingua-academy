@@ -135,4 +135,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A speaking question used a reflexive in the past (Ça s’est bien passé ?, week 17); replaced. Checked: il a [a] / il est [ɛ], ils ont [z] / ils sont [s], liaisons after suis / est / sont, décoller and atterrir with avoir but partir with être, the Rhônexpress between Lyon airport and Part-Dieu, the Fourvière funicular." };
 
+require('./_culture')(day);
 module.exports = day;

@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "mettre tried to enter twice (j'en ai mis; Paul en met partout) — replaced with envoyer / demander, its fifth catch. An imperative with a double pronoun (achète-m'en) removed from a review item as too advanced for day 1. The people-vs-things rule deferred to day 4. Answer positions rebalanced from 64%. Linh's parcel line pays off the week-21 April-parcel canon."
+      "notes": "mettre tried to enter twice (j'en ai mis; Paul en met partout) — replaced with envoyer / demander, its fifth catch. An imperative with a double pronoun (achète-m'en) removed from a review item as too advanced for day 1. The people-vs-things rule deferred to day 4. Answer positions rebalanced from 64%. Linh's parcel line pays off the week-21 April-parcel canon. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -286,8 +286,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 15,
-        "60": 19
+        "45": 13,
+        "60": 17
       },
       "outcomes": [
         "o-en-form",
@@ -873,8 +873,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-en-form"
@@ -949,6 +949,51 @@
               "en": "Real machine: si + présent.",
               "vi": "Cỗ máy thật: si + présent."
             }
+          }
+        },
+        {
+          "id": "w29d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the wine appellations",
+            "vi": "Góc văn hóa: chứng nhận xuất xứ rượu vang"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Since 1935, French wines can carry an « appellation d’origine contrôlée » (AOC): a label that guarantees where a wine comes from and how it is made. Bordeaux, Bourgogne, Champagne… Des appellations, la France en compte des centaines !",
+                "vi": "Từ năm 1935, rượu vang Pháp có thể mang chứng nhận « appellation d’origine contrôlée » (AOC): một nhãn bảo đảm rượu đến từ đâu và được làm thế nào. Bordeaux, Bourgogne, Champagne… Des appellations, la France en compte des centaines ! (Chứng nhận xuất xứ, nước Pháp có tới hàng trăm!)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w29d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "An AOC guarantees…",
+              "vi": "Chứng nhận AOC bảo đảm…"
+            },
+            "options": [
+              "that a wine is old",
+              "a low price",
+              "where a product comes from and how it is made"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Appellation d’origine contrôlée, since 1935 for wine.",
+              "vi": "Chứng nhận xuất xứ, từ năm 1935 với rượu vang."
+            },
+            "optionsVi": [
+              "rượu đã lâu năm",
+              "giá rẻ",
+              "sản phẩm đến từ đâu và được làm thế nào"
+            ]
           }
         }
       ]

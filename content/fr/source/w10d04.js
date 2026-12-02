@@ -143,4 +143,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Conjugation lines for vouloir and pouvoir made bilingual (same bug as day 3). The plan table used venir (later); replaced. A confusing mistakes row replaced (je veux to a waiter). The essayer note referred to “-yer verbs” in a way the spell-checker could not read; rewritten with payer. Word count corrected. Checked: vouloir / pouvoir forms and [vø] / [vœl], [pø] / [pœv]; + infinitive; je voudrais as the polite form; essayer j’essaie / j’essaye; Lyon silk." };
 
+require('./_culture')(day);
 module.exports = day;

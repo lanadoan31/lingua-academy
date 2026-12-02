@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Grammar table labels in the French column made bilingual (noun / adjective). The “c’est + adjective” example “C’est loin” (an adverb) replaced with “C’est agréable”. Checked: il y a + un/une/des, il n’y a pas de, c’est for identification and description; bruyant/bruyante IPA; immeuble masculine; Croix-Rousse on a hill north of the centre, traboules, the boulevard market; pas de grand supermarché (de before an adjective)."
+      "notes": "Grammar table labels in the French column made bilingual (noun / adjective). The “c’est + adjective” example “C’est loin” (an adverb) replaced with “C’est agréable”. Checked: il y a + un/une/des, il n’y a pas de, c’est for identification and description; bruyant/bruyante IPA; immeuble masculine; Croix-Rousse on a hill north of the centre, traboules, the boulevard market; pas de grand supermarché (de before an adjective). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -797,8 +797,8 @@
       "type": "production",
       "skill": "writing",
       "minutes": {
-        "45": 15,
-        "60": 20
+        "45": 13,
+        "60": 18
       },
       "outcomes": [
         "o-write-quartier",
@@ -957,8 +957,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 9
+        "45": 8,
+        "60": 11
       },
       "outcomes": [
         "o-ilya-cest"
@@ -1057,6 +1057,51 @@
               "en": "rue is feminine: bruyante.",
               "vi": "rue là giống cái: bruyante."
             }
+          }
+        },
+        {
+          "id": "w09d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: famous street names",
+            "vi": "Góc văn hóa: những tên phố quen thuộc"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In many French towns you find the same street names: « place de la République », « rue Victor-Hugo », « avenue Jean-Jaurès », « rue Pasteur ». They honour the Republic and great French figures — a writer, a politician, a scientist.",
+                "vi": "Ở nhiều thị trấn Pháp, bạn gặp những tên phố giống nhau: « place de la République », « rue Victor-Hugo », « avenue Jean-Jaurès », « rue Pasteur ». Chúng tôn vinh nền Cộng hòa và các vĩ nhân Pháp — một nhà văn, một chính khách, một nhà khoa học."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w09d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Victor Hugo, who gives his name to many streets, was…",
+              "vi": "Victor Hugo, người được đặt tên cho nhiều con phố, là…"
+            },
+            "options": [
+              "a king",
+              "a footballer",
+              "a writer"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "The author of Les Misérables.",
+              "vi": "Tác giả của Những người khốn khổ."
+            },
+            "optionsVi": [
+              "một vị vua",
+              "một cầu thủ bóng đá",
+              "một nhà văn"
+            ]
           }
         }
       ]

@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A Vietnamese fragment (-uire) in a conjugation note rewritten with whole forms; Réponds-vite lost its wrong hyphen; hủy caught again in an option. The negative reported order (de ne pas + infinitive) is taught and tested. The relay task pays off week 28's wish: Omar's invitation travels through Linh."
+      "notes": "A Vietnamese fragment (-uire) in a conjugation note rewritten with whole forms; Réponds-vite lost its wrong hyphen; hủy caught again in an option. The negative reported order (de ne pas + infinitive) is taught and tested. The relay task pays off week 28's wish: Omar's invitation travels through Linh. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -212,8 +212,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 13,
-        "60": 17
+        "45": 11,
+        "60": 15
       },
       "outcomes": [
         "o-dire-de",
@@ -750,8 +750,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-ce-que"
@@ -825,6 +825,46 @@
             "explanation": {
               "en": "The polite conditional: pourriez.",
               "vi": "Conditionnel lịch sự: pourriez."
+            }
+          }
+        },
+        {
+          "id": "w30d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: one of the oldest news agencies",
+            "vi": "Góc văn hóa: một trong những hãng tin lâu đời nhất"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In 1835, Charles-Louis Havas founded in Paris one of the first news agencies in the world. Its news branch became, in 1944, the Agence France-Presse (AFP), which still sends news to media all over the world. Ils nous ont demandé de vérifier nos sources — a good rule for journalists.",
+                "vi": "Năm 1835, Charles-Louis Havas lập ra ở Paris một trong những hãng tin đầu tiên trên thế giới. Năm 1944, bộ phận tin tức của hãng trở thành Agence France-Presse (AFP), vẫn đang cung cấp tin cho báo chí khắp thế giới. Ils nous ont demandé de vérifier nos sources (Họ yêu cầu chúng tôi kiểm tra nguồn tin) — một quy tắc tốt cho nhà báo."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w30d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The AFP grew out of an agency founded in 1835 by…",
+              "vi": "AFP phát triển từ một hãng tin do ai lập năm 1835?"
+            },
+            "options": [
+              "Napoléon",
+              "Victor Hugo",
+              "Charles-Louis Havas"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Agence Havas → AFP (1944).",
+              "vi": "Hãng Havas → AFP (1944)."
             }
           }
         }

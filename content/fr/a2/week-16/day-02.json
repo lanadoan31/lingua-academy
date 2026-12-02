@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Checked the Chandeleur facts (2 February, crêpes, the coin tradition), Sofia's Tuesday night shift against docs/CHARACTERS.md, and the register of the café dialogue. Mme Dubois's send-off corrected from bonne nuit to bonne soirée (7 p.m.). v-chance renamed v-chance-nom (Quelle chance ! is week 13)."
+      "notes": "Checked the Chandeleur facts (2 February, crêpes, the coin tradition), Sofia's Tuesday night shift against docs/CHARACTERS.md, and the register of the café dialogue. Mme Dubois's send-off corrected from bonne nuit to bonne soirée (7 p.m.). v-chance renamed v-chance-nom (Quelle chance ! is week 13). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -459,8 +459,8 @@
       "type": "listening",
       "skill": "listening",
       "minutes": {
-        "45": 15,
-        "60": 20
+        "45": 13,
+        "60": 18
       },
       "outcomes": [
         "o-follow-anecdote",
@@ -1139,8 +1139,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 7
+        "45": 7,
+        "60": 9
       },
       "outcomes": [
         "o-hear-pc-imp"
@@ -1219,6 +1219,51 @@
               "2 tháng một",
               "2 tháng hai",
               "14 tháng hai"
+            ]
+          }
+        },
+        {
+          "id": "w16d02-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: crêpes and cider",
+            "vi": "Góc văn hóa: bánh crêpe và rượu táo"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In Brittany, people eat savoury buckwheat galettes and sweet crêpes in a « crêperie », often with « du cidre » (cider), served in a cup called « une bolée ». The classic galette is the « complète »: ham, cheese and egg.",
+                "vi": "Ở Bretagne, người ta ăn bánh galette mặn bằng bột kiều mạch và bánh crêpe ngọt trong « crêperie », thường uống kèm « du cidre » (rượu táo), rót trong một chiếc cốc gọi là « une bolée ». Galette kinh điển là « complète »: giăm bông, phô mai và trứng."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w16d02-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "A « galette complète » contains…",
+              "vi": "Bánh « galette complète » có…"
+            },
+            "options": [
+              "fish and rice",
+              "chocolate and banana",
+              "ham, cheese and egg"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Jambon, fromage, œuf.",
+              "vi": "Giăm bông, phô mai, trứng."
+            },
+            "optionsVi": [
+              "cá và cơm",
+              "sô-cô-la và chuối",
+              "giăm bông, phô mai và trứng"
             ]
           }
         }

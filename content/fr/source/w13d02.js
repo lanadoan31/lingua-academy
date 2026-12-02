@@ -141,4 +141,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Karim watched the match at the café “until midnight”, but his hours are daytime; the match is now in the afternoon and the singing lasts an hour. A table cell had a Cyrillic letter inside an IPA transcription; replaced. Checked: [ʒə] / [ʒe], liaison in nous avons / ils ont, but [by(t)] singular vs [by] plural, rater as informal; Sofia’s night shift on a Thursday." };
 
+require('./_culture')(day);
 module.exports = day;

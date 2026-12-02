@@ -119,4 +119,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "An untaught passive (les trois histoires seront choisies) removed from the dialogue, an explanation and a dictation — rewritten active (le jury choisira). hủy (correct Vietnamese, Hunspell gap) allow-listed. la pile reused from its week-31 annotation; la mairie glossed on first use. Answer positions rebalanced from 75%." };
 
+require('./_culture')(day);
 module.exports = day;

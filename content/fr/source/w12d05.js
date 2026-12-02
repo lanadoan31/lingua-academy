@@ -132,4 +132,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "partir (not taught) removed from a mistakes row and a speaking prompt; an imperative with a pronoun (Parlez-moi) replaced. Vietnamese options added to a price question. Checked: billet vs ticket, aller simple / aller-retour, 17 January 2027 is a Sunday, a plausible Lyon–Grenoble time and price." };
 
+require('./_culture')(day);
 module.exports = day;

@@ -125,4 +125,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Checkpoint covers three items per week 13-16 with two listening items. A story error fixed: Carmen lives in Madrid, so Sofia et Carmen sont allées à Madrid made no sense; replaced with Linh and Léa's Saturday market trip (week 12). A speaking reference modelled hesitation around an untaught object pronoun; cleaned. Dates and facts (Mme Dubois born in Bordeaux, Max the dog) verified against docs/CHARACTERS.md." };
 
+require('./_culture')(day);
 module.exports = day;

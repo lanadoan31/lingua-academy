@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "rappeler proposed as new but taught in week 12 — vocabcheck caught it; the entry was removed and the word recycled as known. Mme Royer (one-scene caller) added to the allow list. Ear items contrast the speaker's je with the messenger's frame, never intonation. Linh's message-taking matches her internship canon (Mme Petit's office, Thomas's floor)."
+      "notes": "rappeler proposed as new but taught in week 12 — vocabcheck caught it; the entry was removed and the word recycled as known. Mme Royer (one-scene caller) added to the allow list. Ear items contrast the speaker's je with the messenger's frame, never intonation. Linh's message-taking matches her internship canon (Mme Petit's office, Thomas's floor). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -377,8 +377,8 @@
       "type": "listening",
       "skill": "listening",
       "minutes": {
-        "45": 15,
-        "60": 20
+        "45": 13,
+        "60": 18
       },
       "outcomes": [
         "o-hear-reported",
@@ -846,8 +846,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 7
+        "45": 7,
+        "60": 9
       },
       "outcomes": [
         "o-take-messages"
@@ -922,6 +922,51 @@
               "en": "parler de → en (Karim’s rule).",
               "vi": "parler de → en (luật của Karim)."
             }
+          }
+        },
+        {
+          "id": "w30d02-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: « Allô ? »",
+            "vi": "Góc văn hóa: « Allô ? »"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In France, people answer the phone with « Allô ? » — normally only on the phone. At the office: « Société Durand, bonjour. » To take a message: « C’est de la part de qui ? » (Who is calling?) and « Je lui dirai que vous avez appelé. »",
+                "vi": "Ở Pháp, người ta trả lời điện thoại bằng « Allô ? » — thường chỉ dùng khi gọi điện. Ở văn phòng: « Société Durand, bonjour. » Để nhận lời nhắn: « C’est de la part de qui ? » (Ai đang gọi đấy ạ?) và « Je lui dirai que vous avez appelé. » (Tôi sẽ nói với anh/chị ấy là anh/chị đã gọi.)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w30d02-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« C’est de la part de qui ? » means…",
+              "vi": "« C’est de la part de qui ? » nghĩa là…"
+            },
+            "options": [
+              "What time is it?",
+              "Where are you?",
+              "Who is calling?"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "To ask the caller’s name.",
+              "vi": "Để hỏi tên người gọi."
+            },
+            "optionsVi": [
+              "Mấy giờ rồi?",
+              "Bạn đang ở đâu?",
+              "Ai đang gọi đấy?"
+            ]
           }
         }
       ]

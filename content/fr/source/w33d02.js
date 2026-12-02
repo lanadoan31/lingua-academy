@@ -123,4 +123,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Canon guard: Omar-style flattery almost made Karim the café’s owner and an invented coffee-contest fact — both rewritten (he is a waiter, week 1); the liaison comparison to petit ami (boyfriend connotation, untaught) dropped; l’examen approche (untaught verb) → arrive; sommeil added as a seventh word after it kept arriving on its own; dont/donc table tails cleaned; answers rebalanced from 56%. The dont-on liaison and the donc [k] rule stated honestly (almost always)." };
 
+require('./_culture')(day);
 module.exports = day;

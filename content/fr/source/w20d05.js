@@ -116,4 +116,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Checked the pharmacist's warnings (two boxes a day is dangerous; no syrup before driving — consistent with the day-3 label), the ph = [f] rule, and the register (vous at the pharmacy, tu between friends). The carte Vitale appears as a cultural gloss only." };
 
+require('./_culture')(day);
 module.exports = day;

@@ -142,4 +142,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A speaking reference used an object pronoun (l’essayer); rewritten. Word count corrected. Checked: the self-check covers two items per week for weeks 1–12 and says clearly that it is not a scored test, certificate or DELF result; 6 and 11 January and 2 February 2027 (Chandeleur) weekdays; deuxième étage explained for UK, US and Vietnamese floor numbering." };
 
+require('./_culture')(day);
 module.exports = day;

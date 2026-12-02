@@ -10,13 +10,13 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — What are you going to do? The near future
 
-ID `fr-a1-w11-d01` · level a1 · status `published-ai-reviewed` · 5 activities · 20 graded exercises · 8 new words
+ID `fr-a1-w11-d01` · level a1 · status `published-ai-reviewed` · 5 activities · 21 graded exercises · 8 new words
 
 Outcomes:
 - Talk about plans with aller + infinitive (le futur proche).
 - Use time expressions: demain, ce soir, la semaine prochaine, bientôt.
 
-AI review notes: Two items used verbs not yet taught (partir in a match, venir in a review item); replaced. A distractor (“la prochaine semaine dernière”) was not a real phrase; replaced. A checklist line that the spell-checker could not read rewritten. Checked: aller + infinitive, ne… pas around aller, je vais aller, present vs near future; Monday 4 January 2027 is a Monday.
+AI review notes: Two items used verbs not yet taught (partir in a match, venir in a review item); replaced. A distractor (“la prochaine semaine dernière”) was not a real phrase; replaced. A checklist line that the spell-checker could not read rewritten. Checked: aller + infinitive, ne… pas around aller, je vais aller, present vs near future; Monday 4 January 2027 is a Monday. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -40,7 +40,7 @@ AI review notes: Two items used verbs not yet taught (partir in a match, venir i
   - Answer: **la semaine prochaine** (option 1 of 3: la semaine prochaine · ce soir · après-demain)
   - Explanation: la semaine prochaine (prochaine after the noun).
 
-### Grammar: aller + infinitive (grammar; 15 min / 19 min)
+### Grammar: aller + infinitive (grammar; 13 min / 17 min)
 
 Grammar topic: Le futur proche: aller + infinitive (`g-futur-proche`)
 
@@ -157,7 +157,7 @@ Prompt audio: Qu’est-ce que tu vas faire ce week-end ?
 Model answer: Samedi, je vais faire du sport, et dimanche, je vais cuisiner avec des amis.
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w11d01-c1** (match, grammar, topic: futur-proche) — Match each subject with the right form of aller.
   - Answer: je = vais manger; tu = vas manger; nous = allons manger; ils = vont manger
@@ -168,19 +168,26 @@ Model answer: Samedi, je vais faire du sport, et dimanche, je vais cuisiner avec
 - **w11d01-c3** (mcq, grammar, topic: vouloir-pouvoir) — Review from week 10: Tu … payer par carte ? (pouvoir)
   - Answer: **peux** (option 2 of 3: peut · peux · pouvez)
   - Explanation: tu peux.
+#### Coin culture: « les grandes vacances »
+
+In France, the summer school holidays (« les grandes vacances ») last about two months, in July and August. Many families leave at the same time, and the busiest days on the roads are announced in advance. In August, some small shops and restaurants close for « la fermeture annuelle ».
+
+- **w11d01-cc-q1** (mcq, vocabulary, topic: culture) — « Les grandes vacances » are in…
+  - Answer: **July and August** (option 3 of 3: April only · December · July and August)
+  - Explanation: About two months in summer.
 
 ---
 
 ## Day 2 — What’s the weather like? faire and the weather
 
-ID `fr-a1-w11-d02` · level a1 · status `published-ai-reviewed` · 5 activities · 20 graded exercises · 8 new words
+ID `fr-a1-w11-d02` · level a1 · status `published-ai-reviewed` · 5 activities · 22 graded exercises · 8 new words
 
 Outcomes:
 - Conjugate faire and use it for activities and the weather.
 - Understand a simple weather forecast.
 - Hear the three nasal vowels: [ɑ̃] temps, [ɔ̃] font, [ɛ̃] demain.
 
-AI review notes: A non-word distractor (faisez) replaced. English labels in the French column of a table made bilingual. A note added that un [œ̃] is now said [ɛ̃] by most speakers. Checked: faire forms and IPA (nous faisons [fə.zɔ̃], vous faites, ils font); il fait + adjective, il pleut / il neige, il va pleuvoir; j’ai froid (not je suis froid); the three nasal vowels and their spellings.
+AI review notes: A non-word distractor (faisez) replaced. English labels in the French column of a table made bilingual. A note added that un [œ̃] is now said [ɛ̃] by most speakers. Checked: faire forms and IPA (nous faisons [fə.zɔ̃], vous faites, ils font); il fait + adjective, il pleut / il neige, il va pleuvoir; j’ai froid (not je suis froid); the three nasal vowels and their spellings. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -271,7 +278,7 @@ Quel temps fait-il ? / Il fait quel temps ? = What’s the weather like?
   - Tokens shown: beau / va / Demain / faire / il
   - Explanation: Demain, il va faire beau.
 
-### Listening and pronunciation: the forecast (listening; 17 min / 22 min)
+### Listening and pronunciation: the forecast (listening; 15 min / 20 min)
 
 #### Three nasal vowels
 
@@ -368,7 +375,7 @@ Automatic hints check: Weather.
 Learner checklist: il fait + adjective; il pleut, il neige. Future: il va pleuvoir, il va faire beau.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w11d02-c1** (match, grammar, topic: faire) — Match each pronoun with its form of faire.
   - Answer: je = fais; il = fait; nous = faisons; vous = faites; ils = font
@@ -379,18 +386,28 @@ Learner checklist: il fait + adjective; il pleut, il neige. Future: il va pleuvo
 - **w11d02-c3** (text, grammar, topic: futur-proche) — Review from day 1: Ce soir, je ___ cuisiner. (aller) Frame: “Ce soir, je ___ cuisiner.”.
   - Answer: **vais**
   - Explanation: je vais + infinitive.
+#### Coin culture: one country, several climates
+
+France has several climates: mild and rainy in the west (Brittany), hot and dry summers by the Mediterranean (Provence), cold winters in the east and in the mountains. Mont Blanc, in the Alps, is the highest mountain in western Europe: more than 4,800 metres.
+
+- **w11d02-cc-q1** (mcq, vocabulary, topic: culture) — The highest mountain in western Europe is…
+  - Answer: **Mont Blanc** (option 3 of 3: Mont-Saint-Michel · Mont Ventoux · Mont Blanc)
+  - Explanation: Mont Blanc, in the Alps.
+- **w11d02-cc-q2** (mcq, vocabulary, topic: culture) — Where are summers hot and dry?
+  - Answer: **by the Mediterranean** (option 1 of 3: by the Mediterranean · in Brittany · in the Alps)
+  - Explanation: Provence, the Mediterranean coast.
 
 ---
 
 ## Day 3 — Come in! Don’t forget! The imperative
 
-ID `fr-a1-w11-d03` · level a1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
+ID `fr-a1-w11-d03` · level a1 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 8 new words
 
 Outcomes:
 - Give instructions and advice with the imperative (tu, nous, vous), positive and negative.
 - Understand signs and a short event flyer.
 
-AI review notes: Answers rebalanced (64% → 45%). Reading word counts corrected. The entrer note was confusing (“no into”); rewritten as entrer dans. Checked: imperative formation, the dropped -s for -er verbs and aller (Va !), Prends / Fais keep -s, nous = let’s, negative imperative, infinitive on signs; POUSSEZ / TIREZ.
+AI review notes: Answers rebalanced (64% → 45%). Reading word counts corrected. The entrer note was confusing (“no into”); rewritten as entrer dans. Checked: imperative formation, the dropped -s for -er verbs and aller (Va !), Prends / Fais keep -s, nous = let’s, negative imperative, infinitive on signs; POUSSEZ / TIREZ. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -466,7 +483,7 @@ Negative: ne… pas around the verb: Ne ferme pas la porte ! N’oubliez pas !
   - Tokens shown: droite / rue / Prenez / à / deuxième / la
   - Explanation: Prenez la deuxième rue à droite.
 
-### Reading: signs and a flyer (reading; 17 min / 22 min)
+### Reading: signs and a flyer (reading; 15 min / 20 min)
 
 #### Reading strategy: who is speaking to whom?
 
@@ -540,7 +557,7 @@ Prompt audio: Bon, j’y vais !
 Model answer: Prends ton parapluie ! Et n’oublie pas ton téléphone !
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w11d03-c1** (match, grammar, topic: imperative) — Match each verb with its tu imperative.
   - Answer: regarder = Regarde !; aller = Va !; prendre = Prends !; faire = Fais !
@@ -551,19 +568,26 @@ Model answer: Prends ton parapluie ! Et n’oublie pas ton téléphone !
 - **w11d03-c3** (mcq, grammar, topic: weather) — Review from day 2: Il va … demain.
   - Answer: **pleuvoir** (option 2 of 3: pleut · pleuvoir · pleuve)
   - Explanation: aller + infinitive: pleuvoir.
+#### Coin culture: little polite formulas
+
+Some short formulas are used every day: « Bon appétit ! » before eating, « Santé ! » when raising a glass, « À vos souhaits ! » when someone sneezes, « Bonne journée ! » when you leave a shop during the day and « Bonne soirée ! » in the evening.
+
+- **w11d03-cc-q1** (mcq, vocabulary, topic: culture) — Someone sneezes. You say…
+  - Answer: **À vos souhaits !** (option 3 of 3: Santé ! · Bon appétit ! · À vos souhaits !)
+  - Explanation: À vos souhaits !
 
 ---
 
 ## Day 4 — Are you coming? venir and invitations
 
-ID `fr-a1-w11-d04` · level a1 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
+ID `fr-a1-w11-d04` · level a1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
 
 Outcomes:
 - Conjugate venir and use chez.
 - Invite someone, accept, or refuse politely with a reason.
 - Write a reply to an invitation (about 40 words).
 
-AI review notes: A hint used \b next to an accented letter (désolé); fixed. An English gloss inside a French table cell moved to its own bilingual line (Je t’invite). A distractor (“avec la maison de”) replaced. Word count corrected. Checked: venir forms and [vjɛ̃] / [vjɛn]; chez + person; polite refusals; 31 December 2026 is a Thursday.
+AI review notes: A hint used \b next to an accented letter (désolé); fixed. An English gloss inside a French table cell moved to its own bilingual line (Je t’invite). A distractor (“avec la maison de”) replaced. Word count corrected. Checked: venir forms and [vjɛ̃] / [vjɛn]; chez + person; polite refusals; 31 December 2026 is a Thursday. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -681,7 +705,7 @@ Annotations: si vous voulez = if you like
   - Answer: **Phone at midnight from Madrid** (option 1 of 3: Phone at midnight from Madrid · Come at 8 p.m. · Cook the meal)
   - Explanation: elle va appeler à minuit.
 
-### Writing: answer an invitation (production; 15 min / 20 min)
+### Writing: answer an invitation (production; 13 min / 18 min)
 
 #### Plan your reply
 
@@ -706,7 +730,7 @@ Automatic hints check: Thanks; Yes or no; A question.
 Learner checklist: venir: je viens, nous venons, ils viennent. A refusal needs a reason. A space before ? and !
 
 
-### Consolidation and review (consolidation; 6 min / 9 min)
+### Consolidation and review (consolidation; 8 min / 11 min)
 
 - **w11d04-c1** (match, grammar, topic: venir) — Match each pronoun with its form of venir.
   - Answer: je = viens; il = vient; vous = venez; elles = viennent
@@ -717,18 +741,25 @@ Learner checklist: venir: je viens, nous venons, ils viennent. A refusal needs a
 - **w11d04-c3** (text, grammar, topic: imperative) — Review from day 3: Imperative (vous): venir → ___ chez nous ! Frame: “___ chez nous !”.
   - Answer: **Venez**
   - Explanation: vous venez → Venez !
+#### Coin culture: what to bring
+
+Invited to someone’s home? People usually bring flowers, a bottle of wine, chocolates or a dessert. Avoid chrysanthemums: in France they are the flowers of cemeteries, used for « la Toussaint » (1 November).
+
+- **w11d04-cc-q1** (mcq, vocabulary, topic: culture) — Which flowers should you NOT bring to a dinner in France?
+  - Answer: **chrysanthemums** (option 3 of 3: roses · tulips · chrysanthemums)
+  - Explanation: Chrysanthemums are for cemeteries.
 
 ---
 
 ## Day 5 — Where shall we meet? Making arrangements
 
-ID `fr-a1-w11-d05` · level a1 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
+ID `fr-a1-w11-d05` · level a1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
 
 Outcomes:
 - Agree on a place and a time to meet, and suggest another time.
 - Say you are going to be late and apologise.
 
-AI review notes: A vocabulary example used a reflexive verb (je me lève, later); replaced. Checked: on se retrouve taught as a set phrase; en retard vs tard; dans + time from now; plutôt; ça te va / ça me va; continuity (Bastien often late, Thursday 6 p.m. at Karim’s café).
+AI review notes: A vocabulary example used a reflexive verb (je me lève, later); replaced. Checked: on se retrouve taught as a set phrase; en retard vs tard; dans + time from now; plutôt; ça te va / ça me va; continuity (Bastien often late, Thursday 6 p.m. at Karim’s café). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -856,7 +887,7 @@ Glossary: bloqué = stuck, blocked; encore = again; à peu près = about, roughl
 - Je vais être en retard. [ʒə vɛ ɛtʁ ɑ̃ ʁə.taʁ]
 
 
-### Speaking: making plans (production; 14 min / 18 min)
+### Speaking: making plans (production; 12 min / 16 min)
 
 #### Speaking task (w11d05-s1)
 
@@ -891,7 +922,7 @@ Prompt audio: Alors, c’est d’accord ?
 Model answer: Oui ! Alors, samedi, 15 h, devant la gare. À samedi !
 
 
-### Consolidation and review (consolidation; 7 min / 10 min)
+### Consolidation and review (consolidation; 9 min / 12 min)
 
 - **w11d05-c1** (match, grammar, topic: invitations) — Match each question with a good answer.
   - Answer: On se retrouve où ? = Devant le café.; À quelle heure ? = À 19 h.; Ça te va ? = Oui, ça marche !; Tu arrives quand ? = Dans dix minutes.
@@ -902,21 +933,28 @@ Model answer: Oui ! Alors, samedi, 15 h, devant la gare. À samedi !
 - **w11d05-c3** (text, grammar, topic: venir) — Review from day 4: Vous ___ à la fête ? (venir) Frame: “Vous ___ à la fête ?”.
   - Answer: **venez**
   - Explanation: vous venez.
+#### Coin culture: meeting at the Luxembourg
+
+In Paris, the Jardin du Luxembourg is a favourite place to meet, read or sit in its famous green metal chairs. The palace in the garden houses the French Senate. Children sail small wooden boats on its central pond.
+
+- **w11d05-cc-q1** (mcq, vocabulary, topic: culture) — The palace in the Jardin du Luxembourg houses…
+  - Answer: **the Senate** (option 3 of 3: a railway station · the President · the Senate)
+  - Explanation: Le Sénat.
 
 ---
 
 ## Day 6 — Week 11 review and check
 
-ID `fr-a1-w11-d06` · level a1 · status `published-ai-reviewed` · 5 activities · 22 graded exercises · 0 new words
+ID `fr-a1-w11-d06` · level a1 · status `published-ai-reviewed` · 5 activities · 23 graded exercises · 0 new words
 
 Outcomes:
 - Talk about plans and the weather with the near future and faire.
 - Give and understand instructions with the imperative.
 - Invite, accept, refuse and arrange to meet (venir).
 
-AI review notes: A distractor (Fermez-tu) replaced. The floor question now explains premier étage (one floor above the ground floor) in English and Vietnamese, since “first floor” and “tầng một” mean different things in different countries. Word count corrected. Checked: the review summary; Mme Dubois’s class on Monday and Wednesday evenings at 18 h 30.
+AI review notes: A distractor (Fermez-tu) replaced. The floor question now explains premier étage (one floor above the ground floor) in English and Vietnamese, since “first floor” and “tầng một” mean different things in different countries. Word count corrected. Checked: the review summary; Mme Dubois’s class on Monday and Wednesday evenings at 18 h 30. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: near future, faire, imperative, venir (grammar; 10 min / 13 min)
+### Review: near future, faire, imperative, venir (grammar; 8 min / 13 min)
 
 Grammar topic: Week 11 grammar review (`g-w11-review`)
 
@@ -996,7 +1034,7 @@ Annotations: malade = ill, sick; prêt / prête = ready
   - Answer: **Hugo: he is ill** (option 3 of 3: Minh: he works · Paul: he is cooking · Hugo: he is ill)
   - Explanation: Hugo : je ne vais pas venir : je suis malade.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w11d06-w1)
 
@@ -1025,7 +1063,7 @@ Prompt audio: Vous voulez venir dîner chez nous vendredi ?
 Model answer: Merci beaucoup ! Malheureusement, je ne suis pas libre vendredi : je travaille. Samedi, c’est possible ?
 
 
-### Week 11 check (consolidation; 10 min / 13 min)
+### Week 11 check (consolidation; 12 min / 15 min)
 
 #### Your week 11 check
 
@@ -1061,3 +1099,10 @@ Ten questions. Aim for at least seven correct. This is a self-check for practice
 - **w11d06-c10** (mcq, grammar, topic: invitations) — J’arrive … dix minutes.
   - Answer: **dans** (option 2 of 3: en · dans · à)
   - Explanation: dans + time from now.
+#### Coin culture: Christmas and the Epiphany
+
+On 24 December, many French families share « le réveillon », a long festive dinner, and finish with « la bûche de Noël », a cake shaped like a log. In January, for the Epiphany, people share « la galette des rois »: whoever finds the small charm (« la fève ») inside becomes king or queen and wears a paper crown.
+
+- **w11d06-cc-q1** (mcq, vocabulary, topic: culture) — In « la galette des rois », the person who finds « la fève »…
+  - Answer: **becomes king or queen** (option 3 of 3: pays for the cake · must sing · becomes king or queen)
+  - Explanation: And wears a paper crown.

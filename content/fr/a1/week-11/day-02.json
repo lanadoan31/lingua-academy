@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A non-word distractor (faisez) replaced. English labels in the French column of a table made bilingual. A note added that un [œ̃] is now said [ɛ̃] by most speakers. Checked: faire forms and IPA (nous faisons [fə.zɔ̃], vous faites, ils font); il fait + adjective, il pleut / il neige, il va pleuvoir; j’ai froid (not je suis froid); the three nasal vowels and their spellings."
+      "notes": "A non-word distractor (faisez) replaced. English labels in the French column of a table made bilingual. A note added that un [œ̃] is now said [ɛ̃] by most speakers. Checked: faire forms and IPA (nous faisons [fə.zɔ̃], vous faites, ils font); il fait + adjective, il pleut / il neige, il va pleuvoir; j’ai froid (not je suis froid); the three nasal vowels and their spellings. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -694,8 +694,8 @@
       "type": "listening",
       "skill": "listening",
       "minutes": {
-        "45": 17,
-        "60": 22
+        "45": 15,
+        "60": 20
       },
       "outcomes": [
         "o-weather",
@@ -1212,8 +1212,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-faire",
@@ -1320,6 +1320,74 @@
               "vi": "je vais + động từ nguyên mẫu."
             },
             "frame": "Ce soir, je ___ cuisiner."
+          }
+        },
+        {
+          "id": "w11d02-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: one country, several climates",
+            "vi": "Góc văn hóa: một đất nước, nhiều khí hậu"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "France has several climates: mild and rainy in the west (Brittany), hot and dry summers by the Mediterranean (Provence), cold winters in the east and in the mountains. Mont Blanc, in the Alps, is the highest mountain in western Europe: more than 4,800 metres.",
+                "vi": "Nước Pháp có nhiều kiểu khí hậu: ôn hòa và nhiều mưa ở phía tây (Bretagne), mùa hè nóng và khô bên bờ Địa Trung Hải (Provence), mùa đông lạnh ở phía đông và vùng núi. Núi Mont Blanc, trên dãy Alps, là ngọn núi cao nhất Tây Âu: hơn 4.800 mét."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w11d02-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The highest mountain in western Europe is…",
+              "vi": "Ngọn núi cao nhất Tây Âu là…"
+            },
+            "options": [
+              "Mont-Saint-Michel",
+              "Mont Ventoux",
+              "Mont Blanc"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Mont Blanc, in the Alps.",
+              "vi": "Mont Blanc, trên dãy Alps."
+            }
+          }
+        },
+        {
+          "id": "w11d02-cc-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Where are summers hot and dry?",
+              "vi": "Ở đâu mùa hè nóng và khô?"
+            },
+            "options": [
+              "by the Mediterranean",
+              "in Brittany",
+              "in the Alps"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Provence, the Mediterranean coast.",
+              "vi": "Provence, bờ biển Địa Trung Hải."
+            },
+            "optionsVi": [
+              "bên bờ Địa Trung Hải",
+              "ở Bretagne",
+              "trên dãy Alps"
+            ]
           }
         }
       ]

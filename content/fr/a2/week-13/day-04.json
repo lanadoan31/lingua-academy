@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Two distractors were not real words (choisé, choisu); replaced by choisis and choisir. The writing model gave Léa a sister she does not have; now Sofia. Checked: -er / -ir / -re participle patterns stated as patterns, not rules (pris, écrit as exceptions), adverb position (bien, beaucoup, déjà, pas encore), de after the negative; Vous avez choisi ? did appear in week 8."
+      "notes": "Two distractors were not real words (choisé, choisu); replaced by choisis and choisir. The writing model gave Léa a sister she does not have; now Sofia. Checked: -er / -ir / -re participle patterns stated as patterns, not rules (pris, écrit as exceptions), adverb position (bien, beaucoup, déjà, pas encore), de after the negative; Vous avez choisi ? did appear in week 8. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -734,8 +734,8 @@
       "type": "production",
       "skill": "writing",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-narrate",
@@ -901,8 +901,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 9
+        "45": 8,
+        "60": 11
       },
       "outcomes": [
         "o-pc-ir-re"
@@ -1008,6 +1008,51 @@
               "en": "After a negative: de (week 7), also in the past.",
               "vi": "Sau phủ định: de (tuần 7), ở quá khứ cũng vậy."
             }
+          }
+        },
+        {
+          "id": "w13d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: red and white marks",
+            "vi": "Góc văn hóa: vạch sơn đỏ trắng"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "On weekends many French people go hiking (« faire de la randonnée »). Long-distance footpaths, « les sentiers de grande randonnée » (GR), are marked with a white stripe above a red one, painted on trees and rocks. Le week-end dernier, j’ai fait une randonnée !",
+                "vi": "Cuối tuần, nhiều người Pháp đi bộ đường dài (« faire de la randonnée »). Những đường mòn đường dài, « les sentiers de grande randonnée » (GR), được đánh dấu bằng một vạch trắng phía trên một vạch đỏ, sơn trên cây và đá. Le week-end dernier, j’ai fait une randonnée ! (Cuối tuần trước, tôi đã đi bộ đường dài!)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w13d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "A GR footpath is marked with…",
+              "vi": "Đường mòn GR được đánh dấu bằng…"
+            },
+            "options": [
+              "a white stripe above a red one",
+              "a yellow arrow",
+              "nothing"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "White over red.",
+              "vi": "Trắng trên đỏ."
+            },
+            "optionsVi": [
+              "một vạch trắng phía trên một vạch đỏ",
+              "một mũi tên vàng",
+              "không có gì"
+            ]
           }
         }
       ]

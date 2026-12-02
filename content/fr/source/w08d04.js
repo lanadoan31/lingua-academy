@@ -141,4 +141,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "No language corrections. Checked the five-question decision chart (le / un / du / de after negation / de after a quantity) and acheter (è when the ending is silent)." };
 
+require('./_culture')(day);
 module.exports = day;

@@ -115,4 +115,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Two non-word distractors (fait été, mangeions) replaced. Two items accepted only the imparfait although the present was also correct without a past context; context added. Object pronouns (la, lui) removed from the writing model. Checked: Kenji’s childhood near Tokyo, Hugo’s age fits filming with a phone, Linh phones her family at weekends." };
 
+require('./_culture')(day);
 module.exports = day;

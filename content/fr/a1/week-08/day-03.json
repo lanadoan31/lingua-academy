@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Eggs and butter appeared in the recipe before being taught; annotated. Reading word counts corrected (64 → 55, 40 → 25). Checked: quantity + de with no article; la Chandeleur on 2 February."
+      "notes": "Eggs and butter appeared in the recipe before being taught; annotated. Reading word counts corrected (64 → 55, 40 → 25). Checked: quantity + de with no article; la Chandeleur on 2 February. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -648,8 +648,8 @@
       "type": "reading",
       "skill": "reading",
       "minutes": {
-        "45": 17,
-        "60": 22
+        "45": 15,
+        "60": 20
       },
       "outcomes": [
         "o-read-recipe",
@@ -1018,8 +1018,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-quantity-de"
@@ -1119,6 +1119,46 @@
             "explanation": {
               "en": "trois euros vingt.",
               "vi": "trois euros vingt."
+            }
+          }
+        },
+        {
+          "id": "w08d03-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: la Chandeleur",
+            "vi": "Góc văn hóa: lễ Chandeleur"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "On 2 February, « la Chandeleur », French people make crêpes. A tradition says that if you flip your crêpe holding a coin in the other hand, you will have money all year. Crêpes are also the speciality of Brittany (« la Bretagne »), with savoury buckwheat « galettes ».",
+                "vi": "Ngày 2 tháng hai, lễ « la Chandeleur », người Pháp làm bánh crêpe. Một tục lệ kể rằng nếu bạn lật bánh crêpe trong khi tay kia cầm một đồng xu, bạn sẽ có tiền suốt năm. Crêpe cũng là đặc sản của vùng Bretagne, với loại « galette » mặn làm từ bột kiều mạch."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w08d03-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "At the Chandeleur, on 2 February, people make…",
+              "vi": "Vào lễ Chandeleur, ngày 2 tháng hai, người ta làm…"
+            },
+            "options": [
+              "pizzas",
+              "croissants",
+              "crêpes"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Crêpes.",
+              "vi": "Bánh crêpe."
             }
           }
         }

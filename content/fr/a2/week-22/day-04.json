@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A '___ .' frame (space before the full stop) rewritten; a fer-… self-correction in an explanation cleaned. Linh's model checked against her file: 29 in ten years, IT, Hanoi grandmother — consistent."
+      "notes": "A '___ .' frame (space before the full stop) rewritten; a fer-… self-correction in an explanation cleaned. Linh's model checked against her file: 29 in ten years, IT, Hanoi grandmother — consistent. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -760,8 +760,8 @@
       "type": "production",
       "skill": "writing",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-write-future",
@@ -891,8 +891,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 9
+        "45": 8,
+        "60": 11
       },
       "outcomes": [
         "o-quand-futur"
@@ -966,6 +966,69 @@
             "explanation": {
               "en": "Reflexive in the future: nous nous lèverons.",
               "vi": "Phản thân ở tương lai: nous nous lèverons."
+            }
+          }
+        },
+        {
+          "id": "w22d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the Olympic Games",
+            "vi": "Góc văn hóa: Thế vận hội"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "A Frenchman, Pierre de Coubertin, revived the Olympic Games: the first modern Games took place in Athens in 1896. Paris hosted the Summer Games in 1900, 1924 and again in 2024, with competitions near the Eiffel Tower and in the Seine.",
+                "vi": "Một người Pháp, Pierre de Coubertin, đã khôi phục Thế vận hội: kỳ Thế vận hội hiện đại đầu tiên diễn ra ở Athens năm 1896. Paris đã đăng cai Thế vận hội Mùa hè năm 1900, 1924 và một lần nữa năm 2024, với các cuộc thi gần tháp Eiffel và trên sông Seine."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w22d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Who revived the modern Olympic Games?",
+              "vi": "Ai đã khôi phục Thế vận hội hiện đại?"
+            },
+            "options": [
+              "Gustave Eiffel",
+              "Louis Pasteur",
+              "Pierre de Coubertin"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "First modern Games: Athens, 1896.",
+              "vi": "Thế vận hội hiện đại đầu tiên: Athens, 1896."
+            }
+          }
+        },
+        {
+          "id": "w22d04-cc-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Paris hosted the Summer Olympics in 1900, 1924 and…",
+              "vi": "Paris đăng cai Thế vận hội Mùa hè năm 1900, 1924 và…"
+            },
+            "options": [
+              "2012",
+              "2032",
+              "2024"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "2024.",
+              "vi": "2024."
             }
           }
         }

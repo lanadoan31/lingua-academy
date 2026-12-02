@@ -134,4 +134,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A mistakes row (“C’est très grand pour moi, je ne peux pas”) was confusing; simplified. Answers rebalanced (78% → 44%). A vocabulary entry (sac) repeated a Week 3 word; replaced by caisse. Checked: faire du + size, la pointure for shoes, la taille au-dessus / en dessous, payer + object (no pour), je paie / je paye, par carte / en espèces, je le prends taught as a set phrase." };
 
+require('./_culture')(day);
 module.exports = day;

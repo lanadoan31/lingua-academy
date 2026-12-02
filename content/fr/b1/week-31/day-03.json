@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A past subjunctive (que vous soyez devenus) slipped into Mme Dubois's comment — simplified to the present (que vous soyez), since only the subjonctif présent is taught; savoir appears once, honestly annotated as not yet studied. The heart-vs-head contrast (emotion → subjunctive, sûr/penser que → indicative) is taught and tested in both texts."
+      "notes": "A past subjunctive (que vous soyez devenus) slipped into Mme Dubois's comment — simplified to the present (que vous soyez), since only the subjonctif présent is taught; savoir appears once, honestly annotated as not yet studied. The heart-vs-head contrast (emotion → subjunctive, sûr/penser que → indicative) is taught and tested in both texts. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -373,8 +373,8 @@
       "type": "reading",
       "skill": "reading",
       "minutes": {
-        "45": 18,
-        "60": 24
+        "45": 16,
+        "60": 22
       },
       "outcomes": [
         "o-emotion-que",
@@ -756,8 +756,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-emotion-que"
@@ -832,6 +832,51 @@
               "en": "penser que (affirmative) → indicative.",
               "vi": "penser que (khẳng định) → trần thuật."
             }
+          }
+        },
+        {
+          "id": "w31d03-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Cyrano de Bergerac",
+            "vi": "Góc văn hóa: Cyrano de Bergerac"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In Edmond Rostand’s play « Cyrano de Bergerac » (1897), Cyrano, a brilliant poet with a very long nose, loves Roxane but is afraid that she will laugh at him. He writes love letters for another man… Je suis content qu’elle soit heureuse, mais j’ai peur qu’elle ne sache jamais la vérité.",
+                "vi": "Trong vở kịch « Cyrano de Bergerac » (1897) của Edmond Rostand, Cyrano, một nhà thơ tài hoa có chiếc mũi rất dài, yêu Roxane nhưng sợ nàng sẽ cười nhạo mình. Chàng viết thư tình hộ một người đàn ông khác… Je suis content qu’elle soit heureuse, mais j’ai peur qu’elle ne sache jamais la vérité. (Tôi vui vì nàng hạnh phúc, nhưng tôi sợ nàng sẽ không bao giờ biết sự thật.)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w31d03-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "In Rostand’s play, Cyrano writes love letters…",
+              "vi": "Trong vở kịch của Rostand, Cyrano viết thư tình…"
+            },
+            "options": [
+              "to the king",
+              "to his mother",
+              "for another man"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "He hides his love behind another man.",
+              "vi": "Chàng giấu tình yêu sau một người đàn ông khác."
+            },
+            "optionsVi": [
+              "cho nhà vua",
+              "cho mẹ mình",
+              "hộ một người đàn ông khác"
+            ]
           }
         }
       ]

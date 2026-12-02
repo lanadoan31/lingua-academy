@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "gratuit and parapluie proposed as new but taught in weeks 12 and 3; replaced with passeport and pluie. A writing hint failed its own model (two words between j'arrive and the time); widened. English table fragments made bilingual. The model letter greeted Léa although she lives in Lyon and the task says another city; renamed Camille."
+      "notes": "gratuit and parapluie proposed as new but taught in weeks 12 and 3; replaced with passeport and pluie. A writing hint failed its own model (two words between j'arrive and the time); widened. English table fragments made bilingual. The model letter greeted Léa although she lives in Lyon and the task says another city; renamed Camille. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -792,8 +792,8 @@
       "type": "production",
       "skill": "writing",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-write-confirm"
@@ -933,8 +933,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 9
+        "45": 8,
+        "60": 11
       },
       "outcomes": [
         "o-plan-stay"
@@ -1009,6 +1009,51 @@
               "en": "plus cher que.",
               "vi": "plus cher que."
             }
+          }
+        },
+        {
+          "id": "w19d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Montmartre",
+            "vi": "Góc văn hóa: đồi Montmartre"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "On the hill of Montmartre, in the north of Paris, the white basilica of the Sacré-Cœur was finished in 1914 and consecrated in 1919. Below it, the place du Tertre is full of painters, as in the days when Picasso and many artists lived in the neighbourhood.",
+                "vi": "Trên đồi Montmartre, ở phía bắc Paris, vương cung thánh đường Sacré-Cœur màu trắng được hoàn thành năm 1914 và thánh hiến năm 1919. Bên dưới, quảng trường Tertre đầy họa sĩ, như thời Picasso và nhiều nghệ sĩ sống ở khu phố này."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w19d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The white basilica on the hill of Montmartre is…",
+              "vi": "Vương cung thánh đường màu trắng trên đồi Montmartre là…"
+            },
+            "options": [
+              "the Panthéon",
+              "Notre-Dame",
+              "the Sacré-Cœur"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Le Sacré-Cœur.",
+              "vi": "Sacré-Cœur."
+            },
+            "optionsVi": [
+              "Điện Panthéon",
+              "Nhà thờ Đức Bà",
+              "Vương cung thánh đường Sacré-Cœur"
+            ]
           }
         }
       ]

@@ -115,4 +115,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Hủy (not in the Vietnamese dictionary, caught once before in week 19) replaced with Bỏ. The polite-refusal formula is taught as no + reason + counter-proposal. The picnic scene reuses the week-22 plan-B canon (chez Léa) and Hugo's weatherman role; 8 May 1945 facts are real. Answer positions rebalanced from 67%." };
 
+require('./_culture')(day);
 module.exports = day;

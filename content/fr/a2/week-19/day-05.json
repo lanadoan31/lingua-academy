@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Checked the three request patterns against their source weeks (je voudrais W10, je peux W10, passé composé for the problem W13) and kept object pronouns out (the tip openly defers je peux l'échanger to week 21). Bastien's missed train fits his established lateness and his Grenoble grandparents. Answers rebalanced; a spacing error fixed."
+      "notes": "Checked the three request patterns against their source weeks (je voudrais W10, je peux W10, passé composé for the problem W13) and kept object pronouns out (the tip openly defers je peux l'échanger to week 21). Bastien's missed train fits his established lateness and his Grenoble grandparents. Answers rebalanced; a spacing error fixed. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -625,8 +625,8 @@
       "type": "speaking",
       "skill": "speaking",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-counter",
@@ -800,8 +800,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 7,
-        "60": 10
+        "45": 9,
+        "60": 12
       },
       "outcomes": [
         "o-travel-problem"
@@ -876,6 +876,51 @@
               "en": "Relaunch the story: Qu’est-ce qui s’est passé ?",
               "vi": "Tiếp lời câu chuyện: Qu’est-ce qui s’est passé ?"
             }
+          }
+        },
+        {
+          "id": "w19d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: a restaurant in a station",
+            "vi": "Góc văn hóa: nhà hàng trong nhà ga"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In the gare de Lyon in Paris, the restaurant « Le Train Bleu », opened in 1901, is decorated with gold and paintings of the places the trains went to. Even if you miss your train, you can have a coffee in a Belle Époque setting!",
+                "vi": "Trong ga Lyon ở Paris, nhà hàng « Le Train Bleu », mở cửa năm 1901, được trang trí bằng vàng và những bức tranh vẽ các nơi mà đoàn tàu đi tới. Dù bạn có lỡ tàu, bạn vẫn có thể uống cà phê trong khung cảnh thời Belle Époque!"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w19d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Le Train Bleu » is…",
+              "vi": "« Le Train Bleu » là…"
+            },
+            "options": [
+              "a TGV",
+              "a métro line",
+              "a restaurant in the gare de Lyon"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Opened in 1901.",
+              "vi": "Mở năm 1901."
+            },
+            "optionsVi": [
+              "một chuyến TGV",
+              "một tuyến tàu điện ngầm",
+              "một nhà hàng trong ga Lyon"
+            ]
           }
         }
       ]

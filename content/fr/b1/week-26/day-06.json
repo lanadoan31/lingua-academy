@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "The retired self-correction device tried to come back twice (dedans… pardon; la mienne… euh) — both cleaned, la mienne being an untaught possessive pronoun; était déjà (a defensible colloquial alternative) removed from a distractor set; feuille replaced. Timeline checked: Mon 19 – Sat 24 April 2027, Thursday exchange day respected."
+      "notes": "The retired self-correction device tried to come back twice (dedans… pardon; la mienne… euh) — both cleaned, la mienne being an untaught possessive pronoun; était déjà (a defensible colloquial alternative) removed from a distractor set; feuille replaced. Timeline checked: Mon 19 – Sat 24 April 2027, Thursday exchange day respected. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -43,7 +43,7 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 10,
+        "45": 8,
         "60": 13
       },
       "outcomes": [
@@ -719,7 +719,7 @@
       "skill": "writing",
       "minutes": {
         "45": 10,
-        "60": 14
+        "60": 12
       },
       "outcomes": [
         "o-w26-skills"
@@ -814,8 +814,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 8,
-        "60": 11
+        "45": 10,
+        "60": 13
       },
       "outcomes": [
         "o-w26-grammar",
@@ -1073,6 +1073,51 @@
               "en": "Admitting the truth → avouer.",
               "vi": "Thú nhận sự thật → avouer."
             }
+          }
+        },
+        {
+          "id": "w26d06-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Maupassant’s twist",
+            "vi": "Góc văn hóa: cú lật của Maupassant"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Guy de Maupassant wrote about three hundred short stories in the 1880s. In « La Parure » (The Necklace, 1884), a woman borrows a diamond necklace, loses it, and works for ten years to pay for a new one… before learning that the first one was fake. Elle avait perdu un collier qui ne valait presque rien !",
+                "vi": "Guy de Maupassant đã viết khoảng ba trăm truyện ngắn trong thập niên 1880. Trong « La Parure » (Chiếc vòng cổ, 1884), một người phụ nữ mượn một chiếc vòng kim cương, làm mất nó, và làm việc mười năm để trả tiền mua chiếc mới… trước khi biết rằng chiếc đầu tiên là đồ giả. Elle avait perdu un collier qui ne valait presque rien ! (Bà đã làm mất một chiếc vòng gần như chẳng đáng giá gì!)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w26d06-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "In « La Parure », the borrowed necklace was…",
+              "vi": "Trong « La Parure », chiếc vòng cổ được mượn là…"
+            },
+            "options": [
+              "made of gold",
+              "stolen",
+              "fake"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "The twist at the end.",
+              "vi": "Cú lật ở cuối truyện."
+            },
+            "optionsVi": [
+              "làm bằng vàng",
+              "đồ ăn trộm",
+              "đồ giả"
+            ]
           }
         }
       ]

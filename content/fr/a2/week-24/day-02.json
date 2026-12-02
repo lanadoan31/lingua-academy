@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Bisous (untaught) → Bises; répondeur/bip, occupé, centimètres and an invented Nam-writes-French fact replaced; a tỏa sáng metaphor dropped from the Vietnamese; answers rebalanced from 60%. Time check: April = summer time, Hanoi is five hours ahead of Lyon, so 9 a.m. / 2 p.m. is right and consistent with the week-5 'six hours in winter' fact. je t'enverrai (envoyer's irregular future, untaught) kept in a voicemail as comprehension-only exposure."
+      "notes": "Bisous (untaught) → Bises; répondeur/bip, occupé, centimètres and an invented Nam-writes-French fact replaced; a tỏa sáng metaphor dropped from the Vietnamese; answers rebalanced from 60%. Time check: April = summer time, Hanoi is five hours ahead of Lyon, so 9 a.m. / 2 p.m. is right and consistent with the week-5 'six hours in winter' fact. je t'enverrai (envoyer's irregular future, untaught) kept in a voicemail as comprehension-only exposure. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -468,8 +468,8 @@
       "type": "listening",
       "skill": "listening",
       "minutes": {
-        "45": 16,
-        "60": 21
+        "45": 14,
+        "60": 19
       },
       "outcomes": [
         "o-follow-long"
@@ -941,8 +941,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 7
+        "45": 7,
+        "60": 9
       },
       "outcomes": [
         "o-follow-long"
@@ -1017,6 +1017,51 @@
               "en": "quand + future in both halves.",
               "vi": "quand + tương lai ở cả hai vế."
             }
+          }
+        },
+        {
+          "id": "w24d02-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: an opera house in Hanoi",
+            "vi": "Góc văn hóa: nhà hát ở Hà Nội"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "The Hanoi Opera House (« l’Opéra de Hanoï »), finished in 1911, was built during the French colonial period on the model of the Palais Garnier in Paris. In August 1945, a great rally of the August Revolution took place in the square in front of it. Today it hosts concerts and shows.",
+                "vi": "Nhà hát Lớn Hà Nội (« l’Opéra de Hanoï »), hoàn thành năm 1911, được xây thời Pháp thuộc theo mô hình nhà hát Palais Garnier ở Paris. Tháng tám năm 1945, một cuộc mít tinh lớn của Cách mạng Tháng Tám đã diễn ra tại quảng trường trước nhà hát. Ngày nay nơi đây tổ chức hòa nhạc và biểu diễn."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w24d02-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The Hanoi Opera House was modelled on…",
+              "vi": "Nhà hát Lớn Hà Nội được xây theo mô hình…"
+            },
+            "options": [
+              "the Eiffel Tower",
+              "the Palais Garnier in Paris",
+              "the Louvre"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Finished in 1911.",
+              "vi": "Hoàn thành năm 1911."
+            },
+            "optionsVi": [
+              "tháp Eiffel",
+              "nhà hát Palais Garnier ở Paris",
+              "bảo tàng Louvre"
+            ]
           }
         }
       ]

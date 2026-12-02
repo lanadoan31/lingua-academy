@@ -142,4 +142,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A hint used \\b next to an accented letter (désolé); fixed. An English gloss inside a French table cell moved to its own bilingual line (Je t’invite). A distractor (“avec la maison de”) replaced. Word count corrected. Checked: venir forms and [vjɛ̃] / [vjɛn]; chez + person; polite refusals; 31 December 2026 is a Thursday." };
 
+require('./_culture')(day);
 module.exports = day;

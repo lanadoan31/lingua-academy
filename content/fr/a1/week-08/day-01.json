@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A word-order exercise had a comma token (it produced “l’eau , s’il”); removed. An exercise used frigo (not taught); now cuisine. Answers rebalanced (58% → 50%). Checked: du = de + le; de l’ before a vowel; le for general likes; de after a negative; boire forms and IPA."
+      "notes": "A word-order exercise had a comma token (it produced “l’eau , s’il”); removed. An exercise used frigo (not taught); now cuisine. Answers rebalanced (58% → 50%). Checked: du = de + le; de l’ before a vowel; le for general likes; de after a negative; boire forms and IPA. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -352,8 +352,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 15,
-        "60": 19
+        "45": 13,
+        "60": 17
       },
       "outcomes": [
         "o-partitive",
@@ -1273,8 +1273,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 7
+        "45": 7,
+        "60": 9
       },
       "outcomes": [
         "o-partitive"
@@ -1373,6 +1373,51 @@
               "en": "After a negative: de.",
               "vi": "Sau phủ định: de."
             }
+          }
+        },
+        {
+          "id": "w08d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: a meal on the UNESCO list",
+            "vi": "Góc văn hóa: một bữa ăn được UNESCO ghi danh"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In 2010, UNESCO put « le repas gastronomique des Français » on its list of intangible cultural heritage: not one dish, but a way of sharing a festive meal — choosing good products, matching food and wine, setting a nice table and talking around it.",
+                "vi": "Năm 2010, UNESCO ghi danh « le repas gastronomique des Français » (bữa ăn ẩm thực của người Pháp) vào danh sách di sản văn hóa phi vật thể: không phải một món ăn, mà là cách cùng chia sẻ một bữa ăn trọng thể — chọn sản phẩm ngon, kết hợp món ăn với rượu vang, bày bàn đẹp và trò chuyện quanh bàn."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w08d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "What did UNESCO list in 2010?",
+              "vi": "UNESCO đã ghi danh điều gì năm 2010?"
+            },
+            "options": [
+              "the baguette",
+              "the croissant",
+              "the French gastronomic meal"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "A way of sharing a meal. (The baguette followed in 2022.)",
+              "vi": "Một cách chia sẻ bữa ăn. (Bánh mì baguette được ghi danh sau đó, năm 2022.)"
+            },
+            "optionsVi": [
+              "bánh mì baguette",
+              "bánh sừng bò",
+              "bữa ăn ẩm thực của người Pháp"
+            ]
           }
         }
       ]

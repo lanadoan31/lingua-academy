@@ -140,4 +140,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A speaking reference began with “Oui” although the question was “Qu’est-ce que vous avez fait… ?”; fixed, and the question no longer assumes the learner’s gender. A table cell with English text was not translated; made bilingual. Answers rebalanced. Checked: the être verbs as pairs, agreement (mixed group masculine), negative around être, Grenoble’s Bastille cable car, 18 January 2027 is a Monday." };
 
+require('./_culture')(day);
 module.exports = day;

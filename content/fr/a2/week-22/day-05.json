@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A mettre comparison (untaught) removed from the promettre tip; dehors, sérieusement and une semaine entière (untaught) replaced; Ne t'inquiète pas (s'inquiéter untaught) replaced with Pas de problème; stem fragments replaced with full forms; answers rebalanced from 64%. Minh is 20 and from Hue; Hoa meeting him at the airport matches her file."
+      "notes": "A mettre comparison (untaught) removed from the promettre tip; dehors, sérieusement and une semaine entière (untaught) replaced; Ne t'inquiète pas (s'inquiéter untaught) replaced with Pas de problème; stem fragments replaced with full forms; answers rebalanced from 64%. Minh is 20 and from Hue; Hoa meeting him at the airport matches her file. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -626,8 +626,8 @@
       "type": "speaking",
       "skill": "speaking",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-promise",
@@ -826,8 +826,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 7,
-        "60": 10
+        "45": 9,
+        "60": 12
       },
       "outcomes": [
         "o-promise"
@@ -902,6 +902,51 @@
               "en": "si + present: si tu viens.",
               "vi": "si + hiện tại: si tu viens."
             }
+          }
+        },
+        {
+          "id": "w22d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the Festival d’Avignon",
+            "vi": "Góc văn hóa: Liên hoan Avignon"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Founded by Jean Vilar in 1947, the Festival d’Avignon fills the town with theatre every July: official shows in the courtyard of the Palais des Papes, and more than a thousand other shows in the « off » festival. Cet été, j’irai au Festival d’Avignon !",
+                "vi": "Được Jean Vilar sáng lập năm 1947, Liên hoan Avignon phủ kín thành phố bằng sân khấu mỗi tháng bảy: những vở chính thức trong sân của Cung điện Giáo hoàng, và hơn một nghìn buổi diễn khác trong liên hoan « off ». Cet été, j’irai au Festival d’Avignon ! (Hè này, tôi sẽ đi Liên hoan Avignon!)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w22d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The Festival d’Avignon is a festival of…",
+              "vi": "Liên hoan Avignon là liên hoan…"
+            },
+            "options": [
+              "theatre",
+              "cinema only",
+              "football"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Every July; founded in 1947.",
+              "vi": "Mỗi tháng bảy; thành lập năm 1947."
+            },
+            "optionsVi": [
+              "sân khấu",
+              "chỉ điện ảnh",
+              "bóng đá"
+            ]
           }
         }
       ]

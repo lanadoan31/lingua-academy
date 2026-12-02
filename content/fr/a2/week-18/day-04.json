@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "The grand/haut item was ambiguous (une grande tour is correct French); now tests people (grand, never haut). connaître (untaught) replaced with chanter; j'y vais and il n'y a personne (untaught pronouns) removed from models; problème → question. Facts checked: Tête d'Or is Lyon's biggest park, the Rhône is a fleuve and the Saône a rivière, Fourvière and Croix-Rousse are the two hills."
+      "notes": "The grand/haut item was ambiguous (une grande tour is correct French); now tests people (grand, never haut). connaître (untaught) replaced with chanter; j'y vais and il n'y a personne (untaught pronouns) removed from models; problème → question. Facts checked: Tête d'Or is Lyon's biggest park, the Rhône is a fleuve and the Saône a rivière, Fourvière and Croix-Rousse are the two hills. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -746,8 +746,8 @@
       "type": "production",
       "skill": "writing",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-superlative",
@@ -877,8 +877,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 9
+        "45": 8,
+        "60": 11
       },
       "outcomes": [
         "o-superlative"
@@ -953,6 +953,51 @@
               "en": "moins rapide que.",
               "vi": "moins rapide que."
             }
+          }
+        },
+        {
+          "id": "w18d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the longest river",
+            "vi": "Góc văn hóa: con sông dài nhất"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "The Loire is the longest river in France: more than 1,000 km, from the Massif Central to the Atlantic. Along it, the Loire Valley and its châteaux are on UNESCO’s list. La Loire est le plus long fleuve de France.",
+                "vi": "Sông Loire là con sông dài nhất nước Pháp: hơn 1.000 km, từ vùng Massif Central đến Đại Tây Dương. Dọc sông, thung lũng Loire và các lâu đài của nó nằm trong danh sách UNESCO. La Loire est le plus long fleuve de France. (Loire là con sông dài nhất nước Pháp.)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w18d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The longest river in France is…",
+              "vi": "Con sông dài nhất nước Pháp là…"
+            },
+            "options": [
+              "the Seine",
+              "the Rhône",
+              "the Loire"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "La Loire, more than 1,000 km.",
+              "vi": "Sông Loire, hơn 1.000 km."
+            },
+            "optionsVi": [
+              "sông Seine",
+              "sông Rhône",
+              "sông Loire"
+            ]
           }
         }
       ]

@@ -135,4 +135,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "dire proposed as new but taught in week 13; replaced with bise. The passé composé agreement with a preceding direct object is treated as recognition-only, with examples (signée) but no production exercises. A garbled checklist line rewritten. A quoting error in a hint regex fixed." };
 
+require('./_culture')(day);
 module.exports = day;

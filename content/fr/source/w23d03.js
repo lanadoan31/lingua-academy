@@ -126,4 +126,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "The model used y (B1, week 25+) inside a self-correction — rewritten as je pense à ce café. saison (untaught) replaced with le moment in a gap-fill. Sofia's text checked against her file: Croix-Rousse flat-share, Saturday market, night shifts, Mei's bakery closed on Mondays, la Saône as rivière — all consistent. Hugo's text reuses his week-13 job, week-15 grandfather cinema and week-16 actor anecdote faithfully." };
 
+require('./_culture')(day);
 module.exports = day;

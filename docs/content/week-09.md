@@ -10,14 +10,14 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — Where are you going? aller and places in town
 
-ID `fr-a1-w09-d01` · level a1 · status `published-ai-reviewed` · 6 activities · 22 graded exercises · 10 new words
+ID `fr-a1-w09-d01` · level a1 · status `published-ai-reviewed` · 6 activities · 23 graded exercises · 10 new words
 
 Outcomes:
 - Conjugate aller in the present.
 - Say where you are going with au, à la, à l’, aux.
 - Name common places in a town.
 
-AI review notes: A writing hint used \b before au/aux/à and so missed “à la” and “à l’” at the start of a word; fixed with letter look-arounds. The aller table’s English for il / elle / on va now includes “one”. Checked: aller forms and IPA; à + le = au, à + les = aux, à l’ before a silent h; à + town; hôpital/hôpitaux; librairie vs bibliothèque.
+AI review notes: A writing hint used \b before au/aux/à and so missed “à la” and “à l’” at the start of a word; fixed with letter look-arounds. The aller table’s English for il / elle / on va now includes “one”. Checked: aller forms and IPA; à + le = au, à + les = aux, à l’ before a silent h; à + town; hôpital/hôpitaux; librairie vs bibliothèque. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -43,7 +43,7 @@ AI review notes: A writing hint used \b before au/aux/à and so missed “à la�
   - Answer: **à la bibliothèque** (option 2 of 3: à la librairie · à la bibliothèque · à la pharmacie)
   - Explanation: la bibliothèque = library. (une librairie = a bookshop, where you buy books.)
 
-### Grammar: aller à (grammar; 15 min / 19 min)
+### Grammar: aller à (grammar; 13 min / 17 min)
 
 Grammar topic: aller; à + le = au, à + les = aux (`g-aller-a`)
 
@@ -195,7 +195,7 @@ Prompt audio: Tu vas où cet après-midi ?
 Model answer: Je vais à la bibliothèque, puis au supermarché.
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w09d01-c1** (match, grammar, topic: aller) — Match each pronoun with its form of aller.
   - Answer: je = vais; tu = vas; nous = allons; vous = allez; ils = vont
@@ -206,19 +206,26 @@ Model answer: Je vais à la bibliothèque, puis au supermarché.
 - **w09d01-c3** (mcq, grammar, topic: partitive) — Review from week 8: Au marché, j’achète … tomates.
   - Answer: **des** (option 1 of 3: des · du · de la)
   - Explanation: Countable, plural: des tomates.
+#### Coin culture: the Paris métro
+
+The first line of the Paris métro opened in July 1900, during the Exposition universelle. Some stations still have the green Art nouveau entrances designed by Hector Guimard. Today the métro has many lines, numbered and coloured on the map.
+
+- **w09d01-cc-q1** (mcq, vocabulary, topic: culture) — The first Paris métro line opened in…
+  - Answer: **1900** (option 3 of 3: 1789 · 1950 · 1900)
+  - Explanation: July 1900.
 
 ---
 
 ## Day 2 — Left, right, straight on: understanding directions
 
-ID `fr-a1-w09-d02` · level a1 · status `published-ai-reviewed` · 5 activities · 21 graded exercises · 8 new words
+ID `fr-a1-w09-d02` · level a1 · status `published-ai-reviewed` · 5 activities · 22 graded exercises · 8 new words
 
 Outcomes:
 - Understand directions: tout droit, à gauche, à droite, tourner, traverser.
 - Use premier / première, deuxième, troisième.
 - Pronounce the French r [ʁ].
 
-AI review notes: Two non-word spelling distractors (quatreième, quatième) replaced with real numbers (quatorze, quarante); “second” removed as a distractor (la seconde rue would be correct). “Mademoiselle” removed from the tourist’s greeting (dated); the language café renamed (Le Café des Langues) so it is not confused with a Lyon bouchon. Checked: droit [dʁwa] vs droite [dʁwat]; ordinals (premier/première, -ième, quatre → quatrième); the French r description; the rue de la République leads to Place Bellecour.
+AI review notes: Two non-word spelling distractors (quatreième, quatième) replaced with real numbers (quatorze, quarante); “second” removed as a distractor (la seconde rue would be correct). “Mademoiselle” removed from the tourist’s greeting (dated); the language café renamed (Le Café des Langues) so it is not confused with a Lyon bouchon. Checked: droit [dʁwa] vs droite [dʁwat]; ordinals (premier/première, -ième, quatre → quatrième); the French r description; the rue de la République leads to Place Bellecour. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -300,7 +307,7 @@ After first, add -ième to the number: deux → deuxième, trois → troisième.
   - Tokens shown: gauche / deuxième / Vous / à / rue / prenez / la
   - Explanation: Vous prenez la deuxième rue à gauche.
 
-### Listening: finding the way (listening; 17 min / 22 min)
+### Listening: finding the way (listening; 15 min / 20 min)
 
 #### The French r
 
@@ -393,7 +400,7 @@ Automatic hints check: Directions; vous + -ez.
 Learner checklist: à droite (right) has -e; tout droit (straight) doesn’t. vous allez (aller is irregular).
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w09d02-c1** (mcq, grammar, topic: directions) — “la … rue” (the second)
   - Answer: **deuxième** (option 1 of 3: deuxième · deux · troisième)
@@ -404,19 +411,26 @@ Learner checklist: à droite (right) has -e; tout droit (straight) doesn’t. vo
 - **w09d02-c3** (mcq, grammar, topic: aller) — Review from day 1: Nous … à la gare.
   - Answer: **allons** (option 1 of 3: allons · vont · allez)
   - Explanation: nous allons.
+#### Coin culture: kilometre zero
+
+On the square in front of Notre-Dame de Paris, a bronze star in the ground marks « le point zéro des routes de France »: road distances from Paris are measured from there. A popular superstition says that if you step on it, you will come back to Paris.
+
+- **w09d02-cc-q1** (mcq, vocabulary, topic: culture) — Where is « le point zéro des routes de France »?
+  - Answer: **in front of Notre-Dame de Paris** (option 3 of 3: in Lyon · at the Eiffel Tower · in front of Notre-Dame de Paris)
+  - Explanation: On the square in front of Notre-Dame.
 
 ---
 
 ## Day 3 — Next to, opposite, between: where things are
 
-ID `fr-a1-w09-d03` · level a1 · status `published-ai-reviewed` · 5 activities · 20 graded exercises · 8 new words
+ID `fr-a1-w09-d03` · level a1 · status `published-ai-reviewed` · 5 activities · 21 graded exercises · 8 new words
 
 Outcomes:
 - Say where a place is: devant, derrière, à côté de, en face de, près de, loin de, entre.
 - Use du / de la / de l’ / des after à côté de, près de, loin de…
 - Understand a short text about a town and a neighbourhood.
 
-AI review notes: Reading word counts corrected (102 → 117, 84 → 90). The bouchon note wrongly said “elsewhere” it means a cork or traffic jam; it means that everywhere. Checked: de + le = du, de + les = des after à côté de / près de / loin de / en face de; no de after devant, derrière, entre; Lyon facts (Presqu’île between Rhône and Saône, Louis XIV statue on Place Bellecour, Vieux-Lyon across the Saône, Fourvière basilica on the hill above it, funicular, four metro lines A–D; Rhône a fleuve, Saône a rivière).
+AI review notes: Reading word counts corrected (102 → 117, 84 → 90). The bouchon note wrongly said “elsewhere” it means a cork or traffic jam; it means that everywhere. Checked: de + le = du, de + les = des after à côté de / près de / loin de / en face de; no de after devant, derrière, entre; Lyon facts (Presqu’île between Rhône and Saône, Louis XIV statue on Place Bellecour, Vieux-Lyon across the Saône, Fourvière basilica on the hill above it, funicular, four metro lines A–D; Rhône a fleuve, Saône a rivière). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -494,7 +508,7 @@ Others end in de: à côté de, en face de, près de, loin de, au coin de. Like 
   - Tokens shown: entre / pharmacie / la / est / banque / La / et / boulangerie / la
   - Explanation: La boulangerie est entre la banque et la pharmacie.
 
-### Reading: Lyon and a new neighbourhood (reading; 17 min / 22 min)
+### Reading: Lyon and a new neighbourhood (reading; 15 min / 20 min)
 
 #### Reading strategy: draw a map
 
@@ -570,7 +584,7 @@ Prompt audio: La pharmacie, c’est où ?
 Model answer: C’est à côté de la banque, en face de la poste.
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w09d03-c1** (mcq, grammar, topic: prepositions) — Le café est … la banque et la poste.
   - Answer: **entre** (option 1 of 3: entre · à côté · près)
@@ -581,18 +595,25 @@ Model answer: C’est à côté de la banque, en face de la poste.
 - **w09d03-c3** (text, grammar, topic: directions) — Review from day 2: “on the left” = à ___ Frame: “à ___”.
   - Answer: **gauche**
   - Explanation: à gauche.
+#### Coin culture: a town hall everywhere
+
+France has nearly 35,000 « communes » — from big cities to tiny villages — and each one has a mayor (« le maire ») and a town hall (« la mairie »). In a village, the mairie is often on the main square, next to the church and the war memorial.
+
+- **w09d03-cc-q1** (mcq, vocabulary, topic: culture) — Every French commune has…
+  - Answer: **a mayor and a town hall** (option 3 of 3: a castle · a métro · a mayor and a town hall)
+  - Explanation: le maire, la mairie.
 
 ---
 
 ## Day 4 — Il y a or c’est? Describing your neighbourhood
 
-ID `fr-a1-w09-d04` · level a1 · status `published-ai-reviewed` · 5 activities · 15 graded exercises · 8 new words
+ID `fr-a1-w09-d04` · level a1 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
 
 Outcomes:
 - Choose between il y a (what is there) and c’est (what it is, what it’s like).
 - Write a short description of your neighbourhood (about 60 words).
 
-AI review notes: Grammar table labels in the French column made bilingual (noun / adjective). The “c’est + adjective” example “C’est loin” (an adverb) replaced with “C’est agréable”. Checked: il y a + un/une/des, il n’y a pas de, c’est for identification and description; bruyant/bruyante IPA; immeuble masculine; Croix-Rousse on a hill north of the centre, traboules, the boulevard market; pas de grand supermarché (de before an adjective).
+AI review notes: Grammar table labels in the French column made bilingual (noun / adjective). The “c’est + adjective” example “C’est loin” (an adverb) replaced with “C’est agréable”. Checked: il y a + un/une/des, il n’y a pas de, c’est for identification and description; bruyant/bruyante IPA; immeuble masculine; Croix-Rousse on a hill north of the centre, traboules, the boulevard market; pas de grand supermarché (de before an adjective). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -691,7 +712,7 @@ Annotations: au nord de = north of; une traboule = a covered passageway through 
   - Answer: **C’est un quartier tranquille.** (option 2 of 3: Il y a aussi un grand marché. · C’est un quartier tranquille. · Il n’y a pas de grand supermarché.)
   - Explanation: c’est + un quartier + adjective: a description.
 
-### Writing: my neighbourhood (production; 15 min / 20 min)
+### Writing: my neighbourhood (production; 13 min / 18 min)
 
 #### Plan your text
 
@@ -716,7 +737,7 @@ Automatic hints check: il y a; il n’y a pas de; c’est; A preposition of plac
 Learner checklist: il y a + un / une / des; il n’y a pas de. c’est + adjective or c’est un / une + noun. de + le = du: près du centre. Adjective agreement: une rue bruyante.
 
 
-### Consolidation and review (consolidation; 6 min / 9 min)
+### Consolidation and review (consolidation; 8 min / 11 min)
 
 - **w09d04-c1** (match, grammar, topic: il-y-a) — Match each sentence start with its ending.
   - Answer: Il y a = un marché.; Il n’y a pas = de cinéma.; C’est = tranquille.; Ce sont = des magasins.
@@ -727,18 +748,25 @@ Learner checklist: il y a + un / une / des; il n’y a pas de. c’est + adjecti
 - **w09d04-c3** (mcq, vocabulary, topic: town) — A noisy street = une rue…
   - Answer: **bruyante** (option 1 of 3: bruyante · bruyant · tranquille)
   - Explanation: rue is feminine: bruyante.
+#### Coin culture: famous street names
+
+In many French towns you find the same street names: « place de la République », « rue Victor-Hugo », « avenue Jean-Jaurès », « rue Pasteur ». They honour the Republic and great French figures — a writer, a politician, a scientist.
+
+- **w09d04-cc-q1** (mcq, vocabulary, topic: culture) — Victor Hugo, who gives his name to many streets, was…
+  - Answer: **a writer** (option 3 of 3: a king · a footballer · a writer)
+  - Explanation: The author of Les Misérables.
 
 ---
 
 ## Day 5 — Excuse me, how do I get to…? Asking the way
 
-ID `fr-a1-w09-d05` · level a1 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
+ID `fr-a1-w09-d05` · level a1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
 
 Outcomes:
 - Ask the way politely and understand the answer.
 - Say how you travel: en bus, en métro, à pied, à vélo.
 
-AI review notes: “billet” removed as a wrong option for a metro ticket (un billet de métro is also heard); the vocabulary note now says so. The woman Minh asks the way is now described as older, to match the Vietnamese cháu / bà. Checked: en + vehicle, à pied / à vélo (en vélo heard in speech); prendre le / la; un arrêt de bus vs une station de métro; bus [bys]; tramway [tʁam.wɛ]; perdu / perdue.
+AI review notes: “billet” removed as a wrong option for a metro ticket (un billet de métro is also heard); the vocabulary note now says so. The woman Minh asks the way is now described as older, to match the Vietnamese cháu / bà. Checked: en + vehicle, à pied / à vélo (en vélo heard in speech); prendre le / la; un arrêt de bus vs une station de métro; bus [bys]; tramway [tʁam.wɛ]; perdu / perdue. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -864,7 +892,7 @@ Glossary: puis = then; long = long
 - Je prends le bus. [ʒə pʁɑ̃ lə bys]
 
 
-### Speaking: asking the way (production; 14 min / 18 min)
+### Speaking: asking the way (production; 12 min / 16 min)
 
 #### Speaking task (w09d05-s1)
 
@@ -899,7 +927,7 @@ Prompt audio: Bonjour !
 Model answer: Bonjour ! Deux tickets de métro, s’il vous plaît. C’est combien ?
 
 
-### Consolidation and review (consolidation; 7 min / 10 min)
+### Consolidation and review (consolidation; 9 min / 12 min)
 
 - **w09d05-c1** (match, grammar, topic: transport) — Match each transport with its preposition.
   - Answer: le bus = en bus; le vélo = à vélo; le pied = à pied; la voiture = en voiture
@@ -910,21 +938,28 @@ Model answer: Bonjour ! Deux tickets de métro, s’il vous plaît. C’est comb
 - **w09d05-c3** (mcq, grammar, topic: il-y-a) — Review from day 4: … une station de métro près d’ici ?
   - Answer: **Est-ce qu’il y a** (option 1 of 3: Est-ce qu’il y a · C’est · Il est)
   - Explanation: Asking if something exists: est-ce qu’il y a.
+#### Coin culture: city bikes
+
+Many French cities have self-service bikes: Lyon launched Vélo’v in 2005, and Paris launched Vélib’ in 2007. You take a bike at one station and leave it at another. Cycle lanes (« les pistes cyclables ») have multiplied in recent years.
+
+- **w09d05-cc-q1** (mcq, vocabulary, topic: culture) — Vélo’v is the self-service bike system of…
+  - Answer: **Lyon** (option 3 of 3: Paris · Nice · Lyon)
+  - Explanation: Lyon, 2005; Paris has Vélib’ (2007).
 
 ---
 
 ## Day 6 — Week 9 review and check
 
-ID `fr-a1-w09-d06` · level a1 · status `published-ai-reviewed` · 5 activities · 22 graded exercises · 0 new words
+ID `fr-a1-w09-d06` · level a1 · status `published-ai-reviewed` · 5 activities · 23 graded exercises · 0 new words
 
 Outcomes:
 - Say where you are going and where places are (aller à, au, prepositions of place).
 - Ask for and follow simple directions.
 - Describe a neighbourhood with il y a and c’est.
 
-AI review notes: A dialogue line contained annotation markup (not supported in dialogues); removed. A check item (… un quartier très agréable) also accepted Il y a in some contexts; the stem now starts “La Croix-Rousse ?”. The guide’s route “to the city centre” via Hôtel de Ville (already central) now goes to Bellecour (metro C then A, correct). Reading word count corrected (78 → 87). Checked: Croix-Rousse market Tuesday–Sunday mornings; metro C to Croix-Rousse; tu + present for directions.
+AI review notes: A dialogue line contained annotation markup (not supported in dialogues); removed. A check item (… un quartier très agréable) also accepted Il y a in some contexts; the stem now starts “La Croix-Rousse ?”. The guide’s route “to the city centre” via Hôtel de Ville (already central) now goes to Bellecour (metro C then A, correct). Reading word count corrected (78 → 87). Checked: Croix-Rousse market Tuesday–Sunday mornings; metro C to Croix-Rousse; tu + present for directions. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: aller, places and prepositions (grammar; 10 min / 13 min)
+### Review: aller, places and prepositions (grammar; 8 min / 13 min)
 
 Grammar topic: Week 9 grammar review (`g-w09-review`)
 
@@ -1008,7 +1043,7 @@ Annotations: fermé / fermée = closed
   - Answer: **Metro C, then metro A** (option 2 of 3: On foot, five minutes · Metro C, then metro A · Metro A, then the bus)
   - Explanation: Pour aller à Bellecour, on prend le métro C, puis le métro A.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w09d06-w1)
 
@@ -1037,7 +1072,7 @@ Prompt audio: Ton quartier, il est comment ?
 Model answer: Il y a beaucoup de magasins et un grand parc. Il n’y a pas de piscine. C’est un quartier agréable, mais un peu bruyant.
 
 
-### Week 9 check (consolidation; 10 min / 13 min)
+### Week 9 check (consolidation; 12 min / 15 min)
 
 #### Your week 9 check
 
@@ -1073,3 +1108,10 @@ Ten questions. Aim for at least seven correct. This is a self-check for practice
 - **w09d06-c10** (mcq, grammar, topic: transport) — Je rentre … pied.
   - Answer: **à** (option 2 of 3: en · à · au)
   - Explanation: à pied.
+#### Coin culture: Bordeaux, the Port of the Moon
+
+Bordeaux, in the south-west, is built along a curve of the river Garonne shaped like a crescent moon — hence its nickname « le port de la Lune ». Its eighteenth-century centre is on UNESCO’s World Heritage list (2007), and the region is famous for its wines.
+
+- **w09d06-cc-q1** (mcq, vocabulary, topic: culture) — Bordeaux is nicknamed « le port de la Lune » because…
+  - Answer: **the river makes a curve like a crescent moon** (option 3 of 3: astronauts live there · it is open only at night · the river makes a curve like a crescent moon)
+  - Explanation: The curve of the Garonne.

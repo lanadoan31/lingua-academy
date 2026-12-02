@@ -128,4 +128,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Stem fragments (ser-, aur-, viendr-…) in explanations replaced with full conjugated forms; ferai transcribed [fə.ʁe] in the pronunciation note; a pouvoir gap-fill where the present was also correct re-anchored with L'année prochaine; joke options replaced with real forms; 'degrees' options rewritten in French." };
 
+require('./_culture')(day);
 module.exports = day;

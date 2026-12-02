@@ -10,13 +10,13 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — Ouch! The body and avoir mal
 
-ID `fr-a2-w20-d01` · level a2 · status `published-ai-reviewed` · 5 activities · 20 graded exercises · 10 new words
+ID `fr-a2-w20-d01` · level a2 · status `published-ai-reviewed` · 5 activities · 21 graded exercises · 10 new words
 
 Outcomes:
 - Name the main parts of the body and say what hurts: j’ai mal à la tête, au ventre, aux jambes.
 - Say you are ill and since when: je suis malade depuis dimanche.
 
-AI review notes: Checked the avoir mal à contractions against week 9, the article-not-possessive rule against se brosser les dents (week 17), and the avoir mal / être malade split. Answers rebalanced (67% in one slot). Nam's football and Linh's Paris walking match the character sheet.
+AI review notes: Checked the avoir mal à contractions against week 9, the article-not-possessive rule against se brosser les dents (week 17), and the avoir mal / être malade split. Answers rebalanced (67% in one slot). Nam's football and Linh's Paris walking match the character sheet. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -42,7 +42,7 @@ AI review notes: Checked the avoir mal à contractions against week 9, the artic
   - Answer: **oreilles** (option 1 of 3: oreilles · jambes · mains)
   - Explanation: les oreilles = the ears.
 
-### Grammar: j’ai mal au, à la, aux (grammar; 15 min / 19 min)
+### Grammar: j’ai mal au, à la, aux (grammar; 13 min / 17 min)
 
 Grammar topic: avoir mal à + body part; être malade; depuis (`g-avoir-mal`)
 
@@ -150,7 +150,7 @@ Prompt audio: Ça va ? Tu as l’air fatigué…
 Model answer: Pas très bien : je suis un peu malade. J’ai mal à la gorge depuis hier soir, et ce matin, j’avais mal à la tête.
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w20d01-c1** (match, grammar, topic: health) — Match the pain with the body part.
   - Answer: mal au = ventre, dos, bras; mal à la = tête, gorge, jambe; mal à l’ = oreille; mal aux = jambes, oreilles
@@ -161,18 +161,25 @@ Model answer: Pas très bien : je suis un peu malade. J’ai mal à la gorge dep
 - **w20d01-c3** (mcq, grammar, topic: reflexives) — Review from week 17: Avant de manger, on … les mains.
   - Answer: **se lave** (option 2 of 3: lave · se lave · se lavent)
   - Explanation: on se lave les mains.
+#### Coin culture: Louis Pasteur
+
+The French scientist Louis Pasteur developed a vaccine against rabies, first used on a boy in 1885. He also gave his name to « la pasteurisation », heating liquids such as milk to kill germs. The Institut Pasteur, founded in 1887, has institutes around the world, including in Vietnam.
+
+- **w20d01-cc-q1** (mcq, vocabulary, topic: culture) — In 1885, Louis Pasteur’s vaccine was first used against…
+  - Answer: **rabies** (option 3 of 3: COVID · flu · rabies)
+  - Explanation: La rage (rabies).
 
 ---
 
 ## Day 2 — At the doctor’s: you must rest
 
-ID `fr-a2-w20-d02` · level a2 · status `published-ai-reviewed` · 6 activities · 19 graded exercises · 9 new words
+ID `fr-a2-w20-d02` · level a2 · status `published-ai-reviewed` · 6 activities · 20 graded exercises · 9 new words
 
 Outcomes:
 - Use devoir for obligation: je dois rester au lit, vous devez boire de l’eau.
 - Follow a doctor’s appointment: symptoms, diagnosis, instructions.
 
-AI review notes: Checked the devoir conjugation and [dwa]/[dwav], the fever written the French way (38,5) and the realistic diagnosis and dosage. Dr Morel is Minh's established doctor (week 6). The vous register between doctor and patient is kept throughout.
+AI review notes: Checked the devoir conjugation and [dwa]/[dwav], the fever written the French way (38,5) and the realistic diagnosis and dosage. Dr Morel is Minh's established doctor (week 6). The vous register between doctor and patient is kept throughout. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -220,7 +227,7 @@ You know vouloir and pouvoir (week 10). The third of the family is devoir (must,
   - Answer: **ne dois pas**
   - Explanation: must not: tu ne dois pas.
 
-### Listening: Minh chez le docteur Morel (listening; 15 min / 20 min)
+### Listening: Minh chez le docteur Morel (listening; 13 min / 18 min)
 
 #### Dialogue: La consultation
 
@@ -298,7 +305,7 @@ Automatic hints check: devoir + infinitive; A must-not.
 Learner checklist: devoir + infinitive, never two conjugated verbs.
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w20d02-c1** (mcq, grammar, topic: obligation) — Nous … prendre rendez-vous chez le médecin.
   - Answer: **devons** (option 1 of 3: devons · devez · doivent)
@@ -309,18 +316,25 @@ Learner checklist: devoir + infinitive, never two conjugated verbs.
 - **w20d02-c3** (mcq, grammar, topic: health) — Review from day 1: Elle a mal … oreilles.
   - Answer: **aux** (option 2 of 3: à la · aux · au)
   - Explanation: les oreilles → aux.
+#### Coin culture: your « médecin traitant »
+
+In France, each adult is asked to choose a « médecin traitant », a regular doctor (usually a GP). If you see a specialist without going through your médecin traitant first, you are usually reimbursed less by the Sécurité sociale.
+
+- **w20d02-cc-q1** (mcq, vocabulary, topic: culture) — « Le médecin traitant » is…
+  - Answer: **your regular doctor** (option 3 of 3: a hospital · a pharmacist · your regular doctor)
+  - Explanation: Usually a GP you choose.
 
 ---
 
 ## Day 3 — Honey, lemon and rest: reading advice
 
-ID `fr-a2-w20-d03` · level a2 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
+ID `fr-a2-w20-d03` · level a2 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
 
 Outcomes:
 - Understand and give general advice with il faut / il ne faut pas + infinitive.
 - Read health texts: an advice column and a medicine label (doses, times per day).
 
-AI review notes: A careless scripted edit briefly corrupted one question (caught by the build and repaired). The medicine label advises seeing a doctor after five days and keeps doses realistic; il faut is introduced for general rules and contrasted with devoir. Toussol (fictional brand) added to the allow list.
+AI review notes: A careless scripted edit briefly corrupted one question (caught by the build and repaired). The medicine label advises seeing a doctor after five days and keeps doses realistic; il faut is introduced for general rules and contrasted with devoir. Toussol (fictional brand) added to the allow list. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -367,7 +381,7 @@ il faut + infinitive gives a rule or general advice: Il faut dormir huit heures.
   - Answer: **faut**
   - Explanation: il faut + infinitive.
 
-### Reading: advice, a label, a kind message (reading; 18 min / 24 min)
+### Reading: advice, a label, a kind message (reading; 16 min / 22 min)
 
 #### Reading: Contre le rhume : cinq conseils (78 words, original)
 
@@ -452,7 +466,7 @@ Automatic hints check: il faut + infinitive; il ne faut pas.
 Learner checklist: il faut + infinitive, never a conjugated verb. After pas: de (il ne faut pas boire de café).
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w20d03-c1** (mcq, grammar, topic: obligation) — devoir ou il faut ? Rule for everyone: « … se laver les mains. »
   - Answer: **Il faut** (option 1 of 3: Il faut · Tu dois · Vous devez)
@@ -463,18 +477,25 @@ Learner checklist: il faut + infinitive, never a conjugated verb. After pas: de 
 - **w20d03-c3** (mcq, grammar, topic: health) — Review from day 2: Vous toussez ? Vous … prendre ce sirop.
   - Answer: **devez** (option 2 of 3: faut · devez · doit)
   - Explanation: vous devez.
+#### Coin culture: une tisane
+
+When they have a cold, many French people drink « une tisane », an herbal tea — thyme, lime blossom (« le tilleul ») or verbena (« la verveine ») — sometimes with honey and lemon. In the evening, a tisane often replaces coffee.
+
+- **w20d03-cc-q1** (mcq, vocabulary, topic: culture) — « Une tisane » is…
+  - Answer: **an herbal tea** (option 3 of 3: a medicine you inject · a strong coffee · an herbal tea)
+  - Explanation: Thyme, tilleul, verveine…
 
 ---
 
 ## Day 4 — Sorry, I can’t come: everyday problems
 
-ID `fr-a2-w20-d04` · level a2 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
+ID `fr-a2-w20-d04` · level a2 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
 
 Outcomes:
 - Choose between the modal tools: je dois, il faut, je peux, je veux — and their negatives.
 - Write a polite message to excuse an absence: the problem, the apology, the solution.
 
-AI review notes: Timeline fix: the class meets Monday and Wednesday, so Minh (writing on Tuesday) only misses Wednesday — the model said ce soir et mercredi. dire que (indirect speech, week 30) removed from the model; an emoji distractor and a joke option replaced with real forms; garage and réunion (untaught) removed; two ambiguous modal items got meaning cues. Answers rebalanced.
+AI review notes: Timeline fix: the class meets Monday and Wednesday, so Minh (writing on Tuesday) only misses Wednesday — the model said ce soir et mercredi. dire que (indirect speech, week 30) removed from the model; an emoji distractor and a joke option replaced with real forms; garage and réunion (untaught) removed; two ambiguous modal items got meaning cues. Answers rebalanced. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -577,7 +598,7 @@ Annotations: l’absence = the absence
   - Answer: **Toutes mes excuses** (option 2 of 3: Devine quoi · Toutes mes excuses · Pas de panique)
   - Explanation: Toutes mes excuses pour cette absence.
 
-### Writing: your excuse message (production; 14 min / 18 min)
+### Writing: your excuse message (production; 12 min / 16 min)
 
 #### Plan your message
 
@@ -599,7 +620,7 @@ Automatic hints check: An apology; What is impossible; The obligation; A solutio
 Learner checklist: Modal + infinitive, every time. vous and polite forms with a teacher or boss. 60 to 80 words.
 
 
-### Consolidation and review (consolidation; 6 min / 9 min)
+### Consolidation and review (consolidation; 8 min / 11 min)
 
 - **w20d04-c1** (mcq, grammar, topic: problems) — Le voisin peut … la machine à laver.
   - Answer: **réparer** (option 2 of 3: répare · réparer · réparez)
@@ -610,18 +631,25 @@ Learner checklist: Modal + infinitive, every time. vous and polite forms with a 
 - **w20d04-c3** (mcq, grammar, topic: obligation) — Review from day 3: … se laver les mains souvent.
   - Answer: **Il faut** (option 1 of 3: Il faut · Il doit · On faut)
   - Explanation: General rule: il faut.
+#### Coin culture: la Sécurité sociale
+
+« La Sécurité sociale », created in 1945 after the Second World War, covers health, retirement and family allowances. French people often call it « la Sécu ». It reimburses a large part of medical costs; a « mutuelle » (complementary insurance) can pay the rest.
+
+- **w20d04-cc-q1** (mcq, vocabulary, topic: culture) — « La Sécu » was created in…
+  - Answer: **1945** (option 3 of 3: 2000 · 1789 · 1945)
+  - Explanation: After the Second World War.
 
 ---
 
 ## Day 5 — At the pharmacy: advice out loud
 
-ID `fr-a2-w20-d05` · level a2 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
+ID `fr-a2-w20-d05` · level a2 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
 
 Outcomes:
 - Handle a pharmacy visit: hand in a prescription, understand the doses, ask questions.
 - Give a friend health advice with il faut, tu dois and imperatives.
 
-AI review notes: Checked the pharmacist's warnings (two boxes a day is dangerous; no syrup before driving — consistent with the day-3 label), the ph = [f] rule, and the register (vous at the pharmacy, tu between friends). The carte Vitale appears as a cultural gloss only.
+AI review notes: Checked the pharmacist's warnings (two boxes a day is dangerous; no syrup before driving — consistent with the day-3 label), the ph = [f] rule, and the register (vous at the pharmacy, tu between friends). The carte Vitale appears as a cultural gloss only. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -692,7 +720,7 @@ ph is always [f]: pharmacie [faʁ.ma.si], pharmacien [faʁ.ma.sjɛ̃]. santé ca
   - Answer: **Le pharmacien me conseille un sirop au miel.**
   - Explanation: pharmacien with ph; conseille like conseil.
 
-### Speaking: the green cross (speaking; 14 min / 18 min)
+### Speaking: the green cross (speaking; 12 min / 16 min)
 
 #### Dialogue: À la pharmacie
 
@@ -738,7 +766,7 @@ Prompt audio: Allô, oui ?
 Model answer: Bonjour madame, c’est Linh. Je m’excuse : je suis malade et je ne peux pas venir ce soir. Qu’est-ce que je dois faire pour les devoirs ? … Merci beaucoup, à lundi !
 
 
-### Consolidation and review (consolidation; 7 min / 10 min)
+### Consolidation and review (consolidation; 9 min / 12 min)
 
 - **w20d05-c1** (mcq, grammar, topic: health) — Le médecin dit : « … le lit deux jours ! »
   - Answer: **Gardez** (option 1 of 3: Gardez · Garder · Gardes)
@@ -749,21 +777,28 @@ Model answer: Bonjour madame, c’est Linh. Je m’excuse : je suis malade et je
 - **w20d05-c3** (mcq, grammar, topic: obligation) — Review from day 4: Je veux venir, mais je ne … pas.
   - Answer: **peux** (option 2 of 3: dois · peux · faut)
   - Explanation: Impossible: je ne peux pas.
+#### Coin culture: mushrooms at the pharmacy
+
+In autumn, many French people pick wild mushrooms in the forest. By tradition, you can show your basket to a pharmacist, who may help you tell edible mushrooms from poisonous ones. Not every pharmacist does it today — when in doubt, don’t eat!
+
+- **w20d05-cc-q1** (mcq, vocabulary, topic: culture) — By tradition, who can help you check wild mushrooms in France?
+  - Answer: **a pharmacist** (option 3 of 3: a police officer · a baker · a pharmacist)
+  - Explanation: Many pharmacists are trained for it — when in doubt, don’t eat.
 
 ---
 
 ## Day 6 — Four-week checkpoint: weeks 17–20
 
-ID `fr-a2-w20-d06` · level a2 · status `published-ai-reviewed` · 5 activities · 29 graded exercises · 0 new words
+ID `fr-a2-w20-d06` · level a2 · status `published-ai-reviewed` · 5 activities · 30 graded exercises · 0 new words
 
 Outcomes:
 - Use reflexive verbs, comparisons, travel prepositions and the obligation tools correctly.
 - Understand conversations and texts about routines, trips and health.
 - Write advice and speak about daily life, plans and health.
 
-AI review notes: Checkpoint covers three items per week 17-20 with three listening items. Two gimmicky options that gave away answers were replaced; t'asseoir (s'asseoir untaught) replaced with te reposer. Anna's recovery timeline (ill 8-14 March, back the 15th), Yuki's arrival on Wednesday 3 March and Mei's self-correction around the untaught lui (object pronouns arrive in week 21) all verified.
+AI review notes: Checkpoint covers three items per week 17-20 with three listening items. Two gimmicky options that gave away answers were replaced; t'asseoir (s'asseoir untaught) replaced with te reposer. Anna's recovery timeline (ill 8-14 March, back the 15th), Yuki's arrival on Wednesday 3 March and Mei's self-correction around the untaught lui (object pronouns arrive in week 21) all verified. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: four weeks in one table (grammar; 10 min / 13 min)
+### Review: four weeks in one table (grammar; 8 min / 13 min)
 
 Grammar topic: Weeks 17–20 grammar review (`g-w20-checkpoint`)
 
@@ -865,7 +900,7 @@ Annotations: apprendre = to learn
   - Answer: **the subject** (option 1 of 3: the subject · the reflexive pronoun · a mistake)
   - Explanation: nous (subject) + nous (reflexive): normal doubling (week 17).
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w20d06-w1)
 
@@ -894,7 +929,7 @@ Prompt audio: Allô ? J’ai raté mon train et j’ai mal à la tête…
 Model answer: Oh non ! Pas de panique. D’abord, tu dois boire de l’eau et te reposer cinq minutes. Ensuite, va au guichet : il faut échanger ton billet pour le train suivant. Ça va aller !
 
 
-### Four-week checkpoint (consolidation; 8 min / 11 min)
+### Four-week checkpoint (consolidation; 10 min / 13 min)
 
 #### Your checkpoint for weeks 17–20
 
@@ -936,3 +971,10 @@ Twelve questions: three per week, including listening questions. Aim for at leas
 - **w20d06-c12** (mcq, listening, topic: health) — Week 20: listen. What hurts? Audio: “J’ai très mal au dos depuis ce matin.”.
   - Answer: **The back** (option 2 of 3: The head · The back · The stomach)
   - Explanation: mal au dos.
+#### Coin culture: four weeks of daily life
+
+Daily life in France, in four weeks: tartines in a bowl, the change of time in spring and autumn, the Lyon–Paris TGV, the gare de Lyon in Paris, the médecin traitant, the carte Vitale and a tisane when you have a cold.
+
+- **w20d06-cc-q1** (mcq, vocabulary, topic: culture) — In Paris, trains to Lyon leave from…
+  - Answer: **the gare de Lyon** (option 3 of 3: the gare du Nord · the gare de l’Est · the gare de Lyon)
+  - Explanation: Week 19.

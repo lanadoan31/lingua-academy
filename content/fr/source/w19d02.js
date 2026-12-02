@@ -126,4 +126,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "à destination de and en provenance de proposed as new but taught in week 12; replaced with supprimé and tableau, and the tip rewritten so it no longer promises supprimé for later. The announcement format (train + where + time + platform) verified against real SNCF announcements; the number 6612 is read in pairs only where the exercise depends on it." };
 
+require('./_culture')(day);
 module.exports = day;

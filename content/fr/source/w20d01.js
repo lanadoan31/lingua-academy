@@ -134,4 +134,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Checked the avoir mal à contractions against week 9, the article-not-possessive rule against se brosser les dents (week 17), and the avoir mal / être malade split. Answers rebalanced (67% in one slot). Nam's football and Linh's Paris walking match the character sheet." };
 
+require('./_culture')(day);
 module.exports = day;

@@ -10,13 +10,13 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — Getting up: reflexive verbs
 
-ID `fr-a2-w17-d01` · level a2 · status `published-ai-reviewed` · 5 activities · 20 graded exercises · 9 new words
+ID `fr-a2-w17-d01` · level a2 · status `published-ai-reviewed` · 5 activities · 21 graded exercises · 9 new words
 
 Outcomes:
 - Use reflexive verbs in the present: je me lève, tu te lèves, il s’habille.
 - Describe your morning routine with times.
 
-AI review notes: Checked the conjugation table (è in the four silent-ending forms), elision, negation and the futur proche + reflexive rule. An audio item dragged in untaught health vocabulary (c'est bon pour la santé); replaced. Hooked the lesson to je m'appelle, known since week 1.
+AI review notes: Checked the conjugation table (è in the four silent-ending forms), elision, negation and the futur proche + reflexive rule. An audio item dragged in untaught health vocabulary (c'est bon pour la santé); replaced. Hooked the lesson to je m'appelle, known since week 1. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -41,7 +41,7 @@ AI review notes: Checked the conjugation table (è in the four silent-ending for
   - Answer: **te lèves** (option 2 of 3: te couches · te lèves · te réveilles)
   - Explanation: se réveiller (eyes open) → se lever (out of bed).
 
-### Grammar: me, te, se — verbs with a mirror (grammar; 15 min / 19 min)
+### Grammar: me, te, se — verbs with a mirror (grammar; 13 min / 17 min)
 
 Grammar topic: Reflexive verbs in the present (`g-reflexives-present`)
 
@@ -158,7 +158,7 @@ Prompt audio: Tu te lèves à quelle heure, toi ?
 Model answer: Je me réveille à 6 h 30, mais je me lève à 7 h. Et le week-end, je ne me lève pas avant 10 h !
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w17d01-c1** (match, grammar, topic: reflexives) — Match each subject with the right pronoun.
   - Answer: je = me; tu = te; elle = se; nous = nous; vous = vous
@@ -169,18 +169,25 @@ Model answer: Je me réveille à 6 h 30, mais je me lève à 7 h. Et le week-end
 - **w17d01-c3** (mcq, grammar, topic: pc-imparfait) — Review from week 16: Je dormais quand mon réveil …
   - Answer: **a sonné** (option 2 of 3: sonnait · a sonné · sonne)
   - Explanation: The event that interrupts: a sonné.
+#### Coin culture: breakfast in a bowl
+
+A traditional French breakfast is sweet and light: « des tartines » (slices of bread with butter and jam) and sometimes croissants on Sunday. Many people drink their coffee or hot chocolate in « un bol » (a bowl) and dip their bread in it.
+
+- **w17d01-cc-q1** (mcq, vocabulary, topic: culture) — « Une tartine » is…
+  - Answer: **a slice of bread with butter or jam** (option 3 of 3: a cup of tea · a small tart · a slice of bread with butter or jam)
+  - Explanation: Bread, butter, jam.
 
 ---
 
 ## Day 2 — Routines: hearing the little pronouns
 
-ID `fr-a2-w17-d02` · level a2 · status `published-ai-reviewed` · 6 activities · 19 graded exercises · 8 new words
+ID `fr-a2-w17-d02` · level a2 · status `published-ai-reviewed` · 6 activities · 20 graded exercises · 8 new words
 
 Outcomes:
 - Hear the reflexive pronouns, with their elided forms m’, t’, s’.
 - Understand and compare weekday and weekend routines.
 
-AI review notes: d'habitude was proposed as new but is from week 6; replaced with prêt / prête. Fixed ?! punctuation (no space before the second mark) and a leftover drafting fragment in a prompt. Kenji's 6:30 piano habit and Sofia's night shifts match docs/CHARACTERS.md.
+AI review notes: d'habitude was proposed as new but is from week 6; replaced with prêt / prête. Fixed ?! punctuation (no space before the second mark) and a leftover drafting fragment in a prompt. Kenji's 6:30 piano habit and Sofia's night shifts match docs/CHARACTERS.md. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -227,7 +234,7 @@ Questions work as in week 7 — the pronoun stays glued to the verb: Tu te lève
   - Answer: **me douche**
   - Explanation: je me douche.
 
-### Listening: a musician’s day, a Sunday call (listening; 15 min / 20 min)
+### Listening: a musician’s day, a Sunday call (listening; 13 min / 18 min)
 
 #### Dialogue: La journée de Kenji
 
@@ -314,7 +321,7 @@ Automatic hints check: A reflexive verb; d’habitude or en semaine.
 Learner checklist: The pronoun matches the subject. nous nous, vous vous: the double is correct!
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w17d02-c1** (mcq, grammar, topic: reflexives) — Sofia se couche quand nous … levons.
   - Answer: **nous** (option 3 of 3: se · vous · nous)
@@ -325,18 +332,25 @@ Learner checklist: The pronoun matches the subject. nous nous, vous vous: the do
 - **w17d02-c3** (mcq, grammar, topic: imparfait) — Review from week 15: Enfant, Kenji … du piano tous les matins.
   - Answer: **jouait** (option 2 of 3: a joué · jouait · joue)
   - Explanation: A childhood habit: imparfait.
+#### Coin culture: changing the clocks
+
+Twice a year, France changes the time: on the last Sunday of March, clocks go forward one hour (« l’heure d’été », summer time); on the last Sunday of October, they go back one hour (« l’heure d’hiver »). That Sunday in October, on se repose une heure de plus !
+
+- **w17d02-cc-q1** (mcq, vocabulary, topic: culture) — On the last Sunday of March, French clocks…
+  - Answer: **go forward one hour** (option 1 of 3: go forward one hour · go back one hour · do not change)
+  - Explanation: Summer time begins.
 
 ---
 
 ## Day 3 — Days upside down: reading routines
 
-ID `fr-a2-w17-d03` · level a2 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
+ID `fr-a2-w17-d03` · level a2 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
 
 Outcomes:
 - Follow written texts about daily routines, including reflexive verbs about other people (il se lave, elle s’occupe de…).
 - Read simple survey results (trois Français sur dix…).
 
-AI review notes: je vis (vivre, untaught) replaced with je fais comme tout le monde. The survey is clearly framed as fictional; the sur dix language is taught before it is used. Moka as Paul's cat and the Croix-Rousse metro stop verified.
+AI review notes: je vis (vivre, untaught) replaced with je fais comme tout le monde. The survey is clearly framed as fictional; the sur dix language is taught before it is used. Moka as Paul's cat and the Croix-Rousse metro stop verified. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -385,7 +399,7 @@ Some reflexive verbs add de: s’occuper de (to look after). The de contracts as
   - Answer: **s’arrête**
   - Explanation: il s’arrête.
 
-### Reading: three routines (reading; 18 min / 24 min)
+### Reading: three routines (reading; 16 min / 22 min)
 
 #### Reading: Les matins des Français (94 words, original)
 
@@ -462,7 +476,7 @@ Automatic hints check: A third-person reflexive; A time.
 Learner checklist: Third person: il / elle se couche (not me). vers + a time = at around.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w17d03-c1** (mcq, grammar, topic: reflexives) — Les patients … vers 4 h du matin.
   - Answer: **s’endorment** (option 3 of 3: s’endort · se dorment · s’endorment)
@@ -473,18 +487,25 @@ Learner checklist: Third person: il / elle se couche (not me). vers + a time = a
 - **w17d03-c3** (mcq, grammar, topic: pc-imparfait) — Review from week 16: L’hôpital … calme quand Sofia a fini.
   - Answer: **était** (option 2 of 3: a été · était · est)
   - Explanation: Description: l’hôpital était calme.
+#### Coin culture: a night without sleep
+
+Since 2002, Paris has organised « Nuit Blanche » once a year: for one night (now in early June), museums, churches and streets host free contemporary art until morning. Ce soir-là, on ne se couche pas !
+
+- **w17d03-cc-q1** (mcq, vocabulary, topic: culture) — « Nuit Blanche » in Paris is…
+  - Answer: **a night of free contemporary art** (option 3 of 3: a party for children only · a night when it snows · a night of free contemporary art)
+  - Explanation: Once a year, since 2002.
 
 ---
 
 ## Day 4 — I got up late: reflexives in the past
 
-ID `fr-a2-w17-d04` · level a2 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
+ID `fr-a2-w17-d04` · level a2 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
 
 Outcomes:
 - Use reflexive verbs in the passé composé with être: je me suis levé(e), elle s’est trompée.
 - Write the story of a difficult (or perfect) morning.
 
-AI review notes: rater and en avance were proposed as new but are from weeks 13-14; replaced with miroir and serviette. j'ai couru (untaught participle) removed from the model; the ending said je me suis trompée de jour although the mistake was the hour — corrected to d'heure. A table cell in English was being spell-checked as French; translated.
+AI review notes: rater and en avance were proposed as new but are from weeks 13-14; replaced with miroir and serviette. j'ai couru (untaught participle) removed from the model; the ending said je me suis trompée de jour although the mistake was the hour — corrected to d'heure. A table cell in English was being spell-checked as French; translated. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -590,7 +611,7 @@ Annotations:
   - Answer: **The teacher’s alarm didn’t ring either** (option 3 of 3: There was no class · Minh was early · The teacher’s alarm didn’t ring either)
   - Explanation: Son réveil n’a pas sonné non plus !
 
-### Writing: a difficult (or perfect) morning (production; 14 min / 18 min)
+### Writing: a difficult (or perfect) morning (production; 12 min / 16 min)
 
 #### Plan your story
 
@@ -612,7 +633,7 @@ Automatic hints check: A reflexive in the passé composé; The scene in the impa
 Learner checklist: Reflexives in the past use être and agree: elle s’est levée. Scene in the imparfait, events in the passé composé (week 16). 60 to 80 words.
 
 
-### Consolidation and review (consolidation; 6 min / 9 min)
+### Consolidation and review (consolidation; 8 min / 11 min)
 
 - **w17d04-c1** (mcq, grammar, topic: reflexives) — Hier, elles … couchées à minuit.
   - Answer: **se sont** (option 1 of 3: se sont · sont se · se ont)
@@ -623,18 +644,25 @@ Learner checklist: Reflexives in the past use être and agree: elle s’est lev�
 - **w17d04-c3** (mcq, grammar, topic: passe-compose-etre) — Review from week 14: Minh … tombé dans l’escalier.
   - Answer: **est** (option 2 of 3: a · est · s’est)
   - Explanation: tomber takes être (not reflexive): il est tombé.
+#### Coin culture: « faire la grasse matinée »
+
+On Sunday, many French people like to « faire la grasse matinée » — literally « make the fat morning »: to stay in bed late. Hier, je me suis levé tard : j’ai fait la grasse matinée !
+
+- **w17d04-cc-q1** (mcq, vocabulary, topic: culture) — « Faire la grasse matinée » means…
+  - Answer: **to stay in bed late** (option 3 of 3: to get up early · to eat a big breakfast · to stay in bed late)
+  - Explanation: To have a lie-in.
 
 ---
 
 ## Day 5 — Wake up! Routines in conversation
 
-ID `fr-a2-w17-d05` · level a2 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
+ID `fr-a2-w17-d05` · level a2 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
 
 Outcomes:
 - Give instructions with reflexive verbs: Lève-toi ! Dépêchez-vous ! Ne te couche pas tard !
 - Ask and answer questions about daily routines in conversation.
 
-AI review notes: Checked the imperative transformation (te → toi, negative returns in front) and the stress note. Lave-toi les mains used untaught main; replaced with Brosse-toi les dents. Intonation-dependent items avoided: command vs statement is audible from word order.
+AI review notes: Checked the imperative transformation (te → toi, negative returns in front) and the stress note. Lave-toi les mains used untaught main; replaced with Brosse-toi les dents. Intonation-dependent items avoided: command vs statement is audible from word order. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -715,7 +743,7 @@ In Lève-toi !, the stress falls on toi [twa] — the last syllable, as always i
   - Answer: **Allez, dépêche-toi ! Le bus arrive.**
   - Explanation: dépêche-toi with the hyphen; Allez with a capital.
 
-### Speaking: Saturday morning at the flat-share (speaking; 14 min / 18 min)
+### Speaking: Saturday morning at the flat-share (speaking; 12 min / 16 min)
 
 #### Dialogue: Le marché de 9 h
 
@@ -761,7 +789,7 @@ Prompt audio: C’est quoi, ton dimanche parfait ?
 Model answer: Je fais la grasse matinée : je me lève à 11 h ! Je prends mon temps, je me promène un peu, et le soir, je me couche tôt. Un dimanche très paresseux !
 
 
-### Consolidation and review (consolidation; 7 min / 10 min)
+### Consolidation and review (consolidation; 9 min / 12 min)
 
 - **w17d05-c1** (mcq, grammar, topic: reflexives) — Nous sommes en retard. …
   - Answer: **Dépêchons-nous !** (option 1 of 3: Dépêchons-nous ! · Nous dépêchons ! · Dépêche-nous !)
@@ -772,20 +800,27 @@ Model answer: Je fais la grasse matinée : je me lève à 11 h ! Je prends mon t
 - **w17d05-c3** (mcq, grammar, topic: reflexives) — Review from day 4: Ce matin, Mei … levée très tôt.
   - Answer: **s’est** (option 2 of 3: est · s’est · a)
   - Explanation: se lever in the passé composé: elle s’est levée.
+#### Coin culture: savon de Marseille
+
+« Le savon de Marseille » is a traditional soap made with vegetable oils, often olive oil, in big cubes stamped with the name of the soap-maker. French beauty often values simple, natural products: « la beauté à la française » is about looking natural.
+
+- **w17d05-cc-q1** (mcq, vocabulary, topic: culture) — Savon de Marseille is traditionally made with…
+  - Answer: **vegetable oils such as olive oil** (option 3 of 3: sugar · milk · vegetable oils such as olive oil)
+  - Explanation: Often olive oil.
 
 ---
 
 ## Day 6 — Week 17 review: your day from wake-up to bed
 
-ID `fr-a2-w17-d06` · level a2 · status `published-ai-reviewed` · 5 activities · 26 graded exercises · 0 new words
+ID `fr-a2-w17-d06` · level a2 · status `published-ai-reviewed` · 5 activities · 27 graded exercises · 0 new words
 
 Outcomes:
 - Use reflexive verbs in the present, the passé composé and the imperative.
 - Understand, tell and write daily routines and morning stories.
 
-AI review notes: Un réveil à quatre pieds corrected to à quatre pattes (French uses pattes for animals) with a gloss. Je sais (savoir untaught) annotated. Answer positions rebalanced (60% in one slot). Hugo's cinema job, Max's early waking and Bastien's lateness trait all verified against docs/CHARACTERS.md.
+AI review notes: Un réveil à quatre pieds corrected to à quatre pattes (French uses pattes for animals) with a gloss. Je sais (savoir untaught) annotated. Answer positions rebalanced (60% in one slot). Hugo's cinema job, Max's early waking and Bastien's lateness trait all verified against docs/CHARACTERS.md. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: the week in one table (grammar; 10 min / 13 min)
+### Review: the week in one table (grammar; 8 min / 13 min)
 
 Grammar topic: Week 17 grammar review (`g-w17-review`)
 
@@ -884,7 +919,7 @@ Annotations: Je sais = I know; une promesse = a promise
   - Answer: **on** (option 2 of 3: demain · on · le parc)
   - Explanation: on se promène: on works like il / elle.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w17d06-w1)
 
@@ -913,7 +948,7 @@ Prompt audio: Non ! Je reste au lit !
 Model answer: Allez, lève-toi ! Habille-toi et brosse-toi les dents — on part dans dix minutes !
 
 
-### Weekly check (consolidation; 8 min / 11 min)
+### Weekly check (consolidation; 10 min / 13 min)
 
 #### Your week 17 self-check
 
@@ -949,3 +984,10 @@ Ten questions on this week. Aim for at least eight correct. This is a self-check
 - **w17d06-c10** (mcq, listening, topic: reflexives) — Listen. Command or question? Audio: “Réveille-toi, il est huit heures !”.
   - Answer: **command** (option 1 of 2: command · question)
   - Explanation: Réveille-toi: the verb first, toi after.
+#### Coin culture: spa towns
+
+France has many spa towns (« les villes thermales »), such as Vichy and Évian, known for their mineral water. For a « cure thermale », people stay about three weeks to take baths and treatments; doctors can prescribe it.
+
+- **w17d06-cc-q1** (mcq, vocabulary, topic: culture) — Vichy and Évian are known for…
+  - Answer: **their mineral water** (option 3 of 3: their castles · their mountains of cheese · their mineral water)
+  - Explanation: Spa towns.

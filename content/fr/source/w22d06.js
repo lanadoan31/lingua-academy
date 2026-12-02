@@ -125,4 +125,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Carmen corrected from 'son amie' to 'sa sœur' (Sofia's older sister in Madrid), and Sofia's plan aligned with day 1 (visiter le Japon, not habiter); invented distractors allera and voirai replaced with real forms (allait, je vois); a '___ .' frame rewritten. Sunday 28 March 2027 verified as a Sunday; picnic details match day 2 (20 degrees, evening storm, leave before 19 h, plan B chez Léa, Yuki with Mei)." };
 
+require('./_culture')(day);
 module.exports = day;

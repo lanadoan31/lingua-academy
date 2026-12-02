@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Hủy (not in the Vietnamese dictionary, caught once before in week 19) replaced with Bỏ. The polite-refusal formula is taught as no + reason + counter-proposal. The picnic scene reuses the week-22 plan-B canon (chez Léa) and Hugo's weatherman role; 8 May 1945 facts are real. Answer positions rebalanced from 67%."
+      "notes": "Hủy (not in the Vietnamese dictionary, caught once before in week 19) replaced with Bỏ. The polite-refusal formula is taught as no + reason + counter-proposal. The picnic scene reuses the week-22 plan-B canon (chez Léa) and Hugo's weatherman role; 8 May 1945 facts are real. Answer positions rebalanced from 67%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -577,8 +577,8 @@
       "type": "speaking",
       "skill": "speaking",
       "minutes": {
-        "45": 18,
-        "60": 24
+        "45": 16,
+        "60": 22
       },
       "outcomes": [
         "o-negotiate",
@@ -785,8 +785,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-negotiate"
@@ -861,6 +861,51 @@
               "en": "Positive cause → grâce à Hugo.",
               "vi": "Nguyên nhân tích cực → grâce à Hugo."
             }
+          }
+        },
+        {
+          "id": "w28d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: May 68",
+            "vi": "Góc văn hóa: Tháng Năm 1968"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In May 1968, student protests in Paris were followed by a huge general strike across France. The government, employers and unions negotiated the « accords de Grenelle », which raised the minimum wage. Slogans from the walls of 68 are still quoted: « Sous les pavés, la plage ! »",
+                "vi": "Vào tháng năm năm 1968, các cuộc biểu tình của sinh viên ở Paris được tiếp nối bằng một cuộc tổng đình công lớn khắp nước Pháp. Chính phủ, giới chủ và công đoàn đã đàm phán « accords de Grenelle » (thỏa thuận Grenelle), tăng mức lương tối thiểu. Các khẩu hiệu trên tường năm 68 vẫn được trích dẫn: « Sous les pavés, la plage ! » (Dưới những viên đá lát đường là bãi biển!)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w28d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The « accords de Grenelle » (1968) were negotiated between…",
+              "vi": "« Accords de Grenelle » (1968) được đàm phán giữa…"
+            },
+            "options": [
+              "two football clubs",
+              "France and Germany",
+              "the government, employers and unions"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "They raised the minimum wage.",
+              "vi": "Chúng làm tăng lương tối thiểu."
+            },
+            "optionsVi": [
+              "hai câu lạc bộ bóng đá",
+              "Pháp và Đức",
+              "chính phủ, giới chủ và công đoàn"
+            ]
           }
         }
       ]

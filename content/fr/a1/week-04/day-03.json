@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Note on adorer corrected (aimer, not adorer, is the usual verb of love for people, but the earlier wording was too absolute); continuity: Bastien’s profile framed as the profile through which Linh found him (he is already her partner since W2 D5); Sofia signs À bientôt rather than Bisous to someone she has met once; word counts corrected; full stop removed from a word-order exercise."
+      "notes": "Note on adorer corrected (aimer, not adorer, is the usual verb of love for people, but the earlier wording was too absolute); continuity: Bastien’s profile framed as the profile through which Linh found him (he is already her partner since W2 D5); Sofia signs À bientôt rather than Bisous to someone she has met once; word counts corrected; full stop removed from a word-order exercise. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -684,8 +684,8 @@
       "type": "reading",
       "skill": "reading",
       "minutes": {
-        "45": 17,
-        "60": 22
+        "45": 15,
+        "60": 20
       },
       "outcomes": [
         "o-read-profile",
@@ -1082,8 +1082,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-likes",
@@ -1159,6 +1159,51 @@
               "en": "être: il est étudiant.",
               "vi": "être: il est étudiant."
             }
+          }
+        },
+        {
+          "id": "w04d03-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: la Fête de la musique",
+            "vi": "Góc văn hóa: Ngày hội âm nhạc"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Every 21 June, the first day of summer, France celebrates « la Fête de la musique », created in 1982. Amateur and professional musicians play for free in streets, squares and cafés until late at night. The idea has spread to many countries.",
+                "vi": "Mỗi ngày 21 tháng sáu, ngày đầu tiên của mùa hè, nước Pháp tổ chức « la Fête de la musique » (Ngày hội âm nhạc), ra đời năm 1982. Các nhạc công nghiệp dư và chuyên nghiệp chơi nhạc miễn phí trên phố, quảng trường và quán cà phê đến khuya. Ý tưởng này đã lan ra nhiều nước."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w04d03-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The Fête de la musique takes place on…",
+              "vi": "Ngày hội âm nhạc diễn ra vào…"
+            },
+            "options": [
+              "21 June",
+              "14 July",
+              "1 May"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "21 June, the first day of summer.",
+              "vi": "21 tháng sáu, ngày đầu mùa hè."
+            },
+            "optionsVi": [
+              "21 tháng sáu",
+              "14 tháng bảy",
+              "1 tháng năm"
+            ]
           }
         }
       ]

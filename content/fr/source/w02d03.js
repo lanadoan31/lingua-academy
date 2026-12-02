@@ -153,4 +153,5 @@ const day = {
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-29', by: 'Claude (AI acting as French teacher) + automated QA', notes: 'Made the history of feminine job titles precise (government 1998, Académie française 2019).' };
 
+require('./_culture')(day);
 module.exports = day;

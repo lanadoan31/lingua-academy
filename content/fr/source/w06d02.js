@@ -150,4 +150,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Times written 3:15 changed to the French notation 3 h 15 throughout, with a note; English sentences keep 7:15 p.m. Checked: midi et demi (et demie accepted), liaison before heures (neuf heures [nœvœʁ]), and the Lyon–Hanoi time difference (6 hours in winter, 5 in the French summer)." };
 
+require('./_culture')(day);
 module.exports = day;

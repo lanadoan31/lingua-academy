@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "erreurs and sans le savoir replaced with ses fautes sans les voir; me va très bien rephrased; another y self-correction removed from the model; blank-space typography fixed in bulk (16 QA errors from one pattern)."
+      "notes": "erreurs and sans le savoir replaced with ses fautes sans les voir; me va très bien rephrased; another y self-correction removed from the model; blank-space typography fixed in bulk (16 QA errors from one pattern). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -298,7 +298,7 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 13,
+        "45": 11,
         "60": 17
       },
       "outcomes": [
@@ -732,7 +732,7 @@
       "skill": "writing",
       "minutes": {
         "45": 13,
-        "60": 18
+        "60": 16
       },
       "outcomes": [
         "o-opinion-text",
@@ -891,8 +891,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-structure"
@@ -966,6 +966,46 @@
             "explanation": {
               "en": "The bus revision is his solution-result → alors.",
               "vi": "Ôn bài trên xe buýt là kết quả-giải pháp → alors."
+            }
+          }
+        },
+        {
+          "id": "w25d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: « Je pense, donc je suis »",
+            "vi": "Góc văn hóa: « Tôi tư duy, nên tôi tồn tại »"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In 1637, the philosopher René Descartes wrote in his « Discours de la méthode »: « Je pense, donc je suis » (I think, therefore I am). The French often call a clear, logical way of reasoning « cartésien ». D’une part on doute, d’autre part on raisonne.",
+                "vi": "Năm 1637, triết gia René Descartes viết trong « Discours de la méthode » (Luận về phương pháp): « Je pense, donc je suis » (Tôi tư duy, nên tôi tồn tại). Người Pháp thường gọi lối suy luận rõ ràng, logic là « cartésien » (theo kiểu Descartes). D’une part on doute, d’autre part on raisonne. (Một mặt ta hoài nghi, mặt khác ta suy luận.)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w25d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Who wrote « Je pense, donc je suis »?",
+              "vi": "Ai đã viết « Je pense, donc je suis »?"
+            },
+            "options": [
+              "Molière",
+              "Voltaire",
+              "Descartes"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Discours de la méthode, 1637.",
+              "vi": "Luận về phương pháp, 1637."
             }
           }
         }

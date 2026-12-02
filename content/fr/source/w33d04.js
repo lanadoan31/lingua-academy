@@ -127,4 +127,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "guitare slipped back into a vocab example → piano; redire (untaught) → répéter; carnet → cahier, plein and remplacer rewritten; se rappeler verified as taught (week 26). Card seventeen written as a bonus so the week-29 canon of sixteen cards stays true; dont + article (never a possessive) and ce dont each taught and tested; the writing task’s five hints all pass on the model." };
 
+require('./_culture')(day);
 module.exports = day;

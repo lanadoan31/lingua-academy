@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Answer positions rebalanced (60% → 50%); tùy (modern tone placement, as elsewhere in the course) added to the spell-check allow list. No language corrections needed."
+      "notes": "Answer positions rebalanced (60% → 50%); tùy (modern tone placement, as elsewhere in the course) added to the spell-check allow list. No language corrections needed. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -858,8 +858,8 @@
       "type": "production",
       "skill": "speaking",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-chat-free",
@@ -923,8 +923,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 7,
-        "60": 10
+        "45": 9,
+        "60": 12
       },
       "outcomes": [
         "o-suggest",
@@ -999,6 +999,51 @@
               "en": "souvent after the verb.",
               "vi": "souvent sau động từ."
             }
+          }
+        },
+        {
+          "id": "w04d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Sunday",
+            "vi": "Góc văn hóa: ngày Chủ nhật"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In France, many shops are closed on Sunday, or open only in the morning — especially outside big cities. Bakeries and markets are often open on Sunday morning. Sunday is traditionally a day for family, walks and a long lunch.",
+                "vi": "Ở Pháp, nhiều cửa hàng đóng cửa vào Chủ nhật, hoặc chỉ mở buổi sáng — nhất là ngoài các thành phố lớn. Tiệm bánh và chợ thường mở sáng Chủ nhật. Theo truyền thống, Chủ nhật là ngày dành cho gia đình, đi dạo và bữa trưa kéo dài."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w04d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "On Sunday afternoon in a small French town, many shops are…",
+              "vi": "Chiều Chủ nhật ở một thị trấn nhỏ của Pháp, nhiều cửa hàng…"
+            },
+            "options": [
+              "open all night",
+              "free",
+              "closed"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Sunday: a day of rest for many shops.",
+              "vi": "Chủ nhật: ngày nghỉ của nhiều cửa hàng."
+            },
+            "optionsVi": [
+              "mở cả đêm",
+              "miễn phí",
+              "đóng cửa"
+            ]
           }
         }
       ]

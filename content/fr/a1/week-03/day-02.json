@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-29",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Fixed an empty table header; checked liaison transcriptions and gens/personnes usage."
+      "notes": "Fixed an empty table header; checked liaison transcriptions and gens/personnes usage. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -595,8 +595,8 @@
       "type": "listening",
       "skill": "listening",
       "minutes": {
-        "45": 17,
-        "60": 22
+        "45": 15,
+        "60": 20
       },
       "outcomes": [
         "o-hearplural",
@@ -1023,8 +1023,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-plural"
@@ -1102,6 +1102,74 @@
             "explanation": {
               "en": "l’ordinateur.",
               "vi": "l’ordinateur."
+            }
+          }
+        },
+        {
+          "id": "w03d02-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: « les Bleus »",
+            "vi": "Góc văn hóa: « les Bleus »"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "The French national football team is nicknamed « les Bleus » (the Blues), because of the colour of its shirts. It won the World Cup in 1998 and 2018. The women’s team is « les Bleues » — with an -e, because the players are women.",
+                "vi": "Đội tuyển bóng đá quốc gia Pháp có biệt danh là « les Bleus » (những người áo xanh), vì màu áo đấu. Đội đã vô địch World Cup năm 1998 và 2018. Đội tuyển nữ là « les Bleues » — có thêm -e, vì các cầu thủ là nữ."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w03d02-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Why does the women’s team write « les Bleues » with -es?",
+              "vi": "Vì sao đội tuyển nữ viết « les Bleues » có -es?"
+            },
+            "options": [
+              "it is English",
+              "it is a mistake",
+              "feminine and plural"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Agreement: feminine (-e) and plural (-s).",
+              "vi": "Hợp giống số: giống cái (-e) và số nhiều (-s)."
+            },
+            "optionsVi": [
+              "đó là tiếng Anh",
+              "đó là một lỗi",
+              "giống cái và số nhiều"
+            ]
+          }
+        },
+        {
+          "id": "w03d02-cc-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "France won the men’s football World Cup in 1998 and in…",
+              "vi": "Pháp vô địch World Cup bóng đá nam năm 1998 và năm…"
+            },
+            "options": [
+              "2006",
+              "2022",
+              "2018"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "1998 and 2018.",
+              "vi": "1998 và 2018."
             }
           }
         }

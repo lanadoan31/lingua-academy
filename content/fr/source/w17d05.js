@@ -124,4 +124,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Checked the imperative transformation (te → toi, negative returns in front) and the stress note. Lave-toi les mains used untaught main; replaced with Brosse-toi les dents. Intonation-dependent items avoided: command vs statement is audible from word order." };
 
+require('./_culture')(day);
 module.exports = day;

@@ -10,14 +10,14 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — Avoir, numbers 0–20 and age
 
-ID `fr-a1-w02-d01` · level a1 · status `published-ai-reviewed` · 6 activities · 26 graded exercises · 10 new words
+ID `fr-a1-w02-d01` · level a1 · status `published-ai-reviewed` · 6 activities · 27 graded exercises · 10 new words
 
 Outcomes:
 - Conjugate avoir in the present and tell it apart from être.
 - Count from 0 to 20 and understand these numbers when you hear them.
 - Say your age and ask someone’s age with avoir.
 
-AI review notes: Changed IPA of un from conservative [œ̃] to the usual [ɛ̃], with a note; allowed digits in the age hint.
+AI review notes: Changed IPA of un from conservative [œ̃] to the usual [ɛ̃], with a note; allowed digits in the age hint. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -43,7 +43,7 @@ AI review notes: Changed IPA of un from conservative [œ̃] to the usual [ɛ̃],
   - Answer: **Tu as quel âge ?** (option 3 of 3: Tu es d’où ? · Comment ça s’écrit ? · Tu as quel âge ?)
   - Explanation: Tu as quel âge ? — literally “you have what age?”
 
-### Grammar: avoir, and age with avoir (grammar; 15 min / 19 min)
+### Grammar: avoir, and age with avoir (grammar; 13 min / 17 min)
 
 Grammar topic: Avoir in the present; age (`g-avoir-present`)
 
@@ -237,7 +237,7 @@ Prompt audio: Tu as quel âge ?
 Model answer: J’ai vingt ans. Et toi ?
 
 
-### Consolidation and review (consolidation; 4 min / 6 min)
+### Consolidation and review (consolidation; 6 min / 8 min)
 
 - **w02d01-c1** (match, grammar, topic: avoir) — Match each pronoun with its form of avoir.
   - Answer: nous = avons; ils = ont; tu = as; vous = avez; je = ai (j’ai); elle = a
@@ -248,19 +248,26 @@ Model answer: J’ai vingt ans. Et toi ?
 - **w02d01-c3** (text, vocabulary, topic: numbers) — What is 10 + 7? Write it in letters.
   - Answer: **dix-sept**
   - Explanation: dix-sept = 17.
+#### Coin culture: 18, an important age
+
+In France, you become an adult (« majeur ») at 18: you can vote and sign a contract on your own. Birthdays are celebrated with « Joyeux anniversaire ! » — and often a cake with candles.
+
+- **w02d01-cc-q1** (mcq, vocabulary, topic: culture) — At what age can you vote in France?
+  - Answer: **18** (option 1 of 3: 18 · 16 · 21)
+  - Explanation: Majority: 18.
 
 ---
 
 ## Day 2 — Nationalities and countries
 
-ID `fr-a1-w02-d02` · level a1 · status `published-ai-reviewed` · 5 activities · 22 graded exercises · 10 new words
+ID `fr-a1-w02-d02` · level a1 · status `published-ai-reviewed` · 5 activities · 24 graded exercises · 10 new words
 
 Outcomes:
 - Say your nationality and other people’s, with the right masculine or feminine form.
 - Say which country you live in with en, au or aux.
 - Hear the difference between masculine and feminine forms.
 
-AI review notes: Country names as proper nouns (flashcards showed “les —” as a plural); removed a passé composé example; review question no longer uses a number above 20.
+AI review notes: Country names as proper nouns (flashcards showed “les —” as a plural); removed a passé composé example; review question no longer uses a number above 20. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -348,7 +355,7 @@ Countries have a gender. Most countries ending in -e are feminine; the others ar
   - Answer: **Je parle français.**
   - Explanation: No article after parler, and no capital: je parle français.
 
-### Listening: at an international student party (listening; 17 min / 22 min)
+### Listening: at an international student party (listening; 15 min / 20 min)
 
 #### Listening for masculine and feminine
 
@@ -437,7 +444,7 @@ Automatic hints check: Nationality found; parler found.
 Learner checklist: Feminine form for a woman. No capital on nationality adjectives or languages.
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w02d02-c1** (mcq, grammar, topic: nationalities) — Which sentence is correct?
   - Answer: **Sofia est espagnole.** (option 2 of 3: Sofia est Espagnole. · Sofia est espagnole. · Sofia est espagnol.)
@@ -448,19 +455,29 @@ Learner checklist: Feminine form for a woman. No capital on nationality adjectiv
 - **w02d02-c3** (mcq, grammar, topic: age) — Review from day 1: Elle … dix-sept ans.
   - Answer: **a** (option 2 of 3: est · a · ont)
   - Explanation: Age: avoir. elle a.
+#### Coin culture: French around the world
+
+French is spoken on five continents: in France, but also in Belgium, Switzerland, Quebec (Canada), many African countries such as Senegal and Côte d’Ivoire, and elsewhere. The countries and regions that share French form « la Francophonie ». Vietnam is a member of the Organisation internationale de la Francophonie.
+
+- **w02d02-cc-q1** (mcq, vocabulary, topic: culture) — In which Canadian province is French the only official language?
+  - Answer: **Québec** (option 3 of 3: Ontario · Alberta · Québec)
+  - Explanation: Québec.
+- **w02d02-cc-q2** (mcq, vocabulary, topic: culture) — « La Francophonie » is…
+  - Answer: **the countries and regions that share French** (option 1 of 3: the countries and regions that share French · a French radio station · a region of France)
+  - Explanation: The French-speaking world.
 
 ---
 
 ## Day 3 — Reading: jobs and professions
 
-ID `fr-a1-w02-d03` · level a1 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 10 new words
+ID `fr-a1-w02-d03` · level a1 · status `published-ai-reviewed` · 5 activities · 20 graded exercises · 10 new words
 
 Outcomes:
 - Name common jobs in their masculine and feminine forms.
 - Say what someone does with il est médecin and c’est un médecin.
 - Read short professional profiles and find key information.
 
-AI review notes: Made the history of feminine job titles precise (government 1998, Académie française 2019).
+AI review notes: Made the history of feminine job titles precise (government 1998, Académie française 2019). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -537,7 +554,7 @@ Feminine forms for jobs that used to exist only in the masculine, such as profes
   - Answer: **Elle est médecin.**
   - Explanation: médecin has one form.
 
-### Reading: professional profiles (reading; 17 min / 22 min)
+### Reading: professional profiles (reading; 15 min / 20 min)
 
 #### Reading for specific information
 
@@ -613,7 +630,7 @@ Prompt audio: Qu’est-ce que vous faites dans la vie ?
 Model answer: Je suis étudiante. Et vous ?
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w02d03-c1** (mcq, vocabulary, topic: professions) — Un avocat can also mean…
   - Answer: **an avocado** (option 1 of 3: an avocado · a lawyer’s office · a teacher)
@@ -624,19 +641,26 @@ Model answer: Je suis étudiante. Et vous ?
 - **w02d03-c3** (mcq, grammar, topic: countries) — Review from day 2: Aïcha habite … France.
   - Answer: **en** (option 2 of 3: au · en · à)
   - Explanation: en France.
+#### Coin culture: the green cross
+
+In French streets, a green cross, often lit up, shows « la pharmacie ». Pharmacists (« pharmaciens ») give advice on small health problems. At night and on Sundays, one pharmacy in the area stays open: « la pharmacie de garde ».
+
+- **w02d03-cc-q1** (mcq, vocabulary, topic: culture) — A green cross in a French street shows…
+  - Answer: **a pharmacy** (option 3 of 3: a church · a hospital · a pharmacy)
+  - Explanation: La pharmacie.
 
 ---
 
 ## Day 4 — Numbers to 69 and writing a profile
 
-ID `fr-a1-w02-d04` · level a1 · status `published-ai-reviewed` · 6 activities · 23 graded exercises · 10 new words
+ID `fr-a1-w02-d04` · level a1 · status `published-ai-reviewed` · 6 activities · 25 graded exercises · 10 new words
 
 Outcomes:
 - Say, write and understand numbers from 20 to 69.
 - Fill in a simple form with personal information.
 - Write a short personal profile of about 40 words.
 
-AI review notes: Form exercises counted as vocabulary, not unscored writing; continuity: Tuan lives in Nantes.
+AI review notes: Form exercises counted as vocabulary, not unscored writing; continuity: Tuan lives in Nantes. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -662,7 +686,7 @@ AI review notes: Form exercises counted as vocabulary, not unscored writing; con
   - Answer: **single** (option 2 of 3: married · single · divorced)
   - Explanation: célibataire = single.
 
-### Numbers from 20 to 69 (grammar; 12 min / 15 min)
+### Numbers from 20 to 69 (grammar; 10 min / 13 min)
 
 Grammar topic: Numbers 20–69: structure and spelling (`g-numbers-69`)
 
@@ -791,7 +815,7 @@ Automatic hints check: Name found; Age with avoir; City or origin found; Languag
 Learner checklist: Age with avoir and ans. No article after je suis + job. Feminine forms if I am a woman (étudiante, vietnamienne, mariée). Numbers in letters are spelled correctly, with hyphens.
 
 
-### Consolidation and review (consolidation; 4 min / 7 min)
+### Consolidation and review (consolidation; 6 min / 9 min)
 
 - **w02d04-c1** (text, vocabulary, topic: numbers) — What is 30 + 12? Write it in letters.
   - Answer: **quarante-deux**
@@ -802,19 +826,29 @@ Learner checklist: Age with avoir and ans. No article after je suis + job. Femin
 - **w02d04-c3** (mcq, grammar, topic: nationalities) — Review from day 2: Il est …
   - Answer: **américain** (option 2 of 3: américaine · américain · Américain)
   - Explanation: Masculine, lowercase: américain.
+#### Coin culture: phone numbers in pairs
+
+French phone numbers have ten digits, said in pairs: 06 12 34 56 78 = « zéro six, douze, trente-quatre, cinquante-six, soixante-dix-huit ». Mobile numbers start with 06 or 07. For emergencies, dial 112 (Europe), 15 (medical help), 17 (police) or 18 (fire brigade).
+
+- **w02d04-cc-q1** (mcq, vocabulary, topic: culture) — How do French people say « 34 » in a phone number?
+  - Answer: **trente-quatre** (option 3 of 3: trois, quatre · quatre-trois · trente-quatre)
+  - Explanation: Pairs: trente-quatre.
+- **w02d04-cc-q2** (mcq, vocabulary, topic: culture) — The fire brigade in France: dial…
+  - Answer: **18** (option 3 of 3: 15 · 17 · 18)
+  - Explanation: 18 (or 112).
 
 ---
 
 ## Day 5 — Speaking: getting to know someone
 
-ID `fr-a1-w02-d05` · level a1 · status `published-ai-reviewed` · 6 activities · 17 graded exercises · 8 new words
+ID `fr-a1-w02-d05` · level a1 · status `published-ai-reviewed` · 6 activities · 18 graded exercises · 8 new words
 
 Outcomes:
 - Ask for personal information with quel / quelle.
 - Hold a short getting-to-know-you conversation and react to answers.
 - Say which languages you speak and how well.
 
-AI review notes: Cultural realism: rapid personal questions set in a form-filling context; continuity: tandem partner renamed Bastien.
+AI review notes: Cultural realism: rapid personal questions set in a form-filling context; continuity: tandem partner renamed Bastien. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -943,7 +977,7 @@ Glossary: en architecture / en informatique = in architecture / in computer scie
   - Answer: **Quelle est votre nationalité ?**
   - Explanation: Quelle with -le because nationalité is feminine.
 
-### Speaking: role-plays (production; 12 min / 16 min)
+### Speaking: role-plays (production; 10 min / 14 min)
 
 #### Speaking task (w02d05-s1)
 
@@ -978,7 +1012,7 @@ Prompt audio: Bonjour, je suis la nouvelle collègue.
 Model answer: Enchanté ! Quelle est votre nationalité ? Quelle est votre profession ? Et quel est votre numéro de téléphone ?
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w02d05-c1** (mcq, grammar, topic: questions-quel) — Which question is correct?
   - Answer: **Quelle est votre adresse ?** (option 3 of 3: Quel est votre adresse ? · Quelles est votre adresse ? · Quelle est votre adresse ?)
@@ -989,12 +1023,19 @@ Model answer: Enchanté ! Quelle est votre nationalité ? Quelle est votre profe
 - **w02d05-c3** (mcq, vocabulary, topic: numbers) — Review from day 4: quarante-six = ?
   - Answer: **46** (option 1 of 3: 46 · 36 · 56)
   - Explanation: quarante (40) + six (6).
+#### Coin culture: « le quart d’heure de politesse »
+
+Invited to dinner at someone’s home at 20 h? Arriving exactly on time, or early, can surprise your hosts. Many French people arrive about ten or fifteen minutes late: « le quart d’heure de politesse ». For a work meeting or a doctor’s appointment, however, be on time!
+
+- **w02d05-cc-q1** (mcq, vocabulary, topic: culture) — « Le quart d’heure de politesse » applies to…
+  - Answer: **a dinner at a friend’s home** (option 3 of 3: a train · a job interview · a dinner at a friend’s home)
+  - Explanation: Only for invitations at home.
 
 ---
 
 ## Day 6 — Week 2 review and check
 
-ID `fr-a1-w02-d06` · level a1 · status `published-ai-reviewed` · 5 activities · 27 graded exercises · 0 new words
+ID `fr-a1-w02-d06` · level a1 · status `published-ai-reviewed` · 5 activities · 29 graded exercises · 0 new words
 
 Outcomes:
 - Give and ask for personal information: age, nationality, job, languages, contact details.
@@ -1002,9 +1043,9 @@ Outcomes:
 - Understand and use numbers up to 69.
 - Describe another person in the third person.
 
-AI review notes: Checked against the character list; no corrections needed.
+AI review notes: Checked against the character list; no corrections needed. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: the week’s grammar (grammar; 10 min / 13 min)
+### Review: the week’s grammar (grammar; 8 min / 11 min)
 
 Grammar topic: Week 2 grammar review (`g-w02-review`)
 
@@ -1135,7 +1176,7 @@ Prompt audio: Présentez-vous, s’il vous plaît.
 Model answer: Je m’appelle Linh Nguyen. J’ai dix-neuf ans. Je suis vietnamienne et j’habite à Lyon. Je suis étudiante en informatique. Je parle vietnamien, anglais et un peu français.
 
 
-### Week 2 check (consolidation; 10 min / 13 min)
+### Week 2 check (consolidation; 12 min / 15 min)
 
 #### Your week 2 check
 
@@ -1171,3 +1212,13 @@ Ten questions on the whole week. Aim for at least seven correct. This is a self-
 - **w02d06-c10** (mcq, grammar, topic: tu-vous) — Review from week 1: how do you ask a new colleague’s job politely?
   - Answer: **Qu’est-ce que vous faites dans la vie ?** (option 2 of 2: Tu fais quoi ? · Qu’est-ce que vous faites dans la vie ?)
   - Explanation: Polite: vous.
+#### Coin culture: the tricolour flag
+
+The French flag has three vertical bands: blue, white and red — « le drapeau tricolore ». It dates from the French Revolution. The national anthem is « La Marseillaise », written in 1792.
+
+- **w02d06-cc-q1** (mcq, vocabulary, topic: culture) — The colours of the French flag are…
+  - Answer: **blue, white, red** (option 1 of 3: blue, white, red · green, white, red · red, yellow, blue)
+  - Explanation: Bleu, blanc, rouge.
+- **w02d06-cc-q2** (mcq, vocabulary, topic: culture) — The French national anthem is called…
+  - Answer: **La Marseillaise** (option 1 of 3: La Marseillaise · La Parisienne · La Lyonnaise)
+  - Explanation: La Marseillaise (1792).

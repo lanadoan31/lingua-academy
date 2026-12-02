@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A careless scripted edit briefly corrupted one question (caught by the build and repaired). The medicine label advises seeing a doctor after five days and keeps doses realistic; il faut is introduced for general rules and contrasted with devoir. Toussol (fictional brand) added to the allow list."
+      "notes": "A careless scripted edit briefly corrupted one question (caught by the build and repaired). The medicine label advises seeing a doctor after five days and keeps doses realistic; il faut is introduced for general rules and contrasted with devoir. Toussol (fictional brand) added to the allow list. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -433,8 +433,8 @@
       "type": "reading",
       "skill": "reading",
       "minutes": {
-        "45": 18,
-        "60": 24
+        "45": 16,
+        "60": 22
       },
       "outcomes": [
         "o-ilfaut",
@@ -840,8 +840,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-read-label"
@@ -916,6 +916,51 @@
               "en": "vous devez.",
               "vi": "vous devez."
             }
+          }
+        },
+        {
+          "id": "w20d03-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: une tisane",
+            "vi": "Góc văn hóa: trà thảo mộc"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "When they have a cold, many French people drink « une tisane », an herbal tea — thyme, lime blossom (« le tilleul ») or verbena (« la verveine ») — sometimes with honey and lemon. In the evening, a tisane often replaces coffee.",
+                "vi": "Khi bị cảm, nhiều người Pháp uống « une tisane », trà thảo mộc — húng tây, hoa đoạn (« le tilleul ») hay cỏ roi ngựa (« la verveine ») — đôi khi với mật ong và chanh. Buổi tối, tisane thường thay cho cà phê."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w20d03-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Une tisane » is…",
+              "vi": "« Une tisane » là…"
+            },
+            "options": [
+              "a medicine you inject",
+              "a strong coffee",
+              "an herbal tea"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Thyme, tilleul, verveine…",
+              "vi": "Húng tây, hoa đoạn, cỏ roi ngựa…"
+            },
+            "optionsVi": [
+              "một loại thuốc tiêm",
+              "một ly cà phê đặc",
+              "một loại trà thảo mộc"
+            ]
           }
         }
       ]

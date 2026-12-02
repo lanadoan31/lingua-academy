@@ -124,4 +124,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A speaking question using the imperative with an object pronoun (Parle-moi de…, not yet taught) replaced by Tu as une grande famille ?; repeated thanks removed from the writing model; word count corrected." };
 
+require('./_culture')(day);
 module.exports = day;

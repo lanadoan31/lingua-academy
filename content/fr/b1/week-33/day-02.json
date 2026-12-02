@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Canon guard: Omar-style flattery almost made Karim the café’s owner and an invented coffee-contest fact — both rewritten (he is a waiter, week 1); the liaison comparison to petit ami (boyfriend connotation, untaught) dropped; l’examen approche (untaught verb) → arrive; sommeil added as a seventh word after it kept arriving on its own; dont/donc table tails cleaned; answers rebalanced from 56%. The dont-on liaison and the donc [k] rule stated honestly (almost always)."
+      "notes": "Canon guard: Omar-style flattery almost made Karim the café’s owner and an invented coffee-contest fact — both rewritten (he is a waiter, week 1); the liaison comparison to petit ami (boyfriend connotation, untaught) dropped; l’examen approche (untaught verb) → arrive; sommeil added as a seventh word after it kept arriving on its own; dont/donc table tails cleaned; answers rebalanced from 56%. The dont-on liaison and the donc [k] rule stated honestly (almost always). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -479,8 +479,8 @@
       "type": "listening",
       "skill": "listening",
       "minutes": {
-        "45": 15,
-        "60": 20
+        "45": 13,
+        "60": 18
       },
       "outcomes": [
         "o-hear-dont"
@@ -918,8 +918,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 7
+        "45": 7,
+        "60": 9
       },
       "outcomes": [
         "o-hear-dont"
@@ -996,6 +996,51 @@
               "en": "A yes/no question reported → demander si.",
               "vi": "Câu hỏi có/không được thuật lại → demander si."
             }
+          }
+        },
+        {
+          "id": "w33d02-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the Sorbonne",
+            "vi": "Góc văn hóa: Sorbonne"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Around 1257, Robert de Sorbon founded a college for poor students of theology in Paris: the Sorbonne, whose name is now used for several Paris universities. It stands in the Latin Quarter, so called because students there once spoke Latin. Donc, quand on dit « la Sorbonne », on pense aux études.",
+                "vi": "Khoảng năm 1257, Robert de Sorbon lập ra một trường cho sinh viên thần học nghèo ở Paris: Sorbonne, cái tên ngày nay được dùng cho nhiều trường đại học ở Paris. Trường nằm trong Khu phố Latinh, được gọi như vậy vì sinh viên ở đó từng nói tiếng Latinh. Donc, quand on dit « la Sorbonne », on pense aux études. (Vì vậy, khi nói « Sorbonne », người ta nghĩ đến việc học.)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w33d02-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The Latin Quarter in Paris is so called because…",
+              "vi": "Khu phố Latinh ở Paris được gọi như vậy vì…"
+            },
+            "options": [
+              "students there once spoke Latin",
+              "Romans live there",
+              "it sells Latin books only"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The language of medieval students.",
+              "vi": "Ngôn ngữ của sinh viên thời Trung Cổ."
+            },
+            "optionsVi": [
+              "sinh viên ở đó từng nói tiếng Latinh",
+              "người La Mã sống ở đó",
+              "nó chỉ bán sách tiếng Latinh"
+            ]
           }
         }
       ]

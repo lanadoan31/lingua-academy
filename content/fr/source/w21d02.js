@@ -128,4 +128,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A confusing explanation about les and elision rewritten; ne la sait pas (odd with savoir) replaced; boisson was being used without ever having been taught — added as a word. The article-vs-pronoun contrast (je fais le gâteau / je le fais) is the day's listening backbone; all audio contrasts are segmental (the liaison z), never intonation." };
 
+require('./_culture')(day);
 module.exports = day;

@@ -10,7 +10,7 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — Bonjour ! Greetings and introductions
 
-ID `fr-a1-w01-d01` · level pre-a1 · status `published-ai-reviewed` · 7 activities · 34 graded exercises · 17 new words
+ID `fr-a1-w01-d01` · level pre-a1 · status `published-ai-reviewed` · 7 activities · 36 graded exercises · 17 new words
 
 Outcomes:
 - Greet people and say goodbye in formal and informal situations.
@@ -18,7 +18,7 @@ Outcomes:
 - Choose between tu and vous.
 - Pronounce the nasal vowel in bonjour and recognise silent final letters.
 
-AI review notes: Checked; rebalanced two multiple-choice answer positions. No linguistic corrections needed.
+AI review notes: Checked; rebalanced two multiple-choice answer positions. No linguistic corrections needed. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -60,7 +60,7 @@ AI review notes: Checked; rebalanced two multiple-choice answer positions. No li
   - Answer: **Bonne journée !** (option 3 of 3: Bon voyage ! · Bonne soirée ! · Bonne journée !)
   - Explanation: You heard Bonne journée ! — “Have a good day!”
 
-### Grammar: tu or vous? Saying your name (grammar; 12 min / 15 min)
+### Grammar: tu or vous? Saying your name (grammar; 10 min / 13 min)
 
 Grammar topic: Tu and vous; s’appeler; first forms of être (`g-tu-vous-sappeler`)
 
@@ -333,7 +333,7 @@ Prompt audio: Bonjour ! Comment vous appelez-vous ?
 Model answer: Bonjour ! Je m’appelle Linh. Enchantée !
 
 
-### Consolidation and review (consolidation; 5 min / 5 min)
+### Consolidation and review (consolidation; 7 min / 7 min)
 
 - **w01d01-c1** (mcq, vocabulary, topic: greetings) — Bonne journée ! means…
   - Answer: **Have a good day!** (option 1 of 3: Have a good day! · Good evening! · See you soon!)
@@ -348,12 +348,22 @@ Model answer: Bonjour ! Je m’appelle Linh. Enchantée !
   - Answer: **Comment tu t’appelles ?**
   - Tokens shown: t’appelles / Comment / tu / ?
   - Explanation: Comment tu t’appelles ? — question word, subject, verb.
+#### Coin culture: la bise
+
+Between friends and family, French people often greet each other with « la bise »: light kisses on the cheeks. The number of kisses depends on the region — often two, sometimes one, three or four. At work and with people you do not know, a handshake (« une poignée de main ») is the usual greeting.
+
+- **w01d01-cc-q1** (mcq, vocabulary, topic: culture) — You meet a new colleague at work. The usual greeting is…
+  - Answer: **a handshake** (option 3 of 3: la bise · a bow · a handshake)
+  - Explanation: Handshake at work; la bise between friends.
+- **w01d01-cc-q2** (mcq, vocabulary, topic: culture) — How many kisses in « la bise »?
+  - Answer: **it depends on the region** (option 3 of 3: always two · always four · it depends on the region)
+  - Explanation: Often two, but it varies from region to region.
 
 ---
 
 ## Day 2 — Sounds of French: the alphabet
 
-ID `fr-a1-w01-d02` · level pre-a1 · status `published-ai-reviewed` · 6 activities · 30 graded exercises · 12 new words
+ID `fr-a1-w01-d02` · level pre-a1 · status `published-ai-reviewed` · 6 activities · 32 graded exercises · 12 new words
 
 Outcomes:
 - Say the French alphabet and recognise letters when they are spelled aloud.
@@ -361,7 +371,7 @@ Outcomes:
 - Name the French accents: é, è, ê, ç, ë.
 - Ask someone to repeat or slow down.
 
-AI review notes: Fixed circumflex rule (a, e, i, o, u, not “any vowel”), capital-letter wording (L majuscule), added ư warning for Vietnamese speakers, fixed a Vietnamese line, added topic labels.
+AI review notes: Fixed circumflex rule (a, e, i, o, u, not “any vowel”), capital-letter wording (L majuscule), added ư warning for Vietnamese speakers, fixed a Vietnamese line, added topic labels. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -395,7 +405,7 @@ AI review notes: Fixed circumflex rule (a, e, i, o, u, not “any vowel”), cap
   - Answer: **Comment ça s’écrit ?** (option 3 of 3: Comment ça va ? · Comment tu t’appelles ? · Comment ça s’écrit ?)
   - Explanation: Comment ça s’écrit ? — literally “how is that written?”
 
-### Pronunciation: the alphabet and accents (pronunciation; 13 min / 17 min)
+### Pronunciation: the alphabet and accents (pronunciation; 11 min / 15 min)
 
 Grammar topic: The alphabet, spelling and accents (`g-alphabet`)
 
@@ -587,7 +597,7 @@ Prompt audio: Votre nom, s’il vous plaît ? Comment ça s’écrit ?
 Model answer: Nguyen. Ça s’écrit N, G, U, Y, E, N.
 
 
-### Consolidation and review (consolidation; 5 min / 6 min)
+### Consolidation and review (consolidation; 7 min / 8 min)
 
 - **w01d02-c1** (mcq, vocabulary, topic: classroom) — You didn’t hear what the teacher said. What do you say?
   - Answer: **Pardon ? Répétez, s’il vous plaît.** (option 1 of 3: Pardon ? Répétez, s’il vous plaît. · Au revoir, madame. · Je m’appelle Linh.)
@@ -605,19 +615,29 @@ Model answer: Nguyen. Ça s’écrit N, G, U, Y, E, N.
 - **w01d02-c5** (mcq, vocabulary, topic: greetings) — Review from day 1: you leave a shop in the morning. What do you say?
   - Answer: **Merci, bonne journée !** (option 2 of 3: Bonsoir ! · Merci, bonne journée ! · Salut !)
   - Explanation: Merci, bonne journée ! is polite and fits the daytime.
+#### Coin culture: the guardians of the language
+
+The Académie française was founded in 1635 by Cardinal Richelieu. Its forty members, nicknamed « les Immortels », work on a dictionary of the French language. Accents such as é, è, ê and the cedilla ç are part of the spelling: a missing accent can change the word (« ou » = or, « où » = where).
+
+- **w01d02-cc-q1** (mcq, vocabulary, topic: culture) — The Académie française was founded in…
+  - Answer: **1635** (option 3 of 3: 1900 · 1789 · 1635)
+  - Explanation: By Cardinal Richelieu, in 1635.
+- **w01d02-cc-q2** (mcq, vocabulary, topic: culture) — « où » (with an accent) means…
+  - Answer: **where** (option 3 of 3: or · yes · where)
+  - Explanation: ou = or; où = where.
 
 ---
 
 ## Day 3 — Reading: first dialogues
 
-ID `fr-a1-w01-d03` · level pre-a1 · status `published-ai-reviewed` · 6 activities · 25 graded exercises · 11 new words
+ID `fr-a1-w01-d03` · level pre-a1 · status `published-ai-reviewed` · 6 activities · 26 graded exercises · 11 new words
 
 Outcomes:
 - Understand short written greetings, messages and introductions.
 - Present someone with voici and c’est, and ask Qui est-ce ?
 - Answer Ça va ? in several ways and take leave with à bientôt or à demain.
 
-AI review notes: Corrected un/une explanation (grammatical gender, not sex), clarified voici, rebalanced answer positions.
+AI review notes: Corrected un/une explanation (grammatical gender, not sex), clarified voici, rebalanced answer positions. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -693,7 +713,7 @@ To add who the person is to you, put a comma and un ami, une amie or un/une coll
   - Answer: **C’est Hugo.**
   - Explanation: Elision: ce + est → c’est.
 
-### Reading: messages and short dialogues (reading; 15 min / 20 min)
+### Reading: messages and short dialogues (reading; 13 min / 18 min)
 
 #### How to read a text you don’t fully understand
 
@@ -815,7 +835,7 @@ Prompt audio: Qui est-ce ?
 Model answer: C’est Hugo, un ami.
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w01d03-c1** (mcq, vocabulary, topic: greetings) — Which reply to Ça va ? is the most positive?
   - Answer: **Très bien !** (option 3 of 3: Pas mal. · Ça va. · Très bien !)
@@ -829,19 +849,26 @@ Model answer: C’est Hugo, un ami.
 - **w01d03-c4** (mcq, grammar, topic: tu-vous) — Review from day 1: you reply to your new boss. Which is right?
   - Answer: **Bien, merci. Et vous ?** (option 2 of 2: Bien, merci. Et toi ? · Bien, merci. Et vous ?)
   - Explanation: With a boss, use vous: Et vous ?
+#### Coin culture: « Bonjour, madame ! »
+
+In France, you say « Bonjour » when you enter a shop, a bakery or a doctor’s waiting room, and « Au revoir » when you leave. Adding « madame » or « monsieur » is even more polite. Asking a question without saying « bonjour » first can seem rude.
+
+- **w01d03-cc-q1** (mcq, vocabulary, topic: culture) — You enter a bakery. The first thing to say is…
+  - Answer: **Bonjour, madame.** (option 3 of 3: Une baguette ! · Au revoir. · Bonjour, madame.)
+  - Explanation: Greet first, then ask.
 
 ---
 
 ## Day 4 — Être and writing a short introduction
 
-ID `fr-a1-w01-d04` · level pre-a1 · status `published-ai-reviewed` · 6 activities · 25 graded exercises · 10 new words
+ID `fr-a1-w01-d04` · level pre-a1 · status `published-ai-reviewed` · 6 activities · 26 graded exercises · 10 new words
 
 Outcomes:
 - Conjugate être in the present with all subject pronouns.
 - Choose the right subject pronoun, including on and ils / elles.
 - Write a short introduction: name, where you are from, where you live and what you do.
 
-AI review notes: Checked; Linh made consistently from Hanoi (character continuity).
+AI review notes: Checked; Linh made consistently from Hanoi (character continuity). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -870,7 +897,7 @@ AI review notes: Checked; Linh made consistently from Hanoi (character continuit
   - Answer: **J’habite à Lyon.** (option 2 of 3: Je suis de Lyon. · J’habite à Lyon. · C’est Lyon.)
   - Explanation: J’habite à Lyon = I live in Lyon. Je suis de Lyon = I’m from Lyon.
 
-### Grammar: être and the subject pronouns (grammar; 14 min / 18 min)
+### Grammar: être and the subject pronouns (grammar; 12 min / 16 min)
 
 Grammar topic: Être in the present; subject pronouns (`g-etre-present`)
 
@@ -1045,7 +1072,7 @@ Automatic hints check: Greeting found; Your name is there; Where you are from or
 Learner checklist: No article after je suis (je suis étudiant). étudiante with -e if I am a woman. à before my town for j’habite. Space before ! and ?.
 
 
-### Consolidation and review (consolidation; 4 min / 6 min)
+### Consolidation and review (consolidation; 6 min / 8 min)
 
 - **w01d04-c1** (match, grammar, topic: etre) — Match each pronoun with its form of être.
   - Answer: nous = sommes; vous = êtes; elles = sont; tu = es; je = suis
@@ -1056,19 +1083,26 @@ Learner checklist: No article after je suis (je suis étudiant). étudiante with
 - **w01d04-c3** (text, grammar, topic: etre) — Translate: “He is a student and he lives here.” Use il est and il habite.
   - Answer: **Il est étudiant et il habite ici.**
   - Explanation: Il est étudiant et il habite ici. — no article before étudiant.
+#### Coin culture: the motto of the Republic
+
+« Liberté, Égalité, Fraternité » (liberty, equality, fraternity) is the motto of the French Republic. It comes from the time of the French Revolution and is written on town halls, schools and coins.
+
+- **w01d04-cc-q1** (mcq, vocabulary, topic: culture) — Complete the motto: « Liberté, Égalité, … »
+  - Answer: **Fraternité** (option 1 of 3: Fraternité · Société · Beauté)
+  - Explanation: Liberté, Égalité, Fraternité.
 
 ---
 
 ## Day 5 — Speaking: meeting people
 
-ID `fr-a1-w01-d05` · level pre-a1 · status `published-ai-reviewed` · 6 activities · 20 graded exercises · 9 new words
+ID `fr-a1-w01-d05` · level pre-a1 · status `published-ai-reviewed` · 6 activities · 22 graded exercises · 9 new words
 
 Outcomes:
 - Introduce someone formally and informally.
 - Hold a short first conversation: names, where you are from, how you are.
 - Ask a yes/no question with rising intonation.
 
-AI review notes: Register fix: Moi de même instead of Moi aussi in a professional meeting; French spellings Hué / Hanoï in options.
+AI review notes: Register fix: Moi de même instead of Moi aussi in a professional meeting; French spellings Hué / Hanoï in options. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -1215,7 +1249,7 @@ Glossary: Moi de même. = Likewise. (more formal than moi aussi)
   - Answer: **Je vous présente Linh.**
   - Explanation: Je vous présente Linh. — é in présente.
 
-### Speaking: role-plays (production; 11 min / 15 min)
+### Speaking: role-plays (production; 9 min / 13 min)
 
 #### How to practise speaking here
 
@@ -1256,7 +1290,7 @@ Prompt audio: Je m’appelle Sofia.
 Model answer: Enchanté, Sofia. Vous êtes étudiante ?
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w01d05-c1** (mcq, vocabulary, topic: polite-phrases) — You bump into someone by accident. What do you say?
   - Answer: **Désolé !** (option 2 of 3: Bien sûr ! · Désolé ! · Moi aussi !)
@@ -1270,12 +1304,22 @@ Model answer: Enchanté, Sofia. Vous êtes étudiante ?
 - **w01d05-c4** (mcq, vocabulary, topic: greetings) — It’s Friday afternoon. You leave work. What do you say to colleagues?
   - Answer: **Bon week-end !** (option 1 of 3: Bon week-end ! · Bonsoir ! · Enchanté !)
   - Explanation: Bon week-end ! — have a good weekend.
+#### Coin culture: tu or vous?
+
+Choosing tu or vous is part of French politeness. Use vous with strangers, older people, in shops and at work with people you don’t know well. Use tu with friends, family and children. When a French person says « On peut se tutoyer ? », they are offering to switch to tu.
+
+- **w01d05-cc-q1** (mcq, vocabulary, topic: culture) — « On peut se tutoyer ? » means…
+  - Answer: **Shall we use tu with each other?** (option 1 of 3: Shall we use tu with each other? · Shall we go out? · Can you repeat?)
+  - Explanation: se tutoyer = to say tu to each other.
+- **w01d05-cc-q2** (mcq, vocabulary, topic: culture) — You speak to an older stranger in the street. You use…
+  - Answer: **vous** (option 1 of 2: vous · tu)
+  - Explanation: Strangers and older people: vous.
 
 ---
 
 ## Day 6 — Week 1 review and check
 
-ID `fr-a1-w01-d06` · level pre-a1 · status `published-ai-reviewed` · 6 activities · 29 graded exercises · 0 new words
+ID `fr-a1-w01-d06` · level pre-a1 · status `published-ai-reviewed` · 6 activities · 30 graded exercises · 0 new words
 
 Outcomes:
 - Greet, introduce yourself and others, and take leave in formal and informal situations.
@@ -1283,9 +1327,9 @@ Outcomes:
 - Spell names and ask for repetition.
 - Write and say a short introduction.
 
-AI review notes: Character continuity (Linh is a student, not a nurse); Da Nang spelling; rebalanced answer positions (74% → 42% in one slot).
+AI review notes: Character continuity (Linh is a student, not a nurse); Da Nang spelling; rebalanced answer positions (74% → 42% in one slot). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: the week’s grammar (grammar; 9 min / 12 min)
+### Review: the week’s grammar (grammar; 7 min / 10 min)
 
 Grammar topic: Week 1 grammar review (`g-w01-review`)
 
@@ -1437,7 +1481,7 @@ Prompt audio: Bonjour ! Présentez-vous, s’il vous plaît.
 Model answer: Bonjour, madame ! Je m’appelle Linh Nguyen. Nguyen, ça s’écrit N, G, U, Y, E, N. Je suis de Hanoï, mais j’habite à Lyon.
 
 
-### Week 1 check (consolidation; 8 min / 11 min)
+### Week 1 check (consolidation; 10 min / 13 min)
 
 #### Your week 1 check
 
@@ -1467,3 +1511,10 @@ Eight quick questions on the whole week. Aim for at least six correct. This is a
 - **w01d06-c8** (mcq, grammar, topic: tu-vous) — You speak to three friends at once. Which pronoun?
   - Answer: **vous** (option 2 of 2: tu · vous)
   - Explanation: Several people: always vous.
+#### Coin culture: the Eiffel Tower
+
+La tour Eiffel was built by Gustave Eiffel’s company for the Exposition universelle (World’s Fair) of 1889 in Paris. It was meant to be temporary, and many artists criticised it at first. Today it is the symbol of Paris.
+
+- **w01d06-cc-q1** (mcq, vocabulary, topic: culture) — The Eiffel Tower was built for the World’s Fair of…
+  - Answer: **1889** (option 3 of 3: 1789 · 1989 · 1889)
+  - Explanation: 1889.

@@ -125,4 +125,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Canon guard: the flyer claimed three contest winners came out of the médiathèque workshop — only Mei is canon (week 13), rewritten as une gagnante; Mme Dubois’s text pays off her verified week-22 promise to learn Vietnamese (started April, new canon); patient glossed as adjective to avoid clashing with the week-17 hospital noun; untaught patience, maximum, guitare, tour (round), échelle, publique, se servir rewritten from taught words; surprendre and se tromper glossed as reading exposure." };
 
+require('./_culture')(day);
 module.exports = day;

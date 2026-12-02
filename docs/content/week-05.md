@@ -10,14 +10,14 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — My family: mon, ma, mes
 
-ID `fr-a1-w05-d01` · level a1 · status `published-ai-reviewed` · 6 activities · 22 graded exercises · 10 new words
+ID `fr-a1-w05-d01` · level a1 · status `published-ai-reviewed` · 6 activities · 23 graded exercises · 10 new words
 
 Outcomes:
 - Name the members of a family.
 - Use mon / ma / mes, ton / ta / tes and son / sa / ses correctly.
 - Know that son / sa agree with the thing owned, not with the owner.
 
-AI review notes: No language corrections after re-reading. Checked the son / sa rule (examples where the owner’s sex and the noun’s gender differ), liaison with mon / mes, and the Vietnamese kinship terms for oncle / tante. Hanoi without diaeresis accepted in the dictation.
+AI review notes: No language corrections after re-reading. Checked the son / sa rule (examples where the owner’s sex and the noun’s gender differ), liaison with mon / mes, and the Vietnamese kinship terms for oncle / tante. Hanoi without diaeresis accepted in the dictation. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -43,7 +43,7 @@ AI review notes: No language corrections after re-reading. Checked the son / sa 
   - Answer: **tante** (option 1 of 3: tante · mère · grand-mère)
   - Explanation: la tante — the aunt.
 
-### Grammar: my, your, his and her (grammar; 15 min / 19 min)
+### Grammar: my, your, his and her (grammar; 13 min / 17 min)
 
 Grammar topic: Possessive adjectives: mon, ton, son (`g-possessives-1`)
 
@@ -187,7 +187,7 @@ Prompt audio: Tes parents habitent où ?
 Model answer: Mes parents habitent à Hanoï. Mon père est ingénieur.
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w05d01-c1** (match, grammar, topic: possessives) — Match each phrase with its meaning.
   - Answer: ma tante = my aunt; ton père = your father; ses enfants = his / her children; mon amie = my (female) friend
@@ -198,19 +198,26 @@ Model answer: Mes parents habitent à Hanoï. Mon père est ingénieur.
 - **w05d01-c3** (text, grammar, topic: possessives) — Translate: “her son”
   - Answer: **son fils**
   - Explanation: son fils — fils is masculine.
+#### Coin culture: la fête des Mères
+
+In France, Mother’s Day (« la fête des Mères ») is usually the last Sunday of May — not the same date as in the United Kingdom or Vietnam. Children make drawings or small gifts at school. Father’s Day (« la fête des Pères ») is the third Sunday of June.
+
+- **w05d01-cc-q1** (mcq, vocabulary, topic: culture) — In France, Mother’s Day is usually…
+  - Answer: **the last Sunday of May** (option 3 of 3: 1 January · 8 March · the last Sunday of May)
+  - Explanation: La fête des Mères: the last Sunday of May (usually).
 
 ---
 
 ## Day 2 — Describing people: hearing he or she
 
-ID `fr-a1-w05-d02` · level a1 · status `published-ai-reviewed` · 5 activities · 22 graded exercises · 8 new words
+ID `fr-a1-w05-d02` · level a1 · status `published-ai-reviewed` · 5 activities · 23 graded exercises · 8 new words
 
 Outcomes:
 - Make adjectives feminine and plural.
 - Hear when an adjective is feminine (a pronounced final consonant).
 - Understand short descriptions of family members.
 
-AI review notes: No language corrections. Checked which feminine forms are audible (petit / petite, brun / brune) and which are not (âgé / âgée, jeune), the “you can’t tell” item (mon ami / mon amie + jeune), and grand frère = older brother.
+AI review notes: No language corrections. Checked which feminine forms are audible (petit / petite, brun / brune) and which are not (âgé / âgée, jeune), the “you can’t tell” item (mon ami / mon amie + jeune), and grand frère = older brother. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -297,7 +304,7 @@ For a mixed group (men and women), use the masculine plural: Théo et Léa sont 
   - Answer: **you can’t tell** (option 3 of 3: a man · a woman · you can’t tell)
   - Explanation: mon ami / mon amie and jeune all sound the same: you can’t tell by ear.
 
-### Listening: brothers and sisters (listening; 17 min / 22 min)
+### Listening: brothers and sisters (listening; 15 min / 20 min)
 
 #### Dialogue: Léa’s brothers
 
@@ -370,7 +377,7 @@ Automatic hints check: A masculine adjective; A feminine adjective.
 Learner checklist: -e for a woman; gentil → gentille. être, not avoir: il est grand.
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w05d02-c1** (mcq, grammar, topic: adjectives) — Choose the correct sentence.
   - Answer: **Ma tante est blonde.** (option 2 of 3: Ma tante est blond. · Ma tante est blonde. · Ma tante est blondes.)
@@ -381,19 +388,26 @@ Learner checklist: -e for a woman; gentil → gentille. être, not avoir: il est
 - **w05d02-c3** (mcq, grammar, topic: possessives) — Review from day 1: Sofia et … sœur
   - Answer: **sa** (option 2 of 3: son · sa · ses)
   - Explanation: sœur is feminine: sa sœur.
+#### Coin culture: Marie Curie
+
+Marie Curie, born in Warsaw in 1867, became a French scientist. She was the first woman to win a Nobel Prize (physics, 1903) and the first person to win two (chemistry, 1911). She rests in the Panthéon in Paris, the monument to great figures of France.
+
+- **w05d02-cc-q1** (mcq, vocabulary, topic: culture) — Marie Curie was the first person to win…
+  - Answer: **two Nobel Prizes** (option 1 of 3: two Nobel Prizes · the Tour de France · an Oscar)
+  - Explanation: Physics 1903, chemistry 1911.
 
 ---
 
 ## Day 3 — Personality: reading about families
 
-ID `fr-a1-w05-d03` · level a1 · status `published-ai-reviewed` · 5 activities · 20 graded exercises · 8 new words
+ID `fr-a1-w05-d03` · level a1 · status `published-ai-reviewed` · 5 activities · 21 graded exercises · 8 new words
 
 Outcomes:
 - Use the common feminine patterns: -eux / -euse, -if / -ive, and adjectives ending in -e.
 - Place adjectives after the noun, except a few short ones.
 - Understand an email and a blog post describing a family.
 
-AI review notes: A non-word distractor (heureuxs) replaced by real forms; a convoluted speaking question simplified; reading word counts corrected (84 → 78, 74 → 72).
+AI review notes: A non-word distractor (heureuxs) replaced by real forms; a convoluted speaking question simplified; reading word counts corrected (84 → 78, 74 → 72). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -474,7 +488,7 @@ Most adjectives come after the noun, as in Vietnamese: un ami drôle (một ngư
   - Answer: **a woman** (option 2 of 2: a man · a woman)
   - Explanation: [se.ʁjøz] with a final [z]: sérieuse, a woman.
 
-### Reading: two families (reading; 17 min / 22 min)
+### Reading: two families (reading; 15 min / 20 min)
 
 #### Reading strategy: who is who?
 
@@ -548,7 +562,7 @@ Prompt audio: Et ta meilleure amie ? Ou ton meilleur ami ?
 Model answer: Ma meilleure amie est drôle et très intelligente.
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w05d03-c1** (match, grammar, topic: adjectives) — Match each masculine form with its feminine.
   - Answer: sérieux = sérieuse; sportif = sportive; gentil = gentille; petit = petite; drôle = drôle
@@ -559,19 +573,26 @@ Model answer: Ma meilleure amie est drôle et très intelligente.
 - **w05d03-c3** (mcq, grammar, topic: possessives) — Review from day 1: Karim et … sœurs
   - Answer: **ses** (option 1 of 3: ses · sa · son)
   - Explanation: Plural: ses sœurs.
+#### Coin culture: the Sunday family lunch
+
+For many French families, Sunday lunch (« le déjeuner du dimanche ») is a long meal with grandparents, parents and children: a starter, a main course, cheese, then dessert. It can last two or three hours — the conversation matters as much as the food.
+
+- **w05d03-cc-q1** (mcq, vocabulary, topic: culture) — In a traditional French meal, the cheese comes…
+  - Answer: **after the main course, before dessert** (option 3 of 3: before the starter · with the coffee only · after the main course, before dessert)
+  - Explanation: Main course → cheese → dessert.
 
 ---
 
 ## Day 4 — Our family: a written portrait
 
-ID `fr-a1-w05-d04` · level a1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
+ID `fr-a1-w05-d04` · level a1 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 8 new words
 
 Outcomes:
 - Use notre / nos, votre / vos and leur / leurs.
 - Say who someone looks like with ressembler à.
 - Write a short portrait of a family member.
 
-AI review notes: A Vietnamese place name spelt Đà Nẵng inside French changed to the course spelling Da Nang; answer positions rebalanced (63% → 38%); word count corrected. Continuity checked: Karim’s parents have three children (Karim and the twins).
+AI review notes: A Vietnamese place name spelt Đà Nẵng inside French changed to the course spelling Da Nang; answer positions rebalanced (63% → 38%); word count corrected. Continuity checked: Karim’s parents have three children (Karim and the twins). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -687,7 +708,7 @@ Annotations: un / une élève ; excellent / excellente = a pupil (at school); ex
   - Answer: **It is one daughter** (option 3 of 3: fille is feminine · Leurs is only for people · It is one daughter)
   - Explanation: One daughter: leur. Several: leurs filles.
 
-### Writing: a family portrait (production; 15 min / 20 min)
+### Writing: a family portrait (production; 13 min / 18 min)
 
 #### Plan your portrait
 
@@ -711,7 +732,7 @@ Automatic hints check: Name or age given; Appearance described; Personality desc
 Learner checklist: Adjectives agree with the person (-e, -euse, -ive, -s). Possessives agree with the noun (son père, sa mère, leurs enfants). ressembler à, with à. Verb endings match their subjects.
 
 
-### Consolidation and review (consolidation; 6 min / 9 min)
+### Consolidation and review (consolidation; 8 min / 11 min)
 
 - **w05d04-c1** (match, grammar, topic: possessives) — Match each subject with the possessive for several things.
   - Answer: je = mes; tu = tes; nous = nos; vous = vos; ils = leurs
@@ -722,19 +743,26 @@ Learner checklist: Adjectives agree with the person (-e, -euse, -ive, -s). Posse
 - **w05d04-c3** (text, grammar, topic: possessives) — Translate: “their parents”
   - Answer: **leurs parents**
   - Explanation: leurs parents — plural.
+#### Coin culture: the most common surname
+
+Martin is the most common surname in France, followed by names such as Bernard, Thomas, Petit and Robert. Many French surnames come from first names, jobs (Boulanger — the baker, Lefèvre — the smith) or places. Since 2005, parents can give their child the father’s name, the mother’s name, or both.
+
+- **w05d04-cc-q1** (mcq, vocabulary, topic: culture) — The most common surname in France is…
+  - Answer: **Martin** (option 3 of 3: Dupont · Durand · Martin)
+  - Explanation: Martin.
 
 ---
 
 ## Day 5 — What do they look like? Speaking about people
 
-ID `fr-a1-w05-d05` · level a1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
+ID `fr-a1-w05-d05` · level a1 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 8 new words
 
 Outcomes:
 - Describe hair and eyes with avoir: Elle a les yeux verts.
 - Ask and answer questions about someone’s family and what people look like.
 - Describe a person aloud in three or four sentences.
 
-AI review notes: Non-word distractor (œux) replaced; a model answer that mixed English into the French moved its alternative into the prompt; Vietnamese literal gloss of les yeux verts corrected. App display fix found here: the vocabulary notebook and flashcards showed l’ âge / l’ œil with a stray space.
+AI review notes: Non-word distractor (œux) replaced; a model answer that mixed English into the French moved its alternative into the prompt; Vietnamese literal gloss of les yeux verts corrected. App display fix found here: the vocabulary notebook and flashcards showed l’ âge / l’ œil with a stray space. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -854,7 +882,7 @@ Glossary: blanc / blanche = white (for hair: white, grey); comme elle = like her
   - Answer: **Elle a les yeux bleus.**
   - Explanation: les yeux with liaison [le.zjø]; bleus with a silent plural -s.
 
-### Speaking: role-plays (production; 14 min / 18 min)
+### Speaking: role-plays (production; 12 min / 16 min)
 
 #### Speaking task (w05d05-s1)
 
@@ -889,7 +917,7 @@ Prompt audio: Et votre mère, elle est comment ?
 Model answer: Ma mère est petite. Elle a les cheveux noirs et les yeux marron. Elle est très gentille.
 
 
-### Consolidation and review (consolidation; 7 min / 10 min)
+### Consolidation and review (consolidation; 9 min / 12 min)
 
 - **w05d05-c1** (mcq, grammar, topic: appearance) — Mes cousines ont les cheveux …
   - Answer: **blonds** (option 1 of 3: blonds · blondes · blond)
@@ -900,21 +928,28 @@ Model answer: Ma mère est petite. Elle a les cheveux noirs et les yeux marron. 
 - **w05d05-c3** (mcq, grammar, topic: possessives) — Review from day 4: Les jumelles ressemblent à … mère.
   - Answer: **leur** (option 2 of 3: leurs · leur · ses)
   - Explanation: One mother: leur mère.
+#### Coin culture: godparents
+
+Many French children have a « parrain » (godfather) and a « marraine » (godmother), chosen by the parents among close friends or family. They are often present at birthdays and important moments, even in families that are not religious.
+
+- **w05d05-cc-q1** (mcq, vocabulary, topic: culture) — « ma marraine » is…
+  - Answer: **my godmother** (option 1 of 3: my godmother · my grandmother · my neighbour)
+  - Explanation: parrain / marraine = godfather / godmother.
 
 ---
 
 ## Day 6 — Week 5 review and check
 
-ID `fr-a1-w05-d06` · level a1 · status `published-ai-reviewed` · 5 activities · 25 graded exercises · 0 new words
+ID `fr-a1-w05-d06` · level a1 · status `published-ai-reviewed` · 5 activities · 26 graded exercises · 0 new words
 
 Outcomes:
 - Choose the right possessive adjective for any owner and noun.
 - Make adjectives agree and place them correctly.
 - Understand and give descriptions of family members.
 
-AI review notes: A speaking question using the imperative with an object pronoun (Parle-moi de…, not yet taught) replaced by Tu as une grande famille ?; repeated thanks removed from the writing model; word count corrected.
+AI review notes: A speaking question using the imperative with an object pronoun (Parle-moi de…, not yet taught) replaced by Tu as une grande famille ?; repeated thanks removed from the writing model; word count corrected. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: possessives and adjectives (grammar; 10 min / 13 min)
+### Review: possessives and adjectives (grammar; 8 min / 13 min)
 
 Grammar topic: Week 5 grammar review (`g-w05-review`)
 
@@ -1006,7 +1041,7 @@ Annotations:
   - Answer: **Sofia** (option 2 of 3: Carmen · Sofia · Mei)
   - Explanation: Sofia is Carmen’s sister, so she is Lucía’s aunt.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w05d06-w1)
 
@@ -1035,7 +1070,7 @@ Prompt audio: Et ton meilleur ami ou ta meilleure amie ?
 Model answer: Ma meilleure amie est grande. Elle a les cheveux courts et les yeux verts. Elle est drôle et intelligente.
 
 
-### Week 5 check (consolidation; 10 min / 13 min)
+### Week 5 check (consolidation; 12 min / 15 min)
 
 #### Your week 5 check
 
@@ -1071,3 +1106,10 @@ Ten questions. Aim for at least seven correct. This is a self-check for practice
 - **w05d06-c10** (mcq, grammar, topic: er-verbs) — Review from week 4: Mes grands-parents … à Grenoble.
   - Answer: **habitent** (option 3 of 3: habite · habitons · habitent)
   - Explanation: Plural subject: habitent.
+#### Coin culture: the livret de famille
+
+When a couple marries in France, or has a first child, the town hall gives them a « livret de famille », an official family booklet. The births of the children are added to it. French people often keep it carefully: it is used for many administrative procedures.
+
+- **w05d06-cc-q1** (mcq, vocabulary, topic: culture) — Who gives the « livret de famille »?
+  - Answer: **the town hall** (option 1 of 3: the town hall · the school · the bank)
+  - Explanation: La mairie.

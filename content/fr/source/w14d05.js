@@ -122,4 +122,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "One exercise added (14 → 15). Checked: trip questions with être, je suis resté une semaine (no pour), Christmas 2026 dates (25 December a Friday, back on Sunday 27, shop reopening on Tuesday 29), Montmartre, en Thaïlande." };
 
+require('./_culture')(day);
 module.exports = day;

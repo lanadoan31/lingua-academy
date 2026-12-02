@@ -119,4 +119,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "moi non plus proposed as new but taught in week 7; replaced with nager. la mer de Đà Nẵng rephrased as la plage de Đà Nẵng. Register check: friendly debate stays in tu between friends; Tu as tort offered only with a softer alternative. Answer positions rebalanced." };
 
+require('./_culture')(day);
 module.exports = day;

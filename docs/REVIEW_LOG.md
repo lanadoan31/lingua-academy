@@ -791,3 +791,20 @@ Cultural anchors, landmarks and heritage (each checked as well established; hedg
 | 6 Fin du cours | 30 | **« en temps réel » (live) used for « in real exam conditions »** → « en conditions réelles »; the status table now has the five statuses of CLAUDE.md; « si j'aurai » limited to conditions; explanations name sessions, not weekdays. |
 
 **Recurring risks:** (1) **Count the words of every model against its stated minimum**, especially the 250-word one. (2) **Honesty wording is a fact like any other**: who issues the diploma, what a self-count means. (3) **Refer to sessions by number in explanations**, not by weekday: the curriculum advances with completed activities, not the calendar.
+
+## Coin culture for Weeks 1–34 (2026-12-02)
+
+204 additive culture corners, one per day of Weeks 1–34 (owner-approved, TASKS.md), each a short EN/VI note quoting French in « » with one or two questions, appended to the day's consolidation activity with new step IDs (`wNNdNN-cc-…`); nothing was deleted or reworded, so learner progress, flashcards and mistakes are untouched (see `docs/CONTENT_AUTHORING.md`). Levels follow the weeks: A1 notes are mostly in English/Vietnamese with key French words; A2 and B1 notes add a short French sentence using that week's grammar. Themes: savoir-vivre (la bise, tu/vous, « Bonjour, madame », the quart d'heure de politesse), symbols of the Republic, festivals and holidays, regional food, landmarks and regions, writers, artists, scientists and history (Versailles, the Revolution, Napoléon, the Resistance, D-Day), media and the French language itself.
+
+Reviewed by three independent AI readers with web checks (Weeks 1–12, 13–24, 25–34); neither is a qualified human review. Corrections applied before publishing:
+
+- **Outdated facts:** the driving licence is now possible at 17 (an « at 18 » claim removed); Nuit Blanche moved to early June; the Centre Pompidou is closed for renovation from 2025 to about 2030.
+- **Wrong or invented facts and quotations:** the first Festival d'Avignon was in September 1947 (founded by Jean Vilar), not July; the Saint-Exupéry statue is on the place Bellecour, not in the old town; the Goncourt has met at Drouant since 1914, not 1903; Dumas wrote « tous pour un, un pour tous »; the Michelin three-star wording; a bac philosophy subject that could not be found (replaced with a real 2021 subject); a line presented as Coluche's that he never said; La Gazette was « one of the first » weeklies, not the first; Hugo finished Les Misérables near Waterloo, not in Guernsey; the États généraux opened in May 1789 but were called earlier.
+- **Over-generalisations:** Marianne « in most » town halls; the Tour de France « almost every summer » since 1903; « several » Paris stations named after their direction; « Allô ? » « normally » only on the phone.
+- **Grammar above the week's level:** two French sentences used the conditionnel passé (taught in Week 43) in Weeks 27–28; one used the être auxiliary in Week 13 (taught in Week 14); a clock-change sentence with the wrong logic.
+- **Questions:** two defensible answers (48 hours is the legal weekly maximum; Canada's other bilingual province); missing Vietnamese option translations; a weekday reference replaced by a session number.
+- **Vietnamese:** number formatting (35.000), « chưa thanh trùng », « toả », gender of « anh/em » in a song title, several faithful-translation fixes.
+
+QA: answer positions are balanced by the helper (no day above 55 %); proper names added to the dictionary allow-list.
+
+**Recurring risks:** (1) **Check every « current » fact for recent change** (dates of events, closures, legal ages). (2) **Quotations must be verifiable or presented as attributed**; never put invented words in a real person's mouth. (3) **French example sentences in early weeks must use only the grammar already taught.**

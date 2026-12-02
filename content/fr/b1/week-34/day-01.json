@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "diriger and the noun aide caught as untaught and rewritten; examinateur promoted to taught vocabulary after it kept being needed; the Garnier file reused from week-30 canon. The vous map includes the class's own both-ways vous (her rule since week 1) and the golden rule that tu is the other person's gift; the mistakes table bans Salut + boss, undressed je veux and tu + monsieur."
+      "notes": "diriger and the noun aide caught as untaught and rewritten; examinateur promoted to taught vocabulary after it kept being needed; the Garnier file reused from week-30 canon. The vous map includes the class's own both-ways vous (her rule since week 1) and the golden rule that tu is the other person's gift; the mistakes table bans Salut + boss, undressed je veux and tu + monsieur. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -307,8 +307,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 15,
-        "60": 19
+        "45": 13,
+        "60": 17
       },
       "outcomes": [
         "o-register-map",
@@ -910,8 +910,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-register-map"
@@ -985,6 +985,46 @@
             "explanation": {
               "en": "se souvenir de → dont.",
               "vi": "se souvenir de → dont."
+            }
+          }
+        },
+        {
+          "id": "w34d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: three registers",
+            "vi": "Góc văn hóa: ba văn phong"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "French grammars often describe three registers: « soutenu » (formal: « Je l’ignore »), « courant » (standard: « Je ne sais pas ») and « familier » (informal: « Je sais pas »). The same idea can be dressed in three outfits — the art is choosing the right one for the situation.",
+                "vi": "Sách ngữ pháp tiếng Pháp thường mô tả ba văn phong: « soutenu » (trang trọng: « Je l’ignore »), « courant » (thông thường: « Je ne sais pas ») và « familier » (thân mật: « Je sais pas »). Cùng một ý có thể khoác ba bộ trang phục — nghệ thuật là chọn đúng bộ cho từng hoàn cảnh."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w34d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Je sais pas » (without ne) is…",
+              "vi": "« Je sais pas » (không có ne) thuộc văn phong…"
+            },
+            "options": [
+              "familier",
+              "soutenu",
+              "courant"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Informal spoken French.",
+              "vi": "Tiếng Pháp nói thân mật."
             }
           }
         }

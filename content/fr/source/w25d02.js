@@ -129,4 +129,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Canon fix: Sofia has no car (established week 1) — her radio call now argues from the night bus alone; an on n'attaque pas prompt (attaquer untaught) and an invented pour-mais compound rephrased; a stretched Ouiii spelling flagged by both spellcheckers rewritten as ou-i-i; minutes budget trimmed from 46/61 to 45/60." };
 
+require('./_culture')(day);
 module.exports = day;

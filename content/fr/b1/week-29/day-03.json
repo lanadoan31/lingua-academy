@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "à l'étranger and sud proposed as new but already taught (weeks 14 and 22) — caught by vocabcheck, replaced with valable and frontière. A review item that falsely placed the group chez Léa in March (plan B was never used — the weather was fine) rewritten to the Thursday café. The travel checklist keeps visa facts generic (la règle change selon votre passeport) to avoid country-specific claims. Linh's blog pays off the week-21 ten-questions joke (il y en a cent)."
+      "notes": "à l'étranger and sud proposed as new but already taught (weeks 14 and 22) — caught by vocabcheck, replaced with valable and frontière. A review item that falsely placed the group chez Léa in March (plan B was never used — the weather was fine) rewritten to the Thursday café. The travel checklist keeps visa facts generic (la règle change selon votre passeport) to avoid country-specific claims. Linh's blog pays off the week-21 ten-questions joke (il y en a cent). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -459,8 +459,8 @@
       "type": "reading",
       "skill": "reading",
       "minutes": {
-        "45": 18,
-        "60": 24
+        "45": 16,
+        "60": 22
       },
       "outcomes": [
         "o-y-places",
@@ -836,8 +836,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-y-places"
@@ -912,6 +912,51 @@
               "en": "il faut un visa → il en faut un.",
               "vi": "il faut un visa → il en faut un."
             }
+          }
+        },
+        {
+          "id": "w29d03-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Provence in July",
+            "vi": "Góc văn hóa: Provence tháng bảy"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In Provence, the lavender fields bloom roughly from late June to July, especially on the plateau of Valensole. The cicadas sing, the markets sell soap and honey, and the light has attracted painters such as Cézanne and Van Gogh. La Provence ? J’y pense déjà !",
+                "vi": "Ở Provence, những cánh đồng oải hương nở hoa khoảng từ cuối tháng sáu đến tháng bảy, nhất là trên cao nguyên Valensole. Ve sầu kêu, chợ bán xà phòng và mật ong, và ánh sáng nơi đây đã thu hút những họa sĩ như Cézanne và Van Gogh. La Provence ? J’y pense déjà ! (Provence ư? Tôi đã nghĩ đến nó rồi!)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w29d03-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "In Provence, the lavender blooms mainly in…",
+              "vi": "Ở Provence, hoa oải hương nở chủ yếu vào…"
+            },
+            "options": [
+              "January",
+              "November",
+              "late June and July"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Especially on the plateau of Valensole.",
+              "vi": "Nhất là trên cao nguyên Valensole."
+            },
+            "optionsVi": [
+              "tháng một",
+              "tháng mười một",
+              "cuối tháng sáu và tháng bảy"
+            ]
           }
         }
       ]

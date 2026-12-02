@@ -133,4 +133,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "g-e7 marked visiteront in « … en France » (ungrammatical: visiter is transitive) — rewritten with la France and three real forms; a joke distractor and a j'en suis self-correction (en untaught) removed; the -ons/-ont mistakes row rebuilt around a real wrong form (ils parlerons); the promettre note no longer leans on mettre (untaught). examen appears in glossed examples before its formal introduction on day 5." };
 
+require('./_culture')(day);
 module.exports = day;

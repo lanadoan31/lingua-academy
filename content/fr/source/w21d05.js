@@ -117,4 +117,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Two mid-sentence self-corrections cleaned out of tips; il te plaît (plaire untaught) and on l'espère (espérer untaught) replaced. ?! typography fixed. The party pays off the week-16 Devine quoi register and Bastien's lateness arc — he arrives on time for once." };
 
+require('./_culture')(day);
 module.exports = day;

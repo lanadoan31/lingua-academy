@@ -116,4 +116,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "intérêt and amical (untaught) rewritten; the t'as/t'es reduction taught as hear-it-don't-write-it with an explicit exam warning. Timeline kept honest: the interview for Linh's July cover runs Tuesday because the leave was agreed verbally weeks before — the written request follows Thursday (day 4), the French order of things. New one-scene character Camille Roche (allow-listed)." };
 
+require('./_culture')(day);
 module.exports = day;

@@ -136,4 +136,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Writing model rewritten: it gave Linh a sister she does not have and used untaught words (plage, vieille, glaces); now Sofia writing from Madrid, consistent with her Christmas there. A plural item no longer depends on des → de before an adjective (not taught). A demonstrative item used an untaught word (hôtel); replaced. Two exercise topics relabelled. Checked: beau / bel / belle, mon amie, adjective position." };
 
+require('./_culture')(day);
 module.exports = day;

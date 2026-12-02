@@ -132,4 +132,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Real French error caught: jouait de piano → jouait du piano (annotated — jouer de + instrument vs jouer à). cœur, musicien, avancer, colocataires handled by annotation or replacement. Mei's story reuses her canon (Kenji's piano through the wall, the cat under the bed, the week-13 workshop); the cat is now named Mozart. Contest rules canon: deadline 15 May, results 5 June, reading 21 June (fête de la musique)." };
 
+require('./_culture')(day);
 module.exports = day;

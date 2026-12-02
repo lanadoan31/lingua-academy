@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "The writing model used a si-clause; simplified. A size hint matched any one-letter word (l’); tightened. The summary line about asking for another colour rewritten. Word count corrected. Checked: the review summary, the official OL shirt price (about 90 €) as plausible, the shop FAQ (exchange with receipt within 30 days is the shop’s own policy, not a legal right)."
+      "notes": "The writing model used a si-clause; simplified. A size hint matched any one-letter word (l’); tightened. The summary line about asking for another colour rewritten. Word count corrected. Checked: the review summary, the official OL shirt price (about 90 €) as plausible, the shop FAQ (exchange with receipt within 30 days is the shop’s own policy, not a legal right). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -48,7 +48,7 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 10,
+        "45": 8,
         "60": 13
       },
       "outcomes": [
@@ -580,7 +580,7 @@
       "skill": "writing",
       "minutes": {
         "45": 10,
-        "60": 14
+        "60": 12
       },
       "outcomes": [
         "o-w10-verbs",
@@ -680,8 +680,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 10,
-        "60": 13
+        "45": 12,
+        "60": 15
       },
       "outcomes": [
         "o-w10-describe",
@@ -935,6 +935,46 @@
             "explanation": {
               "en": "ce pull (singular): coûte.",
               "vi": "ce pull (số ít): coûte."
+            }
+          }
+        },
+        {
+          "id": "w10d06-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: what « haute couture » means",
+            "vi": "Góc văn hóa: « haute couture » nghĩa là gì"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "« Haute couture » is not just « expensive fashion »: in France it is a protected name. Only fashion houses that meet strict rules — clothes made to measure, largely by hand, in Paris workshops — can use it. Other clothes, made in standard sizes, are « le prêt-à-porter » (ready-to-wear).",
+                "vi": "« Haute couture » không chỉ là « thời trang đắt tiền »: ở Pháp, đó là một danh xưng được bảo hộ. Chỉ những nhà mốt đáp ứng các quy định nghiêm ngặt — quần áo may đo, phần lớn bằng tay, trong các xưởng ở Paris — mới được dùng nó. Quần áo khác, may theo cỡ chuẩn, là « le prêt-à-porter » (thời trang may sẵn)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w10d06-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Clothes made in standard sizes are called…",
+              "vi": "Quần áo may theo cỡ chuẩn được gọi là…"
+            },
+            "options": [
+              "haute couture",
+              "sur mesure",
+              "prêt-à-porter"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Ready-to-wear.",
+              "vi": "Thời trang may sẵn."
             }
           }
         }

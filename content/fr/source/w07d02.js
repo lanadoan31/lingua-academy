@@ -146,4 +146,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A consolidation prompt said “C’___ grave” while its gap frame said “Ce ___ grave”; aligned. Checked si vs oui / non with negative questions, spoken negation without ne (recognition only, written forms keep ne), and Belgium’s three official languages." };
 
+require('./_culture')(day);
 module.exports = day;

@@ -10,13 +10,13 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — What did you do? The passé composé with avoir
 
-ID `fr-a2-w13-d01` · level a2 · status `published-ai-reviewed` · 5 activities · 21 graded exercises · 9 new words
+ID `fr-a2-w13-d01` · level a2 · status `published-ai-reviewed` · 5 activities · 22 graded exercises · 9 new words
 
 Outcomes:
 - Say what you did with the passé composé: avoir + past participle of -er verbs (j’ai mangé).
 - Place events in the past: hier, avant-hier, samedi dernier, il y a deux jours.
 
-AI review notes: No factual or grammatical errors found. Checked: avoir + -é for all -er verbs, ne… pas around avoir, -é vs -er spelling rule, the warning about être verbs, il y a + duration = ago, pendant vs depuis, passer un examen (to take, not to pass), 11 January 2027 is a Monday; continuity with the W12 galette (Minh finds the charm, Kenji plays the piano).
+AI review notes: No factual or grammatical errors found. Checked: avoir + -é for all -er verbs, ne… pas around avoir, -é vs -er spelling rule, the warning about être verbs, il y a + duration = ago, pendant vs depuis, passer un examen (to take, not to pass), 11 January 2027 is a Monday; continuity with the W12 galette (Minh finds the charm, Kenji plays the piano). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -41,7 +41,7 @@ AI review notes: No factual or grammatical errors found. Checked: avoir + -é fo
   - Answer: **samedi dernier** (option 2 of 3: samedi prochain · samedi dernier · le dernier samedi)
   - Explanation: samedi dernier (dernier after the day). le dernier samedi = the final Saturday (of a month, for example).
 
-### Grammar: the passé composé with avoir (grammar; 15 min / 19 min)
+### Grammar: the passé composé with avoir (grammar; 13 min / 17 min)
 
 Grammar topic: The passé composé with avoir: -er verbs (`g-pc-avoir`)
 
@@ -165,7 +165,7 @@ Prompt audio: Qu’est-ce que tu as fait hier soir ?
 Model answer: Hier soir, j’ai cuisiné et j’ai regardé un film avec ma colocataire.
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w13d01-c1** (match, grammar, topic: passe-compose) — Match each subject with the right form.
   - Answer: j’ = ai parlé; tu = as parlé; nous = avons parlé; ils = ont parlé
@@ -176,18 +176,25 @@ Model answer: Hier soir, j’ai cuisiné et j’ai regardé un film avec ma colo
 - **w13d01-c3** (mcq, grammar, topic: depuis) — Review from week 12: J’habite à Lyon … octobre.
   - Answer: **depuis** (option 3 of 3: il y a · pendant · depuis)
   - Explanation: Still true now: depuis + present.
+#### Coin culture: Jules Verne
+
+Jules Verne, born in Nantes in 1828, imagined journeys that readers still love: « Vingt mille lieues sous les mers » (Twenty Thousand Leagues Under the Seas) and « Le Tour du monde en quatre-vingts jours » (Around the World in Eighty Days), first published in 1872. Il a beaucoup voyagé… surtout dans sa tête !
+
+- **w13d01-cc-q1** (mcq, vocabulary, topic: culture) — In Jules Verne’s novel, Phileas Fogg goes around the world in…
+  - Answer: **eighty days** (option 3 of 3: eighty years · eight days · eighty days)
+  - Explanation: « quatre-vingts jours ».
 
 ---
 
 ## Day 2 — Did it happen? Hearing the past
 
-ID `fr-a2-w13-d02` · level a2 · status `published-ai-reviewed` · 6 activities · 19 graded exercises · 8 new words
+ID `fr-a2-w13-d02` · level a2 · status `published-ai-reviewed` · 6 activities · 20 graded exercises · 8 new words
 
 Outcomes:
 - Hear the difference between the present and the passé composé (je / j’ai, il parle / il a parlé).
 - Understand short spoken stories about a weekend, a match or a problem.
 
-AI review notes: Karim watched the match at the café “until midnight”, but his hours are daytime; the match is now in the afternoon and the singing lasts an hour. A table cell had a Cyrillic letter inside an IPA transcription; replaced. Checked: [ʒə] / [ʒe], liaison in nous avons / ils ont, but [by(t)] singular vs [by] plural, rater as informal; Sofia’s night shift on a Thursday.
+AI review notes: Karim watched the match at the café “until midnight”, but his hours are daytime; the match is now in the afternoon and the singing lasts an hour. A table cell had a Cyrillic letter inside an IPA transcription; replaced. Checked: [ʒə] / [ʒe], liaison in nous avons / ils ont, but [by(t)] singular vs [by] plural, rater as informal; Sofia’s night shift on a Thursday. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -243,7 +250,7 @@ By the end of this lesson you can hear whether someone is telling you what they 
   - Answer: **fatiguée**
   - Explanation: Sofia is a woman: fatiguée.
 
-### Listening: three short stories (listening; 15 min / 20 min)
+### Listening: three short stories (listening; 13 min / 18 min)
 
 #### Dialogue: Au café, lundi matin
 
@@ -348,7 +355,7 @@ Automatic hints check: j’ai oublié…; A question.
 Learner checklist: j’ai oublié + mon / ma / mes. Informal register for a flatmate: Salut, tu.
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w13d02-c1** (mcq, listening, topic: passe-compose) — Listen. Present or past? Audio: “Nous avons dansé.”.
   - Answer: **past (passé composé)** (option 2 of 2: present · past (passé composé))
@@ -360,18 +367,25 @@ Learner checklist: j’ai oublié + mon / ma / mes. Informal register for a flat
   - Answer: **Qui a marqué le but**
   - Tokens shown: but / marqué / Qui / le / a
   - Explanation: Qui a marqué le but ?
+#### Coin culture: Édith Piaf
+
+Édith Piaf, « la Môme Piaf » (the little sparrow), is one of the great voices of French song. In the 1940s she wrote the words of « La Vie en rose » and sang it, and in 1960 she recorded « Non, je ne regrette rien ». Her songs are still heard all over the world.
+
+- **w13d02-cc-q1** (mcq, vocabulary, topic: culture) — Which song did Édith Piaf sing?
+  - Answer: **La Vie en rose** (option 3 of 3: Yesterday · Imagine · La Vie en rose)
+  - Explanation: La Vie en rose (1940s).
 
 ---
 
 ## Day 3 — What did they read and see? Irregular participles
 
-ID `fr-a2-w13-d03` · level a2 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
+ID `fr-a2-w13-d03` · level a2 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 8 new words
 
 Outcomes:
 - Use the most common irregular past participles: fait, pris, eu, été, vu, lu, écrit, bu, pu, voulu.
 - Understand short texts that tell what happened: a blog, reviews, a news item.
 
-AI review notes: A distractor was not a real word (prendu); replaced by prend. A checklist listed wrong forms outside a mistakes table; rewritten. An object pronoun (Je l’ai lu, week 21) replaced. Five words in the texts annotated (quand même, vol, sous un siège, collier, propriétaire, attendu). Word counts corrected. Checked: every participle in the table, eu said [y], roman as a false friend.
+AI review notes: A distractor was not a real word (prendu); replaced by prend. A checklist listed wrong forms outside a mistakes table; rewritten. An object pronoun (Je l’ai lu, week 21) replaced. Five words in the texts annotated (quand même, vol, sous un siège, collier, propriétaire, attendu). Word counts corrected. Checked: every participle in the table, eu said [y], roman as a false friend. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -446,7 +460,7 @@ By the end of this lesson you can understand and use the past of the everyday ir
   - Answer: **Il a plu toute la journée.** or **Il a plu toute la journée**
   - Explanation: pleuvoir → plu: Il a plu toute la journée.
 
-### Reading: a blog, two reviews and a news item (reading; 18 min / 24 min)
+### Reading: a blog, two reviews and a news item (reading; 16 min / 22 min)
 
 #### Reading strategy: follow the verbs
 
@@ -518,7 +532,7 @@ Automatic hints check: An irregular participle; A regular -er participle; Someth
 Learner checklist: Irregular participles: pris, bu, vu, eu, été — check each one in the table. A rating and a clear opinion. 40 to 60 words.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w13d03-c1** (match, grammar, topic: participles) — Match each infinitive with its past participle.
   - Answer: faire = fait; prendre = pris; avoir = eu; être = été; boire = bu; écrire = écrit
@@ -529,18 +543,25 @@ Learner checklist: Irregular participles: pris, bu, vu, eu, été — check each
 - **w13d03-c3** (mcq, grammar, topic: participles) — J’ai … de la chance : j’ai trouvé la fève !
   - Answer: **eu** (option 2 of 3: été · eu · fait)
   - Explanation: avoir de la chance (to be lucky) → j’ai eu de la chance.
+#### Coin culture: Le Petit Prince
+
+« Le Petit Prince » by Antoine de Saint-Exupéry, a pilot and writer, was published in 1943. It is one of the most translated books in the world. Its most famous line: « On ne voit bien qu’avec le cœur. L’essentiel est invisible pour les yeux. »
+
+- **w13d03-cc-q1** (mcq, vocabulary, topic: culture) — Antoine de Saint-Exupéry was a writer and…
+  - Answer: **a pilot** (option 3 of 3: a king · a chef · a pilot)
+  - Explanation: A pilot.
 
 ---
 
 ## Day 4 — First, then, finally: telling your weekend
 
-ID `fr-a2-w13-d04` · level a2 · status `published-ai-reviewed` · 5 activities · 15 graded exercises · 8 new words
+ID `fr-a2-w13-d04` · level a2 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
 
 Outcomes:
 - Form the participles of -ir and -re verbs (fini, dormi, perdu, répondu) and place short adverbs (bien, beaucoup, déjà, pas encore).
 - Write a short email telling what you did, in order (d’abord, ensuite, enfin).
 
-AI review notes: Two distractors were not real words (choisé, choisu); replaced by choisis and choisir. The writing model gave Léa a sister she does not have; now Sofia. Checked: -er / -ir / -re participle patterns stated as patterns, not rules (pris, écrit as exceptions), adverb position (bien, beaucoup, déjà, pas encore), de after the negative; Vous avez choisi ? did appear in week 8.
+AI review notes: Two distractors were not real words (choisé, choisu); replaced by choisis and choisir. The writing model gave Léa a sister she does not have; now Sofia. Checked: -er / -ir / -re participle patterns stated as patterns, not rules (pris, écrit as exceptions), adverb position (bien, beaucoup, déjà, pas encore), de after the negative; Vous avez choisi ? did appear in week 8. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -645,7 +666,7 @@ Annotations:
   - Answer: **beaucoup** (option 3 of 3: bien · déjà · beaucoup)
   - Explanation: nous avons beaucoup chanté.
 
-### Writing: an email about your weekend (production; 14 min / 18 min)
+### Writing: an email about your weekend (production; 12 min / 16 min)
 
 #### Plan your email
 
@@ -671,7 +692,7 @@ Automatic hints check: Sequencing words; An irregular participle; A negative; A 
 Learner checklist: avoir + participle: -é, -i, -u, or irregular (fait, pris…). bien / beaucoup between avoir and the participle. je n’ai pas fait de sport: de after a negative. 60 to 80 words.
 
 
-### Consolidation and review (consolidation; 6 min / 9 min)
+### Consolidation and review (consolidation; 8 min / 11 min)
 
 - **w13d04-c1** (match, grammar, topic: participles) — Match each infinitive with its participle.
   - Answer: finir = fini; dormir = dormi; attendre = attendu; répondre = répondu; acheter = acheté
@@ -682,18 +703,25 @@ Learner checklist: avoir + participle: -é, -i, -u, or irregular (fait, pris…)
 - **w13d04-c3** (mcq, grammar, topic: negation) — J’ai fait du sport. → Je n’ai pas fait … sport.
   - Answer: **de** (option 2 of 3: du · de · le)
   - Explanation: After a negative: de (week 7), also in the past.
+#### Coin culture: red and white marks
+
+On weekends many French people go hiking (« faire de la randonnée »). Long-distance footpaths, « les sentiers de grande randonnée » (GR), are marked with a white stripe above a red one, painted on trees and rocks. Le week-end dernier, j’ai fait une randonnée !
+
+- **w13d04-cc-q1** (mcq, vocabulary, topic: culture) — A GR footpath is marked with…
+  - Answer: **a white stripe above a red one** (option 1 of 3: a white stripe above a red one · a yellow arrow · nothing)
+  - Explanation: White over red.
 
 ---
 
 ## Day 5 — Have you ever…? Talking about experiences
 
-ID `fr-a2-w13-d05` · level a2 · status `published-ai-reviewed` · 5 activities · 15 graded exercises · 8 new words
+ID `fr-a2-w13-d05` · level a2 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
 
 Outcomes:
 - Ask and answer about experiences: Tu as déjà… ? Oui, une fois. / Non, jamais.
 - React to what someone tells you: C’était comment ? Génial ! Quelle chance !
 
-AI review notes: A speaking reference used rire (ri, not taught) and a question used an imperative with a pronoun (Raconte-moi); both rewritten. Checked: ne… jamais position and de after jamais, pas encore vs jamais, dire forms (vous dites), c’était introduced as a fixed phrase; Paul’s vegetarianism.
+AI review notes: A speaking reference used rire (ri, not taught) and a question used an imperative with a pronoun (Raconte-moi); both rewritten. Checked: ne… jamais position and de after jamais, pas encore vs jamais, dire forms (vous dites), c’était introduced as a fixed phrase; Paul’s vegetarianism. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -798,7 +826,7 @@ Glossary: bizarre = strange; célèbre = famous; servir (j’ai servi) = to serv
 - Ah bon ? Quelle chance ! [a bɔ̃ kɛl ʃɑ̃s]
 
 
-### Speaking: chat about experiences (production; 14 min / 18 min)
+### Speaking: chat about experiences (production; 12 min / 16 min)
 
 #### Speaking task (w13d05-s1)
 
@@ -833,7 +861,7 @@ Prompt audio: Une première fois ? Raconte !
 Model answer: Il y a deux ans, j’ai fait du ski pour la première fois, dans les Alpes. J’ai eu très froid, mais c’était génial !
 
 
-### Consolidation and review (consolidation; 7 min / 10 min)
+### Consolidation and review (consolidation; 9 min / 12 min)
 
 - **w13d05-c1** (mcq, grammar, topic: experiences) — Which answer means “never”?
   - Answer: **Non, jamais.** (option 3 of 3: Non, pas encore. · Oui, deux fois. · Non, jamais.)
@@ -844,21 +872,28 @@ Model answer: Il y a deux ans, j’ai fait du ski pour la première fois, dans l
 - **w13d05-c3** (mcq, vocabulary, topic: experiences) — “J’ai vu ce film trois fois.” How many times?
   - Answer: **3** (option 1 of 3: 3 · 13 · 1)
   - Explanation: trois fois = three times.
+#### Coin culture: a beach in Paris
+
+Since 2002, every summer, « Paris Plages » turns the banks of the Seine into a beach: sand, deckchairs, games and activities for people who stay in the city. Vous avez déjà vu Paris Plages ?
+
+- **w13d05-cc-q1** (mcq, vocabulary, topic: culture) — « Paris Plages » takes place…
+  - Answer: **in summer, on the banks of the Seine** (option 2 of 3: in winter, in the mountains · in summer, on the banks of the Seine · at the seaside in Normandy)
+  - Explanation: Every summer since 2002.
 
 ---
 
 ## Day 6 — Week 13 review: what happened?
 
-ID `fr-a2-w13-d06` · level a2 · status `published-ai-reviewed` · 5 activities · 25 graded exercises · 0 new words
+ID `fr-a2-w13-d06` · level a2 · status `published-ai-reviewed` · 5 activities · 26 graded exercises · 0 new words
 
 Outcomes:
 - Use the passé composé with avoir: regular and irregular participles, negatives, adverbs.
 - Understand short spoken and written stories in the past.
 - Tell what you did, in order, in writing and speaking.
 
-AI review notes: A distractor was not a real word (attendé); replaced. “Nous avons été douze” is unnatural (French says nous étions douze, a tense not yet taught); changed to “Il y a eu douze participants”. A speaking reference said “jamais, pas encore” together; fixed. Checked: Mei’s workshop matches the W12 library programme (Saturday 16 January), Linh’s Thursday routine and Max in Annecy.
+AI review notes: A distractor was not a real word (attendé); replaced. “Nous avons été douze” is unnatural (French says nous étions douze, a tense not yet taught); changed to “Il y a eu douze participants”. A speaking reference said “jamais, pas encore” together; fixed. Checked: Mei’s workshop matches the W12 library programme (Saturday 16 January), Linh’s Thursday routine and Max in Annecy. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: the passé composé with avoir (grammar; 10 min / 13 min)
+### Review: the passé composé with avoir (grammar; 8 min / 13 min)
 
 Grammar topic: Week 13 grammar review (`g-w13-review`)
 
@@ -947,7 +982,7 @@ Annotations:
   - Answer: **Not yet** (option 3 of 3: Yes, both · Yes, one · Not yet)
   - Explanation: Je n’ai pas encore commencé.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w13d06-w1)
 
@@ -976,7 +1011,7 @@ Prompt audio: Tu as déjà vu la tour Eiffel ? Moi, oui, l’année dernière !
 Model answer: Non, pas encore ! Quelle chance ! C’était comment ?
 
 
-### Weekly check (consolidation; 8 min / 11 min)
+### Weekly check (consolidation; 10 min / 13 min)
 
 #### Your Week 13 check
 
@@ -1012,3 +1047,10 @@ Ten questions on this week. Aim for at least eight correct. This is a self-check
 - **w13d06-c10** (text, grammar, topic: participles) — Complete with dire: Qu’est-ce qu’il a ___ ? Frame: “Qu’est-ce qu’il a ___ ?”.
   - Answer: **dit**
   - Explanation: dire → dit.
+#### Coin culture: Astérix
+
+Astérix the Gaul was created in 1959 by René Goscinny (story) and Albert Uderzo (drawings). In his small village, the Gauls resist the Romans thanks to a magic potion. The comic books, full of puns, have been translated into dozens of languages.
+
+- **w13d06-cc-q1** (mcq, vocabulary, topic: culture) — In Astérix, the Gauls resist the Romans thanks to…
+  - Answer: **a magic potion** (option 3 of 3: a wall · a big army · a magic potion)
+  - Explanation: La potion magique.

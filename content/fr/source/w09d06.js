@@ -116,4 +116,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A dialogue line contained annotation markup (not supported in dialogues); removed. A check item (… un quartier très agréable) also accepted Il y a in some contexts; the stem now starts “La Croix-Rousse ?”. The guide’s route “to the city centre” via Hôtel de Ville (already central) now goes to Bellecour (metro C then A, correct). Reading word count corrected (78 → 87). Checked: Croix-Rousse market Tuesday–Sunday mornings; metro C to Croix-Rousse; tu + present for directions." };
 
+require('./_culture')(day);
 module.exports = day;

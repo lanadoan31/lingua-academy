@@ -127,4 +127,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A marriage line that borrowed Linh's name (inventing a canon fact) made anonymous; a ?! typography error fixed. The June exam format announced here (written test + conversation) is deliberately vague and matches the school letter of day 3." };
 
+require('./_culture')(day);
 module.exports = day;

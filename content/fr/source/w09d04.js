@@ -140,4 +140,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Grammar table labels in the French column made bilingual (noun / adjective). The “c’est + adjective” example “C’est loin” (an adverb) replaced with “C’est agréable”. Checked: il y a + un/une/des, il n’y a pas de, c’est for identification and description; bruyant/bruyante IPA; immeuble masculine; Croix-Rousse on a hill north of the centre, traboules, the boulevard market; pas de grand supermarché (de before an adjective)." };
 
+require('./_culture')(day);
 module.exports = day;

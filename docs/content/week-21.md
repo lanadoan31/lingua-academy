@@ -10,13 +10,13 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — I see it, I take it: le, la, les
 
-ID `fr-a2-w21-d01` · level a2 · status `published-ai-reviewed` · 5 activities · 20 graded exercises · 8 new words
+ID `fr-a2-w21-d01` · level a2 · status `published-ai-reviewed` · 5 activities · 21 graded exercises · 8 new words
 
 Outcomes:
 - Replace a direct object with le, la, l’, les: Tu as mon livre ? — Oui, je le rends demain.
 - Use me, te, nous, vous as objects: Je t’invite ! Tu m’entends ?
 
-AI review notes: lunettes proposed as new but taught in week 3; replaced with portable. Checked the pronoun position rules (before the verb, after ne, before an infinitive) and kept every sentence to a single pronoun — double pronouns are explicitly out of scope, and the dialogue even plays with the limit (je te le… euh, je le rends).
+AI review notes: lunettes proposed as new but taught in week 3; replaced with portable. Checked the pronoun position rules (before the verb, after ne, before an infinitive) and kept every sentence to a single pronoun — double pronouns are explicitly out of scope, and the dialogue even plays with the limit (je te le… euh, je le rends). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -40,7 +40,7 @@ AI review notes: lunettes proposed as new but taught in week 3; replaced with po
   - Answer: **prêtes** (option 1 of 2: prêtes · empruntes)
   - Explanation: You lend your bike; I borrow it.
 
-### Grammar: the word that saves words (grammar; 15 min / 19 min)
+### Grammar: the word that saves words (grammar; 13 min / 17 min)
 
 Grammar topic: Direct object pronouns: le, la, l’, les; me, te, nous, vous (`g-cod-pronouns`)
 
@@ -151,7 +151,7 @@ Prompt audio: Tu me prêtes ton vélo, ton casque et ta montre ?
 Model answer: Le vélo ? Oui, je te le… euh — oui, prends-le ! Le casque aussi, je ne l’utilise pas aujourd’hui. Mais ma montre, non : je la garde, désolé !
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w21d01-c1** (match, grammar, topic: object-pronouns) — Match each noun with its pronoun.
   - Answer: le casque = le; la montre = la; l’ordinateur (+ voyelle) = l’; les lunettes = les
@@ -162,18 +162,25 @@ Model answer: Le vélo ? Oui, je te le… euh — oui, prends-le ! Le casque aus
 - **w21d01-c3** (mcq, grammar, topic: obligation) — Review from week 20: Tu es malade : tu … rester au lit.
   - Answer: **dois** (option 1 of 3: dois · peux · faut)
   - Explanation: tu dois.
+#### Coin culture: les dragées
+
+At French baptisms and weddings, guests receive small bags of « dragées »: almonds covered in hard sugar, white, pink or blue. The town of Verdun, in Lorraine, has made them for centuries. On les offre aux invités — we offer them to the guests.
+
+- **w21d01-cc-q1** (mcq, vocabulary, topic: culture) — Dragées are offered at…
+  - Answer: **baptisms and weddings** (option 3 of 3: exams · football matches · baptisms and weddings)
+  - Explanation: Sugared almonds for guests.
 
 ---
 
 ## Day 2 — The surprise: who does what?
 
-ID `fr-a2-w21-d02` · level a2 · status `published-ai-reviewed` · 6 activities · 20 graded exercises · 9 new words
+ID `fr-a2-w21-d02` · level a2 · status `published-ai-reviewed` · 6 activities · 21 graded exercises · 9 new words
 
 Outcomes:
 - Hear the object pronouns in fast speech: je le fais, on la cache, je les apporte, je t’invite.
 - Follow a group plan: who makes, brings, hides and signs what.
 
-AI review notes: A confusing explanation about les and elision rewritten; ne la sait pas (odd with savoir) replaced; boisson was being used without ever having been taught — added as a word. The article-vs-pronoun contrast (je fais le gâteau / je le fais) is the day's listening backbone; all audio contrasts are segmental (the liaison z), never intonation.
+AI review notes: A confusing explanation about les and elision rewritten; ne la sait pas (odd with savoir) replaced; boisson was being used without ever having been taught — added as a word. The article-vs-pronoun contrast (je fais le gâteau / je le fais) is the day's listening backbone; all audio contrasts are segmental (the liaison z), never intonation. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -221,7 +228,7 @@ le, la, les before a NOUN are articles (week 3): je fais le gâteau. Before a VE
   - Answer: **the liaison [z]** (option 1 of 3: the liaison [z] · the accent · nothing)
   - Explanation: [ʒə.le.zɛm]: the z marks les.
 
-### Listening: operation Bastien (listening; 15 min / 20 min)
+### Listening: operation Bastien (listening; 13 min / 18 min)
 
 #### Dialogue: Samedi, 18 h, chez Karim
 
@@ -301,7 +308,7 @@ Automatic hints check: A pronoun before a verb.
 Learner checklist: The pronoun matches gender and number. One pronoun per verb this week!
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w21d02-c1** (mcq, grammar, topic: object-pronouns) — Les ballons ? Hugo … achète demain.
   - Answer: **les** (option 2 of 3: l’ · les · la)
@@ -312,18 +319,25 @@ Learner checklist: The pronoun matches gender and number. One pronoun per verb t
 - **w21d02-c3** (mcq, grammar, topic: reflexives) — Review from week 17: Avant la fête, nous … préparons tous ensemble.
   - Answer: **nous** (option 2 of 3: se · nous · vous)
   - Explanation: nous nous préparons.
+#### Coin culture: la Fête des voisins
+
+Created in Paris in 1999, « la Fête des voisins » (Neighbours’ Day) takes place once a year, at the end of spring: neighbours share a drink and food in the courtyard or the street. It is a good occasion to meet the people who live next door — and to surprise them!
+
+- **w21d02-cc-q1** (mcq, vocabulary, topic: culture) — « La Fête des voisins » is a day to…
+  - Answer: **share a drink and food with your neighbours** (option 3 of 3: clean the street · move house · share a drink and food with your neighbours)
+  - Explanation: Since 1999.
 
 ---
 
 ## Day 3 — I phone him on Sundays: lui and leur
 
-ID `fr-a2-w21-d03` · level a2 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
+ID `fr-a2-w21-d03` · level a2 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 8 new words
 
 Outcomes:
 - Use lui and leur for people after verbs with à: je lui téléphone, je leur envoie des photos.
 - Read texts about staying in touch with people far away.
 
-AI review notes: lui explicitly taught as both to him and to her; the le/la vs lui/leur choice always framed as a question to the verb (à or no à). manquer's reversed logic flagged with its own card and two exercises. Mme Petit gains a daughter studying in Canada (new fact, no contradiction). Answers rebalanced twice.
+AI review notes: lui explicitly taught as both to him and to her; the le/la vs lui/leur choice always framed as a question to the verb (à or no à). manquer's reversed logic flagged with its own card and two exercises. Mme Petit gains a daughter studying in Canada (new fact, no contradiction). Answers rebalanced twice. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -375,7 +389,7 @@ Same position as le / la / les (day 1): before the verb, after ne: Je ne lui ré
   - Answer: **ne lui**
   - Explanation: ne + lui + verb + pas.
 
-### Reading: eight thousand kilometres (reading; 18 min / 24 min)
+### Reading: eight thousand kilometres (reading; 16 min / 22 min)
 
 #### Reading: Loin des yeux, près du cœur (Linh, class blog) (120 words, original)
 
@@ -441,7 +455,7 @@ Automatic hints check: lui + verb; leur + verb; A direct pronoun too.
 Learner checklist: à-verbs take lui / leur; the others take le / la / les. lui = to him or to her!
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w21d03-c1** (mcq, grammar, topic: object-pronouns) — Mes cousins ? Je … réponds toujours vite.
   - Answer: **leur** (option 2 of 3: les · leur · lui)
@@ -452,18 +466,25 @@ Learner checklist: à-verbs take lui / leur; the others take le / la / les. lui 
 - **w21d03-c3** (mcq, grammar, topic: object-pronouns) — Review from day 1: Ce cadeau, on … cache chez Karim.
   - Answer: **le** (option 1 of 3: le · lui · leur)
   - Explanation: cacher quelque chose (no à) → le.
+#### Coin culture: grandparents
+
+French children call their grandparents « papi » and « mamie » (or « pépé » and « mémé »). France also celebrates « la fête des Grands-Mères » on the first Sunday of March. Je lui téléphone le dimanche : I phone her on Sundays.
+
+- **w21d03-cc-q1** (mcq, vocabulary, topic: culture) — French children often call their grandmother…
+  - Answer: **mamie** (option 3 of 3: marraine · tata · mamie)
+  - Explanation: papi, mamie.
 
 ---
 
 ## Day 4 — I thanked him: pronouns in the past
 
-ID `fr-a2-w21-d04` · level a2 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
+ID `fr-a2-w21-d04` · level a2 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
 
 Outcomes:
 - Choose between le / la / les and lui / leur by asking the verb: à or no à.
 - Place a pronoun in the passé composé: Je l’ai invité. Je ne lui ai pas dit.
 
-AI review notes: dire proposed as new but taught in week 13; replaced with bise. The passé composé agreement with a preceding direct object is treated as recognition-only, with examples (signée) but no production exercises. A garbled checklist line rewritten. A quoting error in a hint regex fixed.
+AI review notes: dire proposed as new but taught in week 13; replaced with bise. The passé composé agreement with a preceding direct object is treated as recognition-only, with examples (signée) but no production exercises. A garbled checklist line rewritten. A quoting error in a hint regex fixed. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -569,7 +590,7 @@ Annotations: corriger = to correct; plein / pleine de = full of
   - Answer: **an object pronoun (to you)** (option 2 of 3: a reflexive pronoun · an object pronoun (to you) · an article)
   - Explanation: souhaiter à quelqu’un → te (to you).
 
-### Writing: your card (production; 14 min / 18 min)
+### Writing: your card (production; 12 min / 16 min)
 
 #### Plan your card
 
@@ -591,7 +612,7 @@ Automatic hints check: A greeting; A thank-you; A memory with a pronoun in the p
 Learner checklist: me, te, nous, vous work for both kinds of verbs; lui / leur only for à-verbs. Pronoun before avoir in the passé composé. 60 to 80 words.
 
 
-### Consolidation and review (consolidation; 6 min / 9 min)
+### Consolidation and review (consolidation; 8 min / 11 min)
 
 - **w21d04-c1** (mcq, grammar, topic: object-pronouns) — Tu … as dit, pour samedi ?! (to Bastien)
   - Answer: **lui** (option 2 of 3: le · lui · leur)
@@ -602,18 +623,25 @@ Learner checklist: me, te, nous, vous work for both kinds of verbs; lui / leur o
 - **w21d04-c3** (mcq, grammar, topic: object-pronouns) — Review from day 3: Ma grand-mère ? Je … écris une carte par mois.
   - Answer: **lui** (option 1 of 3: lui · la · leur)
   - Explanation: écrire à → lui.
+#### Coin culture: a little thank-you note
+
+After a dinner at someone’s home, good manners (« le savoir-vivre ») say you should thank your hosts the next day: a short message, a phone call or a card. « Merci encore pour cette délicieuse soirée ! » Je les ai remerciés : I thanked them.
+
+- **w21d04-cc-q1** (mcq, vocabulary, topic: culture) — After a dinner at someone’s home, it is polite to…
+  - Answer: **thank them the next day** (option 3 of 3: send the bill · say nothing · thank them the next day)
+  - Explanation: A short message is enough.
 
 ---
 
 ## Day 5 — Surprise! The party
 
-ID `fr-a2-w21-d05` · level a2 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
+ID `fr-a2-w21-d05` · level a2 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
 
 Outcomes:
 - Give, thank and toast at a party: Tiens, c’est pour toi ! Je vous remercie ! À ta santé !
 - Keep using pronouns in fast, warm conversation: on l’a choisi ensemble, je vous adore.
 
-AI review notes: Two mid-sentence self-corrections cleaned out of tips; il te plaît (plaire untaught) and on l'espère (espérer untaught) replaced. ?! typography fixed. The party pays off the week-16 Devine quoi register and Bastien's lateness arc — he arrives on time for once.
+AI review notes: Two mid-sentence self-corrections cleaned out of tips; il te plaît (plaire untaught) and on l'espère (espérer untaught) replaced. ?! typography fixed. The party pays off the week-16 Devine quoi register and Bastien's lateness arc — he arrives on time for once. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -684,7 +712,7 @@ Celebrations are full of liaisons: Joyeux‿anniversaire [ʒwa.jø.za.ni.vɛʁ.s
   - Answer: **Tiens, c’est pour toi : on l’a choisi ensemble.**
   - Explanation: pour toi; on l’a choisi.
 
-### Speaking: 18 h 05, lights on! (speaking; 14 min / 18 min)
+### Speaking: 18 h 05, lights on! (speaking; 12 min / 16 min)
 
 #### Dialogue: SURPRISE !
 
@@ -731,7 +759,7 @@ Prompt audio: Un toast ! Un toast !
 Model answer: Levons nos verres ! À ta santé, et à une année pleine de bonheur — et de trams à l’heure ! Joyeux anniversaire !
 
 
-### Consolidation and review (consolidation; 7 min / 10 min)
+### Consolidation and review (consolidation; 9 min / 12 min)
 
 - **w21d05-c1** (mcq, grammar, topic: object-pronouns) — Les bougies ? Bastien … a soufflées… presque toutes !
   - Answer: **les** (option 1 of 3: les · leur · la)
@@ -742,20 +770,27 @@ Model answer: Levons nos verres ! À ta santé, et à une année pleine de bonhe
 - **w21d05-c3** (mcq, grammar, topic: object-pronouns) — Review from day 3: Dimanche, Bastien … téléphone pour dire merci. (to his friends)
   - Answer: **leur** (option 3 of 3: les · lui · leur)
   - Explanation: téléphoner à + them → leur.
+#### Coin culture: « Santé ! » — look in the eyes
+
+When French people clink glasses (« trinquer »), they say « Santé ! » or « Tchin-tchin ! » and look each other in the eyes. A popular superstition says that if you don’t, you will have bad luck… In a big group, you don’t need to clink with everyone.
+
+- **w21d05-cc-q1** (mcq, vocabulary, topic: culture) — When clinking glasses, French people say…
+  - Answer: **Santé !** (option 3 of 3: Au secours ! · Bon voyage ! · Santé !)
+  - Explanation: Santé ! or Tchin-tchin !
 
 ---
 
 ## Day 6 — Week 21 review: thank them all
 
-ID `fr-a2-w21-d06` · level a2 · status `published-ai-reviewed` · 5 activities · 26 graded exercises · 0 new words
+ID `fr-a2-w21-d06` · level a2 · status `published-ai-reviewed` · 5 activities · 27 graded exercises · 0 new words
 
 Outcomes:
 - Choose and place object pronouns: le, la, l’, les, lui, leur, me, te, nous, vous.
 - Understand and produce conversations and messages full of pronouns.
 
-AI review notes: A hint regex failed its own model (missing space after vous); fixed. en souriant (gerund, untaught) removed; savoir + la with surprise replaced by la date. Bastien's grandmother's French matches her story (in France since 1975). Answers rebalanced (70% in one slot).
+AI review notes: A hint regex failed its own model (missing space after vous); fixed. en souriant (gerund, untaught) removed; savoir + la with surprise replaced by la date. Bastien's grandmother's French matches her story (in France since 1975). Answers rebalanced (70% in one slot). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: the pronoun map (grammar; 10 min / 13 min)
+### Review: the pronoun map (grammar; 8 min / 13 min)
 
 Grammar topic: Week 21 grammar review (`g-w21-review`)
 
@@ -857,7 +892,7 @@ Annotations: mentir (menti) = to lie (lied); pour la bonne cause = for a good ca
   - Answer: **Inviting everyone to Grenoble for phở** (option 1 of 3: Inviting everyone to Grenoble for phở · A party at the café · A trip to Paris)
   - Explanation: je vous invite tous à Grenoble… son phở.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w21d06-w1)
 
@@ -886,7 +921,7 @@ Prompt audio: Tiens, c’est pour toi !
 Model answer: Pour moi ? Merci ! Je l’ouvre maintenant ?… Je l’adore ! Je te remercie — tu me connais bien… euh, tu penses à tout !
 
 
-### Weekly check (consolidation; 8 min / 11 min)
+### Weekly check (consolidation; 10 min / 13 min)
 
 #### Your week 21 self-check
 
@@ -922,3 +957,10 @@ Ten questions on this week. Aim for at least eight correct. This is a self-check
 - **w21d06-c10** (mcq, grammar, topic: object-pronouns) — La date de la fête ? Bastien ne … savait pas !
   - Answer: **la** (option 2 of 3: le · la · lui)
   - Explanation: la date → la.
+#### Coin culture: under the mistletoe
+
+On New Year’s Eve, « la Saint-Sylvestre » (31 December), many French people celebrate with friends. At midnight, they kiss and wish « Bonne année ! », sometimes under a branch of mistletoe (« le gui »), a tradition said to bring luck. People send good wishes (« les vœux ») all through January.
+
+- **w21d06-cc-q1** (mcq, vocabulary, topic: culture) — « La Saint-Sylvestre » is…
+  - Answer: **31 December, New Year’s Eve** (option 3 of 3: 1 May · 14 July · 31 December, New Year’s Eve)
+  - Explanation: At midnight: Bonne année !

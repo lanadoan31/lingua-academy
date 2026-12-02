@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "pétanque (untaught, culture-heavy) removed from a gap-fill; two playful self-corrections cleaned from reference answers; the Saint-Jean glossary now says cathedral, not quarter. The tour pays off Mei's week-20 Vieux-Lyon proposal; traboules and the cathedral's eight centuries are real Lyon facts."
+      "notes": "pétanque (untaught, culture-heavy) removed from a gap-fill; two playful self-corrections cleaned from reference answers; the Saint-Jean glossary now says cathedral, not quarter. The tour pays off Mei's week-20 Vieux-Lyon proposal; traboules and the cathedral's eight centuries are real Lyon facts. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -628,8 +628,8 @@
       "type": "speaking",
       "skill": "speaking",
       "minutes": {
-        "45": 15,
-        "60": 20
+        "45": 13,
+        "60": 18
       },
       "outcomes": [
         "o-guide",
@@ -843,8 +843,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 7,
-        "60": 10
+        "45": 9,
+        "60": 12
       },
       "outcomes": [
         "o-recommend"
@@ -919,6 +919,51 @@
               "en": "The rain is the cause; the traboule is the result → donc.",
               "vi": "Mưa là nguyên nhân; traboule là kết quả → donc."
             }
+          }
+        },
+        {
+          "id": "w23d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Fourvière, the hill that prays",
+            "vi": "Góc văn hóa: Fourvière, ngọn đồi cầu nguyện"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Above Lyon, the white basilica of Notre-Dame de Fourvière, built at the end of the nineteenth century, watches over the city. People of Lyon call Fourvière « la colline qui prie » (the hill that prays) and the Croix-Rousse « la colline qui travaille » (the hill that works), because of its silk weavers, the « canuts ».",
+                "vi": "Phía trên Lyon, vương cung thánh đường Notre-Dame de Fourvière màu trắng, xây vào cuối thế kỷ XIX, dõi nhìn thành phố. Người Lyon gọi Fourvière là « la colline qui prie » (ngọn đồi cầu nguyện) và Croix-Rousse là « la colline qui travaille » (ngọn đồi lao động), vì những thợ dệt lụa (« canuts ») từng làm việc ở đó."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w23d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "In Lyon, « la colline qui travaille » is…",
+              "vi": "Ở Lyon, « la colline qui travaille » là…"
+            },
+            "options": [
+              "Montmartre",
+              "Fourvière",
+              "the Croix-Rousse"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "The hill of the silk weavers; Fourvière is « la colline qui prie ».",
+              "vi": "Ngọn đồi của thợ dệt lụa; Fourvière là « la colline qui prie »."
+            },
+            "optionsVi": [
+              "đồi Montmartre",
+              "đồi Fourvière",
+              "đồi Croix-Rousse"
+            ]
           }
         }
       ]

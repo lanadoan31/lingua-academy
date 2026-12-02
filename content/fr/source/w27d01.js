@@ -127,4 +127,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "poliment proposed as new but taught in week 25 (caught by the build's duplicate-ID check); replaced with merveilleux / merveilleuse, which the week's models use. Stem fragments (ser-, aur-…) in explanations replaced with full forms per the week-22 rule. A decorative self-correction (« pardon, deux tomates ») removed from a consolidation prompt before QA. Minh's café dream and the March futur-simple round match his week-22 file." };
 
+require('./_culture')(day);
 module.exports = day;

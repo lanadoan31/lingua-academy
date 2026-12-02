@@ -138,4 +138,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Vietnamese tip about jamais was ambiguous (could be read as “jamais never needs negation”); reworded. Continuity checked: Linh’s and Minh’s class is on Monday and Wednesday evenings." };
 
+require('./_culture')(day);
 module.exports = day;

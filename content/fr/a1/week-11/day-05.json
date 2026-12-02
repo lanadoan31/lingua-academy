@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A vocabulary example used a reflexive verb (je me lève, later); replaced. Checked: on se retrouve taught as a set phrase; en retard vs tard; dans + time from now; plutôt; ça te va / ça me va; continuity (Bastien often late, Thursday 6 p.m. at Karim’s café)."
+      "notes": "A vocabulary example used a reflexive verb (je me lève, later); replaced. Checked: on se retrouve taught as a set phrase; en retard vs tard; dans + time from now; plutôt; ça te va / ça me va; continuity (Bastien often late, Thursday 6 p.m. at Karim’s café). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -942,8 +942,8 @@
       "type": "production",
       "skill": "speaking",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-arrange",
@@ -1006,8 +1006,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 7,
-        "60": 10
+        "45": 9,
+        "60": 12
       },
       "outcomes": [
         "o-arrange"
@@ -1111,6 +1111,51 @@
               "vi": "vous venez."
             },
             "frame": "Vous ___ à la fête ?"
+          }
+        },
+        {
+          "id": "w11d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: meeting at the Luxembourg",
+            "vi": "Góc văn hóa: hẹn nhau ở vườn Luxembourg"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In Paris, the Jardin du Luxembourg is a favourite place to meet, read or sit in its famous green metal chairs. The palace in the garden houses the French Senate. Children sail small wooden boats on its central pond.",
+                "vi": "Ở Paris, vườn Luxembourg là nơi được yêu thích để hẹn gặp, đọc sách hay ngồi trên những chiếc ghế sắt màu xanh nổi tiếng. Cung điện trong vườn là trụ sở Thượng viện Pháp. Trẻ em thả những chiếc thuyền gỗ nhỏ trên hồ nước ở giữa vườn."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w11d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The palace in the Jardin du Luxembourg houses…",
+              "vi": "Cung điện trong vườn Luxembourg là trụ sở của…"
+            },
+            "options": [
+              "a railway station",
+              "the President",
+              "the Senate"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Le Sénat.",
+              "vi": "Thượng viện."
+            },
+            "optionsVi": [
+              "một nhà ga",
+              "Tổng thống",
+              "Thượng viện"
+            ]
           }
         }
       ]

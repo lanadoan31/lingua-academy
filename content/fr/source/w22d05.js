@@ -124,4 +124,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A mettre comparison (untaught) removed from the promettre tip; dehors, sérieusement and une semaine entière (untaught) replaced; Ne t'inquiète pas (s'inquiéter untaught) replaced with Pas de problème; stem fragments replaced with full forms; answers rebalanced from 64%. Minh is 20 and from Hue; Hoa meeting him at the airport matches her file." };
 
+require('./_culture')(day);
 module.exports = day;

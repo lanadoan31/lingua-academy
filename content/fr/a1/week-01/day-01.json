@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-29",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Checked; rebalanced two multiple-choice answer positions. No linguistic corrections needed."
+      "notes": "Checked; rebalanced two multiple-choice answer positions. No linguistic corrections needed. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -543,8 +543,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 12,
-        "60": 15
+        "45": 10,
+        "60": 13
       },
       "outcomes": [
         "o-name",
@@ -2009,8 +2009,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 5
+        "45": 7,
+        "60": 7
       },
       "outcomes": [
         "o-greet",
@@ -2121,6 +2121,79 @@
               "en": "Comment tu t’appelles ? — question word, subject, verb.",
               "vi": "Comment tu t’appelles ? — từ để hỏi, chủ ngữ, động từ."
             }
+          }
+        },
+        {
+          "id": "w01d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: la bise",
+            "vi": "Góc văn hóa: la bise"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Between friends and family, French people often greet each other with « la bise »: light kisses on the cheeks. The number of kisses depends on the region — often two, sometimes one, three or four. At work and with people you do not know, a handshake (« une poignée de main ») is the usual greeting.",
+                "vi": "Giữa bạn bè và người thân, người Pháp thường chào nhau bằng « la bise »: những cái hôn nhẹ lên má. Số lần hôn tùy vùng — thường là hai, đôi khi một, ba hoặc bốn. Ở chỗ làm và với người lạ, cách chào thông thường là bắt tay (« une poignée de main »)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w01d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "You meet a new colleague at work. The usual greeting is…",
+              "vi": "Bạn gặp một đồng nghiệp mới ở chỗ làm. Cách chào thông thường là…"
+            },
+            "options": [
+              "la bise",
+              "a bow",
+              "a handshake"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Handshake at work; la bise between friends.",
+              "vi": "Bắt tay ở chỗ làm; la bise giữa bạn bè."
+            },
+            "optionsVi": [
+              "la bise",
+              "cúi chào",
+              "bắt tay"
+            ]
+          }
+        },
+        {
+          "id": "w01d01-cc-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "How many kisses in « la bise »?",
+              "vi": "« La bise » hôn mấy lần?"
+            },
+            "options": [
+              "always two",
+              "always four",
+              "it depends on the region"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Often two, but it varies from region to region.",
+              "vi": "Thường là hai, nhưng khác nhau tùy vùng."
+            },
+            "optionsVi": [
+              "luôn là hai",
+              "luôn là bốn",
+              "tùy theo vùng"
+            ]
           }
         }
       ]

@@ -125,4 +125,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "The B1 clitic en slipped into Minh's line as a self-correction (tu en…) — removed; an English fact in a French table cell became un fait. The Sunday 18 April visit pays off day 3 exactly: ten-minute wait, two waitresses, twelve-euro dish, the promised honest review." };
 
+require('./_culture')(day);
 module.exports = day;

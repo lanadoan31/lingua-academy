@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Answers rebalanced (64% in one slot). Checked: nous riions (double i), [ʒə]…[ɛ] vs [ʒe] for imparfait vs passé composé, the advice to rely on the auxiliary because many speakers merge [e] / [ɛ], Wednesday off school in France from 1972 (M. Garnier’s 1970s schooling), Bastien’s grandmother’s age (20 in 1975) fits “elderly, active”."
+      "notes": "Answers rebalanced (64% in one slot). Checked: nous riions (double i), [ʒə]…[ɛ] vs [ʒe] for imparfait vs passé composé, the advice to rely on the auxiliary because many speakers merge [e] / [ɛ], Wednesday off school in France from 1972 (M. Garnier’s 1970s schooling), Bastien’s grandmother’s age (20 in 1975) fits “elderly, active”. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -505,8 +505,8 @@
       "type": "listening",
       "skill": "listening",
       "minutes": {
-        "45": 15,
-        "60": 20
+        "45": 13,
+        "60": 18
       },
       "outcomes": [
         "o-understand-memories",
@@ -1100,8 +1100,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 7
+        "45": 7,
+        "60": 9
       },
       "outcomes": [
         "o-hear-imparfait"
@@ -1192,6 +1192,51 @@
               "en": "Nous jouions aux billes dans la cour.",
               "vi": "Nous jouions aux billes dans la cour."
             }
+          }
+        },
+        {
+          "id": "w15d02-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Jules Ferry’s school",
+            "vi": "Góc văn hóa: trường học của Jules Ferry"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In 1881–1882, laws named after the minister Jules Ferry made primary school free, compulsory and secular (« gratuite, obligatoire et laïque »). Many schools are named after him. Older French people remember ink, the blackboard and the « dictée ».",
+                "vi": "Năm 1881–1882, các đạo luật mang tên bộ trưởng Jules Ferry đã làm cho trường tiểu học trở nên miễn phí, bắt buộc và thế tục (« gratuite, obligatoire et laïque »). Nhiều trường học mang tên ông. Người Pháp lớn tuổi còn nhớ mực, bảng đen và bài « dictée » (chính tả)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w15d02-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Jules Ferry’s laws made primary school…",
+              "vi": "Các đạo luật Jules Ferry làm cho trường tiểu học…"
+            },
+            "options": [
+              "only for boys",
+              "private and expensive",
+              "free, compulsory and secular"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Gratuite, obligatoire et laïque.",
+              "vi": "Miễn phí, bắt buộc và thế tục."
+            },
+            "optionsVi": [
+              "chỉ dành cho con trai",
+              "tư thục và đắt đỏ",
+              "miễn phí, bắt buộc và thế tục"
+            ]
           }
         }
       ]

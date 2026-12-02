@@ -144,4 +144,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Checked the Chandeleur facts (2 February, crêpes, the coin tradition), Sofia's Tuesday night shift against docs/CHARACTERS.md, and the register of the café dialogue. Mme Dubois's send-off corrected from bonne nuit to bonne soirée (7 p.m.). v-chance renamed v-chance-nom (Quelle chance ! is week 13)." };
 
+require('./_culture')(day);
 module.exports = day;

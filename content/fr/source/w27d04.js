@@ -127,4 +127,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "son offre (offre untaught) → ce travail in the model reply. Answer positions rebalanced from 67%. à louer / à vendre glossed as the small-ad formula; le mien annotated as not-yet-taught. Omar–Minh meeting pays off the week-24 promise; Omar's facts (restaurant job, Rabat, the dream) match his file." };
 
+require('./_culture')(day);
 module.exports = day;

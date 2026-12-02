@@ -155,4 +155,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "The conjugation line for préférer was a plain string (the app would have shown “undefined”); made bilingual, and the build now rejects this. A non-word distractor (préfére) replaced. “plus calme” annotated (comparatives come in week 18). Word counts corrected. Two vocabulary entries (prix, cadeau) repeated Week 3 words; replaced by étiquette and en ligne. Checked: préférer é → è; coûte / coûtent; French sales twice a year, dates set by the State, four weeks; price and percentage typography." };
 
+require('./_culture')(day);
 module.exports = day;

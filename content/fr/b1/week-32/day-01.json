@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "An untaught passive (les trois histoires seront choisies) removed from the dialogue, an explanation and a dictation — rewritten active (le jury choisira). hủy (correct Vietnamese, Hunspell gap) allow-listed. la pile reused from its week-31 annotation; la mairie glossed on first use. Answer positions rebalanced from 75%."
+      "notes": "An untaught passive (les trois histoires seront choisies) removed from the dialogue, an explanation and a dictation — rewritten active (le jury choisira). hủy (correct Vietnamese, Hunspell gap) allow-listed. la pile reused from its week-31 annotation; la mairie glossed on first use. Answer positions rebalanced from 75%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -283,8 +283,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 15,
-        "60": 19
+        "45": 13,
+        "60": 17
       },
       "outcomes": [
         "o-news-sources",
@@ -892,8 +892,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-news-sources"
@@ -967,6 +967,46 @@
             "explanation": {
               "en": "il faut que → vienne.",
               "vi": "il faut que → vienne."
+            }
+          }
+        },
+        {
+          "id": "w32d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: one of the first French newspapers",
+            "vi": "Góc văn hóa: một trong những tờ báo Pháp đầu tiên"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In 1631, Théophraste Renaudot, a doctor, founded « La Gazette », one of the first newspapers in France, with the support of Cardinal Richelieu. A French literary prize created in 1926 by journalists, the « prix Renaudot », bears his name. Selon les historiens, c’est l’un des premiers hebdomadaires français.",
+                "vi": "Năm 1631, Théophraste Renaudot, một bác sĩ, thành lập « La Gazette », một trong những tờ báo đầu tiên của Pháp, với sự ủng hộ của Hồng y Richelieu. Một giải thưởng văn học Pháp do các nhà báo lập ra năm 1926, « prix Renaudot », mang tên ông. Selon les historiens, c’est l’un des premiers hebdomadaires français. (Theo các nhà sử học, đó là một trong những tuần báo đầu tiên của Pháp.)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w32d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« La Gazette » was founded in 1631 by…",
+              "vi": "« La Gazette » được thành lập năm 1631 bởi…"
+            },
+            "options": [
+              "Théophraste Renaudot",
+              "Victor Hugo",
+              "Émile Zola"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A doctor, supported by Richelieu.",
+              "vi": "Một bác sĩ, được Richelieu ủng hộ."
             }
           }
         }

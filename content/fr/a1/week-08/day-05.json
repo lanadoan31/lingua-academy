@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "The spelling note on dessert wrongly said “one s” and its Vietnamese version was garbled; rewritten (two s’s; désert = desert). Answers rebalanced (75% → 38%). Checked: entrée = starter in France; service included, tip optional; carafe d’eau free."
+      "notes": "The spelling note on dessert wrongly said “one s” and its Vietnamese version was garbled; rewritten (two s’s; désert = desert). Answers rebalanced (75% → 38%). Checked: entrée = starter in France; service included, tip optional; carafe d’eau free. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -916,8 +916,8 @@
       "type": "production",
       "skill": "speaking",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-order",
@@ -980,8 +980,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 7,
-        "60": 10
+        "45": 9,
+        "60": 12
       },
       "outcomes": [
         "o-prendre"
@@ -1089,6 +1089,79 @@
               "en": "An amount, before a vowel: de l’eau.",
               "vi": "Một lượng, trước nguyên âm: de l’eau."
             }
+          }
+        },
+        {
+          "id": "w08d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: service included",
+            "vi": "Góc văn hóa: đã gồm phí phục vụ"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In French restaurants, the service charge is included in the prices (« service compris »). Leaving a tip (« un pourboire ») is not obligatory: people leave a few coins if they were happy. To get the bill, say « L’addition, s’il vous plaît ». A carafe of tap water (« une carafe d’eau ») is free with a meal.",
+                "vi": "Ở nhà hàng Pháp, phí phục vụ đã được tính vào giá (« service compris »). Tiền boa (« un pourboire ») không bắt buộc: người ta để lại vài đồng xu nếu hài lòng. Để xin hóa đơn, hãy nói « L’addition, s’il vous plaît ». Một bình nước máy (« une carafe d’eau ») được miễn phí khi bạn dùng bữa."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w08d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "In a French restaurant, a tip is…",
+              "vi": "Ở nhà hàng Pháp, tiền boa…"
+            },
+            "options": [
+              "obligatory: 20%",
+              "forbidden",
+              "not obligatory: the service is included"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Service compris; a tip is a small extra.",
+              "vi": "Đã gồm phí phục vụ; tiền boa là chút thêm."
+            },
+            "optionsVi": [
+              "bắt buộc: 20 %",
+              "bị cấm",
+              "không bắt buộc: đã gồm phí phục vụ"
+            ]
+          }
+        },
+        {
+          "id": "w08d05-cc-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Une carafe d’eau » in a restaurant is…",
+              "vi": "« Une carafe d’eau » ở nhà hàng thì…"
+            },
+            "options": [
+              "only for children",
+              "very expensive",
+              "free"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Tap water is free.",
+              "vi": "Nước máy miễn phí."
+            },
+            "optionsVi": [
+              "chỉ dành cho trẻ em",
+              "rất đắt",
+              "miễn phí"
+            ]
           }
         }
       ]

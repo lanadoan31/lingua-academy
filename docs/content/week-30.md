@@ -10,13 +10,13 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — He says that…: reporting words
 
-ID `fr-b1-w30-d01` · level b1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 6 new words
+ID `fr-b1-w30-d01` · level b1 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 6 new words
 
 Outcomes:
 - Report statements with dire que: « Je suis fatigué » → Il dit qu’il est fatigué (watch the pronouns!).
 - Report yes/no questions with demander si: « Tu viens ? » → Elle demande si tu viens.
 
-AI review notes: magnifique and catastrophe (both caught before as untaught) removed from the teacher's line and a reference; a broken hint regex (its lookahead rejected qu'elle) fixed — the QA model-passes-hints rule caught it. The game scene explains in-story why Monday's class moved (Pentecôte, a real 2027 holiday). Pronoun shift (je → il, mon → son) is the day's tested core; tenses stay with present frames.
+AI review notes: magnifique and catastrophe (both caught before as untaught) removed from the teacher's line and a reference; a broken hint regex (its lookahead rejected qu'elle) fixed — the QA model-passes-hints rule caught it. The game scene explains in-story why Monday's class moved (Pentecôte, a real 2027 holiday). Pronoun shift (je → il, mon → son) is the day's tested core; tenses stay with present frames. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -38,7 +38,7 @@ AI review notes: magnifique and catastrophe (both caught before as untaught) rem
   - Answer: **chuchoter** (option 1 of 3: chuchoter · annoncer · traduire)
   - Explanation: chuchoter — the game’s only rule.
 
-### Grammar: carrying words without breaking them (grammar; 15 min / 19 min)
+### Grammar: carrying words without breaking them (grammar; 13 min / 17 min)
 
 Grammar topic: Indirect speech: dire que, demander si (`g-discours-indirect`)
 
@@ -139,7 +139,7 @@ Prompt audio: Alors, qu’est-ce qu’on t’a dit aujourd’hui ?
 Model answer: Ma voisine dit que le printemps est très beau cette année. Mon ami demande si je suis libre samedi. Et ma mère demande si je mange bien — elle le demande tous les jours !
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w30d01-c1** (mcq, grammar, topic: reported-speech) — « Vous avez des cerises ? » → Elle demande…
   - Answer: **si nous avons des cerises.** (option 1 of 3: si nous avons des cerises. · que nous avons des cerises. · si vous avez des cerises ?)
@@ -150,18 +150,25 @@ Model answer: Ma voisine dit que le printemps est très beau cette année. Mon a
 - **w30d01-c3** (mcq, grammar, topic: quantities) — Review from week 29: Des rumeurs ? Il y … a toujours trop !
   - Answer: **en** (option 1 of 3: en · y · les)
   - Explanation: il y en a trop.
+#### Coin culture: the Appeal of 18 June
+
+On 18 June 1940, after the French defeat, General de Gaulle spoke on BBC radio from London and called on the French to continue the fight. Few people heard it live, but the « Appel du 18 Juin » became the symbol of the Resistance. Il a dit que la flamme de la Résistance ne devait pas s’éteindre.
+
+- **w30d01-cc-q1** (mcq, vocabulary, topic: culture) — On 18 June 1940, de Gaulle spoke…
+  - Answer: **on BBC radio from London** (option 3 of 3: in Lyon · on television in Paris · on BBC radio from London)
+  - Explanation: The Appel du 18 Juin.
 
 ---
 
 ## Day 2 — The message-taker: phones at the office
 
-ID `fr-b1-w30-d02` · level b1 · status `published-ai-reviewed` · 6 activities · 21 graded exercises · 5 new words
+ID `fr-b1-w30-d02` · level b1 · status `published-ai-reviewed` · 6 activities · 22 graded exercises · 5 new words
 
 Outcomes:
 - Hear the difference between someone’s words and someone reporting them (je suis en retard / il dit qu’il est en retard).
 - Take a phone message and pass it on accurately with dire que / demander si.
 
-AI review notes: rappeler proposed as new but taught in week 12 — vocabcheck caught it; the entry was removed and the word recycled as known. Mme Royer (one-scene caller) added to the allow list. Ear items contrast the speaker's je with the messenger's frame, never intonation. Linh's message-taking matches her internship canon (Mme Petit's office, Thomas's floor).
+AI review notes: rappeler proposed as new but taught in week 12 — vocabcheck caught it; the entry was removed and the word recycled as known. Mme Royer (one-scene caller) added to the allow list. Ear items contrast the speaker's je with the messenger's frame, never intonation. Linh's message-taking matches her internship canon (Mme Petit's office, Thomas's floor). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -205,7 +212,7 @@ Direct words sound like the speaker: « Je suis en retard ! » (je, and often em
   - Answer: **C’est de la part de qui ?** (option 1 of 3: C’est de la part de qui ? · C’est urgent ? · Vous êtes occupé ?)
   - Explanation: de la part de = on behalf of — tomorrow’s phrase, meet it today.
 
-### Listening: three calls, one report (listening; 15 min / 20 min)
+### Listening: three calls, one report (listening; 13 min / 18 min)
 
 - **w30d02-l-a1** (mcq, listening, topic: reported-speech) — Listen. Direct words or a report? Audio: “Bonjour, c’est M. Bernard — je suis en retard, j’arrive à dix heures !”.
   - Answer: **Direct — the speaker himself** (option 1 of 2: Direct — the speaker himself · Reported — a messenger)
@@ -276,7 +283,7 @@ Prompt audio: C’était qui, au téléphone ?
 Model answer: C’était Nora. Elle dit qu’elle est malade et qu’elle ne vient pas ce soir. Et elle demande si le film est bon — je crois qu’elle est triste de rester chez elle !
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w30d02-c1** (mcq, vocabulary, topic: reported-speech) — Mme Petit ne peut pas répondre : elle est en…
   - Answer: **réunion** (option 1 of 3: réunion · rumeur · saison)
@@ -287,18 +294,25 @@ Model answer: C’était Nora. Elle dit qu’elle est malade et qu’elle ne vie
 - **w30d02-c3** (mcq, grammar, topic: exams) — Review from week 29: Les résultats ? On n’… parle plus le soir !
   - Answer: **en** (option 2 of 3: y · en · les)
   - Explanation: parler de → en (Karim’s rule).
+#### Coin culture: « Allô ? »
+
+In France, people answer the phone with « Allô ? » — normally only on the phone. At the office: « Société Durand, bonjour. » To take a message: « C’est de la part de qui ? » (Who is calling?) and « Je lui dirai que vous avez appelé. »
+
+- **w30d02-cc-q1** (mcq, vocabulary, topic: culture) — « C’est de la part de qui ? » means…
+  - Answer: **Who is calling?** (option 3 of 3: What time is it? · Where are you? · Who is calling?)
+  - Explanation: To ask the caller’s name.
 
 ---
 
 ## Day 3 — They say that…: reported speech in print
 
-ID `fr-b1-w30-d03` · level b1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 3 new words
+ID `fr-b1-w30-d03` · level b1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 3 new words
 
 Outcomes:
 - Read texts that mix quotes and reported speech, and tell who really said what.
 - Follow a relayed family conversation (Maman demande si…, Grand-mère dit que…).
 
-AI review notes: article proposed as new but taught in week 16 — removed. A canon slip caught: Thu's email made Nam seventeen, but he was fifteen in week 5 — rewritten age-neutral (à cet âge-là). The paper's facts recap the contest canon exactly (42 texts, 150 words, 5 June, three winners on 21 June). magnifique now properly annotated instead of used raw.
+AI review notes: article proposed as new but taught in week 16 — removed. A canon slip caught: Thu's email made Nam seventeen, but he was fifteen in week 5 — rewritten age-neutral (à cet âge-là). The paper's facts recap the contest canon exactly (42 texts, 150 words, 5 June, three winners on 21 June). magnifique now properly annotated instead of used raw. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -340,7 +354,7 @@ Journalists mix two voices: the quote « … » (the person’s exact words) and
   - Answer: **Nam misses you** (option 2 of 3: You miss Nam · Nam misses you · Nobody misses anybody)
   - Explanation: tu lui manques = he misses you (week 21’s backwards manquer, inside a frame).
 
-### Reading: the article and the family relay (reading; 18 min / 24 min)
+### Reading: the article and the family relay (reading; 16 min / 22 min)
 
 #### Reading: « Quarante-deux histoires vraies » — Le Petit Journal de la Croix-Rousse (126 words, original)
 
@@ -414,7 +428,7 @@ Automatic hints check: A dit que voice; A demande si voice; An annonce que voice
 Learner checklist: Three people, three frames. 50 to 70 words.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w30d03-c1** (mcq, grammar, topic: reported-speech) — Le journal … les résultats le 5 juin.
   - Answer: **publiera** (option 1 of 3: publiera · chuchotera · pèsera)
@@ -425,18 +439,25 @@ Learner checklist: Three people, three frames. 50 to 70 words.
 - **w30d03-c3** (mcq, grammar, topic: travel) — Review from week 29: Hanoï ? Les mangues ___ arrivent en ce moment, dit le père de Linh.
   - Answer: **y** (option 1 of 3: y · en · les)
   - Explanation: arriver à Hanoï → y arriver: the mangoes arrive there.
+#### Coin culture: a newspaper that bites
+
+« Le Canard enchaîné », a satirical weekly founded in 1915, has no advertising and is famous for its investigations and its puns (« canard » is slang for a newspaper). « Le Monde », a daily evening paper, was founded in 1944. On dit que le Canard sait tout…
+
+- **w30d03-cc-q1** (mcq, vocabulary, topic: culture) — « Le Canard enchaîné » is…
+  - Answer: **a satirical weekly** (option 3 of 3: a duck farm · a TV channel · a satirical weekly)
+  - Explanation: Since 1915, no advertising.
 
 ---
 
 ## Day 4 — Tell him to come: reported requests
 
-ID `fr-b1-w30-d04` · level b1 · status `published-ai-reviewed` · 5 activities · 14 graded exercises · 4 new words
+ID `fr-b1-w30-d04` · level b1 · status `published-ai-reviewed` · 5 activities · 15 graded exercises · 4 new words
 
 Outcomes:
 - Report commands and requests with dire / demander à quelqu’un DE + infinitive: Dis-lui de venir !
 - Report what-questions with ce que: « Qu’est-ce que tu fais ? » → Il demande ce que je fais.
 
-AI review notes: A Vietnamese fragment (-uire) in a conjugation note rewritten with whole forms; Réponds-vite lost its wrong hyphen; hủy caught again in an option. The negative reported order (de ne pas + infinitive) is taught and tested. The relay task pays off week 28's wish: Omar's invitation travels through Linh.
+AI review notes: A Vietnamese fragment (-uire) in a conjugation note rewritten with whole forms; Réponds-vite lost its wrong hyphen; hủy caught again in an option. The negative reported order (de ne pas + infinitive) is taught and tested. The relay task pays off week 28's wish: Omar's invitation travels through Linh. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -456,7 +477,7 @@ AI review notes: A Vietnamese fragment (-uire) in a conjugation note rewritten w
   - Answer: **part** (option 1 of 3: part · demande · lecture)
   - Explanation: C’est de la part de qui ? = who is calling?
 
-### Grammar: carrying orders and what-questions (grammar; 13 min / 17 min)
+### Grammar: carrying orders and what-questions (grammar; 11 min / 15 min)
 
 Grammar topic: Reported commands (dire de) and questions (ce que, où, quand) (`g-indirect-commands`)
 
@@ -546,7 +567,7 @@ Automatic hints check: Who it is from; The facts with dit que; The questions wit
 Learner checklist: All four tools: que, si, ce que, de + infinitive. 60 to 80 words.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w30d04-c1** (mcq, grammar, topic: reported-speech) — « Qu’est-ce que vous faites dimanche ? » → Elle demande … nous faisons dimanche.
   - Answer: **ce que** (option 1 of 3: ce que · qu’est-ce que · si)
@@ -557,18 +578,25 @@ Learner checklist: All four tools: que, si, ce que, de + infinitive. 60 to 80 wo
 - **w30d04-c3** (mcq, grammar, topic: conditionnel) — Review from week 27: Vous … traduire cette phrase, s’il vous plaît ? (poli)
   - Answer: **pourriez** (option 2 of 3: pouvez · pourriez · pouviez)
   - Explanation: The polite conditional: pourriez.
+#### Coin culture: one of the oldest news agencies
+
+In 1835, Charles-Louis Havas founded in Paris one of the first news agencies in the world. Its news branch became, in 1944, the Agence France-Presse (AFP), which still sends news to media all over the world. Ils nous ont demandé de vérifier nos sources — a good rule for journalists.
+
+- **w30d04-cc-q1** (mcq, vocabulary, topic: culture) — The AFP grew out of an agency founded in 1835 by…
+  - Answer: **Charles-Louis Havas** (option 3 of 3: Napoléon · Victor Hugo · Charles-Louis Havas)
+  - Explanation: Agence Havas → AFP (1944).
 
 ---
 
 ## Day 5 — The live messenger: say it for me
 
-ID `fr-b1-w30-d05` · level b1 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 3 new words
+ID `fr-b1-w30-d05` · level b1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 3 new words
 
 Outcomes:
 - Relay messages live: on the phone (ne quittez pas, de la part de), between people, across languages.
 - Check and confirm to avoid misunderstandings: Il a bien dit que… ? Tu es sûr qu’il a dit ça ?
 
-AI review notes: One self-correction kept deliberately in the s1 reference — the messenger catches a relay error and fixes it, which is the taught skill of the day (c'est bien ça ?); logged as the first use of the week-23 pedagogical exception since the device was retired. email → e-mail (the week-24 spelling); an invented fragment (ildiqu') removed from the pronunciation note; answers rebalanced from 92%, the worst imbalance so far. New canon: Omar says yes to Grenoble and will bring his mother's cornes de gazelle.
+AI review notes: One self-correction kept deliberately in the s1 reference — the messenger catches a relay error and fixes it, which is the taught skill of the day (c'est bien ça ?); logged as the first use of the week-23 pedagogical exception since the device was retired. email → e-mail (the week-24 spelling); an invented fragment (ildiqu') removed from the pronunciation note; answers rebalanced from 92%, the worst imbalance so far. New canon: Omar says yes to Grenoble and will bring his mother's cornes de gazelle. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -634,7 +662,7 @@ When you relay, the frame is quick and flat — il dit que, said as one little r
   - Answer: **Il a bien dit que le train partait à neuf heures quinze ?**
   - Explanation: The careful messenger’s question.
 
-### Speaking: Omar’s answer travels back (speaking; 19 min / 25 min)
+### Speaking: Omar’s answer travels back (speaking; 17 min / 23 min)
 
 #### Dialogue: Le oui d’Omar
 
@@ -690,7 +718,7 @@ Prompt audio: Donc, rendez-vous samedi 27, non ?
 Model answer: Attends — il a bien dit le 27 ? Non, non : il a dit que c’était le samedi 26, train de 9 h 15. Vérifie dans l’e-mail de Linh… Tu vois ? Le 26. Un petit malentendu — réglé !
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w30d05-c1** (mcq, vocabulary, topic: reported-speech) — Ton ami comprend « 27 » au lieu de « 26 » : c’est un…
   - Answer: **malentendu** (option 2 of 3: mystère · malentendu · ordre)
@@ -701,20 +729,27 @@ Model answer: Attends — il a bien dit le 27 ? Non, non : il a dit que c’éta
 - **w30d05-c3** (mcq, grammar, topic: connectors) — Review from week 28: « … à toi et à Minh, Lyon devient une deuxième maison. » (Omar)
   - Answer: **Grâce** (option 2 of 3: À cause · Grâce · Selon)
   - Explanation: A positive cause → grâce à.
+#### Coin culture: messages by tower
+
+In 1794, long before the telephone, France used the optical telegraph invented by Claude Chappe: towers with moving arms, placed on hills, sent coded messages from tower to tower. A message could cross France in a few hours. Le messager disait que la nouvelle était arrivée !
+
+- **w30d05-cc-q1** (mcq, vocabulary, topic: culture) — Claude Chappe’s telegraph sent messages using…
+  - Answer: **towers with moving arms** (option 3 of 3: pigeons · electric cables · towers with moving arms)
+  - Explanation: An optical telegraph, from 1794.
 
 ---
 
 ## Day 6 — Week 30 review: the message came back true
 
-ID `fr-b1-w30-d06` · level b1 · status `published-ai-reviewed` · 5 activities · 26 graded exercises · 0 new words
+ID `fr-b1-w30-d06` · level b1 · status `published-ai-reviewed` · 5 activities · 27 graded exercises · 0 new words
 
 Outcomes:
 - Report statements, questions and requests with que, si, ce que, où/quand, and de + infinitive.
 - Be a reliable messenger in listening, reading, writing and speech.
 
-AI review notes: A tense backshift (Anna a dit que tu avais…) rewritten into a present frame — backshift is deliberately untaught at B1 intro level; another decorative self-correction (mon amie… pardon, mon ami) removed; Tant pis (untaught) replaced in a distractor set. The rumour arc closes with Karim's canon confirmed (two sisters, no brothers) and Mei publishing the accurate report.
+AI review notes: A tense backshift (Anna a dit que tu avais…) rewritten into a present frame — backshift is deliberately untaught at B1 intro level; another decorative self-correction (mon amie… pardon, mon ami) removed; Tant pis (untaught) replaced in a distractor set. The rumour arc closes with Karim's canon confirmed (two sisters, no brothers) and Mei publishing the accurate report. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: the messenger’s toolbox (grammar; 10 min / 13 min)
+### Review: the messenger’s toolbox (grammar; 8 min / 13 min)
 
 Grammar topic: Week 30 grammar review (`g-w30-review`)
 
@@ -818,7 +853,7 @@ Annotations: le carnet = the notebook (week 21: mistake notebook); la flèche = 
   - Answer: **Linh will surprise Nam in person** (option 1 of 3: Linh will surprise Nam in person · Nam is angry · The message was lost)
   - Explanation: Some messages are better delivered face to face.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w30d06-w1)
 
@@ -847,7 +882,7 @@ Prompt audio: Alors, cette rumeur des douze frères ?
 Model answer: La rumeur est née mardi, dans le jeu du téléphone. Elle disait que Karim avait douze frères — pauvre Karim ! Samedi, il a donné le message officiel : il dit qu’il n’a pas de frères, qu’il a deux sœurs, et qu’il adore les fraises. Fin de la rumeur !
 
 
-### Weekly check (consolidation; 8 min / 11 min)
+### Weekly check (consolidation; 10 min / 13 min)
 
 #### Your week 30 self-check
 
@@ -883,3 +918,10 @@ Ten questions on this week. Aim for at least eight correct. This is a self-check
 - **w30d06-c10** (mcq, vocabulary, topic: reported-speech) — Le jeu du téléphone fabrique souvent…
   - Answer: **des malentendus et des rumeurs** (option 2 of 3: des dossiers · des malentendus et des rumeurs · des visas)
   - Explanation: misunderstandings and rumours — unless you stay exact.
+#### Coin culture: the law on press freedom
+
+The law of 29 July 1881 on the freedom of the press is still one of the foundations of French public life. It begins: « L’imprimerie et la librairie sont libres. » It also protects people against defamation. Une loi qui a plus de cent quarante ans !
+
+- **w30d06-cc-q1** (mcq, vocabulary, topic: culture) — The French law on freedom of the press dates from…
+  - Answer: **1881** (option 3 of 3: 1789 · 1968 · 1881)
+  - Explanation: 29 July 1881.

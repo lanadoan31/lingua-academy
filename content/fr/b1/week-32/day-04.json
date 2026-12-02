@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Résumé contract (own words, no opinions, a quarter length) checked against the model, which satisfies all three hint regexes. The summarised article is week 30 day 3's own text — facts re-checked against it (42 texts, jury of three readers + a bookseller, each story read twice, results 5 June). Answer positions rebalanced from 80%."
+      "notes": "Résumé contract (own words, no opinions, a quarter length) checked against the model, which satisfies all three hint regexes. The summarised article is week 30 day 3's own text — facts re-checked against it (42 texts, jury of three readers + a bookseller, each story read twice, results 5 June). Answer positions rebalanced from 80%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -206,8 +206,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 13,
-        "60": 17
+        "45": 11,
+        "60": 15
       },
       "outcomes": [
         "o-resume-method"
@@ -708,8 +708,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-resume-method"
@@ -788,6 +788,46 @@
             "explanation": {
               "en": "il y en a trop.",
               "vi": "il y en a trop."
+            }
+          }
+        },
+        {
+          "id": "w32d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Montaigne’s Essays",
+            "vi": "Góc văn hóa: Tiểu luận của Montaigne"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In 1580, Michel de Montaigne published his « Essais », in which he observes himself and the world with curiosity and doubt. His motto was « Que sais-je ? » (What do I know?). He invented the « essay » as a genre — the art of thinking freely in writing.",
+                "vi": "Năm 1580, Michel de Montaigne xuất bản tập « Essais » (Tiểu luận), trong đó ông quan sát bản thân và thế giới với sự tò mò và hoài nghi. Châm ngôn của ông là « Que sais-je ? » (Tôi biết gì?). Ông đã tạo ra thể loại « tiểu luận » — nghệ thuật suy nghĩ tự do trên trang viết."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w32d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Montaigne’s motto was…",
+              "vi": "Châm ngôn của Montaigne là…"
+            },
+            "options": [
+              "« Je pense, donc je suis. »",
+              "« Que sais-je ? »",
+              "« Liberté, Égalité, Fraternité »"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "What do I know?",
+              "vi": "Tôi biết gì?"
             }
           }
         }

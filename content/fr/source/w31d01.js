@@ -117,4 +117,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Stem fragments in the formation table (parl-, finiss-, dorm-) caught by the spellcheckers again — rewritten as whole forms (ils parlent → que je parle), keeping the rule visible; an unverified week attribution on a gloss removed; a learner reference that cited a course week number in French speech rewritten. The five stars (sois, aie, aille, fasse, vienne) anchor the week." };
 
+require('./_culture')(day);
 module.exports = day;

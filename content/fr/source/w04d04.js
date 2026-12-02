@@ -152,4 +152,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: 'Reading word count corrected (78 → 66); answer positions rebalanced (56% → 44%). No language corrections needed.' };
 
+require('./_culture')(day);
 module.exports = day;

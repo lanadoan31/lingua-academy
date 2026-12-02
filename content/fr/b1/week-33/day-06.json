@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Two explanation quotes updated after their dialogue lines changed (on se promène; une heure au parc); promenade (untaught noun) rewritten around se promener; en forme removed from the check; la salle silencieuse heading simplified; Minh quotes Mme Dubois’s week-31 soirées douces verbatim as canon. The 10-item check covers all three dont jobs, dont vs donc, c’est-à-dire and the education words, with the standard self-check honesty wording."
+      "notes": "Two explanation quotes updated after their dialogue lines changed (on se promène; une heure au parc); promenade (untaught noun) rewritten around se promener; en forme removed from the check; la salle silencieuse heading simplified; Minh quotes Mme Dubois’s week-31 soirées douces verbatim as canon. The 10-item check covers all three dont jobs, dont vs donc, c’est-à-dire and the education words, with the standard self-check honesty wording. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -43,7 +43,7 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 10,
+        "45": 8,
         "60": 13
       },
       "outcomes": [
@@ -614,7 +614,7 @@
       "skill": "writing",
       "minutes": {
         "45": 10,
-        "60": 14
+        "60": 12
       },
       "outcomes": [
         "o-w33-skills"
@@ -713,8 +713,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 8,
-        "60": 11
+        "45": 10,
+        "60": 13
       },
       "outcomes": [
         "o-w33-grammar",
@@ -980,6 +980,51 @@
               "en": "avoir besoin de → ce dont.",
               "vi": "avoir besoin de → ce dont."
             }
+          }
+        },
+        {
+          "id": "w33d06-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the dictée",
+            "vi": "Góc văn hóa: bài chính tả"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "French spelling is famous for its difficulty, and the « dictée » is a national passion. From 1985, the journalist Bernard Pivot organised giant spelling competitions on television, with texts full of traps. La dictée dont tout le monde se souvient… et dont tout le monde a peur !",
+                "vi": "Chính tả tiếng Pháp nổi tiếng là khó, và « dictée » (bài chính tả) là một niềm đam mê của cả nước. Từ năm 1985, nhà báo Bernard Pivot tổ chức những cuộc thi chính tả khổng lồ trên truyền hình, với những bài viết đầy bẫy. La dictée dont tout le monde se souvient… et dont tout le monde a peur ! (Bài chính tả mà ai cũng nhớ… và ai cũng sợ!)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w33d06-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Bernard Pivot is famous for his televised…",
+              "vi": "Bernard Pivot nổi tiếng với những… trên truyền hình"
+            },
+            "options": [
+              "football matches",
+              "cooking shows",
+              "spelling competitions"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "From 1985.",
+              "vi": "Từ năm 1985."
+            },
+            "optionsVi": [
+              "trận bóng đá",
+              "chương trình nấu ăn",
+              "cuộc thi chính tả"
+            ]
           }
         }
       ]

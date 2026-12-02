@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-29",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Register fix: Moi de même instead of Moi aussi in a professional meeting; French spellings Hué / Hanoï in options."
+      "notes": "Register fix: Moi de même instead of Moi aussi in a professional meeting; French spellings Hué / Hanoï in options. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -1011,8 +1011,8 @@
       "type": "production",
       "skill": "speaking",
       "minutes": {
-        "45": 11,
-        "60": 15
+        "45": 9,
+        "60": 13
       },
       "outcomes": [
         "o-introduce",
@@ -1103,8 +1103,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 7
+        "45": 7,
+        "60": 9
       },
       "outcomes": [
         "o-introduce",
@@ -1201,6 +1201,73 @@
             "explanation": {
               "en": "Bon week-end ! — have a good weekend.",
               "vi": "Bon week-end ! — cuối tuần vui vẻ."
+            }
+          }
+        },
+        {
+          "id": "w01d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: tu or vous?",
+            "vi": "Góc văn hóa: tu hay vous?"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Choosing tu or vous is part of French politeness. Use vous with strangers, older people, in shops and at work with people you don’t know well. Use tu with friends, family and children. When a French person says « On peut se tutoyer ? », they are offering to switch to tu.",
+                "vi": "Chọn tu hay vous là một phần của phép lịch sự Pháp. Dùng vous với người lạ, người lớn tuổi, ở cửa hàng và ở chỗ làm với người chưa thân. Dùng tu với bạn bè, gia đình và trẻ em. Khi một người Pháp nói « On peut se tutoyer ? », họ đang đề nghị chuyển sang xưng tu."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w01d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« On peut se tutoyer ? » means…",
+              "vi": "« On peut se tutoyer ? » nghĩa là…"
+            },
+            "options": [
+              "Shall we use tu with each other?",
+              "Shall we go out?",
+              "Can you repeat?"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "se tutoyer = to say tu to each other.",
+              "vi": "se tutoyer = xưng tu với nhau."
+            },
+            "optionsVi": [
+              "Mình xưng tu với nhau nhé?",
+              "Mình đi chơi nhé?",
+              "Bạn nhắc lại được không?"
+            ]
+          }
+        },
+        {
+          "id": "w01d05-cc-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "You speak to an older stranger in the street. You use…",
+              "vi": "Bạn nói chuyện với một người lớn tuổi lạ trên phố. Bạn dùng…"
+            },
+            "options": [
+              "vous",
+              "tu"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Strangers and older people: vous.",
+              "vi": "Người lạ và người lớn tuổi: vous."
             }
           }
         }

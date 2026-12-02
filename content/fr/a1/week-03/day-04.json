@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-29",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Realism: the model email was from Linh to her Vietnamese mother in French; now to her friend Chloé, ending with Bisous and a register note; rebalanced answers (86% → 43%)."
+      "notes": "Realism: the model email was from Linh to her Vietnamese mother in French; now to her friend Chloé, ending with Bisous and a register note; rebalanced answers (86% → 43%). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -770,8 +770,8 @@
       "type": "production",
       "skill": "writing",
       "minutes": {
-        "45": 15,
-        "60": 20
+        "45": 13,
+        "60": 18
       },
       "outcomes": [
         "o-describe"
@@ -918,8 +918,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 9
+        "45": 8,
+        "60": 11
       },
       "outcomes": [
         "o-irreg"
@@ -1025,6 +1025,51 @@
             },
             "audio": "Où sont mes lunettes ?",
             "dictation": true
+          }
+        },
+        {
+          "id": "w03d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Marianne",
+            "vi": "Góc văn hóa: Marianne"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Marianne, a woman wearing a red cap (« le bonnet phrygien »), is a symbol of the French Republic. You can see her face on stamps, on euro coins minted in France and as a bust in most town halls (« la mairie »).",
+                "vi": "Marianne, một người phụ nữ đội chiếc mũ đỏ (« le bonnet phrygien »), là biểu tượng của nước Cộng hòa Pháp. Bạn có thể thấy gương mặt bà trên tem thư, trên những đồng euro đúc ở Pháp và qua bức tượng bán thân ở hầu hết các tòa thị chính (« la mairie »)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w03d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Marianne is…",
+              "vi": "Marianne là…"
+            },
+            "options": [
+              "a queen of France",
+              "a symbol of the Republic",
+              "a famous singer"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A symbol, not a real person.",
+              "vi": "Một biểu tượng, không phải người thật."
+            },
+            "optionsVi": [
+              "một nữ hoàng nước Pháp",
+              "một biểu tượng của nền Cộng hòa",
+              "một ca sĩ nổi tiếng"
+            ]
           }
         }
       ]

@@ -123,4 +123,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "The clitic en slipped into Bastien's muguet line (« vous en aurez besoin ») — removed, en arrives in week 29. dès (untaught) removed from the writing model. One check item accidentally written with Vietnamese inside the English options — rebuilt with whole-word French options. 1 May 2027 verified as a Saturday; the anyone-may-sell-muguet rule and the fête du Travail closure are real French facts; Sofia's night shift and the hospital exception match her file." };
 
+require('./_culture')(day);
 module.exports = day;

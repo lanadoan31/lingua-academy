@@ -126,4 +126,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Real-world facts corrected: since the 2024 extension, Olympiades is no longer the terminus of Paris line 14 (Aéroport d'Orly is), and gare de Lyon to Olympiades is four stops, not five. arrêt and perdu proposed as new but taught in week 9; replaced with terminus and chemin. Untaught words in Thu's message (coucou, envie de te voir, conducteur) removed or annotated." };
 
+require('./_culture')(day);
 module.exports = day;

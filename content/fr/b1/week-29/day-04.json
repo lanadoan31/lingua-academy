@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A self-correction (chaque exchange… pardon) removed — the retired device, now with an English word inside; and the plan table showed J'en ai besoin DE…, doubling the preposition en already carries — corrected. The people-vs-things rule (je pense à elle, never j'y pense for a person) is taught and tested. bien travailler word order fixed in the model. Rebalanced from 60%."
+      "notes": "A self-correction (chaque exchange… pardon) removed — the retired device, now with an English word inside; and the plan table showed J'en ai besoin DE…, doubling the preposition en already carries — corrected. The people-vs-things rule (je pense à elle, never j'y pense for a person) is taught and tested. bien travailler word order fixed in the model. Rebalanced from 60%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -240,8 +240,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 13,
-        "60": 17
+        "45": 11,
+        "60": 15
       },
       "outcomes": [
         "o-y-en-verbs"
@@ -768,8 +768,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-y-en-verbs"
@@ -844,6 +844,51 @@
               "en": "faisait → serait: the imagined machine.",
               "vi": "faisait → serait: cỗ máy tưởng tượng."
             }
+          }
+        },
+        {
+          "id": "w29d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the Giant of Provence",
+            "vi": "Góc văn hóa: Gã khổng lồ xứ Provence"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Mont Ventoux, nicknamed « le Géant de Provence », rises above the plains; its bare white summit looks snowy even in summer. Cyclists dream of it: it is one of the hardest climbs of the Tour de France. Pour y monter à vélo, il en faut, du courage !",
+                "vi": "Núi Ventoux, biệt danh « le Géant de Provence » (Gã khổng lồ xứ Provence), vươn cao trên những đồng bằng; đỉnh núi trơ trụi màu trắng trông như phủ tuyết ngay cả mùa hè. Các tay đua xe đạp mơ về nó: đây là một trong những con dốc khó nhất của Tour de France. Pour y monter à vélo, il en faut, du courage ! (Để đạp xe lên đó, cần lắm can đảm!)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w29d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Mont Ventoux is famous among…",
+              "vi": "Núi Ventoux nổi tiếng với…"
+            },
+            "options": [
+              "skiers only",
+              "sailors",
+              "cyclists"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "A hard climb of the Tour de France.",
+              "vi": "Một con dốc khó của Tour de France."
+            },
+            "optionsVi": [
+              "chỉ người trượt tuyết",
+              "thủy thủ",
+              "các tay đua xe đạp"
+            ]
           }
         }
       ]

@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Two exercises used structures not yet taught (venir; avoir faim); replaced with taught material. An unannotated noun (entretien) and an imperative (écrivez) annotated. Answers rebalanced (63% → 42%); word count corrected. Continuity: rent 450 € and the cat-friendly flat-share match week 3."
+      "notes": "Two exercises used structures not yet taught (venir; avoir faim); replaced with taught material. An unannotated noun (entretien) and an imperative (écrivez) annotated. Answers rebalanced (63% → 42%); word count corrected. Continuity: rent 450 € and the cat-friendly flat-share match week 3. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -48,7 +48,7 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 10,
+        "45": 8,
         "60": 13
       },
       "outcomes": [
@@ -650,7 +650,7 @@
       "skill": "writing",
       "minutes": {
         "45": 10,
-        "60": 14
+        "60": 12
       },
       "outcomes": [
         "o-w7-interact"
@@ -749,8 +749,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 10,
-        "60": 13
+        "45": 12,
+        "60": 15
       },
       "outcomes": [
         "o-w7-neg",
@@ -1000,6 +1000,46 @@
             "explanation": {
               "en": "Count down to four: quatre heures moins le quart.",
               "vi": "Đếm lùi về bốn giờ: quatre heures moins le quart."
+            }
+          }
+        },
+        {
+          "id": "w07d06-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Versailles",
+            "vi": "Góc văn hóa: cung điện Versailles"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "King Louis XIV, « le Roi-Soleil » (the Sun King), turned a hunting lodge near Paris into the immense palace of Versailles and moved the court there in 1682. Its Hall of Mirrors (« la galerie des Glaces ») and its gardens designed by André Le Nôtre are world-famous.",
+                "vi": "Vua Louis XIV, « le Roi-Soleil » (Vua Mặt Trời), đã biến một nhà nghỉ săn bắn gần Paris thành cung điện Versailles đồ sộ và dời triều đình đến đó năm 1682. Phòng Gương (« la galerie des Glaces ») và các khu vườn do André Le Nôtre thiết kế nổi tiếng thế giới."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w07d06-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Which king was called « le Roi-Soleil »?",
+              "vi": "Vị vua nào được gọi là « le Roi-Soleil »?"
+            },
+            "options": [
+              "François Ier",
+              "Louis XVI",
+              "Louis XIV"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Louis XIV, at Versailles.",
+              "vi": "Louis XIV, ở Versailles."
             }
           }
         }

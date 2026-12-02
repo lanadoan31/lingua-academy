@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "No language corrections. Checked: polite refusal pattern (apology + reason with ne… pas + suggestion), moi non plus after a negative, and that pouvoir / venir are not used in exercises."
+      "notes": "No language corrections. Checked: polite refusal pattern (apology + reason with ne… pas + suggestion), moi non plus after a negative, and that pouvoir / venir are not used in exercises. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -845,8 +845,8 @@
       "type": "production",
       "skill": "speaking",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-polite-no",
@@ -910,8 +910,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 7,
-        "60": 10
+        "45": 9,
+        "60": 12
       },
       "outcomes": [
         "o-short-answers"
@@ -985,6 +985,46 @@
             "explanation": {
               "en": "Inversion with vous: Êtes-vous libre ?",
               "vi": "Đảo ngữ với vous: Êtes-vous libre ?"
+            }
+          }
+        },
+        {
+          "id": "w07d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: « Merci » can mean no",
+            "vi": "Góc văn hóa: « Merci » có thể là lời từ chối"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "At the table, if someone offers you more food and you answer only « Merci ! », it often means « No, thank you ». To accept, say « Oui, merci » or « Avec plaisir ». To refuse very politely: « Non merci, c’était délicieux. »",
+                "vi": "Trong bữa ăn, nếu ai đó mời bạn thêm thức ăn và bạn chỉ đáp « Merci ! », điều đó thường có nghĩa là « Không, cảm ơn ». Để nhận lời, hãy nói « Oui, merci » hoặc « Avec plaisir ». Để từ chối thật lịch sự: « Non merci, c’était délicieux. »"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w07d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Your host offers more cake. You want some. You say…",
+              "vi": "Chủ nhà mời thêm bánh. Bạn muốn ăn. Bạn nói…"
+            },
+            "options": [
+              "Merci !",
+              "Non merci.",
+              "Oui, merci, avec plaisir !"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "« Merci ! » alone may sound like a refusal.",
+              "vi": "Chỉ nói « Merci ! » có thể nghe như từ chối."
             }
           }
         }

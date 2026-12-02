@@ -120,4 +120,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Checked the three request patterns against their source weeks (je voudrais W10, je peux W10, passé composé for the problem W13) and kept object pronouns out (the tip openly defers je peux l'échanger to week 21). Bastien's missed train fits his established lateness and his Grenoble grandparents. Answers rebalanced; a spacing error fixed." };
 
+require('./_culture')(day);
 module.exports = day;

@@ -129,4 +129,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Saint-Exupéry facts verified (born Lyon, 29 June 1900; Le Petit Prince). herbes (untaught) removed from a riddle; a tour-Eiffel self-correction cleaned from a reference answer; the auditeur explanation rewritten. Exupéry was already in the allow list; họa (họa sĩ) added for the Vietnamese spellchecker." };
 
+require('./_culture')(day);
 module.exports = day;

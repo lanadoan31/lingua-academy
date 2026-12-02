@@ -10,13 +10,13 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — The little word en: quantities without repeats
 
-ID `fr-b1-w29-d01` · level b1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 7 new words
+ID `fr-b1-w29-d01` · level b1 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 7 new words
 
 Outcomes:
 - Replace du / de la / des + noun with en, in the right position: Tu veux du café ? — J’en veux bien.
 - Use en with numbers and quantities: J’en ai deux; j’en voudrais un kilo; je n’en veux pas.
 
-AI review notes: mettre tried to enter twice (j'en ai mis; Paul en met partout) — replaced with envoyer / demander, its fifth catch. An imperative with a double pronoun (achète-m'en) removed from a review item as too advanced for day 1. The people-vs-things rule deferred to day 4. Answer positions rebalanced from 64%. Linh's parcel line pays off the week-21 April-parcel canon.
+AI review notes: mettre tried to enter twice (j'en ai mis; Paul en met partout) — replaced with envoyer / demander, its fifth catch. An imperative with a double pronoun (achète-m'en) removed from a review item as too advanced for day 1. The people-vs-things rule deferred to day 4. Answer positions rebalanced from 64%. Linh's parcel line pays off the week-21 April-parcel canon. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -39,7 +39,7 @@ AI review notes: mettre tried to enter twice (j'en ai mis; Paul en met partout) 
   - Answer: **douzaine** (option 2 of 3: moitié · douzaine · tranche)
   - Explanation: une douzaine = twelve.
 
-### Grammar: en, the quantity pronoun (grammar; 15 min / 19 min)
+### Grammar: en, the quantity pronoun (grammar; 13 min / 17 min)
 
 Grammar topic: The pronoun en: du / de la / des and quantities (`g-pronoun-en`)
 
@@ -140,7 +140,7 @@ Prompt audio: Tu as des amis à Lyon ? Des livres en français ? Tu bois du caf�
 Model answer: Des amis ? J’en ai beaucoup maintenant ! Des livres en français, j’en ai cinq — et j’en lis un en ce moment. Du café le matin ? Non, je n’en bois pas : je préfère le thé, et j’en bois deux tasses !
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w29d01-c1** (mcq, grammar, topic: quantities) — La marchande pèse les fraises : « Vous … voulez combien ? »
   - Answer: **en** (option 1 of 3: en · les · la)
@@ -151,18 +151,25 @@ Model answer: Des amis ? J’en ai beaucoup maintenant ! Des livres en français
 - **w29d01-c3** (mcq, grammar, topic: si-clauses) — Review from week 28: Si tu … des fraises au marché, achète un kilo ! (voir, réel)
   - Answer: **vois** (option 2 of 3: voyais · vois · verrais)
   - Explanation: Real machine: si + présent.
+#### Coin culture: the wine appellations
+
+Since 1935, French wines can carry an « appellation d’origine contrôlée » (AOC): a label that guarantees where a wine comes from and how it is made. Bordeaux, Bourgogne, Champagne… Des appellations, la France en compte des centaines !
+
+- **w29d01-cc-q1** (mcq, vocabulary, topic: culture) — An AOC guarantees…
+  - Answer: **where a product comes from and how it is made** (option 3 of 3: that a wine is old · a low price · where a product comes from and how it is made)
+  - Explanation: Appellation d’origine contrôlée, since 1935 for wine.
 
 ---
 
 ## Day 2 — Hearing en: the liaison that gives it away
 
-ID `fr-b1-w29-d02` · level b1 · status `published-ai-reviewed` · 6 activities · 21 graded exercises · 5 new words
+ID `fr-b1-w29-d02` · level b1 · status `published-ai-reviewed` · 6 activities · 22 graded exercises · 5 new words
 
 Outcomes:
 - Hear en through its liaisons: j’en ai [ʒɑ̃.nɛ], vous en avez [vu.zɑ̃.na.ve], il y en a [i.li.jɑ̃.na].
 - Shop at the market with en: asking, tasting, buying quantities.
 
-AI review notes: A decorative self-correction inside an AUDIO item (une douzaine… non, deux paniers) also contradicted the keyed answer — cut. Ear items contrast j'ai / j'en ai by the nasal [ɑ̃] plus liaison n, which TTS renders reliably. The Croix-Rousse market runs daily except Monday (real), and May strawberries/first cherries are seasonally right. cược (valid Vietnamese, missing from Hunspell) was allowed last week.
+AI review notes: A decorative self-correction inside an AUDIO item (une douzaine… non, deux paniers) also contradicted the keyed answer — cut. Ear items contrast j'ai / j'en ai by the nasal [ɑ̃] plus liaison n, which TTS renders reliably. The Croix-Rousse market runs daily except Monday (real), and May strawberries/first cherries are seasonally right. cược (valid Vietnamese, missing from Hunspell) was allowed last week. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -211,7 +218,7 @@ Grammar topic: Hearing en: liaisons and rhythm (`g-en-hearing`)
   - Answer: **C’est tout, merci !** (option 1 of 3: C’est tout, merci ! · J’en veux ! · Il y en a.)
   - Explanation: C’est tout = that’s all — the polite close.
 
-### Listening: strawberry season (listening; 15 min / 20 min)
+### Listening: strawberry season (listening; 13 min / 18 min)
 
 - **w29d02-l-a1** (mcq, listening, topic: quantities) — Listen. Which do you hear? Audio: “J’en ai deux.”.
   - Answer: **J’en ai deux.** (option 2 of 2: J’ai deux billets. · J’en ai deux.)
@@ -282,7 +289,7 @@ Prompt audio: Bonjour ! Qu’est-ce qu’il vous faut aujourd’hui ?
 Model answer: Bonjour ! Des fraises, vous en avez ? Elles sont mûres ? … Alors j’en prends un kilo. Des cerises aussi ? Non merci, je n’en prends pas aujourd’hui — la semaine prochaine ! C’est tout, merci beaucoup.
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w29d02-c1** (mcq, vocabulary, topic: quantities) — Les fraises de mai sont…
   - Answer: **mûres — c’est la saison** (option 1 of 3: mûres — c’est la saison · fermées · férié)
@@ -293,18 +300,25 @@ Model answer: Bonjour ! Des fraises, vous en avez ? Elles sont mûres ? … Alor
 - **w29d02-c3** (mcq, grammar, topic: conditionnel) — Review from week 27: Sans la pluie, le marché … parfait.
   - Answer: **serait** (option 2 of 3: sera · serait · était)
   - Explanation: An imagined judgement → serait.
+#### Coin culture: the Arc de Triomphe
+
+Napoléon ordered the Arc de Triomphe in 1806, at the top of the Champs-Élysées. Since 1921, the Unknown Soldier of the First World War has rested beneath it, and since 1923 a flame has been rekindled there every evening. On y va ? (Shall we go there?)
+
+- **w29d02-cc-q1** (mcq, vocabulary, topic: culture) — Who rests beneath the Arc de Triomphe?
+  - Answer: **the Unknown Soldier of the First World War** (option 3 of 3: Victor Hugo · Napoléon · the Unknown Soldier of the First World War)
+  - Explanation: Since 1921; Napoléon rests at the Invalides.
 
 ---
 
 ## Day 3 — The pronoun y: already there in your head
 
-ID `fr-b1-w29-d03` · level b1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 6 new words
+ID `fr-b1-w29-d03` · level b1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 6 new words
 
 Outcomes:
 - Replace à / chez / dans + place with y: Tu vas à Hanoï ? — J’y vais en juillet !
 - Read travel texts and follow where y points.
 
-AI review notes: à l'étranger and sud proposed as new but already taught (weeks 14 and 22) — caught by vocabcheck, replaced with valable and frontière. A review item that falsely placed the group chez Léa in March (plan B was never used — the weather was fine) rewritten to the Thursday café. The travel checklist keeps visa facts generic (la règle change selon votre passeport) to avoid country-specific claims. Linh's blog pays off the week-21 ten-questions joke (il y en a cent).
+AI review notes: à l'étranger and sud proposed as new but already taught (weeks 14 and 22) — caught by vocabcheck, replaced with valable and frontière. A review item that falsely placed the group chez Léa in March (plan B was never used — the weather was fine) rewritten to the Thursday café. The travel checklist keeps visa facts generic (la règle change selon votre passeport) to avoid country-specific claims. Linh's blog pays off the week-21 ten-questions joke (il y en a cent). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -362,7 +376,7 @@ y = là-bas, in one letter. Same positions as en and the week-21 pronouns: befor
   - Answer: **Je n’y vais pas.** (option 1 of 3: Je n’y vais pas. · J’y ne vais pas. · Je ne vais pas y.)
   - Explanation: ne + y + verb + pas.
 
-### Reading: the summer page and the checklist (reading; 18 min / 24 min)
+### Reading: the summer page and the checklist (reading; 16 min / 22 min)
 
 #### Reading: « Mon été là-bas » — le texte de Linh pour le blog de la classe (120 words, original)
 
@@ -430,7 +444,7 @@ Automatic hints check: y before the verb; y in more than one tense.
 Learner checklist: y at least three times. Past, present or future — y works everywhere.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w29d03-c1** (mcq, grammar, topic: travel) — On va au marché ? — …
   - Answer: **On y va !** (option 1 of 3: On y va ! · On en va ! · On le va !)
@@ -441,18 +455,25 @@ Learner checklist: y at least three times. Past, present or future — y works e
 - **w29d03-c3** (mcq, grammar, topic: quantities) — Review from day 1: Des visas ? Pour le Vietnam, demandez tôt s’il … faut un !
   - Answer: **en** (option 2 of 3: y · en · les)
   - Explanation: il faut un visa → il en faut un.
+#### Coin culture: Provence in July
+
+In Provence, the lavender fields bloom roughly from late June to July, especially on the plateau of Valensole. The cicadas sing, the markets sell soap and honey, and the light has attracted painters such as Cézanne and Van Gogh. La Provence ? J’y pense déjà !
+
+- **w29d03-cc-q1** (mcq, vocabulary, topic: culture) — In Provence, the lavender blooms mainly in…
+  - Answer: **late June and July** (option 3 of 3: January · November · late June and July)
+  - Explanation: Especially on the plateau of Valensole.
 
 ---
 
 ## Day 4 — J’y pense, j’en ai besoin: verbs with à and de
 
-ID `fr-b1-w29-d04` · level b1 · status `published-ai-reviewed` · 5 activities · 14 graded exercises · 5 new words
+ID `fr-b1-w29-d04` · level b1 · status `published-ai-reviewed` · 5 activities · 15 graded exercises · 5 new words
 
 Outcomes:
 - Use y for verb + à + thing (j’y pense, je m’y intéresse) and en for verb + de + thing (j’en ai besoin, je m’en occupe).
 - Write a revision plan for June that uses y and en naturally.
 
-AI review notes: A self-correction (chaque exchange… pardon) removed — the retired device, now with an English word inside; and the plan table showed J'en ai besoin DE…, doubling the preposition en already carries — corrected. The people-vs-things rule (je pense à elle, never j'y pense for a person) is taught and tested. bien travailler word order fixed in the model. Rebalanced from 60%.
+AI review notes: A self-correction (chaque exchange… pardon) removed — the retired device, now with an English word inside; and the plan table showed J'en ai besoin DE…, doubling the preposition en already carries — corrected. The people-vs-things rule (je pense à elle, never j'y pense for a person) is taught and tested. bien travailler word order fixed in the model. Rebalanced from 60%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -473,7 +494,7 @@ AI review notes: A self-correction (chaque exchange… pardon) removed — the r
   - Answer: **fiches** (option 1 of 3: fiches · paniers · visas)
   - Explanation: des fiches de révision.
 
-### Grammar: which little word does your verb want? (grammar; 13 min / 17 min)
+### Grammar: which little word does your verb want? (grammar; 11 min / 15 min)
 
 Grammar topic: y and en with verb + à / de (`g-y-en-verbs`)
 
@@ -567,7 +588,7 @@ Automatic hints check: y with a verb + à; en with a verb + de or a quantity; Wh
 Learner checklist: y at least once, en at least three times. 60 to 80 words, and a reward at the end.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w29d04-c1** (mcq, grammar, topic: exams) — La fête de la musique ? On … parle beaucoup en ce moment !
   - Answer: **en** (option 3 of 3: y · la · en)
@@ -578,18 +599,25 @@ Learner checklist: y at least once, en at least three times. 60 to 80 words, and
 - **w29d04-c3** (mcq, grammar, topic: si-clauses) — Review from week 28: Si on faisait une fiche par jour, on … prêts en juin !
   - Answer: **serait** (option 2 of 3: sera · serait · était)
   - Explanation: faisait → serait: the imagined machine.
+#### Coin culture: the Giant of Provence
+
+Mont Ventoux, nicknamed « le Géant de Provence », rises above the plains; its bare white summit looks snowy even in summer. Cyclists dream of it: it is one of the hardest climbs of the Tour de France. Pour y monter à vélo, il en faut, du courage !
+
+- **w29d04-cc-q1** (mcq, vocabulary, topic: culture) — Mont Ventoux is famous among…
+  - Answer: **cyclists** (option 3 of 3: skiers only · sailors · cyclists)
+  - Explanation: A hard climb of the Tour de France.
 
 ---
 
 ## Day 5 — On y va ! The little phrases that run France
 
-ID `fr-b1-w29-d05` · level b1 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 5 new words
+ID `fr-b1-w29-d05` · level b1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 5 new words
 
 Outcomes:
 - Use the everyday phrases: On y va ?, Vas-y !, Allez-y !, Ça y est !, J’en ai assez, il y en a.
 - Keep y and en flowing in real conversation, at speed.
 
-AI review notes: An intonation-only TTS item (On y va ? vs On y va !) replaced with a content question, per the audio rule. Ça y est's IPA tie character simplified. The c3 review item rebuilt: its prompt never established what en referred to. Canon: the librarian's site counts forty entries on the eve; Karim's story is among them (he submitted in April, week 26).
+AI review notes: An intonation-only TTS item (On y va ? vs On y va !) replaced with a content question, per the audio rule. Ça y est's IPA tie character simplified. The c3 review item rebuilt: its prompt never established what en referred to. Canon: the librarian's site counts forty entries on the eve; Karim's story is among them (he submitted in April, week 26). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -652,7 +680,7 @@ Vas-y [va.zi] and allez-y [a.le.zi]: the liaison z is obligatory. On y va [ɔ̃.
   - Answer: **Allez-y, il y en a pour tout le monde !**
   - Explanation: The host’s sentence at every French table.
 
-### Speaking: deadline eve (speaking; 18 min / 24 min)
+### Speaking: deadline eve (speaking; 16 min / 22 min)
 
 #### Dialogue: Vendredi soir, au café
 
@@ -709,7 +737,7 @@ Prompt audio: Ça va ? Tu as l’air fatigué…
 Model answer: J’en ai assez du bruit de ma rue — les motos, toute la nuit ! Et si on étudiait à la médiathèque demain ? On y est tranquilles, et le café d’à côté fait des gâteaux…
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w29d05-c1** (mcq, grammar, topic: conversation) — Le tram arrive. Tu dis :
   - Answer: **On y va !** (option 1 of 3: On y va ! · Il y en a ! · J’en ai assez !)
@@ -720,20 +748,27 @@ Model answer: J’en ai assez du bruit de ma rue — les motos, toute la nuit ! 
 - **w29d05-c3** (mcq, grammar, topic: obligation) — Ton problème ? À ta place, j’… parlerais à Mme Dubois.
   - Answer: **en** (option 1 of 3: en · y · le)
   - Explanation: parler DE son problème → en: j’en parlerais (week 27’s advice tool, week 29’s pronoun).
+#### Coin culture: phrases that run France
+
+Some little phrases are everywhere in daily French: « Ça marche ! » (OK, done!), « Pas de souci » (no problem), « Bon courage ! » (good luck, hang in there), « Bonne continuation ! » (all the best for what comes next). A waiter who says « Ça marche ! » has taken your order.
+
+- **w29d05-cc-q1** (mcq, vocabulary, topic: culture) — A waiter says « Ça marche ! ». He means…
+  - Answer: **OK, your order is taken** (option 3 of 3: The kitchen is closed · You must walk · OK, your order is taken)
+  - Explanation: Ça marche = OK, done.
 
 ---
 
 ## Day 6 — Week 29 review: forty-two stories
 
-ID `fr-b1-w29-d06` · level b1 · status `published-ai-reviewed` · 5 activities · 26 graded exercises · 0 new words
+ID `fr-b1-w29-d06` · level b1 · status `published-ai-reviewed` · 5 activities · 27 graded exercises · 0 new words
 
 Outcomes:
 - Choose between y and en — and place them correctly in any tense.
 - Understand and use y / en in real listening, reading and conversation.
 
-AI review notes: savoir slipped into a reference (je sais que) — removed, sixth catch. Summary-table cells with English semicolons made bilingual with proper spacing (the French typography check caught them). New topic label exams added for the revision items. New canon: forty-two entries in the closed contest, four from the group (Linh, Mei, Yuki, Karim); the jury reads for three weeks; the group bans evening results-talk until 5 June.
+AI review notes: savoir slipped into a reference (je sais que) — removed, sixth catch. Summary-table cells with English semicolons made bilingual with proper spacing (the French typography check caught them). New topic label exams added for the revision items. New canon: forty-two entries in the closed contest, four from the group (Linh, Mei, Yuki, Karim); the jury reads for three weeks; the group bans evening results-talk until 5 June. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: the twins, side by side (grammar; 10 min / 13 min)
+### Review: the twins, side by side (grammar; 8 min / 13 min)
 
 Grammar topic: Week 29 grammar review (`g-w29-review`)
 
@@ -837,7 +872,7 @@ Annotations: la mangue séchée = dried mango; rapporter = to bring back (re- + 
   - Answer: **courage — enough for everyone** (option 1 of 3: courage — enough for everyone · coffee for two · nothing)
   - Explanation: Du courage ? Il y en a pour tout le monde.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w29d06-w1)
 
@@ -866,7 +901,7 @@ Prompt audio: Prêt ? Tu vas à la classe lundi ?
 Model answer: J’y vais ! Des fiches ? J’en ai quatorze. Les résultats ? J’y pense — mais pas le soir ! Du café ? J’en veux bien une tasse, merci.
 
 
-### Weekly check (consolidation; 8 min / 11 min)
+### Weekly check (consolidation; 10 min / 13 min)
 
 #### Your week 29 self-check
 
@@ -902,3 +937,10 @@ Ten questions on this week. Aim for at least eight correct. This is a self-check
 - **w29d06-c10** (mcq, grammar, topic: exams) — Tu penses à ta grand-mère ? — Oui, je pense beaucoup…
   - Answer: **à elle** (option 2 of 3: y · à elle · en)
   - Explanation: A person → à elle.
+#### Coin culture: the wax museum
+
+The musée Grévin, opened in Paris in 1882, shows wax figures of famous people — historical figures, artists and sports stars. Its first idea came from a journalist who wanted to show the faces of people in the news. Des célébrités ? On en voit des centaines !
+
+- **w29d06-cc-q1** (mcq, vocabulary, topic: culture) — The musée Grévin shows…
+  - Answer: **wax figures of famous people** (option 3 of 3: trains · prehistoric paintings · wax figures of famous people)
+  - Explanation: Since 1882.

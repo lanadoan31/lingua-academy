@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A listening question asked why but its options answered what prices; the question rewritten. The ne… plus example reused fumer, removed from the course in week 15; replaced with jouer. A title containing the invented spelling pluz rewritten. The January Lyon–Marseille score (2–1) matches week 13."
+      "notes": "A listening question asked why but its options answered what prices; the question rewritten. The ne… plus example reused fumer, removed from the course in week 15; replaced with jouer. A title containing the invented spelling pluz rewritten. The January Lyon–Marseille score (2–1) matches week 13. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -412,8 +412,8 @@
       "type": "listening",
       "skill": "listening",
       "minutes": {
-        "45": 15,
-        "60": 20
+        "45": 13,
+        "60": 18
       },
       "outcomes": [
         "o-follow-comparison"
@@ -959,8 +959,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 7
+        "45": 7,
+        "60": 9
       },
       "outcomes": [
         "o-hear-plus"
@@ -1035,6 +1035,51 @@
               "en": "nous nous sommes promenés.",
               "vi": "nous nous sommes promenés."
             }
+          }
+        },
+        {
+          "id": "w18d02-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the Braderie de Lille",
+            "vi": "Góc văn hóa: chợ phiên Braderie ở Lille"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Every year on the first weekend of September, Lille, in the north, hosts « la Braderie », one of the biggest flea markets in Europe: kilometres of stands, and mussels with chips (« moules-frites ») to eat. Il y a plus de monde qu’au marché !",
+                "vi": "Mỗi năm vào cuối tuần đầu tiên của tháng chín, Lille, ở miền bắc, tổ chức « la Braderie », một trong những chợ đồ cũ lớn nhất châu Âu: hàng cây số quầy hàng, và món vẹm với khoai tây chiên (« moules-frites ») để ăn. Il y a plus de monde qu’au marché ! (Đông người hơn ở chợ!)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w18d02-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "At the Braderie de Lille, people traditionally eat…",
+              "vi": "Ở chợ phiên Braderie Lille, người ta theo truyền thống ăn…"
+            },
+            "options": [
+              "sushi",
+              "crêpes",
+              "mussels and chips"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Moules-frites.",
+              "vi": "Vẹm với khoai tây chiên."
+            },
+            "optionsVi": [
+              "sushi",
+              "bánh crêpe",
+              "vẹm và khoai tây chiên"
+            ]
           }
         }
       ]

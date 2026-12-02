@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "moi non plus proposed as new but taught in week 7; replaced with nager. la mer de Đà Nẵng rephrased as la plage de Đà Nẵng. Register check: friendly debate stays in tu between friends; Tu as tort offered only with a softer alternative. Answer positions rebalanced."
+      "notes": "moi non plus proposed as new but taught in week 7; replaced with nager. la mer de Đà Nẵng rephrased as la plage de Đà Nẵng. Register check: friendly debate stays in tu between friends; Tu as tort offered only with a softer alternative. Answer positions rebalanced. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -613,8 +613,8 @@
       "type": "speaking",
       "skill": "speaking",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-give-opinion",
@@ -789,8 +789,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 7,
-        "60": 10
+        "45": 9,
+        "60": 12
       },
       "outcomes": [
         "o-agree-disagree"
@@ -865,6 +865,51 @@
               "en": "la meilleure boulangerie.",
               "vi": "la meilleure boulangerie."
             }
+          }
+        },
+        {
+          "id": "w18d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: le Classique",
+            "vi": "Góc văn hóa: trận « Classique »"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In French football, the match between Olympique de Marseille (OM) and Paris Saint-Germain (PSG) is called « le Classique ». Supporters debate passionately: « Marseille est meilleur ! » — « Non, Paris est le meilleur ! » It is a good example of a friendly — or less friendly — French debate.",
+                "vi": "Trong bóng đá Pháp, trận đấu giữa Olympique de Marseille (OM) và Paris Saint-Germain (PSG) được gọi là « le Classique ». Cổ động viên tranh luận say sưa: « Marseille est meilleur ! » — « Non, Paris est le meilleur ! » Đó là một ví dụ hay về cuộc tranh luận kiểu Pháp thân thiện — hoặc kém thân thiện hơn."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w18d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Le Classique » is a football match between…",
+              "vi": "« Le Classique » là trận bóng đá giữa…"
+            },
+            "options": [
+              "France and Brazil",
+              "Lyon and Lille",
+              "Marseille and Paris"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "OM – PSG.",
+              "vi": "OM – PSG."
+            },
+            "optionsVi": [
+              "Pháp và Brazil",
+              "Lyon và Lille",
+              "Marseille và Paris"
+            ]
           }
         }
       ]

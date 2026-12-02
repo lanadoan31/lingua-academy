@@ -142,4 +142,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Two distractors were not real words (choisé, choisu); replaced by choisis and choisir. The writing model gave Léa a sister she does not have; now Sofia. Checked: -er / -ir / -re participle patterns stated as patterns, not rules (pris, écrit as exceptions), adverb position (bien, beaucoup, déjà, pas encore), de after the negative; Vous avez choisi ? did appear in week 8." };
 
+require('./_culture')(day);
 module.exports = day;

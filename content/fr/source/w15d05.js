@@ -121,4 +121,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "An untaught verb (fumer), an imperative with a pronoun (Pose-moi) and an untaught structure (Qu’est-ce qui) replaced. The note on pareil overstated its informality; reworded. One exercise added (14 → 15). Checked: ne… plus and de after it, toujours / encore = still, je voulais devenir + job, Linh’s love of cheese and her motorbike in Hanoi." };
 
+require('./_culture')(day);
 module.exports = day;

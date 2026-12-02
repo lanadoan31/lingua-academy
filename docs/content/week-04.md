@@ -10,14 +10,14 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — Regular -er verbs: what people do
 
-ID `fr-a1-w04-d01` · level a1 · status `published-ai-reviewed` · 6 activities · 23 graded exercises · 11 new words
+ID `fr-a1-w04-d01` · level a1 · status `published-ai-reviewed` · 6 activities · 24 graded exercises · 11 new words
 
 Outcomes:
 - Conjugate regular -er verbs in the present for every subject.
 - Recognise the phrases you already know (j’habite, je parle…) as forms of -er verbs.
 - Know which endings are silent and which are pronounced.
 
-AI review notes: Vietnamese register in the Mme Petit dialogue (cô/tôi → cháu/bà, matching Linh’s cháu/bà); “no article after parler” softened to “usually”, and le vietnamien accepted; listening question no longer relies on facts outside the dialogue; distractor manger (not yet taught) replaced; ID clash v-travailler (W2 expression) avoided with v-travailler-verbe; la radio added to vocabulary because exercises use it.
+AI review notes: Vietnamese register in the Mme Petit dialogue (cô/tôi → cháu/bà, matching Linh’s cháu/bà); “no article after parler” softened to “usually”, and le vietnamien accepted; listening question no longer relies on facts outside the dialogue; distractor manger (not yet taught) replaced; ID clash v-travailler (W2 expression) avoided with v-travailler-verbe; la radio added to vocabulary because exercises use it. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -44,7 +44,7 @@ AI review notes: Vietnamese register in the Mme Petit dialogue (cô/tôi → ch�
   - Answer: **écouter** (option 1 of 3: écouter · habiter · travailler)
   - Explanation: écouter la radio — to listen to the radio.
 
-### Grammar: -er verbs in the present (grammar; 15 min / 19 min)
+### Grammar: -er verbs in the present (grammar; 13 min / 17 min)
 
 Grammar topic: Regular -er verbs in the present (`g-er-verbs`)
 
@@ -204,7 +204,7 @@ Prompt audio: Vous habitez où ?
 Model answer: J’habite à Lyon. Je travaille dans un bureau et j’étudie le français.
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w04d01-c1** (match, grammar, topic: er-verbs) — Match each pronoun with its form of travailler.
   - Answer: je = travaille; tu = travailles; nous = travaillons; vous = travaillez; elles = travaillent
@@ -215,19 +215,26 @@ Model answer: J’habite à Lyon. Je travaille dans un bureau et j’étudie le 
 - **w04d01-c3** (text, grammar, topic: articles) — Review from week 3: write “the music” with its article.
   - Answer: **la musique**
   - Explanation: la musique (f).
+#### Coin culture: la pétanque
+
+In village squares and parks, people play « la pétanque »: you throw metal balls (« les boules ») as close as possible to a small wooden ball, « le cochonnet ». The game comes from Provence, in the south of France. On joue à la pétanque !
+
+- **w04d01-cc-q1** (mcq, vocabulary, topic: culture) — Pétanque comes from…
+  - Answer: **Provence** (option 3 of 3: Brittany · Alsace · Provence)
+  - Explanation: The south of France: Provence.
 
 ---
 
 ## Day 2 — Hearing -er verbs: one or many?
 
-ID `fr-a1-w04-d02` · level a1 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 8 new words
+ID `fr-a1-w04-d02` · level a1 · status `published-ai-reviewed` · 5 activities · 21 graded exercises · 8 new words
 
 Outcomes:
 - Hear the difference between il aime and ils aiment thanks to liaison.
 - Know when singular and plural verb forms sound the same, and use the context.
 - Understand short conversations about music, sport and the cinema.
 
-AI review notes: English text removed from the French column of the mistakes table; invented misspelling (chansones) replaced by article/plural choices; checked against docs/CHARACTERS.md (Kenji music student, Karim from Marseille).
+AI review notes: English text removed from the French column of the mistakes table; invented misspelling (chansones) replaced by article/plural choices; checked against docs/CHARACTERS.md (Kenji music student, Karim from Marseille). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -302,7 +309,7 @@ Before a consonant there is no liaison: il chante and ils chantent sound exactly
   - Answer: **one (il)** (option 1 of 2: one (il) · several (ils))
   - Explanation: You heard [i.l‿e.kut], no [z]: il écoute.
 
-### Listening: what my friends do (listening; 17 min / 22 min)
+### Listening: what my friends do (listening; 15 min / 20 min)
 
 #### Dialogue: Music at the flat-share
 
@@ -374,7 +381,7 @@ Automatic hints check: A plural subject with -ent; nous + -ons found.
 Learner checklist: -ent for ils/elles, -ons for nous. The -ent ending is written but never pronounced.
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w04d02-c1** (mcq, pronunciation, topic: liaison) — Which is pronounced with a [z] sound?
   - Answer: **ils aiment** (option 3 of 3: ils chantent · ils dansent · ils aiment)
@@ -385,19 +392,29 @@ Learner checklist: -ent for ils/elles, -ons for nous. The -ent ending is written
 - **w04d02-c3** (mcq, grammar, topic: plural) — Review from week 3: how do you write “the songs”?
   - Answer: **les chansons** (option 2 of 3: les chanson · les chansons · la chansons)
   - Explanation: Regular plural: les chansons — les and the noun both take the plural.
+#### Coin culture: le Tour de France
+
+Almost every summer since 1903 (except during the two world wars), mostly in July, the Tour de France cycling race has crossed the country for about three weeks. The leader wears the yellow jersey, « le maillot jaune ». Traditionally the race ends on the Champs-Élysées in Paris. Millions of people watch it by the roads.
+
+- **w04d02-cc-q1** (mcq, vocabulary, topic: culture) — In the Tour de France, the leader wears…
+  - Answer: **a yellow jersey** (option 3 of 3: a red cap · a blue jersey · a yellow jersey)
+  - Explanation: Le maillot jaune.
+- **w04d02-cc-q2** (mcq, vocabulary, topic: culture) — The Tour de France takes place in…
+  - Answer: **July** (option 1 of 3: July · January · October)
+  - Explanation: Every July.
 
 ---
 
 ## Day 3 — Likes and dislikes: reading profiles
 
-ID `fr-a1-w04-d03` · level a1 · status `published-ai-reviewed` · 5 activities · 20 graded exercises · 8 new words
+ID `fr-a1-w04-d03` · level a1 · status `published-ai-reviewed` · 5 activities · 21 graded exercises · 8 new words
 
 Outcomes:
 - Say what you like, love and hate with aimer, adorer and détester.
 - Use aimer + le / la / les + noun, and aimer + infinitive.
 - Understand a short profile and an informal message about everyday activities.
 
-AI review notes: Note on adorer corrected (aimer, not adorer, is the usual verb of love for people, but the earlier wording was too absolute); continuity: Bastien’s profile framed as the profile through which Linh found him (he is already her partner since W2 D5); Sofia signs À bientôt rather than Bisous to someone she has met once; word counts corrected; full stop removed from a word-order exercise.
+AI review notes: Note on adorer corrected (aimer, not adorer, is the usual verb of love for people, but the earlier wording was too absolute); continuity: Bastien’s profile framed as the profile through which Linh found him (he is already her partner since W2 D5); Sofia signs À bientôt rather than Bisous to someone she has met once; word counts corrected; full stop removed from a word-order exercise. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -482,7 +499,7 @@ In verbs ending in -ger, the nous form keeps an e before -ons: nous mangeons, no
   - Answer: **several (ils)** (option 2 of 2: one (il) · several (ils))
   - Explanation: [il.z‿a.dɔʁ]: the [z] means ils adorent.
 
-### Reading: a profile and a message (reading; 17 min / 22 min)
+### Reading: a profile and a message (reading; 15 min / 20 min)
 
 #### Reading strategy: find the verbs
 
@@ -558,7 +575,7 @@ Prompt audio: Tu aimes le cinéma ?
 Model answer: Oui, j’adore le cinéma ! Et j’aime aussi cuisiner.
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w04d03-c1** (mcq, grammar, topic: likes) — Nous aimons … le week-end.
   - Answer: **cuisiner** (option 2 of 3: cuisinons · cuisiner · cuisine)
@@ -569,19 +586,26 @@ Model answer: Oui, j’adore le cinéma ! Et j’aime aussi cuisiner.
 - **w04d03-c3** (mcq, grammar, topic: etre) — Review from week 1: Bastien … étudiant.
   - Answer: **est** (option 2 of 3: a · est · aime)
   - Explanation: être: il est étudiant.
+#### Coin culture: la Fête de la musique
+
+Every 21 June, the first day of summer, France celebrates « la Fête de la musique », created in 1982. Amateur and professional musicians play for free in streets, squares and cafés until late at night. The idea has spread to many countries.
+
+- **w04d03-cc-q1** (mcq, vocabulary, topic: culture) — The Fête de la musique takes place on…
+  - Answer: **21 June** (option 1 of 3: 21 June · 14 July · 1 May)
+  - Explanation: 21 June, the first day of summer.
 
 ---
 
 ## Day 4 — Building sentences: my week
 
-ID `fr-a1-w04-d04` · level a1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
+ID `fr-a1-w04-d04` · level a1 · status `published-ai-reviewed` · 5 activities · 20 graded exercises · 8 new words
 
 Outcomes:
 - Build sentences in the order subject + verb + rest, always with a subject.
 - Place beaucoup, souvent and aussi after the verb, and time words at the start or end.
 - Write a short text about your week with linking words.
 
-AI review notes: Reading word count corrected (78 → 66); answer positions rebalanced (56% → 44%). No language corrections needed.
+AI review notes: Reading word count corrected (78 → 66); answer positions rebalanced (56% → 44%). No language corrections needed. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -699,7 +723,7 @@ Annotations: occupé / occupée = busy; l’après-midi (m) = the afternoon; in 
   - Answer: **Right after the verb** (option 2 of 3: Before the subject · Right after the verb · At the end)
   - Explanation: Short adverbs go right after the verb.
 
-### Writing: my week (production; 15 min / 20 min)
+### Writing: my week (production; 13 min / 18 min)
 
 #### Plan your text
 
@@ -723,7 +747,7 @@ Automatic hints check: A time expression; An adverb; A linking word.
 Learner checklist: Every sentence has a subject and a conjugated verb. Adverbs come right after the verb. After aimer, a second verb stays in the infinitive.
 
 
-### Consolidation and review (consolidation; 6 min / 9 min)
+### Consolidation and review (consolidation; 8 min / 11 min)
 
 - **w04d04-c1** (mcq, grammar, topic: er-verbs) — Which subject goes with … habitez à Lyon ?
   - Answer: **Vous** (option 3 of 3: Tu · Nous · Vous)
@@ -734,19 +758,29 @@ Learner checklist: Every sentence has a subject and a conjugated verb. Adverbs c
 - **w04d04-c3** (mcq, grammar, topic: avoir) — Review from week 2: Nous … un chat.
   - Answer: **avons** (option 1 of 3: avons · sommes · aimons)
   - Explanation: avoir: nous avons.
+#### Coin culture: the 35-hour week
+
+In France, the legal working week is 35 hours, a rule introduced in 1998–2000 (the Aubry laws). Hours above it are paid as overtime or compensated with days off (« les RTT »). Employees also have at least five weeks of paid holiday a year (« les congés payés »).
+
+- **w04d04-cc-q1** (mcq, vocabulary, topic: culture) — The legal working week in France is…
+  - Answer: **35 hours** (option 3 of 3: 30 hours · 40 hours · 35 hours)
+  - Explanation: 35 heures.
+- **w04d04-cc-q2** (mcq, vocabulary, topic: culture) — « Les congés payés » are…
+  - Answer: **paid holidays** (option 1 of 3: paid holidays · unpaid work · school exams)
+  - Explanation: At least five weeks a year.
 
 ---
 
 ## Day 5 — Free time: asking, suggesting, accepting
 
-ID `fr-a1-w04-d05` · level a1 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
+ID `fr-a1-w04-d05` · level a1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
 
 Outcomes:
 - Ask someone what they like doing, with tu or vous.
 - Suggest an activity with on + verb and accept a suggestion.
 - Hold a short conversation about free time.
 
-AI review notes: Answer positions rebalanced (60% → 50%); tùy (modern tone placement, as elsewhere in the course) added to the spell-check allow list. No language corrections needed.
+AI review notes: Answer positions rebalanced (60% → 50%); tùy (modern tone placement, as elsewhere in the course) added to the spell-check allow list. No language corrections needed. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -862,7 +896,7 @@ Glossary: le fromage = cheese; ce week-end = this weekend; après = after, after
   - Answer: **On regarde un film ?**
   - Explanation: on + regarde (il form). The question mark has a space before it in French.
 
-### Speaking: role-plays (production; 14 min / 18 min)
+### Speaking: role-plays (production; 12 min / 16 min)
 
 #### Speaking task (w04d05-s1)
 
@@ -897,7 +931,7 @@ Prompt audio: Vous avez une question ?
 Model answer: Oui, madame. Vous aimez le cinéma français ?
 
 
-### Consolidation and review (consolidation; 7 min / 10 min)
+### Consolidation and review (consolidation; 9 min / 12 min)
 
 - **w04d05-c1** (mcq, grammar, topic: er-verbs) — Which sentence is a suggestion (“Shall we…?”)?
   - Answer: **On danse ?** (option 2 of 3: Nous dansons. · On danse ? · Ils dansent.)
@@ -908,12 +942,19 @@ Model answer: Oui, madame. Vous aimez le cinéma français ?
 - **w04d05-c3** (mcq, grammar, topic: word-order) — Review from day 4: choose the correct sentence.
   - Answer: **Nous jouons souvent au football.** (option 1 of 2: Nous jouons souvent au football. · Nous souvent jouons au football.)
   - Explanation: souvent after the verb.
+#### Coin culture: Sunday
+
+In France, many shops are closed on Sunday, or open only in the morning — especially outside big cities. Bakeries and markets are often open on Sunday morning. Sunday is traditionally a day for family, walks and a long lunch.
+
+- **w04d05-cc-q1** (mcq, vocabulary, topic: culture) — On Sunday afternoon in a small French town, many shops are…
+  - Answer: **closed** (option 3 of 3: open all night · free · closed)
+  - Explanation: Sunday: a day of rest for many shops.
 
 ---
 
 ## Day 6 — Four-week checkpoint: weeks 1–4
 
-ID `fr-a1-w04-d06` · level a1 · status `published-ai-reviewed` · 5 activities · 29 graded exercises · 0 new words
+ID `fr-a1-w04-d06` · level a1 · status `published-ai-reviewed` · 5 activities · 30 graded exercises · 0 new words
 
 Outcomes:
 - Use être, avoir and regular -er verbs correctly in the present.
@@ -921,9 +962,9 @@ Outcomes:
 - Understand short conversations and texts about people, their lives and their likes.
 - Introduce yourself in writing and speaking: identity, age, home, work or studies, likes.
 
-AI review notes: Glossary entry for a phrase that did not occur in the dialogue replaced; reading word count corrected. Checkpoint items cover weeks 1–4 evenly (three each).
+AI review notes: Glossary entry for a phrase that did not occur in the dialogue replaced; reading word count corrected. Checkpoint items cover weeks 1–4 evenly (three each). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: four weeks of grammar (grammar; 10 min / 13 min)
+### Review: four weeks of grammar (grammar; 8 min / 13 min)
 
 Grammar topic: Weeks 1–4 grammar review (`g-w04-checkpoint`)
 
@@ -1026,7 +1067,7 @@ Annotations: un magasin de vêtements = a clothes shop; le niveau = the level; l
   - Answer: **An English or American person** (option 3 of 3: A French teacher · Linh · An English or American person)
   - Explanation: Je cherche une personne anglaise ou américaine.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w04d06-w1)
 
@@ -1055,7 +1096,7 @@ Prompt audio: Qu’est-ce que tu aimes faire le week-end ?
 Model answer: Le week-end, j’aime cuisiner et je regarde souvent un film. On regarde un film ensemble ?
 
 
-### Four-week checkpoint (consolidation; 8 min / 11 min)
+### Four-week checkpoint (consolidation; 10 min / 13 min)
 
 #### Your four-week checkpoint
 
@@ -1097,3 +1138,10 @@ Twelve questions on weeks 1 to 4: three per week, including two listening questi
 - **w04d06-c12** (text, grammar, topic: word-order) — Week 4: translate: “We often watch television.”
   - Answer: **Nous regardons souvent la télévision.** or **On regarde souvent la télévision.** or **Nous regardons souvent la télé.** or **On regarde souvent la télé.**
   - Explanation: Nous regardons souvent la télévision. — souvent after the verb.
+#### Coin culture: four weeks of savoir-vivre
+
+A small summary of French savoir-vivre (good manners): say « Bonjour » when you come in; choose tu or vous carefully; shake hands at work, « la bise » with friends; arrive a little late for dinner at someone’s home, but on time at work.
+
+- **w04d06-cc-q1** (mcq, vocabulary, topic: culture) — Which is NOT French savoir-vivre?
+  - Answer: **using tu with an older stranger** (option 3 of 3: saying « Bonjour » in a shop · shaking hands at work · using tu with an older stranger)
+  - Explanation: Older strangers: vous.

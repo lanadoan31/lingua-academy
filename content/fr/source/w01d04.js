@@ -203,4 +203,5 @@ const day = {
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-29', by: 'Claude (AI acting as French teacher) + automated QA', notes: 'Checked; Linh made consistently from Hanoi (character continuity).' };
 
+require('./_culture')(day);
 module.exports = day;

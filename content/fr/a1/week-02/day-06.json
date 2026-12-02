@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-29",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Checked against the character list; no corrections needed."
+      "notes": "Checked against the character list; no corrections needed. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -53,8 +53,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 10,
-        "60": 13
+        "45": 8,
+        "60": 11
       },
       "outcomes": [
         "o-w2-grammar"
@@ -834,8 +834,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 10,
-        "60": 13
+        "45": 12,
+        "60": 15
       },
       "outcomes": [
         "o-w2-identity",
@@ -1089,6 +1089,74 @@
             "explanation": {
               "en": "Polite: vous.",
               "vi": "Lịch sự: vous."
+            }
+          }
+        },
+        {
+          "id": "w02d06-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the tricolour flag",
+            "vi": "Góc văn hóa: lá cờ ba màu"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "The French flag has three vertical bands: blue, white and red — « le drapeau tricolore ». It dates from the French Revolution. The national anthem is « La Marseillaise », written in 1792.",
+                "vi": "Quốc kỳ Pháp có ba sọc dọc: xanh dương, trắng và đỏ — « le drapeau tricolore » (lá cờ ba màu). Lá cờ có từ thời Cách mạng Pháp. Quốc ca là « La Marseillaise », được sáng tác năm 1792."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w02d06-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The colours of the French flag are…",
+              "vi": "Màu của quốc kỳ Pháp là…"
+            },
+            "options": [
+              "blue, white, red",
+              "green, white, red",
+              "red, yellow, blue"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Bleu, blanc, rouge.",
+              "vi": "Xanh dương, trắng, đỏ."
+            },
+            "optionsVi": [
+              "xanh dương, trắng, đỏ",
+              "xanh lá, trắng, đỏ",
+              "đỏ, vàng, xanh dương"
+            ]
+          }
+        },
+        {
+          "id": "w02d06-cc-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The French national anthem is called…",
+              "vi": "Quốc ca Pháp tên là…"
+            },
+            "options": [
+              "La Marseillaise",
+              "La Parisienne",
+              "La Lyonnaise"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "La Marseillaise (1792).",
+              "vi": "La Marseillaise (1792)."
             }
           }
         }

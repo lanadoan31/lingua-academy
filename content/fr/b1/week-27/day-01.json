@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "poliment proposed as new but taught in week 25 (caught by the build's duplicate-ID check); replaced with merveilleux / merveilleuse, which the week's models use. Stem fragments (ser-, aur-…) in explanations replaced with full forms per the week-22 rule. A decorative self-correction (« pardon, deux tomates ») removed from a consolidation prompt before QA. Minh's café dream and the March futur-simple round match his week-22 file."
+      "notes": "poliment proposed as new but taught in week 25 (caught by the build's duplicate-ID check); replaced with merveilleux / merveilleuse, which the week's models use. Stem fragments (ser-, aur-…) in explanations replaced with full forms per the week-22 rule. A decorative self-correction (« pardon, deux tomates ») removed from a consolidation prompt before QA. Minh's café dream and the March futur-simple round match his week-22 file. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -301,8 +301,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 15,
-        "60": 19
+        "45": 13,
+        "60": 17
       },
       "outcomes": [
         "o-cond-form",
@@ -946,8 +946,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-cond-use"
@@ -1022,6 +1022,51 @@
               "en": "The earlier past → plus-que-parfait.",
               "vi": "Quá khứ xảy ra trước → plus-que-parfait."
             }
+          }
+        },
+        {
+          "id": "w27d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the postman’s dream palace",
+            "vi": "Góc văn hóa: cung điện mơ ước của bác đưa thư"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Ferdinand Cheval, a country postman in the Drôme, picked up stones on his rounds and built, alone, a fantastic palace in his garden at Hauterives: « le Palais idéal du facteur Cheval ». It took him thirty-three years (1879–1912). Et toi, tu pourrais construire un palais tout seul ?",
+                "vi": "Ferdinand Cheval, một bác đưa thư nông thôn ở vùng Drôme, nhặt đá trên những chuyến đưa thư và một mình xây một cung điện kỳ ảo trong vườn nhà ở Hauterives: « le Palais idéal du facteur Cheval » (Cung điện lý tưởng của bác đưa thư Cheval). Ông mất ba mươi ba năm (1879–1912). Et toi, tu pourrais construire un palais tout seul ? (Còn bạn, bạn có thể một mình xây một cung điện không?)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w27d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Ferdinand Cheval, who built the « Palais idéal », was…",
+              "vi": "Ferdinand Cheval, người xây « Palais idéal », là…"
+            },
+            "options": [
+              "an architect",
+              "a king",
+              "a postman"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Thirty-three years of work, alone.",
+              "vi": "Ba mươi ba năm làm việc, một mình."
+            },
+            "optionsVi": [
+              "một kiến trúc sư",
+              "một vị vua",
+              "một người đưa thư"
+            ]
           }
         }
       ]

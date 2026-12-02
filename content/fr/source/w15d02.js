@@ -139,4 +139,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Answers rebalanced (64% in one slot). Checked: nous riions (double i), [ʒə]…[ɛ] vs [ʒe] for imparfait vs passé composé, the advice to rely on the auxiliary because many speakers merge [e] / [ɛ], Wednesday off school in France from 1972 (M. Garnier’s 1970s schooling), Bastien’s grandmother’s age (20 in 1975) fits “elderly, active”." };
 
+require('./_culture')(day);
 module.exports = day;

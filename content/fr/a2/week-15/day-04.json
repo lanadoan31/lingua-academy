@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Two non-word distractors (commencait, commenceait) replaced; the item now has a past context. The plural of printemps was generated as “printempss”; fixed. Three untaught words annotated in the model. One exercise added (14 → 15). Checked: je mangeais / nous mangions, je commençais / vous commenciez, en été / en automne / en hiver / au printemps, collège as a false friend, French summer holidays."
+      "notes": "Two non-word distractors (commencait, commenceait) replaced; the item now has a past context. The plural of printemps was generated as “printempss”; fixed. Three untaught words annotated in the model. One exercise added (14 → 15). Checked: je mangeais / nous mangions, je commençais / vous commenciez, en été / en automne / en hiver / au printemps, collège as a false friend, French summer holidays. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -740,8 +740,8 @@
       "type": "production",
       "skill": "writing",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-write-childhood"
@@ -884,8 +884,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 9
+        "45": 8,
+        "60": 11
       },
       "outcomes": [
         "o-imparfait-detail"
@@ -1005,6 +1005,51 @@
               "en": "maintenant + present.",
               "vi": "maintenant + hiện tại."
             }
+          }
+        },
+        {
+          "id": "w15d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Le Petit Nicolas",
+            "vi": "Góc văn hóa: Nhóc Nicolas"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "« Le Petit Nicolas », created by René Goscinny (text) and Jean-Jacques Sempé (drawings) from 1959, tells the funny everyday life of a schoolboy and his friends in the imparfait and passé composé, for example: « Quand on était à l’école, Alceste mangeait tout le temps. »",
+                "vi": "« Le Petit Nicolas » (Nhóc Nicolas), do René Goscinny (lời) và Jean-Jacques Sempé (tranh) sáng tác từ năm 1959, kể cuộc sống hằng ngày vui nhộn của một cậu học sinh và bạn bè bằng thì imparfait và passé composé, ví dụ: « Quand on était à l’école, Alceste mangeait tout le temps. » (Hồi ở trường, Alceste lúc nào cũng ăn.)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w15d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Le Petit Nicolas is…",
+              "vi": "Le Petit Nicolas là…"
+            },
+            "options": [
+              "a schoolboy in funny stories",
+              "a king",
+              "a cook"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "By Goscinny and Sempé.",
+              "vi": "Của Goscinny và Sempé."
+            },
+            "optionsVi": [
+              "một cậu học sinh trong những câu chuyện vui",
+              "một vị vua",
+              "một đầu bếp"
+            ]
           }
         }
       ]

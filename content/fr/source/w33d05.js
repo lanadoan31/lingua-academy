@@ -113,4 +113,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "The patron slip caught here too (tu es le patron → tu travailles dans un café); se servir replaced with avoir besoin in the dictionary definition; quand même, doux, mystère, gratuitement (untaught) rewritten; « Merde ! » kept as the real pre-exam tradition with an explicit informal-register gloss; the s3 reference uses the sanctioned self-correction — it demonstrates the taught repair skill itself (week 26/30 exception); answers rebalanced from 70%." };
 
+require('./_culture')(day);
 module.exports = day;

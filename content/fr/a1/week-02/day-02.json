@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-29",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Country names as proper nouns (flashcards showed “les —” as a plural); removed a passé composé example; review question no longer uses a number above 20."
+      "notes": "Country names as proper nouns (flashcards showed “les —” as a plural); removed a passé composé example; review question no longer uses a number above 20. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -724,8 +724,8 @@
       "type": "listening",
       "skill": "listening",
       "minutes": {
-        "45": 17,
-        "60": 22
+        "45": 15,
+        "60": 20
       },
       "outcomes": [
         "o-hearfem",
@@ -1230,8 +1230,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 7
+        "45": 7,
+        "60": 9
       },
       "outcomes": [
         "o-nat",
@@ -1307,6 +1307,74 @@
               "en": "Age: avoir. elle a.",
               "vi": "Tuổi: avoir. elle a."
             }
+          }
+        },
+        {
+          "id": "w02d02-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: French around the world",
+            "vi": "Góc văn hóa: tiếng Pháp khắp thế giới"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "French is spoken on five continents: in France, but also in Belgium, Switzerland, Quebec (Canada), many African countries such as Senegal and Côte d’Ivoire, and elsewhere. The countries and regions that share French form « la Francophonie ». Vietnam is a member of the Organisation internationale de la Francophonie.",
+                "vi": "Tiếng Pháp được nói ở năm châu lục: ở Pháp, nhưng cũng ở Bỉ, Thụy Sĩ, Québec (Canada), nhiều nước châu Phi như Sénégal và Bờ Biển Ngà, và nơi khác. Các nước và vùng dùng chung tiếng Pháp tạo thành « la Francophonie » (cộng đồng Pháp ngữ). Việt Nam là thành viên của Tổ chức Quốc tế Pháp ngữ."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w02d02-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "In which Canadian province is French the only official language?",
+              "vi": "Tiếng Pháp là ngôn ngữ chính thức duy nhất ở tỉnh nào của Canada?"
+            },
+            "options": [
+              "Ontario",
+              "Alberta",
+              "Québec"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Québec.",
+              "vi": "Québec."
+            }
+          }
+        },
+        {
+          "id": "w02d02-cc-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« La Francophonie » is…",
+              "vi": "« La Francophonie » là…"
+            },
+            "options": [
+              "the countries and regions that share French",
+              "a French radio station",
+              "a region of France"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The French-speaking world.",
+              "vi": "Thế giới nói tiếng Pháp."
+            },
+            "optionsVi": [
+              "các nước và vùng dùng chung tiếng Pháp",
+              "một đài phát thanh Pháp",
+              "một vùng của nước Pháp"
+            ]
           }
         }
       ]

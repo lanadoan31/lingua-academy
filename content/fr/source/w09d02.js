@@ -147,4 +147,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Two non-word spelling distractors (quatreième, quatième) replaced with real numbers (quatorze, quarante); “second” removed as a distractor (la seconde rue would be correct). “Mademoiselle” removed from the tourist’s greeting (dated); the language café renamed (Le Café des Langues) so it is not confused with a Lyon bouchon. Checked: droit [dʁwa] vs droite [dʁwat]; ordinals (premier/première, -ième, quatre → quatrième); the French r description; the rue de la République leads to Place Bellecour." };
 
+require('./_culture')(day);
 module.exports = day;

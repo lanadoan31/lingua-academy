@@ -126,4 +126,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "à l'étranger and sud proposed as new but already taught (weeks 14 and 22) — caught by vocabcheck, replaced with valable and frontière. A review item that falsely placed the group chez Léa in March (plan B was never used — the weather was fine) rewritten to the Thursday café. The travel checklist keeps visa facts generic (la règle change selon votre passeport) to avoid country-specific claims. Linh's blog pays off the week-21 ten-questions joke (il y en a cent)." };
 
+require('./_culture')(day);
 module.exports = day;

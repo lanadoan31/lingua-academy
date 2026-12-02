@@ -10,13 +10,13 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — Your French has two outfits
 
-ID `fr-b1-w34-d01` · level b1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 7 new words
+ID `fr-b1-w34-d01` · level b1 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 7 new words
 
 Outcomes:
 - Know who gets tu and who gets vous, and when a situation asks for formal French.
 - Switch between informal and formal pairs: salut/bonjour, boulot/travail, je veux/je voudrais.
 
-AI review notes: diriger and the noun aide caught as untaught and rewritten; examinateur promoted to taught vocabulary after it kept being needed; the Garnier file reused from week-30 canon. The vous map includes the class's own both-ways vous (her rule since week 1) and the golden rule that tu is the other person's gift; the mistakes table bans Salut + boss, undressed je veux and tu + monsieur.
+AI review notes: diriger and the noun aide caught as untaught and rewritten; examinateur promoted to taught vocabulary after it kept being needed; the Garnier file reused from week-30 canon. The vous map includes the class's own both-ways vous (her rule since week 1) and the golden rule that tu is the other person's gift; the mistakes table bans Salut + boss, undressed je veux and tu + monsieur. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -42,7 +42,7 @@ AI review notes: diriger and the noun aide caught as untaught and rewritten; exa
   - Answer: **le chef** (option 3 of 3: le salaire · l’emploi · le chef)
   - Explanation: le chef, la cheffe — like Mme Petit.
 
-### Grammar: the register map (grammar; 15 min / 19 min)
+### Grammar: the register map (grammar; 13 min / 17 min)
 
 Grammar topic: Register: tu/vous, formal and informal French (`g-register-system`)
 
@@ -141,7 +141,7 @@ Prompt audio: Alors, la même demande en deux costumes ?
 Model answer: Version amis : Salut ! Tu peux m’aider cinq minutes ? Merci, tu es un champion ! Version travail : Bonjour madame. Est-ce que vous auriez cinq minutes pour m’aider, s’il vous plaît ? Je vous remercie beaucoup.
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w34d01-c1** (mcq, grammar, topic: register) — Au marché, à une vendeuse que vous ne connaissez pas :
   - Answer: **Bonjour madame, je voudrais des fraises, s’il vous plaît.** (option 2 of 3: Salut, je veux des fraises ! · Bonjour madame, je voudrais des fraises, s’il vous plaît. · Des fraises !)
@@ -152,18 +152,25 @@ Model answer: Version amis : Salut ! Tu peux m’aider cinq minutes ? Merci, tu 
 - **w34d01-c3** (mcq, grammar, topic: relatives) — Review from week 33: Le registre est la chose … l’examinateur se souvient.
   - Answer: **dont** (option 2 of 3: que · dont · qui)
   - Explanation: se souvenir de → dont.
+#### Coin culture: three registers
+
+French grammars often describe three registers: « soutenu » (formal: « Je l’ignore »), « courant » (standard: « Je ne sais pas ») and « familier » (informal: « Je sais pas »). The same idea can be dressed in three outfits — the art is choosing the right one for the situation.
+
+- **w34d01-cc-q1** (mcq, vocabulary, topic: culture) — « Je sais pas » (without ne) is…
+  - Answer: **familier** (option 1 of 3: familier · soutenu · courant)
+  - Explanation: Informal spoken French.
 
 ---
 
 ## Day 2 — Hearing the outfit: tu or vous?
 
-ID `fr-b1-w34-d02` · level b1 · status `published-ai-reviewed` · 6 activities · 21 graded exercises · 5 new words
+ID `fr-b1-w34-d02` · level b1 · status `published-ai-reviewed` · 6 activities · 22 graded exercises · 5 new words
 
 Outcomes:
 - Hear in two seconds whether speech is formal or informal: tu/vous forms, salut/bonjour, word choice.
 - Pronounce the formal liaisons cleanly: vous êtes [vu.zɛt], vous avez [vu.za.ve], vous attendez.
 
-AI review notes: intérêt and amical (untaught) rewritten; the t'as/t'es reduction taught as hear-it-don't-write-it with an explicit exam warning. Timeline kept honest: the interview for Linh's July cover runs Tuesday because the leave was agreed verbally weeks before — the written request follows Thursday (day 4), the French order of things. New one-scene character Camille Roche (allow-listed).
+AI review notes: intérêt and amical (untaught) rewritten; the t'as/t'es reduction taught as hear-it-don't-write-it with an explicit exam warning. Timeline kept honest: the interview for Linh's July cover runs Tuesday because the leave was agreed verbally weeks before — the written request follows Thursday (day 4), the French order of things. New one-scene character Camille Roche (allow-listed). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -214,7 +221,7 @@ Grammar topic: Hearing formal vs informal French (`g-hear-register`)
   - Answer: **[vu.za.tɑ̃.de]** (option 2 of 3: [vu.a.tɑ̃.de] · [vu.za.tɑ̃.de] · [vus.a.tɑ̃.de])
   - Explanation: vous + vowel → [z] liaison.
 
-### Listening: the interview next door (listening; 15 min / 20 min)
+### Listening: the interview next door (listening; 13 min / 18 min)
 
 - **w34d02-l-a1** (mcq, listening, topic: register) — Listen. Formal or informal? Audio: “Bonjour madame, est-ce que vous avez un moment pour moi ?”.
   - Answer: **Formal** (option 1 of 2: Formal · Informal)
@@ -280,7 +287,7 @@ Prompt audio: Entrez, je vous en prie. Vous êtes… ?
 Model answer: Bonjour madame, merci pour votre temps. Je suis étudiant en français et je cherche un poste pour l’été. J’ai lu votre offre, et ce poste est exactement ce que je cherche — est-ce que je peux vous poser deux questions sur le travail ?
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w34d02-c1** (mcq, vocabulary, topic: work) — LE poste ou LA poste ? « J’ai trouvé un ___ pour l’été. »
   - Answer: **le poste — un travail** (option 1 of 2: le poste — un travail · la poste — les timbres)
@@ -291,18 +298,25 @@ Model answer: Bonjour madame, merci pour votre temps. Je suis étudiant en fran�
 - **w34d02-c3** (mcq, grammar, topic: subjonctif) — Review from week 31: Il faut que je … à l’heure demain. (être)
   - Answer: **sois** (option 3 of 3: suis · serai · sois)
   - Explanation: il faut que → que je sois — tomorrow is the written exam.
+#### Coin culture: tu at work?
+
+In many French companies, especially young ones, colleagues quickly say tu to each other, sometimes even to their boss. In administrations, banks and traditional firms, vous remains the rule. When in doubt, start with vous and wait for the other person to suggest tu.
+
+- **w34d02-cc-q1** (mcq, vocabulary, topic: culture) — At work in France, when in doubt, you should…
+  - Answer: **start with vous** (option 3 of 3: avoid speaking · always use tu · start with vous)
+  - Explanation: Wait for the other person to suggest tu.
 
 ---
 
 ## Day 3 — Reading: two letters, two worlds
 
-ID `fr-b1-w34-d03` · level b1 · status `published-ai-reviewed` · 5 activities · 15 graded exercises · 4 new words
+ID `fr-b1-w34-d03` · level b1 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 4 new words
 
 Outcomes:
 - Read a professional email: Objet, Madame/Monsieur, the body, Cordialement, the signature.
 - Tell a text’s register from its first line — and read fast informal messages.
 
-AI review notes: Ça y est !!! trimmed to one exclamation mark (typography rule); an annotation that misdated confirmer removed (taught week 28, not 19); cordialement caught by the build as already taught in week 7 — removed from the new-words list and used as known; answers rebalanced from 69%. The pact's ice creams pay off to the letter: Bastien, the park, 16 June, fine weather; no exam results are invented — the chat celebrates finishing, not passing.
+AI review notes: Ça y est !!! trimmed to one exclamation mark (typography rule); an annotation that misdated confirmer removed (taught week 28, not 19); cordialement caught by the build as already taught in week 7 — removed from the new-words list and used as known; answers rebalanced from 69%. The pact's ice creams pay off to the letter: Bastien, the park, 16 June, fine weather; no exam results are invented — the chat celebrates finishing, not passing. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -345,7 +359,7 @@ Grammar topic: The architecture of professional correspondence (`g-formal-mail-s
   - Answer: **At the very top — the subject line** (option 1 of 3: At the very top — the subject line · After the signature · In the middle)
   - Explanation: Floor 1: the subject line (week 24).
 
-### Reading: the inbox and the group chat (reading; 19 min / 26 min)
+### Reading: the inbox and the group chat (reading; 17 min / 24 min)
 
 #### Reading: L’e-mail de candidature — reçu au bureau mercredi matin (91 words, original)
 
@@ -423,7 +437,7 @@ Automatic hints check: The formal greeting; The formal closing; The informal rep
 Learner checklist: Formal reply: Madame, vous, Cordialement. Informal reply: tu, salut. 25–35 words each.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w34d03-c1** (mcq, grammar, topic: register) — Which closing belongs in a professional email?
   - Answer: **Cordialement,** (option 3 of 3: Bises ! · À plus ! · Cordialement,)
@@ -434,18 +448,25 @@ Learner checklist: Formal reply: Madame, vous, Cordialement. Informal reply: tu,
 - **w34d03-c3** (mcq, grammar, topic: relatives) — Review from week 33: Le 16 juin est un jour … toute la classe se souviendra.
   - Answer: **dont** (option 2 of 3: que · dont · où)
   - Explanation: se souvenir de → dont.
+#### Coin culture: a novel in letters
+
+« Les Liaisons dangereuses » (1782), by Choderlos de Laclos, is a novel made only of letters. Two aristocrats write to each other in an extremely elegant style… to plan cruel manipulations. The register of a letter can hide many things!
+
+- **w34d03-cc-q1** (mcq, vocabulary, topic: culture) — « Les Liaisons dangereuses » is a novel made of…
+  - Answer: **letters** (option 3 of 3: songs · poems · letters)
+  - Explanation: Laclos, 1782.
 
 ---
 
 ## Day 4 — Writing the formal email: the leave request
 
-ID `fr-b1-w34-d04` · level b1 · status `published-ai-reviewed` · 5 activities · 14 graded exercises · 5 new words
+ID `fr-b1-w34-d04` · level b1 · status `published-ai-reviewed` · 5 activities · 15 graded exercises · 5 new words
 
 Outcomes:
 - Build a formal email on the five floors: Objet, Madame/Monsieur, a clear request with vous, a formula, a signature.
 - Choose the right closing: Bises → À bientôt → Cordialement → Salutations distinguées.
 
-AI review notes: le poste taught as the gender twin of week 9's la poste with a distinct ID (v-poste-emploi) after the build caught the duplicate; carnet-style slips avoided; the grand formula (Je vous prie d'agréer…) is recognition-only with Cordialement stated as enough at B1; the leave dates (5 July–6 August) match Linh's canon flight and return; answers rebalanced from 91%, the week's worst.
+AI review notes: le poste taught as the gender twin of week 9's la poste with a distinct ID (v-poste-emploi) after the build caught the duplicate; carnet-style slips avoided; the grand formula (Je vous prie d'agréer…) is recognition-only with Cordialement stated as enough at B1; the leave dates (5 July–6 August) match Linh's canon flight and return; answers rebalanced from 91%, the week's worst. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -466,7 +487,7 @@ AI review notes: le poste taught as the gender twin of week 9's la poste with a 
   - Answer: **en pièce jointe** (option 1 of 3: en pièce jointe · en salutation · en formule)
   - Explanation: en pièce jointe — attached.
 
-### Grammar: the five floors and the closing ladder (grammar; 13 min / 17 min)
+### Grammar: the five floors and the closing ladder (grammar; 11 min / 17 min)
 
 Grammar topic: Writing professional correspondence (`g-formal-mail-build`)
 
@@ -536,7 +557,7 @@ Annotations: le départ = the departure (week 12)
   - Answer: **None — all five are there** (option 3 of 3: The greeting · The signature · None — all five are there)
   - Explanation: Objet, Madame, body, Cordialement, signature: complete.
 
-### Writing: your own formal request (production; 13 min / 18 min)
+### Writing: your own formal request (production; 13 min / 16 min)
 
 #### Plan your five floors
 
@@ -559,7 +580,7 @@ Automatic hints check: Floor 1: the subject line; Floor 2: the greeting; The dre
 Learner checklist: Five floors in order. vous from start to finish. 60–80 words.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w34d04-c1** (mcq, grammar, topic: correspondence) — À ta grand-mère, tu écris…
   - Answer: **Je t’embrasse** (option 1 of 3: Je t’embrasse · Cordialement · Salutations distinguées)
@@ -570,18 +591,25 @@ Learner checklist: Five floors in order. vous from start to finish. 60–80 word
 - **w34d04-c3** (mcq, grammar, topic: conditionnel) — Review from week 27: at work, the polite ask is…
   - Answer: **Je voudrais** (option 2 of 3: Je veux · Je voudrais · Donne-moi)
   - Explanation: The conditional, the request’s suit.
+#### Coin culture: the first paid holidays
+
+In 1936, the Front populaire government gave French workers two weeks of paid holidays for the first time. That summer, for some workers, it was the first time they saw the sea. Today employees have five weeks — and a formal email is the usual way to ask for « un congé ».
+
+- **w34d04-cc-q1** (mcq, vocabulary, topic: culture) — The first paid holidays for French workers date from…
+  - Answer: **1936** (option 3 of 3: 1968 · 1789 · 1936)
+  - Explanation: The Front populaire, two weeks.
 
 ---
 
 ## Day 5 — Speaking: the right hello
 
-ID `fr-b1-w34-d05` · level b1 · status `published-ai-reviewed` · 5 activities · 13 graded exercises · 2 new words
+ID `fr-b1-w34-d05` · level b1 · status `published-ai-reviewed` · 5 activities · 14 graded exercises · 2 new words
 
 Outcomes:
 - Greet correctly in person: la bise or the handshake, salut or bonjour madame — and accept the gift of tu.
 - Open and close an oral exam conversation in full formal register.
 
-AI review notes: sourire used as a verb (untaught — only the noun is taught) rewritten twice in the Bastien scene; costume reused from a day-1 gloss replaced with the locally glossed tablier; bienvenue (untaught) removed from an audio item; monsieur's pronunciation [mə.sjø] drilled against its spelling. Yuki's « Bonjour monsieur… euh, bonsoir monsieur ! » kept as a sanctioned self-correction: it demonstrates the drilled greeting-register skill (week 26/30 exception); answers rebalanced from 70%.
+AI review notes: sourire used as a verb (untaught — only the noun is taught) rewritten twice in the Bastien scene; costume reused from a day-1 gloss replaced with the locally glossed tablier; bienvenue (untaught) removed from an audio item; monsieur's pronunciation [mə.sjø] drilled against its spelling. Yuki's « Bonjour monsieur… euh, bonsoir monsieur ! » kept as a sanctioned self-correction: it demonstrates the drilled greeting-register skill (week 26/30 exception); answers rebalanced from 70%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -644,7 +672,7 @@ Three formal words refuse their spelling. Say each three times: monsieur [mə.sj
   - Answer: **Bonjour monsieur, merci beaucoup pour votre temps.**
   - Explanation: The oral’s first and last sentence, almost.
 
-### Speaking: the mock oral at the café (speaking; 20 min / 26 min)
+### Speaking: the mock oral at the café (speaking; 18 min / 24 min)
 
 #### Dialogue: Monsieur l’examinateur Bastien
 
@@ -697,7 +725,7 @@ Prompt audio: La bise ou la main — comment ça marche, en France ?
 Model answer: C’est simple : au travail et avec les personnes qu’on ne connaît pas, on serre la main. Entre amis et en famille, on fait la bise — une, deux, parfois quatre ! Et si tu ne sais pas ? Un sourire et un bonjour — ça marche partout.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w34d05-c1** (mcq, pronunciation, topic: register) — « Monsieur » se prononce…
   - Answer: **[mə.sjø]** (option 1 of 2: [mə.sjø] · [mɔ̃.sjœʁ])
@@ -708,20 +736,27 @@ Model answer: C’est simple : au travail et avec les personnes qu’on ne conna
 - **w34d05-c3** (mcq, grammar, topic: explaining) — Review from week 33: Le vous est une forme … tout le monde comprend le sens.
   - Answer: **dont** (option 3 of 3: que · qui · dont)
   - Explanation: comprendre le sens DE cette forme → dont.
+#### Coin culture: Bonjour, Salut, Coucou
+
+Three hellos, three registers: « Bonjour » works everywhere; « Salut » is for friends and colleagues you say tu to; « Coucou » is affectionate, for family and close friends. In the evening, « Bonsoir » replaces « Bonjour ». And never just « Salut » to your bank adviser!
+
+- **w34d05-cc-q1** (mcq, vocabulary, topic: culture) — You greet your bank adviser. You say…
+  - Answer: **Bonjour, madame.** (option 3 of 3: Coucou ! · Salut ! · Bonjour, madame.)
+  - Explanation: Bonjour works everywhere.
 
 ---
 
 ## Day 6 — Week 34 review: the two wardrobes
 
-ID `fr-b1-w34-d06` · level b1 · status `published-ai-reviewed` · 5 activities · 23 graded exercises · 0 new words
+ID `fr-b1-w34-d06` · level b1 · status `published-ai-reviewed` · 5 activities · 25 graded exercises · 0 new words
 
 Outcomes:
 - Choose the right register with confidence: pronouns, words, greetings, closings.
 - Write a five-floor formal email and switch registers in speech.
 
-AI review notes: Canon logic fix: the office news (Camille hired) moved from Yuki to Linh — only Linh has the office connection; jumeau (untaught) rewritten; capitaine, doigt and profiter (untaught) replaced with chef, main and a bon-voyage line; Karim's fête-de-la-musique line names the canon facts exactly (Monday 21 June, 21 h, place du marché, three stories, two from their table). The 10-item check covers register choice, the five floors and the pronunciation trap.
+AI review notes: Canon logic fix: the office news (Camille hired) moved from Yuki to Linh — only Linh has the office connection; jumeau (untaught) rewritten; capitaine, doigt and profiter (untaught) replaced with chef, main and a bon-voyage line; Karim's fête-de-la-musique line names the canon facts exactly (Monday 21 June, 21 h, place du marché, three stories, two from their table). The 10-item check covers register choice, the five floors and the pronunciation trap. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Grammar summary: one life, two outfits (grammar; 10 min / 13 min)
+### Grammar summary: one life, two outfits (grammar; 8 min / 13 min)
 
 Grammar topic: Week 34 summary: the register system (`g-w34-review`)
 
@@ -813,7 +848,7 @@ Annotations: l’accord = the agreement, the yes; mériter = to deserve
   - Answer: **vous throughout, Madame, Cordialement** (option 1 of 3: vous throughout, Madame, Cordialement · With tu and bises · With no greeting)
   - Explanation: Warm content, formal outfit — very French at work.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w34d06-w1)
 
@@ -842,7 +877,7 @@ Prompt audio: Alors, ce congé de juillet ?
 Model answer: Version amis : C’est bon, j’ai mon congé ! Hanoï, me voilà ! — Version bureau : Bonjour, madame. Mme Petit a donné son accord pour mon congé de juillet. Je préparerai tout avant mon départ, bien sûr.
 
 
-### Weekly check: 10 questions (consolidation; 8 min / 11 min)
+### Weekly check: 10 questions (consolidation; 10 min / 13 min)
 
 #### Before you start
 
@@ -878,3 +913,13 @@ Ten questions on register and correspondence. This is a self-check to guide your
 - **w34d06-c10** (mcq, grammar, topic: register) — 10. Which sentence could END an oral exam?
   - Answer: **Merci beaucoup, madame. Bonne journée.** (option 2 of 3: Salut, à plus ! · Merci beaucoup, madame. Bonne journée. · Ciao ciao !)
   - Explanation: Formal to the last word.
+#### Coin culture: thirty-four weeks of France
+
+From la bise to Camus, from the Eiffel Tower to the Encyclopédie: in thirty-four weeks you have met France through its manners, its food, its history and its words. From Week 35, the course puts French culture first — every week, in every session.
+
+- **w34d06-cc-q1** (mcq, vocabulary, topic: culture) — « Le verlan » is…
+  - Answer: **a slang that reverses syllables** (option 3 of 3: a type of cheese · a formal letter · a slang that reverses syllables)
+  - Explanation: Week 33.
+- **w34d06-cc-q2** (mcq, vocabulary, topic: culture) — The first paid holidays in France date from…
+  - Answer: **1936** (option 3 of 3: 1905 · 1998 · 1936)
+  - Explanation: Week 34, session 4.

@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A Vietnamese place name spelt Đà Nẵng inside French changed to the course spelling Da Nang; answer positions rebalanced (63% → 38%); word count corrected. Continuity checked: Karim’s parents have three children (Karim and the twins)."
+      "notes": "A Vietnamese place name spelt Đà Nẵng inside French changed to the course spelling Da Nang; answer positions rebalanced (63% → 38%); word count corrected. Continuity checked: Karim’s parents have three children (Karim and the twins). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -842,8 +842,8 @@
       "type": "production",
       "skill": "writing",
       "minutes": {
-        "45": 15,
-        "60": 20
+        "45": 13,
+        "60": 18
       },
       "outcomes": [
         "o-portrait",
@@ -995,8 +995,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 9
+        "45": 8,
+        "60": 11
       },
       "outcomes": [
         "o-poss-plur"
@@ -1100,6 +1100,46 @@
             "explanation": {
               "en": "leurs parents — plural.",
               "vi": "leurs parents — số nhiều."
+            }
+          }
+        },
+        {
+          "id": "w05d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the most common surname",
+            "vi": "Góc văn hóa: họ phổ biến nhất"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Martin is the most common surname in France, followed by names such as Bernard, Thomas, Petit and Robert. Many French surnames come from first names, jobs (Boulanger — the baker, Lefèvre — the smith) or places. Since 2005, parents can give their child the father’s name, the mother’s name, or both.",
+                "vi": "Martin là họ phổ biến nhất ở Pháp, tiếp theo là những họ như Bernard, Thomas, Petit và Robert. Nhiều họ của người Pháp bắt nguồn từ tên riêng, nghề nghiệp (Boulanger — thợ làm bánh, Lefèvre — thợ rèn) hoặc địa danh. Từ năm 2005, cha mẹ có thể đặt cho con họ của cha, họ của mẹ, hoặc cả hai."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w05d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The most common surname in France is…",
+              "vi": "Họ phổ biến nhất ở Pháp là…"
+            },
+            "options": [
+              "Dupont",
+              "Durand",
+              "Martin"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Martin.",
+              "vi": "Martin."
             }
           }
         }

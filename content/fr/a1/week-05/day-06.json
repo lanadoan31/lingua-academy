@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A speaking question using the imperative with an object pronoun (Parle-moi de…, not yet taught) replaced by Tu as une grande famille ?; repeated thanks removed from the writing model; word count corrected."
+      "notes": "A speaking question using the imperative with an object pronoun (Parle-moi de…, not yet taught) replaced by Tu as une grande famille ?; repeated thanks removed from the writing model; word count corrected. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -48,7 +48,7 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 10,
+        "45": 8,
         "60": 13
       },
       "outcomes": [
@@ -606,7 +606,7 @@
       "skill": "writing",
       "minutes": {
         "45": 10,
-        "60": 14
+        "60": 12
       },
       "outcomes": [
         "o-w5-describe"
@@ -705,8 +705,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 10,
-        "60": 13
+        "45": 12,
+        "60": 15
       },
       "outcomes": [
         "o-w5-poss",
@@ -957,6 +957,51 @@
               "en": "Plural subject: habitent.",
               "vi": "Chủ ngữ số nhiều: habitent."
             }
+          }
+        },
+        {
+          "id": "w05d06-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the livret de famille",
+            "vi": "Góc văn hóa: sổ gia đình"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "When a couple marries in France, or has a first child, the town hall gives them a « livret de famille », an official family booklet. The births of the children are added to it. French people often keep it carefully: it is used for many administrative procedures.",
+                "vi": "Khi một cặp đôi kết hôn ở Pháp, hoặc có con đầu lòng, tòa thị chính cấp cho họ một « livret de famille », cuốn sổ gia đình chính thức. Việc khai sinh của các con được ghi vào sổ. Người Pháp thường giữ sổ này cẩn thận: nó được dùng cho nhiều thủ tục hành chính."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w05d06-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Who gives the « livret de famille »?",
+              "vi": "Ai cấp « livret de famille »?"
+            },
+            "options": [
+              "the town hall",
+              "the school",
+              "the bank"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "La mairie.",
+              "vi": "Tòa thị chính."
+            },
+            "optionsVi": [
+              "tòa thị chính",
+              "trường học",
+              "ngân hàng"
+            ]
           }
         }
       ]

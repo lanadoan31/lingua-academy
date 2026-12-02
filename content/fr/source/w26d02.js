@@ -129,4 +129,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "pressée and dedans (untaught) replaced in a reference. The wallet-story retelling checked line by line against week 16: Thursday in February, found ten minutes later, waited until noon, good tip — Karim's exaggerations (ten thousand euros, a minister) are explicitly called out and withdrawn in-scene, which also teaches exagérer/avouer." };
 
+require('./_culture')(day);
 module.exports = day;

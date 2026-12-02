@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "An item where aussi was also correct (mon vélo est … pratique que le bus) was given the (+) cue every other tense/degree item carries. agréable was used before it was taught; added as a ninth word. A spacing error before a period fixed. Family facts verified: Hoa 16 and tall, Nam 15 and sporty, Carmen 32, Théo 24, Jules 14."
+      "notes": "An item where aussi was also correct (mon vélo est … pratique que le bus) was given the (+) cue every other tense/degree item carries. agréable was used before it was taught; added as a ninth word. A spacing error before a period fixed. Family facts verified: Hoa 16 and tall, Nam 15 and sporty, Carmen 32, Théo 24, Jules 14. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -313,8 +313,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 15,
-        "60": 19
+        "45": 13,
+        "60": 17
       },
       "outcomes": [
         "o-comparative",
@@ -1023,8 +1023,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-comparative"
@@ -1099,6 +1099,51 @@
               "en": "je me lève.",
               "vi": "je me lève."
             }
+          }
+        },
+        {
+          "id": "w18d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the oldest city",
+            "vi": "Góc văn hóa: thành phố lâu đời nhất"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Marseille is often called the oldest city in France: Greek sailors from Phocaea founded it around 600 BC under the name Massalia. Paris is bigger, but Marseille is older — Marseille est plus ancienne que Paris.",
+                "vi": "Marseille thường được gọi là thành phố lâu đời nhất nước Pháp: các thủy thủ Hy Lạp từ Phocée đã lập nên nó vào khoảng năm 600 trước Công nguyên với tên Massalia. Paris lớn hơn, nhưng Marseille lâu đời hơn — Marseille est plus ancienne que Paris."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w18d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Marseille was founded around 600 BC by…",
+              "vi": "Marseille được thành lập khoảng năm 600 trước Công nguyên bởi…"
+            },
+            "options": [
+              "the Vikings",
+              "the Romans",
+              "Greek sailors"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Massalia, a Greek city.",
+              "vi": "Massalia, một thành phố Hy Lạp."
+            },
+            "optionsVi": [
+              "người Viking",
+              "người La Mã",
+              "các thủy thủ Hy Lạp"
+            ]
           }
         }
       ]

@@ -128,4 +128,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A reading question quoted le ciel était gris although the text says il faisait gris; aligned. The model repeated studio/chambre oddly; rewritten (a studio is one room). The j'ai été surprise exercise accepted j'étais as correct French, so it now tests the auxiliary (j'ai été, not je suis été). Linh's arrival story matches her established October arrival and bright studio." };
 
+require('./_culture')(day);
 module.exports = day;

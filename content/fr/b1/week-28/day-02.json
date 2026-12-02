@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "All ear items use contrasts an ear can really hear (gagnes/gagnais, fait/faisait, part/partait, ira/irait) — no je forms. Et si on + imparfait taught as a suggestion, not only a dream. Karim's Marseille answer reuses the bouillabaisse canon (week 18); Hoa's visit stays hypothetical (no new fact minted). cược added to the Vietnamese allow list (a real word missing from the dictionary)."
+      "notes": "All ear items use contrasts an ear can really hear (gagnes/gagnais, fait/faisait, part/partait, ira/irait) — no je forms. Et si on + imparfait taught as a suggestion, not only a dream. Karim's Marseille answer reuses the bouillabaisse canon (week 18); Hoa's visit stays hypothetical (no new fact minted). cược added to the Vietnamese allow list (a real word missing from the dictionary). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -454,8 +454,8 @@
       "type": "listening",
       "skill": "listening",
       "minutes": {
-        "45": 15,
-        "60": 20
+        "45": 13,
+        "60": 18
       },
       "outcomes": [
         "o-hear-si",
@@ -969,8 +969,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 7
+        "45": 7,
+        "60": 9
       },
       "outcomes": [
         "o-hear-si"
@@ -1045,6 +1045,51 @@
               "en": "The earlier past → avait déjà fini.",
               "vi": "Quá khứ xảy ra trước → avait déjà fini."
             }
+          }
+        },
+        {
+          "id": "w28d02-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Waterloo",
+            "vi": "Góc văn hóa: Waterloo"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "On 18 June 1815, Napoléon was defeated at Waterloo, in present-day Belgium, by an allied army under Wellington and the Prussian army of Blücher. He was exiled to the island of Saint Helena, where he died in 1821. Si Napoléon revenait aujourd’hui, que penserait-il de la France ? A good « what if » game.",
+                "vi": "Ngày 18 tháng sáu năm 1815, Napoléon thất bại ở Waterloo, thuộc nước Bỉ ngày nay, trước liên quân do Wellington chỉ huy và quân Phổ của Blücher. Ông bị đày ra đảo Saint Helena, nơi ông mất năm 1821. Si Napoléon revenait aujourd’hui, que penserait-il de la France ? (Nếu Napoléon trở lại hôm nay, ông sẽ nghĩ gì về nước Pháp?) Một trò chơi « giá như » thú vị."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w28d02-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Waterloo, where Napoléon was defeated in 1815, is today in…",
+              "vi": "Waterloo, nơi Napoléon thất bại năm 1815, ngày nay thuộc…"
+            },
+            "options": [
+              "Germany",
+              "France",
+              "Belgium"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Present-day Belgium.",
+              "vi": "Nước Bỉ ngày nay."
+            },
+            "optionsVi": [
+              "Đức",
+              "Pháp",
+              "Bỉ"
+            ]
           }
         }
       ]

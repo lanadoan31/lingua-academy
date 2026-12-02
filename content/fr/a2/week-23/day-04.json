@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Timeline fix: the paper fish on Minh's back dated lundi — before 1 April; now aujourd'hui (Thursday 1 April, Linh's established exchange day). j'ai couru and Réunion (both previously flagged as untaught) caught again in the model and replaced; réfléchir (glossed only) removed from an order exercise; croire, promenade, se presser, tranquillement (untaught) replaced; space-before-comma typography fixed."
+      "notes": "Timeline fix: the paper fish on Minh's back dated lundi — before 1 April; now aujourd'hui (Thursday 1 April, Linh's established exchange day). j'ai couru and Réunion (both previously flagged as untaught) caught again in the model and replaced; réfléchir (glossed only) removed from an order exercise; croire, promenade, se presser, tranquillement (untaught) replaced; space-before-comma typography fixed. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -292,8 +292,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 13,
-        "60": 17
+        "45": 11,
+        "60": 15
       },
       "outcomes": [
         "o-connectors",
@@ -900,8 +900,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 9
+        "45": 8,
+        "60": 11
       },
       "outcomes": [
         "o-connectors"
@@ -975,6 +975,46 @@
             "explanation": {
               "en": "Not knowing is the cause → parce que.",
               "vi": "Không biết là nguyên nhân → parce que."
+            }
+          }
+        },
+        {
+          "id": "w23d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Joan of Arc",
+            "vi": "Góc văn hóa: Jeanne d’Arc"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Jeanne d’Arc, a young peasant girl from Lorraine, led French troops to free the city of Orléans from the English in 1429, during the Hundred Years’ War. She was captured, tried, and burned in Rouen in 1431. She was only about nineteen. Pourtant, elle est devenue un symbole de la France.",
+                "vi": "Jeanne d’Arc, một cô gái nông dân trẻ từ vùng Lorraine, đã dẫn quân Pháp giải phóng thành Orléans khỏi quân Anh năm 1429, trong Chiến tranh Trăm năm. Bà bị bắt, bị xét xử và bị thiêu sống ở Rouen năm 1431. Khi ấy bà chỉ khoảng mười chín tuổi. Pourtant, elle est devenue un symbole de la France. (Thế nhưng, bà đã trở thành biểu tượng của nước Pháp.)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w23d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "In 1429, Joan of Arc freed the city of…",
+              "vi": "Năm 1429, Jeanne d’Arc giải phóng thành…"
+            },
+            "options": [
+              "Marseille",
+              "Lyon",
+              "Orléans"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Orléans, during the Hundred Years’ War.",
+              "vi": "Orléans, trong Chiến tranh Trăm năm."
             }
           }
         }

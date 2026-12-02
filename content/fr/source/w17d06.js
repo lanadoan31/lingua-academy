@@ -122,4 +122,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Un réveil à quatre pieds corrected to à quatre pattes (French uses pattes for animals) with a gloss. Je sais (savoir untaught) annotated. Answer positions rebalanced (60% in one slot). Hugo's cinema job, Max's early waking and Bastien's lateness trait all verified against docs/CHARACTERS.md." };
 
+require('./_culture')(day);
 module.exports = day;

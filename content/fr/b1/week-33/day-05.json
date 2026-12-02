@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "The patron slip caught here too (tu es le patron → tu travailles dans un café); se servir replaced with avoir besoin in the dictionary definition; quand même, doux, mystère, gratuitement (untaught) rewritten; « Merde ! » kept as the real pre-exam tradition with an explicit informal-register gloss; the s3 reference uses the sanctioned self-correction — it demonstrates the taught repair skill itself (week 26/30 exception); answers rebalanced from 70%."
+      "notes": "The patron slip caught here too (tu es le patron → tu travailles dans un café); se servir replaced with avoir besoin in the dictionary definition; quand même, doux, mystère, gratuitement (untaught) rewritten; « Merde ! » kept as the real pre-exam tradition with an explicit informal-register gloss; the s3 reference uses the sanctioned self-correction — it demonstrates the taught repair skill itself (week 26/30 exception); answers rebalanced from 70%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -473,8 +473,8 @@
       "type": "speaking",
       "skill": "speaking",
       "minutes": {
-        "45": 20,
-        "60": 26
+        "45": 18,
+        "60": 24
       },
       "outcomes": [
         "o-periphrase",
@@ -653,8 +653,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-periphrase"
@@ -735,6 +735,51 @@
               "giá",
               "giờ",
               "nghĩa"
+            ]
+          }
+        },
+        {
+          "id": "w33d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: le verlan",
+            "vi": "Góc văn hóa: tiếng lóng đảo âm « verlan »"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "« Le verlan » is a kind of slang that reverses the syllables of words: « l’envers » (backwards) becomes « verlan ». A few words have entered everyday informal French: « une meuf » (une femme), « relou » (lourd: annoying), « chelou » (louche: weird). Use them only with friends!",
+                "vi": "« Le verlan » là một kiểu tiếng lóng đảo ngược các âm tiết của từ: « l’envers » (ngược lại) thành « verlan ». Một vài từ đã đi vào tiếng Pháp thân mật hằng ngày: « une meuf » (une femme: phụ nữ), « relou » (lourd: phiền phức), « chelou » (louche: kỳ quặc). Chỉ dùng chúng với bạn bè!"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w33d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "In verlan, « chelou » comes from « louche ». It means…",
+              "vi": "Trong verlan, « chelou » đến từ « louche ». Nó nghĩa là…"
+            },
+            "options": [
+              "expensive",
+              "happy",
+              "weird, shady"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Reversed syllables: lou-che → che-lou.",
+              "vi": "Đảo âm tiết: lou-che → che-lou."
+            },
+            "optionsVi": [
+              "đắt đỏ",
+              "vui vẻ",
+              "kỳ quặc, mờ ám"
             ]
           }
         }

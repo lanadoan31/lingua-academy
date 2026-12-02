@@ -10,13 +10,13 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — From Lyon to Paris: planning a trip
 
-ID `fr-a2-w19-d01` · level a2 · status `published-ai-reviewed` · 5 activities · 20 graded exercises · 9 new words
+ID `fr-a2-w19-d01` · level a2 · status `published-ai-reviewed` · 5 activities · 21 graded exercises · 9 new words
 
 Outcomes:
 - Describe an itinerary: de … à, jusqu’à, direct or with a connection, how long it lasts.
 - Book a simple trip: one-way or return, departure and return times.
 
-AI review notes: aller simple proposed as new but taught in week 12; replaced with contrôleur. A ?! and a space-before-comma fixed; an English fragment in a French table cell made bilingual. Checked: Lyon–Paris TGV about two hours, arrival at the Paris gare de Lyon, en/à transport split, durer with no preposition.
+AI review notes: aller simple proposed as new but taught in week 12; replaced with contrôleur. A ?! and a space-before-comma fixed; an English fragment in a French table cell made bilingual. Checked: Lyon–Paris TGV about two hours, arrival at the Paris gare de Lyon, en/à transport split, durer with no preposition. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -41,7 +41,7 @@ AI review notes: aller simple proposed as new but taught in week 12; replaced wi
   - Answer: **un aller-retour** (option 2 of 3: un aller simple · un aller-retour · une correspondance)
   - Explanation: There and back: un aller-retour (week 12).
 
-### Grammar: from A to B (grammar; 15 min / 19 min)
+### Grammar: from A to B (grammar; 13 min / 17 min)
 
 Grammar topic: Itineraries: de … à, jusqu’à, en / à + transport, durer (`g-itinerary`)
 
@@ -154,7 +154,7 @@ Prompt audio: Tu viens en cours comment ?
 Model answer: Je prends le métro jusqu’à la Part-Dieu, puis je continue à pied. Le trajet dure vingt-cinq minutes.
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w19d01-c1** (mcq, grammar, topic: travel) — Le métro ne va pas … l’aéroport.
   - Answer: **jusqu’à** (option 1 of 3: jusqu’à · jusqu’au · de)
@@ -165,18 +165,25 @@ Model answer: Je prends le métro jusqu’à la Part-Dieu, puis je continue à p
 - **w19d01-c3** (mcq, grammar, topic: comparisons) — Review from week 18: Le train de 6 h 30 coûte 20 € … que le train de 8 h.
   - Answer: **de moins** (option 1 of 3: de moins · moins · de plus)
   - Explanation: 20 € de moins que.
+#### Coin culture: the SNCF
+
+The SNCF, the French national railway company, was created in 1938 by bringing together several railway companies. Its high-speed trains link Lyon and Paris in about two hours. Pour aller de Lyon à Paris, je prends le TGV.
+
+- **w19d01-cc-q1** (mcq, vocabulary, topic: culture) — The SNCF was created in…
+  - Answer: **1938** (option 3 of 3: 2002 · 1981 · 1938)
+  - Explanation: 1938; the first TGV line opened in 1981.
 
 ---
 
 ## Day 2 — Platform C: understanding announcements
 
-ID `fr-a2-w19-d02` · level a2 · status `published-ai-reviewed` · 6 activities · 20 graded exercises · 8 new words
+ID `fr-a2-w19-d02` · level a2 · status `published-ai-reviewed` · 6 activities · 21 graded exercises · 8 new words
 
 Outcomes:
 - Catch the key facts in a station announcement: train, destination, platform, time, change.
 - Follow a departure at the station from arrival to boarding.
 
-AI review notes: à destination de and en provenance de proposed as new but taught in week 12; replaced with supprimé and tableau, and the tip rewritten so it no longer promises supprimé for later. The announcement format (train + where + time + platform) verified against real SNCF announcements; the number 6612 is read in pairs only where the exercise depends on it.
+AI review notes: à destination de and en provenance de proposed as new but taught in week 12; replaced with supprimé and tableau, and the tip rewritten so it no longer promises supprimé for later. The announcement format (train + where + time + platform) verified against real SNCF announcements; the number 6612 is read in pairs only where the exercise depends on it. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -220,7 +227,7 @@ A French station announcement almost always follows one order: the train (Le TGV
   - Answer: **le train pour Grenoble** (option 1 of 3: le train pour Grenoble · le train en provenance de Grenoble · le train de voie Grenoble)
   - Explanation: Everyday speech: le train pour Grenoble.
 
-### Listening: Saturday morning at the Part-Dieu (listening; 15 min / 20 min)
+### Listening: Saturday morning at the Part-Dieu (listening; 13 min / 18 min)
 
 - **w19d02-l-a1** (mcq, listening, topic: travel) — Announcement 1. Where is this train going? Audio: “Le TGV numéro 6612, à destination de Paris, partira voie C.”.
   - Answer: **Paris** (option 1 of 3: Paris · Marseille · Grenoble)
@@ -302,7 +309,7 @@ Automatic hints check: The delay; The new arrival time.
 Learner checklist: X minutes de retard. Times the French way: 10 h 20.
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w19d02-c1** (mcq, vocabulary, topic: travel) — On your phone you have an e-ticket. You…
   - Answer: **show the code to the inspector** (option 2 of 3: validate it in a machine · show the code to the inspector · buy another at the counter)
@@ -313,18 +320,25 @@ Learner checklist: X minutes de retard. Times the French way: 10 h 20.
 - **w19d02-c3** (mcq, grammar, topic: reflexives) — Review from week 17: Linh … levée tôt pour son train.
   - Answer: **s’est** (option 2 of 3: est · s’est · a)
   - Explanation: se lever: elle s’est levée.
+#### Coin culture: Gare de Lyon is in Paris
+
+Careful: « la gare de Lyon » is a station in Paris! Several big Paris stations are named after the direction of their trains: trains to Lyon and the south-east leave from the gare de Lyon, trains to the north from the gare du Nord, trains to the east from the gare de l’Est. In Lyon, the main station is Lyon Part-Dieu.
+
+- **w19d02-cc-q1** (mcq, vocabulary, topic: culture) — « La gare de Lyon » is…
+  - Answer: **a station in Paris** (option 3 of 3: an airport · the main station in Lyon · a station in Paris)
+  - Explanation: In Paris; in Lyon, the main station is Part-Dieu.
 
 ---
 
 ## Day 3 — Line 14, direction Olympiades: reading directions
 
-ID `fr-a2-w19-d03` · level a2 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
+ID `fr-a2-w19-d03` · level a2 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
 
 Outcomes:
 - Follow written metro and street directions (ligne, direction, sortie, au coin de).
 - Read a departures board: times, platforms, delays, prices.
 
-AI review notes: Real-world facts corrected: since the 2024 extension, Olympiades is no longer the terminus of Paris line 14 (Aéroport d'Orly is), and gare de Lyon to Olympiades is four stops, not five. arrêt and perdu proposed as new but taught in week 9; replaced with terminus and chemin. Untaught words in Thu's message (coucou, envie de te voir, conducteur) removed or annotated.
+AI review notes: Real-world facts corrected: since the 2024 extension, Olympiades is no longer the terminus of Paris line 14 (Aéroport d'Orly is), and gare de Lyon to Olympiades is four stops, not five. arrêt and perdu proposed as new but taught in week 9; replaced with terminus and chemin. Untaught words in Thu's message (coucou, envie de te voir, conducteur) removed or annotated. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -373,7 +387,7 @@ To say where something is, French loves se trouver (a week-17 reflexive): La sta
   - Answer: **coin**
   - Explanation: au coin de la rue.
 
-### Reading: Thu’s message and the big board (reading; 18 min / 24 min)
+### Reading: Thu’s message and the big board (reading; 16 min / 22 min)
 
 #### Reading: Le message de Thu (110 words, original)
 
@@ -447,7 +461,7 @@ Automatic hints check: A tu imperative; A position in the street; se trouver.
 Learner checklist: tu imperatives: prends, descends, tourne. jusqu’à / jusqu’au for “as far as”.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w19d03-c1** (mcq, vocabulary, topic: travel) — Le train part à 18 h 56 et il est 18 h 50 : le train est…
   - Answer: **à l’heure** (option 2 of 3: en retard · à l’heure · supprimé)
@@ -458,18 +472,25 @@ Learner checklist: tu imperatives: prends, descends, tourne. jusqu’à / jusqu�
 - **w19d03-c3** (mcq, grammar, topic: reflexives) — Review from week 17: La pharmacie … au coin de la rue.
   - Answer: **se trouve** (option 1 of 3: se trouve · trouve · se trouvent)
   - Explanation: se trouver: elle se trouve.
+#### Coin culture: a métro without a driver
+
+Line 14 of the Paris métro, opened in 1998, was the first fully automatic line in Paris: there is no driver. From the front carriage you can look straight down the tunnel. Line 1 was later automated too.
+
+- **w19d03-cc-q1** (mcq, vocabulary, topic: culture) — What is special about line 14 of the Paris métro?
+  - Answer: **it has no driver** (option 3 of 3: it runs above the Seine · it is free · it has no driver)
+  - Explanation: Fully automatic since 1998.
 
 ---
 
 ## Day 4 — Two days in Paris: planning the stay
 
-ID `fr-a2-w19-d04` · level a2 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
+ID `fr-a2-w19-d04` · level a2 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
 
 Outcomes:
 - Plan a short stay: dans deux jours, pour le week-end, rester deux jours, visiter vs rendre visite à.
 - Write a short email confirming a visit: arrival, plans, return.
 
-AI review notes: gratuit and parapluie proposed as new but taught in weeks 12 and 3; replaced with passeport and pluie. A writing hint failed its own model (two words between j'arrive and the time); widened. English table fragments made bilingual. The model letter greeted Léa although she lives in Lyon and the task says another city; renamed Camille.
+AI review notes: gratuit and parapluie proposed as new but taught in weeks 12 and 3; replaced with passeport and pluie. A writing hint failed its own model (two words between j'arrive and the time); widened. English table fragments made bilingual. The model letter greeted Léa although she lives in Lyon and the task says another city; renamed Camille. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -573,7 +594,7 @@ Annotations: donc = so, therefore
   - Answer: **An umbrella** (option 3 of 3: A map · A book · An umbrella)
   - Explanation: avec un parapluie !
 
-### Writing: your confirmation email (production; 14 min / 18 min)
+### Writing: your confirmation email (production; 12 min / 16 min)
 
 #### Plan your email
 
@@ -595,7 +616,7 @@ Automatic hints check: Arrival day and time; visiter; rendre visite à; The stay
 Learner checklist: visiter + place; rendre visite à + person. dans + time for the future; rester + length. 60 to 80 words.
 
 
-### Consolidation and review (consolidation; 6 min / 9 min)
+### Consolidation and review (consolidation; 8 min / 11 min)
 
 - **w19d04-c1** (mcq, grammar, topic: travel) — dans ou il y a ? « Le prochain bus passe … dix minutes. »
   - Answer: **dans** (option 2 of 3: il y a · dans · pendant)
@@ -606,18 +627,25 @@ Learner checklist: visiter + place; rendre visite à + person. dans + time for t
 - **w19d04-c3** (mcq, grammar, topic: comparisons) — Review from week 18: Le train de 8 h est … cher que le train de 6 h 30. (+)
   - Answer: **plus** (option 3 of 3: moins · aussi · plus)
   - Explanation: plus cher que.
+#### Coin culture: Montmartre
+
+On the hill of Montmartre, in the north of Paris, the white basilica of the Sacré-Cœur was finished in 1914 and consecrated in 1919. Below it, the place du Tertre is full of painters, as in the days when Picasso and many artists lived in the neighbourhood.
+
+- **w19d04-cc-q1** (mcq, vocabulary, topic: culture) — The white basilica on the hill of Montmartre is…
+  - Answer: **the Sacré-Cœur** (option 3 of 3: the Panthéon · Notre-Dame · the Sacré-Cœur)
+  - Explanation: Le Sacré-Cœur.
 
 ---
 
 ## Day 5 — I missed my train! Problems and solutions
 
-ID `fr-a2-w19-d05` · level a2 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
+ID `fr-a2-w19-d05` · level a2 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
 
 Outcomes:
 - Buy or exchange a ticket at the counter: j’ai besoin de, je peux échanger… ?
 - Explain a travel problem and understand the solution offered.
 
-AI review notes: Checked the three request patterns against their source weeks (je voudrais W10, je peux W10, passé composé for the problem W13) and kept object pronouns out (the tip openly defers je peux l'échanger to week 21). Bastien's missed train fits his established lateness and his Grenoble grandparents. Answers rebalanced; a spacing error fixed.
+AI review notes: Checked the three request patterns against their source weeks (je voudrais W10, je peux W10, passé composé for the problem W13) and kept object pronouns out (the tip openly defers je peux l'échanger to week 21). Bastien's missed train fits his established lateness and his Grenoble grandparents. Answers rebalanced; a spacing error fixed. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -692,7 +720,7 @@ je voudrais [ʒə vu.dʁɛ] and besoin [bə.zwɛ̃] carry the sounds [ʁ] and [w
   - Answer: **J’ai besoin d’échanger mon billet.**
   - Explanation: besoin d’ + infinitive; échanger with é.
 
-### Speaking: Bastien at the counter (speaking; 14 min / 18 min)
+### Speaking: Bastien at the counter (speaking; 12 min / 16 min)
 
 #### Dialogue: Le train de 14 h 12
 
@@ -738,7 +766,7 @@ Prompt audio: Les billets, s’il vous plaît.
 Model answer: Désolé, j’ai un problème avec l’application… Une minute, s’il vous plaît… Voilà le billet ! Merci de votre patience.
 
 
-### Consolidation and review (consolidation; 7 min / 10 min)
+### Consolidation and review (consolidation; 9 min / 12 min)
 
 - **w19d05-c1** (mcq, grammar, topic: travel) — Le train de 14 h 12 est parti : prenez le …
   - Answer: **suivant** (option 2 of 3: dernier · suivant · premier)
@@ -749,20 +777,27 @@ Model answer: Désolé, j’ai un problème avec l’application… Une minute, 
 - **w19d05-c3** (mcq, grammar, topic: anecdotes) — Review from week 16: Devine quoi ! J’ai raté mon train… — …
   - Answer: **Qu’est-ce qui s’est passé ?** (option 2 of 3: Bref ! · Qu’est-ce qui s’est passé ? · Bonne nuit !)
   - Explanation: Relaunch the story: Qu’est-ce qui s’est passé ?
+#### Coin culture: a restaurant in a station
+
+In the gare de Lyon in Paris, the restaurant « Le Train Bleu », opened in 1901, is decorated with gold and paintings of the places the trains went to. Even if you miss your train, you can have a coffee in a Belle Époque setting!
+
+- **w19d05-cc-q1** (mcq, vocabulary, topic: culture) — « Le Train Bleu » is…
+  - Answer: **a restaurant in the gare de Lyon** (option 3 of 3: a TGV · a métro line · a restaurant in the gare de Lyon)
+  - Explanation: Opened in 1901.
 
 ---
 
 ## Day 6 — Week 19 review: all aboard
 
-ID `fr-a2-w19-d06` · level a2 · status `published-ai-reviewed` · 5 activities · 26 graded exercises · 0 new words
+ID `fr-a2-w19-d06` · level a2 · status `published-ai-reviewed` · 5 activities · 27 graded exercises · 0 new words
 
 Outcomes:
 - Use the travel toolbox: de … à, jusqu’à, dans / il y a / pour, visiter vs rendre visite à.
 - Understand announcements, boards and directions; handle a counter conversation; tell a trip.
 
-AI review notes: Checked the weekly story (platform change from day 2, phở and the Eiffel Tower from days 3-4, je suis partie très vite replacing the untaught couru — Linh even self-corrects). The refund FAQ keeps figures vague and fictional. Hội An, Vaulx-en-Velin added to the allow list.
+AI review notes: Checked the weekly story (platform change from day 2, phở and the Eiffel Tower from days 3-4, je suis partie très vite replacing the untaught couru — Linh even self-corrects). The refund FAQ keeps figures vague and fictional. Hội An, Vaulx-en-Velin added to the allow list. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: the travel toolbox (grammar; 10 min / 13 min)
+### Review: the travel toolbox (grammar; 8 min / 13 min)
 
 Grammar topic: Week 19 grammar review (`g-w19-review`)
 
@@ -858,7 +893,7 @@ Annotations: s’afficher = to be displayed
   - Answer: **On the platform, before departure** (option 2 of 3: On the app only · On the platform, before departure · In the waiting room)
   - Explanation: s’affichent sur le quai, avant le départ.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w19d06-w1)
 
@@ -887,7 +922,7 @@ Prompt audio: Je viens chez toi samedi — c’est quel chemin ?
 Model answer: Prends la ligne A, direction Vaulx-en-Velin, et descends à la troisième station. Puis marche jusqu’au bout de la rue : mon immeuble se trouve au coin, en face de la boulangerie.
 
 
-### Weekly check (consolidation; 8 min / 11 min)
+### Weekly check (consolidation; 10 min / 13 min)
 
 #### Your week 19 self-check
 
@@ -923,3 +958,10 @@ Ten questions on this week. Aim for at least eight correct. This is a self-check
 - **w19d06-c10** (mcq, grammar, topic: travel) — « Je suis perdue ! » Elle a besoin de…
   - Answer: **son chemin** (option 1 of 3: son chemin · sa monnaie · sa valise)
   - Explanation: demander son chemin = to ask the way.
+#### Coin culture: a museum in a station
+
+The musée d’Orsay in Paris is a former railway station, built for the Exposition universelle of 1900. It became a museum in 1986 and is famous for its Impressionist paintings — Monet, Renoir, Degas — under the great station clock.
+
+- **w19d06-cc-q1** (mcq, vocabulary, topic: culture) — Before it was a museum, the musée d’Orsay was…
+  - Answer: **a railway station** (option 3 of 3: a hospital · a royal palace · a railway station)
+  - Explanation: A station of 1900.

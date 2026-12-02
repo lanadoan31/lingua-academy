@@ -173,4 +173,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "No language corrections after re-reading. Checked the son / sa rule (examples where the owner’s sex and the noun’s gender differ), liaison with mon / mes, and the Vietnamese kinship terms for oncle / tante. Hanoi without diaeresis accepted in the dictation." };
 
+require('./_culture')(day);
 module.exports = day;

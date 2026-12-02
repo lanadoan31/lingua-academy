@@ -123,4 +123,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Ça y est !!! trimmed to one exclamation mark (typography rule); an annotation that misdated confirmer removed (taught week 28, not 19); cordialement caught by the build as already taught in week 7 — removed from the new-words list and used as known; answers rebalanced from 69%. The pact's ice creams pay off to the letter: Bastien, the park, 16 June, fine weather; no exam results are invented — the chat celebrates finishing, not passing." };
 
+require('./_culture')(day);
 module.exports = day;

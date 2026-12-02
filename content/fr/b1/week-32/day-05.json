@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "exposé (untaught) replaced in a vocab example and a prompt; mon colocataire (untaught, and no flatmate in Minh's canon) → mon voisin; an untaught grand ménage reference rewritten from taught words (sortir, sentir, couloir, recommencer). Mixed-language table cells made properly bilingual. Omar's news item checked against his week-27 advice canon (keep the job, save). Answer positions rebalanced from 100%."
+      "notes": "exposé (untaught) replaced in a vocab example and a prompt; mon colocataire (untaught, and no flatmate in Minh's canon) → mon voisin; an untaught grand ménage reference rewritten from taught words (sortir, sentir, couloir, recommencer). Mixed-language table cells made properly bilingual. Omar's news item checked against his week-27 advice canon (keep the job, save). Answer positions rebalanced from 100%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -495,8 +495,8 @@
       "type": "speaking",
       "skill": "speaking",
       "minutes": {
-        "45": 19,
-        "60": 25
+        "45": 17,
+        "60": 23
       },
       "outcomes": [
         "o-present-news",
@@ -715,8 +715,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-present-news"
@@ -795,6 +795,51 @@
               "trước khi vị khách gọi món",
               "sau đó",
               "ngày mai"
+            ]
+          }
+        },
+        {
+          "id": "w32d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the Morris columns",
+            "vi": "Góc văn hóa: cột quảng cáo Morris"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In Paris streets, green cylindrical columns covered with posters for plays and films are called « colonnes Morris », after the printer Gabriel Morris, who obtained the right to put them up in 1868. They are a small piece of Parisian street culture — like a press review in posters.",
+                "vi": "Trên đường phố Paris, những chiếc cột hình trụ màu xanh lá dán đầy áp phích kịch và phim được gọi là « colonnes Morris », theo tên nhà in Gabriel Morris, người được cấp quyền dựng chúng năm 1868. Chúng là một mảnh nhỏ của văn hóa đường phố Paris — như một bản điểm báo bằng áp phích."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w32d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "A « colonne Morris » is…",
+              "vi": "« Colonne Morris » là…"
+            },
+            "options": [
+              "a Roman column",
+              "a street column for posters",
+              "a newspaper"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Since 1868, in Paris.",
+              "vi": "Từ năm 1868, ở Paris."
+            },
+            "optionsVi": [
+              "một cột La Mã",
+              "một cột dán áp phích trên phố",
+              "một tờ báo"
             ]
           }
         }

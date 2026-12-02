@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Checked the imperative transformation (te → toi, negative returns in front) and the stress note. Lave-toi les mains used untaught main; replaced with Brosse-toi les dents. Intonation-dependent items avoided: command vs statement is audible from word order."
+      "notes": "Checked the imperative transformation (te → toi, negative returns in front) and the stress note. Lave-toi les mains used untaught main; replaced with Brosse-toi les dents. Intonation-dependent items avoided: command vs statement is audible from word order. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -643,8 +643,8 @@
       "type": "speaking",
       "skill": "speaking",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-talk-routine",
@@ -818,8 +818,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 7,
-        "60": 10
+        "45": 9,
+        "60": 12
       },
       "outcomes": [
         "o-reflexive-imperative"
@@ -894,6 +894,51 @@
               "en": "se lever in the passé composé: elle s’est levée.",
               "vi": "se lever ở passé composé: elle s’est levée."
             }
+          }
+        },
+        {
+          "id": "w17d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: savon de Marseille",
+            "vi": "Góc văn hóa: xà phòng Marseille"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "« Le savon de Marseille » is a traditional soap made with vegetable oils, often olive oil, in big cubes stamped with the name of the soap-maker. French beauty often values simple, natural products: « la beauté à la française » is about looking natural.",
+                "vi": "« Le savon de Marseille » (xà phòng Marseille) là loại xà phòng truyền thống làm từ dầu thực vật, thường là dầu ô liu, đóng thành những khối vuông lớn in tên nhà sản xuất. Cái đẹp kiểu Pháp thường đề cao sản phẩm đơn giản, tự nhiên: « la beauté à la française » là vẻ đẹp tự nhiên."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w17d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Savon de Marseille is traditionally made with…",
+              "vi": "Xà phòng Marseille theo truyền thống được làm từ…"
+            },
+            "options": [
+              "sugar",
+              "milk",
+              "vegetable oils such as olive oil"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Often olive oil.",
+              "vi": "Thường là dầu ô liu."
+            },
+            "optionsVi": [
+              "đường",
+              "sữa",
+              "dầu thực vật như dầu ô liu"
+            ]
           }
         }
       ]

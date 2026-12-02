@@ -145,4 +145,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A distractor was not a real word (prendu); replaced by prend. A checklist listed wrong forms outside a mistakes table; rewritten. An object pronoun (Je l’ai lu, week 21) replaced. Five words in the texts annotated (quand même, vol, sous un siège, collier, propriétaire, attendu). Word counts corrected. Checked: every participle in the table, eu said [y], roman as a false friend." };
 
+require('./_culture')(day);
 module.exports = day;

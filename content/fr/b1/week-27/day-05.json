@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Qu'est-ce que je vous sers ? (servir untaught) → Qu'est-ce qu'il vous faut ? in the florist role-play. Answer positions rebalanced from 64%; the pronunciation heading rewritten with whole forms (pourrons / pourrions). Timeline verified: Friday 30 April voicemail, muguet « demain » = Saturday 1 May; the 26 June Grenoble date is a real Saturday after the orals (week of 21 June) and before Linh's 5 July flight."
+      "notes": "Qu'est-ce que je vous sers ? (servir untaught) → Qu'est-ce qu'il vous faut ? in the florist role-play. Answer positions rebalanced from 64%; the pronunciation heading rewritten with whole forms (pourrons / pourrions). Timeline verified: Friday 30 April voicemail, muguet « demain » = Saturday 1 May; the 26 June Grenoble date is a real Saturday after the orals (week of 21 June) and before Linh's 5 July flight. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -618,8 +618,8 @@
       "type": "speaking",
       "skill": "speaking",
       "minutes": {
-        "45": 18,
-        "60": 24
+        "45": 16,
+        "60": 22
       },
       "outcomes": [
         "o-polite-requests",
@@ -821,8 +821,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-suggestions"
@@ -897,6 +897,51 @@
               "en": "Gentle advice: tu devrais.",
               "vi": "Lời khuyên dịu: tu devrais."
             }
+          }
+        },
+        {
+          "id": "w27d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the Prix Goncourt",
+            "vi": "Góc văn hóa: giải Goncourt"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "The Prix Goncourt, France’s most famous literary prize, has been awarded since 1903 — since 1914 in a Paris restaurant, Drouant. The cheque is only 10 euros — but the prize often sells hundreds of thousands of books. Pourriez-vous me conseiller un Goncourt ?",
+                "vi": "Giải Goncourt, giải thưởng văn học nổi tiếng nhất nước Pháp, được trao từ năm 1903 — từ năm 1914 tại một nhà hàng ở Paris, Drouant. Tấm séc chỉ có 10 euro — nhưng giải thưởng thường giúp bán được hàng trăm nghìn cuốn sách. Pourriez-vous me conseiller un Goncourt ? (Anh/chị có thể giới thiệu cho tôi một cuốn đoạt giải Goncourt không?)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w27d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The Prix Goncourt is…",
+              "vi": "Giải Goncourt là…"
+            },
+            "options": [
+              "a cycling race",
+              "a cooking prize",
+              "a literary prize"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Since 1903; a cheque of 10 euros.",
+              "vi": "Từ năm 1903; tấm séc 10 euro."
+            },
+            "optionsVi": [
+              "một cuộc đua xe đạp",
+              "một giải thưởng nấu ăn",
+              "một giải thưởng văn học"
+            ]
           }
         }
       ]

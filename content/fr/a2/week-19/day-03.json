@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Real-world facts corrected: since the 2024 extension, Olympiades is no longer the terminus of Paris line 14 (Aéroport d'Orly is), and gare de Lyon to Olympiades is four stops, not five. arrêt and perdu proposed as new but taught in week 9; replaced with terminus and chemin. Untaught words in Thu's message (coucou, envie de te voir, conducteur) removed or annotated."
+      "notes": "Real-world facts corrected: since the 2024 extension, Olympiades is no longer the terminus of Paris line 14 (Aéroport d'Orly is), and gare de Lyon to Olympiades is four stops, not five. arrêt and perdu proposed as new but taught in week 9; replaced with terminus and chemin. Untaught words in Thu's message (coucou, envie de te voir, conducteur) removed or annotated. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -454,8 +454,8 @@
       "type": "reading",
       "skill": "reading",
       "minutes": {
-        "45": 18,
-        "60": 24
+        "45": 16,
+        "60": 22
       },
       "outcomes": [
         "o-read-directions",
@@ -833,8 +833,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-read-board"
@@ -914,6 +914,51 @@
               "en": "se trouver: elle se trouve.",
               "vi": "se trouver: elle se trouve."
             }
+          }
+        },
+        {
+          "id": "w19d03-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: a métro without a driver",
+            "vi": "Góc văn hóa: tàu điện ngầm không người lái"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Line 14 of the Paris métro, opened in 1998, was the first fully automatic line in Paris: there is no driver. From the front carriage you can look straight down the tunnel. Line 1 was later automated too.",
+                "vi": "Tuyến 14 của tàu điện ngầm Paris, mở năm 1998, là tuyến hoàn toàn tự động đầu tiên ở Paris: không có người lái. Từ toa đầu, bạn có thể nhìn thẳng vào đường hầm. Về sau, tuyến 1 cũng được tự động hóa."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w19d03-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "What is special about line 14 of the Paris métro?",
+              "vi": "Tuyến 14 của tàu điện ngầm Paris có gì đặc biệt?"
+            },
+            "options": [
+              "it runs above the Seine",
+              "it is free",
+              "it has no driver"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Fully automatic since 1998.",
+              "vi": "Hoàn toàn tự động từ năm 1998."
+            },
+            "optionsVi": [
+              "chạy phía trên sông Seine",
+              "miễn phí",
+              "không có người lái"
+            ]
           }
         }
       ]

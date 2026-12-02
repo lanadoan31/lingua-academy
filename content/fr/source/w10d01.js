@@ -129,4 +129,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A grammar item used connaître (not taught); rewritten (… ami s’appelle Hugo). The veste false-friend note now covers both UK (débardeur) and US (gilet) “vest”. A dictation note with “-tte” rewritten. Checked: ce / cet / cette / ces and pronunciation ([sə], [sɛt], [se]); cet before a vowel or silent h; un pantalon singular; -ci / -là." };
 
+require('./_culture')(day);
 module.exports = day;

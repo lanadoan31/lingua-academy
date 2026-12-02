@@ -149,4 +149,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Eggs and butter appeared in the recipe before being taught; annotated. Reading word counts corrected (64 → 55, 40 → 25). Checked: quantity + de with no article; la Chandeleur on 2 February." };
 
+require('./_culture')(day);
 module.exports = day;

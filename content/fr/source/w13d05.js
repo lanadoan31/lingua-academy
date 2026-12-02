@@ -124,4 +124,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A speaking reference used rire (ri, not taught) and a question used an imperative with a pronoun (Raconte-moi); both rewritten. Checked: ne… jamais position and de after jamais, pas encore vs jamais, dire forms (vous dites), c’était introduced as a fixed phrase; Paul’s vegetarianism." };
 
+require('./_culture')(day);
 module.exports = day;

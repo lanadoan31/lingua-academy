@@ -123,4 +123,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A tense backshift (Anna a dit que tu avais…) rewritten into a present frame — backshift is deliberately untaught at B1 intro level; another decorative self-correction (mon amie… pardon, mon ami) removed; Tant pis (untaught) replaced in a distractor set. The rumour arc closes with Karim's canon confirmed (two sisters, no brothers) and Mei publishing the accurate report." };
 
+require('./_culture')(day);
 module.exports = day;

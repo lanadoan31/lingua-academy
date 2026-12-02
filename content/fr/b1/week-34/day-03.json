@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Ça y est !!! trimmed to one exclamation mark (typography rule); an annotation that misdated confirmer removed (taught week 28, not 19); cordialement caught by the build as already taught in week 7 — removed from the new-words list and used as known; answers rebalanced from 69%. The pact's ice creams pay off to the letter: Bastien, the park, 16 June, fine weather; no exam results are invented — the chat celebrates finishing, not passing."
+      "notes": "Ça y est !!! trimmed to one exclamation mark (typography rule); an annotation that misdated confirmer removed (taught week 28, not 19); cordialement caught by the build as already taught in week 7 — removed from the new-words list and used as known; answers rebalanced from 69%. The pact's ice creams pay off to the letter: Bastien, the park, 16 June, fine weather; no exam results are invented — the chat celebrates finishing, not passing. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -371,8 +371,8 @@
       "type": "reading",
       "skill": "reading",
       "minutes": {
-        "45": 19,
-        "60": 26
+        "45": 17,
+        "60": 24
       },
       "outcomes": [
         "o-read-formal-mail",
@@ -759,8 +759,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-read-formal-mail"
@@ -835,6 +835,51 @@
               "en": "se souvenir de → dont.",
               "vi": "se souvenir de → dont."
             }
+          }
+        },
+        {
+          "id": "w34d03-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: a novel in letters",
+            "vi": "Góc văn hóa: tiểu thuyết bằng thư"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "« Les Liaisons dangereuses » (1782), by Choderlos de Laclos, is a novel made only of letters. Two aristocrats write to each other in an extremely elegant style… to plan cruel manipulations. The register of a letter can hide many things!",
+                "vi": "« Les Liaisons dangereuses » (Những mối quan hệ nguy hiểm, 1782) của Choderlos de Laclos là một tiểu thuyết chỉ gồm những lá thư. Hai nhà quý tộc viết thư cho nhau với văn phong vô cùng thanh lịch… để lên kế hoạch cho những âm mưu thao túng tàn nhẫn. Văn phong của một lá thư có thể che giấu nhiều điều!"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w34d03-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Les Liaisons dangereuses » is a novel made of…",
+              "vi": "« Les Liaisons dangereuses » là một tiểu thuyết gồm…"
+            },
+            "options": [
+              "songs",
+              "poems",
+              "letters"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Laclos, 1782.",
+              "vi": "Laclos, 1782."
+            },
+            "optionsVi": [
+              "những bài hát",
+              "những bài thơ",
+              "những lá thư"
+            ]
           }
         }
       ]

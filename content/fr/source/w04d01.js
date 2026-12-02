@@ -182,4 +182,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: 'Vietnamese register in the Mme Petit dialogue (cô/tôi → cháu/bà, matching Linh’s cháu/bà); “no article after parler” softened to “usually”, and le vietnamien accepted; listening question no longer relies on facts outside the dialogue; distractor manger (not yet taught) replaced; ID clash v-travailler (W2 expression) avoided with v-travailler-verbe; la radio added to vocabulary because exercises use it.' };
 
+require('./_culture')(day);
 module.exports = day;

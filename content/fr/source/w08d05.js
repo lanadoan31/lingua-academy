@@ -135,4 +135,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "The spelling note on dessert wrongly said “one s” and its Vietnamese version was garbled; rewritten (two s’s; désert = desert). Answers rebalanced (75% → 38%). Checked: entrée = starter in France; service included, tip optional; carafe d’eau free." };
 
+require('./_culture')(day);
 module.exports = day;

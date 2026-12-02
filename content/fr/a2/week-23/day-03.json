@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "The model used y (B1, week 25+) inside a self-correction — rewritten as je pense à ce café. saison (untaught) replaced with le moment in a gap-fill. Sofia's text checked against her file: Croix-Rousse flat-share, Saturday market, night shifts, Mei's bakery closed on Mondays, la Saône as rivière — all consistent. Hugo's text reuses his week-13 job, week-15 grandfather cinema and week-16 actor anecdote faithfully."
+      "notes": "The model used y (B1, week 25+) inside a self-correction — rewritten as je pense à ce café. saison (untaught) replaced with le moment in a gap-fill. Sofia's text checked against her file: Croix-Rousse flat-share, Saturday market, night shifts, Mei's bakery closed on Mondays, la Saône as rivière — all consistent. Hugo's text reuses his week-13 job, week-15 grandfather cinema and week-16 actor anecdote faithfully. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -532,8 +532,8 @@
       "type": "reading",
       "skill": "reading",
       "minutes": {
-        "45": 18,
-        "60": 24
+        "45": 16,
+        "60": 22
       },
       "outcomes": [
         "o-ou-place",
@@ -906,8 +906,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-ou-time"
@@ -982,6 +982,51 @@
               "en": "This summer, still to come: il montrera.",
               "vi": "Mùa hè này, còn ở phía trước: il montrera."
             }
+          }
+        },
+        {
+          "id": "w23d03-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the beaches where history changed",
+            "vi": "Góc văn hóa: những bãi biển nơi lịch sử đổi thay"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "On 6 June 1944, « le jour J » (D-Day), Allied troops landed on the beaches of Normandy, which opened the way to the liberation of France. Today, visitors come to the beaches, the museums and the cemeteries, the places where so many young soldiers fell.",
+                "vi": "Ngày 6 tháng sáu năm 1944, « le jour J » (Ngày D), quân Đồng minh đổ bộ lên các bãi biển Normandie, mở đường cho cuộc giải phóng nước Pháp. Ngày nay, du khách đến thăm các bãi biển, bảo tàng và nghĩa trang, những nơi mà biết bao người lính trẻ đã ngã xuống."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w23d03-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "D-Day, the Normandy landings, was on…",
+              "vi": "Ngày D, cuộc đổ bộ Normandie, là ngày…"
+            },
+            "options": [
+              "6 June 1944",
+              "14 July 1789",
+              "11 November 1918"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Le jour J.",
+              "vi": "Ngày D."
+            },
+            "optionsVi": [
+              "6 tháng sáu năm 1944",
+              "14 tháng bảy năm 1789",
+              "11 tháng mười một năm 1918"
+            ]
           }
         }
       ]

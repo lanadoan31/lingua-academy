@@ -136,4 +136,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "An item where aussi was also correct (mon vélo est … pratique que le bus) was given the (+) cue every other tense/degree item carries. agréable was used before it was taught; added as a ninth word. A spacing error before a period fixed. Family facts verified: Hoa 16 and tall, Nam 15 and sporty, Carmen 32, Théo 24, Jules 14." };
 
+require('./_culture')(day);
 module.exports = day;

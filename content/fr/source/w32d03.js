@@ -114,4 +114,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Fête de la musique facts verified: created 1982 by the ministère de la Culture, 21 June = longest day, free concerts open to all. des dizaines de annotated (was bare). lues par leurs auteurs kept as glossed participial exposure, not an exercise. Answer positions rebalanced from 100%." };
 
+require('./_culture')(day);
 module.exports = day;

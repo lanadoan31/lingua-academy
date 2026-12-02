@@ -10,13 +10,13 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — The past before the past: the plus-que-parfait
 
-ID `fr-b1-w26-d01` · level b1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
+ID `fr-b1-w26-d01` · level b1 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 8 new words
 
 Outcomes:
 - Form the plus-que-parfait: imparfait of avoir or être + past participle (j’avais fini, elle était partie).
 - Use it for the earlier past: Quand je suis arrivé, le train était déjà parti.
 
-AI review notes: four and catastrophe (untaught) replaced before QA; a slangy Vietnamese xịn rewritten. The contest canon established here: true stories, 150 words, read at the fête de la musique — details locked by the day-3 rules text.
+AI review notes: four and catastrophe (untaught) replaced before QA; a slangy Vietnamese xịn rewritten. The contest canon established here: true stories, 150 words, read at the fête de la musique — details locked by the day-3 rules text. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -40,7 +40,7 @@ AI review notes: four and catastrophe (untaught) replaced before QA; a slangy Vi
   - Answer: **suite** (option 1 of 3: suite · lumière · vérité)
   - Explanation: Et la suite ? = and then what?
 
-### Grammar: one step further back (grammar; 15 min / 19 min)
+### Grammar: one step further back (grammar; 13 min / 17 min)
 
 Grammar topic: The plus-que-parfait (`g-plus-que-parfait`)
 
@@ -145,7 +145,7 @@ Prompt audio: Raconte-moi un petit désastre de cuisine !
 Model answer: Samedi, j’ai voulu faire un gâteau… mais quelqu’un avait mangé tout le chocolat. Le silence dans la cuisine était étrange. Et puis j’ai remarqué mon petit frère : il avait du chocolat sur les mains !
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w26d01-c1** (mcq, grammar, topic: narration) — La veille, il … la nouvelle à tout le monde. (annoncer)
   - Answer: **avait annoncé** (option 1 of 3: avait annoncé · a annoncé · annonçait)
@@ -156,18 +156,25 @@ Model answer: Samedi, j’ai voulu faire un gâteau… mais quelqu’un avait ma
 - **w26d01-c3** (mcq, grammar, topic: opinions) — Review from week 25: Je … que ton histoire gagnera le concours ! (croire)
   - Answer: **crois** (option 2 of 3: croit · crois · croyez)
   - Explanation: je crois que + futur.
+#### Coin culture: Victor Hugo in exile
+
+Victor Hugo opposed Napoléon III’s seizure of power and lived in exile for almost twenty years, most of the time in Guernsey, a British island. There he wrote most of « Les Misérables », published in 1862. Quand il est revenu en France en 1870, il avait écrit plusieurs de ses plus grands livres.
+
+- **w26d01-cc-q1** (mcq, vocabulary, topic: culture) — Where did Victor Hugo spend most of his exile?
+  - Answer: **Guernsey** (option 3 of 3: Quebec · Corsica · Guernsey)
+  - Explanation: A British island in the Channel.
 
 ---
 
 ## Day 2 — Three pasts, one ear: the wallet, again
 
-ID `fr-b1-w26-d02` · level b1 · status `published-ai-reviewed` · 6 activities · 21 graded exercises · 8 new words
+ID `fr-b1-w26-d02` · level b1 · status `published-ai-reviewed` · 6 activities · 22 graded exercises · 8 new words
 
 Outcomes:
 - Hear which past you are in: j’ai mangé (event), je mangeais (background), j’avais mangé (earlier past).
 - Follow a told story — and notice when the teller exaggerates.
 
-AI review notes: pressée and dedans (untaught) replaced in a reference. The wallet-story retelling checked line by line against week 16: Thursday in February, found ten minutes later, waited until noon, good tip — Karim's exaggerations (ten thousand euros, a minister) are explicitly called out and withdrawn in-scene, which also teaches exagérer/avouer.
+AI review notes: pressée and dedans (untaught) replaced in a reference. The wallet-story retelling checked line by line against week 16: Thursday in February, found ten minutes later, waited until noon, good tip — Karim's exaggerations (ten thousand euros, a minister) are explicitly called out and withdrawn in-scene, which also teaches exagérer/avouer. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -218,7 +225,7 @@ Your ear can tell them apart: il a payé [a pe.je] — one helper, present; il a
   - Answer: **était déjà parti** (option 2 of 3: partait · était déjà parti · est parti)
   - Explanation: The leaving came first → était déjà parti.
 
-### Listening: the rehearsal (listening; 16 min / 21 min)
+### Listening: the rehearsal (listening; 14 min / 19 min)
 
 - **w26d02-l-a1** (mcq, listening, topic: narration) — Listen. Which past do you hear? Audio: “Quand je suis arrivé, elle avait fermé le café.”.
   - Answer: **Earlier past — elle avait fermé** (option 2 of 2: Event — elle a fermé · Earlier past — elle avait fermé)
@@ -300,7 +307,7 @@ Prompt audio: Et là, j’ai couru plus vite qu’un TGV !
 Model answer: Plus vite qu’un TGV ? Tu exagères un petit peu, non ? Allez, avoue… Et raconte-moi le vrai détail : qu’est-ce qui s’était vraiment passé avant ?
 
 
-### Consolidation and review (consolidation; 4 min / 6 min)
+### Consolidation and review (consolidation; 6 min / 8 min)
 
 - **w26d02-c1** (mcq, grammar, topic: narration) — Mentir ou exagérer ? Dire « cent clients » pour dix clients, c’est…
   - Answer: **exagérer** (option 1 of 3: exagérer · mentir · avouer)
@@ -311,18 +318,25 @@ Model answer: Plus vite qu’un TGV ? Tu exagères un petit peu, non ? Allez, av
 - **w26d02-c3** (mcq, grammar, topic: opinions) — Review from week 25: Je … que la version vraie est plus belle. (trouver)
   - Answer: **trouve** (option 1 of 3: trouve · trouvons · pense à)
   - Explanation: je trouve que.
+#### Coin culture: the lost property office
+
+Paris has had a lost property office (« le bureau des objets trouvés ») since 1804, run by the police. Every year, tens of thousands of wallets, phones, umbrellas — and stranger objects — are handed in there. Quand je suis arrivé au bureau, quelqu’un avait déjà apporté mon portefeuille !
+
+- **w26d02-cc-q1** (mcq, vocabulary, topic: culture) — « Le bureau des objets trouvés » is…
+  - Answer: **the lost property office** (option 3 of 3: a post office · a tourist office · the lost property office)
+  - Explanation: In Paris since 1804.
 
 ---
 
 ## Day 3 — The midnight piano: reading a whole story
 
-ID `fr-b1-w26-d03` · level b1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
+ID `fr-b1-w26-d03` · level b1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
 
 Outcomes:
 - Read a full narrative and track its three pasts: scene, events, backstory.
 - Read practical rules: deadlines, length, conditions.
 
-AI review notes: Real French error caught: jouait de piano → jouait du piano (annotated — jouer de + instrument vs jouer à). cœur, musicien, avancer, colocataires handled by annotation or replacement. Mei's story reuses her canon (Kenji's piano through the wall, the cat under the bed, the week-13 workshop); the cat is now named Mozart. Contest rules canon: deadline 15 May, results 5 June, reading 21 June (fête de la musique).
+AI review notes: Real French error caught: jouait de piano → jouait du piano (annotated — jouer de + instrument vs jouer à). cœur, musicien, avancer, colocataires handled by annotation or replacement. Mei's story reuses her canon (Kenji's piano through the wall, the cat under the bed, the week-13 workshop); the cat is now named Mozart. Contest rules canon: deadline 15 May, results 5 June, reading 21 June (fête de la musique). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -369,7 +383,7 @@ In a good story the tenses are signposts. imparfait: you are looking at the scen
   - Answer: **avait laissé** (option 3 of 3: a laissé · laissait · avait laissé)
   - Explanation: la veille → the earlier past.
 
-### Reading: the story and the rules (reading; 18 min / 24 min)
+### Reading: the story and the rules (reading; 16 min / 22 min)
 
 #### Reading: Le piano de minuit (par Mei Chen) — histoire pour le concours (140 words, original)
 
@@ -445,7 +459,7 @@ Automatic hints check: A scene in the imparfait; A backstory in the plus-que-par
 Learner checklist: Scene (imparfait) → backstory (plus-que-parfait) → first event (passé composé). A true story — the contest rules say so!
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w26d03-c1** (mcq, grammar, topic: narration) — Pourquoi la porte du salon était-elle ouverte ? Parce que Mei…
   - Answer: **l’avait fermée — c’est le mystère !** (option 1 of 3: l’avait fermée — c’est le mystère ! · l’avait ouverte · l’a cassée)
@@ -456,18 +470,25 @@ Learner checklist: Scene (imparfait) → backstory (plus-que-parfait) → first 
 - **w26d03-c3** (mcq, grammar, topic: relatives) — Review from week 23: La médiathèque est le lieu … Mei a trouvé ses deux histoires de chat !
   - Answer: **où** (option 2 of 3: que · où · qui)
   - Explanation: She found them THERE → où.
+#### Coin culture: Chopin in Paris
+
+The Polish composer Frédéric Chopin settled in Paris in 1831 and spent the rest of his life in France, where he gave lessons and played in elegant salons. He died in Paris in 1849 and is buried in the Père-Lachaise cemetery.
+
+- **w26d03-cc-q1** (mcq, vocabulary, topic: culture) — Chopin is buried in Paris, in…
+  - Answer: **the Père-Lachaise cemetery** (option 3 of 3: Notre-Dame · the Panthéon · the Père-Lachaise cemetery)
+  - Explanation: Père-Lachaise.
 
 ---
 
 ## Day 4 — 150 words: write your story
 
-ID `fr-b1-w26-d04` · level b1 · status `published-ai-reviewed` · 5 activities · 14 graded exercises · 8 new words
+ID `fr-b1-w26-d04` · level b1 · status `published-ai-reviewed` · 5 activities · 15 graded exercises · 8 new words
 
 Outcomes:
 - Shape a narrative: opening scene, backstory door, events, resolution, last line.
 - Write a complete 150-word true story with all three pasts — your contest entry.
 
-AI review notes: gants, sel, recette, reprendre (untaught) replaced in the model; answers rebalanced from 78%. Linh's model entry is her week-16 arrival retold with a pluperfect backstory — every detail (rain, taxi, two suitcases, fast speech, tears, next-day sun) checked against her file; venir de + infinitive (untaught) avoided.
+AI review notes: gants, sel, recette, reprendre (untaught) replaced in the model; answers rebalanced from 78%. Linh's model entry is her week-16 arrival retold with a pluperfect backstory — every detail (rain, taxi, two suitcases, fast speech, tears, next-day sun) checked against her file; venir de + infinitive (untaught) avoided. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -560,7 +581,7 @@ Annotations: quitter = to leave (a place, a person); quand même = all the same,
   - Answer: **It lands the story in a lasting present** (option 3 of 3: It is a question · It rhymes · It lands the story in a lasting present)
   - Explanation: « Il est resté » — the sun, and she, stayed.
 
-### Writing: your contest entry (production; 14 min / 20 min)
+### Writing: your contest entry (production; 12 min / 18 min)
 
 #### Plan your five steps
 
@@ -583,7 +604,7 @@ Automatic hints check: A scene in the imparfait; A plus-que-parfait; Events on t
 Learner checklist: 150 words maximum — the rules! Scene, backstory, events, resolution, last line. True details only — the best ones are true.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w26d04-c1** (mcq, grammar, topic: narration) — Le début, le …, la fin.
   - Answer: **milieu** (option 2 of 3: paragraphe · milieu · personnage)
@@ -594,18 +615,25 @@ Learner checklist: 150 words maximum — the rules! Scene, backstory, events, re
 - **w26d04-c3** (mcq, grammar, topic: opinions) — Review from week 25: À mon avis, les meilleurs détails…
   - Answer: **sont vrais** (option 1 of 3: sont vrais · que sont vrais · étant vrais)
   - Explanation: à mon avis + a plain sentence.
+#### Coin culture: Candide
+
+In 1759, Voltaire published « Candide », a short philosophical tale: a naive young man travels the world and discovers that it is not « le meilleur des mondes possibles ». The famous last line: « Il faut cultiver notre jardin. » A whole story in a short book — an example for your 150 words!
+
+- **w26d04-cc-q1** (mcq, vocabulary, topic: culture) — « Candide » ends with the line…
+  - Answer: **« Il faut cultiver notre jardin. »** (option 1 of 3: « Il faut cultiver notre jardin. » · « Je pense, donc je suis. » · « Il était une fois… »)
+  - Explanation: Voltaire, 1759.
 
 ---
 
 ## Day 5 — Tell it out loud: the story evening
 
-ID `fr-b1-w26-d05` · level b1 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
+ID `fr-b1-w26-d05` · level b1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
 
 Outcomes:
 - Tell a two-minute story aloud with pauses, voice changes and gestures.
 - Handle stage fright, slips and memory blanks: breathe, restart the sentence, carry on.
 
-AI review notes: couru nearly returned inside a reference (third catch overall) — removed; dessus, ronde, profondément replaced; English parentheticals inside French table cells fixed; answers rebalanced from 83%. The repair-skill exercises (pardon, je recommence; describing a missing word with qui/que) are the day's topic, distinct from the retired decorative self-corrections.
+AI review notes: couru nearly returned inside a reference (third catch overall) — removed; dessus, ronde, profondément replaced; English parentheticals inside French table cells fixed; answers rebalanced from 83%. The repair-skill exercises (pardon, je recommence; describing a missing word with qui/que) are the day's topic, distinct from the retired decorative self-corrections. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -680,7 +708,7 @@ Storytellers play with speed: fast for the events (puis… puis… puis…), slo
   - Answer: **Respire, fais une pause, et continue ton histoire.**
   - Explanation: The speaker’s first-aid kit.
 
-### Speaking: the story evening (speaking; 16 min / 21 min)
+### Speaking: the story evening (speaking; 14 min / 19 min)
 
 #### Dialogue: La soirée des histoires
 
@@ -729,7 +757,7 @@ Prompt audio: Je ne peux pas… j’ai trop le trac !
 Model answer: Le trac, c’est normal — même les acteurs l’ont ! Respire doucement, fais des pauses, et regarde-nous : on est tes amis, pas un jury. Ose ! Ton histoire est excellente, et tu la connais — c’est ta vie.
 
 
-### Consolidation and review (consolidation; 7 min / 10 min)
+### Consolidation and review (consolidation; 9 min / 12 min)
 
 - **w26d05-c1** (mcq, grammar, topic: narration) — Par cœur ou avec le cœur ? Pour la soirée, raconte ton histoire…
   - Answer: **avec le cœur, pas par cœur** (option 3 of 3: par cœur, mot pour mot · en anglais · avec le cœur, pas par cœur)
@@ -740,20 +768,27 @@ Model answer: Le trac, c’est normal — même les acteurs l’ont ! Respire do
 - **w26d05-c3** (mcq, grammar, topic: narration) — Review from day 1: Quand le monsieur est venu, la machine … déjà … ma valise depuis une heure ! (garder)
   - Answer: **avait / gardé** (option 1 of 3: avait / gardé · a / gardé · était / gardé)
   - Explanation: The keeping had started earlier → avait gardé.
+#### Coin culture: the Three Musketeers
+
+In 1844, Alexandre Dumas published « Les Trois Mousquetaires »: young d’Artagnan arrives in Paris and becomes the friend of Athos, Porthos and Aramis. Their motto, « Tous pour un, un pour tous ! », is still used today (often turned round as « Un pour tous, tous pour un ! »). The novel first appeared in instalments in a newspaper.
+
+- **w26d05-cc-q1** (mcq, vocabulary, topic: culture) — The motto of the Three Musketeers is…
+  - Answer: **« Tous pour un, un pour tous ! »** (option 1 of 3: « Tous pour un, un pour tous ! » · « Liberté, Égalité, Fraternité » · « Bon appétit ! »)
+  - Explanation: Dumas, 1844.
 
 ---
 
 ## Day 6 — Week 26 review: stories delivered
 
-ID `fr-b1-w26-d06` · level b1 · status `published-ai-reviewed` · 5 activities · 26 graded exercises · 0 new words
+ID `fr-b1-w26-d06` · level b1 · status `published-ai-reviewed` · 5 activities · 27 graded exercises · 0 new words
 
 Outcomes:
 - Choose between passé composé, imparfait and plus-que-parfait in any story.
 - Understand, tell and write complete narratives with a backstory.
 
-AI review notes: The retired self-correction device tried to come back twice (dedans… pardon; la mienne… euh) — both cleaned, la mienne being an untaught possessive pronoun; était déjà (a defensible colloquial alternative) removed from a distractor set; feuille replaced. Timeline checked: Mon 19 – Sat 24 April 2027, Thursday exchange day respected.
+AI review notes: The retired self-correction device tried to come back twice (dedans… pardon; la mienne… euh) — both cleaned, la mienne being an untaught possessive pronoun; était déjà (a defensible colloquial alternative) removed from a distractor set; feuille replaced. Timeline checked: Mon 19 – Sat 24 April 2027, Thursday exchange day respected. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: three clocks, one storyteller (grammar; 10 min / 13 min)
+### Review: three clocks, one storyteller (grammar; 8 min / 13 min)
 
 Grammar topic: Week 26 grammar review (`g-w26-review`)
 
@@ -858,7 +893,7 @@ Annotations: fier / fière = proud; déposer = to drop off, to hand in
   - Answer: **futur simple** (option 1 of 3: futur simple · plus-que-parfait · imparfait)
   - Explanation: The story continues on 5 June.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w26d06-w1)
 
@@ -887,7 +922,7 @@ Prompt audio: L’histoire du portefeuille, version trois phrases !
 Model answer: C’était un jeudi de février, et le café était calme. Un client avait laissé son portefeuille sur la table. Karim a attendu jusqu’à midi — et le client est revenu, très content !
 
 
-### Weekly check (consolidation; 8 min / 11 min)
+### Weekly check (consolidation; 10 min / 13 min)
 
 #### Your week 26 self-check
 
@@ -923,3 +958,10 @@ Ten questions on this week. Aim for at least eight correct. This is a self-check
 - **w26d06-c10** (mcq, grammar, topic: narration) — Exagérer, mentir ou avouer ? « Bon, d’accord : le ministre n’existe pas. »
   - Answer: **avouer** (option 3 of 3: exagérer · mentir · avouer)
   - Explanation: Admitting the truth → avouer.
+#### Coin culture: Maupassant’s twist
+
+Guy de Maupassant wrote about three hundred short stories in the 1880s. In « La Parure » (The Necklace, 1884), a woman borrows a diamond necklace, loses it, and works for ten years to pay for a new one… before learning that the first one was fake. Elle avait perdu un collier qui ne valait presque rien !
+
+- **w26d06-cc-q1** (mcq, vocabulary, topic: culture) — In « La Parure », the borrowed necklace was…
+  - Answer: **fake** (option 3 of 3: made of gold · stolen · fake)
+  - Explanation: The twist at the end.

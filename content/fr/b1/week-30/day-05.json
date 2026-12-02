@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "One self-correction kept deliberately in the s1 reference — the messenger catches a relay error and fixes it, which is the taught skill of the day (c'est bien ça ?); logged as the first use of the week-23 pedagogical exception since the device was retired. email → e-mail (the week-24 spelling); an invented fragment (ildiqu') removed from the pronunciation note; answers rebalanced from 92%, the worst imbalance so far. New canon: Omar says yes to Grenoble and will bring his mother's cornes de gazelle."
+      "notes": "One self-correction kept deliberately in the s1 reference — the messenger catches a relay error and fixes it, which is the taught skill of the day (c'est bien ça ?); logged as the first use of the week-23 pedagogical exception since the device was retired. email → e-mail (the week-24 spelling); an invented fragment (ildiqu') removed from the pronunciation note; answers rebalanced from 92%, the worst imbalance so far. New canon: Omar says yes to Grenoble and will bring his mother's cornes de gazelle. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -505,8 +505,8 @@
       "type": "speaking",
       "skill": "speaking",
       "minutes": {
-        "45": 19,
-        "60": 25
+        "45": 17,
+        "60": 23
       },
       "outcomes": [
         "o-relay-live",
@@ -713,8 +713,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-relay-live"
@@ -789,6 +789,51 @@
               "en": "A positive cause → grâce à.",
               "vi": "Nguyên nhân tích cực → grâce à."
             }
+          }
+        },
+        {
+          "id": "w30d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: messages by tower",
+            "vi": "Góc văn hóa: truyền tin qua tháp"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In 1794, long before the telephone, France used the optical telegraph invented by Claude Chappe: towers with moving arms, placed on hills, sent coded messages from tower to tower. A message could cross France in a few hours. Le messager disait que la nouvelle était arrivée !",
+                "vi": "Năm 1794, rất lâu trước điện thoại, nước Pháp đã dùng máy điện báo quang học do Claude Chappe phát minh: những ngọn tháp có cánh tay chuyển động, đặt trên các ngọn đồi, gửi tin nhắn mã hóa từ tháp này sang tháp khác. Một bức tin có thể đi qua nước Pháp trong vài giờ. Le messager disait que la nouvelle était arrivée ! (Người đưa tin nói rằng tin đã đến!)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w30d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Claude Chappe’s telegraph sent messages using…",
+              "vi": "Máy điện báo của Claude Chappe gửi tin bằng…"
+            },
+            "options": [
+              "pigeons",
+              "electric cables",
+              "towers with moving arms"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "An optical telegraph, from 1794.",
+              "vi": "Điện báo quang học, từ năm 1794."
+            },
+            "optionsVi": [
+              "chim bồ câu",
+              "dây cáp điện",
+              "các ngọn tháp có cánh tay chuyển động"
+            ]
           }
         }
       ]

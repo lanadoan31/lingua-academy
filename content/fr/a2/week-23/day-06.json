@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Yuki's le plus beau quartier que je connais kept in the indicative (the subjunctive after superlatives is B1; colloquial indicative is realistic for a learner speaking). The preceding-object agreement in que Léa a préparées stays recognition-only, consistent with week 21. retourner (week 14) verified before use in the model."
+      "notes": "Yuki's le plus beau quartier que je connais kept in the indicative (the subjunctive after superlatives is B1; colloquial indicative is realistic for a learner speaking). The preceding-object agreement in que Léa a préparées stays recognition-only, consistent with week 21. retourner (week 14) verified before use in the model. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -43,7 +43,7 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 10,
+        "45": 8,
         "60": 13
       },
       "outcomes": [
@@ -693,7 +693,7 @@
       "skill": "writing",
       "minutes": {
         "45": 10,
-        "60": 14
+        "60": 12
       },
       "outcomes": [
         "o-w23-skills"
@@ -799,8 +799,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 8,
-        "60": 11
+        "45": 10,
+        "60": 13
       },
       "outcomes": [
         "o-w23-grammar",
@@ -1057,6 +1057,46 @@
             "explanation": {
               "en": "A verb follows → qui (and qui never elides).",
               "vi": "Theo sau là động từ → qui (và qui không bao giờ mất i)."
+            }
+          }
+        },
+        {
+          "id": "w23d06-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the popes in Avignon",
+            "vi": "Góc văn hóa: các giáo hoàng ở Avignon"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In the fourteenth century, the popes lived in Avignon, not in Rome, and built the enormous Palais des Papes, a Gothic palace that is now a UNESCO site. Nearby, the famous broken bridge of the song « Sur le pont d’Avignon » stops in the middle of the Rhône.",
+                "vi": "Vào thế kỷ XIV, các giáo hoàng sống ở Avignon, không phải ở Rome, và đã xây Cung điện Giáo hoàng đồ sộ, một cung điện Gothic nay là di sản UNESCO. Gần đó, cây cầu gãy nổi tiếng trong bài hát « Sur le pont d’Avignon » dừng lại giữa dòng sông Rhône."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w23d06-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "In the fourteenth century, the popes lived in…",
+              "vi": "Vào thế kỷ XIV, các giáo hoàng sống ở…"
+            },
+            "options": [
+              "Lyon",
+              "Paris",
+              "Avignon"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Le Palais des Papes.",
+              "vi": "Cung điện Giáo hoàng."
             }
           }
         }

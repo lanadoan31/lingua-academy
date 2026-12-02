@@ -128,4 +128,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Mixed-language options (Both:/No mistake) made French-only; j'ai couru avoided this time. The model letter checked against canon: ticket for 5 July and stay to early August matches day 3's reply to Thu; the airport tears are Linh's week-16 story; the grandmother's card box is week 21." };
 
+require('./_culture')(day);
 module.exports = day;

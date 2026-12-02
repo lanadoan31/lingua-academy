@@ -126,4 +126,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "The golden rule (never a conditional directly after si) is stated three ways and tested twice; s'il vs si elle covered. voler (untaught) removed from a gap-fill. Minh's café dream and Anna's no-Mondays wish reuse week-22/27 canon; the March futur-simple promise is cited correctly. fier / fière glossed on first use. Answer positions rebalanced from 67%." };
 
+require('./_culture')(day);
 module.exports = day;

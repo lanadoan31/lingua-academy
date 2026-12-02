@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Stem fragments in the formation table (parl-, finiss-, dorm-) caught by the spellcheckers again — rewritten as whole forms (ils parlent → que je parle), keeping the rule visible; an unverified week attribution on a gloss removed; a learner reference that cited a course week number in French speech rewritten. The five stars (sois, aie, aille, fasse, vienne) anchor the week."
+      "notes": "Stem fragments in the formation table (parl-, finiss-, dorm-) caught by the spellcheckers again — rewritten as whole forms (ils parlent → que je parle), keeping the rule visible; an unverified week attribution on a gloss removed; a learner reference that cited a course week number in French speech rewritten. The five stars (sois, aie, aille, fasse, vienne) anchor the week. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -262,8 +262,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 15,
-        "60": 19
+        "45": 13,
+        "60": 17
       },
       "outcomes": [
         "o-subj-form",
@@ -874,8 +874,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-subj-form"
@@ -950,6 +950,51 @@
               "en": "An order → de + infinitive.",
               "vi": "Mệnh lệnh → de + nguyên mẫu."
             }
+          }
+        },
+        {
+          "id": "w31d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the love locks",
+            "vi": "Góc văn hóa: những chiếc khóa tình yêu"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "For years, couples hung padlocks on the railings of the Pont des Arts in Paris and threw the key into the Seine. The locks became so heavy that part of the railing collapsed in 2014, and the city removed them in 2015. Il faut que l’amour soit léger… et les ponts aussi !",
+                "vi": "Trong nhiều năm, các cặp đôi treo ổ khóa lên lan can cầu Pont des Arts ở Paris và ném chìa khóa xuống sông Seine. Những ổ khóa nặng đến mức một phần lan can đã sập năm 2014, và thành phố đã gỡ bỏ chúng năm 2015. Il faut que l’amour soit léger… et les ponts aussi ! (Tình yêu phải nhẹ nhàng… và cả những cây cầu nữa!)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w31d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Why were the love locks removed from the Pont des Arts?",
+              "vi": "Vì sao những chiếc khóa tình yêu bị gỡ khỏi cầu Pont des Arts?"
+            },
+            "options": [
+              "the bridge was sold",
+              "they were stolen",
+              "they were too heavy for the bridge"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Part of the railing collapsed in 2014.",
+              "vi": "Một phần lan can đã sập năm 2014."
+            },
+            "optionsVi": [
+              "cây cầu bị bán",
+              "chúng bị đánh cắp",
+              "chúng quá nặng đối với cây cầu"
+            ]
           }
         }
       ]

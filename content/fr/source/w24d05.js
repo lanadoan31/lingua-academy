@@ -124,4 +124,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "couramment was already taught in week 2 — the build's duplicate-ID check caught it; replaced with faire des progrès. Omar (one-scene character, from Rabat) added to the allow list; answers rebalanced from 67%." };
 
+require('./_culture')(day);
 module.exports = day;

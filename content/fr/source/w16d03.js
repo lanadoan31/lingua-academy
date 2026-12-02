@@ -131,4 +131,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Checked both texts against the taught grammar (no object pronouns, no reflexives outside glosses), the Lyon line D facts (driverless, Saxe-Gambetta is on line D), continuity with Mei's writing-workshop text from week 13 and Moka from week 11. Invented participle distractors (ouvri, ouvru) replaced with real forms." };
 
+require('./_culture')(day);
 module.exports = day;

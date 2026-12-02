@@ -129,4 +129,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Bisous (untaught) → Bises; répondeur/bip, occupé, centimètres and an invented Nam-writes-French fact replaced; a tỏa sáng metaphor dropped from the Vietnamese; answers rebalanced from 60%. Time check: April = summer time, Hanoi is five hours ahead of Lyon, so 9 a.m. / 2 p.m. is right and consistent with the week-5 'six hours in winter' fact. je t'enverrai (envoyer's irregular future, untaught) kept in a voicemail as comprehension-only exposure." };
 
+require('./_culture')(day);
 module.exports = day;

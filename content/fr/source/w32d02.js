@@ -112,4 +112,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Radio-speed number items checked TTS-safe (dix-huit/huit/vingt-huit all distinct words). la mairie glossed in the bulletin dialogue. Festival facts in the bulletin match day 3's feature (21 June, free, 18 h concerts). Answer positions rebalanced from 88%." };
 
+require('./_culture')(day);
 module.exports = day;

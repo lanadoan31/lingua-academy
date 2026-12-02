@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "magnifique and catastrophe (both caught before as untaught) removed from the teacher's line and a reference; a broken hint regex (its lookahead rejected qu'elle) fixed — the QA model-passes-hints rule caught it. The game scene explains in-story why Monday's class moved (Pentecôte, a real 2027 holiday). Pronoun shift (je → il, mon → son) is the day's tested core; tenses stay with present frames."
+      "notes": "magnifique and catastrophe (both caught before as untaught) removed from the teacher's line and a reference; a broken hint regex (its lookahead rejected qu'elle) fixed — the QA model-passes-hints rule caught it. The game scene explains in-story why Monday's class moved (Pentecôte, a real 2027 holiday). Pronoun shift (je → il, mon → son) is the day's tested core; tenses stay with present frames. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -256,8 +256,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 15,
-        "60": 19
+        "45": 13,
+        "60": 17
       },
       "outcomes": [
         "o-dire-que",
@@ -865,8 +865,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-demander-si"
@@ -942,6 +942,51 @@
               "en": "il y en a trop.",
               "vi": "il y en a trop."
             }
+          }
+        },
+        {
+          "id": "w30d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the Appeal of 18 June",
+            "vi": "Góc văn hóa: Lời kêu gọi ngày 18 tháng sáu"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "On 18 June 1940, after the French defeat, General de Gaulle spoke on BBC radio from London and called on the French to continue the fight. Few people heard it live, but the « Appel du 18 Juin » became the symbol of the Resistance. Il a dit que la flamme de la Résistance ne devait pas s’éteindre.",
+                "vi": "Ngày 18 tháng sáu năm 1940, sau thất bại của Pháp, tướng de Gaulle phát biểu trên đài BBC từ London và kêu gọi người Pháp tiếp tục chiến đấu. Ít người được nghe trực tiếp, nhưng « Appel du 18 Juin » (Lời kêu gọi ngày 18 tháng sáu) đã trở thành biểu tượng của cuộc Kháng chiến. Il a dit que la flamme de la Résistance ne devait pas s’éteindre. (Ông nói rằng ngọn lửa Kháng chiến không được phép tắt.)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w30d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "On 18 June 1940, de Gaulle spoke…",
+              "vi": "Ngày 18 tháng sáu năm 1940, de Gaulle phát biểu…"
+            },
+            "options": [
+              "in Lyon",
+              "on television in Paris",
+              "on BBC radio from London"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "The Appel du 18 Juin.",
+              "vi": "Lời kêu gọi ngày 18 tháng sáu."
+            },
+            "optionsVi": [
+              "ở Lyon",
+              "trên truyền hình ở Paris",
+              "trên đài BBC từ London"
+            ]
           }
         }
       ]

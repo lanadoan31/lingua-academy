@@ -121,4 +121,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Checked the weekly story (platform change from day 2, phở and the Eiffel Tower from days 3-4, je suis partie très vite replacing the untaught couru — Linh even self-corrects). The refund FAQ keeps figures vague and fictional. Hội An, Vaulx-en-Velin added to the allow list." };
 
+require('./_culture')(day);
 module.exports = day;

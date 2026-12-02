@@ -122,4 +122,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "moto and tranquille proposed as new but taught in weeks 15 and 9; replaced with vivant and monde. elles me manquent (untaught indirect pronoun), je vis (vivre), une belle découverte and huit millions handled by rewriting or annotation. The plus de pronunciation tip rewritten around the real minimal pair: j'ai plus de temps [plys] vs je n'ai plus de temps [ply]. The Croix-Rousse ad was made clearly distinct from Mei's full flat-share (another street)." };
 
+require('./_culture')(day);
 module.exports = day;

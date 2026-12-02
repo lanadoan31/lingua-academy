@@ -124,4 +124,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "le poste taught as the gender twin of week 9's la poste with a distinct ID (v-poste-emploi) after the build caught the duplicate; carnet-style slips avoided; the grand formula (Je vous prie d'agréer…) is recognition-only with Cordialement stated as enough at B1; the leave dates (5 July–6 August) match Linh's canon flight and return; answers rebalanced from 91%, the week's worst." };
 
+require('./_culture')(day);
 module.exports = day;

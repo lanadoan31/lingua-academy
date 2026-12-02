@@ -10,13 +10,13 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — Keep the ball in the air: real conversation
 
-ID `fr-a2-w24-d01` · level a2 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
+ID `fr-a2-w24-d01` · level a2 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 8 new words
 
 Outcomes:
 - React naturally: Ah bon ? Vraiment ? Félicitations ! Oh non… Et toi ?
 - Choose the tense the moment needs: past for stories, present for now, future for plans.
 
-AI review notes: A marriage line that borrowed Linh's name (inventing a canon fact) made anonymous; a ?! typography error fixed. The June exam format announced here (written test + conversation) is deliberately vague and matches the school letter of day 3.
+AI review notes: A marriage line that borrowed Linh's name (inventing a canon fact) made anonymous; a ?! typography error fixed. The June exam format announced here (written test + conversation) is deliberately vague and matches the school letter of day 3. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -40,7 +40,7 @@ AI review notes: A marriage line that borrowed Linh's name (inventing a canon fa
   - Answer: **Quoi de neuf ?** (option 1 of 3: Quoi de neuf ? · Félicitations ! · Changeons de sujet !)
   - Explanation: Quoi de neuf ? opens; the others answer or redirect.
 
-### Grammar: all your tenses, one conversation (grammar; 14 min / 18 min)
+### Grammar: all your tenses, one conversation (grammar; 12 min / 16 min)
 
 Grammar topic: Managing a conversation: reactions and tense choice (`g-conversation`)
 
@@ -147,7 +147,7 @@ Prompt audio: J’ai une grande nouvelle : je pars habiter au Canada !
 Model answer: Ah bon ? C’est une grande nouvelle, oui ! Tu as décidé ça quand ? Et tu habiteras où — dans une grande ville ? On se verra avant ton départ, c’est promis ?
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w24d01-c1** (mcq, grammar, topic: relatives) — Review from week 23: La conversation est un jeu … tout le monde peut gagner.
   - Answer: **où** (option 3 of 3: qui · que · où)
@@ -158,18 +158,25 @@ Model answer: Ah bon ? C’est une grande nouvelle, oui ! Tu as décidé ça qua
 - **w24d01-c3** (mcq, grammar, topic: object-pronouns) — Review from week 21: Cette bonne nouvelle, tu … racontes à Léa ce soir ?
   - Answer: **la** (option 1 of 3: la · lui · leur)
   - Explanation: la nouvelle → la.
+#### Coin culture: rain and fine weather
+
+To make small talk, French people « parlent de la pluie et du beau temps » (talk about the rain and the fine weather) — they chat about nothing important. At the table, food is a favourite topic: French people often talk about food… while eating!
+
+- **w24d01-cc-q1** (mcq, vocabulary, topic: culture) — « Parler de la pluie et du beau temps » means…
+  - Answer: **to make small talk** (option 2 of 3: to give a weather forecast · to make small talk · to complain)
+  - Explanation: To chat about nothing important.
 
 ---
 
 ## Day 2 — Hello Hanoi: one call, every tense
 
-ID `fr-a2-w24-d02` · level a2 · status `published-ai-reviewed` · 6 activities · 20 graded exercises · 8 new words
+ID `fr-a2-w24-d02` · level a2 · status `published-ai-reviewed` · 6 activities · 21 graded exercises · 8 new words
 
 Outcomes:
 - Handle a phone call: Allô ?, c’est…, je t’entends mal, ne raccroche pas, je te rappelle.
 - Follow a long, real conversation that moves between past, present and future.
 
-AI review notes: Bisous (untaught) → Bises; répondeur/bip, occupé, centimètres and an invented Nam-writes-French fact replaced; a tỏa sáng metaphor dropped from the Vietnamese; answers rebalanced from 60%. Time check: April = summer time, Hanoi is five hours ahead of Lyon, so 9 a.m. / 2 p.m. is right and consistent with the week-5 'six hours in winter' fact. je t'enverrai (envoyer's irregular future, untaught) kept in a voicemail as comprehension-only exposure.
+AI review notes: Bisous (untaught) → Bises; répondeur/bip, occupé, centimètres and an invented Nam-writes-French fact replaced; a tỏa sáng metaphor dropped from the Vietnamese; answers rebalanced from 60%. Time check: April = summer time, Hanoi is five hours ahead of Lyon, so 9 a.m. / 2 p.m. is right and consistent with the week-5 'six hours in winter' fact. je t'enverrai (envoyer's irregular future, untaught) kept in a voicemail as comprehension-only exposure. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -221,7 +228,7 @@ Grammar topic: Telephone French (`g-phone`)
   - Answer: **Je dois raccrocher — je te rappelle demain !** (option 2 of 3: Je raccroche sans parler. · Je dois raccrocher — je te rappelle demain ! · Ne m’appelle pas.)
   - Explanation: Close warmly and promise the next call.
 
-### Listening: Saturday morning, Hanoi calling (listening; 16 min / 21 min)
+### Listening: Saturday morning, Hanoi calling (listening; 14 min / 19 min)
 
 - **w24d02-l-a1** (mcq, listening, topic: conversation) — Voicemail 1. When did Thu call? Audio: “Salut Linh, c’est Thu ! Je t’ai appelée hier soir, mais tu ne réponds pas. Rappelle-moi !”.
   - Answer: **Yesterday evening** (option 3 of 3: This morning · Last week · Yesterday evening)
@@ -299,7 +306,7 @@ Prompt audio: Allô ? Allô ? Tu es là ?
 Model answer: Allô ? Je t’entends très mal… Ne raccroche pas ! Bon — je te rappelle dans cinq minutes, d’accord ?
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w24d02-c1** (mcq, grammar, topic: conversation) — Rappeler ou raccrocher ? « Je suis au travail, je te … dans une heure. »
   - Answer: **rappelle** (option 3 of 3: raccroche · passe · rappelle)
@@ -310,18 +317,25 @@ Model answer: Allô ? Je t’entends très mal… Ne raccroche pas ! Bon — je 
 - **w24d02-c3** (mcq, grammar, topic: future) — Review from week 22: Quand Linh … à Hanoï, sa grand-mère fera le grand phở. (arriver)
   - Answer: **arrivera** (option 3 of 3: arrive · est arrivée · arrivera)
   - Explanation: quand + future in both halves.
+#### Coin culture: an opera house in Hanoi
+
+The Hanoi Opera House (« l’Opéra de Hanoï »), finished in 1911, was built during the French colonial period on the model of the Palais Garnier in Paris. In August 1945, a great rally of the August Revolution took place in the square in front of it. Today it hosts concerts and shows.
+
+- **w24d02-cc-q1** (mcq, vocabulary, topic: culture) — The Hanoi Opera House was modelled on…
+  - Answer: **the Palais Garnier in Paris** (option 2 of 3: the Eiffel Tower · the Palais Garnier in Paris · the Louvre)
+  - Explanation: Finished in 1911.
 
 ---
 
 ## Day 3 — Dear…, Kind regards: reading letters
 
-ID `fr-a2-w24-d03` · level a2 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
+ID `fr-a2-w24-d03` · level a2 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 8 new words
 
 Outcomes:
 - Tell an informal letter from a formal one: openings, tu / vous, closings.
 - Read real correspondence from start to signature, including dates and practical details.
 
-AI review notes: A j'en suis sûre self-correction (en is B1) removed from Thu's email; retrouvé simplified to vu; email spelled e-mail in the French; a blank-before-comma frame fixed; answers rebalanced from 57%. The exam dates checked: Wednesday 16 June 2027 is a real Wednesday (a class day), oral the week of 21 June, written before the orals.
+AI review notes: A j'en suis sûre self-correction (en is B1) removed from Thu's email; retrouvé simplified to vu; email spelled e-mail in the French; a blank-before-comma frame fixed; answers rebalanced from 57%. The exam dates checked: Wednesday 16 June 2027 is a real Wednesday (a class day), oral the week of 21 June, written before the orals. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -377,7 +391,7 @@ One quick test: find the closing. Bises = friends; Amitiés = friendly but calm;
   - Answer: **Salut ! Quoi de neuf ?** (option 3 of 3: Bonjour Madame, · Chère Madame Dubois, · Salut ! Quoi de neuf ?)
   - Explanation: Salut + Quoi de neuf ? is for friends.
 
-### Reading: two letters, side by side (reading; 17 min / 23 min)
+### Reading: two letters, side by side (reading; 15 min / 21 min)
 
 #### Reading: Objet : Août à Hanoï ! (89 words, original)
 
@@ -454,7 +468,7 @@ Automatic hints check: An opening; Your dates in the future; A question back; A 
 Learner checklist: tu throughout — it’s your cousin. Opening, body, closing, signature. 50 to 70 words.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w24d03-c1** (mcq, grammar, topic: conversation) — Bises, Amitiés ou Cordialement ? Une lettre à ta cousine finit avec :
   - Answer: **Bises !** (option 2 of 3: Cordialement, · Bises ! · Madame,)
@@ -465,18 +479,25 @@ Learner checklist: tu throughout — it’s your cousin. Opening, body, closing,
 - **w24d03-c3** (mcq, grammar, topic: relatives) — Review from week 23: La salle … l’examen aura lieu est au deuxième étage.
   - Answer: **où** (option 3 of 3: que · qui · où)
   - Explanation: The exam takes place THERE → où.
+#### Coin culture: Madame de Sévigné’s letters
+
+In the seventeenth century, Madame de Sévigné wrote more than a thousand letters, many to her daughter, about life at the court of Louis XIV and in Paris. Published after her death, they became a classic of French literature. A letter can be a work of art!
+
+- **w24d03-cc-q1** (mcq, vocabulary, topic: culture) — Madame de Sévigné is famous for her…
+  - Answer: **letters** (option 1 of 3: letters · paintings · recipes)
+  - Explanation: Many letters to her daughter.
 
 ---
 
 ## Day 4 — Draft, reread, send: the whole letter
 
-ID `fr-a2-w24-d04` · level a2 · status `published-ai-reviewed` · 5 activities · 15 graded exercises · 8 new words
+ID `fr-a2-w24-d04` · level a2 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
 
 Outcomes:
 - Write a complete personal letter: opening, news in the past, plans in the future, a memory, a warm closing.
 - Reread your own text with a checklist: tenses, agreements, si and quand, qui / que / où, accents.
 
-AI review notes: Mixed-language options (Both:/No mistake) made French-only; j'ai couru avoided this time. The model letter checked against canon: ticket for 5 July and stay to early August matches day 3's reply to Thu; the airport tears are Linh's week-16 story; the grandmother's card box is week 21.
+AI review notes: Mixed-language options (Both:/No mistake) made French-only; j'ai couru avoided this time. The model letter checked against canon: ticket for 5 July and stay to early August matches day 3's reply to Thu; the airport tears are Linh's week-16 story; the grandmother's card box is week 21. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -571,7 +592,7 @@ Annotations:
   - Answer: **Je t’embrasse très fort** (option 2 of 3: Cordialement · Je t’embrasse très fort · Au revoir madame)
   - Explanation: Family → an affectionate closing.
 
-### Writing: your letter home (production; 14 min / 19 min)
+### Writing: your letter home (production; 12 min / 17 min)
 
 #### Plan, then draft, then reread
 
@@ -600,7 +621,7 @@ Automatic hints check: An opening; News in the past; A plan in the future; A mem
 Learner checklist: The five reread questions: tenses, agreement, si/quand, qui/que/où, accents. 80 to 100 words.
 
 
-### Consolidation and review (consolidation; 6 min / 9 min)
+### Consolidation and review (consolidation; 8 min / 11 min)
 
 - **w24d04-c1** (mcq, grammar, topic: conversation) — Relire ou corriger ? « J’ai trouvé trois fautes : maintenant, je les … »
   - Answer: **corrige** (option 2 of 3: relis · corrige · vérifie)
@@ -611,18 +632,25 @@ Learner checklist: The five reread questions: tenses, agreement, si/quand, qui/q
 - **w24d04-c3** (mcq, grammar, topic: object-pronouns) — Review from week 21: Ta lettre ? Je … ai postée ce matin !
   - Answer: **l’** (option 3 of 3: lui · la · l’)
   - Explanation: la lettre → la → l’ before ai.
+#### Coin culture: the cover letter
+
+To apply for a job in France, you usually send a CV and « une lettre de motivation » (a cover letter). It follows a formal model: your address, the date, « Objet : candidature au poste de… », « Madame, Monsieur, », three short paragraphs, then a polite closing formula.
+
+- **w24d04-cc-q1** (mcq, vocabulary, topic: culture) — « Une lettre de motivation » is…
+  - Answer: **a cover letter for a job** (option 3 of 3: a postcard · a love letter · a cover letter for a job)
+  - Explanation: Sent with a CV.
 
 ---
 
 ## Day 5 — Two minutes with a stranger: the full conversation
 
-ID `fr-a2-w24-d05` · level a2 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
+ID `fr-a2-w24-d05` · level a2 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
 
 Outcomes:
 - Hold a whole first conversation: introduce yourself, ask, react, tell, plan, close.
 - Choose tu or vous — and switch politely with On peut se tutoyer ?
 
-AI review notes: couramment was already taught in week 2 — the build's duplicate-ID check caught it; replaced with faire des progrès. Omar (one-scene character, from Rabat) added to the allow list; answers rebalanced from 67%.
+AI review notes: couramment was already taught in week 2 — the build's duplicate-ID check caught it; replaced with faire des progrès. Omar (one-scene character, from Rabat) added to the allow list; answers rebalanced from 67%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -700,7 +728,7 @@ A friendly question rises at the end: Tu habites où ↗ ? A statement lands: J�
   - Answer: **On peut se tutoyer ? — Oui, bien sûr !**
   - Explanation: The bridge question and its answer.
 
-### Speaking: the language café (speaking; 16 min / 21 min)
+### Speaking: the language café (speaking; 14 min / 19 min)
 
 #### Dialogue: Vendredi soir, Café des Langues
 
@@ -751,7 +779,7 @@ Prompt audio: On change de table, désolé !
 Model answer: C’était un plaisir ! On continuera vendredi prochain, d’accord ? Je serai là. Bonne soirée — et bon courage pour le français !
 
 
-### Consolidation and review (consolidation; 7 min / 10 min)
+### Consolidation and review (consolidation; 9 min / 12 min)
 
 - **w24d05-c1** (mcq, grammar, topic: conversation) — Oser ou hésiter ? « Ne … pas : parle ! »
   - Answer: **hésite** (option 2 of 3: ose · hésite · tutoie)
@@ -762,18 +790,25 @@ Model answer: C’était un plaisir ! On continuera vendredi prochain, d’accor
 - **w24d05-c3** (mcq, grammar, topic: relatives) — Review from week 23: Omar travaille dans un restaurant … est juste à côté.
   - Answer: **qui** (option 3 of 3: que · où · qui)
   - Explanation: A verb follows → qui.
+#### Coin culture: playing with words
+
+French people love puns (« les jeux de mots »). Shops play with words in their names, and the comic Astérix is full of them. A classic joke: « Quel est le comble pour un boulanger ? — Être dans le pétrin ! » (« le pétrin » is the baker’s kneading trough, and « être dans le pétrin » means to be in trouble).
+
+- **w24d05-cc-q1** (mcq, vocabulary, topic: culture) — « Être dans le pétrin » means…
+  - Answer: **to be in trouble** (option 1 of 3: to be in trouble · to be hungry · to bake bread)
+  - Explanation: Le pétrin: the kneading trough — and trouble.
 
 ---
 
 ## Day 6 — The A2 milestone: look how far you have come
 
-ID `fr-a2-w24-d06` · level a2 · status `published-ai-reviewed` · 5 activities · 37 graded exercises · 0 new words
+ID `fr-a2-w24-d06` · level a2 · status `published-ai-reviewed` · 5 activities · 39 graded exercises · 0 new words
 
 Outcomes:
 - Use the whole A2 toolbox: both past tenses, the future, reflexives, pronouns, comparisons, qui / que / où, linking words.
 - Understand and produce real conversations, stories and letters at A2 level.
 
-AI review notes: Timeline fix: the passé composé began in January (week 13), not February — Mme Dubois's line and the review objective corrected. An admirer self-correction cleaned; lui-même (untaught) rephrased. The 24-item milestone check covers two items per week 13–24 with three listening items, and its intro repeats the honesty wording from week 12 (self-check, not a scored test, certificate or DELF result).
+AI review notes: Timeline fix: the passé composé began in January (week 13), not February — Mme Dubois's line and the review objective corrected. An admirer self-correction cleaned; lui-même (untaught) rephrased. The 24-item milestone check covers two items per week 13–24 with three listening items, and its intro repeats the honesty wording from week 12 (self-check, not a scored test, certificate or DELF result). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Review: A2 at a glance (grammar; 8 min / 10 min)
 
@@ -868,7 +903,7 @@ Annotations:
   - Answer: **si + présent → futur** (option 1 of 3: si + présent → futur · quand + futur · si + futur)
   - Explanation: The A2 condition, one last time.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 8 min / 12 min)
 
 #### Writing task (w24d06-w1)
 
@@ -897,7 +932,7 @@ Prompt audio: Qui est une personne importante pour toi cette année ?
 Model answer: C’est une amie qui répond toujours à mes questions, même le dimanche soir. C’est quelqu’un que je trouve formidable, tout simplement ! Je la remercie souvent, mais jamais assez.
 
 
-### A2 milestone self-check (consolidation; 12 min / 16 min)
+### A2 milestone self-check (consolidation; 14 min / 18 min)
 
 #### Your A2 self-check: weeks 13–24
 
@@ -975,3 +1010,13 @@ Twenty-four questions: two per week, including listening questions. Aim for at l
 - **w24d06-c24** (mcq, grammar, topic: conversation) — Week 24: Une lettre à l’école des langues finit avec :
   - Answer: **Cordialement,** (option 3 of 3: Bises ! · Je t’embrasse, · Cordialement,)
   - Explanation: Formal → Cordialement.
+#### Coin culture: twenty-four weeks of France
+
+At A2, France is no longer only greetings and baguettes: you have met Jules Verne and Saint-Exupéry, Napoléon and Joan of Arc, the TGV and the Paris métro, Cannes, Avignon and the beaches of Normandy. Next stage, B1: you will read and debate about France in French.
+
+- **w24d06-cc-q1** (mcq, vocabulary, topic: culture) — Where did the Allied landings of 6 June 1944 take place?
+  - Answer: **in Normandy** (option 1 of 3: in Normandy · in Provence · in Alsace)
+  - Explanation: Week 23.
+- **w24d06-cc-q2** (mcq, vocabulary, topic: culture) — Who wrote « Le Tour du monde en quatre-vingts jours »?
+  - Answer: **Jules Verne** (option 3 of 3: Molière · Charles Perrault · Jules Verne)
+  - Explanation: Week 13.

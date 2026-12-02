@@ -5,12 +5,23 @@
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
 - **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (663 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (6164 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–52 authored and AI-reviewed — the whole course, 312 of 312 sessions (A1, A2, B1, B2 and the DELF B2 preparation). Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
-- **Tests (last run 2026-12-02, after Week 52):** see the Week 52 entry below.
+- **Content:** Weeks 1–52 authored and AI-reviewed — the whole course, 312 of 312 sessions (A1, A2, B1, B2 and the DELF B2 preparation); Weeks 1–34 also have additive « Coin culture » steps. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
+- **Tests (last run 2026-12-02, after the Coin culture corners):** see the latest entry below.
 - **Continuing in a new session:** the automatic session chain hit its depth limit; the owner can start a new session with the message in `docs/CONTINUE.md`.
-- **Next:** the additive « Coin culture » steps for Weeks 1–34 (all 204 notes drafted and independently reviewed; integration through `content/fr/source/_culture.js`, appended inside each day's consolidation activity so that no finished day becomes incomplete). Then the features in `TASKS.md` §3.
+- **Next:** the features in `TASKS.md` §3 (placement test, scored assessments and an Assessment Center, DELF mock-exam scoring UI, PWA, accessibility audit…). All content is AI-reviewed; teacher review needs a qualified human.
 
 ## History (newest first)
+
+## 2026-12-02 — « Coin culture » for Weeks 1–34
+
+Done
+- 204 additive culture corners, one per day of Weeks 1–34, in `content/fr/source/culture/wNN.js`, attached by `content/fr/source/_culture.js` inside each day's consolidation activity (new step IDs `wNNdNN-cc-…`; nothing deleted or reworded; each day still totals 45 / 60 minutes; answer positions balanced). How it works: `docs/CONTENT_AUTHORING.md`.
+- Reviewed by three independent AI readers with web checks; corrections in `docs/REVIEW_LOG.md`. Each touched day's `provenance.aiReview.notes` records the addition.
+- `src/i18n.js`: added `topic.culture` in English and Vietnamese (Day 1 now has a culture question, and `npm run check` requires Day 1's topic keys in the interface strings).
+- `tests/e2e/week.py` already accepts the end-of-curriculum message (fixed with Week 52).
+- CLAUDE.md's « current state » line and `docs/CONTINUE.md` updated.
+
+Tests actually run: `npm run build` (0 errors; QA 312 days, 0 errors, 1 explained warning; i18n OK), `npm test` (22 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 312 days — including every culture question — with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed, exit code 0.
 
 ## 2026-12-02 — Week 52 complete: the course content is complete (312 of 312 sessions)
 
@@ -27,7 +38,7 @@ Done
 - AI review pass by an independent second reader (with web checks); corrections in `docs/REVIEW_LOG.md`. Each day is stamped `published-ai-reviewed`.
 - `docs/CHARACTERS.md` updated (6 rows).
 
-Tests actually run: `npm run build` (0 errors; QA 312 days, 0 errors, 1 explained warning), `npm test` (22 passed), `npm run test:e2e` with `CHROMIUM_PATH`: flow.py passed on both builds; week.py played all 312 days with 0 wrong grades and 0 page errors, **but its final check failed** — it expected a « next week » after the last authored week, and now that the course is complete the planner rightly says « You have finished all the planned curriculum ». loading.py and data.py did not run in that pass. This commit was pushed before I noticed the exit code; the test is now fixed (it accepts the end-of-curriculum message once all 312 days exist) and the full suite is being re-run — see the next entry.
+Tests actually run: `npm run build` (0 errors; QA 312 days, 0 errors, 1 explained warning), `npm test` (22 passed), `npm run test:e2e` with `CHROMIUM_PATH`: flow.py passed on both builds; week.py played all 312 days with 0 wrong grades and 0 page errors, **but its final check failed** — it expected a « next week » after the last authored week, and now that the course is complete the planner rightly says « You have finished all the planned curriculum ». loading.py and data.py did not run in that pass. This commit was pushed before I noticed the exit code; the test is now fixed (it accepts the end-of-curriculum message once all 312 days exist). **Re-run after the fix (same content): flow.py on both builds, week.py all 312 days with 0 wrong grades and 0 page errors, loading.py, data.py — all passed.**
 
 ## 2026-12-02 — Week 51 complete (DELF B2 preparation: writing and speaking)
 

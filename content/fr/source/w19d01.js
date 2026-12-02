@@ -134,4 +134,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "aller simple proposed as new but taught in week 12; replaced with contrôleur. A ?! and a space-before-comma fixed; an English fragment in a French table cell made bilingual. Checked: Lyon–Paris TGV about two hours, arrival at the Paris gare de Lyon, en/à transport split, durer with no preposition." };
 
+require('./_culture')(day);
 module.exports = day;

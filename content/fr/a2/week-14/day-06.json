@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Minh’s arrival in Lyon contradicted week 12 (“depuis septembre”); now “en septembre”. Untaught vieille removed and ça va mieux annotated. Answers rebalanced (71% in one slot). Checked: Chamonix near Mont Blanc, formal register in Sofia’s email, Sofia’s Monday absence matches her not speaking in the W14 D1 class."
+      "notes": "Minh’s arrival in Lyon contradicted week 12 (“depuis septembre”); now “en septembre”. Untaught vieille removed and ça va mieux annotated. Answers rebalanced (71% in one slot). Checked: Chamonix near Mont Blanc, formal register in Sofia’s email, Sofia’s Monday absence matches her not speaking in the W14 D1 class. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -48,7 +48,7 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 10,
+        "45": 8,
         "60": 13
       },
       "outcomes": [
@@ -630,7 +630,7 @@
       "skill": "writing",
       "minutes": {
         "45": 10,
-        "60": 14
+        "60": 12
       },
       "outcomes": [
         "o-w14-produce"
@@ -729,8 +729,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 8,
-        "60": 11
+        "45": 10,
+        "60": 13
       },
       "outcomes": [
         "o-w14-etre"
@@ -977,6 +977,46 @@
             "explanation": {
               "en": "rester: être; tu es resté.",
               "vi": "rester: être; tu es resté."
+            }
+          }
+        },
+        {
+          "id": "w14d06-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the Panthéon",
+            "vi": "Góc văn hóa: điện Panthéon"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "On the façade of the Panthéon in Paris you can read: « Aux grands hommes la patrie reconnaissante » (To its great men, the grateful nation). Voltaire, Victor Hugo, Marie Curie and Joséphine Baker are honoured there.",
+                "vi": "Trên mặt tiền điện Panthéon ở Paris có dòng chữ: « Aux grands hommes la patrie reconnaissante » (Tổ quốc biết ơn các vĩ nhân). Voltaire, Victor Hugo, Marie Curie và Joséphine Baker được vinh danh tại đây."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w14d06-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Which of these people is honoured in the Panthéon?",
+              "vi": "Ai trong số này được vinh danh ở điện Panthéon?"
+            },
+            "options": [
+              "Louis XIV",
+              "Astérix",
+              "Victor Hugo"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Victor Hugo (1885).",
+              "vi": "Victor Hugo (1885)."
             }
           }
         }

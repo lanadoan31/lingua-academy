@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "One exercise added (14 → 15). Checked: trip questions with être, je suis resté une semaine (no pour), Christmas 2026 dates (25 December a Friday, back on Sunday 27, shop reopening on Tuesday 29), Montmartre, en Thaïlande."
+      "notes": "One exercise added (14 → 15). Checked: trip questions with être, je suis resté une semaine (no pour), Christmas 2026 dates (25 December a Friday, back on Sunday 27, shop reopening on Tuesday 29), Montmartre, en Thaïlande. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -809,8 +809,8 @@
       "type": "production",
       "skill": "speaking",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-ask-trip",
@@ -873,8 +873,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 7,
-        "60": 10
+        "45": 9,
+        "60": 12
       },
       "outcomes": [
         "o-ask-trip"
@@ -975,6 +975,51 @@
               "Tôi đã chụp rất nhiều ảnh.",
               "Tôi đã mua rất nhiều ảnh.",
               "Tôi đã xem rất nhiều ảnh."
+            ]
+          }
+        },
+        {
+          "id": "w14d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: l’île de Beauté",
+            "vi": "Góc văn hóa: hòn đảo Sắc đẹp"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Corsica, in the Mediterranean, is nicknamed « l’île de Beauté » (the Island of Beauty): mountains, beaches and the « maquis », a scented scrubland. A famous hiking trail, the GR 20, crosses the island. Cet été, nous sommes allés en Corse !",
+                "vi": "Đảo Corse, trên Địa Trung Hải, có biệt danh « l’île de Beauté » (hòn đảo Sắc đẹp): núi non, bãi biển và « maquis », vùng cây bụi toả hương. Một tuyến đi bộ nổi tiếng, GR 20, băng qua hòn đảo. Cet été, nous sommes allés en Corse ! (Hè này, chúng tôi đã đi Corse!)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w14d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« L’île de Beauté » is…",
+              "vi": "« L’île de Beauté » là…"
+            },
+            "options": [
+              "Martinique",
+              "Brittany",
+              "Corsica"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "La Corse.",
+              "vi": "Đảo Corse."
+            },
+            "optionsVi": [
+              "đảo Martinique",
+              "vùng Bretagne",
+              "đảo Corse"
             ]
           }
         }

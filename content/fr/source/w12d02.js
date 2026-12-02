@@ -150,4 +150,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Over-absolute rule (“words in -age are masculine”) corrected with exceptions (la page, la plage, l’image). An example used partir (not taught); replaced. A gap-fill used an object pronoun (Je vous rappelle) before week 21; simplified. “À tout à l’heure” (not taught) replaced by “À bientôt”. Answers rebalanced. Checked: 3, 7 and 8 January 2027 dates, rappeler spelling (ll), phone numbers read in pairs, the five sound contrasts." };
 
+require('./_culture')(day);
 module.exports = day;

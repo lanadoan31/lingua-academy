@@ -115,4 +115,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A distractor was not a real word (attendé); replaced. “Nous avons été douze” is unnatural (French says nous étions douze, a tense not yet taught); changed to “Il y a eu douze participants”. A speaking reference said “jamais, pas encore” together; fixed. Checked: Mei’s workshop matches the W12 library programme (Saturday 16 January), Linh’s Thursday routine and Max in Annecy." };
 
+require('./_culture')(day);
 module.exports = day;

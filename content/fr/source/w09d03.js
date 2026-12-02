@@ -148,4 +148,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Reading word counts corrected (102 → 117, 84 → 90). The bouchon note wrongly said “elsewhere” it means a cork or traffic jam; it means that everywhere. Checked: de + le = du, de + les = des after à côté de / près de / loin de / en face de; no de after devant, derrière, entre; Lyon facts (Presqu’île between Rhône and Saône, Louis XIV statue on Place Bellecour, Vieux-Lyon across the Saône, Fourvière basilica on the hill above it, funicular, four metro lines A–D; Rhône a fleuve, Saône a rivière)." };
 
+require('./_culture')(day);
 module.exports = day;

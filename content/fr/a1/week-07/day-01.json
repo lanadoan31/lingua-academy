@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "No language corrections on re-reading. Answer positions rebalanced (75% → 42%). Checked: un / une / des → de after negation but not after être; le / la / les unchanged; n’ before a vowel or silent h; Je n’ai pas le temps keeps le."
+      "notes": "No language corrections on re-reading. Answer positions rebalanced (75% → 42%). Checked: un / une / des → de after negation but not after être; le / la / les unchanged; n’ before a vowel or silent h; Je n’ai pas le temps keeps le. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -297,8 +297,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 15,
-        "60": 19
+        "45": 13,
+        "60": 17
       },
       "outcomes": [
         "o-nepas",
@@ -1143,8 +1143,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 7
+        "45": 7,
+        "60": 9
       },
       "outcomes": [
         "o-nepas",
@@ -1244,6 +1244,51 @@
               "en": "toujours after the verb.",
               "vi": "toujours sau động từ."
             }
+          }
+        },
+        {
+          "id": "w07d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the right to strike",
+            "vi": "Góc văn hóa: quyền đình công"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In France, the right to strike (« le droit de grève ») has constitutional value: it is written in the preamble of the 1946 Constitution, which today’s Constitution (1958) still refers to. Strikes in transport or schools are announced in advance, so people can organise themselves.",
+                "vi": "Ở Pháp, quyền đình công (« le droit de grève ») có giá trị hiến định: nó được ghi trong lời mở đầu của Hiến pháp năm 1946, văn bản mà Hiến pháp hiện hành (1958) vẫn dẫn chiếu. Các cuộc đình công trong giao thông hay trường học được báo trước, để mọi người có thể sắp xếp."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w07d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« une grève » is…",
+              "vi": "« une grève » là…"
+            },
+            "options": [
+              "a train",
+              "a holiday",
+              "a strike"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "le droit de grève = the right to strike.",
+              "vi": "le droit de grève = quyền đình công."
+            },
+            "optionsVi": [
+              "một chuyến tàu",
+              "một ngày nghỉ",
+              "một cuộc đình công"
+            ]
           }
         }
       ]

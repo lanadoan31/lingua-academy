@@ -10,14 +10,14 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — Gender and articles: un, une, le, la
 
-ID `fr-a1-w03-d01` · level a1 · status `published-ai-reviewed` · 6 activities · 21 graded exercises · 12 new words
+ID `fr-a1-w03-d01` · level a1 · status `published-ai-reviewed` · 6 activities · 22 graded exercises · 12 new words
 
 Outcomes:
 - Know that every French noun is masculine or feminine, and learn nouns with their article.
 - Use un and une (a, an).
 - Use le, la and l’ (the).
 
-AI review notes: Register continuity: Mme Dubois uses vous with adult students (as in week 1); fixed an empty table header and a mislabelled vocabulary ID.
+AI review notes: Register continuity: Mme Dubois uses vous with adult students (as in week 1); fixed an empty table header and a mislabelled vocabulary ID. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -42,7 +42,7 @@ AI review notes: Register continuity: Mme Dubois uses vous with adult students (
   - Answer: le livre = the book; la chaise = the chair; la clé = the key; le cahier = the notebook; la fenêtre = the window; l’ordinateur = the computer
   - Explanation: Learn each noun together with its article: le livre, la chaise.
 
-### Grammar: gender and articles (grammar; 15 min / 19 min)
+### Grammar: gender and articles (grammar; 13 min / 17 min)
 
 Grammar topic: Noun gender; un / une; le / la / l’ (`g-gender-articles`)
 
@@ -178,7 +178,7 @@ Prompt audio: Tu as un stylo ?
 Model answer: Oui, voilà. Et toi, tu as une clé USB ?
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w03d01-c1** (match, grammar, topic: articles) — Match each noun with “the”.
   - Answer: porte = la; sac = le; école = l’; table = la; stylo = le
@@ -186,19 +186,26 @@ Model answer: Oui, voilà. Et toi, tu as une clé USB ?
 - **w03d01-c2** (mcq, grammar, topic: professions) — Review from week 2: Elle est … (a doctor).
   - Answer: **médecin** (option 1 of 3: médecin · une médecin · la médecin)
   - Explanation: No article after être + job.
+#### Coin culture: Paris in twenty pieces
+
+Paris is divided into twenty « arrondissements » (districts). They are numbered from the centre, turning in a spiral like a snail shell (« un escargot »): the 1st is around the Louvre, the 20th is in the east. Parisians often say « J’habite dans le 11e » (the eleventh).
+
+- **w03d01-cc-q1** (mcq, vocabulary, topic: culture) — How many arrondissements does Paris have?
+  - Answer: **20** (option 3 of 3: 12 · 30 · 20)
+  - Explanation: Twenty, in a spiral.
 
 ---
 
 ## Day 2 — Listening: one or many? Plurals
 
-ID `fr-a1-w03-d02` · level a1 · status `published-ai-reviewed` · 5 activities · 21 graded exercises · 8 new words
+ID `fr-a1-w03-d02` · level a1 · status `published-ai-reviewed` · 5 activities · 23 graded exercises · 8 new words
 
 Outcomes:
 - Make nouns plural and use les and des.
 - Hear whether a noun is singular or plural from its article and liaison.
 - Talk about people: men, women, children, neighbours.
 
-AI review notes: Fixed an empty table header; checked liaison transcriptions and gens/personnes usage.
+AI review notes: Fixed an empty table header; checked liaison transcriptions and gens/personnes usage. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -274,7 +281,7 @@ Before a vowel, the s of les and des is pronounced [z] and linked: les amis [le.
   - Answer: **cinq personnes** (option 2 of 2: cinq gens · cinq personnes)
   - Explanation: cinq personnes. gens is never counted.
 
-### Listening: one or many? (listening; 17 min / 22 min)
+### Listening: one or many? (listening; 15 min / 20 min)
 
 - **w03d02-l1** (mcq, listening, topic: plural) — Listen. Singular or plural? Audio: “les livres”.
   - Answer: **plural** (option 2 of 2: singular · plural)
@@ -344,7 +351,7 @@ Automatic hints check: Plural noun with -s found.
 Learner checklist: Plural nouns end in -s. ils / elles with sont or ont.
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w03d02-c1** (text, grammar, topic: plural) — Plural: une femme → ___
   - Answer: **des femmes**
@@ -355,19 +362,29 @@ Learner checklist: Plural nouns end in -s. ils / elles with sont or ont.
 - **w03d02-c3** (mcq, grammar, topic: articles) — Review from day 1: … ordinateur
   - Answer: **l’** (option 3 of 3: le · la · l’)
   - Explanation: l’ordinateur.
+#### Coin culture: « les Bleus »
+
+The French national football team is nicknamed « les Bleus » (the Blues), because of the colour of its shirts. It won the World Cup in 1998 and 2018. The women’s team is « les Bleues » — with an -e, because the players are women.
+
+- **w03d02-cc-q1** (mcq, vocabulary, topic: culture) — Why does the women’s team write « les Bleues » with -es?
+  - Answer: **feminine and plural** (option 3 of 3: it is English · it is a mistake · feminine and plural)
+  - Explanation: Agreement: feminine (-e) and plural (-s).
+- **w03d02-cc-q2** (mcq, vocabulary, topic: culture) — France won the men’s football World Cup in 1998 and in…
+  - Answer: **2018** (option 3 of 3: 2006 · 2022 · 2018)
+  - Explanation: 1998 and 2018.
 
 ---
 
 ## Day 3 — Reading: a home
 
-ID `fr-a1-w03-d03` · level a1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 10 new words
+ID `fr-a1-w03-d03` · level a1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 10 new words
 
 Outcomes:
 - Understand a short description of a home.
 - Identify things with Qu’est-ce que c’est ?, c’est and ce sont.
 - Use common noun endings to guess gender.
 
-AI review notes: French typography (space before colon) in the gender-endings table; garbled spelling note on appartement rewritten; flat-share ad now lists four bedrooms (three flatmates + one free room); replaced la toilette with la fourchette as an -ette example; rebalanced answers (79% → 43%).
+AI review notes: French typography (space before colon) in the gender-endings table; garbled spelling note on appartement rewritten; flat-share ad now lists four bedrooms (three flatmates + one free room); replaced la toilette with la fourchette as an -ette example; rebalanced answers (79% → 43%). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -447,7 +464,7 @@ There is no complete rule, but some endings are reliable most of the time.
   - Answer: **les bureaux**
   - Explanation: -eau → -eaux.
 
-### Reading: two homes (reading; 17 min / 22 min)
+### Reading: two homes (reading; 15 min / 20 min)
 
 #### Reading: Le studio de Linh (74 words, original)
 
@@ -513,7 +530,7 @@ Prompt audio: Qu’est-ce que c’est ?
 Model answer: C’est ma chambre. Il y a un lit, un bureau et des livres.
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w03d03-c1** (mcq, grammar, topic: cest-cesont) — Which is correct for two lamps?
   - Answer: **Ce sont des lampes.** (option 2 of 3: C’est des lampe. · Ce sont des lampes. · Ce sont les lampe.)
@@ -524,18 +541,25 @@ Model answer: C’est ma chambre. Il y a un lit, un bureau et des livres.
 - **w03d03-c3** (mcq, grammar, topic: plural) — Review from day 2: you count people with…
   - Answer: **personnes** (option 1 of 2: personnes · gens)
   - Explanation: trois personnes.
+#### Coin culture: a Haussmann building
+
+Many Paris buildings with cream-coloured stone and long balconies date from the great works of the Second Empire, led by Baron Haussmann in the 1850s and 1860s under Napoléon III. Wide avenues replaced many narrow medieval streets. A « haussmannien » flat often has high ceilings, mouldings and a parquet floor.
+
+- **w03d03-cc-q1** (mcq, vocabulary, topic: culture) — Who led the great works that gave Paris its wide avenues in the 1850s–1860s?
+  - Answer: **Baron Haussmann** (option 3 of 3: Louis XIV · Gustave Eiffel · Baron Haussmann)
+  - Explanation: Haussmann, under Napoléon III.
 
 ---
 
 ## Day 4 — Irregular plurals and describing your things
 
-ID `fr-a1-w03-d04` · level a1 · status `published-ai-reviewed` · 5 activities · 15 graded exercises · 9 new words
+ID `fr-a1-w03-d04` · level a1 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 9 new words
 
 Outcomes:
 - Form irregular plurals: -eau, -eu, -al, and nouns ending in -s, -x, -z.
 - Write a short description of your things or your room.
 
-AI review notes: Realism: the model email was from Linh to her Vietnamese mother in French; now to her friend Chloé, ending with Bisous and a register note; rebalanced answers (86% → 43%).
+AI review notes: Realism: the model email was from Linh to her Vietnamese mother in French; now to her friend Chloé, ending with Bisous and a register note; rebalanced answers (86% → 43%). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -635,7 +659,7 @@ Annotations: lumineux / lumineuse = bright, full of light; Bisous = Love, … (i
   - Answer: **les cadeaux** (option 3 of 3: les étagères · mes livres · les cadeaux)
   - Explanation: cadeau → cadeaux (-eau → -eaux). Les jeux is another.
 
-### Writing: describe your room and your bag (production; 15 min / 20 min)
+### Writing: describe your room and your bag (production; 13 min / 18 min)
 
 #### Plan your email
 
@@ -659,7 +683,7 @@ Automatic hints check: Greeting found; il y a found; Your things listed; Irregul
 Learner checklist: Each noun has an article that matches its gender. Plurals: -s, -x or -aux. Greeting and ending fit a friend (informal).
 
 
-### Consolidation and review (consolidation; 6 min / 9 min)
+### Consolidation and review (consolidation; 8 min / 11 min)
 
 - **w03d04-c1** (match, grammar, topic: plural) — Match each singular with its plural.
   - Answer: un animal = des animaux; un jeu = des jeux; un prix = des prix; un bureau = des bureaux; une table = des tables
@@ -670,19 +694,26 @@ Learner checklist: Each noun has an article that matches its gender. Plurals: -s
 - **w03d04-c3** (text, listening, topic: dictation) — Dictation: listen and write what you hear. Audio: “Où sont mes lunettes ?”.
   - Answer: **Où sont mes lunettes ?**
   - Explanation: sont (plural verb) because lunettes is plural.
+#### Coin culture: Marianne
+
+Marianne, a woman wearing a red cap (« le bonnet phrygien »), is a symbol of the French Republic. You can see her face on stamps, on euro coins minted in France and as a bust in most town halls (« la mairie »).
+
+- **w03d04-cc-q1** (mcq, vocabulary, topic: culture) — Marianne is…
+  - Answer: **a symbol of the Republic** (option 2 of 3: a queen of France · a symbol of the Republic · a famous singer)
+  - Explanation: A symbol, not a real person.
 
 ---
 
 ## Day 5 — Speaking: at the flea market
 
-ID `fr-a1-w03-d05` · level a1 · status `published-ai-reviewed` · 5 activities · 15 graded exercises · 9 new words
+ID `fr-a1-w03-d05` · level a1 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 9 new words
 
 Outcomes:
 - Ask what something is, and how to say a word in French.
 - Ask and understand prices up to 69 euros.
 - Say what you are looking for with the right article.
 
-AI review notes: Checked prices, liaison with euros and brocante bargaining note; no corrections needed.
+AI review notes: Checked prices, liaison with euros and brocante bargaining note; no corrections needed. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -776,7 +807,7 @@ Glossary: regardez = look (polite instruction); d’accord = OK, agreed; un moul
   - Answer: **Ça fait quinze euros.**
   - Explanation: quinze euros: liaison [kɛ̃.zø.ʁo].
 
-### Speaking: role-plays at the market (production; 14 min / 18 min)
+### Speaking: role-plays at the market (production; 12 min / 16 min)
 
 #### Speaking task (w03d05-s1)
 
@@ -811,7 +842,7 @@ Prompt audio: Ça fait trente euros.
 Model answer: C’est possible à vingt-cinq euros ?
 
 
-### Consolidation and review (consolidation; 7 min / 10 min)
+### Consolidation and review (consolidation; 9 min / 12 min)
 
 - **w03d05-c1** (mcq, listening, topic: numbers) — Listen. How much? Audio: “Ça fait trente-six euros.”.
   - Answer: **36 €** (option 1 of 3: 36 € · 46 € · 26 €)
@@ -822,21 +853,28 @@ Model answer: C’est possible à vingt-cinq euros ?
 - **w03d05-c3** (mcq, vocabulary, topic: objects) — Le truc is…
   - Answer: **informal** (option 2 of 2: formal · informal)
   - Explanation: Informal; neutral: la chose.
+#### Coin culture: the flea market of Saint-Ouen
+
+Just north of Paris, the « Puces de Saint-Ouen » is one of the largest antique and second-hand markets in the world, open at weekends. At a flea market (« les puces »), you can try to bargain: « Vous me faites un prix ? » (Can you give me a better price?). In ordinary shops, prices are fixed.
+
+- **w03d05-cc-q1** (mcq, vocabulary, topic: culture) — Where can you try to bargain in France?
+  - Answer: **at a flea market** (option 3 of 3: at the pharmacy · in a supermarket · at a flea market)
+  - Explanation: Les puces: yes; ordinary shops: no.
 
 ---
 
 ## Day 6 — Week 3 review and check
 
-ID `fr-a1-w03-d06` · level a1 · status `published-ai-reviewed` · 5 activities · 25 graded exercises · 0 new words
+ID `fr-a1-w03-d06` · level a1 · status `published-ai-reviewed` · 5 activities · 26 graded exercises · 0 new words
 
 Outcomes:
 - Choose un, une, des, le, la, l’, les correctly.
 - Write regular and irregular plurals, and hear the plural.
 - Describe a room and the things in it.
 
-AI review notes: Checked against docs/CHARACTERS.md; no corrections needed.
+AI review notes: Checked against docs/CHARACTERS.md; no corrections needed. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: articles and plurals (grammar; 10 min / 13 min)
+### Review: articles and plurals (grammar; 8 min / 13 min)
 
 Grammar topic: Week 3 grammar review (`g-w03-review`)
 
@@ -931,7 +969,7 @@ Annotations: les objets trouvés = lost property (literally: found objects); la 
   - Answer: **On the ground floor** (option 1 of 3: On the ground floor · In room 104 · In the library)
   - Explanation: accueil, rez-de-chaussée.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w03d06-w1)
 
@@ -952,7 +990,7 @@ Prompt audio: Ta chambre est comment ?
 Model answer: Ma chambre est petite, mais jolie. Il y a un lit, un bureau et une lampe. Sur le bureau, il y a des livres et mon ordinateur.
 
 
-### Week 3 check (consolidation; 10 min / 13 min)
+### Week 3 check (consolidation; 12 min / 15 min)
 
 #### Your week 3 check
 
@@ -988,3 +1026,10 @@ Ten questions. Aim for at least seven correct. This is a self-check for practice
 - **w03d06-c10** (mcq, grammar, topic: avoir) — Review from week 2: Les voisins … trois enfants.
   - Answer: **ont** (option 1 of 3: ont · sont · a)
   - Explanation: avoir: ils ont.
+#### Coin culture: the vide-grenier
+
+On spring and summer Sundays, many villages and neighbourhoods organise a « vide-grenier » (literally « empty the attic »): residents sell their old things on stands in the street. It is a friendly way to find cheap books, toys and furniture.
+
+- **w03d06-cc-q1** (mcq, vocabulary, topic: culture) — At a « vide-grenier », people…
+  - Answer: **sell their old things in the street** (option 3 of 3: visit a museum · clean the town hall · sell their old things in the street)
+  - Explanation: Literally: empty the attic.

@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Writing model rewritten: it gave Linh a sister she does not have and used untaught words (plage, vieille, glaces); now Sofia writing from Madrid, consistent with her Christmas there. A plural item no longer depends on des → de before an adjective (not taught). A demonstrative item used an untaught word (hôtel); replaced. Two exercise topics relabelled. Checked: beau / bel / belle, mon amie, adjective position."
+      "notes": "Writing model rewritten: it gave Linh a sister she does not have and used untaught words (plage, vieille, glaces); now Sofia writing from Madrid, consistent with her Christmas there. A plural item no longer depends on des → de before an adjective (not taught). A demonstrative item used an untaught word (hôtel); replaced. Two exercise topics relabelled. Checked: beau / bel / belle, mon amie, adjective position. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -300,8 +300,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-w12-noun-group"
@@ -942,8 +942,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 9
+        "45": 8,
+        "60": 11
       },
       "outcomes": [
         "o-w12-noun-group"
@@ -1042,6 +1042,51 @@
               "en": "appartement is masculine and starts with a vowel: cet appartement.",
               "vi": "appartement là giống đực và bắt đầu bằng nguyên âm: cet appartement."
             }
+          }
+        },
+        {
+          "id": "w12d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: a postcard from Nice",
+            "vi": "Góc văn hóa: bưu thiếp từ Nice"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In Nice, on the Côte d’Azur, a long seafront walk runs along the Baie des Anges: « la promenade des Anglais », named after the English visitors who spent their winters there in the nineteenth century. In 2021, Nice was added to UNESCO’s World Heritage list as a winter resort town of the Riviera.",
+                "vi": "Ở Nice, trên bờ biển Côte d’Azur, một con đường dạo bộ dài chạy dọc vịnh Thiên Thần (Baie des Anges): « la promenade des Anglais », mang tên những du khách người Anh đến nghỉ đông ở đây vào thế kỷ XIX. Năm 2021, Nice được UNESCO ghi danh di sản thế giới với tư cách thành phố nghỉ dưỡng mùa đông của vùng Riviera."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w12d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« La promenade des Anglais » is named after…",
+              "vi": "« La promenade des Anglais » được đặt theo tên…"
+            },
+            "options": [
+              "English winter visitors of the nineteenth century",
+              "an English king",
+              "an English football team"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The English who wintered in Nice.",
+              "vi": "Những người Anh đến Nice nghỉ đông."
+            },
+            "optionsVi": [
+              "những du khách người Anh nghỉ đông thế kỷ XIX",
+              "một vị vua Anh",
+              "một đội bóng đá Anh"
+            ]
           }
         }
       ]

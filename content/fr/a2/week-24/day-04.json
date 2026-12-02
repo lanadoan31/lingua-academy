@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Mixed-language options (Both:/No mistake) made French-only; j'ai couru avoided this time. The model letter checked against canon: ticket for 5 July and stay to early August matches day 3's reply to Thu; the airport tears are Linh's week-16 story; the grandmother's card box is week 21."
+      "notes": "Mixed-language options (Both:/No mistake) made French-only; j'ai couru avoided this time. The model letter checked against canon: ticket for 5 July and stay to early August matches day 3's reply to Thu; the airport tears are Linh's week-16 story; the grandmother's card box is week 21. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -670,8 +670,8 @@
       "type": "production",
       "skill": "writing",
       "minutes": {
-        "45": 14,
-        "60": 19
+        "45": 12,
+        "60": 17
       },
       "outcomes": [
         "o-letter",
@@ -826,8 +826,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 9
+        "45": 8,
+        "60": 11
       },
       "outcomes": [
         "o-self-correct"
@@ -902,6 +902,51 @@
               "en": "la lettre → la → l’ before ai.",
               "vi": "la lettre → la → l’ trước ai."
             }
+          }
+        },
+        {
+          "id": "w24d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the cover letter",
+            "vi": "Góc văn hóa: thư xin việc"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "To apply for a job in France, you usually send a CV and « une lettre de motivation » (a cover letter). It follows a formal model: your address, the date, « Objet : candidature au poste de… », « Madame, Monsieur, », three short paragraphs, then a polite closing formula.",
+                "vi": "Để xin việc ở Pháp, bạn thường gửi một bản CV và « une lettre de motivation » (thư xin việc). Thư theo một mẫu trang trọng: địa chỉ của bạn, ngày tháng, « Objet : candidature au poste de… » (Về việc: ứng tuyển vị trí…), « Madame, Monsieur, », ba đoạn ngắn, rồi một công thức kết thư lịch sự."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w24d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Une lettre de motivation » is…",
+              "vi": "« Une lettre de motivation » là…"
+            },
+            "options": [
+              "a postcard",
+              "a love letter",
+              "a cover letter for a job"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Sent with a CV.",
+              "vi": "Gửi kèm CV."
+            },
+            "optionsVi": [
+              "bưu thiếp",
+              "thư tình",
+              "thư xin việc"
+            ]
           }
         }
       ]

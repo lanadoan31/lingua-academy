@@ -126,4 +126,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Two later structures removed (je t’invite in the writing model; an imperative with a pronoun in a speaking question). The negation hint did not accept “il n’y a pas de…” (two words between n’ and pas); fixed here and in W7 D1 and D6. Answers rebalanced (62% → 38%); word count corrected." };
 
+require('./_culture')(day);
 module.exports = day;

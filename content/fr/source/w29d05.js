@@ -110,4 +110,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "An intonation-only TTS item (On y va ? vs On y va !) replaced with a content question, per the audio rule. Ça y est's IPA tie character simplified. The c3 review item rebuilt: its prompt never established what en referred to. Canon: the librarian's site counts forty entries on the eve; Karim's story is among them (he submitted in April, week 26)." };
 
+require('./_culture')(day);
 module.exports = day;

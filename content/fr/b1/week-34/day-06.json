@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Canon logic fix: the office news (Camille hired) moved from Yuki to Linh — only Linh has the office connection; jumeau (untaught) rewritten; capitaine, doigt and profiter (untaught) replaced with chef, main and a bon-voyage line; Karim's fête-de-la-musique line names the canon facts exactly (Monday 21 June, 21 h, place du marché, three stories, two from their table). The 10-item check covers register choice, the five floors and the pronunciation trap."
+      "notes": "Canon logic fix: the office news (Camille hired) moved from Yuki to Linh — only Linh has the office connection; jumeau (untaught) rewritten; capitaine, doigt and profiter (untaught) replaced with chef, main and a bon-voyage line; Karim's fête-de-la-musique line names the canon facts exactly (Monday 21 June, 21 h, place du marché, three stories, two from their table). The 10-item check covers register choice, the five floors and the pronunciation trap. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -43,7 +43,7 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 10,
+        "45": 8,
         "60": 13
       },
       "outcomes": [
@@ -617,7 +617,7 @@
       "skill": "writing",
       "minutes": {
         "45": 10,
-        "60": 14
+        "60": 12
       },
       "outcomes": [
         "o-w34-skills"
@@ -716,8 +716,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 8,
-        "60": 11
+        "45": 10,
+        "60": 13
       },
       "outcomes": [
         "o-w34-grammar",
@@ -987,6 +987,74 @@
               "Merci beaucoup, madame. Bonne journée.",
               "Ciao ciao !"
             ]
+          }
+        },
+        {
+          "id": "w34d06-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: thirty-four weeks of France",
+            "vi": "Góc văn hóa: ba mươi tư tuần về nước Pháp"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "From la bise to Camus, from the Eiffel Tower to the Encyclopédie: in thirty-four weeks you have met France through its manners, its food, its history and its words. From Week 35, the course puts French culture first — every week, in every session.",
+                "vi": "Từ la bise đến Camus, từ tháp Eiffel đến Bách khoa toàn thư: trong ba mươi tư tuần, bạn đã gặp nước Pháp qua phép lịch sự, ẩm thực, lịch sử và ngôn từ của nó. Từ tuần 35, khóa học đặt văn hóa Pháp lên hàng đầu — mỗi tuần, trong mỗi buổi học."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w34d06-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Le verlan » is…",
+              "vi": "« Le verlan » là…"
+            },
+            "options": [
+              "a type of cheese",
+              "a formal letter",
+              "a slang that reverses syllables"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Week 33.",
+              "vi": "Tuần 33."
+            },
+            "optionsVi": [
+              "một loại phô mai",
+              "một lá thư trang trọng",
+              "một kiểu tiếng lóng đảo âm tiết"
+            ]
+          }
+        },
+        {
+          "id": "w34d06-cc-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The first paid holidays in France date from…",
+              "vi": "Kỳ nghỉ có lương đầu tiên ở Pháp có từ năm…"
+            },
+            "options": [
+              "1905",
+              "1998",
+              "1936"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Week 34, session 4.",
+              "vi": "Tuần 34, buổi 4."
+            }
           }
         }
       ]

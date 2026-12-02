@@ -131,4 +131,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "d'habitude was proposed as new but is from week 6; replaced with prêt / prête. Fixed ?! punctuation (no space before the second mark) and a leftover drafting fragment in a prompt. Kenji's 6:30 piano habit and Sofia's night shifts match docs/CHARACTERS.md." };
 
+require('./_culture')(day);
 module.exports = day;

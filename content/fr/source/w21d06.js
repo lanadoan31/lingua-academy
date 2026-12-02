@@ -125,4 +125,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A hint regex failed its own model (missing space after vous); fixed. en souriant (gerund, untaught) removed; savoir + la with surprise replaced by la date. Bastien's grandmother's French matches her story (in France since 1975). Answers rebalanced (70% in one slot)." };
 
+require('./_culture')(day);
 module.exports = day;

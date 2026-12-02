@@ -6,7 +6,7 @@ Legend: **[ ]** not started · **[~]** partly done · **[x]** done · *(owner)* 
 
 ## 1. Next up
 
-- [~] **Culture corners for Weeks 1–34** — all 204 notes drafted and independently reviewed (2026-12-02); integration in progress (see §2).
+- [ ] **Features** — see §3. All 52 content weeks and the Weeks 1–34 culture corners are done (2026-12-02).
 
 ## 2. Content batches (Weeks 5–52)
 
@@ -25,7 +25,7 @@ Author in order, one week per batch, with the review pass. Focus per week is in 
 
 From about Week 20 on, reading and listening texts get longer; keep each session within the 45/60-minute budgets. The single-file build grows with the whole course; check its size near the end of B1 (published pages are limited to 16 MB) and drop it if needed, since the split build has no such limit.
 
-- [ ] **Culture corners for Weeks 1–34** *(owner-approved 2026-12-01; do AFTER Week 52)*. Add, don't rewrite: append to every existing day a short « Coin culture » step (a French culture note at that week's level — history, landmarks, regions, food, fashion and beauty, lifestyle, savoir-vivre, the French mindset — plus 1–2 graded questions) with NEW step IDs; delete or reword nothing, so learner progress, flashcards and mistakes stay intact. Keep 45/60-minute budgets by trimming minutes from the longest activity. Re-run the AI review on each touched day (note it in `provenance.aiReview.notes`) and log it in `docs/REVIEW_LOG.md`. Facts must be well established.
+- [x] **Culture corners for Weeks 1–34** *(owner-approved 2026-12-01; done 2026-12-02 — see `docs/CONTENT_AUTHORING.md`)*. Add, don't rewrite: append to every existing day a short « Coin culture » step (a French culture note at that week's level — history, landmarks, regions, food, fashion and beauty, lifestyle, savoir-vivre, the French mindset — plus 1–2 graded questions) with NEW step IDs; delete or reword nothing, so learner progress, flashcards and mistakes stay intact. Keep 45/60-minute budgets by trimming minutes from the longest activity. Re-run the AI review on each touched day (note it in `provenance.aiReview.notes`) and log it in `docs/REVIEW_LOG.md`. Facts must be well established.
 
 ## 3. Features not built yet
 

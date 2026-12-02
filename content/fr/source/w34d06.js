@@ -120,4 +120,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Canon logic fix: the office news (Camille hired) moved from Yuki to Linh — only Linh has the office connection; jumeau (untaught) rewritten; capitaine, doigt and profiter (untaught) replaced with chef, main and a bon-voyage line; Karim's fête-de-la-musique line names the canon facts exactly (Monday 21 June, 21 h, place du marché, three stories, two from their table). The 10-item check covers register choice, the five floors and the pronunciation trap." };
 
+require('./_culture')(day);
 module.exports = day;

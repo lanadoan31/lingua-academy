@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Two items used verbs not yet taught (partir in a match, venir in a review item); replaced. A distractor (“la prochaine semaine dernière”) was not a real phrase; replaced. A checklist line that the spell-checker could not read rewritten. Checked: aller + infinitive, ne… pas around aller, je vais aller, present vs near future; Monday 4 January 2027 is a Monday."
+      "notes": "Two items used verbs not yet taught (partir in a match, venir in a review item); replaced. A distractor (“la prochaine semaine dernière”) was not a real phrase; replaced. A checklist line that the spell-checker could not read rewritten. Checked: aller + infinitive, ne… pas around aller, je vais aller, present vs near future; Monday 4 January 2027 is a Monday. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -295,8 +295,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 15,
-        "60": 19
+        "45": 13,
+        "60": 17
       },
       "outcomes": [
         "o-futur-proche"
@@ -1024,8 +1024,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-futur-proche"
@@ -1126,6 +1126,51 @@
               "en": "tu peux.",
               "vi": "tu peux."
             }
+          }
+        },
+        {
+          "id": "w11d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: « les grandes vacances »",
+            "vi": "Góc văn hóa: kỳ nghỉ hè dài « les grandes vacances »"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In France, the summer school holidays (« les grandes vacances ») last about two months, in July and August. Many families leave at the same time, and the busiest days on the roads are announced in advance. In August, some small shops and restaurants close for « la fermeture annuelle ».",
+                "vi": "Ở Pháp, kỳ nghỉ hè của học sinh (« les grandes vacances ») kéo dài khoảng hai tháng, vào tháng bảy và tháng tám. Nhiều gia đình đi nghỉ cùng lúc, và những ngày đường sá đông nhất được báo trước. Vào tháng tám, một số cửa hàng nhỏ và nhà hàng đóng cửa vì « la fermeture annuelle » (nghỉ hằng năm)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w11d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Les grandes vacances » are in…",
+              "vi": "« Les grandes vacances » vào…"
+            },
+            "options": [
+              "April only",
+              "December",
+              "July and August"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "About two months in summer.",
+              "vi": "Khoảng hai tháng mùa hè."
+            },
+            "optionsVi": [
+              "chỉ tháng tư",
+              "tháng mười hai",
+              "tháng bảy và tháng tám"
+            ]
           }
         }
       ]

@@ -114,4 +114,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A distractor (Fermez-tu) replaced. The floor question now explains premier étage (one floor above the ground floor) in English and Vietnamese, since “first floor” and “tầng một” mean different things in different countries. Word count corrected. Checked: the review summary; Mme Dubois’s class on Monday and Wednesday evenings at 18 h 30." };
 
+require('./_culture')(day);
 module.exports = day;

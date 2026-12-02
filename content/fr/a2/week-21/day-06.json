@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A hint regex failed its own model (missing space after vous); fixed. en souriant (gerund, untaught) removed; savoir + la with surprise replaced by la date. Bastien's grandmother's French matches her story (in France since 1975). Answers rebalanced (70% in one slot)."
+      "notes": "A hint regex failed its own model (missing space after vous); fixed. en souriant (gerund, untaught) removed; savoir + la with surprise replaced by la date. Bastien's grandmother's French matches her story (in France since 1975). Answers rebalanced (70% in one slot). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -43,7 +43,7 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 10,
+        "45": 8,
         "60": 13
       },
       "outcomes": [
@@ -699,7 +699,7 @@
       "skill": "writing",
       "minutes": {
         "45": 10,
-        "60": 14
+        "60": 12
       },
       "outcomes": [
         "o-w21-skills"
@@ -809,8 +809,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 8,
-        "60": 11
+        "45": 10,
+        "60": 13
       },
       "outcomes": [
         "o-w21-grammar",
@@ -1070,6 +1070,51 @@
               "en": "la date → la.",
               "vi": "la date → la."
             }
+          }
+        },
+        {
+          "id": "w21d06-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: under the mistletoe",
+            "vi": "Góc văn hóa: dưới cành tầm gửi"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "On New Year’s Eve, « la Saint-Sylvestre » (31 December), many French people celebrate with friends. At midnight, they kiss and wish « Bonne année ! », sometimes under a branch of mistletoe (« le gui »), a tradition said to bring luck. People send good wishes (« les vœux ») all through January.",
+                "vi": "Đêm giao thừa, « la Saint-Sylvestre » (31 tháng mười hai), nhiều người Pháp ăn mừng cùng bạn bè. Lúc nửa đêm, họ hôn nhau và chúc « Bonne année ! » (Chúc mừng năm mới!), đôi khi dưới một cành tầm gửi (« le gui »), một tục lệ được cho là mang lại may mắn. Người ta gửi lời chúc (« les vœux ») suốt cả tháng một."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w21d06-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« La Saint-Sylvestre » is…",
+              "vi": "« La Saint-Sylvestre » là…"
+            },
+            "options": [
+              "1 May",
+              "14 July",
+              "31 December, New Year’s Eve"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "At midnight: Bonne année !",
+              "vi": "Nửa đêm: Bonne année !"
+            },
+            "optionsVi": [
+              "1 tháng năm",
+              "14 tháng bảy",
+              "31 tháng mười hai, đêm giao thừa"
+            ]
           }
         }
       ]

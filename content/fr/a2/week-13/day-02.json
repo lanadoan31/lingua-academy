@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Karim watched the match at the café “until midnight”, but his hours are daytime; the match is now in the afternoon and the singing lasts an hour. A table cell had a Cyrillic letter inside an IPA transcription; replaced. Checked: [ʒə] / [ʒe], liaison in nous avons / ils ont, but [by(t)] singular vs [by] plural, rater as informal; Sofia’s night shift on a Thursday."
+      "notes": "Karim watched the match at the café “until midnight”, but his hours are daytime; the match is now in the afternoon and the singing lasts an hour. A table cell had a Cyrillic letter inside an IPA transcription; replaced. Checked: [ʒə] / [ʒe], liaison in nous avons / ils ont, but [by(t)] singular vs [by] plural, rater as informal; Sofia’s night shift on a Thursday. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -494,8 +494,8 @@
       "type": "listening",
       "skill": "listening",
       "minutes": {
-        "45": 15,
-        "60": 20
+        "45": 13,
+        "60": 18
       },
       "outcomes": [
         "o-short-stories",
@@ -1085,8 +1085,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 7
+        "45": 7,
+        "60": 9
       },
       "outcomes": [
         "o-hear-pc"
@@ -1172,6 +1172,46 @@
             "explanation": {
               "en": "Qui a marqué le but ?",
               "vi": "Qui a marqué le but ?"
+            }
+          }
+        },
+        {
+          "id": "w13d02-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Édith Piaf",
+            "vi": "Góc văn hóa: Édith Piaf"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Édith Piaf, « la Môme Piaf » (the little sparrow), is one of the great voices of French song. In the 1940s she wrote the words of « La Vie en rose » and sang it, and in 1960 she recorded « Non, je ne regrette rien ». Her songs are still heard all over the world.",
+                "vi": "Édith Piaf, « la Môme Piaf » (chú chim sẻ nhỏ), là một trong những giọng ca lớn của nhạc Pháp. Trong thập niên 1940, bà viết lời và hát « La Vie en rose », và năm 1960 bà thu âm « Non, je ne regrette rien ». Những bài hát của bà vẫn được nghe khắp thế giới."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w13d02-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Which song did Édith Piaf sing?",
+              "vi": "Édith Piaf đã hát bài nào?"
+            },
+            "options": [
+              "Yesterday",
+              "Imagine",
+              "La Vie en rose"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "La Vie en rose (1940s).",
+              "vi": "La Vie en rose (thập niên 1940)."
             }
           }
         }

@@ -122,4 +122,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A self-correction (chaque exchange… pardon) removed — the retired device, now with an English word inside; and the plan table showed J'en ai besoin DE…, doubling the preposition en already carries — corrected. The people-vs-things rule (je pense à elle, never j'y pense for a person) is taught and tested. bien travailler word order fixed in the model. Rebalanced from 60%." };
 
+require('./_culture')(day);
 module.exports = day;

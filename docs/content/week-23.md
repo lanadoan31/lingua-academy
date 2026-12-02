@@ -10,13 +10,13 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — The person who, the thing that: qui and que
 
-ID `fr-a2-w23-d01` · level a2 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 8 new words
+ID `fr-a2-w23-d01` · level a2 · status `published-ai-reviewed` · 5 activities · 20 graded exercises · 8 new words
 
 Outcomes:
 - Describe people and things with qui (subject): une amie qui travaille la nuit.
 - Describe people and things with que (object): un plat que j’adore; que → qu’ before a vowel.
 
-AI review notes: Karim's férié/fériée self-correction simplified to the correct form (une journée fériée). The Easter facts verified: Easter Sunday 2027 is 28 March, so Monday 29 March is the lundi de Pâques holiday — no class, consistent with the Monday/Wednesday schedule. un œuf and poisson were already taught (week 8); only the expression and traditions are new.
+AI review notes: Karim's férié/fériée self-correction simplified to the correct form (une journée fériée). The Easter facts verified: Easter Sunday 2027 is 28 March, so Monday 29 March is the lundi de Pâques holiday — no class, consistent with the Monday/Wednesday schedule. un œuf and poisson were already taught (week 8); only the expression and traditions are new. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -40,7 +40,7 @@ AI review notes: Karim's férié/fériée self-correction simplified to the corr
   - Answer: **connais** (option 2 of 2: sais · connais)
   - Explanation: A place → je connais le quartier.
 
-### Grammar: two sentences become one (grammar; 15 min / 19 min)
+### Grammar: two sentences become one (grammar; 13 min / 17 min)
 
 Grammar topic: The relative pronouns qui and que (`g-qui-que`)
 
@@ -148,7 +148,7 @@ Prompt audio: À toi ! Une devinette !
 Model answer: C’est une chose que tu prends le matin, qui est chaude, et que les Français adorent… Oui : le café !
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w23d01-c1** (mcq, grammar, topic: future) — Review from week 22: Quand je … du titre, je te téléphonerai ! (se souvenir)
   - Answer: **me souviendrai** (option 2 of 3: me souviens · me souviendrai · me suis souvenu)
@@ -159,18 +159,25 @@ Model answer: C’est une chose que tu prends le matin, qui est chaude, et que l
 - **w23d01-c3** (mcq, grammar, topic: object-pronouns) — Review from week 21: Ces devinettes ? Je … adore !
   - Answer: **les** (option 1 of 3: les · leur · la)
   - Explanation: les devinettes → les.
+#### Coin culture: The Thinker
+
+« Le Penseur » (The Thinker) is a sculpture by Auguste Rodin: a man who thinks, chin on his hand. You can see it in the garden of the musée Rodin in Paris. C’est la statue que tout le monde connaît — the statue that everybody knows.
+
+- **w23d01-cc-q1** (mcq, vocabulary, topic: culture) — Who sculpted « Le Penseur »?
+  - Answer: **Auguste Rodin** (option 3 of 3: Gustave Eiffel · Claude Monet · Auguste Rodin)
+  - Explanation: Rodin.
 
 ---
 
 ## Day 2 — Who am I? qui and que by ear
 
-ID `fr-a2-w23-d02` · level a2 · status `published-ai-reviewed` · 6 activities · 21 graded exercises · 8 new words
+ID `fr-a2-w23-d02` · level a2 · status `published-ai-reviewed` · 6 activities · 22 graded exercises · 8 new words
 
 Outcomes:
 - Hear the difference between qui [ki], qu’il [kil], qu’elle [kɛl] and qu’on [kɔ̃].
 - Follow a radio quiz: clues built with qui and que.
 
-AI review notes: Saint-Exupéry facts verified (born Lyon, 29 June 1900; Le Petit Prince). herbes (untaught) removed from a riddle; a tour-Eiffel self-correction cleaned from a reference answer; the auditeur explanation rewritten. Exupéry was already in the allow list; họa (họa sĩ) added for the Vietnamese spellchecker.
+AI review notes: Saint-Exupéry facts verified (born Lyon, 29 June 1900; Le Petit Prince). herbes (untaught) removed from a riddle; a tour-Eiffel self-correction cleaned from a reference answer; the auditeur explanation rewritten. Exupéry was already in the allow list; họa (họa sĩ) added for the Vietnamese spellchecker. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -222,7 +229,7 @@ qu’il, qu’elle and qu’on are just que + a subject, glued by the apostrophe
   - Answer: **qu’** (option 1 of 3: qu’ · qui · quoi)
   - Explanation: que + elle → qu’elle.
 
-### Listening: « Qui suis-je ? » (listening; 15 min / 20 min)
+### Listening: « Qui suis-je ? » (listening; 13 min / 18 min)
 
 - **w23d02-l-a1** (mcq, listening, topic: relatives) — Quiz 1. Listen to the clue. The answer is… Audio: “Première question : c’est un monument qui est à Paris et que tout le monde connaît. Qui suis-je ?”.
   - Answer: **La tour Eiffel** (option 1 of 3: La tour Eiffel · Le métro · Un café)
@@ -303,7 +310,7 @@ Prompt audio: C’est un plat vietnamien qu’on mange très chaud, le matin ou 
 Model answer: C’est le phở ! Un plat que j’adore et que je fais le dimanche — enfin… un plat que ma grand-mère fait mieux que moi.
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w23d02-c1** (mcq, grammar, topic: future) — Review from week 22: Le gagnant … deux places de cinéma. (avoir)
   - Answer: **aura** (option 2 of 3: a · aura · avait)
@@ -314,18 +321,25 @@ Model answer: C’est le phở ! Un plat que j’adore et que je fais le dimanch
 - **w23d02-c3** (mcq, grammar, topic: comparisons) — Review from week 18: C’est l’écrivain le … célèbre de Lyon.
   - Answer: **plus** (option 1 of 3: plus · moins · aussi)
   - Explanation: le plus célèbre = the most famous.
+#### Coin culture: the language of Molière
+
+French is often called « la langue de Molière », after the seventeenth-century playwright and actor whose comedies — « Le Malade imaginaire », « L’Avare » (The Miser) — are still performed today. Qui suis-je ? Un auteur qui écrivait des comédies et qui jouait sur scène.
+
+- **w23d02-cc-q1** (mcq, vocabulary, topic: culture) — « La langue de Molière » means…
+  - Answer: **French** (option 3 of 3: English · Latin · French)
+  - Explanation: After the playwright Molière.
 
 ---
 
 ## Day 3 — The place where, the day when: où
 
-ID `fr-a2-w23-d03` · level a2 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
+ID `fr-a2-w23-d03` · level a2 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 8 new words
 
 Outcomes:
 - Describe places with où: le quartier où j’habite, la rue où il y a une boulangerie.
 - Describe moments with où: le jour où je suis arrivé, le soir où il est venu.
 
-AI review notes: The model used y (B1, week 25+) inside a self-correction — rewritten as je pense à ce café. saison (untaught) replaced with le moment in a gap-fill. Sofia's text checked against her file: Croix-Rousse flat-share, Saturday market, night shifts, Mei's bakery closed on Mondays, la Saône as rivière — all consistent. Hugo's text reuses his week-13 job, week-15 grandfather cinema and week-16 actor anecdote faithfully.
+AI review notes: The model used y (B1, week 25+) inside a self-correction — rewritten as je pense à ce café. saison (untaught) replaced with le moment in a gap-fill. Sofia's text checked against her file: Croix-Rousse flat-share, Saturday market, night shifts, Mei's bakery closed on Mondays, la Saône as rivière — all consistent. Hugo's text reuses his week-13 job, week-15 grandfather cinema and week-16 actor anecdote faithfully. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -384,7 +398,7 @@ After a noun, French says où, never quand: le jour où je suis arrivé (not le 
   - Answer: **où**
   - Explanation: A time word (le moment) → où.
 
-### Reading: two favourite places (reading; 18 min / 24 min)
+### Reading: two favourite places (reading; 16 min / 22 min)
 
 #### Reading: Le quartier où j’habite (par Sofia) (111 words, original)
 
@@ -446,7 +460,7 @@ Automatic hints check: An où; A time + où; A qui or que.
 Learner checklist: où after places AND after time words (le jour où). Never le jour quand.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w23d03-c1** (mcq, grammar, topic: relatives) — Hué est la ville … Minh est né.
   - Answer: **où** (option 3 of 3: que · qui · où)
@@ -457,18 +471,25 @@ Learner checklist: où after places AND after time words (le jour où). Never le
 - **w23d03-c3** (mcq, grammar, topic: future) — Review from week 22: Cet été, Bastien nous … le quartier de sa grand-mère. (montrer)
   - Answer: **montrera** (option 2 of 3: montre · montrera · a montré)
   - Explanation: This summer, still to come: il montrera.
+#### Coin culture: the beaches where history changed
+
+On 6 June 1944, « le jour J » (D-Day), Allied troops landed on the beaches of Normandy, which opened the way to the liberation of France. Today, visitors come to the beaches, the museums and the cemeteries, the places where so many young soldiers fell.
+
+- **w23d03-cc-q1** (mcq, vocabulary, topic: culture) — D-Day, the Normandy landings, was on…
+  - Answer: **6 June 1944** (option 1 of 3: 6 June 1944 · 14 July 1789 · 11 November 1918)
+  - Explanation: Le jour J.
 
 ---
 
 ## Day 4 — Therefore, and yet: linking a story
 
-ID `fr-a2-w23-d04` · level a2 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
+ID `fr-a2-w23-d04` · level a2 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
 
 Outcomes:
 - Link cause and result: parce que / car for the cause, donc / alors for the result, pourtant for surprise.
 - Tell a story in order: d’abord, ensuite, puis, enfin — and finalement for the end.
 
-AI review notes: Timeline fix: the paper fish on Minh's back dated lundi — before 1 April; now aujourd'hui (Thursday 1 April, Linh's established exchange day). j'ai couru and Réunion (both previously flagged as untaught) caught again in the model and replaced; réfléchir (glossed only) removed from an order exercise; croire, promenade, se presser, tranquillement (untaught) replaced; space-before-comma typography fixed.
+AI review notes: Timeline fix: the paper fish on Minh's back dated lundi — before 1 April; now aujourd'hui (Thursday 1 April, Linh's established exchange day). j'ai couru and Réunion (both previously flagged as untaught) caught again in the model and replaced; réfléchir (glossed only) removed from an order exercise; croire, promenade, se presser, tranquillement (untaught) replaced; space-before-comma typography fixed. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -492,7 +513,7 @@ AI review notes: Timeline fix: the paper fish on Minh's back dated lundi — bef
   - Answer: **raison** (option 1 of 3: raison · réponse · question)
   - Explanation: avoir raison = to be right.
 
-### Grammar: cause, result, surprise (grammar; 13 min / 17 min)
+### Grammar: cause, result, surprise (grammar; 11 min / 15 min)
 
 Grammar topic: Linking words: parce que / car, donc / alors, pourtant; sequencing (`g-connectors`)
 
@@ -588,7 +609,7 @@ Automatic hints check: A d’abord; A cause; A result; A finalement.
 Learner checklist: Past story: passé composé for events, imparfait for the scene (week 16). parce que / car = cause; donc / alors = result. 60 to 80 words.
 
 
-### Consolidation and review (consolidation; 6 min / 9 min)
+### Consolidation and review (consolidation; 8 min / 11 min)
 
 - **w23d04-c1** (mcq, grammar, topic: connectors) — Minh avait un poisson sur le dos ; …, il ne savait rien !
   - Answer: **pourtant** (option 1 of 3: pourtant · car · parce que)
@@ -599,18 +620,25 @@ Learner checklist: Past story: passé composé for events, imparfait for the sce
 - **w23d04-c3** (mcq, grammar, topic: connectors) — Je n’ai pas répondu … je ne connaissais pas la réponse.
   - Answer: **parce que** (option 2 of 3: donc · parce que · pourtant)
   - Explanation: Not knowing is the cause → parce que.
+#### Coin culture: Joan of Arc
+
+Jeanne d’Arc, a young peasant girl from Lorraine, led French troops to free the city of Orléans from the English in 1429, during the Hundred Years’ War. She was captured, tried, and burned in Rouen in 1431. She was only about nineteen. Pourtant, elle est devenue un symbole de la France.
+
+- **w23d04-cc-q1** (mcq, vocabulary, topic: culture) — In 1429, Joan of Arc freed the city of…
+  - Answer: **Orléans** (option 3 of 3: Marseille · Lyon · Orléans)
+  - Explanation: Orléans, during the Hundred Years’ War.
 
 ---
 
 ## Day 5 — The guide: show someone your city
 
-ID `fr-a2-w23-d05` · level a2 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
+ID `fr-a2-w23-d05` · level a2 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
 
 Outcomes:
 - Guide and describe out loud: Voici le quartier où…, un bâtiment qui…, l’endroit que je préfère.
 - Recommend with relatives: je te recommande un café qui…, un plat que…
 
-AI review notes: pétanque (untaught, culture-heavy) removed from a gap-fill; two playful self-corrections cleaned from reference answers; the Saint-Jean glossary now says cathedral, not quarter. The tour pays off Mei's week-20 Vieux-Lyon proposal; traboules and the cathedral's eight centuries are real Lyon facts.
+AI review notes: pétanque (untaught, culture-heavy) removed from a gap-fill; two playful self-corrections cleaned from reference answers; the Saint-Jean glossary now says cathedral, not quarter. The tour pays off Mei's week-20 Vieux-Lyon proposal; traboules and the cathedral's eight centuries are real Lyon facts. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -685,7 +713,7 @@ Guides speak in ribbons: C’est‿un‿endroit [sɛ.tœ̃.nɑ̃.dʁwa], les‿h
   - Answer: **C’est un endroit où on mange très bien.**
   - Explanation: c’est‿un‿endroit‿où: one ribbon.
 
-### Speaking: the Vieux-Lyon tour (speaking; 15 min / 20 min)
+### Speaking: the Vieux-Lyon tour (speaking; 13 min / 18 min)
 
 #### Dialogue: Guide : Hugo
 
@@ -736,7 +764,7 @@ Prompt audio: Décris-moi un bâtiment que tu aimes.
 Model answer: C’est une vieille maison qui a peut-être un siècle. Ses murs sont jaunes, et il y a un petit jardin. Je me souviens du jour où je l’ai vue : il pleuvait, pourtant elle était belle.
 
 
-### Consolidation and review (consolidation; 7 min / 10 min)
+### Consolidation and review (consolidation; 9 min / 12 min)
 
 - **w23d05-c1** (mcq, grammar, topic: relatives) — Saint-Jean est une église … a huit siècles.
   - Answer: **qui** (option 2 of 3: que · qui · où)
@@ -747,20 +775,27 @@ Model answer: C’est une vieille maison qui a peut-être un siècle. Ses murs s
 - **w23d05-c3** (mcq, grammar, topic: connectors) — Review from day 4: Il pleuvait, … la traboule était parfaite !
   - Answer: **donc** (option 1 of 3: donc · parce que · pourtant)
   - Explanation: The rain is the cause; the traboule is the result → donc.
+#### Coin culture: Fourvière, the hill that prays
+
+Above Lyon, the white basilica of Notre-Dame de Fourvière, built at the end of the nineteenth century, watches over the city. People of Lyon call Fourvière « la colline qui prie » (the hill that prays) and the Croix-Rousse « la colline qui travaille » (the hill that works), because of its silk weavers, the « canuts ».
+
+- **w23d05-cc-q1** (mcq, vocabulary, topic: culture) — In Lyon, « la colline qui travaille » is…
+  - Answer: **the Croix-Rousse** (option 3 of 3: Montmartre · Fourvière · the Croix-Rousse)
+  - Explanation: The hill of the silk weavers; Fourvière is « la colline qui prie ».
 
 ---
 
 ## Day 6 — Week 23 review: ideas, connected
 
-ID `fr-a2-w23-d06` · level a2 · status `published-ai-reviewed` · 5 activities · 26 graded exercises · 0 new words
+ID `fr-a2-w23-d06` · level a2 · status `published-ai-reviewed` · 5 activities · 27 graded exercises · 0 new words
 
 Outcomes:
 - Choose qui, que / qu’ or où, and link sentences with parce que / car, donc / alors, pourtant.
 - Understand and produce connected descriptions and stories.
 
-AI review notes: Yuki's le plus beau quartier que je connais kept in the indicative (the subjunctive after superlatives is B1; colloquial indicative is realistic for a learner speaking). The preceding-object agreement in que Léa a préparées stays recognition-only, consistent with week 21. retourner (week 14) verified before use in the model.
+AI review notes: Yuki's le plus beau quartier que je connais kept in the indicative (the subjunctive after superlatives is B1; colloquial indicative is realistic for a learner speaking). The preceding-object agreement in que Léa a préparées stays recognition-only, consistent with week 21. retourner (week 14) verified before use in the model. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: the connection kit (grammar; 10 min / 13 min)
+### Review: the connection kit (grammar; 8 min / 13 min)
 
 Grammar topic: Week 23 grammar review (`g-w23-review`)
 
@@ -864,7 +899,7 @@ Annotations:
   - Answer: **que before a vowel** (option 2 of 3: qui before a vowel · que before a vowel · où before a vowel)
   - Explanation: que + on → qu’on; qui never elides.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w23d06-w1)
 
@@ -893,7 +928,7 @@ Prompt audio: Pourquoi le français ?
 Model answer: J’apprends le français parce que je rêve de travailler à Lyon. C’est difficile, donc je révise un peu chaque jour — et ça marche !
 
 
-### Weekly check (consolidation; 8 min / 11 min)
+### Weekly check (consolidation; 10 min / 13 min)
 
 #### Your week 23 self-check
 
@@ -929,3 +964,10 @@ Ten questions on this week. Aim for at least eight correct. This is a self-check
 - **w23d06-c10** (mcq, grammar, topic: relatives) — Which sentence is correct?
   - Answer: **C’est un ami qui habite à Lyon.** (option 2 of 3: C’est un ami que habite à Lyon. · C’est un ami qui habite à Lyon. · C’est un ami où habite à Lyon.)
   - Explanation: A verb follows → qui (and qui never elides).
+#### Coin culture: the popes in Avignon
+
+In the fourteenth century, the popes lived in Avignon, not in Rome, and built the enormous Palais des Papes, a Gothic palace that is now a UNESCO site. Nearby, the famous broken bridge of the song « Sur le pont d’Avignon » stops in the middle of the Rhône.
+
+- **w23d06-cc-q1** (mcq, vocabulary, topic: culture) — In the fourteenth century, the popes lived in…
+  - Answer: **Avignon** (option 3 of 3: Lyon · Paris · Avignon)
+  - Explanation: Le Palais des Papes.

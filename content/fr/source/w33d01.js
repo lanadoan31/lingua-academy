@@ -124,4 +124,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "An accepted answer that elided que before j’ (qu’) removed — que does not elide before a consonant sound; a vocab example that miscounted the canon grammar cards made generic; the model’s untaught entier and a bare noun progrès rewritten (lire un vrai livre; parler sans peur). Dont framed in-story as « une petite clé », explicitly honouring week 31’s canon that the subjonctif was the last big door. The de-test (de quoi ? de qui ?) stated and drilled on parler/besoin/peur/souvenir/rêver/fier, all taught de-expressions." };
 
+require('./_culture')(day);
 module.exports = day;

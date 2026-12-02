@@ -147,4 +147,5 @@ const day = {
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-29', by: 'Claude (AI acting as French teacher) + automated QA', notes: 'Cultural realism: rapid personal questions set in a form-filling context; continuity: tandem partner renamed Bastien.' };
 
+require('./_culture')(day);
 module.exports = day;

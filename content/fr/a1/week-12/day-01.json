@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A rule said -er verbs were taught in weeks 4–5 (week 4 only); fixed. “emprunter dix livres pour trois semaines” changed to the more natural “pendant trois semaines”. “vous dites” removed from a mistakes row (dire not taught). A distractor that was not a real address replaced. Answer added with the figure 3. Checked: the eight irregular verbs, depuis + present, the 69004 postcode for the Croix-Rousse, @ = arobase."
+      "notes": "A rule said -er verbs were taught in weeks 4–5 (week 4 only); fixed. “emprunter dix livres pour trois semaines” changed to the more natural “pendant trois semaines”. “vous dites” removed from a mistakes row (dire not taught). A distractor that was not a real address replaced. Answer added with the figure 3. Checked: the eight irregular verbs, depuis + present, the 69004 postcode for the Croix-Rousse, @ = arobase. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -330,8 +330,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 15,
-        "60": 19
+        "45": 13,
+        "60": 17
       },
       "outcomes": [
         "o-w12-present",
@@ -1172,8 +1172,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-w12-present"
@@ -1279,6 +1279,51 @@
               "en": "Depuis combien de temps… ? = For how long (until now)?",
               "vi": "Depuis combien de temps… ? = Được bao lâu rồi?"
             }
+          }
+        },
+        {
+          "id": "w12d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the Louvre",
+            "vi": "Góc văn hóa: bảo tàng Louvre"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "The Louvre was a royal palace before it became a museum, opened to the public in 1793, during the Revolution. It is one of the most visited museums in the world. Its glass pyramid, by the architect I. M. Pei, was inaugurated in 1989.",
+                "vi": "Louvre từng là một cung điện hoàng gia trước khi trở thành bảo tàng, mở cửa cho công chúng năm 1793, thời Cách mạng. Đây là một trong những bảo tàng được tham quan nhiều nhất thế giới. Kim tự tháp kính của nó, do kiến trúc sư I. M. Pei thiết kế, được khánh thành năm 1989."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w12d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Before it was a museum, the Louvre was…",
+              "vi": "Trước khi là bảo tàng, Louvre là…"
+            },
+            "options": [
+              "a royal palace",
+              "a railway station",
+              "a school"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A royal palace.",
+              "vi": "Một cung điện hoàng gia."
+            },
+            "optionsVi": [
+              "một cung điện hoàng gia",
+              "một nhà ga",
+              "một trường học"
+            ]
           }
         }
       ]

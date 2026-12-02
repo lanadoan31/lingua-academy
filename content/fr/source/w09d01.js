@@ -147,4 +147,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A writing hint used \\b before au/aux/à and so missed “à la” and “à l’” at the start of a word; fixed with letter look-arounds. The aller table’s English for il / elle / on va now includes “one”. Checked: aller forms and IPA; à + le = au, à + les = aux, à l’ before a silent h; à + town; hôpital/hôpitaux; librairie vs bibliothèque." };
 
+require('./_culture')(day);
 module.exports = day;

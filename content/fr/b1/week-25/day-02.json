@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Canon fix: Sofia has no car (established week 1) — her radio call now argues from the night bus alone; an on n'attaque pas prompt (attaquer untaught) and an invented pour-mais compound rephrased; a stretched Ouiii spelling flagged by both spellcheckers rewritten as ou-i-i; minutes budget trimmed from 46/61 to 45/60."
+      "notes": "Canon fix: Sofia has no car (established week 1) — her radio call now argues from the night bus alone; an on n'attaque pas prompt (attaquer untaught) and an invented pour-mais compound rephrased; a stretched Ouiii spelling flagged by both spellcheckers rewritten as ou-i-i; minutes budget trimmed from 46/61 to 45/60. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -486,8 +486,8 @@
       "type": "listening",
       "skill": "listening",
       "minutes": {
-        "45": 16,
-        "60": 21
+        "45": 14,
+        "60": 19
       },
       "outcomes": [
         "o-hear-stance"
@@ -975,8 +975,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 4,
-        "60": 6
+        "45": 6,
+        "60": 8
       },
       "outcomes": [
         "o-agree-disagree"
@@ -1051,6 +1051,51 @@
               "en": "je trouve que + the sentence.",
               "vi": "je trouve que + mệnh đề."
             }
+          }
+        },
+        {
+          "id": "w25d02-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the big debate",
+            "vi": "Góc văn hóa: cuộc tranh luận lớn"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Since 1974, before the second round of the presidential election, the two remaining candidates usually face each other in a long televised debate, « le débat de l’entre-deux-tours ». Millions of French people watch to see who agrees, who disagrees — and who wins.",
+                "vi": "Từ năm 1974, trước vòng hai của cuộc bầu cử tổng thống, hai ứng viên còn lại thường đối mặt trong một cuộc tranh luận dài trên truyền hình, « le débat de l’entre-deux-tours ». Hàng triệu người Pháp theo dõi để xem ai đồng ý, ai phản đối — và ai thắng."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w25d02-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Le débat de l’entre-deux-tours » takes place…",
+              "vi": "« Le débat de l’entre-deux-tours » diễn ra…"
+            },
+            "options": [
+              "at school",
+              "every Sunday",
+              "between the two rounds of the presidential election"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Since 1974.",
+              "vi": "Từ năm 1974."
+            },
+            "optionsVi": [
+              "ở trường học",
+              "mỗi Chủ nhật",
+              "giữa hai vòng bầu cử tổng thống"
+            ]
           }
         }
       ]

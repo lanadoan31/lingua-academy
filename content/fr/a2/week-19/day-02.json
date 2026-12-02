@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "à destination de and en provenance de proposed as new but taught in week 12; replaced with supprimé and tableau, and the tip rewritten so it no longer promises supprimé for later. The announcement format (train + where + time + platform) verified against real SNCF announcements; the number 6612 is read in pairs only where the exercise depends on it."
+      "notes": "à destination de and en provenance de proposed as new but taught in week 12; replaced with supprimé and tableau, and the tip rewritten so it no longer promises supprimé for later. The announcement format (train + where + time + platform) verified against real SNCF announcements; the number 6612 is read in pairs only where the exercise depends on it. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -426,8 +426,8 @@
       "type": "listening",
       "skill": "listening",
       "minutes": {
-        "45": 15,
-        "60": 20
+        "45": 13,
+        "60": 18
       },
       "outcomes": [
         "o-hear-announcements",
@@ -951,8 +951,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 7
+        "45": 7,
+        "60": 9
       },
       "outcomes": [
         "o-hear-announcements"
@@ -1032,6 +1032,51 @@
               "en": "se lever: elle s’est levée.",
               "vi": "se lever: elle s’est levée."
             }
+          }
+        },
+        {
+          "id": "w19d02-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Gare de Lyon is in Paris",
+            "vi": "Góc văn hóa: ga Lyon nằm ở Paris"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Careful: « la gare de Lyon » is a station in Paris! Several big Paris stations are named after the direction of their trains: trains to Lyon and the south-east leave from the gare de Lyon, trains to the north from the gare du Nord, trains to the east from the gare de l’Est. In Lyon, the main station is Lyon Part-Dieu.",
+                "vi": "Cẩn thận: « la gare de Lyon » là một nhà ga ở Paris! Một số ga lớn ở Paris được đặt tên theo hướng đi của tàu: tàu đi Lyon và miền đông nam khởi hành từ ga Lyon, tàu đi miền bắc từ ga Bắc (gare du Nord), tàu đi miền đông từ ga Đông (gare de l’Est). Ở Lyon, ga chính là Lyon Part-Dieu."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w19d02-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« La gare de Lyon » is…",
+              "vi": "« La gare de Lyon » là…"
+            },
+            "options": [
+              "an airport",
+              "the main station in Lyon",
+              "a station in Paris"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "In Paris; in Lyon, the main station is Part-Dieu.",
+              "vi": "Ở Paris; ở Lyon, ga chính là Part-Dieu."
+            },
+            "optionsVi": [
+              "một sân bay",
+              "nhà ga chính ở Lyon",
+              "một nhà ga ở Paris"
+            ]
           }
         }
       ]

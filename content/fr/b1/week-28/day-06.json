@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A passive (le pain était acheté — week 36 material) removed from an exercise prompt; the verb pique-niquer (untaught) replaced with faire un pique-nique; savoir removed from a reference answer. Ascension verified as Thursday 6 May 2027 (Easter 28 March + 39 days) and glossed; the 12-item checkpoint covers three items per week 25–28 with the usual honesty wording. Answer positions rebalanced from 68%."
+      "notes": "A passive (le pain était acheté — week 36 material) removed from an exercise prompt; the verb pique-niquer (untaught) replaced with faire un pique-nique; savoir removed from a reference answer. Ascension verified as Thursday 6 May 2027 (Easter 28 March + 39 days) and glossed; the 12-item checkpoint covers three items per week 25–28 with the usual honesty wording. Answer positions rebalanced from 68%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -43,7 +43,7 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 10,
+        "45": 8,
         "60": 13
       },
       "outcomes": [
@@ -702,7 +702,7 @@
       "skill": "writing",
       "minutes": {
         "45": 10,
-        "60": 14
+        "60": 12
       },
       "outcomes": [
         "o-cp7-skills"
@@ -812,8 +812,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 8,
-        "60": 11
+        "45": 10,
+        "60": 13
       },
       "outcomes": [
         "o-cp7-grammar",
@@ -1115,6 +1115,46 @@
             "explanation": {
               "en": "Negative cause → à cause de.",
               "vi": "Nguyên nhân tiêu cực → à cause de."
+            }
+          }
+        },
+        {
+          "id": "w28d06-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: four weeks of B1",
+            "vi": "Góc văn hóa: bốn tuần B1"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "B1 culture so far: a quotation wrongly attributed to Voltaire, Descartes and « cartésien », Hugo in exile, Maupassant’s twist, the postman’s palace, the Channel Tunnel, the Michelin stars and the « if » of Waterloo. With opinions, stories and hypotheses, you can now talk about France — not just about yourself.",
+                "vi": "Văn hóa B1 cho đến giờ: một câu nói bị gán nhầm cho Voltaire, Descartes và chữ « cartésien », Hugo lưu vong, cú lật của Maupassant, cung điện của bác đưa thư, đường hầm eo biển Manche, những ngôi sao Michelin và chữ « nếu » của Waterloo. Với ý kiến, câu chuyện và giả định, giờ bạn có thể nói về nước Pháp — không chỉ về bản thân."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w28d06-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Which famous sentence was really written by Descartes?",
+              "vi": "Câu nói nổi tiếng nào thực sự do Descartes viết?"
+            },
+            "options": [
+              "« Un pour tous, tous pour un ! »",
+              "« Je ne suis pas d’accord avec ce que vous dites… »",
+              "« Je pense, donc je suis. »"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Week 25.",
+              "vi": "Tuần 25."
             }
           }
         }

@@ -158,4 +158,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "No language corrections on re-reading. Answer positions rebalanced (75% → 42%). Checked: un / une / des → de after negation but not after être; le / la / les unchanged; n’ before a vowel or silent h; Je n’ai pas le temps keeps le." };
 
+require('./_culture')(day);
 module.exports = day;

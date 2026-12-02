@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A hint used \\b next to an accented letter (désolé); fixed. An English gloss inside a French table cell moved to its own bilingual line (Je t’invite). A distractor (“avec la maison de”) replaced. Word count corrected. Checked: venir forms and [vjɛ̃] / [vjɛn]; chez + person; polite refusals; 31 December 2026 is a Thursday."
+      "notes": "A hint used \\b next to an accented letter (désolé); fixed. An English gloss inside a French table cell moved to its own bilingual line (Je t’invite). A distractor (“avec la maison de”) replaced. Word count corrected. Checked: venir forms and [vjɛ̃] / [vjɛn]; chez + person; polite refusals; 31 December 2026 is a Thursday. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -865,8 +865,8 @@
       "type": "production",
       "skill": "writing",
       "minutes": {
-        "45": 15,
-        "60": 20
+        "45": 13,
+        "60": 18
       },
       "outcomes": [
         "o-write-reply",
@@ -1010,8 +1010,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 9
+        "45": 8,
+        "60": 11
       },
       "outcomes": [
         "o-venir"
@@ -1110,6 +1110,51 @@
               "vi": "vous venez → Venez !"
             },
             "frame": "___ chez nous !"
+          }
+        },
+        {
+          "id": "w11d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: what to bring",
+            "vi": "Góc văn hóa: mang gì khi được mời"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Invited to someone’s home? People usually bring flowers, a bottle of wine, chocolates or a dessert. Avoid chrysanthemums: in France they are the flowers of cemeteries, used for « la Toussaint » (1 November).",
+                "vi": "Được mời đến nhà ai đó? Người ta thường mang hoa, một chai rượu vang, sô-cô-la hoặc món tráng miệng. Tránh hoa cúc: ở Pháp, đó là hoa của nghĩa trang, dùng vào dịp « la Toussaint » (lễ Các Thánh, 1 tháng mười một)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w11d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Which flowers should you NOT bring to a dinner in France?",
+              "vi": "Bạn KHÔNG nên mang hoa nào đến bữa tối ở Pháp?"
+            },
+            "options": [
+              "roses",
+              "tulips",
+              "chrysanthemums"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Chrysanthemums are for cemeteries.",
+              "vi": "Hoa cúc dành cho nghĩa trang."
+            },
+            "optionsVi": [
+              "hoa hồng",
+              "hoa tulip",
+              "hoa cúc"
+            ]
           }
         }
       ]

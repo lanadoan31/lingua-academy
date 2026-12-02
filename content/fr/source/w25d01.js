@@ -125,4 +125,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "avoir tort was planned as new vocabulary but vocabcheck found it taught in week 18 — replaced with la vérité (which anchors the fact/opinion theme); droit (untaught) replaced in an exercise; the subjunctive after je ne pense pas que is explicitly signposted to week 31 and every exercise keeps opinions affirmative." };
 
+require('./_culture')(day);
 module.exports = day;

@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Vietnamese register in the Mme Petit dialogue (cô/tôi → cháu/bà, matching Linh’s cháu/bà); “no article after parler” softened to “usually”, and le vietnamien accepted; listening question no longer relies on facts outside the dialogue; distractor manger (not yet taught) replaced; ID clash v-travailler (W2 expression) avoided with v-travailler-verbe; la radio added to vocabulary because exercises use it."
+      "notes": "Vietnamese register in the Mme Petit dialogue (cô/tôi → cháu/bà, matching Linh’s cháu/bà); “no article after parler” softened to “usually”, and le vietnamien accepted; listening question no longer relies on facts outside the dialogue; distractor manger (not yet taught) replaced; ID clash v-travailler (W2 expression) avoided with v-travailler-verbe; la radio added to vocabulary because exercises use it. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -352,8 +352,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 15,
-        "60": 19
+        "45": 13,
+        "60": 17
       },
       "outcomes": [
         "o-er-conj",
@@ -1256,8 +1256,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 7
+        "45": 7,
+        "60": 9
       },
       "outcomes": [
         "o-er-conj"
@@ -1361,6 +1361,46 @@
             "explanation": {
               "en": "la musique (f).",
               "vi": "la musique (c)."
+            }
+          }
+        },
+        {
+          "id": "w04d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: la pétanque",
+            "vi": "Góc văn hóa: môn pétanque"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In village squares and parks, people play « la pétanque »: you throw metal balls (« les boules ») as close as possible to a small wooden ball, « le cochonnet ». The game comes from Provence, in the south of France. On joue à la pétanque !",
+                "vi": "Ở quảng trường làng và công viên, người ta chơi « la pétanque »: ném những quả bóng kim loại (« les boules ») sao cho thật gần một quả bóng gỗ nhỏ, « le cochonnet ». Trò chơi này bắt nguồn từ vùng Provence, miền nam nước Pháp. On joue à la pétanque !"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w04d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Pétanque comes from…",
+              "vi": "Môn pétanque bắt nguồn từ…"
+            },
+            "options": [
+              "Brittany",
+              "Alsace",
+              "Provence"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "The south of France: Provence.",
+              "vi": "Miền nam nước Pháp: Provence."
             }
           }
         }

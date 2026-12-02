@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "le poste taught as the gender twin of week 9's la poste with a distinct ID (v-poste-emploi) after the build caught the duplicate; carnet-style slips avoided; the grand formula (Je vous prie d'agréer…) is recognition-only with Cordialement stated as enough at B1; the leave dates (5 July–6 August) match Linh's canon flight and return; answers rebalanced from 91%, the week's worst."
+      "notes": "le poste taught as the gender twin of week 9's la poste with a distinct ID (v-poste-emploi) after the build caught the duplicate; carnet-style slips avoided; the grand formula (Je vous prie d'agréer…) is recognition-only with Cordialement stated as enough at B1; the leave dates (5 July–6 August) match Linh's canon flight and return; answers rebalanced from 91%, the week's worst. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -240,7 +240,7 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 13,
+        "45": 11,
         "60": 17
       },
       "outcomes": [
@@ -663,7 +663,7 @@
       "skill": "writing",
       "minutes": {
         "45": 13,
-        "60": 18
+        "60": 16
       },
       "outcomes": [
         "o-build-formal-mail"
@@ -824,8 +824,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-politeness-scale"
@@ -907,6 +907,46 @@
               "Je voudrais",
               "Donne-moi"
             ]
+          }
+        },
+        {
+          "id": "w34d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the first paid holidays",
+            "vi": "Góc văn hóa: kỳ nghỉ có lương đầu tiên"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In 1936, the Front populaire government gave French workers two weeks of paid holidays for the first time. That summer, for some workers, it was the first time they saw the sea. Today employees have five weeks — and a formal email is the usual way to ask for « un congé ».",
+                "vi": "Năm 1936, chính phủ Mặt trận Bình dân (Front populaire) lần đầu tiên cho công nhân Pháp hai tuần nghỉ phép có lương. Mùa hè năm đó, có những người lao động lần đầu được thấy biển. Ngày nay người làm công có năm tuần — và một email trang trọng là cách thông thường để xin « un congé » (nghỉ phép)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w34d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The first paid holidays for French workers date from…",
+              "vi": "Kỳ nghỉ có lương đầu tiên của công nhân Pháp có từ năm…"
+            },
+            "options": [
+              "1968",
+              "1789",
+              "1936"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "The Front populaire, two weeks.",
+              "vi": "Mặt trận Bình dân, hai tuần."
+            }
           }
         }
       ]

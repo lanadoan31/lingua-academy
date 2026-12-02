@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Canon guard: the flyer claimed three contest winners came out of the médiathèque workshop — only Mei is canon (week 13), rewritten as une gagnante; Mme Dubois’s text pays off her verified week-22 promise to learn Vietnamese (started April, new canon); patient glossed as adjective to avoid clashing with the week-17 hospital noun; untaught patience, maximum, guitare, tour (round), échelle, publique, se servir rewritten from taught words; surprendre and se tromper glossed as reading exposure."
+      "notes": "Canon guard: the flyer claimed three contest winners came out of the médiathèque workshop — only Mei is canon (week 13), rewritten as une gagnante; Mme Dubois’s text pays off her verified week-22 promise to learn Vietnamese (started April, new canon); patient glossed as adjective to avoid clashing with the week-17 hospital noun; untaught patience, maximum, guitare, tour (round), échelle, publique, se servir rewritten from taught words; surprendre and se tromper glossed as reading exposure. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -380,8 +380,8 @@
       "type": "reading",
       "skill": "reading",
       "minutes": {
-        "45": 19,
-        "60": 26
+        "45": 17,
+        "60": 24
       },
       "outcomes": [
         "o-read-education",
@@ -802,8 +802,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-education-ladder"
@@ -878,6 +878,51 @@
               "en": "si + imparfait → conditionnel: after si, never the conditional.",
               "vi": "si + imparfait → conditionnel: sau si, không bao giờ dùng conditionnel."
             }
+          }
+        },
+        {
+          "id": "w33d03-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the Alliance française",
+            "vi": "Góc văn hóa: Alliance française"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "The Alliance française was founded in Paris in 1883 to spread the French language around the world. Today there are hundreds of Alliances in many countries, where people of every age learn French and discover French-speaking culture.",
+                "vi": "Alliance française được thành lập ở Paris năm 1883 để truyền bá tiếng Pháp ra khắp thế giới. Ngày nay có hàng trăm Alliance française ở nhiều quốc gia, nơi người ở mọi lứa tuổi học tiếng Pháp và khám phá văn hóa Pháp ngữ."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w33d03-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The Alliance française was founded to…",
+              "vi": "Alliance française được thành lập để…"
+            },
+            "options": [
+              "organise the Tour de France",
+              "sell French wine",
+              "spread the French language around the world"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "In 1883.",
+              "vi": "Năm 1883."
+            },
+            "optionsVi": [
+              "tổ chức Tour de France",
+              "bán rượu vang Pháp",
+              "truyền bá tiếng Pháp ra khắp thế giới"
+            ]
           }
         }
       ]

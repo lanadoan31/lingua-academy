@@ -158,4 +158,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "No language corrections. Checked which feminine forms are audible (petit / petite, brun / brune) and which are not (âgé / âgée, jeune), the “you can’t tell” item (mon ami / mon amie + jeune), and grand frère = older brother." };
 
+require('./_culture')(day);
 module.exports = day;

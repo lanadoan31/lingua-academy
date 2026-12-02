@@ -145,4 +145,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: 'Answer positions rebalanced (60% → 50%); tùy (modern tone placement, as elsewhere in the course) added to the spell-check allow list. No language corrections needed.' };
 
+require('./_culture')(day);
 module.exports = day;

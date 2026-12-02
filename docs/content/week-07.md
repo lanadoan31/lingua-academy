@@ -10,14 +10,14 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — Saying no: ne… pas
 
-ID `fr-a1-w07-d01` · level a1 · status `published-ai-reviewed` · 6 activities · 22 graded exercises · 8 new words
+ID `fr-a1-w07-d01` · level a1 · status `published-ai-reviewed` · 6 activities · 23 graded exercises · 8 new words
 
 Outcomes:
 - Make sentences negative with ne… pas (n’ before a vowel).
 - Use pas de instead of un / une / des after a negative verb.
 - Reply with moi aussi, moi non plus, pas du tout.
 
-AI review notes: No language corrections on re-reading. Answer positions rebalanced (75% → 42%). Checked: un / une / des → de after negation but not after être; le / la / les unchanged; n’ before a vowel or silent h; Je n’ai pas le temps keeps le.
+AI review notes: No language corrections on re-reading. Answer positions rebalanced (75% → 42%). Checked: un / une / des → de after negation but not after être; le / la / les unchanged; n’ before a vowel or silent h; Je n’ai pas le temps keeps le. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -41,7 +41,7 @@ AI review notes: No language corrections on re-reading. Answer positions rebalan
   - Answer: **Moi non plus.** (option 1 of 3: Moi non plus. · Moi aussi. · Bien sûr.)
   - Explanation: After a negative sentence: moi non plus.
 
-### Grammar: negative sentences (grammar; 15 min / 19 min)
+### Grammar: negative sentences (grammar; 13 min / 17 min)
 
 Grammar topic: Negation: ne… pas; pas de (`g-negation`)
 
@@ -190,7 +190,7 @@ Prompt audio: Je n’aime pas le football.
 Model answer: Moi non plus ! Je n’aime pas du tout le sport à la télévision.
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w07d01-c1** (match, grammar, topic: negation) — Match each positive sentence with its negative.
   - Answer: J’ai un chat. = Je n’ai pas de chat.; J’aime le thé. = Je n’aime pas le thé.; Il y a des voitures. = Il n’y a pas de voitures.; C’est un vélo. = Ce n’est pas un vélo.
@@ -201,19 +201,26 @@ Model answer: Moi non plus ! Je n’aime pas du tout le sport à la télévision
 - **w07d01-c3** (mcq, grammar, topic: frequency) — Review from week 6: Il … arrive … à l’heure. (always)
   - Answer: **Il arrive toujours à l’heure.** (option 2 of 2: Il toujours arrive à l’heure. · Il arrive toujours à l’heure.)
   - Explanation: toujours after the verb.
+#### Coin culture: the right to strike
+
+In France, the right to strike (« le droit de grève ») has constitutional value: it is written in the preamble of the 1946 Constitution, which today’s Constitution (1958) still refers to. Strikes in transport or schools are announced in advance, so people can organise themselves.
+
+- **w07d01-cc-q1** (mcq, vocabulary, topic: culture) — « une grève » is…
+  - Answer: **a strike** (option 3 of 3: a train · a holiday · a strike)
+  - Explanation: le droit de grève = the right to strike.
 
 ---
 
 ## Day 2 — Questions and answers: est-ce que, oui, si
 
-ID `fr-a1-w07-d02` · level a1 · status `published-ai-reviewed` · 5 activities · 21 graded exercises · 8 new words
+ID `fr-a1-w07-d02` · level a1 · status `published-ai-reviewed` · 5 activities · 22 graded exercises · 8 new words
 
 Outcomes:
 - Ask yes/no questions with est-ce que or with intonation.
 - Answer oui, non or si correctly.
 - Understand everyday spoken negation without ne (je sais pas, c’est pas grave).
 
-AI review notes: A consolidation prompt said “C’___ grave” while its gap frame said “Ce ___ grave”; aligned. Checked si vs oui / non with negative questions, spoken negation without ne (recognition only, written forms keep ne), and Belgium’s three official languages.
+AI review notes: A consolidation prompt said “C’___ grave” while its gap frame said “Ce ___ grave”; aligned. Checked si vs oui / non with negative questions, spoken negation without ne (recognition only, written forms keep ne), and Belgium’s three official languages. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -290,7 +297,7 @@ In everyday speech, French people often drop ne: je sais pas, c’est pas grave,
   - Tokens shown: ici / travaille / ? / Est-ce / qu’il
   - Explanation: Est-ce qu’il travaille ici ?
 
-### Listening: real conversations (listening; 17 min / 22 min)
+### Listening: real conversations (listening; 15 min / 20 min)
 
 - **w07d02-l-q1** (mcq, listening, topic: negation) — Listen. Positive or negative? Audio: “C’est pas grave.”.
   - Answer: **negative** (option 2 of 2: positive · negative)
@@ -367,7 +374,7 @@ Automatic hints check: est-ce que used; Question marks.
 Learner checklist: est-ce qu’ before a vowel. Normal word order after est-ce que.
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w07d02-c1** (mcq, grammar, topic: questions) — Which answer contradicts “Tu ne travailles pas ?”
   - Answer: **Si.** (option 2 of 3: Non. · Si. · Oui.)
@@ -378,19 +385,26 @@ Learner checklist: est-ce qu’ before a vowel. Normal word order after est-ce q
 - **w07d02-c3** (mcq, grammar, topic: negation) — Review from day 1: Il y a un parc ? — Non, il n’y a pas … parc.
   - Answer: **de** (option 2 of 3: un · de · le)
   - Explanation: un → de after a negative verb.
+#### Coin culture: yellow letterboxes
+
+La Poste, the French postal service, uses the colour yellow: its letterboxes in the street are yellow, and so are its vans. To send a letter in France, you buy a stamp (« un timbre ») at the post office or in a « bureau de tabac ».
+
+- **w07d02-cc-q1** (mcq, vocabulary, topic: culture) — In France, street letterboxes are…
+  - Answer: **yellow** (option 3 of 3: red · green · yellow)
+  - Explanation: La Poste: yellow.
 
 ---
 
 ## Day 3 — Question words: reading an interview
 
-ID `fr-a1-w07-d03` · level a1 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 8 new words
+ID `fr-a1-w07-d03` · level a1 · status `published-ai-reviewed` · 5 activities · 20 graded exercises · 8 new words
 
 Outcomes:
 - Ask where, when, how, why, who, what and how much.
 - Put the question word at the end (informal) or before est-ce que.
 - Understand an interview and a list of frequently asked questions.
 
-AI review notes: Three expressions in the FAQ (étrangères, du monde entier, il faut réserver) were not annotated; added. Reading word counts corrected (84 → 78, 72 → 70).
+AI review notes: Three expressions in the FAQ (étrangères, du monde entier, il faut réserver) were not annotated; added. Reading word counts corrected (84 → 78, 72 → 70). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -470,7 +484,7 @@ Both mean “what”. quoi goes at the end (informal): Tu fais quoi ? qu’est-c
   - Answer: **Parce que**
   - Explanation: Parce que…
 
-### Reading: an interview and an FAQ (reading; 17 min / 22 min)
+### Reading: an interview and an FAQ (reading; 15 min / 20 min)
 
 #### Reading strategy: questions guide you
 
@@ -548,7 +562,7 @@ Prompt audio: Pourquoi est-ce que tu étudies le français ?
 Model answer: Parce que j’habite à Lyon et j’adore la culture française.
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w07d03-c1** (match, grammar, topic: question-words) — Match each question with a good answer.
   - Answer: Tu habites où ? = À Lyon.; C’est quand ? = Samedi.; Ça coûte combien ? = Dix euros.; Pourquoi ? = Parce que c’est sympa.
@@ -559,19 +573,26 @@ Model answer: Parce que j’habite à Lyon et j’adore la culture française.
 - **w07d03-c3** (mcq, grammar, topic: questions) — Review from day 2: Est-ce … il travaille ici ?
   - Answer: **qu’** (option 1 of 3: qu’ · que · quoi)
   - Explanation: que → qu’ before il.
+#### Coin culture: « le 20 heures »
+
+For decades, many French families have watched the evening television news at 20 h, simply called « le 20 heures », on the main national channels. It is often the time of dinner — and of discussions about the news of the day.
+
+- **w07d03-cc-q1** (mcq, vocabulary, topic: culture) — « Le 20 heures » is…
+  - Answer: **the evening TV news** (option 3 of 3: a restaurant · a train · the evening TV news)
+  - Explanation: The 8 p.m. news.
 
 ---
 
 ## Day 4 — Formal questions: writing to ask for information
 
-ID `fr-a1-w07-d04` · level a1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
+ID `fr-a1-w07-d04` · level a1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
 
 Outcomes:
 - Ask the same question in three registers: intonation, est-ce que, inversion.
 - Form simple inverted questions with vous: Avez-vous… ? Parlez-vous… ?
 - Write a short, polite email asking for information.
 
-AI review notes: An English placeholder (“your name”) in the French column of the plan table replaced by Prénom Nom; IPA of cordialement corrected; word count corrected (66 → 57). Checked: inversion taught mainly with vous; est-ce que and inversion never mixed.
+AI review notes: An English placeholder (“your name”) in the French column of the plan table replaced by Prénom Nom; IPA of cordialement corrected; word count corrected (66 → 57). Checked: inversion taught mainly with vous; est-ce que and inversion never mixed. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -689,7 +710,7 @@ Annotations: Merci d’avance = Thank you in advance
   - Answer: **Avez-vous des cours pour débutants… ?** (option 1 of 3: Avez-vous des cours pour débutants… ? · Est-ce qu’il y a un test de niveau… ? · Quels sont les horaires… ?)
   - Explanation: Avez-vous: verb + hyphen + pronoun.
 
-### Writing: a polite enquiry (production; 15 min / 20 min)
+### Writing: a polite enquiry (production; 13 min / 18 min)
 
 #### Plan your email
 
@@ -713,7 +734,7 @@ Automatic hints check: Formal opening; A polite question; Formal ending.
 Learner checklist: vous everywhere, never tu. A hyphen in every inversion: Avez-vous. Not mixed: est-ce que + normal order.
 
 
-### Consolidation and review (consolidation; 6 min / 9 min)
+### Consolidation and review (consolidation; 8 min / 11 min)
 
 - **w07d04-c1** (match, grammar, topic: questions) — Match each question with its register.
   - Answer: Tu es libre ? = informal; Est-ce que vous êtes libre ? = neutral; Êtes-vous libre ? = formal
@@ -724,19 +745,26 @@ Learner checklist: vous everywhere, never tu. A hyphen in every inversion: Avez-
 - **w07d04-c3** (mcq, grammar, topic: question-words) — Review from day 3: Ça coûte … ? — Trente euros.
   - Answer: **combien** (option 1 of 3: combien · comment · quand)
   - Explanation: A price: combien.
+#### Coin culture: polite e-mails
+
+A formal e-mail in French often starts with « Madame, Monsieur, » when you do not know the person, and ends with « Cordialement » (kind regards) or « Bien cordialement ». « Bisous » (kisses) is only for friends and family!
+
+- **w07d04-cc-q1** (mcq, vocabulary, topic: culture) — You write to a hotel you don’t know. You end with…
+  - Answer: **Cordialement** (option 1 of 3: Cordialement · Bisous · Salut)
+  - Explanation: Cordialement: neutral and polite.
 
 ---
 
 ## Day 5 — Getting to know someone: questions and polite no’s
 
-ID `fr-a1-w07-d05` · level a1 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
+ID `fr-a1-w07-d05` · level a1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
 
 Outcomes:
 - Answer with short phrases: pas vraiment, pas encore, pas du tout, moi non plus.
 - Say no politely, give a reason and suggest something else.
 - Keep a conversation going with follow-up questions.
 
-AI review notes: No language corrections. Checked: polite refusal pattern (apology + reason with ne… pas + suggestion), moi non plus after a negative, and that pouvoir / venir are not used in exercises.
+AI review notes: No language corrections. Checked: polite refusal pattern (apology + reason with ne… pas + suggestion), moi non plus after a negative, and that pouvoir / venir are not used in exercises. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -849,7 +877,7 @@ Glossary: ta première fois = your first time; du travail = work (a job)
   - Answer: **Je ne suis pas libre samedi.**
   - Explanation: ne… pas around suis.
 
-### Speaking: role-plays (production; 14 min / 18 min)
+### Speaking: role-plays (production; 12 min / 16 min)
 
 #### Speaking task (w07d05-s1)
 
@@ -884,7 +912,7 @@ Prompt audio: Tu aimes le jazz ?
 Model answer: Pas vraiment. J’aime bien la musique pop et j’adore la chanson française.
 
 
-### Consolidation and review (consolidation; 7 min / 10 min)
+### Consolidation and review (consolidation; 9 min / 12 min)
 
 - **w07d05-c1** (mcq, grammar, topic: negation) — “Tu aimes le football ?” You like it a little, not much. You say:
   - Answer: **Pas vraiment.** (option 1 of 3: Pas vraiment. · Si ! · Bienvenue !)
@@ -895,21 +923,28 @@ Model answer: Pas vraiment. J’aime bien la musique pop et j’adore la chanson
 - **w07d05-c3** (mcq, grammar, topic: questions) — Review from day 4: the formal question is…
   - Answer: **Êtes-vous libre ?** (option 2 of 3: Tu es libre ? · Êtes-vous libre ? · T’es libre ?)
   - Explanation: Inversion with vous: Êtes-vous libre ?
+#### Coin culture: « Merci » can mean no
+
+At the table, if someone offers you more food and you answer only « Merci ! », it often means « No, thank you ». To accept, say « Oui, merci » or « Avec plaisir ». To refuse very politely: « Non merci, c’était délicieux. »
+
+- **w07d05-cc-q1** (mcq, vocabulary, topic: culture) — Your host offers more cake. You want some. You say…
+  - Answer: **Oui, merci, avec plaisir !** (option 3 of 3: Merci ! · Non merci. · Oui, merci, avec plaisir !)
+  - Explanation: « Merci ! » alone may sound like a refusal.
 
 ---
 
 ## Day 6 — Week 7 review and check
 
-ID `fr-a1-w07-d06` · level a1 · status `published-ai-reviewed` · 5 activities · 25 graded exercises · 0 new words
+ID `fr-a1-w07-d06` · level a1 · status `published-ai-reviewed` · 5 activities · 26 graded exercises · 0 new words
 
 Outcomes:
 - Make negative sentences with ne… pas and pas de.
 - Ask yes/no and open questions in different registers, and answer oui / non / si.
 - Understand and take part in short exchanges with questions and refusals.
 
-AI review notes: Two exercises used structures not yet taught (venir; avoir faim); replaced with taught material. An unannotated noun (entretien) and an imperative (écrivez) annotated. Answers rebalanced (63% → 42%); word count corrected. Continuity: rent 450 € and the cat-friendly flat-share match week 3.
+AI review notes: Two exercises used structures not yet taught (venir; avoir faim); replaced with taught material. An unannotated noun (entretien) and an imperative (écrivez) annotated. Answers rebalanced (63% → 42%); word count corrected. Continuity: rent 450 € and the cat-friendly flat-share match week 3. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: negation and questions (grammar; 10 min / 13 min)
+### Review: negation and questions (grammar; 8 min / 13 min)
 
 Grammar topic: Week 7 grammar review (`g-w07-review`)
 
@@ -999,7 +1034,7 @@ Annotations: ils disent (dire) = they say (from dire, an irregular verb); une fa
   - Answer: **In writing and formal situations** (option 3 of 3: Never · With his friends · In writing and formal situations)
   - Explanation: à l’écrit, et dans une situation formelle.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w07d06-w1)
 
@@ -1028,7 +1063,7 @@ Prompt audio: Club de sport, bonjour !
 Model answer: Bonjour, madame. Avez-vous des cours le samedi ? Et quels sont vos tarifs, s’il vous plaît ?
 
 
-### Week 7 check (consolidation; 10 min / 13 min)
+### Week 7 check (consolidation; 12 min / 15 min)
 
 #### Your week 7 check
 
@@ -1064,3 +1099,10 @@ Ten questions. Aim for at least seven correct. This is a self-check for practice
 - **w07d06-c10** (mcq, vocabulary, topic: time) — Review from week 6: 15 h 45 in everyday speech is…
   - Answer: **quatre heures moins le quart** (option 1 of 3: quatre heures moins le quart · trois heures et quart · trois heures moins le quart)
   - Explanation: Count down to four: quatre heures moins le quart.
+#### Coin culture: Versailles
+
+King Louis XIV, « le Roi-Soleil » (the Sun King), turned a hunting lodge near Paris into the immense palace of Versailles and moved the court there in 1682. Its Hall of Mirrors (« la galerie des Glaces ») and its gardens designed by André Le Nôtre are world-famous.
+
+- **w07d06-cc-q1** (mcq, vocabulary, topic: culture) — Which king was called « le Roi-Soleil »?
+  - Answer: **Louis XIV** (option 3 of 3: François Ier · Louis XVI · Louis XIV)
+  - Explanation: Louis XIV, at Versailles.

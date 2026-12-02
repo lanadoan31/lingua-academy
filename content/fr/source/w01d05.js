@@ -186,4 +186,5 @@ const day = {
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-29', by: 'Claude (AI acting as French teacher) + automated QA', notes: 'Register fix: Moi de même instead of Moi aussi in a professional meeting; French spellings Hué / Hanoï in options.' };
 
+require('./_culture')(day);
 module.exports = day;

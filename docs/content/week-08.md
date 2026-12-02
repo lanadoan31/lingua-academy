@@ -10,14 +10,14 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — Food and drink: du, de la, de l’, des
 
-ID `fr-a1-w08-d01` · level a1 · status `published-ai-reviewed` · 6 activities · 22 graded exercises · 10 new words
+ID `fr-a1-w08-d01` · level a1 · status `published-ai-reviewed` · 6 activities · 23 graded exercises · 10 new words
 
 Outcomes:
 - Use du, de la, de l’ and des for an amount of food or drink.
 - Use pas de after a negative verb: je ne mange pas de viande.
 - Conjugate boire and talk about what you eat and drink.
 
-AI review notes: A word-order exercise had a comma token (it produced “l’eau , s’il”); removed. An exercise used frigo (not taught); now cuisine. Answers rebalanced (58% → 50%). Checked: du = de + le; de l’ before a vowel; le for general likes; de after a negative; boire forms and IPA.
+AI review notes: A word-order exercise had a comma token (it produced “l’eau , s’il”); removed. An exercise used frigo (not taught); now cuisine. Answers rebalanced (58% → 50%). Checked: du = de + le; de l’ before a vowel; le for general likes; de after a negative; boire forms and IPA. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -43,7 +43,7 @@ AI review notes: A word-order exercise had a comma token (it produced “l’eau
   - Answer: **le lait** (option 2 of 3: le pain · le lait · la viande)
   - Explanation: le lait — milk.
 
-### Grammar: partitive articles (grammar; 15 min / 19 min)
+### Grammar: partitive articles (grammar; 13 min / 17 min)
 
 Grammar topic: Partitive articles du, de la, de l’, des; pas de (`g-partitive`)
 
@@ -198,7 +198,7 @@ Prompt audio: Qu’est-ce que tu bois le matin ?
 Model answer: Le matin, je bois du café avec du lait. Et toi ?
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w08d01-c1** (match, grammar, topic: partitive) — Match each noun with its partitive article.
   - Answer: pain = du pain; viande = de la viande; eau = de l’eau; légumes = des légumes
@@ -209,19 +209,26 @@ Model answer: Le matin, je bois du café avec du lait. Et toi ?
 - **w08d01-c3** (mcq, grammar, topic: negation) — Review from week 7: Il n’y a pas … sucre.
   - Answer: **de** (option 2 of 3: du · de · le)
   - Explanation: After a negative: de.
+#### Coin culture: a meal on the UNESCO list
+
+In 2010, UNESCO put « le repas gastronomique des Français » on its list of intangible cultural heritage: not one dish, but a way of sharing a festive meal — choosing good products, matching food and wine, setting a nice table and talking around it.
+
+- **w08d01-cc-q1** (mcq, vocabulary, topic: culture) — What did UNESCO list in 2010?
+  - Answer: **the French gastronomic meal** (option 3 of 3: the baguette · the croissant · the French gastronomic meal)
+  - Explanation: A way of sharing a meal. (The baguette followed in 2022.)
 
 ---
 
 ## Day 2 — At the market: listening and nasal sounds
 
-ID `fr-a1-w08-d02` · level a1 · status `published-ai-reviewed` · 5 activities · 21 graded exercises · 8 new words
+ID `fr-a1-w08-d02` · level a1 · status `published-ai-reviewed` · 5 activities · 22 graded exercises · 8 new words
 
 Outcomes:
 - Buy fruit, vegetables and bread with polite phrases.
 - Know when a vowel + n / m is nasal (pain) and when it isn’t (pomme).
 - Understand prices with cents: trois euros vingt.
 
-AI review notes: A tip compared with italien / italienne (not taught); now vietnamien / vietnamienne. Checked the nasal rule (vowel + n/m nasal at the end or before a consonant, not before a vowel or doubled), prices with cents, the Croix-Rousse market and Martinique bananas.
+AI review notes: A tip compared with italien / italienne (not taught); now vietnamien / vietnamienne. Checked the nasal rule (vowel + n/m nasal at the end or before a consonant, not before a vowel or doubled), prices with cents, the Croix-Rousse market and Martinique bananas. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -298,7 +305,7 @@ A vowel + n or m is nasal when the n / m ends the word or comes before another c
   - Tokens shown: tomates / ? / avez / Vous / des
   - Explanation: Vous avez des tomates ?
 
-### Listening: shopping for food (listening; 17 min / 22 min)
+### Listening: shopping for food (listening; 15 min / 20 min)
 
 - **w08d02-l-q1** (mcq, listening, topic: food) — Listen. Which word do you hear? Audio: “C’est une bonne idée.”.
   - Answer: **bonne** (option 2 of 2: bon · bonne)
@@ -375,7 +382,7 @@ Automatic hints check: Partitive articles.
 Learner checklist: des before plural countable items (des pommes). du / de la / de l’ before uncountable items.
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w08d02-c1** (mcq, pronunciation, topic: food) — Is the vowel nasal in banane?
   - Answer: **no** (option 2 of 2: yes · no)
@@ -386,19 +393,26 @@ Learner checklist: des before plural countable items (des pommes). du / de la / 
 - **w08d02-c3** (mcq, grammar, topic: partitive) — Review from day 1: Paul ne mange pas … viande.
   - Answer: **de** (option 2 of 3: de la · de · la)
   - Explanation: After a negative: de.
+#### Coin culture: the weekly market
+
+Almost every French town has an open-air market (« le marché ») once or several times a week, often in the morning. Farmers and traders sell fruit, vegetables, cheese and fish. People like « les produits de saison » (seasonal products): strawberries in spring, grapes in autumn.
+
+- **w08d02-cc-q1** (mcq, vocabulary, topic: culture) — « Les produits de saison » are…
+  - Answer: **seasonal products** (option 3 of 3: imported products · frozen products · seasonal products)
+  - Explanation: Fruit and vegetables of the season.
 
 ---
 
 ## Day 3 — How much? Reading a recipe
 
-ID `fr-a1-w08-d03` · level a1 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 8 new words
+ID `fr-a1-w08-d03` · level a1 · status `published-ai-reviewed` · 5 activities · 20 graded exercises · 8 new words
 
 Outcomes:
 - Use a quantity + de: un kilo de pommes, beaucoup de pain.
 - Understand a simple recipe and a shop flyer.
 - Work out prices and quantities from a text.
 
-AI review notes: Eggs and butter appeared in the recipe before being taught; annotated. Reading word counts corrected (64 → 55, 40 → 25). Checked: quantity + de with no article; la Chandeleur on 2 February.
+AI review notes: Eggs and butter appeared in the recipe before being taught; annotated. Reading word counts corrected (64 → 55, 40 → 25). Checked: quantity + de with no article; la Chandeleur on 2 February. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -480,7 +494,7 @@ After a word of quantity, use de (d’ before a vowel) with no article — du, d
   - Tokens shown: fromage / plaît / de / Deux / vous / grammes / s’il / cents
   - Explanation: Deux cents grammes de fromage, s’il vous plaît.
 
-### Reading: a recipe and a flyer (reading; 17 min / 22 min)
+### Reading: a recipe and a flyer (reading; 15 min / 20 min)
 
 #### Reading strategy: lists and numbers
 
@@ -554,7 +568,7 @@ Prompt audio: Bonjour ! Et pour vous ?
 Model answer: Bonjour ! Trois cents grammes de comté, s’il vous plaît.
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w08d03-c1** (match, grammar, topic: quantities) — Match each quantity with a product.
   - Answer: un litre = de lait; un paquet = de riz; une bouteille = d’eau; un morceau = de pain
@@ -565,19 +579,26 @@ Model answer: Bonjour ! Trois cents grammes de comté, s’il vous plaît.
 - **w08d03-c3** (mcq, vocabulary, topic: numbers) — Review from day 2: 3,20 € is…
   - Answer: **trois euros vingt** (option 1 of 3: trois euros vingt · trente-deux euros · trois euros deux)
   - Explanation: trois euros vingt.
+#### Coin culture: la Chandeleur
+
+On 2 February, « la Chandeleur », French people make crêpes. A tradition says that if you flip your crêpe holding a coin in the other hand, you will have money all year. Crêpes are also the speciality of Brittany (« la Bretagne »), with savoury buckwheat « galettes ».
+
+- **w08d03-cc-q1** (mcq, vocabulary, topic: culture) — At the Chandeleur, on 2 February, people make…
+  - Answer: **crêpes** (option 3 of 3: pizzas · croissants · crêpes)
+  - Explanation: Crêpes.
 
 ---
 
 ## Day 4 — Meals: le, un, du or de?
 
-ID `fr-a1-w08-d04` · level a1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
+ID `fr-a1-w08-d04` · level a1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
 
 Outcomes:
 - Choose between le, un, du and de for food in any sentence.
 - Conjugate acheter (j’achète, nous achetons).
 - Write a short text about the meals in your country or family.
 
-AI review notes: No language corrections. Checked the five-question decision chart (le / un / du / de after negation / de after a quantity) and acheter (è when the ending is silent).
+AI review notes: No language corrections. Checked the five-question decision chart (le / un / du / de after negation / de after a quantity) and acheter (è when the ending is silent). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -693,7 +714,7 @@ Annotations: un bol = a bowl; le riz gluant = sticky rice
   - Answer: **Liking in general takes le** (option 1 of 3: Liking in general takes le · phở is plural · It’s an amount)
   - Explanation: adorer + le: liking in general.
 
-### Writing: the meals in my family (production; 15 min / 20 min)
+### Writing: the meals in my family (production; 13 min / 18 min)
 
 #### Plan your text
 
@@ -717,7 +738,7 @@ Automatic hints check: du / de la / de l’ for an amount; A like with le / la /
 Learner checklist: le / la / les for likes; du / de la / de l’ for amounts; un / une for one item. de after a negative verb and after a quantity. Verb endings: nous mangeons, nous buvons.
 
 
-### Consolidation and review (consolidation; 6 min / 9 min)
+### Consolidation and review (consolidation; 8 min / 11 min)
 
 - **w08d04-c1** (match, grammar, topic: partitive) — Match each sentence start with the right article.
   - Answer: J’aime… = le café; Je bois… = du café; Je ne bois pas… = de café; Une tasse… = de café
@@ -728,19 +749,26 @@ Learner checklist: le / la / les for likes; du / de la / de l’ for amounts; un
 - **w08d04-c3** (mcq, grammar, topic: quantities) — Review from day 3: beaucoup … légumes
   - Answer: **de** (option 2 of 3: des · de · les)
   - Explanation: beaucoup de.
+#### Coin culture: l’apéritif
+
+Before dinner, French people often share « l’apéritif » (or « l’apéro »): a drink with small snacks — olives, nuts, slices of sausage. « On prend l’apéro ? » is a friendly invitation. An « apéro dînatoire » is a long apéritif that replaces dinner.
+
+- **w08d04-cc-q1** (mcq, vocabulary, topic: culture) — « L’apéro » takes place…
+  - Answer: **before dinner** (option 1 of 3: before dinner · after breakfast · at midnight only)
+  - Explanation: A drink and snacks before the meal.
 
 ---
 
 ## Day 5 — At the restaurant: ordering a meal
 
-ID `fr-a1-w08-d05` · level a1 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
+ID `fr-a1-w08-d05` · level a1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
 
 Outcomes:
 - Conjugate prendre and use it to order.
 - Order a starter, a main course, a dessert and a drink politely.
 - Ask what there is, ask for the bill and answer a waiter’s questions.
 
-AI review notes: The spelling note on dessert wrongly said “one s” and its Vietnamese version was garbled; rewritten (two s’s; désert = desert). Answers rebalanced (75% → 38%). Checked: entrée = starter in France; service included, tip optional; carafe d’eau free.
+AI review notes: The spelling note on dessert wrongly said “one s” and its Vietnamese version was garbled; rewritten (two s’s; désert = desert). Answers rebalanced (75% → 38%). Checked: entrée = starter in France; service included, tip optional; carafe d’eau free. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -862,7 +890,7 @@ Glossary: la soupe à l’oignon = French onion soup; le bœuf bourguignon = bee
   - Answer: **Je prends le poisson.**
   - Explanation: je prends: silent d and s.
 
-### Speaking: role-plays (production; 14 min / 18 min)
+### Speaking: role-plays (production; 12 min / 16 min)
 
 #### Speaking task (w08d05-s1)
 
@@ -897,7 +925,7 @@ Prompt audio: Autre chose ?
 Model answer: Non merci. L’addition, s’il vous plaît. Par carte, c’est possible ?
 
 
-### Consolidation and review (consolidation; 7 min / 10 min)
+### Consolidation and review (consolidation; 9 min / 12 min)
 
 - **w08d05-c1** (match, grammar, topic: restaurant) — Match each pronoun with its form of prendre.
   - Answer: je = prends; il = prend; nous = prenons; vous = prenez; ils = prennent
@@ -908,12 +936,22 @@ Model answer: Non merci. L’addition, s’il vous plaît. Par carte, c’est po
 - **w08d05-c3** (mcq, grammar, topic: partitive) — Review from day 4: Je voudrais … eau, s’il vous plaît.
   - Answer: **de l’** (option 1 of 3: de l’ · du · la)
   - Explanation: An amount, before a vowel: de l’eau.
+#### Coin culture: service included
+
+In French restaurants, the service charge is included in the prices (« service compris »). Leaving a tip (« un pourboire ») is not obligatory: people leave a few coins if they were happy. To get the bill, say « L’addition, s’il vous plaît ». A carafe of tap water (« une carafe d’eau ») is free with a meal.
+
+- **w08d05-cc-q1** (mcq, vocabulary, topic: culture) — In a French restaurant, a tip is…
+  - Answer: **not obligatory: the service is included** (option 3 of 3: obligatory: 20% · forbidden · not obligatory: the service is included)
+  - Explanation: Service compris; a tip is a small extra.
+- **w08d05-cc-q2** (mcq, vocabulary, topic: culture) — « Une carafe d’eau » in a restaurant is…
+  - Answer: **free** (option 3 of 3: only for children · very expensive · free)
+  - Explanation: Tap water is free.
 
 ---
 
 ## Day 6 — Four-week checkpoint: weeks 5–8
 
-ID `fr-a1-w08-d06` · level a1 · status `published-ai-reviewed` · 5 activities · 29 graded exercises · 0 new words
+ID `fr-a1-w08-d06` · level a1 · status `published-ai-reviewed` · 5 activities · 31 graded exercises · 0 new words
 
 Outcomes:
 - Use possessives, adjective agreement, negation, questions and partitive articles correctly.
@@ -921,9 +959,9 @@ Outcomes:
 - Understand conversations and texts about family, schedules and food.
 - Write an invitation and speak about people and meals.
 
-AI review notes: Two later structures removed (je t’invite in the writing model; an imperative with a pronoun in a speaking question). The negation hint did not accept “il n’y a pas de…” (two words between n’ and pas); fixed here and in W7 D1 and D6. Answers rebalanced (62% → 38%); word count corrected.
+AI review notes: Two later structures removed (je t’invite in the writing model; an imperative with a pronoun in a speaking question). The negation hint did not accept “il n’y a pas de…” (two words between n’ and pas); fixed here and in W7 D1 and D6. Answers rebalanced (62% → 38%); word count corrected. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: four weeks of grammar (grammar; 10 min / 13 min)
+### Review: four weeks of grammar (grammar; 8 min / 13 min)
 
 Grammar topic: Weeks 5–8 grammar review (`g-w08-checkpoint`)
 
@@ -1024,7 +1062,7 @@ Annotations: un gratin de légumes = vegetables baked with cheese
   - Answer: **10:30 p.m.** (option 1 of 3: 10:30 p.m. · 2 p.m. · 7 p.m.)
   - Explanation: de 19 h à 22 h 30.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w08d06-w1)
 
@@ -1053,7 +1091,7 @@ Prompt audio: Bonsoir ! Vous avez choisi ?
 Model answer: Oui. Le menu à seize euros cinquante : en entrée, la salade de tomates, en plat, le poisson, et comme dessert, la crème brûlée.
 
 
-### Four-week checkpoint (consolidation; 8 min / 11 min)
+### Four-week checkpoint (consolidation; 10 min / 13 min)
 
 #### Your checkpoint for weeks 5–8
 
@@ -1095,3 +1133,13 @@ Twelve questions: three per week, including listening questions. Aim for at leas
 - **w08d06-c12** (text, grammar, topic: restaurant) — Week 8: complete with prendre: Ils ___ un café. Frame: “Ils ___ un café.”.
   - Answer: **prennent**
   - Explanation: ils prennent — two n’s.
+#### Coin culture: a dish for each region
+
+Each French region has its dishes: « la bouillabaisse » (fish soup) in Marseille, « la choucroute » (sauerkraut with meat) in Alsace, « les crêpes et les galettes » in Brittany, « la quiche lorraine » in Lorraine, « le cassoulet » (beans and meat) in the south-west.
+
+- **w08d06-cc-q1** (mcq, vocabulary, topic: culture) — La bouillabaisse is a speciality of…
+  - Answer: **Marseille** (option 3 of 3: Strasbourg · Lille · Marseille)
+  - Explanation: A fish soup from Marseille.
+- **w08d06-cc-q2** (mcq, vocabulary, topic: culture) — La choucroute is a speciality of…
+  - Answer: **Alsace** (option 3 of 3: Provence · Brittany · Alsace)
+  - Explanation: Alsace.

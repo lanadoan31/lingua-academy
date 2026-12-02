@@ -141,4 +141,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A vocabulary example used a reflexive verb (je me lève, later); replaced. Checked: on se retrouve taught as a set phrase; en retard vs tard; dans + time from now; plutôt; ça te va / ça me va; continuity (Bastien often late, Thursday 6 p.m. at Karim’s café)." };
 
+require('./_culture')(day);
 module.exports = day;

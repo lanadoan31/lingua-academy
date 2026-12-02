@@ -124,4 +124,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "diriger and the noun aide caught as untaught and rewritten; examinateur promoted to taught vocabulary after it kept being needed; the Garnier file reused from week-30 canon. The vous map includes the class's own both-ways vous (her rule since week 1) and the golden rule that tu is the other person's gift; the mistakes table bans Salut + boss, undressed je veux and tu + monsieur." };
 
+require('./_culture')(day);
 module.exports = day;

@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-29",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Checked; Linh made consistently from Hanoi (character continuity)."
+      "notes": "Checked; Linh made consistently from Hanoi (character continuity). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -356,8 +356,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-etre",
@@ -1434,8 +1434,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 4,
-        "60": 6
+        "45": 6,
+        "60": 8
       },
       "outcomes": [
         "o-etre",
@@ -1540,6 +1540,46 @@
             "explanation": {
               "en": "Il est étudiant et il habite ici. — no article before étudiant.",
               "vi": "Il est étudiant et il habite ici. — không có mạo từ trước étudiant."
+            }
+          }
+        },
+        {
+          "id": "w01d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the motto of the Republic",
+            "vi": "Góc văn hóa: khẩu hiệu của nền Cộng hòa"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "« Liberté, Égalité, Fraternité » (liberty, equality, fraternity) is the motto of the French Republic. It comes from the time of the French Revolution and is written on town halls, schools and coins.",
+                "vi": "« Liberté, Égalité, Fraternité » (tự do, bình đẳng, bác ái) là khẩu hiệu của nước Cộng hòa Pháp. Khẩu hiệu này có từ thời Cách mạng Pháp và được ghi trên tòa thị chính, trường học và đồng xu."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w01d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Complete the motto: « Liberté, Égalité, … »",
+              "vi": "Hoàn thành khẩu hiệu: « Liberté, Égalité, … »"
+            },
+            "options": [
+              "Fraternité",
+              "Société",
+              "Beauté"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Liberté, Égalité, Fraternité.",
+              "vi": "Liberté, Égalité, Fraternité."
             }
           }
         }

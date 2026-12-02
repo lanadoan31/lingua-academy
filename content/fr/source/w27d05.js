@@ -118,4 +118,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Qu'est-ce que je vous sers ? (servir untaught) → Qu'est-ce qu'il vous faut ? in the florist role-play. Answer positions rebalanced from 64%; the pronunciation heading rewritten with whole forms (pourrons / pourrions). Timeline verified: Friday 30 April voicemail, muguet « demain » = Saturday 1 May; the 26 June Grenoble date is a real Saturday after the orals (week of 21 June) and before Linh's 5 July flight." };
 
+require('./_culture')(day);
 module.exports = day;

@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-29",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Fixed circumflex rule (a, e, i, o, u, not “any vowel”), capital-letter wording (L majuscule), added ư warning for Vietnamese speakers, fixed a Vietnamese line, added topic labels."
+      "notes": "Fixed circumflex rule (a, e, i, o, u, not “any vowel”), capital-letter wording (L majuscule), added ư warning for Vietnamese speakers, fixed a Vietnamese line, added topic labels. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -426,8 +426,8 @@
       "type": "pronunciation",
       "skill": "pronunciation",
       "minutes": {
-        "45": 13,
-        "60": 17
+        "45": 11,
+        "60": 15
       },
       "outcomes": [
         "o-alpha",
@@ -1574,8 +1574,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 6
+        "45": 7,
+        "60": 8
       },
       "outcomes": [
         "o-alpha",
@@ -1703,6 +1703,74 @@
               "en": "Merci, bonne journée ! is polite and fits the daytime.",
               "vi": "Merci, bonne journée ! lịch sự và hợp với ban ngày."
             }
+          }
+        },
+        {
+          "id": "w01d02-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the guardians of the language",
+            "vi": "Góc văn hóa: những người gìn giữ ngôn ngữ"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "The Académie française was founded in 1635 by Cardinal Richelieu. Its forty members, nicknamed « les Immortels », work on a dictionary of the French language. Accents such as é, è, ê and the cedilla ç are part of the spelling: a missing accent can change the word (« ou » = or, « où » = where).",
+                "vi": "Viện Hàn lâm Pháp (Académie française) được Hồng y Richelieu thành lập năm 1635. Bốn mươi thành viên của viện, được gọi là « les Immortels » (những người bất tử), biên soạn một cuốn từ điển tiếng Pháp. Các dấu như é, è, ê và dấu móc ç là một phần của chính tả: thiếu dấu có thể làm đổi nghĩa từ (« ou » = hoặc, « où » = ở đâu)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w01d02-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The Académie française was founded in…",
+              "vi": "Viện Hàn lâm Pháp được thành lập năm…"
+            },
+            "options": [
+              "1900",
+              "1789",
+              "1635"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "By Cardinal Richelieu, in 1635.",
+              "vi": "Do Hồng y Richelieu, năm 1635."
+            }
+          }
+        },
+        {
+          "id": "w01d02-cc-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« où » (with an accent) means…",
+              "vi": "« où » (có dấu) nghĩa là…"
+            },
+            "options": [
+              "or",
+              "yes",
+              "where"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "ou = or; où = where.",
+              "vi": "ou = hoặc; où = ở đâu."
+            },
+            "optionsVi": [
+              "hoặc",
+              "vâng",
+              "ở đâu"
+            ]
           }
         }
       ]

@@ -134,4 +134,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "gratuit and parapluie proposed as new but taught in weeks 12 and 3; replaced with passeport and pluie. A writing hint failed its own model (two words between j'arrive and the time); widened. English table fragments made bilingual. The model letter greeted Léa although she lives in Lyon and the task says another city; renamed Camille." };
 
+require('./_culture')(day);
 module.exports = day;

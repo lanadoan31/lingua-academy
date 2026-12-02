@@ -10,13 +10,13 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — This jumper, these shoes: clothes and ce, cette, ces
 
-ID `fr-a1-w10-d01` · level a1 · status `published-ai-reviewed` · 5 activities · 20 graded exercises · 8 new words
+ID `fr-a1-w10-d01` · level a1 · status `published-ai-reviewed` · 5 activities · 21 graded exercises · 8 new words
 
 Outcomes:
 - Name everyday clothes.
 - Point things out with ce, cet, cette, ces.
 
-AI review notes: A grammar item used connaître (not taught); rewritten (… ami s’appelle Hugo). The veste false-friend note now covers both UK (débardeur) and US (gilet) “vest”. A dictation note with “-tte” rewritten. Checked: ce / cet / cette / ces and pronunciation ([sə], [sɛt], [se]); cet before a vowel or silent h; un pantalon singular; -ci / -là.
+AI review notes: A grammar item used connaître (not taught); rewritten (… ami s’appelle Hugo). The veste false-friend note now covers both UK (débardeur) and US (gilet) “vest”. A dictation note with “-tte” rewritten. Checked: ce / cet / cette / ces and pronunciation ([sə], [sɛt], [se]); cet before a vowel or silent h; un pantalon singular; -ci / -là. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -40,7 +40,7 @@ AI review notes: A grammar item used connaître (not taught); rewritten (… ami
   - Answer: **a jacket** (option 2 of 3: a vest · a jacket · a dress)
   - Explanation: une veste = a jacket (a false friend).
 
-### Grammar: ce, cet, cette, ces (grammar; 15 min / 19 min)
+### Grammar: ce, cet, cette, ces (grammar; 13 min / 17 min)
 
 Grammar topic: Demonstrative adjectives: ce, cet, cette, ces (`g-demonstratives`)
 
@@ -153,7 +153,7 @@ Prompt audio: Bonjour ! Je peux vous aider ?
 Model answer: Bonjour ! Cette veste, c’est combien ? Et ces chaussures ?
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w10d01-c1** (match, grammar, topic: demonstratives) — Match each noun with its demonstrative.
   - Answer: pull = ce; immeuble = cet; robe = cette; chaussures = ces
@@ -164,18 +164,25 @@ Model answer: Bonjour ! Cette veste, c’est combien ? Et ces chaussures ?
 - **w10d01-c3** (mcq, grammar, topic: prepositions) — Review from week 9: Le magasin est en face … gare.
   - Answer: **de la** (option 2 of 3: du · de la · des)
   - Explanation: la gare → en face de la gare.
+#### Coin culture: les soldes
+
+In France, the big sales (« les soldes ») happen twice a year, in winter (January) and in summer (from late June), on dates fixed by the authorities. On the first day, some shoppers queue before the shops open.
+
+- **w10d01-cc-q1** (mcq, vocabulary, topic: culture) — How many times a year are the official « soldes »?
+  - Answer: **twice** (option 3 of 3: once · every month · twice)
+  - Explanation: Winter and summer.
 
 ---
 
 ## Day 2 — Red, white, grey: colours by ear
 
-ID `fr-a1-w10-d02` · level a1 · status `published-ai-reviewed` · 5 activities · 20 graded exercises · 8 new words
+ID `fr-a1-w10-d02` · level a1 · status `published-ai-reviewed` · 5 activities · 21 graded exercises · 8 new words
 
 Outcomes:
 - Name colours and make them agree with the noun.
 - Hear and say [ø] (bleu, deux) and [œ] (sœur, heure).
 
-AI review notes: A non-word distractor (blance) and a doubtful one (marronnes) replaced. A Sofia line used an object pronoun (Vous l’avez en rouge ?); now “Elle existe en rouge ?”. The couleur note wrongly implied most -eur nouns are masculine; rewritten. porter introduced explicitly. Answers rebalanced (62% → 54%). Checked: colour agreement (blanc/blanche, violet/violette, gris/grise; marron and orange invariable), en + colour, the [ø] / [œ] rule and the -euse exception, IPA.
+AI review notes: A non-word distractor (blance) and a doubtful one (marronnes) replaced. A Sofia line used an object pronoun (Vous l’avez en rouge ?); now “Elle existe en rouge ?”. The couleur note wrongly implied most -eur nouns are masculine; rewritten. porter introduced explicitly. Answers rebalanced (62% → 54%). Checked: colour agreement (blanc/blanche, violet/violette, gris/grise; marron and orange invariable), en + colour, the [ø] / [œ] rule and the -euse exception, IPA. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -249,7 +256,7 @@ To ask about other colours, use en + colour: Vous avez cette robe en bleu ? — 
   - Tokens shown: rouge / pull / Vous / en / ce / avez
   - Explanation: Vous avez ce pull en rouge ?
 
-### Listening and pronunciation: bleu or sœur? (listening; 18 min / 24 min)
+### Listening and pronunciation: bleu or sœur? (listening; 16 min / 22 min)
 
 #### Two sounds for eu
 
@@ -334,7 +341,7 @@ Automatic hints check: A colour.
 Learner checklist: Colour after the noun. Agreement: une chemise blanche, des chaussures noires; marron and orange never change.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w10d02-c1** (mcq, grammar, topic: colours) — des chaussures …
   - Answer: **marron** (option 1 of 3: marron · marrons · noir)
@@ -345,19 +352,26 @@ Learner checklist: Colour after the noun. Agreement: une chemise blanche, des ch
 - **w10d02-c3** (text, grammar, topic: demonstratives) — Review from day 1: ___ robe est jolie. Frame: “___ robe est jolie.”.
   - Answer: **Cette**
   - Explanation: robe (f.): cette.
+#### Coin culture: Klein blue
+
+The French artist Yves Klein created a deep, intense blue and recorded his formula in 1960 with the French industrial property office: « International Klein Blue » (IKB). Many of his paintings are just one colour — this blue.
+
+- **w10d02-cc-q1** (mcq, vocabulary, topic: culture) — Yves Klein is famous for…
+  - Answer: **a deep blue** (option 3 of 3: a white dress · a red car · a deep blue)
+  - Explanation: International Klein Blue.
 
 ---
 
 ## Day 3 — I prefer the blue one: prices, sales and preferences
 
-ID `fr-a1-w10-d03` · level a1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
+ID `fr-a1-w10-d03` · level a1 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 8 new words
 
 Outcomes:
 - Say what you prefer with préférer.
 - Ask and say what things cost (coûter, cher, bon marché).
 - Understand a short text about the sales and an online price list.
 
-AI review notes: The conjugation line for préférer was a plain string (the app would have shown “undefined”); made bilingual, and the build now rejects this. A non-word distractor (préfére) replaced. “plus calme” annotated (comparatives come in week 18). Word counts corrected. Two vocabulary entries (prix, cadeau) repeated Week 3 words; replaced by étiquette and en ligne. Checked: préférer é → è; coûte / coûtent; French sales twice a year, dates set by the State, four weeks; price and percentage typography.
+AI review notes: The conjugation line for préférer was a plain string (the app would have shown “undefined”); made bilingual, and the build now rejects this. A non-word distractor (préfére) replaced. “plus calme” annotated (comparatives come in week 18). Word counts corrected. Two vocabulary entries (prix, cadeau) repeated Week 3 words; replaced by étiquette and en ligne. Checked: préférer é → è; coûte / coûtent; French sales twice a year, dates set by the State, four weeks; price and percentage typography. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -439,7 +453,7 @@ Like acheter (week 8): the second é becomes è when the ending is silent (je, t
   - Tokens shown: noir / le / ou / Tu / rouge / préfères / le
   - Explanation: Tu préfères le rouge ou le noir ?
 
-### Reading: the sales (reading; 17 min / 22 min)
+### Reading: the sales (reading; 15 min / 20 min)
 
 #### Reading strategy: numbers and symbols
 
@@ -516,7 +530,7 @@ Prompt audio: Tu préfères le pull rouge ou le pull gris ?
 Model answer: Je préfère le pull gris. Il coûte combien ?
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w10d03-c1** (match, grammar, topic: preferences) — Match each pronoun with its form of préférer.
   - Answer: je = préfère; nous = préférons; vous = préférez; ils = préfèrent
@@ -527,19 +541,26 @@ Model answer: Je préfère le pull gris. Il coûte combien ?
 - **w10d03-c3** (mcq, vocabulary, topic: shopping) — “Les soldes” are…
   - Answer: **the sales** (option 1 of 3: the sales · the shoes · the prices)
   - Explanation: les soldes = the sales.
+#### Coin culture: from francs to euros
+
+Until the end of 2001, French people paid in francs. Euro coins and notes arrived on 1 January 2002. Each euro coin has a national side: French coins show Marianne, a tree or a sower (« la Semeuse »).
+
+- **w10d03-cc-q1** (mcq, vocabulary, topic: culture) — Before the euro, the French currency was…
+  - Answer: **the franc** (option 3 of 3: the mark · the peseta · the franc)
+  - Explanation: Le franc, until 2001.
 
 ---
 
 ## Day 4 — I want, I can, I would like: vouloir and pouvoir
 
-ID `fr-a1-w10-d04` · level a1 · status `published-ai-reviewed` · 5 activities · 15 graded exercises · 8 new words
+ID `fr-a1-w10-d04` · level a1 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
 
 Outcomes:
 - Use vouloir and pouvoir in the present, + noun or + infinitive.
 - Choose between je veux and the polite je voudrais.
 - Write a message about a shopping plan (about 50 words).
 
-AI review notes: Conjugation lines for vouloir and pouvoir made bilingual (same bug as day 3). The plan table used venir (later); replaced. A confusing mistakes row replaced (je veux to a waiter). The essayer note referred to “-yer verbs” in a way the spell-checker could not read; rewritten with payer. Word count corrected. Checked: vouloir / pouvoir forms and [vø] / [vœl], [pø] / [pœv]; + infinitive; je voudrais as the polite form; essayer j’essaie / j’essaye; Lyon silk.
+AI review notes: Conjugation lines for vouloir and pouvoir made bilingual (same bug as day 3). The plan table used venir (later); replaced. A confusing mistakes row replaced (je veux to a waiter). The essayer note referred to “-yer verbs” in a way the spell-checker could not read; rewritten with payer. Word count corrected. Checked: vouloir / pouvoir forms and [vø] / [vœl], [pø] / [pœv]; + infinitive; je voudrais as the polite form; essayer j’essaie / j’essaye; Lyon silk. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -647,7 +668,7 @@ Annotations: le centre commercial = the shopping centre, mall; le maillot de l�
   - Answer: **100 € at most** (option 2 of 3: 50 € at most · 100 € at most · As much as she wants)
   - Explanation: je ne peux pas dépenser beaucoup : cent euros maximum.
 
-### Writing: a shopping plan (production; 15 min / 20 min)
+### Writing: a shopping plan (production; 13 min / 18 min)
 
 #### Plan your text
 
@@ -672,7 +693,7 @@ Automatic hints check: vouloir / je voudrais; pouvoir; The present.
 Learner checklist: vouloir / pouvoir + infinitive. ils veulent, ils peuvent (not veut, peut). ne… pas around the conjugated verb: je ne peux pas acheter.
 
 
-### Consolidation and review (consolidation; 6 min / 9 min)
+### Consolidation and review (consolidation; 8 min / 11 min)
 
 - **w10d04-c1** (match, grammar, topic: vouloir-pouvoir) — Match each pronoun with its form of pouvoir.
   - Answer: je = peux; il = peut; vous = pouvez; elles = peuvent
@@ -683,18 +704,25 @@ Learner checklist: vouloir / pouvoir + infinitive. ils veulent, ils peuvent (not
 - **w10d04-c3** (text, grammar, topic: preferences) — Review from day 3: Je ___ le bleu. (préférer) Frame: “Je ___ le bleu.”.
   - Answer: **préfère**
   - Explanation: je préfère — è.
+#### Coin culture: le béret
+
+The beret (« le béret ») is a round, flat cap of wool felt. It comes from the south-west of France, around the Béarn and the Basque Country. In films it is part of the cliché of the French with a baguette — but today you mostly see it as a fashion accessory or on soldiers.
+
+- **w10d04-cc-q1** (mcq, vocabulary, topic: culture) — The beret comes from…
+  - Answer: **the south-west of France** (option 2 of 3: Paris · the south-west of France · Alsace)
+  - Explanation: Béarn and the Basque Country.
 
 ---
 
 ## Day 5 — Can I try it on? In a clothes shop
 
-ID `fr-a1-w10-d05` · level a1 · status `published-ai-reviewed` · 5 activities · 15 graded exercises · 8 new words
+ID `fr-a1-w10-d05` · level a1 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
 
 Outcomes:
 - Ask to try on clothes, give your size, and say if it fits.
 - Pay and answer the shop assistant’s questions.
 
-AI review notes: A mistakes row (“C’est très grand pour moi, je ne peux pas”) was confusing; simplified. Answers rebalanced (78% → 44%). A vocabulary entry (sac) repeated a Week 3 word; replaced by caisse. Checked: faire du + size, la pointure for shoes, la taille au-dessus / en dessous, payer + object (no pour), je paie / je paye, par carte / en espèces, je le prends taught as a set phrase.
+AI review notes: A mistakes row (“C’est très grand pour moi, je ne peux pas”) was confusing; simplified. Answers rebalanced (78% → 44%). A vocabulary entry (sac) repeated a Week 3 word; replaced by caisse. Checked: faire du + size, la pointure for shoes, la taille au-dessus / en dessous, payer + object (no pour), je paie / je paye, par carte / en espèces, je le prends taught as a set phrase. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -807,7 +835,7 @@ Glossary: voilà = here you are, there; un peu = a bit
 - Je peux payer par carte ? [ʒə pø pe.je paʁ kaʁt]
 
 
-### Speaking: in a clothes shop (production; 14 min / 18 min)
+### Speaking: in a clothes shop (production; 12 min / 16 min)
 
 #### Speaking task (w10d05-s1)
 
@@ -842,7 +870,7 @@ Prompt audio: Vous payez comment ? Vous voulez un sac ?
 Model answer: Par carte, s’il vous plaît. Et non merci, ça va.
 
 
-### Consolidation and review (consolidation; 7 min / 10 min)
+### Consolidation and review (consolidation; 9 min / 12 min)
 
 - **w10d05-c1** (match, grammar, topic: shopping) — Match each question with its answer.
   - Answer: Vous faites quelle taille ? = Du 40.; Vous payez comment ? = En espèces.; Vous voulez un sac ? = Non merci.; Ça va ? = C’est trop petit.
@@ -853,21 +881,28 @@ Model answer: Par carte, s’il vous plaît. Et non merci, ça va.
 - **w10d05-c3** (text, grammar, topic: vouloir-pouvoir) — Review from day 4: Ils ___ des chaussures. (vouloir) Frame: “Ils ___ des chaussures.”.
   - Answer: **veulent**
   - Explanation: ils veulent.
+#### Coin culture: French sizes
+
+Clothes sizes in France are not the same as in the UK or the US: a women’s 38 in France is roughly a UK 10 or a US 6, and shoe sizes are European (38, 42…). In a shop, ask « Vous avez la taille au-dessus ? » (a size up) or « la taille en dessous » (a size down).
+
+- **w10d05-cc-q1** (mcq, vocabulary, topic: culture) — « La taille au-dessus » is…
+  - Answer: **a bigger size** (option 3 of 3: the same size · a smaller size · a bigger size)
+  - Explanation: au-dessus = above.
 
 ---
 
 ## Day 6 — Week 10 review and check
 
-ID `fr-a1-w10-d06` · level a1 · status `published-ai-reviewed` · 5 activities · 23 graded exercises · 0 new words
+ID `fr-a1-w10-d06` · level a1 · status `published-ai-reviewed` · 5 activities · 24 graded exercises · 0 new words
 
 Outcomes:
 - Point out and describe clothes (ce, cette, ces; colours).
 - Use préférer, vouloir and pouvoir, and je voudrais politely.
 - Understand and take part in a shopping exchange.
 
-AI review notes: The writing model used a si-clause; simplified. A size hint matched any one-letter word (l’); tightened. The summary line about asking for another colour rewritten. Word count corrected. Checked: the review summary, the official OL shirt price (about 90 €) as plausible, the shop FAQ (exchange with receipt within 30 days is the shop’s own policy, not a legal right).
+AI review notes: The writing model used a si-clause; simplified. A size hint matched any one-letter word (l’); tightened. The summary line about asking for another colour rewritten. Word count corrected. Checked: the review summary, the official OL shirt price (about 90 €) as plausible, the shop FAQ (exchange with receipt within 30 days is the shop’s own policy, not a legal right). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: demonstratives, colours, préférer, vouloir, pouvoir (grammar; 10 min / 13 min)
+### Review: demonstratives, colours, préférer, vouloir, pouvoir (grammar; 8 min / 13 min)
 
 Grammar topic: Week 10 grammar review (`g-w10-review`)
 
@@ -952,7 +987,7 @@ Annotations: échanger = to exchange; un article = an item (in a shop); ouvert /
   - Answer: **No: it’s open Tuesday to Saturday** (option 3 of 3: Yes, 10 a.m.–7 p.m. · Yes, in the morning · No: it’s open Tuesday to Saturday)
   - Explanation: du mardi au samedi.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w10d06-w1)
 
@@ -981,7 +1016,7 @@ Prompt audio: Tu préfères cette veste grise ou cette veste noire ?
 Model answer: Je préfère la veste grise. La noire est trop chère !
 
 
-### Week 10 check (consolidation; 10 min / 13 min)
+### Week 10 check (consolidation; 12 min / 15 min)
 
 #### Your week 10 check
 
@@ -1017,3 +1052,10 @@ Ten questions. Aim for at least seven correct. This is a self-check for practice
 - **w10d06-c10** (mcq, grammar, topic: shopping) — Combien … ce pull ?
   - Answer: **coûte** (option 3 of 3: coûtent · coûtez · coûte)
   - Explanation: ce pull (singular): coûte.
+#### Coin culture: what « haute couture » means
+
+« Haute couture » is not just « expensive fashion »: in France it is a protected name. Only fashion houses that meet strict rules — clothes made to measure, largely by hand, in Paris workshops — can use it. Other clothes, made in standard sizes, are « le prêt-à-porter » (ready-to-wear).
+
+- **w10d06-cc-q1** (mcq, vocabulary, topic: culture) — Clothes made in standard sizes are called…
+  - Answer: **prêt-à-porter** (option 3 of 3: haute couture · sur mesure · prêt-à-porter)
+  - Explanation: Ready-to-wear.

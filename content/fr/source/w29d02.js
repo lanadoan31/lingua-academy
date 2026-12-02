@@ -117,4 +117,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A decorative self-correction inside an AUDIO item (une douzaine… non, deux paniers) also contradicted the keyed answer — cut. Ear items contrast j'ai / j'en ai by the nasal [ɑ̃] plus liaison n, which TTS renders reliably. The Croix-Rousse market runs daily except Monday (real), and May strawberries/first cherries are seasonally right. cược (valid Vietnamese, missing from Hunspell) was allowed last week." };
 
+require('./_culture')(day);
 module.exports = day;

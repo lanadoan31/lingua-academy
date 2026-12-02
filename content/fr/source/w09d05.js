@@ -139,4 +139,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "“billet” removed as a wrong option for a metro ticket (un billet de métro is also heard); the vocabulary note now says so. The woman Minh asks the way is now described as older, to match the Vietnamese cháu / bà. Checked: en + vehicle, à pied / à vélo (en vélo heard in speech); prendre le / la; un arrêt de bus vs une station de métro; bus [bys]; tramway [tʁam.wɛ]; perdu / perdue." };
 
+require('./_culture')(day);
 module.exports = day;

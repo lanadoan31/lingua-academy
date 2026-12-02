@@ -139,4 +139,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A distractor was not a real word (mourie); replaced. A distractor in the imparfait (j’étais né) replaced by a gender error. An ambiguous item (devenu + article) replaced. Untaught words annotated (les plus lus, découvert, enseigner). A model biography sent Linh’s mother to Paris for a year (an unlikely new fact); now Hô Chi Minh-Ville. Facts checked: Auguste (1862) and Louis (1864) Lumière born in Besançon, family in Lyon from 1870, cinématographe 1895, first public screening in Paris on 28 December 1895, deaths 1948 and 1954, Institut Lumière; Saint-Exupéry born in Lyon in 1900, Le Petit Prince 1943, lost on a flight in July 1944, airport named after him in 2000." };
 
+require('./_culture')(day);
 module.exports = day;

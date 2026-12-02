@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Checked both texts against the taught grammar (no object pronouns, no reflexives outside glosses), the Lyon line D facts (driverless, Saxe-Gambetta is on line D), continuity with Mei's writing-workshop text from week 13 and Moka from week 11. Invented participle distractors (ouvri, ouvru) replaced with real forms."
+      "notes": "Checked both texts against the taught grammar (no object pronouns, no reflexives outside glosses), the Lyon line D facts (driverless, Saxe-Gambetta is on line D), continuity with Mei's writing-workshop text from week 13 and Moka from week 11. Invented participle distractors (ouvri, ouvru) replaced with real forms. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -536,8 +536,8 @@
       "type": "reading",
       "skill": "reading",
       "minutes": {
-        "45": 18,
-        "60": 24
+        "45": 16,
+        "60": 22
       },
       "outcomes": [
         "o-read-story",
@@ -912,8 +912,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-read-story"
@@ -988,6 +988,51 @@
               "en": "descendre takes être: il est descendu.",
               "vi": "descendre đi với être: il est descendu."
             }
+          }
+        },
+        {
+          "id": "w16d03-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Perrault’s tales",
+            "vi": "Góc văn hóa: truyện cổ tích của Perrault"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In 1697, Charles Perrault published famous fairy tales: « Le Petit Chaperon rouge » (Little Red Riding Hood), « Cendrillon » (Cinderella), « La Belle au bois dormant » (Sleeping Beauty) and « Le Maître chat ou le Chat botté » (Puss in Boots), the clever cat who makes his poor master rich. Il était une fois… (Once upon a time…)",
+                "vi": "Năm 1697, Charles Perrault xuất bản những truyện cổ tích nổi tiếng: « Le Petit Chaperon rouge » (Cô bé quàng khăn đỏ), « Cendrillon » (Cô bé Lọ Lem), « La Belle au bois dormant » (Người đẹp ngủ trong rừng) và « Le Maître chat ou le Chat botté » (Mèo đi hia), chú mèo thông minh giúp người chủ nghèo trở nên giàu có. Il était une fois… (Ngày xửa ngày xưa…)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w16d03-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Il était une fois… » means…",
+              "vi": "« Il était une fois… » nghĩa là…"
+            },
+            "options": [
+              "Good night.",
+              "The end.",
+              "Once upon a time…"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "The first words of a fairy tale.",
+              "vi": "Câu mở đầu truyện cổ tích."
+            },
+            "optionsVi": [
+              "Chúc ngủ ngon.",
+              "Hết.",
+              "Ngày xửa ngày xưa…"
+            ]
           }
         }
       ]

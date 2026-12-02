@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "The B1 clitic en slipped into Minh's line as a self-correction (tu en…) — removed; an English fact in a French table cell became un fait. The Sunday 18 April visit pays off day 3 exactly: ten-minute wait, two waitresses, twelve-euro dish, the promised honest review."
+      "notes": "The B1 clitic en slipped into Minh's line as a self-correction (tu en…) — removed; an English fact in a French table cell became un fait. The Sunday 18 April visit pays off day 3 exactly: ten-minute wait, two waitresses, twelve-euro dish, the promised honest review. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -43,7 +43,7 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 10,
+        "45": 8,
         "60": 13
       },
       "outcomes": [
@@ -705,7 +705,7 @@
       "skill": "writing",
       "minutes": {
         "45": 10,
-        "60": 14
+        "60": 12
       },
       "outcomes": [
         "o-w25-skills"
@@ -811,8 +811,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 8,
-        "60": 11
+        "45": 10,
+        "60": 13
       },
       "outcomes": [
         "o-w25-grammar",
@@ -1074,6 +1074,46 @@
             "explanation": {
               "en": "The peaceful French ending.",
               "vi": "Câu kết hòa bình kiểu Pháp."
+            }
+          }
+        },
+        {
+          "id": "w25d06-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: la laïcité",
+            "vi": "Góc văn hóa: nguyên tắc thế tục"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "A law of 1905 separated the Churches and the State in France: this is the basis of « la laïcité ». The State is neutral and guarantees the freedom to believe or not to believe. It is a frequent topic of debate — and a word worth knowing at B1.",
+                "vi": "Một đạo luật năm 1905 đã tách Giáo hội và Nhà nước ở Pháp: đó là nền tảng của « la laïcité » (nguyên tắc thế tục). Nhà nước giữ trung lập và bảo đảm quyền tự do tín ngưỡng hay không tín ngưỡng. Đây là chủ đề tranh luận thường xuyên — và là một từ đáng biết ở trình độ B1."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w25d06-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The law separating the Churches and the State in France dates from…",
+              "vi": "Đạo luật tách Giáo hội và Nhà nước ở Pháp có từ năm…"
+            },
+            "options": [
+              "1789",
+              "1958",
+              "1905"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "1905.",
+              "vi": "1905."
             }
           }
         }

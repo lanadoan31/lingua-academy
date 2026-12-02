@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Three expressions in the FAQ (étrangères, du monde entier, il faut réserver) were not annotated; added. Reading word counts corrected (84 → 78, 72 → 70)."
+      "notes": "Three expressions in the FAQ (étrangères, du monde entier, il faut réserver) were not annotated; added. Reading word counts corrected (84 → 78, 72 → 70). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -652,8 +652,8 @@
       "type": "reading",
       "skill": "reading",
       "minutes": {
-        "45": 17,
-        "60": 22
+        "45": 15,
+        "60": 20
       },
       "outcomes": [
         "o-read-qa",
@@ -1005,8 +1005,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-qwords"
@@ -1106,6 +1106,51 @@
               "en": "que → qu’ before il.",
               "vi": "que → qu’ trước il."
             }
+          }
+        },
+        {
+          "id": "w07d03-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: « le 20 heures »",
+            "vi": "Góc văn hóa: bản tin « 20 giờ »"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "For decades, many French families have watched the evening television news at 20 h, simply called « le 20 heures », on the main national channels. It is often the time of dinner — and of discussions about the news of the day.",
+                "vi": "Trong nhiều thập kỷ, nhiều gia đình Pháp xem bản tin truyền hình buổi tối lúc 20 giờ, gọi tắt là « le 20 heures », trên các kênh quốc gia chính. Đó thường là giờ ăn tối — và giờ bàn luận về tin tức trong ngày."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w07d03-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Le 20 heures » is…",
+              "vi": "« Le 20 heures » là…"
+            },
+            "options": [
+              "a restaurant",
+              "a train",
+              "the evening TV news"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "The 8 p.m. news.",
+              "vi": "Bản tin 8 giờ tối."
+            },
+            "optionsVi": [
+              "một nhà hàng",
+              "một chuyến tàu",
+              "bản tin truyền hình buổi tối"
+            ]
           }
         }
       ]

@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A j'en suis sûre self-correction (en is B1) removed from Thu's email; retrouvé simplified to vu; email spelled e-mail in the French; a blank-before-comma frame fixed; answers rebalanced from 57%. The exam dates checked: Wednesday 16 June 2027 is a real Wednesday (a class day), oral the week of 21 June, written before the orals."
+      "notes": "A j'en suis sûre self-correction (en is B1) removed from Thu's email; retrouvé simplified to vu; email spelled e-mail in the French; a blank-before-comma frame fixed; answers rebalanced from 57%. The exam dates checked: Wednesday 16 June 2027 is a real Wednesday (a class day), oral the week of 21 June, written before the orals. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -516,8 +516,8 @@
       "type": "reading",
       "skill": "reading",
       "minutes": {
-        "45": 17,
-        "60": 23
+        "45": 15,
+        "60": 21
       },
       "outcomes": [
         "o-read-letters",
@@ -916,8 +916,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-register"
@@ -992,6 +992,51 @@
               "en": "The exam takes place THERE → où.",
               "vi": "Kỳ thi diễn ra Ở ĐÓ → où."
             }
+          }
+        },
+        {
+          "id": "w24d03-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Madame de Sévigné’s letters",
+            "vi": "Góc văn hóa: những lá thư của bà de Sévigné"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In the seventeenth century, Madame de Sévigné wrote more than a thousand letters, many to her daughter, about life at the court of Louis XIV and in Paris. Published after her death, they became a classic of French literature. A letter can be a work of art!",
+                "vi": "Vào thế kỷ XVII, bà de Sévigné đã viết hơn một nghìn lá thư, nhiều lá gửi con gái, về cuộc sống ở triều đình Louis XIV và ở Paris. Được xuất bản sau khi bà mất, những lá thư trở thành tác phẩm kinh điển của văn học Pháp. Một lá thư cũng có thể là một tác phẩm nghệ thuật!"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w24d03-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Madame de Sévigné is famous for her…",
+              "vi": "Bà de Sévigné nổi tiếng nhờ…"
+            },
+            "options": [
+              "letters",
+              "paintings",
+              "recipes"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Many letters to her daughter.",
+              "vi": "Nhiều lá thư gửi con gái."
+            },
+            "optionsVi": [
+              "những lá thư",
+              "những bức tranh",
+              "những công thức nấu ăn"
+            ]
           }
         }
       ]

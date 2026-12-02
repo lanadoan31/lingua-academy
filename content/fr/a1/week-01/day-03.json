@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-29",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Corrected un/une explanation (grammatical gender, not sex), clarified voici, rebalanced answer positions."
+      "notes": "Corrected un/une explanation (grammatical gender, not sex), clarified voici, rebalanced answer positions. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -628,8 +628,8 @@
       "type": "reading",
       "skill": "reading",
       "minutes": {
-        "45": 15,
-        "60": 20
+        "45": 13,
+        "60": 18
       },
       "outcomes": [
         "o-read",
@@ -1270,8 +1270,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 7
+        "45": 7,
+        "60": 9
       },
       "outcomes": [
         "o-read",
@@ -1368,6 +1368,46 @@
             "explanation": {
               "en": "With a boss, use vous: Et vous ?",
               "vi": "Với sếp, dùng vous: Et vous ?"
+            }
+          }
+        },
+        {
+          "id": "w01d03-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: « Bonjour, madame ! »",
+            "vi": "Góc văn hóa: « Bonjour, madame ! »"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In France, you say « Bonjour » when you enter a shop, a bakery or a doctor’s waiting room, and « Au revoir » when you leave. Adding « madame » or « monsieur » is even more polite. Asking a question without saying « bonjour » first can seem rude.",
+                "vi": "Ở Pháp, bạn nói « Bonjour » khi bước vào cửa hàng, tiệm bánh hay phòng chờ bác sĩ, và « Au revoir » khi ra về. Thêm « madame » hoặc « monsieur » thì càng lịch sự. Hỏi điều gì đó mà không chào « bonjour » trước có thể bị coi là bất lịch sự."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w01d03-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "You enter a bakery. The first thing to say is…",
+              "vi": "Bạn bước vào tiệm bánh. Điều đầu tiên cần nói là…"
+            },
+            "options": [
+              "Une baguette !",
+              "Au revoir.",
+              "Bonjour, madame."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Greet first, then ask.",
+              "vi": "Chào trước, rồi mới hỏi."
             }
           }
         }

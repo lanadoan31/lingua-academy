@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Checked the pharmacist's warnings (two boxes a day is dangerous; no syrup before driving — consistent with the day-3 label), the ph = [f] rule, and the register (vous at the pharmacy, tu between friends). The carte Vitale appears as a cultural gloss only."
+      "notes": "Checked the pharmacist's warnings (two boxes a day is dangerous; no syrup before driving — consistent with the day-3 label), the ph = [f] rule, and the register (vous at the pharmacy, tu between friends). The carte Vitale appears as a cultural gloss only. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -598,8 +598,8 @@
       "type": "speaking",
       "skill": "speaking",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-pharmacy",
@@ -773,8 +773,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 7,
-        "60": 10
+        "45": 9,
+        "60": 12
       },
       "outcomes": [
         "o-give-advice"
@@ -849,6 +849,51 @@
               "en": "Impossible: je ne peux pas.",
               "vi": "Không thể: je ne peux pas."
             }
+          }
+        },
+        {
+          "id": "w20d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: mushrooms at the pharmacy",
+            "vi": "Góc văn hóa: mang nấm đến hiệu thuốc"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In autumn, many French people pick wild mushrooms in the forest. By tradition, you can show your basket to a pharmacist, who may help you tell edible mushrooms from poisonous ones. Not every pharmacist does it today — when in doubt, don’t eat!",
+                "vi": "Vào mùa thu, nhiều người Pháp hái nấm dại trong rừng. Theo truyền thống, bạn có thể mang giỏ nấm cho dược sĩ xem, họ có thể giúp bạn phân biệt nấm ăn được và nấm độc. Ngày nay không phải dược sĩ nào cũng làm việc này — khi nghi ngờ, đừng ăn!"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w20d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "By tradition, who can help you check wild mushrooms in France?",
+              "vi": "Theo truyền thống, ai có thể giúp bạn kiểm tra nấm dại ở Pháp?"
+            },
+            "options": [
+              "a police officer",
+              "a baker",
+              "a pharmacist"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Many pharmacists are trained for it — when in doubt, don’t eat.",
+              "vi": "Nhiều dược sĩ được đào tạo việc này — khi nghi ngờ, đừng ăn."
+            },
+            "optionsVi": [
+              "một cảnh sát",
+              "một thợ làm bánh",
+              "một dược sĩ"
+            ]
           }
         }
       ]

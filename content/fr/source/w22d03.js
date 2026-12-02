@@ -127,4 +127,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "recevrez and énergie annotated in the horoscope; un grand service (service untaught) rephrased; stem fragments in explanations replaced with full forms; a bare '___ .' frame removed; answer positions rebalanced from 62%. Zodiac date ranges checked (Poissons 19/2–20/3, Bélier 21/3–19/4, Taureau 20/4–20/5)." };
 
+require('./_culture')(day);
 module.exports = day;

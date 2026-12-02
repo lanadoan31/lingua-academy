@@ -169,4 +169,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: 'Note on adorer corrected (aimer, not adorer, is the usual verb of love for people, but the earlier wording was too absolute); continuity: Bastien’s profile framed as the profile through which Linh found him (he is already her partner since W2 D5); Sofia signs À bientôt rather than Bisous to someone she has met once; word counts corrected; full stop removed from a word-order exercise.' };
 
+require('./_culture')(day);
 module.exports = day;

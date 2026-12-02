@@ -142,4 +142,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Answers rebalanced (64% → 45%). Reading word counts corrected. The entrer note was confusing (“no into”); rewritten as entrer dans. Checked: imperative formation, the dropped -s for -er verbs and aller (Va !), Prends / Fais keep -s, nous = let’s, negative imperative, infinitive on signs; POUSSEZ / TIREZ." };
 
+require('./_culture')(day);
 module.exports = day;

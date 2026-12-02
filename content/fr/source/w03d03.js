@@ -134,4 +134,5 @@ const day = {
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-29', by: 'Claude (AI acting as French teacher) + automated QA', notes: 'French typography (space before colon) in the gender-endings table; garbled spelling note on appartement rewritten; flat-share ad now lists four bedrooms (three flatmates + one free room); replaced la toilette with la fourchette as an -ette example; rebalanced answers (79% → 43%).' };
 
+require('./_culture')(day);
 module.exports = day;

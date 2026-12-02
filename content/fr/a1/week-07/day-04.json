@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "An English placeholder (“your name”) in the French column of the plan table replaced by Prénom Nom; IPA of cordialement corrected; word count corrected (66 → 57). Checked: inversion taught mainly with vous; est-ce que and inversion never mixed."
+      "notes": "An English placeholder (“your name”) in the French column of the plan table replaced by Prénom Nom; IPA of cordialement corrected; word count corrected (66 → 57). Checked: inversion taught mainly with vous; est-ce que and inversion never mixed. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -837,8 +837,8 @@
       "type": "production",
       "skill": "writing",
       "minutes": {
-        "45": 15,
-        "60": 20
+        "45": 13,
+        "60": 18
       },
       "outcomes": [
         "o-email-info",
@@ -975,8 +975,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 9
+        "45": 8,
+        "60": 11
       },
       "outcomes": [
         "o-three-ways"
@@ -1067,6 +1067,46 @@
             "explanation": {
               "en": "A price: combien.",
               "vi": "Giá tiền: combien."
+            }
+          }
+        },
+        {
+          "id": "w07d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: polite e-mails",
+            "vi": "Góc văn hóa: thư điện tử lịch sự"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "A formal e-mail in French often starts with « Madame, Monsieur, » when you do not know the person, and ends with « Cordialement » (kind regards) or « Bien cordialement ». « Bisous » (kisses) is only for friends and family!",
+                "vi": "Một thư điện tử trang trọng bằng tiếng Pháp thường mở đầu bằng « Madame, Monsieur, » khi bạn không biết người nhận, và kết thúc bằng « Cordialement » (trân trọng) hoặc « Bien cordialement ». « Bisous » (hôn nhé) chỉ dành cho bạn bè và gia đình!"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w07d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "You write to a hotel you don’t know. You end with…",
+              "vi": "Bạn viết thư cho một khách sạn chưa quen. Bạn kết thư bằng…"
+            },
+            "options": [
+              "Cordialement",
+              "Bisous",
+              "Salut"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Cordialement: neutral and polite.",
+              "vi": "Cordialement: trung tính và lịch sự."
             }
           }
         }

@@ -10,13 +10,13 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — When I was little: the imparfait
 
-ID `fr-a2-w15-d01` · level a2 · status `published-ai-reviewed` · 5 activities · 21 graded exercises · 8 new words
+ID `fr-a2-w15-d01` · level a2 · status `published-ai-reviewed` · 5 activities · 22 graded exercises · 8 new words
 
 Outcomes:
 - Form the imparfait from the nous form of the present (nous parlons → je parlais); être → j’étais.
 - Talk about past habits: Quand j’étais petit(e), je jouais… tous les dimanches.
 
-AI review notes: A mistakes row mixed two forms and an explanation of -aient was unclear; both rewritten. A writing hint for imparfait endings also matched mais / jamais / français; excluded. Checked: formation from the nous stem, être → ét-, -ais / -ait / -aient all [ɛ], je mangeais, habit vs single event, 25 January 2027 is a Monday.
+AI review notes: A mistakes row mixed two forms and an explanation of -aient was unclear; both rewritten. A writing hint for imparfait endings also matched mais / jamais / français; excluded. Checked: formation from the nous stem, être → ét-, -ais / -ait / -aient all [ɛ], je mangeais, habit vs single event, 25 January 2027 is a Monday. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -40,7 +40,7 @@ AI review notes: A mistakes row mixed two forms and an explanation of -aient was
   - Answer: **l’école primaire** (option 2 of 3: le lycée · l’école primaire · l’université)
   - Explanation: école primaire (6–11), collège (11–15), lycée (15–18).
 
-### Grammar: the imparfait (grammar; 15 min / 19 min)
+### Grammar: the imparfait (grammar; 13 min / 17 min)
 
 Grammar topic: The imparfait: formation; past habits (`g-imparfait-intro`)
 
@@ -164,7 +164,7 @@ Prompt audio: Quand tu étais petit, qu’est-ce que tu faisais le dimanche ?
 Model answer: Le dimanche, je mangeais chez mes grands-parents, et l’après-midi, je jouais avec mes cousins.
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w15d01-c1** (match, grammar, topic: imparfait) — Match each subject with the right form of habiter.
   - Answer: j’ = habitais; il = habitait; nous = habitions; vous = habitiez; ils = habitaient
@@ -175,18 +175,25 @@ Model answer: Le dimanche, je mangeais chez mes grands-parents, et l’après-mi
 - **w15d01-c3** (mcq, grammar, topic: passe-compose-etre) — Review from week 14: Linh … partie à 9 h 15.
   - Answer: **est** (option 3 of 3: a · était · est)
   - Explanation: partir: être (passé composé).
+#### Coin culture: school from age three
+
+In France, school is compulsory from age 3 (since 2019): children start at « l’école maternelle », then go to « l’école élémentaire » at 6, « le collège » at 11 and « le lycée » at 15. Quand j’étais petit, j’allais à la maternelle…
+
+- **w15d01-cc-q1** (mcq, vocabulary, topic: culture) — In France, « le collège » is for pupils aged about…
+  - Answer: **11 to 15** (option 3 of 3: 3 to 6 · 18 to 22 · 11 to 15)
+  - Explanation: Collège: lower secondary school, not a university.
 
 ---
 
 ## Day 2 — School memories: hearing the imparfait
 
-ID `fr-a2-w15-d02` · level a2 · status `published-ai-reviewed` · 6 activities · 20 graded exercises · 8 new words
+ID `fr-a2-w15-d02` · level a2 · status `published-ai-reviewed` · 6 activities · 21 graded exercises · 8 new words
 
 Outcomes:
 - Hear the difference between je parle, je parlais and j’ai parlé.
 - Understand someone describing their childhood and school days.
 
-AI review notes: Answers rebalanced (64% in one slot). Checked: nous riions (double i), [ʒə]…[ɛ] vs [ʒe] for imparfait vs passé composé, the advice to rely on the auxiliary because many speakers merge [e] / [ɛ], Wednesday off school in France from 1972 (M. Garnier’s 1970s schooling), Bastien’s grandmother’s age (20 in 1975) fits “elderly, active”.
+AI review notes: Answers rebalanced (64% in one slot). Checked: nous riions (double i), [ʒə]…[ɛ] vs [ʒe] for imparfait vs passé composé, the advice to rely on the auxiliary because many speakers merge [e] / [ɛ], Wednesday off school in France from 1972 (M. Garnier’s 1970s schooling), Bastien’s grandmother’s age (20 in 1975) fits “elderly, active”. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -241,7 +248,7 @@ By the end of this lesson you can tell which tense a speaker is using, even at n
   - Answer: **était**
   - Explanation: être → ét- + -ait.
 
-### Listening: two childhoods (listening; 15 min / 20 min)
+### Listening: two childhoods (listening; 13 min / 18 min)
 
 #### Dialogue: Radio : souvenirs d’école
 
@@ -342,7 +349,7 @@ Automatic hints check: The imparfait.
 Learner checklist: Imparfait for habits and descriptions. sage agrees? No: sage is the same for a boy or a girl.
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w15d02-c1** (mcq, listening, topic: imparfait) — Listen. Which tense? Audio: “Il aidait son père.”.
   - Answer: **imparfait** (option 1 of 2: imparfait · passé composé)
@@ -354,18 +361,25 @@ Learner checklist: Imparfait for habits and descriptions. sage agrees? No: sage 
   - Answer: **Nous jouions aux billes dans la cour**
   - Tokens shown: cour / jouions / Nous / la / aux / dans / billes
   - Explanation: Nous jouions aux billes dans la cour.
+#### Coin culture: Jules Ferry’s school
+
+In 1881–1882, laws named after the minister Jules Ferry made primary school free, compulsory and secular (« gratuite, obligatoire et laïque »). Many schools are named after him. Older French people remember ink, the blackboard and the « dictée ».
+
+- **w15d02-cc-q1** (mcq, vocabulary, topic: culture) — Jules Ferry’s laws made primary school…
+  - Answer: **free, compulsory and secular** (option 3 of 3: only for boys · private and expensive · free, compulsory and secular)
+  - Explanation: Gratuite, obligatoire et laïque.
 
 ---
 
 ## Day 3 — How it was: describing the past
 
-ID `fr-a2-w15-d03` · level a2 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
+ID `fr-a2-w15-d03` · level a2 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
 
 Outcomes:
 - Describe places and people in the past: c’était, il y avait, il faisait, ça sentait.
 - Read a personal text about childhood and find the descriptions and the habits.
 
-AI review notes: A non-word distractor combination (est été) replaced. An object pronoun (je l’aidais, week 21) and chez eux replaced. Seven words annotated. Word counts corrected; answers rebalanced. Checked: c’était / il y avait / il faisait / ça sentait / j’avais … ans, the Vieux-Port fish market, Hanoi’s narrow tall houses in the old quarter.
+AI review notes: A non-word distractor combination (est été) replaced. An object pronoun (je l’aidais, week 21) and chez eux replaced. Seven words annotated. Word counts corrected; answers rebalanced. Checked: c’était / il y avait / il faisait / ça sentait / j’avais … ans, the Vieux-Port fish market, Hanoi’s narrow tall houses in the old quarter. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -428,7 +442,7 @@ By the end of this lesson you can describe a place you knew as a child: what it 
   - Answer: **était** (option 3 of 3: est · a été · était)
   - Explanation: Description: c’était.
 
-### Reading: two childhoods, two cities (reading; 18 min / 24 min)
+### Reading: two childhoods, two cities (reading; 16 min / 22 min)
 
 #### Reading strategy: sort the sentences
 
@@ -491,7 +505,7 @@ Automatic hints check: A description phrase; The imparfait.
 Learner checklist: Description in the imparfait (not the passé composé). Age: j’avais… ans. 40 to 60 words.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w15d03-c1** (match, grammar, topic: imparfait) — Match the present with the imparfait.
   - Answer: c’est = c’était; il y a = il y avait; il fait = il faisait; ça sent = ça sentait
@@ -502,18 +516,25 @@ Learner checklist: Description in the imparfait (not the passé composé). Age: 
 - **w15d03-c3** (mcq, vocabulary, topic: childhood) — “Il y avait beaucoup de bruit” means…
   - Answer: **It was very noisy.** (option 1 of 3: It was very noisy. · There were a lot of people. · It was very hot.)
   - Explanation: le bruit = noise.
+#### Coin culture: « les Trente Glorieuses »
+
+The thirty years after the Second World War, roughly 1945–1975, are called « les Trente Glorieuses » (the Glorious Thirty): France grew fast, families bought cars, fridges and televisions, and many people moved from the countryside to the cities. À cette époque, la vie changeait très vite.
+
+- **w15d03-cc-q1** (mcq, vocabulary, topic: culture) — « Les Trente Glorieuses » were…
+  - Answer: **about thirty years of growth after 1945** (option 3 of 3: a sports competition · thirty kings of France · about thirty years of growth after 1945)
+  - Explanation: Roughly 1945–1975.
 
 ---
 
 ## Day 4 — My childhood: writing about the past
 
-ID `fr-a2-w15-d04` · level a2 · status `published-ai-reviewed` · 5 activities · 15 graded exercises · 8 new words
+ID `fr-a2-w15-d04` · level a2 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
 
 Outcomes:
 - Spell the imparfait correctly (je mangeais, je commençais) and ask questions with it (Tu habitais où ?).
 - Write a short text about your childhood: places, people, habits, seasons, then and now.
 
-AI review notes: Two non-word distractors (commencait, commenceait) replaced; the item now has a past context. The plural of printemps was generated as “printempss”; fixed. Three untaught words annotated in the model. One exercise added (14 → 15). Checked: je mangeais / nous mangions, je commençais / vous commenciez, en été / en automne / en hiver / au printemps, collège as a false friend, French summer holidays.
+AI review notes: Two non-word distractors (commencait, commenceait) replaced; the item now has a past context. The plural of printemps was generated as “printempss”; fixed. Three untaught words annotated in the model. One exercise added (14 → 15). Checked: je mangeais / nous mangions, je commençais / vous commenciez, en été / en automne / en hiver / au printemps, collège as a false friend, French summer holidays. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -604,7 +625,7 @@ Annotations: six ans de plus que moi = six years older than me (comparisons: wee
   - Answer: **She was shy and quiet; now she speaks three languages** (option 1 of 3: She was shy and quiet; now she speaks three languages · She was a nurse; now she is a student · Nothing)
   - Explanation: Au collège, j’étais timide… Maintenant… je parle trois langues.
 
-### Writing: my childhood (production; 14 min / 18 min)
+### Writing: my childhood (production; 12 min / 16 min)
 
 #### Plan your text
 
@@ -628,7 +649,7 @@ Automatic hints check: A description in the past; A habit word; Then and now.
 Learner checklist: imparfait for the past (-ais, -ait, -ions, -iez, -aient); present after maintenant. je mangeais, je commençais (spelling). 70 to 90 words.
 
 
-### Consolidation and review (consolidation; 6 min / 9 min)
+### Consolidation and review (consolidation; 8 min / 11 min)
 
 - **w15d04-c1** (match, vocabulary, topic: childhood) — Match each season with its preposition.
   - Answer: été = en été; hiver = en hiver; automne = en automne; printemps = au printemps
@@ -642,18 +663,25 @@ Learner checklist: imparfait for the past (-ais, -ait, -ions, -iez, -aient); pre
 - **w15d04-c3** (mcq, grammar, topic: then-now) — Avant, elle habitait à Madrid ; maintenant, elle … à Lyon.
   - Answer: **habite** (option 2 of 3: habitait · habite · a habité)
   - Explanation: maintenant + present.
+#### Coin culture: Le Petit Nicolas
+
+« Le Petit Nicolas », created by René Goscinny (text) and Jean-Jacques Sempé (drawings) from 1959, tells the funny everyday life of a schoolboy and his friends in the imparfait and passé composé, for example: « Quand on était à l’école, Alceste mangeait tout le temps. »
+
+- **w15d04-cc-q1** (mcq, vocabulary, topic: culture) — Le Petit Nicolas is…
+  - Answer: **a schoolboy in funny stories** (option 1 of 3: a schoolboy in funny stories · a king · a cook)
+  - Explanation: By Goscinny and Sempé.
 
 ---
 
 ## Day 5 — Then and now: how life has changed
 
-ID `fr-a2-w15-d05` · level a2 · status `published-ai-reviewed` · 5 activities · 15 graded exercises · 8 new words
+ID `fr-a2-w15-d05` · level a2 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
 
 Outcomes:
 - Compare then and now in conversation: Avant, je… ; maintenant, je ne… plus.
 - Ask someone about their childhood and their childhood dreams.
 
-AI review notes: An untaught verb (fumer), an imperative with a pronoun (Pose-moi) and an untaught structure (Qu’est-ce qui) replaced. The note on pareil overstated its informality; reworded. One exercise added (14 → 15). Checked: ne… plus and de after it, toujours / encore = still, je voulais devenir + job, Linh’s love of cheese and her motorbike in Hanoi.
+AI review notes: An untaught verb (fumer), an imperative with a pronoun (Pose-moi) and an untaught structure (Qu’est-ce qui) replaced. The note on pareil overstated its informality; reworded. One exercise added (14 → 15). Checked: ne… plus and de after it, toujours / encore = still, je voulais devenir + job, Linh’s love of cheese and her motorbike in Hanoi. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -752,7 +780,7 @@ Glossary: la tour = the tower (block); partout = everywhere; la nourriture = foo
 - Je voulais devenir professeure. [ʒə vu.lɛ də.və.niʁ pʁɔ.fɛ.sœʁ]
 
 
-### Speaking: your life before and now (production; 14 min / 18 min)
+### Speaking: your life before and now (production; 12 min / 16 min)
 
 #### Speaking task (w15d05-s1)
 
@@ -787,7 +815,7 @@ Prompt audio: Et aujourd’hui, c’est différent ?
 Model answer: Je ne regarde plus la télévision, mais je lis toujours beaucoup de bandes dessinées.
 
 
-### Consolidation and review (consolidation; 7 min / 10 min)
+### Consolidation and review (consolidation; 9 min / 12 min)
 
 - **w15d05-c1** (mcq, grammar, topic: then-now) — Tu joues encore du piano ? — Non, …
   - Answer: **plus maintenant.** (option 1 of 3: plus maintenant. · toujours. · déjà.)
@@ -801,21 +829,28 @@ Model answer: Je ne regarde plus la télévision, mais je lis toujours beaucoup 
 - **w15d05-c3** (mcq, grammar, topic: imparfait) — Quand elle était petite, elle … devenir vétérinaire.
   - Answer: **voulait** (option 1 of 3: voulait · veut · a voulu)
   - Explanation: Childhood dream: imparfait, elle voulait.
+#### Coin culture: the Minitel
+
+Before the Internet, millions of French homes had a Minitel, a small screen connected to the phone line, used from the 1980s to look up phone numbers, check train times or chat. The service closed on 30 June 2012. Avant, on utilisait le Minitel ; maintenant, on utilise Internet.
+
+- **w15d05-cc-q1** (mcq, vocabulary, topic: culture) — The Minitel was…
+  - Answer: **a French screen service on the phone line, before the Internet** (option 3 of 3: a metro line · a small car · a French screen service on the phone line, before the Internet)
+  - Explanation: Closed in 2012.
 
 ---
 
 ## Day 6 — Week 15 review: when we were young
 
-ID `fr-a2-w15-d06` · level a2 · status `published-ai-reviewed` · 5 activities · 25 graded exercises · 0 new words
+ID `fr-a2-w15-d06` · level a2 · status `published-ai-reviewed` · 5 activities · 26 graded exercises · 0 new words
 
 Outcomes:
 - Form and use the imparfait for habits and descriptions; ne… plus; avant / maintenant.
 - Understand spoken and written childhood memories.
 - Describe a person or a place from your past, in writing and speaking.
 
-AI review notes: Two non-word distractors (fait été, mangeions) replaced. Two items accepted only the imparfait although the present was also correct without a past context; context added. Object pronouns (la, lui) removed from the writing model. Checked: Kenji’s childhood near Tokyo, Hugo’s age fits filming with a phone, Linh phones her family at weekends.
+AI review notes: Two non-word distractors (fait été, mangeions) replaced. Two items accepted only the imparfait although the present was also correct without a past context; context added. Object pronouns (la, lui) removed from the writing model. Checked: Kenji’s childhood near Tokyo, Hugo’s age fits filming with a phone, Linh phones her family at weekends. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: the imparfait (grammar; 10 min / 13 min)
+### Review: the imparfait (grammar; 8 min / 13 min)
 
 Grammar topic: Week 15 grammar review (`g-w15-review`)
 
@@ -905,7 +940,7 @@ Annotations:
   - Answer: **He doesn’t play only classical music any more** (option 2 of 3: He doesn’t play the piano any more · He doesn’t play only classical music any more · He plays less)
   - Explanation: je ne joue plus seulement de la musique classique.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w15d06-w1)
 
@@ -934,7 +969,7 @@ Prompt audio: Et maintenant, qu’est-ce que tu fais toujours ?
 Model answer: Je lis toujours des bandes dessinées, mais je ne grimpe plus aux arbres !
 
 
-### Weekly check (consolidation; 8 min / 11 min)
+### Weekly check (consolidation; 10 min / 13 min)
 
 #### Your Week 15 check
 
@@ -970,3 +1005,10 @@ Ten questions on this week. Aim for at least eight correct. This is a self-check
 - **w15d06-c10** (text, grammar, topic: imparfait) — Complete with vouloir: Quand il était petit, il ___ devenir pilote. Frame: “Quand il était petit, il ___ devenir pilote.”.
   - Answer: **voulait**
   - Explanation: il voul- + -ait.
+#### Coin culture: la 2 CV
+
+The Citroën 2 CV, a small, simple and cheap car, was produced from 1948 to 1990. With its round shape and soft roof, it became a symbol of the post-war years. Mes grands-parents avaient une 2 CV !
+
+- **w15d06-cc-q1** (mcq, vocabulary, topic: culture) — The 2 CV is…
+  - Answer: **a small car** (option 3 of 3: a cheese · a train · a small car)
+  - Explanation: Citroën, 1948–1990.

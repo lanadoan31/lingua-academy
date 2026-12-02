@@ -183,4 +183,5 @@ const day = {
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-29', by: 'Claude (AI acting as French teacher) + automated QA', notes: 'Changed IPA of un from conservative [œ̃] to the usual [ɛ̃], with a note; allowed digits in the age hint.' };
 
+require('./_culture')(day);
 module.exports = day;

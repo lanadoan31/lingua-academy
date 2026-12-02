@@ -118,4 +118,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "magnifique and catastrophe (both caught before as untaught) removed from the teacher's line and a reference; a broken hint regex (its lookahead rejected qu'elle) fixed — the QA model-passes-hints rule caught it. The game scene explains in-story why Monday's class moved (Pentecôte, a real 2027 holiday). Pronoun shift (je → il, mon → son) is the day's tested core; tenses stay with present frames." };
 
+require('./_culture')(day);
 module.exports = day;

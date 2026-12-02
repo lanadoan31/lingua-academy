@@ -125,4 +125,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Yuki's le plus beau quartier que je connais kept in the indicative (the subjunctive after superlatives is B1; colloquial indicative is realistic for a learner speaking). The preceding-object agreement in que Léa a préparées stays recognition-only, consistent with week 21. retourner (week 14) verified before use in the model." };
 
+require('./_culture')(day);
 module.exports = day;

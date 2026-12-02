@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "An accepted answer that elided que before j’ (qu’) removed — que does not elide before a consonant sound; a vocab example that miscounted the canon grammar cards made generic; the model’s untaught entier and a bare noun progrès rewritten (lire un vrai livre; parler sans peur). Dont framed in-story as « une petite clé », explicitly honouring week 31’s canon that the subjonctif was the last big door. The de-test (de quoi ? de qui ?) stated and drilled on parler/besoin/peur/souvenir/rêver/fier, all taught de-expressions."
+      "notes": "An accepted answer that elided que before j’ (qu’) removed — que does not elide before a consonant sound; a vocab example that miscounted the canon grammar cards made generic; the model’s untaught entier and a bare noun progrès rewritten (lire un vrai livre; parler sans peur). Dont framed in-story as « une petite clé », explicitly honouring week 31’s canon that the subjonctif was the last big door. The de-test (de quoi ? de qui ?) stated and drilled on parler/besoin/peur/souvenir/rêver/fier, all taught de-expressions. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -300,8 +300,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 15,
-        "60": 19
+        "45": 13,
+        "60": 17
       },
       "outcomes": [
         "o-dont-verbs",
@@ -899,8 +899,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-dont-choose"
@@ -975,6 +975,51 @@
               "en": "il faut que → subjunctive: fasse.",
               "vi": "il faut que → subjonctif: fasse."
             }
+          }
+        },
+        {
+          "id": "w33d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the Collège de France",
+            "vi": "Góc văn hóa: Collège de France"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Founded in 1530 under François Ier, the Collège de France in Paris offers lectures by great researchers that are free and open to everyone — no registration, no exam, no diploma. Its motto: « Docet omnia » (it teaches everything). C’est une institution dont les portes sont ouvertes à tous.",
+                "vi": "Được thành lập năm 1530 dưới thời François Ier, Collège de France ở Paris tổ chức những bài giảng của các nhà nghiên cứu lớn, miễn phí và mở cho tất cả mọi người — không đăng ký, không thi, không bằng cấp. Châm ngôn của nó: « Docet omnia » (dạy mọi điều). C’est une institution dont les portes sont ouvertes à tous. (Đó là một ngôi trường mà cửa luôn mở cho tất cả.)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w33d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The lectures of the Collège de France are…",
+              "vi": "Các bài giảng của Collège de France…"
+            },
+            "options": [
+              "very expensive",
+              "only for doctors",
+              "free and open to everyone"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "No registration, no diploma.",
+              "vi": "Không đăng ký, không bằng cấp."
+            },
+            "optionsVi": [
+              "rất đắt",
+              "chỉ dành cho bác sĩ",
+              "miễn phí và mở cho mọi người"
+            ]
           }
         }
       ]

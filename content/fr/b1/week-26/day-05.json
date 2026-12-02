@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "couru nearly returned inside a reference (third catch overall) — removed; dessus, ronde, profondément replaced; English parentheticals inside French table cells fixed; answers rebalanced from 83%. The repair-skill exercises (pardon, je recommence; describing a missing word with qui/que) are the day's topic, distinct from the retired decorative self-corrections."
+      "notes": "couru nearly returned inside a reference (third catch overall) — removed; dessus, ronde, profondément replaced; English parentheticals inside French table cells fixed; answers rebalanced from 83%. The repair-skill exercises (pardon, je recommence; describing a missing word with qui/que) are the day's topic, distinct from the retired decorative self-corrections. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -635,8 +635,8 @@
       "type": "speaking",
       "skill": "speaking",
       "minutes": {
-        "45": 16,
-        "60": 21
+        "45": 14,
+        "60": 19
       },
       "outcomes": [
         "o-tell-aloud",
@@ -838,8 +838,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 7,
-        "60": 10
+        "45": 9,
+        "60": 12
       },
       "outcomes": [
         "o-handle-trac"
@@ -913,6 +913,46 @@
             "explanation": {
               "en": "The keeping had started earlier → avait gardé.",
               "vi": "Việc giữ đã bắt đầu từ trước → avait gardé."
+            }
+          }
+        },
+        {
+          "id": "w26d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the Three Musketeers",
+            "vi": "Góc văn hóa: Ba chàng lính ngự lâm"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In 1844, Alexandre Dumas published « Les Trois Mousquetaires »: young d’Artagnan arrives in Paris and becomes the friend of Athos, Porthos and Aramis. Their motto, « Tous pour un, un pour tous ! », is still used today (often turned round as « Un pour tous, tous pour un ! »). The novel first appeared in instalments in a newspaper.",
+                "vi": "Năm 1844, Alexandre Dumas xuất bản « Les Trois Mousquetaires » (Ba chàng lính ngự lâm): chàng trai trẻ d’Artagnan đến Paris và trở thành bạn của Athos, Porthos và Aramis. Khẩu hiệu của họ, « Tous pour un, un pour tous ! » (Mọi người vì một người, một người vì mọi người!), vẫn được dùng đến ngày nay (thường được nói đảo lại: « Un pour tous, tous pour un ! »). Tiểu thuyết ban đầu được đăng nhiều kỳ trên một tờ báo."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w26d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The motto of the Three Musketeers is…",
+              "vi": "Khẩu hiệu của Ba chàng lính ngự lâm là…"
+            },
+            "options": [
+              "« Tous pour un, un pour tous ! »",
+              "« Liberté, Égalité, Fraternité »",
+              "« Bon appétit ! »"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Dumas, 1844.",
+              "vi": "Dumas, 1844."
             }
           }
         }

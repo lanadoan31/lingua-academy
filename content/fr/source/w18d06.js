@@ -122,4 +122,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Summary-table rule cells were being spell-checked as French; made bilingual, and a missing French space before a semicolon avoided. terrasse and hésiter (untaught) removed from the model; Ça y est annotated. Yuki's room is in another street of the Croix-Rousse, so it does not clash with Mei's full flat-share." };
 
+require('./_culture')(day);
 module.exports = day;

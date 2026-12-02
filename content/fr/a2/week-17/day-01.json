@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Checked the conjugation table (è in the four silent-ending forms), elision, negation and the futur proche + reflexive rule. An audio item dragged in untaught health vocabulary (c'est bon pour la santé); replaced. Hooked the lesson to je m'appelle, known since week 1."
+      "notes": "Checked the conjugation table (è in the four silent-ending forms), elision, negation and the futur proche + reflexive rule. An audio item dragged in untaught health vocabulary (c'est bon pour la santé); replaced. Hooked the lesson to je m'appelle, known since week 1. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -313,8 +313,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 15,
-        "60": 19
+        "45": 13,
+        "60": 17
       },
       "outcomes": [
         "o-reflexive-present"
@@ -1031,8 +1031,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-reflexive-present"
@@ -1138,6 +1138,51 @@
               "en": "The event that interrupts: a sonné.",
               "vi": "Sự việc cắt ngang: a sonné."
             }
+          }
+        },
+        {
+          "id": "w17d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: breakfast in a bowl",
+            "vi": "Góc văn hóa: bữa sáng trong chiếc bát"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "A traditional French breakfast is sweet and light: « des tartines » (slices of bread with butter and jam) and sometimes croissants on Sunday. Many people drink their coffee or hot chocolate in « un bol » (a bowl) and dip their bread in it.",
+                "vi": "Bữa sáng truyền thống của người Pháp ngọt và nhẹ: « des tartines » (lát bánh mì phết bơ và mứt) và đôi khi bánh sừng bò vào Chủ nhật. Nhiều người uống cà phê hoặc sô-cô-la nóng trong « un bol » (một chiếc bát) và nhúng bánh mì vào đó."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w17d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Une tartine » is…",
+              "vi": "« Une tartine » là…"
+            },
+            "options": [
+              "a cup of tea",
+              "a small tart",
+              "a slice of bread with butter or jam"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Bread, butter, jam.",
+              "vi": "Bánh mì, bơ, mứt."
+            },
+            "optionsVi": [
+              "một tách trà",
+              "một chiếc bánh tart nhỏ",
+              "một lát bánh mì phết bơ hoặc mứt"
+            ]
           }
         }
       ]

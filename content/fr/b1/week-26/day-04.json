@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "gants, sel, recette, reprendre (untaught) replaced in the model; answers rebalanced from 78%. Linh's model entry is her week-16 arrival retold with a pluperfect backstory — every detail (rain, taxi, two suitcases, fast speech, tears, next-day sun) checked against her file; venir de + infinitive (untaught) avoided."
+      "notes": "gants, sel, recette, reprendre (untaught) replaced in the model; answers rebalanced from 78%. Linh's model entry is her week-16 arrival retold with a pluperfect backstory — every detail (rain, taxi, two suitcases, fast speech, tears, next-day sun) checked against her file; venir de + infinitive (untaught) avoided. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -721,8 +721,8 @@
       "type": "production",
       "skill": "writing",
       "minutes": {
-        "45": 14,
-        "60": 20
+        "45": 12,
+        "60": 18
       },
       "outcomes": [
         "o-write-story",
@@ -870,8 +870,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-shape-story"
@@ -946,6 +946,46 @@
             "explanation": {
               "en": "à mon avis + a plain sentence.",
               "vi": "à mon avis + một câu bình thường."
+            }
+          }
+        },
+        {
+          "id": "w26d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Candide",
+            "vi": "Góc văn hóa: Candide"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In 1759, Voltaire published « Candide », a short philosophical tale: a naive young man travels the world and discovers that it is not « le meilleur des mondes possibles ». The famous last line: « Il faut cultiver notre jardin. » A whole story in a short book — an example for your 150 words!",
+                "vi": "Năm 1759, Voltaire xuất bản « Candide », một truyện triết lý ngắn: một chàng trai ngây thơ đi khắp thế giới và nhận ra rằng thế giới không phải là « le meilleur des mondes possibles » (thế giới tốt đẹp nhất có thể có). Câu kết nổi tiếng: « Il faut cultiver notre jardin. » (Phải vun trồng khu vườn của chúng ta.) Cả một câu chuyện trong một cuốn sách ngắn — tấm gương cho 150 từ của bạn!"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w26d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Candide » ends with the line…",
+              "vi": "« Candide » kết thúc bằng câu…"
+            },
+            "options": [
+              "« Il faut cultiver notre jardin. »",
+              "« Je pense, donc je suis. »",
+              "« Il était une fois… »"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Voltaire, 1759.",
+              "vi": "Voltaire, 1759."
             }
           }
         }

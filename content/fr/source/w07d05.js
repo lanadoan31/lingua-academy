@@ -130,4 +130,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "No language corrections. Checked: polite refusal pattern (apology + reason with ne… pas + suggestion), moi non plus after a negative, and that pouvoir / venir are not used in exercises." };
 
+require('./_culture')(day);
 module.exports = day;

@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "avoir tort was planned as new vocabulary but vocabcheck found it taught in week 18 — replaced with la vérité (which anchors the fact/opinion theme); droit (untaught) replaced in an exercise; the subjunctive after je ne pense pas que is explicitly signposted to week 31 and every exercise keeps opinions affirmative."
+      "notes": "avoir tort was planned as new vocabulary but vocabcheck found it taught in week 18 — replaced with la vérité (which anchors the fact/opinion theme); droit (untaught) replaced in an exercise; the subjunctive after je ne pense pas que is explicitly signposted to week 31 and every exercise keeps opinions affirmative. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -292,8 +292,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 15,
-        "60": 19
+        "45": 13,
+        "60": 17
       },
       "outcomes": [
         "o-opinion-verbs",
@@ -919,8 +919,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-opinion-verbs"
@@ -994,6 +994,46 @@
             "explanation": {
               "en": "You walk IN it → où.",
               "vi": "Bạn đi bộ TRONG đó → où."
+            }
+          }
+        },
+        {
+          "id": "w25d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: a quotation Voltaire never wrote",
+            "vi": "Góc văn hóa: câu nói Voltaire chưa từng viết"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "« Je ne suis pas d’accord avec ce que vous dites, mais je me battrai jusqu’à la mort pour que vous ayez le droit de le dire. » This famous sentence is often attributed to Voltaire, but it was written in English in 1906 by his biographer Evelyn Beatrice Hall (pen name S. G. Tallentyre) to sum up his ideas; the French version is a translation. À mon avis, il faut toujours vérifier une citation !",
+                "vi": "« Je ne suis pas d’accord avec ce que vous dites, mais je me battrai jusqu’à la mort pour que vous ayez le droit de le dire. » (Tôi không đồng ý với điều anh nói, nhưng tôi sẽ đấu tranh đến chết để anh có quyền nói điều đó.) Câu nổi tiếng này thường được gán cho Voltaire, nhưng thật ra do người viết tiểu sử của ông, Evelyn Beatrice Hall (bút danh S. G. Tallentyre), viết bằng tiếng Anh năm 1906 để tóm tắt tư tưởng của ông; bản tiếng Pháp là bản dịch. À mon avis, il faut toujours vérifier une citation ! (Theo tôi, luôn phải kiểm tra một câu trích dẫn!)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w25d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Who actually wrote « Je ne suis pas d’accord avec ce que vous dites… »?",
+              "vi": "Ai thực sự đã viết « Je ne suis pas d’accord avec ce que vous dites… »?"
+            },
+            "options": [
+              "Voltaire",
+              "Victor Hugo",
+              "Evelyn Beatrice Hall"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "In 1906, to sum up Voltaire’s ideas.",
+              "vi": "Năm 1906, để tóm tắt tư tưởng của Voltaire."
             }
           }
         }

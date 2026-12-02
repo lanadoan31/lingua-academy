@@ -123,4 +123,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "énergie (annotated-only) removed from a reference; bánh mì added to the allow list; a ?! cleaned; le secret glossed. The debate teams use only the four established class members; Léa appears only in a vocabulary example." };
 
+require('./_culture')(day);
 module.exports = day;

@@ -119,4 +119,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Two explanation quotes updated after their dialogue lines changed (on se promène; une heure au parc); promenade (untaught noun) rewritten around se promener; en forme removed from the check; la salle silencieuse heading simplified; Minh quotes Mme Dubois’s week-31 soirées douces verbatim as canon. The 10-item check covers all three dont jobs, dont vs donc, c’est-à-dire and the education words, with the standard self-check honesty wording." };
 
+require('./_culture')(day);
 module.exports = day;

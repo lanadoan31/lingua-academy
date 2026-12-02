@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Non-word distractor (œux) replaced; a model answer that mixed English into the French moved its alternative into the prompt; Vietnamese literal gloss of les yeux verts corrected. App display fix found here: the vocabulary notebook and flashcards showed l’ âge / l’ œil with a stray space."
+      "notes": "Non-word distractor (œux) replaced; a model answer that mixed English into the French moved its alternative into the prompt; Vietnamese literal gloss of les yeux verts corrected. App display fix found here: the vocabulary notebook and flashcards showed l’ âge / l’ œil with a stray space. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -908,8 +908,8 @@
       "type": "production",
       "skill": "speaking",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-describe-talk",
@@ -972,8 +972,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 7,
-        "60": 10
+        "45": 9,
+        "60": 12
       },
       "outcomes": [
         "o-appearance"
@@ -1047,6 +1047,51 @@
               "en": "One mother: leur mère.",
               "vi": "Một người mẹ: leur mère."
             }
+          }
+        },
+        {
+          "id": "w05d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: godparents",
+            "vi": "Góc văn hóa: cha mẹ đỡ đầu"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Many French children have a « parrain » (godfather) and a « marraine » (godmother), chosen by the parents among close friends or family. They are often present at birthdays and important moments, even in families that are not religious.",
+                "vi": "Nhiều trẻ em Pháp có « parrain » (cha đỡ đầu) và « marraine » (mẹ đỡ đầu), do cha mẹ chọn trong số bạn thân hoặc người thân. Họ thường có mặt trong các dịp sinh nhật và những khoảnh khắc quan trọng, kể cả trong những gia đình không theo đạo."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w05d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« ma marraine » is…",
+              "vi": "« ma marraine » là…"
+            },
+            "options": [
+              "my godmother",
+              "my grandmother",
+              "my neighbour"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "parrain / marraine = godfather / godmother.",
+              "vi": "parrain / marraine = cha / mẹ đỡ đầu."
+            },
+            "optionsVi": [
+              "mẹ đỡ đầu của tôi",
+              "bà của tôi",
+              "hàng xóm của tôi"
+            ]
           }
         }
       ]

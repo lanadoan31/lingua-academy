@@ -161,4 +161,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A word-order exercise had a comma token (it produced “l’eau , s’il”); removed. An exercise used frigo (not taught); now cuisine. Answers rebalanced (58% → 50%). Checked: du = de + le; de l’ before a vowel; le for general likes; de after a negative; boire forms and IPA." };
 
+require('./_culture')(day);
 module.exports = day;

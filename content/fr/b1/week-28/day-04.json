@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "grâce à + il → lui covered as a mistakes row; du/des contractions stated. The accepted answer for the à-gap reduced to à alone (no bare a). The 9 h 15 train echoes Linh's January ticket (week 12/14 canon); the one-day stay follows from the June exams. Answer positions rebalanced from 70%."
+      "notes": "grâce à + il → lui covered as a mistakes row; du/des contractions stated. The accepted answer for the à-gap reduced to à alone (no bare a). The 9 h 15 train echoes Linh's January ticket (week 12/14 canon); the one-day stay follows from the June exams. Answer positions rebalanced from 70%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -259,8 +259,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 13,
-        "60": 17
+        "45": 11,
+        "60": 15
       },
       "outcomes": [
         "o-cause-tools"
@@ -828,8 +828,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-cause-tools"
@@ -904,6 +904,51 @@
               "en": "Imagined machine: avions → ferions.",
               "vi": "Cỗ máy tưởng tượng: avions → ferions."
             }
+          }
+        },
+        {
+          "id": "w28d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the causes of 1789",
+            "vi": "Góc văn hóa: nguyên nhân của năm 1789"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Why did the French Revolution break out in 1789? Historians name several causes: the State’s huge debt, the high price of bread after bad harvests, and new ideas about equality and rights. Because of the crisis, Louis XVI called the États généraux, which opened at Versailles in May 1789 — and events moved very fast.",
+                "vi": "Vì sao Cách mạng Pháp bùng nổ năm 1789? Các nhà sử học nêu nhiều nguyên nhân: nợ nần khổng lồ của Nhà nước, giá bánh mì cao sau những vụ mùa thất bát, và những tư tưởng mới về bình đẳng và quyền con người. Vì cuộc khủng hoảng, vua Louis XVI triệu tập Hội nghị Ba đẳng cấp (États généraux), khai mạc tại Versailles vào tháng năm năm 1789 — và các sự kiện diễn ra rất nhanh."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w28d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Which is one of the causes of the Revolution of 1789?",
+              "vi": "Đâu là một trong những nguyên nhân của Cách mạng 1789?"
+            },
+            "options": [
+              "the First World War",
+              "the invention of the train",
+              "the high price of bread"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Also the State’s debt and new ideas.",
+              "vi": "Cùng với nợ của Nhà nước và tư tưởng mới."
+            },
+            "optionsVi": [
+              "Thế chiến I",
+              "việc phát minh ra tàu hỏa",
+              "giá bánh mì cao"
+            ]
           }
         }
       ]

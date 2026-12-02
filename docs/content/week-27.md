@@ -10,13 +10,13 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — The dreamer’s tense: the conditionnel présent
 
-ID `fr-b1-w27-d01` · level b1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
+ID `fr-b1-w27-d01` · level b1 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 8 new words
 
 Outcomes:
 - Form the conditionnel présent: futur stem + imparfait endings (j’aimerais, tu pourrais, il serait, nous irions).
 - Use it for polite requests (je voudrais, vous pourriez) and for dreams (dans ma vie idéale, j’aurais…).
 
-AI review notes: poliment proposed as new but taught in week 25 (caught by the build's duplicate-ID check); replaced with merveilleux / merveilleuse, which the week's models use. Stem fragments (ser-, aur-…) in explanations replaced with full forms per the week-22 rule. A decorative self-correction (« pardon, deux tomates ») removed from a consolidation prompt before QA. Minh's café dream and the March futur-simple round match his week-22 file.
+AI review notes: poliment proposed as new but taught in week 25 (caught by the build's duplicate-ID check); replaced with merveilleux / merveilleuse, which the week's models use. Stem fragments (ser-, aur-…) in explanations replaced with full forms per the week-22 rule. A decorative self-correction (« pardon, deux tomates ») removed from a consolidation prompt before QA. Minh's café dream and the March futur-simple round match his week-22 file. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -40,7 +40,7 @@ AI review notes: poliment proposed as new but taught in week 25 (caught by the b
   - Answer: **la politesse** (option 1 of 3: la politesse · le souhait · le million)
   - Explanation: Je voudrais un café, s’il vous plaît — much softer.
 
-### Grammar: the tense you already use (grammar; 15 min / 19 min)
+### Grammar: the tense you already use (grammar; 13 min / 17 min)
 
 Grammar topic: The conditionnel présent: formation; politeness and dreams (`g-conditionnel-present`)
 
@@ -146,7 +146,7 @@ Prompt audio: Décris-moi ta journée idéale !
 Model answer: Dans ma journée idéale, je me lèverais tard, vers dix heures. Je prendrais un grand petit-déjeuner avec ma famille. L’après-midi, je lirais près de la fenêtre, et le soir, mes amis viendraient dîner. Ce serait une journée parfaite pour moi.
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w27d01-c1** (mcq, grammar, topic: polite-phrases) — Au marché, poliment : « Je … un kilo de tomates, s’il vous plaît. »
   - Answer: **voudrais** (option 1 of 3: voudrais · veux · voulais)
@@ -157,18 +157,25 @@ Model answer: Dans ma journée idéale, je me lèverais tard, vers dix heures. J
 - **w27d01-c3** (mcq, grammar, topic: narration) — Review from week 26: Quand je suis arrivé au cinéma, le film … déjà commencé.
   - Answer: **avait** (option 2 of 3: a · avait · est)
   - Explanation: The earlier past → plus-que-parfait.
+#### Coin culture: the postman’s dream palace
+
+Ferdinand Cheval, a country postman in the Drôme, picked up stones on his rounds and built, alone, a fantastic palace in his garden at Hauterives: « le Palais idéal du facteur Cheval ». It took him thirty-three years (1879–1912). Et toi, tu pourrais construire un palais tout seul ?
+
+- **w27d01-cc-q1** (mcq, vocabulary, topic: culture) — Ferdinand Cheval, who built the « Palais idéal », was…
+  - Answer: **a postman** (option 3 of 3: an architect · a king · a postman)
+  - Explanation: Thirty-three years of work, alone.
 
 ---
 
 ## Day 2 — Dream or plan? Your ear decides
 
-ID `fr-b1-w27-d02` · level b1 · status `published-ai-reviewed` · 6 activities · 21 graded exercises · 6 new words
+ID `fr-b1-w27-d02` · level b1 · status `published-ai-reviewed` · 6 activities · 22 graded exercises · 6 new words
 
 Outcomes:
 - Hear the difference between futur and conditionnel: il sera / il serait, ils feront / ils feraient.
 - Follow people describing imaginary situations (an island, a million euros) in the conditionnel.
 
-AI review notes: magnifique (untaught) replaced in the host's line; couper and autour kept out of Léa's knife line. Graded ear items use only il/ils/elle and nous forms, where futur [a]/[ɔ̃] vs conditionnel [ɛ]/[jɔ̃] is a real, TTS-reliable contrast; the je merger (parlerai/parlerais) is stated honestly as context-dependent. Karim's island answer reuses his missing-the-sea canon; manqueraient keeps week 21's reversed logic.
+AI review notes: magnifique (untaught) replaced in the host's line; couper and autour kept out of Léa's knife line. Graded ear items use only il/ils/elle and nous forms, where futur [a]/[ɔ̃] vs conditionnel [ɛ]/[jɔ̃] is a real, TTS-reliable contrast; the je merger (parlerai/parlerais) is stated honestly as context-dependent. Karim's island answer reuses his missing-the-sea canon; manqueraient keeps week 21's reversed logic. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -218,7 +225,7 @@ Grammar topic: Hearing futur vs conditionnel (`g-futur-ou-conditionnel`)
   - Answer: **Un projet (futur)** (option 1 of 2: Un projet (futur) · Un rêve (conditionnel))
   - Explanation: visitera, final [a]: a real plan with a date.
 
-### Listening: three questions to dream (listening; 15 min / 20 min)
+### Listening: three questions to dream (listening; 13 min / 18 min)
 
 - **w27d02-l-a1** (mcq, listening, topic: conditionnel) — Listen. Plan or dream? Audio: “Un jour, il aura une grande maison.”.
   - Answer: **Plan — il aura** (option 1 of 2: Plan — il aura · Dream — il aurait)
@@ -301,7 +308,7 @@ Automatic hints check: What you would take; Conditionnel endings.
 Learner checklist: Three sentences, three answers. All verbs in the conditionnel.
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w27d02-c1** (mcq, vocabulary, topic: conditionnel) — Sur l’île : pas de patron, pas de bus, pas de téléphone. C’est la…
   - Answer: **liberté** (option 1 of 3: liberté · chance · vérité)
@@ -312,18 +319,25 @@ Learner checklist: Three sentences, three answers. All verbs in the conditionnel
 - **w27d02-c3** (mcq, grammar, topic: narration) — Review from week 26: Samedi dernier, nous … nos histoires à la médiathèque. (déposer)
   - Answer: **avons déposé** (option 2 of 3: avions déposé · avons déposé · déposerions)
   - Explanation: A simple past event → passé composé.
+#### Coin culture: the tunnel under the sea
+
+For two centuries, people dreamed of a tunnel between France and England. It opened in 1994: the Channel Tunnel (« le tunnel sous la Manche ») runs about 50 km between the Pas-de-Calais and Kent, with more than 35 km under the sea. Today trains link Paris and London in about two and a half hours.
+
+- **w27d02-cc-q1** (mcq, vocabulary, topic: culture) — The Channel Tunnel opened in…
+  - Answer: **1994** (option 3 of 3: 2010 · 1900 · 1994)
+  - Explanation: 1994.
 
 ---
 
 ## Day 3 — The advice column: would, could, should
 
-ID `fr-b1-w27-d03` · level b1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 6 new words
+ID `fr-b1-w27-d03` · level b1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 6 new words
 
 Outcomes:
 - Read letters asking for advice and replies full of softened conditionals (vous devriez, vous pourriez, à votre place).
 - Tell an order from advice and from a suggestion by its tone.
 
-AI review notes: « un petit pas par jour » used pas as an untaught noun — rephrased with une petite question après l'autre. elle ne sait pas (savoir still untaught) annotated honestly instead of replaced, as the idiom is unavoidable in this letter. merveilleuse annotation removed once the word moved to day 1. Qu'est-ce que je devrais faire ? used instead of inversion with je (only vous-inversion is taught).
+AI review notes: « un petit pas par jour » used pas as an untaught noun — rephrased with une petite question après l'autre. elle ne sait pas (savoir still untaught) annotated honestly instead of replaced, as the idiom is unavoidable in this letter. merveilleuse annotation removed once the word moved to day 1. Qu'est-ce que je devrais faire ? used instead of inversion with je (only vous-inversion is taught). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -374,7 +388,7 @@ Same idea, five temperatures. In an advice column, the conditionnel is everywher
   - Answer: **Parlez plus fort !** (option 3 of 3: Vous pourriez parler plus fort ? · Vous devriez parler plus fort. · Parlez plus fort !)
   - Explanation: The bare imperative sits at the top of the ladder.
 
-### Reading: the readers’ letters (reading; 18 min / 24 min)
+### Reading: the readers’ letters (reading; 16 min / 22 min)
 
 #### Reading: « Gênée devant mes voisins » — le courrier des lecteurs de Bonjour Matin (141 words, original)
 
@@ -440,7 +454,7 @@ Automatic hints check: The question « je devrais »; A feeling.
 Learner checklist: A small, real problem. 40 to 60 words.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w27d03-c1** (mcq, grammar, topic: obligation) — Un ami (pas un patron !) te dit :
   - Answer: **À ta place, je finirais ce soir.** (option 3 of 3: Tu dois finir ce soir. · Finis ce soir ! · À ta place, je finirais ce soir.)
@@ -451,18 +465,25 @@ Learner checklist: A small, real problem. 40 to 60 words.
 - **w27d03-c3** (mcq, vocabulary, topic: polite-phrases) — Après une erreur en public, on peut avoir…
   - Answer: **honte** (option 1 of 3: honte · confiance · liberté)
   - Explanation: avoir honte — but remember: une erreur ne dérange personne !
+#### Coin culture: Simone Veil
+
+Simone Veil survived the Auschwitz camp as a teenager, became a magistrate and then a minister. In 1979 she became the first president of the newly elected European Parliament. In 2018 she entered the Panthéon. Many schools and streets now bear her name.
+
+- **w27d03-cc-q1** (mcq, vocabulary, topic: culture) — In 1979, Simone Veil became the first president of…
+  - Answer: **the elected European Parliament** (option 1 of 3: the elected European Parliament · the French Republic · the Académie française)
+  - Explanation: The Parliament was elected by direct vote for the first time that year.
 
 ---
 
 ## Day 4 — The advice toolbox: Omar’s big dream
 
-ID `fr-b1-w27-d04` · level b1 · status `published-ai-reviewed` · 5 activities · 14 graded exercises · 8 new words
+ID `fr-b1-w27-d04` · level b1 · status `published-ai-reviewed` · 5 activities · 15 graded exercises · 8 new words
 
 Outcomes:
 - Give advice five ways: tu devrais, tu pourrais, il faudrait, je te conseille de, à ta place je + conditionnel.
 - Write a warm reply to a friend asking for advice: react, advise, warn (sinon), encourage.
 
-AI review notes: son offre (offre untaught) → ce travail in the model reply. Answer positions rebalanced from 67%. à louer / à vendre glossed as the small-ad formula; le mien annotated as not-yet-taught. Omar–Minh meeting pays off the week-24 promise; Omar's facts (restaurant job, Rabat, the dream) match his file.
+AI review notes: son offre (offre untaught) → ce travail in the model reply. Answer positions rebalanced from 67%. à louer / à vendre glossed as the small-ad formula; le mien annotated as not-yet-taught. Omar–Minh meeting pays off the week-24 promise; Omar's facts (restaurant job, Rabat, the dream) match his file. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -486,7 +507,7 @@ AI review notes: son offre (offre untaught) → ce travail in the model reply. A
   - Answer: **prudent** (option 1 of 3: prudent · imaginaire · gêné)
   - Explanation: prudent = careful — the friend of big dreams.
 
-### Grammar: five ways to say “you should” (grammar; 13 min / 17 min)
+### Grammar: five ways to say “you should” (grammar; 11 min / 15 min)
 
 Grammar topic: The advice toolbox in the conditionnel (`g-advice-toolbox`)
 
@@ -577,7 +598,7 @@ Automatic hints check: An advice tool in the conditionnel; A friend’s tool; A 
 Learner checklist: Three different advice tools. One sinon warning, one encouragement. 60 to 80 words.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w27d04-c1** (mcq, grammar, topic: obligation) — Note le rendez-vous, … tu vas l’oublier !
   - Answer: **sinon** (option 1 of 3: sinon · pourtant · ensuite)
@@ -588,18 +609,25 @@ Learner checklist: Three different advice tools. One sinon warning, one encourag
 - **w27d04-c3** (mcq, grammar, topic: conditionnel) — Review from day 1: Dans un monde idéal, mon patron, ce … moi !
   - Answer: **serait** (option 2 of 3: sera · serait · était)
   - Explanation: The dream ending — like Karim at the radio.
+#### Coin culture: the Légion d’honneur
+
+Napoléon Bonaparte created the Légion d’honneur in 1802 to reward merit, military or civilian. It is the highest French decoration; its red ribbon is worn on the jacket. Omar rêverait de la recevoir un jour…
+
+- **w27d04-cc-q1** (mcq, vocabulary, topic: culture) — Who created the Légion d’honneur?
+  - Answer: **Napoléon Bonaparte** (option 3 of 3: Charles de Gaulle · Louis XIV · Napoléon Bonaparte)
+  - Explanation: In 1802.
 
 ---
 
 ## Day 5 — Could you…? Polite requests and plans
 
-ID `fr-b1-w27-d05` · level b1 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 7 new words
+ID `fr-b1-w27-d05` · level b1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 7 new words
 
 Outcomes:
 - Ask politely for things and favours: tu pourrais…, vous pourriez…, est-ce que je pourrais… ?
 - Make and answer suggestions: on pourrait…, ce serait parfait, désolé, je ne peux pas.
 
-AI review notes: Qu'est-ce que je vous sers ? (servir untaught) → Qu'est-ce qu'il vous faut ? in the florist role-play. Answer positions rebalanced from 64%; the pronunciation heading rewritten with whole forms (pourrons / pourrions). Timeline verified: Friday 30 April voicemail, muguet « demain » = Saturday 1 May; the 26 June Grenoble date is a real Saturday after the orals (week of 21 June) and before Linh's 5 July flight.
+AI review notes: Qu'est-ce que je vous sers ? (servir untaught) → Qu'est-ce qu'il vous faut ? in the florist role-play. Answer positions rebalanced from 64%; the pronunciation heading rewritten with whole forms (pourrons / pourrions). Timeline verified: Friday 30 April voicemail, muguet « demain » = Saturday 1 May; the 26 June Grenoble date is a real Saturday after the orals (week of 21 June) and before Linh's 5 July flight. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -673,7 +701,7 @@ The nous and vous conditionals hide a tiny [j]: nous pourrons [pu.ʁɔ̃] → no
   - Answer: **Vous pourriez répéter la question, s’il vous plaît ?**
   - Explanation: The learner’s best friend, in the conditionnel.
 
-### Speaking: the Grenoble plan and the flower errand (speaking; 18 min / 24 min)
+### Speaking: the Grenoble plan and the flower errand (speaking; 16 min / 22 min)
 
 #### Dialogue: Le message de Bastien
 
@@ -727,7 +755,7 @@ Prompt audio: Alors, qu’est-ce qu’on fait ce week-end ?
 Model answer: On pourrait aller au marché samedi matin, puis manger chez Karim à midi. L’après-midi, on pourrait marcher au parc de la Tête d’Or. Et dimanche, cinéma ! Ce serait un week-end parfait, non ?
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w27d05-c1** (mcq, vocabulary, topic: traditions) — Chez le fleuriste, on achète…
   - Answer: **des brins de muguet** (option 1 of 3: des brins de muguet · des couteaux · des décisions)
@@ -738,20 +766,27 @@ Model answer: On pourrait aller au marché samedi matin, puis manger chez Karim 
 - **w27d05-c3** (mcq, grammar, topic: obligation) — Review from day 4: Tu … économiser un peu, sinon le voyage sera difficile.
   - Answer: **devrais** (option 2 of 3: devras · devrais · devais)
   - Explanation: Gentle advice: tu devrais.
+#### Coin culture: the Prix Goncourt
+
+The Prix Goncourt, France’s most famous literary prize, has been awarded since 1903 — since 1914 in a Paris restaurant, Drouant. The cheque is only 10 euros — but the prize often sells hundreds of thousands of books. Pourriez-vous me conseiller un Goncourt ?
+
+- **w27d05-cc-q1** (mcq, vocabulary, topic: culture) — The Prix Goncourt is…
+  - Answer: **a literary prize** (option 3 of 3: a cycling race · a cooking prize · a literary prize)
+  - Explanation: Since 1903; a cheque of 10 euros.
 
 ---
 
 ## Day 6 — Week 27 review: a sprig of luck
 
-ID `fr-b1-w27-d06` · level b1 · status `published-ai-reviewed` · 5 activities · 26 graded exercises · 0 new words
+ID `fr-b1-w27-d06` · level b1 · status `published-ai-reviewed` · 5 activities · 27 graded exercises · 0 new words
 
 Outcomes:
 - Form the conditionnel présent and choose the right job: polite request, dream, suggestion or advice.
 - Understand, give and answer softened requests and advice in real situations.
 
-AI review notes: The clitic en slipped into Bastien's muguet line (« vous en aurez besoin ») — removed, en arrives in week 29. dès (untaught) removed from the writing model. One check item accidentally written with Vietnamese inside the English options — rebuilt with whole-word French options. 1 May 2027 verified as a Saturday; the anyone-may-sell-muguet rule and the fête du Travail closure are real French facts; Sofia's night shift and the hospital exception match her file.
+AI review notes: The clitic en slipped into Bastien's muguet line (« vous en aurez besoin ») — removed, en arrives in week 29. dès (untaught) removed from the writing model. One check item accidentally written with Vietnamese inside the English options — rebuilt with whole-word French options. 1 May 2027 verified as a Saturday; the anyone-may-sell-muguet rule and the fête du Travail closure are real French facts; Sofia's night shift and the hospital exception match her file. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: one tense, four jobs (grammar; 10 min / 13 min)
+### Review: one tense, four jobs (grammar; 8 min / 13 min)
 
 Grammar topic: Week 27 grammar review (`g-w27-review`)
 
@@ -856,7 +891,7 @@ Annotations: j’enverrais = I would send (envoyer: j’enverrai → j’enverra
   - Answer: **For luck — the contest results come on 5 June** (option 2 of 3: To sell it · For luck — the contest results come on 5 June · To send it to Hanoi)
   - Explanation: Ça porte bonheur… résultats le 5 juin.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w27d06-w1)
 
@@ -885,7 +920,7 @@ Prompt audio: Alors, cette semaine du conditionnel ?
 Model answer: À la radio, Léa ouvrirait une maison pour les vieux chiens avec son million. Nous avons dit à Omar qu’il devrait économiser, une étape après l’autre. Et pour Grenoble, on pourrait partir le 26 juin — ce serait parfait !
 
 
-### Weekly check (consolidation; 8 min / 11 min)
+### Weekly check (consolidation; 10 min / 13 min)
 
 #### Your week 27 self-check
 
@@ -921,3 +956,10 @@ Ten questions on this week. Aim for at least eight correct. This is a self-check
 - **w27d06-c10** (mcq, vocabulary, topic: obligation) — Garde ton travail pour le moment, … le loyer sera difficile à payer.
   - Answer: **sinon** (option 1 of 3: sinon · ensuite · pourtant)
   - Explanation: sinon = otherwise: the warning word.
+#### Coin culture: lucky and unlucky
+
+Some French superstitions: a four-leaf clover (« un trèfle à quatre feuilles ») brings luck; walking under a ladder or opening an umbrella indoors brings bad luck. Friday the 13th is seen as unlucky by some — and lucky by others, who play the lottery that day! Et toi, tu passerais sous une échelle ?
+
+- **w27d06-cc-q1** (mcq, vocabulary, topic: culture) — According to a French superstition, what brings luck?
+  - Answer: **a four-leaf clover** (option 3 of 3: opening an umbrella indoors · walking under a ladder · a four-leaf clover)
+  - Explanation: Un trèfle à quatre feuilles.

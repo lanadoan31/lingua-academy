@@ -143,4 +143,5 @@ const day = {
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-29', by: 'Claude (AI acting as French teacher) + automated QA', notes: 'Character continuity (Linh is a student, not a nurse); Da Nang spelling; rebalanced answer positions (74% → 42% in one slot).' };
 
+require('./_culture')(day);
 module.exports = day;

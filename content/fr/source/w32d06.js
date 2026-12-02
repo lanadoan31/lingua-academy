@@ -126,4 +126,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Moi ?! fixed to « Moi ? Moi ? » (typography) with en/vi matched. The results line simplified from an inverted participial construction to active (le jury a choisi trois textes gagnants), also in the dictation. au premier rang (rang untaught) → tout près de vous. Context line now honours week-31 canon: Omar present (Karim had insisted), Minh reassuring Yuki as planned. Yuki's payoff quotes her week-31 line verbatim. Winners' titles verified against week 26. Answer positions rebalanced from 100%." };
 
+require('./_culture')(day);
 module.exports = day;

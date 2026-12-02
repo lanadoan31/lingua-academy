@@ -10,13 +10,13 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — Where did you go? The passé composé with être
 
-ID `fr-a2-w14-d01` · level a2 · status `published-ai-reviewed` · 5 activities · 21 graded exercises · 8 new words
+ID `fr-a2-w14-d01` · level a2 · status `published-ai-reviewed` · 5 activities · 22 graded exercises · 8 new words
 
 Outcomes:
 - Use the passé composé with être for verbs of movement (aller, venir, partir, arriver, rester…).
 - Make the participle agree with the subject: elle est partie, ils sont arrivés.
 
-AI review notes: A speaking reference began with “Oui” although the question was “Qu’est-ce que vous avez fait… ?”; fixed, and the question no longer assumes the learner’s gender. A table cell with English text was not translated; made bilingual. Answers rebalanced. Checked: the être verbs as pairs, agreement (mixed group masculine), negative around être, Grenoble’s Bastille cable car, 18 January 2027 is a Monday.
+AI review notes: A speaking reference began with “Oui” although the question was “Qu’est-ce que vous avez fait… ?”; fixed, and the question no longer assumes the learner’s gender. A table cell with English text was not translated; made bilingual. Answers rebalanced. Checked: the être verbs as pairs, agreement (mixed group masculine), negative around être, Grenoble’s Bastille cable car, 18 January 2027 is a Monday. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -40,7 +40,7 @@ AI review notes: A speaking reference began with “Oui” although the question
   - Answer: **descendez** (option 2 of 3: montez · descendez · tombez)
   - Explanation: descendre du bus = to get off the bus; monter = to get on.
 
-### Grammar: the passé composé with être (grammar; 15 min / 19 min)
+### Grammar: the passé composé with être (grammar; 13 min / 17 min)
 
 Grammar topic: The passé composé with être; agreement with the subject (`g-pc-etre`)
 
@@ -171,7 +171,7 @@ Prompt audio: Qu’est-ce que vous avez fait samedi soir ?
 Model answer: Je suis sorti avec des amis. Nous sommes allés au restaurant et je suis rentré à minuit.
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w14d01-c1** (match, grammar, topic: passe-compose-etre) — Match each verb with its participle.
   - Answer: aller = allé; venir = venu; partir = parti; descendre = descendu; tomber = tombé
@@ -182,18 +182,25 @@ Model answer: Je suis sorti avec des amis. Nous sommes allés au restaurant et j
 - **w14d01-c3** (mcq, grammar, topic: participles) — Review from week 13: Qu’est-ce que tu as … hier ?
   - Answer: **fait** (option 3 of 3: fais · faire · fait)
   - Explanation: faire → fait.
+#### Coin culture: Napoléon, born in Corsica
+
+Napoléon Bonaparte est né à Ajaccio, en Corse, en 1769. He became Emperor of the French in 1804. Many French institutions date from his time, such as the Civil Code (« le Code civil », 1804) and the lycées.
+
+- **w14d01-cc-q1** (mcq, vocabulary, topic: culture) — Napoléon was born in…
+  - Answer: **Ajaccio, in Corsica** (option 3 of 3: Paris · Lyon · Ajaccio, in Corsica)
+  - Explanation: Il est né à Ajaccio.
 
 ---
 
 ## Day 2 — Did they go? Hearing être and avoir
 
-ID `fr-a2-w14-d02` · level a2 · status `published-ai-reviewed` · 6 activities · 19 graded exercises · 8 new words
+ID `fr-a2-w14-d02` · level a2 · status `published-ai-reviewed` · 6 activities · 20 graded exercises · 8 new words
 
 Outcomes:
 - Hear which auxiliary is used (il a / il est, ils ont / ils sont) and the liaisons of the passé composé.
 - Understand a spoken travel story: departure, delay, arrival, return.
 
-AI review notes: A speaking question used a reflexive in the past (Ça s’est bien passé ?, week 17); replaced. Checked: il a [a] / il est [ɛ], ils ont [z] / ils sont [s], liaisons after suis / est / sont, décoller and atterrir with avoir but partir with être, the Rhônexpress between Lyon airport and Part-Dieu, the Fourvière funicular.
+AI review notes: A speaking question used a reflexive in the past (Ça s’est bien passé ?, week 17); replaced. Checked: il a [a] / il est [ɛ], ils ont [z] / ils sont [s], liaisons after suis / est / sont, décoller and atterrir with avoir but partir with être, the Rhônexpress between Lyon airport and Part-Dieu, the Fourvière funicular. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -248,7 +255,7 @@ Liaisons: est, sont and suis link to a participle that starts with a vowel: elle
   - Answer: **Ils sont partis à 8 h.** (option 2 of 3: Ils ont partis à 8 h. · Ils sont partis à 8 h. · Ils sont parti à 8 h.)
   - Explanation: partir: être + agreement (-s).
 
-### Listening: two journeys (listening; 15 min / 20 min)
+### Listening: two journeys (listening; 13 min / 18 min)
 
 #### Dialogue: Le retour de Sofia
 
@@ -343,7 +350,7 @@ Automatic hints check: être + arrivé(e).
 Learner checklist: Je suis bien arrivé(e) = I got here safely (a very common message). Agreement with your own gender.
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w14d02-c1** (mcq, listening, topic: passe-compose-etre) — Listen. avoir or être? Audio: “Ils ont pris le métro.”.
   - Answer: **avoir** (option 1 of 2: avoir · être)
@@ -355,18 +362,25 @@ Learner checklist: Je suis bien arrivé(e) = I got here safely (a very common me
   - Answer: **Ils sont montés en funiculaire**
   - Tokens shown: funiculaire / montés / Ils / en / sont
   - Explanation: Ils sont montés en funiculaire.
+#### Coin culture: Joséphine Baker
+
+Joséphine Baker was born in the United States and became a star of the Paris music hall in the 1920s. She became French, joined the Resistance during the Second World War and fought racism. In 2021 she entered the Panthéon (a symbolic tomb; she is buried in Monaco), one of very few women honoured there.
+
+- **w14d02-cc-q1** (mcq, vocabulary, topic: culture) — In 2021, Joséphine Baker entered…
+  - Answer: **the Panthéon** (option 3 of 3: the Senate · the Académie française · the Panthéon)
+  - Explanation: Le Panthéon.
 
 ---
 
 ## Day 3 — Life stories: born in Lyon
 
-ID `fr-a2-w14-d03` · level a2 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
+ID `fr-a2-w14-d03` · level a2 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
 
 Outcomes:
 - Use naître, mourir and devenir in the passé composé, with dates and years.
 - Read short biographies and find dates, places and key events.
 
-AI review notes: A distractor was not a real word (mourie); replaced. A distractor in the imparfait (j’étais né) replaced by a gender error. An ambiguous item (devenu + article) replaced. Untaught words annotated (les plus lus, découvert, enseigner). A model biography sent Linh’s mother to Paris for a year (an unlikely new fact); now Hô Chi Minh-Ville. Facts checked: Auguste (1862) and Louis (1864) Lumière born in Besançon, family in Lyon from 1870, cinématographe 1895, first public screening in Paris on 28 December 1895, deaths 1948 and 1954, Institut Lumière; Saint-Exupéry born in Lyon in 1900, Le Petit Prince 1943, lost on a flight in July 1944, airport named after him in 2000.
+AI review notes: A distractor was not a real word (mourie); replaced. A distractor in the imparfait (j’étais né) replaced by a gender error. An ambiguous item (devenu + article) replaced. Untaught words annotated (les plus lus, découvert, enseigner). A model biography sent Linh’s mother to Paris for a year (an unlikely new fact); now Hô Chi Minh-Ville. Facts checked: Auguste (1862) and Louis (1864) Lumière born in Besançon, family in Lyon from 1870, cinématographe 1895, first public screening in Paris on 28 December 1895, deaths 1948 and 1954, Institut Lumière; Saint-Exupéry born in Lyon in 1900, Le Petit Prince 1943, lost on a flight in July 1944, airport named after him in 2000. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -432,7 +446,7 @@ Years: en 1895 (in 1895). Say 1895 as mille huit cent quatre-vingt-quinze; for 2
   - Answer: **morte** (option 2 of 3: mort · morte · morts)
   - Explanation: mourir → mort; feminine: morte.
 
-### Reading: three lives (reading; 18 min / 24 min)
+### Reading: three lives (reading; 16 min / 22 min)
 
 #### Reading strategy: make a timeline
 
@@ -504,7 +518,7 @@ Automatic hints check: A birth with né(e); A year with en; A verb with avoir.
 Learner checklist: être for né, devenu, parti, venu, rentré, mort — with agreement. No article before a job: elle est devenue professeure. en + year.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w14d03-c1** (match, grammar, topic: biography) — Match each infinitive with its participle.
   - Answer: naître = né; mourir = mort; devenir = devenu; écrire = écrit; inventer = inventé
@@ -515,18 +529,25 @@ Learner checklist: être for né, devenu, parti, venu, rentré, mort — with ag
 - **w14d03-c3** (mcq, grammar, topic: biography) — Ma mère est … professeure en 2000.
   - Answer: **devenue** (option 1 of 3: devenue · devenu · devenus)
   - Explanation: ma mère (f): devenue.
+#### Coin culture: born in Lyon
+
+Antoine de Saint-Exupéry, the author of « Le Petit Prince », est né à Lyon en 1900. Lyon’s airport is named after him: « Lyon-Saint-Exupéry ». On the place Bellecour, a statue on a tall column shows the writer with the Little Prince.
+
+- **w14d03-cc-q1** (mcq, vocabulary, topic: culture) — Lyon’s airport is named after…
+  - Answer: **Saint-Exupéry** (option 3 of 3: Jules Verne · Napoléon · Saint-Exupéry)
+  - Explanation: Lyon-Saint-Exupéry.
 
 ---
 
 ## Day 4 — A visit to tell: avoir and être together
 
-ID `fr-a2-w14-d04` · level a2 · status `published-ai-reviewed` · 5 activities · 15 graded exercises · 8 new words
+ID `fr-a2-w14-d04` · level a2 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
 
 Outcomes:
 - Choose avoir or être in a story and make être participles agree (nous sommes allés, on est partis).
 - Write the story of a visit or a short trip with le lendemain, la veille, plus tard.
 
-AI review notes: An object pronoun (je suis allé les chercher, week 21) removed from the model and the plan table. An untaught verb (ranger) simplified. Answers rebalanced. Checked: the être list (movement or change of state), agreement with nous / vous / on, no agreement with avoir, la veille / le lendemain in past stories.
+AI review notes: An object pronoun (je suis allé les chercher, week 21) removed from the model and the plan table. An untaught verb (ranger) simplified. Answers rebalanced. Checked: the être list (movement or change of state), agreement with nous / vous / on, no agreement with avoir, la veille / le lendemain in past stories. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -625,7 +646,7 @@ Annotations:
   - Answer: **When he is coming back to Marseille** (option 1 of 3: When he is coming back to Marseille · Where her phone is · If he liked the fish)
   - Explanation: Quand est-ce que tu reviens à Marseille ?
 
-### Writing: tell a visit or a short trip (production; 14 min / 18 min)
+### Writing: tell a visit or a short trip (production; 12 min / 16 min)
 
 #### Plan your story
 
@@ -649,7 +670,7 @@ Automatic hints check: être + a verb of movement; avoir + a participle; A story
 Learner checklist: être verbs agree (elle est arrivée, nous sommes allé(e)s); avoir verbs don’t. In a past story: la veille / le lendemain, not hier / demain. 70 to 90 words.
 
 
-### Consolidation and review (consolidation; 6 min / 9 min)
+### Consolidation and review (consolidation; 8 min / 11 min)
 
 - **w14d04-c1** (match, grammar, topic: passe-compose-etre) — avoir or être? Match each verb with its auxiliary in the passé composé.
   - Answer: rester = être; visiter = avoir; revenir = être; prendre = avoir; tomber = être
@@ -660,18 +681,25 @@ Learner checklist: être verbs agree (elle est arrivée, nous sommes allé(e)s);
 - **w14d04-c3** (mcq, vocabulary, topic: sequencing) — In a story in the past, “the day before” is…
   - Answer: **la veille** (option 2 of 3: hier · la veille · avant-hier)
   - Explanation: la veille (hier = the day before today).
+#### Coin culture: the castle on the river
+
+In the Loire Valley, the château de Chenonceau stretches across the river Cher on a series of arches. It is nicknamed « le château des Dames » because several women, such as Diane de Poitiers and Catherine de Médicis, shaped it in the sixteenth century.
+
+- **w14d04-cc-q1** (mcq, vocabulary, topic: culture) — Chenonceau is nicknamed « le château des Dames » because…
+  - Answer: **several women shaped it** (option 3 of 3: it belongs to a queen today · only women can visit it · several women shaped it)
+  - Explanation: Diane de Poitiers, Catherine de Médicis…
 
 ---
 
 ## Day 5 — Where did you go on holiday? Talking about trips
 
-ID `fr-a2-w14-d05` · level a2 · status `published-ai-reviewed` · 5 activities · 15 graded exercises · 8 new words
+ID `fr-a2-w14-d05` · level a2 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
 
 Outcomes:
 - Ask about someone’s trip: Tu es allé(e) où ? Tu es parti(e) quand ? Tu es resté(e) combien de temps ?
 - Tell about a trip in a conversation: where, when, how long, with whom, how it was.
 
-AI review notes: One exercise added (14 → 15). Checked: trip questions with être, je suis resté une semaine (no pour), Christmas 2026 dates (25 December a Friday, back on Sunday 27, shop reopening on Tuesday 29), Montmartre, en Thaïlande.
+AI review notes: One exercise added (14 → 15). Checked: trip questions with être, je suis resté une semaine (no pour), Christmas 2026 dates (25 December a Friday, back on Sunday 27, shop reopening on Tuesday 29), Montmartre, en Thaïlande. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -771,7 +799,7 @@ Glossary: seulement = only; rouvrir (a rouvert) = to reopen (reopened); Montmart
 - C’était comment ? [se.tɛ kɔ.mɑ̃]
 
 
-### Speaking: holiday conversations (production; 14 min / 18 min)
+### Speaking: holiday conversations (production; 12 min / 16 min)
 
 #### Speaking task (w14d05-s1)
 
@@ -806,7 +834,7 @@ Prompt audio: Tu es déjà parti à l’étranger ?
 Model answer: Oui, je suis allé en Thaïlande il y a deux ans, et maintenant j’habite en France !
 
 
-### Consolidation and review (consolidation; 7 min / 10 min)
+### Consolidation and review (consolidation; 9 min / 12 min)
 
 - **w14d05-c1** (mcq, grammar, topic: trip-questions) — The answer is “Trois jours.” The question was:
   - Answer: **Tu es resté combien de temps ?** (option 3 of 3: Tu es parti quand ? · Tu es allé où ? · Tu es resté combien de temps ?)
@@ -820,21 +848,28 @@ Model answer: Oui, je suis allé en Thaïlande il y a deux ans, et maintenant j�
 - **w14d05-c3** (mcq, vocabulary, topic: travel) — “J’ai pris beaucoup de photos” means…
   - Answer: **I took a lot of photos.** (option 1 of 3: I took a lot of photos. · I bought a lot of photos. · I saw a lot of photos.)
   - Explanation: prendre une photo = to take a photo.
+#### Coin culture: l’île de Beauté
+
+Corsica, in the Mediterranean, is nicknamed « l’île de Beauté » (the Island of Beauty): mountains, beaches and the « maquis », a scented scrubland. A famous hiking trail, the GR 20, crosses the island. Cet été, nous sommes allés en Corse !
+
+- **w14d05-cc-q1** (mcq, vocabulary, topic: culture) — « L’île de Beauté » is…
+  - Answer: **Corsica** (option 3 of 3: Martinique · Brittany · Corsica)
+  - Explanation: La Corse.
 
 ---
 
 ## Day 6 — Week 14 review: where did they go?
 
-ID `fr-a2-w14-d06` · level a2 · status `published-ai-reviewed` · 5 activities · 25 graded exercises · 0 new words
+ID `fr-a2-w14-d06` · level a2 · status `published-ai-reviewed` · 5 activities · 26 graded exercises · 0 new words
 
 Outcomes:
 - Use être verbs in the passé composé with agreement, and choose avoir or être.
 - Understand spoken and written accounts of trips and events.
 - Tell about a trip or a visit, in writing and in speaking.
 
-AI review notes: Minh’s arrival in Lyon contradicted week 12 (“depuis septembre”); now “en septembre”. Untaught vieille removed and ça va mieux annotated. Answers rebalanced (71% in one slot). Checked: Chamonix near Mont Blanc, formal register in Sofia’s email, Sofia’s Monday absence matches her not speaking in the W14 D1 class.
+AI review notes: Minh’s arrival in Lyon contradicted week 12 (“depuis septembre”); now “en septembre”. Untaught vieille removed and ça va mieux annotated. Answers rebalanced (71% in one slot). Checked: Chamonix near Mont Blanc, formal register in Sofia’s email, Sofia’s Monday absence matches her not speaking in the W14 D1 class. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: the passé composé with être (grammar; 10 min / 13 min)
+### Review: the passé composé with être (grammar; 8 min / 13 min)
 
 Grammar topic: Week 14 grammar review (`g-w14-review`)
 
@@ -928,7 +963,7 @@ Annotations: ça va mieux = I’m feeling better
   - Answer: **Formal: Madame, vous, Cordialement** (option 1 of 2: Formal: Madame, vous, Cordialement · Informal: tu and Bises)
   - Explanation: To a teacher: Madame… Cordialement.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w14d06-w1)
 
@@ -957,7 +992,7 @@ Prompt audio: Je suis rentrée de vacances dimanche !
 Model answer: Ah bon ? Tu es allée où ? Tu es partie avec qui ? Et c’était comment ?
 
 
-### Weekly check (consolidation; 8 min / 11 min)
+### Weekly check (consolidation; 10 min / 13 min)
 
 #### Your Week 14 check
 
@@ -993,3 +1028,10 @@ Ten questions on this week. Aim for at least eight correct. This is a self-check
 - **w14d06-c10** (text, grammar, topic: trip-questions) — Ask (informal, to a man): “How long did you stay?”
   - Answer: **Tu es resté combien de temps ?** or **Combien de temps es-tu resté ?** or **Combien de temps est-ce que tu es resté ?**
   - Explanation: rester: être; tu es resté.
+#### Coin culture: the Panthéon
+
+On the façade of the Panthéon in Paris you can read: « Aux grands hommes la patrie reconnaissante » (To its great men, the grateful nation). Voltaire, Victor Hugo, Marie Curie and Joséphine Baker are honoured there.
+
+- **w14d06-cc-q1** (mcq, vocabulary, topic: culture) — Which of these people is honoured in the Panthéon?
+  - Answer: **Victor Hugo** (option 3 of 3: Louis XIV · Astérix · Victor Hugo)
+  - Explanation: Victor Hugo (1885).

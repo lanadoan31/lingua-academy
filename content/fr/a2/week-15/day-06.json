@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Two non-word distractors (fait été, mangeions) replaced. Two items accepted only the imparfait although the present was also correct without a past context; context added. Object pronouns (la, lui) removed from the writing model. Checked: Kenji’s childhood near Tokyo, Hugo’s age fits filming with a phone, Linh phones her family at weekends."
+      "notes": "Two non-word distractors (fait été, mangeions) replaced. Two items accepted only the imparfait although the present was also correct without a past context; context added. Object pronouns (la, lui) removed from the writing model. Checked: Kenji’s childhood near Tokyo, Hugo’s age fits filming with a phone, Linh phones her family at weekends. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -48,7 +48,7 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 10,
+        "45": 8,
         "60": 13
       },
       "outcomes": [
@@ -636,7 +636,7 @@
       "skill": "writing",
       "minutes": {
         "45": 10,
-        "60": 14
+        "60": 12
       },
       "outcomes": [
         "o-w15-produce"
@@ -724,8 +724,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 8,
-        "60": 11
+        "45": 10,
+        "60": 13
       },
       "outcomes": [
         "o-w15-imparfait"
@@ -982,6 +982,51 @@
               "vi": "il voul- + -ait."
             },
             "frame": "Quand il était petit, il ___ devenir pilote."
+          }
+        },
+        {
+          "id": "w15d06-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: la 2 CV",
+            "vi": "Góc văn hóa: xe 2 CV"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "The Citroën 2 CV, a small, simple and cheap car, was produced from 1948 to 1990. With its round shape and soft roof, it became a symbol of the post-war years. Mes grands-parents avaient une 2 CV !",
+                "vi": "Citroën 2 CV, chiếc xe hơi nhỏ, đơn giản và rẻ, được sản xuất từ năm 1948 đến năm 1990. Với dáng tròn và mui mềm, nó trở thành biểu tượng của những năm sau chiến tranh. Mes grands-parents avaient une 2 CV ! (Ông bà tôi từng có một chiếc 2 CV!)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w15d06-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The 2 CV is…",
+              "vi": "2 CV là…"
+            },
+            "options": [
+              "a cheese",
+              "a train",
+              "a small car"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Citroën, 1948–1990.",
+              "vi": "Citroën, 1948–1990."
+            },
+            "optionsVi": [
+              "một loại phô mai",
+              "một đoàn tàu",
+              "một chiếc xe hơi nhỏ"
+            ]
           }
         }
       ]

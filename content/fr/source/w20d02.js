@@ -129,4 +129,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Checked the devoir conjugation and [dwa]/[dwav], the fever written the French way (38,5) and the realistic diagnosis and dosage. Dr Morel is Minh's established doctor (week 6). The vous register between doctor and patient is kept throughout." };
 
+require('./_culture')(day);
 module.exports = day;

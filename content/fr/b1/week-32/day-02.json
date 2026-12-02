@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Radio-speed number items checked TTS-safe (dix-huit/huit/vingt-huit all distinct words). la mairie glossed in the bulletin dialogue. Festival facts in the bulletin match day 3's feature (21 June, free, 18 h concerts). Answer positions rebalanced from 88%."
+      "notes": "Radio-speed number items checked TTS-safe (dix-huit/huit/vingt-huit all distinct words). la mairie glossed in the bulletin dialogue. Festival facts in the bulletin match day 3's feature (21 June, free, 18 h concerts). Answer positions rebalanced from 88%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -418,8 +418,8 @@
       "type": "listening",
       "skill": "listening",
       "minutes": {
-        "45": 15,
-        "60": 20
+        "45": 13,
+        "60": 18
       },
       "outcomes": [
         "o-bulletin-structure",
@@ -891,8 +891,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 7
+        "45": 7,
+        "60": 9
       },
       "outcomes": [
         "o-hear-sources"
@@ -967,6 +967,51 @@
               "en": "veut que → vienne.",
               "vi": "veut que → vienne."
             }
+          }
+        },
+        {
+          "id": "w32d02-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: « Ici Londres »",
+            "vi": "Góc văn hóa: « Đây là London »"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "During the Second World War, French people listened in secret to the BBC’s French programme, which began « Ici Londres ! Les Français parlent aux Français ». It broadcast strange « messages personnels » — « Les sanglots longs des violons… » — which were coded signals for the Resistance.",
+                "vi": "Trong Thế chiến II, người Pháp nghe lén chương trình tiếng Pháp của đài BBC, mở đầu bằng câu « Ici Londres ! Les Français parlent aux Français » (Đây là London! Người Pháp nói với người Pháp). Chương trình phát những « messages personnels » (lời nhắn cá nhân) kỳ lạ — « Les sanglots longs des violons… » — thật ra là tín hiệu mật cho quân Kháng chiến."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w32d02-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The BBC’s « messages personnels » were…",
+              "vi": "« Messages personnels » của đài BBC là…"
+            },
+            "options": [
+              "advertisements",
+              "coded signals for the Resistance",
+              "weather forecasts"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Secret signals.",
+              "vi": "Tín hiệu mật."
+            },
+            "optionsVi": [
+              "quảng cáo",
+              "tín hiệu mật cho quân Kháng chiến",
+              "dự báo thời tiết"
+            ]
           }
         }
       ]

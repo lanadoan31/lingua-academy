@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A consolidation prompt said “C’___ grave” while its gap frame said “Ce ___ grave”; aligned. Checked si vs oui / non with negative questions, spoken negation without ne (recognition only, written forms keep ne), and Belgium’s three official languages."
+      "notes": "A consolidation prompt said “C’___ grave” while its gap frame said “Ce ___ grave”; aligned. Checked si vs oui / non with negative questions, spoken negation without ne (recognition only, written forms keep ne), and Belgium’s three official languages. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -624,8 +624,8 @@
       "type": "listening",
       "skill": "listening",
       "minutes": {
-        "45": 17,
-        "60": 22
+        "45": 15,
+        "60": 20
       },
       "outcomes": [
         "o-spoken-neg",
@@ -1096,8 +1096,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-si",
@@ -1173,6 +1173,51 @@
               "en": "un → de after a negative verb.",
               "vi": "un → de sau động từ phủ định."
             }
+          }
+        },
+        {
+          "id": "w07d02-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: yellow letterboxes",
+            "vi": "Góc văn hóa: hộp thư màu vàng"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "La Poste, the French postal service, uses the colour yellow: its letterboxes in the street are yellow, and so are its vans. To send a letter in France, you buy a stamp (« un timbre ») at the post office or in a « bureau de tabac ».",
+                "vi": "La Poste, dịch vụ bưu chính Pháp, dùng màu vàng: những hộp thư ngoài phố có màu vàng, xe chở thư cũng vậy. Để gửi thư ở Pháp, bạn mua tem (« un timbre ») ở bưu điện hoặc ở « bureau de tabac » (quầy thuốc lá – báo chí)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w07d02-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "In France, street letterboxes are…",
+              "vi": "Ở Pháp, hộp thư ngoài phố có màu…"
+            },
+            "options": [
+              "red",
+              "green",
+              "yellow"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "La Poste: yellow.",
+              "vi": "La Poste: màu vàng."
+            },
+            "optionsVi": [
+              "đỏ",
+              "xanh lá",
+              "vàng"
+            ]
           }
         }
       ]

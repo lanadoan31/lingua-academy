@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Two later structures removed (je t’invite in the writing model; an imperative with a pronoun in a speaking question). The negation hint did not accept “il n’y a pas de…” (two words between n’ and pas); fixed here and in W7 D1 and D6. Answers rebalanced (62% → 38%); word count corrected."
+      "notes": "Two later structures removed (je t’invite in the writing model; an imperative with a pronoun in a speaking question). The negation hint did not accept “il n’y a pas de…” (two words between n’ and pas); fixed here and in W7 D1 and D6. Answers rebalanced (62% → 38%); word count corrected. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -53,7 +53,7 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 10,
+        "45": 8,
         "60": 13
       },
       "outcomes": [
@@ -708,7 +708,7 @@
       "skill": "writing",
       "minutes": {
         "45": 10,
-        "60": 14
+        "60": 12
       },
       "outcomes": [
         "o-cp2-produce"
@@ -818,8 +818,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 8,
-        "60": 11
+        "45": 10,
+        "60": 13
       },
       "outcomes": [
         "o-cp2-grammar",
@@ -1118,6 +1118,74 @@
               "vi": "ils prennent — hai chữ n."
             },
             "frame": "Ils ___ un café."
+          }
+        },
+        {
+          "id": "w08d06-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: a dish for each region",
+            "vi": "Góc văn hóa: mỗi vùng một món"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Each French region has its dishes: « la bouillabaisse » (fish soup) in Marseille, « la choucroute » (sauerkraut with meat) in Alsace, « les crêpes et les galettes » in Brittany, « la quiche lorraine » in Lorraine, « le cassoulet » (beans and meat) in the south-west.",
+                "vi": "Mỗi vùng của Pháp có món ăn riêng: « la bouillabaisse » (súp cá) ở Marseille, « la choucroute » (dưa cải muối với thịt) ở Alsace, « les crêpes et les galettes » ở Bretagne, « la quiche lorraine » ở Lorraine, « le cassoulet » (đậu hầm thịt) ở miền tây nam."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w08d06-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "La bouillabaisse is a speciality of…",
+              "vi": "Bouillabaisse là đặc sản của…"
+            },
+            "options": [
+              "Strasbourg",
+              "Lille",
+              "Marseille"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "A fish soup from Marseille.",
+              "vi": "Món súp cá của Marseille."
+            }
+          }
+        },
+        {
+          "id": "w08d06-cc-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "La choucroute is a speciality of…",
+              "vi": "Choucroute là đặc sản của…"
+            },
+            "options": [
+              "Provence",
+              "Brittany",
+              "Alsace"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Alsace.",
+              "vi": "Alsace."
+            },
+            "optionsVi": [
+              "Provence",
+              "Bretagne",
+              "Alsace"
+            ]
           }
         }
       ]

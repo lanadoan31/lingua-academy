@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A confusing explanation about les and elision rewritten; ne la sait pas (odd with savoir) replaced; boisson was being used without ever having been taught — added as a word. The article-vs-pronoun contrast (je fais le gâteau / je le fais) is the day's listening backbone; all audio contrasts are segmental (the liaison z), never intonation."
+      "notes": "A confusing explanation about les and elision rewritten; ne la sait pas (odd with savoir) replaced; boisson was being used without ever having been taught — added as a word. The article-vs-pronoun contrast (je fais le gâteau / je le fais) is the day's listening backbone; all audio contrasts are segmental (the liaison z), never intonation. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -474,8 +474,8 @@
       "type": "listening",
       "skill": "listening",
       "minutes": {
-        "45": 15,
-        "60": 20
+        "45": 13,
+        "60": 18
       },
       "outcomes": [
         "o-plan-party",
@@ -961,8 +961,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 7
+        "45": 7,
+        "60": 9
       },
       "outcomes": [
         "o-hear-cod"
@@ -1037,6 +1037,51 @@
               "en": "nous nous préparons.",
               "vi": "nous nous préparons."
             }
+          }
+        },
+        {
+          "id": "w21d02-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: la Fête des voisins",
+            "vi": "Góc văn hóa: Ngày hội hàng xóm"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Created in Paris in 1999, « la Fête des voisins » (Neighbours’ Day) takes place once a year, at the end of spring: neighbours share a drink and food in the courtyard or the street. It is a good occasion to meet the people who live next door — and to surprise them!",
+                "vi": "Ra đời ở Paris năm 1999, « la Fête des voisins » (Ngày hội hàng xóm) diễn ra mỗi năm một lần, vào cuối mùa xuân: hàng xóm cùng ăn uống trong sân hoặc ngoài phố. Đó là dịp tốt để làm quen với người sống bên cạnh — và tạo bất ngờ cho họ!"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w21d02-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« La Fête des voisins » is a day to…",
+              "vi": "« La Fête des voisins » là ngày để…"
+            },
+            "options": [
+              "clean the street",
+              "move house",
+              "share a drink and food with your neighbours"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Since 1999.",
+              "vi": "Từ năm 1999."
+            },
+            "optionsVi": [
+              "dọn dẹp đường phố",
+              "chuyển nhà",
+              "cùng ăn uống với hàng xóm"
+            ]
           }
         }
       ]

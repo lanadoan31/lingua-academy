@@ -135,4 +135,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A tip compared with italien / italienne (not taught); now vietnamien / vietnamienne. Checked the nasal rule (vowel + n/m nasal at the end or before a consonant, not before a vowel or doubled), prices with cents, the Croix-Rousse market and Martinique bananas." };
 
+require('./_culture')(day);
 module.exports = day;

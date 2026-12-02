@@ -140,4 +140,5 @@ const day = {
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-29', by: 'Claude (AI acting as French teacher) + automated QA', notes: 'Register continuity: Mme Dubois uses vous with adult students (as in week 1); fixed an empty table header and a mislabelled vocabulary ID.' };
 
+require('./_culture')(day);
 module.exports = day;

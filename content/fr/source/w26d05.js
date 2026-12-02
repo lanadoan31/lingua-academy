@@ -121,4 +121,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "couru nearly returned inside a reference (third catch overall) — removed; dessus, ronde, profondément replaced; English parentheticals inside French table cells fixed; answers rebalanced from 83%. The repair-skill exercises (pardon, je recommence; describing a missing word with qui/que) are the day's topic, distinct from the retired decorative self-corrections." };
 
+require('./_culture')(day);
 module.exports = day;

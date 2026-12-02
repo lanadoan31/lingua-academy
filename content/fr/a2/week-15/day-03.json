@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A non-word distractor combination (est été) replaced. An object pronoun (je l’aidais, week 21) and chez eux replaced. Seven words annotated. Word counts corrected; answers rebalanced. Checked: c’était / il y avait / il faisait / ça sentait / j’avais … ans, the Vieux-Port fish market, Hanoi’s narrow tall houses in the old quarter."
+      "notes": "A non-word distractor combination (est été) replaced. An object pronoun (je l’aidais, week 21) and chez eux replaced. Seven words annotated. Word counts corrected; answers rebalanced. Checked: c’était / il y avait / il faisait / ça sentait / j’avais … ans, the Vieux-Port fish market, Hanoi’s narrow tall houses in the old quarter. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -555,8 +555,8 @@
       "type": "reading",
       "skill": "reading",
       "minutes": {
-        "45": 18,
-        "60": 24
+        "45": 16,
+        "60": 22
       },
       "outcomes": [
         "o-read-memories",
@@ -920,8 +920,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-describe-past"
@@ -1024,6 +1024,51 @@
               "Rất ồn ào.",
               "Có rất nhiều người.",
               "Trời rất nóng."
+            ]
+          }
+        },
+        {
+          "id": "w15d03-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: « les Trente Glorieuses »",
+            "vi": "Góc văn hóa: « Ba mươi năm vinh quang »"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "The thirty years after the Second World War, roughly 1945–1975, are called « les Trente Glorieuses » (the Glorious Thirty): France grew fast, families bought cars, fridges and televisions, and many people moved from the countryside to the cities. À cette époque, la vie changeait très vite.",
+                "vi": "Ba mươi năm sau Thế chiến II, khoảng 1945–1975, được gọi là « les Trente Glorieuses » (Ba mươi năm vinh quang): nước Pháp tăng trưởng nhanh, các gia đình mua xe hơi, tủ lạnh và tivi, và nhiều người rời nông thôn lên thành phố. À cette époque, la vie changeait très vite. (Thời đó, cuộc sống thay đổi rất nhanh.)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w15d03-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Les Trente Glorieuses » were…",
+              "vi": "« Les Trente Glorieuses » là…"
+            },
+            "options": [
+              "a sports competition",
+              "thirty kings of France",
+              "about thirty years of growth after 1945"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Roughly 1945–1975.",
+              "vi": "Khoảng 1945–1975."
+            },
+            "optionsVi": [
+              "một cuộc thi thể thao",
+              "ba mươi vị vua của Pháp",
+              "khoảng ba mươi năm tăng trưởng sau 1945"
             ]
           }
         }

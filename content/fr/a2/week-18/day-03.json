@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "moto and tranquille proposed as new but taught in weeks 15 and 9; replaced with vivant and monde. elles me manquent (untaught indirect pronoun), je vis (vivre), une belle découverte and huit millions handled by rewriting or annotation. The plus de pronunciation tip rewritten around the real minimal pair: j'ai plus de temps [plys] vs je n'ai plus de temps [ply]. The Croix-Rousse ad was made clearly distinct from Mei's full flat-share (another street)."
+      "notes": "moto and tranquille proposed as new but taught in weeks 15 and 9; replaced with vivant and monde. elles me manquent (untaught indirect pronoun), je vis (vivre), une belle découverte and huit millions handled by rewriting or annotation. The plus de pronunciation tip rewritten around the real minimal pair: j'ai plus de temps [plys] vs je n'ai plus de temps [ply]. The Croix-Rousse ad was made clearly distinct from Mei's full flat-share (another street). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -471,8 +471,8 @@
       "type": "reading",
       "skill": "reading",
       "minutes": {
-        "45": 18,
-        "60": 24
+        "45": 16,
+        "60": 22
       },
       "outcomes": [
         "o-read-compare",
@@ -840,8 +840,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-read-compare"
@@ -915,6 +915,46 @@
             "explanation": {
               "en": "A state in the past: elle avait une moto.",
               "vi": "Trạng thái trong quá khứ: elle avait une moto."
+            }
+          }
+        },
+        {
+          "id": "w18d03-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Lyon and Paris",
+            "vi": "Góc văn hóa: Lyon và Paris"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Lyon is smaller than Paris, but its historic site — the Roman hill of Fourvière, the Renaissance old town and the slopes of the Croix-Rousse — has been on UNESCO’s World Heritage list since 1998. Lyon est moins grande que Paris, mais elle est aussi belle !",
+                "vi": "Lyon nhỏ hơn Paris, nhưng khu di tích lịch sử của nó — ngọn đồi La Mã Fourvière, khu phố cổ thời Phục hưng và các triền dốc Croix-Rousse — đã nằm trong danh sách di sản thế giới UNESCO từ năm 1998. Lyon est moins grande que Paris, mais elle est aussi belle ! (Lyon nhỏ hơn Paris, nhưng đẹp không kém!)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w18d03-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Lyon’s historic site has been on the UNESCO list since…",
+              "vi": "Khu di tích lịch sử của Lyon được UNESCO ghi danh từ năm…"
+            },
+            "options": [
+              "1789",
+              "2010",
+              "1998"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "1998.",
+              "vi": "1998."
             }
           }
         }

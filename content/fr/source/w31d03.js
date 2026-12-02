@@ -117,4 +117,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A past subjunctive (que vous soyez devenus) slipped into Mme Dubois's comment — simplified to the present (que vous soyez), since only the subjonctif présent is taught; savoir appears once, honestly annotated as not yet studied. The heart-vs-head contrast (emotion → subjunctive, sûr/penser que → indicative) is taught and tested in both texts." };
 
+require('./_culture')(day);
 module.exports = day;

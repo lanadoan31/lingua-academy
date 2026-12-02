@@ -109,4 +109,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Résumé contract (own words, no opinions, a quarter length) checked against the model, which satisfies all three hint regexes. The summarised article is week 30 day 3's own text — facts re-checked against it (42 texts, jury of three readers + a bookseller, each story read twice, results 5 June). Answer positions rebalanced from 80%." };
 
+require('./_culture')(day);
 module.exports = day;

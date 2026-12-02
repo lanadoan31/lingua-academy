@@ -129,4 +129,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "The grand/haut item was ambiguous (une grande tour is correct French); now tests people (grand, never haut). connaître (untaught) replaced with chanter; j'y vais and il n'y a personne (untaught pronouns) removed from models; problème → question. Facts checked: Tête d'Or is Lyon's biggest park, the Rhône is a fleuve and the Saône a rivière, Fourvière and Croix-Rousse are the two hills." };
 
+require('./_culture')(day);
 module.exports = day;

@@ -122,4 +122,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "pétanque (untaught, culture-heavy) removed from a gap-fill; two playful self-corrections cleaned from reference answers; the Saint-Jean glossary now says cathedral, not quarter. The tour pays off Mei's week-20 Vieux-Lyon proposal; traboules and the cathedral's eight centuries are real Lyon facts." };
 
+require('./_culture')(day);
 module.exports = day;

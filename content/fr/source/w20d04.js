@@ -133,4 +133,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Timeline fix: the class meets Monday and Wednesday, so Minh (writing on Tuesday) only misses Wednesday — the model said ce soir et mercredi. dire que (indirect speech, week 30) removed from the model; an emoji distractor and a joke option replaced with real forms; garage and réunion (untaught) removed; two ambiguous modal items got meaning cues. Answers rebalanced." };
 
+require('./_culture')(day);
 module.exports = day;

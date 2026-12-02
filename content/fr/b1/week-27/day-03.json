@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "« un petit pas par jour » used pas as an untaught noun — rephrased with une petite question après l'autre. elle ne sait pas (savoir still untaught) annotated honestly instead of replaced, as the idiom is unavoidable in this letter. merveilleuse annotation removed once the word moved to day 1. Qu'est-ce que je devrais faire ? used instead of inversion with je (only vous-inversion is taught)."
+      "notes": "« un petit pas par jour » used pas as an untaught noun — rephrased with une petite question après l'autre. elle ne sait pas (savoir still untaught) annotated honestly instead of replaced, as the idiom is unavoidable in this letter. merveilleuse annotation removed once the word moved to day 1. Qu'est-ce que je devrais faire ? used instead of inversion with je (only vous-inversion is taught). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -473,8 +473,8 @@
       "type": "reading",
       "skill": "reading",
       "minutes": {
-        "45": 18,
-        "60": 24
+        "45": 16,
+        "60": 22
       },
       "outcomes": [
         "o-read-advice",
@@ -849,8 +849,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-tone-scale"
@@ -925,6 +925,51 @@
               "en": "avoir honte — but remember: une erreur ne dérange personne !",
               "vi": "avoir honte — nhưng hãy nhớ: une erreur ne dérange personne!"
             }
+          }
+        },
+        {
+          "id": "w27d03-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Simone Veil",
+            "vi": "Góc văn hóa: Simone Veil"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Simone Veil survived the Auschwitz camp as a teenager, became a magistrate and then a minister. In 1979 she became the first president of the newly elected European Parliament. In 2018 she entered the Panthéon. Many schools and streets now bear her name.",
+                "vi": "Simone Veil sống sót qua trại Auschwitz khi còn là thiếu nữ, trở thành thẩm phán rồi bộ trưởng. Năm 1979, bà trở thành chủ tịch đầu tiên của Nghị viện châu Âu được bầu trực tiếp. Năm 2018, bà được đưa vào điện Panthéon. Nhiều trường học và đường phố nay mang tên bà."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w27d03-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "In 1979, Simone Veil became the first president of…",
+              "vi": "Năm 1979, Simone Veil trở thành chủ tịch đầu tiên của…"
+            },
+            "options": [
+              "the elected European Parliament",
+              "the French Republic",
+              "the Académie française"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The Parliament was elected by direct vote for the first time that year.",
+              "vi": "Năm đó Nghị viện lần đầu được bầu trực tiếp."
+            },
+            "optionsVi": [
+              "Nghị viện châu Âu được bầu",
+              "nước Cộng hòa Pháp",
+              "Viện Hàn lâm Pháp"
+            ]
           }
         }
       ]

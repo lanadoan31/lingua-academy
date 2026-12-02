@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "An untaught verb (fumer), an imperative with a pronoun (Pose-moi) and an untaught structure (Qu’est-ce qui) replaced. The note on pareil overstated its informality; reworded. One exercise added (14 → 15). Checked: ne… plus and de after it, toujours / encore = still, je voulais devenir + job, Linh’s love of cheese and her motorbike in Hanoi."
+      "notes": "An untaught verb (fumer), an imperative with a pronoun (Pose-moi) and an untaught structure (Qu’est-ce qui) replaced. The note on pareil overstated its informality; reworded. One exercise added (14 → 15). Checked: ne… plus and de after it, toujours / encore = still, je voulais devenir + job, Linh’s love of cheese and her motorbike in Hanoi. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -794,8 +794,8 @@
       "type": "production",
       "skill": "speaking",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-then-now",
@@ -858,8 +858,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 7,
-        "60": 10
+        "45": 9,
+        "60": 12
       },
       "outcomes": [
         "o-then-now"
@@ -956,6 +956,51 @@
               "en": "Childhood dream: imparfait, elle voulait.",
               "vi": "Ước mơ thời nhỏ: imparfait, elle voulait."
             }
+          }
+        },
+        {
+          "id": "w15d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the Minitel",
+            "vi": "Góc văn hóa: Minitel"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Before the Internet, millions of French homes had a Minitel, a small screen connected to the phone line, used from the 1980s to look up phone numbers, check train times or chat. The service closed on 30 June 2012. Avant, on utilisait le Minitel ; maintenant, on utilise Internet.",
+                "vi": "Trước Internet, hàng triệu gia đình Pháp có một chiếc Minitel, màn hình nhỏ nối với đường dây điện thoại, dùng từ thập niên 1980 để tra số điện thoại, xem giờ tàu hay trò chuyện. Dịch vụ ngừng hoạt động ngày 30 tháng sáu năm 2012. Avant, on utilisait le Minitel ; maintenant, on utilise Internet. (Trước đây người ta dùng Minitel; bây giờ người ta dùng Internet.)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w15d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The Minitel was…",
+              "vi": "Minitel là…"
+            },
+            "options": [
+              "a metro line",
+              "a small car",
+              "a French screen service on the phone line, before the Internet"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Closed in 2012.",
+              "vi": "Ngừng năm 2012."
+            },
+            "optionsVi": [
+              "một tuyến tàu điện ngầm",
+              "một chiếc xe nhỏ",
+              "một dịch vụ màn hình qua đường điện thoại của Pháp, trước Internet"
+            ]
           }
         }
       ]

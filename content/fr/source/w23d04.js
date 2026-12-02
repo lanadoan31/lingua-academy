@@ -130,4 +130,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Timeline fix: the paper fish on Minh's back dated lundi — before 1 April; now aujourd'hui (Thursday 1 April, Linh's established exchange day). j'ai couru and Réunion (both previously flagged as untaught) caught again in the model and replaced; réfléchir (glossed only) removed from an order exercise; croire, promenade, se presser, tranquillement (untaught) replaced; space-before-comma typography fixed." };
 
+require('./_culture')(day);
 module.exports = day;

@@ -132,4 +132,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Two items used verbs not yet taught (partir in a match, venir in a review item); replaced. A distractor (“la prochaine semaine dernière”) was not a real phrase; replaced. A checklist line that the spell-checker could not read rewritten. Checked: aller + infinitive, ne… pas around aller, je vais aller, present vs near future; Monday 4 January 2027 is a Monday." };
 
+require('./_culture')(day);
 module.exports = day;

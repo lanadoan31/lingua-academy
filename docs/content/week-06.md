@@ -10,14 +10,14 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — Numbers 70–100 and the days of the week
 
-ID `fr-a1-w06-d01` · level a1 · status `published-ai-reviewed` · 6 activities · 22 graded exercises · 9 new words
+ID `fr-a1-w06-d01` · level a1 · status `published-ai-reviewed` · 6 activities · 23 graded exercises · 9 new words
 
 Outcomes:
 - Say, write and understand numbers from 70 to 100.
 - Name the days of the week and say when you do things.
 - Tell the difference between lundi (this Monday) and le lundi (every Monday).
 
-AI review notes: Sofia answered “what is your number?” with “Oui :”; now “C’est le zéro six…” (also in the speaking model). Answer positions rebalanced (67% → 42%). Checked: 71 soixante et onze vs 81 quatre-vingt-un, quatre-vingts / quatre-vingt-trois, Belgian and Swiss septante / nonante (huitante in parts of Switzerland), 1990 hyphen spelling accepted.
+AI review notes: Sofia answered “what is your number?” with “Oui :”; now “C’est le zéro six…” (also in the speaking model). Answer positions rebalanced (67% → 42%). Checked: 71 soixante et onze vs 81 quatre-vingt-un, quatre-vingts / quatre-vingt-trois, Belgian and Swiss septante / nonante (huitante in parts of Switzerland), 1990 hyphen spelling accepted. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -42,7 +42,7 @@ AI review notes: Sofia answered “what is your number?” with “Oui :”; now
   - Answer: **samedi** (option 2 of 3: jeudi · samedi · dimanche)
   - Explanation: vendredi → samedi → dimanche.
 
-### Grammar: counting from 70 to 100 (grammar; 14 min / 18 min)
+### Grammar: counting from 70 to 100 (grammar; 12 min / 16 min)
 
 Grammar topic: Numbers 70–100; lundi or le lundi (`g-numbers-100`)
 
@@ -189,7 +189,7 @@ Prompt audio: C’est quoi, ton numéro de téléphone ?
 Model answer: C’est le zéro six, quatre-vingt-dix-huit, soixante-seize, trente et un, quinze.
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w06d01-c1** (match, vocabulary, topic: numbers) — Match each number with its French name.
   - Answer: 70 = soixante-dix; 80 = quatre-vingts; 90 = quatre-vingt-dix; 100 = cent; 77 = soixante-dix-sept
@@ -200,19 +200,26 @@ Model answer: C’est le zéro six, quatre-vingt-dix-huit, soixante-seize, trent
 - **w06d01-c3** (mcq, grammar, topic: possessives) — Review from week 5: Sofia et … numéro de téléphone
   - Answer: **son** (option 2 of 3: sa · son · ses)
   - Explanation: numéro is masculine: son numéro.
+#### Coin culture: gods in the calendar
+
+Most French weekdays come from Latin names of the Moon and Roman gods: lundi (la Lune, the Moon), mardi (Mars), mercredi (Mercure), jeudi (Jupiter), vendredi (Vénus). Samedi and dimanche have other origins — dimanche means « the Lord’s day ».
+
+- **w06d01-cc-q1** (mcq, vocabulary, topic: culture) — « lundi » comes from…
+  - Answer: **the Moon** (option 3 of 3: Mars · the Sun · the Moon)
+  - Explanation: la Lune → lundi.
 
 ---
 
 ## Day 2 — What time is it? Hearing the time
 
-ID `fr-a1-w06-d02` · level a1 · status `published-ai-reviewed` · 5 activities · 21 graded exercises · 8 new words
+ID `fr-a1-w06-d02` · level a1 · status `published-ai-reviewed` · 5 activities · 22 graded exercises · 8 new words
 
 Outcomes:
 - Ask and tell the time: et quart, et demie, moins le quart, midi, minuit.
 - Understand times on the 24-hour clock (timetables, films, trains).
 - Hear times correctly, including liaison before heures.
 
-AI review notes: Times written 3:15 changed to the French notation 3 h 15 throughout, with a note; English sentences keep 7:15 p.m. Checked: midi et demi (et demie accepted), liaison before heures (neuf heures [nœvœʁ]), and the Lyon–Hanoi time difference (6 hours in winter, 5 in the French summer).
+AI review notes: Times written 3:15 changed to the French notation 3 h 15 throughout, with a note; English sentences keep 7:15 p.m. Checked: midi et demi (et demie accepted), liaison before heures (neuf heures [nœvœʁ]), and the Lyon–Hanoi time difference (6 hours in winter, 5 in the French summer). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -299,7 +306,7 @@ Timetables, films, shops and trains use the 24-hour clock, with plain minutes an
   - Tokens shown: heures / à / Le / huit / film / est
   - Explanation: Le film est à huit heures. — à + time.
 
-### Listening: times and timetables (listening; 17 min / 22 min)
+### Listening: times and timetables (listening; 15 min / 20 min)
 
 #### Liaison before heures
 
@@ -388,7 +395,7 @@ Automatic hints check: il est + time; Part of the day.
 Learner checklist: heure(s) after the number. une heure (singular), deux heures (plural).
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w06d02-c1** (match, grammar, topic: time) — Match each time with its French.
   - Answer: 8 h 15 = huit heures et quart; 8 h 30 = huit heures et demie; 7 h 45 = huit heures moins le quart; 0 h = minuit
@@ -399,19 +406,26 @@ Learner checklist: heure(s) after the number. une heure (singular), deux heures 
 - **w06d02-c3** (mcq, vocabulary, topic: numbers) — Review from day 1: quatre-vingt-six = ?
   - Answer: **86** (option 3 of 3: 76 · 96 · 86)
   - Explanation: 4 × 20 + 6 = 86.
+#### Coin culture: the 24-hour clock
+
+Timetables, cinemas and shops in France use the 24-hour clock: a film at « 20 h 30 » starts at 8.30 p.m. In conversation, people also say « huit heures et demie du soir ». « Midi » is 12 h and « minuit » is 0 h.
+
+- **w06d02-cc-q1** (mcq, vocabulary, topic: culture) — A train leaves at « 19 h 15 ». That is…
+  - Answer: **7.15 in the evening** (option 3 of 3: 7.15 in the morning · 9.15 in the evening · 7.15 in the evening)
+  - Explanation: 19 h = 7 p.m.
 
 ---
 
 ## Day 3 — Months and dates: reading a programme
 
-ID `fr-a1-w06-d03` · level a1 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 12 new words
+ID `fr-a1-w06-d03` · level a1 · status `published-ai-reviewed` · 5 activities · 21 graded exercises · 12 new words
 
 Outcomes:
 - Name the months and say the date: le 14 juillet, le premier mai.
 - Say a year: en deux mille vingt-six.
 - Find dates and times in a programme and an invitation.
 
-AI review notes: Two words in the invitation (fêter, boisson) were not annotated; added. Reading word counts corrected (64 → 40, 62 → 48). Calendar checked: every weekday + date in the texts matches December 2026; Têt 2027 falls on 6 February.
+AI review notes: Two words in the invitation (fêter, boisson) were not annotated; added. Reading word counts corrected (64 → 40, 62 → 48). Calendar checked: every weekday + date in the texts matches December 2026; Têt 2027 falls on 6 February. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -499,7 +513,7 @@ Years from 2000: deux mille + number. 2026 = deux mille vingt-six. In a year: en
   - Answer: **12 July** (option 3 of 3: 12 June · 2 July · 12 July)
   - Explanation: le douze juillet.
 
-### Reading: a programme and an invitation (reading; 17 min / 22 min)
+### Reading: a programme and an invitation (reading; 15 min / 20 min)
 
 #### Reading strategy: scan for what you need
 
@@ -571,7 +585,7 @@ Prompt audio: Ton anniversaire, c’est quand ?
 Model answer: C’est le 3 avril. Et toi ?
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w06d03-c1** (mcq, vocabulary, topic: dates) — Which month is juin?
   - Answer: **June** (option 2 of 3: July · June · January)
@@ -582,19 +596,29 @@ Model answer: C’est le 3 avril. Et toi ?
 - **w06d03-c3** (mcq, grammar, topic: time) — Review from day 2: 20 h 30 on a cinema timetable is…
   - Answer: **vingt heures trente** (option 1 of 3: vingt heures trente · huit heures et quart · vingt heures et quart)
   - Explanation: 24-hour clock: vingt heures trente.
+#### Coin culture: le 14 juillet
+
+14 July is the French national holiday (« la fête nationale »). It recalls the storming of the Bastille prison in Paris on 14 July 1789, at the start of the French Revolution, and the Fête de la Fédération of 1790. There is a military parade on the Champs-Élysées and fireworks in towns all over France.
+
+- **w06d03-cc-q1** (mcq, vocabulary, topic: culture) — The French national holiday is on…
+  - Answer: **14 July** (option 2 of 3: 1 May · 14 July · 25 December)
+  - Explanation: Le 14 juillet.
+- **w06d03-cc-q2** (mcq, vocabulary, topic: culture) — On 14 July 1789, the people of Paris stormed…
+  - Answer: **the Bastille** (option 3 of 3: the Louvre · the Eiffel Tower · the Bastille)
+  - Explanation: The Bastille prison.
 
 ---
 
 ## Day 4 — My day: numbers to 1000 and a daily routine
 
-ID `fr-a1-w06-d04` · level a1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
+ID `fr-a1-w06-d04` · level a1 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 8 new words
 
 Outcomes:
 - Say and write numbers up to 1000, for prices and years.
 - Say when you do things: à huit heures, de 9 h à 17 h.
 - Write a short description of your day.
 
-AI review notes: Writing hint used \b before à, which never matches in JavaScript: a learner writing only “à neuf heures” was told the time was missing. Fixed with accent-aware boundaries; QA now checks for this.
+AI review notes: Writing hint used \b before à, which never matches in JavaScript: a learner writing only “à neuf heures” was told the time was missing. Fixed with accent-aware boundaries; QA now checks for this. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -713,7 +737,7 @@ Annotations: un croissant = a croissant; après = after, afterwards; fatigant / 
   - Answer: **On Fridays, until midnight** (option 3 of 3: Every day · On Saturdays · On Fridays, until midnight)
   - Explanation: Le vendredi … de dix-neuf heures à minuit.
 
-### Writing: my day (production; 15 min / 20 min)
+### Writing: my day (production; 13 min / 18 min)
 
 #### Plan your text
 
@@ -737,7 +761,7 @@ Automatic hints check: Times with à or vers; commencer or terminer; Lunch, dinn
 Learner checklist: heure(s) after each number. à for exact times, vers for approximate times. Every verb ending matches its subject.
 
 
-### Consolidation and review (consolidation; 6 min / 9 min)
+### Consolidation and review (consolidation; 8 min / 11 min)
 
 - **w06d04-c1** (match, vocabulary, topic: numbers) — Match each number with its French name.
   - Answer: 100 = cent; 200 = deux cents; 210 = deux cent dix; 1000 = mille
@@ -748,19 +772,26 @@ Learner checklist: heure(s) after each number. à for exact times, vers for appr
 - **w06d04-c3** (mcq, grammar, topic: dates) — Review from day 3: “the 1st of April”
   - Answer: **le premier avril** (option 2 of 3: le un avril · le premier avril · le avril un)
   - Explanation: le premier avril (le 1er avril).
+#### Coin culture: French meal times
+
+French meal times are quite regular: breakfast (« le petit-déjeuner ») is light, lunch (« le déjeuner ») is often between 12 h and 14 h, and dinner (« le dîner ») around 19 h 30–20 h 30. Many restaurants serve lunch only until about 14 h. Children often have a snack at about 16 h: « le goûter ».
+
+- **w06d04-cc-q1** (mcq, vocabulary, topic: culture) — « Le goûter » is…
+  - Answer: **an afternoon snack** (option 1 of 3: an afternoon snack · a late dinner · a breakfast)
+  - Explanation: Around 16 h, especially for children.
 
 ---
 
 ## Day 5 — How often? Making an appointment
 
-ID `fr-a1-w06-d05` · level a1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
+ID `fr-a1-w06-d05` · level a1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
 
 Outcomes:
 - Say how often you do things: toujours, souvent, parfois, tous les jours.
 - Suggest a day and time, accept or offer another, and make an appointment by phone.
 - Ask quand ? and à quelle heure ?
 
-AI review notes: Vietnamese tip about jamais was ambiguous (could be read as “jamais never needs negation”); reworded. Continuity checked: Linh’s and Minh’s class is on Monday and Wednesday evenings.
+AI review notes: Vietnamese tip about jamais was ambiguous (could be read as “jamais never needs negation”); reworded. Continuity checked: Linh’s and Minh’s class is on Monday and Wednesday evenings. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -883,7 +914,7 @@ Glossary: le cabinet (médical) = the (doctor’s) surgery, practice; j’ai cou
   - Answer: **Tu es libre jeudi ?**
   - Explanation: libre: free, available; jeudi without a capital.
 
-### Speaking: role-plays (production; 14 min / 18 min)
+### Speaking: role-plays (production; 12 min / 16 min)
 
 #### Speaking task (w06d05-s1)
 
@@ -918,7 +949,7 @@ Prompt audio: Tu fais quoi le dimanche ?
 Model answer: D’habitude, je reste à la maison. Je téléphone toujours à ma famille et parfois, je cuisine avec des amis.
 
 
-### Consolidation and review (consolidation; 7 min / 10 min)
+### Consolidation and review (consolidation; 9 min / 12 min)
 
 - **w06d05-c1** (mcq, grammar, topic: frequency) — Where does toujours go? “Elle (1) arrive (2) à l’heure.”
   - Answer: **position 2** (option 2 of 2: position 1 · position 2)
@@ -929,21 +960,28 @@ Model answer: D’habitude, je reste à la maison. Je téléphone toujours à ma
 - **w06d05-c3** (mcq, vocabulary, topic: numbers) — Review from day 4: deux cent cinquante = ?
   - Answer: **250** (option 1 of 3: 250 · 205 · 2050)
   - Explanation: 2 × 100 + 50 = 250.
+#### Coin culture: le 1er mai
+
+1 May is Labour Day (« la fête du Travail »), a public holiday. By tradition, people offer each other a sprig of lily of the valley (« un brin de muguet ») to bring good luck, and it can be sold in the street that day.
+
+- **w06d05-cc-q1** (mcq, vocabulary, topic: culture) — On 1 May, French people offer each other…
+  - Answer: **lily of the valley** (option 3 of 3: roses · chocolate eggs · lily of the valley)
+  - Explanation: Le muguet, for good luck.
 
 ---
 
 ## Day 6 — Week 6 review and check
 
-ID `fr-a1-w06-d06` · level a1 · status `published-ai-reviewed` · 5 activities · 25 graded exercises · 0 new words
+ID `fr-a1-w06-d06` · level a1 · status `published-ai-reviewed` · 5 activities · 26 graded exercises · 0 new words
 
 Outcomes:
 - Use numbers up to 1000 for prices, phone numbers and years.
 - Tell the time and understand timetables, dates and opening hours.
 - Describe a routine and arrange a meeting.
 
-AI review notes: Continuity: Sofia works at the hospital every Thursday (day 1), so her night shifts are now Tuesday, Thursday and Friday and her free day Saturday. A non-word distractor (trois centes) replaced. Writing hint \bà fixed (never matched). Word count corrected.
+AI review notes: Continuity: Sofia works at the hospital every Thursday (day 1), so her night shifts are now Tuesday, Thursday and Friday and her free day Saturday. A non-word distractor (trois centes) replaced. Writing hint \bà fixed (never matched). Word count corrected. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: numbers, time and dates (grammar; 10 min / 13 min)
+### Review: numbers, time and dates (grammar; 8 min / 13 min)
 
 Grammar topic: Week 6 grammar review (`g-w06-review`)
 
@@ -1033,7 +1071,7 @@ Annotations: fermé / fermée = closed
   - Answer: **From 1 to 21 August** (option 1 of 3: From 1 to 21 August · All of July · On Sundays)
   - Explanation: du 1er au 21 août.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w06d06-w1)
 
@@ -1062,7 +1100,7 @@ Prompt audio: Ton anniversaire, c’est quand ?
 Model answer: C’est le 3 avril. Et nous sommes en deux mille vingt-six.
 
 
-### Week 6 check (consolidation; 10 min / 13 min)
+### Week 6 check (consolidation; 12 min / 15 min)
 
 #### Your week 6 check
 
@@ -1098,3 +1136,10 @@ Ten questions. Aim for at least seven correct. This is a self-check for practice
 - **w06d06-c10** (mcq, grammar, topic: possessives) — Review from week 5: Linh téléphone à … parents.
   - Answer: **ses** (option 3 of 3: sa · son · ses)
   - Explanation: Plural: ses parents.
+#### Coin culture: la rentrée
+
+« La rentrée » is the return to school and work at the beginning of September, after the long summer holidays. It is a big moment of the year: new school things, new plans, new books in the shops (« la rentrée littéraire »).
+
+- **w06d06-cc-q1** (mcq, vocabulary, topic: culture) — « La rentrée » takes place in…
+  - Answer: **early September** (option 3 of 3: mid-April · late December · early September)
+  - Explanation: After the summer holidays.

@@ -128,4 +128,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "cuit (cuire, untaught) annotated in the review text; a je sais de quoi je parle idiom (savoir untaught) and another y-slip self-correction rewritten; the restaurant storyline is new canon: Le Petit Hanoï (fictional), 4,2/5, Romain's 40-minute wait and the owner's reply, which day 6 pays off." };
 
+require('./_culture')(day);
 module.exports = day;

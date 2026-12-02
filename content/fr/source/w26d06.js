@@ -126,4 +126,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "The retired self-correction device tried to come back twice (dedans… pardon; la mienne… euh) — both cleaned, la mienne being an untaught possessive pronoun; était déjà (a defensible colloquial alternative) removed from a distractor set; feuille replaced. Timeline checked: Mon 19 – Sat 24 April 2027, Thursday exchange day respected." };
 
+require('./_culture')(day);
 module.exports = day;

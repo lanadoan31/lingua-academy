@@ -119,4 +119,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Minh’s arrival in Lyon contradicted week 12 (“depuis septembre”); now “en septembre”. Untaught vieille removed and ça va mieux annotated. Answers rebalanced (71% in one slot). Checked: Chamonix near Mont Blanc, formal register in Sofia’s email, Sofia’s Monday absence matches her not speaking in the W14 D1 class." };
 
+require('./_culture')(day);
 module.exports = day;

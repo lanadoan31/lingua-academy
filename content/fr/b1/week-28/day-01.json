@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "The golden rule (never a conditional directly after si) is stated three ways and tested twice; s'il vs si elle covered. voler (untaught) removed from a gap-fill. Minh's café dream and Anna's no-Mondays wish reuse week-22/27 canon; the March futur-simple promise is cited correctly. fier / fière glossed on first use. Answer positions rebalanced from 67%."
+      "notes": "The golden rule (never a conditional directly after si) is stated three ways and tested twice; s'il vs si elle covered. voler (untaught) removed from a gap-fill. Minh's café dream and Anna's no-Mondays wish reuse week-22/27 canon; the March futur-simple promise is cited correctly. fier / fière glossed on first use. Answer positions rebalanced from 67%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -307,8 +307,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 15,
-        "60": 19
+        "45": 13,
+        "60": 17
       },
       "outcomes": [
         "o-si-real",
@@ -957,8 +957,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-si-real",
@@ -1034,6 +1034,51 @@
               "en": "Gentle advice: tu devrais.",
               "vi": "Lời khuyên dịu: tu devrais."
             }
+          }
+        },
+        {
+          "id": "w28d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Paris in a bottle",
+            "vi": "Góc văn hóa: Paris trong một cái chai"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "A French proverb mocks people who say « if only… »: « Avec des si, on mettrait Paris en bouteille » (with ifs, you could put Paris in a bottle). In other words: with enough « ifs », anything is possible — in theory. Notice the conditionnel « on mettrait »: the « if » is hidden in « avec des si ».",
+                "vi": "Một câu tục ngữ Pháp chế giễu những người hay nói « giá mà… »: « Avec des si, on mettrait Paris en bouteille » (với những chữ « nếu », người ta có thể bỏ cả Paris vào một cái chai). Nói cách khác: với đủ chữ « nếu », điều gì cũng có thể — trên lý thuyết. Chú ý conditionnel « on mettrait »: chữ « nếu » nằm ẩn trong « avec des si »."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w28d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Avec des si, on mettrait Paris en bouteille » means…",
+              "vi": "« Avec des si, on mettrait Paris en bouteille » nghĩa là…"
+            },
+            "options": [
+              "bottles are made in Paris",
+              "Paris is very small",
+              "with enough « ifs », anything seems possible"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "A proverb against endless « ifs ».",
+              "vi": "Một câu tục ngữ phê phán việc cứ « giá mà »."
+            },
+            "optionsVi": [
+              "chai được sản xuất ở Paris",
+              "Paris rất nhỏ",
+              "với đủ chữ « nếu », điều gì cũng có vẻ khả thi"
+            ]
           }
         }
       ]

@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A non-word distractor (heureuxs) replaced by real forms; a convoluted speaking question simplified; reading word counts corrected (84 → 78, 74 → 72)."
+      "notes": "A non-word distractor (heureuxs) replaced by real forms; a convoluted speaking question simplified; reading word counts corrected (84 → 78, 74 → 72). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -649,8 +649,8 @@
       "type": "reading",
       "skill": "reading",
       "minutes": {
-        "45": 17,
-        "60": 22
+        "45": 15,
+        "60": 20
       },
       "outcomes": [
         "o-read-family",
@@ -1031,8 +1031,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-adj-patterns"
@@ -1140,6 +1140,51 @@
               "en": "Plural: ses sœurs.",
               "vi": "Số nhiều: ses sœurs."
             }
+          }
+        },
+        {
+          "id": "w05d03-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the Sunday family lunch",
+            "vi": "Góc văn hóa: bữa trưa gia đình ngày Chủ nhật"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "For many French families, Sunday lunch (« le déjeuner du dimanche ») is a long meal with grandparents, parents and children: a starter, a main course, cheese, then dessert. It can last two or three hours — the conversation matters as much as the food.",
+                "vi": "Với nhiều gia đình Pháp, bữa trưa Chủ nhật (« le déjeuner du dimanche ») là một bữa ăn dài có ông bà, cha mẹ và con cái: món khai vị, món chính, phô mai, rồi tráng miệng. Bữa ăn có thể kéo dài hai hoặc ba tiếng — cuộc trò chuyện cũng quan trọng như món ăn."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w05d03-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "In a traditional French meal, the cheese comes…",
+              "vi": "Trong một bữa ăn Pháp truyền thống, phô mai được dọn…"
+            },
+            "options": [
+              "before the starter",
+              "with the coffee only",
+              "after the main course, before dessert"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Main course → cheese → dessert.",
+              "vi": "Món chính → phô mai → tráng miệng."
+            },
+            "optionsVi": [
+              "trước món khai vị",
+              "chỉ cùng cà phê",
+              "sau món chính, trước tráng miệng"
+            ]
           }
         }
       ]

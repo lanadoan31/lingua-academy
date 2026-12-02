@@ -134,4 +134,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A careless scripted edit briefly corrupted one question (caught by the build and repaired). The medicine label advises seeing a doctor after five days and keeps doses realistic; il faut is introduced for general rules and contrasted with devoir. Toussol (fictional brand) added to the allow list." };
 
+require('./_culture')(day);
 module.exports = day;

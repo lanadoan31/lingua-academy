@@ -129,4 +129,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A non-word distractor combination (est été) replaced. An object pronoun (je l’aidais, week 21) and chez eux replaced. Seven words annotated. Word counts corrected; answers rebalanced. Checked: c’était / il y avait / il faisait / ça sentait / j’avais … ans, the Vieux-Port fish market, Hanoi’s narrow tall houses in the old quarter." };
 
+require('./_culture')(day);
 module.exports = day;

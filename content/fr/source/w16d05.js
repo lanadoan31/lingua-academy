@@ -120,4 +120,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Checked register notes (Devine quoi ! and C'est pas vrai ! marked tu-only), the chunk treatment of Qu'est-ce qui s'est passé ? before reflexives are taught, and Hugo's cinema job continuity (week 13). An ambiguous vouloir item (j'ai voulu parler is also correct) replaced with a week-15 childhood-wish review. A confusing dictation note rewritten." };
 
+require('./_culture')(day);
 module.exports = day;

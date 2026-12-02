@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Real French error caught: jouait de piano → jouait du piano (annotated — jouer de + instrument vs jouer à). cœur, musicien, avancer, colocataires handled by annotation or replacement. Mei's story reuses her canon (Kenji's piano through the wall, the cat under the bed, the week-13 workshop); the cat is now named Mozart. Contest rules canon: deadline 15 May, results 5 June, reading 21 June (fête de la musique)."
+      "notes": "Real French error caught: jouait de piano → jouait du piano (annotated — jouer de + instrument vs jouer à). cœur, musicien, avancer, colocataires handled by annotation or replacement. Mei's story reuses her canon (Kenji's piano through the wall, the cat under the bed, the week-13 workshop); the cat is now named Mozart. Contest rules canon: deadline 15 May, results 5 June, reading 21 June (fête de la musique). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -451,8 +451,8 @@
       "type": "reading",
       "skill": "reading",
       "minutes": {
-        "45": 18,
-        "60": 24
+        "45": 16,
+        "60": 22
       },
       "outcomes": [
         "o-read-narrative",
@@ -870,8 +870,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-read-rules"
@@ -946,6 +946,51 @@
               "en": "She found them THERE → où.",
               "vi": "Cô ấy tìm thấy Ở ĐÓ → où."
             }
+          }
+        },
+        {
+          "id": "w26d03-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Chopin in Paris",
+            "vi": "Góc văn hóa: Chopin ở Paris"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "The Polish composer Frédéric Chopin settled in Paris in 1831 and spent the rest of his life in France, where he gave lessons and played in elegant salons. He died in Paris in 1849 and is buried in the Père-Lachaise cemetery.",
+                "vi": "Nhà soạn nhạc người Ba Lan Frédéric Chopin định cư ở Paris năm 1831 và sống phần đời còn lại ở Pháp, nơi ông dạy học và chơi đàn trong những phòng khách sang trọng. Ông mất ở Paris năm 1849 và được an táng ở nghĩa trang Père-Lachaise."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w26d03-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Chopin is buried in Paris, in…",
+              "vi": "Chopin được an táng ở Paris, tại…"
+            },
+            "options": [
+              "Notre-Dame",
+              "the Panthéon",
+              "the Père-Lachaise cemetery"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Père-Lachaise.",
+              "vi": "Père-Lachaise."
+            },
+            "optionsVi": [
+              "nhà thờ Đức Bà",
+              "điện Panthéon",
+              "nghĩa trang Père-Lachaise"
+            ]
           }
         }
       ]

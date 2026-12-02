@@ -1,0 +1,36 @@
+// « Coin culture » for Week 28 (added after Week 52; owner-approved, TASKS.md). Additive. AI-authored; not reviewed by a qualified teacher.
+const { L, mcq } = require('../_lib');
+const p = (en, vi) => ({ t: 'p', text: L(en, vi) });
+
+module.exports = {
+  w28d01: { heading: L('Coin culture: Paris in a bottle', 'Góc văn hóa: Paris trong một cái chai'),
+    blocks: [p('A French proverb mocks people who say « if only… »: « Avec des si, on mettrait Paris en bouteille » (with ifs, you could put Paris in a bottle). In other words: with enough « ifs », anything is possible — in theory. Notice the conditionnel « on mettrait »: the « if » is hidden in « avec des si ».', 'Một câu tục ngữ Pháp chế giễu những người hay nói « giá mà… »: « Avec des si, on mettrait Paris en bouteille » (với những chữ « nếu », người ta có thể bỏ cả Paris vào một cái chai). Nói cách khác: với đủ chữ « nếu », điều gì cũng có thể — trên lý thuyết. Chú ý conditionnel « on mettrait »: chữ « nếu » nằm ẩn trong « avec des si ».')],
+    questions: x => [
+      mcq(`${x}-cc-q1`, 'vocabulary', 'culture', L('« Avec des si, on mettrait Paris en bouteille » means…', '« Avec des si, on mettrait Paris en bouteille » nghĩa là…'), ['with enough « ifs », anything seems possible', 'Paris is very small', 'bottles are made in Paris'], 0, L('A proverb against endless « ifs ».', 'Một câu tục ngữ phê phán việc cứ « giá mà ».'), { optionsVi: ['với đủ chữ « nếu », điều gì cũng có vẻ khả thi', 'Paris rất nhỏ', 'chai được sản xuất ở Paris'] }),
+    ] },
+  w28d02: { heading: L('Coin culture: Waterloo', 'Góc văn hóa: Waterloo'),
+    blocks: [p('On 18 June 1815, Napoléon was defeated at Waterloo, in present-day Belgium, by an allied army under Wellington and the Prussian army of Blücher. He was exiled to the island of Saint Helena, where he died in 1821. Si Napoléon revenait aujourd’hui, que penserait-il de la France ? A good « what if » game.', 'Ngày 18 tháng sáu năm 1815, Napoléon thất bại ở Waterloo, thuộc nước Bỉ ngày nay, trước liên quân do Wellington chỉ huy và quân Phổ của Blücher. Ông bị đày ra đảo Saint Helena, nơi ông mất năm 1821. Si Napoléon revenait aujourd’hui, que penserait-il de la France ? (Nếu Napoléon trở lại hôm nay, ông sẽ nghĩ gì về nước Pháp?) Một trò chơi « giá như » thú vị.')],
+    questions: x => [
+      mcq(`${x}-cc-q1`, 'vocabulary', 'culture', L('Waterloo, where Napoléon was defeated in 1815, is today in…', 'Waterloo, nơi Napoléon thất bại năm 1815, ngày nay thuộc…'), ['Belgium', 'France', 'Germany'], 0, L('Present-day Belgium.', 'Nước Bỉ ngày nay.'), { optionsVi: ['Bỉ', 'Pháp', 'Đức'] }),
+    ] },
+  w28d03: { heading: L('Coin culture: the first ascent of Mont Blanc', 'Góc văn hóa: lần đầu chinh phục Mont Blanc'),
+    blocks: [p('On 8 August 1786, Jacques Balmat and Michel-Gabriel Paccard, from Chamonix, became the first people known to reach the top of Mont Blanc. This exploit is often seen as the birth of mountaineering (« l’alpinisme »). Si tu étais aventureux, tu irais au sommet ?', 'Ngày 8 tháng tám năm 1786, Jacques Balmat và Michel-Gabriel Paccard, người Chamonix, trở thành những người đầu tiên được biết đến đã lên tới đỉnh Mont Blanc. Kỳ tích này thường được xem là sự ra đời của môn leo núi (« l’alpinisme »). Si tu étais aventureux, tu irais au sommet ? (Nếu bạn thích phiêu lưu, bạn có lên tới đỉnh không?)')],
+    questions: x => [
+      mcq(`${x}-cc-q1`, 'vocabulary', 'culture', L('The first known ascent of Mont Blanc was in…', 'Lần đầu tiên được biết đến lên đỉnh Mont Blanc là năm…'), ['1786', '1903', '1945'], 0, L('Balmat and Paccard, from Chamonix.', 'Balmat và Paccard, người Chamonix.')),
+    ] },
+  w28d04: { heading: L('Coin culture: the causes of 1789', 'Góc văn hóa: nguyên nhân của năm 1789'),
+    blocks: [p('Why did the French Revolution break out in 1789? Historians name several causes: the State’s huge debt, the high price of bread after bad harvests, and new ideas about equality and rights. Because of the crisis, Louis XVI called the États généraux, which opened at Versailles in May 1789 — and events moved very fast.', 'Vì sao Cách mạng Pháp bùng nổ năm 1789? Các nhà sử học nêu nhiều nguyên nhân: nợ nần khổng lồ của Nhà nước, giá bánh mì cao sau những vụ mùa thất bát, và những tư tưởng mới về bình đẳng và quyền con người. Vì cuộc khủng hoảng, vua Louis XVI triệu tập Hội nghị Ba đẳng cấp (États généraux), khai mạc tại Versailles vào tháng năm năm 1789 — và các sự kiện diễn ra rất nhanh.')],
+    questions: x => [
+      mcq(`${x}-cc-q1`, 'vocabulary', 'culture', L('Which is one of the causes of the Revolution of 1789?', 'Đâu là một trong những nguyên nhân của Cách mạng 1789?'), ['the high price of bread', 'the invention of the train', 'the First World War'], 0, L('Also the State’s debt and new ideas.', 'Cùng với nợ của Nhà nước và tư tưởng mới.'), { optionsVi: ['giá bánh mì cao', 'việc phát minh ra tàu hỏa', 'Thế chiến I'] }),
+    ] },
+  w28d05: { heading: L('Coin culture: May 68', 'Góc văn hóa: Tháng Năm 1968'),
+    blocks: [p('In May 1968, student protests in Paris were followed by a huge general strike across France. The government, employers and unions negotiated the « accords de Grenelle », which raised the minimum wage. Slogans from the walls of 68 are still quoted: « Sous les pavés, la plage ! »', 'Vào tháng năm năm 1968, các cuộc biểu tình của sinh viên ở Paris được tiếp nối bằng một cuộc tổng đình công lớn khắp nước Pháp. Chính phủ, giới chủ và công đoàn đã đàm phán « accords de Grenelle » (thỏa thuận Grenelle), tăng mức lương tối thiểu. Các khẩu hiệu trên tường năm 68 vẫn được trích dẫn: « Sous les pavés, la plage ! » (Dưới những viên đá lát đường là bãi biển!)')],
+    questions: x => [
+      mcq(`${x}-cc-q1`, 'vocabulary', 'culture', L('The « accords de Grenelle » (1968) were negotiated between…', '« Accords de Grenelle » (1968) được đàm phán giữa…'), ['the government, employers and unions', 'France and Germany', 'two football clubs'], 0, L('They raised the minimum wage.', 'Chúng làm tăng lương tối thiểu.'), { optionsVi: ['chính phủ, giới chủ và công đoàn', 'Pháp và Đức', 'hai câu lạc bộ bóng đá'] }),
+    ] },
+  w28d06: { heading: L('Coin culture: four weeks of B1', 'Góc văn hóa: bốn tuần B1'),
+    blocks: [p('B1 culture so far: a quotation wrongly attributed to Voltaire, Descartes and « cartésien », Hugo in exile, Maupassant’s twist, the postman’s palace, the Channel Tunnel, the Michelin stars and the « if » of Waterloo. With opinions, stories and hypotheses, you can now talk about France — not just about yourself.', 'Văn hóa B1 cho đến giờ: một câu nói bị gán nhầm cho Voltaire, Descartes và chữ « cartésien », Hugo lưu vong, cú lật của Maupassant, cung điện của bác đưa thư, đường hầm eo biển Manche, những ngôi sao Michelin và chữ « nếu » của Waterloo. Với ý kiến, câu chuyện và giả định, giờ bạn có thể nói về nước Pháp — không chỉ về bản thân.')],
+    questions: x => [
+      mcq(`${x}-cc-q1`, 'vocabulary', 'culture', L('Which famous sentence was really written by Descartes?', 'Câu nói nổi tiếng nào thực sự do Descartes viết?'), ['« Je pense, donc je suis. »', '« Je ne suis pas d’accord avec ce que vous dites… »', '« Un pour tous, tous pour un ! »'], 0, L('Week 25.', 'Tuần 25.')),
+    ] },
+};

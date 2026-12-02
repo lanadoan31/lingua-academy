@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "son offre (offre untaught) → ce travail in the model reply. Answer positions rebalanced from 67%. à louer / à vendre glossed as the small-ad formula; le mien annotated as not-yet-taught. Omar–Minh meeting pays off the week-24 promise; Omar's facts (restaurant job, Rabat, the dream) match his file."
+      "notes": "son offre (offre untaught) → ce travail in the model reply. Answer positions rebalanced from 67%. à louer / à vendre glossed as the small-ad formula; le mien annotated as not-yet-taught. Omar–Minh meeting pays off the week-24 promise; Omar's facts (restaurant job, Rabat, the dream) match his file. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -298,8 +298,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 13,
-        "60": 17
+        "45": 11,
+        "60": 15
       },
       "outcomes": [
         "o-advice-tools"
@@ -859,8 +859,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-advice-tools"
@@ -934,6 +934,46 @@
             "explanation": {
               "en": "The dream ending — like Karim at the radio.",
               "vi": "Cái đuôi giấc mơ — như Karim trên đài."
+            }
+          }
+        },
+        {
+          "id": "w27d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the Légion d’honneur",
+            "vi": "Góc văn hóa: Bắc Đẩu Bội tinh"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Napoléon Bonaparte created the Légion d’honneur in 1802 to reward merit, military or civilian. It is the highest French decoration; its red ribbon is worn on the jacket. Omar rêverait de la recevoir un jour…",
+                "vi": "Napoléon Bonaparte lập ra Bắc Đẩu Bội tinh (Légion d’honneur) năm 1802 để tưởng thưởng công trạng, quân sự hay dân sự. Đây là huân chương cao quý nhất của Pháp; dải ruy băng đỏ của nó được đeo trên áo vest. Omar rêverait de la recevoir un jour… (Omar hẳn mơ được nhận nó một ngày nào đó…)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w27d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Who created the Légion d’honneur?",
+              "vi": "Ai lập ra Bắc Đẩu Bội tinh?"
+            },
+            "options": [
+              "Charles de Gaulle",
+              "Louis XIV",
+              "Napoléon Bonaparte"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "In 1802.",
+              "vi": "Năm 1802."
             }
           }
         }

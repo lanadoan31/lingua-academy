@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A distractor was not a real word (attendé); replaced. “Nous avons été douze” is unnatural (French says nous étions douze, a tense not yet taught); changed to “Il y a eu douze participants”. A speaking reference said “jamais, pas encore” together; fixed. Checked: Mei’s workshop matches the W12 library programme (Saturday 16 January), Linh’s Thursday routine and Max in Annecy."
+      "notes": "A distractor was not a real word (attendé); replaced. “Nous avons été douze” is unnatural (French says nous étions douze, a tense not yet taught); changed to “Il y a eu douze participants”. A speaking reference said “jamais, pas encore” together; fixed. Checked: Mei’s workshop matches the W12 library programme (Saturday 16 January), Linh’s Thursday routine and Max in Annecy. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -48,7 +48,7 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 10,
+        "45": 8,
         "60": 13
       },
       "outcomes": [
@@ -630,7 +630,7 @@
       "skill": "writing",
       "minutes": {
         "45": 10,
-        "60": 14
+        "60": 12
       },
       "outcomes": [
         "o-w13-produce"
@@ -729,8 +729,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 8,
-        "60": 11
+        "45": 10,
+        "60": 13
       },
       "outcomes": [
         "o-w13-pc"
@@ -985,6 +985,51 @@
               "vi": "dire → dit."
             },
             "frame": "Qu’est-ce qu’il a ___ ?"
+          }
+        },
+        {
+          "id": "w13d06-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Astérix",
+            "vi": "Góc văn hóa: Astérix"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Astérix the Gaul was created in 1959 by René Goscinny (story) and Albert Uderzo (drawings). In his small village, the Gauls resist the Romans thanks to a magic potion. The comic books, full of puns, have been translated into dozens of languages.",
+                "vi": "Astérix người xứ Gaule ra đời năm 1959, do René Goscinny (cốt truyện) và Albert Uderzo (hình vẽ) sáng tác. Trong ngôi làng nhỏ, người Gaule chống lại quân La Mã nhờ một thứ thuốc thần. Bộ truyện tranh đầy những câu chơi chữ đã được dịch ra hàng chục ngôn ngữ."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w13d06-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "In Astérix, the Gauls resist the Romans thanks to…",
+              "vi": "Trong Astérix, người Gaule chống lại quân La Mã nhờ…"
+            },
+            "options": [
+              "a wall",
+              "a big army",
+              "a magic potion"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "La potion magique.",
+              "vi": "Thuốc thần."
+            },
+            "optionsVi": [
+              "một bức tường",
+              "một đội quân lớn",
+              "một thứ thuốc thần"
+            ]
           }
         }
       ]

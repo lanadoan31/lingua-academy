@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A distractor was not a real word (prendu); replaced by prend. A checklist listed wrong forms outside a mistakes table; rewritten. An object pronoun (Je l’ai lu, week 21) replaced. Five words in the texts annotated (quand même, vol, sous un siège, collier, propriétaire, attendu). Word counts corrected. Checked: every participle in the table, eu said [y], roman as a false friend."
+      "notes": "A distractor was not a real word (prendu); replaced by prend. A checklist listed wrong forms outside a mistakes table; rewritten. An object pronoun (Je l’ai lu, week 21) replaced. Five words in the texts annotated (quand même, vol, sous un siège, collier, propriétaire, attendu). Word counts corrected. Checked: every participle in the table, eu said [y], roman as a false friend. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -602,8 +602,8 @@
       "type": "reading",
       "skill": "reading",
       "minutes": {
-        "45": 18,
-        "60": 24
+        "45": 16,
+        "60": 22
       },
       "outcomes": [
         "o-read-past",
@@ -1010,8 +1010,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-pc-irregular"
@@ -1124,6 +1124,51 @@
               "en": "avoir de la chance (to be lucky) → j’ai eu de la chance.",
               "vi": "avoir de la chance (gặp may) → j’ai eu de la chance."
             }
+          }
+        },
+        {
+          "id": "w13d03-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Le Petit Prince",
+            "vi": "Góc văn hóa: Hoàng tử bé"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "« Le Petit Prince » by Antoine de Saint-Exupéry, a pilot and writer, was published in 1943. It is one of the most translated books in the world. Its most famous line: « On ne voit bien qu’avec le cœur. L’essentiel est invisible pour les yeux. »",
+                "vi": "« Le Petit Prince » (Hoàng tử bé) của Antoine de Saint-Exupéry, một phi công và nhà văn, được xuất bản năm 1943. Đây là một trong những cuốn sách được dịch nhiều nhất thế giới. Câu nổi tiếng nhất: « On ne voit bien qu’avec le cœur. L’essentiel est invisible pour les yeux. » (Người ta chỉ nhìn thấy rõ bằng trái tim. Điều cốt yếu thì mắt không thấy được.)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w13d03-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Antoine de Saint-Exupéry was a writer and…",
+              "vi": "Antoine de Saint-Exupéry là nhà văn và…"
+            },
+            "options": [
+              "a king",
+              "a chef",
+              "a pilot"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "A pilot.",
+              "vi": "Một phi công."
+            },
+            "optionsVi": [
+              "một vị vua",
+              "một đầu bếp",
+              "một phi công"
+            ]
           }
         }
       ]

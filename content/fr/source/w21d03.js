@@ -124,4 +124,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "lui explicitly taught as both to him and to her; the le/la vs lui/leur choice always framed as a question to the verb (à or no à). manquer's reversed logic flagged with its own card and two exercises. Mme Petit gains a daughter studying in Canada (new fact, no contradiction). Answers rebalanced twice." };
 
+require('./_culture')(day);
 module.exports = day;

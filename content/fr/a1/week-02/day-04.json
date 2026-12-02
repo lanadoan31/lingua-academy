@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-29",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Form exercises counted as vocabulary, not unscored writing; continuity: Tuan lives in Nantes."
+      "notes": "Form exercises counted as vocabulary, not unscored writing; continuity: Tuan lives in Nantes. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -336,8 +336,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 12,
-        "60": 15
+        "45": 10,
+        "60": 13
       },
       "outcomes": [
         "o-num69"
@@ -1130,8 +1130,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 4,
-        "60": 7
+        "45": 6,
+        "60": 9
       },
       "outcomes": [
         "o-num69"
@@ -1204,6 +1204,69 @@
             "explanation": {
               "en": "Masculine, lowercase: américain.",
               "vi": "Giống đực, viết thường: américain."
+            }
+          }
+        },
+        {
+          "id": "w02d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: phone numbers in pairs",
+            "vi": "Góc văn hóa: số điện thoại đọc theo cặp"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "French phone numbers have ten digits, said in pairs: 06 12 34 56 78 = « zéro six, douze, trente-quatre, cinquante-six, soixante-dix-huit ». Mobile numbers start with 06 or 07. For emergencies, dial 112 (Europe), 15 (medical help), 17 (police) or 18 (fire brigade).",
+                "vi": "Số điện thoại Pháp có mười chữ số, đọc theo từng cặp: 06 12 34 56 78 = « zéro six, douze, trente-quatre, cinquante-six, soixante-dix-huit ». Số di động bắt đầu bằng 06 hoặc 07. Khi khẩn cấp, gọi 112 (châu Âu), 15 (cấp cứu y tế), 17 (cảnh sát) hoặc 18 (cứu hỏa)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w02d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "How do French people say « 34 » in a phone number?",
+              "vi": "Người Pháp đọc « 34 » trong số điện thoại thế nào?"
+            },
+            "options": [
+              "trois, quatre",
+              "quatre-trois",
+              "trente-quatre"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Pairs: trente-quatre.",
+              "vi": "Theo cặp: trente-quatre."
+            }
+          }
+        },
+        {
+          "id": "w02d04-cc-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The fire brigade in France: dial…",
+              "vi": "Cứu hỏa ở Pháp: gọi số…"
+            },
+            "options": [
+              "15",
+              "17",
+              "18"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "18 (or 112).",
+              "vi": "18 (hoặc 112)."
             }
           }
         }

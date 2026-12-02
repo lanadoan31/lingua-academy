@@ -155,4 +155,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A non-word distractor (faisez) replaced. English labels in the French column of a table made bilingual. A note added that un [œ̃] is now said [ɛ̃] by most speakers. Checked: faire forms and IPA (nous faisons [fə.zɔ̃], vous faites, ils font); il fait + adjective, il pleut / il neige, il va pleuvoir; j’ai froid (not je suis froid); the three nasal vowels and their spellings." };
 
+require('./_culture')(day);
 module.exports = day;

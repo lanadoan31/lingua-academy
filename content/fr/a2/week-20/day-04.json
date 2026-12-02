@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Timeline fix: the class meets Monday and Wednesday, so Minh (writing on Tuesday) only misses Wednesday — the model said ce soir et mercredi. dire que (indirect speech, week 30) removed from the model; an emoji distractor and a joke option replaced with real forms; garage and réunion (untaught) removed; two ambiguous modal items got meaning cues. Answers rebalanced."
+      "notes": "Timeline fix: the class meets Monday and Wednesday, so Minh (writing on Tuesday) only misses Wednesday — the model said ce soir et mercredi. dire que (indirect speech, week 30) removed from the model; an emoji distractor and a joke option replaced with real forms; garage and réunion (untaught) removed; two ambiguous modal items got meaning cues. Answers rebalanced. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -783,8 +783,8 @@
       "type": "production",
       "skill": "writing",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-write-excuse"
@@ -924,8 +924,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 9
+        "45": 8,
+        "60": 11
       },
       "outcomes": [
         "o-modals"
@@ -999,6 +999,46 @@
             "explanation": {
               "en": "General rule: il faut.",
               "vi": "Quy tắc chung: il faut."
+            }
+          }
+        },
+        {
+          "id": "w20d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: la Sécurité sociale",
+            "vi": "Góc văn hóa: hệ thống an sinh xã hội"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "« La Sécurité sociale », created in 1945 after the Second World War, covers health, retirement and family allowances. French people often call it « la Sécu ». It reimburses a large part of medical costs; a « mutuelle » (complementary insurance) can pay the rest.",
+                "vi": "« La Sécurité sociale » (an sinh xã hội), được thành lập năm 1945 sau Thế chiến II, chi trả cho y tế, hưu trí và trợ cấp gia đình. Người Pháp thường gọi tắt là « la Sécu ». Nó hoàn trả phần lớn chi phí y tế; một « mutuelle » (bảo hiểm bổ sung) có thể chi trả phần còn lại."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w20d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« La Sécu » was created in…",
+              "vi": "« La Sécu » được thành lập năm…"
+            },
+            "options": [
+              "2000",
+              "1789",
+              "1945"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "After the Second World War.",
+              "vi": "Sau Thế chiến II."
             }
           }
         }

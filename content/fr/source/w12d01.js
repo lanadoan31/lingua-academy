@@ -153,4 +153,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A rule said -er verbs were taught in weeks 4–5 (week 4 only); fixed. “emprunter dix livres pour trois semaines” changed to the more natural “pendant trois semaines”. “vous dites” removed from a mistakes row (dire not taught). A distractor that was not a real address replaced. Answer added with the figure 3. Checked: the eight irregular verbs, depuis + present, the 69004 postcode for the Croix-Rousse, @ = arobase." };
 
+require('./_culture')(day);
 module.exports = day;

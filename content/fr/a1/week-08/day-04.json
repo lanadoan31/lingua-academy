@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "No language corrections. Checked the five-question decision chart (le / un / du / de after negation / de after a quantity) and acheter (è when the ending is silent)."
+      "notes": "No language corrections. Checked the five-question decision chart (le / un / du / de after negation / de after a quantity) and acheter (è when the ending is silent). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -874,8 +874,8 @@
       "type": "production",
       "skill": "writing",
       "minutes": {
-        "45": 15,
-        "60": 20
+        "45": 13,
+        "60": 18
       },
       "outcomes": [
         "o-meals-text",
@@ -1012,8 +1012,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 9
+        "45": 8,
+        "60": 11
       },
       "outcomes": [
         "o-choose-article"
@@ -1112,6 +1112,51 @@
               "en": "beaucoup de.",
               "vi": "beaucoup de."
             }
+          }
+        },
+        {
+          "id": "w08d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: l’apéritif",
+            "vi": "Góc văn hóa: tiệc khai vị « l’apéritif »"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Before dinner, French people often share « l’apéritif » (or « l’apéro »): a drink with small snacks — olives, nuts, slices of sausage. « On prend l’apéro ? » is a friendly invitation. An « apéro dînatoire » is a long apéritif that replaces dinner.",
+                "vi": "Trước bữa tối, người Pháp thường cùng nhau dùng « l’apéritif » (hay « l’apéro »): một ly đồ uống với các món ăn vặt — ô liu, các loại hạt, vài lát xúc xích. « On prend l’apéro ? » là một lời mời thân mật. « Apéro dînatoire » là bữa apéro kéo dài thay cho bữa tối."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w08d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« L’apéro » takes place…",
+              "vi": "« L’apéro » diễn ra…"
+            },
+            "options": [
+              "before dinner",
+              "after breakfast",
+              "at midnight only"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A drink and snacks before the meal.",
+              "vi": "Đồ uống và đồ ăn vặt trước bữa ăn."
+            },
+            "optionsVi": [
+              "trước bữa tối",
+              "sau bữa sáng",
+              "chỉ lúc nửa đêm"
+            ]
           }
         }
       ]

@@ -143,4 +143,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: 'Glossary entry for a phrase that did not occur in the dialogue replaced; reading word count corrected. Checkpoint items cover weeks 1–4 evenly (three each).' };
 
+require('./_culture')(day);
 module.exports = day;

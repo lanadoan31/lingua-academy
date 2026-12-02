@@ -125,4 +125,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A passive (le pain était acheté — week 36 material) removed from an exercise prompt; the verb pique-niquer (untaught) replaced with faire un pique-nique; savoir removed from a reference answer. Ascension verified as Thursday 6 May 2027 (Easter 28 March + 39 days) and glossed; the 12-item checkpoint covers three items per week 25–28 with the usual honesty wording. Answer positions rebalanced from 68%." };
 
+require('./_culture')(day);
 module.exports = day;

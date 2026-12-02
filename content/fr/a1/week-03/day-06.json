@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-29",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Checked against docs/CHARACTERS.md; no corrections needed."
+      "notes": "Checked against docs/CHARACTERS.md; no corrections needed. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -48,7 +48,7 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 10,
+        "45": 8,
         "60": 13
       },
       "outcomes": [
@@ -658,7 +658,7 @@
       "skill": "writing",
       "minutes": {
         "45": 10,
-        "60": 14
+        "60": 12
       },
       "outcomes": [
         "o-w3-describe"
@@ -745,8 +745,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 10,
-        "60": 13
+        "45": 12,
+        "60": 15
       },
       "outcomes": [
         "o-w3-articles",
@@ -997,6 +997,51 @@
               "en": "avoir: ils ont.",
               "vi": "avoir: ils ont."
             }
+          }
+        },
+        {
+          "id": "w03d06-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the vide-grenier",
+            "vi": "Góc văn hóa: chợ phiên đồ cũ « vide-grenier »"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "On spring and summer Sundays, many villages and neighbourhoods organise a « vide-grenier » (literally « empty the attic »): residents sell their old things on stands in the street. It is a friendly way to find cheap books, toys and furniture.",
+                "vi": "Vào các ngày Chủ nhật mùa xuân và mùa hè, nhiều làng và khu phố tổ chức « vide-grenier » (nghĩa đen là « dọn trống gác mái »): cư dân bày bán đồ cũ của mình trên các quầy ngoài phố. Đó là cách thân thiện để tìm sách, đồ chơi và đồ nội thất giá rẻ."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w03d06-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "At a « vide-grenier », people…",
+              "vi": "Ở một « vide-grenier », mọi người…"
+            },
+            "options": [
+              "visit a museum",
+              "clean the town hall",
+              "sell their old things in the street"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Literally: empty the attic.",
+              "vi": "Nghĩa đen: dọn trống gác mái."
+            },
+            "optionsVi": [
+              "tham quan bảo tàng",
+              "dọn dẹp tòa thị chính",
+              "bán đồ cũ của mình ngoài phố"
+            ]
           }
         }
       ]

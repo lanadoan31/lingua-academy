@@ -149,4 +149,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Sofia answered “what is your number?” with “Oui :”; now “C’est le zéro six…” (also in the speaking model). Answer positions rebalanced (67% → 42%). Checked: 71 soixante et onze vs 81 quatre-vingt-un, quatre-vingts / quatre-vingt-trois, Belgian and Swiss septante / nonante (huitante in parts of Switzerland), 1990 hyphen spelling accepted." };
 
+require('./_culture')(day);
 module.exports = day;

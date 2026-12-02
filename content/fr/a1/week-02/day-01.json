@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-29",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Changed IPA of un from conservative [œ̃] to the usual [ɛ̃], with a note; allowed digits in the age hint."
+      "notes": "Changed IPA of un from conservative [œ̃] to the usual [ɛ̃], with a note; allowed digits in the age hint. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -350,8 +350,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 15,
-        "60": 19
+        "45": 13,
+        "60": 17
       },
       "outcomes": [
         "o-avoir",
@@ -1444,8 +1444,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 4,
-        "60": 6
+        "45": 6,
+        "60": 8
       },
       "outcomes": [
         "o-avoir",
@@ -1557,6 +1557,46 @@
             "explanation": {
               "en": "dix-sept = 17.",
               "vi": "dix-sept = 17."
+            }
+          }
+        },
+        {
+          "id": "w02d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: 18, an important age",
+            "vi": "Góc văn hóa: 18, một độ tuổi quan trọng"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In France, you become an adult (« majeur ») at 18: you can vote and sign a contract on your own. Birthdays are celebrated with « Joyeux anniversaire ! » — and often a cake with candles.",
+                "vi": "Ở Pháp, bạn trở thành người trưởng thành (« majeur ») ở tuổi 18: có thể tự mình đi bầu cử và ký hợp đồng. Sinh nhật được chúc bằng câu « Joyeux anniversaire ! » — và thường có bánh với nến."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w02d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "At what age can you vote in France?",
+              "vi": "Ở Pháp, bao nhiêu tuổi thì được đi bầu cử?"
+            },
+            "options": [
+              "18",
+              "16",
+              "21"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Majority: 18.",
+              "vi": "Tuổi trưởng thành: 18."
             }
           }
         }

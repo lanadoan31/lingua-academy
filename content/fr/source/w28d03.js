@@ -120,4 +120,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "découverte and spectateurs (untaught) replaced; refuser kept out of day 3 (it is taught day 5) by using je dirais non. Scoring and profiles are internally consistent (a=3…c=1; 7–9 / 5–6 / 3–4 covers all results of three questions). The week-19 callback (Linh refused the 6:30 train) matches her file. Answer positions rebalanced from 57%." };
 
+require('./_culture')(day);
 module.exports = day;

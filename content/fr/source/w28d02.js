@@ -127,4 +127,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "All ear items use contrasts an ear can really hear (gagnes/gagnais, fait/faisait, part/partait, ira/irait) — no je forms. Et si on + imparfait taught as a suggestion, not only a dream. Karim's Marseille answer reuses the bouillabaisse canon (week 18); Hoa's visit stays hypothetical (no new fact minted). cược added to the Vietnamese allow list (a real word missing from the dictionary)." };
 
+require('./_culture')(day);
 module.exports = day;

@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-29",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Made the history of feminine job titles precise (government 1998, Académie française 2019)."
+      "notes": "Made the history of feminine job titles precise (government 1998, Académie française 2019). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -663,8 +663,8 @@
       "type": "reading",
       "skill": "reading",
       "minutes": {
-        "45": 17,
-        "60": 22
+        "45": 15,
+        "60": 20
       },
       "outcomes": [
         "o-readprofile",
@@ -1092,8 +1092,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 7
+        "45": 7,
+        "60": 9
       },
       "outcomes": [
         "o-jobs",
@@ -1173,6 +1173,51 @@
               "en": "en France.",
               "vi": "en France."
             }
+          }
+        },
+        {
+          "id": "w02d03-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the green cross",
+            "vi": "Góc văn hóa: chữ thập xanh"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In French streets, a green cross, often lit up, shows « la pharmacie ». Pharmacists (« pharmaciens ») give advice on small health problems. At night and on Sundays, one pharmacy in the area stays open: « la pharmacie de garde ».",
+                "vi": "Trên đường phố Pháp, một chữ thập màu xanh lá, thường phát sáng, báo hiệu « la pharmacie » (hiệu thuốc). Dược sĩ (« pharmaciens ») tư vấn cho những vấn đề sức khỏe nhỏ. Ban đêm và Chủ nhật, có một hiệu thuốc trong khu vực vẫn mở cửa: « la pharmacie de garde » (hiệu thuốc trực)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w02d03-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "A green cross in a French street shows…",
+              "vi": "Một chữ thập xanh trên đường phố Pháp báo hiệu…"
+            },
+            "options": [
+              "a church",
+              "a hospital",
+              "a pharmacy"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "La pharmacie.",
+              "vi": "Hiệu thuốc."
+            },
+            "optionsVi": [
+              "một nhà thờ",
+              "một bệnh viện",
+              "một hiệu thuốc"
+            ]
           }
         }
       ]

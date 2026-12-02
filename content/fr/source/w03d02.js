@@ -119,4 +119,5 @@ const day = {
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-29', by: 'Claude (AI acting as French teacher) + automated QA', notes: 'Fixed an empty table header; checked liaison transcriptions and gens/personnes usage.' };
 
+require('./_culture')(day);
 module.exports = day;

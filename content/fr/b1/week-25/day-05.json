@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "énergie (annotated-only) removed from a reference; bánh mì added to the allow list; a ?! cleaned; le secret glossed. The debate teams use only the four established class members; Léa appears only in a vocabulary example."
+      "notes": "énergie (annotated-only) removed from a reference; bánh mì added to the allow list; a ?! cleaned; le secret glossed. The debate teams use only the four established class members; Léa appears only in a vocabulary example. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -642,8 +642,8 @@
       "type": "speaking",
       "skill": "speaking",
       "minutes": {
-        "45": 16,
-        "60": 21
+        "45": 14,
+        "60": 19
       },
       "outcomes": [
         "o-debate-aloud",
@@ -865,8 +865,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 7,
-        "60": 10
+        "45": 9,
+        "60": 12
       },
       "outcomes": [
         "o-debate-manners"
@@ -941,6 +941,51 @@
               "en": "demain → futur simple: elle essaiera.",
               "vi": "demain → futur simple: elle essaiera."
             }
+          }
+        },
+        {
+          "id": "w25d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: philosophy at the bac",
+            "vi": "Góc văn hóa: môn triết trong kỳ thi tú tài"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In France, students in the final year of the general and technological tracks study philosophy, and the written philosophy exam of the « bac » (the end-of-school exam) is a national event: subjects like « Discuter, est-ce renoncer à la violence ? » (2021) are discussed on the radio the same day. Learning to argue starts early!",
+                "vi": "Ở Pháp, học sinh năm cuối các ban phổ thông và công nghệ học môn triết, và bài thi viết môn triết của kỳ thi « bac » (tú tài) là một sự kiện quốc gia: những đề như « Discuter, est-ce renoncer à la violence ? » (Tranh luận có phải là từ bỏ bạo lực không?, năm 2021) được bàn luận trên radio ngay trong ngày. Học cách lập luận bắt đầu từ rất sớm!"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w25d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "In the final year of lycée (general and technological tracks), French students study…",
+              "vi": "Năm cuối lycée (ban phổ thông và công nghệ), học sinh Pháp học…"
+            },
+            "options": [
+              "no languages",
+              "Latin only",
+              "philosophy"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "With a written exam at the bac.",
+              "vi": "Có bài thi viết trong kỳ tú tài."
+            },
+            "optionsVi": [
+              "không học ngoại ngữ",
+              "chỉ tiếng Latin",
+              "triết học"
+            ]
           }
         }
       ]

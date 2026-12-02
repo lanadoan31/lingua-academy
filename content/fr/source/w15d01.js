@@ -134,4 +134,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A mistakes row mixed two forms and an explanation of -aient was unclear; both rewritten. A writing hint for imparfait endings also matched mais / jamais / français; excluded. Checked: formation from the nous stem, être → ét-, -ais / -ait / -aient all [ɛ], je mangeais, habit vs single event, 25 January 2027 is a Monday." };
 
+require('./_culture')(day);
 module.exports = day;

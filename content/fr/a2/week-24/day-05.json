@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "couramment was already taught in week 2 — the build's duplicate-ID check caught it; replaced with faire des progrès. Omar (one-scene character, from Rabat) added to the allow list; answers rebalanced from 67%."
+      "notes": "couramment was already taught in week 2 — the build's duplicate-ID check caught it; replaced with faire des progrès. Omar (one-scene character, from Rabat) added to the allow list; answers rebalanced from 67%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -647,8 +647,8 @@
       "type": "speaking",
       "skill": "speaking",
       "minutes": {
-        "45": 16,
-        "60": 21
+        "45": 14,
+        "60": 19
       },
       "outcomes": [
         "o-full-conversation",
@@ -862,8 +862,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 7,
-        "60": 10
+        "45": 9,
+        "60": 12
       },
       "outcomes": [
         "o-tu-vous"
@@ -938,6 +938,51 @@
               "en": "A verb follows → qui.",
               "vi": "Theo sau là động từ → qui."
             }
+          }
+        },
+        {
+          "id": "w24d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: playing with words",
+            "vi": "Góc văn hóa: chơi chữ"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "French people love puns (« les jeux de mots »). Shops play with words in their names, and the comic Astérix is full of them. A classic joke: « Quel est le comble pour un boulanger ? — Être dans le pétrin ! » (« le pétrin » is the baker’s kneading trough, and « être dans le pétrin » means to be in trouble).",
+                "vi": "Người Pháp thích chơi chữ (« les jeux de mots »). Cửa hàng chơi chữ trong tên của mình, và truyện tranh Astérix đầy những câu như vậy. Một câu đùa kinh điển: « Quel est le comble pour un boulanger ? — Être dans le pétrin ! » (« le pétrin » là máng nhào bột của thợ làm bánh, còn « être dans le pétrin » nghĩa là gặp rắc rối)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w24d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Être dans le pétrin » means…",
+              "vi": "« Être dans le pétrin » nghĩa là…"
+            },
+            "options": [
+              "to be in trouble",
+              "to be hungry",
+              "to bake bread"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Le pétrin: the kneading trough — and trouble.",
+              "vi": "Le pétrin: máng nhào bột — và cả rắc rối."
+            },
+            "optionsVi": [
+              "gặp rắc rối",
+              "bị đói",
+              "nướng bánh mì"
+            ]
           }
         }
       ]

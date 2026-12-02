@@ -10,13 +10,13 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — Il faut que: meet the subjonctif
 
-ID `fr-b1-w31-d01` · level b1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 6 new words
+ID `fr-b1-w31-d01` · level b1 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 6 new words
 
 Outcomes:
 - Form the present subjunctive: ils-stem + -e, -es, -e, -ions, -iez, -ent; know sois, aie, aille, fasse, vienne.
 - Use il faut que + subjunctive for personal necessity: Il faut que je dorme !
 
-AI review notes: Stem fragments in the formation table (parl-, finiss-, dorm-) caught by the spellcheckers again — rewritten as whole forms (ils parlent → que je parle), keeping the rule visible; an unverified week attribution on a gloss removed; a learner reference that cited a course week number in French speech rewritten. The five stars (sois, aie, aille, fasse, vienne) anchor the week.
+AI review notes: Stem fragments in the formation table (parl-, finiss-, dorm-) caught by the spellcheckers again — rewritten as whole forms (ils parlent → que je parle), keeping the rule visible; an unverified week attribution on a gloss removed; a learner reference that cited a course week number in French speech rewritten. The five stars (sois, aie, aille, fasse, vienne) anchor the week. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -38,7 +38,7 @@ AI review notes: Stem fragments in the formation table (parl-, finiss-, dorm-) c
   - Answer: **inquiet** (option 1 of 3: inquiet · fier · férié)
   - Explanation: inquiet — and that is normal.
 
-### Grammar: the mood of wishes and musts (grammar; 15 min / 19 min)
+### Grammar: the mood of wishes and musts (grammar; 13 min / 17 min)
 
 Grammar topic: The subjonctif présent: formation; il faut que (`g-subjonctif-intro`)
 
@@ -138,7 +138,7 @@ Prompt audio: Alors, qu’est-ce qu’il faut que tu fasses cette semaine ?
 Model answer: Pour le corps : il faut que je dorme avant minuit. Pour la tête : il faut que je finisse mes fiches sur le futur — le futur m’attend ! Et pour le cœur : il faut que j’appelle ma mère dimanche. C’est sa fête, et sa voix me donne du courage.
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w31d01-c1** (mcq, grammar, topic: subjonctif) — Il faut que tout le monde … là samedi prochain ! (être)
   - Answer: **soit** (option 2 of 3: est · soit · sera)
@@ -149,18 +149,25 @@ Model answer: Pour le corps : il faut que je dorme avant minuit. Pour la tête :
 - **w31d01-c3** (mcq, grammar, topic: reported-speech) — Review from week 30: « Dormez huit heures ! » → Elle nous dit…
   - Answer: **de dormir huit heures.** (option 2 of 3: que nous dormons huit heures. · de dormir huit heures. · si nous dormons huit heures.)
   - Explanation: An order → de + infinitive.
+#### Coin culture: the love locks
+
+For years, couples hung padlocks on the railings of the Pont des Arts in Paris and threw the key into the Seine. The locks became so heavy that part of the railing collapsed in 2014, and the city removed them in 2015. Il faut que l’amour soit léger… et les ponts aussi !
+
+- **w31d01-cc-q1** (mcq, vocabulary, topic: culture) — Why were the love locks removed from the Pont des Arts?
+  - Answer: **they were too heavy for the bridge** (option 3 of 3: the bridge was sold · they were stolen · they were too heavy for the bridge)
+  - Explanation: Part of the railing collapsed in 2014.
 
 ---
 
 ## Day 2 — Hearing the subjunctive: vienne, fasse, soit
 
-ID `fr-b1-w31-d02` · level b1 · status `published-ai-reviewed` · 6 activities · 21 graded exercises · 5 new words
+ID `fr-b1-w31-d02` · level b1 · status `published-ai-reviewed` · 6 activities · 22 graded exercises · 5 new words
 
 Outcomes:
 - Hear the subjunctive on the star verbs: il vient / qu’il vienne, il fait / qu’il fasse, il est / qu’il soit, il va / qu’il aille.
 - Follow a plan built from necessities (il faut que…) and reassure a nervous friend.
 
-AI review notes: All graded ear items use audible star contrasts (vient/vienne, fait/fasse, est/soit, va/aille); the -er-verbs-sound-identical fact is stated honestly, as in weeks 27–28. Karim's results-day plan sets next Saturday's canon: café at 10:30, Mei's computer, Minh reassures Yuki, lunch at noon whatever happens.
+AI review notes: All graded ear items use audible star contrasts (vient/vienne, fait/fasse, est/soit, va/aille); the -er-verbs-sound-identical fact is stated honestly, as in weeks 27–28. Karim's results-day plan sets next Saturday's canon: café at 10:30, Mei's computer, Minh reassures Yuki, lunch at noon whatever happens. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -209,7 +216,7 @@ Grammar topic: Hearing indicative vs subjunctive on the star verbs (`g-subj-hear
   - Answer: **restions** (option 2 of 3: restons · restions · resterons)
   - Explanation: nous → -ions: que nous restions.
 
-### Listening: operation results day (listening; 15 min / 20 min)
+### Listening: operation results day (listening; 13 min / 18 min)
 
 - **w31d02-l-a1** (mcq, listening, topic: subjonctif) — Listen. Fact or necessity? Audio: “Il faut absolument qu’Omar vienne avec nous.”.
   - Answer: **Necessity — qu’il vienne** (option 2 of 2: Fact — il vient · Necessity — qu’il vienne)
@@ -278,7 +285,7 @@ Prompt audio: Alors, ce grand jour — quel est le plan ?
 Model answer: Le plan ! Il faut que tout le monde soit là à dix heures. Il faut que j’apporte le gâteau et les photos. Et il faut que nous restions calmes — surtout moi. Toi, ne t’inquiète pas : respire profondément, je suis là.
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w31d02-c1** (mcq, vocabulary, topic: emotions) — Avant les résultats, le cœur de Yuki… vite.
   - Answer: **bat** (option 1 of 3: bat · rassure · pèse)
@@ -289,18 +296,25 @@ Model answer: Le plan ! Il faut que tout le monde soit là à dix heures. Il fau
 - **w31d02-c3** (mcq, grammar, topic: quantities) — Review from week 29: La connexion ? Mei s’… occupe !
   - Answer: **en** (option 2 of 3: y · en · les)
   - Explanation: s’occuper de → s’en occuper.
+#### Coin culture: « Ne me quitte pas »
+
+Jacques Brel, a Belgian singer who wrote in French, recorded « Ne me quitte pas » in 1959. In this famous love song, the singer begs: « Ne me quitte pas » (Don’t leave me). French-language song (« la chanson française ») includes artists from Belgium, Switzerland, Quebec and Africa.
+
+- **w31d02-cc-q1** (mcq, vocabulary, topic: culture) — Jacques Brel, who sang « Ne me quitte pas », was…
+  - Answer: **Belgian** (option 3 of 3: Swiss · Canadian · Belgian)
+  - Explanation: A Belgian singer writing in French.
 
 ---
 
 ## Day 3 — Glad that, afraid that: emotions meet que
 
-ID `fr-b1-w31-d03` · level b1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 4 new words
+ID `fr-b1-w31-d03` · level b1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 4 new words
 
 Outcomes:
 - Understand emotion + que + subjunctive: je suis content que…, j’ai peur que…, c’est dommage que…
 - Read personal posts about feelings and spot every subjunctive trigger.
 
-AI review notes: A past subjunctive (que vous soyez devenus) slipped into Mme Dubois's comment — simplified to the present (que vous soyez), since only the subjonctif présent is taught; savoir appears once, honestly annotated as not yet studied. The heart-vs-head contrast (emotion → subjunctive, sûr/penser que → indicative) is taught and tested in both texts.
+AI review notes: A past subjunctive (que vous soyez devenus) slipped into Mme Dubois's comment — simplified to the present (que vous soyez), since only the subjonctif présent is taught; savoir appears once, honestly annotated as not yet studied. The heart-vs-head contrast (emotion → subjunctive, sûr/penser que → indicative) is taught and tested in both texts. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -348,7 +362,7 @@ The rule of heart vs head: feelings (content, triste, peur, dommage) colour the 
   - Answer: **soit** (option 3 of 3: est · sera · soit)
   - Explanation: peur que → soit.
 
-### Reading: the blog before June (reading; 18 min / 24 min)
+### Reading: the blog before June (reading; 16 min / 22 min)
 
 #### Reading: « Avant juin » — le billet de Yuki sur le blog de la classe (133 words, original)
 
@@ -418,7 +432,7 @@ Automatic hints check: A fear with peur que; A joy with an emotion + que; A cert
 Learner checklist: Subjunctive after the emotions, indicative after sûr que. 50 to 70 words.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w31d03-c1** (mcq, grammar, topic: subjonctif) — C’est dommage que Chloé ne … pas venir jeudi. (pouvoir — star bonus!)
   - Answer: **puisse** (option 2 of 3: peut · puisse · pourra)
@@ -429,18 +443,25 @@ Learner checklist: Subjunctive after the emotions, indicative after sûr que. 50
 - **w31d03-c3** (mcq, grammar, topic: opinions) — Review from week 25: Je pense que tout … bien se passer. (aller)
   - Answer: **va** (option 2 of 3: aille · va · irait)
   - Explanation: penser que (affirmative) → indicative.
+#### Coin culture: Cyrano de Bergerac
+
+In Edmond Rostand’s play « Cyrano de Bergerac » (1897), Cyrano, a brilliant poet with a very long nose, loves Roxane but is afraid that she will laugh at him. He writes love letters for another man… Je suis content qu’elle soit heureuse, mais j’ai peur qu’elle ne sache jamais la vérité.
+
+- **w31d03-cc-q1** (mcq, vocabulary, topic: culture) — In Rostand’s play, Cyrano writes love letters…
+  - Answer: **for another man** (option 3 of 3: to the king · to his mother · for another man)
+  - Explanation: He hides his love behind another man.
 
 ---
 
 ## Day 4 — I want you to…: wishes for other people
 
-ID `fr-b1-w31-d04` · level b1 · status `published-ai-reviewed` · 5 activities · 14 graded exercises · 3 new words
+ID `fr-b1-w31-d04` · level b1 · status `published-ai-reviewed` · 5 activities · 15 graded exercises · 3 new words
 
 Outcomes:
 - Use vouloir / aimer que + subjunctive for wishes about OTHER people: Je veux que tu réussisses.
 - Keep the infinitive when the subject stays the same: Je veux réussir (NOT que je réussisse).
 
-AI review notes: quoi qu'il arrive and toucher (untaught) removed from the model; the same-subject infinitive rule gets its own mistakes row (je veux que je réussisse banned). The secret card for Mme Dubois is set up for after the exam — a quiet arc for week 33. The subj abbreviation in prompts spelled out after the spellcheckers flagged it.
+AI review notes: quoi qu'il arrive and toucher (untaught) removed from the model; the same-subject infinitive rule gets its own mistakes row (je veux que je réussisse banned). The secret card for Mme Dubois is set up for after the exam — a quiet arc for week 33. The subj abbreviation in prompts spelled out after the spellcheckers flagged it. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -459,7 +480,7 @@ AI review notes: quoi qu'il arrive and toucher (untaught) removed from the model
   - Answer: **féliciter** (option 1 of 3: féliciter · rassurer · traduire)
   - Explanation: Félicitations ! — féliciter.
 
-### Grammar: one wish, two grammars (grammar; 13 min / 17 min)
+### Grammar: one wish, two grammars (grammar; 11 min / 15 min)
 
 Grammar topic: vouloir que + subjunctive; the same-subject infinitive rule (`g-vouloir-que`)
 
@@ -551,7 +572,7 @@ Automatic hints check: A feeling + que; A wish for them; Your own goal — infin
 Learner checklist: Subjunctive for others, infinitive for yourself, indicative for certainty. 60 to 80 words, and sincere.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w31d04-c1** (mcq, grammar, topic: subjonctif) — Karim veut que le déjeuner de samedi … une fête. (être)
   - Answer: **soit** (option 2 of 3: est · soit · sera)
@@ -562,18 +583,25 @@ Learner checklist: Subjunctive for others, infinitive for yourself, indicative f
 - **w31d04-c3** (mcq, grammar, topic: si-clauses) — Review from week 28: Si le groupe gagnait samedi, la fête … énorme ! (être)
   - Answer: **serait** (option 3 of 3: est · sera · serait)
   - Explanation: gagnait → serait: the imagined machine.
+#### Coin culture: married at the mairie
+
+In France, only a civil marriage, celebrated by the mayor or a deputy mayor at the town hall, is legally valid, and it must take place before any religious ceremony. The mayor reads articles of the Civil Code to the couple. Je souhaite que vous soyez très heureux !
+
+- **w31d04-cc-q1** (mcq, vocabulary, topic: culture) — In France, the legally valid marriage takes place…
+  - Answer: **at the town hall, before any religious ceremony** (option 1 of 3: at the town hall, before any religious ceremony · only in a church · on the beach)
+  - Explanation: Le mariage civil, à la mairie.
 
 ---
 
 ## Day 5 — Don’t worry, I want you to rest: caring out loud
 
-ID `fr-b1-w31-d05` · level b1 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 4 new words
+ID `fr-b1-w31-d05` · level b1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 4 new words
 
 Outcomes:
 - Reassure someone: ne t’inquiète pas, n’aie pas peur, il faut que tu respires.
 - Express care and wishes aloud: je veux que tu te reposes; je suis content que tu sois là.
 
-AI review notes: Chloé returns after ten weeks, consistent with her file (mother nearby, loves flowers — now yellow ones, a new harmless fact); the Hanoi time difference (+5 in summer) matches week 24's check. The florist's single-flower-photo-call idea keeps the story offline. Answers rebalanced from 83%.
+AI review notes: Chloé returns after ten weeks, consistent with her file (mother nearby, loves flowers — now yellow ones, a new harmless fact); the Hanoi time difference (+5 in summer) matches week 24's check. The florist's single-flower-photo-call idea keeps the story offline. Answers rebalanced from 83%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -640,7 +668,7 @@ Reassurance has its own music: low and slow, like week 26’s mystery voice — 
   - Answer: **N’aie pas peur : je suis là, et je veux que tu respires.**
   - Explanation: The caring voice, written down.
 
-### Speaking: flowers near and far (speaking; 19 min / 25 min)
+### Speaking: flowers near and far (speaking; 17 min / 23 min)
 
 #### Dialogue: Vendredi, chez la fleuriste
 
@@ -696,7 +724,7 @@ Prompt audio: Un vœu pour chaque ami — vas-y !
 Model answer: Je veux que Yuki soit fière de son histoire. Je veux que Minh fasse ses seize fiches — et qu’il dorme ! Je veux qu’Omar vienne à Grenoble avec ses gâteaux. Et je veux que nous ayons un très bel été, tous ensemble.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w31d05-c1** (mcq, vocabulary, topic: traditions) — Pour la fête des Mères, Chloé achète un…
   - Answer: **bouquet** (option 3 of 3: dossier · brin de muguet · bouquet)
@@ -707,20 +735,27 @@ Model answer: Je veux que Yuki soit fière de son histoire. Je veux que Minh fas
 - **w31d05-c3** (mcq, grammar, topic: reported-speech) — Review from week 30: Chloé dit à Linh … appeler sa mère tôt.
   - Answer: **d’** (option 2 of 3: qu’ · d’ · si)
   - Explanation: An advice-order → dire de + infinitive.
+#### Coin culture: les Restos du Cœur
+
+In 1985, the comedian Coluche founded « les Restos du Cœur » (the Restaurants of the Heart) to give free meals to people in need. Tens of thousands of volunteers still help every winter: « Coluche voulait que personne n’ait faim. »
+
+- **w31d05-cc-q1** (mcq, vocabulary, topic: culture) — Who founded « les Restos du Cœur »?
+  - Answer: **the comedian Coluche** (option 3 of 3: Édith Piaf · Napoléon · the comedian Coluche)
+  - Explanation: In 1985.
 
 ---
 
 ## Day 6 — Week 31 review: hearts ready for June
 
-ID `fr-b1-w31-d06` · level b1 · status `published-ai-reviewed` · 5 activities · 26 graded exercises · 0 new words
+ID `fr-b1-w31-d06` · level b1 · status `published-ai-reviewed` · 5 activities · 27 graded exercises · 0 new words
 
 Outcomes:
 - Choose subjunctive, indicative or infinitive after the week’s triggers.
 - Express necessity, wishes and feelings across all four skills.
 
-AI review notes: A pronominal passive (ça s'apprend — week 36 material) rewritten with on peut apprendre; Léa's Annecy trip with Max for Mothers' Day fits her file (parents in Annecy, Max spoiled). Karim's « il faut que tu manges plus » depuis vingt-sept ans matches his age canon. The ten-item check covers formation, triggers, the indicative trap and the infinitive rule.
+AI review notes: A pronominal passive (ça s'apprend — week 36 material) rewritten with on peut apprendre; Léa's Annecy trip with Max for Mothers' Day fits her file (parents in Annecy, Max spoiled). Karim's « il faut que tu manges plus » depuis vingt-sept ans matches his age canon. The ten-item check covers formation, triggers, the indicative trap and the infinitive rule. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: three roads after the verb (grammar; 10 min / 13 min)
+### Review: three roads after the verb (grammar; 8 min / 13 min)
 
 Grammar topic: Week 31 grammar review (`g-w31-review`)
 
@@ -819,7 +854,7 @@ Annotations: la pile = the pile, the stack; la certitude = certainty — the nou
   - Answer: **Because it is a certainty — sûre que + indicative** (option 1 of 3: Because it is a certainty — sûre que + indicative · Because she forgot it · Because it is a question)
   - Explanation: C’est une certitude.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w31d06-w1)
 
@@ -848,7 +883,7 @@ Prompt audio: Les cinq étoiles, en cinq phrases — vas-y !
 Model answer: Il faut que je sois au café samedi à dix heures et demie. Il faut que j’aie mon téléphone pour maman. Il faut que j’aille au cours lundi et mercredi. Il faut que je fasse mes dernières fiches. Et il faut que l’été vienne vite — avec de bonnes nouvelles !
 
 
-### Weekly check (consolidation; 8 min / 11 min)
+### Weekly check (consolidation; 10 min / 13 min)
 
 #### Your week 31 self-check
 
@@ -884,3 +919,10 @@ Ten questions on this week. Aim for at least eight correct. This is a self-check
 - **w31d06-c10** (mcq, vocabulary, topic: traditions) — Dimanche 30 mai, en France, c’est…
   - Answer: **la fête des Mères** (option 1 of 3: la fête des Mères · la fête du Travail · la fête de la musique)
   - Explanation: Mothers’ Day — flowers ready!
+#### Coin culture: the fires of Saint-Jean
+
+Around 24 June, near the summer solstice, some towns and villages light big bonfires: « les feux de la Saint-Jean ». It is an old tradition, kept alive especially in rural areas, with dancing and music. Il faut qu’on y aille un jour !
+
+- **w31d06-cc-q1** (mcq, vocabulary, topic: culture) — « Les feux de la Saint-Jean » are lit around…
+  - Answer: **24 June** (option 3 of 3: 1 January · 25 December · 24 June)
+  - Explanation: Near the summer solstice.

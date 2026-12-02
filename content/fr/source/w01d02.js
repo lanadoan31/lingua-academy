@@ -241,4 +241,5 @@ const day = {
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-29', by: 'Claude (AI acting as French teacher) + automated QA', notes: 'Fixed circumflex rule (a, e, i, o, u, not “any vowel”), capital-letter wording (L majuscule), added ư warning for Vietnamese speakers, fixed a Vietnamese line, added topic labels.' };
 
+require('./_culture')(day);
 module.exports = day;

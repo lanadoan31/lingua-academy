@@ -123,4 +123,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "grâce à + il → lui covered as a mistakes row; du/des contractions stated. The accepted answer for the à-gap reduced to à alone (no bare a). The 9 h 15 train echoes Linh's January ticket (week 12/14 canon); the one-day stay follows from the June exams. Answer positions rebalanced from 70%." };
 
+require('./_culture')(day);
 module.exports = day;

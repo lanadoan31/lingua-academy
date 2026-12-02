@@ -10,13 +10,13 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — One day, I will: the futur simple
 
-ID `fr-a2-w22-d01` · level a2 · status `published-ai-reviewed` · 5 activities · 20 graded exercises · 8 new words
+ID `fr-a2-w22-d01` · level a2 · status `published-ai-reviewed` · 5 activities · 21 graded exercises · 8 new words
 
 Outcomes:
 - Form the futur simple of regular verbs: je parlerai, tu finiras, il prendra.
 - Choose between the futur proche (soon, sure) and the futur simple (later, plans, promises).
 
-AI review notes: g-e7 marked visiteront in « … en France » (ungrammatical: visiter is transitive) — rewritten with la France and three real forms; a joke distractor and a j'en suis self-correction (en untaught) removed; the -ons/-ont mistakes row rebuilt around a real wrong form (ils parlerons); the promettre note no longer leans on mettre (untaught). examen appears in glossed examples before its formal introduction on day 5.
+AI review notes: g-e7 marked visiteront in « … en France » (ungrammatical: visiter is transitive) — rewritten with la France and three real forms; a joke distractor and a j'en suis self-correction (en untaught) removed; the -ons/-ont mistakes row rebuilt around a real wrong form (ils parlerons); the promettre note no longer leans on mettre (untaught). examen appears in glossed examples before its formal introduction on day 5. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -40,7 +40,7 @@ AI review notes: g-e7 marked visiteront in « … en France » (ungrammatical: v
   - Answer: **finir** (option 1 of 3: finir · partir · parler)
   - Explanation: Like finir: nous réussissons.
 
-### Grammar: infinitive + avoir (grammar; 15 min / 19 min)
+### Grammar: infinitive + avoir (grammar; 13 min / 17 min)
 
 Grammar topic: The futur simple: regular formation (`g-futur-simple`)
 
@@ -157,7 +157,7 @@ Prompt audio: Dans dix ans, vous habiterez où, vous ferez quoi ?
 Model answer: Dans dix ans, j’habiterai près de la mer, je travaillerai trois jours par semaine, et je parlerai français avec mes enfants. Un rêve ? Peut-être — mais je réussirai !
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w22d01-c1** (match, grammar, topic: future) — Match each subject with the right future of parler.
   - Answer: je = parlerai; tu = parleras; elle = parlera; nous = parlerons; ils = parleront
@@ -168,18 +168,25 @@ Model answer: Dans dix ans, j’habiterai près de la mer, je travaillerai trois
 - **w22d01-c3** (mcq, grammar, topic: object-pronouns) — Review from week 21: Ce rêve ? Je … raconte à tout le monde !
   - Answer: **le** (option 1 of 3: le · lui · leur)
   - Explanation: raconter quelque chose → le.
+#### Coin culture: rockets from Guiana
+
+European Ariane rockets are launched from Kourou, in French Guiana, a French territory in South America near the equator — a good place to send satellites into space. Un jour, j’irai voir un lancement !
+
+- **w22d01-cc-q1** (mcq, vocabulary, topic: culture) — Ariane rockets are launched from…
+  - Answer: **Kourou, in French Guiana** (option 3 of 3: Toulouse · Paris · Kourou, in French Guiana)
+  - Explanation: Near the equator, in South America.
 
 ---
 
 ## Day 2 — It will be sunny: the irregular stems
 
-ID `fr-a2-w22-d02` · level a2 · status `published-ai-reviewed` · 6 activities · 22 graded exercises · 8 new words
+ID `fr-a2-w22-d02` · level a2 · status `published-ai-reviewed` · 6 activities · 23 graded exercises · 8 new words
 
 Outcomes:
 - Use the common irregular futures: je serai, j’aurai, j’irai, je ferai, je viendrai, je verrai, je pourrai, je devrai.
 - Understand a weather forecast: regions, weather, temperatures.
 
-AI review notes: Stem fragments (ser-, aur-, viendr-…) in explanations replaced with full conjugated forms; ferai transcribed [fə.ʁe] in the pronunciation note; a pouvoir gap-fill where the present was also correct re-anchored with L'année prochaine; joke options replaced with real forms; 'degrees' options rewritten in French.
+AI review notes: Stem fragments (ser-, aur-, viendr-…) in explanations replaced with full conjugated forms; ferai transcribed [fə.ʁe] in the pronunciation note; a pouvoir gap-fill where the present was also correct re-anchored with L'année prochaine; joke options replaced with real forms; 'degrees' options rewritten in French. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -229,7 +236,7 @@ The endings never change; only the stem does: être → je serai · avoir → j�
   - Answer: **pourras** (option 2 of 3: peux · pourras · pourra)
   - Explanation: pouvoir → je pourrai: tu pourras.
 
-### Listening: the forecast and the picnic (listening; 15 min / 20 min)
+### Listening: the forecast and the picnic (listening; 13 min / 18 min)
 
 - **w22d02-l-a1** (mcq, listening, topic: weather) — Forecast 1. Tomorrow morning in the north? Audio: “Demain matin, il pleuvra dans le nord.”.
   - Answer: **Rain** (option 3 of 3: Sun · Snow · Rain)
@@ -311,7 +318,7 @@ Automatic hints check: An irregular future; si + present.
 Learner checklist: si + present, then the future. si + il → s’il.
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w22d02-c1** (mcq, grammar, topic: future) — L’été prochain, Bastien nous … chez sa grand-mère. (inviter)
   - Answer: **invitera** (option 1 of 3: invitera · viendra · ira)
@@ -322,18 +329,25 @@ Learner checklist: si + present, then the future. si + il → s’il.
 - **w22d02-c3** (mcq, grammar, topic: weather) — Review from week 11: Aujourd’hui, il … beau. (present!)
   - Answer: **fait** (option 1 of 3: fait · fera · faisait)
   - Explanation: Today, now: il fait beau.
+#### Coin culture: weather expressions
+
+French has colourful weather expressions: « Il fait un temps de chien » (it’s a dog’s weather: terrible weather), « Il pleut des cordes » (it’s raining ropes: pouring), « Il fait un froid de canard » (a duck’s cold: freezing). Demain, il fera beau ? Espérons !
+
+- **w22d02-cc-q1** (mcq, vocabulary, topic: culture) — « Il pleut des cordes » means…
+  - Answer: **it’s pouring with rain** (option 3 of 3: it’s sunny · it’s windy · it’s pouring with rain)
+  - Explanation: Literally: it’s raining ropes.
 
 ---
 
 ## Day 3 — The stars and the city: reading the future
 
-ID `fr-a2-w22-d03` · level a2 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
+ID `fr-a2-w22-d03` · level a2 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
 
 Outcomes:
 - Read a horoscope: predictions with the futur simple, in love, work and health.
 - Read a short article about city plans for the future.
 
-AI review notes: recevrez and énergie annotated in the horoscope; un grand service (service untaught) rephrased; stem fragments in explanations replaced with full forms; a bare '___ .' frame removed; answer positions rebalanced from 62%. Zodiac date ranges checked (Poissons 19/2–20/3, Bélier 21/3–19/4, Taureau 20/4–20/5).
+AI review notes: recevrez and énergie annotated in the horoscope; un grand service (service untaught) rephrased; stem fragments in explanations replaced with full forms; a bare '___ .' frame removed; answer positions rebalanced from 62%. Zodiac date ranges checked (Poissons 19/2–20/3, Bélier 21/3–19/4, Taureau 20/4–20/5). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -380,7 +394,7 @@ Two kinds of texts live in the futur simple: predictions (the horoscope, the for
   - Answer: **seront**
   - Explanation: être → ils seront.
 
-### Reading: your week, your city (reading; 18 min / 24 min)
+### Reading: your week, your city (reading; 16 min / 22 min)
 
 #### Reading: Votre horoscope de la semaine (90 words, original)
 
@@ -446,7 +460,7 @@ Automatic hints check: A vous future; A warning; A rencontre.
 Learner checklist: Futur simple throughout; horoscopes use vous. Irregular stems (serez, aurez, ferez…): check your list.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w22d03-c1** (mcq, grammar, topic: future) — En 2030, vous … traverser la ville à vélo. (pouvoir)
   - Answer: **pourrez** (option 2 of 3: pouvez · pourrez · pourront)
@@ -457,19 +471,26 @@ Learner checklist: Futur simple throughout; horoscopes use vous. Irregular stems
 - **w22d03-c3** (mcq, grammar, topic: comparisons) — Review from week 18: La ville de demain sera … verte que la ville d’aujourd’hui. (+)
   - Answer: **plus** (option 3 of 3: aussi · moins · plus)
   - Explanation: plus verte que.
+#### Coin culture: a French astronaut
+
+Thomas Pesquet, a French astronaut of the European Space Agency, lived on the International Space Station in 2016–2017 and again in 2021, when he was its commander for a few weeks. His photos of France from space, at night, were shared all over the world.
+
+- **w22d03-cc-q1** (mcq, vocabulary, topic: culture) — Thomas Pesquet is…
+  - Answer: **a French astronaut** (option 1 of 3: a French astronaut · a footballer · a singer)
+  - Explanation: On the ISS in 2016–2017 and 2021.
 
 ---
 
 ## Day 4 — When I’m thirty: quand and si
 
-ID `fr-a2-w22-d04` · level a2 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
+ID `fr-a2-w22-d04` · level a2 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
 
 Outcomes:
 - Use the future after quand when talking about the future: Quand je serai grand, je serai architecte.
 - Build conditions with si + present → future: Si je gagne assez d’argent, je déménagerai.
 - Write a short text about your life in ten years in the futur simple.
 
-AI review notes: A '___ .' frame (space before the full stop) rewritten; a fer-… self-correction in an explanation cleaned. Linh's model checked against her file: 29 in ten years, IT, Hanoi grandmother — consistent.
+AI review notes: A '___ .' frame (space before the full stop) rewritten; a fer-… self-correction in an explanation cleaned. Linh's model checked against her file: 29 in ten years, IT, Hanoi grandmother — consistent. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -567,7 +588,7 @@ Annotations: ouvert / ouverte = open
   - Answer: **présent** (option 1 of 3: présent · futur simple · passé composé)
   - Explanation: si + present; the future (viendront) carries the result.
 
-### Writing: your life in ten years (production; 14 min / 18 min)
+### Writing: your life in ten years (production; 12 min / 16 min)
 
 #### Plan your text
 
@@ -589,7 +610,7 @@ Automatic hints check: A je-future; A condition with si; A time phrase.
 Learner checklist: After quand, both verbs in the future. After si, the present — never si + futur. 60 to 80 words.
 
 
-### Consolidation and review (consolidation; 6 min / 9 min)
+### Consolidation and review (consolidation; 8 min / 11 min)
 
 - **w22d04-c1** (mcq, grammar, topic: future) — Review from day 2: Demain, il … beau, dit la météo. (faire)
   - Answer: **fera** (option 2 of 3: fait · fera · faisait)
@@ -600,19 +621,29 @@ Learner checklist: After quand, both verbs in the future. After si, the present 
 - **w22d04-c3** (mcq, grammar, topic: reflexives) — Review from week 17: Dimanche prochain, nous … tard. (se lever)
   - Answer: **nous lèverons** (option 2 of 3: nous levons · nous lèverons · nous sommes levés)
   - Explanation: Reflexive in the future: nous nous lèverons.
+#### Coin culture: the Olympic Games
+
+A Frenchman, Pierre de Coubertin, revived the Olympic Games: the first modern Games took place in Athens in 1896. Paris hosted the Summer Games in 1900, 1924 and again in 2024, with competitions near the Eiffel Tower and in the Seine.
+
+- **w22d04-cc-q1** (mcq, vocabulary, topic: culture) — Who revived the modern Olympic Games?
+  - Answer: **Pierre de Coubertin** (option 3 of 3: Gustave Eiffel · Louis Pasteur · Pierre de Coubertin)
+  - Explanation: First modern Games: Athens, 1896.
+- **w22d04-cc-q2** (mcq, vocabulary, topic: culture) — Paris hosted the Summer Olympics in 1900, 1924 and…
+  - Answer: **2024** (option 3 of 3: 2012 · 2032 · 2024)
+  - Explanation: 2024.
 
 ---
 
 ## Day 5 — Promised! Summer plans out loud
 
-ID `fr-a2-w22-d05` · level a2 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
+ID `fr-a2-w22-d05` · level a2 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
 
 Outcomes:
 - Promise and commit: je te promets que + futur, c’est promis, je tiendrai ma promesse.
 - Hear the difference between je parlais (imparfait) and je parlerai (futur).
 - Tell your summer plans aloud in the futur simple.
 
-AI review notes: A mettre comparison (untaught) removed from the promettre tip; dehors, sérieusement and une semaine entière (untaught) replaced; Ne t'inquiète pas (s'inquiéter untaught) replaced with Pas de problème; stem fragments replaced with full forms; answers rebalanced from 64%. Minh is 20 and from Hue; Hoa meeting him at the airport matches her file.
+AI review notes: A mettre comparison (untaught) removed from the promettre tip; dehors, sérieusement and une semaine entière (untaught) replaced; Ne t'inquiète pas (s'inquiéter untaught) replaced with Pas de problème; stem fragments replaced with full forms; answers rebalanced from 64%. Minh is 20 and from Hue; Hoa meeting him at the airport matches her file. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -689,7 +720,7 @@ je parlais (imparfait) ends in [ɛ]. je parlerai (futur) ends in [e] and has an 
   - Answer: **Je te promets que nous irons à la mer cet été.**
   - Explanation: promets que + irons (future).
 
-### Speaking: the summer council (speaking; 14 min / 18 min)
+### Speaking: the summer council (speaking; 12 min / 16 min)
 
 #### Dialogue: Après l’examen, la liberté
 
@@ -738,7 +769,7 @@ Prompt audio: Je t’emmènerai au Japon, promis !
 Model answer: Au Japon ? Tu tiendras ta promesse, vraiment ? Bon, d’accord… on verra ! Mais moi, je n’oublierai pas.
 
 
-### Consolidation and review (consolidation; 7 min / 10 min)
+### Consolidation and review (consolidation; 9 min / 12 min)
 
 - **w22d05-c1** (mcq, grammar, topic: future) — Bastien … sa promesse, c’est sûr. (tenir)
   - Answer: **tiendra** (option 2 of 3: tient · tiendra · a tenu)
@@ -749,20 +780,27 @@ Model answer: Au Japon ? Tu tiendras ta promesse, vraiment ? Bon, d’accord… 
 - **w22d05-c3** (mcq, grammar, topic: future) — Review from day 4: Si tu … samedi, nous irons à la plage. (venir)
   - Answer: **viens** (option 1 of 3: viens · viendras · es venu)
   - Explanation: si + present: si tu viens.
+#### Coin culture: the Festival d’Avignon
+
+Founded by Jean Vilar in 1947, the Festival d’Avignon fills the town with theatre every July: official shows in the courtyard of the Palais des Papes, and more than a thousand other shows in the « off » festival. Cet été, j’irai au Festival d’Avignon !
+
+- **w22d05-cc-q1** (mcq, vocabulary, topic: culture) — The Festival d’Avignon is a festival of…
+  - Answer: **theatre** (option 1 of 3: theatre · cinema only · football)
+  - Explanation: Every July; founded in 1947.
 
 ---
 
 ## Day 6 — Week 22 review: the future is yours
 
-ID `fr-a2-w22-d06` · level a2 · status `published-ai-reviewed` · 5 activities · 26 graded exercises · 0 new words
+ID `fr-a2-w22-d06` · level a2 · status `published-ai-reviewed` · 5 activities · 27 graded exercises · 0 new words
 
 Outcomes:
 - Form the futur simple, regular and irregular, and use quand + futur and si + présent.
 - Understand forecasts and plans, and make promises about the future.
 
-AI review notes: Carmen corrected from 'son amie' to 'sa sœur' (Sofia's older sister in Madrid), and Sofia's plan aligned with day 1 (visiter le Japon, not habiter); invented distractors allera and voirai replaced with real forms (allait, je vois); a '___ .' frame rewritten. Sunday 28 March 2027 verified as a Sunday; picnic details match day 2 (20 degrees, evening storm, leave before 19 h, plan B chez Léa, Yuki with Mei).
+AI review notes: Carmen corrected from 'son amie' to 'sa sœur' (Sofia's older sister in Madrid), and Sofia's plan aligned with day 1 (visiter le Japon, not habiter); invented distractors allera and voirai replaced with real forms (allait, je vois); a '___ .' frame rewritten. Sunday 28 March 2027 verified as a Sunday; picnic details match day 2 (20 degrees, evening storm, leave before 19 h, plan B chez Léa, Yuki with Mei). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: the future machine (grammar; 10 min / 13 min)
+### Review: the future machine (grammar; 8 min / 13 min)
 
 Grammar topic: Week 22 grammar review (`g-w22-review`)
 
@@ -863,7 +901,7 @@ Annotations: relire (nous relirons) = to reread (we will reread); gratuit / grat
   - Answer: **si + présent → futur** (option 1 of 3: si + présent → futur · si + futur → futur · quand + futur)
   - Explanation: The condition stays in the present.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w22d06-w1)
 
@@ -892,7 +930,7 @@ Prompt audio: Quel temps fera-t-il demain ?
 Model answer: Demain matin, il y aura des nuages. L’après-midi, il fera beau et chaud — vingt-cinq degrés. Mais le soir, il pleuvra, alors prenez un parapluie !
 
 
-### Weekly check (consolidation; 8 min / 11 min)
+### Weekly check (consolidation; 10 min / 13 min)
 
 #### Your week 22 self-check
 
@@ -928,3 +966,10 @@ Ten questions on this week. Aim for at least eight correct. This is a self-check
 - **w22d06-c10** (mcq, grammar, topic: future) — voir, in the future:
   - Answer: **je verrai** (option 3 of 3: je vois · je voyais · je verrai)
   - Explanation: voir → je verrai, with two r.
+#### Coin culture: the Festival de Cannes
+
+Every year, usually in May, the Festival de Cannes, on the Côte d’Azur, welcomes the world of cinema. Stars walk up the famous red-carpeted steps, and the best film receives « la Palme d’or » (the Golden Palm). Qui gagnera la Palme d’or cette année ?
+
+- **w22d06-cc-q1** (mcq, vocabulary, topic: culture) — At Cannes, the best film receives…
+  - Answer: **la Palme d’or** (option 3 of 3: la Légion d’honneur · le maillot jaune · la Palme d’or)
+  - Explanation: The Golden Palm.

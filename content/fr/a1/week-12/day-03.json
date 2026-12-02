@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "The Epiphany note now says it is celebrated in France on the Sunday between 2 and 8 January. IPA of “en bon état” corrected to [ɑ̃ bɔ.n‿e.ta] (liaison denasalises bon). A writing model signed by Linh, who is not moving, now signed by a one-off name. Two vocabulary examples rewritten (a passive and “Vive la reine”). Word counts corrected. Checked: fève, couronne, frangipane, 13 and 16 January 2027 are a Wednesday and a Saturday."
+      "notes": "The Epiphany note now says it is celebrated in France on the Sunday between 2 and 8 January. IPA of “en bon état” corrected to [ɑ̃ bɔ.n‿e.ta] (liaison denasalises bon). A writing model signed by Linh, who is not moving, now signed by a one-off name. Two vocabulary examples rewritten (a passive and “Vive la reine”). Word counts corrected. Checked: fève, couronne, frangipane, 13 and 16 January 2027 are a Wednesday and a Saturday. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -502,8 +502,8 @@
       "type": "reading",
       "skill": "reading",
       "minutes": {
-        "45": 20,
-        "60": 26
+        "45": 18,
+        "60": 24
       },
       "outcomes": [
         "o-w12-read"
@@ -960,8 +960,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-w12-read"
@@ -1046,6 +1046,51 @@
               "en": "Fermé le dimanche et le lundi. (le + day = every…)",
               "vi": "Fermé le dimanche et le lundi. (le + thứ = mọi…)"
             }
+          }
+        },
+        {
+          "id": "w12d03-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: la carte Vitale",
+            "vi": "Góc văn hóa: thẻ bảo hiểm y tế « carte Vitale »"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "In France, the green « carte Vitale » proves that you are covered by public health insurance (« la Sécurité sociale »). You show it at the doctor’s and at the pharmacy, and part of the cost is reimbursed automatically.",
+                "vi": "Ở Pháp, « carte Vitale » màu xanh lá chứng minh bạn có bảo hiểm y tế công (« la Sécurité sociale »). Bạn xuất trình thẻ ở phòng khám và ở hiệu thuốc, và một phần chi phí được hoàn trả tự động."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w12d03-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "You show « la carte Vitale »…",
+              "vi": "Bạn xuất trình « la carte Vitale »…"
+            },
+            "options": [
+              "on the train",
+              "at the cinema",
+              "at the doctor’s and the pharmacy"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Health insurance card.",
+              "vi": "Thẻ bảo hiểm y tế."
+            },
+            "optionsVi": [
+              "trên tàu",
+              "ở rạp chiếu phim",
+              "ở phòng khám và hiệu thuốc"
+            ]
           }
         }
       ]

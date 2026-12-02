@@ -126,4 +126,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Checkpoint covers three items per week 17-20 with three listening items. Two gimmicky options that gave away answers were replaced; t'asseoir (s'asseoir untaught) replaced with te reposer. Anna's recovery timeline (ill 8-14 March, back the 15th), Yuki's arrival on Wednesday 3 March and Mei's self-correction around the untaught lui (object pronouns arrive in week 21) all verified." };
 
+require('./_culture')(day);
 module.exports = day;

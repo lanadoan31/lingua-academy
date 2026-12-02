@@ -128,4 +128,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "je vis (vivre, untaught) replaced with je fais comme tout le monde. The survey is clearly framed as fictional; the sur dix language is taught before it is used. Moka as Paul's cat and the Croix-Rousse metro stop verified." };
 
+require('./_culture')(day);
 module.exports = day;

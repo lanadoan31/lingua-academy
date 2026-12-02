@@ -139,4 +139,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Non-word distractor (œux) replaced; a model answer that mixed English into the French moved its alternative into the prompt; Vietnamese literal gloss of les yeux verts corrected. App display fix found here: the vocabulary notebook and flashcards showed l’ âge / l’ œil with a stray space." };
 
+require('./_culture')(day);
 module.exports = day;

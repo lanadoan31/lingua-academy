@@ -121,4 +121,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "« un petit pas par jour » used pas as an untaught noun — rephrased with une petite question après l'autre. elle ne sait pas (savoir still untaught) annotated honestly instead of replaced, as the idiom is unavoidable in this letter. merveilleuse annotation removed once the word moved to day 1. Qu'est-ce que je devrais faire ? used instead of inversion with je (only vous-inversion is taught)." };
 
+require('./_culture')(day);
 module.exports = day;

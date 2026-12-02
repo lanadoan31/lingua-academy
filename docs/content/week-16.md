@@ -10,13 +10,13 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — Suddenly: passé composé or imparfait?
 
-ID `fr-a2-w16-d01` · level a2 · status `published-ai-reviewed` · 5 activities · 21 graded exercises · 8 new words
+ID `fr-a2-w16-d01` · level a2 · status `published-ai-reviewed` · 5 activities · 22 graded exercises · 8 new words
 
 Outcomes:
 - Choose the imparfait for the situation and the passé composé for the events of a story.
 - Say what was going on when something happened: Je dormais quand le téléphone a sonné.
 
-AI review notes: Checked the contrast rule, signal words and all answer keys. The pendant que exercise accepted two readings (ma sœur téléphonait is also correct); added trois fois to force the passé composé. Dates verified: Monday 1 February 2027, class now in room 15 as announced in week 12.
+AI review notes: Checked the contrast rule, signal words and all answer keys. The pendant que exercise accepted two readings (ma sœur téléphonait is also correct); added trois fois to force the passé composé. Dates verified: Monday 1 February 2027, class now in room 15 as announced in week 12. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -40,7 +40,7 @@ AI review notes: Checked the contrast rule, signal words and all answer keys. Th
   - Answer: **heureusement** (option 2 of 3: soudain · heureusement · vite)
   - Explanation: heureusement = fortunately; malheureusement = unfortunately.
 
-### Grammar: two tenses, one story (grammar; 15 min / 19 min)
+### Grammar: two tenses, one story (grammar; 13 min / 17 min)
 
 Grammar topic: Passé composé vs imparfait: events and background (`g-pc-vs-imparfait`)
 
@@ -158,7 +158,7 @@ Prompt audio: Qu’est-ce que tu as fait ce week-end ? Raconte !
 Model answer: Samedi, il pleuvait, alors je suis resté chez moi. Je regardais une série quand mon frère est arrivé, et nous avons préparé le dîner ensemble.
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w16d01-c1** (mcq, grammar, topic: pc-imparfait) — Tous les dimanches, nous … chez ma grand-mère.
   - Answer: **mangions** (option 1 of 3: mangions · avons mangé · mangeons)
@@ -169,18 +169,25 @@ Model answer: Samedi, il pleuvait, alors je suis resté chez moi. Je regardais u
 - **w16d01-c3** (mcq, grammar, topic: participles) — Review from week 13: Tu as … le film ? (voir)
   - Answer: **vu** (option 1 of 3: vu · vous · voir)
   - Explanation: voir → vu.
+#### Coin culture: La Fontaine’s fables
+
+Jean de La Fontaine published his « Fables » from 1668. Generations of French schoolchildren have learnt them by heart: in « Le Corbeau et le Renard », a fox flatters a crow to steal its cheese. Each fable ends with a lesson, « la morale »: « Tout flatteur vit aux dépens de celui qui l’écoute. »
+
+- **w16d01-cc-q1** (mcq, vocabulary, topic: culture) — In « Le Corbeau et le Renard », the fox wants…
+  - Answer: **the crow’s cheese** (option 3 of 3: to sing · the crow’s nest · the crow’s cheese)
+  - Explanation: It flatters the crow to get the cheese.
 
 ---
 
 ## Day 2 — The crêpe evening: hearing a story
 
-ID `fr-a2-w16-d02` · level a2 · status `published-ai-reviewed` · 6 activities · 22 graded exercises · 9 new words
+ID `fr-a2-w16-d02` · level a2 · status `published-ai-reviewed` · 6 activities · 23 graded exercises · 9 new words
 
 Outcomes:
 - Hear whether a sentence is background (imparfait) or an event (passé composé).
 - Follow a short spoken anecdote: la Chandeleur, a story at the café.
 
-AI review notes: Checked the Chandeleur facts (2 February, crêpes, the coin tradition), Sofia's Tuesday night shift against docs/CHARACTERS.md, and the register of the café dialogue. Mme Dubois's send-off corrected from bonne nuit to bonne soirée (7 p.m.). v-chance renamed v-chance-nom (Quelle chance ! is week 13).
+AI review notes: Checked the Chandeleur facts (2 February, crêpes, the coin tradition), Sofia's Tuesday night shift against docs/CHARACTERS.md, and the register of the café dialogue. Mme Dubois's send-off corrected from bonne nuit to bonne soirée (7 p.m.). v-chance renamed v-chance-nom (Quelle chance ! is week 13). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -227,7 +234,7 @@ Clue 2 — être and avoir themselves: il était, il y avait, c’était (descri
   - Answer: **ai / as / a / est before the verb** (option 2 of 3: An -ais / -ait ending with no auxiliary · ai / as / a / est before the verb · Always the word hier)
   - Explanation: The auxiliary avoir or être is the clearest clue.
 
-### Listening: la Chandeleur and the wallet (listening; 15 min / 20 min)
+### Listening: la Chandeleur and the wallet (listening; 13 min / 18 min)
 
 #### Dialogue: La soirée crêpes
 
@@ -333,7 +340,7 @@ Automatic hints check: A verb in the imparfait; A verb in the passé composé.
 Learner checklist: Background first (imparfait), event second (passé composé). soudain / tout à coup introduces the event.
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w16d02-c1** (mcq, grammar, topic: pc-imparfait) — J’… peur quand j’ai entendu le bruit. (one sudden fright)
   - Answer: **ai eu** (option 2 of 3: avais · ai eu · ai)
@@ -344,18 +351,25 @@ Learner checklist: Background first (imparfait), event second (passé composé).
 - **w16d02-c3** (mcq, vocabulary, topic: traditions) — La Chandeleur is on…
   - Answer: **2 February** (option 2 of 3: 2 January · 2 February · 14 February)
   - Explanation: Le 2 février, c’est la Chandeleur.
+#### Coin culture: crêpes and cider
+
+In Brittany, people eat savoury buckwheat galettes and sweet crêpes in a « crêperie », often with « du cidre » (cider), served in a cup called « une bolée ». The classic galette is the « complète »: ham, cheese and egg.
+
+- **w16d02-cc-q1** (mcq, vocabulary, topic: culture) — A « galette complète » contains…
+  - Answer: **ham, cheese and egg** (option 3 of 3: fish and rice · chocolate and banana · ham, cheese and egg)
+  - Explanation: Jambon, fromage, œuf.
 
 ---
 
 ## Day 3 — A cat, a dog, a story: reading the past
 
-ID `fr-a2-w16-d03` · level a2 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 10 new words
+ID `fr-a2-w16-d03` · level a2 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 10 new words
 
 Outcomes:
 - Follow a short written story by spotting background (imparfait) and events (passé composé).
 - Read a short news-in-brief item (fait divers): who, where, when, what happened.
 
-AI review notes: Checked both texts against the taught grammar (no object pronouns, no reflexives outside glosses), the Lyon line D facts (driverless, Saxe-Gambetta is on line D), continuity with Mei's writing-workshop text from week 13 and Moka from week 11. Invented participle distractors (ouvri, ouvru) replaced with real forms.
+AI review notes: Checked both texts against the taught grammar (no object pronouns, no reflexives outside glosses), the Lyon line D facts (driverless, Saxe-Gambetta is on line D), continuity with Mei's writing-workshop text from week 13 and Moka from week 11. Invented participle distractors (ouvri, ouvru) replaced with real forms. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -413,7 +427,7 @@ A fait divers is a small true story in a newspaper: a lost dog, a forgotten wall
   - Answer: **avons cherché**
   - Explanation: An event: nous avons cherché.
 
-### Reading: two little stories (reading; 18 min / 24 min)
+### Reading: two little stories (reading; 16 min / 22 min)
 
 #### Reading: Mon chat a disparu (Mei’s workshop text) (112 words, original)
 
@@ -477,7 +491,7 @@ Automatic hints check: The scene in the imparfait; An event in the passé compos
 Learner checklist: Scene (imparfait) → events (passé composé) → ending. laisser = to leave something; retrouver = to get it back.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w16d03-c1** (text, grammar, topic: pc-imparfait) — Complete with dormir in the imparfait: Le chat ___ dans une boîte. Frame: “Le chat ___ dans une boîte.”.
   - Answer: **dormait**
@@ -488,18 +502,25 @@ Learner checklist: Scene (imparfait) → events (passé composé) → ending. la
 - **w16d03-c3** (mcq, grammar, topic: passe-compose-etre) — Review from week 14: Le chien … descendu trois stations après.
   - Answer: **est** (option 2 of 3: a · est · était)
   - Explanation: descendre takes être: il est descendu.
+#### Coin culture: Perrault’s tales
+
+In 1697, Charles Perrault published famous fairy tales: « Le Petit Chaperon rouge » (Little Red Riding Hood), « Cendrillon » (Cinderella), « La Belle au bois dormant » (Sleeping Beauty) and « Le Maître chat ou le Chat botté » (Puss in Boots), the clever cat who makes his poor master rich. Il était une fois… (Once upon a time…)
+
+- **w16d03-cc-q1** (mcq, vocabulary, topic: culture) — « Il était une fois… » means…
+  - Answer: **Once upon a time…** (option 3 of 3: Good night. · The end. · Once upon a time…)
+  - Explanation: The first words of a fairy tale.
 
 ---
 
 ## Day 4 — An unforgettable day: writing a story
 
-ID `fr-a2-w16-d04` · level a2 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
+ID `fr-a2-w16-d04` · level a2 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
 
 Outcomes:
 - Use the imparfait for states (j’avais peur) and the passé composé for changes and reactions (j’ai eu peur).
 - Write a short story about a memorable day, with a beginning, events and an end.
 
-AI review notes: A reading question quoted le ciel était gris although the text says il faisait gris; aligned. The model repeated studio/chambre oddly; rewritten (a studio is one room). The j'ai été surprise exercise accepted j'étais as correct French, so it now tests the auxiliary (j'ai été, not je suis été). Linh's arrival story matches her established October arrival and bright studio.
+AI review notes: A reading question quoted le ciel était gris although the text says il faisait gris; aligned. The model repeated studio/chambre oddly; rewritten (a studio is one room). The j'ai été surprise exercise accepted j'étais as correct French, so it now tests the auxiliary (j'ai été, not je suis été). Linh's arrival story matches her established October arrival and bright studio. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -597,7 +618,7 @@ Annotations:
   - Answer: **The sun came back the next day** (option 3 of 3: Linh went back to Hanoi · Linh lost her suitcases · The sun came back the next day)
   - Explanation: Le lendemain, le soleil est revenu.
 
-### Writing: an unforgettable day (production; 14 min / 18 min)
+### Writing: an unforgettable day (production; 12 min / 16 min)
 
 #### Plan your story
 
@@ -619,7 +640,7 @@ Automatic hints check: The scene in the imparfait; Events in the passé composé
 Learner checklist: Scene: imparfait. Events: passé composé. One reaction: j’ai eu peur / j’ai été surpris(e). 70 to 90 words.
 
 
-### Consolidation and review (consolidation; 6 min / 9 min)
+### Consolidation and review (consolidation; 8 min / 11 min)
 
 - **w16d04-c1** (mcq, grammar, topic: pc-imparfait) — Pendant le film, j’… peur tout le temps.
   - Answer: **avais** (option 2 of 2: ai eu · avais)
@@ -630,18 +651,25 @@ Learner checklist: Scene: imparfait. Events: passé composé. One reaction: j’
 - **w16d04-c3** (mcq, grammar, topic: imparfait) — Review from week 15: Tous les étés, nous … à la mer.
   - Answer: **allions** (option 1 of 3: allions · sommes allés · allons)
   - Explanation: A yearly habit: imparfait, nous allions.
+#### Coin culture: Blériot crosses the Channel
+
+On 25 July 1909, the French aviator Louis Blériot flew across the Channel (« la Manche ») from near Calais to Dover in his own plane, in about 37 minutes. It was the first crossing of the sea between France and England by aeroplane — an unforgettable day.
+
+- **w16d04-cc-q1** (mcq, vocabulary, topic: culture) — In 1909, Louis Blériot crossed the Channel…
+  - Answer: **by plane** (option 3 of 3: by boat · by swimming · by plane)
+  - Explanation: The first crossing by aeroplane.
 
 ---
 
 ## Day 5 — Guess what! Telling an anecdote
 
-ID `fr-a2-w16-d05` · level a2 · status `published-ai-reviewed` · 5 activities · 15 graded exercises · 8 new words
+ID `fr-a2-w16-d05` · level a2 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
 
 Outcomes:
 - Tell a short anecdote aloud: scene, events, ending.
 - React and keep a story going: C’est pas vrai ! Et alors ? Qu’est-ce qui s’est passé ?
 
-AI review notes: Checked register notes (Devine quoi ! and C'est pas vrai ! marked tu-only), the chunk treatment of Qu'est-ce qui s'est passé ? before reflexives are taught, and Hugo's cinema job continuity (week 13). An ambiguous vouloir item (j'ai voulu parler is also correct) replaced with a week-15 childhood-wish review. A confusing dictation note rewritten.
+AI review notes: Checked register notes (Devine quoi ! and C'est pas vrai ! marked tu-only), the chunk treatment of Qu'est-ce qui s'est passé ? before reflexives are taught, and Hugo's cinema job continuity (week 13). An ambiguous vouloir item (j'ai voulu parler is also correct) replaced with a week-15 childhood-wish review. A confusing dictation note rewritten. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -716,7 +744,7 @@ tout à coup is said with a liaison: [tu.ta.ku], like one word. tout de suite lo
   - Answer: **Tout à coup, quelqu’un a ouvert la porte.**
   - Explanation: tout à coup: three words. quelqu’un has an apostrophe.
 
-### Speaking: your turn to tell (speaking; 14 min / 18 min)
+### Speaking: your turn to tell (speaking; 12 min / 16 min)
 
 #### Dialogue: Hugo’s evening at the cinema
 
@@ -760,7 +788,7 @@ Prompt audio: Et toi, raconte une petite histoire !
 Model answer: La semaine dernière, j’attendais le bus et il pleuvait. Tout à coup, j’ai entendu mon nom : c’était un ami d’école ! Nous avons parlé pendant vingt minutes. Bref, j’ai oublié la pluie !
 
 
-### Consolidation and review (consolidation; 7 min / 10 min)
+### Consolidation and review (consolidation; 9 min / 12 min)
 
 - **w16d05-c1** (mcq, grammar, topic: pc-imparfait) — Review from week 15: Enfant, elle … devenir médecin.
   - Answer: **voulait** (option 1 of 3: voulait · a voulu · veut)
@@ -771,21 +799,28 @@ Model answer: La semaine dernière, j’attendais le bus et il pleuvait. Tout à
 - **w16d05-c3** (mcq, grammar, topic: experiences) — Review from week 13: Tu as … mangé des crêpes ? — Oui, une fois !
   - Answer: **déjà** (option 1 of 3: déjà · jamais · encore)
   - Explanation: déjà = ever / already.
+#### Coin culture: le poisson d’avril
+
+On 1 April, French children secretly stick a paper fish on people’s backs and shout « Poisson d’avril ! ». Newspapers and radio stations also publish joke stories that day. Tu sais quoi ? … Poisson d’avril !
+
+- **w16d05-cc-q1** (mcq, vocabulary, topic: culture) — On 1 April, French children stick on people’s backs…
+  - Answer: **a paper fish** (option 3 of 3: a stamp · a flower · a paper fish)
+  - Explanation: « Poisson d’avril ! »
 
 ---
 
 ## Day 6 — Four-week checkpoint: weeks 13–16
 
-ID `fr-a2-w16-d06` · level a2 · status `published-ai-reviewed` · 5 activities · 29 graded exercises · 0 new words
+ID `fr-a2-w16-d06` · level a2 · status `published-ai-reviewed` · 5 activities · 30 graded exercises · 0 new words
 
 Outcomes:
 - Use the passé composé (avoir and être) and the imparfait correctly, alone and together.
 - Follow spoken and written stories about past events.
 - Tell and write a short story in the past with a scene, events and an ending.
 
-AI review notes: Checkpoint covers three items per week 13-16 with two listening items. A story error fixed: Carmen lives in Madrid, so Sofia et Carmen sont allées à Madrid made no sense; replaced with Linh and Léa's Saturday market trip (week 12). A speaking reference modelled hesitation around an untaught object pronoun; cleaned. Dates and facts (Mme Dubois born in Bordeaux, Max the dog) verified against docs/CHARACTERS.md.
+AI review notes: Checkpoint covers three items per week 13-16 with two listening items. A story error fixed: Carmen lives in Madrid, so Sofia et Carmen sont allées à Madrid made no sense; replaced with Linh and Léa's Saturday market trip (week 12). A speaking reference modelled hesitation around an untaught object pronoun; cleaned. Dates and facts (Mme Dubois born in Bordeaux, Max the dog) verified against docs/CHARACTERS.md. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: four weeks of past tenses (grammar; 10 min / 13 min)
+### Review: four weeks of past tenses (grammar; 8 min / 13 min)
 
 Grammar topic: Weeks 13–16 grammar review (`g-w16-checkpoint`)
 
@@ -888,7 +923,7 @@ Annotations:
   - Answer: **it happened at one moment at the market** (option 1 of 3: it happened at one moment at the market · it was a habit · it describes the market)
   - Explanation: One thought at one moment: an event.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w16d06-w1)
 
@@ -917,7 +952,7 @@ Prompt audio: Devine quoi ! J’ai perdu mes clés dans la neige !
 Model answer: C’est pas vrai ! Qu’est-ce qui s’est passé ? … Et alors, tu as retrouvé tes clés ? Heureusement ! Quelle histoire !
 
 
-### Four-week checkpoint (consolidation; 8 min / 11 min)
+### Four-week checkpoint (consolidation; 10 min / 13 min)
 
 #### Your checkpoint for weeks 13–16
 
@@ -959,3 +994,10 @@ Twelve questions: three per week, including listening questions. Aim for at leas
 - **w16d06-c12** (mcq, listening, topic: pc-imparfait) — Week 16: listen. Scene or event? Audio: “Tout à coup, quelqu’un a crié.”.
   - Answer: **event (passé composé)** (option 2 of 2: scene (imparfait) · event (passé composé))
   - Explanation: quelqu’un a crié: an event.
+#### Coin culture: four weeks of stories
+
+These four weeks, French culture told stories too: Jules Verne’s journeys, Saint-Exupéry’s Little Prince, La Fontaine’s fables, Perrault’s fairy tales and Blériot’s flight. To tell a story in French, you need the imparfait (the setting) and the passé composé (the events) — like these authors.
+
+- **w16d06-cc-q1** (mcq, vocabulary, topic: culture) — Who wrote « Le Petit Prince »?
+  - Answer: **Antoine de Saint-Exupéry** (option 3 of 3: Jules Verne · Charles Perrault · Antoine de Saint-Exupéry)
+  - Explanation: Week 13.

@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "savoir slipped into a reference (je sais que) — removed, sixth catch. Summary-table cells with English semicolons made bilingual with proper spacing (the French typography check caught them). New topic label exams added for the revision items. New canon: forty-two entries in the closed contest, four from the group (Linh, Mei, Yuki, Karim); the jury reads for three weeks; the group bans evening results-talk until 5 June."
+      "notes": "savoir slipped into a reference (je sais que) — removed, sixth catch. Summary-table cells with English semicolons made bilingual with proper spacing (the French typography check caught them). New topic label exams added for the revision items. New canon: forty-two entries in the closed contest, four from the group (Linh, Mei, Yuki, Karim); the jury reads for three weeks; the group bans evening results-talk until 5 June. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -43,7 +43,7 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 10,
+        "45": 8,
         "60": 13
       },
       "outcomes": [
@@ -710,7 +710,7 @@
       "skill": "writing",
       "minutes": {
         "45": 10,
-        "60": 14
+        "60": 12
       },
       "outcomes": [
         "o-w29-skills"
@@ -805,8 +805,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 8,
-        "60": 11
+        "45": 10,
+        "60": 13
       },
       "outcomes": [
         "o-w29-grammar",
@@ -1068,6 +1068,51 @@
               "en": "A person → à elle.",
               "vi": "Con người → à elle."
             }
+          }
+        },
+        {
+          "id": "w29d06-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the wax museum",
+            "vi": "Góc văn hóa: bảo tàng tượng sáp"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "The musée Grévin, opened in Paris in 1882, shows wax figures of famous people — historical figures, artists and sports stars. Its first idea came from a journalist who wanted to show the faces of people in the news. Des célébrités ? On en voit des centaines !",
+                "vi": "Bảo tàng Grévin, mở cửa ở Paris năm 1882, trưng bày tượng sáp của người nổi tiếng — nhân vật lịch sử, nghệ sĩ và ngôi sao thể thao. Ý tưởng ban đầu đến từ một nhà báo muốn cho công chúng thấy gương mặt của những người xuất hiện trên báo. Des célébrités ? On en voit des centaines ! (Người nổi tiếng ư? Có thể thấy hàng trăm!)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w29d06-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The musée Grévin shows…",
+              "vi": "Bảo tàng Grévin trưng bày…"
+            },
+            "options": [
+              "trains",
+              "prehistoric paintings",
+              "wax figures of famous people"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Since 1882.",
+              "vi": "Từ năm 1882."
+            },
+            "optionsVi": [
+              "tàu hỏa",
+              "tranh tiền sử",
+              "tượng sáp người nổi tiếng"
+            ]
           }
         }
       ]

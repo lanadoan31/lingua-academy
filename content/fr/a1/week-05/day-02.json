@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "No language corrections. Checked which feminine forms are audible (petit / petite, brun / brune) and which are not (âgé / âgée, jeune), the “you can’t tell” item (mon ami / mon amie + jeune), and grand frère = older brother."
+      "notes": "No language corrections. Checked which feminine forms are audible (petit / petite, brun / brune) and which are not (âgé / âgée, jeune), the “you can’t tell” item (mon ami / mon amie + jeune), and grand frère = older brother. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -713,8 +713,8 @@
       "type": "listening",
       "skill": "listening",
       "minutes": {
-        "45": 17,
-        "60": 22
+        "45": 15,
+        "60": 20
       },
       "outcomes": [
         "o-describe-listen",
@@ -1129,8 +1129,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-adj-fem",
@@ -1206,6 +1206,51 @@
               "en": "sœur is feminine: sa sœur.",
               "vi": "sœur là giống cái: sa sœur."
             }
+          }
+        },
+        {
+          "id": "w05d02-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Marie Curie",
+            "vi": "Góc văn hóa: Marie Curie"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Marie Curie, born in Warsaw in 1867, became a French scientist. She was the first woman to win a Nobel Prize (physics, 1903) and the first person to win two (chemistry, 1911). She rests in the Panthéon in Paris, the monument to great figures of France.",
+                "vi": "Marie Curie, sinh năm 1867 ở Warszawa, đã trở thành một nhà khoa học Pháp. Bà là người phụ nữ đầu tiên đoạt giải Nobel (vật lý, 1903) và là người đầu tiên đoạt hai giải Nobel (hóa học, 1911). Bà an nghỉ ở điện Panthéon tại Paris, nơi tưởng niệm các vĩ nhân của nước Pháp."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w05d02-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Marie Curie was the first person to win…",
+              "vi": "Marie Curie là người đầu tiên đoạt…"
+            },
+            "options": [
+              "two Nobel Prizes",
+              "the Tour de France",
+              "an Oscar"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Physics 1903, chemistry 1911.",
+              "vi": "Vật lý 1903, hóa học 1911."
+            },
+            "optionsVi": [
+              "hai giải Nobel",
+              "giải Tour de France",
+              "một giải Oscar"
+            ]
           }
         }
       ]

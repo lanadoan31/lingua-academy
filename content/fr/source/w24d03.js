@@ -133,4 +133,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A j'en suis sûre self-correction (en is B1) removed from Thu's email; retrouvé simplified to vu; email spelled e-mail in the French; a blank-before-comma frame fixed; answers rebalanced from 57%. The exam dates checked: Wednesday 16 June 2027 is a real Wednesday (a class day), oral the week of 21 June, written before the orals." };
 
+require('./_culture')(day);
 module.exports = day;

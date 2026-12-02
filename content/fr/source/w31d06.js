@@ -121,4 +121,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A pronominal passive (ça s'apprend — week 36 material) rewritten with on peut apprendre; Léa's Annecy trip with Max for Mothers' Day fits her file (parents in Annecy, Max spoiled). Karim's « il faut que tu manges plus » depuis vingt-sept ans matches his age canon. The ten-item check covers formation, triggers, the indicative trap and the infinitive rule." };
 
+require('./_culture')(day);
 module.exports = day;

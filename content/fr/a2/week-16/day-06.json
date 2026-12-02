@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Checkpoint covers three items per week 13-16 with two listening items. A story error fixed: Carmen lives in Madrid, so Sofia et Carmen sont allées à Madrid made no sense; replaced with Linh and Léa's Saturday market trip (week 12). A speaking reference modelled hesitation around an untaught object pronoun; cleaned. Dates and facts (Mme Dubois born in Bordeaux, Max the dog) verified against docs/CHARACTERS.md."
+      "notes": "Checkpoint covers three items per week 13-16 with two listening items. A story error fixed: Carmen lives in Madrid, so Sofia et Carmen sont allées à Madrid made no sense; replaced with Linh and Léa's Saturday market trip (week 12). A speaking reference modelled hesitation around an untaught object pronoun; cleaned. Dates and facts (Mme Dubois born in Bordeaux, Max the dog) verified against docs/CHARACTERS.md. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -48,7 +48,7 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 10,
+        "45": 8,
         "60": 13
       },
       "outcomes": [
@@ -721,7 +721,7 @@
       "skill": "writing",
       "minutes": {
         "45": 10,
-        "60": 14
+        "60": 12
       },
       "outcomes": [
         "o-cp4-produce"
@@ -820,8 +820,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 8,
-        "60": 11
+        "45": 10,
+        "60": 13
       },
       "outcomes": [
         "o-cp4-grammar",
@@ -1133,6 +1133,46 @@
               "khung cảnh (imparfait)",
               "sự việc (passé composé)"
             ]
+          }
+        },
+        {
+          "id": "w16d06-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: four weeks of stories",
+            "vi": "Góc văn hóa: bốn tuần kể chuyện"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "These four weeks, French culture told stories too: Jules Verne’s journeys, Saint-Exupéry’s Little Prince, La Fontaine’s fables, Perrault’s fairy tales and Blériot’s flight. To tell a story in French, you need the imparfait (the setting) and the passé composé (the events) — like these authors.",
+                "vi": "Bốn tuần này, văn hóa Pháp cũng kể chuyện: những chuyến du hành của Jules Verne, Hoàng tử bé của Saint-Exupéry, truyện ngụ ngôn của La Fontaine, truyện cổ tích của Perrault và chuyến bay của Blériot. Để kể chuyện bằng tiếng Pháp, bạn cần thì imparfait (bối cảnh) và passé composé (sự việc) — như các tác giả này."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w16d06-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Who wrote « Le Petit Prince »?",
+              "vi": "Ai viết « Le Petit Prince »?"
+            },
+            "options": [
+              "Jules Verne",
+              "Charles Perrault",
+              "Antoine de Saint-Exupéry"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Week 13.",
+              "vi": "Tuần 13."
+            }
           }
         }
       ]

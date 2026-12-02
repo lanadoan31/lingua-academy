@@ -91,6 +91,17 @@ Add a section to `docs/REVIEW_LOG.md` (one row per day), update `docs/CHARACTERS
 
 Only a qualified human may set `provenance.humanReview` (`{ name, qualification, date, scope, notes }`). Give the reviewer the generated `docs/content/week-NN.md`, apply their corrections in the source files, and log them in `docs/REVIEW_LOG.md`.
 
+## « Coin culture » (Weeks 1–34)
+
+Weeks 1–34 were written before the culture-first rule, so each of their days has an additive culture corner (owner-approved 2026-12-01). The notes live in `content/fr/source/culture/wNN.js` (one entry per day: a heading, a short EN/VI paragraph quoting French in « », and one or two questions). Each day file calls `require('./_culture')(day)` just before `module.exports`; the helper `content/fr/source/_culture.js`:
+
+- appends the note (`wNNdNN-cc-i1`) and its questions (`wNNdNN-cc-q1`, `-q2`) to the day's **consolidation** activity — not to a new activity, because a day is complete only when every activity is done, and a new activity would send learners who finished it back in the curriculum;
+- moves 2 minutes (45 and 60) from the day's longest activity to the consolidation activity, so the day still totals 45 / 60;
+- puts each new question's correct answer in the day's least-used position;
+- appends a line to the day's `provenance.aiReview.notes`.
+
+To change a corner, edit its entry in `culture/wNN.js`; never renumber its step IDs. Facts must be well established, as everywhere else.
+
 ## Helper scripts
 
 `scripts/authoring/` has the small tools used for this workflow: a plain-text dump of a week for the review pass, reading word counts, a duplicate-vocabulary check, the review stamp, and a one-command definition-of-done check. See `scripts/authoring/README.md`.

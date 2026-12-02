@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Two mid-sentence self-corrections cleaned out of tips; il te plaît (plaire untaught) and on l'espère (espérer untaught) replaced. ?! typography fixed. The party pays off the week-16 Devine quoi register and Bastien's lateness arc — he arrives on time for once."
+      "notes": "Two mid-sentence self-corrections cleaned out of tips; il te plaît (plaire untaught) and on l'espère (espérer untaught) replaced. ?! typography fixed. The party pays off the week-16 Devine quoi register and Bastien's lateness arc — he arrives on time for once. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -598,8 +598,8 @@
       "type": "speaking",
       "skill": "speaking",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-party-talk",
@@ -786,8 +786,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 7,
-        "60": 10
+        "45": 9,
+        "60": 12
       },
       "outcomes": [
         "o-pronouns-speech"
@@ -861,6 +861,46 @@
             "explanation": {
               "en": "téléphoner à + them → leur.",
               "vi": "téléphoner à + họ → leur."
+            }
+          }
+        },
+        {
+          "id": "w21d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: « Santé ! » — look in the eyes",
+            "vi": "Góc văn hóa: « Santé ! » — nhìn vào mắt"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "When French people clink glasses (« trinquer »), they say « Santé ! » or « Tchin-tchin ! » and look each other in the eyes. A popular superstition says that if you don’t, you will have bad luck… In a big group, you don’t need to clink with everyone.",
+                "vi": "Khi người Pháp chạm ly (« trinquer »), họ nói « Santé ! » hoặc « Tchin-tchin ! » và nhìn vào mắt nhau. Một mê tín phổ biến cho rằng nếu không làm vậy, bạn sẽ gặp xui xẻo… Trong một nhóm đông, bạn không cần chạm ly với từng người."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w21d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "When clinking glasses, French people say…",
+              "vi": "Khi chạm ly, người Pháp nói…"
+            },
+            "options": [
+              "Au secours !",
+              "Bon voyage !",
+              "Santé !"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Santé ! or Tchin-tchin !",
+              "vi": "Santé ! hoặc Tchin-tchin !"
             }
           }
         }

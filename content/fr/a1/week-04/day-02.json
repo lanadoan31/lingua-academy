@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "English text removed from the French column of the mistakes table; invented misspelling (chansones) replaced by article/plural choices; checked against docs/CHARACTERS.md (Kenji music student, Karim from Marseille)."
+      "notes": "English text removed from the French column of the mistakes table; invented misspelling (chansones) replaced by article/plural choices; checked against docs/CHARACTERS.md (Kenji music student, Karim from Marseille). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -583,8 +583,8 @@
       "type": "listening",
       "skill": "listening",
       "minutes": {
-        "45": 17,
-        "60": 22
+        "45": 15,
+        "60": 20
       },
       "outcomes": [
         "o-hobby-talk",
@@ -1007,8 +1007,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-same-sound",
@@ -1084,6 +1084,79 @@
               "en": "Regular plural: les chansons — les and the noun both take the plural.",
               "vi": "Số nhiều có quy tắc: les chansons — cả les và danh từ đều ở số nhiều."
             }
+          }
+        },
+        {
+          "id": "w04d02-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: le Tour de France",
+            "vi": "Góc văn hóa: Tour de France"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Almost every summer since 1903 (except during the two world wars), mostly in July, the Tour de France cycling race has crossed the country for about three weeks. The leader wears the yellow jersey, « le maillot jaune ». Traditionally the race ends on the Champs-Élysées in Paris. Millions of people watch it by the roads.",
+                "vi": "Gần như mỗi mùa hè từ năm 1903 (trừ hai thời kỳ thế chiến), chủ yếu vào tháng bảy, cuộc đua xe đạp Tour de France đi qua khắp đất nước trong khoảng ba tuần. Người dẫn đầu mặc áo vàng, « le maillot jaune ». Theo truyền thống, cuộc đua kết thúc trên đại lộ Champs-Élysées ở Paris. Hàng triệu người xem dọc đường."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w04d02-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "In the Tour de France, the leader wears…",
+              "vi": "Ở Tour de France, người dẫn đầu mặc…"
+            },
+            "options": [
+              "a red cap",
+              "a blue jersey",
+              "a yellow jersey"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Le maillot jaune.",
+              "vi": "Áo vàng."
+            },
+            "optionsVi": [
+              "mũ đỏ",
+              "áo xanh",
+              "áo vàng"
+            ]
+          }
+        },
+        {
+          "id": "w04d02-cc-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The Tour de France takes place in…",
+              "vi": "Tour de France diễn ra vào…"
+            },
+            "options": [
+              "July",
+              "January",
+              "October"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Every July.",
+              "vi": "Mỗi tháng bảy."
+            },
+            "optionsVi": [
+              "tháng bảy",
+              "tháng một",
+              "tháng mười"
+            ]
           }
         }
       ]

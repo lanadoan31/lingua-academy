@@ -141,4 +141,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "The Epiphany note now says it is celebrated in France on the Sunday between 2 and 8 January. IPA of “en bon état” corrected to [ɑ̃ bɔ.n‿e.ta] (liaison denasalises bon). A writing model signed by Linh, who is not moving, now signed by a one-off name. Two vocabulary examples rewritten (a passive and “Vive la reine”). Word counts corrected. Checked: fève, couronne, frangipane, 13 and 16 January 2027 are a Wednesday and a Saturday." };
 
+require('./_culture')(day);
 module.exports = day;

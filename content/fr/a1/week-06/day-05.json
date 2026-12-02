@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Vietnamese tip about jamais was ambiguous (could be read as “jamais never needs negation”); reworded. Continuity checked: Linh’s and Minh’s class is on Monday and Wednesday evenings."
+      "notes": "Vietnamese tip about jamais was ambiguous (could be read as “jamais never needs negation”); reworded. Continuity checked: Linh’s and Minh’s class is on Monday and Wednesday evenings. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -944,8 +944,8 @@
       "type": "production",
       "skill": "speaking",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-frequency",
@@ -1008,8 +1008,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 7,
-        "60": 10
+        "45": 9,
+        "60": 12
       },
       "outcomes": [
         "o-frequency"
@@ -1086,6 +1086,51 @@
               "en": "2 × 100 + 50 = 250.",
               "vi": "2 × 100 + 50 = 250."
             }
+          }
+        },
+        {
+          "id": "w06d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: le 1er mai",
+            "vi": "Góc văn hóa: ngày 1 tháng năm"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "1 May is Labour Day (« la fête du Travail »), a public holiday. By tradition, people offer each other a sprig of lily of the valley (« un brin de muguet ») to bring good luck, and it can be sold in the street that day.",
+                "vi": "Ngày 1 tháng năm là ngày Quốc tế Lao động (« la fête du Travail »), một ngày nghỉ lễ. Theo truyền thống, người ta tặng nhau một nhành hoa linh lan (« un brin de muguet ») để mang lại may mắn, và hôm đó hoa được bán ngay trên phố."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w06d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "On 1 May, French people offer each other…",
+              "vi": "Ngày 1 tháng năm, người Pháp tặng nhau…"
+            },
+            "options": [
+              "roses",
+              "chocolate eggs",
+              "lily of the valley"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Le muguet, for good luck.",
+              "vi": "Hoa linh lan, để lấy may."
+            },
+            "optionsVi": [
+              "hoa hồng",
+              "trứng sô-cô-la",
+              "hoa linh lan"
+            ]
           }
         }
       ]

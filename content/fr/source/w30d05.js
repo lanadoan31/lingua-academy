@@ -108,4 +108,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "One self-correction kept deliberately in the s1 reference — the messenger catches a relay error and fixes it, which is the taught skill of the day (c'est bien ça ?); logged as the first use of the week-23 pedagogical exception since the device was retired. email → e-mail (the week-24 spelling); an invented fragment (ildiqu') removed from the pronunciation note; answers rebalanced from 92%, the worst imbalance so far. New canon: Omar says yes to Grenoble and will bring his mother's cornes de gazelle." };
 
+require('./_culture')(day);
 module.exports = day;

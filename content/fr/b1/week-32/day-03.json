@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Fête de la musique facts verified: created 1982 by the ministère de la Culture, 21 June = longest day, free concerts open to all. des dizaines de annotated (was bare). lues par leurs auteurs kept as glossed participial exposure, not an exercise. Answer positions rebalanced from 100%."
+      "notes": "Fête de la musique facts verified: created 1982 by the ministère de la Culture, 21 June = longest day, free concerts open to all. des dizaines de annotated (was bare). lues par leurs auteurs kept as glossed participial exposure, not an exercise. Answer positions rebalanced from 100%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -362,8 +362,8 @@
       "type": "reading",
       "skill": "reading",
       "minutes": {
-        "45": 18,
-        "60": 24
+        "45": 16,
+        "60": 22
       },
       "outcomes": [
         "o-read-feature"
@@ -757,8 +757,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-navigate-paper"
@@ -839,6 +839,51 @@
               "en": "annoncer que + statement.",
               "vi": "annoncer que + câu kể."
             }
+          }
+        },
+        {
+          "id": "w32d03-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the Centre Pompidou",
+            "vi": "Góc văn hóa: Trung tâm Pompidou"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "The Centre Pompidou, opened in 1977 in the heart of Paris, surprised everyone: its pipes, escalators and coloured tubes are on the outside. It houses a large museum of modern art and a public library. It closed in 2025 for a major renovation and is due to reopen around 2030. Some called it a « refinery »; today it is one of the city’s symbols.",
+                "vi": "Trung tâm Pompidou, mở cửa năm 1977 giữa lòng Paris, đã làm mọi người ngạc nhiên: các đường ống, thang cuốn và những ống màu nằm ở bên ngoài. Nơi đây có một bảo tàng nghệ thuật hiện đại lớn và một thư viện công cộng. Nó đóng cửa từ năm 2025 để cải tạo lớn và dự kiến mở lại vào khoảng năm 2030. Có người gọi nó là « nhà máy lọc dầu »; ngày nay nó là một trong những biểu tượng của thành phố."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w32d03-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "What is unusual about the Centre Pompidou?",
+              "vi": "Trung tâm Pompidou có gì khác thường?"
+            },
+            "options": [
+              "it is made of gold",
+              "it is underground",
+              "its pipes and escalators are on the outside"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Opened in 1977.",
+              "vi": "Mở cửa năm 1977."
+            },
+            "optionsVi": [
+              "nó làm bằng vàng",
+              "nó ở dưới lòng đất",
+              "các đường ống và thang cuốn nằm bên ngoài"
+            ]
           }
         }
       ]

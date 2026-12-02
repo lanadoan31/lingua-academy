@@ -149,4 +149,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: 'English text removed from the French column of the mistakes table; invented misspelling (chansones) replaced by article/plural choices; checked against docs/CHARACTERS.md (Kenji music student, Karim from Marseille).' };
 
+require('./_culture')(day);
 module.exports = day;

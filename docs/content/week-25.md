@@ -10,13 +10,13 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — In my opinion: saying what you think
 
-ID `fr-b1-w25-d01` · level b1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
+ID `fr-b1-w25-d01` · level b1 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 8 new words
 
 Outcomes:
 - Give an opinion with penser que, trouver que, croire que — and à mon avis.
 - Ask for an opinion: Qu’est-ce que tu penses de… ? Tu trouves ? À ton avis… ?
 
-AI review notes: avoir tort was planned as new vocabulary but vocabcheck found it taught in week 18 — replaced with la vérité (which anchors the fact/opinion theme); droit (untaught) replaced in an exercise; the subjunctive after je ne pense pas que is explicitly signposted to week 31 and every exercise keeps opinions affirmative.
+AI review notes: avoir tort was planned as new vocabulary but vocabcheck found it taught in week 18 — replaced with la vérité (which anchors the fact/opinion theme); droit (untaught) replaced in an exercise; the subjunctive after je ne pense pas que is explicitly signposted to week 31 and every exercise keeps opinions affirmative. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -40,7 +40,7 @@ AI review notes: avoir tort was planned as new vocabulary but vocabcheck found i
   - Answer: **avoir tort** (option 1 of 3: avoir tort · avoir froid · avoir faim)
   - Explanation: avoir tort (week 18) ↔ avoir raison (week 23).
 
-### Grammar: three verbs, one que (grammar; 15 min / 19 min)
+### Grammar: three verbs, one que (grammar; 13 min / 17 min)
 
 Grammar topic: penser / trouver / croire que; à mon avis (`g-opinion-verbs`)
 
@@ -143,7 +143,7 @@ Prompt audio: Qu’est-ce que tu penses des grandes villes ?
 Model answer: Franchement, je trouve que les grandes villes sont fatigantes, parce qu’il y a trop de bruit. Par exemple, chez moi, les motos passent jour et nuit ! Mais je crois que je ne peux pas vivre sans elles.
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w25d01-c1** (mcq, grammar, topic: opinions) — Je … que tu réussiras en juin ! (croire)
   - Answer: **crois** (option 2 of 3: croit · crois · croyons)
@@ -154,18 +154,25 @@ Model answer: Franchement, je trouve que les grandes villes sont fatigantes, par
 - **w25d01-c3** (mcq, grammar, topic: relatives) — Review from week 23: Une ville … on marche partout, c’est une meilleure vie.
   - Answer: **où** (option 2 of 3: qui · où · que)
   - Explanation: You walk IN it → où.
+#### Coin culture: a quotation Voltaire never wrote
+
+« Je ne suis pas d’accord avec ce que vous dites, mais je me battrai jusqu’à la mort pour que vous ayez le droit de le dire. » This famous sentence is often attributed to Voltaire, but it was written in English in 1906 by his biographer Evelyn Beatrice Hall (pen name S. G. Tallentyre) to sum up his ideas; the French version is a translation. À mon avis, il faut toujours vérifier une citation !
+
+- **w25d01-cc-q1** (mcq, vocabulary, topic: culture) — Who actually wrote « Je ne suis pas d’accord avec ce que vous dites… »?
+  - Answer: **Evelyn Beatrice Hall** (option 3 of 3: Voltaire · Victor Hugo · Evelyn Beatrice Hall)
+  - Explanation: In 1906, to sum up Voltaire’s ideas.
 
 ---
 
 ## Day 2 — For or against: hearing who agrees
 
-ID `fr-b1-w25-d02` · level b1 · status `published-ai-reviewed` · 6 activities · 22 graded exercises · 8 new words
+ID `fr-b1-w25-d02` · level b1 · status `published-ai-reviewed` · 6 activities · 23 graded exercises · 8 new words
 
 Outcomes:
 - Hear whether a speaker agrees, disagrees or hesitates — from the first words.
 - Agree and disagree with nuance: absolument, tout à fait, pas du tout, je ne suis pas d’accord.
 
-AI review notes: Canon fix: Sofia has no car (established week 1) — her radio call now argues from the night bus alone; an on n'attaque pas prompt (attaquer untaught) and an invented pour-mais compound rephrased; a stretched Ouiii spelling flagged by both spellcheckers rewritten as ou-i-i; minutes budget trimmed from 46/61 to 45/60.
+AI review notes: Canon fix: Sofia has no car (established week 1) — her radio call now argues from the night bus alone; an on n'attaque pas prompt (attaquer untaught) and an invented pour-mais compound rephrased; a stretched Ouiii spelling flagged by both spellcheckers rewritten as ou-i-i; minutes budget trimmed from 46/61 to 45/60. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -220,7 +227,7 @@ Grammar topic: Agreeing and disagreeing, from hot to cold (`g-agree-scale`)
   - Answer: **argument**
   - Explanation: An argument = a reason that supports the view.
 
-### Listening: « Pour ou contre » on the radio (listening; 16 min / 21 min)
+### Listening: « Pour ou contre » on the radio (listening; 14 min / 19 min)
 
 - **w25d02-l-a1** (mcq, listening, topic: opinions) — Caller 1 — for or against? Audio: “Moi, je ne suis pas du tout d’accord avec cette idée. Pas du tout !”.
   - Answer: **Against** (option 2 of 3: For · Against · Hesitating)
@@ -300,7 +307,7 @@ Prompt audio: Les films au cinéma, c’est fini ! Tout le monde regarde à la m
 Model answer: Je ne suis pas d’accord… enfin, pas complètement ! C’est vrai qu’on regarde beaucoup à la maison. Pourtant, un film sur grand écran, avec cent personnes qui rient ensemble — c’est différent ! Mais tout à fait d’accord sur le prix : c’est trop cher !
 
 
-### Consolidation and review (consolidation; 4 min / 6 min)
+### Consolidation and review (consolidation; 6 min / 8 min)
 
 - **w25d02-c1** (mcq, grammar, topic: opinions) — La … des auditeurs a voté contre.
   - Answer: **majorité** (option 1 of 3: majorité · voix · raison)
@@ -311,18 +318,25 @@ Model answer: Je ne suis pas d’accord… enfin, pas complètement ! C’est vr
 - **w25d02-c3** (mcq, grammar, topic: opinions) — Review from day 1: Je … que ce débat était très intéressant. (trouver)
   - Answer: **trouve** (option 1 of 3: trouve · trouvez · pense à)
   - Explanation: je trouve que + the sentence.
+#### Coin culture: the big debate
+
+Since 1974, before the second round of the presidential election, the two remaining candidates usually face each other in a long televised debate, « le débat de l’entre-deux-tours ». Millions of French people watch to see who agrees, who disagrees — and who wins.
+
+- **w25d02-cc-q1** (mcq, vocabulary, topic: culture) — « Le débat de l’entre-deux-tours » takes place…
+  - Answer: **between the two rounds of the presidential election** (option 3 of 3: at school · every Sunday · between the two rounds of the presidential election)
+  - Explanation: Since 1974.
 
 ---
 
 ## Day 3 — Four stars: reading other people’s opinions
 
-ID `fr-b1-w25-d03` · level b1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
+ID `fr-b1-w25-d03` · level b1 · status `published-ai-reviewed` · 5 activities · 19 graded exercises · 8 new words
 
 Outcomes:
 - Read online reviews: the rating, the praise, the complaint, the reply.
 - Tell a fact from an opinion — the reader’s first B1 skill.
 
-AI review notes: cuit (cuire, untaught) annotated in the review text; a je sais de quoi je parle idiom (savoir untaught) and another y-slip self-correction rewritten; the restaurant storyline is new canon: Le Petit Hanoï (fictional), 4,2/5, Romain's 40-minute wait and the owner's reply, which day 6 pays off.
+AI review notes: cuit (cuire, untaught) annotated in the review text; a je sais de quoi je parle idiom (savoir untaught) and another y-slip self-correction rewritten; the restaurant storyline is new canon: Le Petit Hanoï (fictional), 4,2/5, Romain's 40-minute wait and the owner's reply, which day 6 pays off. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -377,7 +391,7 @@ Opinion signs: je trouve / je pense / à mon avis, judgement adjectives (excelle
   - Answer: **trop**
   - Explanation: trop = too — always a complaint.
 
-### Reading: three reviews and a reply (reading; 17 min / 23 min)
+### Reading: three reviews and a reply (reading; 15 min / 21 min)
 
 #### Reading: « Le Petit Hanoï » — avis des clients (4,2 sur 5) (121 words, original)
 
@@ -443,7 +457,7 @@ Automatic hints check: A rating; A checkable fact; An opinion verb.
 Learner checklist: Facts and opinions both present — and separable. Fair tone: attack the problem, not the people. 50 to 70 words.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w25d03-c1** (mcq, grammar, topic: opinions) — Un client qui a attendu une heure est…
   - Answer: **déçu** (option 1 of 3: déçu · excellent · moyen)
@@ -454,18 +468,25 @@ Learner checklist: Facts and opinions both present — and separable. Fair tone:
 - **w25d03-c3** (mcq, grammar, topic: relatives) — Review from week 23: C’est le restaurant … Minh veut emmener Yuki.
   - Answer: **où** (option 2 of 3: que · où · qui)
   - Explanation: He wants to take her THERE → où.
+#### Coin culture: the Michelin stars
+
+The first Michelin guide appeared in 1900, offered free to motorists by a tyre company. The famous stars for restaurants came later: one star from 1926, then three levels in the early 1930s. Today three stars mean, in the guide’s words: « Une cuisine unique. Vaut le voyage ! »
+
+- **w25d03-cc-q1** (mcq, vocabulary, topic: culture) — The first Michelin guide was published by…
+  - Answer: **a tyre company** (option 3 of 3: the government · a restaurant · a tyre company)
+  - Explanation: In 1900, for motorists.
 
 ---
 
 ## Day 4 — On one hand: building an opinion
 
-ID `fr-b1-w25-d04` · level b1 · status `published-ai-reviewed` · 5 activities · 15 graded exercises · 8 new words
+ID `fr-b1-w25-d04` · level b1 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
 
 Outcomes:
 - Organise an opinion: both sides (d’un côté / de l’autre, par contre), added arguments (en plus), the conclusion (c’est pourquoi).
 - Write a balanced opinion paragraph: view, arguments, example, concession, conclusion.
 
-AI review notes: erreurs and sans le savoir replaced with ses fautes sans les voir; me va très bien rephrased; another y self-correction removed from the model; blank-space typography fixed in bulk (16 QA errors from one pattern).
+AI review notes: erreurs and sans le savoir replaced with ses fautes sans les voir; me va très bien rephrased; another y self-correction removed from the model; blank-space typography fixed in bulk (16 QA errors from one pattern). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -489,7 +510,7 @@ AI review notes: erreurs and sans le savoir replaced with ses fautes sans les vo
   - Answer: **l’inconvénient** (option 1 of 3: l’inconvénient · la conclusion · le côté)
   - Explanation: avantage ↔ inconvénient.
 
-### Grammar: the opinion blueprint (grammar; 13 min / 17 min)
+### Grammar: the opinion blueprint (grammar; 11 min / 17 min)
 
 Grammar topic: Structuring an opinion text (`g-opinion-structure`)
 
@@ -561,7 +582,7 @@ Annotations: la façon = the way, the manner; une application = an app
   - Answer: **Both: class to speak, phone to revise** (option 3 of 3: Apps only · Class only · Both: class to speak, phone to revise)
   - Explanation: je choisis… les deux.
 
-### Writing: your opinion piece (production; 13 min / 18 min)
+### Writing: your opinion piece (production; 13 min / 16 min)
 
 #### Plan your five floors
 
@@ -584,7 +605,7 @@ Automatic hints check: Your view; A numbered or added argument; The other side; 
 Learner checklist: One idea per floor; the connectors carry the reader. Concede honestly — it makes your view stronger. 80 to 100 words.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w25d04-c1** (mcq, grammar, topic: opinions) — en plus ou par contre ? « C’est bon, … c’est très cher. »
   - Answer: **par contre** (option 2 of 3: en plus · par contre · premièrement)
@@ -595,18 +616,25 @@ Learner checklist: One idea per floor; the connectors carry the reader. Concede 
 - **w25d04-c3** (mcq, grammar, topic: connectors) — Review from week 23: Je rate le cours quand je travaille tard ; …, je révise dans le bus.
   - Answer: **alors** (option 2 of 3: pourtant · alors · parce que)
   - Explanation: The bus revision is his solution-result → alors.
+#### Coin culture: « Je pense, donc je suis »
+
+In 1637, the philosopher René Descartes wrote in his « Discours de la méthode »: « Je pense, donc je suis » (I think, therefore I am). The French often call a clear, logical way of reasoning « cartésien ». D’une part on doute, d’autre part on raisonne.
+
+- **w25d04-cc-q1** (mcq, vocabulary, topic: culture) — Who wrote « Je pense, donc je suis »?
+  - Answer: **Descartes** (option 3 of 3: Molière · Voltaire · Descartes)
+  - Explanation: Discours de la méthode, 1637.
 
 ---
 
 ## Day 5 — You have the floor: the class debate
 
-ID `fr-b1-w25-d05` · level b1 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
+ID `fr-b1-w25-d05` · level b1 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
 
 Outcomes:
 - Take, give and keep the floor politely: vous avez la parole, je peux finir ?, je respecte ton opinion, mais…
 - Defend a position aloud with the week’s full toolbox: view, arguments, concession, conclusion.
 
-AI review notes: énergie (annotated-only) removed from a reference; bánh mì added to the allow list; a ?! cleaned; le secret glossed. The debate teams use only the four established class members; Léa appears only in a vocabulary example.
+AI review notes: énergie (annotated-only) removed from a reference; bánh mì added to the allow list; a ?! cleaned; le secret glossed. The debate teams use only the four established class members; Léa appears only in a vocabulary example. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -683,7 +711,7 @@ A French list breathes: Premièrement ↗ (pause) … Deuxièmement ↗ (pause) 
   - Answer: **Je respecte ton opinion, mais je ne suis pas d’accord.**
   - Explanation: The politest disagreement in French.
 
-### Speaking: the breakfast debate (speaking; 16 min / 21 min)
+### Speaking: the breakfast debate (speaking; 14 min / 19 min)
 
 #### Dialogue: Sucré ou salé ?
 
@@ -733,7 +761,7 @@ Prompt audio: Alors, qui a gagné ?
 Model answer: Personne — et tout le monde ! Ton argument sur le temps était excellent, je trouve. En conclusion : chacun ses goûts, et dimanche, on essaie les deux ?
 
 
-### Consolidation and review (consolidation; 7 min / 10 min)
+### Consolidation and review (consolidation; 9 min / 12 min)
 
 - **w25d05-c1** (mcq, grammar, topic: opinions) — Pour donner la parole à Sofia :
   - Answer: **Sofia, vous avez la parole.** (option 1 of 3: Sofia, vous avez la parole. · Sofia, pas du tout. · Sofia, au contraire.)
@@ -744,20 +772,27 @@ Model answer: Personne — et tout le monde ! Ton argument sur le temps était e
 - **w25d05-c3** (mcq, grammar, topic: future) — Review from week 22: Demain, Mme Dubois … le phở du matin ! (essayer)
   - Answer: **essaiera** (option 2 of 3: essaie · essaiera · a essayé)
   - Explanation: demain → futur simple: elle essaiera.
+#### Coin culture: philosophy at the bac
+
+In France, students in the final year of the general and technological tracks study philosophy, and the written philosophy exam of the « bac » (the end-of-school exam) is a national event: subjects like « Discuter, est-ce renoncer à la violence ? » (2021) are discussed on the radio the same day. Learning to argue starts early!
+
+- **w25d05-cc-q1** (mcq, vocabulary, topic: culture) — In the final year of lycée (general and technological tracks), French students study…
+  - Answer: **philosophy** (option 3 of 3: no languages · Latin only · philosophy)
+  - Explanation: With a written exam at the bac.
 
 ---
 
 ## Day 6 — Week 25 review: opinions on the table
 
-ID `fr-b1-w25-d06` · level b1 · status `published-ai-reviewed` · 5 activities · 26 graded exercises · 0 new words
+ID `fr-b1-w25-d06` · level b1 · status `published-ai-reviewed` · 5 activities · 27 graded exercises · 0 new words
 
 Outcomes:
 - Use the whole opinion toolbox: opinion verbs + que, the agreement scale, structure connectors.
 - Understand debates and reviews; produce balanced opinions, politely.
 
-AI review notes: The B1 clitic en slipped into Minh's line as a self-correction (tu en…) — removed; an English fact in a French table cell became un fait. The Sunday 18 April visit pays off day 3 exactly: ten-minute wait, two waitresses, twelve-euro dish, the promised honest review.
+AI review notes: The B1 clitic en slipped into Minh's line as a self-correction (tu en…) — removed; an English fact in a French table cell became un fait. The Sunday 18 April visit pays off day 3 exactly: ten-minute wait, two waitresses, twelve-euro dish, the promised honest review. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: the opinion toolbox (grammar; 10 min / 13 min)
+### Review: the opinion toolbox (grammar; 8 min / 13 min)
 
 Grammar topic: Week 25 grammar review (`g-w25-review`)
 
@@ -859,7 +894,7 @@ Annotations: chaleureux / chaleureuse = warm (of a welcome)
   - Answer: **facts first, then opinions, then the conclusion** (option 1 of 3: facts first, then opinions, then the conclusion · only opinions · a letter)
   - Explanation: Les faits, d’abord… nos opinions, ensuite… c’est pourquoi.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w25d06-w1)
 
@@ -888,7 +923,7 @@ Prompt audio: Ce film ? Deux heures de ma vie, perdues !
 Model answer: Je respecte ton opinion… mais pas du tout d’accord ! Je trouve que la fin est excellente — on ne peut pas l’oublier. Bon : chacun ses goûts. Par contre, le prochain film, c’est moi qui choisis !
 
 
-### Weekly check (consolidation; 8 min / 11 min)
+### Weekly check (consolidation; 10 min / 13 min)
 
 #### Your week 25 self-check
 
@@ -924,3 +959,10 @@ Ten questions on this week. Aim for at least eight correct. This is a self-check
 - **w25d06-c10** (mcq, grammar, topic: opinions) — Le débat finit bien :
   - Answer: **Chacun ses goûts !** (option 1 of 3: Chacun ses goûts ! · Pas du tout ! · Tu as tort !)
   - Explanation: The peaceful French ending.
+#### Coin culture: la laïcité
+
+A law of 1905 separated the Churches and the State in France: this is the basis of « la laïcité ». The State is neutral and guarantees the freedom to believe or not to believe. It is a frequent topic of debate — and a word worth knowing at B1.
+
+- **w25d06-cc-q1** (mcq, vocabulary, topic: culture) — The law separating the Churches and the State in France dates from…
+  - Answer: **1905** (option 3 of 3: 1789 · 1958 · 1905)
+  - Explanation: 1905.

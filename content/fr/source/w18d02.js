@@ -132,4 +132,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A listening question asked why but its options answered what prices; the question rewritten. The ne… plus example reused fumer, removed from the course in week 15; replaced with jouer. A title containing the invented spelling pluz rewritten. The January Lyon–Marseille score (2–1) matches week 13." };
 
+require('./_culture')(day);
 module.exports = day;

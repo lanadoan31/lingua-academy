@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "cuit (cuire, untaught) annotated in the review text; a je sais de quoi je parle idiom (savoir untaught) and another y-slip self-correction rewritten; the restaurant storyline is new canon: Le Petit Hanoï (fictional), 4,2/5, Romain's 40-minute wait and the owner's reply, which day 6 pays off."
+      "notes": "cuit (cuire, untaught) annotated in the review text; a je sais de quoi je parle idiom (savoir untaught) and another y-slip self-correction rewritten; the restaurant storyline is new canon: Le Petit Hanoï (fictional), 4,2/5, Romain's 40-minute wait and the owner's reply, which day 6 pays off. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -511,8 +511,8 @@
       "type": "reading",
       "skill": "reading",
       "minutes": {
-        "45": 17,
-        "60": 23
+        "45": 15,
+        "60": 21
       },
       "outcomes": [
         "o-read-reviews",
@@ -907,8 +907,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-fact-opinion"
@@ -983,6 +983,51 @@
               "en": "He wants to take her THERE → où.",
               "vi": "Cậu ấy muốn đưa cô ấy đến ĐÓ → où."
             }
+          }
+        },
+        {
+          "id": "w25d03-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the Michelin stars",
+            "vi": "Góc văn hóa: những ngôi sao Michelin"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "The first Michelin guide appeared in 1900, offered free to motorists by a tyre company. The famous stars for restaurants came later: one star from 1926, then three levels in the early 1930s. Today three stars mean, in the guide’s words: « Une cuisine unique. Vaut le voyage ! »",
+                "vi": "Cuốn sách hướng dẫn Michelin đầu tiên ra đời năm 1900, được một hãng lốp xe tặng miễn phí cho người lái xe. Những ngôi sao nổi tiếng dành cho nhà hàng xuất hiện sau đó: một sao từ năm 1926, rồi ba cấp vào đầu thập niên 1930. Ngày nay, theo lời cuốn sách, ba sao nghĩa là: « Une cuisine unique. Vaut le voyage ! » (Một nền ẩm thực độc đáo. Đáng để thực hiện chuyến đi!)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w25d03-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The first Michelin guide was published by…",
+              "vi": "Cuốn sách hướng dẫn Michelin đầu tiên do ai xuất bản?"
+            },
+            "options": [
+              "the government",
+              "a restaurant",
+              "a tyre company"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "In 1900, for motorists.",
+              "vi": "Năm 1900, cho người lái xe."
+            },
+            "optionsVi": [
+              "chính phủ",
+              "một nhà hàng",
+              "một hãng lốp xe"
+            ]
           }
         }
       ]

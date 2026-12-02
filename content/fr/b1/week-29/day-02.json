@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A decorative self-correction inside an AUDIO item (une douzaine… non, deux paniers) also contradicted the keyed answer — cut. Ear items contrast j'ai / j'en ai by the nasal [ɑ̃] plus liaison n, which TTS renders reliably. The Croix-Rousse market runs daily except Monday (real), and May strawberries/first cherries are seasonally right. cược (valid Vietnamese, missing from Hunspell) was allowed last week."
+      "notes": "A decorative self-correction inside an AUDIO item (une douzaine… non, deux paniers) also contradicted the keyed answer — cut. Ear items contrast j'ai / j'en ai by the nasal [ɑ̃] plus liaison n, which TTS renders reliably. The Croix-Rousse market runs daily except Monday (real), and May strawberries/first cherries are seasonally right. cược (valid Vietnamese, missing from Hunspell) was allowed last week. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -418,8 +418,8 @@
       "type": "listening",
       "skill": "listening",
       "minutes": {
-        "45": 15,
-        "60": 20
+        "45": 13,
+        "60": 18
       },
       "outcomes": [
         "o-hear-en",
@@ -879,8 +879,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 7
+        "45": 7,
+        "60": 9
       },
       "outcomes": [
         "o-hear-en"
@@ -955,6 +955,51 @@
               "en": "An imagined judgement → serait.",
               "vi": "Một nhận định tưởng tượng → serait."
             }
+          }
+        },
+        {
+          "id": "w29d02-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the Arc de Triomphe",
+            "vi": "Góc văn hóa: Khải Hoàn Môn"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Napoléon ordered the Arc de Triomphe in 1806, at the top of the Champs-Élysées. Since 1921, the Unknown Soldier of the First World War has rested beneath it, and since 1923 a flame has been rekindled there every evening. On y va ? (Shall we go there?)",
+                "vi": "Napoléon ra lệnh xây Khải Hoàn Môn năm 1806, ở đầu đại lộ Champs-Élysées. Từ năm 1921, người Lính Vô danh của Thế chiến I an nghỉ dưới đó, và từ năm 1923 một ngọn lửa được thắp lại mỗi tối. On y va ? — Mình đi đến đó nhé?"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w29d02-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Who rests beneath the Arc de Triomphe?",
+              "vi": "Ai an nghỉ dưới Khải Hoàn Môn?"
+            },
+            "options": [
+              "Victor Hugo",
+              "Napoléon",
+              "the Unknown Soldier of the First World War"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Since 1921; Napoléon rests at the Invalides.",
+              "vi": "Từ năm 1921; Napoléon an nghỉ ở điện Invalides."
+            },
+            "optionsVi": [
+              "Victor Hugo",
+              "Napoléon",
+              "người Lính Vô danh của Thế chiến I"
+            ]
           }
         }
       ]

@@ -133,4 +133,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Checked the contrast rule, signal words and all answer keys. The pendant que exercise accepted two readings (ma sœur téléphonait is also correct); added trois fois to force the passé composé. Dates verified: Monday 1 February 2027, class now in room 15 as announced in week 12." };
 
+require('./_culture')(day);
 module.exports = day;

@@ -127,4 +127,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "magnifique (untaught) replaced in the host's line; couper and autour kept out of Léa's knife line. Graded ear items use only il/ils/elle and nous forms, where futur [a]/[ɔ̃] vs conditionnel [ɛ]/[jɔ̃] is a real, TTS-reliable contrast; the je merger (parlerai/parlerais) is stated honestly as context-dependent. Karim's island answer reuses his missing-the-sea canon; manqueraient keeps week 21's reversed logic." };
 
+require('./_culture')(day);
 module.exports = day;

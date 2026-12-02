@@ -128,4 +128,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "four and catastrophe (untaught) replaced before QA; a slangy Vietnamese xịn rewritten. The contest canon established here: true stories, 150 words, read at the fête de la musique — details locked by the day-3 rules text." };
 
+require('./_culture')(day);
 module.exports = day;

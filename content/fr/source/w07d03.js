@@ -152,4 +152,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Three expressions in the FAQ (étrangères, du monde entier, il faut réserver) were not annotated; added. Reading word counts corrected (84 → 78, 72 → 70)." };
 
+require('./_culture')(day);
 module.exports = day;

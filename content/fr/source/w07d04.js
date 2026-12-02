@@ -143,4 +143,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "An English placeholder (“your name”) in the French column of the plan table replaced by Prénom Nom; IPA of cordialement corrected; word count corrected (66 → 57). Checked: inversion taught mainly with vous; est-ce que and inversion never mixed." };
 
+require('./_culture')(day);
 module.exports = day;

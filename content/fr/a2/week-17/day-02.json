@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "d'habitude was proposed as new but is from week 6; replaced with prêt / prête. Fixed ?! punctuation (no space before the second mark) and a leftover drafting fragment in a prompt. Kenji's 6:30 piano habit and Sofia's night shifts match docs/CHARACTERS.md."
+      "notes": "d'habitude was proposed as new but is from week 6; replaced with prêt / prête. Fixed ?! punctuation (no space before the second mark) and a leftover drafting fragment in a prompt. Kenji's 6:30 piano habit and Sofia's night shifts match docs/CHARACTERS.md. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -424,8 +424,8 @@
       "type": "listening",
       "skill": "listening",
       "minutes": {
-        "45": 15,
-        "60": 20
+        "45": 13,
+        "60": 18
       },
       "outcomes": [
         "o-week-vs-weekend",
@@ -939,8 +939,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 7
+        "45": 7,
+        "60": 9
       },
       "outcomes": [
         "o-hear-reflexive"
@@ -1015,6 +1015,51 @@
               "en": "A childhood habit: imparfait.",
               "vi": "Thói quen thuở nhỏ: imparfait."
             }
+          }
+        },
+        {
+          "id": "w17d02-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: changing the clocks",
+            "vi": "Góc văn hóa: đổi giờ"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Twice a year, France changes the time: on the last Sunday of March, clocks go forward one hour (« l’heure d’été », summer time); on the last Sunday of October, they go back one hour (« l’heure d’hiver »). That Sunday in October, on se repose une heure de plus !",
+                "vi": "Mỗi năm hai lần, nước Pháp đổi giờ: Chủ nhật cuối cùng của tháng ba, đồng hồ được chỉnh nhanh lên một tiếng (« l’heure d’été », giờ mùa hè); Chủ nhật cuối cùng của tháng mười, đồng hồ được chỉnh lùi một tiếng (« l’heure d’hiver »). Chủ nhật tháng mười đó, on se repose une heure de plus ! (người ta được nghỉ thêm một tiếng!)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w17d02-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "On the last Sunday of March, French clocks…",
+              "vi": "Chủ nhật cuối tháng ba, đồng hồ ở Pháp…"
+            },
+            "options": [
+              "go forward one hour",
+              "go back one hour",
+              "do not change"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Summer time begins.",
+              "vi": "Bắt đầu giờ mùa hè."
+            },
+            "optionsVi": [
+              "chỉnh nhanh lên một tiếng",
+              "chỉnh lùi một tiếng",
+              "không thay đổi"
+            ]
           }
         }
       ]

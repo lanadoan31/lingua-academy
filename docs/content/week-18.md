@@ -10,13 +10,13 @@ All learner-facing text exists in English and Vietnamese in the JSON; this docum
 
 ## Day 1 — Faster, easier, better: comparing
 
-ID `fr-a2-w18-d01` · level a2 · status `published-ai-reviewed` · 5 activities · 20 graded exercises · 10 new words
+ID `fr-a2-w18-d01` · level a2 · status `published-ai-reviewed` · 5 activities · 21 graded exercises · 10 new words
 
 Outcomes:
 - Compare people and things: plus / moins / aussi + adjective + que; bon → meilleur.
 - Describe and compare two people (age, size, personality).
 
-AI review notes: An item where aussi was also correct (mon vélo est … pratique que le bus) was given the (+) cue every other tense/degree item carries. agréable was used before it was taught; added as a ninth word. A spacing error before a period fixed. Family facts verified: Hoa 16 and tall, Nam 15 and sporty, Carmen 32, Théo 24, Jules 14.
+AI review notes: An item where aussi was also correct (mon vélo est … pratique que le bus) was given the (+) cue every other tense/degree item carries. agréable was used before it was taught; added as a ninth word. A spacing error before a period fixed. Family facts verified: Hoa 16 and tall, Nam 15 and sporty, Carmen 32, Théo 24, Jules 14. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -42,7 +42,7 @@ AI review notes: An item where aussi was also correct (mon vélo est … pratiqu
   - Answer: **vieil** (option 2 of 3: vieux · vieil · vieille)
   - Explanation: Before a vowel: un vieil ami.
 
-### Grammar: plus… que, moins… que, aussi… que (grammar; 15 min / 19 min)
+### Grammar: plus… que, moins… que, aussi… que (grammar; 13 min / 17 min)
 
 Grammar topic: The comparative of adjectives; meilleur (`g-comparative`)
 
@@ -156,7 +156,7 @@ Prompt audio: Ton meilleur ami et toi, vous êtes comment ?
 Model answer: Il est plus drôle que moi, mais je suis plus calme que lui. Et nous sommes aussi paresseux le dimanche !
 
 
-### Consolidation and review (consolidation; 5 min / 8 min)
+### Consolidation and review (consolidation; 7 min / 10 min)
 
 - **w18d01-c1** (mcq, grammar, topic: comparisons) — Le train est … cher que le bus. (−)
   - Answer: **moins** (option 2 of 3: aussi · moins · plus)
@@ -167,18 +167,25 @@ Model answer: Il est plus drôle que moi, mais je suis plus calme que lui. Et no
 - **w18d01-c3** (mcq, grammar, topic: reflexives) — Review from week 17: Le dimanche, je … tard.
   - Answer: **me lève** (option 1 of 3: me lève · lève · se lève)
   - Explanation: je me lève.
+#### Coin culture: the oldest city
+
+Marseille is often called the oldest city in France: Greek sailors from Phocaea founded it around 600 BC under the name Massalia. Paris is bigger, but Marseille is older — Marseille est plus ancienne que Paris.
+
+- **w18d01-cc-q1** (mcq, vocabulary, topic: culture) — Marseille was founded around 600 BC by…
+  - Answer: **Greek sailors** (option 3 of 3: the Vikings · the Romans · Greek sailors)
+  - Explanation: Massalia, a Greek city.
 
 ---
 
 ## Day 2 — The three sounds of plus
 
-ID `fr-a2-w18-d02` · level a2 · status `published-ai-reviewed` · 6 activities · 18 graded exercises · 8 new words
+ID `fr-a2-w18-d02` · level a2 · status `published-ai-reviewed` · 6 activities · 19 graded exercises · 8 new words
 
 Outcomes:
 - Hear and say plus correctly: [ply] before a consonant, [plyz] before a vowel, [plys] at the end.
 - Follow spoken comparisons: two cities, two products.
 
-AI review notes: A listening question asked why but its options answered what prices; the question rewritten. The ne… plus example reused fumer, removed from the course in week 15; replaced with jouer. A title containing the invented spelling pluz rewritten. The January Lyon–Marseille score (2–1) matches week 13.
+AI review notes: A listening question asked why but its options answered what prices; the question rewritten. The ne… plus example reused fumer, removed from the course in week 15; replaced with jouer. A title containing the invented spelling pluz rewritten. The January Lyon–Marseille score (2–1) matches week 13. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -222,7 +229,7 @@ To give the size of a difference, French uses de: Ce modèle coûte 100 € de m
   - Answer: **entre** (option 1 of 3: entre · avec · que)
   - Explanation: la différence entre A et B.
 
-### Listening: two cities, two phones (listening; 15 min / 20 min)
+### Listening: two cities, two phones (listening; 13 min / 18 min)
 
 #### Dialogue: Lyon ou Marseille ?
 
@@ -311,7 +318,7 @@ Automatic hints check: A comparison with que; de plus / de moins.
 Learner checklist: plus / moins / aussi + adjective + que. Number + de plus / de moins.
 
 
-### Consolidation and review (consolidation; 5 min / 7 min)
+### Consolidation and review (consolidation; 7 min / 9 min)
 
 - **w18d02-c1** (mcq, grammar, topic: comparisons) — In « plus âgé », plus is said…
   - Answer: **[plyz]** (option 2 of 3: [ply] · [plyz] · [plys])
@@ -322,18 +329,25 @@ Learner checklist: plus / moins / aussi + adjective + que. Number + de plus / de
 - **w18d02-c3** (mcq, grammar, topic: reflexives) — Review from week 17: Hier, nous … promenés au Vieux-Lyon.
   - Answer: **nous sommes** (option 1 of 3: nous sommes · sommes · nous avons)
   - Explanation: nous nous sommes promenés.
+#### Coin culture: the Braderie de Lille
+
+Every year on the first weekend of September, Lille, in the north, hosts « la Braderie », one of the biggest flea markets in Europe: kilometres of stands, and mussels with chips (« moules-frites ») to eat. Il y a plus de monde qu’au marché !
+
+- **w18d02-cc-q1** (mcq, vocabulary, topic: culture) — At the Braderie de Lille, people traditionally eat…
+  - Answer: **mussels and chips** (option 3 of 3: sushi · crêpes · mussels and chips)
+  - Explanation: Moules-frites.
 
 ---
 
 ## Day 3 — Two cities, two flats: reading comparisons
 
-ID `fr-a2-w18-d03` · level a2 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
+ID `fr-a2-w18-d03` · level a2 · status `published-ai-reviewed` · 5 activities · 18 graded exercises · 8 new words
 
 Outcomes:
 - Follow a written comparison: cities, climates, homes.
 - Read housing small ads and compare them (rent, size, location).
 
-AI review notes: moto and tranquille proposed as new but taught in weeks 15 and 9; replaced with vivant and monde. elles me manquent (untaught indirect pronoun), je vis (vivre), une belle découverte and huit millions handled by rewriting or annotation. The plus de pronunciation tip rewritten around the real minimal pair: j'ai plus de temps [plys] vs je n'ai plus de temps [ply]. The Croix-Rousse ad was made clearly distinct from Mei's full flat-share (another street).
+AI review notes: moto and tranquille proposed as new but taught in weeks 15 and 9; replaced with vivant and monde. elles me manquent (untaught indirect pronoun), je vis (vivre), une belle découverte and huit millions handled by rewriting or annotation. The plus de pronunciation tip rewritten around the real minimal pair: j'ai plus de temps [plys] vs je n'ai plus de temps [ply]. The Croix-Rousse ad was made clearly distinct from Mei's full flat-share (another street). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -386,7 +400,7 @@ To compare quantities (nouns, not adjectives), use de: Il y a plus de motos à H
   - Answer: **an adjective (bruyante)** (option 1 of 2: an adjective (bruyante) · de + a noun (de bruit))
   - Explanation: After est plus: an adjective.
 
-### Reading: a blog and two small ads (reading; 18 min / 24 min)
+### Reading: a blog and two small ads (reading; 16 min / 22 min)
 
 #### Reading: Hanoï et Lyon, mes deux villes (Linh, class blog) (121 words, original)
 
@@ -450,7 +464,7 @@ Automatic hints check: A comparison with an adjective; plus de / moins de + noun
 Learner checklist: Adjectives agree; de before the noun. bon → meilleur.
 
 
-### Consolidation and review (consolidation; 6 min / 8 min)
+### Consolidation and review (consolidation; 8 min / 10 min)
 
 - **w18d03-c1** (mcq, grammar, topic: comparisons) — Il y a … de bruit la nuit à la campagne.
   - Answer: **moins** (option 1 of 3: moins · aussi · autant que)
@@ -461,18 +475,25 @@ Learner checklist: Adjectives agree; de before the noun. bon → meilleur.
 - **w18d03-c3** (mcq, grammar, topic: pc-imparfait) — Review from week 16: À Hanoï, Linh … une moto.
   - Answer: **avait** (option 1 of 3: avait · a eu · a)
   - Explanation: A state in the past: elle avait une moto.
+#### Coin culture: Lyon and Paris
+
+Lyon is smaller than Paris, but its historic site — the Roman hill of Fourvière, the Renaissance old town and the slopes of the Croix-Rousse — has been on UNESCO’s World Heritage list since 1998. Lyon est moins grande que Paris, mais elle est aussi belle !
+
+- **w18d03-cc-q1** (mcq, vocabulary, topic: culture) — Lyon’s historic site has been on the UNESCO list since…
+  - Answer: **1998** (option 3 of 3: 1789 · 2010 · 1998)
+  - Explanation: 1998.
 
 ---
 
 ## Day 4 — The best of all: superlatives
 
-ID `fr-a2-w18-d04` · level a2 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
+ID `fr-a2-w18-d04` · level a2 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
 
 Outcomes:
 - Use superlatives: le plus grand, la moins chère, le meilleur… de la ville.
 - Choose between meilleur (adjective) and mieux (adverb).
 
-AI review notes: The grand/haut item was ambiguous (une grande tour is correct French); now tests people (grand, never haut). connaître (untaught) replaced with chanter; j'y vais and il n'y a personne (untaught pronouns) removed from models; problème → question. Facts checked: Tête d'Or is Lyon's biggest park, the Rhône is a fleuve and the Saône a rivière, Fourvière and Croix-Rousse are the two hills.
+AI review notes: The grand/haut item was ambiguous (une grande tour is correct French); now tests people (grand, never haut). connaître (untaught) replaced with chanter; j'y vais and il n'y a personne (untaught pronouns) removed from models; problème → question. Facts checked: Tête d'Or is Lyon's biggest park, the Rhône is a fleuve and the Saône a rivière, Fourvière and Croix-Rousse are the two hills. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -571,7 +592,7 @@ Annotations: la vue = the view
   - Answer: **a fleuve and a rivière** (option 3 of 3: two fleuves · two rivières · a fleuve and a rivière)
   - Explanation: un fleuve (le Rhône), une rivière (la Saône).
 
-### Writing: your three records (production; 14 min / 18 min)
+### Writing: your three records (production; 12 min / 16 min)
 
 #### Plan your text
 
@@ -593,7 +614,7 @@ Automatic hints check: A superlative; meilleur(e); mieux.
 Learner checklist: le / la / les + plus / moins + adjective; de + group. Things: meilleur. Actions: mieux. 60 to 80 words.
 
 
-### Consolidation and review (consolidation; 6 min / 9 min)
+### Consolidation and review (consolidation; 8 min / 11 min)
 
 - **w18d04-c1** (mcq, grammar, topic: comparisons) — C’est Léa qui chante … de la classe.
   - Answer: **le mieux** (option 1 of 3: le mieux · le meilleur · meilleur)
@@ -604,18 +625,25 @@ Learner checklist: le / la / les + plus / moins + adjective; de + group. Things:
 - **w18d04-c3** (mcq, grammar, topic: comparisons) — Review from day 1: Le vélo est … rapide que la moto. (−)
   - Answer: **moins** (option 1 of 3: moins · aussi · plus)
   - Explanation: moins rapide que.
+#### Coin culture: the longest river
+
+The Loire is the longest river in France: more than 1,000 km, from the Massif Central to the Atlantic. Along it, the Loire Valley and its châteaux are on UNESCO’s list. La Loire est le plus long fleuve de France.
+
+- **w18d04-cc-q1** (mcq, vocabulary, topic: culture) — The longest river in France is…
+  - Answer: **the Loire** (option 3 of 3: the Seine · the Rhône · the Loire)
+  - Explanation: La Loire, more than 1,000 km.
 
 ---
 
 ## Day 5 — In my opinion: friendly debates
 
-ID `fr-a2-w18-d05` · level a2 · status `published-ai-reviewed` · 5 activities · 16 graded exercises · 8 new words
+ID `fr-a2-w18-d05` · level a2 · status `published-ai-reviewed` · 5 activities · 17 graded exercises · 8 new words
 
 Outcomes:
 - Give an opinion with a comparison: à mon avis, la mer est plus belle que la montagne.
 - Agree and disagree politely: tu as raison, je ne suis pas d’accord, moi aussi / moi non plus.
 
-AI review notes: moi non plus proposed as new but taught in week 7; replaced with nager. la mer de Đà Nẵng rephrased as la plage de Đà Nẵng. Register check: friendly debate stays in tu between friends; Tu as tort offered only with a softer alternative. Answer positions rebalanced.
+AI review notes: moi non plus proposed as new but taught in week 7; replaced with nager. la mer de Đà Nẵng rephrased as la plage de Đà Nẵng. Register check: friendly debate stays in tu between friends; Tu as tort offered only with a softer alternative. Answer positions rebalanced. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
 ### Vocabulary
 
@@ -690,7 +718,7 @@ French puts the speaker in front with a strong moi [mwa] and a little pause: Moi
   - Answer: **À mon avis, tu as raison.**
   - Explanation: à mon avis; tu as raison.
 
-### Speaking: sea or mountains? (speaking; 14 min / 18 min)
+### Speaking: sea or mountains? (speaking; 12 min / 16 min)
 
 #### Dialogue: Mer ou montagne ?
 
@@ -735,7 +763,7 @@ Prompt audio: C’est quoi, ta saison préférée ?
 Model answer: Ma saison préférée, c’est l’automne. Il fait moins chaud qu’en été, et les parcs sont les plus beaux. Et à mon avis, c’est la meilleure saison pour lire !
 
 
-### Consolidation and review (consolidation; 7 min / 10 min)
+### Consolidation and review (consolidation; 9 min / 12 min)
 
 - **w18d05-c1** (mcq, grammar, topic: opinions) — « J’adore les crêpes ! » — Same for you:
   - Answer: **Moi aussi !** (option 3 of 3: Moi non plus ! · Tu as tort ! · Moi aussi !)
@@ -746,20 +774,27 @@ Model answer: Ma saison préférée, c’est l’automne. Il fait moins chaud qu
 - **w18d05-c3** (mcq, grammar, topic: comparisons) — Review from day 4: C’est … boulangerie du quartier. (bon, superlative)
   - Answer: **la meilleure** (option 1 of 3: la meilleure · la mieux · la plus bonne)
   - Explanation: la meilleure boulangerie.
+#### Coin culture: le Classique
+
+In French football, the match between Olympique de Marseille (OM) and Paris Saint-Germain (PSG) is called « le Classique ». Supporters debate passionately: « Marseille est meilleur ! » — « Non, Paris est le meilleur ! » It is a good example of a friendly — or less friendly — French debate.
+
+- **w18d05-cc-q1** (mcq, vocabulary, topic: culture) — « Le Classique » is a football match between…
+  - Answer: **Marseille and Paris** (option 3 of 3: France and Brazil · Lyon and Lille · Marseille and Paris)
+  - Explanation: OM – PSG.
 
 ---
 
 ## Day 6 — Week 18 review: the best week?
 
-ID `fr-a2-w18-d06` · level a2 · status `published-ai-reviewed` · 5 activities · 26 graded exercises · 0 new words
+ID `fr-a2-w18-d06` · level a2 · status `published-ai-reviewed` · 5 activities · 27 graded exercises · 0 new words
 
 Outcomes:
 - Use comparatives (plus / moins / aussi … que, plus de), superlatives (le plus, le meilleur) and mieux.
 - Understand, give and discuss opinions with comparisons.
 
-AI review notes: Summary-table rule cells were being spell-checked as French; made bilingual, and a missing French space before a semicolon avoided. terrasse and hésiter (untaught) removed from the model; Ça y est annotated. Yuki's room is in another street of the Croix-Rousse, so it does not clash with Mei's full flat-share.
+AI review notes: Summary-table rule cells were being spell-checked as French; made bilingual, and a missing French space before a semicolon avoided. terrasse and hésiter (untaught) removed from the model; Ça y est annotated. Yuki's room is in another street of the Croix-Rousse, so it does not clash with Mei's full flat-share. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review.
 
-### Review: the week in one table (grammar; 10 min / 13 min)
+### Review: the week in one table (grammar; 8 min / 13 min)
 
 Grammar topic: Week 18 grammar review (`g-w18-review`)
 
@@ -858,7 +893,7 @@ Annotations: Ça y est = That’s it, it’s done
   - Answer: **On 3 March** (option 1 of 3: On 3 March · On 13 March · Next week)
   - Explanation: J’arrive le 3 mars.
 
-### Writing and speaking check (production; 10 min / 14 min)
+### Writing and speaking check (production; 10 min / 12 min)
 
 #### Writing task (w18d06-w1)
 
@@ -887,7 +922,7 @@ Prompt audio: Le football est plus intéressant que le cinéma, non ?
 Model answer: Je ne suis pas d’accord ! C’est vrai, un match est plus vivant, mais au cinéma, les histoires sont meilleures. Et le cinéma est moins cher qu’un billet de match !
 
 
-### Weekly check (consolidation; 8 min / 11 min)
+### Weekly check (consolidation; 10 min / 13 min)
 
 #### Your week 18 self-check
 
@@ -923,3 +958,10 @@ Ten questions on this week. Aim for at least eight correct. This is a self-check
 - **w18d06-c10** (mcq, grammar, topic: comparisons) — Lyon a … de motos que Hanoï.
   - Answer: **moins** (option 2 of 3: aussi · moins · plus que)
   - Explanation: Far fewer motorbikes: moins de.
+#### Coin culture: the highest dune in Europe
+
+Near Arcachon, on the Atlantic coast, « la dune du Pilat » is the highest sand dune in Europe: about 100 metres high. From the top, you see the ocean on one side and the pine forest on the other. C’est la plus haute dune d’Europe !
+
+- **w18d06-cc-q1** (mcq, vocabulary, topic: culture) — La dune du Pilat is…
+  - Answer: **the highest sand dune in Europe** (option 3 of 3: a desert in Africa · a mountain in the Alps · the highest sand dune in Europe)
+  - Explanation: About 100 m, near Arcachon.

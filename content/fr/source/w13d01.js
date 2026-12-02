@@ -138,4 +138,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "No factual or grammatical errors found. Checked: avoir + -é for all -er verbs, ne… pas around avoir, -é vs -er spelling rule, the warning about être verbs, il y a + duration = ago, pendant vs depuis, passer un examen (to take, not to pass), 11 January 2027 is a Monday; continuity with the W12 galette (Minh finds the charm, Kenji plays the piano)." };
 
+require('./_culture')(day);
 module.exports = day;

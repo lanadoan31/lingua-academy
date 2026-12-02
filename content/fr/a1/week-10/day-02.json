@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A non-word distractor (blance) and a doubtful one (marronnes) replaced. A Sofia line used an object pronoun (Vous l’avez en rouge ?); now “Elle existe en rouge ?”. The couleur note wrongly implied most -eur nouns are masculine; rewritten. porter introduced explicitly. Answers rebalanced (62% → 54%). Checked: colour agreement (blanc/blanche, violet/violette, gris/grise; marron and orange invariable), en + colour, the [ø] / [œ] rule and the -euse exception, IPA."
+      "notes": "A non-word distractor (blance) and a doubtful one (marronnes) replaced. A Sofia line used an object pronoun (Vous l’avez en rouge ?); now “Elle existe en rouge ?”. The couleur note wrongly implied most -eur nouns are masculine; rewritten. porter introduced explicitly. Answers rebalanced (62% → 54%). Checked: colour agreement (blanc/blanche, violet/violette, gris/grise; marron and orange invariable), en + colour, the [ø] / [œ] rule and the -euse exception, IPA. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -613,8 +613,8 @@
       "type": "listening",
       "skill": "listening",
       "minutes": {
-        "45": 18,
-        "60": 24
+        "45": 16,
+        "60": 22
       },
       "outcomes": [
         "o-colours",
@@ -1080,8 +1080,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-colours",
@@ -1157,6 +1157,51 @@
               "vi": "robe (c): cette."
             },
             "frame": "___ robe est jolie."
+          }
+        },
+        {
+          "id": "w10d02-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Klein blue",
+            "vi": "Góc văn hóa: màu xanh Klein"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "The French artist Yves Klein created a deep, intense blue and recorded his formula in 1960 with the French industrial property office: « International Klein Blue » (IKB). Many of his paintings are just one colour — this blue.",
+                "vi": "Họa sĩ Pháp Yves Klein đã tạo ra một màu xanh lam đậm và rực rỡ, và lưu hồ sơ công thức của mình năm 1960 tại cơ quan sở hữu công nghiệp Pháp: « International Klein Blue » (IKB). Nhiều bức tranh của ông chỉ có một màu — màu xanh này."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w10d02-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Yves Klein is famous for…",
+              "vi": "Yves Klein nổi tiếng với…"
+            },
+            "options": [
+              "a white dress",
+              "a red car",
+              "a deep blue"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "International Klein Blue.",
+              "vi": "Màu xanh Klein quốc tế."
+            },
+            "optionsVi": [
+              "một chiếc váy trắng",
+              "một chiếc xe hơi đỏ",
+              "một màu xanh lam đậm"
+            ]
           }
         }
       ]

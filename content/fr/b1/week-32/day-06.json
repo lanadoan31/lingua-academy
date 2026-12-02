@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Moi ?! fixed to « Moi ? Moi ? » (typography) with en/vi matched. The results line simplified from an inverted participial construction to active (le jury a choisi trois textes gagnants), also in the dictation. au premier rang (rang untaught) → tout près de vous. Context line now honours week-31 canon: Omar present (Karim had insisted), Minh reassuring Yuki as planned. Yuki's payoff quotes her week-31 line verbatim. Winners' titles verified against week 26. Answer positions rebalanced from 100%."
+      "notes": "Moi ?! fixed to « Moi ? Moi ? » (typography) with en/vi matched. The results line simplified from an inverted participial construction to active (le jury a choisi trois textes gagnants), also in the dictation. au premier rang (rang untaught) → tout près de vous. Context line now honours week-31 canon: Omar present (Karim had insisted), Minh reassuring Yuki as planned. Yuki's payoff quotes her week-31 line verbatim. Winners' titles verified against week 26. Answer positions rebalanced from 100%. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -43,7 +43,7 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 10,
+        "45": 8,
         "60": 13
       },
       "outcomes": [
@@ -703,7 +703,7 @@
       "skill": "writing",
       "minutes": {
         "45": 10,
-        "60": 14
+        "60": 12
       },
       "outcomes": [
         "o-cp8-skills"
@@ -802,8 +802,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 8,
-        "60": 11
+        "45": 10,
+        "60": 13
       },
       "outcomes": [
         "o-cp8-grammar",
@@ -1105,6 +1105,46 @@
             "explanation": {
               "en": "Countable, checkable — a fact. Facts carry the news.",
               "vi": "Đếm được, kiểm chứng được — một sự kiện. Sự kiện gánh bản tin."
+            }
+          }
+        },
+        {
+          "id": "w32d06-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Albert Camus",
+            "vi": "Góc văn hóa: Albert Camus"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Albert Camus, born in Algeria in 1913, wrote « L’Étranger » (The Stranger, 1942) and « La Peste » (The Plague, 1947). In 1957 he received the Nobel Prize in Literature; he was one of the youngest writers ever to win it. Il a dit, dans son discours, que l’écrivain devait servir la vérité et la liberté.",
+                "vi": "Albert Camus, sinh năm 1913 ở Algérie, đã viết « L’Étranger » (Người xa lạ, 1942) và « La Peste » (Dịch hạch, 1947). Năm 1957, ông nhận giải Nobel Văn học; ông là một trong những nhà văn trẻ nhất từng đoạt giải. Il a dit, dans son discours, que l’écrivain devait servir la vérité et la liberté. (Trong bài diễn văn, ông nói rằng nhà văn phải phục vụ sự thật và tự do.)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w32d06-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Albert Camus received the Nobel Prize in Literature in…",
+              "vi": "Albert Camus nhận giải Nobel Văn học năm…"
+            },
+            "options": [
+              "2000",
+              "1900",
+              "1957"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "1957.",
+              "vi": "1957."
             }
           }
         }

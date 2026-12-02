@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "magnifique (untaught) replaced in the host's line; couper and autour kept out of Léa's knife line. Graded ear items use only il/ils/elle and nous forms, where futur [a]/[ɔ̃] vs conditionnel [ɛ]/[jɔ̃] is a real, TTS-reliable contrast; the je merger (parlerai/parlerais) is stated honestly as context-dependent. Karim's island answer reuses his missing-the-sea canon; manqueraient keeps week 21's reversed logic."
+      "notes": "magnifique (untaught) replaced in the host's line; couper and autour kept out of Léa's knife line. Graded ear items use only il/ils/elle and nous forms, where futur [a]/[ɔ̃] vs conditionnel [ɛ]/[jɔ̃] is a real, TTS-reliable contrast; the je merger (parlerai/parlerais) is stated honestly as context-dependent. Karim's island answer reuses his missing-the-sea canon; manqueraient keeps week 21's reversed logic. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -448,8 +448,8 @@
       "type": "listening",
       "skill": "listening",
       "minutes": {
-        "45": 15,
-        "60": 20
+        "45": 13,
+        "60": 18
       },
       "outcomes": [
         "o-hear-cond",
@@ -970,8 +970,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 7
+        "45": 7,
+        "60": 9
       },
       "outcomes": [
         "o-follow-dreams"
@@ -1045,6 +1045,46 @@
             "explanation": {
               "en": "A simple past event → passé composé.",
               "vi": "Một sự việc quá khứ đơn lẻ → passé composé."
+            }
+          }
+        },
+        {
+          "id": "w27d02-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the tunnel under the sea",
+            "vi": "Góc văn hóa: đường hầm dưới biển"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "For two centuries, people dreamed of a tunnel between France and England. It opened in 1994: the Channel Tunnel (« le tunnel sous la Manche ») runs about 50 km between the Pas-de-Calais and Kent, with more than 35 km under the sea. Today trains link Paris and London in about two and a half hours.",
+                "vi": "Suốt hai thế kỷ, người ta mơ về một đường hầm giữa Pháp và Anh. Nó khánh thành năm 1994: đường hầm eo biển Manche (« le tunnel sous la Manche ») dài khoảng 50 km giữa vùng Pas-de-Calais và hạt Kent, với hơn 35 km dưới biển. Ngày nay tàu nối Paris và London trong khoảng hai tiếng rưỡi."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w27d02-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The Channel Tunnel opened in…",
+              "vi": "Đường hầm eo biển Manche khánh thành năm…"
+            },
+            "options": [
+              "2010",
+              "1900",
+              "1994"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "1994.",
+              "vi": "1994."
             }
           }
         }

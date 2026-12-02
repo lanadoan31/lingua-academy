@@ -117,4 +117,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "A Vietnamese fragment (-uire) in a conjugation note rewritten with whole forms; Réponds-vite lost its wrong hyphen; hủy caught again in an option. The negative reported order (de ne pas + infinitive) is taught and tested. The relay task pays off week 28's wish: Omar's invitation travels through Linh." };
 
+require('./_culture')(day);
 module.exports = day;

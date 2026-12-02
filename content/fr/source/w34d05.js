@@ -108,4 +108,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "sourire used as a verb (untaught — only the noun is taught) rewritten twice in the Bastien scene; costume reused from a day-1 gloss replaced with the locally glossed tablier; bienvenue (untaught) removed from an audio item; monsieur's pronunciation [mə.sjø] drilled against its spelling. Yuki's « Bonjour monsieur… euh, bonsoir monsieur ! » kept as a sanctioned self-correction: it demonstrates the drilled greeting-register skill (week 26/30 exception); answers rebalanced from 70%." };
 
+require('./_culture')(day);
 module.exports = day;

@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-29",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Register continuity: Mme Dubois uses vous with adult students (as in week 1); fixed an empty table header and a mislabelled vocabulary ID."
+      "notes": "Register continuity: Mme Dubois uses vous with adult students (as in week 1); fixed an empty table header and a mislabelled vocabulary ID. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -361,8 +361,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 15,
-        "60": 19
+        "45": 13,
+        "60": 17
       },
       "outcomes": [
         "o-gender",
@@ -1166,8 +1166,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-gender",
@@ -1252,6 +1252,46 @@
             "explanation": {
               "en": "No article after être + job.",
               "vi": "Không mạo từ sau être + nghề."
+            }
+          }
+        },
+        {
+          "id": "w03d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Paris in twenty pieces",
+            "vi": "Góc văn hóa: Paris chia làm hai mươi"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Paris is divided into twenty « arrondissements » (districts). They are numbered from the centre, turning in a spiral like a snail shell (« un escargot »): the 1st is around the Louvre, the 20th is in the east. Parisians often say « J’habite dans le 11e » (the eleventh).",
+                "vi": "Paris được chia thành hai mươi « arrondissements » (quận). Các quận được đánh số từ trung tâm, xoay theo hình xoắn ốc như vỏ ốc sên (« un escargot »): quận 1 ở quanh bảo tàng Louvre, quận 20 ở phía đông. Người Paris hay nói « J’habite dans le 11e » (tôi sống ở quận 11)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w03d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "How many arrondissements does Paris have?",
+              "vi": "Paris có bao nhiêu quận (arrondissements)?"
+            },
+            "options": [
+              "12",
+              "30",
+              "20"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Twenty, in a spiral.",
+              "vi": "Hai mươi, xếp hình xoắn ốc."
             }
           }
         }

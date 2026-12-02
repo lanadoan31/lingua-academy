@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Times written 3:15 changed to the French notation 3 h 15 throughout, with a note; English sentences keep 7:15 p.m. Checked: midi et demi (et demie accepted), liaison before heures (neuf heures [nœvœʁ]), and the Lyon–Hanoi time difference (6 hours in winter, 5 in the French summer)."
+      "notes": "Times written 3:15 changed to the French notation 3 h 15 throughout, with a note; English sentences keep 7:15 p.m. Checked: midi et demi (et demie accepted), liaison before heures (neuf heures [nœvœʁ]), and the Lyon–Hanoi time difference (6 hours in winter, 5 in the French summer). Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -662,8 +662,8 @@
       "type": "listening",
       "skill": "listening",
       "minutes": {
-        "45": 17,
-        "60": 22
+        "45": 15,
+        "60": 20
       },
       "outcomes": [
         "o-hear-time",
@@ -1184,8 +1184,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-tell-time"
@@ -1286,6 +1286,51 @@
               "en": "4 × 20 + 6 = 86.",
               "vi": "4 × 20 + 6 = 86."
             }
+          }
+        },
+        {
+          "id": "w06d02-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the 24-hour clock",
+            "vi": "Góc văn hóa: đồng hồ 24 giờ"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Timetables, cinemas and shops in France use the 24-hour clock: a film at « 20 h 30 » starts at 8.30 p.m. In conversation, people also say « huit heures et demie du soir ». « Midi » is 12 h and « minuit » is 0 h.",
+                "vi": "Lịch tàu xe, rạp chiếu phim và cửa hàng ở Pháp dùng đồng hồ 24 giờ: một bộ phim lúc « 20 h 30 » bắt đầu lúc 8 giờ 30 tối. Khi nói chuyện, người ta cũng nói « huit heures et demie du soir ». « Midi » là 12 giờ trưa và « minuit » là 0 giờ."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w06d02-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "A train leaves at « 19 h 15 ». That is…",
+              "vi": "Một chuyến tàu khởi hành lúc « 19 h 15 ». Tức là…"
+            },
+            "options": [
+              "7.15 in the morning",
+              "9.15 in the evening",
+              "7.15 in the evening"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "19 h = 7 p.m.",
+              "vi": "19 giờ = 7 giờ tối."
+            },
+            "optionsVi": [
+              "7 giờ 15 sáng",
+              "9 giờ 15 tối",
+              "7 giờ 15 tối"
+            ]
           }
         }
       ]

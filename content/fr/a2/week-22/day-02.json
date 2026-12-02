@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Stem fragments (ser-, aur-, viendr-…) in explanations replaced with full conjugated forms; ferai transcribed [fə.ʁe] in the pronunciation note; a pouvoir gap-fill where the present was also correct re-anchored with L'année prochaine; joke options replaced with real forms; 'degrees' options rewritten in French."
+      "notes": "Stem fragments (ser-, aur-, viendr-…) in explanations replaced with full conjugated forms; ferai transcribed [fə.ʁe] in the pronunciation note; a pouvoir gap-fill where the present was also correct re-anchored with L'année prochaine; joke options replaced with real forms; 'degrees' options rewritten in French. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -459,8 +459,8 @@
       "type": "listening",
       "skill": "listening",
       "minutes": {
-        "45": 15,
-        "60": 20
+        "45": 13,
+        "60": 18
       },
       "outcomes": [
         "o-hear-forecast",
@@ -967,8 +967,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 7
+        "45": 7,
+        "60": 9
       },
       "outcomes": [
         "o-futur-irregular"
@@ -1043,6 +1043,51 @@
               "en": "Today, now: il fait beau.",
               "vi": "Hôm nay, bây giờ: il fait beau."
             }
+          }
+        },
+        {
+          "id": "w22d02-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: weather expressions",
+            "vi": "Góc văn hóa: thành ngữ về thời tiết"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "French has colourful weather expressions: « Il fait un temps de chien » (it’s a dog’s weather: terrible weather), « Il pleut des cordes » (it’s raining ropes: pouring), « Il fait un froid de canard » (a duck’s cold: freezing). Demain, il fera beau ? Espérons !",
+                "vi": "Tiếng Pháp có nhiều thành ngữ thời tiết sinh động: « Il fait un temps de chien » (thời tiết của chó: thời tiết rất tệ), « Il pleut des cordes » (mưa như dây thừng: mưa như trút), « Il fait un froid de canard » (lạnh của vịt: lạnh cóng). Demain, il fera beau ? Espérons ! (Ngày mai trời sẽ đẹp chứ? Hy vọng vậy!)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w22d02-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Il pleut des cordes » means…",
+              "vi": "« Il pleut des cordes » nghĩa là…"
+            },
+            "options": [
+              "it’s sunny",
+              "it’s windy",
+              "it’s pouring with rain"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Literally: it’s raining ropes.",
+              "vi": "Nghĩa đen: mưa như dây thừng."
+            },
+            "optionsVi": [
+              "trời nắng",
+              "trời có gió",
+              "trời mưa như trút"
+            ]
           }
         }
       ]

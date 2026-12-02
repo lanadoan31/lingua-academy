@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A dialogue line contained annotation markup (not supported in dialogues); removed. A check item (… un quartier très agréable) also accepted Il y a in some contexts; the stem now starts “La Croix-Rousse ?”. The guide’s route “to the city centre” via Hôtel de Ville (already central) now goes to Bellecour (metro C then A, correct). Reading word count corrected (78 → 87). Checked: Croix-Rousse market Tuesday–Sunday mornings; metro C to Croix-Rousse; tu + present for directions."
+      "notes": "A dialogue line contained annotation markup (not supported in dialogues); removed. A check item (… un quartier très agréable) also accepted Il y a in some contexts; the stem now starts “La Croix-Rousse ?”. The guide’s route “to the city centre” via Hôtel de Ville (already central) now goes to Bellecour (metro C then A, correct). Reading word count corrected (78 → 87). Checked: Croix-Rousse market Tuesday–Sunday mornings; metro C to Croix-Rousse; tu + present for directions. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -48,7 +48,7 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 10,
+        "45": 8,
         "60": 13
       },
       "outcomes": [
@@ -544,7 +544,7 @@
       "skill": "writing",
       "minutes": {
         "45": 10,
-        "60": 14
+        "60": 12
       },
       "outcomes": [
         "o-w9-directions",
@@ -644,8 +644,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 10,
-        "60": 13
+        "45": 12,
+        "60": 15
       },
       "outcomes": [
         "o-w9-places",
@@ -897,6 +897,51 @@
               "en": "à pied.",
               "vi": "à pied."
             }
+          }
+        },
+        {
+          "id": "w09d06-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Bordeaux, the Port of the Moon",
+            "vi": "Góc văn hóa: Bordeaux, Cảng Mặt Trăng"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Bordeaux, in the south-west, is built along a curve of the river Garonne shaped like a crescent moon — hence its nickname « le port de la Lune ». Its eighteenth-century centre is on UNESCO’s World Heritage list (2007), and the region is famous for its wines.",
+                "vi": "Bordeaux, ở miền tây nam, được xây dọc theo một khúc quanh của sông Garonne có hình trăng lưỡi liềm — vì thế có biệt danh « le port de la Lune » (cảng Mặt Trăng). Khu trung tâm thế kỷ XVIII của thành phố nằm trong danh sách di sản thế giới UNESCO (2007), và vùng này nổi tiếng với rượu vang."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w09d06-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Bordeaux is nicknamed « le port de la Lune » because…",
+              "vi": "Bordeaux có biệt danh « le port de la Lune » vì…"
+            },
+            "options": [
+              "astronauts live there",
+              "it is open only at night",
+              "the river makes a curve like a crescent moon"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "The curve of the Garonne.",
+              "vi": "Khúc quanh của sông Garonne."
+            },
+            "optionsVi": [
+              "các phi hành gia sống ở đó",
+              "nó chỉ mở cửa ban đêm",
+              "dòng sông uốn cong như trăng lưỡi liềm"
+            ]
           }
         }
       ]

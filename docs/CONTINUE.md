@@ -28,4 +28,6 @@ The owner's culture-first rule applies to every session (see CLAUDE.md). Mind th
 - 49–52: DELF preparation. Verify every DELF fact on france-education-international.fr first.
 - After Week 52: the additive « Coin culture » task for Weeks 1–34.
 
+Status 2026-12-02: all 52 weeks and the Coin culture corners for Weeks 1–34 are done. Remaining work is the features in TASKS.md §3 (and teacher review of the content, which only a qualified human can sign off).
+
 The story timeline is in PROGRESS.md and docs/CHARACTERS.md. Never skip the review or the tests, and never commit before e2e passes.

@@ -110,4 +110,5 @@ day.provenance.created = '2026-12-01';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-12-01', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Chloé returns after ten weeks, consistent with her file (mother nearby, loves flowers — now yellow ones, a new harmless fact); the Hanoi time difference (+5 in summer) matches week 24's check. The florist's single-flower-photo-call idea keeps the story offline. Answers rebalanced from 83%." };
 
+require('./_culture')(day);
 module.exports = day;

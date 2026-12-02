@@ -129,4 +129,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Karim's férié/fériée self-correction simplified to the correct form (une journée fériée). The Easter facts verified: Easter Sunday 2027 is 28 March, so Monday 29 March is the lundi de Pâques holiday — no class, consistent with the Monday/Wednesday schedule. un œuf and poisson were already taught (week 8); only the expression and traditions are new." };
 
+require('./_culture')(day);
 module.exports = day;

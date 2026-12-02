@@ -150,4 +150,5 @@ day.provenance.created = '2026-11-30';
 day.reviewStatus = 'published-ai-reviewed';
 day.provenance.aiReview = { date: '2026-11-30', by: 'Claude (AI acting as French teacher) + automated QA', notes: "Writing hint used \\b before à, which never matches in JavaScript: a learner writing only “à neuf heures” was told the time was missing. Fixed with accent-aware boundaries; QA now checks for this." };
 
+require('./_culture')(day);
 module.exports = day;

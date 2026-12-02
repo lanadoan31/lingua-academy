@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A speaking reference began with “Oui” although the question was “Qu’est-ce que vous avez fait… ?”; fixed, and the question no longer assumes the learner’s gender. A table cell with English text was not translated; made bilingual. Answers rebalanced. Checked: the être verbs as pairs, agreement (mixed group masculine), negative around être, Grenoble’s Bastille cable car, 18 January 2027 is a Monday."
+      "notes": "A speaking reference began with “Oui” although the question was “Qu’est-ce que vous avez fait… ?”; fixed, and the question no longer assumes the learner’s gender. A table cell with English text was not translated; made bilingual. Answers rebalanced. Checked: the être verbs as pairs, agreement (mixed group masculine), negative around être, Grenoble’s Bastille cable car, 18 January 2027 is a Monday. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -307,8 +307,8 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 15,
-        "60": 19
+        "45": 13,
+        "60": 17
       },
       "outcomes": [
         "o-pc-etre",
@@ -1081,8 +1081,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 8
+        "45": 7,
+        "60": 10
       },
       "outcomes": [
         "o-pc-etre"
@@ -1189,6 +1189,51 @@
               "en": "faire → fait.",
               "vi": "faire → fait."
             }
+          }
+        },
+        {
+          "id": "w14d01-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Napoléon, born in Corsica",
+            "vi": "Góc văn hóa: Napoléon, sinh ra ở Corse"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Napoléon Bonaparte est né à Ajaccio, en Corse, en 1769. He became Emperor of the French in 1804. Many French institutions date from his time, such as the Civil Code (« le Code civil », 1804) and the lycées.",
+                "vi": "Napoléon Bonaparte est né à Ajaccio, en Corse, en 1769 (sinh năm 1769 ở Ajaccio, đảo Corse). Ông trở thành Hoàng đế của người Pháp năm 1804. Nhiều thể chế của Pháp có từ thời ông, như Bộ luật Dân sự (« le Code civil », 1804) và các trường trung học phổ thông (lycée)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w14d01-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Napoléon was born in…",
+              "vi": "Napoléon sinh ra ở…"
+            },
+            "options": [
+              "Paris",
+              "Lyon",
+              "Ajaccio, in Corsica"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Il est né à Ajaccio.",
+              "vi": "Il est né à Ajaccio."
+            },
+            "optionsVi": [
+              "Paris",
+              "Lyon",
+              "Ajaccio, đảo Corse"
+            ]
           }
         }
       ]

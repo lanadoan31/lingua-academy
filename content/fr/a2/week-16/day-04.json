@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-30",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "A reading question quoted le ciel était gris although the text says il faisait gris; aligned. The model repeated studio/chambre oddly; rewritten (a studio is one room). The j'ai été surprise exercise accepted j'étais as correct French, so it now tests the auxiliary (j'ai été, not je suis été). Linh's arrival story matches her established October arrival and bright studio."
+      "notes": "A reading question quoted le ciel était gris although the text says il faisait gris; aligned. The model repeated studio/chambre oddly; rewritten (a studio is one room). The j'ai été surprise exercise accepted j'étais as correct French, so it now tests the auxiliary (j'ai été, not je suis été). Linh's arrival story matches her established October arrival and bright studio. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -722,8 +722,8 @@
       "type": "production",
       "skill": "writing",
       "minutes": {
-        "45": 14,
-        "60": 18
+        "45": 12,
+        "60": 16
       },
       "outcomes": [
         "o-write-story"
@@ -863,8 +863,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 9
+        "45": 8,
+        "60": 11
       },
       "outcomes": [
         "o-states-changes"
@@ -938,6 +938,51 @@
               "en": "A yearly habit: imparfait, nous allions.",
               "vi": "Thói quen hằng năm: imparfait, nous allions."
             }
+          }
+        },
+        {
+          "id": "w16d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: Blériot crosses the Channel",
+            "vi": "Góc văn hóa: Blériot bay qua eo biển Manche"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "On 25 July 1909, the French aviator Louis Blériot flew across the Channel (« la Manche ») from near Calais to Dover in his own plane, in about 37 minutes. It was the first crossing of the sea between France and England by aeroplane — an unforgettable day.",
+                "vi": "Ngày 25 tháng bảy năm 1909, phi công Pháp Louis Blériot bay qua eo biển Manche từ gần Calais đến Dover trên chiếc máy bay Blériot XI của chính hãng ông, trong khoảng 37 phút. Đó là lần đầu tiên vượt biển giữa Pháp và Anh bằng máy bay — một ngày không thể quên."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w16d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "In 1909, Louis Blériot crossed the Channel…",
+              "vi": "Năm 1909, Louis Blériot vượt eo biển Manche…"
+            },
+            "options": [
+              "by boat",
+              "by swimming",
+              "by plane"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "The first crossing by aeroplane.",
+              "vi": "Lần vượt biển đầu tiên bằng máy bay."
+            },
+            "optionsVi": [
+              "bằng thuyền",
+              "bằng cách bơi",
+              "bằng máy bay"
+            ]
           }
         }
       ]

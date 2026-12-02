@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-11-29",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "Cultural realism: rapid personal questions set in a form-filling context; continuity: tandem partner renamed Bastien."
+      "notes": "Cultural realism: rapid personal questions set in a form-filling context; continuity: tandem partner renamed Bastien. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -931,8 +931,8 @@
       "type": "production",
       "skill": "speaking",
       "minutes": {
-        "45": 12,
-        "60": 16
+        "45": 10,
+        "60": 14
       },
       "outcomes": [
         "o-converse",
@@ -996,8 +996,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 5,
-        "60": 7
+        "45": 7,
+        "60": 9
       },
       "outcomes": [
         "o-quel",
@@ -1073,6 +1073,51 @@
               "en": "quarante (40) + six (6).",
               "vi": "quarante (40) + six (6)."
             }
+          }
+        },
+        {
+          "id": "w02d05-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: « le quart d’heure de politesse »",
+            "vi": "Góc văn hóa: « mười lăm phút lịch sự »"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Invited to dinner at someone’s home at 20 h? Arriving exactly on time, or early, can surprise your hosts. Many French people arrive about ten or fifteen minutes late: « le quart d’heure de politesse ». For a work meeting or a doctor’s appointment, however, be on time!",
+                "vi": "Được mời ăn tối ở nhà ai đó lúc 20 giờ? Đến đúng giờ, hay đến sớm, có thể làm chủ nhà ngạc nhiên. Nhiều người Pháp đến muộn khoảng mười đến mười lăm phút: « le quart d’heure de politesse » (mười lăm phút lịch sự). Tuy nhiên, với cuộc họp công việc hay hẹn bác sĩ, hãy đến đúng giờ!"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w02d05-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "« Le quart d’heure de politesse » applies to…",
+              "vi": "« Le quart d’heure de politesse » áp dụng cho…"
+            },
+            "options": [
+              "a train",
+              "a job interview",
+              "a dinner at a friend’s home"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Only for invitations at home.",
+              "vi": "Chỉ cho lời mời đến nhà."
+            },
+            "optionsVi": [
+              "chuyến tàu",
+              "buổi phỏng vấn xin việc",
+              "bữa tối ở nhà bạn bè"
+            ]
           }
         }
       ]

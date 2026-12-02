@@ -12,7 +12,7 @@
     "aiReview": {
       "date": "2026-12-01",
       "by": "Claude (AI acting as French teacher) + automated QA",
-      "notes": "guitare slipped back into a vocab example → piano; redire (untaught) → répéter; carnet → cahier, plein and remplacer rewritten; se rappeler verified as taught (week 26). Card seventeen written as a bonus so the week-29 canon of sixteen cards stays true; dont + article (never a possessive) and ce dont each taught and tested; the writing task’s five hints all pass on the model."
+      "notes": "guitare slipped back into a vocab example → piano; redire (untaught) → répéter; carnet → cahier, plein and remplacer rewritten; se rappeler verified as taught (week 26). Card seventeen written as a bonus so the week-29 canon of sixteen cards stays true; dont + article (never a possessive) and ce dont each taught and tested; the writing task’s five hints all pass on the model. Coin culture (added 2026-12-02, additive, new step IDs): the culture note and its questions were checked by an independent second AI reader with web checks (facts, French, Vietnamese, answer keys); corrections applied before publishing. Not a qualified human review."
     },
     "humanReview": null,
     "license": "Original content for this project"
@@ -280,7 +280,7 @@
       "type": "grammar",
       "skill": "grammar",
       "minutes": {
-        "45": 13,
+        "45": 11,
         "60": 17
       },
       "outcomes": [
@@ -689,7 +689,7 @@
       "skill": "writing",
       "minutes": {
         "45": 13,
-        "60": 18
+        "60": 16
       },
       "outcomes": [
         "o-explain-steps",
@@ -853,8 +853,8 @@
       "type": "consolidation",
       "skill": "review",
       "minutes": {
-        "45": 6,
-        "60": 8
+        "45": 8,
+        "60": 10
       },
       "outcomes": [
         "o-dont-whose"
@@ -931,6 +931,51 @@
               "en": "A consequence → donc.",
               "vi": "Một hệ quả → donc."
             }
+          }
+        },
+        {
+          "id": "w33d04-cc-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Coin culture: the Encyclopédie",
+            "vi": "Góc văn hóa: Bách khoa toàn thư"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Between 1751 and 1772, Denis Diderot and Jean Le Rond d’Alembert published « l’Encyclopédie », a huge work explaining the sciences, arts and trades of their time, with many plates showing tools and workshops. It was a symbol of the Enlightenment (« les Lumières »), whose aim was to explain the world through reason.",
+                "vi": "Từ năm 1751 đến 1772, Denis Diderot và Jean Le Rond d’Alembert xuất bản « l’Encyclopédie » (Bách khoa toàn thư), một công trình đồ sộ giải thích khoa học, nghệ thuật và các nghề thủ công thời đó, với nhiều tranh minh họa dụng cụ và xưởng thợ. Đó là biểu tượng của thời Khai sáng (« les Lumières »), với mục tiêu giải thích thế giới bằng lý trí."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w33d04-cc-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Who directed « l’Encyclopédie »?",
+              "vi": "Ai chủ biên « l’Encyclopédie »?"
+            },
+            "options": [
+              "Hugo and Zola",
+              "Molière and Racine",
+              "Diderot and d’Alembert"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "1751–1772, the Enlightenment.",
+              "vi": "1751–1772, thời Khai sáng."
+            },
+            "optionsVi": [
+              "Hugo và Zola",
+              "Molière và Racine",
+              "Diderot và d’Alembert"
+            ]
           }
         }
       ]
