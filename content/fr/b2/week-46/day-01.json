@@ -1,0 +1,1261 @@
+{
+  "id": "fr-b2-w46-d01",
+  "language": "fr",
+  "level": "b2",
+  "week": 46,
+  "day": 1,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-02",
+    "aiReview": {
+      "date": "2026-12-02",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Reporting verbs and stance: affirmer, souligner, reconnaître, admettre, prétendre que (the reporter doubts), nier que + subjunctive; selon / d'après; chercher à. Story: the evening class resumes (Monday 6 September, salle 12). Culture: the « Protestation des artistes » (Le Temps, 14 February 1887, « l'inutile et monstrueuse tour Eiffel »), the Tower and the Exposition universelle of 1889, the Maupassant restaurant anecdote told as a story (« on raconte que… je ne peux pas affirmer qu'elle est vraie »). Review (incl. an independent second AI reader): « Personne ne nie que… » also allows the indicative → affirmative nier; a wrong/right row mixed two errors (prétendre de); the nier note overstated week 42; a distractor (the Revolution of 1789) too close to the answer; the model now gives the writer's view; Vietnamese for prétendre made sceptical (khăng khăng / tự cho là); untaught words (audacieux, laid) replaced; an invented distractor (protestement) replaced; objectif not used before it is glossed."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "« Ils prétendent que… » — reporting an author’s view",
+    "vi": "« Họ khăng khăng rằng… » — thuật lại quan điểm của tác giả"
+  },
+  "prerequisites": [
+    "fr-b2-w45-d06"
+  ],
+  "outcomes": [
+    {
+      "id": "o-verbes-intro",
+      "en": "Report what an author says with the right verb: affirmer, souligner, reconnaître, admettre, prétendre, nier.",
+      "vi": "Thuật lại lời tác giả bằng đúng động từ: affirmer, souligner, reconnaître, admettre, prétendre, nier."
+    },
+    {
+      "id": "o-lire-intention",
+      "en": "Recognise the intention of a text and whether it is one-sided.",
+      "vi": "Nhận ra ý đồ của một văn bản và liệu nó có phiến diện không."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-affirmer",
+      "fr": "affirmer",
+      "pos": "verb",
+      "ipa": "a.fiʁ.me",
+      "en": "to state, to assert",
+      "vi": "khẳng định",
+      "ex": {
+        "fr": "Les artistes affirment que la tour est inutile.",
+        "en": "The artists state that the tower is useless.",
+        "vi": "Các nghệ sĩ khẳng định rằng tòa tháp là vô ích."
+      },
+      "note": {
+        "en": "affirmer que + indicative.",
+        "vi": "affirmer que + thức trần thuật."
+      }
+    },
+    {
+      "id": "v-souligner",
+      "fr": "souligner",
+      "pos": "verb",
+      "ipa": "su.li.ɲe",
+      "en": "to underline, to stress (a point)",
+      "vi": "nhấn mạnh",
+      "ex": {
+        "fr": "L’auteur souligne que Paris est une ville d’histoire.",
+        "en": "The author stresses that Paris is a city of history.",
+        "vi": "Tác giả nhấn mạnh rằng Paris là một thành phố của lịch sử."
+      },
+      "note": {
+        "en": "Literally « to draw a line under »: souligner un mot.",
+        "vi": "Nghĩa đen là « gạch dưới »: souligner un mot (gạch dưới một từ)."
+      }
+    },
+    {
+      "id": "v-nier",
+      "fr": "nier",
+      "pos": "verb",
+      "ipa": "nje",
+      "en": "to deny",
+      "vi": "phủ nhận",
+      "ex": {
+        "fr": "Personne ne nie que la tour soit haute.",
+        "en": "Nobody denies that the tower is tall.",
+        "vi": "Không ai phủ nhận rằng tòa tháp cao."
+      },
+      "note": {
+        "en": "nier que + subjunctive, usually — like douter que (week 42).",
+        "vi": "nier que thường + subjonctif — giống douter que (tuần 42)."
+      }
+    },
+    {
+      "id": "v-admettre",
+      "fr": "admettre",
+      "pos": "verb",
+      "ipa": "ad.mɛtʁ",
+      "en": "to admit, to accept",
+      "vi": "thừa nhận",
+      "ex": {
+        "fr": "Il admet que son projet est difficile.",
+        "en": "He admits that his project is difficult.",
+        "vi": "Ông thừa nhận rằng dự án của mình khó khăn."
+      },
+      "note": {
+        "en": "Conjugated like mettre (week 40): il admet, ils admettent; past participle admis.",
+        "vi": "Chia như mettre (tuần 40): il admet, ils admettent; phân từ quá khứ admis."
+      }
+    },
+    {
+      "id": "v-inutile",
+      "fr": "inutile",
+      "pos": "adjective",
+      "ipa": "i.ny.til",
+      "en": "useless",
+      "vi": "vô ích",
+      "ex": {
+        "fr": "Selon les artistes, la tour est inutile.",
+        "en": "According to the artists, the tower is useless.",
+        "vi": "Theo các nghệ sĩ, tòa tháp là vô ích."
+      },
+      "note": {
+        "en": "in- + utile (useful). Same form for masculine and feminine.",
+        "vi": "in- + utile (có ích). Giống đực và giống cái cùng một dạng."
+      }
+    },
+    {
+      "id": "v-protestation",
+      "fr": "protestation",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "protestations",
+      "ipa": "pʁɔ.tɛs.ta.sjɔ̃",
+      "en": "protest",
+      "vi": "sự phản đối, lời phản đối",
+      "ex": {
+        "fr": "La « Protestation des artistes » a paru en 1887.",
+        "en": "The “Artists’ Protest” appeared in 1887.",
+        "vi": "« Lời phản đối của các nghệ sĩ » được đăng năm 1887."
+      },
+      "note": {
+        "en": "From protester (week 45: nominalisation, -tion).",
+        "vi": "Từ protester (tuần 45: danh từ hóa, -tion)."
+      }
+    },
+    {
+      "id": "v-signataire",
+      "fr": "signataire",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "signataires",
+      "ipa": "si.ɲa.tɛʁ",
+      "en": "signatory, person who signs",
+      "vi": "người ký tên",
+      "ex": {
+        "fr": "Maupassant était l’un des signataires.",
+        "en": "Maupassant was one of the signatories.",
+        "vi": "Maupassant là một trong những người ký tên."
+      },
+      "note": {
+        "en": "Also la signataire for a woman.",
+        "vi": "Cũng có la signataire cho phụ nữ."
+      }
+    },
+    {
+      "id": "v-partial",
+      "fr": "partial",
+      "pos": "adjective",
+      "ipa": "paʁ.sjal",
+      "en": "biased, one-sided",
+      "vi": "thiên vị, phiến diện",
+      "ex": {
+        "fr": "Ce texte est très partial : il ne donne qu’un seul point de vue.",
+        "en": "This text is very one-sided: it gives only one point of view.",
+        "vi": "Văn bản này rất phiến diện: nó chỉ đưa ra một quan điểm."
+      },
+      "note": {
+        "en": "Feminine partiale; plural partiaux. Opposite: impartial, objectif.",
+        "vi": "Giống cái partiale; số nhiều partiaux. Trái nghĩa: impartial, objectif."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w46d01-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-verbes-intro"
+      ],
+      "title": {
+        "en": "New words: what the author does",
+        "vi": "Từ mới: tác giả làm gì"
+      },
+      "words": [
+        "v-affirmer",
+        "v-souligner",
+        "v-nier",
+        "v-admettre",
+        "v-inutile",
+        "v-protestation",
+        "v-signataire",
+        "v-partial"
+      ],
+      "steps": [
+        {
+          "id": "w46d01-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "affirmer",
+                {
+                  "en": "to state",
+                  "vi": "khẳng định"
+                }
+              ],
+              [
+                "souligner",
+                {
+                  "en": "to stress",
+                  "vi": "nhấn mạnh"
+                }
+              ],
+              [
+                "nier",
+                {
+                  "en": "to deny",
+                  "vi": "phủ nhận"
+                }
+              ],
+              [
+                "admettre",
+                {
+                  "en": "to admit",
+                  "vi": "thừa nhận"
+                }
+              ],
+              [
+                "la protestation",
+                {
+                  "en": "protest",
+                  "vi": "sự phản đối"
+                }
+              ],
+              [
+                "le signataire",
+                {
+                  "en": "signatory",
+                  "vi": "người ký tên"
+                }
+              ],
+              [
+                "partial",
+                {
+                  "en": "one-sided",
+                  "vi": "phiến diện"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w46d01-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "A text that gives only one side of the question is…",
+              "vi": "Một văn bản chỉ đưa ra một phía của vấn đề là…"
+            },
+            "options": [
+              "signataire",
+              "inutile",
+              "partial"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "partial = one-sided (the opposite: objectif, impartial).",
+              "vi": "partial = phiến diện (trái nghĩa: objectif, impartial)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w46d01-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 14,
+        "60": 18
+      },
+      "outcomes": [
+        "o-verbes-intro",
+        "o-lire-intention"
+      ],
+      "title": {
+        "en": "Grammar: the verb that reports also judges",
+        "vi": "Ngữ pháp: động từ thuật lại cũng là động từ đánh giá"
+      },
+      "grammarTopic": {
+        "id": "g-verbes-introducteurs",
+        "level": "b2",
+        "title": {
+          "en": "Reporting verbs and stance: affirmer, souligner, reconnaître, admettre, prétendre que + indicative; nier que + subjunctive; selon / d’après; l’auteur cherche à + infinitive",
+          "vi": "Động từ thuật lại và lập trường: affirmer, souligner, reconnaître, admettre, prétendre que + trần thuật; nier que + subjonctif; selon / d’après; l’auteur cherche à + nguyên mẫu"
+        }
+      },
+      "steps": [
+        {
+          "id": "w46d01-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "« Il dit que… » is not enough",
+            "vi": "« Il dit que… » là chưa đủ"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "Choose a reporting verb that says exactly what the author does — and what you think of it.",
+                "vi": "Chọn một động từ thuật lại nói chính xác tác giả làm gì — và bạn nghĩ gì về điều đó."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Verb",
+                  "vi": "Động từ"
+                },
+                {
+                  "en": "What it shows",
+                  "vi": "Nó cho thấy gì"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  "affirmer que",
+                  {
+                    "en": "the author states it firmly (neutral)",
+                    "vi": "tác giả khẳng định chắc chắn (trung tính)"
+                  },
+                  "Les artistes affirment que la tour est inutile."
+                ],
+                [
+                  "souligner que",
+                  {
+                    "en": "the author stresses an important point",
+                    "vi": "tác giả nhấn mạnh một điểm quan trọng"
+                  },
+                  "Ils soulignent que Paris est une ville d’art."
+                ],
+                [
+                  "reconnaître / admettre que",
+                  {
+                    "en": "the author concedes a point against his own side",
+                    "vi": "tác giả nhượng bộ một điểm bất lợi cho phía mình"
+                  },
+                  "Eiffel admet que la tour est très haute."
+                ],
+                [
+                  "prétendre que",
+                  {
+                    "en": "the author claims it — and you, the reporter, doubt it",
+                    "vi": "tác giả cho là vậy — còn bạn, người thuật lại, nghi ngờ"
+                  },
+                  "Ils prétendent que la tour va défigurer Paris."
+                ],
+                [
+                  "nier que (+ subjonctif)",
+                  {
+                    "en": "the author says it is not true",
+                    "vi": "tác giả nói điều đó không đúng"
+                  },
+                  "Eiffel nie que la tour soit inutile."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Two other tools: selon / d’après + the source (« Selon les artistes, la tour est monstrueuse ») and l’auteur cherche à + infinitive for the intention (« Les signataires cherchent à arrêter les travaux »). Careful: prétendre is a false friend — it does not mean « to pretend » (faire semblant).",
+                "vi": "Hai công cụ khác: selon / d’après + nguồn (« Theo các nghệ sĩ, tòa tháp thật quái dị ») và l’auteur cherche à + nguyên mẫu để nói ý đồ (« Những người ký tên tìm cách dừng công trình »). Cẩn thận: prétendre là từ dễ nhầm — nó không có nghĩa « to pretend » (giả vờ, tiếng Pháp là faire semblant)."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Il nie que la tour est inutile.",
+                  "Il nie que la tour soit inutile.",
+                  {
+                    "en": "nier que → subjunctive, like douter que (week 42).",
+                    "vi": "nier que → subjonctif, giống douter que (tuần 42)."
+                  }
+                ],
+                [
+                  "Il prétend être malade. (meaning « he is pretending »)",
+                  "Il fait semblant d’être malade.",
+                  {
+                    "en": "« to pretend » = faire semblant; prétendre = to claim.",
+                    "vi": "« giả vờ » = faire semblant; prétendre = cho là, tự nhận."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w46d01-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "You doubt what the newspaper says. You write: « Le journal … que tout va bien. »",
+              "vi": "Bạn nghi ngờ điều tờ báo nói. Bạn viết: « Le journal … que tout va bien. »"
+            },
+            "options": [
+              "souligne",
+              "prétend",
+              "reconnaît"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "prétendre que = the reporter does not believe it.",
+              "vi": "prétendre que = người thuật lại không tin."
+            }
+          }
+        },
+        {
+          "id": "w46d01-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "« Eiffel nie que sa tour … inutile. »",
+              "vi": "« Eiffel nie que sa tour … inutile. » (Eiffel phủ nhận rằng tòa tháp của ông vô ích.)"
+            },
+            "options": [
+              "est",
+              "soit",
+              "sera"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "nier que → subjunctive.",
+              "vi": "nier que → subjonctif."
+            }
+          }
+        },
+        {
+          "id": "w46d01-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "The author concedes a point that goes against his own side:",
+              "vi": "Tác giả nhượng bộ một điểm bất lợi cho phía mình:"
+            },
+            "options": [
+              "Il nie que le projet soit difficile.",
+              "Il prétend que le projet est difficile.",
+              "Il reconnaît que le projet est difficile."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "reconnaître que = to concede.",
+              "vi": "reconnaître que = thừa nhận, nhượng bộ."
+            }
+          }
+        },
+        {
+          "id": "w46d01-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "Complete with one word: « ___ les signataires, la tour est monstrueuse. » (according to)",
+              "vi": "Hoàn thành bằng một từ: « ___ les signataires, la tour est monstrueuse. » (theo)"
+            },
+            "accepted": [
+              "Selon",
+              "selon",
+              "D’après",
+              "d’après"
+            ],
+            "explanation": {
+              "en": "selon or d’après + the source.",
+              "vi": "selon hoặc d’après + nguồn."
+            },
+            "frame": "___ les signataires, la tour est monstrueuse."
+          }
+        },
+        {
+          "id": "w46d01-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "Put in order: “The signatories are trying to stop the work.”",
+              "vi": "Sắp xếp: “Những người ký tên tìm cách dừng công trình.”"
+            },
+            "tokens": [
+              "à arrêter",
+              "les travaux.",
+              "Les signataires",
+              "cherchent"
+            ],
+            "answer": [
+              "Les signataires",
+              "cherchent",
+              "à arrêter",
+              "les travaux."
+            ],
+            "explanation": {
+              "en": "chercher à + infinitive = to try to (intention).",
+              "vi": "chercher à + nguyên mẫu = tìm cách (ý đồ)."
+            }
+          }
+        },
+        {
+          "id": "w46d01-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "« Il prétend être architecte » means…",
+              "vi": "« Il prétend être architecte » nghĩa là…"
+            },
+            "options": [
+              "He is certainly an architect.",
+              "He pretends to be an architect for fun.",
+              "He claims to be an architect (I am not sure it is true)."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "prétendre = to claim, often with doubt. A false friend!",
+              "vi": "prétendre = tự nhận, thường kèm nghi ngờ. Từ dễ nhầm!"
+            },
+            "optionsVi": [
+              "Anh ta chắc chắn là kiến trúc sư.",
+              "Anh ta giả vờ làm kiến trúc sư cho vui.",
+              "Anh ta tự nhận là kiến trúc sư (tôi không chắc điều đó đúng)."
+            ]
+          }
+        },
+        {
+          "id": "w46d01-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "Match each verb with what the author does.",
+              "vi": "Nối mỗi động từ với việc tác giả làm."
+            },
+            "pairs": [
+              [
+                "souligner",
+                {
+                  "en": "stresses a point",
+                  "vi": "nhấn mạnh một điểm"
+                }
+              ],
+              [
+                "admettre",
+                {
+                  "en": "concedes a point",
+                  "vi": "nhượng bộ một điểm"
+                }
+              ],
+              [
+                "nier",
+                {
+                  "en": "says it is not true",
+                  "vi": "nói rằng điều đó không đúng"
+                }
+              ],
+              [
+                "prétendre",
+                {
+                  "en": "claims (the reporter doubts)",
+                  "vi": "tự cho là (người thuật lại nghi ngờ)"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "The reporting verb is already a judgement.",
+              "vi": "Động từ thuật lại đã là một sự đánh giá."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w46d01-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-verbes-intro"
+      ],
+      "title": {
+        "en": "Pronunciation: il admet / ils admettent",
+        "vi": "Phát âm: il admet / ils admettent"
+      },
+      "steps": [
+        {
+          "id": "w46d01-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Hearing singular and plural",
+            "vi": "Nghe số ít và số nhiều"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Verb",
+                  "vi": "Động từ"
+                },
+                {
+                  "en": "il / elle",
+                  "vi": "il / elle"
+                },
+                {
+                  "en": "ils / elles",
+                  "vi": "ils / elles"
+                }
+              ],
+              "rows": [
+                [
+                  "affirmer",
+                  "il affirme [a.fiʁm]",
+                  {
+                    "en": "ils affirment [il.za.fiʁm] — same verb sound; only the liaison [z] tells you",
+                    "vi": "ils affirment [il.za.fiʁm] — động từ đọc giống hệt; chỉ có nối âm [z] cho biết"
+                  }
+                ],
+                [
+                  "admettre",
+                  "il admet [ad.mɛ]",
+                  "ils admettent [il.zad.mɛt]"
+                ],
+                [
+                  "reconnaître",
+                  "il reconnaît [ʁə.kɔ.nɛ]",
+                  "ils reconnaissent [ʁə.kɔ.nɛs]"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "With -er verbs, singular and plural sound the same before a consonant (il souligne / ils soulignent). With admettre or reconnaître, the plural adds a consonant you can hear.",
+                "vi": "Với động từ -er, số ít và số nhiều đọc giống nhau trước phụ âm (il souligne / ils soulignent). Với admettre hay reconnaître, số nhiều thêm một phụ âm nghe được."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w46d01-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "sounds",
+            "prompt": {
+              "en": "Listen. One person or several?",
+              "vi": "Nghe. Một người hay nhiều người?"
+            },
+            "options": [
+              "one (il admet)",
+              "several (ils admettent)"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "[ad.mɛt]: the final [t] = plural.",
+              "vi": "[ad.mɛt]: âm [t] cuối = số nhiều."
+            },
+            "audio": "Ils admettent que la tour est belle.",
+            "optionsVi": [
+              "một (il admet)",
+              "nhiều (ils admettent)"
+            ]
+          }
+        },
+        {
+          "id": "w46d01-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "sounds",
+            "prompt": {
+              "en": "Listen. One person or several?",
+              "vi": "Nghe. Một người hay nhiều người?"
+            },
+            "options": [
+              "one (il reconnaît)",
+              "several (ils reconnaissent)"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "[ʁə.kɔ.nɛ] with no [s] = singular.",
+              "vi": "[ʁə.kɔ.nɛ] không có [s] = số ít."
+            },
+            "audio": "Il reconnaît que le projet est difficile.",
+            "optionsVi": [
+              "một (il reconnaît)",
+              "nhiều (ils reconnaissent)"
+            ]
+          }
+        },
+        {
+          "id": "w46d01-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Les artistes affirment que la tour est inutile."
+            ],
+            "explanation": {
+              "en": "affirment: the -ent is silent.",
+              "vi": "affirment: đuôi -ent không đọc."
+            },
+            "audio": "Les artistes affirment que la tour est inutile.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w46d01-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-verbes-intro",
+        "o-lire-intention"
+      ],
+      "title": {
+        "en": "Listening: back in salle 12",
+        "vi": "Nghe: trở lại phòng 12"
+      },
+      "steps": [
+        {
+          "id": "w46d01-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "« L’inutile et monstrueuse tour Eiffel »",
+            "vi": "« Tòa tháp Eiffel vô ích và quái dị »"
+          },
+          "context": {
+            "en": "Monday 6 September, the first evening class of the year, salle 12. Mme Dubois (vous with the class) hands out a short text from 1887. Linh, Minh, Mei and Yuki are there.",
+            "vi": "Thứ hai, ngày 6 tháng chín, buổi học tối đầu tiên của năm, phòng 12. Cô Dubois (xưng vous với cả lớp) phát một văn bản ngắn từ năm 1887. Linh, Minh, Mei và Yuki có mặt."
+          },
+          "lines": [
+            {
+              "sp": "Mme Dubois",
+              "fr": "Bonsoir et bonne rentrée ! On commence l’année avec un texte célèbre : la « Protestation des artistes », publiée dans le journal Le Temps le 14 février 1887. Les signataires y parlent de « l’inutile et monstrueuse tour Eiffel ».",
+              "en": "Good evening and welcome back! We’re starting the year with a famous text: the “Artists’ Protest”, published in the newspaper Le Temps on 14 February 1887. The signatories speak of “the useless and monstrous Eiffel Tower”.",
+              "vi": "Chào cả lớp và chúc mừng năm học mới! Chúng ta mở đầu năm bằng một văn bản nổi tiếng: « Lời phản đối của các nghệ sĩ », đăng trên báo Le Temps ngày 14 tháng hai năm 1887. Những người ký tên gọi đó là « tòa tháp Eiffel vô ích và quái dị »."
+            },
+            {
+              "sp": "Minh",
+              "fr": "Monstrueuse ? Mais c’est le symbole de Paris !",
+              "en": "Monstrous? But it’s the symbol of Paris!",
+              "vi": "Quái dị ư? Nhưng đó là biểu tượng của Paris mà!"
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Aujourd’hui, oui. Mais la tour n’existait pas encore : elle a été construite pour l’Exposition universelle de 1889. Alors, que font les auteurs ? Ils décrivent, ou ils cherchent à convaincre ?",
+              "en": "Today, yes. But the tower didn’t exist yet: it was built for the Universal Exhibition of 1889. So what are the authors doing? Are they describing, or trying to convince?",
+              "vi": "Ngày nay thì đúng. Nhưng lúc đó tòa tháp chưa tồn tại: nó được xây cho Triển lãm Thế giới năm 1889. Vậy các tác giả đang làm gì? Họ mô tả, hay họ tìm cách thuyết phục?"
+            },
+            {
+              "sp": "Mei",
+              "fr": "Ils cherchent à convaincre. Le texte est très partial : ils ne donnent aucun argument pour la tour.",
+              "en": "They’re trying to convince. The text is very one-sided: they give no argument for the tower.",
+              "vi": "Họ tìm cách thuyết phục. Văn bản rất phiến diện: họ không đưa ra lý lẽ nào ủng hộ tòa tháp."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Donc, dans mon résumé, je ne vais pas écrire « ils disent que la tour est monstrueuse ». Je vais écrire « ils prétendent que la tour va défigurer Paris ».",
+              "en": "So in my summary I won’t write “they say the tower is monstrous”. I’ll write “they claim the tower will disfigure Paris”.",
+              "vi": "Vậy trong bài tóm tắt, em sẽ không viết « họ nói tòa tháp quái dị ». Em sẽ viết « họ khăng khăng rằng tòa tháp sẽ làm xấu Paris »."
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "Très bien, Linh : avec « prétendre », vous montrez que vous n’êtes pas d’accord. Et une petite histoire pour finir : on raconte que Maupassant, l’un des signataires, déjeunait souvent au restaurant de la tour… parce que c’était le seul endroit de Paris d’où on ne la voyait pas !",
+              "en": "Very good, Linh: with “prétendre” you show that you don’t agree. And a little story to finish: it is said that Maupassant, one of the signatories, often had lunch at the tower’s restaurant… because it was the only place in Paris from which you couldn’t see it!",
+              "vi": "Rất tốt, Linh: với « prétendre », em cho thấy em không đồng ý. Và một câu chuyện nhỏ để kết thúc: người ta kể rằng Maupassant, một trong những người ký tên, thường ăn trưa ở nhà hàng trên tháp… vì đó là nơi duy nhất ở Paris mà người ta không nhìn thấy nó!"
+            },
+            {
+              "sp": "Yuki",
+              "fr": "C’est vrai, cette histoire ?",
+              "en": "Is that story true?",
+              "vi": "Chuyện đó có thật không ạ?"
+            },
+            {
+              "sp": "Mme Dubois",
+              "fr": "On la raconte depuis longtemps, mais je ne peux pas affirmer qu’elle est vraie. Voilà une bonne leçon de lecture critique !",
+              "en": "People have told it for a long time, but I can’t state that it is true. There’s a good lesson in critical reading!",
+              "vi": "Người ta kể chuyện này từ lâu, nhưng cô không thể khẳng định là nó có thật. Đó là một bài học hay về đọc phản biện!"
+            }
+          ],
+          "glossary": [
+            [
+              "Le Temps",
+              {
+                "en": "a major Paris daily newspaper of the nineteenth century",
+                "vi": "một nhật báo lớn ở Paris thế kỷ XIX"
+              }
+            ],
+            [
+              "l’Exposition universelle de 1889",
+              {
+                "en": "the Paris world’s fair of 1889, for the centenary of the Revolution",
+                "vi": "Triển lãm Thế giới ở Paris năm 1889, kỷ niệm một trăm năm Cách mạng"
+              }
+            ],
+            [
+              "monstrueux / monstrueuse",
+              {
+                "en": "monstrous",
+                "vi": "quái dị"
+              }
+            ],
+            [
+              "défigurer",
+              {
+                "en": "to disfigure, to spoil the look of",
+                "vi": "làm xấu đi, làm biến dạng"
+              }
+            ],
+            [
+              "on raconte que",
+              {
+                "en": "it is said that (a story, not a proven fact)",
+                "vi": "người ta kể rằng (một câu chuyện, không phải sự thật đã được chứng minh)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w46d01-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "When and where was the « Protestation des artistes » published?",
+              "vi": "« Lời phản đối của các nghệ sĩ » được đăng khi nào và ở đâu?"
+            },
+            "options": [
+              "In Le Temps, 14 February 1887",
+              "In Le Monde, 1889",
+              "On the tower itself, 1900"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Le Temps, 14 février 1887 — two years before the tower opened.",
+              "vi": "Le Temps, 14 tháng hai năm 1887 — hai năm trước khi tòa tháp khánh thành."
+            },
+            "optionsVi": [
+              "Trên báo Le Temps, 14 tháng hai năm 1887",
+              "Trên báo Le Monde, năm 1889",
+              "Trên chính tòa tháp, năm 1900"
+            ]
+          }
+        },
+        {
+          "id": "w46d01-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "According to Mei, why is the text « partial »?",
+              "vi": "Theo Mei, vì sao văn bản « partial »?"
+            },
+            "options": [
+              "It gives no argument for the tower",
+              "It is too short",
+              "It is written in old French"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Only one side is given: a one-sided text.",
+              "vi": "Chỉ có một phía: văn bản phiến diện."
+            },
+            "optionsVi": [
+              "Nó không đưa ra lý lẽ nào ủng hộ tòa tháp",
+              "Nó quá ngắn",
+              "Nó viết bằng tiếng Pháp cổ"
+            ]
+          }
+        },
+        {
+          "id": "w46d01-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "Why does Linh choose « prétendent » in her summary?",
+              "vi": "Vì sao Linh chọn « prétendent » trong bài tóm tắt?"
+            },
+            "options": [
+              "To show that she does not agree with the artists",
+              "Because it means « to pretend »",
+              "Because it is more polite"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "prétendre que = the reporter doubts the claim.",
+              "vi": "prétendre que = người thuật lại nghi ngờ điều được nói."
+            },
+            "optionsVi": [
+              "Để cho thấy cô không đồng ý với các nghệ sĩ",
+              "Vì nó có nghĩa là « giả vờ »",
+              "Vì nó lịch sự hơn"
+            ]
+          }
+        },
+        {
+          "id": "w46d01-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "The Maupassant story: what does Mme Dubois say about it?",
+              "vi": "Chuyện về Maupassant: cô Dubois nói gì về nó?"
+            },
+            "options": [
+              "It is told, but she cannot state that it is true",
+              "It is a proven fact",
+              "Maupassant wrote it himself"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "« on raconte que… je ne peux pas affirmer qu’elle est vraie » — a story, not a proof.",
+              "vi": "« người ta kể rằng… cô không thể khẳng định là nó có thật » — một câu chuyện, không phải bằng chứng."
+            },
+            "optionsVi": [
+              "Người ta kể vậy, nhưng cô không thể khẳng định là thật",
+              "Đó là sự thật đã được chứng minh",
+              "Chính Maupassant viết ra"
+            ]
+          }
+        },
+        {
+          "id": "w46d01-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "Why was the Eiffel Tower built?",
+              "vi": "Tháp Eiffel được xây để làm gì?"
+            },
+            "options": [
+              "For the Exposition universelle of 1889",
+              "As a church tower",
+              "For the 1924 Olympic Games"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "For the 1889 world’s fair, the centenary of the Revolution.",
+              "vi": "Cho Triển lãm Thế giới năm 1889, kỷ niệm một trăm năm Cách mạng."
+            },
+            "optionsVi": [
+              "Cho Triển lãm Thế giới năm 1889",
+              "Làm tháp chuông nhà thờ",
+              "Cho Thế vận hội năm 1924"
+            ]
+          }
+        },
+        {
+          "id": "w46d01-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Ils prétendent que la tour va défigurer Paris."
+            ],
+            "explanation": {
+              "en": "prétendent: the -ent is silent.",
+              "vi": "prétendent: đuôi -ent không đọc."
+            },
+            "audio": "Ils prétendent que la tour va défigurer Paris.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w46d01-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-verbes-intro",
+        "o-lire-intention"
+      ],
+      "title": {
+        "en": "Writing: report the artists’ view",
+        "vi": "Viết: thuật lại quan điểm của các nghệ sĩ"
+      },
+      "steps": [
+        {
+          "id": "w46d01-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "In 50–70 words, report what the signatories of 1887 say and want, then give your view. Use at least three different reporting tools: affirmer / souligner / prétendre / nier que…, selon…, ils cherchent à…",
+            "vi": "Trong 50–70 từ, thuật lại những gì người ký tên năm 1887 nói và muốn, rồi nêu quan điểm của bạn. Dùng ít nhất ba công cụ thuật lại khác nhau: affirmer / souligner / prétendre / nier que…, selon…, ils cherchent à…"
+          },
+          "model": "En 1887, des artistes publient une protestation contre la tour Eiffel. Selon eux, la tour est inutile et monstrueuse. Ils soulignent que Paris est une ville d’art et d’histoire, et ils prétendent que la tour va défigurer la capitale. Ils cherchent à arrêter les travaux. À mon avis, ils avaient tort : aujourd’hui, personne ne nie que la tour soit devenue le symbole de Paris.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(affirm|soulign|prétend|reconn|admet|nie)",
+              "label": {
+                "en": "A precise reporting verb.",
+                "vi": "Một động từ thuật lại chính xác."
+              },
+              "miss": {
+                "en": "Use affirmer, souligner, prétendre, reconnaître, admettre or nier.",
+                "vi": "Dùng affirmer, souligner, prétendre, reconnaître, admettre hoặc nier."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(selon|d[’']après)",
+              "label": {
+                "en": "selon / d’après.",
+                "vi": "selon / d’après."
+              },
+              "miss": {
+                "en": "Name the source with selon or d’après.",
+                "vi": "Nêu nguồn bằng selon hoặc d’après."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])cherch\\w* à",
+              "label": {
+                "en": "The intention.",
+                "vi": "Ý đồ."
+              },
+              "miss": {
+                "en": "Say what they want: ils cherchent à + infinitive.",
+                "vi": "Nói họ muốn gì: ils cherchent à + nguyên mẫu."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "No « ils disent que » three times!",
+              "vi": "Đừng viết « ils disent que » ba lần!"
+            },
+            {
+              "en": "50–70 words.",
+              "vi": "50–70 từ."
+            }
+          ]
+        },
+        {
+          "id": "w46d01-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Tell a friend about the 1887 protest in two sentences, with prétendre and the Maupassant story (told as a story: on raconte que…).",
+            "vi": "Kể cho một người bạn về cuộc phản đối năm 1887 trong hai câu, với prétendre và chuyện về Maupassant (kể như một câu chuyện: on raconte que…)."
+          },
+          "question": "C’était quoi, cette protestation ?",
+          "reference": "En 1887, des artistes prétendaient que la tour Eiffel allait défigurer Paris. On raconte même que Maupassant déjeunait à la tour pour ne pas la voir !"
+        }
+      ]
+    },
+    {
+      "id": "w46d01-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 4,
+        "60": 6
+      },
+      "outcomes": [
+        "o-verbes-intro"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w46d01-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "Which verb shows that the reporter doubts the claim?",
+              "vi": "Động từ nào cho thấy người thuật lại nghi ngờ điều được nói?"
+            },
+            "options": [
+              "souligner",
+              "prétendre",
+              "affirmer"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "prétendre que.",
+              "vi": "prétendre que."
+            }
+          }
+        },
+        {
+          "id": "w46d01-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "« Il nie que ce texte … important. »",
+              "vi": "« Il nie que ce texte … important. »"
+            },
+            "options": [
+              "est",
+              "soit",
+              "a"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "nier que → subjunctive.",
+              "vi": "nier que → subjonctif."
+            }
+          }
+        },
+        {
+          "id": "w46d01-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The Eiffel Tower opened for…",
+              "vi": "Tháp Eiffel khánh thành nhân dịp…"
+            },
+            "options": [
+              "the Exposition universelle of 1889",
+              "the Olympic Games of 1924",
+              "the year 1887"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "1889, a century after 1789.",
+              "vi": "1889, một thế kỷ sau năm 1789."
+            },
+            "optionsVi": [
+              "Triển lãm Thế giới năm 1889",
+              "Thế vận hội năm 1924",
+              "năm 1887"
+            ]
+          }
+        },
+        {
+          "id": "w46d01-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "nominalisation",
+            "prompt": {
+              "en": "Review (week 45): the noun for the action of « protester » is…",
+              "vi": "Ôn (tuần 45): danh từ chỉ hành động của « protester » là…"
+            },
+            "options": [
+              "la protestation",
+              "le protestant",
+              "protesté"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "-tion: la protestation. (un protestant = a Protestant; protesté is a participle.)",
+              "vi": "-tion: la protestation. (un protestant = tín đồ Tin Lành; protesté là phân từ.)"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

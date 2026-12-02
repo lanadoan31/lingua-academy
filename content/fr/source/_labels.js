@@ -140,6 +140,7 @@ module.exports = {
     debate: L('Debating', 'Tranh luận'),
     certainty: L('Certainty and doubt', 'Chắc chắn và nghi ngờ'),
     nominalisation: L('Nominalisation (verb → noun)', 'Danh từ hóa (động từ → danh từ)'),
+    'critical-reading': L('Critical reading', 'Đọc phản biện'),
   },
   pos: {
     determiner: L('determiner', 'từ hạn định'), verb: L('verb', 'động từ'), pronoun: L('pronoun', 'đại từ'),

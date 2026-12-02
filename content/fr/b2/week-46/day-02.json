@@ -1,0 +1,1099 @@
+{
+  "id": "fr-b2-w46-d02",
+  "language": "fr",
+  "level": "b2",
+  "week": 46,
+  "day": 2,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-02",
+    "aiReview": {
+      "date": "2026-12-02",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Fact, opinion or rumour: dates, figures and named sources; à mon avis, il est scandaleux que + subjunctive; il paraît que, soi-disant, the conditionnel of caution. Story: Linh and Bastien listen to a radio debate on the Louvre Pyramid (Tuesday 7 September). Culture: I. M. Pei's pyramid (opened 1989), the 1980s controversy, the false « 666 panes » rumour made famous by a novel, the Louvre as a museum since 1793. Pronunciation: hearing years and figures (TTS-safe items, no intonation judgements). Review: soi-disant translated as tự xưng; quoted French kept in Vietnamese stems; the dictation now accepts the figure 666 in digits; scandaleux glossed."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Fact, opinion or rumour? — a radio debate",
+    "vi": "Sự thật, ý kiến hay tin đồn? — một cuộc tranh luận trên radio"
+  },
+  "prerequisites": [
+    "fr-b2-w46-d01"
+  ],
+  "outcomes": [
+    {
+      "id": "o-fait-opinion",
+      "en": "Tell facts, opinions and unverified claims apart, by their markers.",
+      "vi": "Phân biệt sự thật, ý kiến và thông tin chưa kiểm chứng qua các dấu hiệu."
+    },
+    {
+      "id": "o-ecoute-debat",
+      "en": "Follow a radio debate and say who thinks what.",
+      "vi": "Theo dõi một cuộc tranh luận trên radio và nói ai nghĩ gì."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-un-fait",
+      "fr": "fait",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "faits",
+      "ipa": "fɛ",
+      "en": "fact",
+      "vi": "sự kiện, sự thật",
+      "ex": {
+        "fr": "C’est un fait : la pyramide a ouvert en 1989.",
+        "en": "It’s a fact: the pyramid opened in 1989.",
+        "vi": "Đó là sự thật: kim tự tháp mở cửa năm 1989."
+      },
+      "note": {
+        "en": "The t is often pronounced in « un fait » [fɛt] when it is alone at the end of a sentence; both [fɛ] and [fɛt] are heard.",
+        "vi": "Âm t thường được đọc trong « un fait » [fɛt] khi đứng một mình cuối câu; cả [fɛ] và [fɛt] đều nghe thấy."
+      }
+    },
+    {
+      "id": "v-soi-disant",
+      "fr": "soi-disant",
+      "pos": "adjective",
+      "ipa": "swa.di.zɑ̃",
+      "en": "so-called, supposedly",
+      "vi": "gọi là, nghe đâu (nghi ngờ)",
+      "ex": {
+        "fr": "C’est un soi-disant expert.",
+        "en": "He’s a so-called expert.",
+        "vi": "Đó là một kẻ tự xưng là chuyên gia."
+      },
+      "note": {
+        "en": "Never changes form: une soi-disant experte. It shows doubt.",
+        "vi": "Không bao giờ đổi dạng: une soi-disant experte. Nó thể hiện sự nghi ngờ."
+      }
+    },
+    {
+      "id": "v-fiable",
+      "fr": "fiable",
+      "pos": "adjective",
+      "ipa": "fjabl",
+      "en": "reliable",
+      "vi": "đáng tin cậy",
+      "ex": {
+        "fr": "Cette source est-elle fiable ?",
+        "en": "Is this source reliable?",
+        "vi": "Nguồn này có đáng tin cậy không?"
+      },
+      "note": null
+    },
+    {
+      "id": "v-il-parait",
+      "fr": "il paraît que",
+      "pos": "expression",
+      "ipa": "il pa.ʁɛ kə",
+      "en": "apparently, I’ve heard that",
+      "vi": "nghe nói là",
+      "ex": {
+        "fr": "Il paraît que la pyramide a 666 vitres.",
+        "en": "Apparently the pyramid has 666 panes.",
+        "vi": "Nghe nói kim tự tháp có 666 tấm kính."
+      },
+      "note": {
+        "en": "+ indicative. It reports a rumour: you have not checked it.",
+        "vi": "+ thức trần thuật. Nó thuật lại một lời đồn: bạn chưa kiểm chứng."
+      }
+    },
+    {
+      "id": "v-chiffre",
+      "fr": "chiffre",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "chiffres",
+      "ipa": "ʃifʁ",
+      "en": "figure, number",
+      "vi": "con số",
+      "ex": {
+        "fr": "Ce chiffre est faux.",
+        "en": "This figure is wrong.",
+        "vi": "Con số này sai."
+      },
+      "note": null
+    },
+    {
+      "id": "v-pyramide",
+      "fr": "pyramide",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "pyramides",
+      "ipa": "pi.ʁa.mid",
+      "en": "pyramid",
+      "vi": "kim tự tháp",
+      "ex": {
+        "fr": "La pyramide du Louvre est en verre.",
+        "en": "The Louvre pyramid is made of glass.",
+        "vi": "Kim tự tháp Louvre làm bằng kính."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w46d02-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-fait-opinion"
+      ],
+      "title": {
+        "en": "New words: checking what you hear",
+        "vi": "Từ mới: kiểm chứng điều bạn nghe"
+      },
+      "words": [
+        "v-un-fait",
+        "v-soi-disant",
+        "v-fiable",
+        "v-il-parait",
+        "v-chiffre",
+        "v-pyramide"
+      ],
+      "steps": [
+        {
+          "id": "w46d02-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "un fait",
+                {
+                  "en": "a fact",
+                  "vi": "một sự thật"
+                }
+              ],
+              [
+                "soi-disant",
+                {
+                  "en": "so-called",
+                  "vi": "tự xưng (nghi ngờ)"
+                }
+              ],
+              [
+                "fiable",
+                {
+                  "en": "reliable",
+                  "vi": "đáng tin cậy"
+                }
+              ],
+              [
+                "il paraît que",
+                {
+                  "en": "apparently",
+                  "vi": "nghe nói là"
+                }
+              ],
+              [
+                "un chiffre",
+                {
+                  "en": "a figure",
+                  "vi": "một con số"
+                }
+              ],
+              [
+                "une pyramide",
+                {
+                  "en": "a pyramid",
+                  "vi": "một kim tự tháp"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w46d02-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "« Un soi-disant expert » — the speaker…",
+              "vi": "« Un soi-disant expert » — người nói…"
+            },
+            "options": [
+              "is the expert",
+              "admires the expert",
+              "doubts that he is an expert"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "soi-disant shows doubt.",
+              "vi": "soi-disant thể hiện sự nghi ngờ."
+            },
+            "optionsVi": [
+              "chính là chuyên gia",
+              "ngưỡng mộ chuyên gia",
+              "nghi ngờ rằng ông ta là chuyên gia"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w46d02-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-fait-opinion"
+      ],
+      "title": {
+        "en": "Grammar: three kinds of sentence",
+        "vi": "Ngữ pháp: ba loại câu"
+      },
+      "grammarTopic": {
+        "id": "g-fait-opinion-rumeur",
+        "level": "b2",
+        "title": {
+          "en": "Fact, opinion or rumour: dates, figures and named sources; à mon avis, je trouve que, il est scandaleux que + subjunctive; il paraît que, on dit que, soi-disant, the conditionnel of caution",
+          "vi": "Sự thật, ý kiến hay tin đồn: ngày tháng, con số và nguồn có tên; à mon avis, je trouve que, il est scandaleux que + subjonctif; il paraît que, on dit que, soi-disant, conditionnel thận trọng"
+        }
+      },
+      "steps": [
+        {
+          "id": "w46d02-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Listen for the markers",
+            "vi": "Hãy nghe các dấu hiệu"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Kind",
+                  "vi": "Loại"
+                },
+                {
+                  "en": "Markers",
+                  "vi": "Dấu hiệu"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "a fact",
+                    "vi": "sự thật"
+                  },
+                  {
+                    "en": "a date, a figure, a named source, the indicative",
+                    "vi": "ngày tháng, con số, nguồn có tên, thức trần thuật"
+                  },
+                  "La pyramide a ouvert en 1989."
+                ],
+                [
+                  {
+                    "en": "an opinion",
+                    "vi": "ý kiến"
+                  },
+                  "à mon avis · je trouve que · il est scandaleux que + subjonctif",
+                  "À mon avis, elle est magnifique."
+                ],
+                [
+                  {
+                    "en": "an unverified claim",
+                    "vi": "thông tin chưa kiểm chứng"
+                  },
+                  {
+                    "en": "il paraît que · on dit que · soi-disant · the conditionnel (week 43)",
+                    "vi": "il paraît que · on dit que · soi-disant · conditionnel (tuần 43)"
+                  },
+                  "La pyramide aurait 666 vitres."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "A good listener asks three questions: Who says it? Can it be checked? Is it a judgement? The conditionnel is the journalist’s way to say « I have not checked »: « Le ministre serait malade » = he is said to be ill.",
+                "vi": "Một người nghe tốt đặt ba câu hỏi: Ai nói? Có kiểm chứng được không? Có phải là một nhận định không? Conditionnel là cách nhà báo nói « tôi chưa kiểm chứng »: « Le ministre serait malade » = nghe nói ông bộ trưởng bị ốm."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w46d02-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "« La pyramide a été dessinée par l’architecte I. M. Pei. » This is…",
+              "vi": "« La pyramide a été dessinée par l’architecte I. M. Pei. » Đây là…"
+            },
+            "options": [
+              "a rumour",
+              "an opinion",
+              "a fact"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "A name that can be checked, the indicative.",
+              "vi": "Một cái tên kiểm chứng được, thức trần thuật."
+            },
+            "optionsVi": [
+              "một tin đồn",
+              "một ý kiến",
+              "một sự thật"
+            ]
+          }
+        },
+        {
+          "id": "w46d02-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "« Il est scandaleux qu’on … du verre au Louvre ! » (mettre)",
+              "vi": "« Il est scandaleux qu’on … du verre au Louvre ! » (mettre) (Thật đáng phẫn nộ khi người ta đặt kính ở Louvre!)"
+            },
+            "options": [
+              "met",
+              "mette",
+              "mettra"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "An opinion: il est scandaleux que + subjunctive.",
+              "vi": "Một ý kiến: il est scandaleux que + subjonctif."
+            }
+          }
+        },
+        {
+          "id": "w46d02-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "conditionnel",
+            "prompt": {
+              "en": "A journalist has not checked the figure: « La pyramide … 666 vitres. »",
+              "vi": "Nhà báo chưa kiểm chứng con số: « La pyramide … 666 vitres. »"
+            },
+            "options": [
+              "a",
+              "aurait",
+              "avait"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The conditionnel of caution (week 43).",
+              "vi": "Conditionnel thận trọng (tuần 43)."
+            }
+          }
+        },
+        {
+          "id": "w46d02-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "Match each sentence with its kind.",
+              "vi": "Nối mỗi câu với loại của nó."
+            },
+            "pairs": [
+              [
+                "Il paraît que la pyramide va fermer.",
+                {
+                  "en": "a rumour",
+                  "vi": "một tin đồn"
+                }
+              ],
+              [
+                "À mon avis, elle est trop moderne.",
+                {
+                  "en": "an opinion",
+                  "vi": "một ý kiến"
+                }
+              ],
+              [
+                "Le musée a ouvert la pyramide en 1989.",
+                {
+                  "en": "a fact",
+                  "vi": "một sự thật"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Rumour, opinion, fact.",
+              "vi": "Tin đồn, ý kiến, sự thật."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w46d02-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 16,
+        "60": 21
+      },
+      "outcomes": [
+        "o-fait-opinion",
+        "o-ecoute-debat"
+      ],
+      "title": {
+        "en": "Listening: « Faut-il aimer la pyramide ? »",
+        "vi": "Nghe: « Có nên yêu kim tự tháp không? »"
+      },
+      "steps": [
+        {
+          "id": "w46d02-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "On the radio: two guests, one pyramid",
+            "vi": "Trên radio: hai khách mời, một kim tự tháp"
+          },
+          "context": {
+            "en": "Tuesday 7 September, 12 h 30. Linh and Bastien eat a sandwich in a park and listen to a culture programme on a local radio. Two guests: an architect and a journalist. The presenter uses vous.",
+            "vi": "Thứ ba, ngày 7 tháng chín, 12 giờ 30. Linh và Bastien ăn bánh mì kẹp trong công viên và nghe một chương trình văn hóa trên một đài phát thanh địa phương. Hai khách mời: một kiến trúc sư và một nhà báo. Người dẫn chương trình xưng vous."
+          },
+          "lines": [
+            {
+              "sp": "La présentatrice",
+              "fr": "Bonjour à tous. Aujourd’hui, un vieux débat : la pyramide du Louvre. Elle a été dessinée par l’architecte I. M. Pei et elle a ouvert au public en 1989. Madame l’architecte, vous l’aimez ?",
+              "en": "Hello everyone. Today, an old debate: the Louvre pyramid. It was designed by the architect I. M. Pei and opened to the public in 1989. Madam architect, do you like it?",
+              "vi": "Xin chào quý vị. Hôm nay, một cuộc tranh luận cũ: kim tự tháp Louvre. Nó được kiến trúc sư I. M. Pei thiết kế và mở cửa cho công chúng năm 1989. Thưa bà kiến trúc sư, bà có thích nó không?"
+            },
+            {
+              "sp": "L’architecte",
+              "fr": "Beaucoup. À mon avis, c’est une réussite : le verre laisse voir le palais, et l’entrée est enfin à la mesure du musée.",
+              "en": "Very much. In my opinion it’s a success: the glass lets you see the palace, and the entrance is at last on the scale of the museum.",
+              "vi": "Rất thích. Theo tôi, đó là một thành công: kính cho phép nhìn thấy cung điện, và lối vào cuối cùng cũng xứng tầm với bảo tàng."
+            },
+            {
+              "sp": "Le journaliste",
+              "fr": "Je ne partage pas tout à fait votre point de vue. Dans les années 1980, beaucoup de Parisiens trouvaient scandaleux qu’on mette une pyramide moderne devant un palais royal. Et il paraît qu’elle a 666 vitres : le chiffre du diable !",
+              "en": "I don’t entirely share your point of view. In the 1980s many Parisians found it scandalous to put a modern pyramid in front of a royal palace. And apparently it has 666 panes: the devil’s number!",
+              "vi": "Tôi không hoàn toàn đồng quan điểm với bà. Vào những năm 1980, nhiều người Paris thấy thật đáng phẫn nộ khi đặt một kim tự tháp hiện đại trước một cung điện hoàng gia. Và nghe nói nó có 666 tấm kính: con số của quỷ dữ!"
+            },
+            {
+              "sp": "L’architecte",
+              "fr": "C’est une rumeur, et elle est fausse : le musée a compté les vitres, et ce n’est pas le bon chiffre. Une source fiable, c’est le musée, pas un roman !",
+              "en": "That’s a rumour, and it’s false: the museum has counted the panes, and that’s not the right figure. A reliable source is the museum, not a novel!",
+              "vi": "Đó là một tin đồn, và nó sai: bảo tàng đã đếm các tấm kính, và đó không phải con số đúng. Nguồn đáng tin cậy là bảo tàng, chứ không phải một cuốn tiểu thuyết!"
+            },
+            {
+              "sp": "Le journaliste",
+              "fr": "Je vous l’accorde. Mais vous reconnaissez que le débat a été très violent ?",
+              "en": "I grant you that. But you admit that the debate was very violent?",
+              "vi": "Tôi công nhận điều đó. Nhưng bà thừa nhận rằng cuộc tranh luận đã rất gay gắt chứ?"
+            },
+            {
+              "sp": "L’architecte",
+              "fr": "Bien sûr. Comme pour la tour Eiffel ! Aujourd’hui, des millions de visiteurs entrent par la pyramide chaque année.",
+              "en": "Of course. Just like the Eiffel Tower! Today millions of visitors enter through the pyramid every year.",
+              "vi": "Tất nhiên. Giống như tháp Eiffel vậy! Ngày nay hàng triệu du khách đi vào qua kim tự tháp mỗi năm."
+            }
+          ],
+          "glossary": [
+            [
+              "scandaleux / scandaleuse",
+              {
+                "en": "scandalous, outrageous",
+                "vi": "đáng phẫn nộ, tai tiếng"
+              }
+            ],
+            [
+              "I. M. Pei",
+              {
+                "en": "Ieoh Ming Pei (1917–2019), Chinese-American architect",
+                "vi": "Ieoh Ming Pei (1917–2019), kiến trúc sư người Mỹ gốc Hoa"
+              }
+            ],
+            [
+              "une vitre",
+              {
+                "en": "a pane of glass",
+                "vi": "một tấm kính"
+              }
+            ],
+            [
+              "une réussite",
+              {
+                "en": "a success",
+                "vi": "một thành công"
+              }
+            ],
+            [
+              "à la mesure de",
+              {
+                "en": "on the scale of, worthy of",
+                "vi": "xứng tầm với"
+              }
+            ],
+            [
+              "le diable",
+              {
+                "en": "the devil",
+                "vi": "quỷ dữ"
+              }
+            ],
+            [
+              "un roman",
+              {
+                "en": "a novel (here: a best-selling novel made the rumour famous)",
+                "vi": "một cuốn tiểu thuyết (ở đây: một cuốn tiểu thuyết bán chạy đã làm tin đồn nổi tiếng)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w46d02-l-d2",
+          "kind": "dialogue",
+          "heading": {
+            "en": "After the programme",
+            "vi": "Sau chương trình"
+          },
+          "context": {
+            "en": "Linh and Bastien (tu) talk about what they heard. Bastien is an architecture student.",
+            "vi": "Linh và Bastien (xưng tu) nói về điều họ vừa nghe. Bastien là sinh viên kiến trúc."
+          },
+          "lines": [
+            {
+              "sp": "Bastien",
+              "fr": "Tu as remarqué ? Le journaliste a dit « il paraît que » : il n’avait pas vérifié son chiffre.",
+              "en": "Did you notice? The journalist said “il paraît que”: he hadn’t checked his figure.",
+              "vi": "Cậu có để ý không? Nhà báo nói « il paraît que »: ông ấy chưa kiểm chứng con số của mình."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Et l’architecte a donné une source : le musée. Mais « c’est une réussite », c’est son opinion, pas un fait.",
+              "en": "And the architect gave a source: the museum. But “it’s a success” is her opinion, not a fact.",
+              "vi": "Còn bà kiến trúc sư đưa ra một nguồn: bảo tàng. Nhưng « đó là một thành công » là ý kiến của bà ấy, không phải sự thật."
+            },
+            {
+              "sp": "Bastien",
+              "fr": "Exactement. Moi, je suis d’accord avec elle, mais je suis architecte… enfin, presque. Je ne suis pas très objectif !",
+              "en": "Exactly. I agree with her, but I’m an architect… well, almost. I’m not very objective!",
+              "vi": "Chính xác. Mình thì đồng ý với bà ấy, nhưng mình là kiến trúc sư… à, gần như vậy. Mình không khách quan lắm đâu!"
+            }
+          ],
+          "glossary": [
+            [
+              "objectif / objective",
+              {
+                "en": "objective, impartial",
+                "vi": "khách quan"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w46d02-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "Who designed the Louvre pyramid, and when did it open?",
+              "vi": "Ai thiết kế kim tự tháp Louvre, và nó mở cửa khi nào?"
+            },
+            "options": [
+              "I. M. Pei; 1989",
+              "Gustave Eiffel; 1889",
+              "Le Corbusier; 1959"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "I. M. Pei; opened to the public in 1989.",
+              "vi": "I. M. Pei; mở cửa cho công chúng năm 1989."
+            },
+            "optionsVi": [
+              "I. M. Pei; năm 1989",
+              "Gustave Eiffel; năm 1889",
+              "Le Corbusier; năm 1959"
+            ]
+          }
+        },
+        {
+          "id": "w46d02-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "« À mon avis, c’est une réussite. » This is…",
+              "vi": "« À mon avis, c’est une réussite. » Đây là…"
+            },
+            "options": [
+              "an opinion",
+              "a fact",
+              "a rumour"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "à mon avis = an opinion.",
+              "vi": "à mon avis = một ý kiến."
+            },
+            "optionsVi": [
+              "một ý kiến",
+              "một sự thật",
+              "một tin đồn"
+            ]
+          }
+        },
+        {
+          "id": "w46d02-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "The 666 panes: what is it, according to the architect?",
+              "vi": "666 tấm kính: theo bà kiến trúc sư, đó là gì?"
+            },
+            "options": [
+              "A false rumour: the museum counted, and it is not the right figure",
+              "A fact checked by the museum",
+              "The architect’s own opinion"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "« C’est une rumeur, et elle est fausse » — the museum is the reliable source.",
+              "vi": "« Đó là một tin đồn, và nó sai » — bảo tàng là nguồn đáng tin."
+            },
+            "optionsVi": [
+              "Một tin đồn sai: bảo tàng đã đếm, và đó không phải con số đúng",
+              "Một sự thật được bảo tàng kiểm chứng",
+              "Ý kiến riêng của bà kiến trúc sư"
+            ]
+          }
+        },
+        {
+          "id": "w46d02-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "Why were many Parisians angry in the 1980s?",
+              "vi": "Vì sao nhiều người Paris tức giận vào những năm 1980?"
+            },
+            "options": [
+              "A modern pyramid in front of a royal palace seemed scandalous to them",
+              "The museum closed for ten years",
+              "The pyramid was too expensive to visit"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The old debate — like the Eiffel Tower in 1887.",
+              "vi": "Cuộc tranh luận cũ — giống tháp Eiffel năm 1887."
+            },
+            "optionsVi": [
+              "Họ thấy một kim tự tháp hiện đại trước cung điện hoàng gia là đáng phẫn nộ",
+              "Bảo tàng đóng cửa mười năm",
+              "Vào kim tự tháp quá đắt"
+            ]
+          }
+        },
+        {
+          "id": "w46d02-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "Why does Bastien say he is « pas très objectif »?",
+              "vi": "Vì sao Bastien nói mình « pas très objectif »?"
+            },
+            "options": [
+              "He studies architecture, so he is on the architect’s side",
+              "He has never seen the pyramid",
+              "He did not listen"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "He knows his own bias: a good critical reflex.",
+              "vi": "Cậu biết thiên kiến của mình: một phản xạ phản biện tốt."
+            },
+            "optionsVi": [
+              "Cậu học kiến trúc, nên đứng về phía bà kiến trúc sư",
+              "Cậu chưa bao giờ thấy kim tự tháp",
+              "Cậu không nghe"
+            ]
+          }
+        },
+        {
+          "id": "w46d02-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "debate",
+            "prompt": {
+              "en": "« Je vous l’accorde » — the journalist…",
+              "vi": "« Je vous l’accorde » — nhà báo…"
+            },
+            "options": [
+              "concedes a point",
+              "refuses the point",
+              "changes the subject"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Week 41: je te / vous l’accorde = I grant you that.",
+              "vi": "Tuần 41: je te / vous l’accorde = tôi công nhận điều đó."
+            },
+            "optionsVi": [
+              "nhượng bộ một điểm",
+              "bác bỏ điểm đó",
+              "đổi chủ đề"
+            ]
+          }
+        },
+        {
+          "id": "w46d02-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Il paraît qu’elle a six cent soixante-six vitres.",
+              "Il paraît qu’elle a 666 vitres."
+            ],
+            "explanation": {
+              "en": "il paraît que → qu’ before a vowel.",
+              "vi": "il paraît que → qu’ trước nguyên âm."
+            },
+            "audio": "Il paraît qu’elle a six cent soixante-six vitres.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w46d02-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-ecoute-debat"
+      ],
+      "title": {
+        "en": "Pronunciation: hearing years and figures",
+        "vi": "Phát âm: nghe năm và con số"
+      },
+      "steps": [
+        {
+          "id": "w46d02-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Facts are often numbers",
+            "vi": "Sự thật thường là những con số"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "To check a fact, you must hear the number right. French years: 1889 = mille huit cent quatre-vingt-neuf (or dix-huit cent quatre-vingt-neuf); 1989 = mille neuf cent quatre-vingt-neuf. Watch 70–99: soixante-dix (70), quatre-vingts (80), quatre-vingt-dix (90).",
+                "vi": "Để kiểm chứng một sự thật, bạn phải nghe đúng con số. Năm trong tiếng Pháp: 1889 = mille huit cent quatre-vingt-neuf (hoặc dix-huit cent quatre-vingt-neuf); 1989 = mille neuf cent quatre-vingt-neuf. Chú ý 70–99: soixante-dix (70), quatre-vingts (80), quatre-vingt-dix (90)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w46d02-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Listen. Which year?",
+              "vi": "Nghe. Năm nào?"
+            },
+            "options": [
+              "1979",
+              "1989",
+              "1999"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "quatre-vingt-neuf = 89.",
+              "vi": "quatre-vingt-neuf = 89."
+            },
+            "audio": "La pyramide a ouvert en mille neuf cent quatre-vingt-neuf."
+          }
+        },
+        {
+          "id": "w46d02-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Listen. Which year?",
+              "vi": "Nghe. Năm nào?"
+            },
+            "options": [
+              "1887",
+              "1897",
+              "1867"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "quatre-vingt-sept = 87.",
+              "vi": "quatre-vingt-sept = 87."
+            },
+            "audio": "La protestation a paru en mille huit cent quatre-vingt-sept."
+          }
+        },
+        {
+          "id": "w46d02-p-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "numbers",
+            "prompt": {
+              "en": "Listen. Which number?",
+              "vi": "Nghe. Số nào?"
+            },
+            "options": [
+              "676",
+              "666",
+              "766"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "six cent soixante-six.",
+              "vi": "six cent soixante-six."
+            },
+            "audio": "six cent soixante-six"
+          }
+        },
+        {
+          "id": "w46d02-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Ce chiffre n’est pas fiable."
+            ],
+            "explanation": {
+              "en": "chiffre [ʃifʁ], fiable [fjabl].",
+              "vi": "chiffre [ʃifʁ], fiable [fjabl]."
+            },
+            "audio": "Ce chiffre n’est pas fiable.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w46d02-produce",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-fait-opinion"
+      ],
+      "title": {
+        "en": "Speaking: fact or opinion?",
+        "vi": "Nói: sự thật hay ý kiến?"
+      },
+      "steps": [
+        {
+          "id": "w46d02-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Give one fact and one opinion about a famous building you know, and mark each clearly.",
+            "vi": "Nêu một sự thật và một ý kiến về một công trình nổi tiếng mà bạn biết, và đánh dấu rõ từng loại."
+          },
+          "question": "Parle-moi d’un monument que tu aimes.",
+          "reference": "C’est un fait : la tour Eiffel a été construite pour l’Exposition universelle de 1889. À mon avis, c’est le plus beau monument de Paris."
+        },
+        {
+          "id": "w46d02-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "A friend repeats a rumour. Answer with caution: say it is not checked and ask for the source.",
+            "vi": "Một người bạn nhắc lại một tin đồn. Trả lời thận trọng: nói rằng nó chưa được kiểm chứng và hỏi nguồn."
+          },
+          "question": "Il paraît que la tour Eiffel va être repeinte en rose !",
+          "reference": "Ah bon ? C’est une rumeur, non ? Tu as une source fiable ? Je ne crois pas que ce soit vrai."
+        }
+      ]
+    },
+    {
+      "id": "w46d02-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-fait-opinion",
+        "o-ecoute-debat"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w46d02-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "Which sentence reports an unverified claim?",
+              "vi": "Câu nào thuật lại một thông tin chưa kiểm chứng?"
+            },
+            "options": [
+              "Le musée a ouvert en 1793.",
+              "Il paraît que le musée va fermer.",
+              "Je trouve ce musée magnifique."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "il paraît que = a rumour.",
+              "vi": "il paraît que = một tin đồn."
+            }
+          }
+        },
+        {
+          "id": "w46d02-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "A source you can trust is…",
+              "vi": "Một nguồn bạn có thể tin là…"
+            },
+            "options": [
+              "fiable",
+              "soi-disant",
+              "partial"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "fiable = reliable.",
+              "vi": "fiable = đáng tin cậy."
+            }
+          }
+        },
+        {
+          "id": "w46d02-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "Review (Monday): « Le journaliste … que la pyramide a 666 vitres, mais c’est faux. »",
+              "vi": "Ôn (thứ Hai): « Le journaliste … que la pyramide a 666 vitres, mais c’est faux. »"
+            },
+            "options": [
+              "souligne",
+              "prétend",
+              "reconnaît"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "prétendre que: the reporter knows it is false.",
+              "vi": "prétendre que: người thuật lại biết điều đó sai."
+            }
+          }
+        },
+        {
+          "id": "w46d02-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "« Il est scandaleux que ce musée … fermé le dimanche. »",
+              "vi": "« Il est scandaleux que ce musée … fermé le dimanche. »"
+            },
+            "options": [
+              "est",
+              "soit",
+              "sera"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "il est scandaleux que + subjunctive.",
+              "vi": "il est scandaleux que + subjonctif."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

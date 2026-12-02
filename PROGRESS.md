@@ -5,12 +5,28 @@
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
 - **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (663 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (6164 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–45 authored and AI-reviewed (A1, A2 and B1 complete; B2 begun) — 270 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
-- **Tests (last run 2026-12-02, after Week 45):** see the Week 45 entry below.
+- **Content:** Weeks 1–46 authored and AI-reviewed (A1, A2 and B1 complete; B2 begun) — 276 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
+- **Tests (last run 2026-12-02, after Week 46):** see the Week 46 entry below.
 - **Continuing in a new session:** the automatic session chain hit its depth limit; the owner can start a new session with the message in `docs/CONTINUE.md`.
-- **Next:** Week 46 — critical reading and synthesis (comparing sources, summarising, distinguishing fact and opinion). Culture-first (history, fashion, cuisine, architecture, sights in every session). In-story: Week 46 is Monday 6 – Saturday 11 September 2027: **Monday 6 September: the class resumes (evening classes, salle 12, Mondays and Wednesdays)**; Linh has her attestation; **the visit of the hôtel de ville is confirmed for Saturday 18 September, 10 h** (nine people, small bags only, meet at 9 h 50 place des Terreaux) — the Journées européennes du patrimoine; Camille Roche has left Mme Petit's office (31 August); the next café philo topic will be chosen by the group; the grandmothers' Sunday calls (5, 12 September); the rentrée littéraire is under way (Goncourt in the autumn); the neighbourhood council votes in September; Sofia back from Madrid at some point in September (not yet fixed).
+- **Next:** Week 47 — persuasion (argumentative essay and letter, rhetorical devices, concession and refutation). Culture-first. In-story: Week 47 is Monday 13 – Saturday 18 September 2027: **Monday 13 September: each student presents a short document in class** (Mei: the Fête des Lumières); Wednesday 15 is the mairie's booking deadline (already booked); **Saturday 18 September, 10 h: the class visits the hôtel de ville for the Journées européennes du patrimoine** (nine people, small bags, meet 9 h 50 place des Terreaux; the Bartholdi fountain); the Halles synthesis homework; the next café philo topic chosen by the group; the grandmothers' Sunday calls (12, 19 September); the neighbourhood council votes in September; Sofia back from Madrid at some point in September (not yet fixed).
 
 ## History (newest first)
+
+## 2026-12-02 — Week 46 complete (Critical reading and synthesis)
+
+Done
+- Six sessions, Monday 6 – Saturday 11 September 2027:
+  - **Day 1:** reporting verbs and stance; the class resumes; the « Protestation des artistes » against the Eiffel Tower (1887) and the Maupassant anecdote (told, not proven).
+  - **Day 2:** fact, opinion or rumour; a radio debate on the Louvre pyramid (I. M. Pei, 1989; the false 666-panes rumour); hearing years and figures.
+  - **Day 3:** the author's intention and irony; Eiffel's reply, two readers' letters on the Centre Pompidou, Hugo's ironic post on Lyon's « Crayon ».
+  - **Day 4:** synthesis of two sources; the Halles de Paris (Zola 1873, Baltard, Rungis 1969, the pavilion at Nogent-sur-Marne).
+  - **Day 5:** presenting a document and taking a position; Mei rehearses on Lyon's Fête des Lumières (8 December 1852); gn = [ɲ].
+  - **Day 6:** weekly review; Bastien's walk on the rue de la République (Vaïsse, the rue Impériale); a synthesis on Haussmann's Paris; 10-item self-check.
+  - Totals: 30 new words, 122 exercises. New topic label: critical-reading.
+- AI review pass by an independent second reader (with web checks); corrections in `docs/REVIEW_LOG.md` (Eiffel's stance reversed, wrong Lyon geography, rule examples contradicting the day's texts, two-answer subjunctive items after a negated nier, invented distractors, implausible timing). Each day is stamped `published-ai-reviewed`.
+- `docs/CHARACTERS.md` updated (7 rows).
+
+Tests actually run: `npm run build` (0 errors; QA 276 days, 0 errors, 1 explained warning), `npm test` (22 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 276 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-12-02 — Week 45 complete (Formal French)
 

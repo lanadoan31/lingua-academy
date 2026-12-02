@@ -1,0 +1,933 @@
+{
+  "id": "fr-b2-w46-d04",
+  "language": "fr",
+  "level": "b2",
+  "week": 46,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-02",
+    "aiReview": {
+      "date": "2026-12-02",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Synthesis of two sources: s'accorder sur, si… au contraire, tandis que, contrairement à, de même, à l'inverse, quant à; estimer que. Texts: the Halles de Paris — Zola's « ventre de Paris » (1873), Baltard's iron-and-glass pavilions, the market's move to Rungis (1969), the demolition in the early 1970s, a pavilion rebuilt at Nogent-sur-Marne. Review: **the rule's examples contradicted the day's texts** (text B says the market's departure, not the demolition, was necessary; it speaks of today's district, not the future; it does not quote Zola) → every example aligned with the texts; « un seul a été remonté » overstated → « un pavillon »; « pendant plus d'un siècle » after 1873 misleading → depuis les années 1850; a wrong source (la bibliothécaire) → le podcast; Vietnamese « bài thứ hai » (ambiguous) → bài hôm thứ Hai."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "« Les deux auteurs s’accordent sur… » — writing a synthesis",
+    "vi": "« Hai tác giả thống nhất về… » — viết bản tổng hợp"
+  },
+  "prerequisites": [
+    "fr-b2-w46-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-synthese",
+      "en": "Compare two sources: what they agree on, where they differ.",
+      "vi": "So sánh hai nguồn: điểm chung, điểm khác."
+    },
+    {
+      "id": "o-ecrire-synthese",
+      "en": "Write a short, balanced synthesis of two texts.",
+      "vi": "Viết một bản tổng hợp ngắn, cân bằng về hai văn bản."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-estimer",
+      "fr": "estimer que",
+      "pos": "verb",
+      "ipa": "ɛs.ti.me kə",
+      "en": "to consider, to be of the opinion that",
+      "vi": "cho rằng, đánh giá rằng",
+      "ex": {
+        "fr": "L’auteur estime que la démolition était une erreur.",
+        "en": "The author considers that the demolition was a mistake.",
+        "vi": "Tác giả cho rằng việc phá dỡ là một sai lầm."
+      },
+      "note": {
+        "en": "+ indicative. More formal than penser que.",
+        "vi": "+ thức trần thuật. Trang trọng hơn penser que."
+      }
+    },
+    {
+      "id": "v-a-linverse",
+      "fr": "à l’inverse",
+      "pos": "expression",
+      "ipa": "a lɛ̃.vɛʁs",
+      "en": "conversely, on the contrary",
+      "vi": "ngược lại",
+      "ex": {
+        "fr": "Le premier texte regrette les Halles ; à l’inverse, le second défend le nouveau quartier.",
+        "en": "The first text misses the Halles; conversely, the second defends the new district.",
+        "vi": "Văn bản thứ nhất tiếc nuối khu Halles; ngược lại, văn bản thứ hai bảo vệ khu phố mới."
+      },
+      "note": {
+        "en": "Near en revanche (week 37).",
+        "vi": "Gần nghĩa với en revanche (tuần 37)."
+      }
+    },
+    {
+      "id": "v-de-meme",
+      "fr": "de même",
+      "pos": "expression",
+      "ipa": "də mɛm",
+      "en": "likewise, in the same way",
+      "vi": "tương tự như vậy",
+      "ex": {
+        "fr": "De même, le second texte reconnaît que les pavillons étaient beaux.",
+        "en": "Likewise, the second text admits that the pavilions were beautiful.",
+        "vi": "Tương tự như vậy, văn bản thứ hai thừa nhận các gian chợ rất đẹp."
+      },
+      "note": null
+    },
+    {
+      "id": "v-synthese",
+      "fr": "synthèse",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "synthèses",
+      "ipa": "sɛ̃.tɛz",
+      "en": "synthesis, summary of several sources",
+      "vi": "bản tổng hợp",
+      "ex": {
+        "fr": "Une synthèse présente plusieurs points de vue.",
+        "en": "A synthesis presents several points of view.",
+        "vi": "Một bản tổng hợp trình bày nhiều quan điểm."
+      },
+      "note": null
+    },
+    {
+      "id": "v-demolir",
+      "fr": "démolir",
+      "pos": "verb",
+      "ipa": "de.mɔ.liʁ",
+      "en": "to demolish, to pull down",
+      "vi": "phá dỡ",
+      "ex": {
+        "fr": "Les pavillons ont été démolis au début des années 1970.",
+        "en": "The pavilions were pulled down in the early 1970s.",
+        "vi": "Các gian chợ đã bị phá dỡ vào đầu những năm 1970."
+      },
+      "note": {
+        "en": "Conjugated like finir: nous démolissons. The noun: la démolition.",
+        "vi": "Chia như finir: nous démolissons. Danh từ: la démolition."
+      }
+    },
+    {
+      "id": "v-saccorder",
+      "fr": "s’accorder sur",
+      "pos": "verb",
+      "ipa": "sa.kɔʁ.de syʁ",
+      "en": "to agree on",
+      "vi": "thống nhất về, đồng ý về",
+      "ex": {
+        "fr": "Les deux auteurs s’accordent sur un point.",
+        "en": "The two authors agree on one point.",
+        "vi": "Hai tác giả thống nhất về một điểm."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w46d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-synthese"
+      ],
+      "title": {
+        "en": "New words: comparing sources",
+        "vi": "Từ mới: so sánh các nguồn"
+      },
+      "words": [
+        "v-estimer",
+        "v-a-linverse",
+        "v-de-meme",
+        "v-synthese",
+        "v-demolir",
+        "v-saccorder"
+      ],
+      "steps": [
+        {
+          "id": "w46d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "estimer que",
+                {
+                  "en": "to consider that",
+                  "vi": "cho rằng"
+                }
+              ],
+              [
+                "à l’inverse",
+                {
+                  "en": "conversely",
+                  "vi": "ngược lại"
+                }
+              ],
+              [
+                "de même",
+                {
+                  "en": "likewise",
+                  "vi": "tương tự như vậy"
+                }
+              ],
+              [
+                "la synthèse",
+                {
+                  "en": "synthesis",
+                  "vi": "bản tổng hợp"
+                }
+              ],
+              [
+                "démolir",
+                {
+                  "en": "to demolish",
+                  "vi": "phá dỡ"
+                }
+              ],
+              [
+                "s’accorder sur",
+                {
+                  "en": "to agree on",
+                  "vi": "thống nhất về"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w46d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "Which connector adds a similar idea?",
+              "vi": "Từ nối nào thêm một ý tương tự?"
+            },
+            "options": [
+              "pourtant",
+              "à l’inverse",
+              "de même"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "de même = likewise.",
+              "vi": "de même = tương tự như vậy."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w46d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 13,
+        "60": 17
+      },
+      "outcomes": [
+        "o-synthese",
+        "o-ecrire-synthese"
+      ],
+      "title": {
+        "en": "Grammar: putting two voices side by side",
+        "vi": "Ngữ pháp: đặt hai tiếng nói cạnh nhau"
+      },
+      "grammarTopic": {
+        "id": "g-synthese",
+        "level": "b2",
+        "title": {
+          "en": "Synthesis of two sources: s’accorder sur, si A… B au contraire…, alors que / tandis que, contrairement à + noun, de même, à l’inverse, quant à",
+          "vi": "Tổng hợp hai nguồn: s’accorder sur, si A… B au contraire…, alors que / tandis que, contrairement à + danh từ, de même, à l’inverse, quant à"
+        }
+      },
+      "steps": [
+        {
+          "id": "w46d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "The toolbox of a synthesis",
+            "vi": "Hộp công cụ của bản tổng hợp"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "Present two sources fairly — agreement, then difference — before (or without) giving your opinion.",
+                "vi": "Trình bày hai nguồn một cách công bằng — điểm chung, rồi điểm khác — trước khi (hoặc không) nêu ý kiến của bạn."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "To…",
+                  "vi": "Để…"
+                },
+                {
+                  "en": "Tool",
+                  "vi": "Công cụ"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "agree",
+                    "vi": "nói điểm chung"
+                  },
+                  "les deux auteurs s’accordent sur… · de même",
+                  "Les deux auteurs s’accordent sur la beauté des pavillons."
+                ],
+                [
+                  {
+                    "en": "oppose two views",
+                    "vi": "đối lập hai quan điểm"
+                  },
+                  "si A estime que…, B pense au contraire que…",
+                  "Si le premier estime que la démolition était une erreur, le second souligne au contraire que le départ du marché était nécessaire."
+                ],
+                [
+                  {
+                    "en": "contrast in one sentence",
+                    "vi": "đối lập trong một câu"
+                  },
+                  "alors que · tandis que · contrairement à + nom",
+                  "Contrairement au premier auteur, le second parle du quartier d’aujourd’hui."
+                ],
+                [
+                  {
+                    "en": "move to the other source",
+                    "vi": "chuyển sang nguồn kia"
+                  },
+                  "quant à · à l’inverse",
+                  "Quant au second texte, il défend le nouveau quartier."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "In a synthesis, the subject of the sentence is the source (le premier texte, l’auteur, le podcast), the verbs come from Monday (affirme, souligne, reconnaît) and the present tense is used even for old texts.",
+                "vi": "Trong bản tổng hợp, chủ ngữ của câu là nguồn (le premier texte, l’auteur, le podcast), động từ lấy từ bài hôm thứ Hai (affirme, souligne, reconnaît) và dùng thì hiện tại ngay cả với văn bản cũ."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Contrairement le premier texte…",
+                  "Contrairement au premier texte…",
+                  {
+                    "en": "contrairement à + noun: à + le = au.",
+                    "vi": "contrairement à + danh từ: à + le = au."
+                  }
+                ],
+                [
+                  "Si le premier estime…, le second pense au contraire que le départ soit nécessaire.",
+                  "…que le départ était nécessaire.",
+                  {
+                    "en": "penser que → indicative.",
+                    "vi": "penser que → trần thuật."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w46d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "contrast",
+            "prompt": {
+              "en": "« … au premier texte, le second défend le nouveau quartier. »",
+              "vi": "« … au premier texte, le second défend le nouveau quartier. »"
+            },
+            "options": [
+              "De même",
+              "Contrairement",
+              "Quant"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "contrairement à + noun.",
+              "vi": "contrairement à + danh từ."
+            }
+          }
+        },
+        {
+          "id": "w46d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "contrast",
+            "prompt": {
+              "en": "« Le premier texte regarde le passé, … le second parle du quartier d’aujourd’hui. »",
+              "vi": "« Le premier texte regarde le passé, … le second parle du quartier d’aujourd’hui. »"
+            },
+            "options": [
+              "donc",
+              "de même",
+              "tandis que"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "tandis que = whereas.",
+              "vi": "tandis que = trong khi."
+            }
+          }
+        },
+        {
+          "id": "w46d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "Complete with one word: « Les deux auteurs s’___ sur un point : les pavillons étaient beaux. »",
+              "vi": "Hoàn thành bằng một từ: « Les deux auteurs s’___ sur un point : les pavillons étaient beaux. »"
+            },
+            "accepted": [
+              "accordent"
+            ],
+            "explanation": {
+              "en": "s’accorder sur → ils s’accordent.",
+              "vi": "s’accorder sur → ils s’accordent."
+            },
+            "frame": "Les deux auteurs s’___ sur un point : les pavillons étaient beaux."
+          }
+        },
+        {
+          "id": "w46d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "contrast",
+            "prompt": {
+              "en": "« … au second texte, il parle surtout du quartier d’aujourd’hui. »",
+              "vi": "« … au second texte, il parle surtout du quartier d’aujourd’hui. » (Còn văn bản thứ hai thì chủ yếu nói về khu phố ngày nay.)"
+            },
+            "options": [
+              "Alors",
+              "Quant",
+              "Si"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "quant à = as for.",
+              "vi": "quant à = còn về."
+            }
+          }
+        },
+        {
+          "id": "w46d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "contrast",
+            "prompt": {
+              "en": "Put in order: “If the first author considers that it was a mistake, the second thinks the opposite.”",
+              "vi": "Sắp xếp: “Nếu tác giả thứ nhất cho rằng đó là một sai lầm, thì tác giả thứ hai nghĩ ngược lại.”"
+            },
+            "tokens": [
+              "le second pense le contraire.",
+              "estime que",
+              "Si le premier auteur",
+              "c’était une erreur,"
+            ],
+            "answer": [
+              "Si le premier auteur",
+              "estime que",
+              "c’était une erreur,",
+              "le second pense le contraire."
+            ],
+            "explanation": {
+              "en": "si A…, B… : two views balanced.",
+              "vi": "si A…, B… : hai quan điểm được cân bằng."
+            }
+          }
+        },
+        {
+          "id": "w46d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "Which sentence belongs in a synthesis (not an opinion piece)?",
+              "vi": "Câu nào thuộc về một bản tổng hợp (không phải bài nêu ý kiến)?"
+            },
+            "options": [
+              "C’est le plus beau quartier du monde !",
+              "Moi, je trouve que la démolition était stupide.",
+              "Les deux textes s’accordent sur la beauté des pavillons."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "The subject is the sources; no « je ».",
+              "vi": "Chủ ngữ là các nguồn; không có « je »."
+            }
+          }
+        },
+        {
+          "id": "w46d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "subjonctif",
+            "prompt": {
+              "en": "Review (week 42): « Je ne pense pas que la démolition … nécessaire. »",
+              "vi": "Ôn (tuần 42): « Je ne pense pas que la démolition … nécessaire. »"
+            },
+            "options": [
+              "était",
+              "ait été",
+              "a été"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Negative opinion → subjunctive; the demolition is past → past subjunctive.",
+              "vi": "Ý kiến phủ định → subjonctif; việc phá dỡ đã xảy ra → subjonctif quá khứ."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w46d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-synthese"
+      ],
+      "title": {
+        "en": "Reading: two views of the Halles",
+        "vi": "Đọc: hai cái nhìn về khu Halles"
+      },
+      "steps": [
+        {
+          "id": "w46d04-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "Text A — the médiathèque’s podcast: « Le ventre de Paris »",
+            "vi": "Văn bản A — podcast của thư viện: « Cái bụng của Paris »"
+          },
+          "words": 70,
+          "origin": "original",
+          "intro": {
+            "en": "Thursday 9 September. Linh and Bastien read two short texts at the médiathèque for Mme Dubois’s homework.",
+            "vi": "Thứ năm, ngày 9 tháng chín. Linh và Bastien đọc hai văn bản ngắn ở thư viện để làm bài tập của cô Dubois."
+          },
+          "paras": [
+            "En 1873, Émile Zola appelle les Halles « le ventre de Paris ». Depuis les années 1850, toute la ville vient y acheter sa nourriture, sous les grands pavillons de fer et de verre de l’architecte Victor Baltard.",
+            "En 1969, le marché part à Rungis, au sud de Paris. Au début des années 1970, on démolit presque tous les pavillons. C’est une erreur que beaucoup regrettent encore. Un pavillon a été {{remonté|a-remonte}} à Nogent-sur-Marne."
+          ],
+          "annotations": {
+            "a-remonte": {
+              "fr": "remonter (un bâtiment)",
+              "en": "to rebuild, to reassemble",
+              "vi": "dựng lại, lắp lại",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w46d04-r-text2",
+          "kind": "reading",
+          "heading": {
+            "en": "Text B — Bastien’s architecture course notes",
+            "vi": "Văn bản B — ghi chép bài giảng kiến trúc của Bastien"
+          },
+          "words": 58,
+          "origin": "original",
+          "intro": {
+            "en": "A page from Bastien’s notes, which he lends to Linh.",
+            "vi": "Một trang trong vở ghi của Bastien, cậu cho Linh mượn."
+          },
+          "paras": [
+            "Les pavillons de Baltard étaient beaux, c’est vrai. Mais au XXe siècle, un grand {{marché de gros|a-gros}} au centre de Paris posait de vrais problèmes de circulation.",
+            "Le départ vers Rungis était donc nécessaire. Le quartier a été transformé plusieurs fois depuis, et il est aujourd’hui un des lieux de passage les plus {{fréquentés|a-frequentes}} de Paris."
+          ],
+          "annotations": {
+            "a-gros": {
+              "fr": "un marché de gros",
+              "en": "a wholesale market",
+              "vi": "chợ đầu mối",
+              "note": null
+            },
+            "a-frequentes": {
+              "fr": "fréquenté(e)",
+              "en": "busy, much visited",
+              "vi": "đông người qua lại",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w46d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "On what point do the two texts agree?",
+              "vi": "Hai văn bản thống nhất ở điểm nào?"
+            },
+            "options": [
+              "The demolition was a mistake",
+              "Baltard’s pavilions were beautiful",
+              "Rungis is too far"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Text A: « grands pavillons de fer et de verre »; text B: « étaient beaux, c’est vrai ».",
+              "vi": "Văn bản A: « những gian chợ lớn bằng sắt và kính »; văn bản B: « đẹp, đúng vậy »."
+            },
+            "optionsVi": [
+              "Việc phá dỡ là một sai lầm",
+              "Các gian chợ của Baltard rất đẹp",
+              "Rungis quá xa"
+            ]
+          }
+        },
+        {
+          "id": "w46d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "Where do they differ?",
+              "vi": "Chúng khác nhau ở đâu?"
+            },
+            "options": [
+              "A regrets the demolition; B thinks the market’s departure was necessary",
+              "A likes Rungis; B does not",
+              "They do not differ"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A: « une erreur que beaucoup regrettent »; B: « le départ… était nécessaire ».",
+              "vi": "A: « một sai lầm mà nhiều người còn tiếc »; B: « việc chuyển đi… là cần thiết »."
+            },
+            "optionsVi": [
+              "A tiếc việc phá dỡ; B cho rằng việc chuyển chợ đi là cần thiết",
+              "A thích Rungis; B thì không",
+              "Chúng không khác nhau"
+            ]
+          }
+        },
+        {
+          "id": "w46d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "Who called the Halles « le ventre de Paris », and when?",
+              "vi": "Ai gọi khu Halles là « cái bụng của Paris », và khi nào?"
+            },
+            "options": [
+              "Émile Zola, 1873",
+              "Victor Hugo, 1831",
+              "Victor Baltard, 1969"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Zola’s novel Le Ventre de Paris (1873).",
+              "vi": "Tiểu thuyết Le Ventre de Paris (Cái bụng của Paris) của Zola (1873)."
+            },
+            "optionsVi": [
+              "Émile Zola, năm 1873",
+              "Victor Hugo, năm 1831",
+              "Victor Baltard, năm 1969"
+            ]
+          }
+        },
+        {
+          "id": "w46d04-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "Where can you still see a Baltard pavilion?",
+              "vi": "Bạn vẫn có thể thấy một gian chợ của Baltard ở đâu?"
+            },
+            "options": [
+              "At Nogent-sur-Marne, where one was rebuilt",
+              "In the centre of Rungis",
+              "Nowhere"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "« Un pavillon a été remonté à Nogent-sur-Marne ».",
+              "vi": "« Một gian chợ được dựng lại ở Nogent-sur-Marne »."
+            },
+            "optionsVi": [
+              "Ở Nogent-sur-Marne, nơi một gian được dựng lại",
+              "Ở trung tâm Rungis",
+              "Không ở đâu cả"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w46d04-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-ecrire-synthese"
+      ],
+      "title": {
+        "en": "Writing: your synthesis",
+        "vi": "Viết: bản tổng hợp của bạn"
+      },
+      "steps": [
+        {
+          "id": "w46d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write a synthesis of texts A and B (90–120 words) for Mme Dubois. Present the subject, say what the two texts agree on, then where they differ. Use s’accorder sur, si… au contraire or tandis que, contrairement à or quant à, and at least one reporting verb from Monday. Your own opinion may come only in the last sentence.",
+            "vi": "Viết một bản tổng hợp văn bản A và B (90–120 từ) cho cô Dubois. Giới thiệu chủ đề, nói hai văn bản thống nhất ở điểm nào, rồi khác nhau ở đâu. Dùng s’accorder sur, si… au contraire hoặc tandis que, contrairement à hoặc quant à, và ít nhất một động từ thuật lại của bài hôm thứ Hai. Ý kiến riêng của bạn chỉ được nằm ở câu cuối."
+          },
+          "model": "Les deux textes parlent des Halles de Paris, que Zola appelait « le ventre de Paris ». Ils s’accordent sur un point : les pavillons de Victor Baltard étaient beaux.\n\nEn revanche, ils ne jugent pas de la même façon leur disparition. Si le podcast de la médiathèque estime que la démolition était une erreur, les notes de Bastien soulignent au contraire que le départ du marché vers Rungis était nécessaire, à cause de la circulation. Contrairement au premier texte, qui regarde le passé, le second parle surtout du quartier d’aujourd’hui.\n\nPour ma part, je comprends les deux points de vue, mais j’aurais aimé voir ces pavillons.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])s[’']accord",
+              "label": {
+                "en": "s’accorder sur.",
+                "vi": "s’accorder sur."
+              },
+              "miss": {
+                "en": "Say what the texts agree on: ils s’accordent sur…",
+                "vi": "Nói các văn bản thống nhất ở điểm nào: ils s’accordent sur…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(au contraire|tandis que|alors que|à l[’']inverse|en revanche)",
+              "label": {
+                "en": "An opposition.",
+                "vi": "Một sự đối lập."
+              },
+              "miss": {
+                "en": "Oppose the two views: si… au contraire, tandis que…",
+                "vi": "Đối lập hai quan điểm: si… au contraire, tandis que…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(contrairement (à|au|aux)|quant (à|au|aux))",
+              "label": {
+                "en": "contrairement à / quant à.",
+                "vi": "contrairement à / quant à."
+              },
+              "miss": {
+                "en": "Use contrairement à or quant à.",
+                "vi": "Dùng contrairement à hoặc quant à."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(estim|affirm|soulign|reconn|admet|prétend)",
+              "label": {
+                "en": "A reporting verb.",
+                "vi": "Một động từ thuật lại."
+              },
+              "miss": {
+                "en": "Report with estime, affirme, souligne…",
+                "vi": "Thuật lại bằng estime, affirme, souligne…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Agreement first, then difference.",
+              "vi": "Điểm chung trước, rồi điểm khác."
+            },
+            {
+              "en": "Your opinion only at the end.",
+              "vi": "Ý kiến của bạn chỉ ở cuối."
+            },
+            {
+              "en": "90–120 words.",
+              "vi": "90–120 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w46d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 9
+      },
+      "outcomes": [
+        "o-synthese"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w46d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "contrast",
+            "prompt": {
+              "en": "« Le premier texte regrette les pavillons ; …, le second défend le départ du marché. »",
+              "vi": "« Le premier texte regrette les pavillons ; …, le second défend le départ du marché. »"
+            },
+            "options": [
+              "à l’inverse",
+              "de même",
+              "quant à"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "à l’inverse = conversely.",
+              "vi": "à l’inverse = ngược lại."
+            }
+          }
+        },
+        {
+          "id": "w46d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "In a synthesis, the subject of most sentences is…",
+              "vi": "Trong bản tổng hợp, chủ ngữ của phần lớn các câu là…"
+            },
+            "options": [
+              "the sources (le premier texte, l’auteur…)",
+              "je",
+              "on"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Sources first; your opinion at the end.",
+              "vi": "Các nguồn trước; ý kiến của bạn ở cuối."
+            },
+            "optionsVi": [
+              "các nguồn (le premier texte, l’auteur…)",
+              "je (tôi)",
+              "on (người ta)"
+            ]
+          }
+        },
+        {
+          "id": "w46d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "When did the wholesale market leave the Halles for Rungis?",
+              "vi": "Chợ đầu mối rời khu Halles đến Rungis khi nào?"
+            },
+            "options": [
+              "1969",
+              "1873",
+              "1889"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "1969; the pavilions were pulled down in the early 1970s.",
+              "vi": "Năm 1969; các gian chợ bị phá dỡ vào đầu những năm 1970."
+            }
+          }
+        },
+        {
+          "id": "w46d04-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "Review (Wednesday): a text that « dénonce » a project…",
+              "vi": "Ôn (thứ Tư): một văn bản « dénonce » một dự án…"
+            },
+            "options": [
+              "criticises it strongly",
+              "praises it",
+              "only describes it"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "dénoncer = to condemn publicly.",
+              "vi": "dénoncer = lên án công khai."
+            },
+            "optionsVi": [
+              "chỉ trích nó mạnh mẽ",
+              "ca ngợi nó",
+              "chỉ mô tả nó"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
