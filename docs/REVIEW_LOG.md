@@ -740,3 +740,20 @@ Cultural anchors (each checked as well established; hedged where noted): Charles
 All six days had their correct answer in first position (93 items); rebalanced. The reviewer judged the manual's reading and listening tips unverifiable because they were missing from the facts file; they are printed in the manual, so no content change, and the quotes were added to `docs/DELF_B2_FACTS.md`.
 
 **Recurring risks:** (1) **Check the stage prefix of prerequisites when a new stage starts** (`fr-delf-b2-` from Week 49). (2) **Vary answer positions while drafting**, not only at QA. (3) **Every cultural claim about the present** (who works where, who buys what) needs a source or must go. (4) **A source quoted in the course must be in the facts file**, so that a reviewer can check it.
+
+## Week 50 — DELF B2 preparation: listening (2026-12-02)
+
+Monday 4 – Saturday 9 October 2027. The markers of spoken French (day 1); an interview heard twice with the steps of the five-minute format, negation without « ne » (day 2); written and spoken versions of the same facts (day 3); note-taking symbols and the compte rendu (day 4); following and joining a discussion with several speakers (day 5); review and a 10-item check (day 6). DELF facts from `docs/DELF_B2_FACTS.md`. Reviewed by me and by an independent second AI reader with web checks; neither is a qualified human review.
+
+Cultural anchors, architecture and landmarks (each checked as well established; hedged where noted): Chambord (begun 1519 for François Ier; the double spiral staircase, its attribution to Leonardo — who spent his last years at Amboise — given as a hypothesis); the Cité de Carcassonne (ramparts mostly medieval, restored by Viollet-le-Duc from the 1850s, the slate-roof controversy, UNESCO 1997); Chartres cathedral (the 1194 fire, rapid rebuilding, the bleu de Chartres, the labyrinth, UNESCO 1979); the Pont du Gard (1st century AD, water for Nîmes, about 50 m, stones without mortar, UNESCO 1985); Strasbourg cathedral (tallest building 1647–1874, about 142 m, pink Vosges sandstone, the astronomical clock of 1842 and its automata at 12 h 30); Étretat (Monet in the 1880s; Maurice Leblanc's L'Aiguille creuse, 1909); Le Havre (bombed in September 1944, rebuilt under Auguste Perret in reinforced concrete, UNESCO 2005, the Saint-Joseph tower).
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 Les mots de l'oral | 22 | **Leonardo « then living in France » when building began — he had died in May 1519**; a « two-minute » chronicle under a minute; a tense clash; « two words » for one; apparemment narrowed to hearsay again; duplicate words with weeks 40–41. |
+| 2 Cinq minutes, deux écoutes | 18 | **The recording is not five minutes long** (now « the steps of the format »); ramparts « mostly » medieval; « pointu » glossed; a topic label; a straight apostrophe in a key. |
+| 3 Écrit et oral | 15 | **Chartres was not the « first » cathedral**; five untaught words annotated; hints widened; an invented plural (vitrails / vitrailles) replaced by a real comparison (travail / détail / rail); a pronunciation note. |
+| 4 Prendre des notes | 15 | The model implied UNESCO listed the bridge because of its mortar-free stones; a hint rejected transportait / acheminait / alimentait; « entraîner » glossed. |
+| 5 Qui pense quoi ? | 19 | **The trip made no geographic sense from Lyon** (Chambord « far », Étretat farther) — objections rewritten; a dictation accepts « convaincue »; « fera » removed as a second defensible answer; the rising « Pourquoi pas ? » limited to suggestions. |
+| 6 Bilan | 27 | « d'ailleurs » misused where it added no argument; dictation alternatives; « malgré » accepted; answer positions rebalanced. |
+
+**Recurring risks:** (1) **Check story geography and travel times** when characters plan a trip. (2) **Check that historical people were alive** at the date of the event attributed to them. (3) **Say how long a practice recording really is** — never call a one-minute dialogue a five-minute document. (4) **Distractors that are invented forms** are allowed only when the item explicitly tests that form; otherwise use real words.

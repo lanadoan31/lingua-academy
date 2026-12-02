@@ -1,0 +1,841 @@
+{
+  "id": "fr-delf-b2-w50-d03",
+  "language": "fr",
+  "level": "b2",
+  "week": 50,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-02",
+    "aiReview": {
+      "date": "2026-12-02",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Day 3: written and spoken versions of the same information (article, transcript). Culture: Chartres (the 1194 fire, the bleu de Chartres, the labyrinth, UNESCO 1979); the Pont du Gard (1st century AD, water for Nîmes, UNESCO 1985). Review: Chartres was not the « first » cathedral (earlier ones on the site; now « most of the earlier cathedral »); five untaught words annotated (décennie, chantier, teinte, nef, mortier); writing hints accept more correct nouns and connectors; reading lengths corrected after counting."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Written and spoken: Chartres and the Pont du Gard",
+    "vi": "Viết và nói: Chartres và cầu Pont du Gard"
+  },
+  "prerequisites": [
+    "fr-delf-b2-w50-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-ecrit-oral",
+      "en": "Compare an article and a transcript on the same subject: what each keeps, what each adds.",
+      "vi": "So sánh một bài báo và một bản ghi lời cùng chủ đề: mỗi loại giữ gì, thêm gì."
+    },
+    {
+      "id": "o-infos-precises",
+      "en": "Find precise information (dates, figures, names) in a written or spoken text.",
+      "vi": "Tìm thông tin chính xác (ngày tháng, con số, tên) trong văn bản viết hoặc nói."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-cathedrale",
+      "fr": "cathédrale",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "cathédrales",
+      "ipa": "ka.te.dʁal",
+      "en": "cathedral",
+      "vi": "nhà thờ chính tòa",
+      "ex": {
+        "fr": "La cathédrale de Chartres est célèbre pour ses vitraux.",
+        "en": "Chartres cathedral is famous for its stained glass.",
+        "vi": "Nhà thờ chính tòa Chartres nổi tiếng nhờ các ô kính màu."
+      },
+      "note": null
+    },
+    {
+      "id": "v-vitrail",
+      "fr": "vitrail",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "vitraux",
+      "ipa": "vi.tʁaj",
+      "en": "stained-glass window",
+      "vi": "ô kính màu",
+      "ex": {
+        "fr": "Les vitraux racontent des histoires de la Bible.",
+        "en": "The stained-glass windows tell stories from the Bible.",
+        "vi": "Những ô kính màu kể các câu chuyện trong Kinh Thánh."
+      },
+      "note": {
+        "en": "Irregular plural: un vitrail, des vitraux (like travail → travaux).",
+        "vi": "Số nhiều bất quy tắc: un vitrail, des vitraux (giống travail → travaux)."
+      }
+    },
+    {
+      "id": "v-incendie",
+      "fr": "incendie",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "incendies",
+      "ipa": "ɛ̃.sɑ̃.di",
+      "en": "fire (a large, destructive fire)",
+      "vi": "đám cháy, hỏa hoạn",
+      "ex": {
+        "fr": "Un incendie a détruit en grande partie l’ancienne cathédrale en 1194.",
+        "en": "A fire destroyed most of the earlier cathedral in 1194.",
+        "vi": "Một trận hỏa hoạn đã phá hủy phần lớn nhà thờ cũ năm 1194."
+      },
+      "note": {
+        "en": "Masculine despite the -e: un incendie (week 47 gloss).",
+        "vi": "Giống đực dù tận cùng bằng -e: un incendie."
+      }
+    },
+    {
+      "id": "v-aqueduc",
+      "fr": "aqueduc",
+      "pos": "noun",
+      "gender": "m",
+      "article": "l’",
+      "plural": "aqueducs",
+      "ipa": "ak.dyk",
+      "en": "aqueduct",
+      "vi": "cầu dẫn nước",
+      "ex": {
+        "fr": "Le pont du Gard faisait partie d’un aqueduc romain.",
+        "en": "The Pont du Gard was part of a Roman aqueduct.",
+        "vi": "Cầu Pont du Gard từng là một phần của một hệ thống dẫn nước La Mã."
+      },
+      "note": {
+        "en": "Note the pronunciation [ak.dyk]: « que » is pronounced [k].",
+        "vi": "Chú ý phát âm [ak.dyk]: « que » đọc là [k]."
+      }
+    },
+    {
+      "id": "v-transcription",
+      "fr": "transcription",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "transcriptions",
+      "ipa": "tʁɑ̃s.kʁip.sjɔ̃",
+      "en": "transcript",
+      "vi": "bản ghi lời",
+      "ex": {
+        "fr": "La transcription garde les hésitations de l’oral.",
+        "en": "The transcript keeps the hesitations of speech.",
+        "vi": "Bản ghi lời giữ lại những chỗ ngập ngừng của lời nói."
+      },
+      "note": null
+    }
+  ],
+  "activities": [
+    {
+      "id": "w50d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-infos-precises"
+      ],
+      "title": {
+        "en": "New words: stone, glass and water",
+        "vi": "Từ mới: đá, kính và nước"
+      },
+      "words": [
+        "v-cathedrale",
+        "v-vitrail",
+        "v-incendie",
+        "v-aqueduc",
+        "v-transcription"
+      ],
+      "steps": [
+        {
+          "id": "w50d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "la cathédrale",
+                {
+                  "en": "cathedral",
+                  "vi": "nhà thờ chính tòa"
+                }
+              ],
+              [
+                "le vitrail",
+                {
+                  "en": "stained-glass window",
+                  "vi": "ô kính màu"
+                }
+              ],
+              [
+                "l’incendie",
+                {
+                  "en": "fire",
+                  "vi": "hỏa hoạn"
+                }
+              ],
+              [
+                "l’aqueduc",
+                {
+                  "en": "aqueduct",
+                  "vi": "cầu dẫn nước"
+                }
+              ],
+              [
+                "la transcription",
+                {
+                  "en": "transcript",
+                  "vi": "bản ghi lời"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w50d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-ecrit-oral"
+      ],
+      "title": {
+        "en": "Written versus spoken",
+        "vi": "Văn viết và văn nói"
+      },
+      "grammarTopic": {
+        "id": "g-ecrit-oral",
+        "level": "b2",
+        "title": {
+          "en": "Written and spoken French: transcripts keep hesitations (euh, bon, enfin), corrections (en fait), repetitions, dropped ne and short sentences; articles add structure, nominalisation and precision",
+          "vi": "Tiếng Pháp viết và nói: bản ghi lời giữ lại sự ngập ngừng (euh, bon, enfin), sự sửa ý (en fait), sự lặp lại, việc lược ne và câu ngắn; bài báo thêm cấu trúc, danh từ hóa và độ chính xác"
+        }
+      },
+      "steps": [
+        {
+          "id": "w50d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Same facts, two clothes",
+            "vi": "Cùng sự kiện, hai bộ trang phục"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Spoken (transcript)",
+                  "vi": "Nói (bản ghi lời)"
+                },
+                {
+                  "en": "Written (article)",
+                  "vi": "Viết (bài báo)"
+                }
+              ],
+              "rows": [
+                [
+                  "Euh, bon, la cathédrale, elle a brûlé, hein, en 1194.",
+                  "La cathédrale a été détruite par un incendie en 1194."
+                ],
+                [
+                  "C’est pas que du bleu, en fait.",
+                  "Le bleu n’est pas la seule couleur."
+                ],
+                [
+                  "Y en a, des vitraux… plus de cent, je crois.",
+                  "Elle compte de nombreux vitraux."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "When you read a transcript, skip the hesitations and keep the information. When you listen, expect the facts to come with « euh », repetitions and corrections: the precise date often comes after a hesitation.",
+                "vi": "Khi đọc bản ghi lời, hãy bỏ qua chỗ ngập ngừng và giữ lại thông tin. Khi nghe, hãy chờ đợi các sự kiện đến cùng « euh », sự lặp lại và sự sửa ý: ngày tháng chính xác thường đến sau một chỗ ngập ngừng."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w50d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "register",
+            "prompt": {
+              "en": "Which sentence comes from a transcript?",
+              "vi": "Câu nào đến từ một bản ghi lời?"
+            },
+            "options": [
+              "L’aqueduc date de l’époque romaine.",
+              "Bon, euh, l’aqueduc, il est romain, hein.",
+              "L’époque romaine a vu la construction de l’aqueduc."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Hesitations, a repeated subject (l’aqueduc, il…).",
+              "vi": "Sự ngập ngừng, chủ ngữ lặp lại (l’aqueduc, il…)."
+            }
+          }
+        },
+        {
+          "id": "w50d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "nominalisation",
+            "prompt": {
+              "en": "Written version of « Elle a brûlé en 1194 » in an article title:",
+              "vi": "Phiên bản viết của « Elle a brûlé en 1194 » trong tiêu đề bài báo:"
+            },
+            "options": [
+              "Brûler en 1194",
+              "Elle a brûlé, 1194",
+              "L’incendie de 1194"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Nominalisation (week 45).",
+              "vi": "Danh từ hóa (tuần 45)."
+            }
+          }
+        },
+        {
+          "id": "w50d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "plural",
+            "prompt": {
+              "en": "Plural: « un vitrail » → « des ___ »",
+              "vi": "Số nhiều: « un vitrail » → « des ___ »"
+            },
+            "accepted": [
+              "vitraux"
+            ],
+            "explanation": {
+              "en": "-ail → -aux (vitrail, travail).",
+              "vi": "-ail → -aux (vitrail, travail)."
+            },
+            "frame": "des ___"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w50d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 20,
+        "60": 27
+      },
+      "outcomes": [
+        "o-ecrit-oral",
+        "o-infos-precises"
+      ],
+      "title": {
+        "en": "Reading: one cathedral, two texts — and a bridge",
+        "vi": "Đọc: một nhà thờ, hai văn bản — và một cây cầu"
+      },
+      "steps": [
+        {
+          "id": "w50d03-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "Text A — the article: « Chartres, la cathédrale de lumière »",
+            "vi": "Văn bản A — bài báo: « Chartres, nhà thờ của ánh sáng »"
+          },
+          "words": 79,
+          "origin": "original",
+          "intro": {
+            "en": "Wednesday 6 October, evening class. Mme Dubois gives two versions of the same information.",
+            "vi": "Thứ tư, ngày 6 tháng mười, buổi học tối. Cô Dubois đưa ra hai phiên bản của cùng một thông tin."
+          },
+          "paras": [
+            "Détruite en grande partie par un incendie en 1194, la cathédrale de Chartres est reconstruite très rapidement, en quelques {{décennies|a-decennie}}. Ce {{chantier|a-chantier}} exceptionnel explique sa grande unité de style.",
+            "Elle est surtout célèbre pour ses vitraux, dont beaucoup datent du Moyen Âge, et pour le « bleu de Chartres », une {{teinte|a-teinte}} lumineuse. Sur le sol de la {{nef|a-nef}}, un labyrinthe invite encore les visiteurs à marcher lentement. La cathédrale est inscrite sur la liste du patrimoine mondial de l’UNESCO depuis 1979."
+          ],
+          "annotations": {
+            "a-decennie": {
+              "fr": "une décennie",
+              "en": "a decade",
+              "vi": "một thập kỷ",
+              "note": null
+            },
+            "a-chantier": {
+              "fr": "un chantier",
+              "en": "a building project, building site",
+              "vi": "một công trình xây dựng",
+              "note": null
+            },
+            "a-teinte": {
+              "fr": "une teinte",
+              "en": "a shade, a hue",
+              "vi": "một sắc màu",
+              "note": null
+            },
+            "a-nef": {
+              "fr": "la nef",
+              "en": "the nave (the main hall of a church)",
+              "vi": "gian giữa (của nhà thờ)",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w50d03-r-text2",
+          "kind": "reading",
+          "heading": {
+            "en": "Text B — the transcript of a radio interview",
+            "vi": "Văn bản B — bản ghi lời của một cuộc phỏng vấn radio"
+          },
+          "words": 79,
+          "origin": "original",
+          "intro": {
+            "en": "A guide speaks on the radio about the same cathedral.",
+            "vi": "Một hướng dẫn viên nói trên radio về cùng nhà thờ ấy."
+          },
+          "paras": [
+            "« Bon, Chartres, euh… ce qui frappe d’abord, c’est la lumière, hein. Les vitraux, y en a partout. Et le bleu… le fameux bleu de Chartres, on peut pas l’oublier.",
+            "En fait, ce que les gens savent pas, c’est qu’elle a été reconstruite très vite, après le grand incendie de… 1194, voilà. Du coup, elle est très homogène. Et le labyrinthe, par terre, faut le faire à pied, doucement. C’est… c’est une expérience, vraiment. »"
+          ],
+          "annotations": {}
+        },
+        {
+          "id": "w50d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "1. What happened in 1194?",
+              "vi": "1. Điều gì xảy ra năm 1194?"
+            },
+            "options": [
+              "The cathedral was finished",
+              "A fire destroyed most of the earlier cathedral",
+              "UNESCO listed it"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Both texts give the date — the transcript after a hesitation.",
+              "vi": "Cả hai văn bản đều cho ngày tháng — bản ghi lời thì sau một chỗ ngập ngừng."
+            },
+            "optionsVi": [
+              "Nhà thờ được hoàn thành",
+              "Một trận hỏa hoạn phá hủy phần lớn nhà thờ cũ",
+              "UNESCO ghi danh"
+            ]
+          }
+        },
+        {
+          "id": "w50d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "2. Why is the cathedral so unified in style, according to both texts?",
+              "vi": "2. Theo cả hai văn bản, vì sao nhà thờ có phong cách rất đồng nhất?"
+            },
+            "options": [
+              "It was never finished",
+              "It was built by one man",
+              "It was rebuilt very quickly"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "A: « reconstruite très rapidement… grande unité de style »; B: « reconstruite très vite… très homogène ».",
+              "vi": "A: « reconstruite très rapidement… grande unité de style »; B: « reconstruite très vite… très homogène »."
+            },
+            "optionsVi": [
+              "Nó chưa bao giờ hoàn thành",
+              "Nó do một người xây",
+              "Nó được xây lại rất nhanh"
+            ]
+          }
+        },
+        {
+          "id": "w50d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "reading",
+            "topic": "exams",
+            "prompt": {
+              "en": "3. Since what year has the cathedral been on UNESCO’s list? (figures)",
+              "vi": "3. Nhà thờ có trong danh sách UNESCO từ năm nào? (chữ số)"
+            },
+            "accepted": [
+              "1979",
+              "depuis 1979",
+              "Depuis 1979"
+            ],
+            "explanation": {
+              "en": "Only text A gives it: articles add precision.",
+              "vi": "Chỉ văn bản A cho biết: bài báo thêm độ chính xác."
+            },
+            "frame": "___"
+          }
+        },
+        {
+          "id": "w50d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "register",
+            "prompt": {
+              "en": "4. « on peut pas l’oublier », « faut le faire » — what is typical of speech here?",
+              "vi": "4. « on peut pas l’oublier », « faut le faire » — điều gì là đặc trưng của văn nói ở đây?"
+            },
+            "options": [
+              "the subjunctive",
+              "ne and il are dropped",
+              "nominalisation"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "On ne peut pas… / Il faut… in writing.",
+              "vi": "Viết là: On ne peut pas… / Il faut…"
+            },
+            "optionsVi": [
+              "subjonctif",
+              "ne và il bị lược",
+              "danh từ hóa"
+            ]
+          }
+        },
+        {
+          "id": "w50d03-r-text3",
+          "kind": "reading",
+          "heading": {
+            "en": "Text C — « Le pont du Gard, deux mille ans de génie »",
+            "vi": "Văn bản C — « Cầu Pont du Gard, hai nghìn năm thiên tài »"
+          },
+          "words": 68,
+          "origin": "original",
+          "intro": {
+            "en": "A short article from the same magazine.",
+            "vi": "Một bài báo ngắn từ cùng tạp chí."
+          },
+          "paras": [
+            "Construit au Ier siècle après J.-C., le pont du Gard faisait partie d’un aqueduc qui apportait l’eau jusqu’à Nîmes. Avec ses trois niveaux d’arches, il approche les cinquante mètres de haut.",
+            "Les pierres tiennent sans {{mortier|a-mortier}} sur la plus grande partie de l’ouvrage : un exploit technique. Inscrit au patrimoine mondial en 1985, il reste l’un des monuments romains les plus visités de France."
+          ],
+          "annotations": {
+            "a-mortier": {
+              "fr": "le mortier",
+              "en": "mortar (the mix that binds stones)",
+              "vi": "vữa (hỗn hợp gắn đá)",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w50d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "5. What was the Pont du Gard for?",
+              "vi": "5. Cầu Pont du Gard dùng để làm gì?"
+            },
+            "options": [
+              "It was a temple",
+              "It was a road for chariots",
+              "It carried water to Nîmes, as part of an aqueduct"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "« faisait partie d’un aqueduc qui apportait l’eau jusqu’à Nîmes ».",
+              "vi": "« faisait partie d’un aqueduc… jusqu’à Nîmes » (thuộc một hệ thống dẫn nước… đến Nîmes)."
+            },
+            "optionsVi": [
+              "Nó là một ngôi đền",
+              "Nó là con đường cho xe ngựa",
+              "Nó dẫn nước đến Nîmes, là một phần của hệ thống dẫn nước"
+            ]
+          }
+        },
+        {
+          "id": "w50d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "6. « un exploit technique » — what does the author admire?",
+              "vi": "6. « un exploit technique » — tác giả ngưỡng mộ điều gì?"
+            },
+            "options": [
+              "that most of the stones hold without mortar",
+              "that it is the tallest bridge in the world",
+              "that it is modern"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The clue just before: « sans mortier ».",
+              "vi": "Dấu hiệu ngay trước: « sans mortier » (không có vữa)."
+            },
+            "optionsVi": [
+              "phần lớn các khối đá đứng vững mà không cần vữa",
+              "nó là cây cầu cao nhất thế giới",
+              "nó hiện đại"
+            ]
+          }
+        },
+        {
+          "id": "w50d03-r-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "reading",
+            "topic": "register",
+            "prompt": {
+              "en": "Match each phrase with its text.",
+              "vi": "Nối mỗi cụm với văn bản của nó."
+            },
+            "pairs": [
+              [
+                "Bon, Chartres, euh…",
+                {
+                  "en": "the transcript (B)",
+                  "vi": "bản ghi lời (B)"
+                }
+              ],
+              [
+                "Détruite en grande partie par un incendie",
+                {
+                  "en": "the article (A)",
+                  "vi": "bài báo (A)"
+                }
+              ],
+              [
+                "Construit au Ier siècle après J.-C.",
+                {
+                  "en": "the bridge article (C)",
+                  "vi": "bài báo về cây cầu (C)"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Spoken markers vs written structures.",
+              "vi": "Dấu hiệu văn nói và cấu trúc văn viết."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w50d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-ecrit-oral"
+      ],
+      "title": {
+        "en": "Writing: from transcript to article",
+        "vi": "Viết: từ bản ghi lời đến bài báo"
+      },
+      "steps": [
+        {
+          "id": "w50d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Rewrite the radio transcript (text B) as two written sentences (35–50 words): no hesitations, ne and il restored, one nominalisation, one connector.",
+            "vi": "Viết lại bản ghi lời radio (văn bản B) thành hai câu văn viết (35–50 từ): không ngập ngừng, khôi phục ne và il, một danh từ hóa, một từ nối."
+          },
+          "model": "À Chartres, la lumière des vitraux et le célèbre bleu frappent d’abord le visiteur. Reconstruite rapidement après l’incendie de 1194, la cathédrale est donc très homogène, et il ne faut pas oublier de parcourir lentement le labyrinthe.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(incendie|reconstruction|construction|visite|lumière)",
+              "label": {
+                "en": "A nominalisation.",
+                "vi": "Một danh từ hóa."
+              },
+              "miss": {
+                "en": "Use a noun: l’incendie de 1194, la reconstruction…",
+                "vi": "Dùng danh từ: l’incendie de 1194, la reconstruction…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(donc|ainsi|c[’']est pourquoi|par conséquent|si bien que|de plus|en outre)",
+              "label": {
+                "en": "A written connector.",
+                "vi": "Một từ nối văn viết."
+              },
+              "miss": {
+                "en": "Replace du coup with donc / ainsi.",
+                "vi": "Thay du coup bằng donc / ainsi."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "No euh, bon, hein, du coup.",
+              "vi": "Không có euh, bon, hein, du coup."
+            },
+            {
+              "en": "35–50 words.",
+              "vi": "35–50 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w50d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-infos-precises"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w50d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Which word follows the same plural rule as « vitrail » → « vitraux »?",
+              "vi": "Từ nào có cùng quy tắc số nhiều như « vitrail » → « vitraux »?"
+            },
+            "options": [
+              "le travail → les travaux",
+              "le détail → les détails",
+              "le rail → les rails"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "travail and vitrail: -ail → -aux; détail and rail simply add -s.",
+              "vi": "travail và vitrail: -ail → -aux; détail và rail chỉ thêm -s."
+            }
+          }
+        },
+        {
+          "id": "w50d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The Pont du Gard was built…",
+              "vi": "Cầu Pont du Gard được xây…"
+            },
+            "options": [
+              "in the first century AD",
+              "in 1194",
+              "in the nineteenth century"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Roman, first century AD.",
+              "vi": "Thời La Mã, thế kỷ I sau Công nguyên."
+            },
+            "optionsVi": [
+              "vào thế kỷ I sau Công nguyên",
+              "năm 1194",
+              "vào thế kỷ XIX"
+            ]
+          }
+        },
+        {
+          "id": "w50d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "register",
+            "prompt": {
+              "en": "« Du coup » in a written article becomes…",
+              "vi": "« Du coup » trong bài báo viết thành…"
+            },
+            "options": [
+              "donc",
+              "bon",
+              "hein"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "du coup is familiar.",
+              "vi": "du coup mang tính thân mật."
+            }
+          }
+        },
+        {
+          "id": "w50d03-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "Review (Tuesday): « On peut pas l’oublier. » in writing:",
+              "vi": "Ôn (thứ Ba): « On peut pas l’oublier. » khi viết:"
+            },
+            "options": [
+              "On ne peut pas l’oublier.",
+              "On peut l’oublier.",
+              "On peut pas ne l’oublier."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Restore ne.",
+              "vi": "Thêm lại ne."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

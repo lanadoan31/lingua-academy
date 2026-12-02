@@ -1,0 +1,935 @@
+{
+  "id": "fr-delf-b2-w50-d02",
+  "language": "fr",
+  "level": "b2",
+  "week": 50,
+  "day": 2,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-02",
+    "aiReview": {
+      "date": "2026-12-02",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Day 2: an interview heard twice following the steps of the five-minute format (1 min, listening, 3 min, listening, 5 min); negation without « ne » in speech. Story: Tuesday 5 October, Bastien and Linh listen to an architecture podcast. Culture: Carcassonne (Viollet-le-Duc from the 1850s, the slate roofs, UNESCO 1997). Review: the recording is not five minutes long (outcome reworded to « the steps of the format »); the ramparts are mostly, not wholly, medieval (Gallo-Roman foundations); « pointu » glossed; a topic label; a vocabulary note on la restauration; Vietnamese wording; a duplicate word removed."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Five minutes, heard twice — Carcassonne",
+    "vi": "Năm phút, nghe hai lần — Carcassonne"
+  },
+  "prerequisites": [
+    "fr-delf-b2-w50-d01"
+  ],
+  "outcomes": [
+    {
+      "id": "o-ecoute-longue",
+      "en": "Follow an interview heard twice, with the steps of the five-minute format, and answer in the order of the recording.",
+      "vi": "Theo dõi một cuộc phỏng vấn nghe hai lần, theo các bước của hình thức bản ghi 5 phút, và trả lời theo thứ tự bản ghi."
+    },
+    {
+      "id": "o-negation-orale",
+      "en": "Understand negation without « ne » in spoken French.",
+      "vi": "Hiểu câu phủ định không có « ne » trong tiếng Pháp nói."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-rempart",
+      "fr": "rempart",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "remparts",
+      "ipa": "ʁɑ̃.paʁ",
+      "en": "rampart, city wall",
+      "vi": "tường thành",
+      "ex": {
+        "fr": "Les remparts de Carcassonne font près de trois kilomètres.",
+        "en": "Carcassonne’s ramparts are nearly three kilometres long.",
+        "vi": "Tường thành Carcassonne dài gần ba cây số."
+      },
+      "note": {
+        "en": "Usually plural: les remparts.",
+        "vi": "Thường dùng số nhiều: les remparts."
+      }
+    },
+    {
+      "id": "v-restaurer",
+      "fr": "restaurer",
+      "pos": "verb",
+      "ipa": "ʁɛs.to.ʁe",
+      "en": "to restore (a building)",
+      "vi": "trùng tu",
+      "ex": {
+        "fr": "Viollet-le-Duc a restauré la Cité.",
+        "en": "Viollet-le-Duc restored the Cité.",
+        "vi": "Viollet-le-Duc đã trùng tu khu thành cổ."
+      },
+      "note": {
+        "en": "The noun: la restauration — also the catering / restaurant trade. Context decides.",
+        "vi": "Danh từ: la restauration — cũng có nghĩa « ngành nhà hàng ». Ngữ cảnh quyết định."
+      }
+    },
+    {
+      "id": "v-toit",
+      "fr": "toit",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "toits",
+      "ipa": "twa",
+      "en": "roof",
+      "vi": "mái nhà",
+      "ex": {
+        "fr": "Les toits pointus en ardoise ont fait scandale.",
+        "en": "The pointed slate roofs caused a scandal.",
+        "vi": "Những mái nhọn lợp đá đen đã gây tai tiếng."
+      },
+      "note": {
+        "en": "l’ardoise (f.) = slate; pointu = pointed.",
+        "vi": "l’ardoise (giống cái) = đá phiến lợp mái; pointu = nhọn."
+      }
+    },
+    {
+      "id": "v-fidele",
+      "fr": "fidèle",
+      "pos": "adjective",
+      "ipa": "fi.dɛl",
+      "en": "faithful, true (to)",
+      "vi": "trung thành, đúng với",
+      "ex": {
+        "fr": "Cette restauration est-elle fidèle au Moyen Âge ?",
+        "en": "Is this restoration faithful to the Middle Ages?",
+        "vi": "Việc trùng tu này có đúng với thời Trung Cổ không?"
+      },
+      "note": {
+        "en": "fidèle à + noun.",
+        "vi": "fidèle à + danh từ."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w50d02-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-ecoute-longue"
+      ],
+      "title": {
+        "en": "New words: a medieval city",
+        "vi": "Từ mới: một thành phố thời Trung Cổ"
+      },
+      "words": [
+        "v-rempart",
+        "v-restaurer",
+        "v-toit",
+        "v-fidele"
+      ],
+      "steps": [
+        {
+          "id": "w50d02-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le rempart",
+                {
+                  "en": "city wall",
+                  "vi": "tường thành"
+                }
+              ],
+              [
+                "restaurer",
+                {
+                  "en": "to restore",
+                  "vi": "trùng tu"
+                }
+              ],
+              [
+                "le toit",
+                {
+                  "en": "roof",
+                  "vi": "mái nhà"
+                }
+              ],
+              [
+                "fidèle",
+                {
+                  "en": "faithful",
+                  "vi": "trung thành, đúng với"
+                }
+              ],
+              [
+                "l’invité",
+                {
+                  "en": "guest (review, week 40)",
+                  "vi": "khách mời (ôn, tuần 40)"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w50d02-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-negation-orale"
+      ],
+      "title": {
+        "en": "Spoken negation: the missing « ne »",
+        "vi": "Phủ định khi nói: chữ « ne » biến mất"
+      },
+      "grammarTopic": {
+        "id": "g-negation-orale",
+        "level": "b2",
+        "title": {
+          "en": "Negation in spoken French: « ne » is often dropped (c’est pas, j’ai jamais, y a plus personne); the meaning stays negative; write « ne » in formal texts",
+          "vi": "Phủ định trong tiếng Pháp nói: « ne » thường bị lược (c’est pas, j’ai jamais, y a plus personne); nghĩa vẫn là phủ định; khi viết trang trọng phải có « ne »"
+        }
+      },
+      "steps": [
+        {
+          "id": "w50d02-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Heard and written",
+            "vi": "Khi nghe và khi viết"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Heard (familiar or everyday speech)",
+                  "vi": "Nghe (lời nói thân mật hoặc thông thường)"
+                },
+                {
+                  "en": "Written (formal)",
+                  "vi": "Viết (trang trọng)"
+                }
+              ],
+              "rows": [
+                [
+                  "C’est pas fidèle.",
+                  "Ce n’est pas fidèle."
+                ],
+                [
+                  "J’ai jamais vu ça.",
+                  "Je n’ai jamais vu cela."
+                ],
+                [
+                  "Y a plus personne.",
+                  "Il n’y a plus personne."
+                ],
+                [
+                  "Il est pas d’accord.",
+                  "Il n’est pas d’accord."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "In interviews, even educated speakers often drop « ne »: listen for pas, jamais, plus, rien, personne. In the written test, always write « ne » (week 45: register).",
+                "vi": "Trong các cuộc phỏng vấn, ngay cả người có học vấn cũng thường lược « ne »: hãy chú ý pas, jamais, plus, rien, personne. Trong bài thi viết, luôn viết « ne » (tuần 45: văn phong)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w50d02-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "« C’est pas très fidèle, cette restauration. » The speaker thinks the restoration is…",
+              "vi": "« C’est pas très fidèle, cette restauration. » Người nói nghĩ việc trùng tu…"
+            },
+            "options": [
+              "very faithful",
+              "not very faithful",
+              "perfect"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "pas = negative, even without ne.",
+              "vi": "pas = phủ định, dù không có ne."
+            },
+            "optionsVi": [
+              "rất đúng",
+              "không đúng lắm",
+              "hoàn hảo"
+            ]
+          }
+        },
+        {
+          "id": "w50d02-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "register",
+            "prompt": {
+              "en": "In your DELF written production, you write…",
+              "vi": "Trong bài viết DELF, bạn viết…"
+            },
+            "options": [
+              "Il y a plus de remparts.",
+              "Y a plus de remparts.",
+              "Il n’y a plus de remparts."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Formal writing keeps ne. (« Il y a plus de » means « there are more »!)",
+              "vi": "Văn viết trang trọng giữ ne. (« Il y a plus de » nghĩa là « có nhiều hơn »!)"
+            }
+          }
+        },
+        {
+          "id": "w50d02-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "Rewrite formally, one word missing: « J’ai jamais vu ça. » → « Je ___ jamais vu cela. »",
+              "vi": "Viết lại trang trọng, thiếu một từ: « J’ai jamais vu ça. » → « Je ___ jamais vu cela. »"
+            },
+            "accepted": [
+              "n’ai"
+            ],
+            "explanation": {
+              "en": "ne + ai → n’ai.",
+              "vi": "ne + ai → n’ai."
+            },
+            "frame": "Je ___ jamais vu cela."
+          }
+        }
+      ]
+    },
+    {
+      "id": "w50d02-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 16,
+        "60": 21
+      },
+      "outcomes": [
+        "o-ecoute-longue"
+      ],
+      "title": {
+        "en": "Listening: « Carcassonne, vraie ou fausse ? »",
+        "vi": "Nghe: « Carcassonne, thật hay giả? »"
+      },
+      "steps": [
+        {
+          "id": "w50d02-l-i1",
+          "kind": "info",
+          "heading": {
+            "en": "The procedure of one official format",
+            "vi": "Quy trình của một hình thức thi chính thức"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Do as in the format described by FEI: 1 minute to read the questions; listen once; 3 minutes to answer; listen a second time; 5 more minutes to complete your answers. Here, play the dialogue twice and follow the same steps. (This is a practice recording written for this course, not an official one.)",
+                "vi": "Hãy làm như hình thức thi FEI mô tả: 1 phút đọc câu hỏi; nghe lần một; 3 phút trả lời; nghe lần hai; thêm 5 phút để hoàn thành câu trả lời. Ở đây, hãy phát đoạn hội thoại hai lần và làm theo các bước đó. (Đây là bản ghi luyện tập được viết cho khóa học này, không phải bản chính thức.)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "w50d02-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "Podcast « Pierres et passions » — the interview",
+            "vi": "Podcast « Đá và đam mê » — cuộc phỏng vấn"
+          },
+          "context": {
+            "en": "Tuesday 5 October, evening. Bastien and Linh listen to an architecture podcast at Bastien’s flat. A presenter interviews an architect specialised in heritage (vous).",
+            "vi": "Tối thứ ba, ngày 5 tháng mười. Bastien và Linh nghe một podcast về kiến trúc ở căn hộ của Bastien. Một người dẫn chương trình phỏng vấn một kiến trúc sư chuyên về di sản (xưng vous)."
+          },
+          "lines": [
+            {
+              "sp": "La présentatrice",
+              "fr": "Notre invitée travaille sur les monuments anciens. Première question : la Cité de Carcassonne, c’est vraiment le Moyen Âge ?",
+              "en": "Our guest works on old monuments. First question: is the Cité of Carcassonne really the Middle Ages?",
+              "vi": "Khách mời của chúng tôi làm việc với các công trình cổ. Câu hỏi đầu tiên: khu thành cổ Carcassonne có thật sự là thời Trung Cổ không?"
+            },
+            {
+              "sp": "L’architecte",
+              "fr": "Oui et non. Les remparts sont pour l’essentiel médiévaux, mais au XIXe siècle, la Cité tombait en ruine. On a même envisagé de la démolir. C’est Viollet-le-Duc qui l’a sauvée : il l’a restaurée à partir des années 1850.",
+              "en": "Yes and no. The ramparts are mostly medieval, but in the nineteenth century the Cité was falling into ruin. People even considered demolishing it. It was Viollet-le-Duc who saved it: he restored it from the 1850s.",
+              "vi": "Vừa đúng vừa không. Tường thành đúng là từ thời Trung Cổ, nhưng vào thế kỷ XIX, khu thành cổ đang đổ nát. Người ta thậm chí đã tính phá bỏ nó. Chính Viollet-le-Duc đã cứu nó: ông trùng tu từ những năm 1850."
+            },
+            {
+              "sp": "La présentatrice",
+              "fr": "Et les fameux toits pointus ?",
+              "en": "And the famous pointed roofs?",
+              "vi": "Còn những mái nhọn nổi tiếng thì sao?"
+            },
+            {
+              "sp": "L’architecte",
+              "fr": "Ah, les toits ! Viollet-le-Duc a mis de l’ardoise, comme dans le nord de la France. Ses critiques disaient : « C’est pas le Midi, ça ! » En fait, dans la région, on utilisait plutôt des tuiles, avec des toits plus plats. Autrement dit, il a restauré la Cité telle qu’il l’imaginait, pas toujours telle qu’elle était.",
+              "en": "Ah, the roofs! Viollet-le-Duc used slate, as in the north of France. His critics said: “That’s not the South!” Actually, in the region they rather used tiles, with flatter roofs. In other words, he restored the Cité as he imagined it, not always as it was.",
+              "vi": "À, những mái nhà! Viollet-le-Duc đã dùng đá phiến, giống như ở miền bắc nước Pháp. Những người chỉ trích ông nói: « Đây đâu phải miền Nam! » Thực ra, ở vùng này người ta thường dùng ngói, với mái phẳng hơn. Nói cách khác, ông đã trùng tu khu thành cổ theo cách ông tưởng tượng, không phải lúc nào cũng đúng như nó vốn có."
+            },
+            {
+              "sp": "La présentatrice",
+              "fr": "Alors, faut-il lui en vouloir ?",
+              "en": "So should we hold it against him?",
+              "vi": "Vậy có nên trách ông ấy không?"
+            },
+            {
+              "sp": "L’architecte",
+              "fr": "Je ne pense pas. Sans lui, il n’y aurait plus rien à visiter. Et l’UNESCO a inscrit la Cité sur la liste du patrimoine mondial en 1997, en tenant compte de cette histoire. Bref, Carcassonne est vraie… et un peu rêvée.",
+              "en": "I don’t think so. Without him there would be nothing left to visit. And UNESCO put the Cité on the World Heritage list in 1997, taking that history into account. In short, Carcassonne is real… and a little dreamt.",
+              "vi": "Tôi không nghĩ vậy. Không có ông, sẽ không còn gì để tham quan. Và UNESCO đã ghi danh khu thành cổ vào danh sách di sản thế giới năm 1997, có tính đến lịch sử ấy. Tóm lại, Carcassonne là thật… và phần nào là mộng tưởng."
+            },
+            {
+              "sp": "Bastien",
+              "fr": "Tu as remarqué ? Elle a dit « c’est pas le Midi », sans « ne ». Mais c’était une citation des critiques.",
+              "en": "Did you notice? She said “c’est pas le Midi”, without “ne”. But it was quoting the critics.",
+              "vi": "Cậu có để ý không? Bà ấy nói « c’est pas le Midi », không có « ne ». Nhưng đó là trích lời những người chỉ trích."
+            },
+            {
+              "sp": "Linh",
+              "fr": "Et « bref » à la fin : la conclusion. J’ai tout noté pendant la deuxième écoute !",
+              "en": "And “bref” at the end: the conclusion. I noted everything during the second listening!",
+              "vi": "Và chữ « bref » ở cuối: phần kết luận. Mình đã ghi lại hết trong lần nghe thứ hai!"
+            }
+          ],
+          "glossary": [
+            [
+              "tomber en ruine",
+              {
+                "en": "to fall into ruin",
+                "vi": "đổ nát"
+              }
+            ],
+            [
+              "envisager de",
+              {
+                "en": "to consider (doing)",
+                "vi": "tính đến việc"
+              }
+            ],
+            [
+              "l’ardoise",
+              {
+                "en": "slate",
+                "vi": "đá phiến lợp mái"
+              }
+            ],
+            [
+              "la tuile",
+              {
+                "en": "roof tile",
+                "vi": "ngói"
+              }
+            ],
+            [
+              "le Midi",
+              {
+                "en": "the South of France",
+                "vi": "miền Nam nước Pháp"
+              }
+            ],
+            [
+              "en vouloir à quelqu’un",
+              {
+                "en": "to hold it against someone",
+                "vi": "trách ai, giận ai"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w50d02-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "1. Who saved the Cité of Carcassonne in the nineteenth century?",
+              "vi": "1. Ai đã cứu khu thành cổ Carcassonne vào thế kỷ XIX?"
+            },
+            "options": [
+              "François Ier",
+              "Viollet-le-Duc",
+              "UNESCO"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "He restored it from the 1850s.",
+              "vi": "Ông trùng tu từ những năm 1850."
+            }
+          }
+        },
+        {
+          "id": "w50d02-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "2. What was considered before the restoration?",
+              "vi": "2. Trước khi trùng tu, người ta đã tính đến điều gì?"
+            },
+            "options": [
+              "selling it",
+              "building a museum",
+              "demolishing the Cité"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "« On a même envisagé de la démolir. »",
+              "vi": "« On a même envisagé de la démolir. » (người ta thậm chí đã tính phá bỏ)"
+            },
+            "optionsVi": [
+              "bán nó",
+              "xây một bảo tàng",
+              "phá bỏ khu thành cổ"
+            ]
+          }
+        },
+        {
+          "id": "w50d02-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "3. Why were the roofs criticised?",
+              "vi": "3. Vì sao những mái nhà bị chỉ trích?"
+            },
+            "options": [
+              "They were too expensive",
+              "Slate and pointed roofs belong to the north; the region used flatter tiled roofs",
+              "They were made of glass"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "« Autrement dit, il a restauré la Cité telle qu’il l’imaginait. »",
+              "vi": "« Autrement dit, il a restauré la Cité telle qu’il l’imaginait. » (ông trùng tu theo cách ông tưởng tượng)"
+            },
+            "optionsVi": [
+              "Chúng quá đắt",
+              "Đá phiến và mái nhọn thuộc về miền bắc; vùng này dùng mái ngói phẳng hơn",
+              "Chúng làm bằng kính"
+            ]
+          }
+        },
+        {
+          "id": "w50d02-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "exams",
+            "prompt": {
+              "en": "4. In what year was the Cité put on UNESCO’s World Heritage list? (figures)",
+              "vi": "4. Khu thành cổ được ghi vào danh sách di sản thế giới của UNESCO năm nào? (chữ số)"
+            },
+            "accepted": [
+              "1997",
+              "en 1997",
+              "En 1997"
+            ],
+            "explanation": {
+              "en": "« en 1997 ».",
+              "vi": "« en 1997 »."
+            },
+            "frame": "___"
+          }
+        },
+        {
+          "id": "w50d02-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "debate",
+            "prompt": {
+              "en": "5. Does the architect hold Viollet-le-Duc’s choices against him?",
+              "vi": "5. Kiến trúc sư có trách những lựa chọn của Viollet-le-Duc không?"
+            },
+            "options": [
+              "She does not answer",
+              "Yes, completely",
+              "No: without him there would be nothing left to visit"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "« Je ne pense pas. Sans lui, il n’y aurait plus rien à visiter. »",
+              "vi": "« Je ne pense pas… » (tôi không nghĩ vậy…)"
+            },
+            "optionsVi": [
+              "Bà không trả lời",
+              "Có, hoàn toàn",
+              "Không: không có ông thì sẽ chẳng còn gì để tham quan"
+            ]
+          }
+        },
+        {
+          "id": "w50d02-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "negation",
+            "prompt": {
+              "en": "6. « C’est pas le Midi, ça ! » means…",
+              "vi": "6. « C’est pas le Midi, ça ! » nghĩa là…"
+            },
+            "options": [
+              "That is the South!",
+              "That is not the South!",
+              "The South is far."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Spoken negation without ne.",
+              "vi": "Phủ định khi nói, không có ne."
+            },
+            "optionsVi": [
+              "Đây là miền Nam!",
+              "Đây đâu phải miền Nam!",
+              "Miền Nam ở xa."
+            ]
+          }
+        },
+        {
+          "id": "w50d02-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Il a restauré la Cité telle qu’il l’imaginait."
+            ],
+            "explanation": {
+              "en": "telle agrees with la Cité.",
+              "vi": "telle hợp với la Cité."
+            },
+            "audio": "Il a restauré la Cité telle qu’il l’imaginait.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w50d02-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-negation-orale"
+      ],
+      "title": {
+        "en": "Pronunciation: hearing a negation",
+        "vi": "Phát âm: nghe ra câu phủ định"
+      },
+      "steps": [
+        {
+          "id": "w50d02-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Listen for the second word",
+            "vi": "Hãy nghe từ thứ hai"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Without « ne », the negation rests on one word: pas [pa], plus [ply], jamais [ʒa.mɛ], rien [ʁjɛ̃], personne [pɛʁ.sɔn]. Careful with « plus »: the negative « plus » is [ply] (j’en veux plus = I don’t want any more), while « plus » meaning « more » is often [plys] (j’en veux plus [plys] = I want more).",
+                "vi": "Khi không có « ne », câu phủ định chỉ dựa vào một từ: pas [pa], plus [ply], jamais [ʒa.mɛ], rien [ʁjɛ̃], personne [pɛʁ.sɔn]. Cẩn thận với « plus »: « plus » phủ định đọc [ply] (j’en veux plus = tôi không muốn nữa), còn « plus » nghĩa là « thêm » thường đọc [plys] (j’en veux plus [plys] = tôi muốn thêm)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w50d02-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "negation",
+            "prompt": {
+              "en": "Listen. Is the sentence negative?",
+              "vi": "Nghe. Câu này có phải câu phủ định không?"
+            },
+            "options": [
+              "yes",
+              "no"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "« J’ai jamais visité Carcassonne » — jamais = never.",
+              "vi": "« J’ai jamais visité Carcassonne » — jamais = chưa bao giờ."
+            },
+            "audio": "J’ai jamais visité Carcassonne.",
+            "optionsVi": [
+              "có",
+              "không"
+            ]
+          }
+        },
+        {
+          "id": "w50d02-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "negation",
+            "prompt": {
+              "en": "Listen. Is the sentence negative?",
+              "vi": "Nghe. Câu này có phải câu phủ định không?"
+            },
+            "options": [
+              "yes",
+              "no"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "« Je connais personne ici » — personne = nobody, even without ne.",
+              "vi": "« Je connais personne ici » — personne = không ai, dù không có ne."
+            },
+            "audio": "Je connais personne ici.",
+            "optionsVi": [
+              "có",
+              "không"
+            ]
+          }
+        },
+        {
+          "id": "w50d02-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Il n’y aurait plus rien à visiter."
+            ],
+            "explanation": {
+              "en": "Written form: ne… plus rien.",
+              "vi": "Dạng viết: ne… plus rien."
+            },
+            "audio": "Il n’y aurait plus rien à visiter.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w50d02-produce",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-ecoute-longue"
+      ],
+      "title": {
+        "en": "Speaking: report the interview",
+        "vi": "Nói: thuật lại cuộc phỏng vấn"
+      },
+      "steps": [
+        {
+          "id": "w50d02-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Report the architect’s position in three sentences, with a reporting verb (week 46) and bref.",
+            "vi": "Thuật lại lập trường của kiến trúc sư trong ba câu, với một động từ thuật lại (tuần 46) và bref."
+          },
+          "question": "Qu’est-ce qu’elle a dit, l’architecte ?",
+          "reference": "Elle reconnaît que Viollet-le-Duc n’a pas toujours été fidèle au Moyen Âge. Cependant, elle souligne que sans lui, la Cité aurait disparu. Bref, pour elle, Carcassonne est vraie et un peu rêvée."
+        },
+        {
+          "id": "w50d02-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Give your opinion: should a restoration be faithful, or can it imagine?",
+            "vi": "Nêu ý kiến của bạn: việc trùng tu nên trung thành với nguyên bản, hay có thể sáng tạo?"
+          },
+          "question": "Une restauration doit-elle être fidèle ?",
+          "reference": "À mon avis, elle doit être fidèle autant que possible. Il est vrai qu’on manque parfois de documents ; dans ce cas, il faut le dire aux visiteurs."
+        }
+      ]
+    },
+    {
+      "id": "w50d02-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-ecoute-longue",
+        "o-negation-orale"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w50d02-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "exams",
+            "prompt": {
+              "en": "In the « 5-minute recording » format (FEI), after the first listening you have…",
+              "vi": "Ở hình thức « bản ghi 5 phút » (FEI), sau lần nghe đầu bạn có…"
+            },
+            "options": [
+              "3 minutes to answer",
+              "no time at all",
+              "20 minutes"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "1 min reading, listening, 3 min, listening, 5 min.",
+              "vi": "1 phút đọc, nghe, 3 phút, nghe, 5 phút."
+            },
+            "optionsVi": [
+              "3 phút để trả lời",
+              "không có chút thời gian nào",
+              "20 phút"
+            ]
+          }
+        },
+        {
+          "id": "w50d02-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "negation",
+            "prompt": {
+              "en": "« Y a plus personne. » in formal French is…",
+              "vi": "« Y a plus personne. » trong tiếng Pháp trang trọng là…"
+            },
+            "options": [
+              "Il n’y a plus personne.",
+              "Il y a plus de personnes.",
+              "Il n’y a personne de plus."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Restore il and ne.",
+              "vi": "Thêm lại il và ne."
+            }
+          }
+        },
+        {
+          "id": "w50d02-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Since when has the Cité of Carcassonne been on UNESCO’s list?",
+              "vi": "Khu thành cổ Carcassonne có trong danh sách UNESCO từ khi nào?"
+            },
+            "options": [
+              "1997",
+              "1853",
+              "2018"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "1997.",
+              "vi": "1997."
+            }
+          }
+        },
+        {
+          "id": "w50d02-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "connectors",
+            "prompt": {
+              "en": "Review (Monday): « Autrement dit… » announces…",
+              "vi": "Ôn (thứ Hai): « Autrement dit… » báo trước…"
+            },
+            "options": [
+              "a reformulation",
+              "a correction",
+              "a joke"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "autrement dit = in other words.",
+              "vi": "autrement dit = nói cách khác."
+            },
+            "optionsVi": [
+              "một sự diễn đạt lại",
+              "một sự sửa ý",
+              "một câu đùa"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

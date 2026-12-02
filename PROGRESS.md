@@ -5,12 +5,28 @@
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
 - **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (663 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (6164 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–49 authored and AI-reviewed (A1, A2, B1 and the B2 core complete; DELF B2 preparation under way) — 294 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
-- **Tests (last run 2026-12-02, after Week 49):** see the Week 49 entry below.
+- **Content:** Weeks 1–50 authored and AI-reviewed (A1, A2, B1 and the B2 core complete; DELF B2 preparation under way) — 300 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
+- **Tests (last run 2026-12-02, after Week 50):** see the Week 50 entry below.
 - **Continuing in a new session:** the automatic session chain hit its depth limit; the owner can start a new session with the message in `docs/CONTINUE.md`.
-- **Next:** Week 50 — DELF B2 preparation: listening (spoken markers, the format-2 procedure, note-taking, following a discussion). DELF facts only from `docs/DELF_B2_FACTS.md` (checked on FEI, 2 December 2026); anything else labelled unverified. Culture-first (architecture and landmarks: Chambord, Carcassonne, Chartres, the Pont du Gard, Strasbourg, Étretat). In-story: Week 50 is Monday 4 – Saturday 9 October 2027; drafts are being prepared.
+- **Next:** Week 51 — DELF B2 preparation: writing and speaking (drafted and reviewed in the scratchpad; to be integrated next), then Week 52 (mock exam and readiness self-report). DELF facts only from `docs/DELF_B2_FACTS.md`. After Week 52: the additive « Coin culture » steps for Weeks 1–34.
 
 ## History (newest first)
+
+## 2026-12-02 — Week 50 complete (DELF B2 preparation: listening)
+
+Done
+- Six sessions, Monday 4 – Saturday 9 October 2027:
+  - **Day 1:** the markers of spoken French; the FEI listening format; Chambord.
+  - **Day 2:** an interview heard twice with the steps of the five-minute format; negation without « ne »; Carcassonne and Viollet-le-Duc.
+  - **Day 3:** written and spoken versions of the same facts; Chartres; the Pont du Gard.
+  - **Day 4:** note-taking symbols and the compte rendu; Strasbourg cathedral and its astronomical clock.
+  - **Day 5:** following a discussion with several speakers; the friends choose Étretat (Monet, Arsène Lupin).
+  - **Day 6:** review; Le Havre rebuilt by Auguste Perret; 10-item check with the listening format.
+  - Totals: 24 new words, 116 exercises. No new topic labels.
+- AI review pass by an independent second reader (with web checks); corrections in `docs/REVIEW_LOG.md`. Each day is stamped `published-ai-reviewed`.
+- `docs/CHARACTERS.md` updated (7 rows).
+
+Tests actually run: `npm run build` (0 errors; QA 300 days, 0 errors, 1 explained warning), `npm test` (22 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 300 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-12-02 — Week 49 complete (DELF B2 preparation: reading)
 
