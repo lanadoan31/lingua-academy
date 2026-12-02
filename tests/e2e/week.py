@@ -62,7 +62,10 @@ with sync_playwright() as p:
         print('completed', day, 'steps', guard)
     pg.goto(URL + '#study'); pg.click('[data-act="replan"]'); t = pg.inner_text('main')
     nxt_week = len(days) // 6 + 1
-    assert f'Week {nxt_week}, day 1' in t, t[:600]
+    if len(days) >= 312:  # the whole course is authored: the planner says so instead of naming a next lesson
+        assert 'You have finished all the planned curriculum.' in t, t[:600]
+    else:
+        assert f'Week {nxt_week}, day 1' in t, t[:600]
     for lang in ['vi', 'en']:
         pg.goto(URL + '#preferences'); pg.select_option('#pf-ui', lang); pg.select_option('#pf-expl', lang)
         for r in ['today','journey','grammar','vocabulary','pronunciation','reading','listening','writing','speaking','mistakes','progress','delf']:

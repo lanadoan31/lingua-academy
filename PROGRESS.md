@@ -27,7 +27,7 @@ Done
 - AI review pass by an independent second reader (with web checks); corrections in `docs/REVIEW_LOG.md`. Each day is stamped `published-ai-reviewed`.
 - `docs/CHARACTERS.md` updated (6 rows).
 
-Tests actually run: `npm run build` (0 errors; QA 312 days, 0 errors, 1 explained warning), `npm test` (22 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 312 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
+Tests actually run: `npm run build` (0 errors; QA 312 days, 0 errors, 1 explained warning), `npm test` (22 passed), `npm run test:e2e` with `CHROMIUM_PATH`: flow.py passed on both builds; week.py played all 312 days with 0 wrong grades and 0 page errors, **but its final check failed** — it expected a « next week » after the last authored week, and now that the course is complete the planner rightly says « You have finished all the planned curriculum ». loading.py and data.py did not run in that pass. This commit was pushed before I noticed the exit code; the test is now fixed (it accepts the end-of-curriculum message once all 312 days exist) and the full suite is being re-run — see the next entry.
 
 ## 2026-12-02 — Week 51 complete (DELF B2 preparation: writing and speaking)
 
