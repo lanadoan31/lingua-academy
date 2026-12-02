@@ -23,11 +23,17 @@ def scan(pg, where):
     for v in r['violations']:
         violations.append(f"{where}: {v['id']} [{v['impact']}] {v['help']} — " + ', '.join(n['target'][0] for n in v['nodes'][:3]))
 
+def settle(pg):
+    # After each step the app moves focus to the main area one animation frame later; a person never presses
+    # the next key within that frame, so the test waits for it too.
+    pg.wait_for_function("document.activeElement && document.activeElement.id === 'main'")
+
 def tab_to(pg, sel, limit=80):
     for _ in range(limit):
         if pg.evaluate("s => !!document.activeElement && document.activeElement.matches(s)", sel): return
         pg.keyboard.press('Tab')
-    raise AssertionError('could not reach ' + sel + ' with Tab')
+    st = pg.evaluate("(() => { const A = window.__LA, P = A.P; return { si: P && P.si, step: P && P.steps[P.si], ans: P && P.ans[A.dkey(P.steps[P.si])], active: document.activeElement.outerHTML.slice(0, 80), acts: [...document.querySelectorAll('[data-act]')].map(e => e.dataset.act) }; })()")
+    raise AssertionError('could not reach ' + sel + ' with Tab; state: ' + json.dumps(st, ensure_ascii=False))
 
 with sync_playwright() as p:
     b = p.chromium.launch(**LAUNCH)
@@ -86,15 +92,17 @@ with sync_playwright() as p:
         c = pg.evaluate("""() => { const A = window.__LA, P = A.P, d = P.steps[P.si], ref = d.id && A.STEP[d.id];
           return { t: d.t, ex: ref && ref.step.ex ? ref.step.ex : null, final: !!(P.ans[A.dkey(d)] || {}).final }; }""")
         if c['t'] == 'flash':
-            tab_to(pg, '[data-act="flip"]'); pg.keyboard.press('Enter'); tab_to(pg, '[data-act="rate"][data-g="3"]'); pg.keyboard.press('Space'); continue
+            tab_to(pg, '[data-act="flip"]'); pg.keyboard.press('Enter')
+            pg.wait_for_function("document.activeElement && document.activeElement.dataset.act === 'rate'")  # the app moves focus to the ratings
+            tab_to(pg, '[data-act="rate"][data-g="3"]'); pg.keyboard.press('Space'); settle(pg); continue
         if c['ex'] and not c['final']:
             ex = c['ex']
             if ex['type'] == 'mcq': tab_to(pg, f'[data-act="mcq"][data-i="{ex["answer"]}"]'); pg.keyboard.press('Enter')
             elif ex['type'] == 'text': tab_to(pg, 'input[type=text]'); pg.keyboard.type(ex['accepted'][0]); tab_to(pg, '[data-act="checkText"]'); pg.keyboard.press('Enter')
             else: break
-            assert pg.evaluate("document.activeElement && document.activeElement.classList.contains('fb')"), 'feedback did not take focus'
+            pg.wait_for_function("document.activeElement && document.activeElement.classList.contains('fb')", timeout=5000)  # feedback takes focus
             res = pg.evaluate("() => { const A = window.__LA, P = A.P; return P.ans[A.dkey(P.steps[P.si])].res; }"); assert res == 'correct', res
-        tab_to(pg, '[data-act="nextStep"]'); pg.keyboard.press('Enter')
+        tab_to(pg, '[data-act="nextStep"]'); pg.keyboard.press('Enter'); settle(pg)
     assert pg.evaluate("window.__LA.P.si") >= 5, 'keyboard pass did not move through the lesson'
     b.close()
 print('violations:', json.dumps(violations, indent=1, ensure_ascii=False)); print('errors:', errors)

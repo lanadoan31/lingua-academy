@@ -6,11 +6,19 @@
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
 - **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (663 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (6164 KB) is the self-contained version. Learners can download and restore their progress as a file.
 - **Content:** Weeks 1–52 authored and AI-reviewed — the whole course, 312 of 312 sessions (A1, A2, B1, B2 and the DELF B2 preparation); Weeks 1–34 also have additive « Coin culture » steps. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
-- **Tests (last run 2026-12-02, after the accessibility audit):** see the latest entry below.
+- **Tests (last run 2026-12-02, after the keyboard-test fix):** see the latest entry below.
 - **Continuing in a new session:** the automatic session chain hit its depth limit; the owner can start a new session with the message in `docs/CONTINUE.md`.
 - **Next:** the features in `TASKS.md` §3 (scored assessments, DELF mock scoring and the placement test, extension weeks, offline use, calendar reminders, the Reading Library and the accessibility audit done; next PWA, accessibility audit…). All content is AI-reviewed; teacher review needs a qualified human.
 
 ## History (newest first)
+
+## 2026-12-02 — Fix the flaky keyboard test (a11y.py)
+
+- The keyboard pass in `tests/e2e/a11y.py` failed in about half of the runs (it had passed alone before cc100bc was pushed). Cause, found by dumping the player state on failure: after each step the app moves focus to the main area one animation frame later; the test could Tab to « flip » inside that frame and its Enter then landed on the main area. A person cannot press keys that fast, so the test now waits for the app's focus to settle (`settle()`), and for the feedback and the ratings to take focus.
+- App: the focus move to the ratings after a flip is now deferred until the keystroke has finished, so the same Enter can never also press « Again ».
+- a11y.py then passed 6 runs out of 6 on its own.
+
+Tests actually run: `npm run build` (0 errors; QA 312 days, 0 errors, 1 explained warning; i18n OK, 580 keys), `npm test` (34 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 312 days with 0 wrong grades and 0 page errors, loading.py, data.py, assess.py, mock.py, placement.py, pwa.py, ics.py, reading.py, a11y.py with 0 axe violations) — all passed, exit code 0 (checked before committing).
 
 ## 2026-12-02 — Accessibility audit and fixes
 
@@ -20,7 +28,7 @@ Done (details and the full findings table in `docs/ACCESSIBILITY.md`)
 
 Not done: screen-reader pass with real assistive technology and zoom checks (needs a person; in `TASKS.md`).
 
-Tests actually run: `npm run build` (0 errors; QA 312 days, 0 errors, 1 explained warning; i18n OK, 580 keys), `npm test` (34 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 312 days with 0 wrong grades and 0 page errors, loading.py, data.py, assess.py, mock.py, placement.py, pwa.py, ics.py, reading.py, the new a11y.py with 0 axe violations) — all passed, exit code 0.
+Tests actually run: `npm run build` (0 errors; QA 312 days, 0 errors, 1 explained warning; i18n OK, 580 keys), `npm test` (34 passed), `npm run test:e2e` with `CHROMIUM_PATH`: every script up to reading.py passed (week.py all 312 days, 0 wrong grades, 0 page errors), but **a11y.py failed in the full run** (keyboard pass: a flashcard rating button not reached with Tab; it had passed when run alone). This commit (cc100bc) was pushed before the failure was noticed; see the next entry for the fix.
 
 ## 2026-12-02 — Reading Library and corrected module coverage
 
