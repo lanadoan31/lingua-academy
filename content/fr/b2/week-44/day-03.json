@@ -1,0 +1,990 @@
+{
+  "id": "fr-b2-w44-d03",
+  "language": "fr",
+  "level": "b2",
+  "week": 44,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-02",
+    "aiReview": {
+      "date": "2026-12-02",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Participial structures (participe présent without en, participe passé at the head, ayant / étant + participle) vs the gérondif. Texts: the Petit Journal on Minh's talk, a guidebook page on La Mère Poulard's omelette and salted-butter caramel, Mme Dubois's « Des nouvelles de Bretagne n° 6 ». Review: **a rule contradicted the day's own readings** (an -ant form at the head of a sentence refers to the subject) — corrected; an untaught passé surcomposé (« quand il a eu fini ») removed; invented forms (voulants, Ayant partis, En partis) replaced; visiteur glossed, installée glossed, créer removed from the task; the Temple of Literature model corrected (the steles are after the first two courtyards); a hint regex that credited avant, pendant, enfant… tightened; « je rentrerai avant la rentrée » → je serai de retour."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "« Construite au XIIIe siècle… » — participles in written French",
+    "vi": "« Construite au XIIIe siècle… » — phân từ trong văn viết tiếng Pháp"
+  },
+  "prerequisites": [
+    "fr-b2-w44-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-participes",
+      "en": "Understand and use the participe présent without en, the participe passé at the head of a sentence, and ayant / étant + participle, and rewrite them with a relative clause or a time clause.",
+      "vi": "Hiểu và dùng phân từ hiện tại không có en, phân từ quá khứ đứng đầu câu, và ayant / étant + phân từ, rồi viết lại bằng mệnh đề quan hệ hoặc mệnh đề thời gian."
+    },
+    {
+      "id": "o-read-dense",
+      "en": "Read a dense written text: find the subject of each participle.",
+      "vi": "Đọc một văn bản dày đặc: tìm chủ ngữ của mỗi phân từ."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-omelette",
+      "fr": "omelette",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "omelettes",
+      "ipa": "ɔm.lɛt",
+      "en": "omelette",
+      "vi": "trứng tráng",
+      "ex": {
+        "fr": "L’omelette de la Mère Poulard est très légère.",
+        "en": "La Mère Poulard’s omelette is very light.",
+        "vi": "Món trứng tráng của Mère Poulard rất xốp nhẹ."
+      },
+      "note": null
+    },
+    {
+      "id": "v-auberge",
+      "fr": "auberge",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "auberges",
+      "ipa": "o.bɛʁʒ",
+      "en": "inn",
+      "vi": "quán trọ",
+      "ex": {
+        "fr": "Les pèlerins dormaient dans une auberge au pied du Mont.",
+        "en": "The pilgrims slept in an inn at the foot of the Mont.",
+        "vi": "Những người hành hương ngủ trong một quán trọ dưới chân núi Mont."
+      },
+      "note": {
+        "en": "une auberge de jeunesse = a youth hostel.",
+        "vi": "une auberge de jeunesse = nhà nghỉ thanh niên."
+      }
+    },
+    {
+      "id": "v-cuivre",
+      "fr": "cuivre",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "cuivres",
+      "ipa": "kɥivʁ",
+      "en": "copper",
+      "vi": "đồng (kim loại)",
+      "ex": {
+        "fr": "On bat les œufs dans un bol en cuivre.",
+        "en": "The eggs are beaten in a copper bowl.",
+        "vi": "Người ta đánh trứng trong một cái bát bằng đồng."
+      },
+      "note": null
+    },
+    {
+      "id": "v-beurre-sale",
+      "fr": "beurre salé",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "beurres salés",
+      "ipa": "bœʁ sa.le",
+      "en": "salted butter",
+      "vi": "bơ mặn",
+      "ex": {
+        "fr": "En Bretagne, le beurre est souvent salé.",
+        "en": "In Brittany, butter is often salted.",
+        "vi": "Ở Bretagne, bơ thường là bơ mặn."
+      },
+      "note": {
+        "en": "le caramel au beurre salé: a Breton speciality.",
+        "vi": "le caramel au beurre salé (caramel bơ mặn): đặc sản Bretagne."
+      }
+    },
+    {
+      "id": "v-participe-ayant",
+      "fr": "ayant / étant + participe",
+      "pos": "expression",
+      "ipa": "ɛ.jɑ̃ · e.tɑ̃",
+      "en": "having done / having gone (written style)",
+      "vi": "sau khi đã… (văn viết)",
+      "ex": {
+        "fr": "Ayant fini son exposé, Minh a souri.",
+        "en": "Having finished his talk, Minh smiled.",
+        "vi": "Sau khi trình bày xong, Minh mỉm cười."
+      },
+      "note": {
+        "en": "ayant = present participle of avoir; étant = of être.",
+        "vi": "ayant = phân từ hiện tại của avoir; étant = của être."
+      }
+    },
+    {
+      "id": "v-souhaitant",
+      "fr": "souhaiter (souhaitant)",
+      "pos": "verb",
+      "ipa": "swɛ.te",
+      "en": "to wish (wishing)",
+      "vi": "mong muốn (đang mong muốn)",
+      "ex": {
+        "fr": "Les visiteurs souhaitant traverser la baie doivent prendre un guide.",
+        "en": "Visitors wishing to cross the bay must take a guide.",
+        "vi": "Du khách muốn băng qua vịnh phải đi cùng hướng dẫn viên."
+      },
+      "note": {
+        "en": "You know souhaiter (week 21); souhaitant is its participe présent. un visiteur = a visitor.",
+        "vi": "Bạn đã biết souhaiter (tuần 21); souhaitant là phân từ hiện tại của nó. un visiteur = du khách."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w44d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-participes"
+      ],
+      "title": {
+        "en": "New words: an inn, an omelette, a caramel",
+        "vi": "Từ mới: quán trọ, trứng tráng, caramel"
+      },
+      "words": [
+        "v-omelette",
+        "v-auberge",
+        "v-cuivre",
+        "v-beurre-sale",
+        "v-participe-ayant",
+        "v-souhaitant"
+      ],
+      "steps": [
+        {
+          "id": "w44d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "food",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "l’omelette",
+                {
+                  "en": "omelette",
+                  "vi": "trứng tráng"
+                }
+              ],
+              [
+                "l’auberge",
+                {
+                  "en": "inn",
+                  "vi": "quán trọ"
+                }
+              ],
+              [
+                "le cuivre",
+                {
+                  "en": "copper",
+                  "vi": "đồng"
+                }
+              ],
+              [
+                "le beurre salé",
+                {
+                  "en": "salted butter",
+                  "vi": "bơ mặn"
+                }
+              ],
+              [
+                "souhaitant",
+                {
+                  "en": "wishing",
+                  "vi": "mong muốn"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w44d03-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "food",
+            "prompt": {
+              "en": "Which region is famous for salted-butter caramel?",
+              "vi": "Vùng nào nổi tiếng với caramel bơ mặn?"
+            },
+            "options": [
+              "Brittany",
+              "Provence",
+              "Alsace"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le caramel au beurre salé — Brittany.",
+              "vi": "caramel bơ mặn — Bretagne."
+            },
+            "optionsVi": [
+              "Bretagne",
+              "Provence",
+              "Alsace"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w44d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-participes"
+      ],
+      "title": {
+        "en": "Grammar: participles that shorten sentences",
+        "vi": "Ngữ pháp: phân từ giúp rút gọn câu"
+      },
+      "grammarTopic": {
+        "id": "g-participes",
+        "level": "b2",
+        "title": {
+          "en": "Participial structures: participe présent without en (= qui…), participe passé at the head of a sentence, ayant / étant + participle; vs the gérondif",
+          "vi": "Cấu trúc phân từ: phân từ hiện tại không có en (= qui…), phân từ quá khứ đầu câu, ayant / étant + phân từ; so với gérondif"
+        }
+      },
+      "steps": [
+        {
+          "id": "w44d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Three ways written French saves words",
+            "vi": "Ba cách văn viết tiếng Pháp tiết kiệm chữ"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Structure",
+                  "vi": "Cấu trúc"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                },
+                {
+                  "en": "= in longer French",
+                  "vi": "= viết dài hơn"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "participe présent (no en): describes a noun",
+                    "vi": "phân từ hiện tại (không en): mô tả danh từ"
+                  },
+                  "les visiteurs souhaitant traverser la baie",
+                  "les visiteurs qui souhaitent traverser la baie"
+                ],
+                [
+                  {
+                    "en": "participe passé at the head",
+                    "vi": "phân từ quá khứ đứng đầu"
+                  },
+                  "Construite au XIIIe siècle, la Merveille domine la baie.",
+                  "La Merveille, qui a été construite au XIIIe siècle, domine la baie."
+                ],
+                [
+                  {
+                    "en": "ayant / étant + participle: an earlier action",
+                    "vi": "ayant / étant + phân từ: hành động trước đó"
+                  },
+                  "Ayant fini son exposé, Minh a souri.",
+                  "Après avoir fini son exposé, Minh a souri. / Quand il a fini son exposé, Minh a souri."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Do not confuse with the gérondif (week 37): « en souhaitant » = while / by wishing, and its subject is the subject of the sentence. Without en, the participe présent either follows the noun it describes (les visiteurs souhaitant…) or, at the head of the sentence before a comma, refers to the subject (Arrivant fatigués, les pèlerins…). The participe présent never agrees (des visiteurs souhaitant); a participe passé agrees like an adjective (Construite… la Merveille).",
+                "vi": "Đừng nhầm với gérondif (tuần 37): « en souhaitant » = trong khi / bằng cách mong muốn, và chủ ngữ của nó là chủ ngữ của câu. Không có en, phân từ hiện tại hoặc đứng sau danh từ nó mô tả (les visiteurs souhaitant…), hoặc đứng đầu câu trước dấu phẩy và chỉ chủ ngữ (Arrivant fatigués, les pèlerins…). Phân từ hiện tại không bao giờ hợp giống số (des visiteurs souhaitant); phân từ quá khứ hợp như tính từ (Construite… la Merveille)."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "This style is typical of guidebooks, newspapers and exam texts. In conversation, people prefer qui… and quand…",
+                "vi": "Văn phong này điển hình trong sách hướng dẫn du lịch, báo chí và đề thi. Khi trò chuyện, người ta thích dùng qui… và quand… hơn."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "des visiteurs souhaitants",
+                  "des visiteurs souhaitant",
+                  {
+                    "en": "The participe présent does not agree.",
+                    "vi": "Phân từ hiện tại không hợp giống số."
+                  }
+                ],
+                [
+                  "Construit au XIIIe siècle, la Merveille…",
+                  "Construite au XIIIe siècle, la Merveille…",
+                  {
+                    "en": "The participe passé agrees with its noun: la Merveille → construite.",
+                    "vi": "Phân từ quá khứ hợp với danh từ của nó: la Merveille → construite."
+                  }
+                ],
+                [
+                  "Étant fini son exposé, Minh…",
+                  "Ayant fini son exposé, Minh…",
+                  {
+                    "en": "finir takes avoir → ayant fini.",
+                    "vi": "finir đi với avoir → ayant fini."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w44d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "« Les touristes … visiter l’abbaye doivent réserver. » (= qui veulent)",
+              "vi": "« Les touristes … visiter l’abbaye doivent réserver. » (= qui veulent) (Du khách muốn tham quan tu viện phải đặt trước.)"
+            },
+            "options": [
+              "voulant",
+              "voulu",
+              "en voulant"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "participe présent, no agreement: voulant.",
+              "vi": "phân từ hiện tại, không hợp: voulant."
+            }
+          }
+        },
+        {
+          "id": "w44d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "« … au XIXe siècle, la flèche domine la baie. » (construire)",
+              "vi": "« … au XIXe siècle, la flèche domine la baie. » (construire) (Được xây vào thế kỷ XIX, ngọn tháp nhọn nhìn xuống vịnh.)"
+            },
+            "options": [
+              "Construit",
+              "Construite",
+              "Construisant"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Participe passé agreeing with la flèche: construite.",
+              "vi": "Phân từ quá khứ hợp với la flèche: construite."
+            }
+          }
+        },
+        {
+          "id": "w44d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "« … partie à 7 h, Mme Dubois est arrivée à Cancale avant le brouillard. »",
+              "vi": "« … partie à 7 h, Mme Dubois est arrivée à Cancale avant le brouillard. » (Đi từ lúc 7 giờ, cô Dubois đến Cancale trước khi có sương mù.)"
+            },
+            "options": [
+              "Ayant",
+              "Étant",
+              "En"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "partir takes être → étant partie.",
+              "vi": "partir đi với être → étant partie."
+            }
+          }
+        },
+        {
+          "id": "w44d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "Rewrite with ayant: « Après avoir lu l’article, Minh a souri. » → « ___ lu l’article, Minh a souri. »",
+              "vi": "Viết lại với ayant: « Après avoir lu l’article, Minh a souri. » → « ___ lu l’article, Minh a souri. »"
+            },
+            "accepted": [
+              "Ayant"
+            ],
+            "explanation": {
+              "en": "avoir → ayant + participle.",
+              "vi": "avoir → ayant + phân từ."
+            },
+            "frame": "___ lu l’article, Minh a souri."
+          }
+        },
+        {
+          "id": "w44d03-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "« Il a appris l’histoire en lisant un guide » vs « les lecteurs lisant ce guide » — the first is…",
+              "vi": "« Il a appris l’histoire en lisant un guide » và « les lecteurs lisant ce guide » — cụm đầu là…"
+            },
+            "options": [
+              "a gérondif: how he learnt (subject: il)",
+              "a participe présent describing les lecteurs",
+              "a mistake"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "en + -ant = gérondif; without en, the -ant form here follows and describes les lecteurs.",
+              "vi": "en + -ant = gérondif; không có en, dạng -ant ở đây đứng sau và mô tả les lecteurs."
+            },
+            "optionsVi": [
+              "một gérondif: cách anh học (chủ ngữ: il)",
+              "một phân từ hiện tại mô tả les lecteurs",
+              "một lỗi"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w44d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 20,
+        "60": 27
+      },
+      "outcomes": [
+        "o-participes",
+        "o-read-dense"
+      ],
+      "title": {
+        "en": "Reading: the Mont in the paper, an omelette, a letter from Brittany",
+        "vi": "Đọc: núi Mont trên báo, một món trứng tráng, một lá thư từ Bretagne"
+      },
+      "steps": [
+        {
+          "id": "w44d03-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "Le Petit Journal — « Le Mont, vu d’en bas »",
+            "vi": "Le Petit Journal — « Núi Mont, nhìn từ dưới lên »"
+          },
+          "words": 88,
+          "origin": "original",
+          "intro": {
+            "en": "The neighbourhood paper, Wednesday 25 August.",
+            "vi": "Tờ báo của khu phố, thứ tư ngày 25 tháng tám."
+          },
+          "paras": [
+            "Avouant dès la première phrase qu’il a le vertige, Minh, étudiant vietnamien du quartier, a présenté mardi le Mont-Saint-Michel « vu d’en bas ». Ayant observé la statue de l’archange avec des jumelles depuis la plage, il a raconté la légende d’Aubert, puis les années pendant lesquelles l’abbaye a servi de prison.",
+            "Les spectateurs souhaitant traverser la baie ont reçu un conseil clair : jamais sans guide. Applaudi par une salle pleine, Minh a passé la parole à Bastien, qui présentera mardi prochain le gratin dauphinois."
+          ],
+          "annotations": {}
+        },
+        {
+          "id": "w44d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "participles",
+            "prompt": {
+              "en": "« Ayant observé la statue avec des jumelles, il a raconté… » — what happened first?",
+              "vi": "« Ayant observé la statue avec des jumelles, il a raconté… » — điều gì xảy ra trước?"
+            },
+            "options": [
+              "He told the legend",
+              "He observed the statue",
+              "Both at the same time"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "ayant + participle = an earlier action.",
+              "vi": "ayant + phân từ = hành động xảy ra trước."
+            },
+            "optionsVi": [
+              "Anh kể truyền thuyết",
+              "Anh quan sát bức tượng",
+              "Cả hai cùng lúc"
+            ]
+          }
+        },
+        {
+          "id": "w44d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "participles",
+            "prompt": {
+              "en": "« Les spectateurs souhaitant traverser la baie » = …",
+              "vi": "« Les spectateurs souhaitant traverser la baie » = …"
+            },
+            "options": [
+              "the spectators who wish to cross the bay",
+              "the spectators, while wishing…",
+              "the spectators wished"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "participe présent = qui + verb.",
+              "vi": "phân từ hiện tại = qui + động từ."
+            },
+            "optionsVi": [
+              "những khán giả muốn băng qua vịnh",
+              "những khán giả, trong khi mong muốn…",
+              "những khán giả đã mong muốn"
+            ]
+          }
+        },
+        {
+          "id": "w44d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "participles",
+            "prompt": {
+              "en": "« Applaudi par une salle pleine, Minh a passé la parole à Bastien. » Who was applauded?",
+              "vi": "« Applaudi par une salle pleine, Minh a passé la parole à Bastien. » Ai được vỗ tay?"
+            },
+            "options": [
+              "Bastien",
+              "Minh",
+              "the room"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A participe passé at the head refers to the subject: Minh.",
+              "vi": "Phân từ quá khứ đứng đầu chỉ chủ ngữ: Minh."
+            },
+            "optionsVi": [
+              "Bastien",
+              "Minh",
+              "căn phòng"
+            ]
+          }
+        },
+        {
+          "id": "w44d03-r-text2",
+          "kind": "reading",
+          "heading": {
+            "en": "A guidebook page — « L’omelette du Mont »",
+            "vi": "Một trang sách hướng dẫn — « Món trứng tráng của núi Mont »"
+          },
+          "words": 90,
+          "origin": "original",
+          "intro": {
+            "en": "From a travel guide that Minh borrowed from the médiathèque.",
+            "vi": "Trích từ một cuốn sách hướng dẫn du lịch mà Minh mượn ở thư viện."
+          },
+          "paras": [
+            "Arrivant souvent fatigués après la traversée de la baie, les pèlerins avaient faim. {{Installée|a-installee}} au pied du Mont à la fin du XIXe siècle, Annette Poulard, dite « la Mère Poulard », leur servait une omelette légère, battue dans un bol en cuivre et cuite au feu de bois. Son auberge existe toujours, et l’omelette plaît encore à beaucoup de touristes.",
+            "Les visiteurs préférant les desserts goûteront plutôt le caramel au beurre salé, venu de la Bretagne voisine. Ayant goûté les deux, l’auteur de ce guide ne veut pas choisir !"
+          ],
+          "annotations": {
+            "a-installee": {
+              "fr": "installé(e)",
+              "en": "settled, set up (in a place)",
+              "vi": "đã định cư, đã mở (cửa hàng)",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w44d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "Who was « la Mère Poulard »?",
+              "vi": "« la Mère Poulard » là ai?"
+            },
+            "options": [
+              "A pilgrim",
+              "Annette Poulard, who served omelettes at her inn at the foot of the Mont from the late nineteenth century",
+              "A bishop"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Installée au pied du Mont à la fin du XIXe siècle, Annette Poulard…",
+              "vi": "Định cư dưới chân núi Mont vào cuối thế kỷ XIX, Annette Poulard…"
+            },
+            "optionsVi": [
+              "Một người hành hương",
+              "Annette Poulard, người phục vụ món trứng tráng ở quán trọ của bà dưới chân núi Mont từ cuối thế kỷ XIX",
+              "Một giám mục"
+            ]
+          }
+        },
+        {
+          "id": "w44d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "How is the omelette made, according to the guide?",
+              "vi": "Theo sách hướng dẫn, món trứng tráng được làm thế nào?"
+            },
+            "options": [
+              "Beaten in a copper bowl and cooked over a wood fire",
+              "With cheese, in a microwave",
+              "Without eggs"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "battue dans un bol en cuivre et cuite au feu de bois.",
+              "vi": "được đánh trong bát đồng và nấu trên bếp củi."
+            },
+            "optionsVi": [
+              "Đánh trong bát đồng và nấu trên bếp củi",
+              "Với phô mai, trong lò vi sóng",
+              "Không có trứng"
+            ]
+          }
+        },
+        {
+          "id": "w44d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "participles",
+            "prompt": {
+              "en": "« Arrivant souvent fatigués… » — who arrived tired?",
+              "vi": "« Arrivant souvent fatigués… » — ai đến nơi trong tình trạng mệt mỏi?"
+            },
+            "options": [
+              "the pilgrims",
+              "la Mère Poulard",
+              "the author"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The participle refers to the subject of the sentence: les pèlerins.",
+              "vi": "Phân từ chỉ chủ ngữ của câu: les pèlerins."
+            },
+            "optionsVi": [
+              "những người hành hương",
+              "Mère Poulard",
+              "tác giả"
+            ]
+          }
+        },
+        {
+          "id": "w44d03-r-text3",
+          "kind": "reading",
+          "heading": {
+            "en": "Le blog de la classe — « Des nouvelles de Bretagne n° 6 »",
+            "vi": "Blog của lớp — « Tin từ Bretagne số 6 »"
+          },
+          "words": 50,
+          "origin": "original",
+          "intro": {
+            "en": "Wednesday 25 August. Mme Dubois’s last letter from Brittany.",
+            "vi": "Thứ tư, ngày 25 tháng tám. Lá thư cuối cùng của cô Dubois từ Bretagne."
+          },
+          "paras": [
+            "Chers amis, ayant lu le Petit Journal en ligne, je vous félicite, Minh : un exposé commençant par un aveu, c’est très courageux ! Partie de Lyon en juillet, je serai de retour avant la rentrée, la valise pleine de caramels au beurre salé. Rendez-vous en septembre, en salle 12. Cô Dubois"
+          ],
+          "annotations": {}
+        },
+        {
+          "id": "w44d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "participles",
+            "prompt": {
+              "en": "« un exposé commençant par un aveu » = …",
+              "vi": "« un exposé commençant par un aveu » = …"
+            },
+            "options": [
+              "a talk which begins with a confession",
+              "while beginning a talk",
+              "a talk that began yesterday"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "participe présent = qui commence.",
+              "vi": "phân từ hiện tại = qui commence."
+            },
+            "optionsVi": [
+              "một bài nói bắt đầu bằng một lời thú nhận",
+              "trong khi bắt đầu một bài nói",
+              "một bài nói đã bắt đầu hôm qua"
+            ]
+          }
+        },
+        {
+          "id": "w44d03-r-q8",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "What will Mme Dubois bring back from Brittany?",
+              "vi": "Cô Dubois sẽ mang gì từ Bretagne về?"
+            },
+            "options": [
+              "Oysters",
+              "Salted-butter caramels",
+              "A marinière"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "la valise pleine de caramels au beurre salé.",
+              "vi": "va li đầy kẹo caramel bơ mặn."
+            },
+            "optionsVi": [
+              "Hàu",
+              "Kẹo caramel bơ mặn",
+              "Một chiếc áo sọc thủy thủ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w44d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-participes"
+      ],
+      "title": {
+        "en": "Writing: a guidebook paragraph",
+        "vi": "Viết: một đoạn sách hướng dẫn"
+      },
+      "steps": [
+        {
+          "id": "w44d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write a short guidebook paragraph (60–90 words) about a place or a dish from your country or region. Use one participe présent without en (les visiteurs souhaitant…), one participe passé at the head of a sentence (Construit(e)… / Situé(e)…), and one ayant or étant + participle.",
+            "vi": "Viết một đoạn sách hướng dẫn ngắn (60–90 từ) về một địa điểm hay món ăn của đất nước hoặc vùng bạn. Dùng một phân từ hiện tại không có en (les visiteurs souhaitant…), một phân từ quá khứ đầu câu (Construit(e)… / Situé(e)…), và một ayant hoặc étant + phân từ."
+          },
+          "model": "Construit au XIe siècle, le temple de la Littérature est l’un des lieux les plus calmes de Hanoï. Les visiteurs souhaitant éviter la foule y vont tôt le matin. Ayant traversé les deux premières cours, on arrive devant de grandes pierres très anciennes, sur lesquelles sont écrits les noms des docteurs. Ensuite, les touristes ayant faim peuvent manger un bol de phở dans une petite rue voisine. Étant venue trois fois, je le recommande à tous mes amis.",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(?<!en )(?!avant|pendant|devant|maintenant|restaurant|enfant)[a-zà-ÿœ]+ant (?!de )",
+              "label": {
+                "en": "A participle in -ant.",
+                "vi": "Một phân từ đuôi -ant."
+              },
+              "miss": {
+                "en": "Use a participe présent: les visiteurs souhaitant…",
+                "vi": "Dùng phân từ hiện tại: les visiteurs souhaitant…"
+              }
+            },
+            {
+              "re": "^(Construit|Construite|Créé|Créée|Installé|Installée|Ouvert|Ouverte|Né|Née|Fondé|Fondée|Bâti|Bâtie|Situé|Située|Inventé|Inventée)",
+              "label": {
+                "en": "A participe passé at the head.",
+                "vi": "Phân từ quá khứ đầu câu."
+              },
+              "miss": {
+                "en": "Start with a participe passé: Construit(e) au… ",
+                "vi": "Bắt đầu bằng phân từ quá khứ: Construit(e) au…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(ayant|étant) [a-zà-ÿœ]+",
+              "label": {
+                "en": "ayant / étant + participle.",
+                "vi": "ayant / étant + phân từ."
+              },
+              "miss": {
+                "en": "Add ayant / étant + participle.",
+                "vi": "Thêm ayant / étant + phân từ."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "The participe présent does not agree; the participe passé agrees.",
+              "vi": "Phân từ hiện tại không hợp giống số; phân từ quá khứ thì có."
+            },
+            {
+              "en": "Each participle has a clear subject.",
+              "vi": "Mỗi phân từ có chủ ngữ rõ ràng."
+            },
+            {
+              "en": "60–90 words.",
+              "vi": "60–90 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w44d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-participes"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w44d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "« … de Lyon à 6 h, nous sommes arrivés au Mont à midi. » (partir)",
+              "vi": "« … de Lyon à 6 h, nous sommes arrivés au Mont à midi. » (partir) (Xuất phát từ Lyon lúc 6 giờ, chúng tôi đến núi Mont lúc trưa.)"
+            },
+            "options": [
+              "Ayant parti",
+              "Étant partis",
+              "Étant parti"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "partir → être: étant partis (agreement with nous).",
+              "vi": "partir → être: étant partis (hợp với nous)."
+            }
+          }
+        },
+        {
+          "id": "w44d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "« Les élèves … partir tôt doivent prévenir. » (= qui veulent)",
+              "vi": "« Les élèves … partir tôt doivent prévenir. » (= qui veulent) (Học sinh muốn về sớm phải báo trước.)"
+            },
+            "options": [
+              "voulaient",
+              "voulant",
+              "en voulant"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "participe présent = qui + verb; it never agrees.",
+              "vi": "phân từ hiện tại = qui + động từ; không bao giờ hợp giống số."
+            }
+          }
+        },
+        {
+          "id": "w44d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Review (Monday): « les années pendant … l’abbaye a servi de prison »",
+              "vi": "Ôn (thứ hai): « les années pendant … l’abbaye a servi de prison » (những năm mà tu viện được dùng làm nhà tù)"
+            },
+            "options": [
+              "lesquels",
+              "lesquelles",
+              "laquelle"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "les années (feminine plural)… careful: une année is feminine, but un an is masculine — here les années → lesquelles.",
+              "vi": "les années (giống cái số nhiều)… cẩn thận: une année là giống cái, nhưng un an là giống đực — ở đây les années → lesquelles."
+            }
+          }
+        },
+        {
+          "id": "w44d03-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "Complete: « ___ fini son omelette, Minh a commandé un caramel. » (one word)",
+              "vi": "Hoàn thành: « ___ fini son omelette, Minh a commandé un caramel. » (một từ)"
+            },
+            "accepted": [
+              "Ayant"
+            ],
+            "explanation": {
+              "en": "finir → avoir → ayant fini.",
+              "vi": "finir → avoir → ayant fini."
+            },
+            "frame": "___ fini son omelette, Minh a commandé un caramel."
+          }
+        }
+      ]
+    }
+  ]
+}

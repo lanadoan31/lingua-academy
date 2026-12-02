@@ -1,0 +1,1071 @@
+{
+  "id": "fr-b2-w44-d04",
+  "language": "fr",
+  "level": "b2",
+  "week": 44,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-02",
+    "aiReview": {
+      "date": "2026-12-02",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Cohesion: the reprise (pronoun, general word), ce dernier, le premier… le second, summarising ce qui / ce que; a connected article. Story: Linh helps Bastien rewrite his gratin paragraph (Thursday 26 August). Culture: the gratin dauphinois (the menu of a 1788 dinner in Valence often cited), the Dauphiné, Grenoble walnuts (AOC 1938). Review: Bastien had not yet spoken (talk on the 31st) → « le second parlera du gratin »; « six fois » contradicted the draft shown → à chaque phrase; the model was under 140 words and its « ce que » referred to one noun (against the lesson's rule) — rewritten and lengthened; a dinner is not a written mention → its menu; crevettes, frais, imiter, la sienne, tenir de (untaught) replaced; English-mixed table cells made bilingual; answers balanced."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "« Ce dernier… » — writing a connected text",
+    "vi": "« Ce dernier… » — viết một văn bản mạch lạc"
+  },
+  "prerequisites": [
+    "fr-b2-w44-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-reprise",
+      "en": "Avoid repetition with pronouns, synonyms and general words (ce plat, cette spécialité), ce dernier / cette dernière, le premier… le second, and a summarising « ce qui… / ce que… ».",
+      "vi": "Tránh lặp từ bằng đại từ, từ đồng nghĩa và từ khái quát (ce plat, cette spécialité), ce dernier / cette dernière, le premier… le second, và mệnh đề tóm ý « ce qui… / ce que… »."
+    },
+    {
+      "id": "o-article",
+      "en": "Write a short, connected article of three paragraphs.",
+      "vi": "Viết một bài báo ngắn, mạch lạc, ba đoạn."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-ce-dernier",
+      "fr": "ce dernier / cette dernière",
+      "pos": "pronoun",
+      "ipa": "sə dɛʁ.nje",
+      "en": "the latter (the last person or thing mentioned)",
+      "vi": "người / cái sau cùng (vừa nhắc đến)",
+      "ex": {
+        "fr": "Bastien a parlé à Marcel Roux ; ce dernier a promis de venir.",
+        "en": "Bastien spoke to Marcel Roux; the latter promised to come.",
+        "vi": "Bastien đã nói chuyện với Marcel Roux; ông ấy (người sau) hứa sẽ đến."
+      },
+      "note": {
+        "en": "It removes ambiguity: « il » could be Bastien or Marcel; « ce dernier » is Marcel.",
+        "vi": "Nó tránh mơ hồ: « il » có thể là Bastien hoặc Marcel; « ce dernier » là Marcel."
+      }
+    },
+    {
+      "id": "v-specialite",
+      "fr": "spécialité",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "spécialités",
+      "ipa": "spe.sja.li.te",
+      "en": "speciality (a typical dish)",
+      "vi": "đặc sản",
+      "ex": {
+        "fr": "Le gratin dauphinois est une spécialité du Dauphiné.",
+        "en": "Gratin dauphinois is a speciality of the Dauphiné.",
+        "vi": "Gratin dauphinois là đặc sản của vùng Dauphiné."
+      },
+      "note": null
+    },
+    {
+      "id": "v-noix",
+      "fr": "noix",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "noix",
+      "ipa": "nwa",
+      "en": "walnut; nut",
+      "vi": "quả óc chó",
+      "ex": {
+        "fr": "La noix de Grenoble a une appellation d’origine depuis 1938.",
+        "en": "The Grenoble walnut has had a protected designation of origin since 1938.",
+        "vi": "Quả óc chó Grenoble có chứng nhận xuất xứ từ năm 1938."
+      },
+      "note": {
+        "en": "Same form in the plural; x is silent.",
+        "vi": "Số nhiều giữ nguyên; chữ x câm."
+      }
+    },
+    {
+      "id": "v-appellation",
+      "fr": "appellation d’origine",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "appellations d’origine",
+      "ipa": "a.pɛ.la.sjɔ̃ dɔ.ʁi.ʒin",
+      "en": "designation of origin (a protected regional name)",
+      "vi": "chứng nhận xuất xứ",
+      "ex": {
+        "fr": "Une appellation d’origine protège le nom d’un produit et sa région.",
+        "en": "A designation of origin protects the name of a product and its region.",
+        "vi": "Chứng nhận xuất xứ bảo vệ tên một sản phẩm và vùng của nó."
+      },
+      "note": {
+        "en": "Often shortened to AOC (appellation d’origine contrôlée) or AOP.",
+        "vi": "Thường viết tắt là AOC (appellation d’origine contrôlée) hoặc AOP."
+      }
+    },
+    {
+      "id": "v-repetition-eviter",
+      "fr": "éviter une répétition",
+      "pos": "expression",
+      "ipa": "e.vi.te yn ʁe.pe.ti.sjɔ̃",
+      "en": "to avoid repeating a word",
+      "vi": "tránh lặp từ",
+      "ex": {
+        "fr": "Pour éviter une répétition, on remplace le nom par un pronom.",
+        "en": "To avoid repeating, you replace the noun with a pronoun.",
+        "vi": "Để tránh lặp từ, ta thay danh từ bằng một đại từ."
+      },
+      "note": {
+        "en": "éviter = to avoid.",
+        "vi": "éviter = tránh."
+      }
+    },
+    {
+      "id": "v-cohesion",
+      "fr": "cohérent / cohérente",
+      "pos": "adjective",
+      "ipa": "kɔ.e.ʁɑ̃",
+      "en": "coherent, consistent",
+      "vi": "mạch lạc",
+      "ex": {
+        "fr": "Un texte cohérent se lit facilement.",
+        "en": "A coherent text is easy to read.",
+        "vi": "Một văn bản mạch lạc thì dễ đọc."
+      },
+      "note": {
+        "en": "The two vowels o-é are said separately: [kɔ.e.ʁɑ̃].",
+        "vi": "Hai nguyên âm o-é đọc tách rời: [kɔ.e.ʁɑ̃]."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w44d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-reprise"
+      ],
+      "title": {
+        "en": "New words: a speciality, a walnut, a latter",
+        "vi": "Từ mới: đặc sản, quả óc chó, « người sau »"
+      },
+      "words": [
+        "v-ce-dernier",
+        "v-specialite",
+        "v-noix",
+        "v-appellation",
+        "v-repetition-eviter",
+        "v-cohesion"
+      ],
+      "steps": [
+        {
+          "id": "w44d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "ce dernier",
+                {
+                  "en": "the latter",
+                  "vi": "người / cái sau cùng"
+                }
+              ],
+              [
+                "la spécialité",
+                {
+                  "en": "speciality",
+                  "vi": "đặc sản"
+                }
+              ],
+              [
+                "la noix",
+                {
+                  "en": "walnut",
+                  "vi": "quả óc chó"
+                }
+              ],
+              [
+                "l’appellation d’origine",
+                {
+                  "en": "designation of origin",
+                  "vi": "chứng nhận xuất xứ"
+                }
+              ],
+              [
+                "cohérent",
+                {
+                  "en": "coherent",
+                  "vi": "mạch lạc"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        },
+        {
+          "id": "w44d04-v-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "« Linh a écrit à Thu ; cette dernière était à Paris. » Who was in Paris?",
+              "vi": "« Linh a écrit à Thu ; cette dernière était à Paris. » Ai ở Paris?"
+            },
+            "options": [
+              "Linh",
+              "both",
+              "Thu"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "cette dernière = the last one mentioned: Thu.",
+              "vi": "cette dernière = người được nhắc sau cùng: Thu."
+            },
+            "optionsVi": [
+              "Linh",
+              "cả hai",
+              "Thu"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w44d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 13,
+        "60": 17
+      },
+      "outcomes": [
+        "o-reprise"
+      ],
+      "title": {
+        "en": "Grammar: the art of not repeating",
+        "vi": "Ngữ pháp: nghệ thuật không lặp từ"
+      },
+      "grammarTopic": {
+        "id": "g-cohesion-b2",
+        "level": "b2",
+        "title": {
+          "en": "Cohesion: the reprise (pronoun, synonym, general word), ce dernier, le premier… le second, summarising « ce qui / ce que »",
+          "vi": "Liên kết văn bản: phép thế (đại từ, từ đồng nghĩa, từ khái quát), ce dernier, le premier… le second, mệnh đề tóm ý « ce qui / ce que »"
+        }
+      },
+      "steps": [
+        {
+          "id": "w44d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "French teachers hate repetition",
+            "vi": "Giáo viên Pháp rất ghét lặp từ"
+          },
+          "blocks": [
+            {
+              "t": "objective",
+              "text": {
+                "en": "In a French text, the same noun three times in three sentences sounds poor. Good writers change the form each time: a pronoun, a synonym, a more general word. In week 39 you met la reprise with celui-ci; today you complete the toolbox.",
+                "vi": "Trong văn bản tiếng Pháp, một danh từ lặp ba lần trong ba câu nghe rất kém. Người viết giỏi thay đổi hình thức mỗi lần: một đại từ, một từ đồng nghĩa, một từ khái quát hơn. Ở tuần 39 bạn đã gặp phép thế với celui-ci; hôm nay bạn hoàn thiện hộp công cụ."
+              }
+            },
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Tool",
+                  "vi": "Công cụ"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "pronoun",
+                    "vi": "đại từ"
+                  },
+                  "Le gratin dauphinois est simple. Il ne contient pas de fromage."
+                ],
+                [
+                  {
+                    "en": "synonym or general word",
+                    "vi": "từ đồng nghĩa hoặc từ khái quát"
+                  },
+                  "Le gratin dauphinois… Ce plat… Cette spécialité…"
+                ],
+                [
+                  {
+                    "en": "ce dernier / cette dernière (the last one mentioned)",
+                    "vi": "ce dernier / cette dernière (người / vật vừa nhắc sau cùng)"
+                  },
+                  "Bastien a appelé Marcel Roux ; ce dernier a promis de venir."
+                ],
+                [
+                  {
+                    "en": "le premier… le second / l’un… l’autre",
+                    "vi": "le premier… le second / l’un… l’autre"
+                  },
+                  "Minh et Bastien présentent deux joyaux : le premier a parlé du Mont, le second parlera du gratin."
+                ],
+                [
+                  {
+                    "en": "a summarising ce qui / ce que",
+                    "vi": "ce qui / ce que tóm ý"
+                  },
+                  "Le gratin n’a pas de fromage, ce qui surprend beaucoup de touristes."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "The summarising « …, ce qui… » refers to the whole previous idea, not to one noun: « Il a plu toute la journée, ce qui a rempli la médiathèque. » Compare: « …, qui » refers to the noun just before.",
+                "vi": "« …, ce qui… » tóm ý chỉ toàn bộ ý trước đó, không chỉ một danh từ: « Il a plu toute la journée, ce qui a rempli la médiathèque. » So sánh: « …, qui » chỉ danh từ ngay trước đó."
+              }
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Culture inside the grammar: the gratin dauphinois comes from the Dauphiné, the old province around Grenoble. The menu of a dinner given in 1788 in Valence is often cited as one of its first written mentions. And the walnuts of Grenoble received an appellation d’origine in 1938 — among the very first fruits to be protected this way.",
+                "vi": "Văn hóa trong ngữ pháp: gratin dauphinois đến từ Dauphiné, tỉnh cũ quanh Grenoble. Thực đơn của một bữa tối năm 1788 ở Valence thường được nhắc đến như một trong những ghi chép đầu tiên về món này. Còn quả óc chó Grenoble được chứng nhận xuất xứ năm 1938 — thuộc những loại quả đầu tiên được bảo vệ theo cách này."
+              }
+            },
+            {
+              "t": "mistakes",
+              "rows": [
+                [
+                  "Le gratin est simple. Le gratin n’a pas de fromage. Le gratin est délicieux.",
+                  "Le gratin est simple. Il n’a pas de fromage, et ce plat est délicieux.",
+                  {
+                    "en": "Vary the form: pronoun, general word.",
+                    "vi": "Thay đổi hình thức: đại từ, từ khái quát."
+                  }
+                ],
+                [
+                  "Il a plu, qui a rempli la salle.",
+                  "Il a plu, ce qui a rempli la salle.",
+                  {
+                    "en": "A whole idea → ce qui.",
+                    "vi": "Cả một ý → ce qui."
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w44d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "« Bastien a écrit à Marcel Roux ; … a répondu tout de suite. » (Marcel answered)",
+              "vi": "« Bastien a écrit à Marcel Roux ; … a répondu tout de suite. » (Marcel trả lời)"
+            },
+            "options": [
+              "il",
+              "le premier",
+              "ce dernier"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "ce dernier = Marcel, the last one mentioned. « il » would be ambiguous.",
+              "vi": "ce dernier = Marcel, người được nhắc sau cùng. « il » sẽ gây mơ hồ."
+            }
+          }
+        },
+        {
+          "id": "w44d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "« Le gratin n’a pas de fromage, … étonne souvent les touristes. »",
+              "vi": "« Le gratin n’a pas de fromage, … étonne souvent les touristes. » (Gratin không có phô mai, điều đó thường làm du khách ngạc nhiên.)"
+            },
+            "options": [
+              "qui",
+              "ce qui",
+              "ce que"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The whole idea is the subject → ce qui.",
+              "vi": "Cả ý là chủ ngữ → ce qui."
+            }
+          }
+        },
+        {
+          "id": "w44d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "« Il n’y a pas de fromage dans le gratin, … Bastien répète à chaque repas. »",
+              "vi": "« Il n’y a pas de fromage dans le gratin, … Bastien répète à chaque repas. » (Không có phô mai trong gratin, điều mà Bastien nhắc lại ở mỗi bữa ăn.)"
+            },
+            "options": [
+              "ce qui",
+              "ce que",
+              "ce dont"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The idea is the object of répéter → ce que.",
+              "vi": "Ý đó là tân ngữ của répéter → ce que."
+            }
+          }
+        },
+        {
+          "id": "w44d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "Avoid the repetition with a general word: « Le gratin dauphinois est simple. ___ plat demande seulement des pommes de terre, du lait et de la crème. » (one word)",
+              "vi": "Tránh lặp với từ khái quát: « Le gratin dauphinois est simple. ___ plat demande seulement des pommes de terre, du lait et de la crème. » (một từ)"
+            },
+            "accepted": [
+              "Ce"
+            ],
+            "explanation": {
+              "en": "ce plat = this dish.",
+              "vi": "ce plat = món này."
+            },
+            "frame": "___ plat demande seulement des pommes de terre, du lait et de la crème."
+          }
+        },
+        {
+          "id": "w44d04-g-e4b",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "« Mei et Minh ont présenté deux joyaux : … Versailles, … le Mont-Saint-Michel. »",
+              "vi": "« Mei et Minh ont présenté deux joyaux : … Versailles, … le Mont-Saint-Michel. » (Mei và Minh đã giới thiệu hai báu vật: người thứ nhất Versailles, người thứ hai Mont-Saint-Michel.)"
+            },
+            "options": [
+              "la première… le second",
+              "le premier… la seconde",
+              "ce dernier… cette dernière"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "la première = Mei (f.), le second = Minh (m.).",
+              "vi": "la première = Mei (giống cái), le second = Minh (giống đực)."
+            }
+          }
+        },
+        {
+          "id": "w44d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "Put in order: “It rained, which filled the room.”",
+              "vi": "Sắp xếp: “Trời mưa, điều đó làm phòng kín chỗ.”"
+            },
+            "tokens": [
+              "a rempli",
+              "la salle.",
+              "Il a plu,",
+              "ce qui"
+            ],
+            "answer": [
+              "Il a plu,",
+              "ce qui",
+              "a rempli",
+              "la salle."
+            ],
+            "explanation": {
+              "en": ", ce qui… sums up the previous idea.",
+              "vi": ", ce qui… tóm lại ý trước đó."
+            }
+          }
+        },
+        {
+          "id": "w44d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "grammar",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "Match each word with a general word that can replace it.",
+              "vi": "Nối mỗi từ với một từ khái quát có thể thay thế."
+            },
+            "pairs": [
+              [
+                "le gratin dauphinois",
+                {
+                  "en": "ce plat",
+                  "vi": "ce plat"
+                }
+              ],
+              [
+                "le Mont-Saint-Michel",
+                {
+                  "en": "ce monument",
+                  "vi": "ce monument"
+                }
+              ],
+              [
+                "Grenoble",
+                {
+                  "en": "la ville",
+                  "vi": "la ville"
+                }
+              ],
+              [
+                "la noix",
+                {
+                  "en": "ce fruit",
+                  "vi": "ce fruit"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "A general word avoids repetition and keeps the reader on track.",
+              "vi": "Từ khái quát giúp tránh lặp và giữ mạch cho người đọc."
+            }
+          }
+        },
+        {
+          "id": "w44d04-g-e7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "relatives",
+            "prompt": {
+              "en": "Review (Monday): « Le plat dans … on met de l’ail s’appelle un gratin. »",
+              "vi": "Ôn (thứ hai): « Le plat dans … on met de l’ail s’appelle un gratin. » (Món mà người ta cho tỏi vào gọi là gratin.)"
+            },
+            "options": [
+              "lequel",
+              "laquelle",
+              "quoi"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le plat (masculine singular) → dans lequel.",
+              "vi": "le plat (giống đực số ít) → dans lequel."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w44d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-reprise"
+      ],
+      "title": {
+        "en": "Reading: Bastien’s draft, rewritten",
+        "vi": "Đọc: bản nháp của Bastien, được viết lại"
+      },
+      "steps": [
+        {
+          "id": "w44d04-r-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "« Tu répètes “gratin” à chaque phrase ! »",
+            "vi": "« Cậu lặp chữ “gratin” ở mỗi câu! »"
+          },
+          "context": {
+            "en": "Thursday 26 August, 18 h 30, at Linh’s flat. Bastien gives his talk next Tuesday and reads Linh his first paragraph.",
+            "vi": "Thứ năm, ngày 26 tháng tám, 18 giờ 30, ở căn hộ của Linh. Thứ ba tới Bastien có bài nói, anh đọc cho Linh nghe đoạn đầu."
+          },
+          "lines": [
+            {
+              "sp": "Bastien",
+              "fr": "« Le gratin dauphinois est un gratin de pommes de terre. Le gratin dauphinois n’a pas de fromage. Le gratin dauphinois vient du Dauphiné… »",
+              "en": "“Gratin dauphinois is a potato gratin. Gratin dauphinois has no cheese. Gratin dauphinois comes from the Dauphiné…”",
+              "vi": "« Gratin dauphinois là món khoai tây nướng gratin. Gratin dauphinois không có phô mai. Gratin dauphinois đến từ Dauphiné… »"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Stop ! Tu répètes « gratin » à chaque phrase. Mme Dubois dirait : « Pensez à la reprise ! » Utilise « il », « ce plat », « cette spécialité ».",
+              "en": "Stop! You repeat “gratin” in every sentence. Mme Dubois would say: “Think of the reprise!” Use “il”, “ce plat”, “cette spécialité”.",
+              "vi": "Dừng lại! Cậu lặp chữ « gratin » ở mỗi câu. Cô Dubois sẽ nói: « Hãy nghĩ đến phép thế! » Dùng « il », « ce plat », « cette spécialité » đi."
+            },
+            {
+              "sp": "Bastien",
+              "fr": "Et pour ma grand-mère et la tienne ? « Ma grand-mère a appelé ta grand-mère ; elle lui a donné la recette. » Qui a donné la recette à qui ?",
+              "en": "And for my grandmother and yours? “My grandmother called your grandmother; she gave her the recipe.” Who gave the recipe to whom?",
+              "vi": "Còn bà mình và bà cậu thì sao? « Bà mình gọi cho bà cậu; bà ấy đưa cho bà ấy công thức. » Ai đưa công thức cho ai?"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Exactement le problème ! Écris : « Ma grand-mère a appelé celle de Linh ; cette dernière a noté la recette en français. »",
+              "en": "Exactly the problem! Write: “My grandmother called Linh’s; the latter wrote down the recipe in French.”",
+              "vi": "Đúng là vấn đề đó! Viết thế này: « Bà mình gọi cho bà của Linh; bà ấy (người sau) ghi lại công thức bằng tiếng Pháp. »"
+            }
+          ],
+          "glossary": [
+            [
+              "penser à",
+              {
+                "en": "to think of",
+                "vi": "nghĩ đến"
+              }
+            ],
+            [
+              "noter",
+              {
+                "en": "to write down",
+                "vi": "ghi lại"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w44d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "In Linh’s sentence, who wrote down the recipe in French?",
+              "vi": "Trong câu của Linh, ai đã ghi lại công thức bằng tiếng Pháp?"
+            },
+            "options": [
+              "Bastien’s grandmother",
+              "Linh’s grandmother",
+              "Linh"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "cette dernière = the last one mentioned: celle de Linh. (True to the story: she wrote the gratin recipe down in French in July.)",
+              "vi": "cette dernière = người được nhắc sau cùng: bà của Linh. (Đúng với câu chuyện: bà đã ghi công thức gratin bằng tiếng Pháp vào tháng bảy.)"
+            },
+            "optionsVi": [
+              "Bà của Bastien",
+              "Bà của Linh",
+              "Linh"
+            ]
+          }
+        },
+        {
+          "id": "w44d04-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "Bastien’s paragraph, version 2",
+            "vi": "Đoạn văn của Bastien, bản 2"
+          },
+          "words": 90,
+          "origin": "original",
+          "intro": {
+            "en": "After Linh’s advice.",
+            "vi": "Sau lời khuyên của Linh."
+          },
+          "paras": [
+            "Le gratin dauphinois est un plat de pommes de terre cuites au four avec du lait, de la crème et un peu d’ail. Il ne contient pas de fromage, ce qui étonne beaucoup de touristes. Cette spécialité vient du Dauphiné, l’ancienne province dont Grenoble était la capitale. On cite souvent le menu d’un dîner donné en 1788 à Valence comme l’une de ses premières mentions écrites. Ma grand-mère a appelé celle de Linh ; cette dernière a noté la recette en français, ce que je trouve très émouvant."
+          ],
+          "annotations": {}
+        },
+        {
+          "id": "w44d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "How many times does the word « gratin » appear in version 2?",
+              "vi": "Trong bản 2, chữ « gratin » xuất hiện mấy lần?"
+            },
+            "options": [
+              "once",
+              "three times",
+              "six times"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Replaced by il, cette spécialité and ses.",
+              "vi": "Được thay bằng il, cette spécialité và ses."
+            },
+            "optionsVi": [
+              "một lần",
+              "ba lần",
+              "sáu lần"
+            ]
+          }
+        },
+        {
+          "id": "w44d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "« Il ne contient pas de fromage, ce qui étonne beaucoup de touristes. » What astonishes the tourists?",
+              "vi": "« Il ne contient pas de fromage, ce qui étonne beaucoup de touristes. » Điều gì làm du khách ngạc nhiên?"
+            },
+            "options": [
+              "the cheese",
+              "the fact that there is no cheese",
+              "the potatoes"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "ce qui sums up the whole idea.",
+              "vi": "ce qui tóm lại cả ý."
+            },
+            "optionsVi": [
+              "phô mai",
+              "việc không có phô mai",
+              "khoai tây"
+            ]
+          }
+        },
+        {
+          "id": "w44d04-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "What does Bastien say about the year 1788?",
+              "vi": "Bastien nói gì về năm 1788?"
+            },
+            "options": [
+              "The gratin was invented by a king",
+              "The menu of a dinner in Valence is often cited as one of the first written mentions of the gratin",
+              "Grenoble became French"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "On cite souvent… — a hedged historical fact.",
+              "vi": "Người ta thường nhắc… — một sự kiện lịch sử được nói thận trọng."
+            },
+            "optionsVi": [
+              "Món gratin do một vị vua nghĩ ra",
+              "Một bữa tối ở Valence thường được nhắc là một trong những ghi chép đầu tiên về gratin",
+              "Grenoble trở thành của Pháp"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w44d04-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-article",
+        "o-reprise"
+      ],
+      "title": {
+        "en": "Writing: an article for the Petit Journal",
+        "vi": "Viết: một bài báo cho Petit Journal"
+      },
+      "steps": [
+        {
+          "id": "w44d04-w-plan",
+          "kind": "info",
+          "heading": {
+            "en": "Plan before you write",
+            "vi": "Lập dàn ý trước khi viết"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Paragraph",
+                  "vi": "Đoạn"
+                },
+                {
+                  "en": "Content",
+                  "vi": "Nội dung"
+                },
+                {
+                  "en": "Tools",
+                  "vi": "Công cụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "1. Present",
+                    "vi": "1. Giới thiệu"
+                  },
+                  {
+                    "en": "what the dish or place is",
+                    "vi": "món ăn hay địa điểm đó là gì"
+                  },
+                  {
+                    "en": "a relative with lequel / dont; a participle",
+                    "vi": "mệnh đề quan hệ với lequel / dont; một phân từ"
+                  }
+                ],
+                [
+                  {
+                    "en": "2. History",
+                    "vi": "2. Lịch sử"
+                  },
+                  {
+                    "en": "where it comes from; a hedged fact",
+                    "vi": "nguồn gốc; một sự kiện được nói thận trọng"
+                  },
+                  {
+                    "en": "on cite souvent… · selon… + conditionnel",
+                    "vi": "on cite souvent… · selon… + conditionnel"
+                  }
+                ],
+                [
+                  {
+                    "en": "3. Today",
+                    "vi": "3. Ngày nay"
+                  },
+                  {
+                    "en": "why people still love it",
+                    "vi": "vì sao người ta vẫn yêu thích"
+                  },
+                  {
+                    "en": "ce qui / ce que; ce dernier",
+                    "vi": "ce qui / ce que; ce dernier"
+                  }
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "w44d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write a short article for the Petit Journal (140–180 words, three paragraphs) about a regional dish from France or from your country. Never repeat the dish’s name twice in a row: use a pronoun, ce plat / cette spécialité, ce dernier / cette dernière, and at least one summarising « …, ce qui… » or « …, ce que… ». Add one relative with a preposition (dans lequel, auquel…).",
+            "vi": "Viết một bài báo ngắn cho Petit Journal (140–180 từ, ba đoạn) về một món ăn vùng miền của Pháp hoặc của nước bạn. Không bao giờ lặp tên món hai lần liền: dùng đại từ, ce plat / cette spécialité, ce dernier / cette dernière, và ít nhất một mệnh đề tóm ý « …, ce qui… » hoặc « …, ce que… ». Thêm một mệnh đề quan hệ có giới từ (dans lequel, auquel…)."
+          },
+          "model": "Le bánh xèo est une grande crêpe vietnamienne, très fine, dans laquelle on met de la viande et des légumes. On la mange avec des herbes et une sauce au poisson. Ce plat est très populaire dans le sud du Viêt Nam.\n\nSon nom viendrait du bruit de la pâte dans la poêle chaude : « xèo ! », ce qui fait toujours rire les enfants. Selon ma mère, chaque famille aurait sa recette ; celle de ma mère vient de ma grand-mère, et cette dernière l’a apprise de sa propre mère.\n\nAujourd’hui, on trouve cette spécialité dans les restaurants vietnamiens de Lyon, ce qui fait plaisir aux étudiants loin de chez eux. Les jours de pluie, beaucoup de familles vietnamiennes en préparent à la maison, car ce plat se partage. Mon conseil : mangez-la avec les doigts, comme au Viêt Nam. C’est une façon de manger à laquelle les Français ne pensent pas toujours !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(ce plat|cette spécialité|ce monument|ce lieu|cette recette)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A general word.",
+                "vi": "Một từ khái quát."
+              },
+              "miss": {
+                "en": "Replace the name with ce plat / cette spécialité.",
+                "vi": "Thay tên bằng ce plat / cette spécialité."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(ce dernier|cette dernière|ces derniers|ces dernières)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "ce dernier / cette dernière.",
+                "vi": "ce dernier / cette dernière."
+              },
+              "miss": {
+                "en": "Use ce dernier / cette dernière once.",
+                "vi": "Dùng ce dernier / cette dernière một lần."
+              }
+            },
+            {
+              "re": ", ce (qui|que|qu[’'])",
+              "label": {
+                "en": "A summarising ce qui / ce que.",
+                "vi": "Một ce qui / ce que tóm ý."
+              },
+              "miss": {
+                "en": "Add « …, ce qui… » or « …, ce que… ».",
+                "vi": "Thêm « …, ce qui… » hoặc « …, ce que… »."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(lequel|laquelle|lesquels|lesquelles|auquel|auxquels|auxquelles|duquel)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "A relative with a preposition.",
+                "vi": "Mệnh đề quan hệ có giới từ."
+              },
+              "miss": {
+                "en": "Add dans lequel / à laquelle…",
+                "vi": "Thêm dans lequel / à laquelle…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "Never the same noun in two sentences in a row.",
+              "vi": "Không lặp một danh từ ở hai câu liền nhau."
+            },
+            {
+              "en": "ce qui = subject; ce que = object.",
+              "vi": "ce qui = chủ ngữ; ce que = tân ngữ."
+            },
+            {
+              "en": "Three paragraphs; 140–180 words.",
+              "vi": "Ba đoạn; 140–180 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w44d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 9
+      },
+      "outcomes": [
+        "o-reprise"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w44d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "« Linh a présenté Bastien à Marcel Roux ; … était ravi de le rencontrer. » (Marcel)",
+              "vi": "« Linh a présenté Bastien à Marcel Roux ; … était ravi de le rencontrer. » (Marcel)"
+            },
+            "options": [
+              "ce dernier",
+              "le premier",
+              "celle-ci"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The last one mentioned: Marcel → ce dernier.",
+              "vi": "Người được nhắc sau cùng: Marcel → ce dernier."
+            }
+          }
+        },
+        {
+          "id": "w44d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "cohesion",
+            "prompt": {
+              "en": "« Il a raté le train, … l’a mis en retard. »",
+              "vi": "« Il a raté le train, … l’a mis en retard. » (Anh lỡ tàu, điều đó làm anh trễ.)"
+            },
+            "options": [
+              "qui",
+              "ce qui",
+              "ce que"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The whole idea → ce qui.",
+              "vi": "Cả ý → ce qui."
+            }
+          }
+        },
+        {
+          "id": "w44d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Since when do the walnuts of Grenoble have an appellation d’origine?",
+              "vi": "Quả óc chó Grenoble có chứng nhận xuất xứ từ khi nào?"
+            },
+            "options": [
+              "1788",
+              "1938",
+              "1998"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "1938 — among the first fruits protected this way.",
+              "vi": "Năm 1938 — thuộc những loại quả đầu tiên được bảo vệ như vậy."
+            }
+          }
+        },
+        {
+          "id": "w44d04-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "participles",
+            "prompt": {
+              "en": "Review (Wednesday): « … au XIXe siècle, la flèche domine la baie. » (construire)",
+              "vi": "Ôn (thứ tư): « … au XIXe siècle, la flèche domine la baie. » (construire) (Được xây vào thế kỷ XIX, ngọn tháp nhọn nhìn xuống vịnh.)"
+            },
+            "options": [
+              "Construite",
+              "Construit",
+              "Construisant"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Participe passé agreeing with la flèche.",
+              "vi": "Phân từ quá khứ hợp với la flèche."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

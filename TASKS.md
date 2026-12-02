@@ -6,7 +6,7 @@ Legend: **[ ]** not started · **[~]** partly done · **[x]** done · *(owner)* 
 
 ## 1. Next up
 
-- [ ] **Week 44 onwards** — B2 continues (section 2): 44 complex sentences + checkpoint (weeks 41–44), 45 formal French, 46 critical reading, 47 persuasion, B2 milestone 48. Apply the French-culture-first rule (CLAUDE.md). In-story: Week 44 = Monday 23 – Saturday 28 August 2027; bakery reopens 23 August; Minh's talk 24 August; Bastien's 31 August; next café philo Friday 3 September.
+- [ ] **Week 45 onwards** — B2 continues (section 2): 45 formal French, 46 critical reading, 47 persuasion, B2 milestone 48. Apply the French-culture-first rule (CLAUDE.md). In-story: Week 45 = Monday 30 August – Saturday 4 September 2027; Bastien's gratin talk Tuesday 31 August 16 h; second café philo Friday 3 September 18 h.
 
 ## 2. Content batches (Weeks 5–52)
 
@@ -20,7 +20,7 @@ Author in order, one week per batch, with the review pass. Focus per week is in 
 - [x] Week 12: **A1 milestone** (four-skill review and 24-item self-check of all of A1; scored assessments remain a separate feature).
 - [x] Weeks 13–24 (A2) — complete: past tenses with the week-16 checkpoint; reflexives; comparisons; travel; health and obligation with the week-20 checkpoint; object pronouns; futur simple; relative pronouns and linking words; integration and the **A2 milestone (24)** (24-item self-check; scored assessments remain a separate feature).
 - [x] Weeks 25–40 (B1) — complete: opinions; past narratives; conditionnel; si clauses + checkpoint 28; y/en; indirect speech; subjonctif intro; media + checkpoint 32; dont; register and professional correspondence; cause/consequence/purpose/concession; the passive + checkpoint 36; culture and travel (gérondif, contrast, description); problems and solutions; independent expression (celui, summaries, talks); integration and the **B1 milestone (40)** (24-item self-check, two per B1 strand; scored assessments remain a separate feature).
-- [~] Weeks 41–48 (B2): Weeks 41–43 done (complex opinions and debate; subjonctif vs indicatif; conditionnel passé and advanced si); remaining:, complex sentences (checkpoint 44), formal French, critical reading, persuasion, **B2 milestone (48)**.
+- [~] Weeks 41–48 (B2): Weeks 41–44 done (complex opinions and debate; subjonctif vs indicatif; conditionnel passé and advanced si; complex sentences + checkpoint 44); remaining:, complex sentences (checkpoint 44), formal French, critical reading, persuasion, **B2 milestone (48)**.
 - [ ] Weeks 49–52: DELF B2 preparation (reading, listening, writing and speaking exam practice, full mock exam). Verify every DELF fact on france-education-international.fr first.
 
 From about Week 20 on, reading and listening texts get longer; keep each session within the 45/60-minute budgets. The single-file build grows with the whole course; check its size near the end of B1 (published pages are limited to 16 MB) and drop it if needed, since the split build has no such limit.

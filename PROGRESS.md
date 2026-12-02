@@ -4,13 +4,29 @@
 
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
-- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (652 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (5998 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–43 authored and AI-reviewed (A1, A2 and B1 complete; B2 begun) — 258 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
-- **Tests (last run 2026-12-02, after Week 43):** see the Week 43 entry below.
+- **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (663 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (6164 KB) is the self-contained version. Learners can download and restore their progress as a file.
+- **Content:** Weeks 1–44 authored and AI-reviewed (A1, A2 and B1 complete; B2 begun) — 264 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
+- **Tests (last run 2026-12-02, after Week 44):** see the Week 44 entry below.
 - **Continuing in a new session:** the automatic session chain hit its depth limit; the owner can start a new session with the message in `docs/CONTINUE.md`.
-- **Next:** Week 44 — complex sentences (lequel / auquel / duquel; ce à quoi; participial structures; cohesion) and the four-week checkpoint (weeks 41–44) on day 6. Culture-first (owner reminder 2026-12-02: history, fashion, cuisine, architecture, sights in every session). In-story: Week 44 is Monday 23 – Saturday 28 August 2027: the boulangerie Garnier reopens on Monday 23 (Mme Garnier, artisan boulanger); **Tuesday 24 August, 16 h: Minh's talk on the Mont-Saint-Michel « présenté d'en bas »** (Marcel Roux promised to come); Bastien's gratin talk on Tuesday 31 August (no cheese); Thu back in Paris since 21 August; Mme Dubois returns from Brittany before the rentrée (class in September, salle 12); grandmothers' Sunday calls (seventh on 29 August); next café philo Friday 3 September (« Peut-on être heureux sans les autres ? »).
+- **Next:** Week 45 — formal French (register, administrative and academic writing, formal letters and speech). Culture-first (owner reminder 2026-12-02: history, fashion, cuisine, architecture, sights in every session). In-story: Week 45 is Monday 30 August – Saturday 4 September 2027: **Tuesday 31 August, 16 h: Bastien's gratin dauphinois talk** (no cheese; Marcel Roux has prepared questions; Mme Dubois will come; keep the Champollion joke for the end); Camille Roche's last day at Mme Petit's office is Tuesday 31 August; the rentrée — Mme Dubois's class resumes in September (salle 12), certificates of the end-of-year exam arrive by post in September; **Friday 3 September, 18 h: the second café philo at Karim's café, Yuki's topic « Peut-on être heureux sans les autres ? »**; the grandmothers' Sunday calls (29 August, 5 September); the class plans a visit for the Journées européennes du patrimoine (third weekend of September, 18–19 September 2027); the neighbourhood council votes in September; Sofia back from Madrid at some point in September (not yet fixed).
 
 ## History (newest first)
+
+## 2026-12-02 — Week 44 complete (Complex sentences; four-week checkpoint 41–44)
+
+Done
+- Six sessions, Monday 23 – Saturday 28 August 2027:
+  - **Day 1:** preposition + lequel, auquel, duquel; qui for people. The boulangerie Garnier reopens: the 1998 « boulangerie » law, viennoiseries, pain au chocolat vs chocolatine.
+  - **Day 2:** ce à quoi / ce sur quoi; Minh's Mont-Saint-Michel talk « présenté d'en bas » (Aubert 708, Frémiet 1897, the prison until 1863, the tides).
+  - **Day 3:** participial structures vs the gérondif; the Petit Journal, La Mère Poulard's omelette and salted-butter caramel, Mme Dubois's last letter from Brittany.
+  - **Day 4:** cohesion (reprise, ce dernier, summarising ce qui / ce que); Bastien's gratin paragraph rewritten with Linh (1788 Valence menu, Grenoble walnuts AOC 1938); an article for the Petit Journal.
+  - **Day 5:** highlighting and reformulating; Bastien's rehearsal (Champollion, 1822).
+  - **Day 6:** four-week checkpoint 41–44: toolbox table, Mme Dubois back in Lyon (Journées du patrimoine), Hugo's blog « Un mois de joyaux », writing and speaking checks, 12-item self-check.
+  - Totals: 29 new words, 135 exercises. No new topic labels.
+- AI review pass by an independent second reader; corrections in `docs/REVIEW_LOG.md` (invented distractor forms, a participle rule contradicted by the day's own texts, models that broke their own lesson, two-answer items, non-canon weather, a syllable count). Each day is stamped `published-ai-reviewed`.
+- `docs/CHARACTERS.md` updated (11 rows) and a new row for Mme Garnier.
+
+Tests actually run: `npm run build` (0 errors; QA 264 days, 0 errors, 1 explained warning), `npm test` (22 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 264 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-12-02 — Week 43 complete (Hypothetical reasoning: conditionnel passé and advanced si)
 
