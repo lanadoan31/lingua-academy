@@ -44,6 +44,22 @@
       if (!a || !A.DAYS[a.dayId] || !A.views.assessOpen(a)) return;
       A.startPlayer('assessment', A.DAYS[a.dayId].activities.map(x => ({ kind: 'lesson', dayId: a.dayId, actId: x.id })), { assess: { week: a.week, dayId: a.dayId } });
     },
+    takeMock(el) {
+      const m = E.MOCKS.find(x => x.id === el.dataset.m);
+      if (!m || !A.views.mockOpen(m)) return;
+      const queue = ['listening', 'reading', 'writing', 'speaking'].map(k => ({ kind: 'lesson', dayId: A.views.dayOfAct(m.parts[k]), actId: m.parts[k] }));
+      A.startPlayer('mock', queue, { mock: { id: m.id } });
+    },
+    saveMockSelf(el) {
+      const rec = S().mocks.find(r => r.id === el.dataset.rec), skill = el.dataset.skill;
+      const vals = {}; document.querySelectorAll(`[data-mock-crit][data-rec="${el.dataset.rec}"][data-skill="${skill}"]`).forEach(s => { vals[s.dataset.mockCrit] = s.value === '' ? NaN : Number(s.value); });
+      const score = E.mockSelf(skill, vals);
+      const msg = document.getElementById(`ms-${el.dataset.rec}-${skill}`);
+      if (!rec || score === null) { if (msg) msg.textContent = A.t('mock.selfError'); return; }
+      rec[skill] = { score, criteria: vals, self: true, at: Date.now() };
+      A.logEvent('mock_self_scored', { mock: rec.mock, skill, score });
+      A.save(); render();
+    },
     startMistakes() { A.startPlayer('mistakes', [{ kind: 'mistakes', taskKey: 'mistakes' }]); },
     exitPlayer() { A.recStop(); if (window.speechSynthesis) speechSynthesis.cancel(); A.persistP(); A.P = null; render(); A.focusMain(); },
     closePlayer(el) { A.P = null; S().active = null; A.save(); location.hash = el.dataset.to; A.route = el.dataset.to; render(); A.focusMain(); },

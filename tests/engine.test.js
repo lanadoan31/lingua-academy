@@ -199,3 +199,27 @@ test('progress files keep assessment results', () => {
   assert.equal(r.ok, true); assert.equal(r.state.assessments.length, 1);
   assert.equal(E.readProgressFile({ format: E.PROGRESS_FORMAT, schema: 1, data: { prefs: { minutes: 45 }, assessments: {} } }).ok, false);
 });
+test('mock exams: parts scaled to /25, self-scores, DELF rule and course target', () => {
+  assert.deepEqual(E.mockPart(['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h'], { a: true, b: true, c: false, d: true, e: true, f: true }), { c: 5, a: 6, total: 8, score: 15.5 });
+  assert.equal(E.mockSelf('writing', { task: 4, coherence: 3.5, socioling: 4, lexis: 3, morphosyntax: 3 }), 17.5);
+  assert.equal(E.mockSelf('writing', { task: 4, coherence: 3.5, socioling: 4, lexis: 3 }), null); // a criterion missing
+  assert.equal(E.mockSelf('speaking', { monologue: 6, debate: 3, lexis: 3, morphosyntax: 3, phonology: 3 }), null); // over 5
+  assert.equal(E.mockSelf('speaking', { monologue: 3.2, debate: 3, lexis: 3, morphosyntax: 3, phonology: 3 }), null); // not a half step
+  const full = E.mockTotals({ listening: { score: 15.5 }, reading: { score: 20 }, writing: { score: 17.5 }, speaking: { score: 18 } });
+  assert.equal(full.complete, true); assert.equal(full.total, 71); assert.equal(full.ruleMet, true); assert.equal(full.target, true);
+  const elim = E.mockTotals({ listening: { score: 4.5 }, reading: { score: 25 }, writing: { score: 20 }, speaking: { score: 20 } });
+  assert.equal(elim.total, 69.5); assert.equal(elim.ruleMet, false); assert.equal(elim.target, false);
+  const part = E.mockTotals({ listening: { score: 20 }, reading: { score: 20 }, writing: null, speaking: null });
+  assert.equal(part.complete, false); assert.equal(part.total, null); assert.equal(part.ruleMet, false);
+});
+test('mock exams point at existing DELF-format activities with graded items', () => {
+  E.MOCKS.forEach(m => Object.entries(m.parts).forEach(([skill, actId]) => {
+    const day = require(`../content/fr/source/${actId.slice(0, 6)}.js`);
+    const a = day.activities.find(x => x.id === actId);
+    assert.ok(a, actId);
+    const graded = a.steps.filter(s => s.kind === 'ex' && ['mcq', 'text', 'order'].includes(s.ex.type)).length;
+    const prod = a.steps.filter(s => s.kind === 'write' || s.kind === 'speak').length;
+    if (skill === 'listening' || skill === 'reading') assert.ok(graded >= 6, actId + ' graded ' + graded);
+    else assert.ok(prod >= 1, actId + ' has no production step');
+  }));
+});

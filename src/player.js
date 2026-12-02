@@ -282,6 +282,12 @@
   }
   function finishedView() {
     const mins = A.fmtMin(A.S.log[A.today()] || 0);
+    const mk = A.P && A.P.mock && A.S.mocks.find(r => r.id === A.P.mock.resultId);
+    if (mk) return `<div class="player"><main id="main" class="p-body" tabindex="-1" style="padding-top:2.5rem">
+      <p class="hero-date">${t('assess.resultKicker')}</p><h1>${t('assess.resultTitle')}</h1>${A.views.mockResultCard(mk)}
+      <p class="notice plain small">${t('mock.honestyShort')}</p>
+      <div class="row" style="margin-top:1.2rem"><button class="btn primary" data-act="closePlayer" data-to="delf">${t('mock.openPage')}</button><button class="btn" data-act="closePlayer" data-to="today">${t('fin.today')}</button></div>
+    </main></div>`;
     const res = A.P && A.P.assess && A.S.assessments.find(r => r.id === A.P.assess.resultId);
     if (res) return `<div class="player"><main id="main" class="p-body" tabindex="-1" style="padding-top:2.5rem">
       <p class="hero-date">${t('assess.resultKicker')}</p><h1>${t('assess.resultTitle')}</h1>${A.views.resultCard(res)}

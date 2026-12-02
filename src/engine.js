@@ -209,6 +209,43 @@
   }
 
   // ---------- DELF B2 readiness (internal targets, not official requirements) ----------
+  // ---------- DELF B2 practice mock exams ----------
+  // Built from DELF-format activities of Weeks 51 and 52. Listening and reading are auto-graded
+  // (first answers) and scaled to /25; writing and speaking are self-scored by the learner on the
+  // criteria of FEI's Manuel du candidat (docs/DELF_B2_FACTS.md). Practice estimates, never DELF scores.
+  const MOCKS = [
+    { id: 'mock1', week: 51, parts: { listening: 'w51d02-listen', reading: 'w51d03-read', writing: 'w51d04-produce', speaking: 'w51d05-speak' } },
+    { id: 'mock2', week: 52, parts: { listening: 'w52d02-listen', reading: 'w52d03-read', writing: 'w52d04-produce', speaking: 'w52d05-speak' } },
+  ];
+  const MOCK_CRITERIA = {
+    writing: ['task', 'coherence', 'socioling', 'lexis', 'morphosyntax'],
+    speaking: ['monologue', 'debate', 'lexis', 'morphosyntax', 'phonology'],
+  };
+  const DELF_RULE = { pass: 50, eliminatory: 5 }; // FEI B2 page: 50/100 overall, under 5/25 in a test is eliminatory
+  const half = x => Math.round(x * 2) / 2;
+  /** Graded part score: first answers to auto-graded items of one activity → /25, rounded to 0.5. */
+  function mockPart(itemIds, answers) {
+    const a = itemIds.filter(id => id in answers).length, c = itemIds.filter(id => answers[id] === true).length;
+    return { c, a, total: itemIds.length, score: itemIds.length ? half(25 * c / itemIds.length) : 0 };
+  }
+  /** Self-score: five criteria /5 each (0.5 steps) → /25, or null if any is missing or out of range. */
+  function mockSelf(skill, values) {
+    const keys = MOCK_CRITERIA[skill]; if (!keys || !values) return null;
+    const v = keys.map(k => Number(values[k]));
+    if (v.some(x => !isFinite(x) || x < 0 || x > 5 || half(x) !== x)) return null;
+    return v.reduce((s, x) => s + x, 0);
+  }
+  /** Totals for a mock record { listening:{score}, reading:{score}, writing:{score}|null, speaking:{score}|null }. */
+  function mockTotals(rec) {
+    const parts = ['listening', 'reading', 'writing', 'speaking'];
+    const sc = {}; parts.forEach(k => { sc[k] = rec[k] && typeof rec[k].score === 'number' ? rec[k].score : null; });
+    const complete = parts.every(k => sc[k] !== null);
+    const total = complete ? parts.reduce((s, k) => s + sc[k], 0) : null;
+    return Object.assign(sc, { complete, total,
+      ruleMet: complete && total >= DELF_RULE.pass && parts.every(k => sc[k] >= DELF_RULE.eliminatory),
+      target: complete && total >= DELF_TARGET.total && parts.every(k => sc[k] >= DELF_TARGET.perSkill) });
+  }
+
   const DELF_TARGET = { total: 70, perSkill: 15, mocksNeeded: 2, independentWithinDays: 120 };
   function delfReadiness(o) {
     const order = ['pre-a1', 'a1', 'a2', 'b1', 'b2'];
@@ -227,7 +264,7 @@
   // ---------- Progress files (export / import) ----------
   const PROGRESS_FORMAT = 'lingua-academy-fr-progress', STATE_SCHEMA = 1;
   const OBJECT_FIELDS = ['progress', 'cards', 'stats', 'mistakes', 'plans', 'log', 'completedDays'];
-  const LIST_FIELDS = ['writing', 'speaking', 'external', 'reports', 'events', 'assessments'];
+  const LIST_FIELDS = ['writing', 'speaking', 'external', 'reports', 'events', 'assessments', 'mocks'];
   const isObj = x => !!x && typeof x === 'object' && !Array.isArray(x);
   /** The whole saved state as a downloadable file. An unfinished lesson (active) is left out. */
   function exportState(state, nowMs) {
@@ -259,6 +296,7 @@
 
   const api = { normalize, stripAccents, gradeText, gradeOrder, fsrsReview, previewIntervals, cardState, retention, intervalDays,
     localDateKey, LEVEL_START_WEEK, currentPosition, dayComplete, buildPlan, mergePlan, THRESHOLDS, competencySummary, DELF_TARGET, delfReadiness, DAY,
+    GRADED, MOCKS, MOCK_CRITERIA, DELF_RULE, mockPart, mockSelf, mockTotals,
     ASSESS_PASS, assessmentWeeks, gradedItems, scoreAssessment, assessmentSummary,
     PROGRESS_FORMAT, exportState, readProgressFile };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.LinguaEngine = api;

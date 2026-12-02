@@ -48,7 +48,7 @@
     return out;
   }
   const totalMs = () => Object.values(S().log).reduce((a, b) => a + b, 0);
-  function readiness() { return E.delfReadiness({ level: levelOf(), b2MilestonePassed: !!(assessSum()[48] || {}).passed, mocks: [], external: S().external.map(e => ({ skill: e.skill, date: e.date })), now: Date.now() }); }
+  function readiness() { return E.delfReadiness({ level: levelOf(), b2MilestonePassed: !!(assessSum()[48] || {}).passed, mocks: S().mocks.map(E.mockTotals).filter(m => m.complete), external: S().external.map(e => ({ skill: e.skill, date: e.date })), now: Date.now() }); }
 
   // ---------------- Today ----------------
   function viewToday() {
@@ -324,7 +324,13 @@
       <p class="small" style="margin-top:.8rem">${t('delf.rules')}</p><p class="notice small">${t('delf.unverified')}</p></div>
       <div class="card"><h3>${t('delf.readiness')}</h3><ol class="ladder">${[1, 2, 3, 4, 5, 6, 7].map(i => `<li class="${i === r ? 'on' : ''}" ${i === r ? 'aria-current="step"' : ''}>${t('ready.' + i)}</li>`).join('')}</ol>
       <p class="small muted" style="margin-top:.8rem">${t('delf.targets', E.DELF_TARGET)}</p></div></div>`;
-    out += `<div class="grid g2 section"><div class="card"><h3>${t('delf.mocks')}</h3><p class="muted">${t('delf.mocksNone')}</p></div>
+    out += `<h2 class="section">${t('delf.mocks')}</h2><p class="muted" style="max-width:66ch">${t('mock.intro')}</p>`;
+    out += `<div class="grid g2">${E.MOCKS.map(mockCard).join('')}</div>`;
+    const pending = S().mocks.filter(r => !r.writing || !r.speaking);
+    pending.slice(-2).forEach(r => { out += `<div class="section">${mockResultCard(r)}</div>`; });
+    if (S().mocks.length) out += `<h3 class="section">${t('mock.history')}</h3>${mockHistory()}`;
+    out += `<p class="notice plain small section">${t('mock.honesty')}</p>`;
+    out += `<div class="grid g2 section">
       <div class="card"><h3>${t('delf.official')}</h3><ul>${DELF_LINKS.map(([u, k]) => `<li><a href="${u}" target="_blank" rel="noopener">${t(k)}</a></li>`).join('')}</ul><p class="small muted">${t('delf.linksNote')}</p></div></div>`;
     out += `<div class="card section"><h3>${t('delf.external')}</h3><p class="small muted">${t('delf.externalNote')}</p>
       <div class="grid g3"><label class="field"><span>${t('delf.skill')}</span><select id="ex-skill">${['writing', 'speaking', 'reading', 'listening'].map(k => `<option value="${k}">${t('comp.' + k)}</option>`).join('')}</select></label>
@@ -334,6 +340,38 @@
       <button class="btn primary" data-act="addExternal">${t('delf.add')}</button><p id="ex-msg" class="small" role="status"></p>
       ${S().external.length ? `<div class="scroll-x"><table><thead><tr><th>${t('delf.date')}</th><th>${t('delf.skill')}</th><th>${t('delf.score')}</th><th>${t('delf.source')}</th></tr></thead><tbody>${S().external.map(e => `<tr><td>${A.fmtDate(e.date, { year: 'numeric' })}</td><td>${t('comp.' + e.skill)}</td><td>${e.score}/25</td><td>${h(e.source)}</td></tr>`).join('')}</tbody></table></div>` : ''}</div>`;
     return out;
+  }
+
+  // ---------------- DELF practice mock exams ----------------
+  const mockOpen = m => { const pos = A.position(); return !pos || pos.week >= m.week; };
+  const mockName = id => t('mock.name', { n: id.slice(4), w: E.MOCKS.find(m => m.id === id).week });
+  const sc = x => x === null || x === undefined ? '—' : String(x).replace('.', A.S.prefs && A.S.prefs.ui === 'vi' ? ',' : '.');
+  function mockCard(m) {
+    const tries = S().mocks.filter(r => r.mock === m.id), open = mockOpen(m);
+    return `<div class="card"><h3 style="margin-top:0">${h(mockName(m.id))}</h3>
+      <ul class="small" style="padding-left:1.1rem">${['listening', 'reading', 'writing', 'speaking'].map(k => `<li>${h(tu(A.DAYS[dayOfAct(m.parts[k])].activities.find(a => a.id === m.parts[k]).title))}</li>`).join('')}</ul>
+      <p class="small muted">${tries.length ? t('assess.tries', { n: tries.length }) : ''}</p>
+      ${open ? `<button class="btn small ${tries.length ? '' : 'primary'}" data-act="takeMock" data-m="${m.id}">${tries.length ? t('assess.retake') : t('mock.start')}</button>` : `<p class="small muted">${t('mock.locked', { w: m.week })}</p>`}</div>`;
+  }
+  function dayOfAct(actId) { return Object.keys(A.DAYS).find(id => A.DAYS[id].activities.some(a => a.id === actId)); }
+  function selfForm(r, skill) {
+    const opts = [''].concat(Array.from({ length: 11 }, (_, i) => i / 2));
+    return `<fieldset class="field" style="border:0;padding:0;margin:.6rem 0;min-width:0"><legend style="font-weight:500">${t('mock.selfTitle', { s: t('comp.' + skill) })}</legend>
+      <p class="small muted" style="margin:.2rem 0 .5rem">${t('mock.selfHelp.' + skill)}</p>
+      <div class="grid g2">${E.MOCK_CRITERIA[skill].map(c => `<label class="field"><span>${t('mock.crit.' + skill + '.' + c)}</span><select data-mock-crit="${c}" data-skill="${skill}" data-rec="${r.id}">${opts.map(v => `<option value="${v}">${v === '' ? '—' : sc(v) + ' / 5'}</option>`).join('')}</select></label>`).join('')}</div>
+      <button class="btn small" data-act="saveMockSelf" data-rec="${r.id}" data-skill="${skill}">${t('mock.saveSelf')}</button> <span class="small" role="status" id="ms-${r.id}-${skill}"></span></fieldset>`;
+  }
+  function mockResultCard(r) {
+    const tot = E.mockTotals(r);
+    const row = k => `<tr><td>${t('comp.' + k)}</td><td>${r[k] ? sc(r[k].score) + ' / 25' : '—'}</td><td class="small muted">${k === 'listening' || k === 'reading' ? (r[k] ? t('assess.items', { c: r[k].c, a: r[k].total }) : '') : r[k] ? t('assess.self') : t('mock.selfPending')}</td></tr>`;
+    return `<div class="card"><div class="spread"><h3 style="margin:0">${h(mockName(r.mock))}</h3><span class="small muted">${A.fmtDate(r.at, { year: 'numeric' })}</span></div>
+      <div class="scroll-x"><table><thead><tr><th>${t('delf.part')}</th><th>${t('delf.score')}</th><th></th></tr></thead><tbody>${['listening', 'reading', 'writing', 'speaking'].map(row).join('')}
+      <tr><td><b>${t('delf.total')}</b></td><td><b>${tot.complete ? sc(tot.total) + ' / 100' : '—'}</b></td><td class="small">${tot.complete ? (tot.ruleMet ? t('mock.ruleMet') : t('mock.ruleNotMet')) + (tot.target ? ' · ' + t('mock.target') : '') : t('mock.incomplete')}</td></tr></tbody></table></div>
+      ${['writing', 'speaking'].filter(k => !r[k]).map(k => selfForm(r, k)).join('')}</div>`;
+  }
+  function mockHistory() {
+    return `<div class="scroll-x"><table><thead><tr><th>${t('delf.date')}</th><th>${t('mock.test')}</th>${['listening', 'reading', 'writing', 'speaking'].map(k => `<th>${t('comp.' + k)}</th>`).join('')}<th>${t('delf.total')}</th></tr></thead><tbody>
+      ${S().mocks.slice().reverse().map(r => { const x = E.mockTotals(r); return `<tr><td>${A.fmtDate(r.at, { year: 'numeric' })}</td><td>${h(r.mock.slice(4))}</td>${['listening', 'reading', 'writing', 'speaking'].map(k => `<td>${sc(x[k])}</td>`).join('')}<td>${x.complete ? sc(x.total) : '—'}</td></tr>`; }).join('')}</tbody></table></div>`;
   }
 
   // ---------------- Preferences & profile ----------------
@@ -472,5 +510,5 @@
     document.title = 'Lingua Academy — ' + (A.P ? t('player.lesson') : !S().prefs ? 'French Edition' : t('nav.' + A.route));
   }
   A.render = render;
-  A.views = { ROUTES, lessonQueue, newOnb, dayName, DOW, resultCard, assessOpen };
+  A.views = { ROUTES, lessonQueue, newOnb, dayName, DOW, resultCard, assessOpen, mockResultCard, dayOfAct, mockOpen };
 })();

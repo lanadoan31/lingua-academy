@@ -89,7 +89,7 @@ input[type=file]::file-selector-button:hover { border-color: var(--muted); }
 .main { padding: 2.2rem clamp(1rem, 4vw, 3rem) 4rem; max-width: 1120px; width: 100%; }
 .tabbar { display: none; }
 @media (max-width: 860px) {
-  .shell { grid-template-columns: 1fr; }
+  .shell { grid-template-columns: minmax(0, 1fr); }
   .side { display: none; }
   .main { padding: 1.4rem 1rem calc(88px + env(safe-area-inset-bottom, 0px)); }
   .tabbar { display: grid; grid-template-columns: repeat(5, 1fr); position: fixed; bottom: 0; left: 0; right: 0; z-index: 20;
@@ -340,7 +340,19 @@ window.LINGUA_I18N = {
     'delf.rules': 'Pass mark: at least 50/100, with at least 5/25 in each part. The writing task requires at least 250 words.',
     'delf.unverified': 'These figures come from the course specification and have not been re-verified in this build. Check the official page before you register.',
     'delf.readiness': 'Your readiness', 'delf.targets': 'Internal target before we suggest registering: {total}/100 overall and {perSkill}/25 in each part, in {mocksNeeded} mock exams, plus recent independently reviewed writing and speaking. These are safety margins, not official requirements.',
-    'delf.mocks': 'Mock examinations', 'delf.mocksNone': 'No mock examinations yet. Timed, full-length mocks arrive with weeks 49–52.',
+    'delf.mocks': 'Practice mock exams',
+    'mock.intro': 'Two practice mocks put together from the DELF-format tasks of Weeks 51 and 52: listening, reading, writing and speaking. Listening and reading are scored from your first answers and scaled to 25. Writing and speaking you score yourself, with the criteria of the official candidate manual (Manuel du candidat). The real exam gives 30 minutes for listening, 1 hour each for reading and writing, and an oral of 20 minutes after 30 minutes of preparation; try to keep to those times.',
+    'mock.name': 'Mock exam {n} (Week {w} tasks)', 'mock.start': 'Start the mock', 'mock.locked': 'Opens when you reach Week {w}.', 'mock.test': 'Mock', 'mock.history': 'Mock results',
+    'mock.openPage': 'Open DELF Preparation', 'mock.selfPending': 'Waiting for your self-score', 'mock.incomplete': 'Self-score writing and speaking to see a total.',
+    'mock.selfTitle': 'Self-score: {s}', 'mock.saveSelf': 'Save my self-score', 'mock.selfError': 'Give a mark from 0 to 5 for every criterion.',
+    'mock.selfHelp.writing': 'Reread your text against each criterion of the manual’s grid. Be strict: an examiner marks only what is on the page, and fewer than 250 words is a problem for task completion.',
+    'mock.selfHelp.speaking': 'Listen to your recording if you made one. Parts 1 and 2 are marked on the task; the last three criteria are for the whole oral.',
+    'mock.crit.writing.task': 'Réalisation de la tâche (doing what the task asks)', 'mock.crit.writing.coherence': 'Cohérence et cohésion (organisation, linking)', 'mock.crit.writing.socioling': 'Adéquation sociolinguistique (register, conventions)', 'mock.crit.writing.lexis': 'Lexique (vocabulary)', 'mock.crit.writing.morphosyntax': 'Morphosyntaxe (grammar)',
+    'mock.crit.speaking.monologue': 'Partie 1 : monologue suivi (your argued view)', 'mock.crit.speaking.debate': 'Partie 2 : débat (interaction)', 'mock.crit.speaking.lexis': 'Lexique (vocabulary)', 'mock.crit.speaking.morphosyntax': 'Morphosyntaxe (grammar)', 'mock.crit.speaking.phonology': 'Maîtrise du système phonologique (pronunciation)',
+    'mock.ruleMet': 'Above the DELF rule (50/100, no test under 5/25)', 'mock.ruleNotMet': 'Below the DELF rule (50/100, no test under 5/25)', 'mock.target': 'at the course target',
+    'mock.honesty': 'These are practice estimates, not DELF scores. The tasks come from lessons you may already have done, so scores can be higher than on an unseen paper; writing and speaking are self-assessed; and our scaling to 25 is not the examiners’ marking. Only a DELF exam at an official centre gives a score and a diploma. For an independent view, ask a teacher to mark your writing and speaking and record it below.',
+    'mock.honestyShort': 'Practice estimate, not a DELF score. Writing and speaking are self-assessed.',
+
     'delf.official': 'Official resources', 'delf.linksNote': 'Official sample papers are linked, not copied.',
     'delf.link1': 'DELF B2 Tout Public — France Éducation international', 'delf.link2': 'France Éducation international', 'delf.link3': 'Council of Europe — CEFR',
     'delf.external': 'Record an independent assessment', 'delf.externalNote': 'Add a score from a teacher, language partner or qualified reviewer. It is stored with its source and date and shown separately from self-assessment.',
@@ -524,7 +536,19 @@ window.LINGUA_I18N = {
     'delf.rules': 'Điểm đạt: ít nhất 50/100, mỗi phần ít nhất 5/25. Bài viết yêu cầu tối thiểu 250 từ.',
     'delf.unverified': 'Các số liệu này lấy từ đặc tả khóa học và chưa được kiểm tra lại trong phiên bản này. Hãy xem trang chính thức trước khi đăng ký.',
     'delf.readiness': 'Mức sẵn sàng của bạn', 'delf.targets': 'Mục tiêu nội bộ trước khi gợi ý đăng ký: {total}/100 tổng điểm và {perSkill}/25 mỗi phần, trong {mocksNeeded} bài thi thử, cùng bài viết và bài nói gần đây được người khác chấm độc lập. Đây là biên an toàn, không phải yêu cầu chính thức.',
-    'delf.mocks': 'Thi thử', 'delf.mocksNone': 'Chưa có bài thi thử. Bài thi thử đầy đủ, có tính giờ sẽ có ở tuần 49–52.',
+    'delf.mocks': 'Thi thử luyện tập',
+    'mock.intro': 'Hai bài thi thử ghép từ các bài dạng DELF của Tuần 51 và 52: nghe, đọc, viết và nói. Nghe và đọc được chấm theo câu trả lời đầu tiên của bạn và quy về thang 25. Viết và nói bạn tự chấm, theo tiêu chí của sổ tay thí sinh chính thức (Manuel du candidat). Kỳ thi thật có 30 phút nghe, 1 tiếng mỗi phần đọc và viết, và phần thi nói 20 phút sau 30 phút chuẩn bị; hãy cố giữ đúng thời gian đó.',
+    'mock.name': 'Bài thi thử {n} (bài của Tuần {w})', 'mock.start': 'Bắt đầu thi thử', 'mock.locked': 'Mở khi bạn đến Tuần {w}.', 'mock.test': 'Bài thi thử', 'mock.history': 'Kết quả thi thử',
+    'mock.openPage': 'Mở trang Luyện thi DELF', 'mock.selfPending': 'Đang chờ bạn tự chấm', 'mock.incomplete': 'Hãy tự chấm phần viết và nói để xem tổng điểm.',
+    'mock.selfTitle': 'Tự chấm: {s}', 'mock.saveSelf': 'Lưu điểm tự chấm', 'mock.selfError': 'Hãy cho điểm từ 0 đến 5 cho mọi tiêu chí.',
+    'mock.selfHelp.writing': 'Đọc lại bài của bạn theo từng tiêu chí trong lưới chấm của sổ tay. Hãy nghiêm khắc: giám khảo chỉ chấm những gì có trên giấy, và dưới 250 từ là một vấn đề với tiêu chí hoàn thành nhiệm vụ.',
+    'mock.selfHelp.speaking': 'Nghe lại bản ghi âm nếu bạn có ghi. Phần 1 và 2 được chấm theo nhiệm vụ; ba tiêu chí cuối dành cho toàn bộ bài thi nói.',
+    'mock.crit.writing.task': 'Réalisation de la tâche (làm đúng yêu cầu đề)', 'mock.crit.writing.coherence': 'Cohérence et cohésion (bố cục, liên kết)', 'mock.crit.writing.socioling': 'Adéquation sociolinguistique (văn phong, quy ước)', 'mock.crit.writing.lexis': 'Lexique (từ vựng)', 'mock.crit.writing.morphosyntax': 'Morphosyntaxe (ngữ pháp)',
+    'mock.crit.speaking.monologue': 'Partie 1 : monologue suivi (trình bày quan điểm có lập luận)', 'mock.crit.speaking.debate': 'Partie 2 : débat (tương tác)', 'mock.crit.speaking.lexis': 'Lexique (từ vựng)', 'mock.crit.speaking.morphosyntax': 'Morphosyntaxe (ngữ pháp)', 'mock.crit.speaking.phonology': 'Maîtrise du système phonologique (phát âm)',
+    'mock.ruleMet': 'Trên mức quy định DELF (50/100, không phần nào dưới 5/25)', 'mock.ruleNotMet': 'Dưới mức quy định DELF (50/100, không phần nào dưới 5/25)', 'mock.target': 'đạt mục tiêu của khóa học',
+    'mock.honesty': 'Đây là điểm ước tính để luyện tập, không phải điểm DELF. Các bài lấy từ những buổi học bạn có thể đã làm, nên điểm có thể cao hơn so với một đề chưa gặp; phần viết và nói là tự đánh giá; và cách quy về thang 25 của chúng tôi không phải cách chấm của giám khảo. Chỉ kỳ thi DELF tại trung tâm chính thức mới cho điểm và cấp bằng. Để có đánh giá độc lập, hãy nhờ giáo viên chấm bài viết và bài nói của bạn rồi ghi lại bên dưới.',
+    'mock.honestyShort': 'Điểm ước tính để luyện tập, không phải điểm DELF. Phần viết và nói là tự đánh giá.',
+
     'delf.official': 'Tài nguyên chính thức', 'delf.linksNote': 'Đề mẫu chính thức được liên kết, không sao chép.',
     'delf.link1': 'DELF B2 Tout Public — France Éducation international', 'delf.link2': 'France Éducation international', 'delf.link3': 'Hội đồng châu Âu — Khung CEFR',
     'delf.external': 'Ghi kết quả đánh giá độc lập', 'delf.externalNote': 'Thêm điểm từ giáo viên, bạn học ngôn ngữ hoặc người chấm có chuyên môn. Điểm được lưu cùng nguồn và ngày, hiển thị tách biệt với phần tự đánh giá.',
@@ -878,6 +902,43 @@ window.LINGUA_WEEK(52, {"fr-delf-b2-w52-d01":{"id":"fr-delf-b2-w52-d01","languag
   }
 
   // ---------- DELF B2 readiness (internal targets, not official requirements) ----------
+  // ---------- DELF B2 practice mock exams ----------
+  // Built from DELF-format activities of Weeks 51 and 52. Listening and reading are auto-graded
+  // (first answers) and scaled to /25; writing and speaking are self-scored by the learner on the
+  // criteria of FEI's Manuel du candidat (docs/DELF_B2_FACTS.md). Practice estimates, never DELF scores.
+  const MOCKS = [
+    { id: 'mock1', week: 51, parts: { listening: 'w51d02-listen', reading: 'w51d03-read', writing: 'w51d04-produce', speaking: 'w51d05-speak' } },
+    { id: 'mock2', week: 52, parts: { listening: 'w52d02-listen', reading: 'w52d03-read', writing: 'w52d04-produce', speaking: 'w52d05-speak' } },
+  ];
+  const MOCK_CRITERIA = {
+    writing: ['task', 'coherence', 'socioling', 'lexis', 'morphosyntax'],
+    speaking: ['monologue', 'debate', 'lexis', 'morphosyntax', 'phonology'],
+  };
+  const DELF_RULE = { pass: 50, eliminatory: 5 }; // FEI B2 page: 50/100 overall, under 5/25 in a test is eliminatory
+  const half = x => Math.round(x * 2) / 2;
+  /** Graded part score: first answers to auto-graded items of one activity → /25, rounded to 0.5. */
+  function mockPart(itemIds, answers) {
+    const a = itemIds.filter(id => id in answers).length, c = itemIds.filter(id => answers[id] === true).length;
+    return { c, a, total: itemIds.length, score: itemIds.length ? half(25 * c / itemIds.length) : 0 };
+  }
+  /** Self-score: five criteria /5 each (0.5 steps) → /25, or null if any is missing or out of range. */
+  function mockSelf(skill, values) {
+    const keys = MOCK_CRITERIA[skill]; if (!keys || !values) return null;
+    const v = keys.map(k => Number(values[k]));
+    if (v.some(x => !isFinite(x) || x < 0 || x > 5 || half(x) !== x)) return null;
+    return v.reduce((s, x) => s + x, 0);
+  }
+  /** Totals for a mock record { listening:{score}, reading:{score}, writing:{score}|null, speaking:{score}|null }. */
+  function mockTotals(rec) {
+    const parts = ['listening', 'reading', 'writing', 'speaking'];
+    const sc = {}; parts.forEach(k => { sc[k] = rec[k] && typeof rec[k].score === 'number' ? rec[k].score : null; });
+    const complete = parts.every(k => sc[k] !== null);
+    const total = complete ? parts.reduce((s, k) => s + sc[k], 0) : null;
+    return Object.assign(sc, { complete, total,
+      ruleMet: complete && total >= DELF_RULE.pass && parts.every(k => sc[k] >= DELF_RULE.eliminatory),
+      target: complete && total >= DELF_TARGET.total && parts.every(k => sc[k] >= DELF_TARGET.perSkill) });
+  }
+
   const DELF_TARGET = { total: 70, perSkill: 15, mocksNeeded: 2, independentWithinDays: 120 };
   function delfReadiness(o) {
     const order = ['pre-a1', 'a1', 'a2', 'b1', 'b2'];
@@ -896,7 +957,7 @@ window.LINGUA_WEEK(52, {"fr-delf-b2-w52-d01":{"id":"fr-delf-b2-w52-d01","languag
   // ---------- Progress files (export / import) ----------
   const PROGRESS_FORMAT = 'lingua-academy-fr-progress', STATE_SCHEMA = 1;
   const OBJECT_FIELDS = ['progress', 'cards', 'stats', 'mistakes', 'plans', 'log', 'completedDays'];
-  const LIST_FIELDS = ['writing', 'speaking', 'external', 'reports', 'events', 'assessments'];
+  const LIST_FIELDS = ['writing', 'speaking', 'external', 'reports', 'events', 'assessments', 'mocks'];
   const isObj = x => !!x && typeof x === 'object' && !Array.isArray(x);
   /** The whole saved state as a downloadable file. An unfinished lesson (active) is left out. */
   function exportState(state, nowMs) {
@@ -928,6 +989,7 @@ window.LINGUA_WEEK(52, {"fr-delf-b2-w52-d01":{"id":"fr-delf-b2-w52-d01","languag
 
   const api = { normalize, stripAccents, gradeText, gradeOrder, fsrsReview, previewIntervals, cardState, retention, intervalDays,
     localDateKey, LEVEL_START_WEEK, currentPosition, dayComplete, buildPlan, mergePlan, THRESHOLDS, competencySummary, DELF_TARGET, delfReadiness, DAY,
+    GRADED, MOCKS, MOCK_CRITERIA, DELF_RULE, mockPart, mockSelf, mockTotals,
     ASSESS_PASS, assessmentWeeks, gradedItems, scoreAssessment, assessmentSummary,
     PROGRESS_FORMAT, exportState, readProgressFile };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.LinguaEngine = api;
@@ -986,7 +1048,7 @@ window.LINGUA_WEEK(52, {"fr-delf-b2-w52-d01":{"id":"fr-delf-b2-w52-d01","languag
 
   // ---------------- State & persistence ----------------
   let storageOK = true;
-  function blank() { return { schema: 1, prefs: null, progress: {}, cards: {}, stats: {}, mistakes: {}, plans: {}, log: {}, completedDays: {}, writing: [], speaking: [], external: [], reports: [], events: [], assessments: [], active: null }; }
+  function blank() { return { schema: 1, prefs: null, progress: {}, cards: {}, stats: {}, mistakes: {}, plans: {}, log: {}, completedDays: {}, writing: [], speaking: [], external: [], reports: [], events: [], assessments: [], mocks: [], active: null }; }
   function load() { try { const r = localStorage.getItem(KEY); if (r) return Object.assign(blank(), JSON.parse(r)); } catch (e) { storageOK = false; } return blank(); }
   let S = load();
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); storageOK = true; } catch (e) { storageOK = false; } }
@@ -1109,7 +1171,7 @@ window.LINGUA_WEEK(52, {"fr-delf-b2-w52-d01":{"id":"fr-delf-b2-w52-d01","languag
     if (item.kind === 'mistakes') return openMistakes().filter(m => STEP[m.id]).slice(0, 8).map(m => ({ t: 'redo', id: m.id }));
     const a = ACT[item.actId].act; let st = [];
     // A scored test shows the day's own steps only: no flashcards, no mistake redos, no summary.
-    if (P && P.assess) return a.steps.map(s => ({ t: 'step', id: s.id }));
+    if (P && (P.assess || P.mock)) return a.steps.map(s => ({ t: 'step', id: s.id }));
     if (a.words) st = a.words.map(w => ({ t: 'flash', card: w, learn: true }));
     if (a.type === 'consolidation') st = st.concat(openMistakes().filter(m => STEP[m.id] && STEP[m.id].dayId === item.dayId).slice(0, 6).map(m => ({ t: 'redo', id: m.id })));
     st = st.concat(a.steps.map(s => ({ t: 'step', id: s.id })));
@@ -1129,6 +1191,7 @@ window.LINGUA_WEEK(52, {"fr-delf-b2-w52-d01":{"id":"fr-delf-b2-w52-d01","languag
     loadError = false;
     P = { mode, queue, qi: 0, si: 0, steps: null, ans: {}, startedAt: now(), date: today(), finished: false };
     if (extra && extra.assess) P.assess = { week: extra.assess.week, dayId: extra.assess.dayId, answers: {}, resultId: null };
+    if (extra && extra.mock) P.mock = { id: extra.mock.id, answers: {}, resultId: null };
     P.steps = buildSteps(P.queue[0]);
     while (!P.steps.length && P.qi < P.queue.length - 1) { P.qi++; P.steps = buildSteps(P.queue[P.qi]); }
     if (!P.steps.length) { P = null; return; }
@@ -1153,7 +1216,7 @@ window.LINGUA_WEEK(52, {"fr-delf-b2-w52-d01":{"id":"fr-delf-b2-w52-d01","languag
       if (P.qi < P.queue.length - 1) {
         P.qi++; P.si = 0; P.steps = buildSteps(curItem());
         if (!P.steps.length) return nextStep();
-      } else { P.finished = true; if (P.assess) saveAssessment(); }
+      } else { P.finished = true; if (P.assess) saveAssessment(); if (P.mock) saveMock(); }
     }
     persistP(); render(); focusMain();
   }
@@ -1164,6 +1227,16 @@ window.LINGUA_WEEK(52, {"fr-delf-b2-w52-d01":{"id":"fr-delf-b2-w52-d01","languag
     const res = Object.assign({ id: uid(), week: P.assess.week, dayId: P.assess.dayId, at: now() }, r);
     S.assessments.push(res); P.assess.resultId = res.id;
     logEvent('assessment_completed', { week: res.week, pct: res.pct, passed: res.passed });
+  }
+  // A practice mock exam: listening and reading scored from first answers; writing and speaking stay
+  // empty until the learner self-scores them (actions.saveMockSelf).
+  const gradedIn = actId => ACT[actId].act.steps.filter(s => s.kind === 'ex' && E.GRADED.indexOf(s.ex.type) !== -1).map(s => s.id);
+  function saveMock() {
+    const m = E.MOCKS.find(x => x.id === P.mock.id);
+    const rec = { id: uid(), mock: m.id, at: now(), writing: null, speaking: null };
+    ['listening', 'reading'].forEach(k => { rec[k] = E.mockPart(gradedIn(m.parts[k]), P.mock.answers); });
+    S.mocks.push(rec); P.mock.resultId = rec.id;
+    logEvent('mock_completed', { mock: m.id, listening: rec.listening.score, reading: rec.reading.score });
   }
   function focusMain() { requestAnimationFrame(() => { const m = document.getElementById('main'); if (m) { m.focus({ preventScroll: true }); window.scrollTo(0, 0); } }); }
 
@@ -1195,6 +1268,7 @@ window.LINGUA_WEEK(52, {"fr-delf-b2-w52-d01":{"id":"fr-delf-b2-w52-d01","languag
     P.ans[k] = Object.assign(P.ans[k] || {}, { given, res, final: true });
     recordAttempt(step, res === 'correct', shown, desc.t === 'redo');
     if (P.assess && STEP[desc.id].dayId === P.assess.dayId && !(desc.id in P.assess.answers)) P.assess.answers[desc.id] = res === 'correct';
+    if (P.mock && !(desc.id in P.mock.answers)) P.mock.answers[desc.id] = res === 'correct';
     persistP(); render();
     requestAnimationFrame(() => { const f = document.querySelector('.fb'); if (f) f.focus(); });
   }
@@ -1513,6 +1587,12 @@ window.LINGUA_WEEK(52, {"fr-delf-b2-w52-d01":{"id":"fr-delf-b2-w52-d01","languag
   }
   function finishedView() {
     const mins = A.fmtMin(A.S.log[A.today()] || 0);
+    const mk = A.P && A.P.mock && A.S.mocks.find(r => r.id === A.P.mock.resultId);
+    if (mk) return `<div class="player"><main id="main" class="p-body" tabindex="-1" style="padding-top:2.5rem">
+      <p class="hero-date">${t('assess.resultKicker')}</p><h1>${t('assess.resultTitle')}</h1>${A.views.mockResultCard(mk)}
+      <p class="notice plain small">${t('mock.honestyShort')}</p>
+      <div class="row" style="margin-top:1.2rem"><button class="btn primary" data-act="closePlayer" data-to="delf">${t('mock.openPage')}</button><button class="btn" data-act="closePlayer" data-to="today">${t('fin.today')}</button></div>
+    </main></div>`;
     const res = A.P && A.P.assess && A.S.assessments.find(r => r.id === A.P.assess.resultId);
     if (res) return `<div class="player"><main id="main" class="p-body" tabindex="-1" style="padding-top:2.5rem">
       <p class="hero-date">${t('assess.resultKicker')}</p><h1>${t('assess.resultTitle')}</h1>${A.views.resultCard(res)}
@@ -1580,7 +1660,7 @@ window.LINGUA_WEEK(52, {"fr-delf-b2-w52-d01":{"id":"fr-delf-b2-w52-d01","languag
     return out;
   }
   const totalMs = () => Object.values(S().log).reduce((a, b) => a + b, 0);
-  function readiness() { return E.delfReadiness({ level: levelOf(), b2MilestonePassed: !!(assessSum()[48] || {}).passed, mocks: [], external: S().external.map(e => ({ skill: e.skill, date: e.date })), now: Date.now() }); }
+  function readiness() { return E.delfReadiness({ level: levelOf(), b2MilestonePassed: !!(assessSum()[48] || {}).passed, mocks: S().mocks.map(E.mockTotals).filter(m => m.complete), external: S().external.map(e => ({ skill: e.skill, date: e.date })), now: Date.now() }); }
 
   // ---------------- Today ----------------
   function viewToday() {
@@ -1856,7 +1936,13 @@ window.LINGUA_WEEK(52, {"fr-delf-b2-w52-d01":{"id":"fr-delf-b2-w52-d01","languag
       <p class="small" style="margin-top:.8rem">${t('delf.rules')}</p><p class="notice small">${t('delf.unverified')}</p></div>
       <div class="card"><h3>${t('delf.readiness')}</h3><ol class="ladder">${[1, 2, 3, 4, 5, 6, 7].map(i => `<li class="${i === r ? 'on' : ''}" ${i === r ? 'aria-current="step"' : ''}>${t('ready.' + i)}</li>`).join('')}</ol>
       <p class="small muted" style="margin-top:.8rem">${t('delf.targets', E.DELF_TARGET)}</p></div></div>`;
-    out += `<div class="grid g2 section"><div class="card"><h3>${t('delf.mocks')}</h3><p class="muted">${t('delf.mocksNone')}</p></div>
+    out += `<h2 class="section">${t('delf.mocks')}</h2><p class="muted" style="max-width:66ch">${t('mock.intro')}</p>`;
+    out += `<div class="grid g2">${E.MOCKS.map(mockCard).join('')}</div>`;
+    const pending = S().mocks.filter(r => !r.writing || !r.speaking);
+    pending.slice(-2).forEach(r => { out += `<div class="section">${mockResultCard(r)}</div>`; });
+    if (S().mocks.length) out += `<h3 class="section">${t('mock.history')}</h3>${mockHistory()}`;
+    out += `<p class="notice plain small section">${t('mock.honesty')}</p>`;
+    out += `<div class="grid g2 section">
       <div class="card"><h3>${t('delf.official')}</h3><ul>${DELF_LINKS.map(([u, k]) => `<li><a href="${u}" target="_blank" rel="noopener">${t(k)}</a></li>`).join('')}</ul><p class="small muted">${t('delf.linksNote')}</p></div></div>`;
     out += `<div class="card section"><h3>${t('delf.external')}</h3><p class="small muted">${t('delf.externalNote')}</p>
       <div class="grid g3"><label class="field"><span>${t('delf.skill')}</span><select id="ex-skill">${['writing', 'speaking', 'reading', 'listening'].map(k => `<option value="${k}">${t('comp.' + k)}</option>`).join('')}</select></label>
@@ -1866,6 +1952,38 @@ window.LINGUA_WEEK(52, {"fr-delf-b2-w52-d01":{"id":"fr-delf-b2-w52-d01","languag
       <button class="btn primary" data-act="addExternal">${t('delf.add')}</button><p id="ex-msg" class="small" role="status"></p>
       ${S().external.length ? `<div class="scroll-x"><table><thead><tr><th>${t('delf.date')}</th><th>${t('delf.skill')}</th><th>${t('delf.score')}</th><th>${t('delf.source')}</th></tr></thead><tbody>${S().external.map(e => `<tr><td>${A.fmtDate(e.date, { year: 'numeric' })}</td><td>${t('comp.' + e.skill)}</td><td>${e.score}/25</td><td>${h(e.source)}</td></tr>`).join('')}</tbody></table></div>` : ''}</div>`;
     return out;
+  }
+
+  // ---------------- DELF practice mock exams ----------------
+  const mockOpen = m => { const pos = A.position(); return !pos || pos.week >= m.week; };
+  const mockName = id => t('mock.name', { n: id.slice(4), w: E.MOCKS.find(m => m.id === id).week });
+  const sc = x => x === null || x === undefined ? '—' : String(x).replace('.', A.S.prefs && A.S.prefs.ui === 'vi' ? ',' : '.');
+  function mockCard(m) {
+    const tries = S().mocks.filter(r => r.mock === m.id), open = mockOpen(m);
+    return `<div class="card"><h3 style="margin-top:0">${h(mockName(m.id))}</h3>
+      <ul class="small" style="padding-left:1.1rem">${['listening', 'reading', 'writing', 'speaking'].map(k => `<li>${h(tu(A.DAYS[dayOfAct(m.parts[k])].activities.find(a => a.id === m.parts[k]).title))}</li>`).join('')}</ul>
+      <p class="small muted">${tries.length ? t('assess.tries', { n: tries.length }) : ''}</p>
+      ${open ? `<button class="btn small ${tries.length ? '' : 'primary'}" data-act="takeMock" data-m="${m.id}">${tries.length ? t('assess.retake') : t('mock.start')}</button>` : `<p class="small muted">${t('mock.locked', { w: m.week })}</p>`}</div>`;
+  }
+  function dayOfAct(actId) { return Object.keys(A.DAYS).find(id => A.DAYS[id].activities.some(a => a.id === actId)); }
+  function selfForm(r, skill) {
+    const opts = [''].concat(Array.from({ length: 11 }, (_, i) => i / 2));
+    return `<fieldset class="field" style="border:0;padding:0;margin:.6rem 0;min-width:0"><legend style="font-weight:500">${t('mock.selfTitle', { s: t('comp.' + skill) })}</legend>
+      <p class="small muted" style="margin:.2rem 0 .5rem">${t('mock.selfHelp.' + skill)}</p>
+      <div class="grid g2">${E.MOCK_CRITERIA[skill].map(c => `<label class="field"><span>${t('mock.crit.' + skill + '.' + c)}</span><select data-mock-crit="${c}" data-skill="${skill}" data-rec="${r.id}">${opts.map(v => `<option value="${v}">${v === '' ? '—' : sc(v) + ' / 5'}</option>`).join('')}</select></label>`).join('')}</div>
+      <button class="btn small" data-act="saveMockSelf" data-rec="${r.id}" data-skill="${skill}">${t('mock.saveSelf')}</button> <span class="small" role="status" id="ms-${r.id}-${skill}"></span></fieldset>`;
+  }
+  function mockResultCard(r) {
+    const tot = E.mockTotals(r);
+    const row = k => `<tr><td>${t('comp.' + k)}</td><td>${r[k] ? sc(r[k].score) + ' / 25' : '—'}</td><td class="small muted">${k === 'listening' || k === 'reading' ? (r[k] ? t('assess.items', { c: r[k].c, a: r[k].total }) : '') : r[k] ? t('assess.self') : t('mock.selfPending')}</td></tr>`;
+    return `<div class="card"><div class="spread"><h3 style="margin:0">${h(mockName(r.mock))}</h3><span class="small muted">${A.fmtDate(r.at, { year: 'numeric' })}</span></div>
+      <div class="scroll-x"><table><thead><tr><th>${t('delf.part')}</th><th>${t('delf.score')}</th><th></th></tr></thead><tbody>${['listening', 'reading', 'writing', 'speaking'].map(row).join('')}
+      <tr><td><b>${t('delf.total')}</b></td><td><b>${tot.complete ? sc(tot.total) + ' / 100' : '—'}</b></td><td class="small">${tot.complete ? (tot.ruleMet ? t('mock.ruleMet') : t('mock.ruleNotMet')) + (tot.target ? ' · ' + t('mock.target') : '') : t('mock.incomplete')}</td></tr></tbody></table></div>
+      ${['writing', 'speaking'].filter(k => !r[k]).map(k => selfForm(r, k)).join('')}</div>`;
+  }
+  function mockHistory() {
+    return `<div class="scroll-x"><table><thead><tr><th>${t('delf.date')}</th><th>${t('mock.test')}</th>${['listening', 'reading', 'writing', 'speaking'].map(k => `<th>${t('comp.' + k)}</th>`).join('')}<th>${t('delf.total')}</th></tr></thead><tbody>
+      ${S().mocks.slice().reverse().map(r => { const x = E.mockTotals(r); return `<tr><td>${A.fmtDate(r.at, { year: 'numeric' })}</td><td>${h(r.mock.slice(4))}</td>${['listening', 'reading', 'writing', 'speaking'].map(k => `<td>${sc(x[k])}</td>`).join('')}<td>${x.complete ? sc(x.total) : '—'}</td></tr>`; }).join('')}</tbody></table></div>`;
   }
 
   // ---------------- Preferences & profile ----------------
@@ -2004,7 +2122,7 @@ window.LINGUA_WEEK(52, {"fr-delf-b2-w52-d01":{"id":"fr-delf-b2-w52-d01","languag
     document.title = 'Lingua Academy — ' + (A.P ? t('player.lesson') : !S().prefs ? 'French Edition' : t('nav.' + A.route));
   }
   A.render = render;
-  A.views = { ROUTES, lessonQueue, newOnb, dayName, DOW, resultCard, assessOpen };
+  A.views = { ROUTES, lessonQueue, newOnb, dayName, DOW, resultCard, assessOpen, mockResultCard, dayOfAct, mockOpen };
 })();
 
 </script>
@@ -2054,6 +2172,22 @@ window.LINGUA_WEEK(52, {"fr-delf-b2-w52-d01":{"id":"fr-delf-b2-w52-d01","languag
       const a = E.assessmentWeeks(A.M).find(x => x.week === +el.dataset.w);
       if (!a || !A.DAYS[a.dayId] || !A.views.assessOpen(a)) return;
       A.startPlayer('assessment', A.DAYS[a.dayId].activities.map(x => ({ kind: 'lesson', dayId: a.dayId, actId: x.id })), { assess: { week: a.week, dayId: a.dayId } });
+    },
+    takeMock(el) {
+      const m = E.MOCKS.find(x => x.id === el.dataset.m);
+      if (!m || !A.views.mockOpen(m)) return;
+      const queue = ['listening', 'reading', 'writing', 'speaking'].map(k => ({ kind: 'lesson', dayId: A.views.dayOfAct(m.parts[k]), actId: m.parts[k] }));
+      A.startPlayer('mock', queue, { mock: { id: m.id } });
+    },
+    saveMockSelf(el) {
+      const rec = S().mocks.find(r => r.id === el.dataset.rec), skill = el.dataset.skill;
+      const vals = {}; document.querySelectorAll(`[data-mock-crit][data-rec="${el.dataset.rec}"][data-skill="${skill}"]`).forEach(s => { vals[s.dataset.mockCrit] = s.value === '' ? NaN : Number(s.value); });
+      const score = E.mockSelf(skill, vals);
+      const msg = document.getElementById(`ms-${el.dataset.rec}-${skill}`);
+      if (!rec || score === null) { if (msg) msg.textContent = A.t('mock.selfError'); return; }
+      rec[skill] = { score, criteria: vals, self: true, at: Date.now() };
+      A.logEvent('mock_self_scored', { mock: rec.mock, skill, score });
+      A.save(); render();
     },
     startMistakes() { A.startPlayer('mistakes', [{ kind: 'mistakes', taskKey: 'mistakes' }]); },
     exitPlayer() { A.recStop(); if (window.speechSynthesis) speechSynthesis.cancel(); A.persistP(); A.P = null; render(); A.focusMain(); },

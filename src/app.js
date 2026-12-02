@@ -49,7 +49,7 @@
 
   // ---------------- State & persistence ----------------
   let storageOK = true;
-  function blank() { return { schema: 1, prefs: null, progress: {}, cards: {}, stats: {}, mistakes: {}, plans: {}, log: {}, completedDays: {}, writing: [], speaking: [], external: [], reports: [], events: [], assessments: [], active: null }; }
+  function blank() { return { schema: 1, prefs: null, progress: {}, cards: {}, stats: {}, mistakes: {}, plans: {}, log: {}, completedDays: {}, writing: [], speaking: [], external: [], reports: [], events: [], assessments: [], mocks: [], active: null }; }
   function load() { try { const r = localStorage.getItem(KEY); if (r) return Object.assign(blank(), JSON.parse(r)); } catch (e) { storageOK = false; } return blank(); }
   let S = load();
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); storageOK = true; } catch (e) { storageOK = false; } }
@@ -172,7 +172,7 @@
     if (item.kind === 'mistakes') return openMistakes().filter(m => STEP[m.id]).slice(0, 8).map(m => ({ t: 'redo', id: m.id }));
     const a = ACT[item.actId].act; let st = [];
     // A scored test shows the day's own steps only: no flashcards, no mistake redos, no summary.
-    if (P && P.assess) return a.steps.map(s => ({ t: 'step', id: s.id }));
+    if (P && (P.assess || P.mock)) return a.steps.map(s => ({ t: 'step', id: s.id }));
     if (a.words) st = a.words.map(w => ({ t: 'flash', card: w, learn: true }));
     if (a.type === 'consolidation') st = st.concat(openMistakes().filter(m => STEP[m.id] && STEP[m.id].dayId === item.dayId).slice(0, 6).map(m => ({ t: 'redo', id: m.id })));
     st = st.concat(a.steps.map(s => ({ t: 'step', id: s.id })));
@@ -192,6 +192,7 @@
     loadError = false;
     P = { mode, queue, qi: 0, si: 0, steps: null, ans: {}, startedAt: now(), date: today(), finished: false };
     if (extra && extra.assess) P.assess = { week: extra.assess.week, dayId: extra.assess.dayId, answers: {}, resultId: null };
+    if (extra && extra.mock) P.mock = { id: extra.mock.id, answers: {}, resultId: null };
     P.steps = buildSteps(P.queue[0]);
     while (!P.steps.length && P.qi < P.queue.length - 1) { P.qi++; P.steps = buildSteps(P.queue[P.qi]); }
     if (!P.steps.length) { P = null; return; }
@@ -216,7 +217,7 @@
       if (P.qi < P.queue.length - 1) {
         P.qi++; P.si = 0; P.steps = buildSteps(curItem());
         if (!P.steps.length) return nextStep();
-      } else { P.finished = true; if (P.assess) saveAssessment(); }
+      } else { P.finished = true; if (P.assess) saveAssessment(); if (P.mock) saveMock(); }
     }
     persistP(); render(); focusMain();
   }
@@ -227,6 +228,16 @@
     const res = Object.assign({ id: uid(), week: P.assess.week, dayId: P.assess.dayId, at: now() }, r);
     S.assessments.push(res); P.assess.resultId = res.id;
     logEvent('assessment_completed', { week: res.week, pct: res.pct, passed: res.passed });
+  }
+  // A practice mock exam: listening and reading scored from first answers; writing and speaking stay
+  // empty until the learner self-scores them (actions.saveMockSelf).
+  const gradedIn = actId => ACT[actId].act.steps.filter(s => s.kind === 'ex' && E.GRADED.indexOf(s.ex.type) !== -1).map(s => s.id);
+  function saveMock() {
+    const m = E.MOCKS.find(x => x.id === P.mock.id);
+    const rec = { id: uid(), mock: m.id, at: now(), writing: null, speaking: null };
+    ['listening', 'reading'].forEach(k => { rec[k] = E.mockPart(gradedIn(m.parts[k]), P.mock.answers); });
+    S.mocks.push(rec); P.mock.resultId = rec.id;
+    logEvent('mock_completed', { mock: m.id, listening: rec.listening.score, reading: rec.reading.score });
   }
   function focusMain() { requestAnimationFrame(() => { const m = document.getElementById('main'); if (m) { m.focus({ preventScroll: true }); window.scrollTo(0, 0); } }); }
 
@@ -258,6 +269,7 @@
     P.ans[k] = Object.assign(P.ans[k] || {}, { given, res, final: true });
     recordAttempt(step, res === 'correct', shown, desc.t === 'redo');
     if (P.assess && STEP[desc.id].dayId === P.assess.dayId && !(desc.id in P.assess.answers)) P.assess.answers[desc.id] = res === 'correct';
+    if (P.mock && !(desc.id in P.mock.answers)) P.mock.answers[desc.id] = res === 'correct';
     persistP(); render();
     requestAnimationFrame(() => { const f = document.querySelector('.fb'); if (f) f.focus(); });
   }
