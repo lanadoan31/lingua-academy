@@ -35,6 +35,12 @@ Rendering is string templates: each state change calls `render()`, which rebuild
 - `startPlayer()` loads any other week it needs before starting, showing “Loading the lesson…”; if a file is missing it shows an error notice and does not start.
 - Week files are plain scripts (`content/week-NN.js` calling `LINGUA_WEEK`) added with a `<script>` tag, so loading works from `file://`. In the single-file build all weeks are registered before the app starts and nothing is requested.
 
+## Offline and installable app (PWA)
+
+`scripts/build-app.js` copies `src/pwa/manifest.webmanifest` and the icons (`src/pwa/icon-*.png`, drawn by `src/pwa/make-icons.py`) into `dist/`, and writes `dist/sw.js` from `src/pwa/sw.template.js` with a version hash of everything it precaches (the shell, the manifest, the icons and all week files). Each build therefore installs a fresh cache and deletes the old one. Same-origin requests are served cache first; Google Fonts are cached when seen and fall back to system fonts.
+
+`src/app.js` registers the worker and adds the manifest link only for the split build served over http(s) (`A.pwa`). Opened from disk, or as `lingua-academy-single.html` (`LINGUA_CONTENT.single`), nothing is registered, so the file:// builds work exactly as before. The favicon is an inline SVG in the template. `tests/e2e/pwa.py` serves `dist/`, checks the manifest and the precache, then goes offline and opens a Week 30 lesson.
+
 ## Saved state
 
 `localStorage['lingua-academy-fr-v1']`, JSON, `schema: 1`:

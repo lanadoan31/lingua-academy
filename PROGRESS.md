@@ -6,11 +6,23 @@
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
 - **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (663 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (6164 KB) is the self-contained version. Learners can download and restore their progress as a file.
 - **Content:** Weeks 1–52 authored and AI-reviewed — the whole course, 312 of 312 sessions (A1, A2, B1, B2 and the DELF B2 preparation); Weeks 1–34 also have additive « Coin culture » steps. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
-- **Tests (last run 2026-12-02, after extension weeks):** see the latest entry below.
+- **Tests (last run 2026-12-02, after offline support):** see the latest entry below.
 - **Continuing in a new session:** the automatic session chain hit its depth limit; the owner can start a new session with the message in `docs/CONTINUE.md`.
-- **Next:** the features in `TASKS.md` §3 (scored assessments, DELF mock scoring and the placement test and extension weeks done; next PWA, accessibility audit…). All content is AI-reviewed; teacher review needs a qualified human.
+- **Next:** the features in `TASKS.md` §3 (scored assessments, DELF mock scoring and the placement test, extension weeks and offline use done; next PWA, accessibility audit…). All content is AI-reviewed; teacher review needs a qualified human.
 
 ## History (newest first)
+
+## 2026-12-02 — Offline and installable app
+
+Done
+- `src/pwa/`: web app manifest, icons (forest green, ivory « L », gold rule; drawn by `make-icons.py`), service worker template. `scripts/build-app.js` copies them and writes `dist/sw.js` with a content-hash version and the precache list (shell + 52 week files).
+- `src/app.js`: registers the worker and adds the manifest link only for the split build over http(s); the single-file build is marked `LINGUA_CONTENT.single`. Preferences has an « Offline use » card.
+- Inline SVG favicon in the template (the browser's `/favicon.ico` request was a 404 on the website).
+- `tests/e2e/pwa.py` (added to `npm run test:e2e`): local HTTP server, manifest, precache count, offline reload, a Week 30 lesson started offline, nothing registered from file:// or in the single-file build.
+
+Not done: install checks on real phones (with the device tests in `TASKS.md`).
+
+Tests actually run: `npm run build` (0 errors; QA 312 days, 0 errors, 1 explained warning; i18n OK, 565 keys), `npm test` (32 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 312 days with 0 wrong grades and 0 page errors, loading.py, data.py, assess.py, mock.py, placement.py, the new pwa.py) — all passed, exit code 0.
 
 ## 2026-12-02 — Personal review (extension) weeks
 

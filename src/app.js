@@ -328,9 +328,21 @@
     return ensureWeeks(startupWeeks()).catch(() => { loadError = true; });
   }
 
+  // ---------------- Offline / installable app ----------------
+  // Only the split build served over http(s) registers the service worker (dist/sw.js). Opened from disk, or as the
+  // single-file build, the app works as before: from file:// a manifest link or a service worker would only fail.
+  const pwa = { supported: 'serviceWorker' in navigator && /^https?:$/.test(location.protocol) && !C.single, ready: false };
+  if (pwa.supported) {
+    [['manifest', 'manifest.webmanifest'], ['apple-touch-icon', 'icon-180.png']].forEach(([rel, href]) => {
+      const l = document.createElement('link'); l.rel = rel; l.href = href; document.head.appendChild(l);
+    });
+    navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready)
+      .then(() => { pwa.ready = true; if (route === 'preferences' && !P) render(); }).catch(() => {});
+  }
+
   // ---------------- Exports for the view module ----------------
   window.__LA = {
-    get loading() { return loading; }, get loadError() { return loadError; }, set loadError(v) { loadError = v; }, ready, ensureWeeks, LOADED, WEEKS, replaceState,
+    get loading() { return loading; }, get loadError() { return loadError; }, set loadError(v) { loadError = v; }, ready, ensureWeeks, LOADED, WEEKS, replaceState, pwa,
     get S() { return S; }, set S(v) { S = v; }, get P() { return P; }, set P(v) { P = v; }, get onb() { return onb; }, set onb(v) { onb = v; },
     get route() { return route; }, set route(v) { route = v; }, ui$, C, E, M, DAYS, STEP, ACT, VOCAB, LEVELS, LEVEL_LABEL, TOTAL_SESSIONS, AU, REC,
     get storageOK() { return storageOK; }, save, blank, uid, logEvent, t, tu, tx, h, frt, now, today, fmtMin, fmtDate, fmtDue, icon, audioBtns, audioRef, speak, pickVoice,

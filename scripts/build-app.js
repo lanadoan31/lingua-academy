@@ -14,7 +14,7 @@ function page(inlineWeeks) {
   let html = r('src/index.template.html');
   for (const [k, f] of Object.entries(parts)) {
     let src = r(f);
-    if (k === 'CONTENT' && inlineWeeks) src += '\n' + weekFiles.map(w => r('src/content-weeks/' + w)).join('');
+    if (k === 'CONTENT' && inlineWeeks) src += '\n' + weekFiles.map(w => r('src/content-weeks/' + w)).join('') + '\nwindow.LINGUA_CONTENT.single = true;';
     html = html.replace(`/*${k}*/`, () => esc(src));
   }
   return html;
@@ -31,5 +31,12 @@ for (const w of weekFiles) { const s = r('src/content-weeks/' + w); weekBytes +=
 const shell = page(false), single = page(true);
 fs.writeFileSync(main, shell);
 fs.writeFileSync(path.join(dist, 'lingua-academy-single.html'), single);
+// Offline / installable app (split build over http(s) only; see src/pwa/sw.template.js).
+const pwaFiles = ['manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
+pwaFiles.forEach(f => fs.copyFileSync(path.join(root, 'src/pwa', f), path.join(dist, f)));
+const precache = ['./', 'index.html'].concat(pwaFiles, weekFiles.map(w => 'content/' + w));
+const hash = require('crypto').createHash('sha256');
+hash.update(shell); weekFiles.forEach(w => hash.update(r('src/content-weeks/' + w))); pwaFiles.forEach(f => hash.update(fs.readFileSync(path.join(root, 'src/pwa', f))));
+fs.writeFileSync(path.join(dist, 'sw.js'), r('src/pwa/sw.template.js').replace('__VERSION__', hash.digest('hex').slice(0, 12)).replace('__PRECACHE__', JSON.stringify(precache)));
 const kb = n => (n / 1024).toFixed(0) + ' KB';
 console.log(`built ${main} ${kb(shell.length)} + ${weekFiles.length} week files in content/ (${kb(weekBytes)}); single file lingua-academy-single.html ${kb(single.length)}`);
