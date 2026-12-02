@@ -6,11 +6,22 @@
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
 - **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (663 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (6164 KB) is the self-contained version. Learners can download and restore their progress as a file.
 - **Content:** Weeks 1–52 authored and AI-reviewed — the whole course, 312 of 312 sessions (A1, A2, B1, B2 and the DELF B2 preparation); Weeks 1–34 also have additive « Coin culture » steps. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
-- **Tests (last run 2026-12-02, after offline support):** see the latest entry below.
+- **Tests (last run 2026-12-02, after calendar reminders):** see the latest entry below.
 - **Continuing in a new session:** the automatic session chain hit its depth limit; the owner can start a new session with the message in `docs/CONTINUE.md`.
-- **Next:** the features in `TASKS.md` §3 (scored assessments, DELF mock scoring and the placement test, extension weeks and offline use done; next PWA, accessibility audit…). All content is AI-reviewed; teacher review needs a qualified human.
+- **Next:** the features in `TASKS.md` §3 (scored assessments, DELF mock scoring and the placement test, extension weeks, offline use and calendar reminders done; next PWA, accessibility audit…). All content is AI-reviewed; teacher review needs a qualified human.
 
 ## History (newest first)
+
+## 2026-12-02 — Study reminders as a calendar file
+
+Done
+- `src/engine.js`: `icsCalendar` (RFC 5545: weekly event on the study days at the chosen time, duration = daily budget, 10-minute alarm, floating local time, CRLF and 75-octet folding, optional all-day exam date). 1 new unit test.
+- Preferences: the « Reminders » card no longer says reminders need the next build step; it explains the calendar file and offers « Download calendar file (.ics) » (disabled with no study days). Event text in the interface language.
+- `tests/e2e/ics.py` (added to `npm run test:e2e`): downloads the file, checks days/time/budget, follows a change of days and of language, button disabled with no study day.
+
+Not done: notifications sent by the app itself (would need a server; owner decision).
+
+Tests actually run: `npm run build` (0 errors; QA 312 days, 0 errors, 1 explained warning; i18n OK, 571 keys), `npm test` (33 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 312 days with 0 wrong grades and 0 page errors, loading.py, data.py, assess.py, mock.py, placement.py, pwa.py, the new ics.py) — all passed, exit code 0.
 
 ## 2026-12-02 — Offline and installable app
 

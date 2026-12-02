@@ -379,7 +379,9 @@ window.LINGUA_I18N = {
     'pwa.ready': 'The whole course is saved on this device: lessons open without an internet connection. To install the app, use your browser’s « Install » or « Add to Home Screen ». Your progress stays on this device either way.',
     'pwa.pending': 'Saving the course on this device for offline use…',
     'pwa.file': 'Offline saving works when the app is opened from its website. Opened from a file, it already runs without the internet as long as its content folder stays next to it.',
-    'pref.reminders': 'Reminders', 'pref.remindersBody': 'Push reminders need the installable app with a small server, which is the next build step. Until then, this preview has no reminders.',
+    'pref.reminders': 'Reminders', 'pref.remindersBody': 'Put your study times in your own calendar: {days} at {time}, {m} minutes. Download the file and open it on your phone or computer; your calendar will remind you 10 minutes before each session. No account and no server are involved.',
+    'pref.icsDownload': 'Download calendar file (.ics)', 'pref.icsNote': 'If you change your days or time, download it again: most calendars update the same event. Notifications sent by the app itself would need a server, so there are none.',
+    'ics.summary': 'French — Lingua Academy ({m} min)', 'ics.description': 'Time for today’s French session. Open Lingua Academy.', 'ics.alarm': 'French in 10 minutes', 'ics.exam': 'DELF exam (your planned date)',
     'pref.data': 'Your data', 'pref.dataBody': 'Everything is stored only in this browser on this device. Clearing your browser data, or using another device or browser, starts fresh — unless you restore a progress file.',
     'pref.export': 'Download my progress', 'pref.exportBody': 'Saves a file with your progress, words, mistakes, writing, settings and problem reports. Keep it as a backup, or use it to continue on another device or browser. The file stays with you; nothing is sent anywhere.',
     'pref.import': 'Restore from file', 'pref.importInvalid': 'This is not a Lingua Academy progress file, or it is damaged. Nothing was changed.', 'pref.importNewer': 'This file comes from a newer version of the app. Nothing was changed.',
@@ -587,7 +589,9 @@ window.LINGUA_I18N = {
     'pwa.ready': 'Toàn bộ khóa học đã được lưu trên thiết bị này: bài học mở được khi không có Internet. Để cài ứng dụng, hãy dùng « Cài đặt » hoặc « Thêm vào Màn hình chính » của trình duyệt. Dù thế nào, tiến độ của bạn vẫn ở trên thiết bị này.',
     'pwa.pending': 'Đang lưu khóa học trên thiết bị này để dùng ngoại tuyến…',
     'pwa.file': 'Tính năng lưu ngoại tuyến hoạt động khi mở ứng dụng từ trang web. Khi mở từ tệp, ứng dụng đã chạy không cần Internet, miễn là thư mục nội dung nằm cạnh tệp.',
-    'pref.reminders': 'Nhắc nhở', 'pref.remindersBody': 'Thông báo nhắc học cần ứng dụng cài đặt được và một máy chủ nhỏ — đây là bước xây dựng tiếp theo. Bản xem trước này chưa có nhắc nhở.',
+    'pref.reminders': 'Nhắc nhở', 'pref.remindersBody': 'Đưa giờ học vào lịch của chính bạn: {days} lúc {time}, {m} phút. Tải tệp về và mở trên điện thoại hoặc máy tính; lịch sẽ nhắc bạn 10 phút trước mỗi buổi. Không cần tài khoản hay máy chủ.',
+    'pref.icsDownload': 'Tải tệp lịch (.ics)', 'pref.icsNote': 'Nếu bạn đổi ngày hoặc giờ học, hãy tải lại: phần lớn ứng dụng lịch sẽ cập nhật cùng một sự kiện. Thông báo do chính ứng dụng gửi sẽ cần máy chủ, nên hiện không có.',
+    'ics.summary': 'Tiếng Pháp — Lingua Academy ({m} phút)', 'ics.description': 'Đến giờ học tiếng Pháp hôm nay. Mở Lingua Academy.', 'ics.alarm': 'Còn 10 phút nữa đến giờ học tiếng Pháp', 'ics.exam': 'Kỳ thi DELF (ngày dự kiến của bạn)',
     'pref.data': 'Dữ liệu của bạn', 'pref.dataBody': 'Mọi thứ chỉ được lưu trong trình duyệt trên thiết bị này. Xóa dữ liệu trình duyệt, hoặc dùng thiết bị hay trình duyệt khác, sẽ bắt đầu lại từ đầu — trừ khi bạn khôi phục từ tệp tiến độ.',
     'pref.export': 'Tải xuống tiến độ của tôi', 'pref.exportBody': 'Lưu một tệp chứa tiến độ, từ vựng, lỗi sai, bài viết, cài đặt và các báo cáo lỗi của bạn. Hãy giữ tệp để dự phòng, hoặc dùng để học tiếp trên thiết bị hay trình duyệt khác. Tệp ở lại với bạn; không có gì được gửi đi.',
     'pref.import': 'Khôi phục từ tệp', 'pref.importInvalid': 'Đây không phải tệp tiến độ của Lingua Academy, hoặc tệp bị hỏng. Không có gì thay đổi.', 'pref.importNewer': 'Tệp này đến từ phiên bản mới hơn của ứng dụng. Không có gì thay đổi.',
@@ -874,6 +878,46 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
   }
 
   // ---------- DELF B2 readiness (internal targets, not official requirements) ----------
+  // ---------- Calendar file (.ics) for study reminders ----------
+  // RFC 5545. One weekly event on the study days at the chosen time, lasting the daily budget, with an alarm
+  // 10 minutes before; times are "floating" (local time of the device), so 19:00 stays 19:00 across summer time.
+  // An exam date, if set, is an all-day event. No server is involved: the learner opens the file in a calendar.
+  const ICS_DAY = ['SU', 'MO', 'TU', 'WE', 'TH', 'FR', 'SA'];
+  const icsText = s => String(s).replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\r?\n/g, '\\n');
+  function icsFold(line) { // lines over 75 octets continue on the next line after a space
+    const out = []; let cur = '', bytes = 0;
+    for (const ch of line) {
+      const n = unescape(encodeURIComponent(ch)).length;
+      if (bytes + n > (out.length ? 74 : 75)) { out.push(cur); cur = ''; bytes = 0; }
+      cur += ch; bytes += n;
+    }
+    out.push(cur);
+    return out.join('\r\n ');
+  }
+  /** o: { days:[0-6], time:'HH:MM', minutes, startDate:'YYYY-MM-DD', examDate?, summary, description, alarm, examSummary?, now(ms) } */
+  function icsCalendar(o) {
+    const days = (o.days || []).filter(d => d >= 0 && d <= 6).sort();
+    if (!days.length || !/^\d{2}:\d{2}$/.test(o.time || '')) return null;
+    const ymd = s => s.replace(/-/g, '');
+    const d0 = new Date(o.startDate + 'T00:00:00Z');
+    while (days.indexOf(d0.getUTCDay()) === -1) d0.setUTCDate(d0.getUTCDate() + 1);
+    const first = d0.toISOString().slice(0, 10);
+    const stamp = new Date(o.now).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
+    const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Lingua Academy//French Edition//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+      'BEGIN:VEVENT', 'UID:study-schedule@lingua-academy-fr', 'DTSTAMP:' + stamp,
+      'DTSTART:' + ymd(first) + 'T' + o.time.replace(':', '') + '00', 'DURATION:PT' + (+o.minutes || 45) + 'M',
+      'RRULE:FREQ=WEEKLY;BYDAY=' + days.map(d => ICS_DAY[d]).join(','),
+      'SUMMARY:' + icsText(o.summary), 'DESCRIPTION:' + icsText(o.description),
+      'BEGIN:VALARM', 'ACTION:DISPLAY', 'TRIGGER:-PT10M', 'DESCRIPTION:' + icsText(o.alarm), 'END:VALARM', 'END:VEVENT'];
+    if (o.examDate && /^\d{4}-\d{2}-\d{2}$/.test(o.examDate)) {
+      const next = new Date(o.examDate + 'T00:00:00Z'); next.setUTCDate(next.getUTCDate() + 1);
+      lines.push('BEGIN:VEVENT', 'UID:exam-date@lingua-academy-fr', 'DTSTAMP:' + stamp, 'DTSTART;VALUE=DATE:' + ymd(o.examDate),
+        'DTEND;VALUE=DATE:' + ymd(next.toISOString().slice(0, 10)), 'SUMMARY:' + icsText(o.examSummary || 'DELF'), 'TRANSP:TRANSPARENT', 'END:VEVENT');
+    }
+    lines.push('END:VCALENDAR');
+    return lines.map(icsFold).join('\r\n') + '\r\n';
+  }
+
   // ---------- Personal extension (review) weeks ----------
   // Built from a scored test that missed its target. Never part of the core roadmap or the daily plan.
   const MILESTONE_SCOPE = { 12: 1, 24: 13, 40: 25, 48: 41 };
@@ -1013,7 +1057,7 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
 
   const api = { normalize, stripAccents, gradeText, gradeOrder, fsrsReview, previewIntervals, cardState, retention, intervalDays,
     localDateKey, LEVEL_START_WEEK, currentPosition, dayComplete, buildPlan, mergePlan, THRESHOLDS, competencySummary, DELF_TARGET, delfReadiness, DAY,
-    assessmentScope, buildExtension, placementBand, placementResult, GRADED, MOCKS, MOCK_CRITERIA, DELF_RULE, mockPart, mockSelf, mockTotals,
+    icsCalendar, assessmentScope, buildExtension, placementBand, placementResult, GRADED, MOCKS, MOCK_CRITERIA, DELF_RULE, mockPart, mockSelf, mockTotals,
     ASSESS_PASS, assessmentWeeks, gradedItems, scoreAssessment, assessmentSummary,
     PROGRESS_FORMAT, exportState, readProgressFile };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.LinguaEngine = api;
@@ -2111,7 +2155,8 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
       <label class="field"><span>${t('pref.tz')}</span>${sel('tz', p.tz, tzOptions(p.tz))}</label>
       <label class="field"><span>${t('pref.exam')}</span><input type="date" data-pref="examDate" value="${h(p.examDate || '')}"></label>
       </div></div>`;
-    out += `<div class="card section"><h3>${t('pref.reminders')}</h3><p class="muted">${t('pref.remindersBody')}</p></div>`;
+    out += `<div class="card section"><h3>${t('pref.reminders')}</h3><p class="muted">${t('pref.remindersBody', { days: p.days.map(dayName).join(', ') || '—', time: p.time, m: p.minutes })}</p>
+      <button class="btn" data-act="downloadIcs" ${p.days.length ? '' : 'disabled'}>${t('pref.icsDownload')}</button><p class="small muted">${t('pref.icsNote')}</p></div>`;
     out += `<div class="card section"><h3>${t('pwa.title')}</h3><p class="muted">${A.pwa.ready ? t('pwa.ready') : A.pwa.supported ? t('pwa.pending') : t('pwa.file')}</p></div>`;
     out += `<div class="card section"><h3>${t('pref.data')}</h3><p class="muted">${A.storageOK ? t('pref.dataBody') : t('storage.off')}</p>
       <p class="small muted">${t('pref.reports', { n: S().reports.length })}</p>
@@ -2247,6 +2292,16 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
       const url = URL.createObjectURL(new Blob([json], { type: 'application/json' }));
       const link = document.createElement('a'); link.href = url; link.download = 'lingua-academy-progress-' + A.today() + '.json';
       document.body.appendChild(link); link.click(); link.remove(); setTimeout(() => URL.revokeObjectURL(url), 2000);
+    },
+    downloadIcs() {
+      const p = S().prefs, web = /^https?:$/.test(location.protocol) ? location.href.split('#')[0] : '';
+      const ics = A.E.icsCalendar({ days: p.days, time: p.time, minutes: p.minutes, startDate: A.today(), examDate: p.examDate, now: Date.now(),
+        summary: A.t('ics.summary', { m: p.minutes }), description: A.t('ics.description') + (web ? '\n' + web : ''), alarm: A.t('ics.alarm'), examSummary: A.t('ics.exam') });
+      if (!ics) return;
+      const url = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' }));
+      const link = document.createElement('a'); link.href = url; link.download = 'lingua-academy-study-times.ics';
+      document.body.appendChild(link); link.click(); link.remove(); setTimeout(() => URL.revokeObjectURL(url), 2000);
+      A.logEvent('ics_downloaded', { days: p.days.length });
     },
     cancelImport() { A.ui$.importing = null; A.ui$.importMsg = null; render(); },
     doImport() {

@@ -272,3 +272,17 @@ test('extension weeks: scope of a test, sessions from weak topics then weak skil
   assert.ok(s.every(x => x.done === null));
   assert.deepEqual(E.buildExtension({ weak: [], skills: {} }, items, []), []);
 });
+test('calendar file: weekly study event, first study day, escaping, folding, exam date', () => {
+  const base = { days: [1, 3, 5], time: '19:00', minutes: 60, startDate: '2026-12-05', summary: 'Français, 60 min', description: 'a;b', alarm: 'Time', now: Date.UTC(2026, 11, 2) };
+  const s = E.icsCalendar(base);
+  assert.ok(s.startsWith('BEGIN:VCALENDAR\r\n') && s.endsWith('END:VCALENDAR\r\n'));
+  assert.match(s, /\r\nDTSTART:20261207T190000\r\n/);          // 5 Dec 2026 is a Saturday: first study day is Monday 7
+  assert.match(s, /\r\nRRULE:FREQ=WEEKLY;BYDAY=MO,WE,FR\r\n/);
+  assert.match(s, /\r\nDURATION:PT60M\r\n/); assert.match(s, /\r\nTRIGGER:-PT10M\r\n/);
+  assert.match(s, /SUMMARY:Français\\, 60 min/); assert.ok(s.includes('DESCRIPTION:a\\;b'));
+  assert.ok(!/DTSTART;VALUE=DATE/.test(s));
+  const long = E.icsCalendar(Object.assign({}, base, { description: 'é'.repeat(100), examDate: '2027-11-20', examSummary: 'DELF B2' }));
+  long.split('\r\n').forEach(l => assert.ok(Buffer.byteLength(l) <= 75, 'line over 75 octets: ' + l));
+  assert.match(long, /DTSTART;VALUE=DATE:20271120\r\nDTEND;VALUE=DATE:20271121/);
+  assert.equal(E.icsCalendar(Object.assign({}, base, { days: [] })), null);
+});

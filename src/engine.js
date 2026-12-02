@@ -209,6 +209,46 @@
   }
 
   // ---------- DELF B2 readiness (internal targets, not official requirements) ----------
+  // ---------- Calendar file (.ics) for study reminders ----------
+  // RFC 5545. One weekly event on the study days at the chosen time, lasting the daily budget, with an alarm
+  // 10 minutes before; times are "floating" (local time of the device), so 19:00 stays 19:00 across summer time.
+  // An exam date, if set, is an all-day event. No server is involved: the learner opens the file in a calendar.
+  const ICS_DAY = ['SU', 'MO', 'TU', 'WE', 'TH', 'FR', 'SA'];
+  const icsText = s => String(s).replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\r?\n/g, '\\n');
+  function icsFold(line) { // lines over 75 octets continue on the next line after a space
+    const out = []; let cur = '', bytes = 0;
+    for (const ch of line) {
+      const n = unescape(encodeURIComponent(ch)).length;
+      if (bytes + n > (out.length ? 74 : 75)) { out.push(cur); cur = ''; bytes = 0; }
+      cur += ch; bytes += n;
+    }
+    out.push(cur);
+    return out.join('\r\n ');
+  }
+  /** o: { days:[0-6], time:'HH:MM', minutes, startDate:'YYYY-MM-DD', examDate?, summary, description, alarm, examSummary?, now(ms) } */
+  function icsCalendar(o) {
+    const days = (o.days || []).filter(d => d >= 0 && d <= 6).sort();
+    if (!days.length || !/^\d{2}:\d{2}$/.test(o.time || '')) return null;
+    const ymd = s => s.replace(/-/g, '');
+    const d0 = new Date(o.startDate + 'T00:00:00Z');
+    while (days.indexOf(d0.getUTCDay()) === -1) d0.setUTCDate(d0.getUTCDate() + 1);
+    const first = d0.toISOString().slice(0, 10);
+    const stamp = new Date(o.now).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
+    const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Lingua Academy//French Edition//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+      'BEGIN:VEVENT', 'UID:study-schedule@lingua-academy-fr', 'DTSTAMP:' + stamp,
+      'DTSTART:' + ymd(first) + 'T' + o.time.replace(':', '') + '00', 'DURATION:PT' + (+o.minutes || 45) + 'M',
+      'RRULE:FREQ=WEEKLY;BYDAY=' + days.map(d => ICS_DAY[d]).join(','),
+      'SUMMARY:' + icsText(o.summary), 'DESCRIPTION:' + icsText(o.description),
+      'BEGIN:VALARM', 'ACTION:DISPLAY', 'TRIGGER:-PT10M', 'DESCRIPTION:' + icsText(o.alarm), 'END:VALARM', 'END:VEVENT'];
+    if (o.examDate && /^\d{4}-\d{2}-\d{2}$/.test(o.examDate)) {
+      const next = new Date(o.examDate + 'T00:00:00Z'); next.setUTCDate(next.getUTCDate() + 1);
+      lines.push('BEGIN:VEVENT', 'UID:exam-date@lingua-academy-fr', 'DTSTAMP:' + stamp, 'DTSTART;VALUE=DATE:' + ymd(o.examDate),
+        'DTEND;VALUE=DATE:' + ymd(next.toISOString().slice(0, 10)), 'SUMMARY:' + icsText(o.examSummary || 'DELF'), 'TRANSP:TRANSPARENT', 'END:VEVENT');
+    }
+    lines.push('END:VCALENDAR');
+    return lines.map(icsFold).join('\r\n') + '\r\n';
+  }
+
   // ---------- Personal extension (review) weeks ----------
   // Built from a scored test that missed its target. Never part of the core roadmap or the daily plan.
   const MILESTONE_SCOPE = { 12: 1, 24: 13, 40: 25, 48: 41 };
@@ -348,7 +388,7 @@
 
   const api = { normalize, stripAccents, gradeText, gradeOrder, fsrsReview, previewIntervals, cardState, retention, intervalDays,
     localDateKey, LEVEL_START_WEEK, currentPosition, dayComplete, buildPlan, mergePlan, THRESHOLDS, competencySummary, DELF_TARGET, delfReadiness, DAY,
-    assessmentScope, buildExtension, placementBand, placementResult, GRADED, MOCKS, MOCK_CRITERIA, DELF_RULE, mockPart, mockSelf, mockTotals,
+    icsCalendar, assessmentScope, buildExtension, placementBand, placementResult, GRADED, MOCKS, MOCK_CRITERIA, DELF_RULE, mockPart, mockSelf, mockTotals,
     ASSESS_PASS, assessmentWeeks, gradedItems, scoreAssessment, assessmentSummary,
     PROGRESS_FORMAT, exportState, readProgressFile };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.LinguaEngine = api;

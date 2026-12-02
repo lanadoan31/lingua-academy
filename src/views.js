@@ -419,7 +419,8 @@
       <label class="field"><span>${t('pref.tz')}</span>${sel('tz', p.tz, tzOptions(p.tz))}</label>
       <label class="field"><span>${t('pref.exam')}</span><input type="date" data-pref="examDate" value="${h(p.examDate || '')}"></label>
       </div></div>`;
-    out += `<div class="card section"><h3>${t('pref.reminders')}</h3><p class="muted">${t('pref.remindersBody')}</p></div>`;
+    out += `<div class="card section"><h3>${t('pref.reminders')}</h3><p class="muted">${t('pref.remindersBody', { days: p.days.map(dayName).join(', ') || '—', time: p.time, m: p.minutes })}</p>
+      <button class="btn" data-act="downloadIcs" ${p.days.length ? '' : 'disabled'}>${t('pref.icsDownload')}</button><p class="small muted">${t('pref.icsNote')}</p></div>`;
     out += `<div class="card section"><h3>${t('pwa.title')}</h3><p class="muted">${A.pwa.ready ? t('pwa.ready') : A.pwa.supported ? t('pwa.pending') : t('pwa.file')}</p></div>`;
     out += `<div class="card section"><h3>${t('pref.data')}</h3><p class="muted">${A.storageOK ? t('pref.dataBody') : t('storage.off')}</p>
       <p class="small muted">${t('pref.reports', { n: S().reports.length })}</p>

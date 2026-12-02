@@ -18,6 +18,16 @@
       const link = document.createElement('a'); link.href = url; link.download = 'lingua-academy-progress-' + A.today() + '.json';
       document.body.appendChild(link); link.click(); link.remove(); setTimeout(() => URL.revokeObjectURL(url), 2000);
     },
+    downloadIcs() {
+      const p = S().prefs, web = /^https?:$/.test(location.protocol) ? location.href.split('#')[0] : '';
+      const ics = A.E.icsCalendar({ days: p.days, time: p.time, minutes: p.minutes, startDate: A.today(), examDate: p.examDate, now: Date.now(),
+        summary: A.t('ics.summary', { m: p.minutes }), description: A.t('ics.description') + (web ? '\n' + web : ''), alarm: A.t('ics.alarm'), examSummary: A.t('ics.exam') });
+      if (!ics) return;
+      const url = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' }));
+      const link = document.createElement('a'); link.href = url; link.download = 'lingua-academy-study-times.ics';
+      document.body.appendChild(link); link.click(); link.remove(); setTimeout(() => URL.revokeObjectURL(url), 2000);
+      A.logEvent('ics_downloaded', { days: p.days.length });
+    },
     cancelImport() { A.ui$.importing = null; A.ui$.importMsg = null; render(); },
     doImport() {
       const r = A.ui$.importing; if (!r) return;
