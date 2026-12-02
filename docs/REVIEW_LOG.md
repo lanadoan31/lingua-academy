@@ -757,3 +757,20 @@ Cultural anchors, architecture and landmarks (each checked as well established; 
 | 6 Bilan | 27 | « d'ailleurs » misused where it added no argument; dictation alternatives; « malgré » accepted; answer positions rebalanced. |
 
 **Recurring risks:** (1) **Check story geography and travel times** when characters plan a trip. (2) **Check that historical people were alive** at the date of the event attributed to them. (3) **Say how long a practice recording really is** — never call a one-minute dialogue a five-minute document. (4) **Distractors that are invented forms** are allowed only when the item explicitly tests that form; otherwise use real words.
+
+## Week 51 — DELF B2 preparation: writing and speaking (2026-12-02)
+
+Monday 11 – Saturday 16 October 2027. The written production as FEI describes it and the plan of a 250-word text (day 1); reacting in a debate and the accent d'insistance (day 2); from a document to a problématique (day 3); the argued formal letter (day 4); a full mock oral (day 5); review, assessing a candidate's forum contribution and a 10-item check (day 6). DELF facts from `docs/DELF_B2_FACTS.md`. Reviewed by me and by an independent second AI reader with web checks; neither is a qualified human review.
+
+Cultural anchors, food and the art de vivre (each checked as well established; hedged where noted): Roquefort (raw sheep's milk, the caves of Roquefort-sur-Soulzon, the first appellation d'origine in 1925); the « 246 cheeses » line presented as attributed to de Gaulle; the baguette (UNESCO 2022) and the « pain de tradition française » decree of 1993 (« pour l'essentiel » flour, water, salt, yeast or leaven; no additives; never frozen — checked against the decree); the Climats of Burgundy and the hillsides, houses and cellars of Champagne (UNESCO 2015); the legend of Dom Pérignon; the Procope (1686, « often presented as » the oldest café in Paris; Voltaire and Diderot hedged) and Sartre and Beauvoir at the Café de Flore; Escoffier's Guide culinaire (1903) and the kitchen brigade; the Beaujolais nouveau (third Thursday of November).
+
+| Day | Exercises | Corrections from the review pass |
+|---|---|---|
+| 1 Planifier 250 mots | 21 | « seraient » a defensible answer after force est de constater que; time advice made consistent with day 4; Vietnamese « chưa thanh trùng » (unpasteurised); a straight apostrophe in a key. |
+| 2 Débattre à la radio | 20 | **An elided cloze (« c'… ») made a distractor impossible**; **the accent d'insistance rule spoke of a first consonant with vowel-initial examples**; the leaven restored in a Vietnamese option. |
+| 3 Du document à la problématique | 17 | **« traite la question » was a second defensible answer**; the UNESCO property named exactly; seven untaught words annotated (incl. raisin, a false friend); hints widened; reading lengths corrected. |
+| 4 La lettre formelle | 15 | **Continuity: Karim is a waiter, not the owner, and the café already has a terrace** (fixed while drafting); hints accept « Monsieur le Maire », « j'admets », « notamment »; untaught words in the model replaced. |
+| 5 L'oral blanc complet | 19 | A line implied the brigade dated from the twentieth century; an English mistranslation; an untaught word. |
+| 6 Bilan | 24 | **The speaking reference used « il n'empêche que » to concede instead of maintaining the view**; the model short of its range; « seraient » removed; the formal-register key accepts more adjectives; Vietnamese cháu/bác. |
+
+**Recurring risks:** (1) **Clozes after an elided word** (c', l', qu') must not offer options that cannot follow it. (2) **« Maintaining » phrases** (il n'empêche que, il n'en reste pas moins que) must be followed by the speaker's own view, never by another concession. (3) **Check who owns what in the story** before writing a request on a character's behalf.

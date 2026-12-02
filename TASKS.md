@@ -6,7 +6,7 @@ Legend: **[ ]** not started · **[~]** partly done · **[x]** done · *(owner)* 
 
 ## 1. Next up
 
-- [ ] **Weeks 49–52: DELF B2 preparation** — 49 reading, 50 listening (both done 2026-12-02), 51 writing and speaking, 52 examination readiness (mock exam and readiness report: self-assessment only, never a predicted result). Verify every DELF fact on france-education-international.fr, or label it unverified. Apply the French-culture-first rule (CLAUDE.md). In-story: Week 51 = Monday 11 – Saturday 16 October 2027; Week 52 = Monday 18 – Saturday 23 October. DELF facts: `docs/DELF_B2_FACTS.md`. Weeks 45–48 (formal French, critical reading, persuasion, B2 milestone) done 2026-12-02.
+- [ ] **Weeks 49–52: DELF B2 preparation** — 49 reading, 50 listening, 51 writing and speaking (done 2026-12-02), 52 examination readiness (mock exam and readiness report: self-assessment only, never a predicted result). Verify every DELF fact on france-education-international.fr, or label it unverified. Apply the French-culture-first rule (CLAUDE.md). In-story: Week 51 = Monday 11 – Saturday 16 October 2027; Week 52 = Monday 18 – Saturday 23 October. DELF facts: `docs/DELF_B2_FACTS.md`. Weeks 45–48 (formal French, critical reading, persuasion, B2 milestone) done 2026-12-02.
 
 ## 2. Content batches (Weeks 5–52)
 

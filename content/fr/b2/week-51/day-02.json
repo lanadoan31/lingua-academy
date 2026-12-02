@@ -1,0 +1,992 @@
+{
+  "id": "fr-delf-b2-w51-d02",
+  "language": "fr",
+  "level": "b2",
+  "week": 51,
+  "day": 2,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-02",
+    "aiReview": {
+      "date": "2026-12-02",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Day 2: a radio debate as a model for the débat — conceding, nuancing, maintaining (the manual's phrases; il n'empêche que; pas tout à fait); the accent d'insistance. Story: Tuesday 12 October at the boulangerie Garnier; Marcel Roux on the radio. Culture: the baguette's know-how and culture (UNESCO 2022); the « pain de tradition française » of the 1993 decree (« pour l'essentiel » flour, water, salt, yeast or leaven; no additives; never frozen — checked against the decree). Review: an elided cloze (« c'… ») made one distractor impossible (stem rewritten); **the accent d'insistance rule spoke of a « first consonant » with vowel-initial examples** (now FOR-midable, TO-talement, JA-mais, CER-tain); the leaven restored in a Vietnamese option."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Debating on the radio — the baguette",
+    "vi": "Tranh luận trên radio — bánh mì baguette"
+  },
+  "prerequisites": [
+    "fr-delf-b2-w51-d01"
+  ],
+  "outcomes": [
+    {
+      "id": "o-reagir",
+      "en": "Follow a debate and react: concede, nuance, disagree.",
+      "vi": "Theo dõi một cuộc tranh luận và phản hồi: nhượng bộ, nói có sắc thái, không đồng ý."
+    },
+    {
+      "id": "o-insistance",
+      "en": "Use the accent d’insistance to stress a word.",
+      "vi": "Dùng trọng âm nhấn mạnh để làm nổi bật một từ."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-levain",
+      "fr": "levain",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "levains",
+      "ipa": "lə.vɛ̃",
+      "en": "sourdough starter, leaven",
+      "vi": "men tự nhiên (bột chua)",
+      "ex": {
+        "fr": "Ce pain est fait au levain.",
+        "en": "This bread is made with sourdough.",
+        "vi": "Bánh mì này được làm bằng men tự nhiên."
+      },
+      "note": {
+        "en": "la levure = yeast.",
+        "vi": "la levure = men nở (men công nghiệp)."
+      }
+    },
+    {
+      "id": "v-surgele",
+      "fr": "surgelé",
+      "pos": "adjective",
+      "ipa": "syʁ.ʒə.le",
+      "en": "frozen (food)",
+      "vi": "đông lạnh",
+      "ex": {
+        "fr": "Une baguette de tradition n’est jamais surgelée.",
+        "en": "A traditional baguette is never frozen.",
+        "vi": "Bánh mì baguette truyền thống không bao giờ được đông lạnh."
+      },
+      "note": {
+        "en": "Feminine surgelée; les surgelés = frozen food.",
+        "vi": "Giống cái surgelée; les surgelés = thực phẩm đông lạnh."
+      }
+    },
+    {
+      "id": "v-industriel",
+      "fr": "industriel",
+      "pos": "adjective",
+      "ipa": "ɛ̃.dys.tʁi.jɛl",
+      "en": "industrial, factory-made",
+      "vi": "công nghiệp, sản xuất hàng loạt",
+      "ex": {
+        "fr": "Le pain industriel est moins cher.",
+        "en": "Factory-made bread is cheaper.",
+        "vi": "Bánh mì công nghiệp rẻ hơn."
+      },
+      "note": {
+        "en": "Feminine industrielle.",
+        "vi": "Giống cái industrielle."
+      }
+    },
+    {
+      "id": "v-croustillant",
+      "fr": "croustillant",
+      "pos": "adjective",
+      "ipa": "kʁus.ti.jɑ̃",
+      "en": "crusty, crispy",
+      "vi": "giòn",
+      "ex": {
+        "fr": "J’aime la croûte croustillante.",
+        "en": "I like a crispy crust.",
+        "vi": "Tôi thích lớp vỏ giòn."
+      },
+      "note": {
+        "en": "Feminine croustillante; la croûte = the crust, la mie = the soft inside.",
+        "vi": "Giống cái croustillante; la croûte = vỏ bánh, la mie = ruột bánh."
+      }
+    },
+    {
+      "id": "v-il-nempeche",
+      "fr": "il n’empêche que",
+      "pos": "expression",
+      "ipa": "il nɑ̃.pɛʃ kə",
+      "en": "all the same, nevertheless",
+      "vi": "dù sao thì vẫn",
+      "ex": {
+        "fr": "C’est cher. Il n’empêche que c’est meilleur.",
+        "en": "It’s expensive. All the same, it’s better.",
+        "vi": "Nó đắt. Dù sao thì nó vẫn ngon hơn."
+      },
+      "note": {
+        "en": "Spoken and written; followed by the indicative. Close to il n’en reste pas moins que (week 41).",
+        "vi": "Dùng cả khi nói và viết; theo sau là indicatif. Gần nghĩa với il n’en reste pas moins que (tuần 41)."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w51d02-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-reagir"
+      ],
+      "title": {
+        "en": "New words: at the baker’s",
+        "vi": "Từ mới: ở tiệm bánh mì"
+      },
+      "words": [
+        "v-levain",
+        "v-surgele",
+        "v-industriel",
+        "v-croustillant",
+        "v-il-nempeche"
+      ],
+      "steps": [
+        {
+          "id": "w51d02-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "food",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "le levain",
+                {
+                  "en": "sourdough starter",
+                  "vi": "men tự nhiên"
+                }
+              ],
+              [
+                "surgelé",
+                {
+                  "en": "frozen",
+                  "vi": "đông lạnh"
+                }
+              ],
+              [
+                "industriel",
+                {
+                  "en": "factory-made",
+                  "vi": "công nghiệp"
+                }
+              ],
+              [
+                "croustillant",
+                {
+                  "en": "crispy",
+                  "vi": "giòn"
+                }
+              ],
+              [
+                "il n’empêche que",
+                {
+                  "en": "all the same",
+                  "vi": "dù sao thì vẫn"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w51d02-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-reagir"
+      ],
+      "title": {
+        "en": "Reacting in a debate",
+        "vi": "Phản hồi trong tranh luận"
+      },
+      "grammarTopic": {
+        "id": "g-reagir-debat",
+        "level": "b2",
+        "title": {
+          "en": "Reacting in a debate: concede then object (Je comprends ce que vous dites mais… ; Oui, c’est vrai. Toutefois… ; Je vous l’accorde, mais…), nuance (pas tout à fait ; dans une certaine mesure), maintain your view (il n’empêche que + indicative)",
+          "vi": "Phản hồi trong tranh luận: nhượng bộ rồi phản bác (Je comprends ce que vous dites mais… ; Oui, c’est vrai. Toutefois… ; Je vous l’accorde, mais…), nói có sắc thái (pas tout à fait ; dans une certaine mesure), giữ quan điểm (il n’empêche que + indicatif)"
+        }
+      },
+      "steps": [
+        {
+          "id": "w51d02-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Three ways to react",
+            "vi": "Ba cách phản hồi"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Move",
+                  "vi": "Nước đi"
+                },
+                {
+                  "en": "Phrases",
+                  "vi": "Cách nói"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "concede, then object",
+                    "vi": "nhượng bộ, rồi phản bác"
+                  },
+                  "« Je comprends ce que vous dites mais… » · « Oui, c’est vrai. Toutefois… » · Je vous l’accorde, mais…"
+                ],
+                [
+                  {
+                    "en": "nuance",
+                    "vi": "nói có sắc thái"
+                  },
+                  "Pas tout à fait. · Dans une certaine mesure. · C’est vrai en partie."
+                ],
+                [
+                  {
+                    "en": "maintain your view",
+                    "vi": "giữ quan điểm"
+                  },
+                  "Il n’empêche que… · Je maintiens que…"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "The phrases in guillemets are suggested by the DELF B2 candidate manual for the débat; the others are the course’s additions.",
+                "vi": "Những câu trong ngoặc kép « » là gợi ý của sổ tay thí sinh DELF B2 cho phần tranh luận; các câu khác do khóa học bổ sung."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w51d02-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "debate",
+            "prompt": {
+              "en": "Someone says: « Le pain industriel, c’est la même chose. » You partly agree. You say…",
+              "vi": "Ai đó nói: « Bánh mì công nghiệp cũng như nhau thôi. » Bạn đồng ý một phần. Bạn nói…"
+            },
+            "options": [
+              "Absolument, vous avez raison.",
+              "Je ne veux pas en parler.",
+              "Pas tout à fait : le goût n’est pas le même."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "pas tout à fait = not quite: a nuance.",
+              "vi": "pas tout à fait = không hẳn: một sắc thái."
+            }
+          }
+        },
+        {
+          "id": "w51d02-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "debate",
+            "prompt": {
+              "en": "« C’est plus cher. Il n’empêche que ce pain … meilleur. » (être)",
+              "vi": "« C’est plus cher. Il n’empêche que ce pain … meilleur. » (être)"
+            },
+            "options": [
+              "soit",
+              "est",
+              "être"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "il n’empêche que + indicative: ce pain est meilleur.",
+              "vi": "il n’empêche que + indicatif: ce pain est meilleur."
+            }
+          }
+        },
+        {
+          "id": "w51d02-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "debate",
+            "prompt": {
+              "en": "Which reaction concedes first, then objects?",
+              "vi": "Câu phản hồi nào nhượng bộ trước, rồi mới phản bác?"
+            },
+            "options": [
+              "Oui, c’est vrai. Toutefois, il faut penser aux prix.",
+              "Non, c’est faux.",
+              "Je suis tout à fait d’accord."
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "« Oui, c’est vrai. Toutefois… » (candidate manual).",
+              "vi": "« Oui, c’est vrai. Toutefois… » (sổ tay thí sinh)."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w51d02-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 16,
+        "60": 21
+      },
+      "outcomes": [
+        "o-reagir"
+      ],
+      "title": {
+        "en": "Listening: « La baguette, patrimoine ou produit ? »",
+        "vi": "Nghe: « Bánh mì baguette, di sản hay sản phẩm? »"
+      },
+      "steps": [
+        {
+          "id": "w51d02-l-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Before you listen",
+            "vi": "Trước khi nghe"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Read the questions first. As in the format with one recording heard twice, listen once, answer, then listen again and complete. Note each speaker’s position.",
+                "vi": "Hãy đọc câu hỏi trước. Như ở hình thức có một bản ghi nghe hai lần, hãy nghe một lần, trả lời, rồi nghe lại và hoàn thành. Ghi lại lập trường của từng người nói."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w51d02-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "On the radio at the boulangerie",
+            "vi": "Trên radio ở tiệm bánh mì"
+          },
+          "context": {
+            "en": "Tuesday 12 October, 8 h, boulangerie Garnier. Linh buys her baguette; the radio plays a local debate (vous). The speakers: the presenter, Marcel Roux (a retired baker) and the manager of a chain of bakeries.",
+            "vi": "Thứ ba, ngày 12 tháng mười, 8 giờ, tiệm bánh Garnier. Linh mua bánh mì baguette; radio đang phát một cuộc tranh luận địa phương (xưng vous). Người nói: người dẫn chương trình, ông Marcel Roux (thợ làm bánh đã nghỉ hưu) và giám đốc một chuỗi tiệm bánh."
+          },
+          "lines": [
+            {
+              "sp": "La présentatrice",
+              "fr": "Depuis 2022, les savoir-faire artisanaux et la culture de la baguette sont inscrits au patrimoine culturel immatériel de l’UNESCO. Monsieur Roux, c’est une victoire ?",
+              "en": "Since 2022, the artisan know-how and culture of the baguette have been on UNESCO’s intangible cultural heritage list. Mr Roux, is it a victory?",
+              "vi": "Từ năm 2022, tay nghề thủ công và văn hóa bánh mì baguette đã được UNESCO ghi danh là di sản văn hóa phi vật thể. Thưa ông Roux, đó có phải là một chiến thắng không?"
+            },
+            {
+              "sp": "Marcel Roux",
+              "fr": "C’est une reconnaissance. Mais une vraie baguette, c’est du travail : la tradition, depuis un décret de 1993, c’est pour l’essentiel de la farine, de l’eau, du sel, de la levure ou du levain. Pas d’additifs, et jamais surgelée.",
+              "en": "It’s recognition. But a real baguette is work: the tradition, since a decree of 1993, is essentially flour, water, salt, yeast or leaven. No additives, and never frozen.",
+              "vi": "Đó là một sự công nhận. Nhưng một chiếc baguette thật là cả một công sức: bánh truyền thống, theo một nghị định năm 1993, về cơ bản gồm bột mì, nước, muối, men nở hoặc men tự nhiên. Không phụ gia, và không bao giờ đông lạnh."
+            },
+            {
+              "sp": "Le directeur",
+              "fr": "Je comprends ce que vous dites, mais nos clients veulent du pain à toute heure et à bon prix. Le pain industriel, c’est aussi du pain.",
+              "en": "I understand what you are saying, but our customers want bread at any time and at a good price. Factory-made bread is bread too.",
+              "vi": "Tôi hiểu điều ông nói, nhưng khách hàng của chúng tôi muốn có bánh mì vào bất cứ giờ nào và với giá tốt. Bánh mì công nghiệp cũng là bánh mì."
+            },
+            {
+              "sp": "Marcel Roux",
+              "fr": "Pas tout à fait ! Oui, c’est vrai, il est moins cher. Toutefois, il n’a ni le même goût, ni la même croûte croustillante. Et il n’empêche que, dans les villages, quand la boulangerie ferme, c’est la vie qui part.",
+              "en": "Not quite! Yes, it’s true, it is cheaper. However, it has neither the same taste nor the same crispy crust. And all the same, in villages, when the bakery closes, life goes with it.",
+              "vi": "Không hẳn! Đúng vậy, nó rẻ hơn. Tuy nhiên, nó không có cùng hương vị, cũng không có lớp vỏ giòn như thế. Và dù sao thì ở các làng quê, khi tiệm bánh đóng cửa, cuộc sống cũng ra đi."
+            },
+            {
+              "sp": "Le directeur",
+              "fr": "Dans une certaine mesure, je vous l’accorde. Mais beaucoup de nos magasins sont justement dans des petites villes.",
+              "en": "To a certain extent, I grant you that. But many of our shops are precisely in small towns.",
+              "vi": "Ở một mức độ nào đó, tôi đồng ý với ông. Nhưng nhiều cửa hàng của chúng tôi lại chính là ở các thị trấn nhỏ."
+            },
+            {
+              "sp": "Mme Garnier",
+              "fr": "(à Linh) Vous entendez ? Marcel a raison. Votre baguette, je l’ai pétrie cette nuit !",
+              "en": "(to Linh) Do you hear that? Marcel is right. Your baguette, I kneaded it last night!",
+              "vi": "(nói với Linh) Cháu nghe thấy không? Marcel nói đúng đấy. Chiếc baguette của cháu, cô đã nhào bột từ đêm qua!"
+            }
+          ],
+          "glossary": [
+            [
+              "un décret",
+              {
+                "en": "a decree (a government regulation)",
+                "vi": "một nghị định"
+              }
+            ],
+            [
+              "un additif",
+              {
+                "en": "an additive",
+                "vi": "một chất phụ gia"
+              }
+            ],
+            [
+              "à toute heure",
+              {
+                "en": "at any time",
+                "vi": "vào bất cứ giờ nào"
+              }
+            ],
+            [
+              "une reconnaissance",
+              {
+                "en": "a recognition",
+                "vi": "một sự công nhận"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w51d02-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "1. Since when has the culture of the baguette been on UNESCO’s list?",
+              "vi": "1. Văn hóa bánh mì baguette được UNESCO ghi danh từ năm nào?"
+            },
+            "options": [
+              "1993",
+              "2022",
+              "2005"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "« Depuis 2022… »",
+              "vi": "« Depuis 2022… »"
+            }
+          }
+        },
+        {
+          "id": "w51d02-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "2. According to Marcel Roux, what does the decree of 1993 say about the traditional baguette?",
+              "vi": "2. Theo ông Marcel Roux, nghị định năm 1993 nói gì về baguette truyền thống?"
+            },
+            "options": [
+              "It may be frozen once",
+              "Essentially flour, water, salt, yeast or leaven; no additives; never frozen",
+              "It must weigh one kilo"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "« Pas d’additifs, et jamais surgelée. »",
+              "vi": "« Pas d’additifs, et jamais surgelée. » (không phụ gia, không bao giờ đông lạnh)"
+            },
+            "optionsVi": [
+              "Có thể đông lạnh một lần",
+              "Về cơ bản là bột, nước, muối, men nở hoặc men tự nhiên; không phụ gia; không bao giờ đông lạnh",
+              "Phải nặng một ký"
+            ]
+          }
+        },
+        {
+          "id": "w51d02-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "debate",
+            "prompt": {
+              "en": "3. How does the manager start his objection?",
+              "vi": "3. Ông giám đốc bắt đầu phản bác thế nào?"
+            },
+            "options": [
+              "He insults Marcel Roux",
+              "He concedes first: « Je comprends ce que vous dites, mais… »",
+              "He agrees completely"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A concession, then « mais ».",
+              "vi": "Một sự nhượng bộ, rồi « mais »."
+            },
+            "optionsVi": [
+              "Ông ấy xúc phạm ông Roux",
+              "Ông ấy nhượng bộ trước: « Je comprends ce que vous dites, mais… »",
+              "Ông ấy hoàn toàn đồng ý"
+            ]
+          }
+        },
+        {
+          "id": "w51d02-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "debate",
+            "prompt": {
+              "en": "4. What does Marcel Roux concede?",
+              "vi": "4. Ông Marcel Roux nhượng bộ điều gì?"
+            },
+            "options": [
+              "that factory-made bread is cheaper",
+              "that it tastes the same",
+              "that villages do not need bakeries"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "« Oui, c’est vrai, il est moins cher. Toutefois… »",
+              "vi": "« Oui, c’est vrai, il est moins cher. Toutefois… »"
+            },
+            "optionsVi": [
+              "rằng bánh mì công nghiệp rẻ hơn",
+              "rằng nó có cùng hương vị",
+              "rằng các làng không cần tiệm bánh"
+            ]
+          }
+        },
+        {
+          "id": "w51d02-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "debate",
+            "prompt": {
+              "en": "5. « il n’empêche que, dans les villages, quand la boulangerie ferme, c’est la vie qui part » — Marcel Roux…",
+              "vi": "5. « il n’empêche que, dans les villages, quand la boulangerie ferme, c’est la vie qui part » — ông Roux…"
+            },
+            "options": [
+              "maintains his view with a new argument",
+              "changes his mind",
+              "asks a question"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "il n’empêche que = all the same: he maintains his view.",
+              "vi": "il n’empêche que = dù sao thì vẫn: ông giữ quan điểm."
+            },
+            "optionsVi": [
+              "giữ quan điểm với một lý lẽ mới",
+              "đổi ý",
+              "đặt một câu hỏi"
+            ]
+          }
+        },
+        {
+          "id": "w51d02-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "debate",
+            "prompt": {
+              "en": "6. « Dans une certaine mesure, je vous l’accorde. » — the manager…",
+              "vi": "6. « Dans une certaine mesure, je vous l’accorde. » — ông giám đốc…"
+            },
+            "options": [
+              "agrees partly",
+              "disagrees totally",
+              "does not understand"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A partial concession.",
+              "vi": "Một sự nhượng bộ một phần."
+            },
+            "optionsVi": [
+              "đồng ý một phần",
+              "hoàn toàn không đồng ý",
+              "không hiểu"
+            ]
+          }
+        },
+        {
+          "id": "w51d02-l-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "food",
+            "prompt": {
+              "en": "7. What did Mme Garnier do last night? (« je l’ai … ») — one word",
+              "vi": "7. Đêm qua cô Garnier đã làm gì? (« je l’ai … ») — một từ"
+            },
+            "accepted": [
+              "pétrie"
+            ],
+            "explanation": {
+              "en": "pétrir: elle l’a pétrie (la baguette: feminine agreement with l’).",
+              "vi": "pétrir: elle l’a pétrie (la baguette: hợp giống cái với l’)."
+            },
+            "frame": "je l’ai ___"
+          }
+        },
+        {
+          "id": "w51d02-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Je comprends ce que vous dites, mais le goût n’est pas le même."
+            ],
+            "explanation": {
+              "en": "A concession, then mais.",
+              "vi": "Một sự nhượng bộ, rồi mais."
+            },
+            "audio": "Je comprends ce que vous dites, mais le goût n’est pas le même.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w51d02-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-insistance"
+      ],
+      "title": {
+        "en": "Pronunciation: the accent d’insistance",
+        "vi": "Phát âm: trọng âm nhấn mạnh"
+      },
+      "steps": [
+        {
+          "id": "w51d02-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Stress for emphasis",
+            "vi": "Nhấn để làm nổi bật"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Normally French stresses the last syllable of a group. To insist, a speaker can also stress the first syllable of a word, lengthening its first consonant: « c’est FOR-midable », « c’est TO-talement faux », « JA-mais surgelée ». In a debate, use it sparingly: it shows conviction.",
+                "vi": "Bình thường tiếng Pháp nhấn âm tiết cuối của một nhóm từ. Để nhấn mạnh, người nói cũng có thể nhấn âm tiết đầu của một từ, kéo dài phụ âm đầu: « c’est FOR-midable », « c’est TO-talement faux », « JA-mais surgelée ». Trong tranh luận, hãy dùng vừa phải: nó thể hiện sự tin chắc."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w51d02-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "intonation",
+            "prompt": {
+              "en": "In « C’est totalement faux ! » said with insistence, the extra stress falls on…",
+              "vi": "Trong « C’est totalement faux ! » nói với giọng nhấn mạnh, trọng âm thêm rơi vào…"
+            },
+            "options": [
+              "the first syllable of « totalement »",
+              "the last syllable of « totalement »",
+              "the word « c’est »"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The first syllable: TO-talement.",
+              "vi": "Âm tiết đầu: TO-talement."
+            },
+            "optionsVi": [
+              "âm tiết đầu của « totalement »",
+              "âm tiết cuối của « totalement »",
+              "từ « c’est »"
+            ]
+          }
+        },
+        {
+          "id": "w51d02-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "intonation",
+            "prompt": {
+              "en": "The accent d’insistance expresses…",
+              "vi": "Trọng âm nhấn mạnh thể hiện…"
+            },
+            "options": [
+              "a question",
+              "emotion or conviction",
+              "the plural"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Conviction, surprise, emotion.",
+              "vi": "Sự tin chắc, ngạc nhiên, cảm xúc."
+            },
+            "optionsVi": [
+              "một câu hỏi",
+              "cảm xúc hoặc sự tin chắc",
+              "số nhiều"
+            ]
+          }
+        },
+        {
+          "id": "w51d02-p-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "intonation",
+            "prompt": {
+              "en": "In a normal, neutral sentence, French stresses…",
+              "vi": "Trong một câu bình thường, trung tính, tiếng Pháp nhấn…"
+            },
+            "options": [
+              "the first syllable of each word",
+              "the last syllable of each group",
+              "no syllable at all"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Final stress in each rhythm group (week 47).",
+              "vi": "Trọng âm cuối mỗi nhóm nhịp (tuần 47)."
+            },
+            "optionsVi": [
+              "âm tiết đầu của mỗi từ",
+              "âm tiết cuối của mỗi nhóm",
+              "không âm tiết nào"
+            ]
+          }
+        },
+        {
+          "id": "w51d02-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Une vraie baguette n’est jamais surgelée."
+            ],
+            "explanation": {
+              "en": "JA-mais: stress for insistence.",
+              "vi": "JA-mais: nhấn để nhấn mạnh."
+            },
+            "audio": "Une vraie baguette n’est jamais surgelée.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w51d02-produce",
+      "type": "production",
+      "skill": "speaking",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-reagir",
+        "o-insistance"
+      ],
+      "title": {
+        "en": "Speaking: answer the manager",
+        "vi": "Nói: trả lời ông giám đốc"
+      },
+      "steps": [
+        {
+          "id": "w51d02-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "The manager says: « Le pain industriel, c’est aussi du pain. » Concede one point, object with an example, then maintain your view with « il n’empêche que ».",
+            "vi": "Ông giám đốc nói: « Bánh mì công nghiệp cũng là bánh mì. » Hãy nhượng bộ một điểm, phản bác với một ví dụ, rồi giữ quan điểm với « il n’empêche que »."
+          },
+          "question": "Le pain industriel, c’est aussi du pain.",
+          "reference": "Oui, c’est vrai, il est pratique et moins cher. Toutefois, il n’a pas le même goût : par exemple, la baguette de Mme Garnier est encore croustillante le soir. Il n’empêche que, pour moi, le pain artisanal fait partie de la vie du quartier."
+        },
+        {
+          "id": "w51d02-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "Say one sentence with an accent d’insistance to show strong conviction.",
+            "vi": "Nói một câu có trọng âm nhấn mạnh để thể hiện sự tin chắc mạnh mẽ."
+          },
+          "question": "Vous êtes sûr ?",
+          "reference": "J’en suis CER-tain : une baguette de tradition n’est JA-mais surgelée."
+        }
+      ]
+    },
+    {
+      "id": "w51d02-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-reagir"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w51d02-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "debate",
+            "prompt": {
+              "en": "« Pas tout à fait » means…",
+              "vi": "« Pas tout à fait » nghĩa là…"
+            },
+            "options": [
+              "not at all",
+              "not quite",
+              "absolutely"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A nuance, not a refusal.",
+              "vi": "Một sắc thái, không phải sự phủ nhận."
+            },
+            "optionsVi": [
+              "hoàn toàn không",
+              "không hẳn",
+              "hoàn toàn đúng"
+            ]
+          }
+        },
+        {
+          "id": "w51d02-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "food",
+            "prompt": {
+              "en": "A traditional baguette is never…",
+              "vi": "Bánh mì baguette truyền thống không bao giờ…"
+            },
+            "options": [
+              "crusty",
+              "frozen",
+              "made with flour"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "jamais surgelée.",
+              "vi": "jamais surgelée (không bao giờ đông lạnh)."
+            },
+            "optionsVi": [
+              "giòn",
+              "đông lạnh",
+              "làm từ bột mì"
+            ]
+          }
+        },
+        {
+          "id": "w51d02-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "exams",
+            "prompt": {
+              "en": "In the DELF B2 oral, the débat (part 2) lasts…",
+              "vi": "Ở phần thi nói DELF B2, phần tranh luận (phần 2) kéo dài…"
+            },
+            "options": [
+              "10 to 13 minutes",
+              "1 hour",
+              "2 minutes"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Débat: 10 à 13 minutes, without preparation (FEI).",
+              "vi": "Tranh luận: 10 đến 13 phút, không có thời gian chuẩn bị (FEI)."
+            },
+            "optionsVi": [
+              "10 đến 13 phút",
+              "1 tiếng",
+              "2 phút"
+            ]
+          }
+        },
+        {
+          "id": "w51d02-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "argument",
+            "prompt": {
+              "en": "Review (Monday): « Force est de constater que… » belongs to…",
+              "vi": "Ôn (thứ Hai): « Force est de constater que… » thuộc văn phong…"
+            },
+            "options": [
+              "formal, mostly written French",
+              "slang",
+              "children’s language"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Formal; + indicative.",
+              "vi": "Trang trọng; + indicatif."
+            },
+            "optionsVi": [
+              "trang trọng, chủ yếu văn viết",
+              "tiếng lóng",
+              "ngôn ngữ trẻ em"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

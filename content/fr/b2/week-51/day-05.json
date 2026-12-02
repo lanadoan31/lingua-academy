@@ -1,0 +1,961 @@
+{
+  "id": "fr-delf-b2-w51-d05",
+  "language": "fr",
+  "level": "b2",
+  "week": 51,
+  "day": 5,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-02",
+    "aiReview": {
+      "date": "2026-12-02",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Day 5: a full mock oral (two subjects drawn, 30 minutes, monologue 5–7 minutes, débat 10–13 minutes); linking a monologue and paraphrasing a missing word. Story: Friday 15 October at Karim's café, Minh's mock oral, Linh as examiner, Mei keeping time. Culture: Escoffier, Le Guide culinaire (1903), the kitchen brigade. Review: a line implied the brigade dated from the twentieth century (« au début du XXe siècle » removed); an English mistranslation (counter → table); an untaught word replaced."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "A full mock oral — cooking at school?",
+    "vi": "Một buổi thi nói thử trọn vẹn — học nấu ăn ở trường?"
+  },
+  "prerequisites": [
+    "fr-delf-b2-w51-d04"
+  ],
+  "outcomes": [
+    {
+      "id": "o-oral-complet",
+      "en": "Go through a full mock oral: a structured monologue, then a debate.",
+      "vi": "Thực hiện một buổi thi nói thử trọn vẹn: một bài độc thoại có cấu trúc, rồi tranh luận."
+    },
+    {
+      "id": "o-paraphrase",
+      "en": "Keep talking when a word is missing: paraphrase.",
+      "vi": "Tiếp tục nói khi thiếu từ: diễn đạt vòng."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-brigade",
+      "fr": "brigade",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "brigades",
+      "ipa": "bʁi.ɡad",
+      "en": "kitchen brigade (the team of a restaurant kitchen)",
+      "vi": "đội bếp (tổ chức nhân sự trong bếp nhà hàng)",
+      "ex": {
+        "fr": "Dans une brigade, chacun a son poste.",
+        "en": "In a kitchen brigade, everyone has their station.",
+        "vi": "Trong một đội bếp, mỗi người có vị trí riêng."
+      },
+      "note": {
+        "en": "Also a police or army unit.",
+        "vi": "Cũng chỉ một đơn vị cảnh sát hay quân đội."
+      }
+    },
+    {
+      "id": "v-malbouffe",
+      "fr": "malbouffe",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "malbouffes",
+      "ipa": "mal.buf",
+      "en": "junk food, bad eating",
+      "vi": "đồ ăn kém chất lượng, ăn uống không lành mạnh",
+      "ex": {
+        "fr": "La malbouffe touche beaucoup de jeunes.",
+        "en": "Junk food affects many young people.",
+        "vi": "Đồ ăn kém chất lượng ảnh hưởng đến nhiều người trẻ."
+      },
+      "note": {
+        "en": "Informal but common in the press; from mal + bouffe (familiar: food).",
+        "vi": "Thân mật nhưng phổ biến trên báo chí; từ mal + bouffe (thân mật: đồ ăn)."
+      }
+    },
+    {
+      "id": "v-cantine",
+      "fr": "cantine",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "cantines",
+      "ipa": "kɑ̃.tin",
+      "en": "canteen (school, work)",
+      "vi": "căng tin",
+      "ex": {
+        "fr": "À la cantine, les enfants goûtent de nouveaux plats.",
+        "en": "At the canteen, children taste new dishes.",
+        "vi": "Ở căng tin, trẻ em được nếm những món mới."
+      },
+      "note": null
+    },
+    {
+      "id": "v-equilibre",
+      "fr": "équilibré",
+      "pos": "adjective",
+      "ipa": "e.ki.li.bʁe",
+      "en": "balanced",
+      "vi": "cân bằng",
+      "ex": {
+        "fr": "Un repas équilibré, c’est des légumes, des protéines et du pain.",
+        "en": "A balanced meal means vegetables, protein and bread.",
+        "vi": "Một bữa ăn cân bằng gồm rau, chất đạm và bánh mì."
+      },
+      "note": {
+        "en": "Feminine équilibrée.",
+        "vi": "Giống cái équilibrée."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w51d05-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-oral-complet"
+      ],
+      "title": {
+        "en": "New words: kitchens and canteens",
+        "vi": "Từ mới: bếp và căng tin"
+      },
+      "words": [
+        "v-brigade",
+        "v-malbouffe",
+        "v-cantine",
+        "v-equilibre"
+      ],
+      "steps": [
+        {
+          "id": "w51d05-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "food",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "la brigade",
+                {
+                  "en": "kitchen team",
+                  "vi": "đội bếp"
+                }
+              ],
+              [
+                "la malbouffe",
+                {
+                  "en": "junk food",
+                  "vi": "đồ ăn kém chất lượng"
+                }
+              ],
+              [
+                "la cantine",
+                {
+                  "en": "canteen",
+                  "vi": "căng tin"
+                }
+              ],
+              [
+                "équilibré",
+                {
+                  "en": "balanced",
+                  "vi": "cân bằng"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w51d05-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 9,
+        "60": 12
+      },
+      "outcomes": [
+        "o-oral-complet",
+        "o-paraphrase"
+      ],
+      "title": {
+        "en": "Linking the monologue, and paraphrasing",
+        "vi": "Nối các phần độc thoại, và diễn đạt vòng"
+      },
+      "grammarTopic": {
+        "id": "g-oral-liens",
+        "level": "b2",
+        "title": {
+          "en": "Linking the parts of a monologue (Je commencerai par… ; J’en viens maintenant à… ; Pour conclure…) and paraphrasing a missing word (c’est une sorte de… ; ce qu’on appelle… ; c’est ce qui sert à…)",
+          "vi": "Nối các phần độc thoại (Je commencerai par… ; J’en viens maintenant à… ; Pour conclure…) và diễn đạt vòng khi thiếu từ (c’est une sorte de… ; ce qu’on appelle… ; c’est ce qui sert à…)"
+        }
+      },
+      "steps": [
+        {
+          "id": "w51d05-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Two tool kits",
+            "vi": "Hai bộ công cụ"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Need",
+                  "vi": "Nhu cầu"
+                },
+                {
+                  "en": "Phrases",
+                  "vi": "Cách nói"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "announce and move on",
+                    "vi": "giới thiệu và chuyển ý"
+                  },
+                  "Je commencerai par… · J’en viens maintenant à… · Passons à… · Pour conclure…"
+                ],
+                [
+                  {
+                    "en": "a word is missing",
+                    "vi": "thiếu một từ"
+                  },
+                  "C’est une sorte de… · C’est ce qui sert à… · Ce qu’on appelle, je crois, …"
+                ],
+                [
+                  {
+                    "en": "you did not understand",
+                    "vi": "bạn không hiểu"
+                  },
+                  "Pourriez-vous reformuler votre question, s’il vous plaît ?"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "The manual asks for a clear, argued monologue with an introduction, a development and a conclusion, and varied connectors; in the débat, it allows you to ask the examiner to rephrase. Paraphrasing a missing word is the course’s advice: keep talking rather than stop.",
+                "vi": "Sổ tay yêu cầu một bài độc thoại rõ ràng, có lập luận, có mở bài, thân bài và kết luận, với các từ nối đa dạng; trong phần tranh luận, bạn được nhờ giám khảo nói lại. Diễn đạt vòng khi thiếu từ là lời khuyên của khóa học: hãy tiếp tục nói thay vì dừng lại."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w51d05-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "presentations",
+            "prompt": {
+              "en": "You finish your first argument and start the second. You say…",
+              "vi": "Bạn kết thúc lý lẽ thứ nhất và bắt đầu lý lẽ thứ hai. Bạn nói…"
+            },
+            "options": [
+              "Pour conclure…",
+              "Je commencerai par…",
+              "J’en viens maintenant à mon deuxième argument."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "J’en viens à… = I now come to…",
+              "vi": "J’en viens à… = giờ tôi chuyển sang…"
+            }
+          }
+        },
+        {
+          "id": "w51d05-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "presentations",
+            "prompt": {
+              "en": "You have forgotten the word « louche » (ladle). You say…",
+              "vi": "Bạn quên từ « louche » (cái muôi). Bạn nói…"
+            },
+            "options": [
+              "Je ne sais pas.",
+              "Passons à autre chose.",
+              "C’est ce qui sert à servir la soupe."
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "Describe its use: c’est ce qui sert à…",
+              "vi": "Mô tả công dụng: c’est ce qui sert à…"
+            }
+          }
+        },
+        {
+          "id": "w51d05-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "presentations",
+            "prompt": {
+              "en": "« Je … par présenter le document. » (commencer, futur simple)",
+              "vi": "« Je … par présenter le document. » (commencer, futur simple)"
+            },
+            "options": [
+              "commencerai",
+              "commencerais",
+              "commence"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Announcing a plan: futur simple, je commencerai.",
+              "vi": "Giới thiệu dàn ý: futur simple, je commencerai."
+            }
+          }
+        },
+        {
+          "id": "w51d05-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "presentations",
+            "prompt": {
+              "en": "Put the linking phrases of a monologue in order.",
+              "vi": "Sắp xếp các cụm nối của bài độc thoại."
+            },
+            "tokens": [
+              "Pour conclure, je pense qu’il faut essayer.",
+              "Je commencerai par les avantages.",
+              "J’en viens maintenant aux limites."
+            ],
+            "answer": [
+              "Je commencerai par les avantages.",
+              "J’en viens maintenant aux limites.",
+              "Pour conclure, je pense qu’il faut essayer."
+            ],
+            "explanation": {
+              "en": "Start → move on → conclude.",
+              "vi": "Bắt đầu → chuyển ý → kết luận."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w51d05-pron",
+      "type": "pronunciation",
+      "skill": "pronunciation",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-oral-complet"
+      ],
+      "title": {
+        "en": "Pronunciation: pausing in the right place",
+        "vi": "Phát âm: ngắt nghỉ đúng chỗ"
+      },
+      "steps": [
+        {
+          "id": "w51d05-p-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Pauses that help the listener",
+            "vi": "Những chỗ ngắt giúp người nghe"
+          },
+          "blocks": [
+            {
+              "t": "p",
+              "text": {
+                "en": "Pause after a linking phrase (« Pour conclure, | je pense… »), never in the middle of a group (« la | cantine »). The manual’s grid looks for a natural pace, neither too fast nor too slow, and varied intonation.",
+                "vi": "Hãy ngắt sau một cụm nối (« Pour conclure, | je pense… »), đừng bao giờ ngắt giữa một nhóm từ (« la | cantine »). Lưới chấm của sổ tay tìm một tốc độ tự nhiên, không quá nhanh cũng không quá chậm, và ngữ điệu đa dạng."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w51d05-p-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "intonation",
+            "prompt": {
+              "en": "Where is the best pause? « Pour conclure je pense que la cantine peut enseigner le goût. »",
+              "vi": "Chỗ ngắt tốt nhất ở đâu? « Pour conclure je pense que la cantine peut enseigner le goût. »"
+            },
+            "options": [
+              "after « la »",
+              "after « Pour conclure »",
+              "after « le »"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "After the linking phrase.",
+              "vi": "Sau cụm nối."
+            },
+            "optionsVi": [
+              "sau « la »",
+              "sau « Pour conclure »",
+              "sau « le »"
+            ]
+          }
+        },
+        {
+          "id": "w51d05-p-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "pronunciation",
+            "topic": "intonation",
+            "prompt": {
+              "en": "According to the manual’s grid, a good pace is…",
+              "vi": "Theo lưới chấm của sổ tay, tốc độ nói tốt là…"
+            },
+            "options": [
+              "as fast as possible",
+              "natural, neither too fast nor too slow",
+              "very slow"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "« J’ai un débit de parole naturel, je ne parle ni trop vite ni trop lentement. »",
+              "vi": "« J’ai un débit de parole naturel, je ne parle ni trop vite ni trop lentement. »"
+            },
+            "optionsVi": [
+              "càng nhanh càng tốt",
+              "tự nhiên, không quá nhanh cũng không quá chậm",
+              "rất chậm"
+            ]
+          }
+        },
+        {
+          "id": "w51d05-p-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "Pour conclure, je pense que la cantine peut enseigner le goût."
+            ],
+            "explanation": {
+              "en": "Pause after « Pour conclure ».",
+              "vi": "Ngắt sau « Pour conclure »."
+            },
+            "audio": "Pour conclure, je pense que la cantine peut enseigner le goût.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w51d05-listen",
+      "type": "listening",
+      "skill": "listening",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-oral-complet",
+        "o-paraphrase"
+      ],
+      "title": {
+        "en": "Listening: Minh’s mock oral",
+        "vi": "Nghe: buổi thi nói thử của Minh"
+      },
+      "steps": [
+        {
+          "id": "w51d05-l-d1",
+          "kind": "dialogue",
+          "heading": {
+            "en": "« Faut-il apprendre à cuisiner à l’école ? »",
+            "vi": "« Có nên học nấu ăn ở trường không? »"
+          },
+          "context": {
+            "en": "Friday 15 October, 18 h, at Karim’s café. Minh drew two subjects and chose this one; after 30 minutes of preparation, he speaks. Linh plays the examiner (vous); Mei keeps time.",
+            "vi": "Thứ sáu, ngày 15 tháng mười, 18 giờ, ở quán cà phê của Karim. Minh đã bốc hai đề và chọn đề này; sau 30 phút chuẩn bị, cậu bắt đầu nói. Linh đóng vai giám khảo (xưng vous); Mei bấm giờ."
+          },
+          "lines": [
+            {
+              "sp": "Minh",
+              "fr": "Ce document traite de la place de la cuisine à l’école. Il pose le problème de la malbouffe chez les jeunes. Faut-il donc apprendre à cuisiner à l’école ? Je commencerai par les avantages, puis j’en viendrai aux limites.",
+              "en": "This document deals with the place of cooking at school. It raises the problem of junk food among young people. So should children learn to cook at school? I will start with the advantages, then come to the limits.",
+              "vi": "Tài liệu này nói về vị trí của việc nấu ăn ở trường học. Nó đặt ra vấn đề đồ ăn kém chất lượng ở giới trẻ. Vậy có nên học nấu ăn ở trường không? Tôi sẽ bắt đầu bằng những lợi ích, rồi đến những giới hạn."
+            },
+            {
+              "sp": "Minh",
+              "fr": "Tout d’abord, savoir cuisiner, c’est savoir manger équilibré. En France, la cuisine a même ses classiques : Auguste Escoffier a publié Le Guide culinaire en 1903, et il a organisé la cuisine en brigade, où chacun a son poste.",
+              "en": "First of all, knowing how to cook means knowing how to eat a balanced diet. In France, cooking even has its classics: Auguste Escoffier published Le Guide culinaire in 1903, and organised the kitchen as a brigade, where everyone has their station.",
+              "vi": "Trước hết, biết nấu ăn là biết ăn uống cân bằng. Ở Pháp, ẩm thực thậm chí có những tác phẩm kinh điển: Auguste Escoffier đã xuất bản cuốn Le Guide culinaire năm 1903, và tổ chức nhà bếp thành đội bếp, nơi mỗi người có vị trí riêng."
+            },
+            {
+              "sp": "Minh",
+              "fr": "J’en viens maintenant aux limites. Il faut du matériel, des… comment dire… c’est ce qui sert à cuire, sur la table de cuisine…",
+              "en": "I now come to the limits. You need equipment, some… how can I put it… the thing used for cooking, on the kitchen table…",
+              "vi": "Giờ tôi chuyển sang những giới hạn. Cần có dụng cụ, những… nói thế nào nhỉ… cái dùng để nấu, trên bàn bếp…"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Des plaques de cuisson ?",
+              "en": "Hobs?",
+              "vi": "Bếp điện à?"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Voilà, des plaques de cuisson, et des professeurs formés. Pour conclure, je pense que la cantine peut déjà enseigner le goût, même sans cours de cuisine.",
+              "en": "That’s it, hobs, and trained teachers. To conclude, I think the canteen can already teach taste, even without cooking classes.",
+              "vi": "Đúng rồi, bếp điện, và giáo viên được đào tạo. Để kết luận, tôi nghĩ rằng căng tin đã có thể dạy về vị giác, ngay cả khi không có giờ học nấu ăn."
+            },
+            {
+              "sp": "Mei",
+              "fr": "Six minutes dix. Tu es dans les temps !",
+              "en": "Six minutes ten. You’re within the time!",
+              "vi": "Sáu phút mười giây. Cậu vẫn trong thời gian cho phép!"
+            },
+            {
+              "sp": "Linh",
+              "fr": "Merci. Je ne suis pas convaincue : les parents ne devraient-ils pas apprendre la cuisine à leurs enfants ?",
+              "en": "Thank you. I’m not convinced: shouldn’t parents teach their children to cook?",
+              "vi": "Cảm ơn. Tôi chưa bị thuyết phục: chẳng lẽ cha mẹ không nên dạy con cái nấu ăn sao?"
+            },
+            {
+              "sp": "Minh",
+              "fr": "Je comprends ce que vous dites, mais beaucoup de parents travaillent tard. L’école, elle, est là pour tous les enfants.",
+              "en": "I understand what you are saying, but many parents work late. School, on the other hand, is there for all children.",
+              "vi": "Tôi hiểu điều chị nói, nhưng nhiều cha mẹ làm việc muộn. Còn trường học thì ở đó cho tất cả trẻ em."
+            }
+          ],
+          "glossary": [
+            [
+              "une plaque de cuisson",
+              {
+                "en": "a hob, a cooking plate",
+                "vi": "bếp (điện, từ)"
+              }
+            ],
+            [
+              "formé",
+              {
+                "en": "trained",
+                "vi": "được đào tạo"
+              }
+            ],
+            [
+              "dans les temps",
+              {
+                "en": "within the time limit",
+                "vi": "trong thời gian cho phép"
+              }
+            ],
+            [
+              "Le Guide culinaire",
+              {
+                "en": "Escoffier’s reference book of French cooking (1903)",
+                "vi": "sách tham khảo về ẩm thực Pháp của Escoffier (1903)"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "w51d05-l-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "presentations",
+            "prompt": {
+              "en": "1. How does Minh start his monologue?",
+              "vi": "1. Minh bắt đầu bài độc thoại thế nào?"
+            },
+            "options": [
+              "with his opinion",
+              "with the theme, the problem, the question and the plan",
+              "with a joke"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "The structure the manual describes.",
+              "vi": "Cấu trúc mà sổ tay mô tả."
+            },
+            "optionsVi": [
+              "bằng ý kiến của mình",
+              "bằng chủ đề, vấn đề, câu hỏi và dàn ý",
+              "bằng một câu đùa"
+            ]
+          }
+        },
+        {
+          "id": "w51d05-l-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "2. What did Auguste Escoffier publish in 1903?",
+              "vi": "2. Năm 1903, Auguste Escoffier đã xuất bản gì?"
+            },
+            "options": [
+              "a novel",
+              "Le Guide culinaire",
+              "a newspaper"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Le Guide culinaire, 1903.",
+              "vi": "Le Guide culinaire, 1903."
+            },
+            "optionsVi": [
+              "một cuốn tiểu thuyết",
+              "Le Guide culinaire",
+              "một tờ báo"
+            ]
+          }
+        },
+        {
+          "id": "w51d05-l-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "culture",
+            "prompt": {
+              "en": "3. What is a kitchen « brigade », as Minh describes it?",
+              "vi": "3. Theo Minh mô tả, « brigade » trong bếp là gì?"
+            },
+            "options": [
+              "a team where everyone has their station",
+              "a police unit",
+              "a cooking competition"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "« où chacun a son poste ».",
+              "vi": "« où chacun a son poste » (mỗi người có vị trí riêng)."
+            },
+            "optionsVi": [
+              "một đội mà mỗi người có vị trí riêng",
+              "một đơn vị cảnh sát",
+              "một cuộc thi nấu ăn"
+            ]
+          }
+        },
+        {
+          "id": "w51d05-l-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "presentations",
+            "prompt": {
+              "en": "4. Minh forgets a word. What does he do?",
+              "vi": "4. Minh quên một từ. Cậu làm gì?"
+            },
+            "options": [
+              "He stops talking",
+              "He paraphrases: « c’est ce qui sert à cuire »",
+              "He speaks English"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A paraphrase keeps the talk going.",
+              "vi": "Diễn đạt vòng giúp bài nói tiếp tục."
+            },
+            "optionsVi": [
+              "Cậu ngừng nói",
+              "Cậu diễn đạt vòng: « c’est ce qui sert à cuire »",
+              "Cậu nói tiếng Anh"
+            ]
+          }
+        },
+        {
+          "id": "w51d05-l-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "exams",
+            "prompt": {
+              "en": "5. Is Minh’s monologue within the time of part 1 (5 to 7 minutes)?",
+              "vi": "5. Bài độc thoại của Minh có nằm trong thời gian phần 1 (5 đến 7 phút) không?"
+            },
+            "options": [
+              "Yes: six minutes ten",
+              "No: too short",
+              "No: too long"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "« Six minutes dix. Tu es dans les temps ! »",
+              "vi": "« Six minutes dix. Tu es dans les temps ! »"
+            },
+            "optionsVi": [
+              "Có: sáu phút mười giây",
+              "Không: quá ngắn",
+              "Không: quá dài"
+            ]
+          }
+        },
+        {
+          "id": "w51d05-l-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "listening",
+            "topic": "debate",
+            "prompt": {
+              "en": "6. How does Minh answer the examiner’s objection?",
+              "vi": "6. Minh trả lời phản bác của giám khảo thế nào?"
+            },
+            "options": [
+              "He agrees and stops",
+              "He concedes, then gives a counter-argument",
+              "He asks for a rephrase"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "« Je comprends ce que vous dites, mais… » (candidate manual).",
+              "vi": "« Je comprends ce que vous dites, mais… » (sổ tay thí sinh)."
+            },
+            "optionsVi": [
+              "Cậu đồng ý và dừng lại",
+              "Cậu nhượng bộ, rồi đưa ra phản lý lẽ",
+              "Cậu nhờ nói lại câu hỏi"
+            ]
+          }
+        },
+        {
+          "id": "w51d05-l-dict1",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "listening",
+            "topic": "dictation",
+            "prompt": {
+              "en": "Dictation: listen and write what you hear.",
+              "vi": "Chính tả: nghe và viết lại những gì bạn nghe."
+            },
+            "accepted": [
+              "J’en viens maintenant aux limites."
+            ],
+            "explanation": {
+              "en": "venir à + les = aux.",
+              "vi": "venir à + les = aux."
+            },
+            "audio": "J’en viens maintenant aux limites.",
+            "dictation": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "w51d05-speak",
+      "type": "speaking",
+      "skill": "speaking",
+      "minutes": {
+        "45": 10,
+        "60": 13
+      },
+      "outcomes": [
+        "o-oral-complet",
+        "o-paraphrase"
+      ],
+      "title": {
+        "en": "Speaking: your mock oral",
+        "vi": "Nói: buổi thi nói thử của bạn"
+      },
+      "steps": [
+        {
+          "id": "w51d05-s1",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Part 1 (practise 2–3 minutes here; 5 to 7 in the exam): present the subject « Faut-il apprendre à cuisiner à l’école ? » — theme, problématique, plan, one argument with an example, a conclusion. Use Je commencerai par…, J’en viens à…, Pour conclure…",
+            "vi": "Phần 1 (ở đây luyện 2–3 phút; trong kỳ thi là 5 đến 7 phút): trình bày đề « Faut-il apprendre à cuisiner à l’école ? » — chủ đề, vấn đề, dàn ý, một lý lẽ có ví dụ, kết luận. Dùng Je commencerai par…, J’en viens à…, Pour conclure…"
+          },
+          "question": "Présentez votre point de vue.",
+          "reference": "Ce document traite de la cuisine à l’école. Il pose le problème de la malbouffe. Je commencerai par les avantages : savoir cuisiner, c’est savoir manger équilibré ; par exemple, un enfant qui prépare une soupe mange plus de légumes. J’en viens maintenant aux limites : il faut du matériel et des professeurs formés. Pour conclure, je pense que l’école peut commencer par la cantine."
+        },
+        {
+          "id": "w51d05-s2",
+          "kind": "speak",
+          "skill": "speaking",
+          "prompt": {
+            "en": "Part 2: the examiner objects « C’est le rôle des parents, pas de l’école. » Concede with a phrase from the manual, then defend your view with an example.",
+            "vi": "Phần 2: giám khảo phản bác « Đó là vai trò của cha mẹ, không phải của nhà trường. » Hãy nhượng bộ bằng một câu từ sổ tay, rồi bảo vệ quan điểm với một ví dụ."
+          },
+          "question": "C’est le rôle des parents, pas de l’école.",
+          "reference": "Oui, c’est vrai, les parents ont un rôle important. Toutefois, tous les parents n’ont pas le temps de cuisiner ; par exemple, beaucoup rentrent tard le soir. L’école, elle, peut offrir la même chance à tous les enfants."
+        },
+        {
+          "id": "w51d05-s3",
+          "kind": "speak",
+          "skill": "speaking",
+          "optional45": true,
+          "prompt": {
+            "en": "You do not know the word for « whisk » (le fouet). Paraphrase it in one sentence.",
+            "vi": "Bạn không biết từ « cái đánh trứng » (le fouet). Hãy diễn đạt vòng trong một câu."
+          },
+          "question": "Et pour faire une mousse au chocolat ?",
+          "reference": "Il faut… c’est une sorte de petit outil en métal, c’est ce qui sert à battre les œufs très vite."
+        }
+      ]
+    },
+    {
+      "id": "w51d05-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-oral-complet"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w51d05-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "exams",
+            "prompt": {
+              "en": "Before the DELF B2 oral, you…",
+              "vi": "Trước phần thi nói DELF B2, bạn…"
+            },
+            "options": [
+              "choose any subject you like",
+              "draw two subjects and choose one",
+              "have no preparation"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "« Vous tirez au sort deux sujets. Vous en choisissez un. » 30 minutes of preparation (FEI).",
+              "vi": "« Vous tirez au sort deux sujets. Vous en choisissez un. » 30 phút chuẩn bị (FEI)."
+            },
+            "optionsVi": [
+              "chọn đề nào cũng được",
+              "bốc hai đề và chọn một",
+              "không có thời gian chuẩn bị"
+            ]
+          }
+        },
+        {
+          "id": "w51d05-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "presentations",
+            "prompt": {
+              "en": "« C’est ce qui sert à… » is used to…",
+              "vi": "« C’est ce qui sert à… » dùng để…"
+            },
+            "options": [
+              "describe a missing word by its use",
+              "conclude",
+              "disagree"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Paraphrase.",
+              "vi": "Diễn đạt vòng."
+            },
+            "optionsVi": [
+              "mô tả từ bị thiếu qua công dụng",
+              "kết luận",
+              "phản đối"
+            ]
+          }
+        },
+        {
+          "id": "w51d05-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Auguste Escoffier is known for…",
+              "vi": "Auguste Escoffier nổi tiếng nhờ…"
+            },
+            "options": [
+              "Le Guide culinaire (1903) and the kitchen brigade",
+              "inventing the baguette",
+              "the first café in Paris"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A great name of French cuisine.",
+              "vi": "Một tên tuổi lớn của ẩm thực Pháp."
+            },
+            "optionsVi": [
+              "Le Guide culinaire (1903) và đội bếp",
+              "phát minh ra bánh mì baguette",
+              "quán cà phê đầu tiên ở Paris"
+            ]
+          }
+        },
+        {
+          "id": "w51d05-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "correspondence",
+            "prompt": {
+              "en": "Review (Thursday): the closing formula of a formal letter starts with…",
+              "vi": "Ôn (thứ Năm): công thức kết thư trang trọng bắt đầu bằng…"
+            },
+            "options": [
+              "Je vous prie d’agréer…",
+              "Bisous…",
+              "À plus…"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Formal register.",
+              "vi": "Văn phong trang trọng."
+            },
+            "optionsVi": [
+              "Je vous prie d’agréer…",
+              "Bisous…",
+              "À plus…"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

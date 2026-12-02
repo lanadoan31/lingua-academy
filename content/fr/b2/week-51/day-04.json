@@ -1,0 +1,855 @@
+{
+  "id": "fr-delf-b2-w51-d04",
+  "language": "fr",
+  "level": "b2",
+  "week": 51,
+  "day": 4,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-02",
+    "aiReview": {
+      "date": "2026-12-02",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "Day 4: the argued formal letter (layout, opening and closing formulas, register, the hour planned). Story: Thursday 14 October, Linh writes in support of the Café de la Place's request to enlarge its terrace. Culture: the Procope (1686, « often presented as » the oldest café in Paris; Voltaire and Diderot hedged), Sartre and Beauvoir at the Café de Flore in the 1940s. Review: continuity — Karim is a waiter, not the owner, and the café already has a terrace (fixed while drafting); hints accept « Monsieur le Maire », « j'admets », « notamment »; two untaught words in the model replaced; Vietnamese word order in a question."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "The argued formal letter — the café terrace",
+    "vi": "Thư trang trọng nghị luận — khu bàn ngoài trời của quán"
+  },
+  "prerequisites": [
+    "fr-delf-b2-w51-d03"
+  ],
+  "outcomes": [
+    {
+      "id": "o-lettre-formelle",
+      "en": "Write an argued formal letter with the right layout, formulas and register.",
+      "vi": "Viết một lá thư trang trọng có lập luận với bố cục, công thức và văn phong đúng."
+    },
+    {
+      "id": "o-compter",
+      "en": "Plan your hour: plan, write, count your words, reread.",
+      "vi": "Phân bổ một tiếng: lập dàn ý, viết, đếm từ, đọc lại."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-terrasse",
+      "fr": "terrasse",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "terrasses",
+      "ipa": "tɛ.ʁas",
+      "en": "café terrace (tables outside)",
+      "vi": "khu bàn ngoài trời (của quán cà phê)",
+      "ex": {
+        "fr": "On prend un café en terrasse ?",
+        "en": "Shall we have a coffee outside?",
+        "vi": "Mình uống cà phê ở bàn ngoài trời nhé?"
+      },
+      "note": {
+        "en": "en terrasse = at a table outside.",
+        "vi": "en terrasse = ngồi bàn ngoài trời."
+      }
+    },
+    {
+      "id": "v-comptoir",
+      "fr": "comptoir",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "comptoirs",
+      "ipa": "kɔ̃.twaʁ",
+      "en": "counter, bar",
+      "vi": "quầy",
+      "ex": {
+        "fr": "Un café au comptoir coûte moins cher.",
+        "en": "A coffee at the counter costs less.",
+        "vi": "Một ly cà phê uống ở quầy rẻ hơn."
+      },
+      "note": null
+    },
+    {
+      "id": "v-riverain",
+      "fr": "riverain",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "riverains",
+      "ipa": "ʁi.vʁɛ̃",
+      "en": "local resident (living along a street)",
+      "vi": "cư dân sống dọc phố",
+      "ex": {
+        "fr": "Les riverains craignent le bruit.",
+        "en": "Local residents fear the noise.",
+        "vi": "Cư dân trong phố lo ngại tiếng ồn."
+      },
+      "note": {
+        "en": "Feminine riveraine.",
+        "vi": "Giống cái riveraine."
+      }
+    },
+    {
+      "id": "v-solliciter",
+      "fr": "solliciter",
+      "pos": "verb",
+      "ipa": "sɔ.li.si.te",
+      "en": "to request (formal)",
+      "vi": "thỉnh cầu, xin (trang trọng)",
+      "ex": {
+        "fr": "Le café sollicite une autorisation.",
+        "en": "The café is requesting a permit.",
+        "vi": "Quán cà phê xin một giấy phép."
+      },
+      "note": {
+        "en": "Formal; in everyday French: demander.",
+        "vi": "Trang trọng; trong tiếng Pháp hằng ngày: demander."
+      }
+    },
+    {
+      "id": "v-favorable",
+      "fr": "favorable",
+      "pos": "adjective",
+      "ipa": "fa.vɔ.ʁabl",
+      "en": "in favour; favourable",
+      "vi": "ủng hộ; thuận lợi",
+      "ex": {
+        "fr": "Je suis favorable à ce projet.",
+        "en": "I am in favour of this project.",
+        "vi": "Tôi ủng hộ dự án này."
+      },
+      "note": {
+        "en": "être favorable à ≠ être opposé à.",
+        "vi": "être favorable à ≠ être opposé à."
+      }
+    },
+    {
+      "id": "v-nuisance",
+      "fr": "nuisance",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "nuisances",
+      "ipa": "nɥi.zɑ̃s",
+      "en": "nuisance, disturbance",
+      "vi": "sự phiền nhiễu",
+      "ex": {
+        "fr": "Les nuisances sonores inquiètent les voisins.",
+        "en": "Noise disturbance worries the neighbours.",
+        "vi": "Tiếng ồn gây phiền khiến hàng xóm lo lắng."
+      },
+      "note": {
+        "en": "Often plural: les nuisances sonores = noise.",
+        "vi": "Thường ở số nhiều: les nuisances sonores = tiếng ồn."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w51d04-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 6,
+        "60": 8
+      },
+      "outcomes": [
+        "o-lettre-formelle"
+      ],
+      "title": {
+        "en": "New words: the café and the street",
+        "vi": "Từ mới: quán cà phê và đường phố"
+      },
+      "words": [
+        "v-terrasse",
+        "v-comptoir",
+        "v-riverain",
+        "v-solliciter",
+        "v-favorable",
+        "v-nuisance"
+      ],
+      "steps": [
+        {
+          "id": "w51d04-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "correspondence",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "la terrasse",
+                {
+                  "en": "café terrace",
+                  "vi": "bàn ngoài trời"
+                }
+              ],
+              [
+                "le comptoir",
+                {
+                  "en": "counter",
+                  "vi": "quầy"
+                }
+              ],
+              [
+                "le riverain",
+                {
+                  "en": "local resident",
+                  "vi": "cư dân trong phố"
+                }
+              ],
+              [
+                "solliciter",
+                {
+                  "en": "to request (formal)",
+                  "vi": "thỉnh cầu"
+                }
+              ],
+              [
+                "favorable",
+                {
+                  "en": "in favour",
+                  "vi": "ủng hộ"
+                }
+              ],
+              [
+                "la nuisance",
+                {
+                  "en": "disturbance",
+                  "vi": "sự phiền nhiễu"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w51d04-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 13,
+        "60": 17
+      },
+      "outcomes": [
+        "o-lettre-formelle",
+        "o-compter"
+      ],
+      "title": {
+        "en": "The argued formal letter",
+        "vi": "Thư trang trọng có lập luận"
+      },
+      "grammarTopic": {
+        "id": "g-lettre-argumentee",
+        "level": "b2",
+        "title": {
+          "en": "The argued formal letter: layout, opening (Madame, Monsieur ; Je me permets de vous écrire afin de…), argument (thèse, arguments, concession, request), closing formula (Je vous prie d’agréer, Madame, Monsieur, l’expression de mes salutations distinguées); vous throughout; planning the hour",
+          "vi": "Thư trang trọng có lập luận: bố cục, mở đầu (Madame, Monsieur ; Je me permets de vous écrire afin de…), lập luận (luận điểm, lý lẽ, nhượng bộ, yêu cầu), công thức kết thư (Je vous prie d’agréer, Madame, Monsieur, l’expression de mes salutations distinguées); dùng vous suốt thư; phân bổ thời gian"
+        }
+      },
+      "steps": [
+        {
+          "id": "w51d04-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "The letter in five blocks",
+            "vi": "Lá thư trong năm khối"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Block",
+                  "vi": "Khối"
+                },
+                {
+                  "en": "Content",
+                  "vi": "Nội dung"
+                },
+                {
+                  "en": "Formula",
+                  "vi": "Công thức"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "heading",
+                    "vi": "đầu thư"
+                  },
+                  {
+                    "en": "your name and address, the recipient, place and date, the subject (Objet)",
+                    "vi": "tên và địa chỉ của bạn, người nhận, nơi và ngày, chủ đề (Objet)"
+                  },
+                  "Lyon, le 14 octobre 2027 · Objet : demande de terrasse"
+                ],
+                [
+                  {
+                    "en": "opening",
+                    "vi": "mở đầu"
+                  },
+                  {
+                    "en": "who you are and why you write",
+                    "vi": "bạn là ai và vì sao viết"
+                  },
+                  "Madame, Monsieur, · Je me permets de vous écrire afin de…"
+                ],
+                [
+                  {
+                    "en": "argument",
+                    "vi": "lập luận"
+                  },
+                  {
+                    "en": "your position, two arguments with examples, one concession",
+                    "vi": "lập trường của bạn, hai lý lẽ có ví dụ, một sự nhượng bộ"
+                  },
+                  "Tout d’abord… · De plus… · Certes…, mais…"
+                ],
+                [
+                  {
+                    "en": "request",
+                    "vi": "yêu cầu"
+                  },
+                  {
+                    "en": "what you ask for, politely",
+                    "vi": "điều bạn đề nghị, một cách lịch sự"
+                  },
+                  "C’est pourquoi je vous serais reconnaissant(e) de…"
+                ],
+                [
+                  {
+                    "en": "closing",
+                    "vi": "kết thư"
+                  },
+                  {
+                    "en": "the formula, then your signature",
+                    "vi": "công thức, rồi chữ ký"
+                  },
+                  "Je vous prie d’agréer, Madame, Monsieur, l’expression de mes salutations distinguées."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "In one hour, a possible plan (the course’s advice): 10 minutes to read the subject and plan on the draft paper, 35 minutes to write, 5 minutes to count your words and write the number at the bottom of your paper, 10 minutes to reread. The manual reminds you that « le brouillon n’est pas corrigé » and that you must write at least 250 words.",
+                "vi": "Trong một tiếng, một cách phân bổ (lời khuyên của khóa học): 10 phút đọc đề và lập dàn ý trên giấy nháp, 35 phút viết, 5 phút đếm từ và ghi số từ ở cuối bài, 10 phút đọc lại. Sổ tay nhắc rằng « le brouillon n’est pas corrigé » (giấy nháp không được chấm) và phải viết ít nhất 250 từ."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w51d04-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "correspondence",
+            "prompt": {
+              "en": "The best opening for a letter to the mairie:",
+              "vi": "Câu mở đầu tốt nhất cho thư gửi tòa thị chính:"
+            },
+            "options": [
+              "Salut !",
+              "Madame, Monsieur,",
+              "Coucou la mairie,"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Formal letter, unknown recipient: Madame, Monsieur,",
+              "vi": "Thư trang trọng, không biết người nhận: Madame, Monsieur,"
+            }
+          }
+        },
+        {
+          "id": "w51d04-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "correspondence",
+            "prompt": {
+              "en": "« Je me permets de vous écrire … soutenir la demande du Café de la Place. »",
+              "vi": "« Je me permets de vous écrire … soutenir la demande du Café de la Place. »"
+            },
+            "options": [
+              "pour que",
+              "afin que",
+              "afin de"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "afin de + infinitive (same subject); afin que + subjunctive (week 35).",
+              "vi": "afin de + động từ nguyên mẫu (cùng chủ ngữ); afin que + subjonctif (tuần 35)."
+            }
+          }
+        },
+        {
+          "id": "w51d04-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "register",
+            "prompt": {
+              "en": "Which sentence has the wrong register for a formal letter?",
+              "vi": "Câu nào sai văn phong trong thư trang trọng?"
+            },
+            "options": [
+              "Je suis favorable à ce projet.",
+              "Du coup, c’est super pour le quartier.",
+              "Ce projet présente plusieurs avantages."
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "du coup and super are familiar (week 50).",
+              "vi": "du coup và super là thân mật (tuần 50)."
+            }
+          }
+        },
+        {
+          "id": "w51d04-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "correspondence",
+            "prompt": {
+              "en": "Complete the closing formula: « Je vous prie d’___, Madame, Monsieur, l’expression de mes salutations distinguées. » (one word)",
+              "vi": "Điền công thức kết thư: « Je vous prie d’___, Madame, Monsieur, l’expression de mes salutations distinguées. » (một từ)"
+            },
+            "accepted": [
+              "agréer"
+            ],
+            "explanation": {
+              "en": "agréer (week 45).",
+              "vi": "agréer (tuần 45)."
+            },
+            "frame": "Je vous prie d’___"
+          }
+        },
+        {
+          "id": "w51d04-g-e5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "correspondence",
+            "prompt": {
+              "en": "« Je vous serais reconnaissante de bien vouloir … ma demande. »",
+              "vi": "« Je vous serais reconnaissante de bien vouloir … ma demande. »"
+            },
+            "options": [
+              "examiner",
+              "examinez",
+              "examinant"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "bien vouloir + infinitive.",
+              "vi": "bien vouloir + động từ nguyên mẫu."
+            }
+          }
+        },
+        {
+          "id": "w51d04-g-e6",
+          "kind": "ex",
+          "ex": {
+            "type": "order",
+            "competency": "grammar",
+            "topic": "correspondence",
+            "prompt": {
+              "en": "Put the blocks of the letter in order.",
+              "vi": "Sắp xếp các khối của lá thư."
+            },
+            "tokens": [
+              "Certes, les riverains craignent le bruit, mais…",
+              "Je vous prie d’agréer l’expression de mes salutations distinguées.",
+              "Madame, Monsieur,",
+              "Je me permets de vous écrire afin de soutenir ce projet."
+            ],
+            "answer": [
+              "Madame, Monsieur,",
+              "Je me permets de vous écrire afin de soutenir ce projet.",
+              "Certes, les riverains craignent le bruit, mais…",
+              "Je vous prie d’agréer l’expression de mes salutations distinguées."
+            ],
+            "explanation": {
+              "en": "Opening → purpose → argument → closing.",
+              "vi": "Mở đầu → mục đích → lập luận → kết thư."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w51d04-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-lettre-formelle"
+      ],
+      "title": {
+        "en": "Reading: arguments from history",
+        "vi": "Đọc: lý lẽ từ lịch sử"
+      },
+      "steps": [
+        {
+          "id": "w51d04-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "Le Petit Journal de la Croix-Rousse — « Le café, une institution française »",
+            "vi": "Le Petit Journal de la Croix-Rousse — « Quán cà phê, một định chế của nước Pháp »"
+          },
+          "words": 92,
+          "origin": "original",
+          "intro": {
+            "en": "Thursday 14 October at the médiathèque. Linh looks for examples for her letter.",
+            "vi": "Thứ năm, ngày 14 tháng mười, ở thư viện. Linh tìm ví dụ cho lá thư của mình."
+          },
+          "paras": [
+            "En 1686, un Sicilien ouvre à Paris le Procope, qu’on présente souvent comme le plus ancien café de la ville. On raconte que Voltaire et Diderot y venaient discuter.",
+            "Plus tard, pendant les années 1940, Jean-Paul Sartre et Simone de Beauvoir écrivent au Café de Flore, à Saint-Germain-des-Prés. Le café devient un bureau, un salon, un lieu de débat.",
+            "Aujourd’hui encore, au comptoir ou en terrasse, le café de quartier reste un lieu où l’on se parle. Fermer un café, c’est parfois fermer la dernière place publique d’une rue."
+          ],
+          "annotations": {}
+        },
+        {
+          "id": "w51d04-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "1. The Procope opened in…",
+              "vi": "1. Quán Procope mở cửa năm…"
+            },
+            "options": [
+              "1686",
+              "1789",
+              "1940"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "« En 1686… ».",
+              "vi": "« En 1686… »."
+            }
+          }
+        },
+        {
+          "id": "w51d04-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "certainty",
+            "prompt": {
+              "en": "2. « On raconte que Voltaire et Diderot y venaient » — the author…",
+              "vi": "2. « On raconte que Voltaire et Diderot y venaient » — tác giả…"
+            },
+            "options": [
+              "presents it as a well-documented fact",
+              "reports what is said, without guaranteeing it",
+              "denies it"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "on raconte que = it is said that.",
+              "vi": "on raconte que = người ta kể rằng."
+            },
+            "optionsVi": [
+              "trình bày như một sự thật có tư liệu rõ ràng",
+              "thuật lại lời kể, không bảo đảm",
+              "phủ nhận điều đó"
+            ]
+          }
+        },
+        {
+          "id": "w51d04-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "3. Who wrote at the Café de Flore during the 1940s?",
+              "vi": "3. Ai đã viết ở Café de Flore trong những năm 1940?"
+            },
+            "options": [
+              "Voltaire and Diderot",
+              "Sartre and Simone de Beauvoir",
+              "Monet and Leblanc"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Paragraph 2.",
+              "vi": "Đoạn 2."
+            },
+            "optionsVi": [
+              "Voltaire và Diderot",
+              "Sartre và Simone de Beauvoir",
+              "Monet và Leblanc"
+            ]
+          }
+        },
+        {
+          "id": "w51d04-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "argument",
+            "prompt": {
+              "en": "4. Which sentence of the article could Linh use as an argument for the café’s terrace?",
+              "vi": "4. Linh có thể dùng câu nào trong bài báo làm lý lẽ cho khu bàn ngoài trời của quán?"
+            },
+            "options": [
+              "« En 1686, un Sicilien ouvre à Paris le Procope »",
+              "« le café de quartier reste un lieu où l’on se parle »",
+              "« Le café devient un bureau »"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A general idea that supports her position.",
+              "vi": "Một ý chung ủng hộ lập trường của cô."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w51d04-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 12,
+        "60": 16
+      },
+      "outcomes": [
+        "o-lettre-formelle",
+        "o-compter"
+      ],
+      "title": {
+        "en": "Writing: Linh’s letter",
+        "vi": "Viết: lá thư của Linh"
+      },
+      "steps": [
+        {
+          "id": "w51d04-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "The owner of the Café de la Place, where Karim works, asks the mairie d’arrondissement for permission to add four tables to the terrace. Some residents fear the noise. Write the body of a formal letter in support (120–160 words): opening, two arguments with an example, a concession about the noise, a request and the closing formula. (In the exam, the whole text must be at least 250 words.)",
+            "vi": "Chủ quán Café de la Place, nơi Karim làm việc, xin tòa thị chính quận cho phép thêm bốn bàn ở khu ngoài trời. Một số cư dân lo ngại tiếng ồn. Hãy viết phần thân một lá thư trang trọng ủng hộ (120–160 từ): mở đầu, hai lý lẽ có ví dụ, một sự nhượng bộ về tiếng ồn, một lời đề nghị và công thức kết thư. (Trong kỳ thi, toàn bài phải ít nhất 250 từ.)"
+          },
+          "model": "Madame, Monsieur,\nJe me permets de vous écrire afin de soutenir la demande du Café de la Place, qui souhaite ajouter quatre tables à sa terrasse.\nTout d’abord, une terrasse plus grande rendrait la place plus vivante : aujourd’hui, beaucoup de clients ne trouvent pas de table. De plus, le café est un lieu de rencontre pour tout le quartier ; par exemple, les étudiants du cours de français s’y retrouvent chaque semaine. Depuis le Procope, en 1686, les cafés font partie de la vie française.\nCertes, certains riverains craignent les nuisances sonores. Toutefois, le café propose de fermer la terrasse à 22 heures.\nC’est pourquoi je vous serais reconnaissante de bien vouloir examiner cette demande favorablement.\nJe vous prie d’agréer, Madame, Monsieur, l’expression de mes salutations distinguées.\nLinh Nguyen",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(madame, monsieur|monsieur le maire|madame la maire)",
+              "label": {
+                "en": "The formal opening.",
+                "vi": "Lời mở đầu trang trọng."
+              },
+              "miss": {
+                "en": "Start with Madame, Monsieur,",
+                "vi": "Bắt đầu bằng Madame, Monsieur,"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(certes|il est vrai qu|bien qu|même si|je comprends|j[’']admets|je reconnais)",
+              "label": {
+                "en": "A concession.",
+                "vi": "Một sự nhượng bộ."
+              },
+              "miss": {
+                "en": "Concede the residents’ point: Certes…, mais…",
+                "vi": "Nhượng bộ ý của cư dân: Certes…, mais…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(par exemple|ainsi,|prenons l[’']exemple|comme le montre|notamment)",
+              "label": {
+                "en": "An example.",
+                "vi": "Một ví dụ."
+              },
+              "miss": {
+                "en": "Give an example: par exemple…",
+                "vi": "Đưa ví dụ: par exemple…"
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])agréer",
+              "label": {
+                "en": "The closing formula.",
+                "vi": "Công thức kết thư."
+              },
+              "miss": {
+                "en": "End with Je vous prie d’agréer…",
+                "vi": "Kết thúc bằng Je vous prie d’agréer…"
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "vous throughout; no familiar words (du coup, super, sympa).",
+              "vi": "Dùng vous suốt thư; không dùng từ thân mật (du coup, super, sympa)."
+            },
+            {
+              "en": "Count your words and write the number at the end.",
+              "vi": "Đếm từ và ghi số từ ở cuối."
+            },
+            {
+              "en": "120–160 words.",
+              "vi": "120–160 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w51d04-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 6,
+        "60": 9
+      },
+      "outcomes": [
+        "o-lettre-formelle"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w51d04-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "exams",
+            "prompt": {
+              "en": "According to FEI, the written production can be…",
+              "vi": "Theo FEI, bài viết có thể là…"
+            },
+            "options": [
+              "a formal letter or a contribution to a forum debate",
+              "a poem",
+              "a dictation"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Text types named by FEI.",
+              "vi": "Các loại văn bản được FEI nêu."
+            },
+            "optionsVi": [
+              "một lá thư trang trọng hoặc một bài đóng góp tranh luận trên diễn đàn",
+              "một bài thơ",
+              "một bài chính tả"
+            ]
+          }
+        },
+        {
+          "id": "w51d04-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "exams",
+            "prompt": {
+              "en": "At the end of your written production, you should…",
+              "vi": "Ở cuối bài viết, bạn nên…"
+            },
+            "options": [
+              "write the number of words",
+              "draw a picture",
+              "write your score"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The candidate notes the word count at the bottom of the paper (manual).",
+              "vi": "Thí sinh ghi số từ ở cuối bài (sổ tay)."
+            },
+            "optionsVi": [
+              "ghi số từ",
+              "vẽ một bức tranh",
+              "ghi điểm của mình"
+            ]
+          }
+        },
+        {
+          "id": "w51d04-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "The Procope is often presented as…",
+              "vi": "Quán Procope thường được xem là…"
+            },
+            "options": [
+              "the oldest café in Paris",
+              "the newest café in Lyon",
+              "a museum of coffee"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Founded in 1686.",
+              "vi": "Thành lập năm 1686."
+            },
+            "optionsVi": [
+              "quán cà phê lâu đời nhất ở Paris",
+              "quán cà phê mới nhất ở Lyon",
+              "một bảo tàng cà phê"
+            ]
+          }
+        },
+        {
+          "id": "w51d04-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "presentations",
+            "prompt": {
+              "en": "Review (Wednesday): « Il … le problème de la protection des paysages. »",
+              "vi": "Ôn (thứ Tư): « Il … le problème de la protection des paysages. »"
+            },
+            "options": [
+              "pose",
+              "traite",
+              "dit"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "poser le problème de.",
+              "vi": "poser le problème de."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

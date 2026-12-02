@@ -5,12 +5,28 @@
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
 - **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (663 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (6164 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–50 authored and AI-reviewed (A1, A2, B1 and the B2 core complete; DELF B2 preparation under way) — 300 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
-- **Tests (last run 2026-12-02, after Week 50):** see the Week 50 entry below.
+- **Content:** Weeks 1–51 authored and AI-reviewed (A1, A2, B1 and the B2 core complete; DELF B2 preparation under way) — 306 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
+- **Tests (last run 2026-12-02, after Week 51):** see the Week 51 entry below.
 - **Continuing in a new session:** the automatic session chain hit its depth limit; the owner can start a new session with the message in `docs/CONTINUE.md`.
-- **Next:** Week 51 — DELF B2 preparation: writing and speaking (drafted and reviewed in the scratchpad; to be integrated next), then Week 52 (mock exam and readiness self-report). DELF facts only from `docs/DELF_B2_FACTS.md`. After Week 52: the additive « Coin culture » steps for Weeks 1–34.
+- **Next:** Week 52 — mock exam week and readiness self-report (drafted and reviewed in the scratchpad; to be integrated next). Then the additive « Coin culture » steps for Weeks 1–34 (all 204 notes drafted; independently reviewed in three batches).
 
 ## History (newest first)
+
+## 2026-12-02 — Week 51 complete (DELF B2 preparation: writing and speaking)
+
+Done
+- Six sessions, Monday 11 – Saturday 16 October 2027:
+  - **Day 1:** the written production as FEI describes it; the plan of a 250-word text; Roquefort, the first appellation d'origine.
+  - **Day 2:** reacting in a debate; the accent d'insistance; the baguette (UNESCO 2022) and the 1993 decree.
+  - **Day 3:** from a document to a problématique; the Climats of Burgundy and Champagne (UNESCO 2015); Dom Pérignon's legend.
+  - **Day 4:** the argued formal letter; the Procope and the Café de Flore.
+  - **Day 5:** a full mock oral; Escoffier and the kitchen brigade.
+  - **Day 6:** review; assessing a forum contribution; the Beaujolais nouveau at the Croix-Rousse market; 10-item check.
+  - Totals: 26 new words, 116 exercises. No new topic labels.
+- AI review pass by an independent second reader (with web checks); corrections in `docs/REVIEW_LOG.md`. Each day is stamped `published-ai-reviewed`.
+- `docs/CHARACTERS.md` updated (8 rows).
+
+Tests actually run: `npm run build` (0 errors; QA 306 days, 0 errors, 1 explained warning), `npm test` (22 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 306 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-12-02 — Week 50 complete (DELF B2 preparation: listening)
 
