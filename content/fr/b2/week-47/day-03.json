@@ -1,0 +1,914 @@
+{
+  "id": "fr-b2-w47-d03",
+  "language": "fr",
+  "level": "b2",
+  "week": 47,
+  "day": 3,
+  "version": "0.1.0",
+  "reviewStatus": "published-ai-reviewed",
+  "provenance": {
+    "author": "AI-authored (Claude, Anthropic)",
+    "created": "2026-12-02",
+    "aiReview": {
+      "date": "2026-12-02",
+      "by": "Claude (AI acting as French teacher) + automated QA",
+      "notes": "The language of advertising: imperative, direct address, superlative, nominal slogan, wordplay; persuading versus manipulating. Texts: the médiathèque's exhibition (O'Galop's Bibendum, 1898, « Nunc est bibendum »; Cassandre's « Dubo… Dubon… Dubonnet », 1932), the Petit Journal on the loi Évin (1991), the new poster of Karim's café (« Le Café de la Place »). Review: declared reading lengths were inflated → recounted; « un verre plein de… verre » → une coupe; « Restez autant que » → aussi longtemps que; « Lyon, ville de lumière » (Paris's nickname) → ville des Lumières; a « gradation » that did not grow → bon, très bon, divin; « a synthesis » for a two-sided paragraph corrected; French examples kept in French in the Vietnamese note."
+    },
+    "humanReview": null,
+    "license": "Original content for this project"
+  },
+  "title": {
+    "en": "Persuade or manipulate? — reading advertising",
+    "vi": "Thuyết phục hay thao túng? — đọc quảng cáo"
+  },
+  "prerequisites": [
+    "fr-b2-w47-d02"
+  ],
+  "outcomes": [
+    {
+      "id": "o-pub",
+      "en": "Recognise the techniques of advertising: imperative, direct address, superlative, slogan, wordplay.",
+      "vi": "Nhận ra các kỹ thuật của quảng cáo: mệnh lệnh, xưng hô trực tiếp, so sánh nhất, khẩu hiệu, chơi chữ."
+    },
+    {
+      "id": "o-lire-pub",
+      "en": "Read texts about advertising and say whether they persuade or manipulate.",
+      "vi": "Đọc các văn bản về quảng cáo và nói chúng thuyết phục hay thao túng."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v-publicite",
+      "fr": "publicité",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "publicités",
+      "ipa": "py.bli.si.te",
+      "en": "advertising, an advertisement",
+      "vi": "quảng cáo",
+      "ex": {
+        "fr": "Cette publicité est très drôle.",
+        "en": "This advert is very funny.",
+        "vi": "Quảng cáo này rất buồn cười."
+      },
+      "note": {
+        "en": "Familiar: la pub.",
+        "vi": "Thân mật: la pub."
+      }
+    },
+    {
+      "id": "v-affiche",
+      "fr": "affiche",
+      "pos": "noun",
+      "gender": "f",
+      "article": "l’",
+      "plural": "affiches",
+      "ipa": "a.fiʃ",
+      "en": "poster",
+      "vi": "áp phích",
+      "ex": {
+        "fr": "L’affiche de Cassandre est célèbre.",
+        "en": "Cassandre’s poster is famous.",
+        "vi": "Tấm áp phích của Cassandre rất nổi tiếng."
+      },
+      "note": null
+    },
+    {
+      "id": "v-slogan",
+      "fr": "slogan",
+      "pos": "noun",
+      "gender": "m",
+      "article": "le",
+      "plural": "slogans",
+      "ipa": "slɔ.ɡɑ̃",
+      "en": "slogan",
+      "vi": "khẩu hiệu",
+      "ex": {
+        "fr": "Un bon slogan est court.",
+        "en": "A good slogan is short.",
+        "vi": "Một khẩu hiệu hay thì ngắn gọn."
+      },
+      "note": null
+    },
+    {
+      "id": "v-marque",
+      "fr": "marque",
+      "pos": "noun",
+      "gender": "f",
+      "article": "la",
+      "plural": "marques",
+      "ipa": "maʁk",
+      "en": "brand",
+      "vi": "thương hiệu",
+      "ex": {
+        "fr": "Le Bibendum représente une marque de pneus.",
+        "en": "Bibendum represents a brand of tyres.",
+        "vi": "Bibendum đại diện cho một thương hiệu lốp xe."
+      },
+      "note": null
+    },
+    {
+      "id": "v-seduire",
+      "fr": "séduire",
+      "pos": "verb",
+      "ipa": "se.dɥiʁ",
+      "en": "to attract, to win over",
+      "vi": "quyến rũ, thu hút",
+      "ex": {
+        "fr": "La publicité cherche à séduire le client.",
+        "en": "Advertising tries to win the customer over.",
+        "vi": "Quảng cáo tìm cách thu hút khách hàng."
+      },
+      "note": {
+        "en": "Like conduire: il séduit, séduit (past participle).",
+        "vi": "Chia như conduire: il séduit, séduit (phân từ quá khứ)."
+      }
+    },
+    {
+      "id": "v-interdire",
+      "fr": "interdire",
+      "pos": "verb",
+      "ipa": "ɛ̃.tɛʁ.diʁ",
+      "en": "to forbid, to ban",
+      "vi": "cấm",
+      "ex": {
+        "fr": "La loi interdit la publicité pour le tabac.",
+        "en": "The law bans tobacco advertising.",
+        "vi": "Luật cấm quảng cáo thuốc lá."
+      },
+      "note": {
+        "en": "vous interdisez (not « interdites »). Past participle: interdit.",
+        "vi": "vous interdisez (không phải « interdites »). Phân từ quá khứ: interdit."
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "w47d03-vocab",
+      "type": "vocab",
+      "skill": "vocabulary",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-pub"
+      ],
+      "title": {
+        "en": "New words: advertising",
+        "vi": "Từ mới: quảng cáo"
+      },
+      "words": [
+        "v-publicite",
+        "v-affiche",
+        "v-slogan",
+        "v-marque",
+        "v-seduire",
+        "v-interdire"
+      ],
+      "steps": [
+        {
+          "id": "w47d03-v-match",
+          "kind": "ex",
+          "ex": {
+            "type": "match",
+            "competency": "vocabulary",
+            "topic": "media",
+            "prompt": {
+              "en": "Match each word with its meaning.",
+              "vi": "Nối mỗi từ với nghĩa của nó."
+            },
+            "pairs": [
+              [
+                "la publicité",
+                {
+                  "en": "advertising",
+                  "vi": "quảng cáo"
+                }
+              ],
+              [
+                "l’affiche",
+                {
+                  "en": "poster",
+                  "vi": "áp phích"
+                }
+              ],
+              [
+                "le slogan",
+                {
+                  "en": "slogan",
+                  "vi": "khẩu hiệu"
+                }
+              ],
+              [
+                "la marque",
+                {
+                  "en": "brand",
+                  "vi": "thương hiệu"
+                }
+              ],
+              [
+                "séduire",
+                {
+                  "en": "to win over",
+                  "vi": "thu hút"
+                }
+              ],
+              [
+                "interdire",
+                {
+                  "en": "to ban",
+                  "vi": "cấm"
+                }
+              ]
+            ],
+            "explanation": {
+              "en": "Review any pair you missed on its flashcard.",
+              "vi": "Hãy xem lại thẻ từ của những cặp bạn nối sai."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "w47d03-grammar",
+      "type": "grammar",
+      "skill": "grammar",
+      "minutes": {
+        "45": 8,
+        "60": 10
+      },
+      "outcomes": [
+        "o-pub"
+      ],
+      "title": {
+        "en": "The grammar of a poster",
+        "vi": "Ngữ pháp của một tấm áp phích"
+      },
+      "grammarTopic": {
+        "id": "g-langage-pub",
+        "level": "b2",
+        "title": {
+          "en": "The language of advertising: imperative, direct address (vous / tu), superlative, nominal slogan, wordplay",
+          "vi": "Ngôn ngữ quảng cáo: mệnh lệnh, xưng hô trực tiếp (vous / tu), so sánh nhất, khẩu hiệu danh từ, chơi chữ"
+        }
+      },
+      "steps": [
+        {
+          "id": "w47d03-g-i1",
+          "kind": "info",
+          "heading": {
+            "en": "Five techniques",
+            "vi": "Năm kỹ thuật"
+          },
+          "blocks": [
+            {
+              "t": "table",
+              "head": [
+                {
+                  "en": "Technique",
+                  "vi": "Kỹ thuật"
+                },
+                {
+                  "en": "Example",
+                  "vi": "Ví dụ"
+                }
+              ],
+              "rows": [
+                [
+                  {
+                    "en": "the imperative",
+                    "vi": "mệnh lệnh"
+                  },
+                  "Venez comme vous êtes."
+                ],
+                [
+                  {
+                    "en": "the direct address: vous (respect) or tu (friendship, youth)",
+                    "vi": "xưng hô trực tiếp: vous (tôn trọng) hoặc tu (thân thiết, trẻ trung)"
+                  },
+                  "Et toi, tu attends quoi ?"
+                ],
+                [
+                  {
+                    "en": "the superlative",
+                    "vi": "so sánh nhất"
+                  },
+                  "Le meilleur café de la Croix-Rousse."
+                ],
+                [
+                  {
+                    "en": "the nominal slogan (no verb)",
+                    "vi": "khẩu hiệu danh từ (không có động từ)"
+                  },
+                  "Lyon, ville des Lumières."
+                ],
+                [
+                  {
+                    "en": "the play on words or sounds",
+                    "vi": "chơi chữ hoặc chơi âm"
+                  },
+                  "Dubo… Dubon… Dubonnet"
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "text": {
+                "en": "Persuading gives reasons; manipulating plays on fear, guilt or a false promise. « Le café le moins cher du quartier » can be checked; « Sans ce produit, vous serez seul » plays on fear.",
+                "vi": "Thuyết phục là đưa ra lý lẽ; thao túng là đánh vào nỗi sợ, cảm giác tội lỗi hay một lời hứa sai sự thật. « Le café le moins cher du quartier » (cà phê rẻ nhất khu phố) thì kiểm chứng được; « Sans ce produit, vous serez seul » (không có sản phẩm này, bạn sẽ cô đơn) thì đánh vào nỗi sợ."
+              }
+            }
+          ]
+        },
+        {
+          "id": "w47d03-g-e1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "« Le meilleur croissant de Lyon. » — which technique?",
+              "vi": "« Le meilleur croissant de Lyon. » — kỹ thuật nào?"
+            },
+            "options": [
+              "the imperative",
+              "the superlative",
+              "a rhetorical question"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "le meilleur… de = superlative.",
+              "vi": "le meilleur… de = so sánh nhất."
+            },
+            "optionsVi": [
+              "mệnh lệnh",
+              "so sánh nhất",
+              "câu hỏi tu từ"
+            ]
+          }
+        },
+        {
+          "id": "w47d03-g-e2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "An ad for teenagers will probably use…",
+              "vi": "Một quảng cáo cho thanh thiếu niên có lẽ sẽ dùng…"
+            },
+            "options": [
+              "on",
+              "vous",
+              "tu"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "tu = closeness, youth.",
+              "vi": "tu = gần gũi, trẻ trung."
+            }
+          }
+        },
+        {
+          "id": "w47d03-g-e3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "« Sans notre crème, vos amis vous trouveront vieux. » This ad…",
+              "vi": "« Sans notre crème, vos amis vous trouveront vieux. » Quảng cáo này…"
+            },
+            "options": [
+              "gives a reason that can be checked",
+              "plays on fear: it manipulates",
+              "is neutral"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "A threat, not a reason.",
+              "vi": "Một lời đe doạ, không phải lý lẽ."
+            },
+            "optionsVi": [
+              "đưa ra lý lẽ kiểm chứng được",
+              "đánh vào nỗi sợ: nó thao túng",
+              "trung tính"
+            ]
+          }
+        },
+        {
+          "id": "w47d03-g-e4",
+          "kind": "ex",
+          "ex": {
+            "type": "text",
+            "competency": "grammar",
+            "topic": "imperative",
+            "prompt": {
+              "en": "Imperative (vous) of venir: « ___ goûter notre tarte aux pralines ! »",
+              "vi": "Mệnh lệnh (vous) của venir: « ___ goûter notre tarte aux pralines ! »"
+            },
+            "accepted": [
+              "Venez",
+              "venez"
+            ],
+            "explanation": {
+              "en": "venir → venez.",
+              "vi": "venir → venez."
+            },
+            "frame": "___ goûter notre tarte aux pralines !"
+          }
+        }
+      ]
+    },
+    {
+      "id": "w47d03-read",
+      "type": "reading",
+      "skill": "reading",
+      "minutes": {
+        "45": 20,
+        "60": 27
+      },
+      "outcomes": [
+        "o-lire-pub"
+      ],
+      "title": {
+        "en": "Reading: posters, a law and a café",
+        "vi": "Đọc: áp phích, một đạo luật và một quán cà phê"
+      },
+      "steps": [
+        {
+          "id": "w47d03-r-text1",
+          "kind": "reading",
+          "heading": {
+            "en": "The médiathèque’s exhibition — « Un siècle d’affiches »",
+            "vi": "Triển lãm của thư viện — « Một thế kỷ áp phích »"
+          },
+          "words": 72,
+          "origin": "original",
+          "intro": {
+            "en": "Wednesday 15 September. Before class, Linh and Yuki visit the small exhibition in the médiathèque’s hall.",
+            "vi": "Thứ tư, ngày 15 tháng chín. Trước giờ học, Linh và Yuki xem triển lãm nhỏ ở sảnh thư viện."
+          },
+          "paras": [
+            "En 1898, le dessinateur O’Galop crée le Bibendum, un {{bonhomme|a-bonhomme}} fait de {{pneus|a-pneus}}. Sur l’affiche, il lève une coupe pleine de {{clous|a-clous}} et de morceaux de verre : « Nunc est bibendum », « c’est maintenant qu’il faut boire », en latin. Le message : ce pneu boit l’obstacle !",
+            "En 1932, Cassandre joue avec le nom d’un apéritif : « Dubo… Dubon… Dubonnet ». Trois mots qui grandissent, comme l’homme dessiné qui se remplit de couleur."
+          ],
+          "annotations": {
+            "a-bonhomme": {
+              "fr": "un bonhomme",
+              "en": "a little man, a figure",
+              "vi": "một hình nhân",
+              "note": null
+            },
+            "a-pneus": {
+              "fr": "un pneu",
+              "en": "a tyre",
+              "vi": "lốp xe",
+              "note": null
+            },
+            "a-clous": {
+              "fr": "un clou",
+              "en": "a nail",
+              "vi": "cái đinh",
+              "note": null
+            }
+          }
+        },
+        {
+          "id": "w47d03-r-q1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "What does Bibendum’s glass contain on the 1898 poster?",
+              "vi": "Trên áp phích năm 1898, cốc của Bibendum chứa gì?"
+            },
+            "options": [
+              "Water",
+              "Wine",
+              "Nails and broken glass"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "The tyre « drinks » the obstacles.",
+              "vi": "Chiếc lốp « uống » các chướng ngại."
+            },
+            "optionsVi": [
+              "Nước",
+              "Rượu vang",
+              "Đinh và mảnh kính vỡ"
+            ]
+          }
+        },
+        {
+          "id": "w47d03-r-q2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "media",
+            "prompt": {
+              "en": "« Dubo… Dubon… Dubonnet » uses…",
+              "vi": "« Dubo… Dubon… Dubonnet » dùng…"
+            },
+            "options": [
+              "the imperative",
+              "a play on sounds that grows, in three steps",
+              "a superlative"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "dubo (du beau), dubon (du bon), Dubonnet: a rhythm in three (Tuesday).",
+              "vi": "dubo (du beau: cái đẹp), dubon (du bon: cái ngon), Dubonnet: nhịp ba (thứ Ba)."
+            },
+            "optionsVi": [
+              "mệnh lệnh",
+              "chơi âm lớn dần, theo ba bước",
+              "so sánh nhất"
+            ]
+          }
+        },
+        {
+          "id": "w47d03-r-text2",
+          "kind": "reading",
+          "heading": {
+            "en": "Le Petit Journal de la Croix-Rousse — « La loi Évin, trente-six ans après »",
+            "vi": "Le Petit Journal — « Luật Évin, ba mươi sáu năm sau »"
+          },
+          "words": 65,
+          "origin": "original",
+          "intro": {
+            "en": "An article from the neighbourhood paper.",
+            "vi": "Một bài báo của tờ báo khu phố."
+          },
+          "paras": [
+            "Le 10 janvier 1991, la loi Évin limite fortement la publicité pour l’alcool et interdit presque toute publicité pour le tabac. Son objectif : protéger la santé, surtout celle des jeunes.",
+            "Ses défenseurs affirment qu’une publicité ne vend pas seulement un produit, mais un rêve. Ses adversaires, eux, estiment que les adultes sont capables de choisir seuls. Le débat continue, mais la loi est toujours là."
+          ],
+          "annotations": {}
+        },
+        {
+          "id": "w47d03-r-q3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "culture",
+            "prompt": {
+              "en": "What does the loi Évin (1991) do?",
+              "vi": "Luật Évin (1991) làm gì?"
+            },
+            "options": [
+              "It creates a prize for posters",
+              "It bans all advertising",
+              "It strongly limits alcohol advertising and bans almost all tobacco advertising"
+            ],
+            "answer": 2,
+            "explanation": {
+              "en": "To protect health, especially young people’s.",
+              "vi": "Để bảo vệ sức khỏe, nhất là của giới trẻ."
+            },
+            "optionsVi": [
+              "Lập một giải thưởng cho áp phích",
+              "Cấm mọi quảng cáo",
+              "Hạn chế mạnh quảng cáo rượu và cấm gần như mọi quảng cáo thuốc lá"
+            ]
+          }
+        },
+        {
+          "id": "w47d03-r-q4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "« Ses défenseurs affirment… Ses adversaires, eux, estiment… » This paragraph…",
+              "vi": "« Ses défenseurs affirment… Ses adversaires, eux, estiment… » Đoạn này…"
+            },
+            "options": [
+              "defends only the law",
+              "presents both sides without taking a position",
+              "makes fun of the law"
+            ],
+            "answer": 1,
+            "explanation": {
+              "en": "Two views, no « je ».",
+              "vi": "Hai quan điểm, không có « je »."
+            },
+            "optionsVi": [
+              "chỉ bảo vệ đạo luật",
+              "trình bày cả hai phía, không nêu lập trường",
+              "chế giễu đạo luật"
+            ]
+          }
+        },
+        {
+          "id": "w47d03-r-text3",
+          "kind": "reading",
+          "heading": {
+            "en": "The new poster at Karim’s café",
+            "vi": "Tấm áp phích mới ở quán cà phê của Karim"
+          },
+          "words": 32,
+          "origin": "original",
+          "intro": {
+            "en": "Karim’s boss has put up a poster in the window. Karim sends a photo to the group.",
+            "vi": "Ông chủ của Karim dán một tấm áp phích lên cửa kính. Karim gửi ảnh cho cả nhóm."
+          },
+          "paras": [
+            "Le Café de la Place — le meilleur café de la Croix-Rousse !",
+            "Venez comme vous êtes. Restez aussi longtemps que vous voulez.",
+            "Un café acheté = un débat offert.",
+            "Et vous, vous prenez quoi ?"
+          ],
+          "annotations": {}
+        },
+        {
+          "id": "w47d03-r-q5",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "media",
+            "prompt": {
+              "en": "Find the superlative.",
+              "vi": "Hãy tìm cách so sánh nhất."
+            },
+            "options": [
+              "le meilleur café de la Croix-Rousse",
+              "Venez comme vous êtes",
+              "Et vous, vous prenez quoi ?"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "le meilleur… de.",
+              "vi": "le meilleur… de."
+            }
+          }
+        },
+        {
+          "id": "w47d03-r-q6",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "media",
+            "prompt": {
+              "en": "« Un café acheté = un débat offert. » — what does it refer to?",
+              "vi": "« Un café acheté = un débat offert. » — nó nói đến điều gì?"
+            },
+            "options": [
+              "The café philo and the rule that everyone has a drink",
+              "A free coffee for everyone",
+              "A football match"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "A wink at the café philo (week 41: everyone orders a drink).",
+              "vi": "Một cái nháy mắt về cà phê triết học (tuần 41: ai cũng gọi đồ uống)."
+            },
+            "optionsVi": [
+              "Cà phê triết học và quy định ai cũng gọi đồ uống",
+              "Cà phê miễn phí cho mọi người",
+              "Một trận bóng đá"
+            ]
+          }
+        },
+        {
+          "id": "w47d03-r-q7",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "reading",
+            "topic": "critical-reading",
+            "prompt": {
+              "en": "Does the poster persuade or manipulate?",
+              "vi": "Tấm áp phích thuyết phục hay thao túng?"
+            },
+            "options": [
+              "It persuades, with humour: no fear, no false promise",
+              "It manipulates with fear",
+              "It gives no message"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "« le meilleur » is an opinion, but nothing plays on fear.",
+              "vi": "« le meilleur » là một ý kiến, nhưng không có gì đánh vào nỗi sợ."
+            },
+            "optionsVi": [
+              "Nó thuyết phục, một cách hài hước: không gây sợ hãi, không hứa hẹn sai",
+              "Nó thao túng bằng nỗi sợ",
+              "Nó không truyền tải thông điệp nào"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "w47d03-produce",
+      "type": "production",
+      "skill": "writing",
+      "minutes": {
+        "45": 7,
+        "60": 9
+      },
+      "outcomes": [
+        "o-pub"
+      ],
+      "title": {
+        "en": "Writing: a poster for the market square",
+        "vi": "Viết: một tấm áp phích cho quảng trường chợ"
+      },
+      "steps": [
+        {
+          "id": "w47d03-w1",
+          "kind": "write",
+          "skill": "writing",
+          "prompt": {
+            "en": "Write a short poster (30–50 words) asking neighbours to vote for the fountain and benches on Friday. Use an imperative, a direct address, a nominal slogan and a rhetorical question. Persuade — do not manipulate.",
+            "vi": "Viết một tấm áp phích ngắn (30–50 từ) kêu gọi hàng xóm bỏ phiếu cho đài nước và ghế băng vào thứ sáu. Dùng một câu mệnh lệnh, một cách xưng hô trực tiếp, một khẩu hiệu danh từ và một câu hỏi tu từ. Thuyết phục — đừng thao túng."
+          },
+          "model": "De l’ombre, de l’eau, des bancs : la place pour tous !\n\nVendredi 17 septembre, 19 h, à la médiathèque, venez voter pour la fontaine et les bancs.\n\nVous avez chaud au marché en juillet ? Vos enfants ont soif ? Alors, venez nombreux !",
+          "hints": [
+            {
+              "re": "(?<![a-zà-ÿœ])(venez|votez|rejoignez|participez|soutenez|viens|vote)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "An imperative.",
+                "vi": "Một câu mệnh lệnh."
+              },
+              "miss": {
+                "en": "Add an imperative: venez, votez…",
+                "vi": "Thêm một câu mệnh lệnh: venez, votez…"
+              }
+            },
+            {
+              "re": "\\?",
+              "label": {
+                "en": "A question.",
+                "vi": "Một câu hỏi."
+              },
+              "miss": {
+                "en": "Add a rhetorical question.",
+                "vi": "Thêm một câu hỏi tu từ."
+              }
+            },
+            {
+              "re": "(?<![a-zà-ÿœ])(vous|vos|votre|tu|ton|tes)(?![a-zà-ÿœ])",
+              "label": {
+                "en": "Direct address.",
+                "vi": "Xưng hô trực tiếp."
+              },
+              "miss": {
+                "en": "Speak to the reader: vous / tu.",
+                "vi": "Nói trực tiếp với người đọc: vous / tu."
+              }
+            }
+          ],
+          "checklist": [
+            {
+              "en": "A short slogan without a verb.",
+              "vi": "Một khẩu hiệu ngắn không có động từ."
+            },
+            {
+              "en": "No fear, no false promise.",
+              "vi": "Không gây sợ hãi, không hứa hẹn sai."
+            },
+            {
+              "en": "30–50 words.",
+              "vi": "30–50 từ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w47d03-consolidate",
+      "type": "consolidation",
+      "skill": "review",
+      "minutes": {
+        "45": 5,
+        "60": 7
+      },
+      "outcomes": [
+        "o-pub",
+        "o-lire-pub"
+      ],
+      "title": {
+        "en": "Consolidation and review",
+        "vi": "Củng cố và ôn tập"
+      },
+      "steps": [
+        {
+          "id": "w47d03-c1",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "media",
+            "prompt": {
+              "en": "« La loi … la publicité pour le tabac. »",
+              "vi": "« La loi … la publicité pour le tabac. »"
+            },
+            "options": [
+              "interdit",
+              "séduit",
+              "affiche"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "interdire = to ban.",
+              "vi": "interdire = cấm."
+            }
+          }
+        },
+        {
+          "id": "w47d03-c2",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "media",
+            "prompt": {
+              "en": "« Lyon, ville des Lumières. » is…",
+              "vi": "« Lyon, ville des Lumières. » là…"
+            },
+            "options": [
+              "a nominal slogan",
+              "an imperative",
+              "a question"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "No verb.",
+              "vi": "Không có động từ."
+            },
+            "optionsVi": [
+              "một khẩu hiệu danh từ",
+              "một câu mệnh lệnh",
+              "một câu hỏi"
+            ]
+          }
+        },
+        {
+          "id": "w47d03-c3",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "vocabulary",
+            "topic": "culture",
+            "prompt": {
+              "en": "Who created Bibendum in 1898?",
+              "vi": "Ai tạo ra Bibendum năm 1898?"
+            },
+            "options": [
+              "O’Galop",
+              "Cassandre",
+              "Zola"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "The illustrator O’Galop.",
+              "vi": "Họa sĩ minh họa O’Galop."
+            }
+          }
+        },
+        {
+          "id": "w47d03-c4",
+          "kind": "ex",
+          "ex": {
+            "type": "mcq",
+            "competency": "grammar",
+            "topic": "argument",
+            "prompt": {
+              "en": "Review (Tuesday): « C’est bon, c’est très bon, c’est divin ! » is…",
+              "vi": "Ôn (thứ Ba): « C’est bon, c’est très bon, c’est divin ! » là…"
+            },
+            "options": [
+              "a gradation in three",
+              "a rhetorical question",
+              "a nominal slogan"
+            ],
+            "answer": 0,
+            "explanation": {
+              "en": "Three steps that grow stronger.",
+              "vi": "Ba bước mạnh dần lên."
+            },
+            "optionsVi": [
+              "phép tăng tiến theo nhịp ba",
+              "câu hỏi tu từ",
+              "khẩu hiệu danh từ"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

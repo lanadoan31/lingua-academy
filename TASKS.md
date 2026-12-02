@@ -6,7 +6,7 @@ Legend: **[ ]** not started · **[~]** partly done · **[x]** done · *(owner)* 
 
 ## 1. Next up
 
-- [ ] **Week 47 onwards** — B2 continues (section 2): 47 persuasion, B2 milestone 48, then DELF preparation 49–52 (verify DELF facts on france-education-international.fr). Apply the French-culture-first rule (CLAUDE.md). In-story: Week 47 = Monday 13 – Saturday 18 September 2027; document presentations Monday 13; hôtel de ville visit Saturday 18 September 10 h. Weeks 45 (formal French) and 46 (critical reading) done 2026-12-02.
+- [ ] **Week 48 onwards** — B2 milestone 48 (whole-level review and 24-item self-check), then DELF preparation 49–52 (verify every DELF fact on france-education-international.fr, or label it unverified). Apply the French-culture-first rule (CLAUDE.md). In-story: Week 48 = Monday 20 – Saturday 25 September 2027. Weeks 45 (formal French), 46 (critical reading) and 47 (persuasion) done 2026-12-02.
 
 ## 2. Content batches (Weeks 5–52)
 

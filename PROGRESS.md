@@ -5,12 +5,28 @@
 - **Phase:** MVP Alpha, developed in Claude Code (cloud). In a fresh container run `bash scripts/setup-cloud.sh` first (Hunspell dictionaries and Python Playwright).
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
 - **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (663 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (6164 KB) is the self-contained version. Learners can download and restore their progress as a file.
-- **Content:** Weeks 1–46 authored and AI-reviewed (A1, A2 and B1 complete; B2 begun) — 276 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
-- **Tests (last run 2026-12-02, after Week 46):** see the Week 46 entry below.
+- **Content:** Weeks 1–47 authored and AI-reviewed (A1, A2 and B1 complete; B2 begun) — 282 of 312 sessions. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
+- **Tests (last run 2026-12-02, after Week 47):** see the Week 47 entry below.
 - **Continuing in a new session:** the automatic session chain hit its depth limit; the owner can start a new session with the message in `docs/CONTINUE.md`.
-- **Next:** Week 47 — persuasion (argumentative essay and letter, rhetorical devices, concession and refutation). Culture-first. In-story: Week 47 is Monday 13 – Saturday 18 September 2027: **Monday 13 September: each student presents a short document in class** (Mei: the Fête des Lumières); Wednesday 15 is the mairie's booking deadline (already booked); **Saturday 18 September, 10 h: the class visits the hôtel de ville for the Journées européennes du patrimoine** (nine people, small bags, meet 9 h 50 place des Terreaux; the Bartholdi fountain); the Halles synthesis homework; the next café philo topic chosen by the group; the grandmothers' Sunday calls (12, 19 September); the neighbourhood council votes in September; Sofia back from Madrid at some point in September (not yet fixed).
+- **Next:** Week 48 — **B2 milestone** (whole-level review of weeks 41–47 and the B2 strands, 24-item self-check with the honesty wording of weeks 12/24/40: a self-check, not a scored test, certificate or DELF result). Culture-first. In-story: Week 48 is Monday 20 – Saturday 25 September 2027: evening classes Monday and Wednesday (salle 12); Linh's essay and the class's letters returned by Mme Dubois; the market-square proposal has gone to the district town hall (works « avant l'hiver » if the mairie agrees); Hugo's blog post « Lyon, ville de fontaines »; the next café philo topic chosen by the group; the grandmothers' Sunday calls (19, 26 September); Sofia back from Madrid at some point in September (not yet fixed). Weeks 49–52 are DELF preparation: verify every DELF fact on france-education-international.fr.
 
 ## History (newest first)
+
+## 2026-12-02 — Week 47 complete (Persuasion)
+
+Done
+- Six sessions, Monday 13 – Saturday 18 September 2027:
+  - **Day 1:** concession and refutation (avoir beau, loin de, on pourrait objecter que… ; or…); Zola's « J'accuse… ! » (1898).
+  - **Day 2:** rhetoric (anaphora, rhetorical question, rhythm in three, gradation); Badinter's speech of 17 September 1981; Hugo's Le Dernier Jour d'un condamné; rhythm groups.
+  - **Day 3:** the language of advertising; Bibendum (1898), Cassandre's Dubonnet (1932), the loi Évin (1991), Karim's café poster.
+  - **Day 4:** the argumentative essay; Hugo's « Guerre aux démolisseurs ! » (1832) and Mérimée (1834).
+  - **Day 5:** answering objections; the neighbourhood council approves the fountain-and-benches proposal (sent to the district town hall); the Wallace fountains.
+  - **Day 6:** weekly review; the class visits Lyon's hôtel de ville for the Journées du patrimoine (Hardouin-Mansart's façade); 10-item self-check.
+  - Totals: 27 new words, 119 exercises. No new topic labels.
+- AI review pass by an independent second reader (with web checks); corrections in `docs/REVIEW_LOG.md` (Hugo's 1832 title dated 1825, a consultative council given decision power, « open two days a year », gradations that did not grow, a wrong [y] tip, an unverified DELF length claim). Each day is stamped `published-ai-reviewed`.
+- `docs/CHARACTERS.md` updated (10 rows) and a new row for Mme Fabre; Karim's café now has a name on its poster, « Le Café de la Place ».
+
+Tests actually run: `npm run build` (0 errors; QA 282 days, 0 errors, 1 explained warning), `npm test` (22 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 282 days with 0 wrong grades and 0 page errors, loading.py, data.py) — all passed.
 
 ## 2026-12-02 — Week 46 complete (Critical reading and synthesis)
 
