@@ -50,6 +50,7 @@ From about Week 20 on, reading and listening texts get longer; keep each session
 ## 4. Quality and review
 
 - [ ] **Human teacher review** of Weeks 1–15 (and each later batch). Give the reviewer `docs/content/week-NN.md`; record sign-off in each day’s `provenance.humanReview` (name, date, scope) — only from a real reviewer. Add a “Teacher-reviewed” column to the coverage report (it already exists, at 0).
+- [ ] **Owner decisions from the expert review (2026-12-03):** one Vietnamese term for « indicative » (*thức trần thuật* vs *thức trình bày*); weekday names vs session numbers in « Review (Monday) » steps; see each `docs/review/expert/week-NN.md` « Considered but not changed ». A human teacher can start from those reports.
 - [ ] **Recover the original specification** (three parts) from the owner and save it in `docs/spec/`; reconcile `docs/PRODUCT_REQUIREMENTS.md` and acceptance criteria AC-01…AC-23 with it.
 - [x] DELF B2 figures verified against FEI (2026-12-02, `docs/DELF_B2_FACTS.md`); the DELF page now cites the check and its date instead of calling its figures unverified, and two strings that said FEI « issues » the diploma now say it is awarded by the French Ministry of Education (FEI designs the exams).
 - [x] Topic label `topic.names` now reads « Names in a text » (the topic ID is unchanged, so saved mistakes keep their topic).
