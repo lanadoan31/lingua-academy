@@ -18,7 +18,7 @@ with sync_playwright() as p:
     b = p.chromium.launch(**LAUNCH)
     # Device A: onboard, learn a few flashcards, save and exit, download progress.
     a = page(b); a.goto(URL)
-    for _ in range(9): a.click('[data-act="onbNext"]')
+    for _ in range(8): a.click('[data-act="onbNext"]')
     a.click('[data-act="onbFinish"]'); a.click('[data-act="startPlan"]')
     a.wait_for_function('() => window.__LA.P && window.__LA.P.steps')
     for _ in range(3): a.click('[data-act="flip"]'); a.click('[data-act="rate"][data-g="3"]')

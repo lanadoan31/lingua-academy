@@ -304,3 +304,10 @@ test('backup reminder: after 6 sessions or a week since the last copy, never whi
   assert.equal(E.backupDue({ completed: days(6, 1), lastAt: null, snoozedUntil: now + DAY, now }), false); // « Not now »
   assert.equal(E.backupDue({ completed: days(6, 1), lastAt: null, snoozedUntil: now - 1, now }), true);    // snooze over
 });
+test('one language setting: old interface/explanation pairs merge, Vietnamese if either was', () => {
+  assert.deepEqual(E.unifyLanguage({ ui: 'en', expl: 'vi', minutes: 45 }), { ui: 'vi', expl: 'vi', minutes: 45 });
+  assert.deepEqual(E.unifyLanguage({ ui: 'vi', expl: 'en' }), { ui: 'vi', expl: 'vi' });
+  assert.deepEqual(E.unifyLanguage({ ui: 'en', expl: 'en' }), { ui: 'en', expl: 'en' });
+  assert.deepEqual(E.unifyLanguage({ ui: 'en' }), { ui: 'en', expl: 'en' });
+  assert.equal(E.unifyLanguage(null), null);
+});

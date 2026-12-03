@@ -10,7 +10,7 @@ errors = []
 loaded = lambda pg: sorted(pg.evaluate('[...window.__LA.LOADED]'))
 
 def onboard(pg):
-    for _ in range(9): pg.click('[data-act="onbNext"]')
+    for _ in range(8): pg.click('[data-act="onbNext"]')
     pg.click('[data-act="onbFinish"]')
     pg.wait_for_function('() => window.__LA.LOADED.has(1)')
 

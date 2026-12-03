@@ -435,8 +435,7 @@
     let out = pageHead(t('nav.preferences'), t('pref.intro'));
     out += `<div class="grid g2"><div class="card">
       <label class="field"><span>${t('pref.name')}</span><input type="text" id="pf-name" data-pref="name" maxlength="40" autocomplete="given-name" value="${h(p.name || '')}"></label>
-      <label class="field"><span>${t('pref.ui')}</span>${sel('ui', p.ui, [['en', 'English'], ['vi', 'Tiếng Việt']])}</label>
-      <label class="field"><span>${t('pref.expl')}</span>${sel('expl', p.expl, [['en', 'English'], ['vi', 'Tiếng Việt']])}</label>
+      <label class="field"><span>${t('pref.ui')}</span>${sel('ui', p.ui, [['en', 'English'], ['vi', 'Tiếng Việt']])}<span class="small muted">${t('pref.uiNote')}</span></label>
       <label class="field"><span>${t('pref.theme')}</span>${sel('theme', p.theme, [['system', t('pref.system')], ['light', t('pref.light')], ['dark', t('pref.dark')]])}</label>
       <label class="field"><span>${t('pref.voice')}</span>${A.AU.voices.length ? sel('voice', A.AU.voice ? A.AU.voice.name : '', A.AU.voices.map(v => [v.name, v.name + ' (' + v.lang + ')'])) : `<span class="small muted">${A.AU.ok ? t('audio.noFrench') : t('audio.unsupported')}</span>`}</label>
       <label class="field"><span>${t('pref.font')}</span>${sel('font', p.font || 1, [[0.9, '90%'], [1, '100%'], [1.15, '115%'], [1.3, '130%']])}</label>
@@ -496,25 +495,24 @@
         <button class="btn primary" data-act="onbNext" style="margin-top:1rem">Begin · Bắt đầu</button>
         <details class="small" style="margin-top:1.6rem;max-width:58ch" ${A.ui$.importing || A.ui$.importMsg ? 'open' : ''}><summary>${tb('onb.restore')}</summary>${importBlock(tb)}</details></main>`;
     }
-    const total = 9;
+    const total = 8;
     let body = '';
     switch (o.step) {
-      case 1: body = `<h1>${t('onb.ui')}</h1><div class="choices">${choice('onbSet-ui', 'en', o.ui === 'en', 'English')}${choice('onbSet-ui', 'vi', o.ui === 'vi', 'Tiếng Việt')}</div>`; break;
-      case 2: body = `<h1>${t('onb.expl')}</h1><p class="muted">${t('onb.explNote')}</p><div class="choices">${choice('onbSet-expl', 'en', o.expl === 'en', 'English')}${choice('onbSet-expl', 'vi', o.expl === 'vi', 'Tiếng Việt')}</div>`; break;
-      case 3: body = `<h1>${t('onb.name')}</h1><p class="muted">${t('onb.nameNote')}</p><label class="field"><span>${t('pref.name')}</span><input type="text" id="onb-name" data-onb="name" maxlength="40" autocomplete="given-name" value="${h(o.name || '')}"></label>`; break;
-      case 4: body = `<h1>${t('onb.level')}</h1><div class="choices">${['pre-a1', 'a1', 'a2', 'b1', 'b2'].map(l => choice('onbLevel', l, !o.notSure && o.startLevel === l, l === 'pre-a1' ? t('onb.lvl.beginner') : LEVEL_LABEL[l], t('onb.lvlsub.' + l))).join('')}${choice('onbLevel', 'unsure', o.notSure, t('onb.lvl.unsure'), t('onb.lvlsub.unsure'))}</div>
+      case 1: body = `<h1>${t('onb.ui')}</h1><p class="muted">${t('onb.uiNote')}</p><div class="choices">${choice('onbSet-ui', 'en', o.ui === 'en', 'English')}${choice('onbSet-ui', 'vi', o.ui === 'vi', 'Tiếng Việt')}</div>`; break;
+      case 2: body = `<h1>${t('onb.name')}</h1><p class="muted">${t('onb.nameNote')}</p><label class="field"><span>${t('pref.name')}</span><input type="text" id="onb-name" data-onb="name" maxlength="40" autocomplete="given-name" value="${h(o.name || '')}"></label>`; break;
+      case 3: body = `<h1>${t('onb.level')}</h1><div class="choices">${['pre-a1', 'a1', 'a2', 'b1', 'b2'].map(l => choice('onbLevel', l, !o.notSure && o.startLevel === l, l === 'pre-a1' ? t('onb.lvl.beginner') : LEVEL_LABEL[l], t('onb.lvlsub.' + l))).join('')}${choice('onbLevel', 'unsure', o.notSure, t('onb.lvl.unsure'), t('onb.lvlsub.unsure'))}</div>
         ${o.notSure ? `<p class="notice" style="margin-top:1rem">${t('onb.placementNote')}</p>` : ''}${o.startLevel !== 'pre-a1' && !o.notSure ? `<p class="notice" style="margin-top:1rem">${t('onb.levelNote')}</p>` : ''}`; break;
-      case 5: body = `<h1>${t('onb.goals')}</h1><p class="muted">${t('onb.multi')}</p><div class="choices">${['everyday', 'travel', 'abroad', 'work', 'academic', 'delf'].map(g => choice('onbGoal', g, o.goals.indexOf(g) !== -1, t('goal.' + g))).join('')}</div>`; break;
-      case 6: body = `<h1>${t('onb.target')}</h1><div class="choices cols">${['a1', 'a2', 'b1', 'b2'].map(l => choice('onbSet-target', l, o.target === l, LEVEL_LABEL[l], l === 'b2' ? t('onb.targetB2') : '')).join('')}</div>
+      case 4: body = `<h1>${t('onb.goals')}</h1><p class="muted">${t('onb.multi')}</p><div class="choices">${['everyday', 'travel', 'abroad', 'work', 'academic', 'delf'].map(g => choice('onbGoal', g, o.goals.indexOf(g) !== -1, t('goal.' + g))).join('')}</div>`; break;
+      case 5: body = `<h1>${t('onb.target')}</h1><div class="choices cols">${['a1', 'a2', 'b1', 'b2'].map(l => choice('onbSet-target', l, o.target === l, LEVEL_LABEL[l], l === 'b2' ? t('onb.targetB2') : '')).join('')}</div>
         ${LEVELS.indexOf(o.target) < LEVELS.indexOf(o.startLevel) ? `<p class="notice" style="margin-top:1rem">${t('onb.targetBelow')}</p>` : ''}`; break;
-      case 7: body = `<h1>${t('onb.schedule')}</h1><h3>${t('pref.minutes')}</h3><div class="choices cols">${[60, 45].map(m => choice('onbSet-minutes', m, o.minutes === m, t('fmt.min', { n: m }), m === 60 ? t('onb.recommended') : '')).join('')}</div>
+      case 6: body = `<h1>${t('onb.schedule')}</h1><h3>${t('pref.minutes')}</h3><div class="choices cols">${[60, 45].map(m => choice('onbSet-minutes', m, o.minutes === m, t('fmt.min', { n: m }), m === 60 ? t('onb.recommended') : '')).join('')}</div>
         <h3 style="margin-top:1.4rem">${t('pref.days')}</h3><div class="daypick">${DOW.map(d => `<button class="choice" data-act="onbDay" data-d="${d}" aria-pressed="${o.days.indexOf(d) !== -1}">${h(dayName(d))}</button>`).join('')}</div>
         <p class="small muted">${t('onb.daysNote')}</p>
         <div class="grid g2" style="margin-top:1rem"><label class="field"><span>${t('pref.time')}</span><input type="time" data-onb="time" value="${h(o.time)}"></label>
         <label class="field"><span>${t('pref.tz')}</span><select data-onb="tz">${tzOptions(o.tz).map(([v]) => `<option ${v === o.tz ? 'selected' : ''}>${h(v)}</option>`).join('')}</select></label></div>
         <p class="notice small">${t('onb.remindersNote')}</p>`; break;
-      case 8: body = `<h1>${t('onb.exam')}</h1><p class="muted">${t('onb.examNote')}</p><label class="field"><span>${t('pref.exam')}</span><input type="date" data-onb="examDate" value="${h(o.examDate)}"></label>`; break;
-      case 9: {
+      case 7: body = `<h1>${t('onb.exam')}</h1><p class="muted">${t('onb.examNote')}</p><label class="field"><span>${t('pref.exam')}</span><input type="date" data-onb="examDate" value="${h(o.examDate)}"></label>`; break;
+      case 8: {
         const hours = Math.round(52 * o.days.length * o.minutes / 60);
         const sw = E.LEVEL_START_WEEK[o.startLevel];
         body = `<h1>${t('onb.roadmap')}</h1><p>${t('onb.roadmapStart', { w: sw, level: o.startLevel === 'pre-a1' ? 'Pre-A1' : LEVEL_LABEL[o.startLevel] })}</p>
@@ -524,11 +522,11 @@
       }
     }
     const last = o.step === total;
-    const canNext = o.step !== 7 || o.days.length > 0;
+    const canNext = o.step !== 6 || o.days.length > 0;
     return `<main id="main" class="onb" tabindex="-1"><div class="steps" role="progressbar" aria-label="${h(t('onb.progress'))}" aria-valuemin="1" aria-valuemax="${total}" aria-valuenow="${o.step}">${Array.from({ length: total }, (_, i) => `<i class="${i < o.step ? 'on' : ''}"></i>`).join('')}</div>
       <p class="small muted">${t('onb.stepOf', { a: o.step, b: total })}</p>${body}
       <div class="row" style="margin-top:2rem;justify-content:space-between"><button class="btn" data-act="onbBack">${t('player.prev')}</button>
-      <button class="btn primary" data-act="${last ? 'onbFinish' : 'onbNext'}" ${canNext ? '' : 'disabled'}>${last ? t('onb.finish') : (o.step === 8 && !o.examDate) || (o.step === 3 && !(o.name || '').trim()) ? t('onb.skip') : t('player.next')}</button></div></main>`;
+      <button class="btn primary" data-act="${last ? 'onbFinish' : 'onbNext'}" ${canNext ? '' : 'disabled'}>${last ? t('onb.finish') : (o.step === 7 && !o.examDate) || (o.step === 2 && !(o.name || '').trim()) ? t('onb.skip') : t('player.next')}</button></div></main>`;
   }
 
   // ---------------- Render ----------------

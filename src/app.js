@@ -54,8 +54,12 @@
   // ---------------- State & persistence ----------------
   let storageOK = true;
   function blank() { return { schema: 1, prefs: null, progress: {}, cards: {}, stats: {}, mistakes: {}, plans: {}, log: {}, completedDays: {}, writing: [], speaking: [], external: [], reports: [], events: [], assessments: [], mocks: [], placements: [], extensions: [], backup: { lastAt: null, snoozedUntil: null, tipSeen: false }, active: null }; }
-  function load() { try { const r = localStorage.getItem(KEY); if (r) return Object.assign(blank(), JSON.parse(r)); } catch (e) { storageOK = false; } return blank(); }
+  // Older saves had separate interface and explanation languages; E.unifyLanguage merges them (no other change).
+  let langMerged = false;
+  const withOneLanguage = st => { if (st.prefs && st.prefs.ui !== st.prefs.expl) langMerged = true; if (st.prefs) st.prefs = E.unifyLanguage(st.prefs); return st; };
+  function load() { try { const r = localStorage.getItem(KEY); if (r) return withOneLanguage(Object.assign(blank(), JSON.parse(r))); } catch (e) { storageOK = false; } return blank(); }
   let S = load();
+  if (langMerged) { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* storage off */ } }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); storageOK = true; } catch (e) { storageOK = false; } }
   const uid = () => (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : Date.now().toString(36) + Math.random().toString(36).slice(2);
   function logEvent(type, data) { S.events.push(Object.assign({ id: uid(), type, at: Date.now() }, data)); if (S.events.length > 1500) S.events = S.events.slice(-1500); }
@@ -63,7 +67,8 @@
   // ---------------- i18n helpers ----------------
   let onb = null, route = 'today', P = null, ui$ = {};
   const uiLang = () => (S.prefs ? S.prefs.ui : (onb && onb.ui)) || 'en';
-  const exLang = () => (S.prefs ? S.prefs.expl : (onb && onb.expl)) || 'en';
+  // One language for the whole app: lessons, explanations and meanings follow the chosen language.
+  const exLang = () => uiLang();
   function t(k, v) { let s = (T[uiLang()] && T[uiLang()][k]) || T.en[k] || k; if (v) for (const x in v) s = s.split('{' + x + '}').join(v[x]); return s; }
   const tu = o => o ? (o[uiLang()] || o.en) : '';
   const tx = o => o ? (o[exLang()] || o.en) : '';
@@ -324,7 +329,7 @@
   const ready = ensureWeeks(startupWeeks()).catch(() => { loadError = true; });
   // Replaces all saved progress (restore from file), then loads the weeks the new state needs.
   function replaceState(state) {
-    S = Object.assign(blank(), state); P = null; onb = null; save();
+    S = withOneLanguage(Object.assign(blank(), state)); P = null; onb = null; save();
     return ensureWeeks(startupWeeks()).catch(() => { loadError = true; });
   }
 

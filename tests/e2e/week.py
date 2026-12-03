@@ -17,7 +17,7 @@ with sync_playwright() as p:
     pg.on('pageerror', lambda e: errors.append(str(e)))
     pg.on('console', lambda m: errors.append(m.text) if m.type == 'error' and 'fonts' not in m.text and 'ERR_' not in m.text else None)
     pg.goto(URL)
-    for _ in range(9): pg.click('[data-act="onbNext"]')
+    for _ in range(8): pg.click('[data-act="onbNext"]')
     pg.click('[data-act="onbFinish"]')
     days = pg.evaluate("Object.keys(window.LINGUA_CONTENT.days).sort()")
     for day in days:
@@ -67,7 +67,7 @@ with sync_playwright() as p:
     else:
         assert f'Week {nxt_week}, day 1' in t, t[:600]
     for lang in ['vi', 'en']:
-        pg.goto(URL + '#preferences'); pg.select_option('#pf-ui', lang); pg.select_option('#pf-expl', lang)
+        pg.goto(URL + '#preferences'); pg.select_option('#pf-ui', lang)
         for r in ['today','journey','grammar','vocabulary','pronunciation','reading','listening','writing','speaking','mistakes','progress','delf']:
             pg.goto(URL + '#' + r); body = pg.inner_text('main')
             raw = [w for w in body.split() if w.startswith(('topic.', 'pos.', 'status.', 'comp.'))]

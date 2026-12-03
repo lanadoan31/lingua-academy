@@ -22,7 +22,7 @@ with sync_playwright() as p:
     pg = ctx.pages[0] if ctx.pages else ctx.new_page(); watch(pg)
     pg.goto(URL)
     assert 'Free, no account needed' in pg.inner_text('main')
-    for _ in range(9):
+    for _ in range(8):
         if pg.locator('#onb-name').count():
             assert 'What should we call you?' in pg.inner_text('main') and 'Skip' in pg.inner_text('main')
             pg.fill('#onb-name', '  Lan  ')
@@ -69,7 +69,7 @@ with sync_playwright() as p:
     b = p.chromium.launch(**LAUNCH)
     ip = b.new_context(**p.devices['iPhone 13']); pg = ip.new_page(); watch(pg)
     pg.goto(URL)
-    for _ in range(9): pg.click('[data-act="onbNext"]')
+    for _ in range(8): pg.click('[data-act="onbNext"]')
     pg.click('[data-act="onbFinish"]')
     assert 'Add Lingua Academy to your Home Screen' in pg.inner_text('main')
     pg.click('[data-act="iosTipDone"]'); assert 'Add Lingua Academy to your Home Screen' not in pg.inner_text('main')

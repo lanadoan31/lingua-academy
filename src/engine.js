@@ -209,6 +209,16 @@
   }
 
   // ---------- DELF B2 readiness (internal targets, not official requirements) ----------
+  // ---------- One language setting (owner decision, 2026-12-03) ----------
+  /** Interface and explanations used to be two settings; now one language drives everything. Saved preferences with
+   *  two different values become Vietnamese if either was Vietnamese (the course is for English or Vietnamese speakers),
+   *  otherwise English. `expl` is kept equal to `ui` so older code and progress files stay readable. */
+  function unifyLanguage(prefs) {
+    if (!prefs || typeof prefs !== 'object') return prefs;
+    const lang = prefs.ui === 'vi' || prefs.expl === 'vi' ? 'vi' : 'en';
+    return Object.assign({}, prefs, { ui: lang, expl: lang });
+  }
+
   // ---------- Backup reminder (no account: progress lives on the device) ----------
   /** True when a copy of the progress file is worth suggesting: 6 sessions completed since the last copy, or the
    *  oldest of those is a week old. Never while snoozed. o: { completed:[ms], lastAt, snoozedUntil, now }. */
@@ -406,7 +416,7 @@
 
   const api = { normalize, stripAccents, gradeText, gradeOrder, fsrsReview, previewIntervals, cardState, retention, intervalDays,
     localDateKey, LEVEL_START_WEEK, currentPosition, dayComplete, buildPlan, mergePlan, THRESHOLDS, competencySummary, DELF_TARGET, delfReadiness, DAY,
-    backupDue, textOfDay, icsCalendar, assessmentScope, buildExtension, placementBand, placementResult, GRADED, MOCKS, MOCK_CRITERIA, DELF_RULE, mockPart, mockSelf, mockTotals,
+    unifyLanguage, backupDue, textOfDay, icsCalendar, assessmentScope, buildExtension, placementBand, placementResult, GRADED, MOCKS, MOCK_CRITERIA, DELF_RULE, mockPart, mockSelf, mockTotals,
     ASSESS_PASS, assessmentWeeks, gradedItems, scoreAssessment, assessmentSummary,
     PROGRESS_FORMAT, exportState, readProgressFile };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.LinguaEngine = api;

@@ -117,7 +117,7 @@
     out += `<div style="margin-top:1rem">${audioBtns(art + v.fr.replace('…', ''))}</div>`;
     if (!a.flipped) return out + `<div style="margin-top:1.4rem"><button class="btn primary" data-act="flip">${t('flash.show')}</button></div></div>`;
     out += `<hr style="border:0;border-top:1px solid var(--line);margin:1.3rem 0">
-      <div style="font-size:1.2rem"><b>${h(v.en)}</b></div><div lang="vi" style="font-size:1.1rem">${h(v.vi)}</div>`;
+      <div style="font-size:1.2rem" lang="${A.exLang()}"><b>${h(A.exLang() === 'vi' ? v.vi : v.en)}</b></div>`;
     if (v.plural) out += `<p class="small muted" style="margin-top:.6rem">${t('flash.plural')}: <span lang="fr">${frt((v.article ? 'les ' : '') + v.plural)}</span></p>`;
     if (v.ex) out += `<p style="margin-top:1rem"><span class="fr" lang="fr" style="font-size:1.15rem">${frt(v.ex.fr)}</span><br><span class="muted">${h(v.ex[A.exLang()] || v.ex.en)}</span></p>${audioBtns(v.ex.fr, { label: t('audio.example') })}`;
     if (v.conj) out += `<p class="small muted" style="margin-top:.6rem">${h(tx(v.conj))}</p>`;
@@ -220,7 +220,7 @@
     if (sel && s.annotations[sel]) {
       const n = s.annotations[sel], key = 'ann:' + sel, saved = !!A.S.cards[key];
       out += `<div class="card ann-panel" role="region" aria-label="${h(t('read.annotation'))}"><div class="fr" lang="fr" style="font-size:1.25rem">${frt(n.fr)}</div>
-        <div><b>${h(n.en)}</b> · <span lang="vi">${h(n.vi)}</span></div>${n.note ? `<p class="small muted" style="margin-top:.4rem">${h(tx(n.note))}</p>` : ''}
+        <div lang="${A.exLang()}"><b>${h(A.exLang() === 'vi' ? n.vi : n.en)}</b></div>${n.note ? `<p class="small muted" style="margin-top:.4rem">${h(tx(n.note))}</p>` : ''}
         <div class="row" style="margin-top:.6rem">${audioBtns(n.fr, { noSlow: true })}<button class="btn small" data-act="saveWord" data-id="${h(sel)}" data-step="${h(desc.id)}" ${saved ? 'disabled' : ''}>${saved ? t('read.saved') : t('read.save')}</button></div></div>`;
     }
     return out;

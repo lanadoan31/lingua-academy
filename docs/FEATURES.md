@@ -6,7 +6,7 @@ State as of 2026-11-29 (MVP Alpha, Weeks 1–3 content). “Partial” means it 
 
 | Area | What works | Code |
 |---|---|---|
-| Onboarding | 8 steps: interface language, explanation language, starting level (or “not sure”), goals, target level, session length and study days, time and time zone, optional exam date; honest roadmap summary with study hours and content availability. | `views.onboardingView`, `actions` `onb*` |
+| Onboarding | 8 steps: language (one setting for the whole app), name, starting level (or “not sure”), goals, target level, session length and study days, time and time zone, optional exam date; honest roadmap summary with study hours and content availability. | `views.onboardingView`, `actions` `onb*` |
 | Today (dashboard) | Date in French, today’s plan, resume card for an unfinished lesson, words due, total and today’s study time, 7-day bar chart, sessions completed, DELF readiness step, topics to revise, exam countdown. | `views.viewToday` |
 | Daily Study | Plan within the time budget, deferred items with “do it anyway”, rebuild plan. | `views.viewStudy`, `engine.buildPlan` |
 | My Journey | All 52 weeks by stage, week and day status (not started, in progress, completed, needs revision, not yet available), real lesson titles, open/revisit any authored day. | `views.viewJourney` |
@@ -17,7 +17,7 @@ State as of 2026-11-29 (MVP Alpha, Weeks 1–3 content). “Partial” means it 
 | Mistake Notebook | Every wrong answer with the learner’s answer, correct answer and explanation; targeted retry of up to 8; resolved tracking. | `views.viewMistakes` |
 | Progress | Study time, days studied, sessions; 28-day calendar; evidence layers (completed, self-assessed, independent, official); per-skill accuracy with provisional/developing/secure status. | `views.viewProgress` |
 | DELF B2 | Exam structure and pass rules (marked unverified), 7-step readiness ladder, internal targets, official links, entry of outside scores. | `views.viewDelf` |
-| Preferences | Interface and explanation language, theme (system/light/dark), French voice, text size, starting and target level, session length, study days, time, time zone, exam date, data (download my progress as a JSON file, restore from file with a check and confirmation) and reset, about. Restoring is also offered on the first screen, before onboarding. | `views.viewPreferences`, `engine.exportState` / `readProgressFile` |
+| Preferences | Language (one setting: menus, lessons, explanations, meanings), theme (system/light/dark), French voice, text size, starting and target level, session length, study days, time, time zone, exam date, data (download my progress as a JSON file, restore from file with a check and confirmation) and reset, about. Restoring is also offered on the first screen, before onboarding. | `views.viewPreferences`, `engine.exportState` / `readProgressFile` |
 | Audio | Web Speech API with automatic French voice selection, normal and slow playback; clear messages when no French voice exists. | `app.js` audio section |
 | Recording | MediaRecorder recording and playback in the browser; nothing uploaded; permission errors explained. | `app.js` recording section |
 | Languages | Full English and Vietnamese interface (481 strings) and bilingual lesson content. | `src/i18n.js`, content |

@@ -143,7 +143,7 @@ window.LINGUA_I18N = {
     'assess.self': 'Self-assessed',
 
     'pref.intro': 'Changes are saved on this device straight away. Your learning records are kept when you change them.',
-    'pref.ui': 'Interface language', 'pref.expl': 'Explanation language', 'pref.theme': 'Appearance', 'pref.system': 'Match my device', 'pref.light': 'Light', 'pref.dark': 'Dark',
+    'pref.ui': 'Language', 'pref.uiNote': 'Menus, lessons, explanations and meanings.', 'pref.theme': 'Appearance', 'pref.system': 'Match my device', 'pref.light': 'Light', 'pref.dark': 'Dark',
     'pref.voice': 'French voice', 'pref.font': 'Reading text size', 'pref.start': 'Starting level', 'pref.startNote': 'Changing it moves where your next lesson comes from; completed work is kept.',
     'pref.target': 'Target level', 'pref.minutes': 'Daily study time', 'pref.days': 'Study days', 'pref.time': 'Preferred study time', 'pref.tz': 'Time zone', 'pref.exam': 'Target exam date (optional)',
     'pwa.title': 'Offline use',
@@ -161,8 +161,7 @@ window.LINGUA_I18N = {
     'pref.reports': 'Content problems you reported: {n}.', 'pref.reset': 'Reset all learning data', 'pref.resetConfirmText': 'This deletes all progress, words, mistakes and preferences on this device. It cannot be undone.', 'pref.resetConfirm': 'Delete everything',
     'pref.about': 'About this content', 'pref.aboutBody': 'Lessons are original, AI-authored practice material. They have been checked for structure but not yet reviewed by a qualified French teacher. Use “Report a problem” in any lesson if something looks wrong.',
 
-    'onb.progress': 'Setup progress', 'onb.stepOf': 'Step {a} of {b}', 'onb.ui': 'Choose your interface language', 'onb.expl': 'Choose your explanation language',
-    'onb.explNote': 'Grammar explanations, translations and feedback will use this language. You can switch at any time.',
+    'onb.progress': 'Setup progress', 'onb.stepOf': 'Step {a} of {b}', 'onb.ui': 'Choose your language', 'onb.uiNote': 'Menus, lessons, explanations and meanings will use this language. You can change it at any time in Preferences.',
     'onb.level': 'What is your French level now?', 'onb.lvl.beginner': 'Absolute beginner', 'onb.lvl.unsure': 'Not sure — take a placement assessment',
     'onb.lvlsub.pre-a1': 'I know no French or only a few words.', 'onb.lvlsub.a1': 'I can handle basic introductions and simple phrases.', 'onb.lvlsub.a2': 'I manage routine everyday situations.',
     'onb.lvlsub.b1': 'I can talk about familiar topics and give opinions.', 'onb.lvlsub.b2': 'I can argue a point on many topics.', 'onb.lvlsub.unsure': 'A short assessment suggests where to start.',
@@ -362,7 +361,7 @@ window.LINGUA_I18N = {
     'assess.self': 'Tự đánh giá',
 
     'pref.intro': 'Thay đổi được lưu ngay trên thiết bị này. Dữ liệu học tập vẫn được giữ nguyên khi bạn thay đổi.',
-    'pref.ui': 'Ngôn ngữ giao diện', 'pref.expl': 'Ngôn ngữ giải thích', 'pref.theme': 'Giao diện', 'pref.system': 'Theo thiết bị', 'pref.light': 'Sáng', 'pref.dark': 'Tối',
+    'pref.ui': 'Ngôn ngữ', 'pref.uiNote': 'Menu, bài học, phần giải thích và nghĩa của từ.', 'pref.theme': 'Giao diện', 'pref.system': 'Theo thiết bị', 'pref.light': 'Sáng', 'pref.dark': 'Tối',
     'pref.voice': 'Giọng đọc tiếng Pháp', 'pref.font': 'Cỡ chữ bài đọc', 'pref.start': 'Trình độ bắt đầu', 'pref.startNote': 'Thay đổi sẽ đổi nơi lấy bài học tiếp theo; bài đã làm vẫn được giữ.',
     'pref.target': 'Trình độ mục tiêu', 'pref.minutes': 'Thời gian học mỗi ngày', 'pref.days': 'Ngày học', 'pref.time': 'Giờ học mong muốn', 'pref.tz': 'Múi giờ', 'pref.exam': 'Ngày thi dự kiến (không bắt buộc)',
     'pwa.title': 'Dùng ngoại tuyến',
@@ -380,8 +379,7 @@ window.LINGUA_I18N = {
     'pref.reports': 'Số lỗi nội dung bạn đã báo: {n}.', 'pref.reset': 'Xóa toàn bộ dữ liệu học tập', 'pref.resetConfirmText': 'Thao tác này xóa toàn bộ tiến độ, từ vựng, lỗi sai và tùy chọn trên thiết bị này. Không thể hoàn tác.', 'pref.resetConfirm': 'Xóa tất cả',
     'pref.about': 'Về nội dung', 'pref.aboutBody': 'Bài học là tài liệu luyện tập nguyên bản do AI biên soạn. Chúng đã được kiểm tra cấu trúc nhưng chưa được giáo viên tiếng Pháp có chuyên môn duyệt. Hãy dùng “Báo lỗi” trong bài học nếu thấy có gì sai.',
 
-    'onb.progress': 'Tiến độ thiết lập', 'onb.stepOf': 'Bước {a}/{b}', 'onb.ui': 'Chọn ngôn ngữ giao diện', 'onb.expl': 'Chọn ngôn ngữ giải thích',
-    'onb.explNote': 'Giải thích ngữ pháp, bản dịch và phản hồi sẽ dùng ngôn ngữ này. Bạn có thể đổi bất cứ lúc nào.',
+    'onb.progress': 'Tiến độ thiết lập', 'onb.stepOf': 'Bước {a}/{b}', 'onb.ui': 'Chọn ngôn ngữ', 'onb.uiNote': 'Menu, bài học, phần giải thích và nghĩa của từ sẽ dùng ngôn ngữ này. Bạn có thể đổi bất cứ lúc nào trong Tùy chọn.',
     'onb.level': 'Trình độ tiếng Pháp hiện tại của bạn?', 'onb.lvl.beginner': 'Mới bắt đầu hoàn toàn', 'onb.lvl.unsure': 'Không chắc — làm bài kiểm tra xếp lớp',
     'onb.lvlsub.pre-a1': 'Tôi chưa biết tiếng Pháp hoặc chỉ biết vài từ.', 'onb.lvlsub.a1': 'Tôi có thể giới thiệu bản thân và nói câu đơn giản.', 'onb.lvlsub.a2': 'Tôi xoay xở được trong các tình huống hằng ngày.',
     'onb.lvlsub.b1': 'Tôi có thể nói về chủ đề quen thuộc và nêu ý kiến.', 'onb.lvlsub.b2': 'Tôi có thể lập luận về nhiều chủ đề.', 'onb.lvlsub.unsure': 'Một bài kiểm tra ngắn sẽ gợi ý điểm bắt đầu.',

@@ -20,7 +20,7 @@ with sync_playwright() as p:
     pg.on('pageerror', lambda e: errors.append(str(e)))
     pg.on('console', lambda m: errors.append(m.text) if m.type == 'error' and 'fonts' not in m.text and 'ERR_' not in m.text else None)
     pg.goto(URL)
-    for _ in range(9): pg.click('[data-act="onbNext"]')
+    for _ in range(8): pg.click('[data-act="onbNext"]')
     pg.click('[data-act="onbFinish"]')
     assert pg.evaluate("document.querySelector('link[rel=manifest]').getAttribute('href')") == 'manifest.webmanifest'
     man = pg.evaluate("fetch('manifest.webmanifest').then(r => r.json())")

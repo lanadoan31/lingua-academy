@@ -221,7 +221,7 @@
     onbDay(el) { const d = +el.dataset.d, days = A.onb.days, i = days.indexOf(d); if (i === -1) days.push(d); else days.splice(i, 1); render(); },
     onbFinish() {
       const o = A.onb;
-      S().prefs = { ui: o.ui, expl: o.expl, startLevel: o.startLevel, placementRequested: o.notSure, goals: o.goals, target: o.target, minutes: o.minutes, days: o.days,
+      S().prefs = { ui: o.ui, expl: o.ui, startLevel: o.startLevel, placementRequested: o.notSure, goals: o.goals, target: o.target, minutes: o.minutes, days: o.days,
         time: o.time, tz: o.tz, examDate: o.examDate, name: (o.name || '').trim().slice(0, 40), theme: 'system', font: 1, voice: null, createdAt: Date.now() };
       A.logEvent('onboarded', { start: o.startLevel, target: o.target });
       A.save(); A.onb = null; A.route = 'today'; location.hash = 'today'; render(); A.focusMain(); A.askPersist();
@@ -252,6 +252,7 @@
     if (el.hasAttribute && el.hasAttribute('data-import')) { if (el.files && el.files[0]) readImport(el.files[0]); return; }
     if (el.dataset.pref) {
       const p = S().prefs, k = el.dataset.pref; let v = el.value;
+      if (k === 'ui') p.expl = v; // one language setting
       if (k === 'minutes') v = +v; if (k === 'font') v = +v; if (k === 'name') v = v.trim().slice(0, 40);
       p[k] = v;
       if (k === 'voice') A.pickVoice();

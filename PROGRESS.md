@@ -12,6 +12,16 @@
 
 ## History (newest first)
 
+## 2026-12-03 — One language setting
+
+The owner noticed that choosing Vietnamese as the « explanation language » made almost no visible difference. Review (plan approved by the owner first): the explanation setting did work inside lesson steps, but lesson titles, Today, Journey, the libraries, the lesson header and section labels followed the interface language, and flashcards and reading notes always showed both languages; also, setup defaulted explanations to English even after choosing a Vietnamese interface. Owner's decisions: **merge into one setting**, and show meanings **only in the chosen language**.
+- One « Language » choice (setup step 1 and Preferences) drives everything; the separate explanation step is gone (setup is 8 steps again). `exLang()` follows the language; `prefs.expl` is kept equal to `prefs.ui` for compatibility.
+- Old saves and restored progress files with two different values: Vietnamese if either was Vietnamese (`E.unifyLanguage`), saved at once; progress untouched.
+- Flashcards and reading-text word notes show the meaning in the chosen language only.
+- Tests: 1 new unit test; new `tests/e2e/lang.py` (both languages through Today, lesson header, instructions, feedback, flashcards, reading notes; switching in Preferences; merging old mixed settings); all setup loops updated (update.py keeps 9 steps: it installs the previously published build).
+
+Tests actually run: see the line below this entry once the suite has finished.
+
 ## 2026-12-03 — `main` is the live branch; GitHub builds, tests and publishes
 
 The owner asked how to keep using and changing the app without depending on Claude, and chose: `main` as the live branch, and an automatic build on GitHub.

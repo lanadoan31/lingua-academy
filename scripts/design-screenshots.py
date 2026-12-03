@@ -33,7 +33,7 @@ SEED = """async () => {
 
 def onboard(pg):
     pg.goto(URL)
-    for _ in range(9):
+    for _ in range(8):
         if pg.locator('#onb-name').count(): pg.fill('#onb-name', 'Lan')
         pg.click('[data-act="onbNext"]')
     pg.click('[data-act="onbFinish"]')
@@ -75,7 +75,7 @@ with sync_playwright() as p:
     # Phone, light
     pg = b.new_page(viewport={'width': 390, 'height': 844}, device_scale_factor=2, color_scheme='light')
     pg.goto(URL); shot(pg, '01-phone-landing')
-    for _ in range(4): pg.click('[data-act="onbNext"]')
+    for _ in range(3): pg.click('[data-act="onbNext"]')
     shot(pg, '02-phone-onboarding-level', False)
     onboard(pg); go(pg, 'today'); shot(pg, '03-phone-today')
     lesson(pg, '04-phone-')

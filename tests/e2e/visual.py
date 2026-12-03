@@ -24,7 +24,7 @@ def watch(pg):
 
 def onboard(pg, ui='en'):
     pg.goto(URL)
-    for i in range(9):
+    for i in range(8):
         if i == 1 and ui == 'vi': pg.click('[data-act="onbSet-ui"][data-v="vi"]')
         pg.click('[data-act="onbNext"]')
     pg.click('[data-act="onbFinish"]')
@@ -88,7 +88,7 @@ with sync_playwright() as p:
             for w in ([320, 360, 390, 1280] if (ui, scheme) == ('en', 'light') else [320, 390]):
                 pg = b.new_page(viewport={'width': w, 'height': 800}, color_scheme=scheme); watch(pg)
                 pg.goto(URL); overflow(pg, f'{ui}/{scheme}/{w} landing')
-                for i in range(9):
+                for i in range(8):
                     if i == 1 and ui == 'vi': pg.click('[data-act="onbSet-ui"][data-v="vi"]')
                     pg.click('[data-act="onbNext"]'); overflow(pg, f'{ui}/{scheme}/{w} onboarding {i + 1}')
                 pg.click('[data-act="onbFinish"]')
