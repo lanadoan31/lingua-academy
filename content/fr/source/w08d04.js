@@ -79,7 +79,7 @@ const day = {
         text('w08d04-g-e7', 'grammar', 'er-verbs', L('Complete with acheter: Nous ___ des pommes.', 'Hoàn thành với acheter: Nous ___ des pommes.'), ['achetons'], L('nous achetons — no accent.', 'nous achetons — không có dấu.'), { frame: 'Nous ___ des pommes.' }),
         text('w08d04-g-e8', 'grammar', 'partitive', L('Translate: “I like tea, but I drink coffee.”', 'Dịch: “Tôi thích trà, nhưng tôi uống cà phê.”'), ['J’aime le thé, mais je bois du café.', 'J’aime le thé mais je bois du café.', 'J’aime bien le thé, mais je bois du café.'], L('le thé (liking in general), du café (an amount).', 'le thé (thích nói chung), du café (một lượng).')),
         order('w08d04-g-e9', 'grammar', 'partitive', L('Put the words in order: “They buy eggs at the market.”', 'Sắp xếp các từ: “Họ mua trứng ở chợ.”'),
-          ['Ils', 'achètent', 'des', 'œufs', 'au', 'marché'], L('Ils achètent des œufs au marché.', 'Ils achètent des œufs au marché.'), ['marché', 'œufs', 'Ils', 'au', 'des', 'achètent']),
+          ['Ils', 'achètent', 'des', 'œufs', 'au', 'marché'], L('Ils achètent des œufs au marché.', 'Ils achètent des œufs au marché.'), ['marché', 'œufs', 'Ils', 'au', 'des', 'achètent'], { alts: [['Au', 'marché', 'ils', 'achètent', 'des', 'œufs']] }),
       ],
     },
     {
@@ -114,7 +114,7 @@ const day = {
           prompt: L('Write about the meals in your family or your country (about 60 words): what you eat and drink at each meal, and what you like or don’t eat.', 'Viết về các bữa ăn trong gia đình hoặc đất nước bạn (khoảng 60 từ): bạn ăn, uống gì vào mỗi bữa, và bạn thích gì hoặc không ăn gì.'),
           model: 'Dans ma famille, au petit-déjeuner, nous mangeons du riz ou une soupe, et nous buvons du thé. À midi, je mange à l’université : du poisson avec des légumes. Le soir, nous dînons vers sept heures. J’adore le poisson, mais je ne mange pas de fromage.',
           hints: [
-            { re: "(?<![a-zà-ÿœ])(du|de la|de l['’]) [a-zéèêâîôç]+", label: L('du / de la / de l’ for an amount.', 'Đã có du / de la / de l’ cho một lượng.'), miss: L('Use du, de la or de l’: du riz, de la soupe…', 'Dùng du, de la hoặc de l’: du riz, de la soupe…') },
+            { re: "(?<![a-zà-ÿœ])(du |de la |de l['’] ?)[a-zà-ÿœ]", label: L('du / de la / de l’ for an amount.', 'Đã có du / de la / de l’ cho một lượng.'), miss: L('Use du, de la or de l’: du riz, de la soupe…', 'Dùng du, de la hoặc de l’: du riz, de la soupe…') },
             { re: "\\b(j[’']aime|j[’']adore|je déteste|nous aimons) (le|la|les|l[’'])", label: L('A like with le / la / les.', 'Đã có sở thích với le / la / les.'), miss: L('Say what you like with le / la / les: J’adore le poisson.', 'Nói bạn thích gì với le / la / les: J’adore le poisson.') },
             { re: "\\bpas d(e|['’])", label: L('pas de after a negative.', 'Đã có pas de sau phủ định.'), miss: L('Add something you don’t eat: je ne mange pas de…', 'Thêm thứ bạn không ăn: je ne mange pas de…') }],
           checklist: [L('le / la / les for likes; du / de la / de l’ for amounts; un / une for one item.', 'le / la / les cho sở thích; du / de la / de l’ cho một lượng; un / une cho một món.'),

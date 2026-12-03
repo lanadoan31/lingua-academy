@@ -86,7 +86,7 @@ const day = {
             ['revenons', '[ʁə.və.nɔ̃]', '[ʁəv.nɔ̃]']] },
           { t: 'p', text: L('In fast speech the « e » of je, te, que, re- often disappears. When je meets a voiceless consonant, [ʒ] even becomes [ʃ]: je te → [ʃtə]. Recognise it when you listen; speaking slowly and clearly is always fine.', 'Khi nói nhanh, âm « e » của je, te, que, re- thường biến mất. Khi je gặp một phụ âm vô thanh, [ʒ] còn biến thành [ʃ]: je te → [ʃtə]. Hãy nhận ra nó khi nghe; nói chậm và rõ thì luôn ổn.') },
         ]),
-        mcq('w41d05-p-e1', 'pronunciation', 'sounds', L('In fast speech, « je te l’accorde » often sounds like…', 'Khi nói nhanh, « je te l’accorde » thường nghe như…'), ['[ʒə.tə.lə.a.kɔʁd]', '[ʃtə.la.kɔʁd]', '[ʒy.la.kɔʁd]'], 1, L('Two e drop and [ʒ] becomes [ʃ] before t.', 'Hai âm e rơi mất và [ʒ] thành [ʃ] trước t.')),
+        mcq('w41d05-p-e1', 'pronunciation', 'sounds', L('In fast speech, « je te l’accorde » often sounds like…', 'Khi nói nhanh, « je te l’accorde » thường nghe như…'), ['[ʒə.tə.lə.a.kɔʁd]', '[ʃtə.la.kɔʁd]', '[ʒy.la.kɔʁd]'], 1, L('The e of je drops, and [ʒ] becomes [ʃ] before t; te keeps its e: [ʃtə].', 'Âm e của je rơi mất, và [ʒ] thành [ʃ] trước t; te vẫn giữ âm e: [ʃtə].')),
         mcq('w41d05-p-e2', 'pronunciation', 'sounds', L('How many syllables in fast « revenons »?', '« revenons » nói nhanh có bao nhiêu âm tiết?'), ['two', 'three', 'four'], 0, L('[ʁəv.nɔ̃]: the middle e disappears.', '[ʁəv.nɔ̃]: âm e ở giữa biến mất.'), { optionsVi: ['hai', 'ba', 'bốn'] }),
         dictation('w41d05-p-dict1', 'Si je te suis bien, tu es contre ?', L('si je te suis bien — often [si ʃtə sɥi bjɛ̃].', 'si je te suis bien — thường đọc [si ʃtə sɥi bjɛ̃].'), ['Si je te suis bien tu es contre ?']),
       ],

@@ -75,7 +75,7 @@ const day = {
         mcq('w08d05-g-e5', 'grammar', 'restaurant', L('How do you call the waiter politely?', 'Gọi người phục vụ lịch sự thế nào?'), ['Monsieur, s’il vous plaît !', 'Garçon !', 'Hé, toi !'], 0, L('Monsieur / Madame, s’il vous plaît.', 'Monsieur / Madame, s’il vous plaît.')),
         text('w08d05-g-e6', 'grammar', 'restaurant', L('Translate: “The bill, please.”', 'Dịch: “Làm ơn cho xin hóa đơn.”'), ['L’addition, s’il vous plaît.', 'L’addition s’il vous plaît.'], L('L’addition, s’il vous plaît.', 'L’addition, s’il vous plaît.')),
         order('w08d05-g-e7', 'grammar', 'restaurant', L('Put the words in order: “As a starter, I’ll have the soup.”', 'Sắp xếp các từ: “Món khai vị, tôi chọn súp.”'),
-          ['En', 'entrée', 'je', 'prends', 'la', 'soupe'], L('En entrée, je prends la soupe.', 'En entrée, je prends la soupe.'), ['soupe', 'prends', 'En', 'la', 'je', 'entrée']),
+          ['En', 'entrée', 'je', 'prends', 'la', 'soupe'], L('En entrée, je prends la soupe.', 'En entrée, je prends la soupe.'), ['soupe', 'prends', 'En', 'la', 'je', 'entrée'], { alts: [['Je', 'prends', 'la', 'soupe', 'en', 'entrée']] }),
       ],
     },
     {

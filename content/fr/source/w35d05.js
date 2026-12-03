@@ -3,7 +3,7 @@ const { L, mcq, text, order, match, info, dictation, meta } = require('./_lib');
 
 const vocabulary = [
   { id: 'v-certes', fr: 'certes', pos: 'adverb', ipa: 'sɛʁt', en: 'admittedly, of course (… but)', vi: 'đành rằng, quả thật (… nhưng)',
-    ex: { fr: 'Certes, le marché est plus cher, mais les produits sont meilleurs.', en: 'Admittedly, the market is dearer, but the produce is better.', vi: 'Đành rằng chợ đắt hơn, nhưng sản phẩm ngon hơn.' }, note: L('Always waits for its mais. One syllable, [sɛʁt]: the final s is silent.', 'Luôn chờ chữ mais đi kèm. Một âm tiết, [sɛʁt]: chữ s cuối câm.') },
+    ex: { fr: 'Certes, le marché est plus cher, mais les produits sont meilleurs.', en: 'Admittedly, the market is dearer, but the produce is better.', vi: 'Đành rằng chợ đắt hơn, nhưng sản phẩm ngon hơn.' }, note: L('In a concession it waits for its mais (or pourtant). One syllable, [sɛʁt]: the final s is silent.', 'Trong câu nhượng bộ, nó chờ chữ mais (hoặc pourtant) đi kèm. Một âm tiết, [sɛʁt]: chữ s cuối câm.') },
   { id: 'v-convaincre', fr: 'convaincre', pos: 'verb', ipa: 'kɔ̃.vɛ̃kʁ', en: 'to convince', vi: 'thuyết phục',
     ex: { fr: 'Tu ne me convaincs pas… mais continue, j’écoute !', en: 'You’re not convincing me… but go on, I’m listening!', vi: 'Cậu chưa thuyết phục được mình… nhưng cứ nói tiếp, mình nghe đây!' }, note: L('je convaincs, il convainc, nous convainquons; être convaincu(e) = to be convinced.', 'je convaincs, il convainc, nous convainquons; être convaincu(e) = bị thuyết phục, tin chắc.') },
   { id: 'v-partager', fr: 'partager', pos: 'verb', ipa: 'paʁ.ta.ʒe', en: 'to share', vi: 'chia sẻ',

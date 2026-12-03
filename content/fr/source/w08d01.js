@@ -68,7 +68,7 @@ const day = {
             ['Je mange du fromage.', L('an amount of it: du / de la / de l’', 'một lượng nào đó: du / de la / de l’')],
             ['Je mange un fromage entier !', L('one whole countable item: un / une', 'một vật nguyên vẹn, đếm được: un / une')],
             ['Je ne mange pas de fromage.', L('after a negative verb: de / d’', 'sau động từ phủ định: de / d’')]] },
-          { t: 'p', text: L('After a negative verb, du, de la, de l’ and des all become de (d’ before a vowel), like un / une in week 7.', 'Sau động từ phủ định, du, de la, de l’ và des đều thành de (d’ trước nguyên âm), giống un / une ở tuần 7.') },
+          { t: 'p', text: L('After a negative verb, du, de la, de l’ and des all become de (d’ before a vowel), like un / une in week 7 — and, as in week 7, not after être: Ce n’est pas du thé, c’est du café.', 'Sau động từ phủ định, du, de la, de l’ và des đều thành de (d’ trước nguyên âm), giống un / une ở tuần 7 — và cũng như ở tuần 7, không đổi sau être: Ce n’est pas du thé, c’est du café.') },
           { t: 'conj', verb: 'boire', rows: [
             ['je bois', 'ʒə bwa', L('I drink', 'tôi uống')], ['tu bois', 'ty bwa', L('you drink', 'bạn uống')], ['il / elle / on boit', 'il bwa', L('he / she drinks', 'anh ấy / cô ấy uống')],
             ['nous buvons', 'nu by.vɔ̃', L('we drink', 'chúng tôi uống')], ['vous buvez', 'vu by.ve', L('you drink', 'các bạn uống')], ['ils / elles boivent', 'il bwav', L('they drink', 'họ uống')]] },
@@ -88,7 +88,7 @@ const day = {
         text('w08d01-g-e8', 'grammar', 'food', L('Complete with boire: Ils ___ de l’eau.', 'Hoàn thành với boire: Ils ___ de l’eau.'), ['boivent'], L('ils boivent [bwav].', 'ils boivent [bwav].'), { frame: 'Ils ___ de l’eau.' }),
         text('w08d01-g-e9', 'grammar', 'partitive', L('Translate: “I don’t eat meat.”', 'Dịch: “Tôi không ăn thịt.”'), ['Je ne mange pas de viande.'], L('pas de viande.', 'pas de viande.')),
         order('w08d01-g-e10', 'grammar', 'partitive', L('Put the words in order: “I would like some water, please.”', 'Sắp xếp các từ: “Làm ơn cho tôi xin ít nước.”'),
-          ['Je', 'voudrais', 'de', 'l’eau', 's’il', 'vous', 'plaît'], L('Je voudrais de l’eau, s’il vous plaît.', 'Je voudrais de l’eau, s’il vous plaît.'), ['plaît', 'de', 'Je', 's’il', 'l’eau', 'voudrais', 'vous']),
+          ['Je', 'voudrais', 'de', 'l’eau', 's’il', 'vous', 'plaît'], L('Je voudrais de l’eau, s’il vous plaît.', 'Je voudrais de l’eau, s’il vous plaît.'), ['plaît', 'de', 'Je', 's’il', 'l’eau', 'voudrais', 'vous'], { alts: [['S’il', 'vous', 'plaît', 'je', 'voudrais', 'de', 'l’eau']] }),
       ],
     },
     {
@@ -97,7 +97,7 @@ const day = {
       steps: [
         info('w08d01-p-i1', L('Three small words', 'Ba từ nhỏ'), [
           { t: 'p', text: L('du [dy] has the French u (lips rounded, tongue forward); des [de] has a closed e; de [də] has a short, neutral vowel. Listening to this small word tells you singular, plural or negative.', 'du [dy] có âm u kiểu Pháp (môi tròn, lưỡi đưa ra trước); des [de] có âm e khép; de [də] có nguyên âm ngắn, trung tính. Nghe từ nhỏ này giúp bạn biết số ít, số nhiều hay phủ định.') },
-          { t: 'say', items: [['du pain', 'dy pɛ̃'], ['des pâtes', 'de pat'], ['pas de pain', 'pa d pɛ̃'], ['de l’eau', 'də lo']] },
+          { t: 'say', items: [['du pain', 'dy pɛ̃'], ['des pâtes', 'de pat'], ['pas de pain', 'pa də pɛ̃'], ['de l’eau', 'də lo']] },
           { t: 'tip', text: L('Vietnamese speakers: du is not “đu” — round your lips as for “u” but say “i” behind them: [y].', 'Người Việt: du không phải “đu” — tròn môi như khi nói “u” nhưng phát âm “i” phía sau: [y].') },
         ]),
         { id: 'w08d01-p-rep', kind: 'repeat', heading: L('Listen and repeat', 'Nghe và nhắc lại'), items: [
@@ -132,7 +132,7 @@ const day = {
           prompt: L('Write 3 sentences: what you eat for breakfast, what you drink, and one thing you don’t eat or drink.', 'Viết 3 câu: bạn ăn gì vào bữa sáng, bạn uống gì, và một thứ bạn không ăn hoặc không uống.'),
           model: 'Le matin, je mange du pain et du fromage. Je bois du thé vert. Je ne bois pas de lait.',
           hints: [
-            { re: "(?<![a-zà-ÿœ])(du|de la|de l['’]|des) [a-zéèêâîôç]+", label: L('A partitive article.', 'Đã có mạo từ bộ phận.'), miss: L('Use du, de la, de l’ or des: je mange du pain…', 'Dùng du, de la, de l’ hoặc des: je mange du pain…') },
+            { re: "(?<![a-zà-ÿœ])(du |de la |de l['’] ?|des )[a-zà-ÿœ]", label: L('A partitive article.', 'Đã có mạo từ bộ phận.'), miss: L('Use du, de la, de l’ or des: je mange du pain…', 'Dùng du, de la, de l’ hoặc des: je mange du pain…') },
             { re: '\\b(bois|boit|buvons|buvez|boivent)\\b', label: L('A form of boire.', 'Đã có một dạng của boire.'), miss: L('Say what you drink: je bois…', 'Nói bạn uống gì: je bois…') },
             { re: "\\bpas d(e|['’])", label: L('pas de after a negative.', 'Đã có pas de sau phủ định.'), miss: L('Add something you don’t eat or drink: je ne bois pas de…', 'Thêm thứ bạn không ăn, uống: je ne bois pas de…') }],
           checklist: [L('du (m), de la (f), de l’ (vowel), des (plural).', 'du (đ), de la (c), de l’ (nguyên âm), des (số nhiều).'), L('After a negative verb: de / d’.', 'Sau động từ phủ định: de / d’.'), L('Likes in general take le / la: j’aime le thé.', 'Thích nói chung dùng le / la: j’aime le thé.')] },

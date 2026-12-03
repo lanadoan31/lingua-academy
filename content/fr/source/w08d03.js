@@ -71,7 +71,7 @@ const day = {
         text('w08d03-g-e6', 'grammar', 'quantities', L('Translate: “a piece of cheese”', 'Dịch: “một miếng phô mai”'), ['un morceau de fromage'], L('un morceau de fromage.', 'un morceau de fromage.')),
         text('w08d03-g-e7', 'grammar', 'quantities', L('Translate: “There’s too much sugar!”', 'Dịch: “Nhiều đường quá!”'), ['Il y a trop de sucre !', 'Il y a trop de sucre', 'C’est trop sucré !'], L('trop de sucre.', 'trop de sucre.')),
         order('w08d03-g-e8', 'grammar', 'quantities', L('Put the words in order: “200 grams of cheese, please.”', 'Sắp xếp các từ: “Làm ơn cho 200 gam phô mai.”'),
-          ['Deux', 'cents', 'grammes', 'de', 'fromage', 's’il', 'vous', 'plaît'], L('Deux cents grammes de fromage, s’il vous plaît.', 'Deux cents grammes de fromage, s’il vous plaît.'), ['fromage', 'plaît', 'de', 'Deux', 'vous', 'grammes', 's’il', 'cents']),
+          ['Deux', 'cents', 'grammes', 'de', 'fromage', 's’il', 'vous', 'plaît'], L('Deux cents grammes de fromage, s’il vous plaît.', 'Deux cents grammes de fromage, s’il vous plaît.'), ['fromage', 'plaît', 'de', 'Deux', 'vous', 'grammes', 's’il', 'cents'], { alts: [['S’il', 'vous', 'plaît', 'deux', 'cents', 'grammes', 'de', 'fromage']] }),
       ],
     },
     {

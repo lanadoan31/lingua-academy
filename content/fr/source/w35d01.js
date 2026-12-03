@@ -13,7 +13,7 @@ const vocabulary = [
   { id: 'v-dechet', fr: 'déchet', pos: 'noun', gender: 'm', article: 'le', plural: 'déchets', ipa: 'de.ʃɛ', en: 'piece of waste; (plural) waste, rubbish', vi: 'rác thải',
     ex: { fr: 'Moins de déchets, c’est moins de pollution.', en: 'Less waste means less pollution.', vi: 'Ít rác hơn là ít ô nhiễm hơn.' }, note: L('Mostly used in the plural: les déchets.', 'Thường dùng ở số nhiều: les déchets.') },
   { id: 'v-proteger', fr: 'protéger', pos: 'verb', ipa: 'pʁɔ.te.ʒe', en: 'to protect', vi: 'bảo vệ',
-    ex: { fr: 'Les Français protègent leurs vieux villages comme des trésors.', en: 'The French protect their old villages like treasures.', vi: 'Người Pháp bảo vệ những ngôi làng cổ của họ như báu vật.' }, note: L('Like préférer: je protège, nous protégeons (e before g keeps the soft [ʒ]).', 'Giống préférer: je protège, nous protégeons (e sau g giữ âm [ʒ] mềm).') },
+    ex: { fr: 'Les Français protègent leurs vieux villages comme des trésors.', en: 'The French protect their old villages like treasures.', vi: 'Người Pháp bảo vệ những ngôi làng cổ của họ như báu vật.' }, note: L('Like préférer: je protège, nous protégeons (the e after g keeps the soft [ʒ]).', 'Giống préférer: je protège, nous protégeons (e sau g giữ âm [ʒ] mềm).') },
   { id: 'v-puisque', fr: 'puisque', pos: 'conjunction', ipa: 'pɥis.kə', en: 'since (a reason everyone knows)', vi: 'vì (lý do ai cũng biết)',
     ex: { fr: 'Puisque tu connais Lyon, tu fais le guide !', en: 'Since you know Lyon, you be the guide!', vi: 'Vì cậu biết Lyon rồi, cậu làm hướng dẫn viên đi!' }, note: L('puisqu’ before a vowel: puisqu’il, puisqu’on.', 'puisqu’ trước nguyên âm: puisqu’il, puisqu’on.') },
 ];

@@ -104,8 +104,8 @@ const day = {
         { id: 'w02d02-l-d1', kind: 'dialogue', heading: L('Dialogue 1 — Getting to know each other', 'Hội thoại 1 — Làm quen'), context: L('Students meet at a party.', 'Các sinh viên gặp nhau ở bữa tiệc.'), lines: [
           { sp: 'Hugo', fr: 'Salut ! Tu es de quelle nationalité ?', en: 'Hi! What nationality are you?', vi: 'Chào! Bạn quốc tịch gì?' },
           { sp: 'Mei', fr: 'Je suis chinoise, de Shanghai. Et toi ?', en: 'I’m Chinese, from Shanghai. And you?', vi: 'Mình là người Trung Quốc, đến từ Thượng Hải. Còn bạn?' },
-          { sp: 'Hugo', fr: 'Moi, je suis français. Et voici Minh, il est vietnamien.', en: 'I’m French. And this is Minh, he’s Vietnamese.', vi: 'Mình là người Pháp. Còn đây là Minh, cậu ấy là người Việt.' },
-          { sp: 'Minh', fr: 'Salut, Mei ! Tu parles français ?', en: 'Hi, Mei! Do you speak French?', vi: 'Chào Mei! Bạn nói được tiếng Pháp không?' },
+          { sp: 'Hugo', fr: 'Moi, je suis français. Et voici Kenji, il est japonais.', en: 'I’m French. And this is Kenji, he’s Japanese.', vi: 'Mình là người Pháp. Còn đây là Kenji, cậu ấy là người Nhật.' },
+          { sp: 'Kenji', fr: 'Salut, Mei ! Tu parles français ?', en: 'Hi, Mei! Do you speak French?', vi: 'Chào Mei! Bạn nói được tiếng Pháp không?' },
           { sp: 'Mei', fr: 'Un peu. Je parle chinois et anglais.', en: 'A little. I speak Chinese and English.', vi: 'Một chút. Mình nói tiếng Trung và tiếng Anh.' }],
           glossary: [['un peu', L('a little', 'một chút')]] },
         mcq('w02d02-l-q1', 'listening', 'nationalities', L('What nationality is Mei?', 'Mei quốc tịch gì?'), ['Vietnamese', 'Chinese', 'French'], 1, L('Je suis chinoise.', 'Je suis chinoise.'), { optionsVi: ['Việt Nam', 'Trung Quốc', 'Pháp'] }),

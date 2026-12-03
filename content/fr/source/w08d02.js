@@ -113,7 +113,7 @@ const day = {
         { id: 'w08d02-w1', kind: 'write', skill: 'writing', optional45: true,
           prompt: L('Write a short shopping list in French with articles (4–5 items).', 'Viết một danh sách đi chợ ngắn bằng tiếng Pháp có mạo từ (4–5 món).'),
           model: 'du pain, du fromage, des tomates, des pommes, de l’eau',
-          hints: [{ re: "(?<![a-zà-ÿœ])(du|de la|de l['’]|des) [a-zéèêâîôç]+", label: L('Partitive articles.', 'Đã có mạo từ bộ phận.'), miss: L('Write du, de la, de l’ or des before each item.', 'Viết du, de la, de l’ hoặc des trước mỗi món.') }],
+          hints: [{ re: "(?<![a-zà-ÿœ])(du |de la |de l['’] ?|des )[a-zà-ÿœ]", label: L('Partitive articles.', 'Đã có mạo từ bộ phận.'), miss: L('Write du, de la, de l’ or des before each item.', 'Viết du, de la, de l’ hoặc des trước mỗi món.') }],
           checklist: [L('des before plural countable items (des pommes).', 'des trước danh từ đếm được số nhiều (des pommes).'), L('du / de la / de l’ before uncountable items.', 'du / de la / de l’ trước danh từ không đếm được.')] },
       ],
     },

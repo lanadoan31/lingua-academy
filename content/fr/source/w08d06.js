@@ -83,7 +83,7 @@ const day = {
           model: 'Salut Chloé ! Tu es libre samedi soir ? Dîner chez moi à huit heures, ça te dit ? Je cuisine une soupe vietnamienne avec du bœuf et des légumes. Il n’y a pas de dessert, mais j’achète des fruits au marché. Est-ce que tu manges de la viande ? Bisous !',
           hints: [
             { re: '(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)', label: L('A day.', 'Đã có ngày.'), miss: L('Say the day: samedi soir…', 'Nói ngày: samedi soir…') },
-            { re: "(?<![a-zà-ÿœ])(du|de la|de l['’]|des) [a-zéèêâîôç]+", label: L('Food with a partitive.', 'Đã có món ăn với mạo từ bộ phận.'), miss: L('Say what you cook: du poisson, de la soupe…', 'Nói bạn nấu gì: du poisson, de la soupe…') },
+            { re: "(?<![a-zà-ÿœ])(du |de la |de l['’] ?|des )[a-zà-ÿœ]", label: L('Food with a partitive.', 'Đã có món ăn với mạo từ bộ phận.'), miss: L('Say what you cook: du poisson, de la soupe…', 'Nói bạn nấu gì: du poisson, de la soupe…') },
             { re: "\\b(ne|n['’])\\s?(y a|[a-zéèêâîôç]+)\\s+pas\\b", label: L('A negative sentence.', 'Đã có câu phủ định.'), miss: L('Add a negative: il n’y a pas de… / je ne mange pas de…', 'Thêm một câu phủ định: il n’y a pas de… / je ne mange pas de…') },
             { re: '\\?', label: L('A question.', 'Đã có câu hỏi.'), miss: L('Ask your friend a question.', 'Hỏi bạn của bạn một câu.') }],
           checklist: [L('Partitives: du / de la / de l’ / des; de after a negative or a quantity.', 'Mạo từ bộ phận: du / de la / de l’ / des; de sau phủ định hoặc lượng từ.'),

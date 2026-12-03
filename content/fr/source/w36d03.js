@@ -14,7 +14,7 @@ const vocabulary = [
     ex: { fr: 'Les cartes bancaires françaises ont une puce.', en: 'French bank cards have a chip.', vi: 'Thẻ ngân hàng của Pháp có gắn chip.' }, note: L('Fun fact: the flea market is le marché aux puces — the same word.', 'Chuyện vui: chợ trời là le marché aux puces — cùng một từ.') },
   { id: 'v-scientifique', fr: 'scientifique', pos: 'adjective', ipa: 'sjɑ̃.ti.fik', en: 'scientific; (noun) a scientist', vi: 'khoa học; nhà khoa học',
     ex: { fr: 'Blaise Pascal était un grand scientifique et un écrivain.', en: 'Blaise Pascal was a great scientist and a writer.', vi: 'Blaise Pascal là một nhà khoa học lớn và là nhà văn.' }, note: L('Same form for both genders: un / une scientifique.', 'Hai giống cùng một dạng: un / une scientifique.') },
-  { id: 'v-ancetre', fr: 'ancêtre', pos: 'noun', gender: 'm', article: 'l’', plural: 'ancêtres', ipa: 'ɑ̃.sɛtʁ', en: 'ancestor; forerunner', vi: 'tổ tiên; tiền thân',
+  { id: 'v-ancetre', fr: 'ancêtre', pos: 'noun', gender: 'mf', article: 'l’', plural: 'ancêtres', ipa: 'ɑ̃.sɛtʁ', en: 'ancestor (un ancêtre, une ancêtre); forerunner (un ancêtre)', vi: 'tổ tiên (un ancêtre, une ancêtre); tiền thân (un ancêtre)',
     ex: { fr: 'Le métier Jacquard est un ancêtre de l’ordinateur.', en: 'The Jacquard loom is a forerunner of the computer.', vi: 'Khung dệt Jacquard là một tiền thân của máy tính.' }, note: L('Also feminine for a woman: une ancêtre.', 'Cũng dùng giống cái cho phụ nữ: une ancêtre.') },
 ];
 
