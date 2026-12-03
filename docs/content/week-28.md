@@ -53,7 +53,7 @@ Last week you learned the dreamer’s tense. This week, the machine that starts 
 | REAL — it can happen (week 22) | si + présent → futur | Si Bastien confirme, nous irons à Grenoble. |
 | IMAGINED — a dream, for now | si + imparfait → conditionnel | Si je gagnais le concours, je serais très contente. |
 
-Golden rule: si never stands directly before the futur or the conditionnel. The dream lives in the OTHER half of the sentence. And spelling: si + il = s’il, but si + elle stays si elle.
+Golden rule: when si means “if” (a condition), it never stands directly before the futur or the conditionnel. The dream lives in the OTHER half of the sentence. And spelling: si + il = s’il, but si + elle stays si elle.
 
 - S’il fait beau samedi, nous mangerons au parc. — If the weather is fine on Saturday, we will eat in the park.
 - Si j’avais un million, j’achèterais une maison à Hanoï. — If I had a million, I would buy a house in Hanoi.
@@ -103,7 +103,8 @@ Monday 3 May. Twelve days before the contest deadline, Mme Dubois starts the cla
 - **Mme Dubois:** Vous entendez la musique de ces phrases ? Si + imparfait, puis le conditionnel : si je gagnais, je lirais. C’est la machine des mondes imaginaires. — _Do you hear the music of these sentences? Si + imparfait, then the conditional: si je gagnais, je lirais. It is the machine of imagined worlds._
 - **Sofia:** Et la phrase de la semaine dernière ? « Si Bastien confirme, nous irons à Grenoble. » — _And last week’s sentence? “If Bastien confirms, we will go to Grenoble.”_
 - **Mme Dubois:** Excellente mémoire ! Ça, c’est l’autre machine : si + présent, puis le futur — pour les choses qui peuvent vraiment arriver. Une règle d’or pour les deux : après si, jamais de conditionnel. — _Excellent memory! That is the other machine: si + présent, then the future — for things that can really happen. One golden rule for both: after si, never the conditional._
-- **Anna:** Et si personne ne gagnait ? — Alors, Anna, nous aurions trois belles histoires… et beaucoup d’espoir pour l’année prochaine ! — _And if nobody won? — Then, Anna, we would have three lovely stories… and plenty of hope for next year!_
+- **Anna:** Et si personne ne gagnait ? — _And if nobody won?_
+- **Mme Dubois:** Alors, Anna, nous aurions trois belles histoires… et beaucoup d’espoir pour l’année prochaine ! — _Then, Anna, we would have three lovely stories… and plenty of hope for next year!_
 
 Glossary: participer (à) = to take part (in) — week 26; la mémoire = memory (week 26: un trou de mémoire); fier / fière = proud (you met it in week 26)
 
@@ -246,7 +247,8 @@ Tuesday 4 May, in the evening at the café. Léa has invented a game — and the
 - **Léa:** Et si on invitait nos familles à Lyon cet été ? — _How about we invited our families to Lyon this summer?_
 - **Minh:** Si Hoa venait, je lui montrerais tout : le parc, le café, la médiathèque… Elle prendrait des photos de chaque rue ! — _If Hoa came, I would show her everything: the park, the café, the library… She would take photos of every street!_
 - **Léa:** Fin du jeu ! Je compte les points… trois pour Karim, trois pour Minh. Pas de perdants ce soir. — _End of the game! I’m counting the points… three for Karim, three for Minh. No losers tonight._
-- **Karim:** Et le champion ? — Le champion, c’est le français : une heure de jeu, zéro mot d’anglais. Je parie que Mme Dubois serait fière ! — _And the champion? — The champion is French: one hour of play, zero words of English. I bet Mme Dubois would be proud!_
+- **Karim:** Et le champion ? — _And the champion?_
+- **Léa:** Le champion, c’est le français : une heure de jeu, zéro mot d’anglais. Je parie que Mme Dubois serait fière ! — _The champion is French: one hour of play, zero words of English. I bet Mme Dubois would be proud!_
 
 Glossary: la bouillabaisse = the Marseille fish dish (week 18: his mother’s unbeatable one); fier / fière = proud (you met it in week 26)
 
@@ -513,7 +515,7 @@ Grammar topic: Cause and consequence: grâce à, à cause de, donc (`g-cause-con
 | si — condition as cause | présent or imparfait | Si tu viens, la fête sera plus belle. |
 | donc · alors · c’est pourquoi | introduce the consequence | Il pleut, donc nous restons chez Léa. |
 
-grâce à and à cause de carry feelings: grâce au soleil (merci, le soleil !) but à cause de la pluie (pas merci). Both take de + le = du and de + les = des: à cause du bruit, grâce aux amis.
+grâce à and à cause de carry feelings: grâce au soleil (merci, le soleil !) but à cause de la pluie (pas merci). Both contract: à cause de + le = du, de + les = des (à cause du bruit); grâce à + le = au, à + les = aux (grâce au soleil, grâce aux amis).
 
 | Not this | Say this | Why |
 |---|---|---|
@@ -695,7 +697,7 @@ The real machine is short, the imagined one grows a syllable: s’il pleut [plø
 Friday 7 May. Tomorrow is a holiday Saturday — the group’s voice messages fly back and forth.
 
 - **Léa:** Demain, c’est férié — la fête de la Victoire ! Et si on faisait un pique-nique à la Tête d’Or ? S’il pleut, plan B : chez moi, comme en mars. — _Tomorrow is a public holiday — Victory day! How about a picnic at the Tête d’Or? If it rains, plan B: at my place, like in March._
-- **Hugo:** La météo confirme : grand soleil, vingt-deux degrés. Mais attention — demain, presque tous les magasins seront fermés. Donc, achetez le pain ce soir ! — _The forecast confirms: bright sun, twenty-two degrees. But careful — tomorrow almost all the shops will be closed. So buy the bread tonight!_
+- **Hugo:** La météo confirme : grand soleil, vingt-deux degrés. Mais attention — demain, beaucoup de magasins seront fermés. Donc, achetez le pain ce soir ! — _The forecast confirms: bright sun, twenty-two degrees. But careful — tomorrow many shops will be closed. So buy the bread tonight!_
 - **Mei:** Bonne idée ! Et si on invitait Omar et Yuki ? Yuki n’a jamais fait de pique-nique à la française. — _Good idea! How about we invited Omar and Yuki? Yuki has never had a French-style picnic._
 - **Karim:** J’accepte — à une condition : je choisis les fromages ! Et je refuse une seule chose : la pluie. — _I accept — on one condition: I choose the cheeses! And I refuse only one thing: rain._
 - **Linh:** Alors c’est confirmé — et personne ne change d’avis ! Rendez-vous demain à midi, près du lac. — _Then it’s confirmed — and nobody changes their mind! Meeting tomorrow at noon, by the lake._
@@ -706,8 +708,8 @@ Glossary: la fête de la Victoire = Victory day (8 May 1945) — a public holida
   - Answer: **At Léa’s, if it rains** (option 2 of 3: Cancel the picnic · At Léa’s, if it rains · The cinema)
   - Explanation: S’il pleut, plan B : chez moi.
 - **w28d05-l-q2** (mcq, listening, topic: traditions) — Why buy the bread tonight?
-  - Answer: **Almost all shops will be closed on the holiday** (option 3 of 3: It is cheaper · Hugo works tomorrow · Almost all shops will be closed on the holiday)
-  - Explanation: demain, presque tous les magasins seront fermés.
+  - Answer: **Many shops will be closed on the holiday** (option 3 of 3: It is cheaper · Hugo works tomorrow · Many shops will be closed on the holiday)
+  - Explanation: demain, beaucoup de magasins seront fermés.
 - **w28d05-l-q3** (mcq, listening, topic: si-clauses) — What is Karim’s condition?
   - Answer: **He chooses the cheeses** (option 1 of 3: He chooses the cheeses · He stays home if it is cold · He brings his parents)
   - Explanation: à une condition : je choisis les fromages !
@@ -826,7 +828,8 @@ Saturday 8 May, noon, by the lake of the Tête d’Or. Flags in the streets, sun
 - **Linh:** Premier mai, huit mai… et jeudi, c’était déjà l’Ascension ! Trois jours fériés en une semaine ? — _The first of May, the eighth of May… and Thursday was already Ascension! Three public holidays in one week?_
 - **Karim:** Bienvenue en mai, Linh ! Si tous les mois étaient comme mai, la France serait un pique-nique permanent. — _Welcome to May, Linh! If every month were like May, France would be one permanent picnic._
 - **Omar:** Moi, je trouve ça très bien : grâce aux jours fériés, le restaurant ferme — et je fais un pique-nique avec vous pour la première fois ! — _I think it’s great: thanks to the public holidays, the restaurant closes — and I’m picnicking with you for the first time!_
-- **Sofia:** Et samedi prochain, le 15 ? — Le 15 mai, dernier jour du concours ! Mais nos histoires attendent à la médiathèque depuis avril. Nous, on attend juste le 5 juin. — _And next Saturday, the 15th? — 15 May, the contest’s last day! But our stories have been waiting at the library since April. We are just waiting for 5 June._
+- **Sofia:** Et samedi prochain, le 15 ? — _And next Saturday, the 15th?_
+- **Linh:** Le 15 mai, dernier jour du concours ! Mais nos histoires attendent à la médiathèque depuis avril. Nous, on attend juste le 5 juin. — _15 May, the contest’s last day! But our stories have been waiting at the library since April. We are just waiting for 5 June._
 
 Glossary: le drapeau = the flag; l’Ascension = Ascension — a Christian holiday, always a Thursday, a public holiday in France; permanent / permanente = permanent
 
@@ -926,7 +929,7 @@ Twelve questions — three per week. Aim for at least ten correct. This is a sel
   - Explanation: A measurable fact.
 - **w28d06-c4** (text, grammar, topic: narration) — Week 26: complete with fermer: La porte était ouverte — pourtant, je l’___ ! (plus-que-parfait) Frame: “La porte était ouverte — pourtant, je l’___ !”.
   - Answer: **avais fermée** or **avais fermé**
-  - Explanation: The earlier past: je l’avais fermée.
+  - Explanation: The earlier past: je l’avais fermée (written French agrees with l’ = la porte; fermé sounds the same and is accepted for now — see week 21).
 - **w28d06-c5** (mcq, grammar, topic: narration) — Week 26: Which happened FIRST? « Quand Omar est arrivé, Karim avait choisi les fromages. »
   - Answer: **Karim chose the cheeses** (option 2 of 2: Omar arrived · Karim chose the cheeses)
   - Explanation: avait choisi = before the arrival.

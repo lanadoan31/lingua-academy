@@ -93,7 +93,7 @@ Negative: ne… pas goes around aller, not around the infinitive: Je ne vais pas
   - Answer: **Je vais aller au cinéma.** (option 2 of 3: Je vais au cinéma. · Je vais aller au cinéma. · Je suis au cinéma.)
   - Explanation: vais + aller (infinitive) = future. “Je vais au cinéma” is the present (I’m going / I go).
 - **w11d01-g-e7** (text, grammar, topic: futur-proche) — Translate: “What are you going to do tomorrow?” (tu)
-  - Answer: **Qu’est-ce que tu vas faire demain ?** or **Tu vas faire quoi demain ?** or **Demain, qu’est-ce que tu vas faire ?** or **Que vas-tu faire demain ?**
+  - Answer: **Qu’est-ce que tu vas faire demain ?** or **Tu vas faire quoi demain ?** or **Demain, qu’est-ce que tu vas faire ?** or **Demain, tu vas faire quoi ?** or **Que vas-tu faire demain ?**
   - Explanation: Qu’est-ce que tu vas faire demain ?
 - **w11d01-g-e8** (order, grammar, topic: futur-proche) — Put the words in order: “We are not going to stay in Lyon.”
   - Answer: **Nous n’allons pas rester à Lyon**
@@ -242,7 +242,7 @@ French talks about the weather with il (“it”, no real subject): il fait + ad
 
 | Structure | Examples |
 |---|---|
-| il fait + adjective | il fait beau, il fait mauvais, il fait froid, il fait chaud, il fait 5 degrés |
+| il fait + adjective (or a temperature) | il fait beau, il fait mauvais, il fait froid, il fait chaud, il fait 5 degrés |
 | il + weather verb | il pleut (pleuvoir), il neige (neiger) |
 | il y a + du / des | il y a du soleil, il y a du vent, il y a des nuages |
 | near future | il va faire beau, il va pleuvoir, il va neiger |
@@ -274,7 +274,7 @@ Quel temps fait-il ? / Il fait quel temps ? = What’s the weather like?
   - Answer: **Quel temps fait-il à Lyon ?** or **Il fait quel temps à Lyon ?** or **À Lyon, il fait quel temps ?** or **Quel temps il fait à Lyon ?**
   - Explanation: Quel temps fait-il à Lyon ?
 - **w11d02-g-e7** (order, grammar, topic: weather) — Put the words in order: “Tomorrow the weather is going to be nice.”
-  - Answer: **Demain il va faire beau**
+  - Answer: **Demain il va faire beau** or **Il va faire beau demain**
   - Tokens shown: beau / va / Demain / faire / il
   - Explanation: Demain, il va faire beau.
 
@@ -417,7 +417,7 @@ AI review notes: Answers rebalanced (64% → 45%). Reading word counts corrected
 | fermer | — | — | [fɛʁ.me] | to close, to shut | đóng | Ferme la fenêtre, il fait froid ! |
 | oublier | — | — | [u.bli.je] | to forget | quên | N’oublie pas ton parapluie ! |
 | appeler | — | — | [a.ple] | to call | gọi | Appelle-moi ce soir. |
-| Attention ! | — | — | [a.tɑ̃.sjɔ̃] | Careful! Watch out! | Cẩn thận! Chú ý! | Attention, la porte est fragile ! |
+| Attention ! | — | — | [a.tɑ̃.sjɔ̃] | Careful! Watch out! | Cẩn thận! Chú ý! | Attention, le bus arrive ! |
 | interdit / interdite | — | — | [ɛ̃.tɛʁ.di, ɛ̃.tɛʁ.dit] | forbidden, not allowed | bị cấm | Il est interdit de fumer ici. |
 | le panneau | m | panneaux | [pa.no] | sign, notice board | biển báo, bảng | Lis le panneau ! |
 | entrée libre | — | — | [ɑ̃.tʁe libʁ] | free admission | vào cửa tự do (miễn phí) | Concert à 20 h, entrée libre. |
@@ -675,7 +675,7 @@ Je t’invite ! = I’m inviting you! (it’s my treat). t’ = you: object pron
   - Answer: **Tu veux venir chez moi samedi ?** or **Est-ce que tu veux venir chez moi samedi ?** or **Samedi, tu veux venir chez moi ?** or **Veux-tu venir chez moi samedi ?**
   - Explanation: Tu veux venir chez moi samedi ?
 - **w11d04-g-e7** (order, grammar, topic: invitations) — Put the words in order: “Unfortunately, I’m not free on Friday.”
-  - Answer: **Malheureusement je ne suis pas libre vendredi**
+  - Answer: **Malheureusement je ne suis pas libre vendredi** or **Je ne suis pas libre vendredi malheureusement**
   - Tokens shown: libre / suis / Malheureusement / pas / vendredi / je / ne
   - Explanation: Malheureusement, je ne suis pas libre vendredi.
 
@@ -824,7 +824,7 @@ dans + time = in (from now): dans dix minutes, dans une heure. The near future i
   - Answer: **Plutôt à 20 heures ?** (option 2 of 3: Ça marche ! · Plutôt à 20 heures ? · Je suis en retard.)
   - Explanation: plutôt = instead.
 - **w11d05-g-e3** (text, grammar, topic: invitations) — Translate: “Sorry, I’m late!”
-  - Answer: **Désolé, je suis en retard !** or **Désolée, je suis en retard !**
+  - Answer: **Désolé, je suis en retard !** or **Désolée, je suis en retard !** or **Pardon, je suis en retard !** or **Excuse-moi, je suis en retard !** or **Excusez-moi, je suis en retard !**
   - Explanation: être en retard.
 - **w11d05-g-e4** (text, grammar, topic: invitations) — Complete: J’arrive ___ cinq minutes. (in five minutes) Frame: “J’arrive ___ cinq minutes.”.
   - Answer: **dans**
@@ -833,7 +833,7 @@ dans + time = in (from now): dans dix minutes, dans une heure. The near future i
   - Answer: **Je vais être en retard.** (option 1 of 3: Je vais être en retard. · Je suis tard. · Je vais en retard.)
   - Explanation: aller + être + en retard.
 - **w11d05-g-e6** (order, grammar, topic: invitations) — Put the words in order: “Shall we meet in front of the station at 8?”
-  - Answer: **On se retrouve devant la gare à 20 h**
+  - Answer: **On se retrouve devant la gare à 20 h** or **On se retrouve à 20 h devant la gare**
   - Tokens shown: gare / retrouve / On / à / devant / 20 h / se / la
   - Explanation: On se retrouve devant la gare à 20 h ?
 
@@ -979,7 +979,7 @@ Grammar topic: Week 11 grammar review (`g-w11-review`)
   - Answer: **viennent**
   - Explanation: ils viennent.
 - **w11d06-g-e5** (order, grammar, topic: weather) — Put the words in order: “It’s going to snow tomorrow.”
-  - Answer: **Il va neiger demain**
+  - Answer: **Il va neiger demain** or **Demain il va neiger**
   - Tokens shown: neiger / demain / Il / va
   - Explanation: Il va neiger demain.
 

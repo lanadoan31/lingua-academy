@@ -306,8 +306,8 @@ The room is full again. Karim has just arrived from work.
 Glossary: au galop = galloping; parmi = among; les yeux fermés = with one’s eyes closed
 
 - **w44d02-l-q6** (mcq, listening, topic: nuance) — How does Minh answer Marcel’s question about the speed of the sea?
-  - Answer: **He reports the saying with caution, then states a sure fact: the tides are among the strongest in Europe** (option 2 of 3: He says it is false · He reports the saying with caution, then states a sure fact: the tides are among the strongest in Europe · He does not know)
-  - Explanation: C’est ce que dit le proverbe… Victor Hugo l’aurait écrit. Ce qui est sûr, c’est que…
+  - Answer: **He reports what people say with caution, then states a sure fact: the tides are among the strongest in Europe** (option 2 of 3: He says it is false · He reports what people say with caution, then states a sure fact: the tides are among the strongest in Europe · He does not know)
+  - Explanation: C’est ce qu’on dit… Victor Hugo l’aurait même écrit. Ce qui est sûr, c’est que…
 - **w44d02-l-q7** (mcq, listening, topic: culture) — What safety advice does Minh give?
   - Answer: **Never walk in the bay without a guide** (option 1 of 3: Never walk in the bay without a guide · Always swim at high tide · Climb the abbey at night)
   - Explanation: il ne faut jamais marcher dans la baie sans guide.
@@ -361,7 +361,7 @@ Model answer: Selon la légende, il lui serait apparu en rêve, en 708. Ce qui e
 - **w44d02-c1** (mcq, grammar, topic: relatives) — « … je ne m’attendais pas, c’est la foule. » (s’attendre à)
   - Answer: **Ce à quoi** (option 2 of 3: Ce que · Ce à quoi · Ce dont)
   - Explanation: s’attendre à → ce à quoi.
-- **w44d02-c2** (mcq, grammar, topic: relatives) — Review (Monday): « Le rocher sur … l’abbaye est construite est très haut. »
+- **w44d02-c2** (mcq, grammar, topic: relatives) — Review from day 1: « Le rocher sur … l’abbaye est construite est très haut. »
   - Answer: **lequel** (option 2 of 3: quoi · lequel · laquelle)
   - Explanation: A noun (le rocher) → lequel, not quoi.
 - **w44d02-c3** (text, vocabulary, topic: culture) — In which year was Frémiet’s golden archangel put on the spire? (digits)
@@ -513,8 +513,8 @@ Learner checklist: The participe présent does not agree; the participe passé a
 - **w44d03-c2** (mcq, grammar, topic: participles) — « Les élèves … partir tôt doivent prévenir. » (= qui veulent)
   - Answer: **voulant** (option 2 of 3: voulaient · voulant · en voulant)
   - Explanation: participe présent = qui + verb; it never agrees.
-- **w44d03-c3** (mcq, grammar, topic: relatives) — Review (Monday): « les années pendant … l’abbaye a servi de prison »
-  - Answer: **lesquels** (option 1 of 3: lesquels · lesquelles · laquelle)
+- **w44d03-c3** (mcq, grammar, topic: relatives) — Review from day 1: « les années pendant … l’abbaye a servi de prison »
+  - Answer: **lesquelles** (option 3 of 3: lesquels · laquelle · lesquelles)
   - Explanation: les années (feminine plural)… careful: une année is feminine, but un an is masculine — here les années → lesquelles.
 - **w44d03-c4** (text, grammar, topic: participles) — Complete: « ___ fini son omelette, Minh a commandé un caramel. » (one word) Frame: “___ fini son omelette, Minh a commandé un caramel.”.
   - Answer: **Ayant**
@@ -598,7 +598,7 @@ Culture inside the grammar: the gratin dauphinois comes from the Dauphiné, the 
 - **w44d04-g-e6** (match, grammar, topic: cohesion) — Match each word with a general word that can replace it.
   - Answer: le gratin dauphinois = ce plat; le Mont-Saint-Michel = ce monument; Grenoble = la ville; la noix = ce fruit
   - Explanation: A general word avoids repetition and keeps the reader on track.
-- **w44d04-g-e7** (mcq, grammar, topic: relatives) — Review (Monday): « Le plat dans … on met de l’ail s’appelle un gratin. »
+- **w44d04-g-e7** (mcq, grammar, topic: relatives) — Review from day 1: « Le plat dans … on met de l’ail s’appelle un gratin. »
   - Answer: **lequel** (option 1 of 3: lequel · laquelle · quoi)
   - Explanation: le plat (masculine singular) → dans lequel.
 
@@ -671,7 +671,7 @@ Learner checklist: Never the same noun in two sentences in a row. ce qui = subje
 - **w44d04-c3** (mcq, vocabulary, topic: culture) — Since when do the walnuts of Grenoble have an appellation d’origine?
   - Answer: **1938** (option 2 of 3: 1788 · 1938 · 1998)
   - Explanation: 1938 — among the first fruits protected this way.
-- **w44d04-c4** (mcq, grammar, topic: participles) — Review (Wednesday): « … au XIXe siècle, la flèche domine la baie. » (construire)
+- **w44d04-c4** (mcq, grammar, topic: participles) — Review from day 3: « … au XIXe siècle, la flèche domine la baie. » (construire)
   - Answer: **Construite** (option 1 of 3: Construite · Construit · Construisant)
   - Explanation: Participe passé agreeing with la flèche.
 
@@ -718,7 +718,7 @@ Grammar topic: Highlighting: C’est… qui / C’est… que; Ce qui…, c’est
 | La crème compte. | Ce qui compte, c’est la crème. | an idea, as subject (Ce qui…, c’est) |
 | Je veux montrer la tradition. | Ce que je veux montrer, c’est la tradition. | an idea, as object (Ce que…, c’est) |
 
-After C’est… qui, the verb agrees with the highlighted word: « C’est moi qui ai raison », « C’est nous qui avons fait le gâteau ». In speech, C’est… que also highlights time and place: « C’est en 1822 que Champollion a déchiffré les hiéroglyphes. »
+After C’est… qui, the verb agrees with the highlighted word: « C’est moi qui ai raison », « C’est nous qui avons fait le gâteau ». C’est… que also highlights a time or a place, in speech and in writing: « C’est en 1822 que Champollion a déchiffré les hiéroglyphes. »
 
 | Not this | Say this | Why |
 |---|---|---|
@@ -842,7 +842,7 @@ Model answer: Non, ce n’est pas lui : c’est Champollion qui les a déchiffr�
 - **w44d05-c3** (mcq, vocabulary, topic: culture) — Where did the young Champollion study?
   - Answer: **In Grenoble** (option 1 of 3: In Grenoble · In Lyon · In Paris only)
   - Explanation: C’est à Grenoble que le jeune Champollion a fait ses études.
-- **w44d05-c4** (mcq, grammar, topic: cohesion) — Review (Thursday): « Bastien a appelé Marcel ; … viendra mardi. » (Marcel)
+- **w44d05-c4** (mcq, grammar, topic: cohesion) — Review from day 4: « Bastien a appelé Marcel ; … viendra mardi. » (Marcel)
   - Answer: **ce dernier** (option 1 of 3: ce dernier · le premier · celui-là)
   - Explanation: The last one mentioned → ce dernier.
 
@@ -922,8 +922,8 @@ Glossary: manquer (à quelqu’un) = to be missed by someone (vous m’avez manq
   - Answer: **à l’idée (penser à)** (option 1 of 3: à l’idée (penser à) · de l’idée · l’idée (object))
   - Explanation: penser à + une idée (f.) → à laquelle.
 - **w44d06-l-dict1** (text, listening, topic: dictation) — Dictation: listen and write what you hear. Audio: “Si vous étiez rentrée mardi, vous auriez entendu mon exposé.”.
-  - Answer: **Si vous étiez rentrée mardi, vous auriez entendu mon exposé.**
-  - Explanation: si + plus-que-parfait → conditionnel passé; rentrée agrees with Mme Dubois.
+  - Answer: **Si vous étiez rentrée mardi, vous auriez entendu mon exposé.** or **Si vous étiez rentré mardi, vous auriez entendu mon exposé.** or **Si vous étiez rentrés mardi, vous auriez entendu mon exposé.** or **Si vous étiez rentrées mardi, vous auriez entendu mon exposé.**
+  - Explanation: si + plus-que-parfait → conditionnel passé; rentrée agrees with Mme Dubois. (rentré, rentrés, rentrées sound the same and are also accepted.)
 
 ### Reading: « Un mois de joyaux » (reading; 8 min / 10 min)
 
@@ -947,7 +947,7 @@ Annotations:
 - **w44d06-r-q3** (mcq, reading, topic: participles) — « Ayant choisi le Hameau… elle a surpris tout le monde. » Who chose the Hameau?
   - Answer: **Mei** (option 1 of 3: Mei · Yuki · Hugo)
   - Explanation: The participle refers to the subject: elle = Mei.
-- **w44d06-r-q4** (mcq, reading, topic: relatives) — « le gratin dauphinois, sur lequel il a déjà répondu… » — lequel replaces…
+- **w44d06-r-q4** (mcq, reading, topic: relatives) — « le gratin dauphinois, sur lequel M. Roux a déjà préparé ses questions » — lequel replaces…
   - Answer: **le gratin dauphinois** (option 1 of 3: le gratin dauphinois · M. Roux · mardi)
   - Explanation: sur + le gratin → sur lequel.
 

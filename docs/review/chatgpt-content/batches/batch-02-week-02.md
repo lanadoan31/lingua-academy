@@ -34,7 +34,7 @@ Outcomes:
 | Tu as quel âge ? | — | — | [ty a kɛ.l‿ɑʒ] | How old are you? (informal) | Bạn bao nhiêu tuổi? (thân mật) | — Tu as quel âge ? — J’ai dix-neuf ans. |
 | le frère | m | frères | [fʁɛʁ] | brother | anh trai, em trai | Mon frère a quinze ans. |
 | la sœur | f | sœurs | [sœʁ] | sister | chị gái, em gái | J’ai deux sœurs. |
-| l’enfant | m | enfants | [ɑ̃.fɑ̃] | child | con, đứa trẻ | Ils ont trois enfants. |
+| l’enfant | m/f | enfants | [ɑ̃.fɑ̃] | child (un enfant, une enfant) | con, đứa trẻ (un enfant, une enfant) | Ils ont trois enfants. |
 | le chat | m | chats | [ʃa] | cat | con mèo | Elle a un chat. |
 | le chien | m | chiens | [ʃjɛ̃] | dog | con chó | Nous avons un chien. |
 | combien | — | — | [kɔ̃.bjɛ̃] | how many, how much | bao nhiêu | Tu as combien de frères ? |
@@ -320,7 +320,7 @@ Countries have a gender. Most countries ending in -e are feminine; the others ar
 
 | Phrase | When to use | Meaning |
 |---|---|---|
-| en France, en Chine, en Espagne | feminine country (and any country starting with a vowel) | in France, China, Spain |
+| en France, en Chine, en Espagne | feminine country (and any singular country starting with a vowel) | in France, China, Spain |
 | au Vietnam, au Japon, au Canada | masculine country | in Vietnam, Japan, Canada |
 | aux États-Unis | plural country | in the United States |
 | à Paris, à Hanoï | a city | in Paris, in Hanoi |
@@ -356,8 +356,8 @@ Countries have a gender. Most countries ending in -e are feminine; the others ar
   - Answer: **J’habite à Lyon, en France.**
   - Explanation: à + city, en + feminine country.
 - **w02d02-g-e8** (text, grammar, topic: languages) — Translate: “I speak French.”
-  - Answer: **Je parle français.**
-  - Explanation: No article after parler, and no capital: je parle français.
+  - Answer: **Je parle français.** or **Je parle le français.**
+  - Explanation: After parler the article is usually left out, and there is no capital: je parle français. (Je parle le français is also correct.)
 
 ### Listening: at an international student party (listening; 15 min / 20 min)
 
@@ -390,8 +390,8 @@ Students meet at a party.
 
 - **Hugo:** Salut ! Tu es de quelle nationalité ? — _Hi! What nationality are you?_
 - **Mei:** Je suis chinoise, de Shanghai. Et toi ? — _I’m Chinese, from Shanghai. And you?_
-- **Hugo:** Moi, je suis français. Et voici Minh, il est vietnamien. — _I’m French. And this is Minh, he’s Vietnamese._
-- **Minh:** Salut, Mei ! Tu parles français ? — _Hi, Mei! Do you speak French?_
+- **Hugo:** Moi, je suis français. Et voici Kenji, il est japonais. — _I’m French. And this is Kenji, he’s Japanese._
+- **Kenji:** Salut, Mei ! Tu parles français ? — _Hi, Mei! Do you speak French?_
 - **Mei:** Un peu. Je parle chinois et anglais. — _A little. I speak Chinese and English._
 
 Glossary: un peu = a little
@@ -486,7 +486,7 @@ Outcomes:
 
 | French | Gender | Plural | IPA | English | Vietnamese | Example |
 |---|---|---|---|---|---|---|
-| le médecin | m | médecins | [med.sɛ̃] | doctor (le / la médecin) | bác sĩ | Ma mère est médecin. |
+| le médecin | m/f | médecins | [med.sɛ̃] | doctor (le / la médecin) | bác sĩ | Ma mère est médecin. |
 | l’infirmier / infirmière | m | infirmiers | [ɛ̃.fiʁ.mje / ɛ̃.fiʁ.mjɛʁ] | nurse | y tá | Sofia est infirmière. |
 | le professeur / professeure | m | professeurs | [pʁɔ.fɛ.sœʁ] | teacher (secondary school or university) | giáo viên, giảng viên | Il est professeur de maths. |
 | l’ingénieur / ingénieure | m | ingénieurs | [ɛ̃.ʒe.njœʁ] | engineer | kỹ sư | Linh veut être ingénieure. |
@@ -923,7 +923,7 @@ All four sound the same: [kɛl]. In writing, look at the noun: âge is masculine
   - Tokens shown: votre / ? / est / nationalité / Quelle
   - Explanation: Quelle est votre nationalité ?
 - **w02d05-g-e7** (text, grammar, topic: questions-quel) — Correct the mistake: Quel âge vous êtes ?
-  - Answer: **Vous avez quel âge ?** or **Quel âge avez-vous ?**
+  - Answer: **Vous avez quel âge ?** or **Quel âge avez-vous ?** or **Quel âge est-ce que vous avez ?**
   - Explanation: Age takes avoir.
 
 ### Pronunciation: linking in questions (pronunciation; 5 min / 7 min)
@@ -1129,15 +1129,15 @@ Glossary: depuis dix ans = for ten years (and still now)
 
 ### Reading check (reading; 7 min / 10 min)
 
-#### Reading: Ma colocation (78 words, original)
+#### Reading: Ma colocation (80 words, original)
 
-> J’habite à Lyon dans une colocation avec trois personnes.
+> Je m’appelle Sofia. J’habite à Lyon dans une colocation avec deux personnes.
 >
-> Sofia a vingt-six ans. Elle est espagnole et elle est infirmière. Elle parle espagnol, anglais et français.
+> J’ai vingt-six ans. Je suis espagnole et je suis infirmière. Je parle espagnol, anglais et français.
 >
 > Kenji a vingt-trois ans. Il est japonais et il est étudiant en musique. Il parle japonais et un peu français.
 >
-> Et Paul ? Il est français, il a trente et un ans et il est serveur dans un café. Il a un chat, Moka. On est très contents ensemble !
+> Et Paul ? Il est français, il a trente et un ans et il est serveur dans un restaurant. Il a un chat, Moka. On est très contents ensemble !
 >
 
 Annotations: la colocation = a flat-share; la musique = music; contents = happy (plural)
@@ -1148,9 +1148,9 @@ Annotations: la colocation = a flat-share; la musique = music; contents = happy 
 - **w02d06-r-q2** (mcq, reading, topic: age) — Who is the oldest flatmate?
   - Answer: **Paul** (option 3 of 3: Sofia · Kenji · Paul)
   - Explanation: Paul a trente et un ans (31).
-- **w02d06-r-q3** (mcq, reading, topic: professions) — Who works in a café?
+- **w02d06-r-q3** (mcq, reading, topic: professions) — Who works in a restaurant?
   - Answer: **Paul** (option 1 of 3: Paul · Sofia · Kenji)
-  - Explanation: il est serveur dans un café.
+  - Explanation: il est serveur dans un restaurant.
 - **w02d06-r-q4** (mcq, reading, topic: avoir) — Moka is…
   - Answer: **Paul’s cat** (option 2 of 3: Paul’s sister · Paul’s cat · a café)
   - Explanation: Il a un chat, Moka.

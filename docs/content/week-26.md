@@ -75,7 +75,7 @@ It is free because you already own all the parts: the imparfait (week 15) and ev
 - **w26d01-g-e3** (mcq, grammar, topic: narration) — Elle était contente parce qu’elle … son examen.
   - Answer: **avait réussi** (option 1 of 3: avait réussi · a réussi · réussissait)
   - Explanation: The success came before the joy → plus-que-parfait.
-- **w26d01-g-e4** (text, grammar, topic: narration) — Complete with oublier: J’ai ouvert mon sac : j’___ mes clés ! Frame: “J’ai ouvert mon sac : j’___ mes clés !”.
+- **w26d01-g-e4** (text, grammar, topic: narration) — Complete with oublier: J’ai ouvert mon sac : j’___ mes clés ! (plus-que-parfait) Frame: “J’ai ouvert mon sac : j’___ mes clés !”.
   - Answer: **avais oublié**
   - Explanation: The forgetting happened earlier: j’avais oublié.
 - **w26d01-g-e5** (mcq, grammar, topic: narration) — Reflexive: Minh était en retard parce qu’il … trop tard.
@@ -88,7 +88,7 @@ It is free because you already own all the parts: the imparfait (week 15) and ev
   - Answer: **La lumière était restée allumée**
   - Tokens shown: restée / La / allumée / était / lumière
   - Explanation: rester takes être: était restée.
-- **w26d01-g-e8** (text, grammar, topic: narration) — Complete with finir: Quand vous êtes arrivés, nous ___ de manger. Frame: “Quand vous êtes arrivés, nous ___ de manger.”.
+- **w26d01-g-e8** (text, grammar, topic: narration) — Complete with finir: Quand vous êtes arrivés, nous ___ de manger. (plus-que-parfait) Frame: “Quand vous êtes arrivés, nous ___ de manger.”.
   - Answer: **avions fini**
   - Explanation: nous avions fini — the meal was over first.
 
@@ -104,7 +104,7 @@ Monday 19 April. Mme Dubois arrives with a poster — and a new tense for tellin
 - **Sofia:** Les amis sont partis… avant votre arrivée. Donc « étaient partis », c’est le passé… du passé ? — _The friends left… before your arrival. So “étaient partis” is the past… of the past?_
 - **Mme Dubois:** Exactement ! Le plus-que-parfait : l’imparfait d’avoir ou être, plus le participe. Vous avez déjà toutes les pièces — comme un meuble suédois, mais en mieux. — _Exactly! The plus-que-parfait: the imparfait of avoir or être, plus the participle. You already have all the parts — like Swedish furniture, but better._
 - **Minh:** Alors je peux dire : « Je voulais réviser hier soir, mais quelqu’un avait caché mes cahiers » ? — _So I can say: “I wanted to revise last night, but someone had hidden my notebooks”?_
-- **Mme Dubois:** Grammaticalement parfait, Minh. Mais « quelqu’un »… c’était toi, non ? — _Grammatically perfect, Minh. But “someone”… that was you, wasn’t it?_
+- **Mme Dubois:** Grammaticalement parfait, Minh. Mais « quelqu’un »… c’était vous, non ? — _Grammatically perfect, Minh. But “someone”… that was you, wasn’t it?_
 
 Glossary: l’atelier = the workshop (week 13: Mei’s writing workshop); l’outil = the tool; la pièce = the part, the piece
 
@@ -119,7 +119,7 @@ Glossary: l’atelier = the workshop (week 13: Mei’s writing workshop); l’ou
   - Explanation: The pluperfect marks the earlier event.
 - **w26d01-l-q4** (mcq, listening, topic: narration) — Why does Mme Dubois tease Minh?
   - Answer: **The “someone” who hid his notebooks was probably Minh himself** (option 2 of 3: His sentence was wrong · The “someone” who hid his notebooks was probably Minh himself · He forgot the contest)
-  - Explanation: « Quelqu’un »… c’était toi, non ?
+  - Explanation: « Quelqu’un »… c’était vous, non ?
 - **w26d01-l-dict1** (text, listening, topic: dictation) — Dictation: listen and write what you hear. Audio: “Quand je suis arrivée, mes amis étaient déjà partis.”.
   - Answer: **Quand je suis arrivée, mes amis étaient déjà partis.**
   - Explanation: The sentence of the day: both pasts.
@@ -147,7 +147,7 @@ Model answer: Samedi, j’ai voulu faire un gâteau… mais quelqu’un avait ma
 
 ### Consolidation and review (consolidation; 7 min / 10 min)
 
-- **w26d01-c1** (mcq, grammar, topic: narration) — La veille, il … la nouvelle à tout le monde. (annoncer)
+- **w26d01-c1** (mcq, grammar, topic: narration) — The earlier past: La veille, il … la nouvelle à tout le monde. (annoncer)
   - Answer: **avait annoncé** (option 1 of 3: avait annoncé · a annoncé · annonçait)
   - Explanation: la veille (the day before, week 14) → the earlier past.
 - **w26d01-c2** (text, grammar, topic: narration) — Complete with disparaître: Quand Mei est rentrée, son chat ___. (plus-que-parfait) Frame: “Quand Mei est rentrée, son chat ___.”.
@@ -158,7 +158,7 @@ Model answer: Samedi, j’ai voulu faire un gâteau… mais quelqu’un avait ma
   - Explanation: je crois que + futur.
 #### Coin culture: Victor Hugo in exile
 
-Victor Hugo opposed Napoléon III’s seizure of power and lived in exile for almost twenty years, most of the time in Guernsey, a British island. There he wrote most of « Les Misérables », published in 1862. Quand il est revenu en France en 1870, il avait écrit plusieurs de ses plus grands livres.
+Victor Hugo opposed Napoléon III’s seizure of power and lived in exile for almost twenty years, most of the time in Guernsey, a British island. In exile he completed « Les Misérables », begun years earlier in Paris and published in 1862. Quand il est revenu en France en 1870, il avait écrit plusieurs de ses plus grands livres.
 
 - **w26d01-cc-q1** (mcq, vocabulary, topic: culture) — Where did Victor Hugo spend most of his exile?
   - Answer: **Guernsey** (option 3 of 3: Quebec · Corsica · Guernsey)
@@ -271,7 +271,7 @@ Glossary: la répétition = the rehearsal; le/la ministre = the minister; un inc
 
 #### The stretch that changes time
 
-il a payé [il a] — short helper, recent past. il avait payé [il a.vɛ] — stretched helper, earlier past. Same with être: elle est partie [ɛ] vs elle était partie [e.tɛ]. One extra syllable, one extra step back in time.
+il a payé [il a] — short helper, the event. il avait payé [il a.vɛ] — stretched helper, earlier past. Same with être: elle est partie [ɛ] vs elle était partie [e.tɛ]. One extra syllable, one extra step back in time.
 
 > Tip: Say the ladder: il a payé · il avait payé · elle est partie · elle était partie.
 
@@ -385,9 +385,9 @@ In a good story the tenses are signposts. imparfait: you are looking at the scen
 
 ### Reading: the story and the rules (reading; 16 min / 22 min)
 
-#### Reading: Le piano de minuit (par Mei Chen) — histoire pour le concours (140 words, original)
+#### Reading: Le piano de minuit (par Mei Chen) — histoire pour le concours (141 words, original)
 
-> Cette nuit-là, l’appartement était silencieux. Kenji était parti pour Paris le matin même, avec son sac et ses livres. Avant Kenji, personne ne jouait du piano chez nous — et ce soir-là, son piano dormait dans le salon, couvert et fermé.
+> Cette nuit-là, l’appartement était silencieux. Kenji était parti pour Paris le matin même, avec son sac et ses livres. Avant Kenji, personne ne jouait du piano chez nous — et ce soir-là, son piano dormait dans le salon, seul dans le noir.
 >
 > À minuit, trois notes ont traversé le couloir.
 >
@@ -400,7 +400,7 @@ In a good story the tenses are signposts. imparfait: you are looking at the scen
 > Depuis, mon chat a un nouveau nom : Mozart.
 >
 
-Annotations: couvert / couverte = covered; jouer du piano = to play the piano; le cœur rapide = heart beating fast; le musicien / la musicienne = the musician; les touches = the keys (of a piano); une partition = a music score; refermer = to close again
+Annotations: jouer du piano = to play the piano; le cœur rapide = heart beating fast; le musicien / la musicienne = the musician; les touches = the keys (of a piano); une partition = a music score; refermer = to close again
 
 - **w26d03-r-q1** (mcq, reading, topic: narration) — « Kenji était parti le matin même » — when, relative to the night?
   - Answer: **Before the night of the story** (option 1 of 3: Before the night of the story · During the night · The next day)
@@ -461,7 +461,7 @@ Learner checklist: Scene (imparfait) → backstory (plus-que-parfait) → first 
 
 ### Consolidation and review (consolidation; 8 min / 10 min)
 
-- **w26d03-c1** (mcq, grammar, topic: narration) — Pourquoi la porte du salon était-elle ouverte ? Parce que Mei…
+- **w26d03-c1** (mcq, grammar, topic: narration) — Pourquoi la porte ouverte du salon était-elle étrange ? Parce que Mei…
   - Answer: **l’avait fermée — c’est le mystère !** (option 1 of 3: l’avait fermée — c’est le mystère ! · l’avait ouverte · l’a cassée)
   - Explanation: She HAD closed it — that is why it was strange.
 - **w26d03-c2** (text, grammar, topic: narration) — Complete with éteindre: À minuit, nous ___ toutes les lumières. (plus-que-parfait) Frame: “À minuit, nous ___ toutes les lumières.”.
@@ -550,7 +550,7 @@ Time markers steer the reader: la veille and déjà open the pluperfect; soudain
   - Answer: **Ce matin-là, il faisait froid. La veille, j’avais perdu mes clés. Soudain, mon voisin a frappé à la porte. Il avait trouvé mes clés dans l’escalier ! Depuis, je dis bonjour à ce voisin tous les jours.**
   - Tokens shown: Soudain, mon voisin a frappé à la porte. / Depuis, je dis bonjour à ce voisin tous les jours. / Ce matin-là, il faisait froid. / Il avait trouvé mes clés dans l’escalier ! / La veille, j’avais perdu mes clés.
   - Explanation: Scene → backstory → event → resolution → today.
-- **w26d04-g-e6** (text, grammar, topic: narration) — Complete the last line with depuis: ___, je vérifie deux fois la porte du piano ! Frame: “___, je vérifie deux fois la porte du piano !”.
+- **w26d04-g-e6** (text, grammar, topic: narration) — Complete the last line with depuis: ___, je vérifie deux fois la porte du salon ! Frame: “___, je vérifie deux fois la porte du salon !”.
   - Answer: **Depuis**
   - Explanation: depuis lands the story in today.
 
@@ -577,7 +577,7 @@ Annotations: quitter = to leave (a place, a person); quand même = all the same,
 - **w26d04-r-q2** (mcq, reading, topic: narration) — What had the grandmother said before the departure?
   - Answer: **If you are afraid, think of my phở** (option 3 of 3: Write to me every day · Take two suitcases · If you are afraid, think of my phở)
   - Explanation: ma grand-mère m’avait dit : « … pense à mon phở. »
-- **w26d04-r-q3** (mcq, reading, topic: narration) — Why is the two-word last paragraph strong?
+- **w26d04-r-q3** (mcq, reading, topic: narration) — Why is the three-word last paragraph strong?
   - Answer: **It lands the story in a lasting present** (option 3 of 3: It is a question · It rhymes · It lands the story in a lasting present)
   - Explanation: « Il est resté » — the sun, and she, stayed.
 
@@ -597,7 +597,7 @@ Annotations: quitter = to leave (a place, a person); quand même = all the same,
 
 Finish your contest story (yesterday’s opening + the rest; 150 words maximum, as the rules say): all three pasts, one true surprising detail, and a last line that lands in today. Then reread with the week-24 five questions.
 
-Model answer: Le gâteau du dimanche. Ce dimanche-là, la cuisine sentait le chocolat, et tout le monde attendait mon célèbre gâteau. La veille, j’avais tout préparé : le chocolat, le sucre, les œufs. Soudain, au milieu du repas, ma tante a demandé : « Et le sucre ? Tu as mis le sucre ? » Silence. J’ai goûté… puis mon oncle a goûté. Personne ne parlait. J’avais oublié le sucre — moi qui avais tout préparé la veille ! Alors ma grand-mère s’est levée, a apporté le miel, et a dit : « Le miel, c’est meilleur. » Elle avait raison, comme toujours. Finalement, tout le monde a mangé le gâteau — deux fois, et ma tante a demandé « le secret du gâteau ». Depuis, dans ma famille, on fait le gâteau au miel — et moi, je goûte toujours avant le repas. Ma mémoire garde ce dimanche : une petite histoire, des grands rires.
+Model answer: Le gâteau du dimanche. Ce dimanche-là, la cuisine sentait le chocolat, et tout le monde attendait mon célèbre gâteau. La veille, j’avais tout préparé : le chocolat, le sucre, les œufs. Soudain, au milieu du repas, ma tante a demandé : « Et le sucre ? Tu as mis le sucre ? » Silence. J’ai goûté… puis mon oncle a goûté. Personne ne parlait. J’avais oublié le sucre — moi qui avais tout préparé la veille ! Alors ma grand-mère s’est levée, a apporté le miel, et a dit : « Le miel, c’est meilleur. » Elle avait raison, comme toujours. Finalement, tout le monde a mangé le gâteau — deux fois, et ma tante a demandé « le secret du gâteau ». Depuis, dans ma famille, on fait le gâteau au miel — et moi, je goûte toujours avant le repas. Ma mémoire garde ce dimanche : une petite histoire, de grands rires.
 
 Automatic hints check: A scene in the imparfait; A plus-que-parfait; Events on the move; A landing in today.
 
@@ -681,7 +681,7 @@ The week-23 relatives are your best friends when a word hides: c’est une chose
   - Answer: **C’est une chose qui coupe le papier…** (option 2 of 3: Je ne peux pas continuer. · C’est une chose qui coupe le papier… · Silence.)
   - Explanation: Describe with qui / que — week 23 to the rescue.
 - **w26d05-g-e3** (text, grammar, topic: narration) — Complete with respirer: Avant de commencer, ___ doucement. Frame: “Avant de commencer, ___ doucement.”.
-  - Answer: **respire** or **respirez**
+  - Answer: **respire** or **respirez** or **respirons**
   - Explanation: Breathe — the first repair tool.
 - **w26d05-g-e4** (mcq, grammar, topic: narration) — Pour le moment mystérieux de ton histoire, tu…
   - Answer: **baisses la voix et fais une pause** (option 3 of 3: parles plus vite · ris très fort · baisses la voix et fais une pause)
@@ -765,9 +765,9 @@ Model answer: Le trac, c’est normal — même les acteurs l’ont ! Respire do
 - **w26d05-c2** (text, grammar, topic: narration) — Complete with recommencer: Pardon, je me suis trompé — je ___. Frame: “Pardon, je me suis trompé — je ___.”.
   - Answer: **recommence**
   - Explanation: je recommence = I’ll start again.
-- **w26d05-c3** (mcq, grammar, topic: narration) — Review from day 1: Quand le monsieur est venu, la machine … déjà … ma valise depuis une heure ! (garder)
-  - Answer: **avait / gardé** (option 1 of 3: avait / gardé · a / gardé · était / gardé)
-  - Explanation: The keeping had started earlier → avait gardé.
+- **w26d05-c3** (mcq, grammar, topic: narration) — Review from day 1: Quand le monsieur est venu, la machine … déjà … ma valise ! (manger)
+  - Answer: **avait / mangé** (option 1 of 3: avait / mangé · a / mangé · était / mangé)
+  - Explanation: The eating had happened earlier → avait mangé.
 #### Coin culture: the Three Musketeers
 
 In 1844, Alexandre Dumas published « Les Trois Mousquetaires »: young d’Artagnan arrives in Paris and becomes the friend of Athos, Porthos and Aramis. Their motto, « Tous pour un, un pour tous ! », is still used today (often turned round as « Un pour tous, tous pour un ! »). The novel first appeared in instalments in a newspaper.
@@ -932,7 +932,7 @@ Ten questions on this week. Aim for at least eight correct. This is a self-check
   - Answer: **avait déjà** (option 1 of 3: avait déjà · a déjà · aura)
   - Explanation: commencer takes avoir: avait déjà commencé.
 - **w26d06-c2** (text, grammar, topic: narration) — Complete with partir: Le train ___ quand nous sommes arrivés. (plus-que-parfait) Frame: “Le train ___ quand nous sommes arrivés.”.
-  - Answer: **était parti**
+  - Answer: **était parti** or **était déjà parti**
   - Explanation: partir takes être: était parti.
 - **w26d06-c3** (mcq, grammar, topic: narration) — Elle était fatiguée parce qu’elle … toute la nuit.
   - Answer: **avait travaillé** (option 2 of 3: travaillait · avait travaillé · a travaillé)

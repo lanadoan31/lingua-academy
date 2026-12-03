@@ -101,7 +101,7 @@ Monday 24 May. Three weeks before the exam, Mme Dubois opens the last grammar do
 - **Minh:** Il faut que je dorme plus — huit heures, pas cinq ! Et il faut que je fasse mes seize fiches de grammaire… — _I must sleep more — eight hours, not five! And I must do my sixteen grammar cards…_
 - **Sofia:** Moi, il faut que je sois calme le 16 juin. À l’hôpital, je suis calme — mais devant un examen, mon cœur bat comme un petit oiseau ! — _Me, I must be calm on 16 June. At the hospital I am calm — but in front of an exam, my heart beats like a little bird!_
 - **Mme Dubois:** Vous entendez ? Que je dorme, que je fasse, que je sois : le subjonctif est déjà dans vos bouches. Anna, une nécessité pour vous ? — _Do you hear? Que je dorme, que je fasse, que je sois: the subjunctive is already in your mouths. Anna, a necessity for you?_
-- **Anna:** Il faut que l’examen ne soit pas un lundi… Ah, il est un mercredi ? Alors tout va bien ! — _The exam must not be on a Monday… Oh, it’s on a Wednesday? Then all is well!_
+- **Anna:** Il faut que l’examen ne soit pas un lundi… Ah, c’est un mercredi ? Alors tout va bien ! — _The exam must not be on a Monday… Oh, it’s on a Wednesday? Then all is well!_
 - **Mme Dubois:** Et moi ? Il faut que vous veniez tous le 16 juin, que vous ayez vos papiers, et que vous soyez fiers de vos neuf mois de travail. La fierté, c’est aussi une émotion de juin ! — _And me? You must all come on 16 June, you must have your papers, and you must be proud of your nine months of work. Pride is a June emotion too!_
 
 Glossary: le compte à rebours = the countdown; l’oiseau = the bird; la fierté = pride — the noun of fier
@@ -236,8 +236,11 @@ Grammar topic: Hearing indicative vs subjunctive on the star verbs (`g-subj-hear
 Tuesday 25 May, at the café. Karim has a plan for results day — a plan made entirely of necessities.
 
 - **Karim:** Samedi 5 juin, onze heures : la médiathèque publie les résultats. Alors voilà le plan. D’abord, il faut que tout le monde soit au café à dix heures et demie. — _Saturday 5 June, eleven o’clock: the library publishes the results. So here is the plan. First, everyone must be at the café at half past ten._
-- **Mei:** Il faut que j’apporte mon ordinateur pour lire le site ? — Exactement. Et il faut que la connexion marche… Je m’en occupe ! — _I must bring my computer to read the site? — Exactly. And the connection must work… I’ll take care of it!_
-- **Linh:** Et moi ? — Toi, Linh, il faut que tu sois là, c’est tout. Et il faut que ton cœur batte doucement : respiration profonde, thé vert, amis autour. — _And me? — You, Linh, you just have to be there. And your heart must beat gently: deep breathing, green tea, friends around._
+- **Mei:** Il faut que j’apporte mon ordinateur pour lire le site ? — _I must bring my computer to read the site?_
+- **Karim:** Exactement. Et il faut que la connexion marche… — _Exactly. And the connection must work…_
+- **Mei:** Je m’en occupe ! — _I’ll take care of it!_
+- **Linh:** Et moi ? — _And me?_
+- **Karim:** Toi, Linh, il faut que tu sois là, c’est tout. Et il faut que ton cœur batte doucement : respiration profonde, thé vert, amis autour. — _You, Linh, you just have to be there. And your heart must beat gently: deep breathing, green tea, friends around._
 - **Yuki:** Je suis déjà nerveuse… Il faut que quelqu’un me rassure toutes les dix minutes ! — _I’m already nervous… Someone must reassure me every ten minutes!_
 - **Karim:** Ne t’inquiète pas, Yuki : c’est le travail de Minh. Et une dernière chose — il faut qu’Omar vienne aussi. Gagnants ou pas, à midi : grand déjeuner. Quarante-deux histoires, quatre amis, une table ! — _Don’t worry, Yuki: that’s Minh’s job. And one last thing — Omar must come too. Winners or not, at noon: big lunch. Forty-two stories, four friends, one table!_
 
@@ -350,7 +353,7 @@ Grammar topic: Emotion + que + subjunctive (`g-emotion-que`)
 | j’ai peur que | J’ai peur que les résultats soient durs. |
 | BUT certainty → indicative! | Je suis sûre que tu VAS réussir. · Je pense que tout VA bien. |
 
-The rule of heart vs head: feelings (content, triste, peur, dommage) colour the que-world — subjunctive. Certainty and opinion (je suis sûr que, je pense que, je crois que — week 25) state facts — indicative. That contrast is the week’s treasure.
+The rule of heart vs head: feelings (content, triste, peur, dommage) colour the que-world — subjunctive. Certainty and opinion (je suis sûr que, je pense que, je crois que — week 25) state facts — indicative (in affirmative sentences; after je ne pense pas que you will often meet the subjunctive later). That contrast is the week’s treasure.
 
 - **w31d03-g-e1** (mcq, grammar, topic: subjonctif) — Je suis si contente que tu … là ! (être)
   - Answer: **sois** (option 2 of 3: es · sois · seras)
@@ -375,7 +378,7 @@ The rule of heart vs head: feelings (content, triste, peur, dommage) colour the 
 >
 > Mais il y a les autres sentiments, les bons. Je suis contente que nous soyons un groupe : Minh me rassure, Mei me fait rire, Linh me comprend. Je suis fière que mon français ait neuf mois — et déjà tant d’histoires.
 >
-> C’est dommage que juin passe si vite. Mais une amie m’a dit une chose sage : « Il ne faut pas que tu gagnes. Il faut que tu sois fière. »
+> C’est dommage que juin passe si vite. Mais une amie m’a dit une chose sage : « Tu n’as pas besoin de gagner. Il faut que tu sois fière. »
 >
 > Alors voilà mon plan : dormir, respirer, sourire. Et vous ?
 >
@@ -390,7 +393,7 @@ Annotations: tant de = so many; sage = wise (week 15: un enfant sage = well-beha
   - Explanation: contente que → subjunctive.
 - **w31d03-r-q3** (mcq, reading, topic: emotions) — What wise thing did a friend tell her?
   - Answer: **You don’t have to win — you have to be proud** (option 2 of 3: You must win · You don’t have to win — you have to be proud · Forget the contest)
-  - Explanation: Il ne faut pas que tu gagnes. Il faut que tu sois fière.
+  - Explanation: Tu n’as pas besoin de gagner. Il faut que tu sois fière. (Careful: il ne faut pas que tu gagnes would mean « you must NOT win ».)
 - **w31d03-r-q4** (mcq, reading, topic: emotions) — Yuki’s three-word plan:
   - Answer: **Sleep, breathe, smile** (option 1 of 3: Sleep, breathe, smile · Write, run, win · Call, cry, eat)
   - Explanation: dormir, respirer, sourire.
@@ -659,9 +662,9 @@ Reassurance has its own music: low and slow, like week 26’s mystery voice — 
 - **w31d05-p-e1** (mcq, pronunciation, topic: emotions) — Listen. What is the speaker doing? Audio: “Ne t’inquiète pas… respire… je suis là.”.
   - Answer: **Reassuring someone** (option 1 of 3: Reassuring someone · Giving an order angrily · Asking a question)
   - Explanation: Low, slow, warm: reassurance.
-- **w31d05-p-e2** (mcq, pronunciation, topic: subjonctif) — Listen. Which do you hear? Audio: “Il faut que tu aies confiance en toi.”.
+- **w31d05-p-e2** (mcq, pronunciation, topic: subjonctif) — Listen. aies and es both sound [ɛ] — which form is it here? Audio: “Il faut que tu aies confiance en toi.”.
   - Answer: **que tu aies** (option 1 of 2: que tu aies · que tu es)
-  - Explanation: [ɛ] after tu, inside il faut que: aies.
+  - Explanation: Same sound [ɛ]: the ear cannot decide, the grammar can — il faut que + subjunctive, and avoir confiance: que tu aies.
 - **w31d05-p-e3** (mcq, pronunciation, topic: emotions) — Listen. Is the wish for the speaker or for someone else? Audio: “Dimanche, je veux que tu te reposes vraiment.”.
   - Answer: **For someone else — que tu te reposes** (option 1 of 2: For someone else — que tu te reposes · For the speaker — se reposer)
   - Explanation: que tu…: the wish crosses to another person.
@@ -676,7 +679,8 @@ Reassurance has its own music: low and slow, like week 26’s mystery voice — 
 Friday 28 May. The muguet florist again — this time for Sunday’s bouquets, near and far.
 
 - **Chloé:** Un bouquet pour dimanche, s’il vous plaît — c’est pour ma mère, elle habite à côté. Elle adore les fleurs jaunes ! — _A bouquet for Sunday, please — it’s for my mother, she lives nearby. She loves yellow flowers!_
-- **La fleuriste:** Très bon choix. Et pour vous, mademoiselle ? — Moi, ma maman est à Hanoï… Un bouquet ne peut pas voyager si loin. — _Very good choice. And for you, miss? — Me, my mum is in Hanoi… A bouquet cannot travel that far._
+- **La fleuriste:** Très bon choix. Et pour vous, mademoiselle ? — _Very good choice. And for you, miss?_
+- **Linh:** Moi, ma maman est à Hanoï… Un bouquet ne peut pas voyager si loin. — _Me, my mum is in Hanoi… A bouquet cannot travel that far._
 - **La fleuriste:** Alors faites comme beaucoup de mes clients : une seule fleur, une photo, et un appel. La fleur reste chez vous, mais le message voyage, lui. — _Then do what many of my customers do: a single flower, a photo, and a call. The flower stays with you, but the message travels._
 - **Linh:** Une rose jaune, alors — maman adore le jaune aussi. Dimanche, il faut que je l’appelle tôt : avec les cinq heures de différence, le matin ici, c’est déjà l’après-midi là-bas. — _A yellow rose, then — mum loves yellow too. On Sunday I must call her early: with the five-hour difference, morning here is already afternoon over there._
 - **Chloé:** Et il faut que tu lui dises une chose importante : « Maman, je veux que tu te reposes dimanche. » Les mamans n’écoutent jamais — mais elles sont contentes qu’on le dise ! — _And you must tell her one important thing: “Mum, I want you to rest on Sunday.” Mums never listen — but they are glad we say it!_

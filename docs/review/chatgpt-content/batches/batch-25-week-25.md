@@ -83,8 +83,8 @@ After these verbs, que + a normal sentence — the tenses you already know: Je p
   - Answer: **trouve** (option 2 of 3: crois · trouve · sais)
   - Explanation: Tasted it yourself → je trouve que.
 - **w25d01-g-e5** (text, grammar, topic: opinions) — Ask for an opinion — complete: Qu’est-ce que tu ___ de ce café ? Frame: “Qu’est-ce que tu ___ de ce café ?”.
-  - Answer: **penses**
-  - Explanation: Qu’est-ce que tu penses de + a thing?
+  - Answer: **penses** or **dis**
+  - Explanation: Qu’est-ce que tu penses de + a thing? (Qu’est-ce que tu dis de… ? is also correct.)
 - **w25d01-g-e6** (mcq, grammar, topic: opinions) — penser à ou penser que ? « Je pense … mon examen jour et nuit ! »
   - Answer: **à** (option 2 of 3: que · à · de)
   - Explanation: A thing on your mind → penser à (week 21).
@@ -102,7 +102,7 @@ After these verbs, que + a normal sentence — the tenses you already know: Je p
 
 Monday 12 April. For the June conversation, Mme Dubois adds a new weapon: the opinion. First debate, an old favourite.
 
-- **Mme Dubois:** En juin, je vous demanderai votre opinion — alors exprimez-la dès aujourd’hui ! Le débat du jour : Lyon ou Paris ? Linh, tu connais les deux. — _In June I will ask for your opinion — so express it starting today! Today’s debate: Lyon or Paris? Linh, you know both._
+- **Mme Dubois:** En juin, je vous demanderai votre opinion — alors exprimez-la dès aujourd’hui ! Le débat du jour : Lyon ou Paris ? Linh, vous connaissez les deux. — _In June I will ask for your opinion — so express it starting today! Today’s debate: Lyon or Paris? Linh, you know both._
 - **Linh:** Alors… j’ai adoré Paris : le métro arrive toutes les deux minutes ! Mais franchement, je trouve que Lyon est plus facile à vivre. — _Well… I loved Paris: the metro comes every two minutes! But frankly, I find Lyon easier to live in._
 - **Sofia:** Je suis complètement d’accord. À mon avis, une ville où on marche partout, c’est une meilleure vie. — _I completely agree. In my opinion, a city where you can walk everywhere is a better life._
 - **Minh:** Moi, je ne suis pas d’accord ! Je crois que Paris est plus vivant : les musées, les concerts… Désolé, Lyon ! — _Me, I disagree! I believe Paris is livelier: the museums, the concerts… Sorry, Lyon!_
@@ -210,7 +210,7 @@ Grammar topic: Agreeing and disagreeing, from hot to cold (`g-agree-scale`)
 |---|---|
 | 100% yes | Absolument ! / Tout à fait. / Exactement ! |
 | yes, but… | Oui, mais… / C’est vrai, pourtant… |
-| soft no | Je ne suis pas sûr(e)… / Je ne suis pas d’accord. |
+| unsure, or a plain no | Je ne suis pas sûr(e)… / Je ne suis pas d’accord. |
 | 100% no | Pas du tout ! / Absolument pas ! |
 
 > Tip: In a French debate, you attack the idea, never the person: Je ne suis pas d’accord avec cette idée — and then your argument.
@@ -228,8 +228,8 @@ Grammar topic: Agreeing and disagreeing, from hot to cold (`g-agree-scale`)
   - Answer: **la personne** (option 2 of 3: l’idée · la personne · l’argument)
   - Explanation: Attack ideas, never people.
 - **w25d02-g-e5** (text, grammar, topic: opinions) — Complete: Oui, mais… donne-moi un ___, pas seulement une opinion ! Frame: “Donne-moi un ___, pas seulement une opinion !”.
-  - Answer: **argument**
-  - Explanation: An argument = a reason that supports the view.
+  - Answer: **argument** or **exemple**
+  - Explanation: An argument = a reason that supports the view. (un exemple also works here.)
 
 ### Listening: « Pour ou contre » on the radio (listening; 14 min / 19 min)
 
@@ -290,7 +290,7 @@ The same oui can agree or hesitate. A flat, quick oui agrees. A long, rising ou-
   - Explanation: [puʁ] — one clean syllable.
 - **w25d02-p-dict1** (text, listening, topic: dictation) — Dictation: listen and write what you hear. Audio: “La majorité des auditeurs est contre cette idée.”.
   - Answer: **La majorité des auditeurs est contre cette idée.**
-  - Explanation: majorité + est (singular).
+  - Explanation: Here the verb agrees with la majorité: est (singular). With la majorité des + a plural noun, the plural (sont) is also correct.
 
 ### Speaking: call the show (production; 5 min / 7 min)
 
@@ -376,7 +376,7 @@ Grammar topic: Telling facts from opinions in a text (`g-fact-opinion`)
 
 Opinion signs: je trouve / je pense / à mon avis, judgement adjectives (excellent, moyen, trop cher), and feelings (je suis déçu). A good review mixes both — a good reader separates them.
 
-> Tip: The intensity ladder on adjectives: assez bon (quite) < très bon < excellent — and on the other side: moyen < mauvais. trop = too much, always a complaint.
+> Tip: The intensity ladder on adjectives: assez bon (quite) < très bon < excellent — and on the other side: moyen < mauvais. trop = too (much): in a review, normally a complaint (in casual speech, c’est trop bon ! can be praise).
 
 - **w25d03-g-e1** (mcq, grammar, topic: opinions) — Fact or opinion? « Le restaurant ouvre à 19 h. »
   - Answer: **A fact** (option 1 of 2: A fact · An opinion)
@@ -392,7 +392,7 @@ Opinion signs: je trouve / je pense / à mon avis, judgement adjectives (excelle
   - Explanation: The top of the ladder.
 - **w25d03-g-e5** (text, grammar, topic: opinions) — Complete the complaint: C’est ___ cher pour une soupe ! (too) Frame: “C’est ___ cher pour une soupe !”.
   - Answer: **trop**
-  - Explanation: trop = too — always a complaint.
+  - Explanation: trop = too — here, a complaint.
 
 ### Reading: three reviews and a reply (reading; 15 min / 21 min)
 
@@ -419,11 +419,11 @@ Annotations: le bouillon = the broth; cuire (il cuit) = to cook (it simmers); le
 - **w25d03-r-q4** (mcq, reading, topic: opinions) — « À mon avis, il y a trop de tables pour une seule serveuse » — this sentence is…
   - Answer: **an opinion with a reason behind the slow service** (option 2 of 3: a fact · an opinion with a reason behind the slow service · a reservation)
   - Explanation: à mon avis + trop: his explanation of the delay.
-#### Reading: Réponse du restaurant (73 words, original)
+#### Reading: Réponse du restaurant (71 words, original)
 
 > Bonjour Romain, et merci pour votre commentaire.
 >
-> Vous avez raison : samedi dernier, vous avez trop attendu, et nous sommes désolés. C’était une soirée très pleine, et notre deuxième serveuse était malade.
+> Vous avez raison : samedi dernier, vous avez trop attendu, et nous sommes désolés. La salle était pleine, et notre deuxième serveuse était malade.
 >
 > Depuis, nous avons changé les choses : une personne de plus le week-end, et moins de tables dans la salle.
 >
@@ -615,7 +615,7 @@ Learner checklist: One idea per floor; the connectors carry the reader. Concede 
 - **w25d04-c2** (text, grammar, topic: opinions) — Complete: En ___, je pense que les deux solutions sont bonnes. Frame: “En ___, je pense que les deux solutions sont bonnes.”.
   - Answer: **conclusion**
   - Explanation: en conclusion = to conclude.
-- **w25d04-c3** (mcq, grammar, topic: connectors) — Review from week 23: Je rate le cours quand je travaille tard ; …, je révise dans le bus.
+- **w25d04-c3** (mcq, grammar, topic: connectors) — Review from week 23 — add the consequence: Je rate le cours quand je travaille tard ; …, je révise dans le bus.
   - Answer: **alors** (option 2 of 3: pourtant · alors · parce que)
   - Explanation: The bus revision is his solution-result → alors.
 #### Coin culture: « Je pense, donc je suis »
@@ -697,7 +697,7 @@ Grammar topic: Managing the floor in a debate (`g-debate-manners`)
 
 A French list breathes: Premièrement ↗ (pause) … Deuxièmement ↗ (pause) … et enfin ↘. Rise on each step, land on the last — your listener hears the plan.
 
-> Tip: And the liaison hides in tout à fait [tu.ta.fɛ] and pas du tout [pa.dy.tu] — smooth, like one word each.
+> Tip: The liaison hides in tout à fait [tu.ta.fɛ]; pas du tout [pa.dy.tu] has no liaison — but say each one smoothly, like one word.
 
 - **w25d05-p-e1** (mcq, pronunciation, topic: opinions) — Listen. Is the list finished? Audio: “Premièrement, c’est bon pour la santé…”.
   - Answer: **No — the voice rises, more is coming** (option 1 of 2: No — the voice rises, more is coming · Yes — the voice landed)
@@ -768,8 +768,8 @@ Model answer: Personne — et tout le monde ! Ton argument sur le temps était e
   - Answer: **Sofia, vous avez la parole.** (option 1 of 3: Sofia, vous avez la parole. · Sofia, pas du tout. · Sofia, au contraire.)
   - Explanation: donner la parole = to give the floor.
 - **w25d05-c2** (text, grammar, topic: opinions) — Complete with interrompre: Ne m’___ pas, je finis ma phrase ! Frame: “Ne m’___ pas, je finis ma phrase !”.
-  - Answer: **interromps**
-  - Explanation: tu interromps — like prendre.
+  - Answer: **interromps** or **interrompez**
+  - Explanation: tu interromps (with vous: Ne m’interrompez pas).
 - **w25d05-c3** (mcq, grammar, topic: future) — Review from week 22: Demain, Mme Dubois … le phở du matin ! (essayer)
   - Answer: **essaiera** (option 2 of 3: essaie · essaiera · a essayé)
   - Explanation: demain → futur simple: elle essaiera.

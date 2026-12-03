@@ -64,7 +64,7 @@ The listening test (FEI) lasts 30 minutes. Two formats are in circulation: sever
 - **w50d01-g-e1** (mcq, grammar, topic: connectors) — « On pense que Chambord était une forteresse ; …, c’était un lieu de fête. »
   - Answer: **en fait** (option 3 of 3: d’ailleurs · en effet · en fait)
   - Explanation: A correction → en fait.
-- **w50d01-g-e2** (mcq, grammar, topic: connectors) — « Le château est immense. …, il compte plus de quatre cents pièces. »
+- **w50d01-g-e2** (mcq, grammar, topic: connectors) — « Le château est immense. …, il compte plus de quatre cents pièces. » (confirming with a fact)
   - Answer: **En effet** (option 2 of 3: En fait · En effet · Bref)
   - Explanation: A confirmation with a fact → en effet.
 - **w50d01-g-e3** (mcq, grammar, topic: connectors) — « … : un château de rêve, mais peu habité. » (summary)

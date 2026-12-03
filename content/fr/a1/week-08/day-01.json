@@ -499,8 +499,8 @@
             {
               "t": "p",
               "text": {
-                "en": "After a negative verb, du, de la, de l’ and des all become de (d’ before a vowel), like un / une in week 7.",
-                "vi": "Sau động từ phủ định, du, de la, de l’ và des đều thành de (d’ trước nguyên âm), giống un / une ở tuần 7."
+                "en": "After a negative verb, du, de la, de l’ and des all become de (d’ before a vowel), like un / une in week 7 — and, as in week 7, not after être: Ce n’est pas du thé, c’est du café.",
+                "vi": "Sau động từ phủ định, du, de la, de l’ và des đều thành de (d’ trước nguyên âm), giống un / une ở tuần 7 — và cũng như ở tuần 7, không đổi sau être: Ce n’est pas du thé, c’est du café."
               }
             },
             {
@@ -824,7 +824,18 @@
             "explanation": {
               "en": "Je voudrais de l’eau, s’il vous plaît.",
               "vi": "Je voudrais de l’eau, s’il vous plaît."
-            }
+            },
+            "alts": [
+              [
+                "S’il",
+                "vous",
+                "plaît",
+                "je",
+                "voudrais",
+                "de",
+                "l’eau"
+              ]
+            ]
           }
         }
       ]
@@ -873,7 +884,7 @@
                 ],
                 [
                   "pas de pain",
-                  "pa d pɛ̃"
+                  "pa də pɛ̃"
                 ],
                 [
                   "de l’eau",
@@ -1206,7 +1217,7 @@
           "model": "Le matin, je mange du pain et du fromage. Je bois du thé vert. Je ne bois pas de lait.",
           "hints": [
             {
-              "re": "(?<![a-zà-ÿœ])(du|de la|de l['’]|des) [a-zéèêâîôç]+",
+              "re": "(?<![a-zà-ÿœ])(du |de la |de l['’] ?|des )[a-zà-ÿœ]",
               "label": {
                 "en": "A partitive article.",
                 "vi": "Đã có mạo từ bộ phận."

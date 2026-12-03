@@ -321,7 +321,7 @@ Outcomes:
 
 | French | Gender | Plural | IPA | English | Vietnamese | Example |
 |---|---|---|---|---|---|---|
-| le journaliste | m | journalistes | [ʒuʁ.na.list] | journalist | nhà báo | La journaliste pose trois questions à la bibliothécaire. |
+| le journaliste | m/f | journalistes | [ʒuʁ.na.list] | journalist (le journaliste, la journaliste) | nhà báo (le journaliste, la journaliste) | La journaliste pose trois questions à la bibliothécaire. |
 | la lecture | f | lectures | [lɛk.tyʁ] | reading | việc đọc | Trois semaines de lecture pour le jury. |
 | publier | — | — | [py.bli.je] | to publish | đăng, xuất bản | Le journal publie les résultats le 5 juin. |
 
@@ -398,7 +398,7 @@ Annotations: le / la libraire = the bookseller — not the library!; se taire (j
 >
 > Nam dit que tu lui manques, mais chut — il dit aussi que ce n’est pas vrai. À cet âge-là, le cœur chuchote et la bouche dit le contraire.
 >
-> Et ta grand-mère ? Elle annonce que le grand phở du retour aura un secret de plus cette année. Elle demande si tu arrives bien le 5 juillet. Je lui dis que oui — et moi, le 2 août !
+> Et ta grand-mère ? Elle annonce que le grand phở du retour aura un secret de plus cette année. Elle demande si tu arrives bien le 5 juillet. Je lui ai dit que oui — et moi, le 2 août !
 >
 > Bisous, Thu
 >
@@ -603,7 +603,7 @@ Outcomes:
 
 | French | Gender | Plural | IPA | English | Vietnamese | Example |
 |---|---|---|---|---|---|---|
-| l’interprète | m | interprètes | [ɛ̃.tɛʁ.pʁɛt] | interpreter | phiên dịch viên | Entre sa grand-mère et ses amis, Linh joue l’interprète. |
+| l’interprète | m/f | interprètes | [ɛ̃.tɛʁ.pʁɛt] | interpreter (un interprète, une interprète) | phiên dịch viên (un interprète, une interprète) | Entre sa grand-mère et ses amis, Linh joue l’interprète. |
 | Ne quittez pas ! | — | — | [nə ki.te pɑ] | hold the line! | xin giữ máy! | Un instant, ne quittez pas — je vous la passe. |
 | le malentendu | m | malentendus | [ma.lɑ̃.tɑ̃.dy] | misunderstanding | sự hiểu lầm | Un message mal rapporté, et voilà un malentendu ! |
 
@@ -783,9 +783,9 @@ This week you learned to carry words without breaking them. Review the five tool
   - Answer: **ne pas**
   - Explanation: de ne pas + infinitive.
 - **w30d06-g-e6** (order, grammar, topic: reported-speech) — Put the words in order: “She asks where the meeting is.”
-  - Answer: **Elle demande où est la réunion**
+  - Answer: **Elle demande où est la réunion** or **Elle demande où la réunion est**
   - Tokens shown: réunion / Elle / est / où / demande / la
-  - Explanation: où + normal order, no question mark.
+  - Explanation: où travels unchanged, no question mark. Both orders are correct: où est la réunion (usual with a short verb) or où la réunion est.
 - **w30d06-g-e7** (mcq, grammar, topic: reported-speech) — Quelle phrase rapporte un ORDRE ?
   - Answer: **Il nous dit de prendre le train de neuf heures.** (option 3 of 3: Il dit que le train part à neuf heures. · Il demande si le train part. · Il nous dit de prendre le train de neuf heures.)
   - Explanation: dire de + infinitive = a carried order.
@@ -829,7 +829,7 @@ Glossary: transmettre (il m’a transmis) = to pass on; officiel / officielle = 
 >
 > Cette semaine, j’étais messagère — au bureau, en classe, entre amis.
 >
-> Au bureau, Mme Petit dit que je suis « la meilleure messagère de l’équipe ». Un client appelle, je note tout, je rapporte mot à mot : il dit que…, elle demande si… Mon carnet est plein de petites flèches !
+> Au bureau, Mme Petit dit que je suis « la meilleure messagère du bureau ». Un client appelle, je note tout, je rapporte mot à mot : il dit que…, elle demande si… Mon carnet est plein de petites flèches !
 >
 > La grande mission : Bastien m’a demandé de parler à Omar pour Grenoble. Résultat — Omar vient le 26 juin, et il demande s’il peut apporter un dessert de sa mère. La grand-mère de Bastien répond que oui, bien sûr. Le groupe est complet !
 >
@@ -841,8 +841,8 @@ Glossary: transmettre (il m’a transmis) = to pass on; officiel / officielle = 
 Annotations: le carnet = the notebook (week 21: mistake notebook); la flèche = the arrow
 
 - **w30d06-r-q1** (mcq, reading, topic: reported-speech) — What does Mme Petit say about Linh?
-  - Answer: **She is the team’s best messenger** (option 3 of 3: She talks too much · She is late · She is the team’s best messenger)
-  - Explanation: la meilleure messagère de l’équipe.
+  - Answer: **She is the best messenger in the office** (option 3 of 3: She talks too much · She is late · She is the best messenger in the office)
+  - Explanation: la meilleure messagère du bureau.
 - **w30d06-r-q2** (mcq, reading, topic: reported-speech) — What was the week’s big mission?
   - Answer: **Relaying the Grenoble invitation to Omar** (option 2 of 3: Writing an article · Relaying the Grenoble invitation to Omar · Translating a book)
   - Explanation: Bastien m’a demandé de parler à Omar.

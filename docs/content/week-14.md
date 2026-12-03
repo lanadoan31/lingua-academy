@@ -103,7 +103,7 @@ With être, the participle agrees with the subject, like an adjective: add -e fo
   - Answer: **allées** (option 2 of 3: allés · allées · allé)
   - Explanation: Two women: feminine plural, allées.
 - **w14d01-g-e7** (order, grammar, topic: passe-compose-etre) — Put the words in order: “We stayed in Lyon during the holidays.”
-  - Answer: **Nous sommes restés à Lyon pendant les vacances**
+  - Answer: **Nous sommes restés à Lyon pendant les vacances** or **Pendant les vacances nous sommes restés à Lyon**
   - Tokens shown: vacances / restés / Nous / les / à / pendant / sommes / Lyon
   - Explanation: Nous sommes restés à Lyon pendant les vacances.
 - **w14d01-g-e8** (text, grammar, topic: passe-compose-etre) — Translate (the speaker is a woman): “I went to Grenoble on Sunday.”
@@ -238,7 +238,7 @@ By the end of this lesson you can hear whether someone used avoir or être, and 
 | ils ont mangé [il.z‿ɔ̃] | ils sont partis [il sɔ̃] | [z] or [s] |
 | j’ai mangé [ʒe] | je suis parti [ʒə sɥi] | [ʒe] or [ʒə sɥi] |
 
-Liaisons: est, sont and suis link to a participle that starts with a vowel: elle est arrivée [ɛ.t‿a.ʁi.ve], ils sont allés [sɔ̃.t‿a.le], je suis allé [sɥi.z‿a.le].
+Liaisons: est, sont and suis usually link to a participle that starts with a vowel: elle est arrivée [ɛ.t‿a.ʁi.ve], ils sont allés [sɔ̃.t‿a.le], je suis allé [sɥi.z‿a.le].
 
 > Tip: Planes: l’avion est parti (être, it left) but l’avion a décollé, a atterri (avoir, it took off, it landed).
 
@@ -305,7 +305,7 @@ Glossary: les jumelles = the twin sisters; le funiculaire = the funicular railwa
 
 #### Link the auxiliary to the participle
 
-Before a vowel, the silent final consonant of suis, est and sont is pronounced and joins the next word: [z] after suis, [t] after est and sont.
+Before a vowel, the silent final consonant of suis, est and sont is usually pronounced and joins the next word: [z] after suis, [t] after est and sont. These liaisons are optional, but very common, especially after est.
 
 - je suis allé [ʒə sɥi.z‿a.le]
 - elle est arrivée [ɛ.lɛ.t‿a.ʁi.ve]
@@ -391,7 +391,7 @@ AI review notes: A distractor was not a real word (mourie); replaced. A distract
 | devenir | — | — | [də.və.niʁ] | to become | trở thành | Il est devenu pilote. |
 | célèbre | — | — | [se.lɛbʁ] | famous | nổi tiếng | Un écrivain célèbre est né à Lyon. |
 | l’écrivain / écrivaine | m | écrivains | [e.kʁi.vɛ̃, e.kʁi.vɛn] | writer | nhà văn | Saint-Exupéry est un écrivain français. |
-| le pilote | m | pilotes | [pi.lɔt] | pilot | phi công | Elle est pilote chez Air France. |
+| le pilote | m/f | pilotes | [pi.lɔt] | pilot (le pilote, la pilote) | phi công (le pilote, la pilote) | Elle est pilote chez Air France. |
 | l’usine | f | usines | [y.zin] | factory | nhà máy | Mon père travaille dans une usine. |
 | inventer | — | — | [ɛ̃.vɑ̃.te] | to invent | phát minh | Qui a inventé le cinéma ? |
 
@@ -431,7 +431,7 @@ Years: en 1895 (in 1895). Say 1895 as mille huit cent quatre-vingt-quinze; for 2
 | Il est mort dans 1948. | Il est mort en 1948. | en + year. |
 
 - **w14d03-g-e1** (mcq, grammar, topic: biography) — Ma grand-mère … née en 1950.
-  - Answer: **est** (option 2 of 3: a · est · était)
+  - Answer: **est** (option 2 of 3: a · est · es)
   - Explanation: naître: être → elle est née.
 - **w14d03-g-e2** (text, grammar, topic: biography) — Complete with devenir: Sofia ___ infirmière en 2022. Frame: “Sofia ___ infirmière en 2022.”.
   - Answer: **est devenue**
@@ -616,7 +616,7 @@ Ask yourself: is it one of the être verbs (movement or change: aller, venir, ar
   - Answer: **sont arrivés / ont déjeuné** or **sont arrivés/ont déjeuné**
   - Explanation: arriver → être (+ -s); déjeuner → avoir.
 - **w14d04-g-e6** (order, grammar, topic: passe-compose-etre) — Put the words in order: “The next day, we went up to Fourvière.”
-  - Answer: **Le lendemain nous sommes montés à Fourvière**
+  - Answer: **Le lendemain nous sommes montés à Fourvière** or **Nous sommes montés à Fourvière le lendemain**
   - Tokens shown: Fourvière / montés / Le / à / nous / lendemain / sommes
   - Explanation: Le lendemain, nous sommes montés à Fourvière.
 - **w14d04-g-e7** (mcq, grammar, topic: passe-compose-etre) — (Léa, informal) Samedi, on … allés au cinéma.
@@ -751,13 +751,13 @@ Polite version with inversion (week 7): Où êtes-vous allé(e) ? Combien de tem
   - Answer: **es** (option 2 of 3: as · es · est)
   - Explanation: tu es partie.
 - **w14d05-g-e2** (text, grammar, topic: trip-questions) — Ask Léa (informal): “How long did you stay?”
-  - Answer: **Tu es restée combien de temps ?** or **Combien de temps est-ce que tu es restée ?** or **Combien de temps es-tu restée ?**
+  - Answer: **Tu es restée combien de temps ?** or **Combien de temps est-ce que tu es restée ?** or **Combien de temps es-tu restée ?** or **Combien de temps tu es restée ?** or **Tu es restée pendant combien de temps ?** or **Pendant combien de temps es-tu restée ?** or **Pendant combien de temps est-ce que tu es restée ?**
   - Explanation: rester: être + -e (Léa).
 - **w14d05-g-e3** (mcq, grammar, topic: trip-questions) — The answer is “Avec ma sœur.” The question was:
   - Answer: **Tu es partie avec qui ?** (option 2 of 3: Tu es partie quand ? · Tu es partie avec qui ? · Tu es allée où ?)
   - Explanation: avec qui → avec ma sœur.
 - **w14d05-g-e4** (order, grammar, topic: trip-questions) — Put the words in order (polite): “Where did you go, sir?”
-  - Answer: **Où êtes-vous allé monsieur**
+  - Answer: **Où êtes-vous allé monsieur** or **Monsieur où êtes-vous allé**
   - Tokens shown: allé / monsieur / êtes-vous / Où
   - Explanation: Où êtes-vous allé, monsieur ?
 - **w14d05-g-e5** (mcq, grammar, topic: trip-questions) — Je suis resté … à Madrid.
@@ -840,7 +840,7 @@ Model answer: Oui, je suis allé en Thaïlande il y a deux ans, et maintenant j�
   - Answer: **Tu es resté combien de temps ?** (option 3 of 3: Tu es parti quand ? · Tu es allé où ? · Tu es resté combien de temps ?)
   - Explanation: combien de temps → trois jours.
 - **w14d05-c2** (text, grammar, topic: trip-questions) — Translate (to a male friend): “Where did you go?”
-  - Answer: **Tu es allé où ?** or **Où es-tu allé ?** or **Où est-ce que tu es allé ?**
+  - Answer: **Tu es allé où ?** or **Où es-tu allé ?** or **Où est-ce que tu es allé ?** or **Où tu es allé ?**
   - Explanation: aller: être; tu es allé.
 - **w14d05-c4** (text, grammar, topic: passe-compose-etre) — Complete with partir (Linh speaking about herself and Léa): Nous ___ le 3 août. Frame: “Nous ___ le 3 août.”.
   - Answer: **sommes parties**
@@ -898,7 +898,7 @@ Grammar topic: Week 14 grammar review (`g-w14-review`)
   - Answer: **sont** (option 3 of 3: ont · est · sont)
   - Explanation: ne… pas around sont: ils ne sont pas restés.
 - **w14d06-g-e6** (order, grammar, topic: sequencing) — Put the words in order: “The next day, she left again.”
-  - Answer: **Le lendemain elle est repartie**
+  - Answer: **Le lendemain elle est repartie** or **Elle est repartie le lendemain**
   - Tokens shown: repartie / est / Le / elle / lendemain
   - Explanation: Le lendemain, elle est repartie.
 
@@ -909,7 +909,7 @@ Grammar topic: Week 14 grammar review (`g-w14-review`)
 Monday morning at the office. Mme Petit is back from a week of holiday.
 
 - **Linh:** Bonjour madame ! Vous êtes partie où, la semaine dernière ? — _Good morning! Where did you go last week?_
-- **Mme Petit:** À Chamonix, à la montagne, avec mon mari. Nous sommes partis samedi et nous sommes restés six jours. — _To Chamonix, in the mountains, with my husband. We left on Saturday and stayed six days._
+- **Mme Petit:** À Chamonix, à la montagne, avec mon mari. Nous sommes partis mardi et nous sommes restés six jours. — _To Chamonix, in the mountains, with my husband. We left on Tuesday and stayed six days._
 - **Linh:** Vous avez fait du ski ? — _Did you go skiing?_
 - **Mme Petit:** Moi, oui, tous les jours. Mais mon mari est tombé le deuxième jour ! Il est resté à l’hôtel avec un bon livre. — _I did, every day. But my husband fell on the second day! He stayed at the hotel with a good book._
 - **Linh:** Oh non ! Et maintenant, ça va ? — _Oh no! And is he all right now?_
@@ -1014,7 +1014,7 @@ Ten questions on this week. Aim for at least eight correct. This is a self-check
   - Answer: **a atterri**
   - Explanation: atterrir: avoir.
 - **w14d06-c6** (mcq, grammar, topic: biography) — Antoine de Saint-Exupéry … né à Lyon.
-  - Answer: **est** (option 1 of 3: est · a · était)
+  - Answer: **est** (option 1 of 3: est · a · es)
   - Explanation: naître: être.
 - **w14d06-c7** (text, grammar, topic: biography) — Complete with devenir: Ma sœur ___ médecin. Frame: “Ma sœur ___ médecin.”.
   - Answer: **est devenue**
@@ -1026,7 +1026,7 @@ Ten questions on this week. Aim for at least eight correct. This is a self-check
   - Answer: **mangé** (option 3 of 3: mangées · mangés · mangé)
   - Explanation: avoir: no agreement.
 - **w14d06-c10** (text, grammar, topic: trip-questions) — Ask (informal, to a man): “How long did you stay?”
-  - Answer: **Tu es resté combien de temps ?** or **Combien de temps es-tu resté ?** or **Combien de temps est-ce que tu es resté ?**
+  - Answer: **Tu es resté combien de temps ?** or **Combien de temps es-tu resté ?** or **Combien de temps est-ce que tu es resté ?** or **Combien de temps tu es resté ?** or **Tu es resté pendant combien de temps ?** or **Pendant combien de temps es-tu resté ?** or **Pendant combien de temps est-ce que tu es resté ?**
   - Explanation: rester: être; tu es resté.
 #### Coin culture: the Panthéon
 

@@ -94,9 +94,9 @@ To contrast two things, add -ci (here) and -là (there): ce pull-ci ou ce pull-l
   - Answer: **Cette jupe est trop petite.**
   - Explanation: cette jupe (f.) … petite (agreement).
 - **w10d01-g-e8** (order, grammar, topic: demonstratives) — Put the words in order: “This jacket, how much is it?”
-  - Answer: **Cette veste c’est combien**
+  - Answer: **Cette veste c’est combien** or **C’est combien cette veste**
   - Tokens shown: combien / veste / c’est / Cette
-  - Explanation: Cette veste, c’est combien ?
+  - Explanation: Cette veste, c’est combien ? (also correct: C’est combien, cette veste ?)
 
 ### Listening: at Chloé’s shop (listening; 12 min / 16 min)
 
@@ -250,7 +250,7 @@ To ask about other colours, use en + colour: Vous avez cette robe en bleu ? — 
   - Answer: **vertes**
   - Explanation: chaussures (f. pl.): vertes.
 - **w10d02-g-e5** (mcq, grammar, topic: colours) — des vestes …
-  - Answer: **orange** (option 2 of 3: oranges · orange · orangées)
+  - Answer: **orange** (option 2 of 3: oranges · orange · orangés)
   - Explanation: orange never changes.
 - **w10d02-g-e6** (text, grammar, topic: colours) — Translate: “a purple dress”
   - Answer: **une robe violette**
@@ -452,7 +452,7 @@ Like acheter (week 8): the second é becomes è when the ending is silent (je, t
   - Answer: **Combien coûte cette veste ?** or **Cette veste coûte combien ?** or **Cette veste, c’est combien ?** or **C’est combien, cette veste ?**
   - Explanation: Combien coûte cette veste ?
 - **w10d03-g-e6** (order, grammar, topic: preferences) — Put the words in order: “Do you prefer the red or the black?” (tu)
-  - Answer: **Tu préfères le rouge ou le noir**
+  - Answer: **Tu préfères le rouge ou le noir** or **Tu préfères le noir ou le rouge**
   - Tokens shown: noir / le / ou / Tu / rouge / préfères / le
   - Explanation: Tu préfères le rouge ou le noir ?
 

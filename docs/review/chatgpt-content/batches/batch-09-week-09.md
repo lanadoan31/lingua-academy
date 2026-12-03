@@ -78,7 +78,7 @@ Conjugation of **aller**:
 | vowel or silent h | l’hôpital | Je vais à l’hôpital. |
 | plural | les toilettes | Je vais aux toilettes. (à + les = aux) |
 
-Never write “à le” or “à les”: they always join into au and aux. With a town, just à: Je vais à Paris.
+Never write “à le” or “à les”: they always join into au and aux. With a town, normally just à: Je vais à Paris.
 
 > Tip: You already used au in au restaurant, au café, jouer au football. Now you know why!
 
@@ -114,9 +114,9 @@ Never write “à le” or “à les”: they always join into au and aux. With 
   - Answer: **Je vais à la banque.**
   - Explanation: Je vais à la banque.
 - **w09d01-g-e9** (order, grammar, topic: aller) — Put the words in order: “Where are you going?” (tu)
-  - Answer: **Tu vas où ?**
+  - Answer: **Tu vas où ?** or **Où tu vas ?**
   - Tokens shown: où / ? / vas / Tu
-  - Explanation: Tu vas où ? (or Où est-ce que tu vas ?)
+  - Explanation: Tu vas où ? (also correct: Où tu vas ? — or Où est-ce que tu vas ?)
 - **w09d01-g-e10** (mcq, grammar, topic: aller) — Which is correct?
   - Answer: **Je vais à Lyon.** (option 1 of 3: Je vais à Lyon. · Je vais au Lyon. · Je vais à la Lyon.)
   - Explanation: Towns: just à.
@@ -280,7 +280,7 @@ People often give directions with vous + the present tense, as a description of 
 | 3 | troisième | le troisième étage |
 | 4 | quatrième | la quatrième rue |
 
-After first, add -ième to the number: deux → deuxième, trois → troisième. If the number ends in -e, drop it: quatre → quatrième.
+After first, add -ième to the number: deux → deuxième, trois → troisième. If the number ends in -e, drop it: quatre → quatrième. Two small changes to learn later: cinq → cinquième, neuf → neuvième.
 
 | Not this | Say this | Why |
 |---|---|---|
@@ -315,7 +315,7 @@ After first, add -ième to the number: deux → deuxième, trois → troisième.
 
 #### The French r
 
-The French r [ʁ] is made at the back of the mouth, where you say [ɡ], with air rubbing softly. It is close to the Vietnamese g in “ga”, said a little further back — not the r of English or of Vietnamese “ra”.
+The French r [ʁ] is made at the back of the mouth, a little behind where you say [ɡ], with air rubbing softly. It is close to the Vietnamese g in “ga”, said a little further back — not the r of English or of Vietnamese “ra”.
 
 - la rue [la ʁy]
 - à droite [a dʁwat]
@@ -507,7 +507,7 @@ Others end in de: à côté de, en face de, près de, loin de, au coin de. Like 
   - Answer: **Le café est à côté du musée.**
   - Explanation: à côté de + le musée → à côté du musée.
 - **w09d03-g-e7** (order, grammar, topic: prepositions) — Put the words in order: “The bakery is between the bank and the pharmacy.”
-  - Answer: **La boulangerie est entre la banque et la pharmacie**
+  - Answer: **La boulangerie est entre la banque et la pharmacie** or **La boulangerie est entre la pharmacie et la banque**
   - Tokens shown: entre / pharmacie / la / est / banque / La / et / boulangerie / la
   - Explanation: La boulangerie est entre la banque et la pharmacie.
 
@@ -687,7 +687,7 @@ A neighbourhood description often uses both: first il y a (what is there), then 
   - Answer: **Est-ce qu’il y a une banque près d’ici ?** or **Il y a une banque près d’ici ?** or **Y a-t-il une banque près d’ici ?**
   - Explanation: Est-ce qu’il y a une banque près d’ici ?
 - **w09d04-g-e7** (order, grammar, topic: negation) — Put the words in order: “There is no cinema in my neighbourhood.”
-  - Answer: **Il n’y a pas de cinéma dans mon quartier**
+  - Answer: **Il n’y a pas de cinéma dans mon quartier** or **Dans mon quartier il n’y a pas de cinéma**
   - Tokens shown: cinéma / a / mon / Il / pas / quartier / n’y / de / dans
   - Explanation: Il n’y a pas de cinéma dans mon quartier.
 
@@ -837,7 +837,7 @@ Pour aller à… ? (literally “to go to…?”) is the most common way to ask.
   - Answer: **au**
   - Explanation: à + le musée = au musée.
 - **w09d05-g-e5** (text, grammar, topic: transport) — Translate: “Is it far?”
-  - Answer: **C’est loin ?** or **Est-ce que c’est loin ?**
+  - Answer: **C’est loin ?** or **Est-ce que c’est loin ?** or **Est-ce loin ?**
   - Explanation: C’est loin ?
 - **w09d05-g-e6** (order, grammar, topic: transport) — Put the words in order: “Excuse me, where is the bus stop?”
   - Answer: **Excusez-moi où est l’arrêt de bus**
@@ -984,7 +984,7 @@ Grammar topic: Week 9 grammar review (`g-w09-review`)
   - Answer: **il y a** (option 2 of 3: c’est · il y a · ce sont)
   - Explanation: Saying what is there: il y a.
 - **w09d06-g-e5** (order, grammar, topic: transport) — Put the words in order: “I go to work by metro.”
-  - Answer: **Je vais au travail en métro**
+  - Answer: **Je vais au travail en métro** or **Je vais en métro au travail**
   - Tokens shown: métro / au / Je / en / travail / vais
   - Explanation: Je vais au travail en métro.
 

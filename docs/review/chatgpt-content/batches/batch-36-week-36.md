@@ -91,7 +91,7 @@ Culture inside the grammar: before the internet, France had the Minitel — a sm
   - Answer: **a été ouverte**
   - Explanation: la ligne (feminine) → a été ouverte.
 - **w36d01-g-e6** (order, grammar, topic: passive) — Put in order: “The password is changed every month.”
-  - Answer: **Le mot de passe est changé chaque mois**
+  - Answer: **Le mot de passe est changé chaque mois** or **Chaque mois le mot de passe est changé**
   - Tokens shown: changé / mois / Le / est / passe / chaque / mot / de
   - Explanation: No doer, no par: the thing is the topic.
 - **w36d01-g-e7** (mcq, grammar, topic: passive) — Which sentence is passive?
@@ -192,7 +192,7 @@ Outcomes:
 | l’inventeur / inventrice | m | inventeurs / inventrices | [ɛ̃.vɑ̃.tœʁ / ɛ̃.vɑ̃.tʁis] | inventor | nhà phát minh | Les frères Lumière sont les inventeurs du cinématographe. |
 | la caméra | f | caméras | [ka.me.ʁa] | film camera, video camera | máy quay phim | Le cinématographe était une caméra et aussi une machine pour projeter les films. |
 | muet / muette | — | — | [mɥɛ / mɥɛt] | silent (film); mute | câm (phim câm) | Les premiers films étaient muets et en noir et blanc. |
-| le spectateur / spectatrice | m | spectateurs / spectatrices | [spɛk.ta.tœʁ / spɛk.ta.tʁis] | spectator, member of the audience | khán giả | En 1895, les spectateurs ont eu peur du train sur l’écran — c’est la légende. |
+| le spectateur / spectatrice | m | spectateurs / spectatrices | [spɛk.ta.tœʁ / spɛk.ta.tʁis] | spectator, member of the audience | khán giả | Devant les premiers films, les spectateurs ont eu peur d’un train sur l’écran — c’est la légende. |
 | tourner (un film) | — | — | [tuʁ.ne] | to shoot (a film) | quay (phim) | Le premier film a été tourné à Lyon, devant l’usine. |
 | projeter | — | — | [pʁɔʃ.te] | to project, to screen (a film) | chiếu (phim) | Les vieux films sont projetés toutes les heures. |
 
@@ -355,7 +355,7 @@ Outcomes:
 | la calculatrice | f | calculatrices | [kal.ky.la.tʁis] | calculator | máy tính bỏ túi | La machine de Pascal est l’ancêtre de la calculatrice. |
 | la puce | f | puces | [pys] | chip (electronic); also: flea | con chip (điện tử); cũng là: con bọ chét | Les cartes bancaires françaises ont une puce. |
 | scientifique | — | — | [sjɑ̃.ti.fik] | scientific; (noun) a scientist | khoa học; nhà khoa học | Blaise Pascal était un grand scientifique et un écrivain. |
-| l’ancêtre | m | ancêtres | [ɑ̃.sɛtʁ] | ancestor; forerunner | tổ tiên; tiền thân | Le métier Jacquard est un ancêtre de l’ordinateur. |
+| l’ancêtre | m/f | ancêtres | [ɑ̃.sɛtʁ] | ancestor (un ancêtre, une ancêtre); forerunner (un ancêtre) | tổ tiên (un ancêtre, une ancêtre); tiền thân (un ancêtre) | Le métier Jacquard est un ancêtre de l’ordinateur. |
 
 ### New words: great discoveries (vocab; 5 min / 7 min)
 
@@ -713,7 +713,7 @@ Agreement is the speaker’s: a woman says j’ai été reçue, a man j’ai ét
 
 #### Listen to the verb, not the participle
 
-reçu, reçue, reçus sound the same. To hear how many people, listen to avoir: il a été [i.la.e.te] — one; ils‿ont été [il.zɔ̃.te.te] — several (liaison [z], then [t]). Nous avons‿été [nu.za.vɔ̃.ze.te]: two liaisons.
+reçu, reçue, reçus sound the same. To hear how many people, listen to avoir: il a été [i.la.e.te] — one; ils‿ont été [il.zɔ̃.te.te] — several (liaison [z], then an optional [t]). Nous‿avons été [nu.za.vɔ̃.e.te]; in careful speech also avons‿été [nu.za.vɔ̃.ze.te] (optional liaison).
 
 - **w36d05-p-e1** (mcq, pronunciation, topic: passive) — Listen. One person or several? Audio: “Ils ont été reçus.”.
   - Answer: **Several people** (option 2 of 2: One person · Several people)
@@ -966,7 +966,7 @@ Twelve questions, three per week: dont (33), register and correspondence (34), c
   - Explanation: tu is offered, never taken — the boss opens that door.
 - **w36d06-c6** (mcq, grammar, topic: register) — 6. Which is informal?
   - Answer: **T’as vu l’album ?** (option 1 of 3: T’as vu l’album ? · Avez-vous vu l’album ? · Je vous prie d’agréer…)
-  - Explanation: t’as — spoken, informal; never in writing.
+  - Explanation: t’as — spoken, informal; never in formal writing.
 - **w36d06-c7** (mcq, grammar, topic: cause-consequence) — 7. … Linh part lundi, la fête est samedi.
   - Answer: **Comme** (option 2 of 3: Car · Comme · Donc)
   - Explanation: Reason first → comme.

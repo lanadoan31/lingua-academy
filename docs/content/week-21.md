@@ -389,11 +389,11 @@ Same position as le / la / les (day 1): before the verb, after ne: Je ne lui ré
   - Answer: **ne lui**
   - Explanation: ne + lui + verb + pas.
 
-### Reading: eight thousand kilometres (reading; 16 min / 22 min)
+### Reading: nine thousand kilometres (reading; 16 min / 22 min)
 
 #### Reading: Loin des yeux, près du cœur (Linh, class blog) (120 words, original)
 
-> Ma famille habite à huit mille kilomètres, mais nous sommes très proches.
+> Ma famille habite à neuf mille kilomètres, mais nous sommes très proches.
 >
 > Mon frère Nam ? Je lui téléphone tous les dimanches — un appel vidéo, c’est notre tradition. Il me montre ses matchs de football, et je lui montre Lyon par la fenêtre.
 >
@@ -567,7 +567,7 @@ In the passé composé, the pronoun comes before avoir or être: Je l’ai invit
 >
 > Vingt-trois ans — et toujours en retard, mais on t’aime comme ça. (Linh)
 >
-> Merci pour le vietnamien du jeudi : tu nous aides beaucoup… et on te corrige avec plaisir ! (Minh)
+> Merci pour les jeudis au café : tu nous aides beaucoup en français… et on corrige ton vietnamien avec plaisir ! (Minh)
 >
 > On te souhaite une année pleine de bonheur, de phở et de trams à l’heure. (Léa)
 >
@@ -584,8 +584,8 @@ Annotations: corriger = to correct; plein / pleine de = full of
   - Answer: **Bastien** (option 3 of 3: Each other · The tram · Bastien)
   - Explanation: t’ = te = Bastien, the reader of the card.
 - **w21d04-r-q2** (mcq, reading, topic: object-pronouns) — « Tu nous aides beaucoup » — with what?
-  - Answer: **The Thursday Vietnamese** (option 1 of 3: The Thursday Vietnamese · The homework · The cake)
-  - Explanation: Merci pour le vietnamien du jeudi.
+  - Answer: **Their French** (option 1 of 3: Their French · The homework · The cake)
+  - Explanation: tu nous aides beaucoup en français.
 - **w21d04-r-q3** (mcq, reading, topic: object-pronouns) — « On te souhaite une année pleine de bonheur » — te is…
   - Answer: **an object pronoun (to you)** (option 2 of 3: a reflexive pronoun · an object pronoun (to you) · an article)
   - Explanation: souhaiter à quelqu’un → te (to you).
@@ -671,7 +671,7 @@ Grammar topic: Giving and thanking with pronouns; c’est pour toi (`g-party-pro
 
 #### The three party sentences
 
-Giving: Tiens, c’est pour toi — on l’a choisi ensemble. (After pour: moi, toi, lui, elle, nous, vous, eux — week 18’s strong pronouns.) Thanking: Je te remercie ! Je vous remercie tous ! Merci, je l’adore ! Toasting: On lève nos verres — à ta santé !
+Giving: Tiens, c’est pour toi — on l’a choisi ensemble. (After pour: moi, toi, lui, elle, nous, vous, eux, elles — week 18’s strong pronouns.) Thanking: Je te remercie ! Je vous remercie tous ! Merci, je l’adore ! Toasting: On lève nos verres — à ta santé !
 
 > Tip: React to a present with a pronoun: Je l’adore ! (the present) · Je les aime beaucoup ! (the flowers) · Vous me connaissez bien… wait — connaître arrives soon; say: Vous pensez à tout !
 
@@ -700,7 +700,7 @@ Celebrations are full of liaisons: Joyeux‿anniversaire [ʒwa.jø.za.ni.vɛʁ.s
 > Tip: Say the ladder: anniversaire · joyeux anniversaire · joyeux anniversaire, Bastien ! — keep the z gliding.
 
 - **w21d05-p-e1** (mcq, pronunciation, topic: liaison) — Listen. Do you hear the liaison in « joyeux anniversaire »? Audio: “Joyeux anniversaire, Bastien !”.
-  - Answer: **Yes — [zø.za]** (option 1 of 2: Yes — [zø.za] · No)
+  - Answer: **Yes — [jø.za]** (option 1 of 2: Yes — [jø.za] · No)
   - Explanation: joyeux‿anniversaire: the z glides.
 - **w21d05-p-e2** (mcq, pronunciation, topic: liaison) — Listen. How old is he? Audio: “Il a vingt-trois ans aujourd’hui.”.
   - Answer: **23** (option 1 of 3: 23 · 33 · 13)
@@ -824,7 +824,7 @@ Today you review the whole pronoun system — and this week’s words.
   - Answer: **m’** (option 2 of 3: me · m’ · moi)
   - Explanation: me + aides → m’aides.
 - **w21d06-g-e7** (order, grammar, topic: object-pronouns) — Put the words in order: “I thanked them yesterday.”
-  - Answer: **Je les ai remerciés hier**
+  - Answer: **Je les ai remerciés hier** or **hier Je les ai remerciés**
   - Tokens shown: remerciés / ai / Je / hier / les
   - Explanation: remercier (no à) → les, before ai.
 
@@ -868,7 +868,7 @@ Glossary: le secret = the secret; au moins = at least
 >
 > Hier soir… je ne trouve pas les mots. Alors je vous écris simplement : merci.
 >
-> Le gâteau de Léa ? Je le mange encore ce matin ! Le livre : je l’ai commencé cette nuit — il est formidable. La carte, je la garde dans mon sac, et je la montre à tout le monde.
+> Le gâteau de Léa ? Je le finis ce matin ! Le livre : je l’ai commencé cette nuit — il est formidable. La carte, je la garde dans mon sac, et je la montre à tout le monde.
 >
 > Karim, tu nous as donné ton café pour la soirée : je te remercie mille fois. Linh, tu m’as menti pour la bonne cause — « un café tranquille » !
 >

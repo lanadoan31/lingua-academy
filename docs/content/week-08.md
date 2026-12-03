@@ -69,7 +69,7 @@ For an unspecified amount of something you can’t count — bread, water, chees
 - Je mange un fromage entier ! — one whole countable item: un / une
 - Je ne mange pas de fromage. — after a negative verb: de / d’
 
-After a negative verb, du, de la, de l’ and des all become de (d’ before a vowel), like un / une in week 7.
+After a negative verb, du, de la, de l’ and des all become de (d’ before a vowel), like un / une in week 7 — and, as in week 7, not after être: Ce n’est pas du thé, c’est du café.
 
 Conjugation of **boire**:
 
@@ -117,7 +117,7 @@ Conjugation of **boire**:
   - Answer: **Je ne mange pas de viande.**
   - Explanation: pas de viande.
 - **w08d01-g-e10** (order, grammar, topic: partitive) — Put the words in order: “I would like some water, please.”
-  - Answer: **Je voudrais de l’eau s’il vous plaît**
+  - Answer: **Je voudrais de l’eau s’il vous plaît** or **S’il vous plaît je voudrais de l’eau**
   - Tokens shown: plaît / de / Je / s’il / l’eau / voudrais / vous
   - Explanation: Je voudrais de l’eau, s’il vous plaît.
 
@@ -129,7 +129,7 @@ du [dy] has the French u (lips rounded, tongue forward); des [de] has a closed e
 
 - du pain [dy pɛ̃]
 - des pâtes [de pat]
-- pas de pain [pa d pɛ̃]
+- pas de pain [pa də pɛ̃]
 - de l’eau [də lo]
 
 > Tip: Vietnamese speakers: du is not “đu” — round your lips as for “u” but say “i” behind them: [y].
@@ -490,7 +490,7 @@ After a word of quantity, use de (d’ before a vowel) with no article — du, d
   - Answer: **Il y a trop de sucre !** or **Il y a trop de sucre** or **C’est trop sucré !**
   - Explanation: trop de sucre.
 - **w08d03-g-e8** (order, grammar, topic: quantities) — Put the words in order: “200 grams of cheese, please.”
-  - Answer: **Deux cents grammes de fromage s’il vous plaît**
+  - Answer: **Deux cents grammes de fromage s’il vous plaît** or **S’il vous plaît deux cents grammes de fromage**
   - Tokens shown: fromage / plaît / de / Deux / vous / grammes / s’il / cents
   - Explanation: Deux cents grammes de fromage, s’il vous plaît.
 
@@ -687,7 +687,7 @@ The endings are regular (-e, -es, -e, -ons, -ez, -ent). Only the accent changes:
   - Answer: **J’aime le thé, mais je bois du café.** or **J’aime le thé mais je bois du café.** or **J’aime bien le thé, mais je bois du café.**
   - Explanation: le thé (liking in general), du café (an amount).
 - **w08d04-g-e9** (order, grammar, topic: partitive) — Put the words in order: “They buy eggs at the market.”
-  - Answer: **Ils achètent des œufs au marché**
+  - Answer: **Ils achètent des œufs au marché** or **Au marché ils achètent des œufs**
   - Tokens shown: marché / œufs / Ils / au / des / achètent
   - Explanation: Ils achètent des œufs au marché.
 
@@ -849,7 +849,7 @@ Conjugation of **prendre**:
   - Answer: **L’addition, s’il vous plaît.** or **L’addition s’il vous plaît.**
   - Explanation: L’addition, s’il vous plaît.
 - **w08d05-g-e7** (order, grammar, topic: restaurant) — Put the words in order: “As a starter, I’ll have the soup.”
-  - Answer: **En entrée je prends la soupe**
+  - Answer: **En entrée je prends la soupe** or **Je prends la soupe en entrée**
   - Tokens shown: soupe / prends / En / la / je / entrée
   - Explanation: En entrée, je prends la soupe.
 

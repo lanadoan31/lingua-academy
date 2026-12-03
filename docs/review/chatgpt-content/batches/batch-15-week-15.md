@@ -66,7 +66,7 @@ How to form it: take the nous form of the present, remove -ons, add the endings.
 | vous | -iez | vous parliez | vous faisiez |
 | ils / elles | -aient | ils parlaient | ils faisaient |
 
-> Tip: Five of the six forms sound the same [ɛ]: je parlais, tu parlais, il parlait, ils parlaient. Only nous [jɔ̃] and vous [je] sound different.
+> Tip: Four of the six forms sound the same [ɛ]: je parlais, tu parlais, il parlait, ils parlaient. Only nous [jɔ̃] and vous [je] sound different.
 
 One exception: être → ét-: j’étais, tu étais, il était, nous étions, vous étiez, ils étaient. You already know c’était (week 13).
 
@@ -107,7 +107,7 @@ One exception: être → ét-: j’étais, tu étais, il était, nous étions, v
   - Answer: **ne regardait pas**
   - Explanation: ne… pas around the verb.
 - **w15d01-g-e9** (order, grammar, topic: imparfait) — Put the words in order: “When I was little, I lived in a village.”
-  - Answer: **Quand j’étais petit j’habitais dans un village**
+  - Answer: **Quand j’étais petit j’habitais dans un village** or **J’habitais dans un village quand j’étais petit**
   - Tokens shown: village / j’habitais / Quand / un / petit / dans / j’étais
   - Explanation: Quand j’étais petit, j’habitais dans un village.
 
@@ -178,11 +178,11 @@ Model answer: Le dimanche, je mangeais chez mes grands-parents, et l’après-mi
   - Answer: **étions**
   - Explanation: être → ét- + -ions.
 - **w15d01-c3** (mcq, grammar, topic: passe-compose-etre) — Review from week 14: Linh … partie à 9 h 15.
-  - Answer: **est** (option 3 of 3: a · était · est)
+  - Answer: **est** (option 3 of 3: a · es · est)
   - Explanation: partir: être (passé composé).
 #### Coin culture: school from age three
 
-In France, school is compulsory from age 3 (since 2019): children start at « l’école maternelle », then go to « l’école élémentaire » at 6, « le collège » at 11 and « le lycée » at 15. Quand j’étais petit, j’allais à la maternelle…
+In France, education is compulsory from age 3 (since 2019): children start at « l’école maternelle », then go to « l’école élémentaire » at 6, « le collège » at 11 and « le lycée » at 15. Quand j’étais petit, j’allais à la maternelle…
 
 - **w15d01-cc-q1** (mcq, vocabulary, topic: culture) — In France, « le collège » is for pupils aged about…
   - Answer: **11 to 15** (option 3 of 3: 3 to 6 · 18 to 22 · 11 to 15)
@@ -245,7 +245,7 @@ By the end of this lesson you can tell which tense a speaker is using, even at n
 - **w15d02-g-e2** (text, grammar, topic: imparfait) — Complete with rire: À la récré, nous ___ beaucoup. Frame: “À la récré, nous ___ beaucoup.”.
   - Answer: **riions**
   - Explanation: nous rions → ri- + -ions: nous riions (two i’s!).
-- **w15d02-g-e3** (mcq, grammar, topic: imparfait) — Vous … à quelle école ? (aller)
+- **w15d02-g-e3** (mcq, grammar, topic: imparfait) — Quand vous étiez petit, vous … à quelle école ? (aller, imparfait)
   - Answer: **alliez** (option 1 of 3: alliez · allez · êtes allé)
   - Explanation: vous all- + -iez: vous alliez.
 - **w15d02-g-e4** (text, grammar, topic: imparfait) — Complete with être: Ma maîtresse ___ très gentille. Frame: “Ma maîtresse ___ très gentille.”.
@@ -362,7 +362,7 @@ Learner checklist: Imparfait for habits and descriptions. sage agrees? No: sage 
   - Answer: **Elle avait vingt ans.** or **Elle avait 20 ans.**
   - Explanation: Age in the past: avoir in the imparfait.
 - **w15d02-c3** (order, grammar, topic: imparfait) — Put the words in order: “We used to play marbles in the playground.”
-  - Answer: **Nous jouions aux billes dans la cour**
+  - Answer: **Nous jouions aux billes dans la cour** or **Dans la cour nous jouions aux billes**
   - Tokens shown: cour / jouions / Nous / la / aux / dans / billes
   - Explanation: Nous jouions aux billes dans la cour.
 #### Coin culture: Jules Ferry’s school
@@ -441,7 +441,7 @@ By the end of this lesson you can describe a place you knew as a child: what it 
 - **w15d03-g-e3b** (text, grammar, topic: imparfait) — Translate: “It smelled of bread.”
   - Answer: **Ça sentait le pain.** or **Ça sentait le pain**
   - Explanation: ça sentait + le / la…
-- **w15d03-g-e4** (mcq, grammar, topic: imparfait) — C’… une petite maison, au-dessus du restaurant.
+- **w15d03-g-e4** (mcq, grammar, topic: imparfait) — Describing your childhood home: C’… une petite maison, au-dessus du restaurant.
   - Answer: **était** (option 3 of 3: est · a été · était)
   - Explanation: Description: c’était.
 
@@ -591,7 +591,7 @@ Then and now: avant + imparfait, maintenant + present. Avant, j’habitais à Ma
   - Answer: **commençait** (option 2 of 3: commence · commençait · commençons)
   - Explanation: A habit in the past: imparfait, with ç before a: commençait.
 - **w15d04-g-e3** (text, grammar, topic: imparfait) — Ask (tu): “Where did you live when you were little?”
-  - Answer: **Tu habitais où quand tu étais petit ?** or **Tu habitais où quand tu étais petite ?** or **Quand tu étais petit, tu habitais où ?** or **Quand tu étais petite, tu habitais où ?** or **Où est-ce que tu habitais quand tu étais petit ?** or **Où est-ce que tu habitais quand tu étais petite ?**
+  - Answer: **Tu habitais où quand tu étais petit ?** or **Tu habitais où quand tu étais petite ?** or **Quand tu étais petit, tu habitais où ?** or **Quand tu étais petite, tu habitais où ?** or **Où est-ce que tu habitais quand tu étais petit ?** or **Où est-ce que tu habitais quand tu étais petite ?** or **Où habitais-tu quand tu étais petit ?** or **Quand tu étais petit, où habitais-tu ?** or **Où tu habitais quand tu étais petit ?** or **Quand tu étais petit, où tu habitais ?** or **Quand tu étais petit, où est-ce que tu habitais ?** or **Où habitais-tu quand tu étais petite ?** or **Quand tu étais petite, où habitais-tu ?** or **Où tu habitais quand tu étais petite ?** or **Quand tu étais petite, où tu habitais ?** or **Quand tu étais petite, où est-ce que tu habitais ?**
   - Explanation: Tu habitais où quand tu étais petit(e) ?
 - **w15d04-g-e4** (mcq, grammar, topic: then-now) — Avant, je … beaucoup de sport ; maintenant, je … du yoga.
   - Answer: **faisais / fais** (option 2 of 3: fais / faisais · faisais / fais · faisais / faisais)
@@ -600,7 +600,7 @@ Then and now: avant + imparfait, maintenant + present. Avant, j’habitais à Ma
   - Answer: **En**
   - Explanation: en hiver.
 - **w15d04-g-e6** (order, grammar, topic: imparfait) — Put the words in order: “Every summer, we went to the seaside.”
-  - Answer: **Chaque été nous allions à la mer**
+  - Answer: **Chaque été nous allions à la mer** or **Nous allions à la mer chaque été**
   - Tokens shown: mer / allions / Chaque / la / nous / à / été
   - Explanation: Chaque été, nous allions à la mer.
 
@@ -667,7 +667,7 @@ Learner checklist: imparfait for the past (-ais, -ait, -ions, -iez, -aient); pre
   - Explanation: maintenant + present.
 #### Coin culture: Le Petit Nicolas
 
-« Le Petit Nicolas », created by René Goscinny (text) and Jean-Jacques Sempé (drawings) from 1959, tells the funny everyday life of a schoolboy and his friends in the imparfait and passé composé, for example: « Quand on était à l’école, Alceste mangeait tout le temps. »
+« Le Petit Nicolas », created by René Goscinny (text) and Jean-Jacques Sempé (drawings) from 1959, tells the funny everyday life of a schoolboy and his friends in the imparfait and passé composé — a sentence in that style: « Quand on était à l’école, Alceste mangeait tout le temps. »
 
 - **w15d04-cc-q1** (mcq, vocabulary, topic: culture) — Le Petit Nicolas is…
   - Answer: **a schoolboy in funny stories** (option 1 of 3: a schoolboy in funny stories · a king · a cook)
@@ -738,7 +738,7 @@ By the end of this lesson you can say what you still do, what you don’t do any
   - Answer: **toujours** (option 3 of 3: jamais · déjà · toujours)
   - Explanation: toujours / encore = still.
 - **w15d05-g-e4** (text, grammar, topic: imparfait) — Translate: “When I was little, I wanted to be a doctor.” (a woman speaking)
-  - Answer: **Quand j’étais petite, je voulais devenir médecin.** or **Quand j’étais petite, je voulais être médecin.**
+  - Answer: **Quand j’étais petite, je voulais devenir médecin.** or **Quand j’étais petite, je voulais être médecin.** or **Je voulais devenir médecin quand j’étais petite.** or **Je voulais être médecin quand j’étais petite.**
   - Explanation: je voulais devenir / être + job (no article).
 - **w15d05-g-e5** (order, grammar, topic: then-now) — Put the words in order: “I don’t eat meat any more.”
   - Answer: **Je ne mange plus de viande**
@@ -879,7 +879,7 @@ Grammar topic: Week 15 grammar review (`g-w15-review`)
   - Answer: **plus** (option 2 of 3: jamais · plus · pas encore)
   - Explanation: ne… plus = not any more.
 - **w15d06-g-e6** (order, grammar, topic: imparfait) — Put the words in order: “When I was ten, I lived in Hue.”
-  - Answer: **Quand j’avais dix ans j’habitais à Hué**
+  - Answer: **Quand j’avais dix ans j’habitais à Hué** or **J’habitais à Hué quand j’avais dix ans**
   - Tokens shown: Hué / j’habitais / Quand / ans / à / dix / j’avais
   - Explanation: Quand j’avais dix ans, j’habitais à Hué.
 

@@ -59,11 +59,11 @@ And watch the clock inside the sentences: a story that happened → passé compo
 
 | Not this | Say this | Why |
 |---|---|---|
-| — J’ai réussi mon examen ! — D’accord. | — J’ai réussi mon examen ! — Félicitations ! | React to good news; d’accord only accepts a plan. |
+| — J’ai réussi mon examen ! — D’accord. | — J’ai réussi mon examen ! — Félicitations ! | React to good news; d’accord just says “OK”. |
 | Hier, je mange au restaurant. | Hier, j’ai mangé au restaurant. | hier → passé composé. |
-| L’année prochaine, je visite le Japon. | L’année prochaine, je visiterai le Japon. | A plan for next year → futur simple. |
+| L’année prochaine, j’ai visité le Japon. | L’année prochaine, je visiterai le Japon. | A plan for next year → the future, not the past. |
 
-- **w24d01-g-e1** (mcq, grammar, topic: conversation) — — Grande nouvelle : je me marierai en juin ! — …
+- **w24d01-g-e1** (mcq, grammar, topic: conversation) — — Grande nouvelle : je vais me marier en juin ! — …
   - Answer: **Félicitations !** (option 2 of 3: Oh non… · Félicitations ! · Changeons de sujet.)
   - Explanation: Good news → Félicitations !
 - **w24d01-g-e2** (mcq, grammar, topic: conversation) — — Mon chat est malade… — …
@@ -73,7 +73,7 @@ And watch the clock inside the sentences: a story that happened → passé compo
   - Answer: **étais** (option 1 of 3: étais · ai été · serai)
   - Explanation: A childhood background → imparfait.
 - **w24d01-g-e4** (mcq, grammar, topic: future) — Pick the tense: « L’été prochain, nous … tous à Grenoble. »
-  - Answer: **irons** (option 3 of 3: allons · sommes allés · irons)
+  - Answer: **irons** (option 3 of 3: allions · sommes allés · irons)
   - Explanation: Next summer → futur simple.
 - **w24d01-g-e5** (text, grammar, topic: conversation) — Complete the return: Moi, ça va très bien. ___ toi ? Frame: “Moi, ça va très bien. ___ toi ?”.
   - Answer: **Et**
@@ -230,7 +230,7 @@ Grammar topic: Telephone French (`g-phone`)
 
 ### Listening: Saturday morning, Hanoi calling (listening; 14 min / 19 min)
 
-- **w24d02-l-a1** (mcq, listening, topic: conversation) — Voicemail 1. When did Thu call? Audio: “Salut Linh, c’est Thu ! Je t’ai appelée hier soir, mais tu ne réponds pas. Rappelle-moi !”.
+- **w24d02-l-a1** (mcq, listening, topic: conversation) — Voicemail 1. When did Thu call? Audio: “Salut Linh, c’est Thu ! Je t’ai appelée hier soir, mais tu n’as pas répondu. Rappelle-moi !”.
   - Answer: **Yesterday evening** (option 3 of 3: This morning · Last week · Yesterday evening)
   - Explanation: je t’ai appelée hier soir.
 - **w24d02-l-a2** (mcq, listening, topic: future) — Voicemail 2. What will Bastien send tonight? Audio: “C’est Bastien ! Pour cet été : je t’enverrai le plan de Grenoble ce soir. Dis-moi si juillet marche pour toi !”.
@@ -246,8 +246,8 @@ Saturday 10 April, 9 a.m. in Lyon — 2 p.m. in Hanoi. Linh’s mother calls; th
 - **La mère:** Oui ! Elle viendra à Hanoï en août. Et Nam a encore grandi — un mètre quatre-vingts ! Il joue tellement bien au football maintenant… — _Yes! She’ll come to Hanoi in August. And Nam has grown again — one metre eighty! He plays football so well now…_
 - **Linh:** Un mètre quatre-vingts ? Quand je suis partie, il était plus petit que moi ! — _One metre eighty?! When I left, he was smaller than me!_
 - **La mère:** Les enfants grandissent, ma fille. Et ton examen ? Tu seras prête en juin ? — _Children grow, my girl. And your exam? Will you be ready in June?_
-- **Linh:** Je révise de temps en temps… bon, d’accord : je réviserai tous les jours ! Et après l’examen, je viendrai trois semaines. Promis. — _I revise from time to time… OK, fine: I will revise every day! And after the exam, I’ll come for three weeks. Promise._
-- **La mère:** Ne raccroche pas ! Je te passe ta grand-mère — elle a fait du phở et elle veut te raconter. — _Don’t hang up! I’m handing you to your grandmother — she made phở and she wants to tell you about it._
+- **Linh:** Je révise de temps en temps… bon, d’accord : je réviserai tous les jours ! Et après l’examen, je viendrai un mois. Promis. — _I revise from time to time… OK, fine: I will revise every day! And after the exam, I’ll come for a month. Promise._
+- **La mère:** Ne raccroche pas ! Je te passe ta grand-mère — elle a fait du phở et elle veut te parler. — _Don’t hang up! I’m handing you to your grandmother — she made phở and she wants to talk to you._
 - **La grand-mère:** Ma petite Linh ! Tu nous manques tellement. En juillet, je ferai le grand phở du retour — et tu me raconteras tout, en français ! — _My little Linh! We miss you so much. In July I’ll make the great homecoming phở — and you’ll tell me everything, in French!_
 
 Glossary: Ça fait du bien = it feels good; prêt / prête = ready (week 17)
@@ -259,8 +259,8 @@ Glossary: Ça fait du bien = it feels good; prêt / prête = ready (week 17)
   - Answer: **He has grown to 1 m 80** (option 1 of 3: He has grown to 1 m 80 · He passed an exam · He is coming to Lyon)
   - Explanation: Nam a encore grandi — un mètre quatre-vingts.
 - **w24d02-l-q3** (mcq, listening, topic: future) — What does Linh promise?
-  - Answer: **To revise every day and come for three weeks** (option 3 of 3: To call Thu · To make phở · To revise every day and come for three weeks)
-  - Explanation: je réviserai tous les jours… je viendrai trois semaines.
+  - Answer: **To revise every day and come for a month** (option 3 of 3: To call Thu · To make phở · To revise every day and come for a month)
+  - Explanation: je réviserai tous les jours… je viendrai un mois.
 - **w24d02-l-q4** (mcq, listening, topic: pc-imparfait) — « Quand je suis partie, il était plus petit que moi » — the two tenses are…
   - Answer: **passé composé + imparfait** (option 1 of 3: passé composé + imparfait · futur + présent · two futures)
   - Explanation: An event (je suis partie) against a background (il était).
@@ -270,14 +270,14 @@ Glossary: Ça fait du bien = it feels good; prêt / prête = ready (week 17)
 
 ### Pronunciation: hear the tense in one syllable (pronunciation; 7 min / 9 min)
 
-#### [ʒə], [ʒe], [ʒi.ʁe]
+#### [ʒə], [ʒe], […ʁe]
 
 The first beat often tells the tense: je mange [ʒə] (present) · j’ai mangé [ʒe] (past) · je mangerai […ʁe at the end] (future). Train your ear on the first and last syllables.
 
 - **w24d02-p-e1** (mcq, pronunciation, topic: pc-imparfait) — Listen. Present or past? Audio: “J’ai téléphoné à ma mère ce matin.”.
   - Answer: **j’ai téléphoné (past)** (option 2 of 2: je téléphone (present) · j’ai téléphoné (past))
   - Explanation: [ʒe] + [te.le.fɔ.ne]: the past.
-- **w24d02-p-e2** (mcq, pronunciation, topic: future) — Listen. Present or future? Audio: “Après l’examen, je viendrai trois semaines.”.
+- **w24d02-p-e2** (mcq, pronunciation, topic: future) — Listen. Present or future? Audio: “Après l’examen, je viendrai un mois.”.
   - Answer: **je viendrai (future)** (option 2 of 2: je viens (present) · je viendrai (future))
   - Explanation: [vjɛ̃.dʁe]: the future of venir.
 - **w24d02-p-e3** (mcq, pronunciation, topic: pc-imparfait) — Listen. One event or a background? Audio: “Nam a beaucoup grandi cette année !”.
@@ -381,8 +381,8 @@ One quick test: find the closing. Bises = friends; Amitiés = friendly but calm;
   - Answer: **vous** (option 2 of 3: tu · vous · on)
   - Explanation: Formal opening → vous throughout.
 - **w24d03-g-e3** (text, grammar, topic: conversation) — Complete the friendly closing: ___ — Sofia. Frame: “___ — Sofia.”.
-  - Answer: **Amitiés**
-  - Explanation: Amitiés = best wishes.
+  - Answer: **Amitiés** or **Bises** or **Bisous** or **Grosses bises** or **Je t’embrasse**
+  - Explanation: Amitiés = best wishes (Bises and Je t’embrasse are friendly too).
 - **w24d03-g-e4** (order, grammar, topic: conversation) — Put the email in order.
   - Answer: **Objet : merci ! Chère Léa, Merci pour samedi — c’était génial. Bises, Linh**
   - Tokens shown: Bises, / Chère Léa, / Linh / Objet : merci ! / Merci pour samedi — c’était génial.
@@ -473,7 +473,7 @@ Learner checklist: tu throughout — it’s your cousin. Opening, body, closing,
 - **w24d03-c1** (mcq, grammar, topic: conversation) — Bises, Amitiés ou Cordialement ? Une lettre à ta cousine finit avec :
   - Answer: **Bises !** (option 2 of 3: Cordialement, · Bises ! · Madame,)
   - Explanation: Family → Bises (or Je t’embrasse).
-- **w24d03-c2** (text, grammar, topic: future) — Review from week 22: Si tu ne peux pas venir, tu ___ à l’école avant le 1er juin. (écrire) Frame: “Si tu ne peux pas venir, tu ___ à l’école avant le 1er juin.”.
+- **w24d03-c2** (text, grammar, topic: future) — Review from week 22: Si tu ne peux pas venir, tu ___ à l’école avant le 1er juin. (écrire, futur simple) Frame: “Si tu ne peux pas venir, tu ___ à l’école avant le 1er juin.”.
   - Answer: **écriras**
   - Explanation: si + present → the result in the future: tu écriras.
 - **w24d03-c3** (mcq, grammar, topic: relatives) — Review from week 23: La salle … l’examen aura lieu est au deuxième étage.
@@ -534,7 +534,7 @@ In June, nobody will correct your draft — you will. Five questions to ask ever
 | 1. The tenses match the time words? | Hier je mange → Hier j’ai mangé |
 | 2. Adjectives agree? | une grande maison ✓ · une grand maison ✗ |
 | 3. si + present? quand + future? | Si j’aurai → Si j’ai |
-| 4. qui + verb, que + subject, où for places? | la ville que j’habite → la ville où j’habite |
+| 4. qui + verb, que + subject, où for places? | le quartier que je travaille → le quartier où je travaille |
 | 5. Accents and apostrophes? | ou / où · a / à · que on → qu’on |
 
 > Tip: Read your text aloud, slowly. Your ear often finds the faute before your eyes do.
@@ -548,9 +548,9 @@ In June, nobody will correct your draft — you will. Five questions to ask ever
 - **w24d04-g-e3** (mcq, grammar, topic: future) — Correct the faute: « Si j’aurai le temps, je t’écrirai. »
   - Answer: **Si j’ai le temps, je t’écrirai.** (option 1 of 3: Si j’ai le temps, je t’écrirai. · Si j’avais le temps, je t’écrirai. · Quand j’ai le temps, je t’écrirai.)
   - Explanation: Question 3: si + present.
-- **w24d04-g-e4** (text, grammar, topic: relatives) — Correct the faute — complete: la ville ___ j’habite. Frame: “la ville ___ j’habite”.
+- **w24d04-g-e4** (text, grammar, topic: relatives) — Correct the faute — complete: le quartier ___ je travaille. Frame: “le quartier ___ je travaille”.
   - Answer: **où**
-  - Explanation: Question 4: you live THERE → où.
+  - Explanation: Question 4: you work THERE → où.
 - **w24d04-g-e5** (mcq, grammar, topic: conversation) — Which word needs its accent? « Le cafe ou je travaille »
   - Answer: **les deux : café et où** (option 1 of 3: les deux : café et où · seulement café · seulement ou)
   - Explanation: Question 5: le café où je travaille.
@@ -686,12 +686,12 @@ Grammar topic: Choosing and switching between tu and vous (`g-tu-vous-switch`)
 | a friend, a child, family | tu — Tu es d’ici ? |
 | a person your age at a party or a language café | start with vous or tu — then ask! |
 
-The bridge: On peut se tutoyer ? — Oui, bien sûr ! After the yes, everything changes: Vous habitez où ? → Tu habites où ? If someone says tu to you first, you can safely answer with tu.
+The bridge: On peut se tutoyer ? — Oui, bien sûr ! After the yes, everything changes: Vous habitez où ? → Tu habites où ? If someone your age says tu to you first, you can answer with tu. (A teacher or an older person may say tu to you while you still say vous.)
 
-> Tip: In doubt, vous. Nobody is ever upset by too much politeness — they will offer the tu themselves.
+> Tip: In doubt, vous. People are rarely upset by too much politeness — they will offer the tu themselves.
 
 - **w24d05-g-e1** (mcq, grammar, topic: conversation) — Au café des langues, tu rencontres un étudiant de ton âge. Tu commences :
-  - Answer: **Salut ! Moi, c’est Linh. Et toi ?** (option 2 of 3: Bonsoir monsieur, vous allez bien ? · Salut ! Moi, c’est Linh. Et toi ? · Allô ?)
+  - Answer: **Salut ! Moi, c’est Linh. Et toi ?** (option 2 of 3: Cordialement, Linh. · Salut ! Moi, c’est Linh. Et toi ? · Allô ?)
   - Explanation: Same age, relaxed place → tu works from the start.
 - **w24d05-g-e2** (mcq, grammar, topic: conversation) — La conversation est agréable. Pour passer de vous à tu :
   - Answer: **On peut se tutoyer ?** (option 1 of 3: On peut se tutoyer ? · Tu ! Tu ! Tu ! · Au revoir.)
@@ -721,7 +721,7 @@ A friendly question rises at the end: Tu habites où ↗ ? A statement lands: J�
 - **w24d05-p-e2** (mcq, pronunciation, topic: conversation) — Listen. Question or statement? Audio: “Je viens ici tous les vendredis.”.
   - Answer: **A statement — it lands** (option 2 of 2: A question — it rises · A statement — it lands)
   - Explanation: The voice lands: a statement.
-- **w24d05-p-e3** (mcq, pronunciation, topic: conversation) — Listen. What buys the speaker time? Audio: “Alors… euh… je dirai : le phở, bien sûr !”.
+- **w24d05-p-e3** (mcq, pronunciation, topic: conversation) — Listen. What buys the speaker time? Audio: “Alors… euh… le phở, bien sûr !”.
   - Answer: **Alors… euh…** (option 1 of 3: Alors… euh… · Silence · Speaking faster)
   - Explanation: Fillers keep the conversation alive.
 - **w24d05-p-dict1** (text, listening, topic: dictation) — Dictation: listen and write what you hear. Audio: “On peut se tutoyer ? — Oui, bien sûr !”.
@@ -781,7 +781,7 @@ Model answer: C’était un plaisir ! On continuera vendredi prochain, d’accor
 
 ### Consolidation and review (consolidation; 9 min / 12 min)
 
-- **w24d05-c1** (mcq, grammar, topic: conversation) — Oser ou hésiter ? « Ne … pas : parle ! »
+- **w24d05-c1** (mcq, grammar, topic: conversation) — Oser ou hésiter ? « N’… pas : parle ! »
   - Answer: **hésite** (option 2 of 3: ose · hésite · tutoie)
   - Explanation: n’hésite pas = don’t hesitate.
 - **w24d05-c2** (text, grammar, topic: future) — Review from week 22: Un jour, vous ___ couramment français ! (parler) Frame: “Un jour, vous ___ couramment français !”.
@@ -851,7 +851,7 @@ In January you could describe your day. Now you tell stories, compare, promise, 
 
 #### Dialogue: Regardez le chemin !
 
-Wednesday 7 April. Mme Dubois closes the A2 book with one question: and in February, you were how?
+Wednesday 7 April. Mme Dubois closes the A2 book with one question: and in January, you were how?
 
 - **Mme Dubois:** Dernière page du niveau A2, mes amis. Souvenez-vous : en janvier, nous commencions le passé composé. Vous aviez peur ! — _Last page of A2, my friends. Remember: in January we were starting the passé composé. You were afraid!_
 - **Minh:** C’est vrai ! Le jour où vous avez dit « imparfait », je voulais rentrer à Hué. — _It’s true! The day you said “imparfait”, I wanted to go home to Hue._
@@ -862,7 +862,7 @@ Wednesday 7 April. Mme Dubois closes the A2 book with one question: and in Febru
 
 Glossary: Souvenez-vous = remember! (the imperative of se souvenir, week 23)
 
-- **w24d06-l-q1** (mcq, listening, topic: pc-imparfait) — « En février, nous commencions le passé composé » — commencions is…
+- **w24d06-l-q1** (mcq, listening, topic: pc-imparfait) — « En janvier, nous commencions le passé composé » — commencions is…
   - Answer: **imparfait (a background)** (option 2 of 3: passé composé · imparfait (a background) · futur)
   - Explanation: A scene in the past → imparfait.
 - **w24d06-l-q2** (mcq, listening, topic: conversation) — What did Anna do yesterday?
@@ -966,8 +966,8 @@ Twenty-four questions: two per week, including listening questions. Aim for at l
   - Answer: **me lève** (option 3 of 3: lève · me suis levé · me lève)
   - Explanation: A present habit: je me lève.
 - **w24d06-c10** (text, grammar, topic: reflexives) — Week 17: complete: Hier soir, nous nous ___ très tard. (coucher) Frame: “Hier soir, nous nous ___ très tard.”.
-  - Answer: **sommes couchés**
-  - Explanation: Reflexive past with être: nous nous sommes couchés.
+  - Answer: **sommes couchés** or **sommes couchées**
+  - Explanation: Reflexive past with être: nous nous sommes couchés (couchées for women only).
 - **w24d06-c11** (mcq, grammar, topic: comparisons) — Week 18: Hoa est … grande que Minh — c’est Minh qui le dit !
   - Answer: **plus** (option 1 of 3: plus · aussi · moins)
   - Explanation: His established fact: she is taller.
@@ -978,8 +978,8 @@ Twenty-four questions: two per week, including listening questions. Aim for at l
   - Answer: **Platform F** (option 3 of 3: Platform C · Platform 14 · Platform F)
   - Explanation: voie F.
 - **w24d06-c14** (text, grammar, topic: travel) — Week 19: complete with durer: Le trajet ___ deux heures. Frame: “Le trajet ___ deux heures.”.
-  - Answer: **dure**
-  - Explanation: le trajet dure…
+  - Answer: **dure** or **durera** or **a duré**
+  - Explanation: le trajet dure… (durera and a duré are correct too).
 - **w24d06-c15** (mcq, grammar, topic: obligation) — Week 20: Tu es malade : tu … rester au lit.
   - Answer: **dois** (option 2 of 3: veux · dois · peux)
   - Explanation: Obligation → devoir: tu dois.
@@ -992,10 +992,10 @@ Twenty-four questions: two per week, including listening questions. Aim for at l
 - **w24d06-c18** (text, grammar, topic: object-pronouns) — Week 21: complete: Ce livre ? Je ___ ai lu deux fois ! Frame: “Ce livre ? Je ___ ai lu deux fois !”.
   - Answer: **l’**
   - Explanation: le livre → l’ before ai.
-- **w24d06-c19** (mcq, grammar, topic: future) — Week 22: Demain, il … beau sur tout le sud.
+- **w24d06-c19** (mcq, grammar, topic: future) — Week 22: Demain, il … beau sur tout le sud. (faire, futur simple)
   - Answer: **fera** (option 1 of 3: fera · fait · faisait)
   - Explanation: Tomorrow’s forecast → il fera.
-- **w24d06-c20** (text, grammar, topic: future) — Week 22: complete with aller: Si tu viens samedi, nous ___ au parc. Frame: “Si tu viens samedi, nous ___ au parc.”.
+- **w24d06-c20** (text, grammar, topic: future) — Week 22: complete with aller in the futur simple: Si tu viens samedi, nous ___ au parc. Frame: “Si tu viens samedi, nous ___ au parc.”.
   - Answer: **irons**
   - Explanation: si + present → future: nous irons.
 - **w24d06-c21** (mcq, grammar, topic: relatives) — Week 23: C’est le café … Karim travaille.

@@ -84,7 +84,7 @@ Culture inside the grammar: in 1637, the French philosopher René Descartes gave
   - Answer: **fasse** (option 3 of 3: fait · faire · fasse)
   - Explanation: je propose que + subjunctive: qu’on fasse.
 - **w38d01-g-e4** (order, grammar, topic: solutions) — Put in order: “Why not open the terrace earlier?”
-  - Answer: **Pourquoi ne pas ouvrir la terrasse plus tôt ?**
+  - Answer: **Pourquoi ne pas ouvrir la terrasse plus tôt ?** or **Pourquoi ne pas ouvrir plus tôt la terrasse ?**
   - Tokens shown: tôt / ouvrir / pas / la / Pourquoi / ? / plus / terrasse / ne
   - Explanation: pourquoi ne pas + infinitive.
 - **w38d01-g-e5** (mcq, grammar, topic: solutions) — Which proposal sounds the most open to discussion?
@@ -118,7 +118,7 @@ Monday 12 July, 17 h. Karim is back from Marseille. In Lyon it is thirty-six deg
 - **Hugo:** Autre chose : demain soir, il y a une réunion du conseil de quartier. Le sujet : la place du marché, sans ombre en été. Vous venez ? — _Something else: tomorrow evening there’s a neighbourhood council meeting. The subject: the market square, with no shade in summer. Are you coming?_
 - **Karim (message, 21 h):** Bonne nouvelle : le patron est d’accord ! Terrasse ouverte dès 7 h, café glacé et carafe d’eau. Merci, les philosophes ! — _Good news: the boss agrees! Terrace open from 7 a.m., iced coffee and a jug of water. Thanks, philosophers!_
 
-Glossary: justement = exactly, as it happens; un parasol = a parasol, a big sunshade; glacé = iced; une citronnade = a lemonade (lemon, water, sugar); une carafe d’eau = a jug of tap water — free in French restaurants and cafés; un philosophe = a philosopher
+Glossary: justement = exactly, as it happens; un parasol = a parasol, a big sunshade; glacé = iced; une citronnade = a lemonade (lemon, water, sugar); une carafe d’eau = a jug of tap water — free with a meal in French restaurants, and usually given in cafés too; un philosophe = a philosopher
 
 - **w38d01-l-q1** (mcq, listening, topic: solutions) — What is the boss’s problem?
   - Answer: **The terrace is empty all afternoon** (option 2 of 3: The coffee is too expensive · The terrace is empty all afternoon · Karim is on holiday)
@@ -131,7 +131,7 @@ Glossary: justement = exactly, as it happens; un parasol = a parasol, a big suns
   - Explanation: on vit le matin et le soir, et l’après-midi, on reste à l’ombre.
 - **w38d01-l-q4** (mcq, listening, topic: culture) — What does Hugo say about the jug of water?
   - Answer: **It is free in France** (option 1 of 3: It is free in France · It costs two euros · It is only for children)
-  - Explanation: en France, elle est gratuite — you can always ask for « une carafe d’eau ».
+  - Explanation: en France, elle est gratuite — with a meal you can always ask for « une carafe d’eau ».
 - **w38d01-l-q5** (mcq, listening, topic: culture) — What is « la méthode de Descartes », according to Léa?
   - Answer: **Divide one big problem into small ones** (option 2 of 3: Never change your mind · Divide one big problem into small ones · Always think in the evening)
   - Explanation: un grand problème, trois petites solutions — divide each difficulty into parts.
@@ -851,7 +851,7 @@ Grammar topic: Week 38 summary: proposing, justifying, organising and negotiatin
   - Answer: **De plus** (option 2 of 3: Pourtant · De plus · Pour conclure)
   - Explanation: Adding in the same direction: de plus.
 - **w38d06-g-e5** (order, grammar, topic: solutions) — Put in order: “I suggest we plant trees in November.”
-  - Answer: **Je propose qu’on plante des arbres en novembre**
+  - Answer: **Je propose qu’on plante des arbres en novembre** or **En novembre je propose qu’on plante des arbres**
   - Tokens shown: arbres / novembre / Je / plante / en / qu’on / des / propose
   - Explanation: je propose qu’on + subjunctive (plante = ils plantent → plante).
 

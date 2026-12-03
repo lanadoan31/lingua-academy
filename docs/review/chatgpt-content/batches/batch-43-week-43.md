@@ -66,7 +66,7 @@ In week 28 you imagined the present: « Si j’avais le temps, je viendrais. » 
 
 The golden rule does not change: never a conditionnel right after si. « Si j’aurais su » is a famous mistake — French children make it, and teachers correct it.
 
-Culture inside the grammar: the French love to rewrite history. Pascal (Pensées, seventeenth century) wrote that if Cleopatra’s nose had been shorter, the whole face of the earth would have changed. And a whole generation laughs at a line from the film La Guerre des boutons (1962), where little Gibus says: « Si j’avais su, j’aurais pas venu ! » — a child’s mistake (the correct form is « je ne serais pas venu »), which became a proverb.
+Culture inside the grammar: the French love to rewrite history. Pascal (Pensées, seventeenth century) wrote that if Cleopatra’s nose had been shorter, the whole face of the earth would have changed. And a whole generation laughs at a line from the film La Guerre des boutons (1962), where little Gibus says: « Si j’aurais su, j’aurais pas venu ! » — two children’s mistakes in one line (correct French: « Si j’avais su, je ne serais pas venu »), and it became a proverb.
 
 | Not this | Say this | Why |
 |---|---|---|
@@ -114,7 +114,7 @@ Culture inside the grammar: the French love to rewrite history. Pascal (Pensées
 |---|---|---|
 | j’avais | [ʒa.vɛ] | [v]: plus-que-parfait, after si |
 | j’aurais | [ʒɔ.ʁɛ] | [ʁ]: conditionnel passé |
-| je serais | [ʒə.sʁɛ] ou [ʃsə.ʁɛ] | one of the two e’s may fall, never both |
+| je serais | [ʒə.sʁɛ] / [ʃsə.ʁɛ] | one of the two e’s may fall, never both |
 
 In si sentences, the [v] of avais/avait comes first, the [ʁ] of aurais/aurait comes second: « Si j’avais su, j’aurais… ».
 
@@ -135,11 +135,11 @@ In si sentences, the [v] of avais/avait comes first, the [ʁ] of aurais/aurait c
 Monday 16 August, 7 h 30, on the terrace of Karim’s café. Mei gives her talk on Versailles tomorrow at 16 h. Linh starts work at 9 h; Hugo is there too. Minh brings a cake box; Karim is working.
 
 - **Mei:** Je n’ai pas dormi. Si j’avais choisi un petit sujet, comme un pont ou une fontaine, j’aurais mieux dormi ! Versailles, c’est trop grand. — _I haven’t slept. If I had chosen a small topic, like a bridge or a fountain, I would have slept better! Versailles is too big._
-- **Karim:** Comme dit le petit Gibus dans La Guerre des boutons : « Si j’avais su, j’aurais pas venu ! » — _As little Gibus says in La Guerre des boutons: “If I’d known, I wouldn’t have came!”_
-- **Linh:** Karim, on dit : « je ne serais pas venu » ! — _Karim, you say: “je ne serais pas venu”!_
+- **Karim:** Comme dit le petit Gibus dans La Guerre des boutons : « Si j’aurais su, j’aurais pas venu ! » — _As little Gibus says in La Guerre des boutons: “If I’d have known, I wouldn’t have came!”_
+- **Linh:** Karim, on dit : « Si j’avais su, je ne serais pas venu » ! — _Karim, you say: “Si j’avais su, je ne serais pas venu”!_
 - **Karim:** Je sais, je sais. C’est une réplique de film ; tous les Français la connaissent… enfin, beaucoup ! — _I know, I know. It’s a film line; all the French know it… well, many!_
 - **Minh:** La boulangerie est encore fermée. Si elle avait été ouverte, j’aurais acheté des croissants. Alors j’ai fait une tarte Tatin hier soir. — _The bakery is still closed. If it had been open, I would have bought croissants. So I made a tarte Tatin last night._
-- **Hugo:** Tu connais l’histoire ? On raconte que les sœurs Tatin ont fait une erreur : elles ont mis les pommes dans le moule sans la pâte. Si elles n’avaient pas fait cette erreur, nous n’aurions jamais mangé de tarte Tatin ! — _Do you know the story? People say the Tatin sisters had made a mistake: they had put the apples in the tin without the pastry. If they hadn’t made that mistake, we would never have eaten tarte Tatin!_
+- **Hugo:** Tu connais l’histoire ? On raconte que les sœurs Tatin ont fait une erreur : elles ont mis les pommes dans le moule sans la pâte. Si elles n’avaient pas fait cette erreur, nous n’aurions jamais mangé de tarte Tatin ! — _Do you know the story? People say the Tatin sisters made a mistake: they put the apples in the tin without the pastry. If they hadn’t made that mistake, we would never have eaten tarte Tatin!_
 - **Mei:** Une erreur qui change l’histoire… comme le nez de Cléopâtre ! — _A mistake that changes history… like Cleopatra’s nose!_
 - **Hugo:** Exactement. Pascal a écrit que si son nez avait été plus court, toute la face de la terre aurait changé. — _Exactly. Pascal wrote that if her nose had been shorter, the whole face of the earth would have changed._
 - **Linh:** Moi, si j’étais restée deux semaines de plus à Hanoï, j’aurais pu dire au revoir à Thu à l’aéroport, vendredi. Mais je n’ai pas de regret : je suis là pour Mei ! — _As for me, if I had stayed two more weeks in Hanoi, I could have said goodbye to Thu at the airport on Friday. But I have no regret: I’m here for Mei!_
@@ -150,9 +150,9 @@ Glossary: La Guerre des boutons = a 1962 French film (Yves Robert) about two vil
 - **w43d01-l-q1** (mcq, listening, topic: si-clauses) — Why didn’t Mei sleep?
   - Answer: **Her topic, Versailles, feels too big** (option 2 of 3: The café was noisy · Her topic, Versailles, feels too big · She was ill)
   - Explanation: Si j’avais choisi un petit sujet… j’aurais mieux dormi ! Versailles, c’est trop grand.
-- **w43d01-l-q2** (mcq, listening, topic: culture) — What is « Si j’avais su, j’aurais pas venu » ?
-  - Answer: **A famous film line, said by a child, with a mistake** (option 1 of 3: A famous film line, said by a child, with a mistake · A line from Pascal · A rule in a grammar book)
-  - Explanation: Little Gibus in La Guerre des boutons (1962). Correct French: je ne serais pas venu.
+- **w43d01-l-q2** (mcq, listening, topic: culture) — What is « Si j’aurais su, j’aurais pas venu » ?
+  - Answer: **A famous film line, said by a child, with mistakes** (option 1 of 3: A famous film line, said by a child, with mistakes · A line from Pascal · A rule in a grammar book)
+  - Explanation: Little Gibus in La Guerre des boutons (1962). Correct French: si j’avais su, je ne serais pas venu.
 - **w43d01-l-q3** (mcq, listening, topic: culture) — According to the story Hugo tells, how was the tarte Tatin born?
   - Answer: **The Tatin sisters put the apples in the tin without the pastry — a mistake** (option 2 of 3: A chef invented it for a king · The Tatin sisters put the apples in the tin without the pastry — a mistake · Minh invented it last night)
   - Explanation: On raconte que… — it is a story, told as a legend.
@@ -313,7 +313,7 @@ Glossary: être en colère = to be angry; faire construire = to have something b
 - **w43d02-l-q6** (mcq, listening, topic: culture) — What happened on 6 October 1789?
   - Answer: **The royal family left Versailles for Paris, after the women’s march** (option 1 of 3: The royal family left Versailles for Paris, after the women’s march · The Hameau was built · Marie-Antoinette arrived from Austria)
   - Explanation: La veille, des milliers de femmes… avaient marché jusqu’à Versailles. They never came back.
-- **w43d02-l-q7** (mcq, listening, topic: si-clauses) — Karim: « si vous aviez vécu à Versailles, vous auriez choisi… ? » This question is about…
+- **w43d02-l-q7** (mcq, listening, topic: si-clauses) — Karim: « si tu avais vécu à Versailles, tu aurais choisi… ? » This question is about…
   - Answer: **an imagined past** (option 1 of 3: an imagined past · unconfirmed news · a real plan for next year)
   - Explanation: si + plus-que-parfait → conditionnel passé: the irréel du passé.
 #### Dialogue: 16 h 30: next Tuesday, the Mont
@@ -389,7 +389,7 @@ Model answer: J’aurais choisi le château : j’aurais vu les fêtes et j’au
 - **w43d02-c2** (mcq, vocabulary, topic: culture) — In the 1780s, Marie-Antoinette had … built in the park of Versailles.
   - Answer: **a little village with a farm, the Hameau de la Reine** (option 2 of 3: the Hall of Mirrors · a little village with a farm, the Hameau de la Reine · a bakery)
   - Explanation: The Hameau de la Reine — to escape the court.
-- **w43d02-c3** (mcq, grammar, topic: si-clauses) — Review (Monday): « Si la reine … au Hameau, elle aurait été plus heureuse. » (rester)
+- **w43d02-c3** (mcq, grammar, topic: si-clauses) — Review from day 1: « Si la reine … au Hameau, elle aurait été plus heureuse. » (rester)
   - Answer: **était restée** (option 2 of 3: serait restée · était restée · restera)
   - Explanation: After si: plus-que-parfait — était restée.
 - **w43d02-c4** (text, vocabulary, topic: culture) — In which year did the royal family leave Versailles for Paris? (digits)
@@ -545,8 +545,8 @@ Learner checklist: au cas où + conditionnel, never the subjunctive. 60–90 wor
 ### Consolidation and review (consolidation; 5 min / 7 min)
 
 - **w43d03-c1** (mcq, grammar, topic: si-clauses) — « En cas de brouillard, le bateau … pas. » (partir)
-  - Answer: **ne partirait** (option 1 of 3: ne partirait · ne parte · n’est parti)
-  - Explanation: en cas de: here the case is presented as unlikely → conditionnel (often you will also hear: ne partira pas).
+  - Answer: **ne partira** (option 1 of 3: ne partira · ne parte · n’est parti)
+  - Explanation: en cas de + noun usually announces a real possibility → futur: ne partira pas. (ne partirait is possible only if you present the case as unlikely.)
 - **w43d03-c2** (mcq, reading, topic: conditionnel) — « D’après Thu, le phở de Paris serait moins bon. » This is…
   - Answer: **Thu’s opinion, reported without vouching for it** (option 1 of 3: Thu’s opinion, reported without vouching for it · a fact · a hypothesis with si)
   - Explanation: d’après + conditionnel = reported, not guaranteed.
@@ -723,7 +723,7 @@ Learner checklist: Never a conditionnel right after si. j’aurais dû + infinit
 - **w43d04-c4** (text, vocabulary, topic: culture) — In which year did Dior present the New Look? (digits)
   - Answer: **1947**
   - Explanation: February 1947, in Paris.
-- **w43d04-c5** (mcq, grammar, topic: regrets) — Review (Monday): « Si j’avais écouté Linh, je … mon train. » (ne pas rater)
+- **w43d04-c5** (mcq, grammar, topic: regrets) — Review from day 1: « Si j’avais écouté Linh, je … mon train. » (ne pas rater)
   - Answer: **n’aurais pas raté** (option 1 of 3: n’aurais pas raté · ne rate pas · n’avais pas raté)
   - Explanation: si + plus-que-parfait → conditionnel passé.
 

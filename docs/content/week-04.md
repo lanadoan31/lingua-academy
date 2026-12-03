@@ -673,7 +673,7 @@ Time expressions — le matin, le soir, la semaine, le week-end — go at the st
   - Tokens shown: souvent / restaurant / Nous / au / mangeons
   - Explanation: Nous mangeons souvent au restaurant.
 - **w04d04-g-e3** (order, grammar, topic: word-order) — Put the words in order: “She listens to the radio in the morning.”
-  - Answer: **Elle écoute la radio le matin**
+  - Answer: **Elle écoute la radio le matin** or **Le matin elle écoute la radio**
   - Tokens shown: matin / radio / le / écoute / la / Elle
   - Explanation: Elle écoute la radio le matin. (Le matin, elle écoute la radio is also correct.)
 - **w04d04-g-e4** (mcq, grammar, topic: word-order) — Choose the correct sentence.
@@ -846,7 +846,7 @@ To say yes: D’accord ! — Bonne idée ! — Avec plaisir ! — Pourquoi pas ?
   - Answer: **joue** (option 2 of 3: jouons · joue · jouent)
   - Explanation: on joue — the il / elle form.
 - **w04d05-g-e4** (text, grammar, topic: er-verbs) — Translate: “Shall we eat together?”
-  - Answer: **On mange ensemble ?**
+  - Answer: **On mange ensemble ?** or **Est-ce qu’on mange ensemble ?**
   - Explanation: On mange ensemble ? — on + il form, rising voice.
 - **w04d05-g-e5** (order, grammar, topic: hobbies) — Put the words in order: “What do you like doing?”
   - Answer: **Qu’est-ce que tu aimes faire ?**
@@ -937,8 +937,8 @@ Model answer: Oui, madame. Vous aimez le cinéma français ?
   - Answer: **On danse ?** (option 2 of 3: Nous dansons. · On danse ? · Ils dansent.)
   - Explanation: On danse ? — on + verb with a rising voice.
 - **w04d05-c2** (text, grammar, topic: likes) — Translate: “Do you (tu) like the cinema?”
-  - Answer: **Tu aimes le cinéma ?** or **Est-ce que tu aimes le cinéma ?**
-  - Explanation: Tu aimes le cinéma ?
+  - Answer: **Tu aimes le cinéma ?** or **Est-ce que tu aimes le cinéma ?** or **Aimes-tu le cinéma ?**
+  - Explanation: Tu aimes le cinéma ? (Also correct: Est-ce que tu aimes le cinéma ? and, more formal, Aimes-tu le cinéma ?)
 - **w04d05-c3** (mcq, grammar, topic: word-order) — Review from day 4: choose the correct sentence.
   - Answer: **Nous jouons souvent au football.** (option 1 of 2: Nous jouons souvent au football. · Nous souvent jouons au football.)
   - Explanation: souvent after the verb.

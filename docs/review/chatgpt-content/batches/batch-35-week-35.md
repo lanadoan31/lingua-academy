@@ -322,7 +322,7 @@ Outcomes:
 |---|---|---|---|---|---|---|
 | gaspiller | — | — | [ɡas.pi.je] | to waste | lãng phí | Ne gaspille pas le pain : demain, on fera du pain perdu ! |
 | le gaspillage | m | gaspillages | [ɡas.pi.jaʒ] | waste, wasting | sự lãng phí | Le gaspillage alimentaire : un grand sujet en France. |
-| la nourriture | f | nourritures | [nu.ʁi.tyʁ] | food | thức ăn, thực phẩm | En France, on ne jette pas la nourriture : on la donne. |
+| la nourriture | f | nourritures | [nu.ʁi.tyʁ] | food | thức ăn, thực phẩm | Les grands supermarchés ne jettent plus la nourriture : ils la donnent. |
 | consommer | — | — | [kɔ̃.sɔ.me] | to consume; to have (a drink, in a café) | tiêu thụ; gọi đồ (ở quán) | Consommer moins, c’est souvent vivre mieux. |
 | réduire | — | — | [ʁe.dɥiʁ] | to reduce | giảm | Au marché, on réduit les déchets : on apporte son panier. |
 | en raison de | — | — | [ɑ̃ ʁɛ.zɔ̃ də] | because of, owing to (formal) | do, vì lý do (trang trọng) | En raison de la pluie, le concert commence à 22 h. |
@@ -349,7 +349,7 @@ Grammar topic: Cause + noun: grâce à, à cause de, en raison de (`g-cause-noun
 | parce que les gobelets sont réutilisables | grâce aux gobelets (good result) |
 | parce que le temps est mauvais | en raison du mauvais temps (neutral, official) |
 
-Listen at any French station: « En raison d’un incident technique, le train de 9 h 15 partira avec dix minutes de retard. » The SNCF never says grâce à or à cause de — it stays neutral. And remember the contractions: à + le = au, de + les = des.
+Listen at any French station: « En raison d’un incident technique, le train de 9 h 15 partira avec dix minutes de retard. » The SNCF normally avoids grâce à and à cause de — it stays neutral. And remember the contractions: à + le = au, de + les = des.
 
 | Not this | Say this | Why |
 |---|---|---|
@@ -462,7 +462,7 @@ Learner checklist: à cause de / grâce à + noun, not + verb. 50–70 words.
   - Answer: **En raison de la neige, le train a du retard.** (option 2 of 3: Grâce à la neige, le train a du retard. · En raison de la neige, le train a du retard. · Puisque la neige, le train a du retard.)
   - Explanation: Neutral and official: en raison de.
 - **w35d03-c4** (order, grammar, topic: cause-consequence) — Put in order: “Thanks to the cups, the square stayed clean.”
-  - Answer: **Grâce aux gobelets la place est restée propre**
+  - Answer: **Grâce aux gobelets la place est restée propre** or **La place est restée propre grâce aux gobelets**
   - Tokens shown: place / gobelets / est / Grâce / propre / la / restée / aux
   - Explanation: Grâce aux + noun, then the result.
 
@@ -554,7 +554,7 @@ Fashion history: Coco Chanel designed simple clothes — jersey, the little blac
   - Answer: **Afin** or **afin**
   - Explanation: afin de — the formal pour.
 - **w35d04-g-e8** (order, grammar, topic: purpose-concession) — Put in order: “Despite the critics, the tower stayed.”
-  - Answer: **Malgré les critiques la tour est restée**
+  - Answer: **Malgré les critiques la tour est restée** or **La tour est restée malgré les critiques**
   - Tokens shown: tour / Malgré / restée / les / est / critiques / la
   - Explanation: Malgré + noun, then the main clause.
 - **w35d04-g-e9** (mcq, grammar, topic: purpose-concession) — Coco Chanel faisait des vêtements simples pour que les femmes … libres.
@@ -673,7 +673,7 @@ The French mindset: at a French dinner table, disagreeing is a pleasure, not a f
 | Not this | Say this | Why |
 |---|---|---|
 | Tu as tort, c’est tout. | Je comprends, mais je ne suis pas d’accord, parce que… | No reason, no concession: in French it sounds like a door slammed. |
-| Certes, c’est cher. | Certes, c’est cher, mais c’est bon. | certes always calls for its mais. |
+| Certes, c’est cher. | Certes, c’est cher, mais c’est bon. | In a concession, certes calls for its counter: mais (or pourtant). |
 
 - **w35d05-g-e1** (mcq, grammar, topic: purpose-concession) — « Certes, Paris est cher, … »
   - Answer: **mais c’est la plus belle ville du monde !** (option 2 of 3: donc j’y vais. · mais c’est la plus belle ville du monde ! · parce que c’est cher.)
@@ -763,7 +763,7 @@ Model answer: Ce n’est pas grave, c’est un débat ! En France, on aime parle
 
 ### Consolidation and review (consolidation; 6 min / 8 min)
 
-- **w35d05-c1** (mcq, grammar, topic: purpose-concession) — certes always waits for…
+- **w35d05-c1** (mcq, grammar, topic: purpose-concession) — In a concession, certes normally waits for…
   - Answer: **mais** (option 2 of 3: donc · mais · parce que)
   - Explanation: certes… mais.
 - **w35d05-c2** (mcq, vocabulary, topic: purpose-concession) — In a French debate, you attack…

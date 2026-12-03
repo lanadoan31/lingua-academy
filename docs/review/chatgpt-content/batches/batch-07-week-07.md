@@ -201,7 +201,7 @@ Model answer: Moi non plus ! Je n’aime pas du tout le sport à la télévision
   - Answer: J’ai un chat. = Je n’ai pas de chat.; J’aime le thé. = Je n’aime pas le thé.; Il y a des voitures. = Il n’y a pas de voitures.; C’est un vélo. = Ce n’est pas un vélo.
   - Explanation: un / des → de; le stays; after être, un stays.
 - **w07d01-c2** (text, grammar, topic: negation) — Translate: “Sorry, I don’t have time.”
-  - Answer: **Désolé, je n’ai pas le temps.** or **Désolée, je n’ai pas le temps.** or **Pardon, je n’ai pas le temps.**
+  - Answer: **Désolé, je n’ai pas le temps.** or **Désolée, je n’ai pas le temps.** or **Pardon, je n’ai pas le temps.** or **Je suis désolé, je n’ai pas le temps.** or **Je suis désolée, je n’ai pas le temps.**
   - Explanation: Je n’ai pas le temps — this set phrase keeps le.
 - **w07d01-c3** (mcq, grammar, topic: frequency) — Review from week 6: Il … arrive … à l’heure. (always)
   - Answer: **Il arrive toujours à l’heure.** (option 2 of 2: Il toujours arrive à l’heure. · Il arrive toujours à l’heure.)
@@ -742,7 +742,7 @@ Learner checklist: vous everywhere, never tu. A hyphen in every inversion: Avez-
   - Answer: Tu es libre ? = informal; Est-ce que vous êtes libre ? = neutral; Êtes-vous libre ? = formal
   - Explanation: intonation → est-ce que → inversion.
 - **w07d04-c2** (text, grammar, topic: questions) — Translate (formal, inversion): “Do you have a beginners’ class?” (vous)
-  - Answer: **Avez-vous un cours pour débutants ?** or **Avez-vous des cours pour débutants ?**
+  - Answer: **Avez-vous un cours pour débutants ?** or **Avez-vous des cours pour débutants ?** or **Avez-vous une classe pour débutants ?** or **Avez-vous des classes pour débutants ?**
   - Explanation: Avez-vous un cours pour débutants ?
 - **w07d04-c3** (mcq, grammar, topic: question-words) — Review from day 3: Ça coûte … ? — Trente euros.
   - Answer: **combien** (option 1 of 3: combien · comment · quand)
@@ -772,7 +772,7 @@ Outcomes:
 | French | Gender | Plural | IPA | English | Vietnamese | Example |
 |---|---|---|---|---|---|---|
 | Ce n’est pas grave. | — | — | [sə nɛ pa ɡʁav] | It doesn’t matter. / Never mind. | Không sao đâu. | — Pardon, je suis en retard ! — Ce n’est pas grave. |
-| Pas de problème. | — | — | [pa d pʁɔ.blɛm] | No problem. | Không vấn đề gì. | — Dimanche, c’est possible ? — Pas de problème ! |
+| Pas de problème. | — | — | [pa də pʁɔ.blɛm] | No problem. | Không vấn đề gì. | — Dimanche, c’est possible ? — Pas de problème ! |
 | Pas vraiment. | — | — | [pa vʁɛ.mɑ̃] | Not really. | Không hẳn. | — Tu aimes le football ? — Pas vraiment. |
 | Je ne suis pas sûr / sûre. | — | — | [ʒə nə sɥi pa syʁ] | I’m not sure. | Tôi không chắc. | Le cours est à 18 h ? Je ne suis pas sûre. |
 | Ça te dit ? | — | — | [sa tə di] | Do you fancy it? How about it? (informal) | Bạn thấy sao? Có muốn không? (thân mật) | Un café samedi, ça te dit ? |
@@ -829,13 +829,13 @@ A polite no has three parts: an apology, a reason with ne… pas, and another su
   - Answer: **Désolée, je ne suis pas libre samedi. Dimanche, ça te dit ?** (option 1 of 3: Désolée, je ne suis pas libre samedi. Dimanche, ça te dit ? · Non. · Samedi ? Pas question.)
   - Explanation: Apology + reason + new suggestion.
 - **w07d05-g-e4** (text, grammar, topic: negation) — Translate: “Sorry, I’m not free this evening.” (a man speaking)
-  - Answer: **Désolé, je ne suis pas libre ce soir.** or **Désolé, ce soir, je ne suis pas libre.** or **Pardon, je ne suis pas libre ce soir.**
+  - Answer: **Désolé, je ne suis pas libre ce soir.** or **Désolé, ce soir, je ne suis pas libre.** or **Pardon, je ne suis pas libre ce soir.** or **Pardon, ce soir, je ne suis pas libre.** or **Je suis désolé, je ne suis pas libre ce soir.** or **Je suis désolé, ce soir, je ne suis pas libre.**
   - Explanation: Désolé, je ne suis pas libre ce soir.
 - **w07d05-g-e5** (text, grammar, topic: negation) — Complete the reply: “Le café est fermé !” — “___ !” (Too bad!) Frame: “___ !”.
   - Answer: **Tant pis**
   - Explanation: Tant pis !
 - **w07d05-g-e6** (order, grammar, topic: negation) — Put the words in order: “I don’t have time today.”
-  - Answer: **Je n’ai pas le temps aujourd’hui**
+  - Answer: **Je n’ai pas le temps aujourd’hui** or **Aujourd’hui je n’ai pas le temps**
   - Tokens shown: temps / aujourd’hui / pas / Je / le / n’ai
   - Explanation: Je n’ai pas le temps aujourd’hui.
 - **w07d05-g-e7** (mcq, grammar, topic: question-words) — A new classmate says “Je suis de Madrid.” A good follow-up question:

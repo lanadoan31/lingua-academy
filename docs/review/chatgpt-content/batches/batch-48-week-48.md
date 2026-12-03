@@ -192,7 +192,7 @@ Grammar topic: Hearing B2 forms: audible subjunctives (fasse, soit, aille, puiss
 | il peut [pø] | il puisse [pɥis] | yes |
 | il parle [paʁl] | il parle [paʁl] | no: same sound |
 
-Past forms: « il avait été » [a.vɛ] (plus-que-parfait: an earlier past) and « il aurait été » [o.ʁɛ] (conditionnel passé: imagined or unconfirmed) differ by their first syllable — listen for [a] or [o].
+Past forms: « il avait été » [a.vɛ] (plus-que-parfait: an earlier past) and « il aurait été » [o.ʁɛ] (conditionnel passé: imagined or unconfirmed) sound different from the very start — listen for [a.vɛ] or [o.ʁɛ].
 
 - **w48d02-g-e1** (mcq, grammar, topic: subjonctif) — Which pair sounds different?
   - Answer: **il fait / il fasse** (option 3 of 3: il chante / il chante (subjonctif) · il parle / il parle (subjonctif) · il fait / il fasse)
@@ -527,7 +527,7 @@ Glossary: un lieu de mémoire = a place of memory, a memorial site; la Déportat
 - **w48d04-r-q2** (mcq, reading, topic: culture) — Where and when was Jean Moulin arrested?
   - Answer: **At Caluire, on 21 June 1943** (option 1 of 3: At Caluire, on 21 June 1943 · In Paris, in 1944 · At the hôtel de ville, in 1940)
   - Explanation: « à Caluire… le 21 juin 1943 ».
-- **w48d04-r-q3** (mcq, reading, topic: cohesion) — « Ce dernier avait unifié les mouvements… » — ce dernier refers to…
+- **w48d04-r-q3** (mcq, reading, topic: cohesion) — « Ce dernier avait réuni les mouvements… » — ce dernier refers to…
   - Answer: **Jean Moulin** (option 1 of 3: Jean Moulin · Caluire · the general)
   - Explanation: The last person named before: Jean Moulin.
 

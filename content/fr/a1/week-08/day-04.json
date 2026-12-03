@@ -733,7 +733,17 @@
             "explanation": {
               "en": "Ils achètent des œufs au marché.",
               "vi": "Ils achètent des œufs au marché."
-            }
+            },
+            "alts": [
+              [
+                "Au",
+                "marché",
+                "ils",
+                "achètent",
+                "des",
+                "œufs"
+              ]
+            ]
           }
         }
       ]
@@ -957,7 +967,7 @@
           "model": "Dans ma famille, au petit-déjeuner, nous mangeons du riz ou une soupe, et nous buvons du thé. À midi, je mange à l’université : du poisson avec des légumes. Le soir, nous dînons vers sept heures. J’adore le poisson, mais je ne mange pas de fromage.",
           "hints": [
             {
-              "re": "(?<![a-zà-ÿœ])(du|de la|de l['’]) [a-zéèêâîôç]+",
+              "re": "(?<![a-zà-ÿœ])(du |de la |de l['’] ?)[a-zà-ÿœ]",
               "label": {
                 "en": "du / de la / de l’ for an amount.",
                 "vi": "Đã có du / de la / de l’ cho một lượng."

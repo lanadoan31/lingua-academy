@@ -134,7 +134,7 @@ Glossary: voilà = here you go; there it is; Il fait froid. = It’s cold.
   - Explanation: tu as un stylo ?
 - **w03d01-l-q2** (mcq, listening, topic: objects) — What does Mme Dubois want Minh to close?
   - Answer: **The window** (option 3 of 3: The door · The computer · The window)
-  - Explanation: la fenêtre, s’il te plaît.
+  - Explanation: la fenêtre, s’il vous plaît.
 - **w03d01-l-dict1** (text, listening, topic: dictation) — Dictation: listen and write what you hear. Audio: “Tu as un stylo ?”.
   - Answer: **Tu as un stylo ?**
   - Explanation: un stylo — masculine.
@@ -449,8 +449,8 @@ There is no complete rule, but some endings are reliable most of the time.
   - Answer: **Ce sont** (option 2 of 2: C’est · Ce sont)
   - Explanation: Plural: ce sont.
 - **w03d03-g-e2** (text, grammar, topic: cest-cesont) — Write the question: “What is it?”
-  - Answer: **Qu’est-ce que c’est ?**
-  - Explanation: Qu’est-ce que c’est ?
+  - Answer: **Qu’est-ce que c’est ?** or **C’est quoi ?**
+  - Explanation: Qu’est-ce que c’est ? (In relaxed speech also: C’est quoi ?)
 - **w03d03-g-e3** (mcq, grammar, topic: gender) — Guess the gender: télévision
   - Answer: **feminine** (option 1 of 2: feminine · masculine)
   - Explanation: -sion is usually feminine: la télévision.
@@ -598,7 +598,7 @@ By the end of this lesson you can write the plural of most nouns you meet.
 | -eu | add -x | un jeu → des jeux, un cheveu → des cheveux |
 | -al | -aux | un journal → des journaux, un animal → des animaux |
 
-> Tip: -al → -aux changes the sound: [al] → [o]. You can hear this plural.
+> Tip: -al → -aux changes the sound: [al] → [o]. You can hear this plural. (A few words just add -s: des festivals, des pneus.)
 
 A few words exist only in the plural: les lunettes (glasses), les gens (people), les vacances (holidays).
 
@@ -765,8 +765,8 @@ By the end of this lesson you can buy something at a market, even if you don’t
   - Answer: **des** (option 3 of 3: une · la · des)
   - Explanation: Some plates, plural: des assiettes.
 - **w03d05-g-e4** (text, grammar, topic: objects) — Write the question: “How much is it?”
-  - Answer: **C’est combien ?** or **Ça coûte combien ?** or **Combien ça coûte ?**
-  - Explanation: C’est combien ?
+  - Answer: **C’est combien ?** or **Ça coûte combien ?** or **Combien ça coûte ?** or **Ça fait combien ?** or **Combien ça fait ?**
+  - Explanation: C’est combien ? (Also right: Ça coûte combien ?, and for a total, Ça fait combien ?)
 - **w03d05-g-e5** (text, grammar, topic: objects) — Translate: “I’m looking for a lamp.”
   - Answer: **Je cherche une lampe.**
   - Explanation: Je cherche une lampe.

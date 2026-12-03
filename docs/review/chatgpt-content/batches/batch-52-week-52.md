@@ -91,7 +91,7 @@ Most participle agreements are silent: vu / vus / vue sound the same [vy]. But s
   - Answer: **La lettre que j’ai écrite est sur la table.**
   - Explanation: écrite: agreement heard [e.kʁit].
 
-### Listening: « La semaine blanche » (listening; 10 min / 13 min)
+### Listening: « Une semaine d’épreuves blanches » (listening; 10 min / 13 min)
 
 #### Dialogue: The last week of the course
 
@@ -218,7 +218,7 @@ A journalist interviews a guide from the Dordogne (vous).
 - **La journaliste:** Vous travaillez depuis vingt ans autour de Lascaux. Rappelez-nous comment la grotte a été découverte. — _You have worked around Lascaux for twenty years. Remind us how the cave was discovered._
 - **Le guide:** En septembre 1940, quatre adolescents se promènent près de Montignac. Ils entrent dans un trou… et découvrent des parois couvertes d’animaux : des chevaux, des taureaux, des cerfs. Des peintures préhistoriques, vieilles de plus de quinze mille ans. — _In September 1940, four teenagers are walking near Montignac. They go into a hole… and discover walls covered with animals: horses, bulls, deer. Prehistoric paintings, more than fifteen thousand years old._
 - **La journaliste:** Et pourtant, aujourd’hui, on ne la visite plus. — _And yet today, people no longer visit it._
-- **Le guide:** Non. Après la guerre, la grotte a été ouverte au public et le succès a été énorme. Mais la respiration de milliers de visiteurs abîmait les peintures. En 1963, on a fait fermer la grotte. C’était une décision difficile, mais nécessaire. — _No. After the war the cave is opened to the public and it is a huge success. But the breath of thousands of visitors was damaging the paintings. In 1963 the cave was closed. It was a difficult decision, but a necessary one._
+- **Le guide:** Non. Après la guerre, la grotte a été ouverte au public et le succès a été énorme. Mais la respiration de milliers de visiteurs abîmait les peintures. En 1963, on a fait fermer la grotte. C’était une décision difficile, mais nécessaire. — _No. After the war the cave was opened to the public and it was a huge success. But the breath of thousands of visitors was damaging the paintings. In 1963 the cave was closed. It was a difficult decision, but a necessary one._
 - **La journaliste:** Alors, que voient les visiteurs ? — _So what do visitors see?_
 - **Le guide:** Des fac-similés. Lascaux II a ouvert en 1983, et Lascaux IV en 2016 : c’est une reproduction presque complète de la grotte. Certains disent que ce n’est « qu’une copie ». Moi, je pense que c’est la seule façon de protéger l’original. — _Replicas. Lascaux II opened in 1983, and Lascaux IV in 2016: it is an almost complete reproduction of the cave. Some say it is “only a copy”. I think it is the only way to protect the original._
 - **La journaliste:** Et l’UNESCO ? — _And UNESCO?_
@@ -271,7 +271,7 @@ French usually says years as one number: 1940 = mille neuf cent quarante (dix-ne
   - Answer: **2016** (option 2 of 3: 2006 · 2016 · 2060)
   - Explanation: deux mille seize.
 - **w52d02-p-dict1** (text, listening, topic: dictation) — Dictation: listen and write what you hear. Audio: “La grotte a été fermée en 1963.”.
-  - Answer: **La grotte a été fermée en 1963.** or **La grotte a été fermée en mille neuf cent soixante-trois.**
+  - Answer: **La grotte a été fermée en 1963.** or **La grotte a été fermée en mille neuf cent soixante-trois.** or **La grotte a été fermée en dix-neuf cent soixante-trois.**
   - Explanation: fermée agrees with la grotte; write the year in figures.
 
 ### Speaking: your view on replicas (production; 5 min / 7 min)
@@ -795,7 +795,7 @@ Today you write the third of these, your self-assessment. It is useful to decide
 
 #### Writing task (w52d06-w1)
 
-Write your readiness self-report in 80–120 words: for each test, say what you can do and what you still need to work on, then your next step (for example: redo the mock tests in real time, ask a teacher for an independent assessment, contact an exam centre). Use the first person and nuance (plutôt, encore, pas tout à fait).
+Write your readiness self-report in 80–120 words: for each test, say what you can do and what you still need to work on, then your next step (for example: redo the mock tests in real exam conditions, ask a teacher for an independent assessment, contact an exam centre). Use the first person and nuance (plutôt, encore, pas tout à fait).
 
 Model answer: En compréhension de l’oral, je comprends plutôt bien les interviews, mais je rate encore certains chiffres. En lecture, je réponds dans le temps, même si les questions sur le ton restent difficiles. À l’écrit, je sais faire un plan et dépasser 250 mots ; en revanche, je dois mieux vérifier les accords. À l’oral, mon monologue est bien organisé, mais dans le débat, je ne nuance pas encore tout à fait assez. Ma prochaine étape : refaire les épreuves blanches en conditions réelles, puis demander à un professeur une évaluation indépendante avant de m’inscrire.
 

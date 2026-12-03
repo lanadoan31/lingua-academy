@@ -63,7 +63,7 @@ An inference needs a clue: a detail (« des clientes venues de toute l’Europe 
 | Not this | Say this | Why |
 |---|---|---|
 | Le texte laisse entendre que Worth soit riche. | Le texte laisse entendre que Worth était riche. | laisser entendre que + indicative. |
-| On peut déduire que… | On peut en déduire que… | en = « from it » (from the text, from this detail). |
+| On peut déduire que… (about a detail just quoted) | On peut en déduire que… | When you infer from something just mentioned (the text, this detail), French normally adds en = « from it ». Without en, name the source: on peut déduire de ce détail que… |
 
 - **w49d01-g-e1** (mcq, grammar, topic: critical-reading) — « Les femmes, enfin libres, pouvaient respirer. » This sentence…
   - Answer: **implies that the corset was a constraint** (option 3 of 3: gives a figure · says explicitly that the corset was banned · implies that the corset was a constraint)
@@ -92,7 +92,7 @@ An inference needs a clue: a detail (« des clientes venues de toute l’Europe 
 
 #### Words you will read and hear all week
 
-Exam instructions are full of these endings: la consigne [kɔ̃.siɲ], la compréhension [kɔ̃.pʁe.ɑ̃.sjɔ̃], la production [pʁɔ.dyk.sjɔ̃], l’expression [ɛks.pʁɛ.sjɔ̃]. -sion after a consonant and -ssion are [sjɔ̃]; -sion after a vowel is [zjɔ̃] (la décision).
+Exam instructions are full of these endings: la consigne [kɔ̃.siɲ], la compréhension [kɔ̃.pʁe.ɑ̃.sjɔ̃], la production [pʁɔ.dyk.sjɔ̃], l’expression [ɛks.pʁɛ.sjɔ̃]. -sion after a consonant and -ssion are [sjɔ̃]; -sion after a vowel is [zjɔ̃] (la décision). -tion is normally [sjɔ̃], but after s it is [tjɔ̃]: la question [kɛs.tjɔ̃].
 
 - **w49d01-p-e1** (mcq, pronunciation, topic: sounds) — How is -sion pronounced in « compréhension »? Audio: “la compréhension des écrits”.
   - Answer: **[sjɔ̃]** (option 2 of 2: [zjɔ̃] · [sjɔ̃])
@@ -241,11 +241,11 @@ Tuesday 28 September, 19 h, at Yuki’s flat-share in the Croix-Rousse. Yuki and
 - **Le présentateur:** Bonsoir. C’est la semaine de la mode à Paris : comme chaque fin septembre, les créateurs présentent leurs collections de prêt-à-porter pour le printemps prochain. Madame, qu’en dit la presse ? — _Good evening. It’s fashion week in Paris: as at every end of September, designers show their ready-to-wear collections for next spring. Madam, what does the press say?_
 - **La journaliste:** Visiblement, le public a adoré le premier défilé : dix minutes d’applaudissements. En revanche, il semblerait que plusieurs maisons aient réduit le nombre de leurs invités. Apparemment, les places sont plus rares que jamais. — _Clearly the audience loved the first show: ten minutes of applause. On the other hand, it would seem that several houses have reduced the number of their guests. Apparently, seats are rarer than ever._
 - **Le présentateur:** Et derrière le podium ? — _And behind the catwalk?_
-- **La journaliste:** Les petites mains, ces couturières qui cousent pendant des centaines d’heures. On les voit rarement, et pourtant, sans elles, pas de défilé. Pour moi, ce sont les véritables stars de la semaine. — _The petites mains, the seamstresses who sew for hundreds of hours. You rarely see them, and yet without them, no haute couture. For me, they are the real stars of the week._
+- **La journaliste:** Les petites mains, ces couturières qui cousent pendant des centaines d’heures. On les voit rarement, et pourtant, sans elles, pas de défilé. Pour moi, ce sont les véritables stars de la semaine. — _The petites mains, the seamstresses who sew for hundreds of hours. You rarely see them, and yet without them, no show. For me, they are the real stars of the week._
 - **Le présentateur:** Un mot sur Hermès, qui fêtera ses deux cents ans en 2037 ? — _A word on Hermès, which will celebrate its two hundredth anniversary in 2037?_
 - **La journaliste:** Oui, dans dix ans ! N’oublions pas qu’Hermès était d’abord un atelier de harnais, fondé à Paris en 1837 pour les chevaux. Le célèbre carré de soie n’est arrivé qu’en 1937. Ce sera sans doute la fête de la décennie. — _Yes, in ten years! Let’s not forget that Hermès was first a harness-maker, founded in Paris in 1837 for horses. The famous silk carré only arrived in 1937. It will probably be the party of the decade._
 
-Glossary: le prêt-à-porter = ready-to-wear; un défilé = a fashion show (week 38: a parade); le podium = the catwalk; un sellier = a saddler, harness-maker; une décennie = a decade
+Glossary: le prêt-à-porter = ready-to-wear; un défilé = a fashion show (week 38: a parade); le podium = the catwalk; un atelier de harnais = a harness-maker’s workshop; une décennie = a decade
 
 - **w49d02-l-q1** (mcq, listening, topic: culture) — What is shown in Paris at the end of September?
   - Answer: **Ready-to-wear collections for next spring** (option 3 of 3: Haute couture for the summer just ended · Winter coats only · Ready-to-wear collections for next spring)
@@ -537,9 +537,9 @@ A summary keeps the author’s order and main ideas, in your own words, at about
 
 ### Reading: an article to summarise (reading; 8 min / 10 min)
 
-#### Reading: Le Petit Journal de la Croix-Rousse — « Et si la mode ralentissait ? » (124 words, original)
+#### Reading: Le Petit Journal de la Croix-Rousse — « Et si la mode ralentissait ? » (126 words, original)
 
-> Au XVIIIe siècle, Rose Bertin, la couturière de Marie-Antoinette, était surnommée « la ministre des Modes ». À l’époque, une robe se transmettait, se réparait, se transformait. Aujourd’hui, nous achetons des vêtements que nous portons à peine.
+> Au XVIIIe siècle, Rose Bertin, la marchande de modes de Marie-Antoinette, était surnommée « la ministre des Modes ». À l’époque, une robe se transmettait, se réparait, se transformait. Aujourd’hui, nous achetons des vêtements que nous portons à peine.
 >
 > Il faut ralentir. D’abord, la mode éphémère gaspille des ressources : de l’eau, de l’énergie, du travail humain. En outre, elle nous rend moins attentifs à la qualité.
 >
@@ -548,7 +548,7 @@ A summary keeps the author’s order and main ideas, in your own words, at about
 > En définitive, acheter moins mais mieux, c’est retrouver le savoir-faire d’autrefois.
 >
 
-Annotations: ralentir = to slow down; attentif à = attentive to; à peine = hardly, barely
+Annotations: une marchande de modes = a fashion merchant (in the 18th century: she made and sold dresses’ trimmings, hats and accessories); ralentir = to slow down; attentif à = attentive to; à peine = hardly, barely
 
 - **w49d04-r-q1** (mcq, reading, topic: argument) — What is the author’s thesis?
   - Answer: **We must slow down: buy less but better** (option 2 of 3: Fast fashion is good for everyone · We must slow down: buy less but better · Rose Bertin was a minister)
@@ -557,7 +557,7 @@ Annotations: ralentir = to slow down; attentif à = attentive to; à peine = har
   - Answer: **a concession to the other side** (option 1 of 3: a concession to the other side · the thesis · an example from the eighteenth century)
   - Explanation: certes… mais: the author grants a point.
 - **w49d04-r-q3** (mcq, reading, topic: culture) — Who was called « la ministre des Modes »?
-  - Answer: **Rose Bertin, Marie-Antoinette’s dressmaker** (option 1 of 3: Rose Bertin, Marie-Antoinette’s dressmaker · Marie-Antoinette herself · Coco Chanel)
+  - Answer: **Rose Bertin, Marie-Antoinette’s fashion merchant** (option 1 of 3: Rose Bertin, Marie-Antoinette’s fashion merchant · Marie-Antoinette herself · Coco Chanel)
   - Explanation: A nickname, not a real ministry.
 - **w49d04-r-q4** (mcq, reading, topic: critical-reading) — Why does the author mention the old canut workshops?
   - Answer: **As a local example of the solution: designers who make things on site** (option 1 of 3: As a local example of the solution: designers who make things on site · To criticise the canuts · To sell an apartment)
@@ -674,7 +674,7 @@ The oral grid of the manual includes « un débit de parole naturel, je ne parle
 Friday 1 October, 18 h, at Karim’s café. Linh has drawn two short documents and chosen one; after 30 minutes of preparation, she presents. Minh plays the examiner (vous); Yuki keeps the time. Here are the beginning of the monologue and the beginning of the debate.
 
 - **Linh:** Ce document, extrait d’un magazine, traite des métiers d’art : brodeurs, plumassiers, tisserands. Il rappelle que chaque printemps, les Journées européennes des métiers d’art ouvrent les ateliers au public. La problématique est la suivante : faut-il encourager les jeunes à choisir ces métiers ? Je présenterai d’abord leurs atouts, puis leurs difficultés. — _This document, taken from a magazine, deals with craft trades: embroiderers, feather-workers, weavers. It reminds us that every spring the European Days of Craft Trades open the workshops to the public. The central question is this: should young people be encouraged to choose these trades? I will first present their strengths, then their difficulties._
-- **Linh:** D’abord, ces métiers transmettent un savoir-faire unique : sans les brodeurs, la haute couture n’existerait pas. Par exemple, ici, à la Croix-Rousse, d’anciens ateliers de canuts accueillent aujourd’hui de jeunes tisserands. — _First, these trades pass on a unique know-how: without the embroiderers, haute couture would not exist. For example, here in the Croix-Rousse, former canut workshops now host young weavers._
+- **Linh:** D’abord, ces métiers transmettent un savoir-faire unique : sans les brodeurs, la haute couture n’existerait pas. Par exemple, ici, à la Croix-Rousse, on peut encore voir des tisserands travailler la soie dans d’anciens ateliers de canuts. — _First, these trades pass on a unique know-how: without the embroiderers, haute couture would not exist. For example, here in the Croix-Rousse, you can still see weavers working silk in former canut workshops._
 - **Yuki:** Six minutes trente. C’est bon, tu es dans les temps ! — _Six minutes thirty. Good, you’re within the time!_
 - **Minh:** Merci, madame. Mais ces métiers sont longs à apprendre et mal payés. Pourquoi un jeune les choisirait-il ? — _Thank you, madam. But these trades take long to learn and are badly paid. Why would a young person choose them?_
 - **Linh:** Je comprends ce que vous dites, mais tous les jeunes ne cherchent pas seulement un salaire. Oui, c’est vrai, l’apprentissage est long. Toutefois, on ne remplace pas une brodeuse par une machine. — _I understand what you are saying, but not all young people are only looking for a salary. Yes, it’s true, the training is long. However, you can’t replace an embroiderer with a machine._

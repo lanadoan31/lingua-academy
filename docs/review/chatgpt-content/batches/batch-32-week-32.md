@@ -33,7 +33,7 @@ Outcomes:
 | la source | f | sources | [suʁs] | source | nguồn (tin) | Pas de source, pas de confiance ! |
 | déclarer | — | — | [de.kla.ʁe] | to declare, to state | tuyên bố | « Le niveau est très bon », déclare la bibliothécaire. |
 | d’après | — | — | [da.pʁɛ] | according to | theo (nguồn) | D’après le journal, les résultats arrivent samedi. |
-| la la une | f | unes | [la yn] | the front page | trang nhất | Le concours est à la une du journal du quartier ! |
+| la une | f | les unes | [la yn] | the front page | trang nhất | Le concours est à la une du journal du quartier ! |
 
 ### New words: the newsroom (vocab; 6 min / 8 min)
 
@@ -64,7 +64,7 @@ Reflex 2: headlines are French on a diet — no articles, no small verbs: « Qua
 | Not this | Say this | Why |
 |---|---|---|
 | « On dit que le café va fermer. » | D’après le patron, le café reste ouvert. | on dit que = no source — rumour fuel. |
-| [object Object] | La fête a lieu samedi. | Headlines drop the small words — put them back. |
+| Fête samedi. | La fête a lieu samedi. | Headlines drop the small words — when you retell the news in a sentence, put them back. |
 
 - **w32d01-g-e1** (mcq, grammar, topic: media) — La phrase la plus sûre :
   - Answer: **D’après la mairie, le marché ferme en août.** (option 2 of 3: On dit que le marché ferme. · D’après la mairie, le marché ferme en août. · Le marché ferme, c’est sûr.)
@@ -150,8 +150,8 @@ Model answer: Les titres de ce soir. Grande nouvelle au marché : d’après la 
   - Answer: **une source** (option 2 of 3: un titre · une source · une photo)
   - Explanation: A source makes the difference.
 - **w32d01-c2** (text, grammar, topic: media) — Complete: « Venez nombreux le 21 juin ! », ___ la bibliothécaire. Frame: “« Venez nombreux le 21 juin ! », ___ la bibliothécaire.”.
-  - Answer: **déclare**
-  - Explanation: The quote + déclare X: press style.
+  - Answer: **déclare** or **dit** or **annonce** or **demande**
+  - Explanation: The quote + déclare X: press style (dit, annonce or demande X are also correct).
 - **w32d01-c3** (mcq, grammar, topic: subjonctif) — Review from week 31: Il faut que samedi … vite ! (venir)
   - Answer: **vienne** (option 1 of 3: vienne · vient · viendra)
   - Explanation: il faut que → vienne.
@@ -267,7 +267,7 @@ Radio French compresses numbers: vingt-quatre [vɛ̃t.katʁ], quarante-deux [ka.
 
 - **w32d02-p-e1** (mcq, pronunciation, topic: media) — Listen. Which time? Audio: “La fête commencera à dix-huit heures.”.
   - Answer: **18 h** (option 2 of 3: 8 h · 18 h · 28 h)
-  - Explanation: dix-huit heures, with the [z] liaison.
+  - Explanation: dix-huit heures [di.zɥi.tœʁ]: the x of dix sounds [z], and the t of huit links to heures.
 - **w32d02-p-e2** (mcq, pronunciation, topic: media) — Listen. Which date? Audio: “Rendez-vous le vingt et un juin, place du marché.”.
   - Answer: **21 June** (option 1 of 3: 21 June · 1 June · 11 June)
   - Explanation: le vingt et un juin.
@@ -489,9 +489,9 @@ Three contract rules: your own words (no copying whole sentences); no opinions (
 
 | Not this | Say this | Why |
 |---|---|---|
-| [object Object] | [object Object] | A résumé is a retelling, not a photocopy. |
+| Créée en 1982 par le ministère de la Culture, la fête a choisi le 21 juin, le jour le plus long de l’année. | La fête existe depuis 1982 ; elle a lieu le 21 juin. | Copying the article’s sentence: a résumé is a retelling in your own words, shorter — not a photocopy. |
 | Je trouve cette fête magnifique ! | La fête est gratuite et ouverte à tous. | No opinions in a résumé. |
-| [object Object] | [object Object] | Cut the rest — bravely. |
+| Les concerts commenceront à 18 heures, la place sera fermée aux voitures de 17 heures à minuit, et les cerises arrivent par paniers entiers. | Les concerts commenceront à 18 heures, place du marché. | Keeping every detail: keep the essential only and cut the rest — bravely. |
 
 - **w32d04-g-e1** (mcq, grammar, topic: media) — La première phrase d’un résumé :
   - Answer: **L’article parle de la fête de la musique.** (option 3 of 3: La météo sera belle. · Je trouve la fête super. · L’article parle de la fête de la musique.)
@@ -657,7 +657,7 @@ Friday 4 June, at the café. To tame the nerves, Léa invents one more game: eve
 
 - **Léa:** Jeu du soir : la revue de presse ! Trente secondes, une nouvelle, une citation. Et interdiction de parler des résultats — jusqu’à ma nouvelle à moi. — _Tonight’s game: the press review! Thirty seconds, one piece of news, one quotation. And talking about the results is forbidden — until my own news item._
 - **Minh:** Dans ma cuisine aujourd’hui : le premier bánh mì cent pour cent lyonnais. Je cite mon voisin : « Encore ! » En bref : il y en aura demain aussi. — _In my kitchen today: the first one-hundred-percent Lyonnais bánh mì. I quote my neighbour: “More!” In short: there will be some tomorrow too._
-- **Omar:** Au restaurant ce midi : un client a commandé en français, avec mes mots à moi — je lui avais appris « l’essentiel » la semaine dernière. Je cite le patron : « Omar, tu es un professeur. » En bref : je garde mon travail… et mon rêve. — _At the restaurant this noon: a customer ordered in French, with my own words — I had taught him “l’essentiel” last week. I quote the boss: “Omar, you are a teacher.” In short: I keep my job… and my dream._
+- **Omar:** Au restaurant ce midi : un client a commandé en français, avec mes mots à moi — je lui avais appris « l’essentiel » la semaine dernière. Je cite le patron : « Omar, tu es un vrai professeur ! » En bref : je garde mon travail… et mon rêve. — _At the restaurant this noon: a customer ordered in French, with my own words — I had taught him “l’essentiel” last week. I quote the boss: “Omar, you are a real teacher!” In short: I keep my job… and my dream._
 - **Yuki:** À la médiathèque cet après-midi : une étudiante japonaise a rendu douze livres… et elle en a pris douze autres. Je me cite moi-même : « Lire, c’est respirer. » En bref : la carte de bibliothèque est le plus beau des passeports. — _At the library this afternoon: a Japanese student returned twelve books… and took twelve more. I quote myself: “Reading is breathing.” In short: a library card is the most beautiful of passports._
 - **Léa:** Et ma nouvelle : demain, onze heures, la médiathèque publie trois noms. Je cite la présentatrice de la radio : « Tout le quartier retient sa respiration. » En bref : dormez bien — et rendez-vous au café à dix heures et demie ! — _And my news: tomorrow at eleven, the library publishes three names. I quote the radio presenter: “The whole neighbourhood is holding its breath.” In short: sleep well — and see you at the café at half past ten!_
 
@@ -780,7 +780,7 @@ Karim’s café, Saturday 5 June. Operation 5 June runs like clockwork: everyone
 - **Mei:** J’y suis, j’y suis… Voilà : « Concours Histoires vraies — résultats. Le jury a choisi trois textes gagnants parmi quarante-deux histoires. » Premier texte : « La petite fille de l’aéroport »… de Linh ! — _I’m on it, I’m on it… Here: “True Stories contest — results. The jury has chosen three winning texts from forty-two stories.” First text: “The Little Girl from the Airport”… by Linh!_
 - **Linh:** Moi ? Moi ? Lis encore, s’il te plaît — il faut que je l’entende deux fois ! — _Me? Me? Read it again, please — I need to hear it twice!_
 - **Mei:** Deuxième texte : « Le piano de minuit », de Mei Chen… Attends. C’est moi. C’EST MOI ! Et le troisième : « Soixante ans de pain », de Marcel Roux, boulanger à la retraite. — _Second text: “The Midnight Piano,” by Mei Chen… Wait. That’s me. THAT’S ME! And the third: “Sixty Years of Bread,” by Marcel Roux, a retired baker._
-- **Yuki:** Ma machine à valises n’a pas gagné. Mais une amie sage m’a dit un jour : « Il ne faut pas que tu gagnes. Il faut que tu sois fière. » Alors voilà : je suis fière. De mon histoire — et de vous deux ! — _My suitcase machine didn’t win. But a wise friend once told me: “You don’t have to win. You have to be proud.” So here it is: I am proud. Of my story — and of you two!_
+- **Yuki:** Ma machine à valises n’a pas gagné. Mais une amie sage m’a dit un jour : « Tu n’as pas besoin de gagner. Il faut que tu sois fière. » Alors voilà : je suis fière. De mon histoire — et de vous deux ! — _My suitcase machine didn’t win. But a wise friend once told me: “You don’t have to win. You have to be proud.” So here it is: I am proud. Of my story — and of you two!_
 - **Karim:** Et mon portefeuille perd aussi ! Le client était revenu… le jury, non. En bref : à midi, grand déjeuner pour tout le monde — gagnants ou pas, c’est mon café ! — _And my wallet loses too! The customer had come back… the jury didn’t. In short: at noon, a big lunch for everyone — winners or not, it’s my café!_
 - **Minh:** Dernière ligne de la page : « Les gagnants liront leurs textes le lundi 21 juin, à vingt et une heures, place du marché, pendant la fête de la musique. » Linh, Mei — tout le quartier va vous écouter ! — _Last line of the page: “The winners will read their texts on Monday 21 June, at 9 p.m., on the market square, during the music festival.” Linh, Mei — the whole neighbourhood is going to listen to you!_
 

@@ -57,7 +57,7 @@ Choose a reporting verb that says exactly what the author does — and what you 
 |---|---|---|
 | affirmer que | the author states it firmly (neutral) | Les artistes affirment que la tour est inutile. |
 | souligner que | the author stresses an important point | Ils soulignent que Paris est une ville d’art. |
-| reconnaître / admettre que | the author concedes a point against his own side | Eiffel admet que la tour est très haute. |
+| reconnaître / admettre que | the author concedes a point against his own side | L’architecte admet que son projet coûte cher. |
 | prétendre que | the author claims it — and you, the reporter, doubt it | Ils prétendent que la tour va défigurer Paris. |
 | nier que (+ subjonctif) | the author says it is not true | Eiffel nie que la tour soit inutile. |
 
@@ -287,7 +287,7 @@ Glossary: objectif / objective = objective, impartial
   - Answer: **concedes a point** (option 1 of 3: concedes a point · refuses the point · changes the subject)
   - Explanation: Week 41: je te / vous l’accorde = I grant you that.
 - **w46d02-l-dict1** (text, listening, topic: dictation) — Dictation: listen and write what you hear. Audio: “Il paraît qu’elle a six cent soixante-six vitres.”.
-  - Answer: **Il paraît qu’elle a six cent soixante-six vitres.** or **Il paraît qu’elle a 666 vitres.**
+  - Answer: **Il paraît qu’elle a six cent soixante-six vitres.** or **Il paraît qu’elle a 666 vitres.** or **Il paraît qu’elle a six-cent-soixante-six vitres.**
   - Explanation: il paraît que → qu’ before a vowel.
 
 ### Pronunciation: hearing years and figures (pronunciation; 7 min / 9 min)

@@ -82,9 +82,9 @@ Culture inside the grammar: Lyon’s airport is called Lyon-Saint-Exupéry — s
   - Answer: **En arrivant à l’aéroport, Linh a vu son avion.** (option 3 of 3: En arrivant à l’aéroport, l’avion était déjà là. · En arrivant à l’aéroport, la pluie a commencé. · En arrivant à l’aéroport, Linh a vu son avion.)
   - Explanation: Linh arrives AND sees: same subject.
 - **w37d01-g-e6** (order, grammar, topic: gerondif) — Put in order: “She listens to music while walking.”
-  - Answer: **Elle écoute de la musique en marchant**
+  - Answer: **Elle écoute de la musique en marchant** or **En marchant elle écoute de la musique**
   - Tokens shown: marchant / la / Elle / en / musique / écoute / de
-  - Explanation: en + marchant at the end: at the same time.
+  - Explanation: en + marchant at the end: at the same time. En marchant, elle écoute de la musique is also correct.
 - **w37d01-g-e7** (mcq, grammar, topic: gerondif) — « En partant tôt, tu ne rates pas l’avion. » The gérondif here says…
   - Answer: **how / on what condition** (option 1 of 3: how / on what condition · a reason everyone knows · what happened before)
   - Explanation: By leaving early → the way to succeed.
@@ -124,7 +124,7 @@ Glossary: installé = installed (installer, week 36); le Rhônexpress = the tram
   - Explanation: Antoine de Saint-Exupéry, born in Lyon in 1900, author of Le Petit Prince.
 - **w37d01-l-dict1** (text, listening, topic: dictation) — Dictation: listen and write what you hear. Audio: “En attendant l’embarquement, j’ai acheté un livre.”.
   - Answer: **En attendant l’embarquement, j’ai acheté un livre.**
-  - Explanation: en attendant: two nasal [ɑ̃].
+  - Explanation: en attendant [ɑ̃.n‿a.tɑ̃.dɑ̃]: liaison en‿attendant, then three nasal [ɑ̃].
 
 ### Writing and speaking: your journey (production; 7 min / 9 min)
 
@@ -155,9 +155,9 @@ Model answer: J’apprends en écoutant la radio le matin, en lisant des livres 
 - **w37d01-c2** (text, vocabulary, topic: travel) — Complete: Linh a une place près du ___. (plane window) Frame: “Linh a une place près du ___.”.
   - Answer: **hublot**
   - Explanation: le hublot.
-- **w37d01-c3** (mcq, grammar, topic: passive) — Review from week 36: « Le mot de passe … lundi. »
+- **w37d01-c3** (mcq, grammar, topic: passive) — Review from week 36 (passive): « Le mot de passe … lundi par Thomas. »
   - Answer: **a été changé** (option 2 of 3: a changé · a été changé · a été changée)
-  - Explanation: le mot de passe (masculine) → a été changé.
+  - Explanation: par Thomas → passive; le mot de passe (masculine) → a été changé. (Without par Thomas, « Le mot de passe a changé » would also be correct French.)
 
 ---
 
@@ -218,7 +218,7 @@ Two clues: the gérondif starts with en (with a liaison [n] before a vowel: en�
 
 ### Pronunciation: en‿attendant (pronunciation; 8 min / 10 min)
 
-#### Two nasals, one liaison
+#### Nasals and liaison
 
 en‿attendant [ɑ̃.na.tɑ̃.dɑ̃] — three nasal [ɑ̃]. en‿écoutant [ɑ̃.ne.ku.tɑ̃]. en traversant [ɑ̃.tʁa.vɛʁ.sɑ̃] — no liaison before a consonant. Keep the [ɑ̃] open and nasal; don’t add a [ŋ] at the end.
 
@@ -327,9 +327,9 @@ AI review notes: Contrast connectors (alors que, tandis que, contrairement à, p
 | tandis que | — | — | [tɑ̃.di kə] | whereas (more written) | trong khi đó (văn viết hơn) | Les juillettistes partent en juillet, tandis que les aoûtiens attendent le mois d’août. |
 | contrairement à | — | — | [kɔ̃.tʁɛʁ.mɑ̃ a] | unlike, contrary to | trái với, khác với | Contrairement à Lyon, Hanoï ne dort jamais. |
 | par rapport à | — | — | [paʁ ʁa.pɔʁ a] | compared with, in relation to | so với | Par rapport à la Croix-Rousse, mon quartier est très bruyant. |
-| le juillettiste | m | juillettistes | [ʒɥi.jɛ.tist] | person who takes holidays in July | người đi nghỉ vào tháng bảy | Linh est juillettiste cette année. |
+| le juillettiste | m/f | juillettistes | [ʒɥi.jɛ.tist] | person who takes holidays in July (le juillettiste, la juillettiste) | người đi nghỉ vào tháng bảy (le juillettiste, la juillettiste) | Linh est juillettiste cette année. |
 | l’aoûtien / aoûtienne | m | aoûtiens / aoûtiennes | [a.u.sjɛ̃ / a.u.sjɛn] | person who takes holidays in August | người đi nghỉ vào tháng tám | Thu est aoûtienne : elle part le 1er août. |
-| le cycliste | m | cyclistes | [si.klist] | cyclist | người đi xe đạp, tay đua xe đạp | En juillet, les cyclistes du Tour de France traversent le pays. |
+| le cycliste | m/f | cyclistes | [si.klist] | cyclist (le cycliste, la cycliste) | người đi xe đạp, tay đua xe đạp (le cycliste, la cycliste) | En juillet, les cyclistes du Tour de France traversent le pays. |
 | la côte | f | côtes | [kot] | coast | bờ biển | En août, la moitié de la France est sur la côte ! |
 
 ### New words: whereas, unlike, July and August (vocab; 5 min / 7 min)
@@ -417,13 +417,13 @@ Annotations: la route = the road; les uns… les autres = some… the others; le
 - **w37d03-r-q7** (mcq, reading, topic: contrast) — In August, compared with the rest of the year, big cities are…
   - Answer: **calm** (option 2 of 3: busier · calm · closed)
   - Explanation: Par rapport au reste de l’année, les grandes villes sont calmes en août.
-#### Reading: Un e-mail de Thu — « Paris à la plage » (74 words, original)
+#### Reading: Un e-mail de Thu — « Paris à la plage » (73 words, original)
 
 > Ma chère Linh,
 >
 > Contrairement à toi, je suis aoûtienne : je travaille jusqu’au 30 juillet, et j’arrive à Hanoï le 2 août !
 >
-> En attendant, Paris est à la plage : depuis 2002, chaque été, la ville apporte du sable au bord de la Seine. On s’y promène en sortant du travail, alors que la mer est à plus de cent cinquante kilomètres !
+> En attendant, Paris est à la plage : depuis 2002, chaque été, la ville apporte du sable au bord de la Seine. On s’y promène en sortant du travail, alors que la mer est à plus de cent kilomètres !
 >
 > Dis à grand-mère de garder un bol de phở pour moi.
 >
@@ -789,7 +789,7 @@ Grammar topic: Week 37 summary: gérondif, contrast, adjectives that change mean
 | en + -ant | Elle a préparé le phở en chantant. | same subject; nous-stem + -ant; en étant, en ayant, en sachant |
 | alors que / tandis que | Il pleut à Lyon, alors qu’il fait 36 degrés à Hanoï. | + indicative |
 | contrairement à / par rapport à | Contrairement à Lyon, Hanoï ne dort jamais. | + noun or pronoun |
-| en revanche | En revanche, en Espagne, on dîne tard. | starts a new sentence |
+| en revanche | En revanche, en Espagne, on dîne tard. | usually at the start of a new sentence |
 | adjective before / after | ma propre chambre / une chambre propre | ancien, cher, grand, propre, dernier, pauvre |
 
 - **w37d06-g-e1** (mcq, grammar, topic: gerondif) — Elle a préparé le phở … (chanter)
@@ -808,9 +808,9 @@ Grammar topic: Week 37 summary: gérondif, contrast, adjectives that change mean
   - Answer: **tall** (option 2 of 3: great · tall · old)
   - Explanation: grand after the noun = tall.
 - **w37d06-g-e6** (order, grammar, topic: gerondif) — Put in order: “She learned French while cooking.”
-  - Answer: **Elle a appris le français en cuisinant**
+  - Answer: **Elle a appris le français en cuisinant** or **En cuisinant elle a appris le français**
   - Tokens shown: cuisinant / le / Elle / en / appris / français / a
-  - Explanation: en + cuisinant: two actions at once.
+  - Explanation: en + cuisinant: two actions at once. En cuisinant, elle a appris le français is also correct.
 
 ### Listening: three cities on one screen (listening; 9 min / 12 min)
 

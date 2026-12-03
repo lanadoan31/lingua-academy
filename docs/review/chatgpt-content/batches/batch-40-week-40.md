@@ -582,7 +582,7 @@ Outcomes:
 |---|---|---|---|---|---|---|
 | l’essai | m | essais | [e.sɛ] | an essay; also an attempt, a try | bài tiểu luận; cũng là sự thử | Montaigne a écrit les « Essais ». |
 | l’opéra | m | opéras | [ɔ.pe.ʁa] | opera; opera house | nhạc kịch; nhà hát lớn | L’Opéra de Hanoï a été inauguré en 1911. |
-| l’architecte | m | architectes | [aʁ.ʃi.tɛkt] | architect | kiến trúc sư | Bastien veut devenir architecte. |
+| l’architecte | m/f | architectes | [aʁ.ʃi.tɛkt] | architect (un architecte, une architecte) | kiến trúc sư (un architecte, une architecte) | Bastien veut devenir architecte. |
 | la façade | f | façades | [fa.sad] | front (of a building), façade | mặt tiền (của tòa nhà) | La façade de l’Opéra est très belle. |
 | s’inspirer de | — | — | [sɛ̃s.pi.ʁe] | to be inspired by, to draw on | lấy cảm hứng từ | Les architectes se sont inspirés de l’Opéra Garnier. |
 | attribuer | — | — | [a.tʁi.bɥe] | to attribute, to credit (something to someone) | gán cho, quy cho | On attribue souvent ce pont à Eiffel. |
@@ -647,7 +647,7 @@ Culture: in 1580 Michel de Montaigne, a nobleman from near Bordeaux who later be
   - Answer: **alors qu’** (option 1 of 3: alors qu’ · parce qu’ · pour qu’)
   - Explanation: Two facts side by side → alors que (contrast).
 - **w40d04-g-e8** (order, grammar, topic: cohesion) — Put in order: “Not only is the building beautiful, but it is also old.”
-  - Answer: **Non seulement le bâtiment est beau, mais il est aussi ancien**
+  - Answer: **Non seulement le bâtiment est beau, mais il est aussi ancien** or **Le bâtiment est non seulement beau, mais il est aussi ancien**
   - Tokens shown: mais / ancien / Non / est / le / aussi / beau, / seulement / il / bâtiment / est
   - Explanation: non seulement… mais aussi.
 - **w40d04-g-e9** (match, grammar, topic: b1-review) — Match each connector with its job.
@@ -1180,7 +1180,7 @@ Twenty-four questions: two for each of the twelve B1 strands (weeks 25–39), in
   - Answer: **dont** (option 2 of 3: que · dont · où)
   - Explanation: parler de → dont.
 - **w40d06-c18** (mcq, grammar, topic: relatives) — Week 33: C’est une ville … le marché est célèbre.
-  - Answer: **dont** (option 3 of 3: où · que · dont)
+  - Answer: **dont** (option 3 of 3: qui · que · dont)
   - Explanation: dont + le marché = whose market (possession).
 - **w40d06-c19** (mcq, grammar, topic: register) — Week 34: the closing of a formal email:
   - Answer: **Cordialement** (option 1 of 3: Cordialement · Bisous · À plus !)

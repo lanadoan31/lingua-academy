@@ -392,7 +392,7 @@ Two tips: listen for an extra consonant at the end (vienne, finisse, puisse) and
   - Explanation: [im sɑ̃bl] — the m is there: my opinion → est (indicative).
 - **w42d02-p-dict1** (text, listening, topic: dictation) — Dictation: listen and write what you hear. Audio: “Il semble qu’il y ait un problème avec le son.”.
   - Answer: **Il semble qu’il y ait un problème avec le son.** or **Il semble qu’il y ait un problème avec le son !**
-  - Explanation: il y ait [il.ja.ɛ] or [i.ljɛ]: the subjunctive of il y a.
+  - Explanation: il y ait [i.li.jɛ]: the subjunctive of il y a (il y a [i.li.ja] → qu’il y ait [ki.li.jɛ]).
 
 ### Speaking: questions after a talk (production; 5 min / 7 min)
 
@@ -638,7 +638,7 @@ Grammar topic: Judgement: il est normal / important / dommage / regrettable que 
 
 #### Two families of « il est … que »
 
-Monday: certainty vs doubt. Today: certainty vs judgement. When you judge a fact — normal, good, important, a pity, unacceptable — you colour it with your opinion: subjunctive. When you state that a fact is true, obvious or certain: indicative.
+Day 1: certainty vs doubt. Today: certainty vs judgement. When you judge a fact — normal, good, important, a pity, unacceptable — you colour it with your opinion: subjunctive. When you state that a fact is true, obvious or certain: indicative.
 
 | Judgement → subjunctive | Certainty → indicative |
 |---|---|
@@ -687,7 +687,7 @@ Culture inside the grammar: the French love to judge their own spelling. In 1990
   - Answer: **Il est temps que nous rentrions à la maison.**
   - Tokens shown: rentrions / à la maison. / que nous / Il est temps
   - Explanation: il est temps que + subjunctive: que nous rentrions.
-- **w42d04-g-e10** (mcq, grammar, topic: subjonctif) — Review (Wednesday): « Beaucoup de Français ont été tristes que Bernard Pivot … en 2024. » (mourir)
+- **w42d04-g-e10** (mcq, grammar, topic: subjonctif) — Review from day 3: « Beaucoup de Français ont été tristes que Bernard Pivot … en 2024. » (mourir)
   - Answer: **soit mort** (option 1 of 3: soit mort · était mort · est mort)
   - Explanation: A feeling about a past event → past subjunctive; mourir takes être: soit mort.
 
@@ -976,7 +976,7 @@ Model answer: Chez nous, au Têt, on fait attention à la première personne qui
 - **w42d05-c3** (mcq, grammar, topic: nuance) — « Sans doute » and « J’en doute » are…
   - Answer: **almost opposites: probably vs I doubt it** (option 2 of 3: synonyms · almost opposites: probably vs I doubt it · both rude)
   - Explanation: Sans doute = probably; j’en doute = I doubt it.
-- **w42d05-c4** (mcq, grammar, topic: subjonctif) — Review (Monday): « Je suis sûre qu’il … beau demain. »
+- **w42d05-c4** (mcq, grammar, topic: subjonctif) — Review from day 1: « Je suis sûre qu’il … beau demain. »
   - Answer: **fera** (option 2 of 3: fasse · fera · faire)
   - Explanation: Certainty → indicative: il fera.
 
@@ -1061,8 +1061,8 @@ Glossary: la jeunesse = youth (young people); un adversaire = an opponent; se se
   - Answer: **Tomorrow, 9 h in Grenoble / 14 h in Hanoi** (option 1 of 3: Tomorrow, 9 h in Grenoble / 14 h in Hanoi · Tuesday at 16 h · Tonight)
   - Explanation: demain… neuf heures à Grenoble, quatorze heures à Hanoï — five hours apart in summer.
 - **w42d06-l-dict1** (text, listening, topic: dictation) — Dictation: listen and write what you hear. Audio: “Il se peut qu’elles parlent d’orthographe.”.
-  - Answer: **Il se peut qu’elles parlent d’orthographe.**
-  - Explanation: il se peut que + subjunctive: parlent (same form as the present).
+  - Answer: **Il se peut qu’elles parlent d’orthographe.** or **Il se peut qu’elle parle d’orthographe.**
+  - Explanation: il se peut que + subjunctive: parlent (same form as the present). Heard alone, « qu’elle parle » sounds the same and is also accepted; here it is the two grandmothers: elles parlent.
 
 ### Reading: « Une semaine de doutes » (reading; 8 min / 10 min)
 

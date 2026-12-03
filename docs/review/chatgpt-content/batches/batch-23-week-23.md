@@ -32,7 +32,7 @@ Outcomes:
 | le chocolat | m | chocolats | [ʃɔ.kɔ.la] | chocolate | sô-cô-la | À Pâques, les enfants cherchent des œufs en chocolat. |
 | Joyeuses Pâques ! | — | — | [ʒwa.jøz pɑk] | Happy Easter! | Chúc mừng lễ Phục sinh! | Joyeuses Pâques ! Tu as trouvé des œufs ? |
 | férié / fériée | — | — | [fe.ʁje] | public-holiday (day off work) | (ngày) nghỉ lễ | Le lundi de Pâques est férié en France. |
-| l’artiste | m | artistes | [aʁ.tist] | artist | nghệ sĩ | C’est un artiste que j’aime beaucoup. |
+| l’artiste | m/f | artistes | [aʁ.tist] | artist (un artiste, une artiste) | nghệ sĩ (un artiste, une artiste) | C’est un artiste que j’aime beaucoup. |
 | le titre | m | titres | [titʁ] | title | tựa đề, nhan đề | J’ai oublié le titre de la chanson ! |
 | se souvenir (de) | — | — | [sə suv.niʁ] | to remember | nhớ (về) | Tu te souviens du titre ? — Non, je ne me souviens pas ! |
 
@@ -55,10 +55,10 @@ By the end of this lesson you can glue two sentences together: J’ai une amie. 
 
 | Pronoun | It replaces… | What follows it | Example |
 |---|---|---|---|
-| qui | the subject | a verb, directly | une personne qui travaille la nuit |
+| qui | the subject | its verb (only ne or an object pronoun can come in between) | une personne qui travaille la nuit |
 | que | the object | a subject + its verb | un gâteau que Léa fait |
 
-Before a vowel, que becomes qu’: un film qu’on adore, un artiste qu’elle aime. qui never changes: une amie qui arrive. Quick test: is the next word a verb? Then qui. Is it someone or something doing the action? Then que.
+Before a vowel, que becomes qu’: un film qu’on adore, un artiste qu’elle aime. qui never changes: une amie qui arrive. Quick test: is the next word the verb (or ne / me, te, le… before it: une amie qui m’aide)? Then qui. Is it someone or something doing the action? Then que.
 
 - Sofia est une amie qui travaille à l’hôpital. — Sofia is a friend who works at the hospital.
 - Le phở est un plat que la grand-mère de Bastien fait très bien. — Phở is a dish that Bastien’s grandmother makes very well.
@@ -189,7 +189,7 @@ Outcomes:
 |---|---|---|---|---|---|---|
 | l’émission | f | émissions | [e.mi.sjɔ̃] | programme, show (radio, TV) | chương trình (phát thanh, truyền hình) | C’est une émission que j’écoute tous les matins. |
 | le chanteur / chanteuse | m | chanteurs | [ʃɑ̃.tœʁ] | singer | ca sĩ | C’est un chanteur que tout le monde connaît. |
-| le peintre | m | peintres | [pɛ̃tʁ] | painter | họa sĩ | C’est un peintre qui aimait les jardins. |
+| le peintre | m/f | peintres | [pɛ̃tʁ] | painter (le peintre, la peintre) | họa sĩ (le peintre, la peintre) | C’est un peintre qui aimait les jardins. |
 | le gagnant / gagnante | m | gagnants | [ɡa.ɲɑ̃] | winner | người thắng cuộc | Le gagnant aura un petit cadeau. |
 | l’auditeur / auditrice | m | auditeurs | [o.di.tœʁ] | (radio) listener | thính giả | Un auditeur téléphone et donne la réponse. |
 | l’indice | m | indices | [ɛ̃.dis] | clue | gợi ý, manh mối | Un indice : c’est une tour qui est à Paris. |
@@ -316,7 +316,7 @@ Model answer: C’est le phở ! Un plat que j’adore et que je fais le dimanch
 
 ### Consolidation and review (consolidation; 7 min / 9 min)
 
-- **w23d02-c1** (mcq, grammar, topic: future) — Review from week 22: Le gagnant … deux places de cinéma. (avoir)
+- **w23d02-c1** (mcq, grammar, topic: future) — Review from week 22: Le gagnant … deux places de cinéma. (avoir, futur simple)
   - Answer: **aura** (option 2 of 3: a · aura · avait)
   - Explanation: The prize is still to come: il aura.
 - **w23d02-c2** (text, grammar, topic: relatives) — Complete: C’est une émission ___ pose des questions aux auditeurs. Frame: “C’est une émission ___ pose des questions aux auditeurs.”.
@@ -348,7 +348,7 @@ Outcomes:
 
 | French | Gender | Plural | IPA | English | Vietnamese | Example |
 |---|---|---|---|---|---|---|
-| le touriste | m | touristes | [tu.ʁist] | tourist | khách du lịch | En été, les touristes montent à Fourvière. |
+| le touriste | m/f | touristes | [tu.ʁist] | tourist (le touriste, la touriste) | khách du lịch (le touriste, la touriste) | En été, les touristes montent à Fourvière. |
 | le guide | m | guides | [ɡid] | guide (person or book) | hướng dẫn viên; sách hướng dẫn | Le guide raconte l’histoire du quartier. |
 | l’île | f | îles | [il] | island | hòn đảo | C’est une île où il n’y a pas de voitures. |
 | la rivière | f | rivières | [ʁi.vjɛʁ] | river | con sông | La Saône est la rivière qui traverse Lyon. |
@@ -382,12 +382,12 @@ After a noun, French says où, never quand: le jour où je suis arrivé (not le 
 | Not this | Say this | Why |
 |---|---|---|
 | le jour quand je suis arrivé | le jour où je suis arrivé | After a noun → où. |
-| la ville que j’habite | la ville où j’habite | You live IN the city (a place) → où. |
+| le quartier que je travaille | le quartier où je travaille | You work IN the neighbourhood (a place) → où. |
 | le café ou je travaille | le café où je travaille | où takes the accent; ou means “or”. |
 
-- **w23d03-g-e1** (mcq, grammar, topic: relatives) — La Croix-Rousse est le quartier … Sofia habite.
+- **w23d03-g-e1** (mcq, grammar, topic: relatives) — La Croix-Rousse est le quartier … Sofia fait ses courses le samedi.
   - Answer: **où** (option 2 of 3: que · où · qui)
-  - Explanation: She lives IN the neighbourhood → où.
+  - Explanation: She does her shopping IN the neighbourhood → où.
 - **w23d03-g-e2** (mcq, grammar, topic: relatives) — Je me souviens du jour … je suis arrivée à Lyon.
   - Answer: **où** (option 3 of 3: quand · que · où)
   - Explanation: After le jour → où, never quand.
@@ -471,7 +471,7 @@ Learner checklist: où after places AND after time words (le jour où). Never le
 - **w23d03-c2** (text, grammar, topic: relatives) — Complete: Je n’oublierai jamais le jour ___ j’ai parlé français pour la première fois. Frame: “Je n’oublierai jamais le jour ___ j’ai parlé français pour la première fois.”.
   - Answer: **où**
   - Explanation: After le jour → où.
-- **w23d03-c3** (mcq, grammar, topic: future) — Review from week 22: Cet été, Bastien nous … le quartier de sa grand-mère. (montrer)
+- **w23d03-c3** (mcq, grammar, topic: future) — Review from week 22: Cet été, Bastien nous … le quartier de sa grand-mère. (montrer, futur simple)
   - Answer: **montrera** (option 2 of 3: montre · montrera · a montré)
   - Explanation: This summer, still to come: il montrera.
 #### Coin culture: the beaches where history changed
@@ -547,7 +547,7 @@ parce que and car give the same information; car is more at home in writing, and
 - **w23d04-g-e3** (mcq, grammar, topic: connectors) — Il a quatre-vingt-dix ans ; …, il fait du vélo tous les jours.
   - Answer: **pourtant** (option 3 of 3: car · donc · pourtant)
   - Explanation: Surprising but true → pourtant.
-- **w23d04-g-e4** (text, grammar, topic: connectors) — Complete with one word: Pourquoi tu restes ? — ___ j’aime cet endroit ! Frame: “— ___ j’aime cet endroit !”.
+- **w23d04-g-e4** (text, grammar, topic: connectors) — Complete with the right linking word: Pourquoi tu restes ? — ___ j’aime cet endroit ! Frame: “— ___ j’aime cet endroit !”.
   - Answer: **Parce que** or **parce que**
   - Explanation: Answering pourquoi → parce que (never car).
 - **w23d04-g-e5** (order, grammar, topic: connectors) — Put the story in order: “First I read the clue, then I looked for the answer, finally I answered.”
@@ -695,9 +695,9 @@ Grammar topic: Recommending with qui, que, où (`g-recommend-relatives`)
 
 ### Pronunciation: one long ribbon (pronunciation; 8 min / 10 min)
 
-#### C’est‿un‿endroit‿où…
+#### C’est‿un‿endroit où…
 
-Guides speak in ribbons: C’est‿un‿endroit [sɛ.tœ̃.nɑ̃.dʁwa], les‿habitants [le.za.bi.tɑ̃], huit‿siècles [ɥi.sjɛkl — the t goes quiet]. Link the words; the sentence walks like a visitor, without stopping.
+Guides speak in ribbons: C’est‿un‿endroit [sɛ.tœ̃.nɑ̃.dʁwa], les‿habitants [le.za.bi.tɑ̃]; but huit siècles [ɥi.sjɛkl] — no liaison before a consonant, the t goes quiet. Link the words; the sentence walks like a visitor, without stopping.
 
 > Tip: Say the ladder: un endroit · c’est un endroit · c’est un endroit où on mange bien !
 
@@ -712,7 +712,7 @@ Guides speak in ribbons: C’est‿un‿endroit [sɛ.tœ̃.nɑ̃.dʁwa], les‿h
   - Explanation: [ki a]: qui + a (verb).
 - **w23d05-p-dict1** (text, listening, topic: dictation) — Dictation: listen and write what you hear. Audio: “C’est un endroit où on mange très bien.”.
   - Answer: **C’est un endroit où on mange très bien.**
-  - Explanation: c’est‿un‿endroit‿où: one ribbon.
+  - Explanation: c’est‿un‿endroit où: one ribbon.
 
 ### Speaking: the Vieux-Lyon tour (speaking; 13 min / 18 min)
 
@@ -723,7 +723,7 @@ Sunday 4 April. The Vieux-Lyon visit Mei proposed in week 20 finally happens —
 - **Hugo:** Bienvenue dans le Vieux-Lyon ! C’est le quartier le plus ancien de la ville — un quartier que les touristes adorent, mais que les habitants connaissent mieux. — _Welcome to Old Lyon! It’s the oldest neighbourhood in the city — a neighbourhood tourists love, but locals know better._
 - **Yuki:** Ces bâtiments sont très beaux ! Ils ont quel âge ? — _These buildings are very beautiful! How old are they?_
 - **Hugo:** Beaucoup ont cinq siècles. Regardez ces murs roses et jaunes : chaque pierre raconte le passé. — _Many are five centuries old. Look at these pink and yellow walls: every stone tells the past._
-- **Hugo:** Et voici une {{traboule|a-traboule}} — un petit chemin qui passe sous les maisons. Avant, c’était le chemin que les habitants prenaient quand il pleuvait. — _And here is a traboule — a little path that passes under the houses. In the old days, it was the way locals took when it rained._
+- **Hugo:** Et voici une {{traboule|a-traboule}} — un petit chemin qui passe sous les maisons. Avant, c’était le chemin que les habitants prenaient pour aller vite à la rivière. — _And here is a traboule — a little path that passes under the houses. In the old days, it was the way locals took to get quickly to the river._
 - **Yuki:** Au Japon aussi, il y a des petites rues qu’on ne trouve pas sur les cartes ! — _In Japan too, there are little streets you can’t find on the maps!_
 - **Hugo:** Dernière chose : l’église Saint-Jean, une église où Lyon fête ses grands moments depuis huit siècles. — _Last thing: Saint-Jean, a church where Lyon has celebrated its big moments for eight centuries._
 - **Linh:** Et maintenant, je vous recommande l’endroit que je préfère ici : le petit café qui fait le meilleur chocolat chaud du quartier ! — _And now I recommend my favourite place here: the little café that makes the best hot chocolate in the neighbourhood!_
@@ -735,8 +735,8 @@ Glossary: une traboule = a covered passageway through buildings, typical of Lyon
   - Answer: **the neighbourhood** (option 2 of 3: the tourists · the neighbourhood · the locals)
   - Explanation: The tourists adore IT, the neighbourhood.
 - **w23d05-s-q2** (mcq, listening, topic: relatives) — What was a traboule for, in the old days?
-  - Answer: **Walking under cover when it rained** (option 2 of 3: Hiding from tourists · Walking under cover when it rained · Selling stones)
-  - Explanation: le chemin que les habitants prenaient quand il pleuvait.
+  - Answer: **Getting quickly to the river** (option 2 of 3: Hiding from tourists · Getting quickly to the river · Selling stones)
+  - Explanation: le chemin que les habitants prenaient pour aller vite à la rivière.
 - **w23d05-s-q3** (mcq, listening, topic: relatives) — What does Linh recommend?
   - Answer: **A café with the best hot chocolate** (option 3 of 3: A view of the river · A bookshop · A café with the best hot chocolate)
   - Explanation: le petit café qui fait le meilleur chocolat chaud du quartier.
@@ -940,9 +940,9 @@ Ten questions on this week. Aim for at least eight correct. This is a self-check
 - **w23d06-c2** (mcq, grammar, topic: relatives) — C’est le gâteau … Léa fait pour les fêtes.
   - Answer: **que** (option 3 of 3: qui · où · que)
   - Explanation: Léa (a subject) follows → que.
-- **w23d06-c3** (text, grammar, topic: relatives) — Complete: Lyon est la ville ___ j’habite. Frame: “Lyon est la ville ___ j’habite.”.
+- **w23d06-c3** (text, grammar, topic: relatives) — Complete: Lyon est la ville ___ je travaille. Frame: “Lyon est la ville ___ je travaille.”.
   - Answer: **où**
-  - Explanation: I live THERE → où.
+  - Explanation: I work THERE → où.
 - **w23d06-c4** (mcq, grammar, topic: relatives) — Je me souviens du jour … nous avons visité le Vieux-Lyon.
   - Answer: **où** (option 2 of 3: quand · où · que)
   - Explanation: After le jour → où, never quand.

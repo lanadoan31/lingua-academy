@@ -26,21 +26,21 @@ What it checks: **French correctness** and **answer keys** of all 312 lessons (5
 
 | Batch | Week | Level | File |
 |---|---|---|---|
-| 01 | Week 01 | Pre-A1/A1 (Weeks 1–12) | `batches/batch-01-week-01.md` (85 KB) |
+| 01 | Week 01 | Pre-A1/A1 (Weeks 1–12) | `batches/batch-01-week-01.md` (88 KB) |
 | 02 | Week 02 | Pre-A1/A1 (Weeks 1–12) | `batches/batch-02-week-02.md` (65 KB) |
 | 03 | Week 03 | Pre-A1/A1 (Weeks 1–12) | `batches/batch-03-week-03.md` (52 KB) |
 | 04 | Week 04 | Pre-A1/A1 (Weeks 1–12) | `batches/batch-04-week-04.md` (65 KB) |
 | 05 | Week 05 | Pre-A1/A1 (Weeks 1–12) | `batches/batch-05-week-05.md` (61 KB) |
-| 06 | Week 06 | Pre-A1/A1 (Weeks 1–12) | `batches/batch-06-week-06.md` (62 KB) |
+| 06 | Week 06 | Pre-A1/A1 (Weeks 1–12) | `batches/batch-06-week-06.md` (63 KB) |
 | 07 | Week 07 | Pre-A1/A1 (Weeks 1–12) | `batches/batch-07-week-07.md` (65 KB) |
-| 08 | Week 08 | Pre-A1/A1 (Weeks 1–12) | `batches/batch-08-week-08.md` (61 KB) |
+| 08 | Week 08 | Pre-A1/A1 (Weeks 1–12) | `batches/batch-08-week-08.md` (62 KB) |
 | 09 | Week 09 | Pre-A1/A1 (Weeks 1–12) | `batches/batch-09-week-09.md` (61 KB) |
 | 10 | Week 10 | Pre-A1/A1 (Weeks 1–12) | `batches/batch-10-week-10.md` (56 KB) |
-| 11 | Week 11 | Pre-A1/A1 (Weeks 1–12) | `batches/batch-11-week-11.md` (60 KB) |
+| 11 | Week 11 | Pre-A1/A1 (Weeks 1–12) | `batches/batch-11-week-11.md` (61 KB) |
 | 12 | Week 12 | Pre-A1/A1 (Weeks 1–12) | `batches/batch-12-week-12.md` (71 KB) |
 | 13 | Week 13 | A2 (Weeks 13–24) | `batches/batch-13-week-13.md` (63 KB) |
 | 14 | Week 14 | A2 (Weeks 13–24) | `batches/batch-14-week-14.md` (63 KB) |
-| 15 | Week 15 | A2 (Weeks 13–24) | `batches/batch-15-week-15.md` (64 KB) |
+| 15 | Week 15 | A2 (Weeks 13–24) | `batches/batch-15-week-15.md` (65 KB) |
 | 16 | Week 16 | A2 (Weeks 13–24) | `batches/batch-16-week-16.md` (69 KB) |
 | 17 | Week 17 | A2 (Weeks 13–24) | `batches/batch-17-week-17.md` (62 KB) |
 | 18 | Week 18 | A2 (Weeks 13–24) | `batches/batch-18-week-18.md` (61 KB) |
@@ -48,16 +48,16 @@ What it checks: **French correctness** and **answer keys** of all 312 lessons (5
 | 20 | Week 20 | A2 (Weeks 13–24) | `batches/batch-20-week-20.md` (59 KB) |
 | 21 | Week 21 | A2 (Weeks 13–24) | `batches/batch-21-week-21.md` (61 KB) |
 | 22 | Week 22 | A2 (Weeks 13–24) | `batches/batch-22-week-22.md` (63 KB) |
-| 23 | Week 23 | A2 (Weeks 13–24) | `batches/batch-23-week-23.md` (64 KB) |
-| 24 | Week 24 | A2 (Weeks 13–24) | `batches/batch-24-week-24.md` (69 KB) |
-| 25 | Week 25 | B1 (Weeks 25–40) | `batches/batch-25-week-25.md` (67 KB) |
+| 23 | Week 23 | A2 (Weeks 13–24) | `batches/batch-23-week-23.md` (65 KB) |
+| 24 | Week 24 | A2 (Weeks 13–24) | `batches/batch-24-week-24.md` (70 KB) |
+| 25 | Week 25 | B1 (Weeks 25–40) | `batches/batch-25-week-25.md` (68 KB) |
 | 26 | Week 26 | B1 (Weeks 25–40) | `batches/batch-26-week-26.md` (70 KB) |
 | 27 | Week 27 | B1 (Weeks 25–40) | `batches/batch-27-week-27.md` (70 KB) |
 | 28 | Week 28 | B1 (Weeks 25–40) | `batches/batch-28-week-28.md` (69 KB) |
 | 29 | Week 29 | B1 (Weeks 25–40) | `batches/batch-29-week-29.md` (62 KB) |
 | 30 | Week 30 | B1 (Weeks 25–40) | `batches/batch-30-week-30.md` (67 KB) |
 | 31 | Week 31 | B1 (Weeks 25–40) | `batches/batch-31-week-31.md` (64 KB) |
-| 32 | Week 32 | B1 (Weeks 25–40) | `batches/batch-32-week-32.md` (67 KB) |
+| 32 | Week 32 | B1 (Weeks 25–40) | `batches/batch-32-week-32.md` (68 KB) |
 | 33 | Week 33 | B1 (Weeks 25–40) | `batches/batch-33-week-33.md` (67 KB) |
 | 34 | Week 34 | B1 (Weeks 25–40) | `batches/batch-34-week-34.md` (65 KB) |
 | 35 | Week 35 | B1 (Weeks 25–40) | `batches/batch-35-week-35.md` (70 KB) |
@@ -69,7 +69,7 @@ What it checks: **French correctness** and **answer keys** of all 312 lessons (5
 | 41 | Week 41 | B2 (Weeks 41–48) | `batches/batch-41-week-41.md` (98 KB) |
 | 42 | Week 42 | B2 (Weeks 41–48) | `batches/batch-42-week-42.md` (101 KB) |
 | 43 | Week 43 | B2 (Weeks 41–48) | `batches/batch-43-week-43.md` (92 KB) |
-| 44 | Week 44 | B2 (Weeks 41–48) | `batches/batch-44-week-44.md` (83 KB) |
+| 44 | Week 44 | B2 (Weeks 41–48) | `batches/batch-44-week-44.md` (84 KB) |
 | 45 | Week 45 | B2 (Weeks 41–48) | `batches/batch-45-week-45.md` (86 KB) |
 | 46 | Week 46 | B2 (Weeks 41–48) | `batches/batch-46-week-46.md` (75 KB) |
 | 47 | Week 47 | B2 (Weeks 41–48) | `batches/batch-47-week-47.md` (73 KB) |

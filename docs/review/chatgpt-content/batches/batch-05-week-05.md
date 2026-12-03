@@ -866,7 +866,7 @@ Glossary: blanc / blanche = white (for hair: white, grey); comme elle = like her
 - **w05d05-l-q2** (mcq, listening, topic: family) — Where do his grandparents live?
   - Answer: **In Grenoble** (option 1 of 3: In Grenoble · In Lyon · In Hanoi)
   - Explanation: à Grenoble, avec mon grand-père.
-- **w05d05-l-q3** (mcq, listening, topic: appearance) — How does Bastien look like his grandmother?
+- **w05d05-l-q3** (mcq, listening, topic: appearance) — In what way does Bastien look like his grandmother?
   - Answer: **He has dark eyes** (option 3 of 3: He is short · He has white hair · He has dark eyes)
   - Explanation: J’ai les yeux noirs, comme elle !
 - **w05d05-l-q4** (mcq, listening, topic: appearance) — Listen. What colour are her eyes? Audio: “Elle a les yeux verts.”.

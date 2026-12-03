@@ -109,7 +109,7 @@ Since a 1990 spelling reform, hyphens everywhere are also correct: soixante-et-o
   - Answer: **Le samedi, je danse.** (option 1 of 3: Le samedi, je danse. · Samedi, je danse. · Sur samedi, je danse.)
   - Explanation: Every Saturday: le samedi.
 - **w06d01-g-e9** (text, grammar, topic: days) — Translate: “Today is Wednesday.”
-  - Answer: **Aujourd’hui, c’est mercredi.** or **Aujourd’hui c’est mercredi.** or **Aujourd’hui, nous sommes mercredi.** or **Nous sommes mercredi.** or **On est mercredi.**
+  - Answer: **Aujourd’hui, c’est mercredi.** or **Aujourd’hui c’est mercredi.** or **Aujourd’hui, nous sommes mercredi.** or **Nous sommes mercredi.** or **On est mercredi.** or **Aujourd’hui, on est mercredi.** or **On est mercredi aujourd’hui.** or **Nous sommes mercredi aujourd’hui.** or **C’est mercredi aujourd’hui.**
   - Explanation: Aujourd’hui, c’est mercredi. (Also: Nous sommes mercredi.)
 
 ### Numbers 70 to 100 by ear (pronunciation; 10 min / 13 min)
@@ -125,7 +125,7 @@ soixante… starts every number from 60 to 79; quatre-vingt… starts every numb
 - quatre-vingt-dix [ka.tʁə.vɛ̃.dis]
 - cent [sɑ̃]
 
-> Tip: The t of vingt is silent in quatre-vingts and quatre-vingt-un: [ka.tʁə.vɛ̃.ɛ̃]. (In vingt et un, from 21 to 29, it is pronounced.)
+> Tip: The t of vingt is silent in quatre-vingts and quatre-vingt-un: [ka.tʁə.vɛ̃.ɛ̃]. (From 21 to 29 it is pronounced: vingt et un [vɛ̃.te.ɛ̃], vingt-deux [vɛ̃t.dø].)
 
 #### Listen and repeat: Listen and repeat
 
@@ -297,7 +297,7 @@ Timetables, films, shops and trains use the 24-hour clock, with plain minutes an
   - Answer: **et quart** or **quinze**
   - Explanation: et quart (or, more formally, quinze).
 - **w06d02-g-e4** (text, grammar, topic: time) — Write 12 h (daytime) in French: Il est ___. Frame: “Il est ___.”.
-  - Answer: **midi**
+  - Answer: **midi** or **douze heures**
   - Explanation: Il est midi.
 - **w06d02-g-e5** (text, grammar, topic: time) — Translate: “It’s one o’clock.”
   - Answer: **Il est une heure.**
@@ -345,7 +345,7 @@ On a Sunday in December, Linh phones her brother Nam.
 - **Linh:** Six heures de différence… Tu téléphones dimanche prochain, à la même heure ? — _Six hours’ difference… Will you call next Sunday, at the same time?_
 - **Nam:** D’accord ! À dimanche ! — _OK! See you on Sunday!_
 
-Glossary: Allô ? = Hello? (on the phone only); dimanche prochain = next Sunday; à la même heure = at the same time; le dîner = dinner (day 4)
+Glossary: Allô ? = Hello? (normally only on the phone); dimanche prochain = next Sunday; à la même heure = at the same time; le dîner = dinner (day 4)
 
 - **w06d02-l-q4** (mcq, listening, topic: time) — What time is it in Lyon?
   - Answer: **2 p.m.** (option 2 of 3: 8 p.m. · 2 p.m. · 6 a.m.)
@@ -405,7 +405,7 @@ Learner checklist: heure(s) after the number. une heure (singular), deux heures 
   - Answer: 8 h 15 = huit heures et quart; 8 h 30 = huit heures et demie; 7 h 45 = huit heures moins le quart; 0 h = minuit
   - Explanation: et quart, et demie, moins le quart, minuit.
 - **w06d02-c2** (text, grammar, topic: time) — Write 12 h 30 (daytime) in words: Il est ___. Frame: “Il est ___.”.
-  - Answer: **midi et demi** or **midi et demie** or **midi trente**
+  - Answer: **midi et demi** or **midi et demie** or **midi trente** or **douze heures trente**
   - Explanation: midi et demi (midi is masculine; et demie is also often seen).
 - **w06d02-c3** (mcq, vocabulary, topic: numbers) — Review from day 1: quatre-vingt-six = ?
   - Answer: **86** (option 3 of 3: 76 · 96 · 86)
@@ -509,7 +509,7 @@ Years from 2000: deux mille + number. 2026 = deux mille vingt-six. In a year: en
   - Answer: **On est le combien ?** (option 3 of 3: Il est quelle heure ? · Tu as quel âge ? · On est le combien ?)
   - Explanation: On est le combien ? — On est le 30.
 - **w06d03-g-e7** (order, grammar, topic: dates) — Put the words in order: “Christmas is on the 25th of December.”
-  - Answer: **Noël est le 25 décembre**
+  - Answer: **Noël est le 25 décembre** or **Le 25 décembre est Noël**
   - Tokens shown: décembre / le / Noël / 25 / est
   - Explanation: Noël est le 25 décembre.
 - **w06d03-g-e8** (mcq, listening, topic: dates) — Listen. Which date do you hear? Audio: “C’est le douze juillet.”.
@@ -707,7 +707,7 @@ By the end of this lesson you can read prices and describe your day hour by hour
   - Answer: **Je travaille de 9 h à 17 h.** or **Je travaille de 9h à 17h.** or **Je travaille de 9 heures à 17 heures.** or **Je travaille de neuf heures à dix-sept heures.** or **Je travaille de neuf heures à cinq heures.**
   - Explanation: Je travaille de 9 h à 17 h. — de… à… for from… to….
 - **w06d04-g-e9** (order, grammar, topic: routine) — Put the words in order: “I get home at six.”
-  - Answer: **Je rentre à la maison à six heures**
+  - Answer: **Je rentre à la maison à six heures** or **À six heures je rentre à la maison** or **Je rentre à six heures à la maison**
   - Tokens shown: six / maison / Je / à / heures / rentre / la / à
   - Explanation: Je rentre à la maison à six heures.
 - **w06d04-g-e10** (mcq, listening, topic: numbers) — Listen. How much is it? Audio: “Ça fait trois cent quatre-vingts euros.”.
@@ -850,7 +850,7 @@ Je voudrais (I would like) is the polite way to ask for something. Learn it as a
 | À quelle heure tu es libre à ? | Tu es libre à quelle heure ? | Only one à. |
 
 - **w06d05-g-e1** (order, grammar, topic: frequency) — Put the words in order: “I always work on Mondays.”
-  - Answer: **Je travaille toujours le lundi**
+  - Answer: **Je travaille toujours le lundi** or **Le lundi je travaille toujours**
   - Tokens shown: lundi / toujours / Je / le / travaille
   - Explanation: Je travaille toujours le lundi. — toujours after the verb.
 - **w06d05-g-e2** (mcq, grammar, topic: frequency) — Choose the correct sentence.
@@ -860,7 +860,7 @@ Je voudrais (I would like) is the polite way to ask for something. Learn it as a
   - Answer: **Tu es libre vendredi ?** (option 1 of 3: Tu es libre vendredi ? · Tu es gratuit vendredi ? · Tu as libre vendredi ?)
   - Explanation: être libre = to be free, available.
 - **w06d05-g-e4** (text, grammar, topic: frequency) — Translate: “Usually, I have dinner at eight.”
-  - Answer: **D’habitude, je dîne à huit heures.** or **D’habitude je dîne à huit heures.** or **D’habitude, je dîne à 20 h.** or **D’habitude, je dîne à vingt heures.**
+  - Answer: **D’habitude, je dîne à huit heures.** or **D’habitude je dîne à huit heures.** or **D’habitude, je dîne à 20 h.** or **D’habitude, je dîne à 20h.** or **D’habitude, je dîne à 20 heures.** or **D’habitude, je dîne à vingt heures.** or **Je dîne d’habitude à huit heures.**
   - Explanation: D’habitude, je dîne à huit heures.
 - **w06d05-g-e5** (mcq, grammar, topic: time) — Your friend asks: “Rendez-vous à quelle heure ?” You answer:
   - Answer: **À trois heures.** (option 3 of 3: Samedi. · Au cinéma. · À trois heures.)
@@ -869,7 +869,7 @@ Je voudrais (I would like) is the polite way to ask for something. Learn it as a
   - Answer: **Je voudrais un rendez-vous, s’il vous plaît.** (option 1 of 3: Je voudrais un rendez-vous, s’il vous plaît. · Tu es libre, docteur ? · Rendez-vous à trois heures !)
   - Explanation: Polite: Je voudrais un rendez-vous, s’il vous plaît.
 - **w06d05-g-e7** (text, grammar, topic: frequency) — Translate: “When is the class?” (informal)
-  - Answer: **Le cours, c’est quand ?** or **Le cours est quand ?** or **C’est quand, le cours ?**
+  - Answer: **Le cours, c’est quand ?** or **Le cours est quand ?** or **C’est quand, le cours ?** or **Quand est le cours ?**
   - Explanation: Le cours, c’est quand ?
 
 ### Listening: arranging to meet (listening; 9 min / 12 min)
@@ -1011,7 +1011,7 @@ Grammar topic: Week 6 grammar review (`g-w06-review`)
   - Answer: **Le dimanche, je cuisine.** (option 2 of 3: Dimanche, je cuisine. · Le dimanche, je cuisine. · En dimanche, je cuisine.)
   - Explanation: Every Sunday: le dimanche.
 - **w06d06-g-e7** (order, grammar, topic: frequency) — Put the words in order: “She often has lunch at noon.”
-  - Answer: **Elle déjeune souvent à midi**
+  - Answer: **Elle déjeune souvent à midi** or **À midi elle déjeune souvent** or **Souvent elle déjeune à midi**
   - Tokens shown: midi / souvent / Elle / à / déjeune
   - Explanation: Elle déjeune souvent à midi.
 - **w06d06-g-e8** (text, grammar, topic: er-verbs) — Complete with commencer: Nous ___ à huit heures. Frame: “Nous ___ à huit heures.”.
@@ -1119,7 +1119,7 @@ Ten questions. Aim for at least seven correct. This is a self-check for practice
   - Answer: **3 h 30** (option 1 of 3: 3 h 30 · 2 h 30 · 3 h 15)
   - Explanation: trois heures et demie = 3 h 30.
 - **w06d06-c5** (text, grammar, topic: time) — Translate: “It’s noon.”
-  - Answer: **Il est midi.**
+  - Answer: **Il est midi.** or **Il est douze heures.**
   - Explanation: Il est midi.
 - **w06d06-c6** (mcq, grammar, topic: dates) — “In July” is…
   - Answer: **en juillet** (option 3 of 3: le juillet · à juillet · en juillet)
@@ -1131,7 +1131,7 @@ Ten questions. Aim for at least seven correct. This is a self-check for practice
   - Answer: **Il arrive toujours à l’heure.** (option 1 of 2: Il arrive toujours à l’heure. · Il toujours arrive à l’heure.)
   - Explanation: toujours after the verb.
 - **w06d06-c9** (text, grammar, topic: frequency) — Translate: “Are you free on Saturday?” (tu)
-  - Answer: **Tu es libre samedi ?** or **Est-ce que tu es libre samedi ?**
+  - Answer: **Tu es libre samedi ?** or **Est-ce que tu es libre samedi ?** or **Es-tu libre samedi ?**
   - Explanation: Tu es libre samedi ?
 - **w06d06-c10** (mcq, grammar, topic: possessives) — Review from week 5: Linh téléphone à … parents.
   - Answer: **ses** (option 3 of 3: sa · son · ses)

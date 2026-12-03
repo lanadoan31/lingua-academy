@@ -22,12 +22,12 @@ AI review notes: diriger and the noun aide caught as untaught and rewritten; exa
 
 | French | Gender | Plural | IPA | English | Vietnamese | Example |
 |---|---|---|---|---|---|---|
-| formel / formelle | — | — | [fɔʁ.mɛl] | formal | trang trọng | Avec vous, madame et une phrase complète : le message est formel. |
+| formel / formelle | — | — | [fɔʁ.mɛl] | formal | trang trọng | Avec « vous », « madame » et des phrases complètes, le message est formel. |
 | familier / familière | — | — | [fa.mi.lje] | informal, colloquial | thân mật, suồng sã | « Salut, ça roule ? » — c’est très familier. |
 | le boulot | m | boulots | [bu.lo] | work, job (informal) | công việc (thân mật) | Le travail au bureau, le boulot au café : deux mots, une vie. |
 | le chef / cheffe | m | chefs | [ʃɛf] | boss, head, chief | sếp, trưởng | Mme Petit est la cheffe du bureau — Linh la vouvoie. |
 | l’emploi | m | emplois | [ɑ̃.plwa] | job, employment | việc làm | Omar aime son emploi, mais il rêve de son propre restaurant. |
-| le salaire | m | salaires | [sa.lɛʁ] | salary, pay | tiền lương | On ne parle pas de salaire au premier rendez-vous de travail — c’est la tradition française. |
+| le salaire | m | salaires | [sa.lɛʁ] | salary, pay | tiền lương | En France, on parle peu de son salaire, même avec ses amis. |
 | l’examinateur / examinatrice | m | examinateurs | [ɛɡ.za.mi.na.tœʁ] | examiner | giám khảo | À l’oral, on dit vous à l’examinateur — toujours. |
 
 ### New words: the world of work (vocab; 6 min / 8 min)
@@ -73,7 +73,7 @@ The vous map: strangers, shops and offices, your boss, your teacher (Mme Dubois 
   - Answer: **familière** (option 2 of 3: formelle · familière · professionnelle)
   - Explanation: Very informal — friends only.
 - **w34d01-g-e3** (text, grammar, topic: register) — Make it formal: « Je veux un jour de congé. » → « Je ___ un jour de congé. » Frame: “Je ___ un jour de congé.”.
-  - Answer: **voudrais**
+  - Answer: **voudrais** or **aimerais** or **souhaiterais**
   - Explanation: The week-10 politeness conditional — now a work tool.
 - **w34d01-g-e4** (mcq, grammar, topic: register) — Un collègue propose : « On se tutoie ? » Cela veut dire :
   - Answer: **Let’s say tu to each other** (option 1 of 3: Let’s say tu to each other · Let’s work together · Let’s have lunch)
@@ -82,7 +82,7 @@ The vous map: strangers, shops and offices, your boss, your teacher (Mme Dubois 
   - Answer: **Je vous remercie de votre réponse.** (option 3 of 3: C’est super, merci ! · À plus ! · Je vous remercie de votre réponse.)
   - Explanation: vous + remercier — the formal thank-you.
 - **w34d01-g-e6** (order, grammar, topic: register) — Put the formal question in order: “Could you repeat, please?”
-  - Answer: **Est-ce que vous pouvez répéter s’il vous plaît**
+  - Answer: **Est-ce que vous pouvez répéter s’il vous plaît** or **S’il vous plaît est-ce que vous pouvez répéter**
   - Tokens shown: répéter / vous / Est-ce / s’il / pouvez / que / vous / plaît
   - Explanation: The full formal shape.
 - **w34d01-g-e7** (mcq, grammar, topic: register) — Mme Dubois dit vous à ses élèves adultes. Les élèves…
@@ -96,7 +96,8 @@ The vous map: strangers, shops and offices, your boss, your teacher (Mme Dubois 
 Monday 14 June, in class. Two days before the written exam, Mme Dubois opens the register chapter — the exam’s quiet weapon.
 
 - **Mme Dubois:** Dernière leçon avant mercredi ! Ce soir, un secret d’examen : le registre. Votre français a deux costumes — le familier pour les amis, le formel pour le travail… et pour l’oral de la semaine prochaine. — _Last lesson before Wednesday! Tonight, an exam secret: register. Your French has two outfits — informal for friends, formal for work… and for next week’s oral._
-- **Anna:** Alors « Salut, ça va ? » à l’examinateur… — Exactement le problème, Anna ! À l’oral : « Bonjour madame » ou « Bonjour monsieur », et vous, du premier au dernier mot. — _So “Salut, ça va?” to the examiner… — Exactly the problem, Anna! In the oral: “Bonjour madame” or “Bonjour monsieur”, and vous, from the first word to the last._
+- **Anna:** Alors « Salut, ça va ? » à l’examinateur… — _So “Salut, ça va?” to the examiner…_
+- **Mme Dubois:** Exactement le problème, Anna ! À l’oral : « Bonjour madame » ou « Bonjour monsieur », et vous, du premier au dernier mot. — _Exactly the problem, Anna! In the oral: “Bonjour madame” or “Bonjour monsieur”, and vous, from the first word to the last._
 - **Linh:** Au bureau, je connais ce costume : avec Mme Petit, c’est vous, bonjour madame, je voudrais. Mais au café, avec Karim, tout change — salut, le boulot, un truc ! — _At the office I know that outfit: with Mme Petit it’s vous, bonjour madame, je voudrais. But at the café, with Karim, everything changes — salut, le boulot, un truc!_
 - **Mme Dubois:** Parfait, Linh — vous changez de costume sans y penser. Minh, un test : votre chef vous propose « on se tutoie ? ». Vous répondez… — _Perfect, Linh — you change outfits without thinking about it. Minh, a test: your boss offers “on se tutoie?”. You answer…_
 - **Minh:** « Avec plaisir ! » Et après, je peux dire tu. Mais c’est le chef qui ouvre la porte — pas moi. — _“With pleasure!” And after that, I can say tu. But the boss opens that door — not me._
@@ -239,7 +240,8 @@ Tuesday 15 June, at the office. The office is hiring a summer intern to cover Ju
 - **Mme Petit:** Bonjour madame, merci d’être venue. Vous êtes étudiante en informatique, c’est bien ça ? Asseyez-vous, je vous en prie. — _Good morning, thank you for coming. You are a computer-science student, is that right? Please, have a seat._
 - **La candidate:** Bonjour madame, merci pour votre temps. Oui, et je cherche un poste pour l’été — votre offre demande l’anglais, et je parle aussi l’espagnol. — _Good morning, thank you for your time. Yes, and I am looking for a summer position — your offer asks for English, and I also speak Spanish._
 - **Mme Petit:** Très bien. Notre stagiaire, Linh, prend ses congés en juillet. Nous embauchons donc pour un mois : les e-mails, le téléphone, les dossiers. Est-ce que vous avez des questions ? — _Very good. Our intern, Linh, takes her leave in July. So we are hiring for one month: emails, the phone, the files. Do you have any questions?_
-- **La candidate:** Une seule : qui va m’expliquer le travail ? — Linh, justement. C’est la personne dont les messages sont les plus clairs du bureau. Elle vous apprendra tout la dernière semaine de juin. — _Just one: who will explain the work to me? — Linh, as it happens. She is the person whose messages are the clearest in the office. She will teach you everything in the last week of June._
+- **La candidate:** Une seule : qui va m’expliquer le travail ? — _Just one: who will explain the work to me?_
+- **Mme Petit:** Linh, justement. C’est la personne dont les messages sont les plus clairs du bureau. Elle vous apprendra tout la dernière semaine de juin. — _Linh, as it happens. She is the person whose messages are the clearest in the office. She will teach you everything in the last week of June._
 - **Mme Petit:** Nous vous écrirons cette semaine. Merci beaucoup, madame — bonne journée ! — _We will write to you this week. Thank you very much — have a good day!_
 
 Glossary: Asseyez-vous, je vous en prie. = Please, have a seat — very formal politeness.; justement = as it happens, precisely; clair / claire = clear
@@ -474,7 +476,7 @@ AI review notes: le poste taught as the gender twin of week 9's la poste with a 
 |---|---|---|---|---|---|---|
 | la formule | f | formules | [fɔʁ.myl] | formula, set phrase | công thức, câu mẫu | La formule de politesse ferme la lettre comme une porte. |
 | la salutation | f | salutations | [sa.ly.ta.sjɔ̃] | greeting; (plural) regards | lời chào; (số nhiều) lời chào trân trọng | « Salutations distinguées » — la formule la plus habillée. |
-| le destinataire | m | destinataires | [dɛs.ti.na.tɛʁ] | recipient, addressee | người nhận | Avant d’envoyer, vérifie le destinataire — bonne personne, bon registre ! |
+| le destinataire | m/f | destinataires | [dɛs.ti.na.tɛʁ] | recipient, addressee (le destinataire, la destinataire) | người nhận (le destinataire, la destinataire) | Avant d’envoyer, vérifie le destinataire — bonne personne, bon registre ! |
 | la pièce jointe | f | pièces jointes | [pjɛs ʒwɛ̃t] | attachment (email) | tệp đính kèm | Mon CV est en pièce jointe. |
 | recevoir | — | — | [ʁə.sə.vwaʁ] | to receive | nhận | Vous recevrez notre réponse avant vendredi. |
 
@@ -518,7 +520,7 @@ Yesterday you read the five floors; today you build them. One floor at a time: O
   - Answer: **Cordialement,** (option 2 of 3: Bises · Cordialement, · Je vous prie d’agréer, Madame, mes salutations distinguées.)
   - Explanation: The grand formula is for official letters; Cordialement does the daily work.
 - **w34d04-g-e4** (text, grammar, topic: correspondence) — Dress the request: « Je veux un congé » → « Je ___ vous demander un congé. » Frame: “Je ___ vous demander un congé.”.
-  - Answer: **voudrais**
+  - Answer: **voudrais** or **aimerais** or **souhaiterais**
   - Explanation: je voudrais + infinitive — the formal request.
 - **w34d04-g-e5** (order, grammar, topic: correspondence) — Put the floors in order (top to bottom).
   - Answer: **Objet Madame la demande Cordialement la signature**
@@ -538,7 +540,7 @@ Yesterday you read the five floors; today you build them. One floor at a time: O
 >
 > Avant mon départ, je préparerai tout pour la nouvelle stagiaire : je lui apprendrai le téléphone, les e-mails et les dossiers pendant la dernière semaine de juin. Vous recevrez aussi, en pièce jointe, une petite liste de mes dossiers de l’été.
 >
-> Je vous remercie de votre réponse et je reste à votre disposition pour en parler quand vous voulez.
+> Je vous remercie de votre réponse et je reste à votre disposition pour en parler quand vous le souhaitez.
 >
 > Cordialement,
 >
@@ -644,7 +646,7 @@ When someone offers « On se tutoie ? », the music of the answer is: accept war
 | Not this | Say this | Why |
 |---|---|---|
 | (au chef) On se tutoie ? | (attendre l’offre du chef) | The gift of tu travels downwards or sideways, never upwards. |
-| Bonjour madame Petit. | Bonjour, madame. | In speech as in letters: madame without the family name is the safe form. |
+| Salut, monsieur ! | Bonjour, monsieur. | salut belongs to the tu world; monsieur and madame call for bonjour. |
 
 - **w34d05-g-e1** (mcq, grammar, topic: register) — Un collègue de ton âge propose : « On se tutoie ? » Tu réponds :
   - Answer: **« Avec plaisir ! Alors, tu travailles ici depuis quand ? »** (option 2 of 3: « Non. » · « Avec plaisir ! Alors, tu travailles ici depuis quand ? » · « Peut-être, madame. »)
@@ -680,9 +682,12 @@ Friday 18 June, at the café. The orals start Monday, so Bastien plays examiner 
 
 - **Bastien:** Mesdames, messieurs, bonsoir. Ce soir, je ne suis pas Bastien : je suis Monsieur l’Examinateur. Yuki, entrez, je vous en prie. Asseyez-vous. — _Ladies and gentlemen, good evening. Tonight I am not Bastien: I am Mister Examiner. Yuki, come in, please. Have a seat._
 - **Yuki:** Bonjour monsieur… euh, bonsoir monsieur ! Merci. Je suis prête pour votre question. — _Good morning sir… er, good evening sir! Thank you. I am ready for your question._
-- **Bastien:** Très bien, madame. Parlez-moi de votre quartier. — Et Yuki parle : la Croix-Rousse, le marché, la médiathèque… trois minutes, tout en vous, pas un seul salut ! — _Very well, madam. Tell me about your neighbourhood. — And Yuki speaks: the Croix-Rousse, the market, the library… three minutes, all in vous, not a single salut!_
-- **Karim:** Et à la fin, Yuki, tu dis quoi ? — « Merci beaucoup, monsieur. Bonne soirée. » — Parfait ! Et après, seulement après, tu peux crier avec tes amis ! — _And at the end, Yuki, what do you say? — “Thank you very much, sir. Have a good evening.” — Perfect! And after, only after, you can shout with your friends!_
-- **Linh:** Mon tour ! Mais Bastien, il y a un grand sourire sous le tablier… — Silence, madame. Monsieur l’Examinateur n’a jamais de sourire. Bon… presque jamais. — _My turn! But Bastien, there is a big smile under the apron… — Silence, madam. Mister Examiner never has a smile. Well… almost never._
+- **Bastien:** Très bien, madame. Parlez-moi de votre quartier. — Et Yuki parle : la Croix-Rousse, le marché, la médiathèque… trois minutes, vous du début à la fin, pas un seul salut ! — _Very well, madam. Tell me about your neighbourhood. — And Yuki speaks: the Croix-Rousse, the market, the library… three minutes, vous from start to finish, not a single salut!_
+- **Karim:** Et à la fin, Yuki, tu dis quoi ? — _And at the end, Yuki, what do you say?_
+- **Yuki:** « Merci beaucoup, monsieur. Bonne soirée. » — _“Thank you very much, sir. Have a good evening.”_
+- **Karim:** Parfait ! Et après, seulement après, tu peux crier avec tes amis ! — _Perfect! And after, only after, you can shout with your friends!_
+- **Linh:** Mon tour ! Mais Bastien, il y a un grand sourire sous le tablier… — _My turn! But Bastien, there is a big smile under the apron…_
+- **Bastien:** Silence, madame. Monsieur l’Examinateur n’a jamais de sourire. Bon… presque jamais. — _Silence, madam. Mister Examiner never has a smile. Well… almost never._
 
 Glossary: le tablier = the apron; crier = to shout
 
@@ -800,7 +805,7 @@ Saturday 19 June, at the café. The written exam is behind them, the orals start
 
 - **Karim:** Alors, les champions de l’écrit ! Un café formel ou un café familier ? — Les deux, chef ! — _So, champions of the written exam! A formal coffee or an informal coffee? — Both, chef!_
 - **Linh:** Cette semaine, j’ai tout fait : une demande de congé en costume formel pour Mme Petit, et cent messages en jean pour vous. Ma main change de registre toute seule maintenant ! — _This week I did everything: a leave request in a formal suit for Mme Petit, and a hundred messages in jeans for you. My hand changes register by itself now!_
-- **Minh:** Et lundi, l’oral. Il faut que je sois en vous du premier au dernier mot. Bonjour madame… merci monsieur… Je répète devant mon miroir — mon miroir me vouvoie aussi ! — _And Monday, the oral. I must be in vous from the first word to the last. Bonjour madame… merci monsieur… I practise in front of my mirror — my mirror says vous to me too!_
+- **Minh:** Et lundi, l’oral. Il faut que je dise vous du premier au dernier mot. Bonjour madame… merci monsieur… Je répète devant mon miroir — mon miroir me vouvoie aussi ! — _And Monday, the oral. I must say vous from the first word to the last. Bonjour madame… merci monsieur… I practise in front of my mirror — my mirror says vous to me too!_
 - **Linh:** Et j’ai une bonne nouvelle formelle : Mme Petit a écrit à Camille — le bureau l’embauche pour juillet ! Ma remplaçante arrive lundi 28, et c’est moi qui lui apprendrai tout. — _And I have a formal piece of good news: Mme Petit wrote to Camille — the office is hiring her for July! My replacement arrives Monday the 28th, and I am the one who will teach her everything._
 - **Karim:** Et moi, une nouvelle familière : lundi soir, c’est la fête de la musique ! Toute la ville chante — et à 21 h, place du marché, on écoute les trois histoires du concours — et deux sont de notre table ! Mais d’abord, vos oraux ! — _And me, an informal piece of news: Monday evening is the fête de la musique! The whole town sings — and at 9 p.m., place du marché, we listen to the contest’s three stories — and two are from our table! But first, your orals!_
 
@@ -815,8 +820,8 @@ Glossary: le miroir = the mirror; le remplaçant / la remplaçante = the replace
 - **w34d06-l-q3** (mcq, listening, topic: exams) — What begins Monday — twice?
   - Answer: **The orals, and in the evening the fête de la musique** (option 1 of 3: The orals, and in the evening the fête de la musique · The written exam and a trip · Nothing)
   - Explanation: les oraux le jour, la fête de la musique le soir.
-- **w34d06-l-dict1** (text, listening, topic: dictation) — Dictation: listen and write what you hear. Audio: “À l’oral, il faut que je sois en vous du premier au dernier mot.”.
-  - Answer: **À l’oral, il faut que je sois en vous du premier au dernier mot.**
+- **w34d06-l-dict1** (text, listening, topic: dictation) — Dictation: listen and write what you hear. Audio: “À l’oral, il faut que je dise vous du premier au dernier mot.”.
+  - Answer: **À l’oral, il faut que je dise vous du premier au dernier mot.**
   - Explanation: Minh’s Monday rule.
 
 ### Reading check: Mme Petit’s answer (reading; 8 min / 10 min)
@@ -854,7 +859,7 @@ Annotations: l’accord = the agreement, the yes; mériter = to deserve
 
 Week in review, both outfits (50–70 words): two sentences to a friend about your week (informal), then a two-sentence formal note to your teacher asking one question about the oral — five floors not needed, but vous, one je voudrais, and a closing.
 
-Model answer: Salut ! Quelle semaine — l’écrit mercredi, les glaces au parc après, et maintenant je parle à mon miroir en vous. — Madame, je voudrais vous poser une question : à l’oral, est-ce que nous pouvons demander de répéter la question ? Je vous remercie. Cordialement, Minh Tran
+Model answer: Salut ! Quelle semaine — l’écrit mercredi, les glaces au parc après, et maintenant je dis vous à mon miroir. — Madame, je voudrais vous poser une question : à l’oral, est-ce que nous pouvons demander de répéter la question ? Je vous remercie. Cordialement, Minh Tran
 
 Automatic hints check: The informal half; The formal request; The formal close.
 

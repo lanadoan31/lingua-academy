@@ -59,7 +59,7 @@ Take the infinitive and add the endings of avoir: -ai, -as, -a, -ons, -ez, -ont.
 | vous | -ez | vous parlerez | vous prendrez |
 | ils / elles | -ont | ils parleront | elles prendront |
 
-Two futures, two jobs: the futur proche (week 11: je vais partir) for what is close and already decided; the futur simple for further plans, dreams and promises: Un jour, je visiterai le Vietnam. Ce soir, je vais dormir tôt.
+Two futures, two main jobs: the futur proche (week 11: je vais partir) mostly for what is close and already decided; the futur simple for further plans, dreams and promises: Un jour, je visiterai le Vietnam. Ce soir, je vais dormir tôt.
 
 - L’été prochain, nous visiterons Grenoble. — Next summer we will visit Grenoble.
 - Tu réussiras ton examen, c’est sûr ! — You will pass your exam, for sure!
@@ -76,16 +76,16 @@ Two futures, two jobs: the futur proche (week 11: je vais partir) for what is cl
 - **w22d01-g-e1** (mcq, grammar, topic: future) — Un jour, j’… près de la mer. (habiter)
   - Answer: **habiterai** (option 1 of 3: habiterai · habiterais · habite)
   - Explanation: infinitive + -ai: j’habiterai.
-- **w22d01-g-e2** (text, grammar, topic: future) — Complete with finir: Tu ___ tes études dans deux ans. Frame: “Tu ___ tes études dans deux ans.”.
+- **w22d01-g-e2** (text, grammar, topic: future) — Complete with finir in the futur simple: Tu ___ tes études dans deux ans. Frame: “Tu ___ tes études dans deux ans.”.
   - Answer: **finiras**
   - Explanation: finir + -as: tu finiras.
-- **w22d01-g-e3** (mcq, grammar, topic: future) — Nous … le train de 8 h. (prendre)
+- **w22d01-g-e3** (mcq, grammar, topic: future) — Nous … le train de 8 h. (prendre, futur simple)
   - Answer: **prendrons** (option 2 of 3: prendrions · prendrons · prenons)
   - Explanation: prendre drops the e: nous prendrons.
 - **w22d01-g-e4** (text, grammar, topic: future) — Complete with réussir: Elle ___ sûrement son examen. Frame: “Elle ___ sûrement son examen.”.
   - Answer: **réussira**
   - Explanation: réussir + -a.
-- **w22d01-g-e5** (mcq, grammar, topic: future) — Ils … leur maison l’année prochaine. (vendre)
+- **w22d01-g-e5** (mcq, grammar, topic: future) — Ils … leur maison l’année prochaine. (vendre, futur simple)
   - Answer: **vendront** (option 1 of 3: vendront · vendrons · vendent)
   - Explanation: ils + -ont: vendront.
 - **w22d01-g-e6** (mcq, grammar, topic: future) — Proche ou simple ? « Attention, tu … tomber ! »
@@ -94,11 +94,11 @@ Two futures, two jobs: the futur proche (week 11: je vais partir) for what is cl
 - **w22d01-g-e7** (mcq, grammar, topic: future) — Proche ou simple ? « Un jour, mes parents … la France. »
   - Answer: **visiteront** (option 2 of 3: vont visiter · visiteront · visitaient)
   - Explanation: A distant dream → futur simple: ils visiteront.
-- **w22d01-g-e8** (text, grammar, topic: future) — Complete with écouter: Promis, j’___ le professeur ! Frame: “Promis, j’___ le professeur !”.
+- **w22d01-g-e8** (text, grammar, topic: future) — Complete with écouter in the futur simple: Promis, j’___ le professeur ! Frame: “Promis, j’___ le professeur !”.
   - Answer: **écouterai**
   - Explanation: écouter + -ai.
 - **w22d01-g-e9** (order, grammar, topic: future) — Put the words in order: “One day I will speak French very well.”
-  - Answer: **Un jour je parlerai très bien français**
+  - Answer: **Un jour je parlerai très bien français** or **je parlerai très bien français Un jour** or **Un jour je parlerai français très bien**
   - Tokens shown: parlerai / bien / Un / français / je / très / jour
   - Explanation: un jour + futur simple.
 
@@ -162,7 +162,7 @@ Model answer: Dans dix ans, j’habiterai près de la mer, je travaillerai trois
 - **w22d01-c1** (match, grammar, topic: future) — Match each subject with the right future of parler.
   - Answer: je = parlerai; tu = parleras; elle = parlera; nous = parlerons; ils = parleront
   - Explanation: Infinitive + the endings of avoir.
-- **w22d01-c2** (text, grammar, topic: future) — Complete with attendre: Je t’___ devant le cinéma à 20 h. Frame: “Je t’___ devant le cinéma à 20 h.”.
+- **w22d01-c2** (text, grammar, topic: future) — Complete with attendre in the futur simple: Je t’___ devant le cinéma à 20 h. Frame: “Je t’___ devant le cinéma à 20 h.”.
   - Answer: **attendrai**
   - Explanation: attendre drops the e: j’attendrai.
 - **w22d01-c3** (mcq, grammar, topic: object-pronouns) — Review from week 21: Ce rêve ? Je … raconte à tout le monde !
@@ -220,10 +220,10 @@ The endings never change; only the stem does: être → je serai · avoir → j�
 
 > Tip: il y a → il y aura; il pleut → il pleuvra; il faut → il faudra. Three impersonal futures in one breath!
 
-- **w22d02-g-e1** (mcq, grammar, topic: future) — Demain, il … beau dans le sud. (faire)
+- **w22d02-g-e1** (mcq, grammar, topic: future) — Demain, il … beau dans le sud. (faire, futur simple)
   - Answer: **fera** (option 1 of 3: fera · ferait · fait)
   - Explanation: faire → je ferai: il fera.
-- **w22d02-g-e2** (text, grammar, topic: future) — Complete with être: Nous ___ à Grenoble cet été. Frame: “Nous ___ à Grenoble cet été.”.
+- **w22d02-g-e2** (text, grammar, topic: future) — Complete with être in the futur simple: Nous ___ à Grenoble cet été. Frame: “Nous ___ à Grenoble cet été.”.
   - Answer: **serons**
   - Explanation: être → je serai, nous serons.
 - **w22d02-g-e3** (mcq, grammar, topic: future) — Il y … des orages ce soir. (avoir)
@@ -232,7 +232,7 @@ The endings never change; only the stem does: être → je serai · avoir → j�
 - **w22d02-g-e4** (text, grammar, topic: future) — Complete with aller: Un jour, j’___ au Japon. Frame: “Un jour, j’___ au Japon.”.
   - Answer: **irai**
   - Explanation: aller → j’irai.
-- **w22d02-g-e5** (mcq, grammar, topic: future) — L’année prochaine, tu … venir avec nous au Vietnam ? (pouvoir)
+- **w22d02-g-e5** (mcq, grammar, topic: future) — L’année prochaine, tu … venir avec nous au Vietnam ? (pouvoir, futur simple)
   - Answer: **pourras** (option 2 of 3: peux · pourras · pourra)
   - Explanation: pouvoir → je pourrai: tu pourras.
 
@@ -278,9 +278,9 @@ Glossary: le pique-nique = the picnic; la place = room, space (week 9)
 
 ### Pronunciation: the double r of the future (pronunciation; 8 min / 10 min)
 
-#### verra, pourra: hold the r
+#### verra, pourra: two r’s, one sound
 
-voir and pouvoir double the r in the future: je verrai [vɛ.ʁe], je pourrai [pu.ʁe]. Don’t confuse je verrai (will see) with le verre (the glass)! And hear the pair: je ferai [fə.ʁe] (future) vs je fais [fɛ] (present).
+voir and pouvoir write a double r in the future, but you say a single [ʁ]: je verrai [vɛ.ʁe], je pourrai [pu.ʁe]. Don’t confuse je verrai (will see) with le verre (the glass)! And hear the pair: je ferai [fə.ʁe] (future) vs je fais [fɛ] (present).
 
 > Tip: Say the ladder aloud: je serai · j’aurai · j’irai · je ferai · je viendrai · je verrai · je pourrai · je devrai.
 
@@ -323,7 +323,7 @@ Learner checklist: si + present, then the future. si + il → s’il.
 - **w22d02-c1** (mcq, grammar, topic: future) — L’été prochain, Bastien nous … chez sa grand-mère. (inviter)
   - Answer: **invitera** (option 1 of 3: invitera · viendra · ira)
   - Explanation: inviter → invitera.
-- **w22d02-c2** (text, grammar, topic: future) — Complete with devoir: Nous ___ partir avant l’orage. Frame: “Nous ___ partir avant l’orage.”.
+- **w22d02-c2** (text, grammar, topic: future) — Complete with devoir in the futur simple: Nous ___ partir avant l’orage. Frame: “Nous ___ partir avant l’orage.”.
   - Answer: **devrons**
   - Explanation: devoir → je devrai: nous devrons.
 - **w22d02-c3** (mcq, grammar, topic: weather) — Review from week 11: Aujourd’hui, il … beau. (present!)
@@ -381,16 +381,16 @@ Two kinds of texts live in the futur simple: predictions (the horoscope, the for
 
 > Tip: Horoscopes speak to vous and love three topics: l’amour, le travail, la santé — and a mysterious belle rencontre.
 
-- **w22d03-g-e1** (mcq, grammar, topic: future) — Horoscope : « Vous … une semaine formidable ! » (avoir)
+- **w22d03-g-e1** (mcq, grammar, topic: future) — Horoscope : « Vous … une semaine formidable ! » (avoir, futur simple)
   - Answer: **aurez** (option 2 of 3: avez · aurez · auriez)
   - Explanation: avoir → vous aurez.
-- **w22d03-g-e2** (text, grammar, topic: future) — Complete with faire: Jeudi, vous ___ une belle rencontre. Frame: “Jeudi, vous ___ une belle rencontre.”.
+- **w22d03-g-e2** (text, grammar, topic: future) — Complete with faire in the futur simple: Jeudi, vous ___ une belle rencontre. Frame: “Jeudi, vous ___ une belle rencontre.”.
   - Answer: **ferez**
   - Explanation: faire → ferez.
-- **w22d03-g-e3** (mcq, grammar, topic: future) — La ville … mille arbres en 2030. (planter)
+- **w22d03-g-e3** (mcq, grammar, topic: future) — La ville … mille arbres en 2030. (planter, futur simple)
   - Answer: **plantera** (option 2 of 3: plante · plantera · planteront)
   - Explanation: la ville (singular) → plantera.
-- **w22d03-g-e4** (text, grammar, topic: future) — Complete with être: Les nouveaux bus ___ électriques. Frame: “Les nouveaux bus ___ électriques.”.
+- **w22d03-g-e4** (text, grammar, topic: future) — Complete with être in the futur simple: Les nouveaux bus ___ électriques. Frame: “Les nouveaux bus ___ électriques.”.
   - Answer: **seront**
   - Explanation: être → ils seront.
 
@@ -421,7 +421,7 @@ Annotations: Poissons = Pisces; Bélier = Aries; Taureau = Taurus; recevoir (vou
   - Explanation: The futur simple endings.
 #### Reading: Notre ville en 2030 (96 words, original)
 
-> À quoi ressemblera notre ville dans cinq ans ? Voici trois grands projets.
+> À quoi ressemblera notre ville dans quelques années ? Voici trois grands projets.
 >
 > Les transports : en 2030, tous les bus seront électriques, et une nouvelle ligne de tram ira du centre-ville jusqu’à l’hôpital. Le trajet durera douze minutes.
 >
@@ -462,10 +462,10 @@ Learner checklist: Futur simple throughout; horoscopes use vous. Irregular stems
 
 ### Consolidation and review (consolidation; 8 min / 10 min)
 
-- **w22d03-c1** (mcq, grammar, topic: future) — En 2030, vous … traverser la ville à vélo. (pouvoir)
+- **w22d03-c1** (mcq, grammar, topic: future) — En 2030, vous … traverser la ville à vélo. (pouvoir, futur simple)
   - Answer: **pourrez** (option 2 of 3: pouvez · pourrez · pourront)
   - Explanation: pouvoir → vous pourrez.
-- **w22d03-c2** (text, grammar, topic: future) — Complete with coûter: Les vélos ___ moins cher. Frame: “Les vélos ___ moins cher.”.
+- **w22d03-c2** (text, grammar, topic: future) — Complete with coûter in the futur simple: Les vélos ___ moins cher. Frame: “Les vélos ___ moins cher.”.
   - Answer: **coûteront**
   - Explanation: coûter + -ont: ils coûteront.
 - **w22d03-c3** (mcq, grammar, topic: comparisons) — Review from week 18: La ville de demain sera … verte que la ville d’aujourd’hui. (+)
@@ -502,7 +502,7 @@ AI review notes: A '___ .' frame (space before the full stop) rewritten; a fer-�
 | l’entreprise | f | entreprises | [ɑ̃.tʁə.pʁiz] | company, business | công ty, doanh nghiệp | Plus tard, Linh travaillera dans une grande entreprise. |
 | décider (de) | — | — | [de.si.de] | to decide (to) | quyết định | Lyon ou Hanoï ? Nous déciderons ensemble. |
 | le jardin | m | jardins | [ʒaʁ.dɛ̃] | garden | khu vườn | Dans dix ans, nous aurons un jardin et deux chats. |
-| l’adulte | m | adultes | [a.dylt] | adult | người lớn, người trưởng thành | Les enfants d’aujourd’hui seront les adultes de 2040. |
+| l’adulte | m/f | adultes | [a.dylt] | adult (un adulte, une adulte) | người lớn, người trưởng thành (un adulte, une adulte) | Les enfants d’aujourd’hui seront les adultes de 2040. |
 | propre | — | — | [pʁɔpʁ] | own (before the noun); clean (after) | riêng (trước danh từ); sạch (sau danh từ) | Minh aura son propre café. |
 
 ### New words: the life you will build (vocab; 6 min / 8 min)
@@ -525,7 +525,7 @@ By the end of this lesson you can build full sentences about your future: when s
 | Pattern | Rule | Example |
 |---|---|---|
 | quand + futur, futur | Both verbs in the future. English says “when I AM thirty”; French says “when I WILL BE thirty”. | Quand j’aurai trente ans, j’habiterai près de la mer. |
-| si + présent, futur | The condition stays in the present; only the result is in the future. Never si + futur. | Si je gagne assez d’argent, j’achèterai un appartement. |
+| si + présent, futur | The condition stays in the present; only the result is in the future. Never si + futur when si means “if”. | Si je gagne assez d’argent, j’achèterai un appartement. |
 
 si + il → s’il: S’il pleut, nous resterons chez Léa. (si + elle does not change: si elle vient…) The two halves can swap: Nous resterons chez Léa s’il pleut.
 
@@ -549,19 +549,19 @@ si + il → s’il: S’il pleut, nous resterons chez Léa. (si + elle does not 
   - Answer: **déménagerons**
   - Explanation: quand + future in both halves: nous déménagerons.
 - **w22d04-g-e4** (order, grammar, topic: future) — Put the words in order: “If it rains, we will stay at Léa’s.”
-  - Answer: **S’il pleut nous resterons chez Léa**
+  - Answer: **S’il pleut nous resterons chez Léa** or **nous resterons chez Léa S’il pleut**
   - Tokens shown: nous / pleut / chez / S’il / Léa / resterons
   - Explanation: S’il pleut, nous resterons chez Léa.
 - **w22d04-g-e5** (mcq, grammar, topic: future) — Choose the correct sentence:
   - Answer: **Si j’ai le temps, je viendrai.** (option 2 of 2: Si j’aurai le temps, je viendrai. · Si j’ai le temps, je viendrai.)
   - Explanation: The condition stays in the present: si j’ai.
-- **w22d04-g-e6** (text, grammar, topic: future) — Complete with se marier: Mes cousins ___ l’été prochain. Frame: “Mes cousins ___ l’été prochain.”.
+- **w22d04-g-e6** (text, grammar, topic: future) — Complete with se marier in the futur simple: Mes cousins ___ l’été prochain. Frame: “Mes cousins ___ l’été prochain.”.
   - Answer: **se marieront**
   - Explanation: Reflexive future: ils se marieront.
 - **w22d04-g-e7** (mcq, grammar, topic: future) — Quand Yuki … bien français, elle cherchera un travail à Lyon. (parler)
   - Answer: **parlera** (option 3 of 3: parle · a parlé · parlera)
   - Explanation: quand + future: parlera (si would take the present).
-- **w22d04-g-e8** (text, grammar, topic: future) — Complete with déménager: Si je ne trouve pas de travail ici, je ___ à Paris. Frame: “Si je ne trouve pas de travail ici, je ___ à Paris.”.
+- **w22d04-g-e8** (text, grammar, topic: future) — Complete with déménager in the futur simple: Si je ne trouve pas de travail ici, je ___ à Paris. Frame: “Si je ne trouve pas de travail ici, je ___ à Paris.”.
   - Answer: **déménagerai**
   - Explanation: The result is in the future: je déménagerai.
 
@@ -569,7 +569,7 @@ si + il → s’il: S’il pleut, nous resterons chez Léa. (si + elle does not 
 
 #### Reading: Ma vie dans dix ans (par Minh) (84 words, original)
 
-> Dans dix ans, j’aurai trente ans et j’habiterai près de la mer, au Vietnam ou en France. Lyon ou Hué ? Je déciderai plus tard !
+> Dans dix ans, j’aurai trente ans et j’habiterai près de la mer, au Vietnam ou en France. Marseille ou Hué ? Je déciderai plus tard !
 >
 > J’aurai mon propre café. Le matin, je ferai des gâteaux ; le soir, je fermerai tôt pour regarder la mer. Ma sœur Hoa travaillera peut-être avec moi — elle décidera.
 >
@@ -612,13 +612,13 @@ Learner checklist: After quand, both verbs in the future. After si, the present 
 
 ### Consolidation and review (consolidation; 8 min / 11 min)
 
-- **w22d04-c1** (mcq, grammar, topic: future) — Review from day 2: Demain, il … beau, dit la météo. (faire)
+- **w22d04-c1** (mcq, grammar, topic: future) — Review from day 2: Demain, il … beau, dit la météo. (faire, futur simple)
   - Answer: **fera** (option 2 of 3: fait · fera · faisait)
   - Explanation: faire → il fera.
 - **w22d04-c2** (text, grammar, topic: future) — Complete with avoir: Dans dix ans, Minh ___ trente ans. Frame: “Dans dix ans, Minh ___ trente ans.”.
   - Answer: **aura**
   - Explanation: avoir → il aura.
-- **w22d04-c3** (mcq, grammar, topic: reflexives) — Review from week 17: Dimanche prochain, nous … tard. (se lever)
+- **w22d04-c3** (mcq, grammar, topic: reflexives) — Review from week 17: Dimanche prochain, nous … tard. (se lever, futur simple)
   - Answer: **nous lèverons** (option 2 of 3: nous levons · nous lèverons · nous sommes levés)
   - Explanation: Reflexive in the future: nous nous lèverons.
 #### Coin culture: the Olympic Games
@@ -689,13 +689,13 @@ To stay careful, French answers a promise with on verra (we’ll see — voir, d
 - **w22d05-g-e2** (mcq, grammar, topic: future) — Il a promis … venir avant 19 h.
   - Answer: **de** (option 3 of 3: que · à · de)
   - Explanation: An infinitive follows → promettre de + infinitive.
-- **w22d05-g-e3** (text, grammar, topic: future) — Complete with tenir: Tu verras, je ___ ma promesse ! Frame: “Tu verras, je ___ ma promesse !”.
+- **w22d05-g-e3** (text, grammar, topic: future) — Complete with tenir in the futur simple: Tu verras, je ___ ma promesse ! Frame: “Tu verras, je ___ ma promesse !”.
   - Answer: **tiendrai**
   - Explanation: tenir, like venir: je tiendrai.
 - **w22d05-g-e4** (mcq, grammar, topic: future) — A careful answer to a big promise:
   - Answer: **On verra !** (option 1 of 3: On verra ! · Jamais ! · Au revoir !)
   - Explanation: on verra = we’ll see (the future of voir, day 2).
-- **w22d05-g-e5** (text, grammar, topic: future) — Complete with organiser: Pas de problème : on ___ tout en mai. Frame: “Pas de problème : on ___ tout en mai.”.
+- **w22d05-g-e5** (text, grammar, topic: future) — Complete with organiser in the futur simple: Pas de problème : on ___ tout en mai. Frame: “Pas de problème : on ___ tout en mai.”.
   - Answer: **organisera**
   - Explanation: on + future: on organisera.
 
@@ -727,7 +727,7 @@ je parlais (imparfait) ends in [ɛ]. je parlerai (futur) ends in [e] and has an 
 Wednesday evening after class, at Karim’s café. The talk turns to summer.
 
 - **Léa:** L’examen de la classe sera en juin… et après : les vacances ! Vous ferez quoi, cet été ? — _The class exam will be in June… and after that: holidays! What will you do this summer?_
-- **Linh:** D’abord, je réviserai beaucoup. Après l’examen, je passerai trois semaines à Hanoï — je n’ai pas vu ma famille depuis octobre ! — _First, I’ll revise a lot. After the exam, I’ll spend three weeks in Hanoi — I haven’t seen my family since October!_
+- **Linh:** D’abord, je réviserai beaucoup. Après l’examen, je passerai un mois à Hanoï — je n’ai pas vu ma famille depuis octobre ! — _First, I’ll revise a lot. After the exam, I’ll spend a month in Hanoi — I haven’t seen my family since October!_
 - **Minh:** Moi, j’irai à Hué en août. Hoa m’attendra à l’aéroport… si elle n’oublie pas ! — _Me, I’ll go to Hue in August. Hoa will wait for me at the airport… if she doesn’t forget!_
 - **Bastien:** Et avant les départs, j’ai un projet : quand l’examen sera fini, je vous emmènerai tous à Grenoble. Ma grand-mère fera son phở — c’est promis ! — _And before everyone leaves, I have a plan: when the exam is over, I’ll take you all to Grenoble. My grandmother will make her phở — that’s a promise!_
 - **Léa:** Tu promets beaucoup, toi ! Tu tiendras ta promesse ? — _You promise a lot! Will you keep your promise?_
@@ -771,7 +771,7 @@ Model answer: Au Japon ? Tu tiendras ta promesse, vraiment ? Bon, d’accord… 
 
 ### Consolidation and review (consolidation; 9 min / 12 min)
 
-- **w22d05-c1** (mcq, grammar, topic: future) — Bastien … sa promesse, c’est sûr. (tenir)
+- **w22d05-c1** (mcq, grammar, topic: future) — Bastien … sa promesse, c’est sûr. (tenir, futur simple)
   - Answer: **tiendra** (option 2 of 3: tient · tiendra · a tenu)
   - Explanation: Looking ahead: il tiendra (like viendra).
 - **w22d05-c2** (text, grammar, topic: future) — Complete with se baigner: Cet été, nous ___ tous les jours. Frame: “Cet été, nous ___ tous les jours.”.
@@ -820,20 +820,20 @@ Today you review the whole futur simple — forms, irregular stems, quand, si �
 - **w22d06-g-e1** (mcq, grammar, topic: future) — Dans dix ans, Minh … son propre café. (avoir)
   - Answer: **aura** (option 1 of 3: aura · avoir · avait)
   - Explanation: avoir → il aura.
-- **w22d06-g-e2** (text, grammar, topic: future) — Complete with réussir: Si tu révises, tu ___ en juin. Frame: “Si tu révises, tu ___ en juin.”.
+- **w22d06-g-e2** (text, grammar, topic: future) — Complete with réussir in the futur simple: Si tu révises, tu ___ en juin. Frame: “Si tu révises, tu ___ en juin.”.
   - Answer: **réussiras**
   - Explanation: The result is in the future: tu réussiras.
 - **w22d06-g-e3** (mcq, grammar, topic: future) — Quand Linh … à Hanoï, sa famille sera à l’aéroport. (arriver)
   - Answer: **arrivera** (option 2 of 3: arrive · arrivera · est arrivée)
   - Explanation: quand + future in both halves: elle arrivera.
-- **w22d06-g-e4** (mcq, grammar, topic: future) — Ce week-end, vous … voir la mer. (pouvoir)
+- **w22d06-g-e4** (mcq, grammar, topic: future) — Ce week-end, vous … voir la mer. (pouvoir, futur simple)
   - Answer: **pourrez** (option 3 of 3: pouvez · pourriez · pourrez)
   - Explanation: pouvoir → vous pourrez.
-- **w22d06-g-e5** (text, grammar, topic: future) — Complete with emmener: Bastien nous ___ à Grenoble cet été. Frame: “Bastien nous ___ à Grenoble cet été.”.
+- **w22d06-g-e5** (text, grammar, topic: future) — Complete with emmener in the futur simple: Bastien nous ___ à Grenoble cet été. Frame: “Bastien nous ___ à Grenoble cet été.”.
   - Answer: **emmènera**
   - Explanation: emmener → il emmènera, with è.
 - **w22d06-g-e6** (order, grammar, topic: future) — Put the words in order: “When I’m an adult, I will travel.”
-  - Answer: **Quand je serai adulte, je voyagerai**
+  - Answer: **Quand je serai adulte, je voyagerai** or **je voyagerai Quand je serai adulte,**
   - Tokens shown: je / voyagerai / Quand / adulte, / serai / je
   - Explanation: Quand je serai adulte, je voyagerai.
 - **w22d06-g-e7** (mcq, grammar, topic: future) — Choose the correct sentence:
@@ -936,13 +936,13 @@ Model answer: Demain matin, il y aura des nuages. L’après-midi, il fera beau 
 
 Ten questions on this week. Aim for at least eight correct. This is a self-check for practice, not an official or scored test; review any lesson where you miss more than one question.
 
-- **w22d06-c1** (mcq, grammar, topic: future) — Demain, nous … nos devoirs ensemble. (finir)
+- **w22d06-c1** (mcq, grammar, topic: future) — Demain, nous … nos devoirs ensemble. (finir, futur simple)
   - Answer: **finirons** (option 2 of 3: finissons · finirons · finissions)
   - Explanation: Regular future: nous finirons.
 - **w22d06-c2** (mcq, grammar, topic: future) — L’année prochaine, Sofia … au Japon. (aller)
-  - Answer: **ira** (option 1 of 3: ira · allait · va aller)
-  - Explanation: aller → elle ira (allait is the imparfait).
-- **w22d06-c3** (text, grammar, topic: weather) — Complete with avoir: Ce soir, il y ___ un orage. Frame: “Ce soir, il y ___ un orage.”.
+  - Answer: **ira** (option 1 of 3: ira · allait · est allée)
+  - Explanation: aller → elle ira (allait is the imparfait, est allée the passé composé).
+- **w22d06-c3** (text, grammar, topic: weather) — Complete with avoir in the futur simple: Ce soir, il y ___ un orage. Frame: “Ce soir, il y ___ un orage.”.
   - Answer: **aura**
   - Explanation: il y a → il y aura.
 - **w22d06-c4** (mcq, grammar, topic: future) — Quand je … adulte, j’aurai un jardin. (être)
@@ -954,7 +954,7 @@ Ten questions on this week. Aim for at least eight correct. This is a self-check
 - **w22d06-c6** (mcq, listening, topic: future) — Listen. Past or future? Audio: “Quand j’étais petit, je jouais dans la rue.”.
   - Answer: **Past — je jouais** (option 1 of 2: Past — je jouais · Future — je jouerai)
   - Explanation: [ʒu.ɛ], no extra syllable: jouais, the imparfait.
-- **w22d06-c7** (text, grammar, topic: future) — Complete with venir: Yuki ___ au pique-nique dimanche. Frame: “Yuki ___ au pique-nique dimanche.”.
+- **w22d06-c7** (text, grammar, topic: future) — Complete with venir in the futur simple: Yuki ___ au pique-nique dimanche. Frame: “Yuki ___ au pique-nique dimanche.”.
   - Answer: **viendra**
   - Explanation: venir → elle viendra.
 - **w22d06-c8** (mcq, grammar, topic: future) — Je te promets … je viendrai.

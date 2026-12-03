@@ -794,7 +794,7 @@
           "model": "Les canuts travaillaient dans des ateliers dans lesquels les métiers à tisser occupaient presque toute la place. Ils avaient beau travailler quinze heures par jour, ils restaient pauvres. Je ne pense pas que leur révolte ait été inutile : si les fabricants avaient respecté le tarif, les ouvriers ne seraient pas descendus dans la rue. Loin d’être oubliés, ils sont aujourd’hui le symbole du quartier.",
           "hints": [
             {
-              "re": "(?<![a-zà-ÿœ])(ne pense pas qu|ne crois pas qu|doute qu|semble qu|possible qu|nie qu|craign)",
+              "re": "(?<![a-zà-ÿœ])(ne pens[a-zà-ÿ]* pas qu|ne cro[a-zà-ÿ]* pas qu|dout[a-zà-ÿ]* qu|semble qu|possible qu|nie qu|craign)",
               "label": {
                 "en": "A subjunctive trigger.",
                 "vi": "Một yếu tố kích hoạt subjonctif."
@@ -805,7 +805,7 @@
               }
             },
             {
-              "re": "(?<![a-zà-ÿœ])(si |s[’']ils? )[^.;]*(avai|étai)",
+              "re": "(?<![a-zà-ÿœ])(si |s[’']ils? )[^.;]*(avais|avait|avions|aviez|avaient|étais|était|étions|étiez|étaient)",
               "label": {
                 "en": "si + plus-que-parfait.",
                 "vi": "si + plus-que-parfait."

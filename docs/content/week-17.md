@@ -99,7 +99,7 @@ Negative: ne comes before the pronoun — Je ne me lève pas tôt. With aller + 
   - Answer: **se brossent** (option 1 of 3: se brossent · se brosse · brossent)
   - Explanation: elles se brossent les dents.
 - **w17d01-g-e9** (order, grammar, topic: reflexives) — Put the words in order: “What time do you (vous) get up?”
-  - Answer: **Vous vous levez à quelle heure ?**
+  - Answer: **Vous vous levez à quelle heure ?** or **À quelle heure vous vous levez ?**
   - Tokens shown: levez / quelle / Vous / à / ? / vous / heure
   - Explanation: Vous vous levez à quelle heure ?
 
@@ -283,7 +283,7 @@ Glossary: Quoi ? = What?; Bonne idée ! = Good idea!
 
 #### Small sounds, big differences
 
-je me is said [ʒəm], tu te [tyt], nous nous [nu.nu], vous vous [vu.vu] — doubled little words are normal! Before a vowel you hear [m], [t], [s] glued to the verb: je m’habille [ʒə ma.bij], il s’appelle [il sa.pɛl].
+In everyday speech, je me is often said [ʒəm], tu te [tyt], nous nous [nu.nu], vous vous [vu.vu] — doubled little words are normal! Before a vowel you hear [m], [t], [s] glued to the verb: je m’habille [ʒə ma.bij], il s’appelle [il sa.pɛl].
 
 > Tip: Mind the vowel pair è [ɛ] / a [a]: je me lève (I get up) and je me lave (I wash) differ by one sound!
 
@@ -754,7 +754,7 @@ Saturday, 8:40 a.m. Mei and Kenji are going to the Croix-Rousse market — but K
 - **Mei:** Paresseux ! Tu t’es levé à 10 h ! — _Lazy! You got up at 10!_
 - **Kenji:** Eh oui, la grasse matinée du samedi. En semaine, je me lève à 6 h 30, moi ! — _Well yes, the Saturday lie-in. On weekdays I get up at 6:30, I’ll have you know!_
 - **Mei:** Allez, habille-toi ! Et chut — Sofia dort, elle a travaillé cette nuit. — _Come on, get dressed! And quiet — Sofia’s sleeping, she worked last night._
-- **Kenji:** D’accord, d’accord. Ne te lève pas du pied gauche, Mei ! — _OK, OK. Don’t get up on the wrong side of the bed, Mei!_
+- **Kenji:** D’accord, d’accord. Tu t’es levée du pied gauche, Mei ? — _OK, OK. Did you get up on the wrong side of the bed, Mei?_
 
 Glossary: Eh oui = Well, yes; D’accord = OK, all right (week 11)
 

@@ -251,8 +251,8 @@ Culture: French pupils learn early to « annoncer le plan » — to say at the s
   - Answer: **Merci de votre attention** (option 3 of 3: Dans un premier temps · Passons à · Merci de votre attention)
   - Explanation: Thank, then invite questions.
 - **w39d02-g-e5** (mcq, grammar, topic: presentations) — Dans un premier temps…, dans un … temps…
-  - Answer: **second** (option 2 of 3: deuxième · second · autre)
-  - Explanation: The fixed pair: dans un premier temps / dans un second temps.
+  - Answer: **second** (option 2 of 3: seconde · second · autre)
+  - Explanation: The usual pair: dans un premier temps / dans un second temps (dans un deuxième temps is also correct). temps is masculine: second, not seconde.
 
 ### Listening: Mei rehearses « Versailles » (listening; 15 min / 20 min)
 
@@ -763,7 +763,7 @@ Savoir-vivre: in France, saying « je ne sais pas, je vais vérifier » after a 
   - Explanation: répondre à + the question.
 - **w39d05-g-e3** (mcq, grammar, topic: reported-speech) — Si je comprends bien, vous voulez savoir…
   - Answer: **où Monet habitait ?** (option 3 of 3: où est-ce que Monet habitait ? · où habitait-il Monet ? · où Monet habitait ?)
-  - Explanation: Indirect question: où + subject + verb — no inversion and no est-ce que inside it.
+  - Explanation: Indirect question: où + subject + verb — no -t-il / -il inversion and no est-ce que inside it. (With a noun subject, « où habitait Monet » is also correct.)
 - **w39d05-g-e4** (mcq, grammar, topic: presentations) — You don’t know the answer. The best reply:
   - Answer: **Je ne suis pas sûre. Je vais vérifier et je vous réponds.** (option 1 of 3: Je ne suis pas sûre. Je vais vérifier et je vous réponds. · C’est une mauvaise question. · Je ne sais pas. Au revoir.)
   - Explanation: Honest, polite, with a promise.

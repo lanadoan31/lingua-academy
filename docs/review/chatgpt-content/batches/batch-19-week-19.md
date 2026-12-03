@@ -275,7 +275,7 @@ Glossary: le haut-parleur = the loudspeaker; la voiture (d’un train) = the coa
 
 #### Trains speak in numbers
 
-Announcements pack numbers tightly: le TGV 6612 = soixante-six douze (said two by two!), voie C [se], 18 h 56 = dix-huit heures cinquante-six. Letters come from week 1: B [be], C [se], F [ɛf].
+Announcements pack numbers tightly: le TGV 6612 = soixante-six douze (it can be read two by two!), voie C [se], 18 h 56 = dix-huit heures cinquante-six. Letters come from week 1: B [be], C [se], F [ɛf].
 
 > Tip: B [be] and D [de] are close; C [se] and F [ɛf] are easy. When in doubt, ask: Voie B comme Bastien ?
 
@@ -531,7 +531,7 @@ By the end of this lesson you can place a trip in time: Je pars dans deux jours,
 | pendant + a time | during, for (how long it lasts, week 13) | Nous avons parlé pendant une heure. |
 | pour + a time | for (planned length) | Je pars pour le week-end. |
 
-With no preposition at all: rester + length — Je reste deux jours. And the visiting pair: visiter + a place (visiter Paris), rendre visite à + a person (rendre visite à Thu). Never visiter une personne!
+With no preposition at all: rester + length — Je reste deux jours. And the visiting pair: visiter + a place (visiter Paris), rendre visite à + a person (rendre visite à Thu). For friends and family, don’t say visiter: je rends visite à ma cousine.
 
 - Yuki arrive dans une semaine. — Yuki arrives in a week.
 - Linh part pour le week-end : elle reste deux jours chez Thu. — Linh is going for the weekend: she’s staying two days at Thu’s.
@@ -565,7 +565,7 @@ With no preposition at all: rester + length — Je reste deux jours. And the vis
   - Answer: **dans**
   - Explanation: dans une semaine.
 - **w19d04-g-e8** (order, grammar, topic: travel) — Put the words in order: “Linh is visiting her cousin this weekend.”
-  - Answer: **Linh rend visite à sa cousine ce week-end**
+  - Answer: **Linh rend visite à sa cousine ce week-end** or **Ce week-end Linh rend visite à sa cousine**
   - Tokens shown: visite / sa / Linh / week-end / à / rend / ce / cousine
   - Explanation: rendre visite à + person.
 
@@ -631,7 +631,7 @@ Learner checklist: visiter + place; rendre visite à + person. dans + time for t
   - Explanation: plus cher que.
 #### Coin culture: Montmartre
 
-On the hill of Montmartre, in the north of Paris, the white basilica of the Sacré-Cœur was finished in 1914 and consecrated in 1919. Below it, the place du Tertre is full of painters, as in the days when Picasso and many artists lived in the neighbourhood.
+On the hill of Montmartre, in the north of Paris, the white basilica of the Sacré-Cœur was finished in 1914 and consecrated in 1919. Close by, the place du Tertre is full of painters, as in the days when Picasso and many artists lived in the neighbourhood.
 
 - **w19d04-cc-q1** (mcq, vocabulary, topic: culture) — The white basilica on the hill of Montmartre is…
   - Answer: **the Sacré-Cœur** (option 3 of 3: the Panthéon · Notre-Dame · the Sacré-Cœur)
@@ -843,7 +843,7 @@ Today you review itineraries, announcements, time words and the counter — and 
 Monday 1 March. Mme Dubois asks about the weekend — Linh has a story.
 
 - **Mme Dubois:** Alors, ce week-end à Paris, Linh ? — _So, that weekend in Paris, Linh?_
-- **Linh:** Super ! Mais le départ était difficile : changement de voie au dernier moment, et j’ai couru… euh, je suis partie très vite jusqu’à la voie F ! — _Great! But the departure was tricky: a platform change at the last minute, and I ran… er, I left very fast for platform F!_
+- **Linh:** Super ! Mais le départ était difficile : changement de voie au dernier moment, et j’ai couru… euh, je suis allée très vite jusqu’à la voie F ! — _Great! But the departure was tricky: a platform change at the last minute, and I ran… er, I went very fast to platform F!_
 - **Mme Dubois:** Et à Paris ? — _And in Paris?_
 - **Linh:** J’ai rendu visite à ma cousine Thu. Samedi, nous avons visité son quartier et nous avons mangé le meilleur phở de Paris. Dimanche matin, il pleuvait, mais nous avons vu la tour Eiffel ! — _I visited my cousin Thu. On Saturday we explored her neighbourhood and ate the best phở in Paris. On Sunday morning it was raining, but we saw the Eiffel Tower!_
 - **Minh:** Et le retour ? — _And the return?_
@@ -955,9 +955,9 @@ Ten questions on this week. Aim for at least eight correct. This is a self-check
 - **w19d06-c9** (mcq, listening, topic: travel) — Listen. What is the problem? Audio: “Attention : changement de voie pour le train de quinze heures douze.”.
   - Answer: **A platform change** (option 2 of 3: A delay · A platform change · A cancelled train)
   - Explanation: changement de voie.
-- **w19d06-c10** (mcq, grammar, topic: travel) — « Je suis perdue ! » Elle a besoin de…
+- **w19d06-c10** (mcq, grammar, topic: travel) — « Je suis perdue ! » Elle cherche…
   - Answer: **son chemin** (option 1 of 3: son chemin · sa monnaie · sa valise)
-  - Explanation: demander son chemin = to ask the way.
+  - Explanation: chercher son chemin = to look for the way; demander son chemin = to ask the way.
 #### Coin culture: a museum in a station
 
 The musée d’Orsay in Paris is a former railway station, built for the Exposition universelle of 1900. It became a museum in 1986 and is famous for its Impressionist paintings — Monet, Renoir, Degas — under the great station clock.

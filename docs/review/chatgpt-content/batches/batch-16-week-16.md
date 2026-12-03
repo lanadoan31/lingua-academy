@@ -62,7 +62,7 @@ You know both past tenses. In a real story they work together. The imparfait is 
 
 The classic story sentence: background + quand + event. Je dormais quand le téléphone a sonné (I was sleeping when the phone rang). With pendant que, the background clause follows it: Pendant que je préparais le dîner, ma sœur a téléphoné.
 
-> Tip: Signal words. Imparfait: tous les jours, le samedi, souvent, pendant que. Passé composé: soudain, tout à coup, hier, une fois, d’abord / ensuite / enfin (week 13).
+> Tip: Signal words (clues, not rules). Imparfait: tous les jours, le samedi, souvent, pendant que. Passé composé: soudain, tout à coup, hier, une fois, d’abord / ensuite / enfin (week 13).
 
 - Je dormais quand le téléphone a sonné. — I was sleeping when the phone rang.
 - Il faisait froid, alors nous sommes restés à la maison. — It was cold, so we stayed at home.
@@ -97,11 +97,11 @@ The classic story sentence: background + quand + event. Je dormais quand le tél
 - **w16d01-g-e7** (text, grammar, topic: pc-imparfait) — Complete with regarder in the imparfait: Quand Hugo est arrivé, nous ___ un film. Frame: “Quand Hugo est arrivé, nous ___ un film.”.
   - Answer: **regardions**
   - Explanation: The film was already on: imparfait, nous regardions.
-- **w16d01-g-e8** (mcq, grammar, topic: pc-imparfait) — Tous les soirs, nous … au parc.
+- **w16d01-g-e8** (mcq, grammar, topic: pc-imparfait) — Quand nous étions enfants, tous les soirs, nous … au parc.
   - Answer: **allions** (option 1 of 3: allions · sommes allés · allons)
   - Explanation: tous les soirs = a habit in the past: imparfait.
 - **w16d01-g-e9** (order, grammar, topic: pc-imparfait) — Put the words in order: “I was sleeping when the phone rang.”
-  - Answer: **Je dormais quand le téléphone a sonné**
+  - Answer: **Je dormais quand le téléphone a sonné** or **Quand le téléphone a sonné je dormais**
   - Tokens shown: téléphone / a / Je / quand / sonné / le / dormais
   - Explanation: Background (imparfait) + quand + event (passé composé).
 
@@ -115,7 +115,7 @@ Monday 1 February. The French class meets for the first time in room 15, on the 
 - **Minh:** Samedi, je regardais un match à la télévision quand Hugo a téléphoné. Alors, le soir, nous sommes allés au cinéma. — _On Saturday I was watching a match on TV when Hugo phoned. So in the evening we went to the cinema._
 - **Sofia:** Moi, j’ai travaillé samedi soir à l’hôpital. Dimanche, je dormais encore à midi quand ma sœur Carmen a téléphoné de Madrid ! — _I worked on Saturday night at the hospital. On Sunday I was still sleeping at midday when my sister Carmen phoned from Madrid!_
 - **Anna:** Il faisait très froid dimanche. Je suis restée à la maison et j’ai lu un roman. — _It was very cold on Sunday. I stayed at home and read a novel._
-- **Linh:** Pendant que je préparais le dîner dimanche, ma grand-mère a téléphoné de Hanoï. Nous avons parlé pendant une heure ! — _While I was making dinner on Sunday, my grandmother phoned from Hanoi. We talked for an hour!_
+- **Linh:** Pendant que je préparais le déjeuner dimanche, ma grand-mère a téléphoné de Hanoï. Nous avons parlé pendant une heure ! — _While I was making lunch on Sunday, my grandmother phoned from Hanoi. We talked for an hour!_
 - **Mme Dubois:** Très bien ! Vous voyez ? La situation à l’imparfait, les événements au passé composé. — _Very good! You see? The situation in the imparfait, the events in the passé composé._
 
 Glossary: un événement = an event; alors = so, then
@@ -130,8 +130,8 @@ Glossary: un événement = an event; alors = so, then
   - Answer: **Anna** (option 3 of 3: Sofia · Linh · Anna)
   - Explanation: Il faisait très froid… Je suis restée à la maison (Anna).
 - **w16d01-l-q4** (mcq, listening, topic: pc-imparfait) — What was Linh doing when her grandmother phoned?
-  - Answer: **Making dinner** (option 2 of 3: Reading a novel · Making dinner · Sleeping)
-  - Explanation: Pendant que je préparais le dîner… ma grand-mère a téléphoné.
+  - Answer: **Making lunch** (option 2 of 3: Reading a novel · Making lunch · Sleeping)
+  - Explanation: Pendant que je préparais le déjeuner… ma grand-mère a téléphoné.
 - **w16d01-l-q5** (mcq, listening, topic: pc-imparfait) — Listen. Background (imparfait) or event (passé composé)? Audio: “Il faisait nuit et les rues étaient calmes.”.
   - Answer: **background (imparfait)** (option 1 of 2: background (imparfait) · event (passé composé))
   - Explanation: Il faisait nuit: the scene, not an event.
@@ -165,7 +165,7 @@ Model answer: Samedi, il pleuvait, alors je suis resté chez moi. Je regardais u
 
 ### Consolidation and review (consolidation; 7 min / 10 min)
 
-- **w16d01-c1** (mcq, grammar, topic: pc-imparfait) — Tous les dimanches, nous … chez ma grand-mère.
+- **w16d01-c1** (mcq, grammar, topic: pc-imparfait) — Quand j’étais petit, tous les dimanches, nous … chez ma grand-mère.
   - Answer: **mangions** (option 1 of 3: mangions · avons mangé · mangeons)
   - Explanation: tous les dimanches = a past habit: imparfait (week 15).
 - **w16d01-c2** (text, grammar, topic: passe-compose-etre) — Review from week 14 — complete with partir in the passé composé: Elles ___ à 8 h. Frame: “Elles ___ à 8 h.”.
@@ -300,7 +300,7 @@ Glossary: tout rouge = bright red (in the face); un pourboire = a tip; Et alors 
 
 #### Listen for the auxiliary
 
-il parlait [il paʁ.lɛ] and il a parlé [il a paʁ.le] sound close. The safest clue is the extra [a] (or [ɛ] of j’ai, [ɔ̃] of ont, [ɛst] of est) before the verb.
+il parlait [il paʁ.lɛ] and il a parlé [il a paʁ.le] sound close. The safest clue is the extra [a] (or [e] of j’ai, [ɔ̃] of ont, [ɛ] of est) before the verb.
 
 > Tip: Say the pairs aloud: je travaillais / j’ai travaillé · il attendait / il a attendu · ils jouaient / ils ont joué.
 
@@ -423,7 +423,7 @@ A fait divers is a small true story in a newspaper: a lost dog, a forgotten wall
 - **w16d03-g-e2** (text, grammar, topic: pc-imparfait) — Complete with ouvrir in the passé composé: Kenji ___ le placard de la cuisine. Frame: “Kenji ___ le placard de la cuisine.”.
   - Answer: **a ouvert**
   - Explanation: One event in the story: a ouvert.
-- **w16d03-g-e3** (mcq, grammar, topic: pc-imparfait) — Le chien … calme et il … la porte.
+- **w16d03-g-e3** (mcq, grammar, topic: pc-imparfait) — The scene (description): Le chien … calme et il … la porte.
   - Answer: **était / regardait** (option 2 of 3: a été / a regardé · était / regardait · était / a regardé)
   - Explanation: Both describe the scene: imparfait twice.
 - **w16d03-g-e4** (text, grammar, topic: pc-imparfait) — Complete with chercher in the passé composé: Nous ___ partout. Frame: “Nous ___ partout.”.
@@ -503,7 +503,7 @@ Learner checklist: Scene (imparfait) → events (passé composé) → ending. la
   - Answer: **partout** (option 1 of 3: partout · parfois · pendant)
   - Explanation: partout = everywhere.
 - **w16d03-c3** (mcq, grammar, topic: passe-compose-etre) — Review from week 14: Le chien … descendu trois stations après.
-  - Answer: **est** (option 2 of 3: a · est · était)
+  - Answer: **est** (option 2 of 3: a · est · es)
   - Explanation: descendre takes être: il est descendu.
 #### Coin culture: Perrault’s tales
 
@@ -532,10 +532,10 @@ Outcomes:
 | le début | m | débuts | [de.by] | beginning, start | lúc bắt đầu, phần đầu | Au début, je ne parlais pas français. |
 | la fin | f | fins | [fɛ̃] | end | kết thúc, phần cuối | À la fin de la journée, j’étais très fatigué. |
 | triste | — | — | [tʁist] | sad | buồn | J’étais un peu triste : ma famille était loin. |
-| surpris / surprise | — | — | [syʁ.pʁi] | surprised | ngạc nhiên | J’ai été surpris : tout le monde parlait très vite ! |
+| surpris / surprise | — | — | [syʁ.pʁi, syʁ.pʁiz] | surprised | ngạc nhiên | J’ai été surpris : tout le monde parlait très vite ! |
 | le taxi | m | taxis | [tak.si] | taxi | tắc xi | J’ai pris un taxi avec mes deux valises. |
 | pleurer | — | — | [plœ.ʁe] | to cry | khóc | Le soir, j’ai téléphoné à ma mère et j’ai pleuré un peu. |
-| tout de suite | — | — | [tud.sɥit] | right away, immediately | ngay lập tức | J’ai tout de suite aimé la ville. |
+| tout de suite | — | — | [tut.sɥit] | right away, immediately | ngay lập tức | J’ai tout de suite aimé la ville. |
 
 ### New words: feelings and story parts (vocab; 6 min / 8 min)
 
@@ -588,7 +588,7 @@ In the passé composé, the same verbs tell a change at one moment — a reactio
   - Answer: **À la fin** (option 1 of 3: À la fin · Au début · Pendant que)
   - Explanation: à la fin = at the end.
 - **w16d04-g-e7** (order, grammar, topic: pc-imparfait) — Put the words in order: “When I heard the noise, I got scared.”
-  - Answer: **Quand j’ai entendu le bruit j’ai eu peur**
+  - Answer: **Quand j’ai entendu le bruit j’ai eu peur** or **J’ai eu peur quand j’ai entendu le bruit**
   - Tokens shown: peur / j’ai / le / entendu / Quand / eu / bruit / j’ai
   - Explanation: Two events, one after the other: both in the passé composé.
 - **w16d04-g-e8** (mcq, grammar, topic: pc-imparfait) — J’… été très surprise quand j’ai ouvert la porte. (a sudden reaction)
@@ -644,13 +644,13 @@ Learner checklist: Scene: imparfait. Events: passé composé. One reaction: j’
 
 ### Consolidation and review (consolidation; 8 min / 11 min)
 
-- **w16d04-c1** (mcq, grammar, topic: pc-imparfait) — Pendant le film, j’… peur tout le temps.
+- **w16d04-c1** (mcq, grammar, topic: pc-imparfait) — Pendant le film, j’… peur tout le temps. (a lasting state, in the background)
   - Answer: **avais** (option 2 of 2: ai eu · avais)
   - Explanation: tout le temps = the whole time: a state, imparfait.
 - **w16d04-c2** (text, grammar, topic: pc-imparfait) — Complete with pleurer in the passé composé: Le soir, j’___ un peu. Frame: “Le soir, j’___ un peu.”.
   - Answer: **ai pleuré**
   - Explanation: One event that evening: j’ai pleuré.
-- **w16d04-c3** (mcq, grammar, topic: imparfait) — Review from week 15: Tous les étés, nous … à la mer.
+- **w16d04-c3** (mcq, grammar, topic: imparfait) — Review from week 15: Quand j’étais petite, tous les étés, nous … à la mer.
   - Answer: **allions** (option 1 of 3: allions · sommes allés · allons)
   - Explanation: A yearly habit: imparfait, nous allions.
 #### Coin culture: Blériot crosses the Channel
@@ -728,13 +728,13 @@ A French anecdote is a dialogue: the listener reacts, asks and relaunches. Openi
 
 #### Little words, said as one
 
-tout à coup is said with a liaison: [tu.ta.ku], like one word. tout de suite loses the e of de: [tud.sɥit] — two syllables. quelqu’un ends in the nasal [œ̃] of un.
+tout à coup is said with a liaison: [tu.ta.ku], like one word. tout de suite loses the e of de, and the d then sounds like [t]: [tut.sɥit] — two syllables. quelqu’un ends in the nasal [œ̃] of un.
 
 > Tip: Say the story skeleton aloud, fast: Tout à coup… tout de suite… quelqu’un a crié ! The rhythm carries the anecdote.
 
 - **w16d05-p-e1** (mcq, pronunciation, topic: anecdotes) — Listen. Which do you hear? Audio: “Il est arrivé tout de suite.”.
   - Answer: **tout de suite** (option 2 of 2: tout à coup · tout de suite)
-  - Explanation: [tud.sɥit]: the [ɥi] of suite.
+  - Explanation: [tut.sɥit]: the [ɥi] of suite.
 - **w16d05-p-e2** (mcq, pronunciation, topic: anecdotes) — Listen. Which do you hear? Audio: “Tout à coup, quelqu’un a crié.”.
   - Answer: **tout à coup** (option 1 of 2: tout à coup · tout de suite)
   - Explanation: [tu.ta.ku]: the liaison t + a.
@@ -854,7 +854,7 @@ Today you check what you can do after weeks 13 to 16: the whole system of the pa
   - Answer: **jamais** (option 3 of 3: déjà · plus · jamais)
   - Explanation: ne… jamais around the auxiliary: je n’ai jamais mangé.
 - **w16d06-g-e7** (order, grammar, topic: pc-imparfait) — Put the words in order: “It was raining when we left.”
-  - Answer: **Il pleuvait quand nous sommes partis**
+  - Answer: **Il pleuvait quand nous sommes partis** or **Quand nous sommes partis il pleuvait**
   - Tokens shown: partis / quand / Il / sommes / nous / pleuvait
   - Explanation: Scene (pleuvait) + event (sommes partis).
 - **w16d06-g-e8** (mcq, grammar, topic: pc-imparfait) — J’… très peur quand la lampe est tombée !
@@ -968,7 +968,7 @@ Twelve questions: three per week, including listening questions. Aim for at leas
   - Answer: **No, never** (option 2 of 3: Yes, once · No, never · Yes, many times)
   - Explanation: Je ne suis jamais allée à Paris: never.
 - **w16d06-c4** (mcq, grammar, topic: passe-compose-etre) — Week 14: Mei … restée à la maison dimanche.
-  - Answer: **est** (option 2 of 3: a · est · était)
+  - Answer: **est** (option 2 of 3: a · est · es)
   - Explanation: rester takes être: elle est restée.
 - **w16d06-c5** (mcq, grammar, topic: passe-compose-etre) — Week 14: Hugo et Minh … au cinéma samedi.
   - Answer: **sont allés** (option 1 of 3: sont allés · sont allé · ont allé)
@@ -979,7 +979,7 @@ Twelve questions: three per week, including listening questions. Aim for at leas
 - **w16d06-c7** (text, grammar, topic: imparfait) — Week 15: complete with jouer in the imparfait: Enfant, je ___ dans la rue. Frame: “Enfant, je ___ dans la rue.”.
   - Answer: **jouais**
   - Explanation: je jou- + -ais.
-- **w16d06-c8** (mcq, grammar, topic: imparfait) — Week 15: Il y … beaucoup de bruit dans notre rue.
+- **w16d06-c8** (mcq, grammar, topic: imparfait) — Week 15: Quand j’étais petit, il y … beaucoup de bruit dans notre rue.
   - Answer: **avait** (option 1 of 3: avait · a eu · était)
   - Explanation: A description of how it was: il y avait.
 - **w16d06-c9** (mcq, listening, topic: imparfait) — Week 15: listen. Habit or one event? Audio: “Chaque été, nous allions à la mer.”.

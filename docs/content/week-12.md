@@ -63,7 +63,7 @@ Regular -er verbs (week 4) all follow one pattern: je parle, nous parlons, ils p
 | vouloir (to want) | je veux | nous voulons | ils veulent |
 | pouvoir (can) | je peux | nous pouvons | ils peuvent |
 
-> Tip: Four of them end in -ont with ils: ils sont, ils ont, ils vont, ils font. Careful: ils sont [sɔ̃] and ils ont [ilz‿ɔ̃] differ only by the [z] of the liaison.
+> Tip: Four of them end in -ont with ils: ils sont, ils ont, ils vont, ils font. Careful: ils sont [il sɔ̃] and ils ont [ilz‿ɔ̃] differ by one sound: [s] in sont, the liaison [z] in ont.
 
 | Not this | Say this | Why |
 |---|---|---|
@@ -111,7 +111,7 @@ When something started in the past and is still true now, French uses depuis + t
   - Answer: **J’étudie le français depuis trois mois.** or **Depuis trois mois, j’étudie le français.** or **J’étudie le français depuis 3 mois.**
   - Explanation: Present tense + depuis: J’étudie le français depuis trois mois.
 - **w12d01-g-e9** (order, grammar, topic: depuis) — Put the words in order: “Since when have you lived here?” (vous)
-  - Answer: **Vous habitez ici depuis quand**
+  - Answer: **Vous habitez ici depuis quand** or **Depuis quand vous habitez ici**
   - Tokens shown: quand / ici / Vous / depuis / habitez
   - Explanation: Vous habitez ici depuis quand ?
 
@@ -183,7 +183,7 @@ Model answer: J’habite dans le quartier depuis deux ans.
 - **w12d01-c2** (text, grammar, topic: present-tense) — Complete with faire: Vous ___ quoi ce week-end ? Frame: “Vous ___ quoi ce week-end ?”.
   - Answer: **faites**
   - Explanation: vous faites.
-- **w12d01-c3** (mcq, grammar, topic: depuis) — Tu étudies le français … combien de temps ?
+- **w12d01-c3** (mcq, grammar, topic: depuis) — Tu étudies le français … combien de temps ? (= for how long, up to now?)
   - Answer: **depuis** (option 2 of 3: pour · depuis · dans)
   - Explanation: Depuis combien de temps… ? = For how long (until now)?
 #### Coin culture: the Louvre
@@ -558,7 +558,7 @@ Learner checklist: Colours agree with the noun: une lampe blanche. Space before 
   - Answer: **gratuite**
   - Explanation: gratuit → gratuite (the t is now pronounced).
 - **w12d03-c3** (order, grammar, topic: documents) — Put the words in order: “Closed on Sundays and Mondays.”
-  - Answer: **Fermé le dimanche et le lundi**
+  - Answer: **Fermé le dimanche et le lundi** or **Fermé le lundi et le dimanche**
   - Tokens shown: lundi / et / Fermé / le / dimanche / le
   - Explanation: Fermé le dimanche et le lundi. (le + day = every…)
 #### Coin culture: la carte Vitale
@@ -977,7 +977,7 @@ Thursday evening. Mei phones Linh about the kings’ cake party at the flat-shar
 - **Mei:** Oui, au 8 rue des Tisserands. Le code de la porte, c’est quatre, sept, deux, un. Minh vient aussi ! — _Yes, at 8 rue des Tisserands. The door code is 4, 7, 2, 1. Minh is coming too!_
 - **Linh:** Super ! À samedi ! — _Great! See you on Saturday!_
 
-Glossary: c’est parfait = it’s perfect; le code de la porte = the door code; au deuxième étage = on the second floor (UK: second floor; US: third floor; Vietnamese: tầng ba)
+Glossary: c’est parfait = it’s perfect; le code de la porte = the door code; au deuxième étage = on the second floor (UK: second floor; US: third floor; northern Vietnam: tầng ba; southern Vietnam: lầu hai)
 
 - **w12d06-l-q1** (mcq, listening, topic: time) — What time is the party?
   - Answer: **4 p.m.** (option 3 of 3: 10 a.m. · 6 p.m. · 4 p.m.)

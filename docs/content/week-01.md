@@ -35,7 +35,7 @@ AI review notes: Checked; rebalanced two multiple-choice answer positions. No li
 | je m’appelle… | — | — | [ʒə ma.pɛl] | my name is… | tôi tên là… | Je m’appelle Linh. |
 | enchanté / enchantée | — | — | [ɑ̃.ʃɑ̃.te] | nice to meet you | rất vui được gặp | Enchanté, madame. |
 | Comment allez-vous ? | — | — | [kɔ.mɑ̃.t‿a.le.vu] | How are you? (polite) | Ông/bà có khỏe không? (lịch sự) | Bonjour, monsieur. Comment allez-vous ? |
-| Ça va ? | — | — | [sa va] | How’s it going? (informal) | Khỏe không? Ổn chứ? (thân mật) | Salut ! Ça va ? |
+| Ça va ? | — | — | [sa va] | How’s it going? (everyday; mostly informal, but also fine with vous) | Khỏe không? Ổn chứ? (hằng ngày; chủ yếu thân mật, nhưng cũng dùng được với vous) | Salut ! Ça va ? |
 | bien | — | — | [bjɛ̃] | well, fine | tốt, khỏe | Ça va bien, merci. |
 | monsieur | m | messieurs | [mə.sjø] | sir; Mr | ông, anh, ngài (cách gọi lịch sự với nam giới) | Bonjour, monsieur Martin. |
 | madame | f | mesdames | [ma.dam] | madam; Mrs / Ms | bà, chị, cô (cách gọi lịch sự với phụ nữ) | Au revoir, madame Tran. |
@@ -106,7 +106,7 @@ Spelling: with je and tu, write two l’s (appelle, appelles) and say [pɛl]. Wi
 | Comment vous appelez-vous ? | polite, careful speech and writing | What is your name? |
 | Vous vous appelez comment ? | polite, everyday speech | What is your name? |
 
-Formula: Comment + pronoun + verb ? In the careful version the verb comes before the subject and they are joined by a hyphen: appelez-vous.
+Formula: Comment + subject + verb ? With s’appeler the verb keeps its small pronoun: Comment tu t’appelles ? In the careful version the verb comes before the subject and they are joined by a hyphen: Comment vous appelez-vous ?
 
 #### Être: to be (first forms)
 
@@ -133,7 +133,7 @@ Conjugation of **être**:
 | Je suis m’appelle Linh. | Je m’appelle Linh. | Use je m’appelle or je suis — not both together. |
 | Je me appelle Hugo. | Je m’appelle Hugo. | me becomes m’ before a vowel. |
 | Vous vous appellez… | Vous vous appelez… | Only one l with vous. |
-| Salut, madame ! (to a shop assistant) | Bonjour, madame ! | Salut is only for people you say tu to. |
+| Salut, madame ! (to a shop assistant) | Bonjour, madame ! | Salut is informal: for friends, family and people you say tu to (also to a group of friends). Not for a shop assistant. |
 
 Usage note: young people, many workplaces and online communities switch to tu quickly. Follow the other person. But if someone with authority over you, such as a teacher, says tu to you, keep using vous until they invite you to say tu.
 
@@ -177,8 +177,8 @@ Read each situation and think of your answer before revealing the model.
   - Answer: **Je m’appelle Hugo.**
   - Explanation: Elision: me + appelle → m’appelle.
 - **w01d01-g-e11** (text, grammar, topic: s-appeler) — Translate into French: “Good evening, sir. My name is Minh.”
-  - Answer: **Bonsoir, monsieur. Je m’appelle Minh.** or **Bonsoir monsieur, je m’appelle Minh.**
-  - Explanation: Bonsoir for the evening, monsieur for a man, je m’appelle for your name.
+  - Answer: **Bonsoir, monsieur. Je m’appelle Minh.** or **Bonsoir monsieur, je m’appelle Minh.** or **Bonsoir, monsieur. Je suis Minh.** or **Bonsoir, monsieur. Moi, c’est Minh.** or **Bonsoir, monsieur. Mon nom est Minh.**
+  - Explanation: Bonsoir for the evening, monsieur for a man, je m’appelle for your name (je suis Minh and moi, c’est Minh are also right).
 #### Summary
 
 - tu = one person, informal. vous = one person politely, or several people.
@@ -239,7 +239,7 @@ Many final consonants are not pronounced: the t in salut [saly], the s in vous [
   - Explanation: The final t is silent: [saly].
 - **w01d01-p-s2** (mcq, pronunciation, topic: silent-letters) — In vous êtes, how is the s of vous pronounced?
   - Answer: **Like [z]** (option 2 of 3: It is silent · Like [z] · Like [s])
-  - Explanation: Before a vowel the s makes a liaison and sounds like [z]: [vuzɛt].
+  - Explanation: Between vous and its verb the liaison is compulsory: the s is said [z] and joined to êtes: [vuzɛt].
 
 ### Listening: two first meetings (listening; 7 min / 10 min)
 
@@ -345,9 +345,9 @@ Model answer: Bonjour ! Je m’appelle Linh. Enchantée !
   - Answer: **Bonsoir !** (option 3 of 3: Salut ! · Bonjour ! · Bonsoir !)
   - Explanation: In the evening, and with someone you say vous to: Bonsoir !
 - **w01d01-c4** (order, grammar, topic: asking-names) — Put the words in order to ask a friend’s name.
-  - Answer: **Comment tu t’appelles ?**
+  - Answer: **Comment tu t’appelles ?** or **Tu t’appelles comment ?**
   - Tokens shown: t’appelles / Comment / tu / ?
-  - Explanation: Comment tu t’appelles ? — question word, subject, verb.
+  - Explanation: Comment tu t’appelles ? — question word, subject, verb. In relaxed speech the question word can also go at the end: Tu t’appelles comment ?
 #### Coin culture: la bise
 
 Between friends and family, French people often greet each other with « la bise »: light kisses on the cheeks. The number of kisses depends on the region — often two, sometimes one, three or four. At work and with people you do not know, a handshake (« une poignée de main ») is the usual greeting.
@@ -381,7 +381,7 @@ AI review notes: Fixed circumflex rule (a, e, i, o, u, not “any vowel”), cap
 | l’accent | m | accents | [ak.sɑ̃] | accent (mark on a letter; also a way of speaking) | dấu (trên chữ cái); giọng nói | E accent aigu : é. |
 | le nom | m | noms | [nɔ̃] | surname, family name; name | họ; tên gọi chung | Mon nom, c’est Nguyen. |
 | le mot | m | mots | [mo] | word | từ | Je ne comprends pas ce mot. |
-| votre | — | — | [vɔtʁ] | your (polite, with vous) | của ông/bà/bạn (lịch sự, đi với vous) | Votre prénom, s’il vous plaît ? |
+| votre | — | — | [vɔtʁ] | your (with vous: one person politely, or several people) | của ông/bà/các bạn (đi với vous: một người, lịch sự, hoặc nhiều người) | Votre prénom, s’il vous plaît ? |
 | Comment ça s’écrit ? | — | — | [kɔ.mɑ̃ sa se.kʁi] | How do you spell that? (literally: how is that written?) | Viết thế nào? (nghĩa đen: cái đó được viết thế nào?) | Nguyen ? Comment ça s’écrit ? |
 | Ça s’écrit… | — | — | [sa se.kʁi] | It’s spelled… | Viết là… | Ça s’écrit L, I, N, H. |
 | Vous pouvez épeler ? | — | — | [vu pu.ve.z‿e.pə.le] | Can you spell it? (polite) | Ông/bà đánh vần được không? (lịch sự) | Pardon, vous pouvez épeler, s’il vous plaît ? |
@@ -419,8 +419,8 @@ French uses the same 26 letters as English, but their names sound different. Lea
 |---|---|
 | ending in [e] | B [be], C [se], D [de], G [ʒe], P [pe], T [te], V [ve], W [du.blə.ve] |
 | starting with [ɛ] | F [ɛf], L [ɛl], M [ɛm], N [ɛn], R [ɛʁ], S [ɛs] |
-| ending in [a] | A [a], H [aʃ], K [ka] |
-| ending in [i] | I [i], J [ʒi], X [iks], Y [i.ɡʁɛk] |
+| with the sound [a] | A [a], H [aʃ], K [ka] |
+| with the sound [i] | I [i], J [ʒi], X [iks], Y [i.ɡʁɛk] |
 | ending in [y] | Q [ky], U [y] |
 | the others | E [ə], O [o], Z [zɛd] |
 
@@ -449,7 +449,7 @@ Accents are part of the spelling. A missing accent is a spelling mistake, and so
 | è — accent grave | grave accent; on e, a, u | è sounds [ɛ]: très, mère |
 | ê — accent circonflexe | circumflex; on a, e, i, o, u | ê sounds [ɛ]: vous êtes |
 | ç — c cédille | cedilla; only under c | ç sounds [s]: ça, français |
-| ë — tréma | diaeresis; two dots | the vowel is said separately: Noël |
+| ë — tréma | diaeresis; two dots | the vowel is pronounced on its own, not as part of a letter group: Noël [nɔɛl], maïs [mais] |
 
 To spell, say the letters one by one. Add the accent after the letter (E accent aigu) and say deux L for a double letter. For a capital, say the letter then majuscule: L majuscule.
 
@@ -603,9 +603,9 @@ Model answer: Nguyen. Ça s’écrit N, G, U, Y, E, N.
   - Answer: **Pardon ? Répétez, s’il vous plaît.** (option 1 of 3: Pardon ? Répétez, s’il vous plaît. · Au revoir, madame. · Je m’appelle Linh.)
   - Explanation: Pardon ? Répétez, s’il vous plaît. — polite and clear.
 - **w01d02-c2** (order, grammar, topic: spelling) — Put the words in order: “How do you spell that?”
-  - Answer: **Comment ça s’écrit ?**
+  - Answer: **Comment ça s’écrit ?** or **Ça s’écrit comment ?**
   - Tokens shown: s’écrit / ? / Comment / ça
-  - Explanation: Comment ça s’écrit ? — question word first.
+  - Explanation: Comment ça s’écrit ? — question word first. In relaxed speech also: Ça s’écrit comment ?
 - **w01d02-c3** (text, vocabulary, topic: classroom) — Translate: “I don’t understand.”
   - Answer: **Je ne comprends pas.**
   - Explanation: Je ne comprends pas. — ne … pas around the verb.
@@ -653,7 +653,7 @@ AI review notes: Corrected un/une explanation (grammatical gender, not sex), cla
 | moi aussi | — | — | [mwa o.si] | me too | tôi cũng vậy | — Enchantée ! — Moi aussi ! |
 | à bientôt | — | — | [a bjɛ̃.to] | see you soon | hẹn sớm gặp lại | Merci, à bientôt ! |
 | à demain | — | — | [a də.mɛ̃] | see you tomorrow | hẹn gặp ngày mai | Bonne soirée, à demain ! |
-| le collègue | m | collègues | [kɔ.lɛɡ] | colleague (le collègue, la collègue) | đồng nghiệp (le collègue, la collègue) | Voici Sophie, une collègue. |
+| le collègue | m/f | collègues | [kɔ.lɛɡ] | colleague (le collègue, la collègue) | đồng nghiệp (le collègue, la collègue) | Voici Sophie, une collègue. |
 
 ### New words: friends, replies and goodbyes (vocab; 7 min / 8 min)
 
@@ -681,7 +681,7 @@ By the end of this lesson you can present a friend or colleague and ask who some
 | C’est Paul. | identifying | It’s Paul. / That’s Paul. |
 | Qui est-ce ? | asking | Who is that? |
 
-C’est is ce + est (from être). Ce loses its e before a vowel, so you always write c’est with an apostrophe.
+C’est is ce + est (from être). Before est, ce loses its e, so you always write c’est with an apostrophe.
 
 To add who the person is to you, put a comma and un ami, une amie or un/une collègue: Voici Marc, un collègue.
 
@@ -700,8 +700,8 @@ To add who the person is to you, put a comma and un ami, une amie or un/une coll
   - Answer: **C’est**
   - Explanation: C’est — with an apostrophe.
 - **w01d03-g-e3** (text, grammar, topic: presenting) — Write the question: “Who is that?”
-  - Answer: **Qui est-ce ?**
-  - Explanation: Qui est-ce ? — with a hyphen between est and ce.
+  - Answer: **Qui est-ce ?** or **C’est qui ?** or **Qui c’est ?**
+  - Explanation: Qui est-ce ? — with a hyphen between est and ce. In everyday speech you also hear C’est qui ? and Qui c’est ?
 - **w01d03-g-e4** (mcq, grammar, topic: gender-people) — Sophie is your colleague. Complete: Voici Sophie, … collègue.
   - Answer: **une** (option 2 of 2: un · une)
   - Explanation: collègue has one form; the article shows it is a woman: une collègue.
@@ -916,7 +916,7 @@ By the end of this lesson you can use every form of être and pick the right pro
 | ils | they (men, or a mixed group) |
 | elles | they (only women) |
 
-> Tip: A group of nine women and one man is ils. Elles is only for a group with no men at all.
+> Tip: A group of nine women and one man is ils. For people, elles is only for a group with no men at all. (Later you will also use elles for things whose nouns are all feminine.)
 
 > Compare: Vietnamese chooses pronouns by age and relationship (anh, chị, em…). French il and elle only show grammatical gender, never age or respect.
 
@@ -940,7 +940,7 @@ Conjugation of **être**:
 
 Il, elle and on share one form: est. Ils and elles share another: sont. The s of ils and elles is silent before sont: [il sɔ̃].
 
-> Tip: Link the sounds: il‿est [ilɛ], elle‿est [ɛlɛ], vous‿êtes [vuzɛt]. French joins a final consonant to the next vowel.
+> Tip: Link the sounds: il‿est [ilɛ], elle‿est [ɛlɛ] — the [l] you already say moves onto the next vowel (enchaînement). vous‿êtes [vuzɛt] — the s, normally silent, is said [z] before the vowel (liaison).
 
 #### What follows être
 
@@ -951,7 +951,7 @@ Il, elle and on share one form: est. Ils and elles share another: sont. The s of
 
 | Not this | Say this | Why |
 |---|---|---|
-| Je suis un étudiant. | Je suis étudiant. | No article after être for a job or status. |
+| Je suis un étudiant. | Je suis étudiant. | To state a job or status with je suis / il est / elle est, use no article. With un or une, French says c’est un étudiant. (An article comes back when you describe the person — une étudiante sérieuse — later.) |
 | Je suis habite à Lyon. | J’habite à Lyon. | habite is already a verb; don’t add suis. |
 | Nous sont étudiants. | Nous sommes étudiants. | nous → sommes. |
 | On sommes ici. | On est ici. | on takes the il/elle form: on est. |
@@ -991,8 +991,8 @@ Il, elle and on share one form: est. Ils and elles share another: sont. The s of
   - Tokens shown: habitons / Hué, / Nous / à / mais / sommes / Paris. / nous / de
   - Explanation: Nous sommes de Hué, mais nous habitons à Paris. (habitons: the nous form of habiter — you will see -er verbs in week 4.)
 - **w01d04-g-e12** (text, grammar, topic: etre) — Translate: “They are here.” (a group of women)
-  - Answer: **Elles sont ici.**
-  - Explanation: Elles sont ici. — elles for women only.
+  - Answer: **Elles sont ici.** or **Elles sont là.**
+  - Explanation: Elles sont ici. — elles for women only. (Elles sont là is also right: in speech là often means here.)
 
 ### Reading: introductions on a class forum (reading; 7 min / 10 min)
 
@@ -1042,7 +1042,7 @@ Glossary: Vous êtes d’où ? = Where are you from? (literally: you are from wh
   - Explanation: Je suis de Hanoï. Lyon is where she lives now.
 - **w01d04-l-dict1** (text, listening, topic: dictation) — Dictation: listen and write what you hear. Audio: “Nous sommes étudiants.”.
   - Answer: **Nous sommes étudiants.**
-  - Explanation: Nous sommes étudiants. — -s on étudiants because there are several.
+  - Explanation: Nous sommes étudiants. — -s on étudiants because there are several (men, or a mixed group). Several women would be étudiantes, with the [t] pronounced: [etydjɑ̃t].
 - **w01d04-l-dict2** (text, listening, topic: dictation) — Dictation: listen and write what you hear. Audio: “Vous êtes d’où ?”.
   - Answer: **Vous êtes d’où ?**
   - Explanation: Vous êtes d’où ? — ê in êtes, ù in où, apostrophe in d’.
@@ -1082,7 +1082,7 @@ Learner checklist: No article after je suis (je suis étudiant). étudiante with
   - Explanation: Qui est-ce ?
 - **w01d04-c3** (text, grammar, topic: etre) — Translate: “He is a student and he lives here.” Use il est and il habite.
   - Answer: **Il est étudiant et il habite ici.**
-  - Explanation: Il est étudiant et il habite ici. — no article before étudiant.
+  - Explanation: Il est étudiant et il habite ici. — no article before étudiant when you say what he is (with an article: c’est un étudiant).
 #### Coin culture: the motto of the Republic
 
 « Liberté, Égalité, Fraternité » (liberty, equality, fraternity) is the motto of the French Republic. It comes from the time of the French Revolution and is written on town halls, schools and coins.
@@ -1128,7 +1128,7 @@ AI review notes: Register fix: Moi de même instead of Moi aussi in a profession
   - Explanation: Excusez-moi gets someone’s attention politely. Désolé is an apology.
 - **w01d05-v-e2** (mcq, vocabulary, topic: greetings) — You leave a friend’s dinner at 11 p.m. What do you say?
   - Answer: **Bonne soirée !** (option 3 of 3: Bonsoir ! · Bonne journée ! · Bonne soirée !)
-  - Explanation: Leaving in the evening: Bonne soirée ! (Bonsoir is for arriving.)
+  - Explanation: Leaving in the evening, the usual wish is Bonne soirée ! (Bonsoir is mainly a greeting when you arrive.)
 
 ### Grammar: introducing people and asking where they are from (grammar; 8 min / 10 min)
 
@@ -1168,8 +1168,8 @@ The answer is the same as when you meet someone: Enchanté(e) ! or, a little war
   - Answer: **vous**
   - Explanation: Polite: je vous présente.
 - **w01d05-g-e4** (text, grammar, topic: introductions) — Write the informal question: “Where are you from?”
-  - Answer: **Tu es d’où ?**
-  - Explanation: Tu es d’où ? — d’ with an apostrophe, où with a grave accent.
+  - Answer: **Tu es d’où ?** or **D’où tu es ?** or **D’où es-tu ?** or **D’où est-ce que tu es ?** or **Tu viens d’où ?** or **D’où tu viens ?** or **D’où viens-tu ?** or **D’où est-ce que tu viens ?**
+  - Explanation: Tu es d’où ? — d’ with an apostrophe, où with a grave accent. (Tu viens d’où ?, with the verb venir, is also very common.)
 - **w01d05-g-e5** (mcq, grammar, topic: agreement) — Linh (a woman) meets your boss. What does she say?
   - Answer: **Ravie de vous rencontrer !** (option 2 of 3: Ravi de vous rencontrer ! · Ravie de vous rencontrer ! · Ravie de te rencontrer !)
   - Explanation: A woman: ravie. To a boss: vous.
@@ -1188,7 +1188,7 @@ In everyday French you can turn a statement into a yes/no question just by raisi
 - Vous êtes étudiante ? — Are you a student? (voice rises)
 - Tu es de Lyon ? — Are you from Lyon? (voice rises)
 
-> Tip: French stresses the last syllable of a group, not the first: é-tu-diANTE, Ly-ON. Keep the other syllables even.
+> Tip: French stresses the last syllable of a group, not the first: é-tu-diANTE, bon-JOUR. Keep the other syllables even.
 
 > Compare: Vietnamese uses tones on every syllable and question words like “không” or “à”. In French, the pitch movement is over the whole sentence and only the end goes up.
 
@@ -1261,9 +1261,9 @@ Glossary: Moi de même. = Likewise. (more formal than moi aussi)
 
 At a party, someone your age greets you. Answer: say hi, give your name and ask theirs.
 
-Prompt audio: Salut ! Moi, c’est Hugo.
+Prompt audio: Salut !
 
-Model answer: Salut, Hugo ! Moi, c’est Minh. Enchanté !
+Model answer: Salut ! Moi, c’est Minh. Et toi, tu t’appelles comment ?
 
 #### Speaking task (w01d05-s2)
 
@@ -1298,7 +1298,7 @@ Model answer: Enchanté, Sofia. Vous êtes étudiante ?
 - **w01d05-c2** (text, grammar, topic: presenting) — Translate (informal, to your friend Hugo): “Hugo, this is Léa.” Use je te présente.
   - Answer: **Hugo, je te présente Léa.**
   - Explanation: Hugo, je te présente Léa.
-- **w01d05-c3** (mcq, grammar, topic: etre) — Review from day 4: Karim et Léa … de Marseille.
+- **w01d05-c3** (mcq, grammar, topic: etre) — Review from day 4: Karim et Léa … à Lyon.
   - Answer: **sont** (option 3 of 3: est · sommes · sont)
   - Explanation: Two people (ils): sont.
 - **w01d05-c4** (mcq, vocabulary, topic: greetings) — It’s Friday afternoon. You leave work. What do you say to colleagues?
@@ -1343,10 +1343,10 @@ Conjugation of **être**:
 |---|---|---|
 | je suis | [ʒə sɥi] | I am |
 | tu es | [ty ɛ] | you are |
-| il / elle / on est | [il ɛ] | he / she / we are |
+| il / elle / on est | [i.l‿ɛ · ɛ.l‿ɛ · ɔ̃.n‿ɛ] | he / she / we are |
 | nous sommes | [nu sɔm] | we are |
 | vous êtes | [vu.z‿ɛt] | you are |
-| ils / elles sont | [il sɔ̃] | they are |
+| ils / elles sont | [il sɔ̃ · ɛl sɔ̃] | they are |
 
 Conjugation of **s’appeler**:
 
@@ -1357,7 +1357,7 @@ Conjugation of **s’appeler**:
 | vous vous appelez | [vu vu.z‿a.ple] | your name is |
 
 - tu for one friend; vous for one person politely, or for several people.
-- Elision: je, me, te, ce, de lose their e before a vowel: j’habite, m’appelle, c’est, d’où.
+- Elision: je, me, te, de lose their e before a vowel or a silent h, and ce before est: j’habite, m’appelle, d’où, c’est.
 - No article after être for a job or status: je suis étudiante.
 - Present people with voici, c’est, je te présente / je vous présente.
 
@@ -1373,7 +1373,7 @@ Conjugation of **s’appeler**:
 - **w01d06-g-e4** (mcq, grammar, topic: tu-vous) — Which is right with a new client?
   - Answer: **Vous êtes d’où ?** (option 2 of 2: Tu es d’où ? · Vous êtes d’où ?)
   - Explanation: A client: vous.
-- **w01d06-g-e5** (mcq, grammar, topic: pronouns) — Chloé and Sofia: … sont infirmières.
+- **w01d06-g-e5** (mcq, grammar, topic: pronouns) — Chloé and Sofia: … sont amies.
   - Answer: **Elles** (option 2 of 2: Ils · Elles)
   - Explanation: Only women: elles.
 - **w01d06-g-e6** (text, grammar, topic: elision) — Correct the mistake: Je habite à Lyon.
@@ -1491,7 +1491,7 @@ Eight quick questions on the whole week. Aim for at least six correct. This is a
   - Answer: **Bonjour, madame !** (option 1 of 3: Bonjour, madame ! · Salut ! · Bonsoir, madame !)
   - Explanation: Daytime and polite: Bonjour, madame !
 - **w01d06-c2** (text, grammar, topic: s-appeler) — Translate (polite): “What is your name?”
-  - Answer: **Comment vous appelez-vous ?** or **Vous vous appelez comment ?**
+  - Answer: **Comment vous appelez-vous ?** or **Vous vous appelez comment ?** or **Comment est-ce que vous vous appelez ?** or **Comment vous vous appelez ?** or **Quel est votre nom ?** or **Comment vous nommez-vous ?**
   - Explanation: Comment vous appelez-vous ? or, in everyday speech, Vous vous appelez comment ?
 - **w01d06-c3** (text, grammar, topic: etre) — Complete: Nous ___ de Hué. Frame: “Nous ___ de Hué.”.
   - Answer: **sommes**
@@ -1506,8 +1506,8 @@ Eight quick questions on the whole week. Aim for at least six correct. This is a
   - Answer: **Voici Karim.** (option 3 of 3: Qui est-ce ? · Tu es d’où ? · Voici Karim.)
   - Explanation: Voici Karim. = This is Karim.
 - **w01d06-c7** (text, vocabulary, topic: classroom) — Write: “Sorry? Please repeat.”
-  - Answer: **Pardon ? Répétez, s’il vous plaît.**
-  - Explanation: Pardon ? Répétez, s’il vous plaît.
+  - Answer: **Pardon ? Répétez, s’il vous plaît.** or **Pardon ? Vous pouvez répéter, s’il vous plaît ?** or **Pardon ? Pouvez-vous répéter, s’il vous plaît ?** or **Pardon ? Répète, s’il te plaît.** or **Pardon ? Tu peux répéter, s’il te plaît ?**
+  - Explanation: Pardon ? Répétez, s’il vous plaît. (With a friend: Pardon ? Répète, s’il te plaît.)
 - **w01d06-c8** (mcq, grammar, topic: tu-vous) — You speak to three friends at once. Which pronoun?
   - Answer: **vous** (option 2 of 2: tu · vous)
   - Explanation: Several people: always vous.

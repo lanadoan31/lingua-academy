@@ -154,12 +154,12 @@
       "id": "v-adulte",
       "fr": "adulte",
       "pos": "noun",
-      "gender": "m",
+      "gender": "mf",
       "article": "l’",
       "plural": "adultes",
       "ipa": "a.dylt",
-      "en": "adult",
-      "vi": "người lớn, người trưởng thành",
+      "en": "adult (un adulte, une adulte)",
+      "vi": "người lớn, người trưởng thành (un adulte, une adulte)",
       "ex": {
         "fr": "Les enfants d’aujourd’hui seront les adultes de 2040.",
         "en": "Today’s children will be the adults of 2040.",
@@ -368,8 +368,8 @@
                 [
                   "si + présent, futur",
                   {
-                    "en": "The condition stays in the present; only the result is in the future. Never si + futur.",
-                    "vi": "Vế điều kiện giữ thì hiện tại; chỉ kết quả ở tương lai. Không bao giờ si + futur."
+                    "en": "The condition stays in the present; only the result is in the future. Never si + futur when si means “if”.",
+                    "vi": "Vế điều kiện giữ thì hiện tại; chỉ kết quả ở tương lai. Không bao giờ si + futur khi si nghĩa là “nếu”."
                   },
                   "Si je gagne assez d’argent, j’achèterai un appartement."
                 ]
@@ -536,7 +536,17 @@
             "explanation": {
               "en": "S’il pleut, nous resterons chez Léa.",
               "vi": "S’il pleut, nous resterons chez Léa."
-            }
+            },
+            "alts": [
+              [
+                "nous",
+                "resterons",
+                "chez",
+                "Léa",
+                "S’il",
+                "pleut"
+              ]
+            ]
           }
         },
         {
@@ -569,8 +579,8 @@
             "competency": "grammar",
             "topic": "future",
             "prompt": {
-              "en": "Complete with se marier: Mes cousins ___ l’été prochain.",
-              "vi": "Hoàn thành với se marier: Mes cousins ___ l’été prochain."
+              "en": "Complete with se marier in the futur simple: Mes cousins ___ l’été prochain.",
+              "vi": "Hoàn thành với se marier ở futur simple: Mes cousins ___ l’été prochain."
             },
             "accepted": [
               "se marieront"
@@ -613,8 +623,8 @@
             "competency": "grammar",
             "topic": "future",
             "prompt": {
-              "en": "Complete with déménager: Si je ne trouve pas de travail ici, je ___ à Paris.",
-              "vi": "Hoàn thành với déménager: Si je ne trouve pas de travail ici, je ___ à Paris."
+              "en": "Complete with déménager in the futur simple: Si je ne trouve pas de travail ici, je ___ à Paris.",
+              "vi": "Hoàn thành với déménager ở futur simple: Si je ne trouve pas de travail ici, je ___ à Paris."
             },
             "accepted": [
               "déménagerai"
@@ -658,7 +668,7 @@
             "vi": "Bài tập về nhà của Minh cho blog lớp cô Dubois — hãy đọc trước khi viết bài của bạn."
           },
           "paras": [
-            "Dans dix ans, j’aurai trente ans et j’habiterai près de la mer, au Vietnam ou en France. Lyon ou Hué ? Je déciderai plus tard !",
+            "Dans dix ans, j’aurai trente ans et j’habiterai près de la mer, au Vietnam ou en France. Marseille ou Hué ? Je déciderai plus tard !",
             "J’aurai mon propre café. Le matin, je ferai des gâteaux ; le soir, je fermerai tôt pour regarder la mer. Ma sœur Hoa travaillera peut-être avec moi — elle décidera.",
             "Si je gagne assez d’argent, mes parents viendront chaque été. Et quand mes amis de Lyon visiteront le Vietnam, le café sera ouvert pour eux, jour et nuit !"
           ],
@@ -910,8 +920,8 @@
             "competency": "grammar",
             "topic": "future",
             "prompt": {
-              "en": "Review from day 2: Demain, il … beau, dit la météo. (faire)",
-              "vi": "Ôn ngày 2: Demain, il … beau, dit la météo. (faire)"
+              "en": "Review from day 2: Demain, il … beau, dit la météo. (faire, futur simple)",
+              "vi": "Ôn ngày 2: Demain, il … beau, dit la météo. (faire, futur simple)"
             },
             "options": [
               "fait",
@@ -954,8 +964,8 @@
             "competency": "grammar",
             "topic": "reflexives",
             "prompt": {
-              "en": "Review from week 17: Dimanche prochain, nous … tard. (se lever)",
-              "vi": "Ôn tuần 17: Dimanche prochain, nous … tard. (se lever)"
+              "en": "Review from week 17: Dimanche prochain, nous … tard. (se lever, futur simple)",
+              "vi": "Ôn tuần 17: Dimanche prochain, nous … tard. (se lever, futur simple)"
             },
             "options": [
               "nous levons",

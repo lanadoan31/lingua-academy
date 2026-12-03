@@ -57,7 +57,7 @@ By the end of this lesson you can say exactly what hurts, and since when.
 
 French says “I have pain at the head”: avoir mal à + the body part, with the article. à + le → au, à + les → aux (week 9): j’ai mal au ventre, à la tête, à l’oreille, aux jambes. The body part keeps le / la / les — not mon / ma (like se brosser les dents, week 17).
 
-Being ill: je suis malade. Since when? depuis (week 11): Je suis malade depuis dimanche. J’ai mal à la gorge depuis deux jours. Getting better: ça va mieux (mieux, week 18!).
+Being ill: je suis malade. Since when? depuis (week 12): Je suis malade depuis dimanche. J’ai mal à la gorge depuis deux jours. Getting better: ça va mieux (mieux, week 18!).
 
 - J’ai mal à la tête depuis ce matin. — I have had a headache since this morning.
 - Après le football, Nam a mal aux jambes. — After football, Nam’s legs hurt.
@@ -96,7 +96,7 @@ Being ill: je suis malade. Since when? depuis (week 11): Je suis malade depuis d
   - Answer: **mieux** (option 2 of 3: meilleur · mieux · bien que)
   - Explanation: ça va mieux (week 18).
 - **w20d01-g-e9** (order, grammar, topic: health) — Put the words in order: “My back has hurt since yesterday.”
-  - Answer: **J’ai mal au dos depuis hier**
+  - Answer: **J’ai mal au dos depuis hier** or **Depuis hier J’ai mal au dos**
   - Tokens shown: dos / depuis / J’ai / hier / mal / au
   - Explanation: avoir mal au + depuis.
 
@@ -271,7 +271,7 @@ Glossary: Asseyez-vous. = Have a seat.; Qu’est-ce qui ne va pas ? = What’s w
 
 #### One sound for three forms
 
-je dois, tu dois, il doit are all [dwa]; ils doivent is [dwav] — the only spoken difference in the singular family. tousser is [tu.se]; rhume starts [ʁy], the h is silent.
+je dois, tu dois, il doit are all [dwa]; only ils doivent sounds different: [dwav]. tousser is [tu.se]; rhume starts [ʁy], the h is silent.
 
 > Tip: Hear the difference: il doit [dwa] partir / ils doivent [dwav] partir.
 
@@ -386,7 +386,7 @@ il faut + infinitive gives a rule or general advice: Il faut dormir huit heures.
 
 ### Reading: advice, a label, a kind message (reading; 16 min / 22 min)
 
-#### Reading: Contre le rhume : cinq conseils (78 words, original)
+#### Reading: Contre le rhume : cinq conseils (80 words, original)
 
 > Un rhume ? Pas de panique : voici cinq conseils simples.
 >
@@ -398,7 +398,7 @@ il faut + infinitive gives a rule or general advice: Il faut dormir huit heures.
 >
 > 4. Il ne faut pas faire de sport avec de la fièvre.
 >
-> 5. La gorge ou les oreilles ont très mal depuis trois jours ? Alors il faut voir un médecin.
+> 5. Vous avez très mal à la gorge ou aux oreilles depuis trois jours ? Alors il faut voir un médecin.
 >
 
 Annotations: les autres = other people
@@ -547,7 +547,7 @@ All four take an infinitive, never a second conjugated verb. The negatives shift
 | Je dois reste au lit. | Je dois rester au lit. | Modal + infinitive. |
 | Il faut je dors. | Il faut dormir. | il faut + infinitive, no subject after it. |
 
-- **w20d04-g-e1** (mcq, grammar, topic: obligation) — L’ascenseur est en panne : nous … monter à pied.
+- **w20d04-g-e1** (mcq, grammar, topic: obligation) — L’ascenseur est en panne : nous … monter à pied. (obligation)
   - Answer: **devons** (option 2 of 3: voulons · devons · pouvons)
   - Explanation: An obligation: nous devons.
 - **w20d04-g-e2** (mcq, grammar, topic: obligation) — Je suis malade : je ne … pas venir ce soir. (impossible)
@@ -575,7 +575,7 @@ All four take an infinitive, never a second conjugated verb. The negatives shift
 
 ### A model message: Minh excuses himself (reading; 6 min / 8 min)
 
-#### Reading: Le message de Minh à Mme Dubois (66 words, original)
+#### Reading: Le message de Minh à Mme Dubois (67 words, original)
 
 > Bonjour Madame,
 >
@@ -583,7 +583,7 @@ All four take an infinitive, never a second conjugated verb. The negatives shift
 >
 > Est-ce que je peux envoyer mes devoirs par e-mail ? Et est-ce qu’un ami peut prendre les documents du cours pour moi ?
 >
-> Toutes mes excuses pour cette absence. À lundi, je vais mieux, c’est sûr !
+> Toutes mes excuses pour cette absence. À lundi : je vais aller mieux, c’est sûr !
 >
 > Merci beaucoup, Minh
 >
@@ -630,7 +630,7 @@ Learner checklist: Modal + infinitive, every time. vous and polite forms with a 
 - **w20d04-c2** (text, grammar, topic: problems) — Complete with prévenir: Si tu es en retard, ___ -moi ! Frame: “Si tu es en retard, ___ -moi !”.
   - Answer: **préviens**
   - Explanation: Imperative like venir: préviens.
-- **w20d04-c3** (mcq, grammar, topic: obligation) — Review from day 3: … se laver les mains souvent.
+- **w20d04-c3** (mcq, grammar, topic: obligation) — Review from day 3 — a rule for everyone: … se laver les mains souvent.
   - Answer: **Il faut** (option 1 of 3: Il faut · Il doit · On faut)
   - Explanation: General rule: il faut.
 #### Coin culture: la Sécurité sociale
@@ -822,9 +822,9 @@ Today you check what you can do after weeks 17 to 20, in all four skills.
 - **w20d06-g-e3** (text, grammar, topic: travel) — Complete: Le train va ___ terminus. (jusqu’à + le) Frame: “Le train va ___ terminus.”.
   - Answer: **jusqu’au**
   - Explanation: jusqu’à + le → jusqu’au.
-- **w20d06-g-e4** (mcq, grammar, topic: health) — Après la promenade, Max a mal … pattes… euh, … jambes !
+- **w20d06-g-e4** (mcq, grammar, topic: health) — Après la longue promenade, Max a mal … pattes !
   - Answer: **aux** (option 1 of 3: aux · à les · au)
-  - Explanation: à + les → aux.
+  - Explanation: à + les → aux: aux pattes (a dog has pattes, paws — week 17).
 - **w20d06-g-e5** (text, grammar, topic: obligation) — Complete with devoir: Vous ___ prévenir le professeur. Frame: “Vous ___ prévenir le professeur.”.
   - Answer: **devez**
   - Explanation: vous devez + infinitive.
@@ -832,7 +832,7 @@ Today you check what you can do after weeks 17 to 20, in all four skills.
   - Answer: **rends visite à** (option 2 of 3: visite · rends visite à · visite à)
   - Explanation: A person: rendre visite à.
 - **w20d06-g-e7** (order, grammar, topic: obligation) — Put the words in order: “You must not go out with a fever.”
-  - Answer: **Il ne faut pas sortir avec de la fièvre**
+  - Answer: **Il ne faut pas sortir avec de la fièvre** or **Avec de la fièvre il ne faut pas sortir**
   - Tokens shown: sortir / faut / Il / la / de / pas / avec / ne / fièvre
   - Explanation: il ne faut pas + infinitive.
 - **w20d06-g-e8** (mcq, grammar, topic: reflexives) — Vous êtes fatigués : …-vous ce week-end !
@@ -906,7 +906,7 @@ Annotations: apprendre = to learn
 
 Yuki is new in Lyon and a little ill. Write her a welcome message (60–80 words): one comparison about the city, two pieces of health advice (il faut / tu dois), one routine tip with a reflexive verb, and propose a visit (on visite… ?).
 
-Model answer: Bienvenue à Lyon, Yuki ! Ici, l’hiver est plus froid qu’à Tokyo, alors il faut boire du thé chaud et tu dois dormir beaucoup cette semaine. Un conseil de routine : couche-toi tôt, et le dimanche, on se promène — c’est le meilleur médicament ! Quand tu vas mieux, on visite le Vieux-Lyon ensemble ? Soigne-toi bien ! Bises
+Model answer: Bienvenue à Lyon, Yuki ! Ici, l’hiver est plus froid qu’à Tokyo, alors il faut boire du thé chaud et tu dois dormir beaucoup cette semaine. Un conseil de routine : couche-toi tôt, et le dimanche, on se promène — c’est le meilleur médicament ! Si tu vas mieux samedi, on visite le Vieux-Lyon ensemble ? Soigne-toi bien ! Bises
 
 Automatic hints check: A comparison; Health advice; A reflexive verb; A visit proposal.
 

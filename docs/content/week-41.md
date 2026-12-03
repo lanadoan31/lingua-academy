@@ -737,9 +737,9 @@ Write your answer to « Faut-il toujours dire la vérité ? » (150–190 words)
 
 Model answer: À mon avis, il faut dire la vérité, mais pas à n’importe quel prix. D’une part, la vérité donne confiance : un ami qui ment une fois, on le croit moins ensuite. D’autre part, un mensonge en appelle souvent un autre, et il faut se souvenir de tout !
 
-Il est vrai que la vérité peut blesser. Si ma grand-mère me prépare un plat que je n’aime pas, je ne vais pas lui dire qu’il est mauvais : ce pieux mensonge ne cache rien de grave. Cependant, tous les mensonges ne sont pas pieux. Quand on cache un problème important à un ami, il ne peut pas le résoudre. D’ailleurs, il l’apprendra probablement un jour, et il sera déçu.
+Il est vrai que la vérité peut blesser. Si ma grand-mère me prépare un plat que je n’aime pas, je ne vais pas lui dire qu’il est mauvais : ce pieux mensonge ne cache rien de grave. Cependant, tous les mensonges ne sont pas pieux. Quand on cache un problème important à un ami, il ne peut pas le résoudre. D’ailleurs, il l’apprendra probablement un jour, et il sera très déçu.
 
-En somme, être franc, ce n’est pas blesser : on peut choisir ses mots et le bon moment. Il n’en reste pas moins que mentir doit rester une exception, et la vérité, la règle.
+En somme, être franc, ce n’est pas blesser : on peut toujours choisir ses mots et le bon moment. Il n’en reste pas moins que mentir doit rester une exception, et la vérité, la règle.
 
 Automatic hints check: d’une part… d’autre part; A concession; A careful counter; A careful conclusion.
 
@@ -862,7 +862,7 @@ In fast speech the « e » of je, te, que, re- often disappears. When je meets a
 
 - **w41d05-p-e1** (mcq, pronunciation, topic: sounds) — In fast speech, « je te l’accorde » often sounds like…
   - Answer: **[ʃtə.la.kɔʁd]** (option 2 of 3: [ʒə.tə.lə.a.kɔʁd] · [ʃtə.la.kɔʁd] · [ʒy.la.kɔʁd])
-  - Explanation: Two e drop and [ʒ] becomes [ʃ] before t.
+  - Explanation: The e of je drops, and [ʒ] becomes [ʃ] before t; te keeps its e: [ʃtə].
 - **w41d05-p-e2** (mcq, pronunciation, topic: sounds) — How many syllables in fast « revenons »?
   - Answer: **two** (option 1 of 3: two · three · four)
   - Explanation: [ʁəv.nɔ̃]: the middle e disappears.

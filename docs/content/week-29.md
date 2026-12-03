@@ -99,7 +99,8 @@ Monday 10 May. Minh arrives in class with a question he has been carrying for mo
 - **Sofia:** Alors à l’hôpital, quand une collègue demande « Il reste du café ? », je peux répondre : « Il en reste la moitié » ? — _So at the hospital, when a colleague asks “Is there coffee left?”, I can answer: “Il en reste la moitié”?_
 - **Mme Dubois:** Parfait ! Et avec un nombre, on répète le nombre : Tu as des frères ? — J’en ai un. Linh, à vous : des cadeaux pour Hanoï ? — _Perfect! And with a number, you repeat the number: Do you have brothers? — J’en ai un. Linh, your turn: presents for Hanoi?_
 - **Linh:** Des cadeaux ? J’en ai déjà trois dans ma valise ! Et du fromage pour ma mère — j’en ai envoyé cinq cents grammes dans le colis d’avril. — _Presents? I already have three in my suitcase! And cheese for my mother — I sent five hundred grams in the April parcel._
-- **Anna:** Et si je ne veux pas de sucre ? — Vous dites : je n’en veux pas. Même tout petit, ce mot est obligatoire ! — _And if I don’t want sugar? — You say: je n’en veux pas. Even tiny, this word is compulsory!_
+- **Anna:** Et si je ne veux pas de sucre ? — _And if I don’t want sugar?_
+- **Mme Dubois:** Vous dites : je n’en veux pas. Même tout petit, ce mot est obligatoire ! — _You say: je n’en veux pas. Even tiny, this word is compulsory!_
 
 Glossary: la répétition = repetition; obligatoire = compulsory (week 20: the medicine label)
 
@@ -148,7 +149,7 @@ Model answer: Des amis ? J’en ai beaucoup maintenant ! Des livres en français
 - **w29d01-c2** (text, grammar, topic: quantities) — Complete: Des histoires pour le concours ? Il y ___ a plus de quarante ! Frame: “Des histoires pour le concours ? Il y ___ a plus de quarante !”.
   - Answer: **en**
   - Explanation: il y en a = there are (some) — your new favourite phrase.
-- **w29d01-c3** (mcq, grammar, topic: si-clauses) — Review from week 28: Si tu … des fraises au marché, achète un kilo ! (voir, réel)
+- **w29d01-c3** (mcq, grammar, topic: si-clauses) — Review from week 28: Si tu … des fraises au marché, j’en veux bien un kilo ! (voir, réel)
   - Answer: **vois** (option 2 of 3: voyais · vois · verrais)
   - Explanation: Real machine: si + présent.
 #### Coin culture: the wine appellations
@@ -233,7 +234,7 @@ Grammar topic: Hearing en: liaisons and rhythm (`g-en-hearing`)
 
 Tuesday 11 May, in the morning. Mei takes Linh to her favourite fruit stall — it is strawberry season.
 
-- **La marchande:** Bonjour mes demoiselles ! Les premières fraises de la saison — goûtez, elles sont mûres ! — _Good morning, young ladies! The first strawberries of the season — taste one, they are ripe!_
+- **La marchande:** Bonjour mesdemoiselles ! Les premières fraises de la saison — goûtez, elles sont mûres ! — _Good morning, young ladies! The first strawberries of the season — taste one, they are ripe!_
 - **Mei:** Mmm… Linh, goûte ! Madame, j’en prends un kilo. Et des cerises, vous en avez ? — _Mmm… Linh, taste one! Madame, I’ll take a kilo. And cherries, do you have any?_
 - **La marchande:** Des cerises ? Il y en a, mais pas beaucoup — c’est le début. J’en ai deux paniers, pas plus. — _Cherries? There are some, but not many — it’s the start. I have two baskets of them, no more._
 - **Linh:** Alors j’en prends un panier ! Chez nous, à Hanoï, ma grand-mère en achetait pour les grandes fêtes. — _Then I’ll take one basket! Back home in Hanoi, my grandmother used to buy some for the big celebrations._
@@ -241,7 +242,7 @@ Tuesday 11 May, in the morning. Mei takes Linh to her favourite fruit stall — 
 - **Mei:** C’est tout, merci ! Ah non — du basilic, vous en avez ? Mon colocataire Paul adore ça : il en demande toujours. — _That’s all, thanks! Oh no, wait — basil, do you have any? My flatmate Paul loves it: he always asks for some._
 - **La marchande:** Bien sûr qu’il y en a ! Tenez — et dites bonjour à Paul. Tout le quartier connaît sa cuisine ! — _Of course there is! Here — and say hello to Paul. The whole neighbourhood knows his cooking!_
 
-Glossary: mes demoiselles = young ladies — warm market talk; le basilic = basil; Tenez = here you are (vous form of Tiens, week 21)
+Glossary: mesdemoiselles = young ladies — warm market talk; le basilic = basil; Tenez = here you are (vous form of Tiens, week 21)
 
 - **w29d02-l-q1** (mcq, listening, topic: quantities) — Why does the stallholder say « goûtez » ?
   - Answer: **The strawberries are ripe — first of the season** (option 1 of 3: The strawberries are ripe — first of the season · The strawberries are cheap · She wants to close the stall)
@@ -386,7 +387,7 @@ y = là-bas, in one letter. Same positions as en and the week-21 pronouns: befor
 >
 > Qu’est-ce que je ferai là-bas ? J’y retrouverai ma cousine Thu en août. Nous irons au lac de l’Ouest — enfant, j’y allais le dimanche avec mon père. Et le vieux quartier ! On y mange la meilleure soupe de la capitale, dans une toute petite rue.
 >
-> Trois semaines au Vietnam, puis le retour à Lyon. Mais je le sais maintenant : on peut avoir deux maisons. Hanoï, Lyon — j’y suis chez moi, dans les deux.
+> Un mois au Vietnam, puis le retour à Lyon. Mais je le sais maintenant : on peut avoir deux maisons. Hanoï, Lyon — j’y suis chez moi, dans les deux.
 >
 
 Annotations: grandir = to grow up (j’y ai grandi = I grew up there); le lac de l’Ouest = West Lake, the big lake of Hanoi; au minimum = at least
@@ -509,7 +510,7 @@ Some verbs carry a preposition in their pocket: penser À, avoir besoin DE. The 
 | répondre à → J’y réponds ce soir. | s’occuper de → Je m’en occupe ! |
 | s’intéresser à → Il s’y intéresse. | se souvenir de → Je m’en souviens. |
 
-Important: y and en are for THINGS and ideas. For a person, keep the strong pronoun: je pense à Thu → je pense à elle; je m’occupe de Nam → je m’occupe de lui.
+Important: with these verbs, y and en stand for THINGS and ideas. For a person, keep the strong pronoun: je pense à Thu → je pense à elle; je m’occupe de Nam → je m’occupe de lui. (Two reminders: répondre à / parler à + a person take lui / leur — week 21; and en with a number can stand for people: des frères ? J’en ai un.)
 
 | Not this | Say this | Why |
 |---|---|---|
@@ -625,7 +626,7 @@ AI review notes: An intonation-only TTS item (On y va ? vs On y va !) replaced w
 |---|---|---|---|---|---|---|
 | On y va ? | — | — | [ɔ̃.ni.va] | shall we go? | mình đi chứ? | Tout le monde est prêt ? On y va ! |
 | Vas-y ! / Allez-y ! | — | — | [va.zi / a.le.zi] | go ahead! | cứ làm đi! / mời anh/chị! | Tu veux parler ? Vas-y, on t’écoute ! |
-| Ça y est ! | — | — | [sa.i.ɛ] | that’s it! done! | xong rồi! được rồi! | Ça y est : le concours est fermé, les histoires sont au jury ! |
+| Ça y est ! | — | — | [sa.jɛ] | that’s it! done! | xong rồi! được rồi! | Ça y est : le concours est fermé, les histoires sont au jury ! |
 | J’en ai assez ! | — | — | [ʒɑ̃.nɛ a.se] | I’ve had enough! | tôi chán lắm rồi! | De la pluie en mai ? J’en ai assez ! |
 | Il y en a | — | — | [i.li.jɑ̃.na] | there is / are (some) | có (một ít) | Des questions ? Il y en a toujours ! |
 
@@ -646,7 +647,7 @@ Grammar topic: Fixed phrases with y and en (`g-y-en-phrases`)
 
 Some y / en sentences froze long ago into little tools. Don’t analyse them each time — keep them whole, like il y a: On y va ? (shall we?) · Vas-y / Allez-y (go ahead, after you, courage!) · Ça y est (done, finally!) · J’en ai assez (enough!) · Il y en a encore ? (any left?).
 
-> Tip: Register check: Vas-y to a friend, Allez-y to anyone you say vous to — including to invite them to speak first at a door or in a queue.
+> Tip: Register check: Vas-y to one friend, Allez-y to a group or to anyone you say vous to — including to invite them to speak first at a door or in a queue.
 
 - **w29d05-g-e1** (mcq, grammar, topic: conversation) — À la porte, vous laissez passer une dame :
   - Answer: **Allez-y !** (option 2 of 3: Vas-y ! · Allez-y ! · On y va !)
@@ -665,7 +666,7 @@ Some y / en sentences froze long ago into little tools. Don’t analyse them eac
 
 #### The sounds of the five phrases
 
-Vas-y [va.zi] and allez-y [a.le.zi]: the liaison z is obligatory. On y va [ɔ̃.ni.va]: the n jumps. Ça y est [sa.i.ɛ]: three beats, no stop. Il y en a [i.li.jɑ̃.na]: one wave — say it five times, faster each time.
+Vas-y [va.zi] and allez-y [a.le.zi]: the liaison z is obligatory. On y va [ɔ̃.ni.va]: the n jumps — three little beats. Ça y est [sa.jɛ]: the y glides straight into est, no stop (said slowly: [sa.i.ɛ]). Il y en a [i.li.jɑ̃.na]: one wave — say it five times, faster each time.
 
 - **w29d05-p-e1** (mcq, pronunciation, topic: conversation) — Listen. What do you hear? Audio: “Vas-y, raconte ton histoire !”.
   - Answer: **Vas-y !** (option 1 of 2: Vas-y ! · Ça y est !)
@@ -691,7 +692,8 @@ Friday 14 May. Tomorrow the contest closes — and the librarian has posted a nu
 - **Linh:** Trois semaines avant les résultats… J’y pense déjà trop. Parlons d’autre chose ! — _Three weeks before the results… I already think about it too much. Let’s talk about something else!_
 - **Yuki:** D’accord : des cerises ! La marchande de Mei en avait deux paniers mardi. Il y en a encore ? — _All right: cherries! Mei’s stallholder had two baskets on Tuesday. Are there any left?_
 - **Mei:** Il n’y en a plus — j’y suis retournée jeudi. Mais samedi prochain, elle en aura dix paniers, c’est promis. — _There are none left — I went back there on Thursday. But next Saturday she will have ten baskets, promised._
-- **Karim:** Bon. Il est tard, et je travaille demain. On y va ? — Allez-y, moi je ferme le café. Ça y est, les amis : bonne nuit ! — _Right. It’s late and I work tomorrow. Shall we go? — Off you go, I’m closing the café. That’s it, friends: good night!_
+- **Linh:** Bon. Il est tard… On y va ? — _Right. It’s late… Shall we go?_
+- **Karim:** Allez-y, moi je ferme le café — et je travaille demain. Ça y est, les amis : bonne nuit ! — _Off you go, I’m closing the café — and I work tomorrow. There we are, friends: good night!_
 
 Glossary: le site = the website (week 4: the Tandem Lyon site); d’autre chose = about something else
 
@@ -781,7 +783,7 @@ This week you gained the two most French little words. Review them side by side 
 | en | du / de la / des + noun · quantities · verb + de + thing | J’en veux. · J’en ai deux. · J’en ai besoin. |
 | y | à / chez / dans + place · verb + à + thing | J’y vais. · J’y pense. · On y va ! |
 | position | before the verb, before the helper, after ne | J’y suis allé. · Je n’en veux pas. |
-| people | keep their pronouns | Je pense à elle. · Je m’occupe de lui. |
+| people | after penser à, s’occuper de…: keep their pronouns | Je pense à elle. · Je m’occupe de lui. |
 | phrases | on y va · vas-y · ça y est · il y en a · j’en ai assez | Allez-y, il y en a pour tout le monde ! |
 
 - **w29d06-g-e1** (mcq, grammar, topic: quantities) — Des fiches ? J’… fais une par jour.
@@ -815,7 +817,8 @@ Saturday 15 May, late afternoon. The contest has just closed — Mei phones the 
 
 - **Mei:** Ça y est, c’est officiel : le concours est fermé ! J’ai téléphoné à la médiathèque — des histoires, il y en a quarante-deux ! — _That’s it, it’s official: the contest is closed! I phoned the library — stories, there are forty-two of them!_
 - **Karim:** Quarante-deux ? La semaine dernière, il y en avait quarante. Deux rêveurs de dernière minute ! — _Forty-two? Last week there were forty. Two last-minute dreamers!_
-- **Linh:** Et le jury ? — Il commence lundi. La bibliothécaire m’a dit : « Trois semaines de lecture. On s’en occupe avec amour. » — _And the jury? — It starts on Monday. The librarian told me: “Three weeks of reading. We take care of it with love.”_
+- **Linh:** Et le jury ? — _And the jury?_
+- **Mei:** Il commence lundi. La bibliothécaire m’a dit : « Trois semaines de lecture. On s’en occupe avec amour. » — _It starts on Monday. The librarian told me: “Three weeks of reading. We take care of it with love.”_
 - **Yuki:** Quarante-deux histoires, quatre des nôtres… Les résultats, j’y pense chaque matin dans le métro. — _Forty-two stories, four of them ours… The results — I think about them every morning on the metro._
 - **Karim:** Alors règle du groupe jusqu’au 5 juin : on n’en parle plus le soir ! Le soir, on révise — l’examen, lui, n’attend pas. — _Group rule until 5 June then: no more talking about it in the evenings! In the evenings we revise — the exam, for its part, won’t wait._
 - **Mei:** D’accord… dernière phrase, alors : bonne chance à nos quatre histoires. Allez-y, petites — on croit en vous ! — _All right… one last sentence then: good luck to our four stories. Go on, little ones — we believe in you!_

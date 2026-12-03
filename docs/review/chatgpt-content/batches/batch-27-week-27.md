@@ -325,7 +325,7 @@ Learner checklist: Three sentences, three answers. All verbs in the conditionnel
   - Explanation: A simple past event → passé composé.
 #### Coin culture: the tunnel under the sea
 
-For two centuries, people dreamed of a tunnel between France and England. It opened in 1994: the Channel Tunnel (« le tunnel sous la Manche ») runs about 50 km between the Pas-de-Calais and Kent, with more than 35 km under the sea. Today trains link Paris and London in about two and a half hours.
+For two centuries, people dreamed of a tunnel between France and England. It opened in 1994: the Channel Tunnel (« le tunnel sous la Manche ») runs about 50 km between the Pas-de-Calais and Kent, with more than 35 km under the sea. Today trains link Paris and London in just over two hours.
 
 - **w27d02-cc-q1** (mcq, vocabulary, topic: culture) — The Channel Tunnel opened in…
   - Answer: **1994** (option 3 of 3: 2010 · 1900 · 1994)
@@ -401,7 +401,7 @@ Same idea, five temperatures. In an advice column, the conditionnel is everywher
 >
 > Tout le monde fait des erreurs — même les Français ! Vous devriez commencer petit : une petite question chaque jour. Vous pourriez parler du temps : en France, la pluie et le soleil ouvrent toutes les conversations. À votre place, je préparerais ma question avant de sortir — et je n’oublierais pas le sourire.
 >
-> Un jour, un voisin vous posera une question — et là, vous serez prête. La confiance viendrait vite, une petite question après l’autre. Et rappelez-vous : une erreur ne dérange personne. Le silence, si.
+> Un jour, un voisin vous posera une question — et là, vous serez prête. La confiance viendra vite, une petite question après l’autre. Et rappelez-vous : une erreur ne dérange personne. Le silence, si.
 >
 
 Annotations: je préparerais = I would prepare (the columnist’s advice, in the conditionnel); prêt / prête = ready
@@ -547,7 +547,7 @@ In week 20 you learned strong advice: il faut, tu dois, the imperative. Today, t
   - Answer: **de** (option 2 of 3: à · de · pour)
   - Explanation: conseiller DE + infinitive (week 20).
 - **w27d04-g-e6** (order, grammar, topic: obligation) — Put the words in order: “You could save a little every month.”
-  - Answer: **Tu pourrais économiser un peu chaque mois**
+  - Answer: **Tu pourrais économiser un peu chaque mois** or **chaque mois Tu pourrais économiser un peu**
   - Tokens shown: économiser / Tu / chaque / un / pourrais / mois / peu
   - Explanation: pourrais + infinitive: the idea tool.
 
@@ -637,7 +637,7 @@ Outcomes:
 | proposer | — | — | [pʁɔ.po.ze] | to suggest, to offer | đề nghị, gợi ý | Bastien propose un voyage à Grenoble. |
 | la fleur | f | fleurs | [flœʁ] | flower | bông hoa | Quelles fleurs est-ce qu’on offre en France ? |
 | le muguet | m | muguets | [my.ɡɛ] | lily of the valley | hoa linh lan | Le 1er mai, on offre du muguet. |
-| le fleuriste | m | fleuristes | [flœ.ʁist] | florist | người bán hoa | La fleuriste prépare des brins de muguet. |
+| le fleuriste | m/f | fleuristes | [flœ.ʁist] | florist (le fleuriste, la fleuriste) | người bán hoa (le fleuriste, la fleuriste) | La fleuriste prépare des brins de muguet. |
 | le brin | m | brins | [bʁɛ̃] | sprig | nhành, cọng | Un brin de muguet pour vous ! |
 | vendre | — | — | [vɑ̃dʁ] | to sell | bán | Le 1er mai, tout le monde peut vendre du muguet dans la rue. |
 | porter bonheur | — | — | [pɔʁ.te bɔ.nœʁ] | to bring good luck | mang lại may mắn | Le muguet porte bonheur. |
@@ -697,7 +697,7 @@ The nous and vous conditionals hide a tiny [j]: nous pourrons [pu.ʁɔ̃] → no
   - Explanation: [vu.dʁe]: voudrez, no [i] — the futur.
 - **w27d05-p-e3** (mcq, pronunciation, topic: polite-phrases) — Listen. Which do you hear? Audio: “Vous pourriez m’aider ?”.
   - Answer: **Vous pourriez m’aider ?** (option 1 of 2: Vous pourriez m’aider ? · Vous pourrez m’aider.)
-  - Explanation: [pu.ʁi.je]: pourriez — the polite question.
+  - Explanation: [pu.ʁje]: pourriez — the polite question.
 - **w27d05-p-dict1** (text, listening, topic: dictation) — Dictation: listen and write what you hear. Audio: “Vous pourriez répéter la question, s’il vous plaît ?”.
   - Answer: **Vous pourriez répéter la question, s’il vous plaît ?**
   - Explanation: The learner’s best friend, in the conditionnel.
@@ -764,7 +764,7 @@ Model answer: On pourrait aller au marché samedi matin, puis manger chez Karim 
 - **w27d05-c2** (text, grammar, topic: plans) — Complete with pouvoir: On ___ partir le samedi 26 juin. (conditionnel) Frame: “On ___ partir le samedi 26 juin.”.
   - Answer: **pourrait**
   - Explanation: on pourrait: the suggestion tool.
-- **w27d05-c3** (mcq, grammar, topic: obligation) — Review from day 4: Tu … économiser un peu, sinon le voyage sera difficile.
+- **w27d05-c3** (mcq, grammar, topic: obligation) — Review from day 4 — gentle advice: Tu … économiser un peu, sinon le voyage sera difficile.
   - Answer: **devrais** (option 2 of 3: devras · devrais · devais)
   - Explanation: Gentle advice: tu devrais.
 #### Coin culture: the Prix Goncourt
@@ -819,7 +819,7 @@ This week you unlocked the conditionnel présent: the futur stem (always with it
   - Answer: **devrais**
   - Explanation: tu devras → tu devrais: gentle advice keeps the r.
 - **w27d06-g-e6** (order, grammar, topic: plans) — Put the words in order: “We could leave on Saturday.”
-  - Answer: **On pourrait partir samedi**
+  - Answer: **On pourrait partir samedi** or **samedi On pourrait partir**
   - Tokens shown: partir / On / samedi / pourrait
   - Explanation: on pourrait + infinitive: the suggestion.
 - **w27d06-g-e7** (mcq, grammar, topic: obligation) — « Tu devais réserver » et « tu devrais réserver » :

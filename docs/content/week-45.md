@@ -116,7 +116,7 @@ Culture inside the grammar: French administrative style has a long history. Napo
   - Answer: **four** (option 2 of 3: three · four · five)
   - Explanation: [ʁe.u.vɛʁ.tyʁ]: four.
 - **w45d01-p-dict1** (text, listening, topic: dictation) — Dictation: listen and write what you hear. Audio: “Réouverture de la boulangerie le 23 août.”.
-  - Answer: **Réouverture de la boulangerie le 23 août.**
+  - Answer: **Réouverture de la boulangerie le 23 août.** or **Réouverture de la boulangerie le vingt-trois août.**
   - Explanation: réouverture [ʁe.u.vɛʁ.tyʁ].
 
 ### Listening: Monday at the office (listening; 10 min / 13 min)
@@ -130,7 +130,7 @@ Monday 30 August, 9 h 30, at Mme Petit’s office, after the weekly meeting. Mme
 - **Mme Petit:** Non, des titres courts, avec des noms : « Départ de Camille Roche : mardi 31 août. » C’est plus rapide à lire. Et pas de « on », pas de mots familiers. — _No, short headings with nouns: “Departure of Camille Roche: Tuesday 31 August.” It’s quicker to read. And no “on”, no familiar words._
 - **Camille:** Et n’oublie pas le point le plus important : le pot de départ, demain à 17 h ! J’apporte une tarte aux pralines, de Lyon. — _And don’t forget the most important point: the leaving drinks, tomorrow at 5 p.m.! I’m bringing a praline tart, from Lyon._
 - **Mme Petit:** Dans un compte rendu, on écrira plutôt : « Pot de départ : mardi, 17 h, salle de réunion. » Mais la tarte, je ne l’oublierai pas. — _In minutes we would rather write: “Leaving drinks: Tuesday, 5 p.m., meeting room.” But the tart, I won’t forget._
-- **Thomas:** Pour l’imprimante, notez : « Réparation effectuée ce matin par Thomas. » Comme d’habitude ! — _For the printer, write: “Repair carried out this morning by Thomas.” As usual!_
+- **Thomas:** Pour l’imprimante, note : « Réparation effectuée ce matin par Thomas. » Comme d’habitude ! — _For the printer, write: “Repair carried out this morning by Thomas.” As usual!_
 - **Linh:** C’est drôle : en français administratif, les verbes disparaissent. — _It’s funny: in administrative French, the verbs disappear._
 - **Mme Petit:** Pas tous ! Mais c’est vrai, on aime les noms. Stendhal a écrit à Balzac : « Pour prendre le ton, je lisais chaque matin deux ou trois pages du Code civil. » — _Not all of them! But it’s true, we love nouns. Stendhal wrote to Balzac: “To find the right tone, I read two or three pages of the Code civil every morning.”_
 
@@ -152,7 +152,7 @@ Glossary: le logiciel de comptabilité = accounting software; la tarte aux prali
   - Answer: **To find a clear, natural tone** (option 2 of 3: To become a lawyer · To find a clear, natural tone · Because it was his job)
   - Explanation: « pour prendre le ton » — he wrote it to Balzac (1840).
 - **w45d01-l-dict1** (text, listening, topic: dictation) — Dictation: listen and write what you hear. Audio: “Départ de Camille Roche : mardi 31 août.”.
-  - Answer: **Départ de Camille Roche : mardi 31 août.**
+  - Answer: **Départ de Camille Roche : mardi 31 août.** or **Départ de Camille Roche : mardi trente et un août.** or **Départ de Camille Roche : mardi trente-et-un août.**
   - Explanation: A note: noun + colon + date.
 
 ### Writing and speaking: Linh’s minutes (production; 6 min / 8 min)
@@ -559,8 +559,8 @@ Learner checklist: vous throughout; no familiar words. 50–80 words.
   - Answer: **réussite** (option 1 of 3: réussite · réussis · réussir)
   - Explanation: réussir → la réussite.
 - **w45d03-c4** (text, grammar, topic: register) — Complete: « À ___ du 6 septembre, les cours reprendront. » Frame: “À ___ du 6 septembre, les cours reprendront.”.
-  - Answer: **compter**
-  - Explanation: à compter du = as from.
+  - Answer: **compter** or **partir**
+  - Explanation: à compter du = as from (formal); à partir du is the everyday equivalent.
 
 ---
 
@@ -822,7 +822,7 @@ Formal French uses the conditionnel (je souhaiterais), inversion (Puis-je… ?),
 Formal speech keeps every syllable and makes more optional liaisons: « Je souhaiterais‿ajouter… », « Nous avons‿été… », « C’est‿important ». In « Puis-je ajouter ? » [pɥi.ʒa.ʒu.te], the e of je drops and [ʒ] links to the vowel: that is enchaînement, not liaison. After an inverted pronoun there is no liaison: « Pourriez-vous | expliquer ? ».
 
 - **w45d05-p-e1** (mcq, pronunciation, topic: sounds) — In careful formal speech, which optional liaison can you make in « Je souhaiterais ajouter un exemple »? Audio: “Je souhaiterais ajouter un exemple.”.
-  - Answer: **souhaiterais‿ajouter [zɛ.ʁɛ.za…]** (option 1 of 2: souhaiterais‿ajouter [zɛ.ʁɛ.za…] · No liaison is possible here.)
+  - Answer: **souhaiterais‿ajouter [swɛ.tʁɛ.za.ʒu.te]** (option 1 of 2: souhaiterais‿ajouter [swɛ.tʁɛ.za.ʒu.te] · No liaison is possible here.)
   - Explanation: verb + vowel: an optional liaison, more frequent in formal speech.
 - **w45d05-p-e2** (mcq, pronunciation, topic: register) — Listen. Formal or familiar? Audio: “Je ne partage pas tout à fait votre point de vue.”.
   - Answer: **formal** (option 1 of 2: formal · familiar)

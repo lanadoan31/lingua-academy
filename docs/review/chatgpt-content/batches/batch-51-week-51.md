@@ -270,7 +270,7 @@ Glossary: un décret = a decree (a government regulation); un additif = an addit
 
 #### Stress for emphasis
 
-Normally French stresses the last syllable of a group. To insist, a speaker can also stress the first syllable of a word, lengthening its first consonant: « c’est FOR-midable », « c’est TO-talement faux », « JA-mais surgelée ». In a debate, use it sparingly: it shows conviction.
+Normally French stresses the last syllable of a group. To insist, a speaker can also stress the first syllable of a word, lengthening its first consonant: « c’est FOR-midable », « c’est TO-talement faux », « JA-mais surgelée ». In a word that starts with a vowel, it usually falls on the first syllable that starts with a consonant: « c’est in-CROY-able ». In a debate, use it sparingly: it shows conviction.
 
 - **w51d02-p-e1** (mcq, pronunciation, topic: intonation) — In « C’est totalement faux ! » said with insistence, the extra stress falls on…
   - Answer: **the first syllable of « totalement »** (option 1 of 3: the first syllable of « totalement » · the last syllable of « totalement » · the word « c’est »)
@@ -393,7 +393,7 @@ Annotations: une parcelle = a plot (of land); délimité = marked out, with fixe
 
 - **w51d03-r-q1** (mcq, reading, topic: culture) — 1. In Burgundy, a « climat » is…
   - Answer: **a precisely delimited plot of vines with its own name** (option 2 of 3: the weather of the year · a precisely delimited plot of vines with its own name · a type of wine glass)
-  - Explanation: Paragraph 1: « une parcelle de vigne précisément {{délimitée|a-delimite}} ».
+  - Explanation: Paragraph 1: « une parcelle de vigne précisément délimitée ».
 - **w51d03-r-q2** (text, reading, topic: culture) — 2. In which year were the Climats inscribed by UNESCO? (number) Frame: “___”.
   - Answer: **2015** or **en 2015**
   - Explanation: Paragraph 2.
@@ -576,7 +576,7 @@ Learner checklist: vous throughout; no familiar words (du coup, super, sympa). C
   - Answer: **the oldest café in Paris** (option 1 of 3: the oldest café in Paris · the newest café in Lyon · a museum of coffee)
   - Explanation: Founded in 1686.
 - **w51d04-c4** (mcq, grammar, topic: presentations) — Review (Wednesday): « Il … le problème de la protection des paysages. »
-  - Answer: **pose** (option 1 of 3: pose · traite · dit)
+  - Answer: **pose** (option 1 of 3: pose · parle · dit)
   - Explanation: poser le problème de.
 
 ---
@@ -814,7 +814,7 @@ Glossary: le fromager = the cheesemonger; le beaujolais nouveau = the new wine o
 > Certes, ils coûtent plus cher. Du coup, c’est pas super pour les étudiants. Mais bon, on peut acheter moins et mieux.
 >
 
-Annotations: pour autant = for all that, therefore; un éleveur = a livestock farmer
+Annotations: pour autant = for all that (here: does that mean we should…?); un éleveur = a livestock farmer
 
 - **w51d06-r-q1** (mcq, reading, topic: argument) — 1. What is good in the first paragraph?
   - Answer: **an accroche and a real question** (option 1 of 3: an accroche and a real question · the conclusion · a formal closing formula)

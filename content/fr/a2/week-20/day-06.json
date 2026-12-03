@@ -222,8 +222,8 @@
             "competency": "grammar",
             "topic": "health",
             "prompt": {
-              "en": "Après la promenade, Max a mal … pattes… euh, … jambes !",
-              "vi": "Sau buổi dạo chơi, Max đau … chân!"
+              "en": "Après la longue promenade, Max a mal … pattes !",
+              "vi": "Sau buổi dạo chơi dài, Max đau … chân!"
             },
             "options": [
               "aux",
@@ -232,8 +232,8 @@
             ],
             "answer": 0,
             "explanation": {
-              "en": "à + les → aux.",
-              "vi": "à + les → aux."
+              "en": "à + les → aux: aux pattes (a dog has pattes, paws — week 17).",
+              "vi": "à + les → aux: aux pattes (chó có pattes, tức chân thú — tuần 17)."
             }
           }
         },
@@ -317,7 +317,20 @@
             "explanation": {
               "en": "il ne faut pas + infinitive.",
               "vi": "il ne faut pas + động từ nguyên mẫu."
-            }
+            },
+            "alts": [
+              [
+                "Avec",
+                "de",
+                "la",
+                "fièvre",
+                "il",
+                "ne",
+                "faut",
+                "pas",
+                "sortir"
+              ]
+            ]
           }
         },
         {
@@ -746,7 +759,7 @@
             "en": "Yuki is new in Lyon and a little ill. Write her a welcome message (60–80 words): one comparison about the city, two pieces of health advice (il faut / tu dois), one routine tip with a reflexive verb, and propose a visit (on visite… ?).",
             "vi": "Yuki mới đến Lyon và hơi ốm. Viết cho cô ấy một tin nhắn chào mừng (60–80 từ): một câu so sánh về thành phố, hai lời khuyên sức khỏe (il faut / tu dois), một mẹo sinh hoạt với động từ phản thân, và rủ đi thăm một nơi (on visite… ?)."
           },
-          "model": "Bienvenue à Lyon, Yuki ! Ici, l’hiver est plus froid qu’à Tokyo, alors il faut boire du thé chaud et tu dois dormir beaucoup cette semaine. Un conseil de routine : couche-toi tôt, et le dimanche, on se promène — c’est le meilleur médicament ! Quand tu vas mieux, on visite le Vieux-Lyon ensemble ? Soigne-toi bien ! Bises",
+          "model": "Bienvenue à Lyon, Yuki ! Ici, l’hiver est plus froid qu’à Tokyo, alors il faut boire du thé chaud et tu dois dormir beaucoup cette semaine. Un conseil de routine : couche-toi tôt, et le dimanche, on se promène — c’est le meilleur médicament ! Si tu vas mieux samedi, on visite le Vieux-Lyon ensemble ? Soigne-toi bien ! Bises",
           "hints": [
             {
               "re": "(?<![a-zà-ÿœ])(plus|moins|aussi) [a-zéèêâîôç]+ qu",

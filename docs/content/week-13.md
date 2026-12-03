@@ -101,7 +101,7 @@ Negative: ne… pas goes around avoir: Je n’ai pas mangé. The question “Wha
   - Answer: **Hier soir, j’ai regardé un film.** or **J’ai regardé un film hier soir.** or **Hier soir, j’ai vu un film.** or **J’ai vu un film hier soir.**
   - Explanation: Hier soir, j’ai regardé un film.
 - **w13d01-g-e9** (order, grammar, topic: passe-compose) — Put the words in order: “We didn’t work last week.”
-  - Answer: **Nous n’avons pas travaillé la semaine dernière**
+  - Answer: **Nous n’avons pas travaillé la semaine dernière** or **La semaine dernière nous n’avons pas travaillé**
   - Tokens shown: dernière / travaillé / Nous / semaine / pas / la / n’avons
   - Explanation: Nous n’avons pas travaillé la semaine dernière.
 
@@ -215,7 +215,7 @@ AI review notes: Karim watched the match at the café “until midnight”, but 
   - Answer: le match = the match; l’équipe = the team; le but = the goal; la nuit = the night; fatigué = tired; rater = to miss
   - Explanation: Review any pair you missed on its flashcard.
 - **w13d02-v-e1** (mcq, vocabulary, topic: hobbies) — Lyon … deux buts.
-  - Answer: **a marqué** (option 1 of 3: a marqué · a raté · a gagné)
+  - Answer: **a marqué** (option 1 of 3: a marqué · a perdu · a gagné)
   - Explanation: marquer un but = to score a goal.
 
 ### Grammar by ear: present or past? (grammar; 7 min / 9 min)
@@ -406,8 +406,8 @@ AI review notes: A distractor was not a real word (prendu); replaced by prend. A
   - Answer: voir = to see; lire = to read; écrire = to write; le roman = the novel; la série = the TV series; l’avis = the review, opinion
   - Explanation: Review any pair you missed on its flashcard.
 - **w13d03-v-e1** (mcq, vocabulary, topic: media) — “A romance novel” in French is…
-  - Answer: **une histoire d’amour** (option 3 of 3: une romance · un roman · une histoire d’amour)
-  - Explanation: un roman = any novel; a love story = une histoire d’amour.
+  - Answer: **un roman d’amour** (option 3 of 3: une romance · un roman · un roman d’amour)
+  - Explanation: un roman = any novel; a romance novel = un roman d’amour (a love story = une histoire d’amour).
 
 ### Grammar: irregular past participles (grammar; 8 min / 10 min)
 
@@ -627,7 +627,7 @@ Short adverbs go between avoir and the participle: bien, beaucoup, déjà, trop,
   - Answer: **J’ai bien dormi.** (option 2 of 3: J’ai dormi bien. · J’ai bien dormi. · Bien j’ai dormi.)
   - Explanation: bien between avoir and the participle.
 - **w13d04-g-e5** (order, grammar, topic: word-order) — Put the words in order: “We ate a lot on Saturday.”
-  - Answer: **Samedi nous avons beaucoup mangé**
+  - Answer: **Samedi nous avons beaucoup mangé** or **Nous avons beaucoup mangé samedi**
   - Tokens shown: mangé / beaucoup / Samedi / avons / nous
   - Explanation: Samedi, nous avons beaucoup mangé.
 - **w13d04-g-e6** (text, grammar, topic: word-order) — Translate: “I haven’t answered yet.”
@@ -986,7 +986,7 @@ Annotations:
 
 #### Writing task (w13d06-w1)
 
-Write a diary entry like Mei’s about yesterday (50–70 words): what you did in order, one thing you didn’t do, and how it was.
+Write a diary entry like Mei’s about one day this week (50–70 words): what you did in order, one thing you didn’t do, and how it was.
 
 Model answer: Jeudi 14 janvier. Ce matin, j’ai travaillé au bureau avec Mme Petit. D’abord, nous avons fini un projet. Ensuite, à midi, j’ai déjeuné avec Thomas. L’après-midi, j’ai eu un cours d’informatique. Le soir, j’ai retrouvé Bastien au café et nous avons parlé vietnamien et français. Je n’ai pas cuisiné : j’ai pris une soupe au café. C’était une bonne journée !
 

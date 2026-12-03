@@ -861,3 +861,30 @@ The owner ran the review pack (`docs/review/chatgpt-content/`) through ChatGPT a
 | 27–28 | w01d06 être table IPA | Accepted | Row shows [i.l‿ɛ · ɛ.l‿ɛ · ɔ̃.n‿ɛ] and [il sɔ̃ · ɛl sɔ̃]. |
 | 29 | w01d06-g-e7 | Rejected | Same reasoning as 17. |
 | 30 | w01d06-c2 | Accepted | Also accepted: *Comment est-ce que vous vous appelez ?, Comment vous vous appelez ?, Quel est votre nom ?, Comment vous nommez-vous ?* (very formal, but correct). |
+
+## Independent expert review — whole course (2026-12-03)
+
+Requested by the owner after the Week 1 external review. Thirteen independent reviewer agents, each briefed as a senior French-as-a-foreign-language teacher, DELF examiner and phonetician, read four weeks each, day by day and step by step; a fourteenth read the « Coin culture » notes for Weeks 5–34 (the Weeks 1–4 reviewer read those). Shared brief, built on the lessons of the Week 1 review: `docs/review/expert/BRIEF.md`. They were told to be conservative: change only real errors, ambiguities, missing correct answers and misleading rules, never IDs or completed lessons. Claude coordinated, spot-checked the changes, settled the continuity questions they could not (below), rebuilt and ran every test.
+
+**Result: 429 changes (122 critical, 132 major, 175 minor).** Full before/after tables, with « Considered but not changed » lists, are in `docs/review/expert/week-NN.md` and `culture-05-34.md`.
+
+What « critical » mostly means here: a correct learner answer that the app would have marked wrong (other correct word orders, inversion / est-ce que / question word at the end, synonyms the prompt did not exclude, numbers in words in dictations, a present tense that is correct for a planned future). Prompts were made precise where one structure is the point of the exercise (e.g. « in the futur simple »).
+
+Wrong French or wrong teaching that was fixed, among others:
+- Week 31–32: « Il ne faut pas que tu gagnes » glossed « you don't have to win » (it means « you must not win ») → « Tu n'as pas besoin de gagner. Il faut que tu sois fière. »
+- Week 16: *est* said to be [ɛst] → [ɛ]; *tout de suite* [tut.sɥit]. Week 45: wrong IPA on a correct option. Week 42: *il y ait* [i.li.jɛ].
+- Week 20: *La gorge ou les oreilles ont très mal* → *Vous avez très mal à la gorge ou aux oreilles*; a dog has *pattes*, not *jambes*.
+- Week 25: *interrompre* is not conjugated like *prendre* (*il interrompt*); no liaison in *pas du tout*. Week 28: *grâce à* contracts with *à* (au/aux).
+- Week 23–24: *la ville que j'habite* is correct French and was shown as a mistake; items rebuilt around *travailler*. Week 24: *L'année prochaine, je visite le Japon* is correct and was shown as a mistake.
+- Week 34: *Il faut que je sois en vous…* (not French) rewritten; *Bonjour madame Petit* is not a mistake in speech.
+- Week 43: P'tit Gibus's line is « Si j'aurais su, j'aurais pas venu ! » (the film's deliberate double error), not « Si j'avais su… ».
+- Week 44: answer key *lesquels* → *lesquelles* (les années). Week 43: *en cas de* + futur key matched to the day's rule.
+- Week 32: three « Not this / Say this » rows showed « [object Object] »; *la la une*.
+- Week 13: « romance novel » is *un roman d'amour*. Week 3: the *t* of *dit-on* is not an added t.
+- Facts: Rose Bertin was a *marchande de modes*; Hugo completed (not wrote most of) *Les Misérables* in exile; Lyon–Hanoi ≈ 9 200 km; Vieux-Lyon is one of Europe's largest Renaissance districts; 8 May is not a general shop closure; Eurostar Paris–London just over two hours; « education » (not school) compulsory from 3.
+- Dialogues: about fifteen lines that gave one speaker both a question and its answer were split between the right speakers.
+- Nouns with one form for both genders now marked m/f (*collègue, enfant, médecin, élève, artiste, touriste, journaliste…*).
+
+Settled by Claude (outside the reviewers' files): Mei met Minh « for the first time » twice (W2 D2 and W4 D6) — in W2 D2 Hugo now introduces **Kenji** to Mei; `docs/CHARACTERS.md` updated for Yuki's line, Karim's quote, Linh's month in Hanoi, M. Roux's questions and the grandmother's call at lunch time. `v-la-une` became an expression (« la une » keeps *la* before a vowel, which the noun checks reject).
+
+Left open on purpose (owner or a human teacher): the Vietnamese term for « indicative » varies between *thức trần thuật* and *thức trình bày*; consolidation steps name weekdays (« Review (Monday) ») in most weeks; *je l'avais fermé* stays accepted in W28 (agreement is recognition-only at that level); a few small story details (an unnamed museum's free Sunday, a Lyon terrace permit). An AI review, however careful, is not a qualified human review: `humanReview` stays empty everywhere.

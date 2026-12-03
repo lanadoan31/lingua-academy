@@ -32,7 +32,7 @@ Outcomes:
 | l’université | f | universités | [y.ni.vɛʁ.si.te] | university | trường đại học | Linh étudie l’informatique à l’université. |
 | la matière | f | matières | [ma.tjɛʁ] | school subject | môn học | Ma matière préférée ? Le français, bien sûr ! |
 | la leçon | f | leçons | [lə.sɔ̃] | lesson | bài học | La leçon de ce soir est une petite clé, pas une grande porte. |
-| l’élève | m | élèves | [e.lɛv] | pupil, student (any age, school) | học sinh, học viên | Un bon élève pose des questions. |
+| l’élève | m/f | élèves | [e.lɛv] | pupil, student (any age, school) (un élève, une élève) | học sinh, học viên (un élève, une élève) | Un bon élève pose des questions. |
 | la grammaire | f | grammaires | [ɡʁa.mɛʁ] | grammar | ngữ pháp | Pour l’examen, nous révisons la grammaire avec des fiches. |
 
 ### New words: the classroom family (vocab; 6 min / 8 min)
@@ -86,7 +86,7 @@ The test: say the small sentence alone. « Tout le monde parle… de quoi ? » I
   - Answer: **le café où je vais le jeudi** (option 2 of 3: le café dont je vais le jeudi · le café où je vais le jeudi · le café que je vais le jeudi)
   - Explanation: aller asks où — no de, so no dont.
 - **w33d01-g-e6** (order, grammar, topic: relatives) — Put the words in order: “Here is the trip Linh dreams about.”
-  - Answer: **Voilà le voyage dont Linh rêve**
+  - Answer: **Voilà le voyage dont Linh rêve** or **Voilà le voyage dont rêve Linh**
   - Tokens shown: dont / voyage / Voilà / rêve / le / Linh
   - Explanation: rêver DE → dont.
 - **w33d01-g-e7** (mcq, grammar, topic: relatives) — Le 5 juin est un jour … on se souviendra longtemps.
@@ -211,7 +211,7 @@ Grammar topic: dont vs donc: grammar and sound (`g-dont-vs-donc`)
 | dont | the key: joins two sentences (de) | [dɔ̃] |
 | donc | the arrow: gives a consequence (week 23) | [dɔ̃k] |
 
-Compare: « Le livre dont je parle est super. » (the book I am talking about) and « Je révise, donc je suis fatigué. » (so, therefore). Your ear’s rule: donc almost always sounds its [k]; dont never does. But dont has a secret: before a vowel, its silent t wakes up — dont on parle [dɔ̃.tɔ̃], dont il rêve [dɔ̃.til].
+Compare: « Le livre dont je parle est super. » (the book I am talking about) and « Je révise, donc je suis fatigué. » (so, therefore). Your ear’s rule: donc meaning « so » at the start of a clause sounds its [k] (in set phrases like « dis donc », often not); dont never does. But dont has a secret: before a vowel, its silent t wakes up — dont on parle [dɔ̃.tɔ̃], dont il rêve [dɔ̃.til].
 
 | Not this | Say this | Why |
 |---|---|---|
@@ -249,7 +249,8 @@ Tuesday 8 June, at Karim’s café. The evenings stay for revision — eight day
 - **Karim:** Mesdames et messieurs, le grand jeu du soir : dont ou donc ! Moi d’abord : le café est la chose DONT je parle le mieux. Vous entendez un [k] à la fin ? Non ? Alors c’est la clé ! — _Ladies and gentlemen, tonight’s big game: dont or donc! Me first: coffee is the thing I talk about best. Do you hear a [k] at the end? No? Then it’s the key!_
 - **Linh:** Facile ! À moi : je révise tous les soirs, donc je connais mes seize fiches. Avec le [k] — la flèche ! — _Easy! My turn: I revise every evening, so I know my sixteen cards. With the [k] — the arrow!_
 - **Mei:** Attendez, j’en ai une belle : le 21 juin est la soirée dont on parle déjà partout. Dont-on — vous entendez le petit t qui se réveille ? — _Wait, I have a nice one: 21 June is the evening everyone is already talking about. Dont-on — do you hear the little t waking up?_
-- **Yuki:** Moi, j’ai une question. « L’oral, c’est l’exercice dont j’ai peur. » C’est correct ? — Oui, Yuki. Mais répète après moi : c’est aussi l’exercice dont tu es capable ! — _Me, I have a question. “The oral is the exercise I am afraid of.” Is that correct? — Yes, Yuki. But repeat after me: it is also the exercise you are capable of!_
+- **Yuki:** Moi, j’ai une question. « L’oral, c’est l’exercice dont j’ai peur. » C’est correct ? — _Me, I have a question. “The oral is the exercise I am afraid of.” Is that correct?_
+- **Mei:** Oui, Yuki. Mais répète après moi : c’est aussi l’exercice dont tu es capable ! — _Yes, Yuki. But repeat after me: it is also the exercise you are capable of!_
 - **Minh:** Et la phrase du champion : nous avons bien travaillé, donc ce soir, le dernier exercice est… une glace ? — _And the champion’s sentence: we have worked well, so tonight, the last exercise is… an ice cream?_
 - **Karim:** Non, Minh — la glace, c’est le 16 juin, après l’écrit. C’est le contrat dont tout le monde se souvient ! Ce soir : un thé, et au lit avant minuit. — _No, Minh — the ice cream is on 16 June, after the written exam. That’s the deal everyone remembers! Tonight: a tea, and in bed before midnight._
 
@@ -268,7 +269,7 @@ Glossary: capable (de) = capable (of); le contrat = the contract, the deal; la f
   - Answer: **On 16 June, after the written exam** (option 3 of 3: Tonight · On 21 June · On 16 June, after the written exam)
   - Explanation: la glace, c’est le 16 juin, après l’écrit — the week-29 pact.
 - **w33d02-l-dict1** (text, listening, topic: dictation) — Dictation: listen and write what you hear. Audio: “Le 21 juin est la soirée dont on parle déjà partout.”.
-  - Answer: **Le 21 juin est la soirée dont on parle déjà partout.**
+  - Answer: **Le 21 juin est la soirée dont on parle déjà partout.** or **Le vingt et un juin est la soirée dont on parle déjà partout.** or **Le vingt-et-un juin est la soirée dont on parle déjà partout.**
   - Explanation: Mei’s liaison sentence — listen for dont-on.
 
 ### Pronunciation: the sleeping t (pronunciation; 7 min / 9 min)
@@ -336,7 +337,7 @@ Outcomes:
 | la formation | f | formations | [fɔʁ.ma.sjɔ̃] | training, course of study | khóa đào tạo | La médiathèque propose une formation d’informatique pour adultes. |
 | enseigner | — | — | [ɑ̃.sɛ.ɲe] | to teach | dạy, giảng dạy | Mme Dubois enseigne le français depuis dix ans à Lyon. |
 | le lycée | m | lycées | [li.se] | secondary school (15–18) | trường trung học phổ thông | En France, après le collège, on va au lycée. |
-| la connaissance | f | connaissances | [kɔ.nɛ.sɑ̃s] | knowledge | kiến thức | Une langue, c’est une connaissance dont on a besoin toute la vie. |
+| la connaissance | f | connaissances | [kɔ.nɛ.sɑ̃s] | knowledge (often plural: des connaissances) | kiến thức (thường ở số nhiều: des connaissances) | Une langue, ce sont des connaissances dont on a besoin toute la vie. |
 | s’inscrire | — | — | [sɛ̃s.kʁiʁ] | to register, to enrol | đăng ký, ghi danh | On peut s’inscrire aux cours du soir à partir de septembre. |
 
 ### New words: the world of learning (vocab; 5 min / 7 min)
@@ -478,7 +479,7 @@ Outcomes:
 | l’explication | f | explications | [ɛks.pli.ka.sjɔ̃] | explanation | lời giải thích | Une bonne explication commence par un exemple. |
 | c’est-à-dire | — | — | [sɛ.ta.diʁ] | that is to say, in other words | tức là, nghĩa là | L’écrit dure une heure trente, c’est-à-dire quatre-vingt-dix minutes. |
 | la définition | f | définitions | [de.fi.ni.sjɔ̃] | definition | định nghĩa | Le dictionnaire donne une définition ; un ami donne un exemple. |
-| le sens | m | sens | [sɑ̃s] | meaning | nghĩa, ý nghĩa | Un mot, deux sens : le son du piano, le son/sa/ses de la famille. |
+| le sens | m | sens | [sɑ̃s] | meaning | nghĩa, ý nghĩa | Le mot « son » a deux sens : le son du piano, et son livre (le livre de Linh). |
 | l’exemple | m | exemples | [ɛɡ.zɑ̃pl] | example | ví dụ | Pour chaque règle, écris un exemple dont tu te souviens facilement. |
 | réfléchir | — | — | [ʁe.fle.ʃiʁ] | to think (something) over | suy nghĩ kỹ | Avant de répondre, réfléchis dix secondes. |
 
@@ -686,7 +687,8 @@ Friday 11 June, at the café. Five days before the written exam, Karim turns rev
 
 - **Karim:** Le jeu des définitions ! Une minute, un mot, zéro dictionnaire. Moi d’abord : c’est une chose qu’on boit le matin, et sans elle, mon matin est impossible… — _The definitions game! One minute, one word, zero dictionary. Me first: it’s a thing you drink in the morning, and without it, my morning is impossible…_
 - **Omar:** Le café ! Trop facile — tu travailles dans un café, Karim. À moi : c’est un dessert dont ma mère a le secret, et personne ne le refuse. — _Coffee! Too easy — you work in a café, Karim. My turn: it’s a dessert my mother has the secret of, and nobody refuses it._
-- **Linh:** Les cornes de gazelle ! Bastien, à toi. — D’accord : c’est une personne dont le travail est d’expliquer. Quand tu ne comprends pas, elle le dit autrement, avec des exemples. — _The cornes de gazelle! Bastien, your turn. — All right: it’s a person whose job is to explain. When you don’t understand, she says it differently, with examples._
+- **Linh:** Les cornes de gazelle ! Bastien, à toi. — _The cornes de gazelle! Bastien, your turn._
+- **Bastien:** D’accord : c’est une personne dont le travail est d’expliquer. Quand tu ne comprends pas, elle le dit autrement, avec des exemples. — _All right: it’s a person whose job is to explain. When you don’t understand, she says it differently, with examples._
 - **Yuki:** Une professeure ! Comme Mme Dubois. Bon, j’essaie : c’est une expression qu’on dit avant un examen… Attendez, comment dit-on… ah oui : ça veut dire « bon courage », mais avec un mot un peu bizarre. — _A teacher! Like Mme Dubois. OK, my try: it’s an expression you say before an exam… Wait, how do you say… ah yes: it means “good luck”, but with a slightly strange word._
 - **Minh:** « Merde » ! Pardon pour le mot — c’est la tradition française ! Et bravo, Yuki : tu as oublié le mot, mais tu as gagné. C’est exactement l’exercice dont on a besoin pour l’oral. — _“Merde”! Sorry for the word — it’s the French tradition! And well done, Yuki: you forgot the word, but you won. It’s exactly the exercise we need for the oral._
 
@@ -793,7 +795,7 @@ Remember the three dont jobs: 1. verbs with de (parler de, avoir besoin de, rêv
   - Answer: **Mei est l’amie dont le chat est célèbre.** (option 2 of 3: Mei est l’amie dont son chat est célèbre. · Mei est l’amie dont le chat est célèbre. · Mei est l’amie que le chat est célèbre.)
   - Explanation: dont + LE chat: the article stays, the possessive goes.
 - **w33d06-g-e6** (order, grammar, topic: relatives) — Put the words in order: “The calm is what we all need.”
-  - Answer: **Le calme est ce dont nous avons tous besoin**
+  - Answer: **Le calme est ce dont nous avons tous besoin** or **Ce dont nous avons tous besoin est le calme**
   - Tokens shown: dont / avons / Le / nous / ce / besoin / est / tous / calme
   - Explanation: avoir besoin de → ce dont.
 

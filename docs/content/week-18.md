@@ -280,7 +280,7 @@ Glossary: le même / la même = the same; l’appareil photo = the camera; le di
 
 #### One word, three sounds
 
-plus is said [ply] before a consonant (plus grand), [plyz] in liaison before a vowel (plus âgé), and [plys] at the end of a phrase or with numbers (100 € de plus). In ne… plus (week 15), it is always [ply]: je ne joue plus.
+plus is said [ply] before a consonant (plus grand), [plyz] in liaison before a vowel (plus âgé), and [plys] at the end of a phrase or with numbers (100 € de plus). In ne… plus (week 15), it is never [plys]: je ne joue plus [ply].
 
 > Tip: Say the ladder aloud: plus grand [ply] · plus âgé [plyz] · deux ans de plus [plys].
 
@@ -529,7 +529,7 @@ Add le / la / les before plus or moins: C’est la colline la plus célèbre. Th
 
 Adjectives that follow the noun repeat the article: le monument le plus célèbre. Short adjectives that come before the noun (grand, petit, beau, vieux…) keep one article: le plus grand parc.
 
-bon and bien again: the best (thing) = le meilleur / la meilleure; doing something best or better = (le) mieux. Ce café est meilleur. Kenji joue mieux que moi. C’est Léa qui chante le mieux.
+bon and bien again: the best (thing) = le meilleur / la meilleure; doing something best or better = (le) mieux. Ce café est meilleur. Kenji joue mieux que moi. C’est Léa qui chante le mieux. After c’est, French also says c’est mieux: La ville, c’est mieux ?
 
 - Le parc de la Tête d’Or est le plus grand parc de Lyon. — The Tête d’Or park is the biggest park in Lyon.
 - C’est la meilleure boulangerie du quartier. — It’s the best bakery in the neighbourhood.
@@ -569,13 +569,13 @@ bon and bien again: the best (thing) = le meilleur / la meilleure; doing somethi
 
 ### A model text: Lyon in superlatives (reading; 6 min / 8 min)
 
-#### Reading: Ma ville en trois records (100 words, original)
+#### Reading: Ma ville en trois records (101 words, original)
 
 > Mon premier record : le parc de la Tête d’Or, le plus grand parc de la ville. Le dimanche, je vais là-bas avec Léa et Max.
 >
 > Mon deuxième record : la colline de Fourvière, l’endroit le plus célèbre de Lyon. De la basilique, on a la plus belle vue de la région.
 >
-> Mon troisième record : le Vieux-Lyon, un des plus vieux quartiers d’Europe. Ses petites rues sont les plus belles — et ses restaurants sont les meilleurs !
+> Mon troisième record : le Vieux-Lyon, un des plus grands quartiers Renaissance d’Europe. Ses petites rues sont les plus belles — et ses restaurants sont les meilleurs !
 >
 > Et le record de la ville ? Deux collines, un fleuve (le Rhône), une rivière (la Saône)… et une seule question : quel pont choisir ?
 >
@@ -673,7 +673,7 @@ Grammar topic: Giving opinions; agreeing and disagreeing (`g-opinions`)
 
 #### The debate toolbox
 
-Open with your opinion: À mon avis… · Moi, je préfère… · Pour moi… Then compare (weeks 18!): …est plus calme que… Agree: Tu as raison. / Je suis d’accord (avec toi). / C’est vrai. Disagree politely: Je ne suis pas d’accord. / C’est vrai, mais… Echo: Moi aussi (after a positive), Moi non plus (after a negative).
+Open with your opinion: À mon avis… · Moi, je préfère… · Pour moi… Then compare (week 18!): …est plus calme que… Agree: Tu as raison. / Je suis d’accord (avec toi). / C’est vrai. Disagree politely: Je ne suis pas d’accord. / C’est vrai, mais… Echo: Moi aussi (after a positive), Moi non plus (after a negative).
 
 > Tip: Soften a disagreement with a concession: C’est vrai, la mer est belle, mais la montagne est plus tranquille.
 
@@ -682,7 +682,7 @@ Open with your opinion: À mon avis… · Moi, je préfère… · Pour moi… Th
 - J’adore l’été. — Moi aussi ! — I love summer. — Me too!
 
 - **w18d05-g-e1** (mcq, grammar, topic: opinions) — « L’hiver est la meilleure saison ! » You disagree politely:
-  - Answer: **Je ne suis pas d’accord : à mon avis, l’été est mieux… euh, meilleur !** (option 2 of 3: Tu as tort ! · Je ne suis pas d’accord : à mon avis, l’été est mieux… euh, meilleur ! · Non.)
+  - Answer: **Je ne suis pas d’accord : à mon avis, l’été est meilleur !** (option 2 of 3: Tu as tort ! · Je ne suis pas d’accord : à mon avis, l’été est meilleur ! · Non.)
   - Explanation: Je ne suis pas d’accord + your opinion.
 - **w18d05-g-e2** (mcq, grammar, topic: opinions) — « Je ne me lève jamais avant 10 h le dimanche. » Same for you:
   - Answer: **Moi non plus.** (option 1 of 3: Moi non plus. · Moi aussi. · J’ai raison.)
@@ -810,7 +810,7 @@ Today you review comparatives, superlatives, quantities and opinions — and thi
 | bon and bien | meilleur for things, mieux for actions | Ce café est meilleur. Elle chante mieux. |
 | Opinions | à mon avis · tu as raison · d’accord | À mon avis, tu as raison ! |
 
-- **w18d06-g-e1** (mcq, grammar, topic: comparisons) — Le vélo est … rapide que le métro, mais plus agréable !
+- **w18d06-g-e1** (mcq, grammar, topic: comparisons) — Le vélo est … rapide que le métro, mais plus agréable ! (−)
   - Answer: **moins** (option 1 of 3: moins · aussi · le moins)
   - Explanation: moins rapide que.
 - **w18d06-g-e2** (text, grammar, topic: comparisons) — Complete: Il y a ___ de circulation le dimanche. (−) Frame: “Il y a ___ de circulation le dimanche.”.

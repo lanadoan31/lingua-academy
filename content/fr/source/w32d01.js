@@ -14,7 +14,7 @@ const vocabulary = [
     ex: { fr: '« Le niveau est très bon », déclare la bibliothécaire.', en: '“The level is very good,” the librarian declares.', vi: '« Trình độ rất tốt », cô thủ thư tuyên bố.' }, note: L('The press’s formal cousin of dire.', 'Người anh trang trọng của dire trong báo chí.') },
   { id: 'v-dapres', fr: 'd’après', pos: 'phrase', ipa: 'da.pʁɛ', en: 'according to', vi: 'theo (nguồn)',
     ex: { fr: 'D’après le journal, les résultats arrivent samedi.', en: 'According to the paper, the results come on Saturday.', vi: 'Theo tờ báo, kết quả sẽ có vào thứ bảy.' }, note: L('A twin of selon (week 28).', 'Anh em sinh đôi của selon (tuần 28).') },
-  { id: 'v-la-une', fr: 'la une', pos: 'noun', gender: 'f', article: null, plural: 'les unes', ipa: 'la yn', en: 'the front page', vi: 'trang nhất',
+  { id: 'v-la-une', fr: 'la une', pos: 'expression', gender: 'f', article: null, plural: 'les unes', ipa: 'la yn', en: 'the front page', vi: 'trang nhất',
     ex: { fr: 'Le concours est à la une du journal du quartier !', en: 'The contest is on the neighbourhood paper’s front page!', vi: 'Cuộc thi lên trang nhất của tờ báo khu phố!' }, note: L('From page une — no elision: la une.', 'Từ page une — không nuốt âm: la une.') },
 ];
 
