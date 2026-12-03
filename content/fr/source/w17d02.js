@@ -87,7 +87,7 @@ const day = {
       title: L('Pronunciation: je me lève, je me lave', 'Phát âm: je me lève, je me lave'),
       steps: [
         info('w17d02-p-i1', L('Small sounds, big differences', 'Âm nhỏ, khác biệt lớn'), [
-          { t: 'p', text: L('je me is said [ʒəm], tu te [tyt], nous nous [nu.nu], vous vous [vu.vu] — doubled little words are normal! Before a vowel you hear [m], [t], [s] glued to the verb: je m’habille [ʒə ma.bij], il s’appelle [il sa.pɛl].', 'je me đọc là [ʒəm], tu te [tyt], nous nous [nu.nu], vous vous [vu.vu] — từ nhỏ lặp đôi là bình thường! Trước nguyên âm, bạn nghe [m], [t], [s] dính liền động từ: je m’habille [ʒə ma.bij], il s’appelle [il sa.pɛl].') },
+          { t: 'p', text: L('In everyday speech, je me is often said [ʒəm], tu te [tyt], nous nous [nu.nu], vous vous [vu.vu] — doubled little words are normal! Before a vowel you hear [m], [t], [s] glued to the verb: je m’habille [ʒə ma.bij], il s’appelle [il sa.pɛl].', 'Trong khẩu ngữ hằng ngày, je me thường đọc là [ʒəm], tu te [tyt], nous nous [nu.nu], vous vous [vu.vu] — từ nhỏ lặp đôi là bình thường! Trước nguyên âm, bạn nghe [m], [t], [s] dính liền động từ: je m’habille [ʒə ma.bij], il s’appelle [il sa.pɛl].') },
           { t: 'tip', text: L('Mind the vowel pair è [ɛ] / a [a]: je me lève (I get up) and je me lave (I wash) differ by one sound!', 'Chú ý cặp nguyên âm è [ɛ] / a [a]: je me lève (tôi dậy) và je me lave (tôi tắm rửa) chỉ khác nhau một âm!') },
         ]),
         mcq('w17d02-p-e1', 'pronunciation', 'reflexives', L('Listen. Which do you hear?', 'Nghe. Bạn nghe thấy câu nào?'), ['Je me lève à 7 h.', 'Je me lave à 7 h.'], 0, L('lève [lɛv]: the open è.', 'lève [lɛv]: âm è mở.'), { audio: 'Je me lève à sept heures.' }),

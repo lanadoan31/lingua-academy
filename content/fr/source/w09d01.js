@@ -56,7 +56,7 @@ const day = {
           { t: 'table', head: [L('Place', 'Địa điểm'), L('Article', 'Mạo từ'), L('aller à…', 'aller à…')], rows: [
             [L('masculine', 'giống đực'), 'le musée', 'Je vais au musée. (à + le = au)'], [L('feminine', 'giống cái'), 'la banque', 'Je vais à la banque.'],
             [L('vowel or silent h', 'nguyên âm hoặc h câm'), 'l’hôpital', 'Je vais à l’hôpital.'], [L('plural', 'số nhiều'), 'les toilettes', 'Je vais aux toilettes. (à + les = aux)']] },
-          { t: 'p', text: L('Never write “à le” or “à les”: they always join into au and aux. With a town, just à: Je vais à Paris.', 'Không bao giờ viết “à le” hay “à les”: chúng luôn gộp thành au và aux. Với tên thành phố, chỉ dùng à: Je vais à Paris.') },
+          { t: 'p', text: L('Never write “à le” or “à les”: they always join into au and aux. With a town, normally just à: Je vais à Paris.', 'Không bao giờ viết “à le” hay “à les”: chúng luôn gộp thành au và aux. Với tên thành phố, thường chỉ dùng à: Je vais à Paris.') },
           { t: 'tip', text: L('You already used au in au restaurant, au café, jouer au football. Now you know why!', 'Bạn đã dùng au trong au restaurant, au café, jouer au football. Giờ bạn biết tại sao rồi!') },
           { t: 'mistakes', rows: [
             ['Je vais à le cinéma.', 'Je vais au cinéma.', L('à + le = au.', 'à + le = au.')],
@@ -73,7 +73,7 @@ const day = {
         text('w09d01-g-e7', 'grammar', 'aller', L('Complete: Les enfants vont ___ toilettes.', 'Hoàn thành: Les enfants vont ___ toilettes.'), ['aux'], L('à + les = aux.', 'à + les = aux.'), { frame: 'Les enfants vont ___ toilettes.' }),
         text('w09d01-g-e8', 'grammar', 'aller', L('Translate: “I’m going to the bank.”', 'Dịch: “Tôi đi ngân hàng.”'), ['Je vais à la banque.'], L('Je vais à la banque.', 'Je vais à la banque.')),
         order('w09d01-g-e9', 'grammar', 'aller', L('Put the words in order: “Where are you going?” (tu)', 'Sắp xếp các từ: “Bạn đi đâu?” (tu)'),
-          ['Tu', 'vas', 'où', '?'], L('Tu vas où ? (or Où est-ce que tu vas ?)', 'Tu vas où ? (hoặc Où est-ce que tu vas ?)'), ['où', '?', 'vas', 'Tu']),
+          ['Tu', 'vas', 'où', '?'], L('Tu vas où ? (also correct: Où tu vas ? — or Où est-ce que tu vas ?)', 'Tu vas où ? (cũng đúng: Où tu vas ? — hoặc Où est-ce que tu vas ?)'), ['où', '?', 'vas', 'Tu'], { alts: [['Où', 'tu', 'vas', '?']] }),
         mcq('w09d01-g-e10', 'grammar', 'aller', L('Which is correct?', 'Câu nào đúng?'), ['Je vais à Lyon.', 'Je vais au Lyon.', 'Je vais à la Lyon.'], 0, L('Towns: just à.', 'Tên thành phố: chỉ dùng à.')),
       ],
     },

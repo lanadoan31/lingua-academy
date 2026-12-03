@@ -63,7 +63,7 @@ const day = {
             ['des bureaus', 'des bureaux', L('-eau → -eaux.', '-eau → -eaux.')]] },
         ]),
         mcq('w03d03-g-e1', 'grammar', 'cest-cesont', L('… des chaises.', '… des chaises.'), ['C’est', 'Ce sont'], 1, L('Plural: ce sont.', 'Số nhiều: ce sont.')),
-        text('w03d03-g-e2', 'grammar', 'cest-cesont', L('Write the question: “What is it?”', 'Viết câu hỏi: “Cái gì đây?”'), ['Qu’est-ce que c’est ?'], L('Qu’est-ce que c’est ?', 'Qu’est-ce que c’est ?')),
+        text('w03d03-g-e2', 'grammar', 'cest-cesont', L('Write the question: “What is it?”', 'Viết câu hỏi: “Cái gì đây?”'), ['Qu’est-ce que c’est ?', 'C’est quoi ?'], L('Qu’est-ce que c’est ? (In relaxed speech also: C’est quoi ?)', 'Qu’est-ce que c’est ? (Trong khẩu ngữ thoải mái cũng nói: C’est quoi ?)')),
         mcq('w03d03-g-e3', 'grammar', 'gender', L('Guess the gender: télévision', 'Đoán giống: télévision'), ['feminine', 'masculine'], 0, L('-sion is usually feminine: la télévision.', '-sion thường là giống cái: la télévision.'), { optionsVi: ['giống cái', 'giống đực'] }),
         mcq('w03d03-g-e4', 'grammar', 'gender', L('Guess the gender: gâteau', 'Đoán giống: gâteau'), ['feminine', 'masculine'], 1, L('-eau is usually masculine: le gâteau.', '-eau thường là giống đực: le gâteau.'), { optionsVi: ['giống cái', 'giống đực'] }),
         mcq('w03d03-g-e5', 'grammar', 'gender', L('Guess the gender: liberté', 'Đoán giống: liberté'), ['feminine', 'masculine'], 0, L('-té is usually feminine: la liberté.', '-té thường là giống cái: la liberté.'), { optionsVi: ['giống cái', 'giống đực'] }),

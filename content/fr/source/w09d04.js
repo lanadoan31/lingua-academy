@@ -71,7 +71,7 @@ const day = {
         text('w09d04-g-e5', 'grammar', 'il-y-a', L('Complete: Dans ma rue, il y a ___ magasins.', 'Hoàn thành: Dans ma rue, il y a ___ magasins.'), ['des', 'beaucoup de', 'trois', 'deux'], L('il y a des magasins (plural, not counted).', 'il y a des magasins (số nhiều, không đếm cụ thể).'), { frame: 'Dans ma rue, il y a ___ magasins.' }),
         text('w09d04-g-e6', 'grammar', 'il-y-a', L('Translate: “Is there a bank near here?” (près d’ici)', 'Dịch: “Gần đây có ngân hàng không?” (près d’ici)'), ['Est-ce qu’il y a une banque près d’ici ?', 'Il y a une banque près d’ici ?', 'Y a-t-il une banque près d’ici ?'], L('Est-ce qu’il y a une banque près d’ici ?', 'Est-ce qu’il y a une banque près d’ici ?')),
         order('w09d04-g-e7', 'grammar', 'negation', L('Put the words in order: “There is no cinema in my neighbourhood.”', 'Sắp xếp các từ: “Khu phố của tôi không có rạp chiếu phim.”'),
-          ['Il', 'n’y', 'a', 'pas', 'de', 'cinéma', 'dans', 'mon', 'quartier'], L('Il n’y a pas de cinéma dans mon quartier.', 'Il n’y a pas de cinéma dans mon quartier.'), ['cinéma', 'a', 'mon', 'Il', 'pas', 'quartier', 'n’y', 'de', 'dans']),
+          ['Il', 'n’y', 'a', 'pas', 'de', 'cinéma', 'dans', 'mon', 'quartier'], L('Il n’y a pas de cinéma dans mon quartier.', 'Il n’y a pas de cinéma dans mon quartier.'), ['cinéma', 'a', 'mon', 'Il', 'pas', 'quartier', 'n’y', 'de', 'dans'], { alts: [['Dans', 'mon', 'quartier', 'il', 'n’y', 'a', 'pas', 'de', 'cinéma']] }),
       ],
     },
     {

@@ -57,7 +57,7 @@ const day = {
         ]),
         mcq('w26d05-g-e1', 'grammar', 'narration', L('Tu te trompes au milieu d’une phrase. Tu dis :', 'Bạn nói nhầm giữa câu. Bạn nói:'), ['Au revoir.', 'C’est fini.', 'Pardon — je recommence.'], 2, L('Restart calmly.', 'Bình tĩnh nói lại.')),
         mcq('w26d05-g-e2', 'grammar', 'narration', L('Le mot « ciseaux » a disparu de ta mémoire. Tu dis :', 'Từ « ciseaux » biến mất khỏi trí nhớ. Bạn nói:'), ['Je ne peux pas continuer.', 'C’est une chose qui coupe le papier…', 'Silence.'], 1, L('Describe with qui / que — week 23 to the rescue.', 'Miêu tả với qui / que — tuần 23 đến cứu.')),
-        text('w26d05-g-e3', 'grammar', 'narration', L('Complete with respirer: Avant de commencer, ___ doucement.', 'Hoàn thành với respirer: Avant de commencer, ___ doucement.'), ['respire', 'respirez'], L('Breathe — the first repair tool.', 'Hít thở — công cụ sửa chữa đầu tiên.'), { frame: 'Avant de commencer, ___ doucement.' }),
+        text('w26d05-g-e3', 'grammar', 'narration', L('Complete with respirer: Avant de commencer, ___ doucement.', 'Hoàn thành với respirer: Avant de commencer, ___ doucement.'), ['respire', 'respirez', 'respirons'], L('Breathe — the first repair tool.', 'Hít thở — công cụ sửa chữa đầu tiên.'), { frame: 'Avant de commencer, ___ doucement.' }),
         mcq('w26d05-g-e4', 'grammar', 'narration', L('Pour le moment mystérieux de ton histoire, tu…', 'Ở khoảnh khắc bí ẩn của câu chuyện, bạn…'), ['parles plus vite', 'ris très fort', 'baisses la voix et fais une pause'], 2, L('Lower voice + pause = suspense.', 'Hạ giọng + ngừng = hồi hộp.')),
       ],
     },
@@ -107,7 +107,7 @@ const day = {
       steps: [
         mcq('w26d05-c1', 'grammar', 'narration', L('Par cœur ou avec le cœur ? Pour la soirée, raconte ton histoire…', 'Thuộc lòng hay bằng trái tim? Cho buổi tối kể chuyện, hãy kể câu chuyện…'), ['par cœur, mot pour mot', 'en anglais', 'avec le cœur, pas par cœur'], 2, L('Keep the five steps, not the exact words.', 'Giữ năm chặng, không phải từng từ một.')),
         text('w26d05-c2', 'grammar', 'narration', L('Complete with recommencer: Pardon, je me suis trompé — je ___.', 'Hoàn thành với recommencer: Pardon, je me suis trompé — je ___.'), ['recommence'], L('je recommence = I’ll start again.', 'je recommence = tôi nói lại.'), { frame: 'Pardon, je me suis trompé — je ___.' }),
-        mcq('w26d05-c3', 'grammar', 'narration', L('Review from day 1: Quand le monsieur est venu, la machine … déjà … ma valise depuis une heure ! (garder)', 'Ôn ngày 1: Quand le monsieur est venu, la machine … déjà … ma valise depuis une heure ! (garder)'), ['avait / gardé', 'a / gardé', 'était / gardé'], 0, L('The keeping had started earlier → avait gardé.', 'Việc giữ đã bắt đầu từ trước → avait gardé.')),
+        mcq('w26d05-c3', 'grammar', 'narration', L('Review from day 1: Quand le monsieur est venu, la machine … déjà … ma valise ! (manger)', 'Ôn ngày 1: Quand le monsieur est venu, la machine … déjà … ma valise ! (manger)'), ['avait / mangé', 'a / mangé', 'était / mangé'], 0, L('The eating had happened earlier → avait mangé.', 'Việc « nuốt » vali đã xảy ra trước → avait mangé.')),
       ],
     },
   ],

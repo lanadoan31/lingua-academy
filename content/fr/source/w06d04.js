@@ -84,7 +84,7 @@ const day = {
           ['Je travaille de 9 h à 17 h.', 'Je travaille de 9h à 17h.', 'Je travaille de 9 heures à 17 heures.', 'Je travaille de neuf heures à dix-sept heures.', 'Je travaille de neuf heures à cinq heures.'],
           L('Je travaille de 9 h à 17 h. — de… à… for from… to….', 'Je travaille de 9 h à 17 h. — de… à… nghĩa là từ… đến….')),
         order('w06d04-g-e9', 'grammar', 'routine', L('Put the words in order: “I get home at six.”', 'Sắp xếp các từ: “Tôi về nhà lúc sáu giờ.”'),
-          ['Je', 'rentre', 'à', 'la', 'maison', 'à', 'six', 'heures'], L('Je rentre à la maison à six heures.', 'Je rentre à la maison à six heures.'), ['six', 'maison', 'Je', 'à', 'heures', 'rentre', 'la', 'à']),
+          ['Je', 'rentre', 'à', 'la', 'maison', 'à', 'six', 'heures'], L('Je rentre à la maison à six heures.', 'Je rentre à la maison à six heures.'), ['six', 'maison', 'Je', 'à', 'heures', 'rentre', 'la', 'à'], { alts: [['À', 'six', 'heures', 'je', 'rentre', 'à', 'la', 'maison'], ['Je', 'rentre', 'à', 'six', 'heures', 'à', 'la', 'maison']] }),
         mcq('w06d04-g-e10', 'listening', 'numbers', L('Listen. How much is it?', 'Nghe. Giá bao nhiêu?'), ['280 €', '390 €', '380 €'], 2, L('trois cent quatre-vingts = 380.', 'trois cent quatre-vingts = 380.'), { audio: 'Ça fait trois cent quatre-vingts euros.' }),
       ],
     },

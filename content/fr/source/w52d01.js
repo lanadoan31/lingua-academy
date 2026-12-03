@@ -38,7 +38,7 @@ const day = {
     {
       id: 'w52d01-grammar', type: 'grammar', skill: 'grammar', minutes: { 45: 14, 60: 18 }, outcomes: ['o-pieges'],
       title: L('Five traps to check before handing in', 'Năm cái bẫy cần kiểm tra trước khi nộp bài'),
-      grammarTopic: { id: 'g-pieges-b2', level: 'b2', title: L('The B2 traps: subjunctive or indicative (bien que, avant que + subjunctive; après que, il est certain que + indicative); si + imparfait → conditionnel; past participle with avoir agreeing with a preceding direct object; elision; register', 'Những cái bẫy B2: subjonctif hay indicatif (bien que, avant que + subjonctif; après que, il est certain que + indicatif); si + imparfait → conditionnel; phân từ quá khứ với avoir hợp với bổ ngữ trực tiếp đứng trước; nối âm lược (élision); văn phong') },
+      grammarTopic: { id: 'g-pieges-b2', level: 'b2', title: L('The B2 traps: subjunctive or indicative (bien que, avant que + subjunctive; après que, il est certain que + indicative); si + imparfait → conditionnel; past participle with avoir agreeing with a preceding direct object; elision; register', 'Những cái bẫy B2: subjonctif hay indicatif (bien que, avant que + subjonctif; après que, il est certain que + indicatif); si + imparfait → conditionnel; phân từ quá khứ với avoir hợp với bổ ngữ trực tiếp đứng trước; lược âm (élision); văn phong') },
       steps: [
         info('w52d01-g-i1', L('The checklist', 'Bảng kiểm'), [
           { t: 'table', head: [L('Trap', 'Bẫy'), L('Wrong', 'Sai'), L('Right', 'Đúng')], rows: [
@@ -71,7 +71,7 @@ const day = {
     },
     {
       id: 'w52d01-listen', type: 'listening', skill: 'listening', minutes: { 45: 10, 60: 13 }, outcomes: ['o-semaine-blanche'],
-      title: L('Listening: « La semaine blanche »', 'Nghe: « Tuần thi thử »'),
+      title: L('Listening: « Une semaine d’épreuves blanches »', 'Nghe: « Một tuần thi thử »'),
       steps: [
         { id: 'w52d01-l-d1', kind: 'dialogue', heading: L('The last week of the course', 'Tuần cuối của khóa học'), context: L('Monday 18 October, evening class, salle 12. Mme Dubois (vous) explains the mock exam week. Linh, Minh, Mei and Yuki are there.', 'Thứ hai, ngày 18 tháng mười, buổi học tối, phòng 12. Cô Dubois (xưng vous) giải thích tuần thi thử. Linh, Minh, Mei và Yuki có mặt.'), lines: [
           { sp: 'Mme Dubois', fr: 'Cette semaine est notre semaine d’épreuves blanches : chaque jour, une épreuve dans le format du DELF B2. Mardi l’écoute, mercredi la lecture, jeudi l’écrit, vendredi l’oral. Samedi, nous ferons le bilan.', en: 'This week is our week of mock tests: every day, one test in the format of the DELF B2. Tuesday listening, Wednesday reading, Thursday writing, Friday speaking. On Saturday we will take stock.', vi: 'Tuần này là tuần thi thử của chúng ta: mỗi ngày một phần thi theo hình thức DELF B2. Thứ ba nghe, thứ tư đọc, thứ năm viết, thứ sáu nói. Thứ bảy, chúng ta sẽ tổng kết.' },

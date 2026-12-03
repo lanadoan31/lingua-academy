@@ -2,7 +2,7 @@
 const { L, mcq, text, order, match, info, dictation, meta } = require('./_lib');
 
 const vocabulary = [
-  { id: 'v-touriste', fr: 'touriste', pos: 'noun', gender: 'm', article: 'le', plural: 'touristes', ipa: 'tu.ʁist', en: 'tourist', vi: 'khách du lịch',
+  { id: 'v-touriste', fr: 'touriste', pos: 'noun', gender: 'mf', article: 'le', plural: 'touristes', ipa: 'tu.ʁist', en: 'tourist (le touriste, la touriste)', vi: 'khách du lịch (le touriste, la touriste)',
     ex: { fr: 'En été, les touristes montent à Fourvière.', en: 'In summer, tourists go up to Fourvière.', vi: 'Mùa hè, khách du lịch lên đồi Fourvière.' }, note: L('un / une touriste.', 'un / une touriste.') },
   { id: 'v-guide', fr: 'guide', pos: 'noun', gender: 'm', article: 'le', plural: 'guides', ipa: 'ɡid', en: 'guide (person or book)', vi: 'hướng dẫn viên; sách hướng dẫn',
     ex: { fr: 'Le guide raconte l’histoire du quartier.', en: 'The guide tells the story of the neighbourhood.', vi: 'Hướng dẫn viên kể câu chuyện của khu phố.' }, note: null },
@@ -53,10 +53,10 @@ const day = {
           { t: 'p', text: L('After a noun, French says où, never quand: le jour où je suis arrivé (not le jour quand). And don’t confuse où (where/when, with the accent) and ou (or, without it): Thé ou café ?', 'Sau danh từ, tiếng Pháp dùng où, không bao giờ dùng quand: le jour où je suis arrivé (không phải le jour quand). Và đừng nhầm où (nơi/khi, có dấu) với ou (hoặc, không dấu): Thé ou café ?') },
           { t: 'mistakes', rows: [
             ['le jour quand je suis arrivé', 'le jour où je suis arrivé', L('After a noun → où.', 'Sau danh từ → où.')],
-            ['la ville que j’habite', 'la ville où j’habite', L('You live IN the city (a place) → où.', 'Bạn sống TRONG thành phố (nơi chốn) → où.')],
+            ['le quartier que je travaille', 'le quartier où je travaille', L('You work IN the neighbourhood (a place) → où.', 'Bạn làm việc TRONG khu phố (nơi chốn) → où.')],
             ['le café ou je travaille', 'le café où je travaille', L('où takes the accent; ou means “or”.', 'où có dấu huyền; ou nghĩa là “hoặc”.')]] },
         ]),
-        mcq('w23d03-g-e1', 'grammar', 'relatives', L('La Croix-Rousse est le quartier … Sofia habite.', 'Croix-Rousse là khu phố … Sofia sống.'), ['que', 'où', 'qui'], 1, L('She lives IN the neighbourhood → où.', 'Cô ấy sống TRONG khu phố → où.')),
+        mcq('w23d03-g-e1', 'grammar', 'relatives', L('La Croix-Rousse est le quartier … Sofia fait ses courses le samedi.', 'Croix-Rousse là khu phố … Sofia đi chợ vào thứ bảy.'), ['que', 'où', 'qui'], 1, L('She does her shopping IN the neighbourhood → où.', 'Cô ấy đi chợ TRONG khu phố → où.')),
         mcq('w23d03-g-e2', 'grammar', 'relatives', L('Je me souviens du jour … je suis arrivée à Lyon.', 'Tôi nhớ cái ngày … tôi đến Lyon.'), ['quand', 'que', 'où'], 2, L('After le jour → où, never quand.', 'Sau le jour → où, không bao giờ dùng quand.')),
         text('w23d03-g-e3', 'grammar', 'relatives', L('Complete: C’est le café ___ Karim travaille.', 'Hoàn thành: C’est le café ___ Karim travaille.'), ['où'], L('He works THERE → où (with the accent).', 'Anh ấy làm việc Ở ĐÓ → où (có dấu).'), { frame: 'C’est le café ___ Karim travaille.' }),
         mcq('w23d03-g-e4', 'grammar', 'relatives', L('C’est une ville … les touristes adorent.', 'Đó là thành phố … khách du lịch yêu thích.'), ['où', 'qui', 'que'], 2, L('les touristes (a subject) follows → que: they love IT.', 'Theo sau là les touristes (chủ ngữ) → que: họ yêu thích NÓ.')),
@@ -112,7 +112,7 @@ const day = {
       steps: [
         mcq('w23d03-c1', 'grammar', 'relatives', L('Hué est la ville … Minh est né.', 'Huế là thành phố … Minh sinh ra.'), ['que', 'qui', 'où'], 2, L('He was born THERE → où.', 'Cậu ấy sinh ra Ở ĐÓ → où.')),
         text('w23d03-c2', 'grammar', 'relatives', L('Complete: Je n’oublierai jamais le jour ___ j’ai parlé français pour la première fois.', 'Hoàn thành: Je n’oublierai jamais le jour ___ j’ai parlé français pour la première fois.'), ['où'], L('After le jour → où.', 'Sau le jour → où.'), { frame: 'Je n’oublierai jamais le jour ___ j’ai parlé français pour la première fois.' }),
-        mcq('w23d03-c3', 'grammar', 'future', L('Review from week 22: Cet été, Bastien nous … le quartier de sa grand-mère. (montrer)', 'Ôn tuần 22: Cet été, Bastien nous … le quartier de sa grand-mère. (montrer)'), ['montre', 'montrera', 'a montré'], 1, L('This summer, still to come: il montrera.', 'Mùa hè này, còn ở phía trước: il montrera.')),
+        mcq('w23d03-c3', 'grammar', 'future', L('Review from week 22: Cet été, Bastien nous … le quartier de sa grand-mère. (montrer, futur simple)', 'Ôn tuần 22: Cet été, Bastien nous … le quartier de sa grand-mère. (montrer, futur simple)'), ['montre', 'montrera', 'a montré'], 1, L('This summer, still to come: il montrera.', 'Mùa hè này, còn ở phía trước: il montrera.')),
       ],
     },
   ],

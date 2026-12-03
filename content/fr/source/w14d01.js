@@ -76,7 +76,7 @@ const day = {
         text('w14d01-g-e5', 'grammar', 'passe-compose-etre', L('Complete with être: Linh ___ rentrée tard.', 'Hoàn thành với être: Linh ___ rentrée tard.'), ['est'], L('elle est rentrée.', 'elle est rentrée.'), { frame: 'Linh ___ rentrée tard.' }),
         mcq('w14d01-g-e6', 'grammar', 'passe-compose-etre', L('Sofia et Mei sont … au marché.', 'Sofia et Mei sont … au marché.'), ['allés', 'allées', 'allé'], 1, L('Two women: feminine plural, allées.', 'Hai người nữ: giống cái số nhiều, allées.')),
         order('w14d01-g-e7', 'grammar', 'passe-compose-etre', L('Put the words in order: “We stayed in Lyon during the holidays.”', 'Sắp xếp các từ: “Chúng tôi đã ở lại Lyon trong kỳ nghỉ.”'),
-          ['Nous', 'sommes', 'restés', 'à', 'Lyon', 'pendant', 'les', 'vacances'], L('Nous sommes restés à Lyon pendant les vacances.', 'Nous sommes restés à Lyon pendant les vacances.'), ['vacances', 'restés', 'Nous', 'les', 'à', 'pendant', 'sommes', 'Lyon']),
+          ['Nous', 'sommes', 'restés', 'à', 'Lyon', 'pendant', 'les', 'vacances'], L('Nous sommes restés à Lyon pendant les vacances.', 'Nous sommes restés à Lyon pendant les vacances.'), ['vacances', 'restés', 'Nous', 'les', 'à', 'pendant', 'sommes', 'Lyon'], { alts: [['Pendant', 'les', 'vacances', 'nous', 'sommes', 'restés', 'à', 'Lyon']] }),
         text('w14d01-g-e8', 'grammar', 'passe-compose-etre', L('Translate (the speaker is a woman): “I went to Grenoble on Sunday.”', 'Dịch (người nói là nữ): “Chủ nhật tôi đã đi Grenoble.”'),
           ['Je suis allée à Grenoble dimanche.', 'Dimanche, je suis allée à Grenoble.'], L('Je suis allée (woman: -e).', 'Je suis allée (nữ: -e).')),
       ],

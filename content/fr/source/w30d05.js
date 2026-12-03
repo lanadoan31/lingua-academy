@@ -2,7 +2,7 @@
 const { L, mcq, text, order, match, info, dictation, meta } = require('./_lib');
 
 const vocabulary = [
-  { id: 'v-interprete', fr: 'interprète', pos: 'noun', gender: 'm', article: 'l’', plural: 'interprètes', ipa: 'ɛ̃.tɛʁ.pʁɛt', en: 'interpreter', vi: 'phiên dịch viên',
+  { id: 'v-interprete', fr: 'interprète', pos: 'noun', gender: 'mf', article: 'l’', plural: 'interprètes', ipa: 'ɛ̃.tɛʁ.pʁɛt', en: 'interpreter (un interprète, une interprète)', vi: 'phiên dịch viên (un interprète, une interprète)',
     ex: { fr: 'Entre sa grand-mère et ses amis, Linh joue l’interprète.', en: 'Between her grandmother and her friends, Linh plays interpreter.', vi: 'Giữa bà và các bạn, Linh đóng vai phiên dịch viên.' }, note: L('Same word for men and women: l’interprète.', 'Nam nữ dùng cùng một từ: l’interprète.') },
   { id: 'v-ne-quittez-pas', fr: 'Ne quittez pas !', pos: 'phrase', ipa: 'nə ki.te pɑ', en: 'hold the line!', vi: 'xin giữ máy!',
     ex: { fr: 'Un instant, ne quittez pas — je vous la passe.', en: 'One moment, hold the line — I’ll put her on.', vi: 'Xin chờ một lát, giữ máy nhé — tôi chuyển máy cho chị ấy.' }, note: L('je vous le / la passe = I’ll put him / her on.', 'je vous le / la passe = tôi chuyển máy cho anh/chị ấy.') },

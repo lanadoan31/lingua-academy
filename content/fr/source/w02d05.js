@@ -77,7 +77,7 @@ const day = {
         text('w02d05-g-e5', 'grammar', 'questions-quel', L('Write the formal question: “How old are you?” (inversion)', 'Viết câu hỏi trang trọng: “Ông/bà bao nhiêu tuổi?” (đảo ngữ)'), ['Quel âge avez-vous ?'], L('Quel âge avez-vous ? — hyphen between verb and subject.', 'Quel âge avez-vous ? — gạch nối giữa động từ và chủ ngữ.')),
         order('w02d05-g-e6', 'grammar', 'questions-quel', L('Put the words in order: “What is your nationality?”', 'Sắp xếp các từ: “Quốc tịch của ông/bà là gì?”'),
           ['Quelle', 'est', 'votre', 'nationalité', '?'], L('Quelle est votre nationalité ?', 'Quelle est votre nationalité ?'), ['votre', '?', 'est', 'nationalité', 'Quelle']),
-        text('w02d05-g-e7', 'grammar', 'questions-quel', L('Correct the mistake: Quel âge vous êtes ?', 'Sửa lỗi: Quel âge vous êtes ?'), ['Vous avez quel âge ?', 'Quel âge avez-vous ?'], L('Age takes avoir.', 'Tuổi dùng avoir.')),
+        text('w02d05-g-e7', 'grammar', 'questions-quel', L('Correct the mistake: Quel âge vous êtes ?', 'Sửa lỗi: Quel âge vous êtes ?'), ['Vous avez quel âge ?', 'Quel âge avez-vous ?', 'Quel âge est-ce que vous avez ?'], L('Age takes avoir.', 'Tuổi dùng avoir.')),
       ],
     },
     {

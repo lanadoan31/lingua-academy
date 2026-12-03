@@ -15,7 +15,7 @@ const vocabulary = [
   { id: 'v-penser', fr: 'penser (à)', pos: 'verb', ipa: 'pɑ̃.se', en: 'to think (of)', vi: 'nghĩ (đến)',
     ex: { fr: 'On pense à toi — bon courage pour l’examen !', en: 'We’re thinking of you — good luck with the exam!', vi: 'Cả nhóm nghĩ đến cậu — cố lên với kỳ thi nhé!' }, note: L('You saw j’ai pensé à toi in week 16.', 'Bạn đã gặp j’ai pensé à toi ở tuần 16.') },
   { id: 'v-bonheur', fr: 'bonheur', pos: 'noun', gender: 'm', article: 'le', plural: 'bonheurs', ipa: 'bɔ.nœʁ', en: 'happiness', vi: 'hạnh phúc, niềm vui',
-    ex: { fr: 'Beaucoup de bonheur pour ta nouvelle année !', en: 'Much happiness for your new year!', vi: 'Chúc nhiều niềm vui cho tuổi mới!' }, note: L('bon + heure: literally “the good hour”.', 'bon + heure: nghĩa đen “giờ lành”.') },
+    ex: { fr: 'Beaucoup de bonheur pour ta nouvelle année !', en: 'Much happiness for your new year!', vi: 'Chúc nhiều niềm vui cho tuổi mới!' }, note: L('bon + heur, an old word for luck (not heure!): literally “good luck”.', 'bon + heur, một từ cổ nghĩa là vận may (không phải heure!): nghĩa đen “vận may tốt”.') },
   { id: 'v-bise', fr: 'bise', pos: 'noun', gender: 'f', article: 'la', plural: 'bises', ipa: 'biz', en: 'kiss on the cheek', vi: 'nụ hôn má (chào hỏi)',
     ex: { fr: 'En France, on fait la bise pour dire bonjour.', en: 'In France, people kiss on the cheek to say hello.', vi: 'Ở Pháp, người ta hôn má để chào nhau.' }, note: L('Bises ! closes friendly messages — you have seen it since week 8.', 'Bises ! dùng để kết tin nhắn thân mật — bạn đã thấy từ tuần 8.') },
 ];
@@ -81,7 +81,7 @@ const day = {
           paras: [
             'Joyeux anniversaire, Bastien !',
             'Vingt-trois ans — et toujours en retard, mais on t’aime comme ça. (Linh)',
-            'Merci pour le vietnamien du jeudi : tu nous aides beaucoup… et on te corrige avec plaisir ! (Minh)',
+            'Merci pour les jeudis au café : tu nous aides beaucoup en français… et on corrige ton vietnamien avec plaisir ! (Minh)',
             'On te souhaite une année pleine de bonheur, de phở et de trams à l’heure. (Léa)',
             'Je te remercie pour tes plans de maisons — un jour, tu nous dessines un café ? (Hugo)',
             'On pense à toi aujourd’hui. Souffle les bougies et garde ton grand sourire !',
@@ -90,7 +90,7 @@ const day = {
             'a-corrige': { fr: 'corriger', en: 'to correct', vi: 'sửa (lỗi)', note: null },
             'a-pleine': { fr: 'plein / pleine de', en: 'full of', vi: 'đầy ắp', note: null } } },
         mcq('w21d04-r-q1', 'reading', 'object-pronouns', L('« On t’aime comme ça » — whom do they love?', '« On t’aime comme ça » — họ quý ai?'), ['Each other', 'The tram', 'Bastien'], 2, L('t’ = te = Bastien, the reader of the card.', 't’ = te = Bastien, người đọc thiệp.'), { optionsVi: ['Nhau', 'Tàu điện', 'Bastien'] }),
-        mcq('w21d04-r-q2', 'reading', 'object-pronouns', L('« Tu nous aides beaucoup » — with what?', '« Tu nous aides beaucoup » — giúp việc gì?'), ['The Thursday Vietnamese', 'The homework', 'The cake'], 0, L('Merci pour le vietnamien du jeudi.', 'Merci pour le vietnamien du jeudi.'), { optionsVi: ['Tiếng Việt ngày thứ năm', 'Bài tập', 'Cái bánh'] }),
+        mcq('w21d04-r-q2', 'reading', 'object-pronouns', L('« Tu nous aides beaucoup » — with what?', '« Tu nous aides beaucoup » — giúp việc gì?'), ['Their French', 'The homework', 'The cake'], 0, L('tu nous aides beaucoup en français.', 'tu nous aides beaucoup en français.'), { optionsVi: ['Tiếng Pháp của họ', 'Bài tập', 'Cái bánh'] }),
         mcq('w21d04-r-q3', 'reading', 'object-pronouns', L('« On te souhaite une année pleine de bonheur » — te is…', '« On te souhaite une année pleine de bonheur » — te là…'), ['a reflexive pronoun', 'an object pronoun (to you)', 'an article'], 1, L('souhaiter à quelqu’un → te (to you).', 'souhaiter à ai → te (cho cậu).'), { optionsVi: ['đại từ phản thân', 'đại từ tân ngữ (cho cậu)', 'mạo từ'] }),
       ],
     },

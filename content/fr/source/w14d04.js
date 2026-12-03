@@ -70,7 +70,7 @@ const day = {
         text('w14d04-g-e5', 'grammar', 'passe-compose-etre', L('Put in the past: Ils arrivent à 11 h et ils déjeunent chez moi. → Ils ___ à 11 h et ils ___ chez moi. (write the two verbs separated by “ / ”)', 'Chuyển sang quá khứ: Ils arrivent à 11 h et ils déjeunent chez moi. → Ils ___ à 11 h et ils ___ chez moi. (viết hai động từ, cách nhau bằng “ / ”)'),
           ['sont arrivés / ont déjeuné', 'sont arrivés/ont déjeuné'], L('arriver → être (+ -s); déjeuner → avoir.', 'arriver → être (+ -s); déjeuner → avoir.')),
         order('w14d04-g-e6', 'grammar', 'passe-compose-etre', L('Put the words in order: “The next day, we went up to Fourvière.”', 'Sắp xếp các từ: “Ngày hôm sau, chúng tôi lên đồi Fourvière.”'),
-          ['Le', 'lendemain', 'nous', 'sommes', 'montés', 'à', 'Fourvière'], L('Le lendemain, nous sommes montés à Fourvière.', 'Le lendemain, nous sommes montés à Fourvière.'), ['Fourvière', 'montés', 'Le', 'à', 'nous', 'lendemain', 'sommes']),
+          ['Le', 'lendemain', 'nous', 'sommes', 'montés', 'à', 'Fourvière'], L('Le lendemain, nous sommes montés à Fourvière.', 'Le lendemain, nous sommes montés à Fourvière.'), ['Fourvière', 'montés', 'Le', 'à', 'nous', 'lendemain', 'sommes'], { alts: [['Nous', 'sommes', 'montés', 'à', 'Fourvière', 'le', 'lendemain']] }),
         mcq('w14d04-g-e7', 'grammar', 'passe-compose-etre', L('(Léa, informal) Samedi, on … allés au cinéma.', '(Léa, thân mật) Samedi, on … allés au cinéma.'), ['est', 'a', 'sont'], 0, L('on + est (like il); the participle often agrees with the real people: allés.', 'on + est (giống il); phân từ thường hòa hợp với những người thật: allés.')),
       ],
     },

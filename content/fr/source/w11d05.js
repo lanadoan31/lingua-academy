@@ -71,11 +71,11 @@ const day = {
         ]),
         mcq('w11d05-g-e1', 'grammar', 'invitations', L('Ask where to meet:', 'Hỏi gặp nhau ở đâu:'), ['On se retrouve où ?', 'Tu es où ?', 'C’est où, la gare ?'], 0, L('On se retrouve où ?', 'On se retrouve où ?')),
         mcq('w11d05-g-e2', 'grammar', 'invitations', L('Your friend suggests 7 p.m. but you prefer 8 p.m.:', 'Bạn của bạn đề nghị 19 giờ nhưng bạn muốn 20 giờ:'), ['Ça marche !', 'Plutôt à 20 heures ?', 'Je suis en retard.'], 1, L('plutôt = instead.', 'plutôt = thì hơn.')),
-        text('w11d05-g-e3', 'grammar', 'invitations', L('Translate: “Sorry, I’m late!”', 'Dịch: “Xin lỗi, mình đến muộn!”'), ['Désolé, je suis en retard !', 'Désolée, je suis en retard !'], L('être en retard.', 'être en retard.')),
+        text('w11d05-g-e3', 'grammar', 'invitations', L('Translate: “Sorry, I’m late!”', 'Dịch: “Xin lỗi, mình đến muộn!”'), ['Désolé, je suis en retard !', 'Désolée, je suis en retard !', 'Pardon, je suis en retard !', 'Excuse-moi, je suis en retard !', 'Excusez-moi, je suis en retard !'], L('être en retard.', 'être en retard.')),
         text('w11d05-g-e4', 'grammar', 'invitations', L('Complete: J’arrive ___ cinq minutes. (in five minutes)', 'Hoàn thành: J’arrive ___ cinq minutes. (năm phút nữa)'), ['dans'], L('dans + time from now.', 'dans + khoảng thời gian kể từ bây giờ.'), { frame: 'J’arrive ___ cinq minutes.' }),
         mcq('w11d05-g-e5', 'grammar', 'futur-proche', L('Say “I’m going to be late”:', 'Nói “Mình sẽ đến muộn”:'), ['Je vais être en retard.', 'Je suis tard.', 'Je vais en retard.'], 0, L('aller + être + en retard.', 'aller + être + en retard.')),
         order('w11d05-g-e6', 'grammar', 'invitations', L('Put the words in order: “Shall we meet in front of the station at 8?”', 'Sắp xếp các từ: “Mình gặp nhau trước nhà ga lúc 8 giờ nhé?”'),
-          ['On', 'se', 'retrouve', 'devant', 'la', 'gare', 'à', '20 h'], L('On se retrouve devant la gare à 20 h ?', 'On se retrouve devant la gare à 20 h ?'), ['gare', 'retrouve', 'On', 'à', 'devant', '20 h', 'se', 'la']),
+          ['On', 'se', 'retrouve', 'devant', 'la', 'gare', 'à', '20 h'], L('On se retrouve devant la gare à 20 h ?', 'On se retrouve devant la gare à 20 h ?'), ['gare', 'retrouve', 'On', 'à', 'devant', '20 h', 'se', 'la'], { alts: [['On', 'se', 'retrouve', 'à', '20 h', 'devant', 'la', 'gare']] }),
       ],
     },
     {

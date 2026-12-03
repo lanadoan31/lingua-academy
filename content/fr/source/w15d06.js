@@ -31,7 +31,7 @@ const day = {
         text('w15d06-g-e4', 'grammar', 'imparfait', L('Complete with manger: Je ___ chez ma grand-mère le dimanche.', 'Hoàn thành với manger: Je ___ chez ma grand-mère le dimanche.'), ['mangeais'], L('je mangeais (keep the e).', 'je mangeais (giữ chữ e).'), { frame: 'Je ___ chez ma grand-mère le dimanche.' }),
         mcq('w15d06-g-e5', 'grammar', 'then-now', L('Avant, je jouais au tennis. Maintenant, je ne joue … au tennis.', 'Avant, je jouais au tennis. Maintenant, je ne joue … au tennis.'), ['jamais', 'plus', 'pas encore'], 1, L('ne… plus = not any more.', 'ne… plus = không… nữa.')),
         order('w15d06-g-e6', 'grammar', 'imparfait', L('Put the words in order: “When I was ten, I lived in Hue.”', 'Sắp xếp các từ: “Khi tôi mười tuổi, tôi sống ở Huế.”'),
-          ['Quand', 'j’avais', 'dix', 'ans', 'j’habitais', 'à', 'Hué'], L('Quand j’avais dix ans, j’habitais à Hué.', 'Quand j’avais dix ans, j’habitais à Hué.'), ['Hué', 'j’habitais', 'Quand', 'ans', 'à', 'dix', 'j’avais']),
+          ['Quand', 'j’avais', 'dix', 'ans', 'j’habitais', 'à', 'Hué'], L('Quand j’avais dix ans, j’habitais à Hué.', 'Quand j’avais dix ans, j’habitais à Hué.'), ['Hué', 'j’habitais', 'Quand', 'ans', 'à', 'dix', 'j’avais'], { alts: [['J’habitais', 'à', 'Hué', 'quand', 'j’avais', 'dix', 'ans']] }),
       ],
     },
     {

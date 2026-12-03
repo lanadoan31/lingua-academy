@@ -61,7 +61,7 @@ const day = {
         info('w09d02-g-i2', L('premier, deuxième, troisième', 'premier, deuxième, troisième'), [
           { t: 'table', head: [L('Number', 'Số'), L('Ordinal', 'Số thứ tự'), L('Example', 'Ví dụ')], rows: [
             ['1', 'premier / première', 'la première rue, le premier carrefour'], ['2', 'deuxième', 'la deuxième rue'], ['3', 'troisième', 'le troisième étage'], ['4', 'quatrième', 'la quatrième rue']] },
-          { t: 'p', text: L('After first, add -ième to the number: deux → deuxième, trois → troisième. If the number ends in -e, drop it: quatre → quatrième.', 'Từ thứ hai trở đi, thêm -ième vào số: deux → deuxième, trois → troisième. Nếu số kết thúc bằng -e, bỏ -e: quatre → quatrième.') },
+          { t: 'p', text: L('After first, add -ième to the number: deux → deuxième, trois → troisième. If the number ends in -e, drop it: quatre → quatrième. Two small changes to learn later: cinq → cinquième, neuf → neuvième.', 'Từ thứ hai trở đi, thêm -ième vào số: deux → deuxième, trois → troisième. Nếu số kết thúc bằng -e, bỏ -e: quatre → quatrième. Hai thay đổi nhỏ sẽ học sau: cinq → cinquième, neuf → neuvième.') },
           { t: 'mistakes', rows: [
             ['la unième rue', 'la première rue', L('First = premier / première.', 'Thứ nhất = premier / première.')],
             ['la quatreième rue', 'la quatrième rue', L('Drop the -e: quatrième.', 'Bỏ -e: quatrième.')],
@@ -82,7 +82,7 @@ const day = {
       title: L('Listening: finding the way', 'Nghe: tìm đường'),
       steps: [
         info('w09d02-l-i1', L('The French r', 'Âm r tiếng Pháp'), [
-          { t: 'p', text: L('The French r [ʁ] is made at the back of the mouth, where you say [ɡ], with air rubbing softly. It is close to the Vietnamese g in “ga”, said a little further back — not the r of English or of Vietnamese “ra”.', 'Âm r tiếng Pháp [ʁ] được phát ra ở phía sau miệng, chỗ bạn phát âm [ɡ], với luồng hơi cọ xát nhẹ. Nó gần với âm g trong “ga” của tiếng Việt, phát ra lùi vào trong một chút — không giống âm r của tiếng Anh hay “ra” của tiếng Việt.') },
+          { t: 'p', text: L('The French r [ʁ] is made at the back of the mouth, a little behind where you say [ɡ], with air rubbing softly. It is close to the Vietnamese g in “ga”, said a little further back — not the r of English or of Vietnamese “ra”.', 'Âm r tiếng Pháp [ʁ] được phát ra ở phía sau miệng, lùi vào trong một chút so với chỗ bạn phát âm [ɡ], với luồng hơi cọ xát nhẹ. Nó gần với âm g trong “ga” của tiếng Việt, phát ra lùi vào trong một chút — không giống âm r của tiếng Anh hay “ra” của tiếng Việt.') },
           { t: 'say', items: [['la rue', 'la ʁy'], ['à droite', 'a dʁwat'], ['traverser', 'tʁa.vɛʁ.se'], ['le carrefour', 'lə kaʁ.fuʁ'], ['tourner', 'tuʁ.ne']] },
           { t: 'tip', text: L('Listen for droite [dʁwat] (right) vs droit [dʁwa] (straight): the final [t] matters.', 'Hãy nghe droite [dʁwat] (phải) và droit [dʁwa] (thẳng): âm [t] cuối rất quan trọng.') },
         ]),

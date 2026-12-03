@@ -22,7 +22,7 @@ const vocabulary = [
     ex: { fr: 'Oui, bien sûr !', en: 'Yes, of course!', vi: 'Vâng, tất nhiên rồi!' }, note: null },
   { id: 'v-bonnesoiree', fr: 'Bonne soirée !', pos: 'expression', ipa: 'bɔn swa.ʁe', en: 'Have a good evening!', vi: 'Chúc buổi tối vui vẻ!',
     ex: { fr: 'Merci, bonne soirée !', en: 'Thanks, have a good evening!', vi: 'Cảm ơn, chúc buổi tối vui vẻ!' },
-    note: L('Bonsoir greets; Bonne soirée ! is said when you leave.', 'Bonsoir để chào khi gặp; Bonne soirée ! nói khi chia tay.') },
+    note: L('Bonsoir is mainly a greeting when you arrive; Bonne soirée ! is the usual wish when you leave.', 'Bonsoir chủ yếu để chào khi đến; Bonne soirée ! là lời chúc thường dùng khi chia tay.') },
   { id: 'v-bonweekend', fr: 'Bon week-end !', pos: 'expression', ipa: 'bɔ̃ wi.kɛnd', en: 'Have a good weekend!', vi: 'Cuối tuần vui vẻ!',
     ex: { fr: 'À lundi ! Bon week-end !', en: 'See you Monday! Have a good weekend!', vi: 'Hẹn thứ Hai nhé! Cuối tuần vui vẻ!' }, note: null },
 ];
@@ -50,7 +50,7 @@ const day = {
           ['Désolé !', 'Excusez-moi, madame…', 'Bonne soirée !'], 1,
           L('Excusez-moi gets someone’s attention politely. Désolé is an apology.', 'Excusez-moi để gây chú ý một cách lịch sự. Désolé là lời xin lỗi.')),
         mcq('w01d05-v-e2', 'vocabulary', 'greetings', L('You leave a friend’s dinner at 11 p.m. What do you say?', 'Bạn rời bữa tối nhà bạn lúc 11 giờ đêm. Bạn nói gì?'), ['Bonsoir !', 'Bonne journée !', 'Bonne soirée !'], 2,
-          L('Leaving in the evening: Bonne soirée ! (Bonsoir is for arriving.)', 'Chia tay buổi tối: Bonne soirée ! (Bonsoir dùng khi đến.)')),
+          L('Leaving in the evening, the usual wish is Bonne soirée ! (Bonsoir is mainly a greeting when you arrive.)', 'Chia tay buổi tối, lời chúc thường dùng là Bonne soirée ! (Bonsoir chủ yếu dùng để chào khi đến.)')),
       ],
     },
     {
@@ -173,7 +173,7 @@ const day = {
           L('Désolé(e) ! apologises. (Pardon ! also works.)', 'Désolé(e) ! là lời xin lỗi. (Pardon ! cũng được.)')),
         text('w01d05-c2', 'grammar', 'presenting', L('Translate (informal, to your friend Hugo): “Hugo, this is Léa.” Use je te présente.', 'Dịch (thân mật, với bạn Hugo): “Hugo, đây là Léa.” Dùng je te présente.'),
           ['Hugo, je te présente Léa.'], L('Hugo, je te présente Léa.', 'Hugo, je te présente Léa.')),
-        mcq('w01d05-c3', 'grammar', 'etre', L('Review from day 4: Karim et Léa … de Marseille.', 'Ôn ngày 4: Karim et Léa … de Marseille.'), ['est', 'sommes', 'sont'], 2,
+        mcq('w01d05-c3', 'grammar', 'etre', L('Review from day 4: Karim et Léa … à Lyon.', 'Ôn ngày 4: Karim et Léa … à Lyon.'), ['est', 'sommes', 'sont'], 2,
           L('Two people (ils): sont.', 'Hai người (ils): sont.')),
         mcq('w01d05-c4', 'vocabulary', 'greetings', L('It’s Friday afternoon. You leave work. What do you say to colleagues?', 'Chiều thứ Sáu, bạn tan làm. Bạn nói gì với đồng nghiệp?'), ['Bon week-end !', 'Bonsoir !', 'Enchanté !'], 0,
           L('Bon week-end ! — have a good weekend.', 'Bon week-end ! — cuối tuần vui vẻ.')),

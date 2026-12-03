@@ -25,7 +25,7 @@ const vocabulary = [
     ex: { fr: 'Tu es de quelle nationalité ?', en: 'What nationality are you?', vi: 'Bạn mang quốc tịch nào?' }, note: L('-tion and -té nouns are usually feminine.', 'Danh từ đuôi -tion và -té thường là giống cái.') },
   { id: 'v-jeparle', fr: 'je parle…', pos: 'expression', ipa: 'ʒə paʁl', en: 'I speak…', vi: 'tôi nói (tiếng)…',
     ex: { fr: 'Je parle vietnamien et un peu français.', en: 'I speak Vietnamese and a little French.', vi: 'Tôi nói tiếng Việt và một chút tiếng Pháp.' },
-    note: L('Languages are masculine and lowercase: le vietnamien. After parler, no article: je parle anglais.', 'Tên ngôn ngữ là giống đực và viết thường: le vietnamien. Sau parler không cần mạo từ: je parle anglais.') },
+    note: L('Languages are masculine and lowercase: le vietnamien. After parler, the article is usually left out: je parle anglais (je parle l’anglais is also correct).', 'Tên ngôn ngữ là giống đực và viết thường: le vietnamien. Sau parler thường bỏ mạo từ: je parle anglais (je parle l’anglais cũng đúng).') },
 ];
 
 const day = {
@@ -68,7 +68,7 @@ const day = {
         info('w02d02-g-i2', L('In or to a country: en, au, aux', 'Ở hoặc đến một nước: en, au, aux'), [
           { t: 'p', text: L('Countries have a gender. Most countries ending in -e are feminine; the others are masculine. The preposition depends on it.', 'Tên nước có giống. Phần lớn nước có đuôi -e là giống cái; còn lại là giống đực. Giới từ phụ thuộc vào giống.') },
           { t: 'patterns', rows: [
-            ['en France, en Chine, en Espagne', L('feminine country (and any country starting with a vowel)', 'nước giống cái (và mọi nước bắt đầu bằng nguyên âm)'), L('in France, China, Spain', 'ở Pháp, Trung Quốc, Tây Ban Nha')],
+            ['en France, en Chine, en Espagne', L('feminine country (and any singular country starting with a vowel)', 'nước giống cái (và mọi nước số ít bắt đầu bằng nguyên âm)'), L('in France, China, Spain', 'ở Pháp, Trung Quốc, Tây Ban Nha')],
             ['au Vietnam, au Japon, au Canada', L('masculine country', 'nước giống đực'), L('in Vietnam, Japan, Canada', 'ở Việt Nam, Nhật Bản, Canada')],
             ['aux États-Unis', L('plural country', 'tên nước số nhiều'), L('in the United States', 'ở Mỹ')],
             ['à Paris, à Hanoï', L('a city', 'thành phố'), L('in Paris, in Hanoi', 'ở Paris, ở Hà Nội')]] },
@@ -86,7 +86,7 @@ const day = {
         mcq('w02d02-g-e5', 'grammar', 'countries', L('Mes parents habitent … Vietnam.', 'Mes parents habitent … Vietnam.'), ['au', 'en', 'à'], 0, L('Le Vietnam is masculine: au Vietnam.', 'Le Vietnam là giống đực: au Vietnam.')),
         mcq('w02d02-g-e6', 'grammar', 'countries', L('John habite … États-Unis.', 'John habite … États-Unis.'), ['en', 'au', 'aux'], 2, L('Plural country: aux États-Unis.', 'Tên nước số nhiều: aux États-Unis.')),
         text('w02d02-g-e7', 'grammar', 'countries', L('Translate: “I live in Lyon, in France.”', 'Dịch: “Tôi sống ở Lyon, ở Pháp.”'), ['J’habite à Lyon, en France.'], L('à + city, en + feminine country.', 'à + thành phố, en + nước giống cái.')),
-        text('w02d02-g-e8', 'grammar', 'languages', L('Translate: “I speak French.”', 'Dịch: “Tôi nói tiếng Pháp.”'), ['Je parle français.'], L('No article after parler, and no capital: je parle français.', 'Không có mạo từ sau parler, và không viết hoa: je parle français.')),
+        text('w02d02-g-e8', 'grammar', 'languages', L('Translate: “I speak French.”', 'Dịch: “Tôi nói tiếng Pháp.”'), ['Je parle français.', 'Je parle le français.'], L('After parler the article is usually left out, and there is no capital: je parle français. (Je parle le français is also correct.)', 'Sau parler thường bỏ mạo từ, và không viết hoa: je parle français. (Je parle le français cũng đúng.)')),
       ],
     },
     {

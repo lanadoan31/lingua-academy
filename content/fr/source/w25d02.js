@@ -50,7 +50,7 @@ const day = {
           { t: 'table', head: [L('Heat', 'Nhiệt độ'), L('Say…', 'Hãy nói…')], rows: [
             [L('100% yes', '100% đồng ý'), 'Absolument ! / Tout à fait. / Exactement !'],
             [L('yes, but…', 'đồng ý, nhưng…'), 'Oui, mais… / C’est vrai, pourtant…'],
-            [L('soft no', 'phản đối nhẹ'), 'Je ne suis pas sûr(e)… / Je ne suis pas d’accord.'],
+            [L('unsure, or a plain no', 'chưa chắc, hoặc không đồng ý'), 'Je ne suis pas sûr(e)… / Je ne suis pas d’accord.'],
             [L('100% no', '100% phản đối'), 'Pas du tout ! / Absolument pas !']] },
           { t: 'tip', text: L('In a French debate, you attack the idea, never the person: Je ne suis pas d’accord avec cette idée — and then your argument.', 'Trong tranh luận kiểu Pháp, bạn phản bác ý tưởng, không bao giờ công kích con người: Je ne suis pas d’accord avec cette idée — rồi đưa ra lập luận của bạn.') },
         ]),
@@ -58,7 +58,7 @@ const day = {
         mcq('w25d02-g-e2', 'grammar', 'opinions', L('Tu es 100 % contre. Tu dis :', 'Bạn phản đối 100%. Bạn nói:'), ['Absolument !', 'Oui, mais…', 'Absolument pas !'], 2, L('Strong no → absolument pas / pas du tout.', 'Phản đối mạnh → absolument pas / pas du tout.')),
         text('w25d02-g-e3', 'grammar', 'opinions', L('Complete with défendre: Dans un débat, chaque équipe ___ une idée.', 'Hoàn thành với défendre: Dans un débat, chaque équipe ___ une idée.'), ['défend'], L('Like attendre: elle défend.', 'Như attendre: elle défend.'), { frame: 'Dans un débat, chaque équipe ___ une idée.' }),
         mcq('w25d02-g-e4', 'grammar', 'opinions', L('Dans un débat à la française, on n’est jamais contre…', 'Trong tranh luận kiểu Pháp, không bao giờ phản đối…'), ['l’idée', 'la personne', 'l’argument'], 1, L('Attack ideas, never people.', 'Phản bác ý tưởng, không bao giờ công kích con người.')),
-        text('w25d02-g-e5', 'grammar', 'opinions', L('Complete: Oui, mais… donne-moi un ___, pas seulement une opinion !', 'Hoàn thành: Oui, mais… donne-moi un ___, pas seulement une opinion !'), ['argument'], L('An argument = a reason that supports the view.', 'Một lập luận = một lý lẽ chống đỡ quan điểm.'), { frame: 'Donne-moi un ___, pas seulement une opinion !' }),
+        text('w25d02-g-e5', 'grammar', 'opinions', L('Complete: Oui, mais… donne-moi un ___, pas seulement une opinion !', 'Hoàn thành: Oui, mais… donne-moi un ___, pas seulement une opinion !'), ['argument', 'exemple'], L('An argument = a reason that supports the view. (un exemple also works here.)', 'Một lập luận = một lý lẽ chống đỡ quan điểm. (un exemple cũng đúng ở đây.)'), { frame: 'Donne-moi un ___, pas seulement une opinion !' }),
       ],
     },
     {
@@ -94,7 +94,7 @@ const day = {
         mcq('w25d02-p-e1', 'pronunciation', 'opinions', L('Listen to the oui. Agreement or hesitation?', 'Nghe tiếng oui. Đồng ý hay lưỡng lự?'), ['Agreement', 'Hesitation'], 1, L('Long and rising, then mais: a no is coming.', 'Kéo dài và lên giọng, rồi mais: một lời từ chối đang đến.'), { audio: 'Oui… mais je ne suis pas sûre, franchement.', optionsVi: ['Đồng ý', 'Lưỡng lự'] }),
         mcq('w25d02-p-e2', 'pronunciation', 'opinions', L('Listen. Which word carries the stress?', 'Nghe. Từ nào được nhấn mạnh?'), ['absolument', 'je', 'suis'], 0, L('The adverb carries the heat.', 'Trạng từ mang sức nóng.'), { audio: 'Je suis absolument contre !', optionsVi: ['absolument', 'je', 'suis'] }),
         mcq('w25d02-p-e3', 'pronunciation', 'opinions', L('Listen. pour or contre?', 'Nghe. pour hay contre?'), ['pour', 'contre'], 0, L('[puʁ] — one clean syllable.', '[puʁ] — một âm tiết gọn.'), { audio: 'Nous, on est pour — tout à fait pour !' }),
-        dictation('w25d02-p-dict1', 'La majorité des auditeurs est contre cette idée.', L('majorité + est (singular).', 'majorité + est (số ít).')),
+        dictation('w25d02-p-dict1', 'La majorité des auditeurs est contre cette idée.', L('Here the verb agrees with la majorité: est (singular). With la majorité des + a plural noun, the plural (sont) is also correct.', 'Ở đây động từ hợp với la majorité: est (số ít). Với la majorité des + danh từ số nhiều, dạng số nhiều (sont) cũng đúng.')),
       ],
     },
     {

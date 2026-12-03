@@ -62,7 +62,7 @@ const day = {
         text('w15d03-g-e2', 'grammar', 'imparfait', L('Put in the past: Il fait très chaud. → Il ___ très chaud.', 'Chuyển sang quá khứ: Il fait très chaud. → Il ___ très chaud.'), ['faisait'], L('faire → faisait.', 'faire → faisait.'), { frame: 'Il ___ très chaud.' }),
         mcq('w15d03-g-e3', 'grammar', 'imparfait', L('Quand j’… dix ans, j’habitais à Hué.', 'Quand j’… dix ans, j’habitais à Hué.'), ['étais', 'avais', 'ai eu'], 1, L('Age: avoir → j’avais dix ans.', 'Tuổi: avoir → j’avais dix ans.')),
         text('w15d03-g-e3b', 'grammar', 'imparfait', L('Translate: “It smelled of bread.”', 'Dịch: “Có mùi bánh mì.”'), ['Ça sentait le pain.', 'Ça sentait le pain'], L('ça sentait + le / la…', 'ça sentait + le / la…')),
-        mcq('w15d03-g-e4', 'grammar', 'imparfait', L('C’… une petite maison, au-dessus du restaurant.', 'C’… une petite maison, au-dessus du restaurant.'), ['est', 'a été', 'était'], 2, L('Description: c’était.', 'Miêu tả: c’était.')),
+        mcq('w15d03-g-e4', 'grammar', 'imparfait', L('Describing your childhood home: C’… une petite maison, au-dessus du restaurant.', 'Miêu tả ngôi nhà thời thơ ấu của bạn: C’… une petite maison, au-dessus du restaurant.'), ['est', 'a été', 'était'], 2, L('Description: c’était.', 'Miêu tả: c’était.')),
       ],
     },
     {

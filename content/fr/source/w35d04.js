@@ -73,7 +73,7 @@ const day = {
         mcq('w35d04-g-e6', 'grammar', 'purpose-concession', L('Bien qu’il … froid, les Parisiens restent en terrasse.', 'Mặc dù trời …, người Paris vẫn ngồi ngoài hiên.'), ['fait', 'fasse', 'fera'], 1, L('bien que + subjonctif: il fasse.', 'bien que + subjonctif: il fasse.')),
         text('w35d04-g-e7', 'grammar', 'purpose-concession', L('Formal notice: « ___ de réduire les déchets, apportez votre gourde. »', 'Thông báo trang trọng: « ___ de réduire les déchets, apportez votre gourde. »'), ['Afin', 'afin'], L('afin de — the formal pour.', 'afin de — dạng trang trọng của pour.'), { frame: '___ de réduire les déchets, apportez votre gourde.' }),
         order('w35d04-g-e8', 'grammar', 'purpose-concession', L('Put in order: “Despite the critics, the tower stayed.”', 'Sắp xếp: “Bất chấp những lời chỉ trích, tòa tháp vẫn ở lại.”'),
-          ['Malgré', 'les', 'critiques', 'la', 'tour', 'est', 'restée'], L('Malgré + noun, then the main clause.', 'Malgré + danh từ, rồi mệnh đề chính.'), ['tour', 'Malgré', 'restée', 'les', 'est', 'critiques', 'la']),
+          ['Malgré', 'les', 'critiques', 'la', 'tour', 'est', 'restée'], L('Malgré + noun, then the main clause.', 'Malgré + danh từ, rồi mệnh đề chính.'), ['tour', 'Malgré', 'restée', 'les', 'est', 'critiques', 'la'], { alts: [['La', 'tour', 'est', 'restée', 'malgré', 'les', 'critiques']] }),
         mcq('w35d04-g-e9', 'grammar', 'purpose-concession', L('Coco Chanel faisait des vêtements simples pour que les femmes … libres.', 'Coco Chanel làm ra quần áo đơn giản để phụ nữ … tự do.'), ['soient', 'sont', 'être'], 0, L('pour que + subjonctif: elles soient.', 'pour que + subjonctif: elles soient.')),
       ],
     },

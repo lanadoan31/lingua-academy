@@ -145,7 +145,7 @@ const day = {
         match('w07d01-c1', 'grammar', 'negation', L('Match each positive sentence with its negative.', 'Nối mỗi câu khẳng định với câu phủ định.'),
           [['J’ai un chat.', L('Je n’ai pas de chat.', 'Je n’ai pas de chat.')], ['J’aime le thé.', L('Je n’aime pas le thé.', 'Je n’aime pas le thé.')], ['Il y a des voitures.', L('Il n’y a pas de voitures.', 'Il n’y a pas de voitures.')], ['C’est un vélo.', L('Ce n’est pas un vélo.', 'Ce n’est pas un vélo.')]],
           L('un / des → de; le stays; after être, un stays.', 'un / des → de; le giữ nguyên; sau être, un giữ nguyên.')),
-        text('w07d01-c2', 'grammar', 'negation', L('Translate: “Sorry, I don’t have time.”', 'Dịch: “Xin lỗi, tôi không có thời gian.”'), ['Désolé, je n’ai pas le temps.', 'Désolée, je n’ai pas le temps.', 'Pardon, je n’ai pas le temps.'], L('Je n’ai pas le temps — this set phrase keeps le.', 'Je n’ai pas le temps — cụm cố định này giữ nguyên le.')),
+        text('w07d01-c2', 'grammar', 'negation', L('Translate: “Sorry, I don’t have time.”', 'Dịch: “Xin lỗi, tôi không có thời gian.”'), ['Désolé, je n’ai pas le temps.', 'Désolée, je n’ai pas le temps.', 'Pardon, je n’ai pas le temps.', 'Je suis désolé, je n’ai pas le temps.', 'Je suis désolée, je n’ai pas le temps.'], L('Je n’ai pas le temps — this set phrase keeps le.', 'Je n’ai pas le temps — cụm cố định này giữ nguyên le.')),
         mcq('w07d01-c3', 'grammar', 'frequency', L('Review from week 6: Il … arrive … à l’heure. (always)', 'Ôn tuần 6: Il … arrive … à l’heure. (luôn luôn)'), ['Il toujours arrive à l’heure.', 'Il arrive toujours à l’heure.'], 1, L('toujours after the verb.', 'toujours sau động từ.')),
       ],
     },

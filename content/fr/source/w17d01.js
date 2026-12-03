@@ -74,7 +74,7 @@ const day = {
         mcq('w17d01-g-e7', 'grammar', 'reflexives', L('Il est 23 h. Je vais … coucher.', 'Il est 23 h. Je vais … coucher.'), ['se', 'te', 'me'], 2, L('The pronoun matches the subject: je vais me coucher.', 'Đại từ hòa hợp với chủ ngữ: je vais me coucher.')),
         mcq('w17d01-g-e8', 'grammar', 'reflexives', L('Mes sœurs … les dents après le dîner.', 'Mes sœurs … les dents après le dîner.'), ['se brossent', 'se brosse', 'brossent'], 0, L('elles se brossent les dents.', 'elles se brossent les dents.')),
         order('w17d01-g-e9', 'grammar', 'reflexives', L('Put the words in order: “What time do you (vous) get up?”', 'Sắp xếp các từ: “Mấy giờ anh chị dậy?”'),
-          ['Vous', 'vous', 'levez', 'à', 'quelle', 'heure', '?'], L('Vous vous levez à quelle heure ?', 'Vous vous levez à quelle heure ?'), ['levez', 'quelle', 'Vous', 'à', '?', 'vous', 'heure']),
+          ['Vous', 'vous', 'levez', 'à', 'quelle', 'heure', '?'], L('Vous vous levez à quelle heure ?', 'Vous vous levez à quelle heure ?'), ['levez', 'quelle', 'Vous', 'à', '?', 'vous', 'heure'], { alts: [['À', 'quelle', 'heure', 'vous', 'vous', 'levez', '?']] }),
       ],
     },
     {

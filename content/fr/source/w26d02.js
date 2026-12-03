@@ -15,7 +15,7 @@ const vocabulary = [
   { id: 'v-se-rappeler', fr: 'se rappeler', pos: 'verb', ipa: 'sə ʁa.ple', en: 'to remember, to recall', vi: 'nhớ lại',
     ex: { fr: 'Je me rappelle chaque détail de ce jour-là.', en: 'I remember every detail of that day.', vi: 'Tôi nhớ từng chi tiết của ngày hôm đó.' }, note: L('A twin of se souvenir de (week 23): je me rappelle quelque chose, je me souviens de quelque chose.', 'Anh em sinh đôi với se souvenir de (tuần 23): je me rappelle quelque chose, je me souviens de quelque chose.') },
   { id: 'v-heros', fr: 'héros / héroïne', pos: 'noun', gender: 'm', article: 'le', plural: 'héros', ipa: 'e.ʁo', en: 'hero / heroine', vi: 'người hùng / nữ anh hùng',
-    ex: { fr: 'Dans cette histoire, le héros, c’est… un portefeuille.', en: 'In this story the hero is… a wallet.', vi: 'Trong câu chuyện này, người hùng là… một chiếc ví.' }, note: L('le héros — no liaison: les héros [le e.ʁo].', 'le héros — không nối âm: les héros [le e.ʁo].') },
+    ex: { fr: 'Dans cette histoire, le héros, c’est… un portefeuille.', en: 'In this story the hero is… a wallet.', vi: 'Trong câu chuyện này, người hùng là… một chiếc ví.' }, note: L('le héros — no elision, no liaison: les héros [le e.ʁo]. But l’héroïne [e.ʁɔ.in], with elision.', 'le héros — không lược âm, không nối âm: les héros [le e.ʁo]. Nhưng l’héroïne [e.ʁɔ.in], có lược âm.') },
   { id: 'v-public', fr: 'public', pos: 'noun', gender: 'm', article: 'le', plural: 'publics', ipa: 'py.blik', en: 'audience, the public', vi: 'khán giả, công chúng',
     ex: { fr: 'Un bon conteur regarde son public.', en: 'A good storyteller looks at the audience.', vi: 'Người kể chuyện giỏi nhìn khán giả của mình.' }, note: null },
 ];
@@ -88,7 +88,7 @@ const day = {
       title: L('Pronunciation: a, avait, était', 'Phát âm: a, avait, était'),
       steps: [
         info('w26d02-p-i1', L('The stretch that changes time', 'Âm kéo dài làm đổi thời gian'), [
-          { t: 'p', text: L('il a payé [il a] — short helper, recent past. il avait payé [il a.vɛ] — stretched helper, earlier past. Same with être: elle est partie [ɛ] vs elle était partie [e.tɛ]. One extra syllable, one extra step back in time.', 'il a payé [il a] — trợ động từ ngắn, quá khứ gần. il avait payé [il a.vɛ] — trợ động từ kéo dài, quá khứ trước. Với être cũng vậy: elle est partie [ɛ] và elle était partie [e.tɛ]. Thêm một âm tiết, lùi thêm một bước thời gian.') },
+          { t: 'p', text: L('il a payé [il a] — short helper, the event. il avait payé [il a.vɛ] — stretched helper, earlier past. Same with être: elle est partie [ɛ] vs elle était partie [e.tɛ]. One extra syllable, one extra step back in time.', 'il a payé [il a] — trợ động từ ngắn, sự việc. il avait payé [il a.vɛ] — trợ động từ kéo dài, quá khứ trước. Với être cũng vậy: elle est partie [ɛ] và elle était partie [e.tɛ]. Thêm một âm tiết, lùi thêm một bước thời gian.') },
           { t: 'tip', text: L('Say the ladder: il a payé · il avait payé · elle est partie · elle était partie.', 'Đọc chuỗi: il a payé · il avait payé · elle est partie · elle était partie.') },
         ]),
         mcq('w26d02-p-e1', 'pronunciation', 'narration', L('Listen. a or avait?', 'Nghe. a hay avait?'), ['il a fermé', 'il avait fermé'], 1, L('[a.vɛ] — the stretched helper.', '[a.vɛ] — trợ động từ kéo dài.'), { audio: 'Il avait fermé la porte du café.' }),

@@ -59,7 +59,7 @@ const day = {
         mcq('w22d05-g-e2', 'grammar', 'future', L('Il a promis … venir avant 19 h.', 'Il a promis … venir avant 19 h.'), ['que', 'à', 'de'], 2, L('An infinitive follows → promettre de + infinitive.', 'Theo sau là động từ nguyên mẫu → promettre de + nguyên mẫu.')),
         text('w22d05-g-e3', 'grammar', 'future', L('Complete with tenir: Tu verras, je ___ ma promesse !', 'Hoàn thành với tenir: Tu verras, je ___ ma promesse !'), ['tiendrai'], L('tenir, like venir: je tiendrai.', 'tenir, như venir: je tiendrai.'), { frame: 'Tu verras, je ___ ma promesse !' }),
         mcq('w22d05-g-e4', 'grammar', 'future', L('A careful answer to a big promise:', 'Một câu đáp dè chừng trước lời hứa lớn:'), ['On verra !', 'Jamais !', 'Au revoir !'], 0, L('on verra = we’ll see (the future of voir, day 2).', 'on verra = để xem (tương lai của voir, ngày 2).')),
-        text('w22d05-g-e5', 'grammar', 'future', L('Complete with organiser: Pas de problème : on ___ tout en mai.', 'Hoàn thành với organiser: Pas de problème : on ___ tout en mai.'), ['organisera'], L('on + future: on organisera.', 'on + tương lai: on organisera.'), { frame: 'Pas de problème : on ___ tout en mai.' }),
+        text('w22d05-g-e5', 'grammar', 'future', L('Complete with organiser in the futur simple: Pas de problème : on ___ tout en mai.', 'Hoàn thành với organiser ở futur simple: Pas de problème : on ___ tout en mai.'), ['organisera'], L('on + future: on organisera.', 'on + tương lai: on organisera.'), { frame: 'Pas de problème : on ___ tout en mai.' }),
       ],
     },
     {
@@ -108,7 +108,7 @@ const day = {
       id: 'w22d05-consolidate', type: 'consolidation', skill: 'review', minutes: { 45: 7, 60: 10 }, outcomes: ['o-promise'],
       title: L('Consolidation and review', 'Củng cố và ôn tập'),
       steps: [
-        mcq('w22d05-c1', 'grammar', 'future', L('Bastien … sa promesse, c’est sûr. (tenir)', 'Bastien … sa promesse, c’est sûr. (tenir)'), ['tient', 'tiendra', 'a tenu'], 1, L('Looking ahead: il tiendra (like viendra).', 'Hướng về tương lai: il tiendra (như viendra).')),
+        mcq('w22d05-c1', 'grammar', 'future', L('Bastien … sa promesse, c’est sûr. (tenir, futur simple)', 'Bastien … sa promesse, c’est sûr. (tenir, futur simple)'), ['tient', 'tiendra', 'a tenu'], 1, L('Looking ahead: il tiendra (like viendra).', 'Hướng về tương lai: il tiendra (như viendra).')),
         text('w22d05-c2', 'grammar', 'future', L('Complete with se baigner: Cet été, nous ___ tous les jours.', 'Hoàn thành với se baigner: Cet été, nous ___ tous les jours.'), ['nous baignerons'], L('Reflexive future: nous nous baignerons.', 'Phản thân ở tương lai: nous nous baignerons.'), { frame: 'Cet été, nous ___ tous les jours.' }),
         mcq('w22d05-c3', 'grammar', 'future', L('Review from day 4: Si tu … samedi, nous irons à la plage. (venir)', 'Ôn ngày 4: Si tu … samedi, nous irons à la plage. (venir)'), ['viens', 'viendras', 'es venu'], 0, L('si + present: si tu viens.', 'si + hiện tại: si tu viens.')),
       ],

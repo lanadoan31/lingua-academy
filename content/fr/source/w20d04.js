@@ -62,7 +62,7 @@ const day = {
             ['Je dois reste au lit.', 'Je dois rester au lit.', L('Modal + infinitive.', 'Động từ khuyết thiếu + nguyên mẫu.')],
             ['Il faut je dors.', 'Il faut dormir.', L('il faut + infinitive, no subject after it.', 'il faut + nguyên mẫu, không có chủ ngữ sau nó.')]] },
         ]),
-        mcq('w20d04-g-e1', 'grammar', 'obligation', L('L’ascenseur est en panne : nous … monter à pied.', 'L’ascenseur est en panne: nous … monter à pied.'), ['voulons', 'devons', 'pouvons'], 1, L('An obligation: nous devons.', 'Bắt buộc: nous devons.')),
+        mcq('w20d04-g-e1', 'grammar', 'obligation', L('L’ascenseur est en panne : nous … monter à pied. (obligation)', 'L’ascenseur est en panne: nous … monter à pied. (bắt buộc)'), ['voulons', 'devons', 'pouvons'], 1, L('An obligation: nous devons.', 'Bắt buộc: nous devons.')),
         mcq('w20d04-g-e2', 'grammar', 'obligation', L('Je suis malade : je ne … pas venir ce soir. (impossible)', 'Je suis malade: je ne … pas venir ce soir. (không thể)'), ['peux', 'veux', 'faut'], 0, L('Impossible for me: je ne peux pas.', 'Tôi không thể: je ne peux pas.')),
         text('w20d04-g-e3', 'grammar', 'obligation', L('Complete: Quand on est absent, il ___ prévenir le professeur.', 'Hoàn thành: Quand on est absent, il ___ prévenir le professeur.'), ['faut'], L('General rule: il faut.', 'Quy tắc chung: il faut.'), { frame: 'Quand on est absent, il ___ prévenir le professeur.' }),
         mcq('w20d04-g-e4', 'grammar', 'obligation', L('« Je ne veux pas venir » et « je ne peux pas venir » :', '« Je ne veux pas venir » và « je ne peux pas venir »:'), ['mean the same', 'refusal vs impossibility', 'are both polite'], 1, L('ne pas vouloir = refusal; ne pas pouvoir = impossibility.', 'ne pas vouloir = từ chối; ne pas pouvoir = không thể.'), { optionsVi: ['giống nghĩa nhau', 'từ chối và không thể', 'đều lịch sự'] }),
@@ -77,13 +77,13 @@ const day = {
       id: 'w20d04-read', type: 'reading', skill: 'reading', minutes: { 45: 6, 60: 8 }, outcomes: ['o-write-excuse'],
       title: L('A model message: Minh excuses himself', 'Tin nhắn mẫu: Minh xin phép nghỉ'),
       steps: [
-        { id: 'w20d04-r-model', kind: 'reading', heading: L('Le message de Minh à Mme Dubois', 'Tin nhắn của Minh gửi cô Dubois'), words: 66, origin: 'original',
+        { id: 'w20d04-r-model', kind: 'reading', heading: L('Le message de Minh à Mme Dubois', 'Tin nhắn của Minh gửi cô Dubois'), words: 67, origin: 'original',
           intro: L('Tuesday evening. Minh follows the doctor’s orders — and the polite rules of an excuse message.', 'Tối thứ ba. Minh làm theo lời dặn của bác sĩ — và các quy tắc lịch sự của một tin nhắn xin phép.'),
           paras: [
             'Bonjour Madame,',
             'Je m’excuse : je ne peux pas venir en cours mercredi. Je suis malade — une petite grippe — et je dois rester au lit deux jours.',
             'Est-ce que je peux envoyer mes devoirs par e-mail ? Et est-ce qu’un ami peut prendre les documents du cours pour moi ?',
-            'Toutes mes excuses pour cette absence. À lundi, je vais mieux, c’est sûr !',
+            'Toutes mes excuses pour cette absence. À lundi : je vais aller mieux, c’est sûr !',
             'Merci beaucoup, Minh'],
           annotations: {
             'a-absence': { fr: 'l’absence', en: 'the absence', vi: 'sự vắng mặt', note: L('From absent (today).', 'Từ absent (hôm nay).') } } },
@@ -119,7 +119,7 @@ const day = {
       steps: [
         mcq('w20d04-c1', 'grammar', 'problems', L('Le voisin peut … la machine à laver.', 'Le voisin peut … la machine à laver.'), ['répare', 'réparer', 'réparez'], 1, L('pouvoir + infinitive.', 'pouvoir + động từ nguyên mẫu.')),
         text('w20d04-c2', 'grammar', 'problems', L('Complete with prévenir: Si tu es en retard, ___ -moi !', 'Hoàn thành với prévenir: Si tu es en retard, ___ -moi !'), ['préviens'], L('Imperative like venir: préviens.', 'Mệnh lệnh như venir: préviens.'), { frame: 'Si tu es en retard, ___ -moi !' }),
-        mcq('w20d04-c3', 'grammar', 'obligation', L('Review from day 3: … se laver les mains souvent.', 'Ôn ngày 3: … se laver les mains souvent.'), ['Il faut', 'Il doit', 'On faut'], 0, L('General rule: il faut.', 'Quy tắc chung: il faut.')),
+        mcq('w20d04-c3', 'grammar', 'obligation', L('Review from day 3 — a rule for everyone: … se laver les mains souvent.', 'Ôn ngày 3 — quy tắc cho mọi người: … se laver les mains souvent.'), ['Il faut', 'Il doit', 'On faut'], 0, L('General rule: il faut.', 'Quy tắc chung: il faut.')),
       ],
     },
   ],

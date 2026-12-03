@@ -104,7 +104,7 @@ const day = {
         ]),
         mcq('w23d06-c1', 'grammar', 'relatives', L('C’est une personne … travaille la nuit.', 'Đó là người … làm việc ban đêm.'), ['qui', 'que', 'où'], 0, L('A verb follows → qui.', 'Theo sau là động từ → qui.')),
         mcq('w23d06-c2', 'grammar', 'relatives', L('C’est le gâteau … Léa fait pour les fêtes.', 'Đó là cái bánh … Léa làm cho các dịp lễ.'), ['qui', 'où', 'que'], 2, L('Léa (a subject) follows → que.', 'Theo sau là Léa (chủ ngữ) → que.')),
-        text('w23d06-c3', 'grammar', 'relatives', L('Complete: Lyon est la ville ___ j’habite.', 'Hoàn thành: Lyon est la ville ___ j’habite.'), ['où'], L('I live THERE → où.', 'Tôi sống Ở ĐÓ → où.'), { frame: 'Lyon est la ville ___ j’habite.' }),
+        text('w23d06-c3', 'grammar', 'relatives', L('Complete: Lyon est la ville ___ je travaille.', 'Hoàn thành: Lyon est la ville ___ je travaille.'), ['où'], L('I work THERE → où.', 'Tôi làm việc Ở ĐÓ → où.'), { frame: 'Lyon est la ville ___ je travaille.' }),
         mcq('w23d06-c4', 'grammar', 'relatives', L('Je me souviens du jour … nous avons visité le Vieux-Lyon.', 'Tôi nhớ cái ngày … chúng tôi thăm Vieux-Lyon.'), ['quand', 'où', 'que'], 1, L('After le jour → où, never quand.', 'Sau le jour → où, không bao giờ dùng quand.')),
         text('w23d06-c5', 'grammar', 'relatives', L('Complete: C’est un jeu ___ on adore.', 'Hoàn thành: C’est un jeu ___ on adore.'), ['qu’'], L('que + on → qu’on.', 'que + on → qu’on.'), { frame: 'C’est un jeu ___ on adore.' }),
         mcq('w23d06-c6', 'listening', 'relatives', L('Listen. What do you hear?', 'Nghe. Bạn nghe thấy gì?'), ['qui chante', 'qu’elle chante'], 1, L('[kɛl]: qu’elle.', '[kɛl]: qu’elle.'), { audio: 'C’est la chanson qu’elle chante le matin.' }),

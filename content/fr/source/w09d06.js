@@ -29,7 +29,7 @@ const day = {
         mcq('w09d06-g-e3', 'grammar', 'prepositions', L('J’habite près … magasins.', 'J’habite près … magasins.'), ['des', 'de les', 'du'], 0, L('de + les = des.', 'de + les = des.')),
         mcq('w09d06-g-e4', 'grammar', 'il-y-a', L('Dans mon quartier, … deux boulangeries.', 'Dans mon quartier, … deux boulangeries.'), ['c’est', 'il y a', 'ce sont'], 1, L('Saying what is there: il y a.', 'Nói có gì: il y a.')),
         order('w09d06-g-e5', 'grammar', 'transport', L('Put the words in order: “I go to work by metro.”', 'Sắp xếp các từ: “Tôi đi làm bằng tàu điện ngầm.”'),
-          ['Je', 'vais', 'au', 'travail', 'en', 'métro'], L('Je vais au travail en métro.', 'Je vais au travail en métro.'), ['métro', 'au', 'Je', 'en', 'travail', 'vais']),
+          ['Je', 'vais', 'au', 'travail', 'en', 'métro'], L('Je vais au travail en métro.', 'Je vais au travail en métro.'), ['métro', 'au', 'Je', 'en', 'travail', 'vais'], { alts: [['Je', 'vais', 'en', 'métro', 'au', 'travail']] }),
       ],
     },
     {

@@ -128,7 +128,7 @@ const day = {
         mcq('w12d03-c1', 'vocabulary', 'traditions', L('In the kings’ cake, the person who finds … is the king or queen.', 'Trong bánh vua, người tìm được … là vua hoặc nữ hoàng.'), ['la couronne', 'la fève', 'la frangipane'], 1, L('la fève.', 'la fève.')),
         text('w12d03-c2', 'vocabulary', 'documents', L('Feminine form: un atelier gratuit, une visite ___', 'Dạng giống cái: un atelier gratuit, une visite ___'), ['gratuite'], L('gratuit → gratuite (the t is now pronounced).', 'gratuit → gratuite (chữ t giờ được đọc).'), { frame: 'une visite ___' }),
         order('w12d03-c3', 'grammar', 'documents', L('Put the words in order: “Closed on Sundays and Mondays.”', 'Sắp xếp các từ: “Đóng cửa vào chủ nhật và thứ hai.”'),
-          ['Fermé', 'le', 'dimanche', 'et', 'le', 'lundi'], L('Fermé le dimanche et le lundi. (le + day = every…)', 'Fermé le dimanche et le lundi. (le + thứ = mọi…)'), ['lundi', 'et', 'Fermé', 'le', 'dimanche', 'le']),
+          ['Fermé', 'le', 'dimanche', 'et', 'le', 'lundi'], L('Fermé le dimanche et le lundi. (le + day = every…)', 'Fermé le dimanche et le lundi. (le + thứ = mọi…)'), ['lundi', 'et', 'Fermé', 'le', 'dimanche', 'le'], { alts: [['Fermé', 'le', 'lundi', 'et', 'le', 'dimanche']] }),
       ],
     },
   ],

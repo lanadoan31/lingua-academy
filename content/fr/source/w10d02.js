@@ -3,7 +3,7 @@ const { L, mcq, text, order, match, info, dictation, meta } = require('./_lib');
 
 const vocabulary = [
   { id: 'v-couleur', fr: 'couleur', pos: 'noun', gender: 'f', article: 'la', plural: 'couleurs', ipa: 'ku.lœʁ', en: 'colour', vi: 'màu sắc',
-    ex: { fr: 'Tu aimes cette couleur ?', en: 'Do you like this colour?', vi: 'Bạn có thích màu này không?' }, note: L('Feminine: la couleur. But -eur nouns for people are masculine: le vendeur, le professeur.', 'Giống cái: la couleur. Nhưng danh từ đuôi -eur chỉ người là giống đực: le vendeur, le professeur.') },
+    ex: { fr: 'Tu aimes cette couleur ?', en: 'Do you like this colour?', vi: 'Bạn có thích màu này không?' }, note: L('Feminine: la couleur. But -eur nouns for people are masculine forms, with their own feminine: le vendeur / la vendeuse, le professeur / la professeure.', 'Giống cái: la couleur. Nhưng danh từ đuôi -eur chỉ người là dạng giống đực, có dạng giống cái riêng: le vendeur / la vendeuse, le professeur / la professeure.') },
   { id: 'v-rouge', fr: 'rouge', pos: 'adjective', ipa: 'ʁuʒ', en: 'red', vi: 'đỏ',
     ex: { fr: 'Elle porte une robe rouge.', en: 'She’s wearing a red dress.', vi: 'Cô ấy mặc váy đỏ.' }, note: L('Ends in -e: same form for masculine and feminine.', 'Kết thúc bằng -e: giống đực và giống cái như nhau.') },
   { id: 'v-blanc', fr: 'blanc / blanche', pos: 'adjective', ipa: 'blɑ̃, blɑ̃ʃ', en: 'white', vi: 'trắng',
@@ -64,7 +64,7 @@ const day = {
         mcq('w10d02-g-e2', 'grammar', 'colours', L('une chemise …', 'une chemise …'), ['blanche', 'blanc', 'blancs'], 0, L('blanc → blanche.', 'blanc → blanche.')),
         text('w10d02-g-e3', 'grammar', 'colours', L('Complete with gris: des pantalons ___', 'Hoàn thành với gris: des pantalons ___'), ['gris'], L('gris already ends in -s: des pantalons gris.', 'gris đã kết thúc bằng -s: des pantalons gris.'), { frame: 'des pantalons ___' }),
         text('w10d02-g-e4', 'grammar', 'colours', L('Complete with vert: des chaussures ___', 'Hoàn thành với vert: des chaussures ___'), ['vertes'], L('chaussures (f. pl.): vertes.', 'chaussures (c, số nhiều): vertes.'), { frame: 'des chaussures ___' }),
-        mcq('w10d02-g-e5', 'grammar', 'colours', L('des vestes …', 'des vestes …'), ['oranges', 'orange', 'orangées'], 1, L('orange never changes.', 'orange không bao giờ thay đổi.')),
+        mcq('w10d02-g-e5', 'grammar', 'colours', L('des vestes …', 'des vestes …'), ['oranges', 'orange', 'orangés'], 1, L('orange never changes.', 'orange không bao giờ thay đổi.')),
         text('w10d02-g-e6', 'grammar', 'colours', L('Translate: “a purple dress”', 'Dịch: “một chiếc váy tím”'), ['une robe violette'], L('une robe violette (-ette).', 'une robe violette (-ette).')),
         order('w10d02-g-e7', 'grammar', 'colours', L('Put the words in order: “Do you have this jumper in red?”', 'Sắp xếp các từ: “Anh/chị có cái áo len này màu đỏ không?”'),
           ['Vous', 'avez', 'ce', 'pull', 'en', 'rouge'], L('Vous avez ce pull en rouge ?', 'Vous avez ce pull en rouge ?'), ['rouge', 'pull', 'Vous', 'en', 'ce', 'avez']),

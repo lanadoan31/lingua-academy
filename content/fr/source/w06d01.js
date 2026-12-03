@@ -73,7 +73,7 @@ const day = {
         mcq('w06d01-g-e6', 'vocabulary', 'numbers', L('soixante-dix-huit = ?', 'soixante-dix-huit = ?'), ['78', '68', '98'], 0, L('60 + 18 = 78.', '60 + 18 = 78.')),
         mcq('w06d01-g-e7', 'grammar', 'numbers', L('Which spelling is correct for 84?', 'Cách viết nào đúng cho số 84?'), ['quatre-vingts-quatre', 'quatre-vingt-quatre'], 1, L('No -s on vingt when a number follows.', 'vingt không có -s khi có số đi sau.')),
         mcq('w06d01-g-e8', 'grammar', 'days', L('“On Saturdays, I dance.”', '“Thứ Bảy nào tôi cũng đi nhảy.”'), ['Le samedi, je danse.', 'Samedi, je danse.', 'Sur samedi, je danse.'], 0, L('Every Saturday: le samedi.', 'Mọi thứ Bảy: le samedi.')),
-        text('w06d01-g-e9', 'grammar', 'days', L('Translate: “Today is Wednesday.”', 'Dịch: “Hôm nay là thứ Tư.”'), ['Aujourd’hui, c’est mercredi.', 'Aujourd’hui c’est mercredi.', 'Aujourd’hui, nous sommes mercredi.', 'Nous sommes mercredi.', 'On est mercredi.'], L('Aujourd’hui, c’est mercredi. (Also: Nous sommes mercredi.)', 'Aujourd’hui, c’est mercredi. (Cũng có thể: Nous sommes mercredi.)')),
+        text('w06d01-g-e9', 'grammar', 'days', L('Translate: “Today is Wednesday.”', 'Dịch: “Hôm nay là thứ Tư.”'), ['Aujourd’hui, c’est mercredi.', 'Aujourd’hui c’est mercredi.', 'Aujourd’hui, nous sommes mercredi.', 'Nous sommes mercredi.', 'On est mercredi.', 'Aujourd’hui, on est mercredi.', 'On est mercredi aujourd’hui.', 'Nous sommes mercredi aujourd’hui.', 'C’est mercredi aujourd’hui.'], L('Aujourd’hui, c’est mercredi. (Also: Nous sommes mercredi.)', 'Aujourd’hui, c’est mercredi. (Cũng có thể: Nous sommes mercredi.)')),
       ],
     },
     {
@@ -83,7 +83,7 @@ const day = {
         info('w06d01-n-i1', L('Listen for the first word', 'Nghe từ đầu tiên'), [
           { t: 'p', text: L('soixante… starts every number from 60 to 79; quatre-vingt… starts every number from 80 to 99. Listen to the first word, then add.', 'soixante… mở đầu mọi số từ 60 đến 79; quatre-vingt… mở đầu mọi số từ 80 đến 99. Nghe từ đầu tiên, rồi cộng thêm.') },
           { t: 'say', items: [['soixante-dix', 'swa.sɑ̃t.dis'], ['soixante et onze', 'swa.sɑ̃.te.ɔ̃z'], ['quatre-vingts', 'ka.tʁə.vɛ̃'], ['quatre-vingt-un', 'ka.tʁə.vɛ̃.ɛ̃'], ['quatre-vingt-dix', 'ka.tʁə.vɛ̃.dis'], ['cent', 'sɑ̃']] },
-          { t: 'tip', text: L('The t of vingt is silent in quatre-vingts and quatre-vingt-un: [ka.tʁə.vɛ̃.ɛ̃]. (In vingt et un, from 21 to 29, it is pronounced.)', 'Chữ t của vingt không đọc trong quatre-vingts và quatre-vingt-un: [ka.tʁə.vɛ̃.ɛ̃]. (Trong vingt et un, từ 21 đến 29, chữ t được đọc.)') },
+          { t: 'tip', text: L('The t of vingt is silent in quatre-vingts and quatre-vingt-un: [ka.tʁə.vɛ̃.ɛ̃]. (From 21 to 29 it is pronounced: vingt et un [vɛ̃.te.ɛ̃], vingt-deux [vɛ̃t.dø].)', 'Chữ t của vingt không đọc trong quatre-vingts và quatre-vingt-un: [ka.tʁə.vɛ̃.ɛ̃]. (Từ 21 đến 29, chữ t được đọc: vingt et un [vɛ̃.te.ɛ̃], vingt-deux [vɛ̃t.dø].)') },
         ]),
         { id: 'w06d01-n-rep', kind: 'repeat', heading: L('Listen and repeat', 'Nghe và nhắc lại'), items: [
           { fr: 'soixante-dix, soixante et onze, soixante-douze', ipa: 'swa.sɑ̃t.dis swa.sɑ̃.te.ɔ̃z swa.sɑ̃t.duz' },

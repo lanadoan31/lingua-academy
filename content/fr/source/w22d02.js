@@ -50,11 +50,11 @@ const day = {
           { t: 'p', text: L('The endings never change; only the stem does: être → je serai · avoir → j’aurai · aller → j’irai · faire → je ferai · venir → je viendrai · voir → je verrai · pouvoir → je pourrai · devoir → je devrai. The forecast loves them: il fera beau, il y aura du vent, vous pourrez sortir !', 'Đuôi không bao giờ đổi; chỉ gốc đổi: être → je serai · avoir → j’aurai · aller → j’irai · faire → je ferai · venir → je viendrai · voir → je verrai · pouvoir → je pourrai · devoir → je devrai. Bản tin thời tiết mê chúng: il fera beau, il y aura du vent, vous pourrez sortir !') },
           { t: 'tip', text: L('il y a → il y aura; il pleut → il pleuvra; il faut → il faudra. Three impersonal futures in one breath!', 'il y a → il y aura; il pleut → il pleuvra; il faut → il faudra. Ba dạng tương lai “vô nhân xưng” trong một hơi!') },
         ]),
-        mcq('w22d02-g-e1', 'grammar', 'future', L('Demain, il … beau dans le sud. (faire)', 'Demain, il … beau dans le sud. (faire)'), ['fera', 'ferait', 'fait'], 0, L('faire → je ferai: il fera.', 'faire → je ferai: il fera.')),
-        text('w22d02-g-e2', 'grammar', 'future', L('Complete with être: Nous ___ à Grenoble cet été.', 'Hoàn thành với être: Nous ___ à Grenoble cet été.'), ['serons'], L('être → je serai, nous serons.', 'être → je serai, nous serons.'), { frame: 'Nous ___ à Grenoble cet été.' }),
+        mcq('w22d02-g-e1', 'grammar', 'future', L('Demain, il … beau dans le sud. (faire, futur simple)', 'Demain, il … beau dans le sud. (faire, futur simple)'), ['fera', 'ferait', 'fait'], 0, L('faire → je ferai: il fera.', 'faire → je ferai: il fera.')),
+        text('w22d02-g-e2', 'grammar', 'future', L('Complete with être in the futur simple: Nous ___ à Grenoble cet été.', 'Hoàn thành với être ở futur simple: Nous ___ à Grenoble cet été.'), ['serons'], L('être → je serai, nous serons.', 'être → je serai, nous serons.'), { frame: 'Nous ___ à Grenoble cet été.' }),
         mcq('w22d02-g-e3', 'grammar', 'future', L('Il y … des orages ce soir. (avoir)', 'Il y … des orages ce soir. (avoir)'), ['aura', 'sera', 'ira'], 0, L('il y a → il y aura.', 'il y a → il y aura.')),
         text('w22d02-g-e4', 'grammar', 'future', L('Complete with aller: Un jour, j’___ au Japon.', 'Hoàn thành với aller: Un jour, j’___ au Japon.'), ['irai'], L('aller → j’irai.', 'aller → j’irai.'), { frame: 'Un jour, j’___ au Japon.' }),
-        mcq('w22d02-g-e5', 'grammar', 'future', L('L’année prochaine, tu … venir avec nous au Vietnam ? (pouvoir)', 'L’année prochaine, tu … venir avec nous au Vietnam ? (pouvoir)'), ['peux', 'pourras', 'pourra'], 1, L('pouvoir → je pourrai: tu pourras.', 'pouvoir → je pourrai: tu pourras.')),
+        mcq('w22d02-g-e5', 'grammar', 'future', L('L’année prochaine, tu … venir avec nous au Vietnam ? (pouvoir, futur simple)', 'L’année prochaine, tu … venir avec nous au Vietnam ? (pouvoir, futur simple)'), ['peux', 'pourras', 'pourra'], 1, L('pouvoir → je pourrai: tu pourras.', 'pouvoir → je pourrai: tu pourras.')),
       ],
     },
     {
@@ -83,8 +83,8 @@ const day = {
       id: 'w22d02-pron', type: 'pronunciation', skill: 'pronunciation', minutes: { 45: 8, 60: 10 }, outcomes: ['o-futur-irregular'],
       title: L('Pronunciation: the double r of the future', 'Phát âm: âm r đôi của thì tương lai'),
       steps: [
-        info('w22d02-p-i1', L('verra, pourra: hold the r', 'verra, pourra: giữ âm r'), [
-          { t: 'p', text: L('voir and pouvoir double the r in the future: je verrai [vɛ.ʁe], je pourrai [pu.ʁe]. Don’t confuse je verrai (will see) with le verre (the glass)! And hear the pair: je ferai [fə.ʁe] (future) vs je fais [fɛ] (present).', 'voir và pouvoir gấp đôi r ở tương lai: je verrai [vɛ.ʁe], je pourrai [pu.ʁe]. Đừng nhầm je verrai (sẽ thấy) với verre (cái ly)! Và nghe cặp: je ferai [fə.ʁe] (tương lai) và je fais [fɛ] (hiện tại).') },
+        info('w22d02-p-i1', L('verra, pourra: two r’s, one sound', 'verra, pourra: hai chữ r, một âm'), [
+          { t: 'p', text: L('voir and pouvoir write a double r in the future, but you say a single [ʁ]: je verrai [vɛ.ʁe], je pourrai [pu.ʁe]. Don’t confuse je verrai (will see) with le verre (the glass)! And hear the pair: je ferai [fə.ʁe] (future) vs je fais [fɛ] (present).', 'voir và pouvoir viết hai chữ r ở tương lai, nhưng chỉ đọc một âm [ʁ]: je verrai [vɛ.ʁe], je pourrai [pu.ʁe]. Đừng nhầm je verrai (sẽ thấy) với verre (cái ly)! Và nghe cặp: je ferai [fə.ʁe] (tương lai) và je fais [fɛ] (hiện tại).') },
           { t: 'tip', text: L('Say the ladder aloud: je serai · j’aurai · j’irai · je ferai · je viendrai · je verrai · je pourrai · je devrai.', 'Hãy đọc to chuỗi: je serai · j’aurai · j’irai · je ferai · je viendrai · je verrai · je pourrai · je devrai.') },
         ]),
         mcq('w22d02-p-e1', 'pronunciation', 'future', L('Listen. Present or future?', 'Nghe. Hiện tại hay tương lai?'), ['je fais (present)', 'je ferai (future)'], 1, L('[fə.ʁe]: the future.', '[fə.ʁe]: thì tương lai.'), { audio: 'Je ferai le gâteau dimanche.', optionsVi: ['je fais (hiện tại)', 'je ferai (tương lai)'] }),
@@ -113,7 +113,7 @@ const day = {
       title: L('Consolidation and review', 'Củng cố và ôn tập'),
       steps: [
         mcq('w22d02-c1', 'grammar', 'future', L('L’été prochain, Bastien nous … chez sa grand-mère. (inviter)', 'Hè tới, Bastien sẽ … chúng ta đến nhà bà cậu ấy. (inviter)'), ['invitera', 'viendra', 'ira'], 0, L('inviter → invitera.', 'inviter → invitera.')),
-        text('w22d02-c2', 'grammar', 'future', L('Complete with devoir: Nous ___ partir avant l’orage.', 'Hoàn thành với devoir: Nous ___ partir avant l’orage.'), ['devrons'], L('devoir → je devrai: nous devrons.', 'devoir → je devrai: nous devrons.'), { frame: 'Nous ___ partir avant l’orage.' }),
+        text('w22d02-c2', 'grammar', 'future', L('Complete with devoir in the futur simple: Nous ___ partir avant l’orage.', 'Hoàn thành với devoir ở futur simple: Nous ___ partir avant l’orage.'), ['devrons'], L('devoir → je devrai: nous devrons.', 'devoir → je devrai: nous devrons.'), { frame: 'Nous ___ partir avant l’orage.' }),
         mcq('w22d02-c3', 'grammar', 'weather', L('Review from week 11: Aujourd’hui, il … beau. (present!)', 'Ôn tuần 11: Aujourd’hui, il … beau. (hiện tại!)'), ['fait', 'fera', 'faisait'], 0, L('Today, now: il fait beau.', 'Hôm nay, bây giờ: il fait beau.')),
       ],
     },

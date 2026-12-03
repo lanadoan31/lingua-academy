@@ -53,7 +53,7 @@ const day = {
           { t: 'p', text: L('The French mindset: at a French dinner table, disagreeing is a pleasure, not a fight. People interrupt, raise their voices a little, grumble (râler)… and then pass the cheese. The golden rule: attack the idea, never the person. Saying « je ne suis pas d’accord » to a friend is perfectly polite — as long as you give a reason (parce que…) and concede one point first.', 'Tư duy kiểu Pháp: ở bàn ăn của người Pháp, bất đồng là một niềm vui, không phải một cuộc cãi vã. Người ta ngắt lời nhau, hơi cao giọng, càu nhàu (râler)… rồi chuyền đĩa phô mai cho nhau. Quy tắc vàng: phản bác ý tưởng, không bao giờ công kích con người. Nói « je ne suis pas d’accord » với bạn bè hoàn toàn lịch sự — miễn là bạn đưa ra lý do (parce que…) và thừa nhận trước một điểm.') },
           { t: 'mistakes', rows: [
             ['Tu as tort, c’est tout.', 'Je comprends, mais je ne suis pas d’accord, parce que…', L('No reason, no concession: in French it sounds like a door slammed.', 'Không lý do, không nhượng bộ: trong tiếng Pháp nghe như đóng sầm cửa.')],
-            ['Certes, c’est cher.', 'Certes, c’est cher, mais c’est bon.', L('certes always calls for its mais.', 'certes luôn cần chữ mais đi kèm.')]] },
+            ['Certes, c’est cher.', 'Certes, c’est cher, mais c’est bon.', L('In a concession, certes calls for its counter: mais (or pourtant).', 'Trong câu nhượng bộ, certes cần vế phản bác: mais (hoặc pourtant).')]] },
         ]),
         mcq('w35d05-g-e1', 'grammar', 'purpose-concession', L('« Certes, Paris est cher, … »', '« Certes, Paris est cher, … »'), ['donc j’y vais.', 'mais c’est la plus belle ville du monde !', 'parce que c’est cher.'], 1, L('certes… mais — concede, then counter.', 'certes… mais — thừa nhận, rồi phản bác.')),
         mcq('w35d05-g-e2', 'grammar', 'purpose-concession', L('The most polite way to disagree with a friend:', 'Cách lịch sự nhất để bất đồng với một người bạn:'), ['Tu as tort.', 'Non. C’est tout.', 'Je comprends ton idée, mais je vois les choses autrement.'], 2, L('Concede, counter, keep the friend.', 'Thừa nhận, phản bác, giữ người bạn.')),
@@ -106,7 +106,7 @@ const day = {
       id: 'w35d05-consolidate', type: 'consolidation', skill: 'review', minutes: { 45: 6, 60: 8 }, outcomes: ['o-concede-counter'],
       title: L('Consolidation and review', 'Củng cố và ôn tập'),
       steps: [
-        mcq('w35d05-c1', 'grammar', 'purpose-concession', L('certes always waits for…', 'certes luôn chờ…'), ['donc', 'mais', 'parce que'], 1, L('certes… mais.', 'certes… mais.')),
+        mcq('w35d05-c1', 'grammar', 'purpose-concession', L('In a concession, certes normally waits for…', 'Trong câu nhượng bộ, certes thường chờ…'), ['donc', 'mais', 'parce que'], 1, L('certes… mais.', 'certes… mais.')),
         mcq('w35d05-c2', 'vocabulary', 'purpose-concession', L('In a French debate, you attack…', 'Trong tranh luận kiểu Pháp, bạn phản bác…'), ['the person', 'the idea', 'nobody — you stay silent'], 1, L('The idea, never the person.', 'Ý tưởng, không bao giờ con người.'), { optionsVi: ['con người', 'ý tưởng', 'không ai — bạn im lặng'] }),
         mcq('w35d05-c3', 'grammar', 'purpose-concession', L('Review from day 4: Je t’appelle pour que tu … le plan.', 'Ôn ngày 4: Je t’appelle pour que tu … le plan.'), ['connais', 'connaisses', 'connaître'], 1, L('pour que + subjonctif: tu connaisses.', 'pour que + subjonctif: tu connaisses.')),
       ],

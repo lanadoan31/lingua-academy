@@ -52,7 +52,7 @@ const day = {
             ['il a mangé [i.l‿a]', 'il est parti [i.lɛ]', L('[a] or [ɛ]', '[a] hay [ɛ]')],
             ['ils ont mangé [il.z‿ɔ̃]', 'ils sont partis [il sɔ̃]', L('[z] or [s]', '[z] hay [s]')],
             ['j’ai mangé [ʒe]', 'je suis parti [ʒə sɥi]', L('[ʒe] or [ʒə sɥi]', '[ʒe] hay [ʒə sɥi]')]] },
-          { t: 'p', text: L('Liaisons: est, sont and suis link to a participle that starts with a vowel: elle est arrivée [ɛ.t‿a.ʁi.ve], ils sont allés [sɔ̃.t‿a.le], je suis allé [sɥi.z‿a.le].', 'Âm nối: est, sont và suis nối với phân từ bắt đầu bằng nguyên âm: elle est arrivée [ɛ.t‿a.ʁi.ve], ils sont allés [sɔ̃.t‿a.le], je suis allé [sɥi.z‿a.le].') },
+          { t: 'p', text: L('Liaisons: est, sont and suis usually link to a participle that starts with a vowel: elle est arrivée [ɛ.t‿a.ʁi.ve], ils sont allés [sɔ̃.t‿a.le], je suis allé [sɥi.z‿a.le].', 'Âm nối: est, sont và suis thường nối với phân từ bắt đầu bằng nguyên âm: elle est arrivée [ɛ.t‿a.ʁi.ve], ils sont allés [sɔ̃.t‿a.le], je suis allé [sɥi.z‿a.le].') },
           { t: 'tip', text: L('Planes: l’avion est parti (être, it left) but l’avion a décollé, a atterri (avoir, it took off, it landed).', 'Máy bay: l’avion est parti (être, nó đã đi) nhưng l’avion a décollé, a atterri (avoir, nó đã cất cánh, hạ cánh).') },
         ]),
         mcq('w14d02-g-e1', 'grammar', 'passe-compose-etre', L('L’avion … atterri à 20 h 10.', 'L’avion … atterri à 20 h 10.'), ['est', 'a', 'sont'], 1, L('atterrir uses avoir.', 'atterrir dùng avoir.')),
@@ -91,7 +91,7 @@ const day = {
       title: L('Pronunciation: liaisons in the past', 'Phát âm: âm nối ở thì quá khứ'),
       steps: [
         info('w14d02-p-i1', L('Link the auxiliary to the participle', 'Nối trợ động từ với phân từ'), [
-          { t: 'p', text: L('Before a vowel, the silent final consonant of suis, est and sont is pronounced and joins the next word: [z] after suis, [t] after est and sont.', 'Trước nguyên âm, phụ âm cuối câm của suis, est và sont được đọc và nối với từ tiếp theo: [z] sau suis, [t] sau est và sont.') },
+          { t: 'p', text: L('Before a vowel, the silent final consonant of suis, est and sont is usually pronounced and joins the next word: [z] after suis, [t] after est and sont. These liaisons are optional, but very common, especially after est.', 'Trước nguyên âm, phụ âm cuối câm của suis, est và sont thường được đọc và nối với từ tiếp theo: [z] sau suis, [t] sau est và sont. Các âm nối này không bắt buộc nhưng rất phổ biến, nhất là sau est.') },
           { t: 'say', items: [['je suis allé', 'ʒə sɥi.z‿a.le'], ['elle est arrivée', 'ɛ.lɛ.t‿a.ʁi.ve'], ['ils sont entrés', 'il sɔ̃.t‿ɑ̃.tʁe'], ['il est parti', 'i.lɛ paʁ.ti']] },
         ]),
         mcq('w14d02-p-q1', 'pronunciation', 'passe-compose-etre', L('Listen. Which do you hear?', 'Nghe. Bạn nghe thấy câu nào?'), ['ils ont mangé', 'ils sont allés'], 1, L('[sɔ̃.t‿a.le]: [s] at the start, [t] before allés → être.', '[sɔ̃.t‿a.le]: [s] ở đầu, [t] trước allés → être.'), { audio: 'Ils sont allés au musée.' }),

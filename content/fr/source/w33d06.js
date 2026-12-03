@@ -30,7 +30,7 @@ const day = {
         text('w33d06-g-e4', 'grammar', 'relatives', L('Complete with dont or donc: Nous avons dix-sept fiches, ___ nous sommes prêts.', 'Hoàn thành với dont hoặc donc: Nous avons dix-sept fiches, ___ nous sommes prêts.'), ['donc'], L('A consequence → donc, with its [k].', 'Một hệ quả → donc, với âm [k].'), { frame: 'Nous avons dix-sept fiches, ___ nous sommes prêts.' }),
         mcq('w33d06-g-e5', 'grammar', 'relatives', L('Which is correct?', 'Câu nào đúng?'), ['Mei est l’amie dont son chat est célèbre.', 'Mei est l’amie dont le chat est célèbre.', 'Mei est l’amie que le chat est célèbre.'], 1, L('dont + LE chat: the article stays, the possessive goes.', 'dont + LE chat: giữ mạo từ, bỏ từ sở hữu.')),
         order('w33d06-g-e6', 'grammar', 'relatives', L('Put the words in order: “The calm is what we all need.”', 'Sắp xếp các từ: “Sự bình tĩnh là điều tất cả chúng ta cần.”'),
-          ['Le', 'calme', 'est', 'ce', 'dont', 'nous', 'avons', 'tous', 'besoin'], L('avoir besoin de → ce dont.', 'avoir besoin de → ce dont.'), ['dont', 'avons', 'Le', 'nous', 'ce', 'besoin', 'est', 'tous', 'calme']),
+          ['Le', 'calme', 'est', 'ce', 'dont', 'nous', 'avons', 'tous', 'besoin'], L('avoir besoin de → ce dont.', 'avoir besoin de → ce dont.'), ['dont', 'avons', 'Le', 'nous', 'ce', 'besoin', 'est', 'tous', 'calme'], { alts: [['Ce', 'dont', 'nous', 'avons', 'tous', 'besoin', 'est', 'le', 'calme']] }),
       ],
     },
     {

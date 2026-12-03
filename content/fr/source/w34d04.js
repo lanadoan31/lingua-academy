@@ -55,7 +55,7 @@ const day = {
         mcq('w34d04-g-e1', 'grammar', 'correspondence', L('The best Objet for a leave request:', 'Objet hay nhất cho thư xin nghỉ phép:'), ['Objet : demande de congé — juillet', 'Objet : bonjour madame !', 'Objet : c’est moi, Linh'], 0, L('Content, not greeting: three to six words.', 'Nội dung, không phải lời chào: ba đến sáu từ.')),
         mcq('w34d04-g-e2', 'grammar', 'correspondence', L('In a letter, after « Madame, » comes…', 'Trong thư, sau « Madame, » là…'), ['her family name', 'your signature', 'the body of the letter'], 2, L('Madame, alone — then the body.', 'Chỉ Madame, — rồi đến phần thân.'), { optionsVi: ['họ của bà ấy', 'chữ ký của bạn', 'phần thân của thư'] }),
         mcq('w34d04-g-e3', 'grammar', 'correspondence', L('For an everyday work email, the right closing is…', 'Với email công việc hằng ngày, lời kết đúng là…'), ['Bises', 'Cordialement,', 'Je vous prie d’agréer, Madame, mes salutations distinguées.'], 1, L('The grand formula is for official letters; Cordialement does the daily work.', 'Công thức lễ phục dành cho thư chính thức; Cordialement lo việc hằng ngày.')),
-        text('w34d04-g-e4', 'grammar', 'correspondence', L('Dress the request: « Je veux un congé » → « Je ___ vous demander un congé. »', 'Khoác áo cho lời đề nghị: « Je veux un congé » → « Je ___ vous demander un congé. »'), ['voudrais'], L('je voudrais + infinitive — the formal request.', 'je voudrais + nguyên mẫu — lời đề nghị trang trọng.'), { frame: 'Je ___ vous demander un congé.' }),
+        text('w34d04-g-e4', 'grammar', 'correspondence', L('Dress the request: « Je veux un congé » → « Je ___ vous demander un congé. »', 'Khoác áo cho lời đề nghị: « Je veux un congé » → « Je ___ vous demander un congé. »'), ['voudrais', 'aimerais', 'souhaiterais'], L('je voudrais + infinitive — the formal request.', 'je voudrais + nguyên mẫu — lời đề nghị trang trọng.'), { frame: 'Je ___ vous demander un congé.' }),
         order('w34d04-g-e5', 'grammar', 'correspondence', L('Put the floors in order (top to bottom).', 'Sắp xếp các tầng theo thứ tự (trên xuống dưới).'),
           ['Objet', 'Madame', 'la demande', 'Cordialement', 'la signature'], L('Subject → greeting → body → formula → name.', 'Tiêu đề → lời chào → thân → câu mẫu → tên.'), ['la demande', 'Cordialement', 'Objet', 'la signature', 'Madame']),
         mcq('w34d04-g-e6', 'grammar', 'correspondence', L('« Je reste à votre disposition » lives…', '« Je reste à votre disposition » nằm ở…'), ['in the subject line', 'at the end of the body, before the formula', 'after the signature'], 1, L('The body’s polite last word.', 'Lời cuối lịch sự của phần thân.'), { optionsVi: ['ở dòng tiêu đề', 'cuối phần thân, trước câu mẫu', 'sau chữ ký'] }),
@@ -71,7 +71,7 @@ const day = {
             'Madame,',
             'Comme vous le savez, ma famille habite à Hanoï et je ne l’ai pas vue depuis octobre. Je voudrais donc vous demander un congé du lundi 5 juillet au vendredi 6 août.',
             'Avant mon départ, je préparerai tout pour la nouvelle stagiaire : je lui apprendrai le téléphone, les e-mails et les dossiers pendant la dernière semaine de juin. Vous recevrez aussi, en pièce jointe, une petite liste de mes dossiers de l’été.',
-            'Je vous remercie de votre réponse et je reste à votre disposition pour en parler quand vous voulez.',
+            'Je vous remercie de votre réponse et je reste à votre disposition pour en parler quand vous le souhaitez.',
             'Cordialement,',
             'Linh Nguyen'],
           annotations: {

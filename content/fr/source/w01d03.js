@@ -67,7 +67,7 @@ const day = {
             ['Voici Paul.', L('presenting, like pointing', 'giới thiệu, như khi chỉ tay'), L('This is Paul. / Here is Paul.', 'Đây là Paul.')],
             ['C’est Paul.', L('identifying', 'xác định danh tính'), L('It’s Paul. / That’s Paul.', 'Đó là Paul.')],
             ['Qui est-ce ?', L('asking', 'hỏi'), L('Who is that?', 'Đó là ai?')]] },
-          { t: 'p', text: L('C’est is ce + est (from être). Ce loses its e before a vowel, so you always write c’est with an apostrophe.', 'C’est là ce + est (từ être). Ce mất chữ e trước nguyên âm, nên luôn viết c’est có dấu nháy.') },
+          { t: 'p', text: L('C’est is ce + est (from être). Before est, ce loses its e, so you always write c’est with an apostrophe.', 'C’est là ce + est (từ être). Trước est, ce mất chữ e, nên luôn viết c’est có dấu nháy.') },
           { t: 'p', text: L('To add who the person is to you, put a comma and un ami, une amie or un/une collègue: Voici Marc, un collègue.', 'Để nói người đó là ai đối với bạn, thêm dấu phẩy và un ami, une amie hoặc un/une collègue: Voici Marc, un collègue.') },
           { t: 'tip', text: L('For people, un usually goes with a man and une with a woman. In fact un/une follow the grammatical gender of the noun, which every French noun has, even things. You will learn this properly in week 3; for now, learn un ami and une amie as pairs.', 'Với người, un thường đi với nam và une với nữ. Thực ra un/une theo giống ngữ pháp của danh từ, mà danh từ nào trong tiếng Pháp cũng có, kể cả đồ vật. Bạn sẽ học kỹ ở tuần 3; bây giờ hãy học un ami và une amie theo cặp.') },
           { t: 'mistakes', rows: [

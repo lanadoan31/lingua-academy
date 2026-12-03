@@ -85,7 +85,7 @@ const day = {
       title: L('Pronunciation: dois, doit, doivent', 'Phát âm: dois, doit, doivent'),
       steps: [
         info('w20d02-p-i1', L('One sound for three forms', 'Một âm cho ba dạng'), [
-          { t: 'p', text: L('je dois, tu dois, il doit are all [dwa]; ils doivent is [dwav] — the only spoken difference in the singular family. tousser is [tu.se]; rhume starts [ʁy], the h is silent.', 'je dois, tu dois, il doit đều đọc [dwa]; ils doivent là [dwav] — khác biệt duy nhất khi nói. tousser đọc [tu.se]; rhume bắt đầu [ʁy], chữ h câm.') },
+          { t: 'p', text: L('je dois, tu dois, il doit are all [dwa]; only ils doivent sounds different: [dwav]. tousser is [tu.se]; rhume starts [ʁy], the h is silent.', 'je dois, tu dois, il doit đều đọc [dwa]; chỉ ils doivent đọc khác: [dwav]. tousser đọc [tu.se]; rhume bắt đầu [ʁy], chữ h câm.') },
           { t: 'tip', text: L('Hear the difference: il doit [dwa] partir / ils doivent [dwav] partir.', 'Nghe sự khác biệt: il doit [dwa] partir / ils doivent [dwav] partir.') },
         ]),
         mcq('w20d02-p-e1', 'pronunciation', 'obligation', L('Listen. One person or several?', 'Nghe. Một người hay nhiều người?'), ['il doit', 'ils doivent'], 1, L('[dwav]: doivent.', '[dwav]: doivent.'), { audio: 'Ils doivent rester au lit.' }),

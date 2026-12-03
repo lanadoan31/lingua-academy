@@ -61,7 +61,7 @@ const day = {
             [L('prendre (to take)', 'prendre (lấy, dùng)'), 'je prends', 'nous prenons', 'ils prennent'],
             [L('vouloir (to want)', 'vouloir (muốn)'), 'je veux', 'nous voulons', 'ils veulent'],
             [L('pouvoir (can)', 'pouvoir (có thể)'), 'je peux', 'nous pouvons', 'ils peuvent']] },
-          { t: 'tip', text: L('Four of them end in -ont with ils: ils sont, ils ont, ils vont, ils font. Careful: ils sont [sɔ̃] and ils ont [ilz‿ɔ̃] differ only by the [z] of the liaison.', 'Bốn động từ kết thúc bằng -ont với ils: ils sont, ils ont, ils vont, ils font. Cẩn thận: ils sont [sɔ̃] và ils ont [ilz‿ɔ̃] chỉ khác nhau ở âm [z] của nối âm.') },
+          { t: 'tip', text: L('Four of them end in -ont with ils: ils sont, ils ont, ils vont, ils font. Careful: ils sont [il sɔ̃] and ils ont [ilz‿ɔ̃] differ by one sound: [s] in sont, the liaison [z] in ont.', 'Bốn động từ kết thúc bằng -ont với ils: ils sont, ils ont, ils vont, ils font. Cẩn thận: ils sont [il sɔ̃] và ils ont [ilz‿ɔ̃] chỉ khác nhau một âm: [s] trong sont, âm nối [z] trong ont.') },
           { t: 'mistakes', rows: [
             ['Vous faisez.', 'Vous faites.', L('Like vous êtes: -tes.', 'Giống vous êtes: -tes.')],
             ['Ils prenent.', 'Ils prennent.', L('Two n’s with ils (but nous prenons with one).', 'Hai chữ n với ils (nhưng nous prenons chỉ một).')],
@@ -90,7 +90,7 @@ const day = {
         text('w12d01-g-e8', 'grammar', 'depuis', L('Translate: “I have been studying French for three months.” (étudier)', 'Dịch: “Tôi học tiếng Pháp được ba tháng rồi.” (étudier)'),
           ['J’étudie le français depuis trois mois.', 'Depuis trois mois, j’étudie le français.', 'J’étudie le français depuis 3 mois.'], L('Present tense + depuis: J’étudie le français depuis trois mois.', 'Thì hiện tại + depuis: J’étudie le français depuis trois mois.')),
         order('w12d01-g-e9', 'grammar', 'depuis', L('Put the words in order: “Since when have you lived here?” (vous)', 'Sắp xếp các từ: “Anh/chị sống ở đây từ khi nào?” (vous)'),
-          ['Vous', 'habitez', 'ici', 'depuis', 'quand'], L('Vous habitez ici depuis quand ?', 'Vous habitez ici depuis quand ?'), ['quand', 'ici', 'Vous', 'depuis', 'habitez']),
+          ['Vous', 'habitez', 'ici', 'depuis', 'quand'], L('Vous habitez ici depuis quand ?', 'Vous habitez ici depuis quand ?'), ['quand', 'ici', 'Vous', 'depuis', 'habitez'], { alts: [['Depuis', 'quand', 'vous', 'habitez', 'ici']] }),
       ],
     },
     {
@@ -140,7 +140,7 @@ const day = {
           [['faire', L('ils font', 'ils font')], ['aller', L('ils vont', 'ils vont')], ['avoir', L('ils ont', 'ils ont')], ['venir', L('ils viennent', 'ils viennent')], ['vouloir', L('ils veulent', 'ils veulent')]],
           L('Learn these by heart: they come back every day.', 'Hãy học thuộc: chúng xuất hiện hằng ngày.')),
         text('w12d01-c2', 'grammar', 'present-tense', L('Complete with faire: Vous ___ quoi ce week-end ?', 'Hoàn thành với faire: Vous ___ quoi ce week-end ?'), ['faites'], L('vous faites.', 'vous faites.'), { frame: 'Vous ___ quoi ce week-end ?' }),
-        mcq('w12d01-c3', 'grammar', 'depuis', L('Tu étudies le français … combien de temps ?', 'Tu étudies le français … combien de temps ?'), ['pour', 'depuis', 'dans'], 1, L('Depuis combien de temps… ? = For how long (until now)?', 'Depuis combien de temps… ? = Được bao lâu rồi?')),
+        mcq('w12d01-c3', 'grammar', 'depuis', L('Tu étudies le français … combien de temps ? (= for how long, up to now?)', 'Tu étudies le français … combien de temps ? (= được bao lâu rồi, tính đến bây giờ?)'), ['pour', 'depuis', 'dans'], 1, L('Depuis combien de temps… ? = For how long (until now)?', 'Depuis combien de temps… ? = Được bao lâu rồi?')),
       ],
     },
   ],

@@ -60,17 +60,16 @@ const day = {
       id: 'w26d03-read', type: 'reading', skill: 'reading', minutes: { 45: 18, 60: 24 }, outcomes: ['o-read-narrative', 'o-read-rules'],
       title: L('Reading: the story and the rules', 'Đọc: câu chuyện và thể lệ'),
       steps: [
-        { id: 'w26d03-r-text1', kind: 'reading', heading: L('Le piano de minuit (par Mei Chen) — histoire pour le concours', 'Le piano de minuit (của Mei Chen) — truyện dự thi'), words: 140, origin: 'original',
+        { id: 'w26d03-r-text1', kind: 'reading', heading: L('Le piano de minuit (par Mei Chen) — histoire pour le concours', 'Le piano de minuit (của Mei Chen) — truyện dự thi'), words: 141, origin: 'original',
           intro: L('Mei entered the contest the day Linh sent her the poster. Here is her 150-word story — true, she promises.', 'Mei đã dự thi ngay hôm Linh gửi tấm áp phích. Đây là câu chuyện 150 từ của cô ấy — có thật, cô ấy hứa vậy.'),
           paras: [
-            'Cette nuit-là, l’appartement était silencieux. Kenji était parti pour Paris le matin même, avec son sac et ses livres. Avant Kenji, personne ne {{jouait du piano|a-jouer-du}} chez nous — et ce soir-là, son piano dormait dans le salon, couvert et fermé.',
+            'Cette nuit-là, l’appartement était silencieux. Kenji était parti pour Paris le matin même, avec son sac et ses livres. Avant Kenji, personne ne {{jouait du piano|a-jouer-du}} chez nous — et ce soir-là, son piano dormait dans le salon, seul dans le noir.',
             'À minuit, trois notes ont traversé le couloir.',
             'Je me suis levée sans allumer la lumière. Les autres dormaient. La porte du salon était ouverte — pourtant, je l’avais fermée avant de me coucher. J’ai marché doucement, {{le cœur rapide|a-coeur}}.',
             'Au piano, il y avait… mon chat. Il marchait sur les touches, très sérieux, comme un petit {{musicien|a-musicien}} noir.',
             'Le matin, j’ai tout raconté à Kenji au téléphone. Il a ri : la veille, il avait ouvert le piano pour prendre une partition — et il avait oublié de le refermer.',
             'Depuis, mon chat a un nouveau nom : Mozart.'],
           annotations: {
-            'a-couvert': { fr: 'couvert / couverte', en: 'covered', vi: 'được phủ kín', note: null },
             'a-jouer-du': { fr: 'jouer du piano', en: 'to play the piano', vi: 'chơi dương cầm', note: L('jouer de + an instrument; jouer à + a sport (week 13).', 'jouer de + nhạc cụ; jouer à + môn thể thao (tuần 13).') },
             'a-coeur': { fr: 'le cœur rapide', en: 'heart beating fast', vi: 'tim đập nhanh', note: null },
             'a-musicien': { fr: 'le musicien / la musicienne', en: 'the musician', vi: 'nhạc công', note: null },
@@ -116,7 +115,7 @@ const day = {
       id: 'w26d03-consolidate', type: 'consolidation', skill: 'review', minutes: { 45: 6, 60: 8 }, outcomes: ['o-read-rules'],
       title: L('Consolidation and review', 'Củng cố và ôn tập'),
       steps: [
-        mcq('w26d03-c1', 'grammar', 'narration', L('Pourquoi la porte du salon était-elle ouverte ? Parce que Mei…', 'Vì sao cửa phòng khách mở? Vì Mei…'), ['l’avait fermée — c’est le mystère !', 'l’avait ouverte', 'l’a cassée'], 0, L('She HAD closed it — that is why it was strange.', 'Cô ấy ĐÃ đóng nó — vì thế mới kỳ lạ.')),
+        mcq('w26d03-c1', 'grammar', 'narration', L('Pourquoi la porte ouverte du salon était-elle étrange ? Parce que Mei…', 'Vì sao cánh cửa phòng khách đang mở lại kỳ lạ? Vì Mei…'), ['l’avait fermée — c’est le mystère !', 'l’avait ouverte', 'l’a cassée'], 0, L('She HAD closed it — that is why it was strange.', 'Cô ấy ĐÃ đóng nó — vì thế mới kỳ lạ.')),
         text('w26d03-c2', 'grammar', 'narration', L('Complete with éteindre: À minuit, nous ___ toutes les lumières. (plus-que-parfait)', 'Hoàn thành với éteindre: À minuit, nous ___ toutes les lumières. (plus-que-parfait)'), ['avions éteint'], L('nous avions éteint — before the three notes.', 'nous avions éteint — trước ba nốt nhạc.'), { frame: 'À minuit, nous ___ toutes les lumières.' }),
         mcq('w26d03-c3', 'grammar', 'relatives', L('Review from week 23: La médiathèque est le lieu … Mei a trouvé ses deux histoires de chat !', 'Ôn tuần 23: Thư viện là nơi … Mei tìm thấy cả hai câu chuyện về mèo!'), ['que', 'où', 'qui'], 1, L('She found them THERE → où.', 'Cô ấy tìm thấy Ở ĐÓ → où.')),
       ],

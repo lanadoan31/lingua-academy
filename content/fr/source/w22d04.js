@@ -14,7 +14,7 @@ const vocabulary = [
     ex: { fr: 'Lyon ou Hanoï ? Nous déciderons ensemble.', en: 'Lyon or Hanoi? We will decide together.', vi: 'Lyon hay Hà Nội? Chúng tôi sẽ quyết định cùng nhau.' }, note: L('décider de + infinitive: elle a décidé de rester.', 'décider de + nguyên mẫu: elle a décidé de rester.') },
   { id: 'v-jardin', fr: 'jardin', pos: 'noun', gender: 'm', article: 'le', plural: 'jardins', ipa: 'ʒaʁ.dɛ̃', en: 'garden', vi: 'khu vườn',
     ex: { fr: 'Dans dix ans, nous aurons un jardin et deux chats.', en: 'In ten years, we will have a garden and two cats.', vi: 'Mười năm nữa, chúng tôi sẽ có một khu vườn và hai con mèo.' }, note: L('You read des jardins sur les toits in yesterday’s article.', 'Bạn đã đọc des jardins sur les toits trong bài báo hôm qua.') },
-  { id: 'v-adulte', fr: 'adulte', pos: 'noun', gender: 'm', article: 'l’', plural: 'adultes', ipa: 'a.dylt', en: 'adult', vi: 'người lớn, người trưởng thành',
+  { id: 'v-adulte', fr: 'adulte', pos: 'noun', gender: 'mf', article: 'l’', plural: 'adultes', ipa: 'a.dylt', en: 'adult (un adulte, une adulte)', vi: 'người lớn, người trưởng thành (un adulte, une adulte)',
     ex: { fr: 'Les enfants d’aujourd’hui seront les adultes de 2040.', en: 'Today’s children will be the adults of 2040.', vi: 'Trẻ em hôm nay sẽ là người lớn của năm 2040.' }, note: L('un / une adulte — the same word for both; also an adjective.', 'un / une adulte — một từ cho cả hai giống; cũng là tính từ.') },
   { id: 'v-propre', fr: 'propre', pos: 'adjective', ipa: 'pʁɔpʁ', en: 'own (before the noun); clean (after)', vi: 'riêng (trước danh từ); sạch (sau danh từ)',
     ex: { fr: 'Minh aura son propre café.', en: 'Minh will have his own café.', vi: 'Minh sẽ có quán cà phê của riêng mình.' }, note: L('ma propre chambre = my own room; ma chambre propre = my clean room.', 'ma propre chambre = phòng của riêng tôi; ma chambre propre = phòng sạch của tôi.') },
@@ -51,7 +51,7 @@ const day = {
           { t: 'objective', text: L('By the end of this lesson you can build full sentences about your future: when something happens, and on what condition.', 'Cuối bài, bạn có thể đặt câu hoàn chỉnh về tương lai của mình: khi nào điều gì xảy ra, và với điều kiện gì.') },
           { t: 'table', head: [L('Pattern', 'Mẫu câu'), L('Rule', 'Quy tắc'), L('Example', 'Ví dụ')], rows: [
             ['quand + futur, futur', L('Both verbs in the future. English says “when I AM thirty”; French says “when I WILL BE thirty”.', 'Cả hai động từ ở tương lai. Tiếng Anh nói “when I AM thirty”; tiếng Pháp nói “when I WILL BE thirty”.'), 'Quand j’aurai trente ans, j’habiterai près de la mer.'],
-            ['si + présent, futur', L('The condition stays in the present; only the result is in the future. Never si + futur.', 'Vế điều kiện giữ thì hiện tại; chỉ kết quả ở tương lai. Không bao giờ si + futur.'), 'Si je gagne assez d’argent, j’achèterai un appartement.']] },
+            ['si + présent, futur', L('The condition stays in the present; only the result is in the future. Never si + futur when si means “if”.', 'Vế điều kiện giữ thì hiện tại; chỉ kết quả ở tương lai. Không bao giờ si + futur khi si nghĩa là “nếu”.'), 'Si je gagne assez d’argent, j’achèterai un appartement.']] },
           { t: 'p', text: L('si + il → s’il: S’il pleut, nous resterons chez Léa. (si + elle does not change: si elle vient…) The two halves can swap: Nous resterons chez Léa s’il pleut.', 'si + il → s’il: S’il pleut, nous resterons chez Léa. (si + elle không thay đổi: si elle vient…) Hai vế có thể đổi chỗ: Nous resterons chez Léa s’il pleut.') },
           { t: 'examples', rows: [
             ['Quand Yuki parlera bien français, elle cherchera un travail à Lyon.', L('When Yuki speaks French well, she will look for a job in Lyon.', 'Khi Yuki nói tiếng Pháp giỏi, cô ấy sẽ tìm việc ở Lyon.')],
@@ -66,11 +66,11 @@ const day = {
         mcq('w22d04-g-e2', 'grammar', 'future', L('Si Minh … assez d’argent, il ouvrira son propre café. (gagner)', 'Si Minh … assez d’argent, il ouvrira son propre café. (gagner)'), ['gagne', 'gagnera', 'a gagné'], 0, L('si + present: si Minh gagne.', 'si + hiện tại: si Minh gagne.')),
         text('w22d04-g-e3', 'grammar', 'future', L('Complete with déménager: Quand nous aurons plus d’argent, nous ___', 'Hoàn thành với déménager: Quand nous aurons plus d’argent, nous ___'), ['déménagerons'], L('quand + future in both halves: nous déménagerons.', 'quand + tương lai ở cả hai vế: nous déménagerons.'), { frame: 'Quand nous aurons plus d’argent, nous ___' }),
         order('w22d04-g-e4', 'grammar', 'future', L('Put the words in order: “If it rains, we will stay at Léa’s.”', 'Sắp xếp các từ: “Nếu trời mưa, chúng ta sẽ ở nhà Léa.”'),
-          ['S’il', 'pleut', 'nous', 'resterons', 'chez', 'Léa'], L('S’il pleut, nous resterons chez Léa.', 'S’il pleut, nous resterons chez Léa.'), ['nous', 'pleut', 'chez', 'S’il', 'Léa', 'resterons']),
+          ['S’il', 'pleut', 'nous', 'resterons', 'chez', 'Léa'], L('S’il pleut, nous resterons chez Léa.', 'S’il pleut, nous resterons chez Léa.'), ['nous', 'pleut', 'chez', 'S’il', 'Léa', 'resterons'], { alts: [['nous', 'resterons', 'chez', 'Léa', 'S’il', 'pleut']] }),
         mcq('w22d04-g-e5', 'grammar', 'future', L('Choose the correct sentence:', 'Chọn câu đúng:'), ['Si j’aurai le temps, je viendrai.', 'Si j’ai le temps, je viendrai.'], 1, L('The condition stays in the present: si j’ai.', 'Vế điều kiện giữ thì hiện tại: si j’ai.')),
-        text('w22d04-g-e6', 'grammar', 'future', L('Complete with se marier: Mes cousins ___ l’été prochain.', 'Hoàn thành với se marier: Mes cousins ___ l’été prochain.'), ['se marieront'], L('Reflexive future: ils se marieront.', 'Phản thân ở tương lai: ils se marieront.'), { frame: 'Mes cousins ___ l’été prochain.' }),
+        text('w22d04-g-e6', 'grammar', 'future', L('Complete with se marier in the futur simple: Mes cousins ___ l’été prochain.', 'Hoàn thành với se marier ở futur simple: Mes cousins ___ l’été prochain.'), ['se marieront'], L('Reflexive future: ils se marieront.', 'Phản thân ở tương lai: ils se marieront.'), { frame: 'Mes cousins ___ l’été prochain.' }),
         mcq('w22d04-g-e7', 'grammar', 'future', L('Quand Yuki … bien français, elle cherchera un travail à Lyon. (parler)', 'Quand Yuki … bien français, elle cherchera un travail à Lyon. (parler)'), ['parle', 'a parlé', 'parlera'], 2, L('quand + future: parlera (si would take the present).', 'quand + tương lai: parlera (với si thì dùng hiện tại).')),
-        text('w22d04-g-e8', 'grammar', 'future', L('Complete with déménager: Si je ne trouve pas de travail ici, je ___ à Paris.', 'Hoàn thành với déménager: Si je ne trouve pas de travail ici, je ___ à Paris.'), ['déménagerai'], L('The result is in the future: je déménagerai.', 'Kết quả ở thì tương lai: je déménagerai.'), { frame: 'Si je ne trouve pas de travail ici, je ___ à Paris.' }),
+        text('w22d04-g-e8', 'grammar', 'future', L('Complete with déménager in the futur simple: Si je ne trouve pas de travail ici, je ___ à Paris.', 'Hoàn thành với déménager ở futur simple: Si je ne trouve pas de travail ici, je ___ à Paris.'), ['déménagerai'], L('The result is in the future: je déménagerai.', 'Kết quả ở thì tương lai: je déménagerai.'), { frame: 'Si je ne trouve pas de travail ici, je ___ à Paris.' }),
       ],
     },
     {
@@ -80,7 +80,7 @@ const day = {
         { id: 'w22d04-r-model', kind: 'reading', heading: L('Ma vie dans dix ans (par Minh)', 'Ma vie dans dix ans (của Minh)'), words: 84, origin: 'original',
           intro: L('Minh’s homework for Mme Dubois’s class blog — read it before writing yours.', 'Bài tập về nhà của Minh cho blog lớp cô Dubois — hãy đọc trước khi viết bài của bạn.'),
           paras: [
-            'Dans dix ans, j’aurai trente ans et j’habiterai près de la mer, au Vietnam ou en France. Lyon ou Hué ? Je déciderai plus tard !',
+            'Dans dix ans, j’aurai trente ans et j’habiterai près de la mer, au Vietnam ou en France. Marseille ou Hué ? Je déciderai plus tard !',
             'J’aurai mon propre café. Le matin, je ferai des gâteaux ; le soir, je fermerai tôt pour regarder la mer. Ma sœur Hoa travaillera peut-être avec moi — elle décidera.',
             'Si je gagne assez d’argent, mes parents viendront chaque été. Et quand mes amis de Lyon visiteront le Vietnam, le café sera ouvert pour eux, jour et nuit !'],
           annotations: {
@@ -114,9 +114,9 @@ const day = {
       id: 'w22d04-consolidate', type: 'consolidation', skill: 'review', minutes: { 45: 6, 60: 9 }, outcomes: ['o-quand-futur'],
       title: L('Consolidation and review', 'Củng cố và ôn tập'),
       steps: [
-        mcq('w22d04-c1', 'grammar', 'future', L('Review from day 2: Demain, il … beau, dit la météo. (faire)', 'Ôn ngày 2: Demain, il … beau, dit la météo. (faire)'), ['fait', 'fera', 'faisait'], 1, L('faire → il fera.', 'faire → il fera.')),
+        mcq('w22d04-c1', 'grammar', 'future', L('Review from day 2: Demain, il … beau, dit la météo. (faire, futur simple)', 'Ôn ngày 2: Demain, il … beau, dit la météo. (faire, futur simple)'), ['fait', 'fera', 'faisait'], 1, L('faire → il fera.', 'faire → il fera.')),
         text('w22d04-c2', 'grammar', 'future', L('Complete with avoir: Dans dix ans, Minh ___ trente ans.', 'Hoàn thành với avoir: Dans dix ans, Minh ___ trente ans.'), ['aura'], L('avoir → il aura.', 'avoir → il aura.'), { frame: 'Dans dix ans, Minh ___ trente ans.' }),
-        mcq('w22d04-c3', 'grammar', 'reflexives', L('Review from week 17: Dimanche prochain, nous … tard. (se lever)', 'Ôn tuần 17: Dimanche prochain, nous … tard. (se lever)'), ['nous levons', 'nous lèverons', 'nous sommes levés'], 1, L('Reflexive in the future: nous nous lèverons.', 'Phản thân ở tương lai: nous nous lèverons.')),
+        mcq('w22d04-c3', 'grammar', 'reflexives', L('Review from week 17: Dimanche prochain, nous … tard. (se lever, futur simple)', 'Ôn tuần 17: Dimanche prochain, nous … tard. (se lever, futur simple)'), ['nous levons', 'nous lèverons', 'nous sommes levés'], 1, L('Reflexive in the future: nous nous lèverons.', 'Phản thân ở tương lai: nous nous lèverons.')),
       ],
     },
   ],

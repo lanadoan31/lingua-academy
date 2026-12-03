@@ -73,7 +73,7 @@ const day = {
       title: L('Writing and speaking check', 'Kiểm tra viết và nói'),
       steps: [
         { id: 'w13d06-w1', kind: 'write', skill: 'writing',
-          prompt: L('Write a diary entry like Mei’s about yesterday (50–70 words): what you did in order, one thing you didn’t do, and how it was.', 'Viết một trang nhật ký giống của Mei về ngày hôm qua (50–70 từ): những gì bạn đã làm theo thứ tự, một việc bạn đã không làm, và ngày hôm đó thế nào.'),
+          prompt: L('Write a diary entry like Mei’s about one day this week (50–70 words): what you did in order, one thing you didn’t do, and how it was.', 'Viết một trang nhật ký giống của Mei về một ngày trong tuần này (50–70 từ): những gì bạn đã làm theo thứ tự, một việc bạn đã không làm, và ngày hôm đó thế nào.'),
           model: 'Jeudi 14 janvier. Ce matin, j’ai travaillé au bureau avec Mme Petit. D’abord, nous avons fini un projet. Ensuite, à midi, j’ai déjeuné avec Thomas. L’après-midi, j’ai eu un cours d’informatique. Le soir, j’ai retrouvé Bastien au café et nous avons parlé vietnamien et français. Je n’ai pas cuisiné : j’ai pris une soupe au café. C’était une bonne journée !',
           hints: [{ re: "(?<![a-zà-ÿœ])(d['’]abord|ensuite|puis|enfin|après)(?![a-zà-ÿœ])", label: L('Sequencing words.', 'Đã có từ nối thứ tự.'), miss: L('Order your day: d’abord, ensuite…', 'Sắp xếp ngày của bạn: d’abord, ensuite…') },
             { re: "(?<![a-zà-ÿœ])n['’](ai|as|a|avons|avez|ont) (pas|jamais)(?![a-zà-ÿœ])", label: L('A negative.', 'Đã có câu phủ định.'), miss: L('Say something you didn’t do: je n’ai pas…', 'Nói một việc bạn đã không làm: je n’ai pas…') },

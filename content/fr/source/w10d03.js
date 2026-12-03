@@ -76,7 +76,7 @@ const day = {
         mcq('w10d03-g-e4', 'grammar', 'shopping', L('Combien … ces chaussures ?', 'Combien … ces chaussures ?'), ['coûte', 'coûtent', 'coûtez'], 1, L('ces chaussures (plural): coûtent.', 'ces chaussures (số nhiều): coûtent.')),
         text('w10d03-g-e5', 'grammar', 'shopping', L('Translate: “How much does this jacket cost?”', 'Dịch: “Cái áo khoác này giá bao nhiêu?”'), ['Combien coûte cette veste ?', 'Cette veste coûte combien ?', 'Cette veste, c’est combien ?', 'C’est combien, cette veste ?'], L('Combien coûte cette veste ?', 'Combien coûte cette veste ?')),
         order('w10d03-g-e6', 'grammar', 'preferences', L('Put the words in order: “Do you prefer the red or the black?” (tu)', 'Sắp xếp các từ: “Bạn thích màu đỏ hay màu đen hơn?” (tu)'),
-          ['Tu', 'préfères', 'le', 'rouge', 'ou', 'le', 'noir'], L('Tu préfères le rouge ou le noir ?', 'Tu préfères le rouge ou le noir ?'), ['noir', 'le', 'ou', 'Tu', 'rouge', 'préfères', 'le']),
+          ['Tu', 'préfères', 'le', 'rouge', 'ou', 'le', 'noir'], L('Tu préfères le rouge ou le noir ?', 'Tu préfères le rouge ou le noir ?'), ['noir', 'le', 'ou', 'Tu', 'rouge', 'préfères', 'le'], { alts: [['Tu', 'préfères', 'le', 'noir', 'ou', 'le', 'rouge']] }),
       ],
     },
     {

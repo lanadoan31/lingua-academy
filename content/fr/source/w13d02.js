@@ -7,7 +7,7 @@ const vocabulary = [
   { id: 'v-equipe', fr: 'équipe', pos: 'noun', gender: 'f', article: 'l’', plural: 'équipes', ipa: 'e.kip', en: 'team', vi: 'đội',
     ex: { fr: 'Mon équipe préférée, c’est Marseille.', en: 'My favourite team is Marseille.', vi: 'Đội tôi thích nhất là Marseille.' }, note: L('mon équipe: mon before a vowel, although équipe is feminine (week 12).', 'mon équipe: mon trước nguyên âm, dù équipe là giống cái (tuần 12).') },
   { id: 'v-but', fr: 'but', pos: 'noun', gender: 'm', article: 'le', plural: 'buts', ipa: 'by(t)', en: 'goal', vi: 'bàn thắng; mục tiêu',
-    ex: { fr: 'Lyon a marqué deux buts.', en: 'Lyon scored two goals.', vi: 'Lyon đã ghi hai bàn thắng.' }, note: L('The final t is often said in the singular [byt], never in the plural [by].', 'Chữ t cuối thường được đọc ở số ít [byt], không bao giờ đọc ở số nhiều [by].') },
+    ex: { fr: 'Lyon a marqué deux buts.', en: 'Lyon scored two goals.', vi: 'Lyon đã ghi hai bàn thắng.' }, note: L('The final t is often said in the singular [byt], but normally not in the plural [by].', 'Chữ t cuối thường được đọc ở số ít [byt], nhưng thường không đọc ở số nhiều [by].') },
   { id: 'v-marquer', fr: 'marquer', pos: 'verb', ipa: 'maʁ.ke', en: 'to score; to mark', vi: 'ghi (bàn); đánh dấu',
     ex: { fr: 'Qui a marqué ?', en: 'Who scored?', vi: 'Ai đã ghi bàn?' }, note: null },
   { id: 'v-stade', fr: 'stade', pos: 'noun', gender: 'm', article: 'le', plural: 'stades', ipa: 'stad', en: 'stadium', vi: 'sân vận động',
@@ -38,7 +38,7 @@ const day = {
           [['le match', L('the match', 'trận đấu')], ['l’équipe', L('the team', 'đội')], ['le but', L('the goal', 'bàn thắng')],
            ['la nuit', L('the night', 'đêm')], ['fatigué', L('tired', 'mệt')], ['rater', L('to miss', 'lỡ')]],
           L('Review any pair you missed on its flashcard.', 'Hãy xem lại thẻ từ của những cặp bạn nối sai.')),
-        mcq('w13d02-v-e1', 'vocabulary', 'hobbies', L('Lyon … deux buts.', 'Lyon … deux buts.'), ['a marqué', 'a raté', 'a gagné'], 0, L('marquer un but = to score a goal.', 'marquer un but = ghi bàn.')),
+        mcq('w13d02-v-e1', 'vocabulary', 'hobbies', L('Lyon … deux buts.', 'Lyon … deux buts.'), ['a marqué', 'a perdu', 'a gagné'], 0, L('marquer un but = to score a goal.', 'marquer un but = ghi bàn.')),
       ],
     },
     {

@@ -4,7 +4,7 @@ const { L, mcq, text, order, match, info, dictation, meta } = require('./_lib');
 const n = (id, fr, gender, article, plural, ipa, en, vi, ex, note) => ({ id, fr, pos: 'noun', gender, article, plural, ipa, en, vi, ex, note: note || null });
 const vocabulary = [
   { id: 'v-commentditon', fr: 'Comment dit-on… en français ?', pos: 'expression', ipa: 'kɔ.mɑ̃ di.t‿ɔ̃ ɑ̃ fʁɑ̃.sɛ', en: 'How do you say… in French?', vi: '… nói thế nào bằng tiếng Pháp?',
-    ex: { fr: 'Comment dit-on « cup » en français ?', en: 'How do you say “cup” in French?', vi: '“cup” nói thế nào bằng tiếng Pháp?' }, note: L('The t between dit and on is added for sound: dit-on [ditɔ̃].', 'Chữ t giữa dit và on được thêm cho dễ đọc: dit-on [ditɔ̃].') },
+    ex: { fr: 'Comment dit-on « cup » en français ?', en: 'How do you say “cup” in French?', vi: '“cup” nói thế nào bằng tiếng Pháp?' }, note: L('The final t of dit, normally silent, is pronounced and linked to on: dit-on [ditɔ̃].', 'Chữ t cuối của dit, bình thường không đọc, ở đây được đọc và nối với on: dit-on [ditɔ̃].') },
   { id: 'v-cestcombien', fr: 'C’est combien ?', pos: 'expression', ipa: 'sɛ kɔ̃.bjɛ̃', en: 'How much is it?', vi: 'Bao nhiêu tiền?',
     ex: { fr: 'La lampe, c’est combien ?', en: 'How much is the lamp?', vi: 'Cái đèn bao nhiêu tiền?' }, note: L('More formal: Combien coûte… ?', 'Trang trọng hơn: Combien coûte… ?') },
   { id: 'v-jecherche', fr: 'je cherche…', pos: 'expression', ipa: 'ʒə ʃɛʁʃ', en: 'I’m looking for…', vi: 'tôi đang tìm…',
@@ -57,7 +57,7 @@ const day = {
         mcq('w03d05-g-e1', 'grammar', 'articles', L('You want any cup: Je cherche … tasse.', 'Bạn muốn một cái tách bất kỳ: Je cherche … tasse.'), ['la', 'une', 'des'], 1, L('Any cup, feminine: une tasse.', 'Một cái tách bất kỳ, giống cái: une tasse.')),
         mcq('w03d05-g-e2', 'grammar', 'articles', L('You point at a specific glass: … verre, c’est combien ?', 'Bạn chỉ vào một cái ly cụ thể: … verre, c’est combien ?'), ['Le', 'Un', 'Des'], 0, L('Specific: le verre.', 'Cụ thể: le verre.')),
         mcq('w03d05-g-e3', 'grammar', 'articles', L('Vous avez … assiettes ?', 'Vous avez … assiettes ?'), ['une', 'la', 'des'], 2, L('Some plates, plural: des assiettes.', 'Vài cái đĩa, số nhiều: des assiettes.')),
-        text('w03d05-g-e4', 'grammar', 'objects', L('Write the question: “How much is it?”', 'Viết câu hỏi: “Bao nhiêu tiền?”'), ['C’est combien ?', 'Ça coûte combien ?', 'Combien ça coûte ?'], L('C’est combien ?', 'C’est combien ?')),
+        text('w03d05-g-e4', 'grammar', 'objects', L('Write the question: “How much is it?”', 'Viết câu hỏi: “Bao nhiêu tiền?”'), ['C’est combien ?', 'Ça coûte combien ?', 'Combien ça coûte ?', 'Ça fait combien ?', 'Combien ça fait ?'], L('C’est combien ? (Also right: Ça coûte combien ?, and for a total, Ça fait combien ?)', 'C’est combien ? (Cũng đúng: Ça coûte combien ?, và khi hỏi tổng tiền: Ça fait combien ?)')),
         text('w03d05-g-e5', 'grammar', 'objects', L('Translate: “I’m looking for a lamp.”', 'Dịch: “Tôi đang tìm một cái đèn.”'), ['Je cherche une lampe.'], L('Je cherche une lampe.', 'Je cherche une lampe.')),
         order('w03d05-g-e6', 'grammar', 'objects', L('Put the words in order: “How do you say ‘cup’ in French?”', 'Sắp xếp các từ: “‘cup’ nói thế nào bằng tiếng Pháp?”'),
           ['Comment', 'dit-on', '« cup »', 'en', 'français', '?'], L('Comment dit-on « cup » en français ?', 'Comment dit-on « cup » en français ?'), ['en', '?', 'dit-on', 'Comment', 'français', '« cup »']),

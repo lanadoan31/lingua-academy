@@ -53,7 +53,7 @@ const day = {
           { t: 'table', head: [L('Subject', 'Chủ ngữ'), L('Ending', 'Đuôi'), 'parler (nous parl-ons)', 'faire (nous fais-ons)'], rows: [
             ['je', '-ais', 'je parlais', 'je faisais'], ['tu', '-ais', 'tu parlais', 'tu faisais'], ['il / elle / on', '-ait', 'il parlait', 'il faisait'],
             ['nous', '-ions', 'nous parlions', 'nous faisions'], ['vous', '-iez', 'vous parliez', 'vous faisiez'], ['ils / elles', '-aient', 'ils parlaient', 'ils faisaient']] },
-          { t: 'tip', text: L('Five of the six forms sound the same [ɛ]: je parlais, tu parlais, il parlait, ils parlaient. Only nous [jɔ̃] and vous [je] sound different.', 'Năm trong sáu dạng đọc giống nhau [ɛ]: je parlais, tu parlais, il parlait, ils parlaient. Chỉ nous [jɔ̃] và vous [je] đọc khác.') },
+          { t: 'tip', text: L('Four of the six forms sound the same [ɛ]: je parlais, tu parlais, il parlait, ils parlaient. Only nous [jɔ̃] and vous [je] sound different.', 'Bốn trong sáu dạng đọc giống nhau [ɛ]: je parlais, tu parlais, il parlait, ils parlaient. Chỉ nous [jɔ̃] và vous [je] đọc khác.') },
           { t: 'p', text: L('One exception: être → ét-: j’étais, tu étais, il était, nous étions, vous étiez, ils étaient. You already know c’était (week 13).', 'Một ngoại lệ: être → ét-: j’étais, tu étais, il était, nous étions, vous étiez, ils étaient. Bạn đã biết c’était (tuần 13).') },
           { t: 'examples', rows: [
             ['Quand j’étais petite, j’habitais à Hanoï.', L('When I was little, I lived in Hanoi.', 'Khi tôi còn nhỏ, tôi sống ở Hà Nội.')],
@@ -74,7 +74,7 @@ const day = {
         mcq('w15d01-g-e7', 'grammar', 'imparfait', L('Which sentence describes a habit in the past?', 'Câu nào miêu tả một thói quen trong quá khứ?'), ['Samedi, j’ai joué au tennis.', 'Le samedi, je jouais au tennis.', 'Samedi, je vais jouer au tennis.'], 1, L('le samedi (every Saturday) + imparfait = a habit.', 'le samedi (mỗi thứ bảy) + imparfait = thói quen.')),
         text('w15d01-g-e8', 'grammar', 'imparfait', L('Make it negative: Il regardait la télévision. → Il ___ la télévision.', 'Chuyển sang phủ định: Il regardait la télévision. → Il ___ la télévision.'), ['ne regardait pas'], L('ne… pas around the verb.', 'ne… pas bao quanh động từ.'), { frame: 'Il ___ la télévision.' }),
         order('w15d01-g-e9', 'grammar', 'imparfait', L('Put the words in order: “When I was little, I lived in a village.”', 'Sắp xếp các từ: “Khi tôi còn nhỏ, tôi sống ở một ngôi làng.”'),
-          ['Quand', 'j’étais', 'petit', 'j’habitais', 'dans', 'un', 'village'], L('Quand j’étais petit, j’habitais dans un village.', 'Quand j’étais petit, j’habitais dans un village.'), ['village', 'j’habitais', 'Quand', 'un', 'petit', 'dans', 'j’étais']),
+          ['Quand', 'j’étais', 'petit', 'j’habitais', 'dans', 'un', 'village'], L('Quand j’étais petit, j’habitais dans un village.', 'Quand j’étais petit, j’habitais dans un village.'), ['village', 'j’habitais', 'Quand', 'un', 'petit', 'dans', 'j’étais'], { alts: [['J’habitais', 'dans', 'un', 'village', 'quand', 'j’étais', 'petit']] }),
       ],
     },
     {
@@ -122,7 +122,7 @@ const day = {
           [['j’', L('habitais', 'habitais')], ['il', L('habitait', 'habitait')], ['nous', L('habitions', 'habitions')], ['vous', L('habitiez', 'habitiez')], ['ils', L('habitaient', 'habitaient')]],
           L('Stem habit- + -ais, -ait, -ions, -iez, -aient.', 'Gốc habit- + -ais, -ait, -ions, -iez, -aient.')),
         text('w15d01-c2', 'grammar', 'imparfait', L('Complete with être: Nous ___ très contents.', 'Hoàn thành với être: Nous ___ très contents.'), ['étions'], L('être → ét- + -ions.', 'être → ét- + -ions.'), { frame: 'Nous ___ très contents.' }),
-        mcq('w15d01-c3', 'grammar', 'passe-compose-etre', L('Review from week 14: Linh … partie à 9 h 15.', 'Ôn tuần 14: Linh … partie à 9 h 15.'), ['a', 'était', 'est'], 2, L('partir: être (passé composé).', 'partir: être (passé composé).')),
+        mcq('w15d01-c3', 'grammar', 'passe-compose-etre', L('Review from week 14: Linh … partie à 9 h 15.', 'Ôn tuần 14: Linh … partie à 9 h 15.'), ['a', 'es', 'est'], 2, L('partir: être (passé composé).', 'partir: être (passé composé).')),
       ],
     },
   ],

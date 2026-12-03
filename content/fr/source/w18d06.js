@@ -24,7 +24,7 @@ const day = {
             [L('bon and bien', 'bon và bien'), L('meilleur for things, mieux for actions', 'meilleur cho đồ vật, mieux cho hành động'), 'Ce café est meilleur. Elle chante mieux.'],
             [L('Opinions', 'Ý kiến'), L('à mon avis · tu as raison · d’accord', 'à mon avis · tu as raison · d’accord'), 'À mon avis, tu as raison !']] },
         ]),
-        mcq('w18d06-g-e1', 'grammar', 'comparisons', L('Le vélo est … rapide que le métro, mais plus agréable !', 'Le vélo est … rapide que le métro, mais plus agréable !'), ['moins', 'aussi', 'le moins'], 0, L('moins rapide que.', 'moins rapide que.')),
+        mcq('w18d06-g-e1', 'grammar', 'comparisons', L('Le vélo est … rapide que le métro, mais plus agréable ! (−)', 'Le vélo est … rapide que le métro, mais plus agréable ! (−)'), ['moins', 'aussi', 'le moins'], 0, L('moins rapide que.', 'moins rapide que.')),
         text('w18d06-g-e2', 'grammar', 'comparisons', L('Complete: Il y a ___ de circulation le dimanche. (−)', 'Hoàn thành: Il y a ___ de circulation le dimanche. (−)'), ['moins'], L('moins de + noun.', 'moins de + danh từ.'), { frame: 'Il y a ___ de circulation le dimanche.' }),
         mcq('w18d06-g-e3', 'grammar', 'comparisons', L('C’est le quartier … vivant de la ville.', 'C’est le quartier … vivant de la ville.'), ['plus', 'le plus', 'mieux'], 1, L('Superlative: le quartier le plus vivant.', 'So sánh nhất: le quartier le plus vivant.')),
         mcq('w18d06-g-e4', 'grammar', 'comparisons', L('Sofia cuisine bien, mais Kenji cuisine … qu’elle.', 'Sofia cuisine bien, mais Kenji cuisine … qu’elle.'), ['meilleur', 'mieux', 'plus bien'], 1, L('With a verb: mieux.', 'Với động từ: mieux.')),

@@ -53,7 +53,7 @@ const day = {
         info('w20d01-g-i1', L('Pain speaks with à', 'Cơn đau nói bằng à'), [
           { t: 'objective', text: L('By the end of this lesson you can say exactly what hurts, and since when.', 'Cuối bài, bạn có thể nói chính xác chỗ đau, và đau từ khi nào.') },
           { t: 'p', text: L('French says “I have pain at the head”: avoir mal à + the body part, with the article. à + le → au, à + les → aux (week 9): j’ai mal au ventre, à la tête, à l’oreille, aux jambes. The body part keeps le / la / les — not mon / ma (like se brosser les dents, week 17).', 'Tiếng Pháp nói “tôi có cơn đau ở đầu”: avoir mal à + bộ phận cơ thể, kèm mạo từ. à + le → au, à + les → aux (tuần 9): j’ai mal au ventre, à la tête, à l’oreille, aux jambes. Bộ phận cơ thể giữ le / la / les — không dùng mon / ma (như se brosser les dents, tuần 17).') },
-          { t: 'p', text: L('Being ill: je suis malade. Since when? depuis (week 11): Je suis malade depuis dimanche. J’ai mal à la gorge depuis deux jours. Getting better: ça va mieux (mieux, week 18!).', 'Bị ốm: je suis malade. Từ khi nào? depuis (tuần 11): Je suis malade depuis dimanche. J’ai mal à la gorge depuis deux jours. Đỡ hơn: ça va mieux (mieux, tuần 18!).') },
+          { t: 'p', text: L('Being ill: je suis malade. Since when? depuis (week 12): Je suis malade depuis dimanche. J’ai mal à la gorge depuis deux jours. Getting better: ça va mieux (mieux, week 18!).', 'Bị ốm: je suis malade. Từ khi nào? depuis (tuần 12): Je suis malade depuis dimanche. J’ai mal à la gorge depuis deux jours. Đỡ hơn: ça va mieux (mieux, tuần 18!).') },
           { t: 'examples', rows: [
             ['J’ai mal à la tête depuis ce matin.', L('I have had a headache since this morning.', 'Tôi đau đầu từ sáng nay.')],
             ['Après le football, Nam a mal aux jambes.', L('After football, Nam’s legs hurt.', 'Sau khi đá bóng, Nam đau hai chân.')],
@@ -73,7 +73,7 @@ const day = {
         text('w20d01-g-e7', 'grammar', 'health', L('Complete: J’ai mal à la gorge ___ deux jours. (since)', 'Hoàn thành: J’ai mal à la gorge ___ deux jours. (từ … nay)'), ['depuis'], L('depuis + duration (week 11).', 'depuis + khoảng thời gian (tuần 11).'), { frame: 'J’ai mal à la gorge ___ deux jours.' }),
         mcq('w20d01-g-e8', 'grammar', 'health', L('Hier, j’avais mal à la tête ; aujourd’hui, ça va …', 'Hier, j’avais mal à la tête ; aujourd’hui, ça va …'), ['meilleur', 'mieux', 'bien que'], 1, L('ça va mieux (week 18).', 'ça va mieux (tuần 18).')),
         order('w20d01-g-e9', 'grammar', 'health', L('Put the words in order: “My back has hurt since yesterday.”', 'Sắp xếp các từ: “Tôi đau lưng từ hôm qua.”'),
-          ['J’ai', 'mal', 'au', 'dos', 'depuis', 'hier'], L('avoir mal au + depuis.', 'avoir mal au + depuis.'), ['dos', 'depuis', 'J’ai', 'hier', 'mal', 'au']),
+          ['J’ai', 'mal', 'au', 'dos', 'depuis', 'hier'], L('avoir mal au + depuis.', 'avoir mal au + depuis.'), ['dos', 'depuis', 'J’ai', 'hier', 'mal', 'au'], { alts: [['Depuis', 'hier', 'J’ai', 'mal', 'au', 'dos']] }),
       ],
     },
     {

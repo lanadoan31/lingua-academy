@@ -47,7 +47,7 @@ const day = {
             ['participer à → Mei y a participé.', 'parler de → On en parle en classe.'],
             ['répondre à → J’y réponds ce soir.', 's’occuper de → Je m’en occupe !'],
             ['s’intéresser à → Il s’y intéresse.', 'se souvenir de → Je m’en souviens.']] },
-          { t: 'p', text: L('Important: y and en are for THINGS and ideas. For a person, keep the strong pronoun: je pense à Thu → je pense à elle; je m’occupe de Nam → je m’occupe de lui.', 'Quan trọng: y và en dành cho SỰ VẬT và ý tưởng. Với người, giữ đại từ mạnh: je pense à Thu → je pense à elle; je m’occupe de Nam → je m’occupe de lui.') },
+          { t: 'p', text: L('Important: with these verbs, y and en stand for THINGS and ideas. For a person, keep the strong pronoun: je pense à Thu → je pense à elle; je m’occupe de Nam → je m’occupe de lui. (Two reminders: répondre à / parler à + a person take lui / leur — week 21; and en with a number can stand for people: des frères ? J’en ai un.)', 'Quan trọng: với các động từ này, y và en dành cho SỰ VẬT và ý tưởng. Với người, giữ đại từ mạnh: je pense à Thu → je pense à elle; je m’occupe de Nam → je m’occupe de lui. (Hai lưu ý: répondre à / parler à + người thì dùng lui / leur — tuần 21; còn en đi với số đếm thì có thể chỉ người: des frères ? J’en ai un.)') },
           { t: 'mistakes', rows: [
             ['L’examen ? Je pense beaucoup.', 'J’y pense beaucoup.', L('penser à quelque chose → y pense.', 'penser à điều gì → y pense.')],
             ['Du courage ? Nous avons besoin !', 'Nous en avons besoin !', L('avoir besoin de → en.', 'avoir besoin de → en.')],

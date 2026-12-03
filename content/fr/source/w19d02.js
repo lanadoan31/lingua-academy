@@ -82,7 +82,7 @@ const day = {
       title: L('Hearing practice: numbers and letters in the noise', 'Luyện nghe: số và chữ giữa tiếng ồn'),
       steps: [
         info('w19d02-p-i1', L('Trains speak in numbers', 'Tàu hỏa nói bằng con số'), [
-          { t: 'p', text: L('Announcements pack numbers tightly: le TGV 6612 = soixante-six douze (said two by two!), voie C [se], 18 h 56 = dix-huit heures cinquante-six. Letters come from week 1: B [be], C [se], F [ɛf].', 'Thông báo dồn dập con số: le TGV 6612 = soixante-six douze (đọc từng cặp!), voie C [se], 18 h 56 = dix-huit heures cinquante-six. Các chữ cái học từ tuần 1: B [be], C [se], F [ɛf].') },
+          { t: 'p', text: L('Announcements pack numbers tightly: le TGV 6612 = soixante-six douze (it can be read two by two!), voie C [se], 18 h 56 = dix-huit heures cinquante-six. Letters come from week 1: B [be], C [se], F [ɛf].', 'Thông báo dồn dập con số: le TGV 6612 = soixante-six douze (có thể đọc từng cặp!), voie C [se], 18 h 56 = dix-huit heures cinquante-six. Các chữ cái học từ tuần 1: B [be], C [se], F [ɛf].') },
           { t: 'tip', text: L('B [be] and D [de] are close; C [se] and F [ɛf] are easy. When in doubt, ask: Voie B comme Bastien ?', 'B [be] và D [de] nghe gần nhau; C [se] và F [ɛf] thì dễ. Khi không chắc, hãy hỏi: Voie B comme Bastien ?') },
         ]),
         mcq('w19d02-p-e1', 'pronunciation', 'travel', L('Listen. Which platform?', 'Nghe. Đường tàu nào?'), ['Voie B', 'Voie D', 'Voie C'], 1, L('D [de].', 'D [de].'), { audio: 'Le train partira voie D.' }),

@@ -6,7 +6,7 @@ const vocabulary = [
     ex: { fr: 'C’est une émission que j’écoute tous les matins.', en: 'It’s a programme I listen to every morning.', vi: 'Đó là chương trình tôi nghe mỗi sáng.' }, note: null },
   { id: 'v-chanteur', fr: 'chanteur / chanteuse', pos: 'noun', gender: 'm', article: 'le', plural: 'chanteurs', ipa: 'ʃɑ̃.tœʁ', en: 'singer', vi: 'ca sĩ',
     ex: { fr: 'C’est un chanteur que tout le monde connaît.', en: 'He’s a singer everyone knows.', vi: 'Đó là ca sĩ mà ai cũng biết.' }, note: L('From chanter (week 4); -eur → -euse.', 'Từ chanter (tuần 4); -eur → -euse.') },
-  { id: 'v-peintre', fr: 'peintre', pos: 'noun', gender: 'm', article: 'le', plural: 'peintres', ipa: 'pɛ̃tʁ', en: 'painter', vi: 'họa sĩ',
+  { id: 'v-peintre', fr: 'peintre', pos: 'noun', gender: 'mf', article: 'le', plural: 'peintres', ipa: 'pɛ̃tʁ', en: 'painter (le peintre, la peintre)', vi: 'họa sĩ (le peintre, la peintre)',
     ex: { fr: 'C’est un peintre qui aimait les jardins.', en: 'He’s a painter who loved gardens.', vi: 'Đó là họa sĩ yêu những khu vườn.' }, note: L('un / une peintre.', 'un / une peintre.') },
   { id: 'v-gagnant', fr: 'gagnant / gagnante', pos: 'noun', gender: 'm', article: 'le', plural: 'gagnants', ipa: 'ɡa.ɲɑ̃', en: 'winner', vi: 'người thắng cuộc',
     ex: { fr: 'Le gagnant aura un petit cadeau.', en: 'The winner will get a little present.', vi: 'Người thắng sẽ có một món quà nhỏ.' }, note: L('From gagner (week 13).', 'Từ gagner (tuần 13).') },
@@ -113,7 +113,7 @@ const day = {
       id: 'w23d02-consolidate', type: 'consolidation', skill: 'review', minutes: { 45: 5, 60: 7 }, outcomes: ['o-hear-relatives'],
       title: L('Consolidation and review', 'Củng cố và ôn tập'),
       steps: [
-        mcq('w23d02-c1', 'grammar', 'future', L('Review from week 22: Le gagnant … deux places de cinéma. (avoir)', 'Ôn tuần 22: Le gagnant … deux places de cinéma. (avoir)'), ['a', 'aura', 'avait'], 1, L('The prize is still to come: il aura.', 'Giải thưởng còn ở phía trước: il aura.')),
+        mcq('w23d02-c1', 'grammar', 'future', L('Review from week 22: Le gagnant … deux places de cinéma. (avoir, futur simple)', 'Ôn tuần 22: Le gagnant … deux places de cinéma. (avoir, futur simple)'), ['a', 'aura', 'avait'], 1, L('The prize is still to come: il aura.', 'Giải thưởng còn ở phía trước: il aura.')),
         text('w23d02-c2', 'grammar', 'relatives', L('Complete: C’est une émission ___ pose des questions aux auditeurs.', 'Hoàn thành: C’est une émission ___ pose des questions aux auditeurs.'), ['qui'], L('A verb follows → qui.', 'Theo sau là động từ → qui.'), { frame: 'C’est une émission ___ pose des questions aux auditeurs.' }),
         mcq('w23d02-c3', 'grammar', 'comparisons', L('Review from week 18: C’est l’écrivain le … célèbre de Lyon.', 'Ôn tuần 18: C’est l’écrivain le … célèbre de Lyon.'), ['plus', 'moins', 'aussi'], 0, L('le plus célèbre = the most famous.', 'le plus célèbre = nổi tiếng nhất.')),
       ],

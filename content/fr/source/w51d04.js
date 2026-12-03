@@ -96,7 +96,7 @@ const day = {
         mcq('w51d04-c1', 'grammar', 'exams', L('According to FEI, the written production can be…', 'Theo FEI, bài viết có thể là…'), ['a formal letter or a contribution to a forum debate', 'a poem', 'a dictation'], 0, L('Text types named by FEI.', 'Các loại văn bản được FEI nêu.'), { optionsVi: ['một lá thư trang trọng hoặc một bài đóng góp tranh luận trên diễn đàn', 'một bài thơ', 'một bài chính tả'] }),
         mcq('w51d04-c2', 'grammar', 'exams', L('At the end of your written production, you should…', 'Ở cuối bài viết, bạn nên…'), ['write the number of words', 'draw a picture', 'write your score'], 0, L('The candidate notes the word count at the bottom of the paper (manual).', 'Thí sinh ghi số từ ở cuối bài (sổ tay).'), { optionsVi: ['ghi số từ', 'vẽ một bức tranh', 'ghi điểm của mình'] }),
         mcq('w51d04-c3', 'vocabulary', 'culture', L('The Procope is often presented as…', 'Quán Procope thường được xem là…'), ['the oldest café in Paris', 'the newest café in Lyon', 'a museum of coffee'], 0, L('Founded in 1686.', 'Thành lập năm 1686.'), { optionsVi: ['quán cà phê lâu đời nhất ở Paris', 'quán cà phê mới nhất ở Lyon', 'một bảo tàng cà phê'] }),
-        mcq('w51d04-c4', 'grammar', 'presentations', L('Review (Wednesday): « Il … le problème de la protection des paysages. »', 'Ôn (thứ Tư): « Il … le problème de la protection des paysages. »'), ['pose', 'traite', 'dit'], 0, L('poser le problème de.', 'poser le problème de.')),
+        mcq('w51d04-c4', 'grammar', 'presentations', L('Review (Wednesday): « Il … le problème de la protection des paysages. »', 'Ôn (thứ Tư): « Il … le problème de la protection des paysages. »'), ['pose', 'parle', 'dit'], 0, L('poser le problème de.', 'poser le problème de.')),
       ],
     },
   ],

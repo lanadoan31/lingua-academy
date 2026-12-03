@@ -130,7 +130,7 @@ const day = {
           [['Tu es libre ?', L('informal', 'thân mật')], ['Est-ce que vous êtes libre ?', L('neutral', 'trung tính')], ['Êtes-vous libre ?', L('formal', 'trang trọng')]],
           L('intonation → est-ce que → inversion.', 'ngữ điệu → est-ce que → đảo ngữ.')),
         text('w07d04-c2', 'grammar', 'questions', L('Translate (formal, inversion): “Do you have a beginners’ class?” (vous)', 'Dịch (trang trọng, đảo ngữ): “Quý vị có lớp cho người mới bắt đầu không?” (vous)'),
-          ['Avez-vous un cours pour débutants ?', 'Avez-vous des cours pour débutants ?'], L('Avez-vous un cours pour débutants ?', 'Avez-vous un cours pour débutants ?')),
+          ['Avez-vous un cours pour débutants ?', 'Avez-vous des cours pour débutants ?', 'Avez-vous une classe pour débutants ?', 'Avez-vous des classes pour débutants ?'], L('Avez-vous un cours pour débutants ?', 'Avez-vous un cours pour débutants ?')),
         mcq('w07d04-c3', 'grammar', 'question-words', L('Review from day 3: Ça coûte … ? — Trente euros.', 'Ôn ngày 3: Ça coûte … ? — Trente euros.'), ['combien', 'comment', 'quand'], 0, L('A price: combien.', 'Giá tiền: combien.')),
       ],
     },

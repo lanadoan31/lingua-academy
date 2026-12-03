@@ -76,7 +76,7 @@ const day = {
         mcq('w04d05-g-e2', 'grammar', 'tu-vous', L('You ask your teacher, Mme Dubois:', 'Bạn hỏi cô giáo của bạn, bà Dubois:'), ['Vous aimez le cinéma ?', 'Tu aimes le cinéma ?'], 0,
           L('With a teacher, use vous: Vous aimez… ?', 'Với giáo viên, dùng vous: Vous aimez… ?')),
         mcq('w04d05-g-e3', 'grammar', 'er-verbs', L('On ___ au football ?', 'On ___ au football ?'), ['jouons', 'joue', 'jouent'], 1, L('on joue — the il / elle form.', 'on joue — dạng của il / elle.')),
-        text('w04d05-g-e4', 'grammar', 'er-verbs', L('Translate: “Shall we eat together?”', 'Dịch: “Mình ăn cùng nhau nhé?”'), ['On mange ensemble ?'], L('On mange ensemble ? — on + il form, rising voice.', 'On mange ensemble ? — on + dạng của il, giọng lên cao.')),
+        text('w04d05-g-e4', 'grammar', 'er-verbs', L('Translate: “Shall we eat together?”', 'Dịch: “Mình ăn cùng nhau nhé?”'), ['On mange ensemble ?', 'Est-ce qu’on mange ensemble ?'], L('On mange ensemble ? — on + il form, rising voice.', 'On mange ensemble ? — on + dạng của il, giọng lên cao.')),
         order('w04d05-g-e5', 'grammar', 'hobbies', L('Put the words in order: “What do you like doing?”', 'Sắp xếp các từ: “Bạn thích làm gì?”'),
           ['Qu’est-ce', 'que', 'tu', 'aimes', 'faire', '?'], L('Qu’est-ce que tu aimes faire ?', 'Qu’est-ce que tu aimes faire ?'), ['faire', 'tu', '?', 'Qu’est-ce', 'aimes', 'que']),
         text('w04d05-g-e6', 'grammar', 'er-verbs', L('Complete with aimer (polite): Vous ___ danser ?', 'Hoàn thành với aimer (lịch sự): Vous ___ danser ?'), ['aimez'], L('vous aimez.', 'vous aimez.'), { frame: 'Vous ___ danser ?' }),
@@ -132,7 +132,7 @@ const day = {
       steps: [
         mcq('w04d05-c1', 'grammar', 'er-verbs', L('Which sentence is a suggestion (“Shall we…?”)?', 'Câu nào là lời rủ (“Mình… nhé?”)?'), ['Nous dansons.', 'On danse ?', 'Ils dansent.'], 1,
           L('On danse ? — on + verb with a rising voice.', 'On danse ? — on + động từ với giọng lên cao.')),
-        text('w04d05-c2', 'grammar', 'likes', L('Translate: “Do you (tu) like the cinema?”', 'Dịch: “Bạn có thích điện ảnh không?” (tu)'), ['Tu aimes le cinéma ?', 'Est-ce que tu aimes le cinéma ?'], L('Tu aimes le cinéma ?', 'Tu aimes le cinéma ?')),
+        text('w04d05-c2', 'grammar', 'likes', L('Translate: “Do you (tu) like the cinema?”', 'Dịch: “Bạn có thích điện ảnh không?” (tu)'), ['Tu aimes le cinéma ?', 'Est-ce que tu aimes le cinéma ?', 'Aimes-tu le cinéma ?'], L('Tu aimes le cinéma ? (Also correct: Est-ce que tu aimes le cinéma ? and, more formal, Aimes-tu le cinéma ?)', 'Tu aimes le cinéma ? (Cũng đúng: Est-ce que tu aimes le cinéma ? và, trang trọng hơn, Aimes-tu le cinéma ?)')),
         mcq('w04d05-c3', 'grammar', 'word-order', L('Review from day 4: choose the correct sentence.', 'Ôn ngày 4: chọn câu đúng.'), ['Nous jouons souvent au football.', 'Nous souvent jouons au football.'], 0, L('souvent after the verb.', 'souvent sau động từ.')),
       ],
     },

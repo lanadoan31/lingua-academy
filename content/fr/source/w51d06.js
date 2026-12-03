@@ -60,7 +60,7 @@ const day = {
             'Tout d’abord, ces produits font vivre des villages entiers : le Roquefort, par exemple, fait travailler des {{éleveurs|a-eleveur}} et des affineurs. De plus, ils racontent l’histoire d’une région.',
             'Certes, ils coûtent plus cher. Du coup, c’est pas super pour les étudiants. Mais bon, on peut acheter moins et mieux.'],
           annotations: {
-            'a-pour-autant': { fr: 'pour autant', en: 'for all that, therefore', vi: 'vì thế mà', note: null },
+            'a-pour-autant': { fr: 'pour autant', en: 'for all that (here: does that mean we should…?)', vi: 'vì thế mà (ở đây: như vậy có nghĩa là phải…?)', note: null },
             'a-eleveur': { fr: 'un éleveur', en: 'a livestock farmer', vi: 'người chăn nuôi', note: null } } },
         mcq('w51d06-r-q1', 'reading', 'argument', L('1. What is good in the first paragraph?', '1. Điều gì tốt trong đoạn đầu?'), ['an accroche and a real question', 'the conclusion', 'a formal closing formula'], 0, L('Force est de constater que… + Faut-il… ?', 'Force est de constater que… + Faut-il… ?'), { optionsVi: ['một câu dẫn và một câu hỏi thực sự', 'phần kết luận', 'một công thức kết thư trang trọng'] }),
         mcq('w51d06-r-q2', 'reading', 'register', L('2. Which sentence breaks the register?', '2. Câu nào sai văn phong?'), ['« De plus, ils racontent l’histoire d’une région. »', '« Certes, ils coûtent plus cher. »', '« Du coup, c’est pas super pour les étudiants. »'], 2, L('du coup, c’est pas (no ne), super: familiar spoken French (week 50).', 'du coup, c’est pas (thiếu ne), super: tiếng Pháp nói thân mật (tuần 50).')),

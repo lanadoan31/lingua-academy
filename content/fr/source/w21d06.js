@@ -30,7 +30,7 @@ const day = {
         text('w21d06-g-e5', 'grammar', 'object-pronouns', L('Complete: Ma grand-mère ? Je vais ___ envoyer un colis.', 'Hoàn thành: Bà tôi á? Je vais ___ envoyer un colis.'), ['lui'], L('envoyer à + her → lui, before the infinitive.', 'envoyer à + bà → lui, trước động từ nguyên mẫu.'), { frame: 'Je vais ___ envoyer un colis.' }),
         mcq('w21d06-g-e6', 'grammar', 'object-pronouns', L('Tu … aides avec la valise ? (me)', 'Tu … aides avec la valise ? (giúp tôi)'), ['me', 'm’', 'moi'], 1, L('me + aides → m’aides.', 'me + aides → m’aides.')),
         order('w21d06-g-e7', 'grammar', 'object-pronouns', L('Put the words in order: “I thanked them yesterday.”', 'Sắp xếp các từ: “Hôm qua tôi đã cảm ơn họ.”'),
-          ['Je', 'les', 'ai', 'remerciés', 'hier'], L('remercier (no à) → les, before ai.', 'remercier (không có à) → les, trước ai.'), ['remerciés', 'ai', 'Je', 'hier', 'les']),
+          ['Je', 'les', 'ai', 'remerciés', 'hier'], L('remercier (no à) → les, before ai.', 'remercier (không có à) → les, trước ai.'), ['remerciés', 'ai', 'Je', 'hier', 'les'], { alts: [['hier', 'Je', 'les', 'ai', 'remerciés']] }),
       ],
     },
     {
@@ -62,7 +62,7 @@ const day = {
           paras: [
             'Mes amis,',
             'Hier soir… je ne trouve pas les mots. Alors je vous écris simplement : merci.',
-            'Le gâteau de Léa ? Je le mange encore ce matin ! Le livre : je l’ai commencé cette nuit — il est formidable. La carte, je la garde dans mon sac, et je la montre à tout le monde.',
+            'Le gâteau de Léa ? Je le finis ce matin ! Le livre : je l’ai commencé cette nuit — il est formidable. La carte, je la garde dans mon sac, et je la montre à tout le monde.',
             'Karim, tu nous as donné ton café pour la soirée : je te remercie mille fois. Linh, tu m’as menti pour la bonne cause — « un café tranquille » !',
             'Cet été, je vous invite tous à Grenoble. Ma grand-mère vous prépare déjà son phở.',
             'Je vous embrasse. Bastien (à l’heure, pour une fois)'],

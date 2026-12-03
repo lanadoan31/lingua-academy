@@ -65,7 +65,7 @@ const day = {
         match('w44d04-g-e6', 'grammar', 'cohesion', L('Match each word with a general word that can replace it.', 'Nối mỗi từ với một từ khái quát có thể thay thế.'),
           [['le gratin dauphinois', L('ce plat', 'ce plat')], ['le Mont-Saint-Michel', L('ce monument', 'ce monument')], ['Grenoble', L('la ville', 'la ville')], ['la noix', L('ce fruit', 'ce fruit')]],
           L('A general word avoids repetition and keeps the reader on track.', 'Từ khái quát giúp tránh lặp và giữ mạch cho người đọc.')),
-        mcq('w44d04-g-e7', 'grammar', 'relatives', L('Review (Monday): « Le plat dans … on met de l’ail s’appelle un gratin. »', 'Ôn (thứ hai): « Le plat dans … on met de l’ail s’appelle un gratin. » (Món mà người ta cho tỏi vào gọi là gratin.)'), ['lequel', 'laquelle', 'quoi'], 0, L('le plat (masculine singular) → dans lequel.', 'le plat (giống đực số ít) → dans lequel.')),
+        mcq('w44d04-g-e7', 'grammar', 'relatives', L('Review from day 1: « Le plat dans … on met de l’ail s’appelle un gratin. »', 'Ôn ngày 1: « Le plat dans … on met de l’ail s’appelle un gratin. » (Món mà người ta cho tỏi vào gọi là gratin.)'), ['lequel', 'laquelle', 'quoi'], 0, L('le plat (masculine singular) → dans lequel.', 'le plat (giống đực số ít) → dans lequel.')),
       ],
     },
     {
@@ -116,7 +116,7 @@ const day = {
         mcq('w44d04-c1', 'grammar', 'cohesion', L('« Linh a présenté Bastien à Marcel Roux ; … était ravi de le rencontrer. » (Marcel)', '« Linh a présenté Bastien à Marcel Roux ; … était ravi de le rencontrer. » (Marcel)'), ['ce dernier', 'le premier', 'celle-ci'], 0, L('The last one mentioned: Marcel → ce dernier.', 'Người được nhắc sau cùng: Marcel → ce dernier.')),
         mcq('w44d04-c2', 'grammar', 'cohesion', L('« Il a raté le train, … l’a mis en retard. »', '« Il a raté le train, … l’a mis en retard. » (Anh lỡ tàu, điều đó làm anh trễ.)'), ['qui', 'ce qui', 'ce que'], 1, L('The whole idea → ce qui.', 'Cả ý → ce qui.')),
         mcq('w44d04-c3', 'vocabulary', 'culture', L('Since when do the walnuts of Grenoble have an appellation d’origine?', 'Quả óc chó Grenoble có chứng nhận xuất xứ từ khi nào?'), ['1788', '1938', '1998'], 1, L('1938 — among the first fruits protected this way.', 'Năm 1938 — thuộc những loại quả đầu tiên được bảo vệ như vậy.')),
-        mcq('w44d04-c4', 'grammar', 'participles', L('Review (Wednesday): « … au XIXe siècle, la flèche domine la baie. » (construire)', 'Ôn (thứ tư): « … au XIXe siècle, la flèche domine la baie. » (construire) (Được xây vào thế kỷ XIX, ngọn tháp nhọn nhìn xuống vịnh.)'), ['Construite', 'Construit', 'Construisant'], 0, L('Participe passé agreeing with la flèche.', 'Phân từ quá khứ hợp với la flèche.')),
+        mcq('w44d04-c4', 'grammar', 'participles', L('Review from day 3: « … au XIXe siècle, la flèche domine la baie. » (construire)', 'Ôn ngày 3: « … au XIXe siècle, la flèche domine la baie. » (construire) (Được xây vào thế kỷ XIX, ngọn tháp nhọn nhìn xuống vịnh.)'), ['Construite', 'Construit', 'Construisant'], 0, L('Participe passé agreeing with la flèche.', 'Phân từ quá khứ hợp với la flèche.')),
       ],
     },
   ],

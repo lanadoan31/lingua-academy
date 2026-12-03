@@ -47,7 +47,7 @@ const day = {
             [L('-eau', '-eau'), L('add -x', 'thêm -x'), 'un bureau → des bureaux, un cadeau → des cadeaux'],
             [L('-eu', '-eu'), L('add -x', 'thêm -x'), 'un jeu → des jeux, un cheveu → des cheveux'],
             [L('-al', '-al'), L('-aux', '-aux'), 'un journal → des journaux, un animal → des animaux']] },
-          { t: 'tip', text: L('-al → -aux changes the sound: [al] → [o]. You can hear this plural.', '-al → -aux làm đổi âm: [al] → [o]. Số nhiều này nghe được.') },
+          { t: 'tip', text: L('-al → -aux changes the sound: [al] → [o]. You can hear this plural. (A few words just add -s: des festivals, des pneus.)', '-al → -aux làm đổi âm: [al] → [o]. Số nhiều này nghe được. (Một vài từ chỉ thêm -s: des festivals, des pneus.)') },
           { t: 'p', text: L('A few words exist only in the plural: les lunettes (glasses), les gens (people), les vacances (holidays).', 'Một số từ chỉ có số nhiều: les lunettes (kính), les gens (mọi người), les vacances (kỳ nghỉ).') },
           { t: 'mistakes', rows: [
             ['des journals', 'des journaux', L('-al → -aux.', '-al → -aux.')],

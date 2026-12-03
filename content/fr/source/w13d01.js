@@ -77,7 +77,7 @@ const day = {
         text('w13d01-g-e8', 'grammar', 'passe-compose', L('Translate: “Yesterday evening I watched a film.”', 'Dịch: “Tối hôm qua tôi đã xem một bộ phim.”'),
           ['Hier soir, j’ai regardé un film.', 'J’ai regardé un film hier soir.', 'Hier soir, j’ai vu un film.', 'J’ai vu un film hier soir.'], L('Hier soir, j’ai regardé un film.', 'Hier soir, j’ai regardé un film.')),
         order('w13d01-g-e9', 'grammar', 'passe-compose', L('Put the words in order: “We didn’t work last week.”', 'Sắp xếp các từ: “Tuần trước chúng tôi đã không làm việc.”'),
-          ['Nous', 'n’avons', 'pas', 'travaillé', 'la', 'semaine', 'dernière'], L('Nous n’avons pas travaillé la semaine dernière.', 'Nous n’avons pas travaillé la semaine dernière.'), ['dernière', 'travaillé', 'Nous', 'semaine', 'pas', 'la', 'n’avons']),
+          ['Nous', 'n’avons', 'pas', 'travaillé', 'la', 'semaine', 'dernière'], L('Nous n’avons pas travaillé la semaine dernière.', 'Nous n’avons pas travaillé la semaine dernière.'), ['dernière', 'travaillé', 'Nous', 'semaine', 'pas', 'la', 'n’avons'], { alts: [['La', 'semaine', 'dernière', 'nous', 'n’avons', 'pas', 'travaillé']] }),
       ],
     },
     {

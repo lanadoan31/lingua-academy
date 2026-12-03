@@ -62,7 +62,7 @@ const day = {
         info('w11d02-g-i2', L('The weather', 'Thời tiết'), [
           { t: 'p', text: L('French talks about the weather with il (“it”, no real subject): il fait + adjective, or a weather verb.', 'Tiếng Pháp nói về thời tiết với il (“nó”, không có chủ ngữ thật): il fait + tính từ, hoặc một động từ chỉ thời tiết.') },
           { t: 'table', head: [L('Structure', 'Cấu trúc'), L('Examples', 'Ví dụ')], rows: [
-            [L('il fait + adjective', 'il fait + tính từ'), 'il fait beau, il fait mauvais, il fait froid, il fait chaud, il fait 5 degrés'],
+            [L('il fait + adjective (or a temperature)', 'il fait + tính từ (hoặc nhiệt độ)'), 'il fait beau, il fait mauvais, il fait froid, il fait chaud, il fait 5 degrés'],
             [L('il + weather verb', 'il + động từ thời tiết'), 'il pleut (pleuvoir), il neige (neiger)'],
             [L('il y a + du / des', 'il y a + du / des'), 'il y a du soleil, il y a du vent, il y a des nuages'],
             [L('near future', 'tương lai gần'), 'il va faire beau, il va pleuvoir, il va neiger']] },
@@ -79,7 +79,7 @@ const day = {
         text('w11d02-g-e5', 'grammar', 'weather', L('Near future: Il pleut. → Il va ___.', 'Tương lai gần: Il pleut. → Il va ___.'), ['pleuvoir'], L('pleuvoir is the infinitive of il pleut.', 'pleuvoir là nguyên mẫu của il pleut.'), { frame: 'Il va ___.' }),
         text('w11d02-g-e6', 'grammar', 'weather', L('Translate: “What’s the weather like in Lyon?”', 'Dịch: “Thời tiết ở Lyon thế nào?”'), ['Quel temps fait-il à Lyon ?', 'Il fait quel temps à Lyon ?', 'À Lyon, il fait quel temps ?', 'Quel temps il fait à Lyon ?'], L('Quel temps fait-il à Lyon ?', 'Quel temps fait-il à Lyon ?')),
         order('w11d02-g-e7', 'grammar', 'weather', L('Put the words in order: “Tomorrow the weather is going to be nice.”', 'Sắp xếp các từ: “Ngày mai trời sẽ đẹp.”'),
-          ['Demain', 'il', 'va', 'faire', 'beau'], L('Demain, il va faire beau.', 'Demain, il va faire beau.'), ['beau', 'va', 'Demain', 'faire', 'il']),
+          ['Demain', 'il', 'va', 'faire', 'beau'], L('Demain, il va faire beau.', 'Demain, il va faire beau.'), ['beau', 'va', 'Demain', 'faire', 'il'], { alts: [['Il', 'va', 'faire', 'beau', 'demain']] }),
       ],
     },
     {

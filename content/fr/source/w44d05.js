@@ -119,7 +119,7 @@ const day = {
         mcq('w44d05-c1', 'grammar', 'cohesion', L('Which sentence is correct?', 'Câu nào đúng?'), ['C’est moi qui a fait le gratin.', 'C’est moi qui ai fait le gratin.', 'C’est moi que j’ai fait le gratin.'], 1, L('qui + the person of moi: ai.', 'qui + ngôi của moi: ai.')),
         mcq('w44d05-c2', 'grammar', 'cohesion', L('« … je préfère, c’est le gratin sans fromage. »', '« … je préfère, c’est le gratin sans fromage. » (Điều mình thích hơn là gratin không phô mai.)'), ['Ce qui', 'Ce que', 'Ce dont'], 1, L('Object of préférer → ce que.', 'Tân ngữ của préférer → ce que.')),
         mcq('w44d05-c3', 'vocabulary', 'culture', L('Where did the young Champollion study?', 'Cậu bé Champollion học ở đâu?'), ['In Grenoble', 'In Lyon', 'In Paris only'], 0, L('C’est à Grenoble que le jeune Champollion a fait ses études.', 'Chính ở Grenoble mà cậu bé Champollion đi học.'), { optionsVi: ['Ở Grenoble', 'Ở Lyon', 'Chỉ ở Paris'] }),
-        mcq('w44d05-c4', 'grammar', 'cohesion', L('Review (Thursday): « Bastien a appelé Marcel ; … viendra mardi. » (Marcel)', 'Ôn (thứ năm): « Bastien a appelé Marcel ; … viendra mardi. » (Marcel)'), ['ce dernier', 'le premier', 'celui-là'], 0, L('The last one mentioned → ce dernier.', 'Người được nhắc sau cùng → ce dernier.')),
+        mcq('w44d05-c4', 'grammar', 'cohesion', L('Review from day 4: « Bastien a appelé Marcel ; … viendra mardi. » (Marcel)', 'Ôn ngày 4: « Bastien a appelé Marcel ; … viendra mardi. » (Marcel)'), ['ce dernier', 'le premier', 'celui-là'], 0, L('The last one mentioned → ce dernier.', 'Người được nhắc sau cùng → ce dernier.')),
       ],
     },
   ],

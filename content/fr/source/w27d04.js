@@ -65,7 +65,7 @@ const day = {
         text('w27d04-g-e4', 'grammar', 'obligation', L('Complete with falloir: Il ___ être prudent avec ce loyer. (conditionnel)', 'Hoàn thành với falloir: Il ___ être prudent avec ce loyer. (conditionnel)'), ['faudrait'], L('il faut → il faudrait: the soft version.', 'il faut → il faudrait: phiên bản mềm.'), { frame: 'Il ___ être prudent avec ce loyer.' }),
         mcq('w27d04-g-e5', 'grammar', 'obligation', L('« Je te conseille … prendre ton temps. »', '« Je te conseille … prendre ton temps. »'), ['à', 'de', 'pour'], 1, L('conseiller DE + infinitive (week 20).', 'conseiller DE + nguyên mẫu (tuần 20).')),
         order('w27d04-g-e6', 'grammar', 'obligation', L('Put the words in order: “You could save a little every month.”', 'Sắp xếp các từ: “Bạn có thể tiết kiệm một chút mỗi tháng.”'),
-          ['Tu', 'pourrais', 'économiser', 'un', 'peu', 'chaque', 'mois'], L('pourrais + infinitive: the idea tool.', 'pourrais + nguyên mẫu: công cụ gợi ý.'), ['économiser', 'Tu', 'chaque', 'un', 'pourrais', 'mois', 'peu']),
+          ['Tu', 'pourrais', 'économiser', 'un', 'peu', 'chaque', 'mois'], L('pourrais + infinitive: the idea tool.', 'pourrais + nguyên mẫu: công cụ gợi ý.'), ['économiser', 'Tu', 'chaque', 'un', 'pourrais', 'mois', 'peu'], { alts: [['chaque', 'mois', 'Tu', 'pourrais', 'économiser', 'un', 'peu']] }),
       ],
     },
     {

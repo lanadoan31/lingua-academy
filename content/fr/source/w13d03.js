@@ -4,7 +4,7 @@ const { L, mcq, text, order, match, info, dictation, meta } = require('./_lib');
 const vocabulary = [
   { id: 'v-voir', fr: 'voir', pos: 'verb', ipa: 'vwaʁ', en: 'to see', vi: 'nhìn thấy, xem',
     conj: L('je vois, tu vois, il/elle/on voit, nous voyons, vous voyez, ils/elles voient — past participle: vu', 'je vois, tu vois, il/elle/on voit, nous voyons, vous voyez, ils/elles voient — phân từ quá khứ: vu'),
-    ex: { fr: 'J’ai vu un bon film.', en: 'I saw a good film.', vi: 'Tôi đã xem một bộ phim hay.' }, note: L('voir un film = to see a film (at the cinema); regarder un film = to watch a film (at home or anywhere).', 'voir un film = xem phim (ở rạp); regarder un film = xem phim (ở nhà hay bất cứ đâu).') },
+    ex: { fr: 'J’ai vu un bon film.', en: 'I saw a good film.', vi: 'Tôi đã xem một bộ phim hay.' }, note: L('voir un film = to see a film (often at the cinema, but also at home); regarder un film = to watch a film (at home or anywhere).', 'voir un film = xem phim (thường ở rạp, nhưng cũng dùng khi xem ở nhà); regarder un film = xem phim (ở nhà hay bất cứ đâu).') },
   { id: 'v-lire', fr: 'lire', pos: 'verb', ipa: 'liʁ', en: 'to read', vi: 'đọc',
     conj: L('je lis, tu lis, il/elle/on lit, nous lisons, vous lisez, ils/elles lisent — past participle: lu', 'je lis, tu lis, il/elle/on lit, nous lisons, vous lisez, ils/elles lisent — phân từ quá khứ: lu'),
     ex: { fr: 'Qu’est-ce que tu as lu cette semaine ?', en: 'What have you read this week?', vi: 'Tuần này bạn đã đọc gì?' }, note: null },
@@ -12,7 +12,7 @@ const vocabulary = [
     conj: L('j’écris, tu écris, il/elle/on écrit, nous écrivons, vous écrivez, ils/elles écrivent — past participle: écrit', 'j’écris, tu écris, il/elle/on écrit, nous écrivons, vous écrivez, ils/elles écrivent — phân từ quá khứ: écrit'),
     ex: { fr: 'J’ai écrit à John.', en: 'I wrote to John.', vi: 'Tôi đã viết thư cho John.' }, note: L('écrire à quelqu’un = to write to someone.', 'écrire à quelqu’un = viết cho ai đó.') },
   { id: 'v-roman', fr: 'roman', pos: 'noun', gender: 'm', article: 'le', plural: 'romans', ipa: 'ʁɔ.mɑ̃', en: 'novel', vi: 'tiểu thuyết',
-    ex: { fr: 'un roman policier', en: 'a crime novel', vi: 'một cuốn tiểu thuyết trinh thám' }, note: L('False friend: a “romance” is une histoire d’amour.', 'Từ dễ nhầm: “romance” trong tiếng Anh là une histoire d’amour.') },
+    ex: { fr: 'un roman policier', en: 'a crime novel', vi: 'một cuốn tiểu thuyết trinh thám' }, note: L('False friend: a roman is any novel. A romance novel is un roman d’amour; a love story is une histoire d’amour.', 'Từ dễ nhầm: roman là tiểu thuyết nói chung. Tiểu thuyết tình cảm là un roman d’amour; câu chuyện tình yêu là une histoire d’amour.') },
   { id: 'v-serie', fr: 'série', pos: 'noun', gender: 'f', article: 'la', plural: 'séries', ipa: 'se.ʁi', en: 'TV series, series', vi: 'phim truyền hình nhiều tập',
     ex: { fr: 'J’adore cette série coréenne.', en: 'I love this Korean series.', vi: 'Tôi rất thích bộ phim truyền hình Hàn Quốc này.' }, note: null },
   { id: 'v-histoire', fr: 'histoire', pos: 'noun', gender: 'f', article: 'l’', plural: 'histoires', ipa: 'is.twaʁ', en: 'story; history', vi: 'câu chuyện; lịch sử',
@@ -41,7 +41,7 @@ const day = {
           [['voir', L('to see', 'nhìn thấy, xem')], ['lire', L('to read', 'đọc')], ['écrire', L('to write', 'viết')],
            ['le roman', L('the novel', 'tiểu thuyết')], ['la série', L('the TV series', 'phim truyền hình')], ['l’avis', L('the review, opinion', 'bài đánh giá, ý kiến')]],
           L('Review any pair you missed on its flashcard.', 'Hãy xem lại thẻ từ của những cặp bạn nối sai.')),
-        mcq('w13d03-v-e1', 'vocabulary', 'media', L('“A romance novel” in French is…', '“Tiểu thuyết tình cảm” trong tiếng Pháp là…'), ['une romance', 'un roman', 'une histoire d’amour'], 2, L('un roman = any novel; a love story = une histoire d’amour.', 'un roman = tiểu thuyết nói chung; câu chuyện tình yêu = une histoire d’amour.')),
+        mcq('w13d03-v-e1', 'vocabulary', 'media', L('“A romance novel” in French is…', '“Tiểu thuyết tình cảm” trong tiếng Pháp là…'), ['une romance', 'un roman', 'un roman d’amour'], 2, L('un roman = any novel; a romance novel = un roman d’amour (a love story = une histoire d’amour).', 'un roman = tiểu thuyết nói chung; tiểu thuyết tình cảm = un roman d’amour (câu chuyện tình yêu = une histoire d’amour).')),
       ],
     },
     {

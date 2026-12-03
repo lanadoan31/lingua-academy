@@ -76,7 +76,7 @@ const day = {
           ['Mon anniversaire, c’est le 12 mars.', 'Mon anniversaire est le 12 mars.', 'Mon anniversaire, c’est le douze mars.', 'Mon anniversaire est le douze mars.'], L('Mon anniversaire, c’est le 12 mars.', 'Mon anniversaire, c’est le 12 mars.')),
         mcq('w06d03-g-e6', 'grammar', 'dates', L('How do you ask the date informally?', 'Hỏi ngày một cách thân mật thế nào?'), ['Il est quelle heure ?', 'Tu as quel âge ?', 'On est le combien ?'], 2, L('On est le combien ? — On est le 30.', 'On est le combien ? — On est le 30.')),
         order('w06d03-g-e7', 'grammar', 'dates', L('Put the words in order: “Christmas is on the 25th of December.”', 'Sắp xếp các từ: “Giáng sinh là ngày 25 tháng Mười Hai.”'),
-          ['Noël', 'est', 'le', '25', 'décembre'], L('Noël est le 25 décembre.', 'Noël est le 25 décembre.'), ['décembre', 'le', 'Noël', '25', 'est']),
+          ['Noël', 'est', 'le', '25', 'décembre'], L('Noël est le 25 décembre.', 'Noël est le 25 décembre.'), ['décembre', 'le', 'Noël', '25', 'est'], { alts: [['Le', '25', 'décembre', 'est', 'Noël']] }),
         mcq('w06d03-g-e8', 'listening', 'dates', L('Listen. Which date do you hear?', 'Nghe. Bạn nghe thấy ngày nào?'), ['12 June', '2 July', '12 July'], 2, L('le douze juillet.', 'le douze juillet.'), { audio: 'C’est le douze juillet.', optionsVi: ['12 tháng Sáu', '2 tháng Bảy', '12 tháng Bảy'] }),
       ],
     },

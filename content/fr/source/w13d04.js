@@ -74,7 +74,7 @@ const day = {
         text('w13d04-g-e3', 'grammar', 'participles', L('Complete with finir: Les cours ont ___ à 20 h.', 'Hoàn thành với finir: Les cours ont ___ à 20 h.'), ['fini'], L('finir → fini.', 'finir → fini.'), { frame: 'Les cours ont ___ à 20 h.' }),
         mcq('w13d04-g-e4', 'grammar', 'word-order', L('Which sentence is correct?', 'Câu nào đúng?'), ['J’ai dormi bien.', 'J’ai bien dormi.', 'Bien j’ai dormi.'], 1, L('bien between avoir and the participle.', 'bien đứng giữa avoir và phân từ.')),
         order('w13d04-g-e5', 'grammar', 'word-order', L('Put the words in order: “We ate a lot on Saturday.”', 'Sắp xếp các từ: “Thứ bảy chúng tôi đã ăn rất nhiều.”'),
-          ['Samedi', 'nous', 'avons', 'beaucoup', 'mangé'], L('Samedi, nous avons beaucoup mangé.', 'Samedi, nous avons beaucoup mangé.'), ['mangé', 'beaucoup', 'Samedi', 'avons', 'nous']),
+          ['Samedi', 'nous', 'avons', 'beaucoup', 'mangé'], L('Samedi, nous avons beaucoup mangé.', 'Samedi, nous avons beaucoup mangé.'), ['mangé', 'beaucoup', 'Samedi', 'avons', 'nous'], { alts: [['Nous', 'avons', 'beaucoup', 'mangé', 'samedi']] }),
         text('w13d04-g-e6', 'grammar', 'word-order', L('Translate: “I haven’t answered yet.”', 'Dịch: “Tôi chưa trả lời.”'), ['Je n’ai pas encore répondu.'], L('ne… pas encore around ai: Je n’ai pas encore répondu.', 'ne… pas encore bao quanh ai: Je n’ai pas encore répondu.')),
         mcq('w13d04-g-e7', 'grammar', 'participles', L('Tu as bien … ? — Oui, huit heures !', 'Tu as bien … ? — Oui, huit heures !'), ['dormir', 'dormi', 'dort'], 1, L('After avoir: the participle dormi.', 'Sau avoir: phân từ dormi.')),
       ],

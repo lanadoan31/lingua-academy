@@ -71,7 +71,7 @@ const day = {
             'Hanoï, ma ville. J’y suis née, j’y ai grandi, et le 5 juillet, j’y retourne enfin — après neuf mois !',
             'Ma grand-mère prépare déjà « le grand phở du retour ». Ma mère, elle, prépare des questions : il y en a cent, au minimum.',
             'Qu’est-ce que je ferai là-bas ? J’y retrouverai ma cousine Thu en août. Nous irons au lac de l’Ouest — enfant, j’y allais le dimanche avec mon père. Et le vieux quartier ! On y mange la meilleure soupe de la capitale, dans une toute petite rue.',
-            'Trois semaines au Vietnam, puis le retour à Lyon. Mais je le sais maintenant : on peut avoir deux maisons. Hanoï, Lyon — j’y suis chez moi, dans les deux.'],
+            'Un mois au Vietnam, puis le retour à Lyon. Mais je le sais maintenant : on peut avoir deux maisons. Hanoï, Lyon — j’y suis chez moi, dans les deux.'],
           annotations: {
             'a-grandi': { fr: 'grandir', en: 'to grow up (j’y ai grandi = I grew up there)', vi: 'lớn lên (j’y ai grandi = tôi lớn lên ở đó)', note: null },
             'a-lac-ouest': { fr: 'le lac de l’Ouest', en: 'West Lake, the big lake of Hanoi', vi: 'Hồ Tây, hồ lớn của Hà Nội', note: null },

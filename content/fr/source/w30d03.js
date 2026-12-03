@@ -2,7 +2,7 @@
 const { L, mcq, text, order, match, info, dictation, meta } = require('./_lib');
 
 const vocabulary = [
-  { id: 'v-journaliste', fr: 'journaliste', pos: 'noun', gender: 'm', article: 'le', plural: 'journalistes', ipa: 'ʒuʁ.na.list', en: 'journalist', vi: 'nhà báo',
+  { id: 'v-journaliste', fr: 'journaliste', pos: 'noun', gender: 'mf', article: 'le', plural: 'journalistes', ipa: 'ʒuʁ.na.list', en: 'journalist (le journaliste, la journaliste)', vi: 'nhà báo (le journaliste, la journaliste)',
     ex: { fr: 'La journaliste pose trois questions à la bibliothécaire.', en: 'The journalist asks the librarian three questions.', vi: 'Nhà báo đặt ba câu hỏi cho cô thủ thư.' }, note: L('Same word for men and women: le / la journaliste.', 'Nam nữ dùng cùng một từ: le / la journaliste.') },
   { id: 'v-lecture', fr: 'lecture', pos: 'noun', gender: 'f', article: 'la', plural: 'lectures', ipa: 'lɛk.tyʁ', en: 'reading', vi: 'việc đọc',
     ex: { fr: 'Trois semaines de lecture pour le jury.', en: 'Three weeks of reading for the jury.', vi: 'Ba tuần đọc cho ban giám khảo.' }, note: L('From lire — the thing, not the action verb.', 'Từ lire — danh từ, không phải động từ.') },
@@ -73,7 +73,7 @@ const day = {
             'Ta mère demande si tu manges bien et si tu dors assez. (J’ai répondu que oui — j’espère que c’est vrai !)',
             'Ton père dit que le jardin est magnifique en ce moment et que les mangues arrivent.',
             'Nam dit que tu lui manques, mais chut — il dit aussi que ce n’est pas vrai. À cet âge-là, le cœur chuchote et la bouche dit le contraire.',
-            'Et ta grand-mère ? Elle annonce que le grand phở du retour aura un secret de plus cette année. Elle demande si tu arrives bien le 5 juillet. Je lui dis que oui — et moi, le 2 août !',
+            'Et ta grand-mère ? Elle annonce que le grand phở du retour aura un secret de plus cette année. Elle demande si tu arrives bien le 5 juillet. Je lui ai dit que oui — et moi, le 2 août !',
             'Bisous, Thu'],
           annotations: {
             'a-chut': { fr: 'chut !', en: 'shh!', vi: 'suỵt!', note: null },

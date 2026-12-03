@@ -17,7 +17,7 @@ const vocabulary = [
   { id: 'v-respecter', fr: 'respecter', pos: 'verb', ipa: 'ʁɛs.pɛk.te', en: 'to respect', vi: 'tôn trọng',
     ex: { fr: 'Je respecte ton opinion, mais je ne suis pas d’accord.', en: 'I respect your opinion, but I don’t agree.', vi: 'Tớ tôn trọng quan điểm của cậu, nhưng tớ không đồng ý.' }, note: null },
   { id: 'v-interrompre', fr: 'interrompre', pos: 'verb', ipa: 'ɛ̃.te.ʁɔ̃pʁ', en: 'to interrupt', vi: 'ngắt lời',
-    ex: { fr: 'Ne m’interromps pas, s’il te plaît — je finis ma phrase !', en: 'Don’t interrupt me, please — I’m finishing my sentence!', vi: 'Đừng ngắt lời tớ — tớ nói nốt câu đã!' }, note: L('Like prendre: j’interromps, il interrompt.', 'Chia như prendre: j’interromps, il interrompt.') },
+    ex: { fr: 'Ne m’interromps pas, s’il te plaît — je finis ma phrase !', en: 'Don’t interrupt me, please — I’m finishing my sentence!', vi: 'Đừng ngắt lời tớ — tớ nói nốt câu đã!' }, note: L('Close to attendre, but il interrompt keeps a t: j’interromps, il interrompt, nous interrompons.', 'Gần giống attendre, nhưng il interrompt giữ chữ t: j’interromps, il interrompt, nous interrompons.') },
 ];
 
 const day = {
@@ -68,7 +68,7 @@ const day = {
       steps: [
         info('w25d05-p-i1', L('The rhythm of a list', 'Nhịp điệu của một danh sách'), [
           { t: 'p', text: L('A French list breathes: Premièrement ↗ (pause) … Deuxièmement ↗ (pause) … et enfin ↘. Rise on each step, land on the last — your listener hears the plan.', 'Một danh sách tiếng Pháp biết thở: Premièrement ↗ (ngừng) … Deuxièmement ↗ (ngừng) … et enfin ↘. Lên giọng ở mỗi bậc, hạ giọng ở bậc cuối — người nghe nghe thấy dàn ý của bạn.') },
-          { t: 'tip', text: L('And the liaison hides in tout à fait [tu.ta.fɛ] and pas du tout [pa.dy.tu] — smooth, like one word each.', 'Và nối âm ẩn trong tout à fait [tu.ta.fɛ] và pas du tout [pa.dy.tu] — mượt như một từ duy nhất.') },
+          { t: 'tip', text: L('The liaison hides in tout à fait [tu.ta.fɛ]; pas du tout [pa.dy.tu] has no liaison — but say each one smoothly, like one word.', 'Nối âm ẩn trong tout à fait [tu.ta.fɛ]; pas du tout [pa.dy.tu] không có nối âm — nhưng hãy nói mỗi cụm thật liền, như một từ duy nhất.') },
         ]),
         mcq('w25d05-p-e1', 'pronunciation', 'opinions', L('Listen. Is the list finished?', 'Nghe. Danh sách đã kết thúc chưa?'), ['No — the voice rises, more is coming', 'Yes — the voice landed'], 0, L('Rising premièrement: the plan continues.', 'premièrement lên giọng: dàn ý còn tiếp.'), { audio: 'Premièrement, c’est bon pour la santé…', optionsVi: ['Chưa — giọng lên, còn nữa', 'Rồi — giọng đã hạ'] }),
         mcq('w25d05-p-e2', 'pronunciation', 'opinions', L('Listen. What do you hear?', 'Nghe. Bạn nghe thấy gì?'), ['tout à fait', 'pas du tout'], 0, L('[tu.ta.fɛ] — the t glides.', '[tu.ta.fɛ] — âm t lướt.'), { audio: 'Tout à fait d’accord avec toi !' }),
@@ -108,7 +108,7 @@ const day = {
       title: L('Consolidation and review', 'Củng cố và ôn tập'),
       steps: [
         mcq('w25d05-c1', 'grammar', 'opinions', L('Pour donner la parole à Sofia :', 'Để trao lượt nói cho Sofia:'), ['Sofia, vous avez la parole.', 'Sofia, pas du tout.', 'Sofia, au contraire.'], 0, L('donner la parole = to give the floor.', 'donner la parole = trao lượt nói.')),
-        text('w25d05-c2', 'grammar', 'opinions', L('Complete with interrompre: Ne m’___ pas, je finis ma phrase !', 'Hoàn thành với interrompre: Ne m’___ pas, je finis ma phrase !'), ['interromps'], L('tu interromps — like prendre.', 'tu interromps — như prendre.'), { frame: 'Ne m’___ pas, je finis ma phrase !' }),
+        text('w25d05-c2', 'grammar', 'opinions', L('Complete with interrompre: Ne m’___ pas, je finis ma phrase !', 'Hoàn thành với interrompre: Ne m’___ pas, je finis ma phrase !'), ['interromps', 'interrompez'], L('tu interromps (with vous: Ne m’interrompez pas).', 'tu interromps (với vous: Ne m’interrompez pas).'), { frame: 'Ne m’___ pas, je finis ma phrase !' }),
         mcq('w25d05-c3', 'grammar', 'future', L('Review from week 22: Demain, Mme Dubois … le phở du matin ! (essayer)', 'Ôn tuần 22: Demain, Mme Dubois … le phở du matin ! (essayer)'), ['essaie', 'essaiera', 'a essayé'], 1, L('demain → futur simple: elle essaiera.', 'demain → futur simple: elle essaiera.')),
       ],
     },

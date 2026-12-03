@@ -88,7 +88,7 @@ const day = {
       title: L('Pronunciation: the three sounds of plus', 'Phát âm: ba cách đọc của plus'),
       steps: [
         info('w18d02-p-i1', L('One word, three sounds', 'Một từ, ba cách đọc'), [
-          { t: 'p', text: L('plus is said [ply] before a consonant (plus grand), [plyz] in liaison before a vowel (plus âgé), and [plys] at the end of a phrase or with numbers (100 € de plus). In ne… plus (week 15), it is always [ply]: je ne joue plus.', 'plus đọc là [ply] trước phụ âm (plus grand), [plyz] khi nối âm trước nguyên âm (plus âgé), và [plys] ở cuối cụm hoặc với con số (100 € de plus). Trong ne… plus (tuần 15), luôn là [ply]: je ne joue plus.') },
+          { t: 'p', text: L('plus is said [ply] before a consonant (plus grand), [plyz] in liaison before a vowel (plus âgé), and [plys] at the end of a phrase or with numbers (100 € de plus). In ne… plus (week 15), it is never [plys]: je ne joue plus [ply].', 'plus đọc là [ply] trước phụ âm (plus grand), [plyz] khi nối âm trước nguyên âm (plus âgé), và [plys] ở cuối cụm hoặc với con số (100 € de plus). Trong ne… plus (tuần 15), không bao giờ đọc [plys]: je ne joue plus [ply].') },
           { t: 'tip', text: L('Say the ladder aloud: plus grand [ply] · plus âgé [plyz] · deux ans de plus [plys].', 'Hãy đọc to chuỗi: plus grand [ply] · plus âgé [plyz] · deux ans de plus [plys].') },
         ]),
         mcq('w18d02-p-e1', 'pronunciation', 'comparisons', L('Listen. Do you hear the liaison [plyz]?', 'Nghe. Bạn có nghe thấy nối âm [plyz] không?'), ['Yes — plus âgé', 'No — plus grand'], 0, L('plus âgé: the z liaison before the vowel.', 'plus âgé: nối âm z trước nguyên âm.'), { audio: 'Carmen est plus âgée que Sofia.', optionsVi: ['Có — plus âgé', 'Không — plus grand'] }),

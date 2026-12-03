@@ -118,7 +118,7 @@ const day = {
       steps: [
         mcq('w25d04-c1', 'grammar', 'opinions', L('en plus ou par contre ? « C’est bon, … c’est très cher. »', 'en plus hay par contre? « C’est bon, … c’est très cher. »'), ['en plus', 'par contre', 'premièrement'], 1, L('The price is the other side → par contre.', 'Giá cả là phía bên kia → par contre.')),
         text('w25d04-c2', 'grammar', 'opinions', L('Complete: En ___, je pense que les deux solutions sont bonnes.', 'Hoàn thành: En ___, je pense que les deux solutions sont bonnes.'), ['conclusion'], L('en conclusion = to conclude.', 'en conclusion = để kết luận.'), { frame: 'En ___, je pense que les deux solutions sont bonnes.' }),
-        mcq('w25d04-c3', 'grammar', 'connectors', L('Review from week 23: Je rate le cours quand je travaille tard ; …, je révise dans le bus.', 'Ôn tuần 23: Je rate le cours quand je travaille tard ; …, je révise dans le bus.'), ['pourtant', 'alors', 'parce que'], 1, L('The bus revision is his solution-result → alors.', 'Ôn bài trên xe buýt là kết quả-giải pháp → alors.')),
+        mcq('w25d04-c3', 'grammar', 'connectors', L('Review from week 23 — add the consequence: Je rate le cours quand je travaille tard ; …, je révise dans le bus.', 'Ôn tuần 23 — thêm hệ quả: Je rate le cours quand je travaille tard ; …, je révise dans le bus.'), ['pourtant', 'alors', 'parce que'], 1, L('The bus revision is his solution-result → alors.', 'Ôn bài trên xe buýt là kết quả-giải pháp → alors.')),
       ],
     },
   ],

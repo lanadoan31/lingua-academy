@@ -60,12 +60,12 @@ const day = {
     },
     {
       id: 'w21d03-read', type: 'reading', skill: 'reading', minutes: { 45: 18, 60: 24 }, outcomes: ['o-read-contact', 'o-coi'],
-      title: L('Reading: eight thousand kilometres', 'Đọc: tám nghìn cây số'),
+      title: L('Reading: nine thousand kilometres', 'Đọc: chín nghìn cây số'),
       steps: [
         { id: 'w21d03-r-text1', kind: 'reading', heading: L('Loin des yeux, près du cœur (Linh, class blog)', 'Loin des yeux, près du cœur (Linh, blog của lớp)'), words: 120, origin: 'original',
           intro: L('Mme Dubois asked the class to write about the people they love far away.', 'Cô Dubois đề nghị cả lớp viết về những người thân yêu ở xa.'),
           paras: [
-            'Ma famille habite à huit mille kilomètres, mais nous sommes très proches.',
+            'Ma famille habite à neuf mille kilomètres, mais nous sommes très proches.',
             'Mon frère Nam ? Je lui téléphone tous les dimanches — un appel vidéo, c’est notre tradition. Il me montre ses matchs de football, et je lui montre Lyon par la fenêtre.',
             'Mes parents ? Je leur envoie des photos de ma semaine, et ils me répondent toujours avec dix questions !',
             'Ma grand-mère n’aime pas le téléphone. Alors je lui écris de vraies cartes postales, une par mois. Elle les garde toutes dans une boîte.',

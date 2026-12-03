@@ -2,7 +2,7 @@
 const { L, mcq, text, order, match, info, dictation, meta } = require('./_lib');
 
 const vocabulary = [
-  { id: 'v-medecin', fr: 'médecin', pos: 'noun', gender: 'm', article: 'le', plural: 'médecins', ipa: 'med.sɛ̃', en: 'doctor (le / la médecin)', vi: 'bác sĩ',
+  { id: 'v-medecin', fr: 'médecin', pos: 'noun', gender: 'mf', article: 'le', plural: 'médecins', ipa: 'med.sɛ̃', en: 'doctor (le / la médecin)', vi: 'bác sĩ',
     ex: { fr: 'Ma mère est médecin.', en: 'My mother is a doctor.', vi: 'Mẹ tôi là bác sĩ.' },
     note: L('Same form for a woman: elle est médecin. The first e is usually silent: [medsɛ̃].', 'Dùng cùng dạng cho nữ: elle est médecin. Chữ e đầu thường không đọc: [medsɛ̃].') },
   { id: 'v-infirmier', fr: 'infirmier / infirmière', pos: 'noun', gender: 'm', article: 'l’', plural: 'infirmiers', ipa: 'ɛ̃.fiʁ.mje / ɛ̃.fiʁ.mjɛʁ', en: 'nurse', vi: 'y tá',

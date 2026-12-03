@@ -69,7 +69,7 @@ const day = {
         text('w10d01-g-e6', 'grammar', 'demonstratives', L('Make it plural: ce tee-shirt → ___ tee-shirts', 'Chuyển sang số nhiều: ce tee-shirt → ___ tee-shirts'), ['ces'], L('ce → ces.', 'ce → ces.'), { frame: '___ tee-shirts' }),
         text('w10d01-g-e7', 'grammar', 'demonstratives', L('Translate: “This skirt is too small.”', 'Dịch: “Cái chân váy này nhỏ quá.”'), ['Cette jupe est trop petite.'], L('cette jupe (f.) … petite (agreement).', 'cette jupe (c) … petite (hòa hợp).')),
         order('w10d01-g-e8', 'grammar', 'demonstratives', L('Put the words in order: “This jacket, how much is it?”', 'Sắp xếp các từ: “Cái áo khoác này, bao nhiêu tiền?”'),
-          ['Cette', 'veste', 'c’est', 'combien'], L('Cette veste, c’est combien ?', 'Cette veste, c’est combien ?'), ['combien', 'veste', 'c’est', 'Cette']),
+          ['Cette', 'veste', 'c’est', 'combien'], L('Cette veste, c’est combien ? (also correct: C’est combien, cette veste ?)', 'Cette veste, c’est combien ? (cũng đúng: C’est combien, cette veste ?)'), ['combien', 'veste', 'c’est', 'Cette'], { alts: [['C’est', 'combien', 'cette', 'veste']] }),
       ],
     },
     {

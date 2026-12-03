@@ -53,7 +53,7 @@ const day = {
             [L('il y a + a time', 'il y a + thời gian'), L('… ago (past, week 13)', 'cách đây … (quá khứ, tuần 13)'), 'Je suis arrivée il y a un an.'],
             [L('pendant + a time', 'pendant + thời gian'), L('during, for (how long it lasts, week 13)', 'trong suốt (kéo dài bao lâu, tuần 13)'), 'Nous avons parlé pendant une heure.'],
             [L('pour + a time', 'pour + thời gian'), L('for (planned length)', 'cho (khoảng thời gian dự kiến)'), 'Je pars pour le week-end.']] },
-          { t: 'p', text: L('With no preposition at all: rester + length — Je reste deux jours. And the visiting pair: visiter + a place (visiter Paris), rendre visite à + a person (rendre visite à Thu). Never visiter une personne!', 'Không cần giới từ: rester + khoảng thời gian — Je reste deux jours. Và cặp “thăm”: visiter + nơi chốn (visiter Paris), rendre visite à + người (rendre visite à Thu). Không bao giờ nói visiter une personne!') },
+          { t: 'p', text: L('With no preposition at all: rester + length — Je reste deux jours. And the visiting pair: visiter + a place (visiter Paris), rendre visite à + a person (rendre visite à Thu). For friends and family, don’t say visiter: je rends visite à ma cousine.', 'Không cần giới từ: rester + khoảng thời gian — Je reste deux jours. Và cặp “thăm”: visiter + nơi chốn (visiter Paris), rendre visite à + người (rendre visite à Thu). Với bạn bè, người thân, đừng dùng visiter: je rends visite à ma cousine.') },
           { t: 'examples', rows: [
             ['Yuki arrive dans une semaine.', L('Yuki arrives in a week.', 'Một tuần nữa Yuki sẽ đến.')],
             ['Linh part pour le week-end : elle reste deux jours chez Thu.', L('Linh is going for the weekend: she’s staying two days at Thu’s.', 'Linh đi dịp cuối tuần: cô ấy ở nhà Thu hai ngày.')],
@@ -71,7 +71,7 @@ const day = {
         mcq('w19d04-g-e6', 'grammar', 'travel', L('Je … deux jours à Paris.', 'Je … deux jours à Paris.'), ['reste', 'reste pendant pour', 'reste dans'], 0, L('rester + length: je reste deux jours.', 'rester + khoảng thời gian: je reste deux jours.')),
         text('w19d04-g-e7', 'grammar', 'travel', L('Complete: Yuki arrive ___ une semaine ! (in a week)', 'Hoàn thành: Yuki arrive ___ une semaine ! (một tuần nữa)'), ['dans'], L('dans une semaine.', 'dans une semaine.'), { frame: 'Yuki arrive ___ une semaine !' }),
         order('w19d04-g-e8', 'grammar', 'travel', L('Put the words in order: “Linh is visiting her cousin this weekend.”', 'Sắp xếp các từ: “Cuối tuần này Linh đến thăm chị họ.”'),
-          ['Linh', 'rend', 'visite', 'à', 'sa', 'cousine', 'ce', 'week-end'], L('rendre visite à + person.', 'rendre visite à + người.'), ['visite', 'sa', 'Linh', 'week-end', 'à', 'rend', 'ce', 'cousine']),
+          ['Linh', 'rend', 'visite', 'à', 'sa', 'cousine', 'ce', 'week-end'], L('rendre visite à + person.', 'rendre visite à + người.'), ['visite', 'sa', 'Linh', 'week-end', 'à', 'rend', 'ce', 'cousine'], { alts: [['Ce', 'week-end', 'Linh', 'rend', 'visite', 'à', 'sa', 'cousine']] }),
       ],
     },
     {

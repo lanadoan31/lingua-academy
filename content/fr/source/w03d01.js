@@ -88,7 +88,7 @@ const day = {
           { sp: 'Minh', fr: 'Oui, madame !', en: 'Yes, madam!', vi: 'Vâng, thưa cô!' }],
           glossary: [['voilà', L('here you go; there it is', 'đây này; đó')], ['Il fait froid.', L('It’s cold.', 'Trời lạnh.')]] },
         mcq('w03d01-l-q1', 'listening', 'objects', L('What does Minh ask for?', 'Minh xin cái gì?'), ['A notebook', 'A pen', 'A key'], 1, L('tu as un stylo ?', 'tu as un stylo ?'), { optionsVi: ['Một quyển vở', 'Một cây bút', 'Một chìa khóa'] }),
-        mcq('w03d01-l-q2', 'listening', 'objects', L('What does Mme Dubois want Minh to close?', 'Cô Dubois muốn Minh đóng cái gì?'), ['The door', 'The computer', 'The window'], 2, L('la fenêtre, s’il te plaît.', 'la fenêtre, s’il te plaît.'), { optionsVi: ['Cửa ra vào', 'Máy tính', 'Cửa sổ'] }),
+        mcq('w03d01-l-q2', 'listening', 'objects', L('What does Mme Dubois want Minh to close?', 'Cô Dubois muốn Minh đóng cái gì?'), ['The door', 'The computer', 'The window'], 2, L('la fenêtre, s’il vous plaît.', 'la fenêtre, s’il vous plaît.'), { optionsVi: ['Cửa ra vào', 'Máy tính', 'Cửa sổ'] }),
         dictation('w03d01-l-dict1', 'Tu as un stylo ?', L('un stylo — masculine.', 'un stylo — giống đực.')),
       ],
     },

@@ -121,7 +121,7 @@ const day = {
         mcq('w42d02-p-e2', 'pronunciation', 'subjonctif', L('Listen. Which verb form do you hear?', 'Nghe. Bạn nghe thấy dạng động từ nào?'), ['nous allons', 'que nous allions'], 0, L('[a.lɔ̃], no [j]: the indicative, after je crois que.', '[a.lɔ̃], không có [j]: trần thuật, sau je crois que.'), { audio: 'Je crois que nous allons à Giverny.' }),
         mcq('w42d02-p-e3', 'pronunciation', 'subjonctif', L('Listen. Which verb form do you hear?', 'Nghe. Bạn nghe thấy dạng động từ nào?'), ['il fait', 'qu’il fasse'], 1, L('[fas]: subjunctive of faire.', '[fas]: subjonctif của faire.'), { audio: 'Il est possible qu’il fasse beau demain.' }),
         mcq('w42d02-p-e4', 'pronunciation', 'nuance', L('Listen. Do you hear « il semble » or « il me semble »?', 'Nghe. Bạn nghe « il semble » hay « il me semble »?'), ['il semble', 'il me semble'], 1, L('[im sɑ̃bl] — the m is there: my opinion → est (indicative).', '[im sɑ̃bl] — có âm m: ý kiến của tôi → est (trần thuật).'), { audio: 'Il me semble que c’est fini.' }),
-        dictation('w42d02-p-dict1', 'Il semble qu’il y ait un problème avec le son.', L('il y ait [il.ja.ɛ] or [i.ljɛ]: the subjunctive of il y a.', 'il y ait [il.ja.ɛ] hoặc [i.ljɛ]: subjonctif của il y a.'), ['Il semble qu’il y ait un problème avec le son !']),
+        dictation('w42d02-p-dict1', 'Il semble qu’il y ait un problème avec le son.', L('il y ait [i.li.jɛ]: the subjunctive of il y a (il y a [i.li.ja] → qu’il y ait [ki.li.jɛ]).', 'il y ait [i.li.jɛ]: subjonctif của il y a (il y a [i.li.ja] → qu’il y ait [ki.li.jɛ]).'), ['Il semble qu’il y ait un problème avec le son !']),
       ],
     },
     {

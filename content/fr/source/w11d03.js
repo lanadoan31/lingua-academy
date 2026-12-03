@@ -11,7 +11,7 @@ const vocabulary = [
   { id: 'v-appeler', fr: 'appeler', pos: 'verb', ipa: 'a.ple', en: 'to call', vi: 'gọi',
     ex: { fr: 'Appelle-moi ce soir.', en: 'Call me tonight.', vi: 'Tối nay gọi cho mình nhé.' }, note: L('ll when the ending is silent: j’appelle, ils appellent (nous appelons). Like je m’appelle (week 1).', 'Viết ll khi đuôi câm: j’appelle, ils appellent (nous appelons). Giống je m’appelle (tuần 1).') },
   { id: 'v-attention', fr: 'Attention !', pos: 'expression', ipa: 'a.tɑ̃.sjɔ̃', en: 'Careful! Watch out!', vi: 'Cẩn thận! Chú ý!',
-    ex: { fr: 'Attention, la porte est fragile !', en: 'Careful, the door is fragile!', vi: 'Cẩn thận, cánh cửa dễ vỡ!' }, note: L('faire attention = to be careful: Fais attention !', 'faire attention = cẩn thận: Fais attention !') },
+    ex: { fr: 'Attention, le bus arrive !', en: 'Careful, the bus is coming!', vi: 'Cẩn thận, xe buýt đến kìa!' }, note: L('faire attention = to be careful: Fais attention !', 'faire attention = cẩn thận: Fais attention !') },
   { id: 'v-interdit', fr: 'interdit / interdite', pos: 'adjective', ipa: 'ɛ̃.tɛʁ.di, ɛ̃.tɛʁ.dit', en: 'forbidden, not allowed', vi: 'bị cấm',
     ex: { fr: 'Il est interdit de fumer ici.', en: 'Smoking is not allowed here.', vi: 'Cấm hút thuốc ở đây.' }, note: L('On signs: Interdit aux chiens (no dogs).', 'Trên biển báo: Interdit aux chiens (cấm chó).') },
   { id: 'v-panneau', fr: 'panneau', pos: 'noun', gender: 'm', article: 'le', plural: 'panneaux', ipa: 'pa.no', en: 'sign, notice board', vi: 'biển báo, bảng',

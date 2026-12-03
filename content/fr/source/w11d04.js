@@ -79,7 +79,7 @@ const day = {
         mcq('w11d04-g-e5', 'grammar', 'invitations', L('Which is a polite refusal?', 'Câu nào là lời từ chối lịch sự?'), ['Non, je ne veux pas.', 'Avec plaisir !', 'Désolée, je ne peux pas : je travaille. Une autre fois ?'], 2, L('Sorry + reason + kind word.', 'Xin lỗi + lý do + lời tốt đẹp.')),
         text('w11d04-g-e6', 'grammar', 'invitations', L('Translate: “Do you want to come to my place on Saturday?” (tu)', 'Dịch: “Thứ bảy bạn muốn đến nhà mình không?” (tu)'), ['Tu veux venir chez moi samedi ?', 'Est-ce que tu veux venir chez moi samedi ?', 'Samedi, tu veux venir chez moi ?', 'Veux-tu venir chez moi samedi ?'], L('Tu veux venir chez moi samedi ?', 'Tu veux venir chez moi samedi ?')),
         order('w11d04-g-e7', 'grammar', 'invitations', L('Put the words in order: “Unfortunately, I’m not free on Friday.”', 'Sắp xếp các từ: “Tiếc là thứ sáu mình không rảnh.”'),
-          ['Malheureusement', 'je', 'ne', 'suis', 'pas', 'libre', 'vendredi'], L('Malheureusement, je ne suis pas libre vendredi.', 'Malheureusement, je ne suis pas libre vendredi.'), ['libre', 'suis', 'Malheureusement', 'pas', 'vendredi', 'je', 'ne']),
+          ['Malheureusement', 'je', 'ne', 'suis', 'pas', 'libre', 'vendredi'], L('Malheureusement, je ne suis pas libre vendredi.', 'Malheureusement, je ne suis pas libre vendredi.'), ['libre', 'suis', 'Malheureusement', 'pas', 'vendredi', 'je', 'ne'], { alts: [['Je', 'ne', 'suis', 'pas', 'libre', 'vendredi', 'malheureusement']] }),
       ],
     },
     {

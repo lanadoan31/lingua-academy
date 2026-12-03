@@ -14,7 +14,7 @@ const vocabulary = [
     ex: { fr: '« Le niveau est très bon », déclare la bibliothécaire.', en: '“The level is very good,” the librarian declares.', vi: '« Trình độ rất tốt », cô thủ thư tuyên bố.' }, note: L('The press’s formal cousin of dire.', 'Người anh trang trọng của dire trong báo chí.') },
   { id: 'v-dapres', fr: 'd’après', pos: 'phrase', ipa: 'da.pʁɛ', en: 'according to', vi: 'theo (nguồn)',
     ex: { fr: 'D’après le journal, les résultats arrivent samedi.', en: 'According to the paper, the results come on Saturday.', vi: 'Theo tờ báo, kết quả sẽ có vào thứ bảy.' }, note: L('A twin of selon (week 28).', 'Anh em sinh đôi của selon (tuần 28).') },
-  { id: 'v-la-une', fr: 'la une', pos: 'noun', gender: 'f', article: 'la', plural: 'unes', ipa: 'la yn', en: 'the front page', vi: 'trang nhất',
+  { id: 'v-la-une', fr: 'la une', pos: 'noun', gender: 'f', article: null, plural: 'les unes', ipa: 'la yn', en: 'the front page', vi: 'trang nhất',
     ex: { fr: 'Le concours est à la une du journal du quartier !', en: 'The contest is on the neighbourhood paper’s front page!', vi: 'Cuộc thi lên trang nhất của tờ báo khu phố!' }, note: L('From page une — no elision: la une.', 'Từ page une — không nuốt âm: la une.') },
 ];
 
@@ -54,7 +54,7 @@ const day = {
           { t: 'p', text: L('Reflex 2: headlines are French on a diet — no articles, no small verbs: « Quarante-deux histoires pour un concours » · « Résultats samedi ». Your job: put the fat back to understand (Il y a quarante-deux histoires…; les résultats arrivent samedi).', 'Phản xạ 2: tít báo là tiếng Pháp ăn kiêng — bỏ mạo từ, bỏ động từ nhỏ: « Quarante-deux histoires pour un concours » · « Résultats samedi ». Việc của bạn: thêm “mỡ” trở lại để hiểu (Il y a quarante-deux histoires…; les résultats arrivent samedi).') },
           { t: 'mistakes', rows: [
             ['« On dit que le café va fermer. »', 'D’après le patron, le café reste ouvert.', L('on dit que = no source — rumour fuel.', 'on dit que = không nguồn — nhiên liệu của tin đồn.')],
-            [L('Reading « Fête samedi » as a full sentence', 'Đọc « Fête samedi » như câu đầy đủ'), 'La fête a lieu samedi.', L('Headlines drop the small words — put them back.', 'Tít báo bỏ từ nhỏ — hãy thêm lại.')]] },
+            ['Fête samedi.', 'La fête a lieu samedi.', L('Headlines drop the small words — when you retell the news in a sentence, put them back.', 'Tít báo bỏ từ nhỏ — khi kể lại tin bằng một câu, hãy thêm chúng vào.')]] },
         ]),
         mcq('w32d01-g-e1', 'grammar', 'media', L('La phrase la plus sûre :', 'Câu đáng tin nhất:'), ['On dit que le marché ferme.', 'D’après la mairie, le marché ferme en août.', 'Le marché ferme, c’est sûr.'], 1, L('A named source beats on dit que.', 'Nguồn được nêu tên thắng on dit que.')),
         text('w32d01-g-e2', 'grammar', 'media', L('Complete: ___ le journal, les résultats arrivent samedi à onze heures.', 'Hoàn thành: ___ tờ báo, kết quả sẽ có thứ bảy lúc mười một giờ.'), ['D’après', 'Selon', 'd’après', 'selon'], L('d’après / selon + the source.', 'd’après / selon + nguồn tin.'), { frame: '___ le journal, les résultats arrivent samedi à onze heures.' }),
@@ -106,7 +106,7 @@ const day = {
       title: L('Consolidation and review', 'Củng cố và ôn tập'),
       steps: [
         mcq('w32d01-c1', 'grammar', 'media', L('Le contraire d’une rumeur : une information avec…', 'Trái với tin đồn: một tin tức có…'), ['un titre', 'une source', 'une photo'], 1, L('A source makes the difference.', 'Nguồn tin tạo nên khác biệt.')),
-        text('w32d01-c2', 'grammar', 'media', L('Complete: « Venez nombreux le 21 juin ! », ___ la bibliothécaire.', 'Hoàn thành: « Hãy đến thật đông ngày 21 tháng sáu! », ___ cô thủ thư.'), ['déclare'], L('The quote + déclare X: press style.', 'Trích dẫn + déclare X: phong cách báo chí.'), { frame: '« Venez nombreux le 21 juin ! », ___ la bibliothécaire.' }),
+        text('w32d01-c2', 'grammar', 'media', L('Complete: « Venez nombreux le 21 juin ! », ___ la bibliothécaire.', 'Hoàn thành: « Hãy đến thật đông ngày 21 tháng sáu! », ___ cô thủ thư.'), ['déclare', 'dit', 'annonce', 'demande'], L('The quote + déclare X: press style (dit, annonce or demande X are also correct).', 'Trích dẫn + déclare X: phong cách báo chí (dit, annonce hay demande X cũng đúng).'), { frame: '« Venez nombreux le 21 juin ! », ___ la bibliothécaire.' }),
         mcq('w32d01-c3', 'grammar', 'subjonctif', L('Review from week 31: Il faut que samedi … vite ! (venir)', 'Ôn tuần 31: Il faut que samedi … vite ! (venir)'), ['vienne', 'vient', 'viendra'], 0, L('il faut que → vienne.', 'il faut que → vienne.')),
       ],
     },

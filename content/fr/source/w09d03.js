@@ -70,7 +70,7 @@ const day = {
         text('w09d03-g-e5', 'grammar', 'prepositions', L('Complete: La banque est ___ la poste. (in front of)', 'Hoàn thành: La banque est ___ la poste. (phía trước)'), ['devant'], L('devant + noun, no de.', 'devant + danh từ, không có de.'), { frame: 'La banque est ___ la poste.' }),
         text('w09d03-g-e6', 'grammar', 'prepositions', L('Translate: “The café is next to the museum.”', 'Dịch: “Quán cà phê ở bên cạnh bảo tàng.”'), ['Le café est à côté du musée.'], L('à côté de + le musée → à côté du musée.', 'à côté de + le musée → à côté du musée.')),
         order('w09d03-g-e7', 'grammar', 'prepositions', L('Put the words in order: “The bakery is between the bank and the pharmacy.”', 'Sắp xếp các từ: “Tiệm bánh mì ở giữa ngân hàng và hiệu thuốc.”'),
-          ['La', 'boulangerie', 'est', 'entre', 'la', 'banque', 'et', 'la', 'pharmacie'], L('La boulangerie est entre la banque et la pharmacie.', 'La boulangerie est entre la banque et la pharmacie.'), ['entre', 'pharmacie', 'la', 'est', 'banque', 'La', 'et', 'boulangerie', 'la']),
+          ['La', 'boulangerie', 'est', 'entre', 'la', 'banque', 'et', 'la', 'pharmacie'], L('La boulangerie est entre la banque et la pharmacie.', 'La boulangerie est entre la banque et la pharmacie.'), ['entre', 'pharmacie', 'la', 'est', 'banque', 'La', 'et', 'boulangerie', 'la'], { alts: [['La', 'boulangerie', 'est', 'entre', 'la', 'pharmacie', 'et', 'la', 'banque']] }),
       ],
     },
     {
@@ -106,7 +106,7 @@ const day = {
             'Ma chambre est entre la chambre de Kenji et la salle de bains. Mon chat adore la chambre : il est toujours sous mon lit !',
             'Tu es libre samedi ? Bises, Mei'],
           annotations: {
-            'a-etage': { fr: 'l’étage (m.)', en: 'floor, storey', vi: 'tầng (lầu)', note: L('au deuxième étage = on the second floor (the French ground floor is le rez-de-chaussée).', 'au deuxième étage = ở tầng hai (tầng trệt trong tiếng Pháp là le rez-de-chaussée).') },
+            'a-etage': { fr: 'l’étage (m.)', en: 'floor, storey', vi: 'tầng (lầu)', note: L('au deuxième étage = on the second floor (the French ground floor is le rez-de-chaussée).', 'au deuxième étage = tầng thứ hai phía trên tầng trệt (le rez-de-chaussée); ở miền Bắc Việt Nam thường gọi là tầng 3.') },
             'a-immeuble': { fr: 'l’immeuble (m.)', en: 'the building, block of flats', vi: 'tòa nhà, chung cư', note: L('More on day 4.', 'Học thêm ở ngày 4.') },
             'a-apied': { fr: 'à pied', en: 'on foot', vi: 'đi bộ', note: L('à cinq minutes à pied = a five-minute walk away.', 'à cinq minutes à pied = cách năm phút đi bộ.') } } },
         mcq('w09d03-r-q5', 'reading', 'prepositions', L('What is opposite Mei’s building?', 'Đối diện tòa nhà của Mei là gì?'), ['A pharmacy', 'A bakery', 'The market'], 1, L('en face d’une boulangerie.', 'en face d’une boulangerie.'), { optionsVi: ['Một hiệu thuốc', 'Một tiệm bánh mì', 'Chợ'] }),

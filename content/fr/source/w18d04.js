@@ -50,7 +50,7 @@ const day = {
           { t: 'objective', text: L('By the end of this lesson you can name champions: le quartier le plus vivant, la meilleure boulangerie de la ville.', 'Cuối bài, bạn có thể gọi tên những “quán quân”: le quartier le plus vivant, la meilleure boulangerie de la ville.') },
           { t: 'p', text: L('Add le / la / les before plus or moins: C’est la colline la plus célèbre. The group you compare inside comes with de: le plus grand parc de Lyon, la rue la moins bruyante du quartier.', 'Thêm le / la / les trước plus hoặc moins: C’est la colline la plus célèbre. Nhóm được so sánh đi với de: le plus grand parc de Lyon, la rue la moins bruyante du quartier.') },
           { t: 'p', text: L('Adjectives that follow the noun repeat the article: le monument le plus célèbre. Short adjectives that come before the noun (grand, petit, beau, vieux…) keep one article: le plus grand parc.', 'Tính từ đứng sau danh từ thì lặp lại mạo từ: le monument le plus célèbre. Tính từ ngắn đứng trước danh từ (grand, petit, beau, vieux…) chỉ cần một mạo từ: le plus grand parc.') },
-          { t: 'p', text: L('bon and bien again: the best (thing) = le meilleur / la meilleure; doing something best or better = (le) mieux. Ce café est meilleur. Kenji joue mieux que moi. C’est Léa qui chante le mieux.', 'Lại là bon và bien: cái tốt nhất = le meilleur / la meilleure; làm việc gì giỏi hơn / giỏi nhất = (le) mieux. Ce café est meilleur. Kenji joue mieux que moi. C’est Léa qui chante le mieux.') },
+          { t: 'p', text: L('bon and bien again: the best (thing) = le meilleur / la meilleure; doing something best or better = (le) mieux. Ce café est meilleur. Kenji joue mieux que moi. C’est Léa qui chante le mieux. After c’est, French also says c’est mieux: La ville, c’est mieux ?', 'Lại là bon và bien: cái tốt nhất = le meilleur / la meilleure; làm việc gì giỏi hơn / giỏi nhất = (le) mieux. Ce café est meilleur. Kenji joue mieux que moi. C’est Léa qui chante le mieux. Sau c’est, tiếng Pháp cũng nói c’est mieux: La ville, c’est mieux ?') },
           { t: 'examples', rows: [
             ['Le parc de la Tête d’Or est le plus grand parc de Lyon.', L('The Tête d’Or park is the biggest park in Lyon.', 'Công viên Tête d’Or là công viên lớn nhất Lyon.')],
             ['C’est la meilleure boulangerie du quartier.', L('It’s the best bakery in the neighbourhood.', 'Đó là tiệm bánh ngon nhất khu phố.')],
@@ -75,12 +75,12 @@ const day = {
       id: 'w18d04-read', type: 'reading', skill: 'reading', minutes: { 45: 6, 60: 8 }, outcomes: ['o-superlative'],
       title: L('A model text: Lyon in superlatives', 'Bài mẫu: Lyon qua các so sánh nhất'),
       steps: [
-        { id: 'w18d04-r-model', kind: 'reading', heading: L('Ma ville en trois records', 'Ma ville en trois records'), words: 100, origin: 'original',
+        { id: 'w18d04-r-model', kind: 'reading', heading: L('Ma ville en trois records', 'Ma ville en trois records'), words: 101, origin: 'original',
           intro: L('Hugo’s post for the class blog (Mme Dubois invited friends of the class to write too).', 'Bài của Hugo trên blog của lớp (cô Dubois mời cả bạn bè của lớp cùng viết).'),
           paras: [
             'Mon premier record : le parc de la Tête d’Or, le plus grand parc de la ville. Le dimanche, je vais là-bas avec Léa et Max.',
             'Mon deuxième record : la colline de Fourvière, l’endroit le plus célèbre de Lyon. De la basilique, on a la plus belle {{vue|a-vue}} de la région.',
-            'Mon troisième record : le Vieux-Lyon, un des plus vieux quartiers d’Europe. Ses petites rues sont les plus belles — et ses restaurants sont les meilleurs !',
+            'Mon troisième record : le Vieux-Lyon, un des plus grands quartiers Renaissance d’Europe. Ses petites rues sont les plus belles — et ses restaurants sont les meilleurs !',
             'Et le record de la ville ? Deux collines, un fleuve (le Rhône), une rivière (la Saône)… et une seule question : quel pont choisir ?'],
           annotations: {
             'a-vue': { fr: 'la vue', en: 'the view', vi: 'tầm nhìn, khung cảnh', note: null } } },

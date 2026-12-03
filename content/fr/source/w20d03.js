@@ -60,7 +60,7 @@ const day = {
       id: 'w20d03-read', type: 'reading', skill: 'reading', minutes: { 45: 18, 60: 24 }, outcomes: ['o-ilfaut', 'o-read-label'],
       title: L('Reading: advice, a label, a kind message', 'Đọc: lời khuyên, nhãn thuốc, một tin nhắn ấm áp'),
       steps: [
-        { id: 'w20d03-r-text1', kind: 'reading', heading: L('Contre le rhume : cinq conseils', 'Contre le rhume : cinq conseils'), words: 78, origin: 'original',
+        { id: 'w20d03-r-text1', kind: 'reading', heading: L('Contre le rhume : cinq conseils', 'Contre le rhume : cinq conseils'), words: 80, origin: 'original',
           intro: L('From the health page of a (fictional) free magazine.', 'Từ trang sức khỏe của một tạp chí miễn phí (hư cấu).'),
           paras: [
             'Un rhume ? Pas de panique : voici cinq conseils simples.',
@@ -68,7 +68,7 @@ const day = {
             '2. Il faut dormir plus que d’habitude. Le meilleur médicament, c’est le repos !',
             '3. Il faut se laver les mains souvent — pour vous et pour les autres.',
             '4. Il ne faut pas faire de sport avec de la fièvre.',
-            '5. La gorge ou les oreilles ont très mal depuis trois jours ? Alors il faut voir un médecin.'],
+            '5. Vous avez très mal à la gorge ou aux oreilles depuis trois jours ? Alors il faut voir un médecin.'],
           annotations: {
             'a-autres': { fr: 'les autres', en: 'other people', vi: 'những người khác', note: null } } },
         mcq('w20d03-r-q1', 'reading', 'health', L('What is “the best medicine”?', '“Liều thuốc tốt nhất” là gì?'), ['Syrup', 'Rest', 'Tea'], 1, L('Le meilleur médicament, c’est le repos !', 'Le meilleur médicament, c’est le repos !'), { optionsVi: ['Si rô', 'Nghỉ ngơi', 'Trà'] }),

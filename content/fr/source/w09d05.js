@@ -71,7 +71,7 @@ const day = {
         mcq('w09d05-g-e2', 'grammar', 'transport', L('Elle rentre … pied.', 'Elle rentre … pied.'), ['en', 'au', 'à'], 2, L('à pied.', 'à pied.')),
         text('w09d05-g-e3', 'grammar', 'transport', L('Complete: Nous prenons ___ métro.', 'Hoàn thành: Nous prenons ___ métro.'), ['le'], L('prendre le métro.', 'prendre le métro.'), { frame: 'Nous prenons ___ métro.' }),
         text('w09d05-g-e4', 'grammar', 'aller', L('Complete: Pour aller ___ musée, s’il vous plaît ?', 'Hoàn thành: Pour aller ___ musée, s’il vous plaît ?'), ['au'], L('à + le musée = au musée.', 'à + le musée = au musée.'), { frame: 'Pour aller ___ musée, s’il vous plaît ?' }),
-        text('w09d05-g-e5', 'grammar', 'transport', L('Translate: “Is it far?”', 'Dịch: “Có xa không?”'), ['C’est loin ?', 'Est-ce que c’est loin ?'], L('C’est loin ?', 'C’est loin ?')),
+        text('w09d05-g-e5', 'grammar', 'transport', L('Translate: “Is it far?”', 'Dịch: “Có xa không?”'), ['C’est loin ?', 'Est-ce que c’est loin ?', 'Est-ce loin ?'], L('C’est loin ?', 'C’est loin ?')),
         order('w09d05-g-e6', 'grammar', 'transport', L('Put the words in order: “Excuse me, where is the bus stop?”', 'Sắp xếp các từ: “Xin lỗi, trạm xe buýt ở đâu?”'),
           ['Excusez-moi', 'où', 'est', 'l’arrêt', 'de', 'bus'], L('Excusez-moi, où est l’arrêt de bus ?', 'Excusez-moi, où est l’arrêt de bus ?'), ['bus', 'est', 'de', 'Excusez-moi', 'l’arrêt', 'où']),
       ],

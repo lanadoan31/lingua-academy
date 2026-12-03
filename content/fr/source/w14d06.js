@@ -31,7 +31,7 @@ const day = {
         text('w14d06-g-e4', 'grammar', 'biography', L('Translate: “He was born in 1990.”', 'Dịch: “Anh ấy sinh năm 1990.”'), ['Il est né en 1990.'], L('naître → être: il est né en 1990.', 'naître → être: il est né en 1990.')),
         mcq('w14d06-g-e5', 'grammar', 'passe-compose-etre', L('Ils ne … pas restés longtemps.', 'Ils ne … pas restés longtemps.'), ['ont', 'est', 'sont'], 2, L('ne… pas around sont: ils ne sont pas restés.', 'ne… pas bao quanh sont: ils ne sont pas restés.')),
         order('w14d06-g-e6', 'grammar', 'sequencing', L('Put the words in order: “The next day, she left again.”', 'Sắp xếp các từ: “Ngày hôm sau, cô ấy lại đi.”'),
-          ['Le', 'lendemain', 'elle', 'est', 'repartie'], L('Le lendemain, elle est repartie.', 'Le lendemain, elle est repartie.'), ['repartie', 'est', 'Le', 'elle', 'lendemain']),
+          ['Le', 'lendemain', 'elle', 'est', 'repartie'], L('Le lendemain, elle est repartie.', 'Le lendemain, elle est repartie.'), ['repartie', 'est', 'Le', 'elle', 'lendemain'], { alts: [['Elle', 'est', 'repartie', 'le', 'lendemain']] }),
       ],
     },
     {
@@ -40,7 +40,7 @@ const day = {
       steps: [
         { id: 'w14d06-l-d1', kind: 'dialogue', heading: L('Les vacances de Mme Petit', 'Les vacances de Mme Petit'), context: L('Monday morning at the office. Mme Petit is back from a week of holiday.', 'Sáng thứ hai ở văn phòng. Bà Petit vừa đi nghỉ một tuần về.'), lines: [
           { sp: 'Linh', fr: 'Bonjour madame ! Vous êtes partie où, la semaine dernière ?', en: 'Good morning! Where did you go last week?', vi: 'Chào bà ạ! Tuần trước bà đi đâu ạ?' },
-          { sp: 'Mme Petit', fr: 'À Chamonix, à la montagne, avec mon mari. Nous sommes partis samedi et nous sommes restés six jours.', en: 'To Chamonix, in the mountains, with my husband. We left on Saturday and stayed six days.', vi: 'Đi Chamonix, lên núi, với chồng tôi. Chúng tôi đi thứ bảy và ở lại sáu ngày.' },
+          { sp: 'Mme Petit', fr: 'À Chamonix, à la montagne, avec mon mari. Nous sommes partis mardi et nous sommes restés six jours.', en: 'To Chamonix, in the mountains, with my husband. We left on Tuesday and stayed six days.', vi: 'Đi Chamonix, lên núi, với chồng tôi. Chúng tôi đi thứ ba và ở lại sáu ngày.' },
           { sp: 'Linh', fr: 'Vous avez fait du ski ?', en: 'Did you go skiing?', vi: 'Ông bà có trượt tuyết không ạ?' },
           { sp: 'Mme Petit', fr: 'Moi, oui, tous les jours. Mais mon mari est tombé le deuxième jour ! Il est resté à l’hôtel avec un bon livre.', en: 'I did, every day. But my husband fell on the second day! He stayed at the hotel with a good book.', vi: 'Tôi thì có, ngày nào cũng trượt. Nhưng chồng tôi bị ngã ngay ngày thứ hai! Ông ấy ở lại khách sạn với một cuốn sách hay.' },
           { sp: 'Linh', fr: 'Oh non ! Et maintenant, ça va ?', en: 'Oh no! And is he all right now?', vi: 'Ôi không! Bây giờ ông ấy ổn chứ ạ?' },
@@ -103,11 +103,11 @@ const day = {
         mcq('w14d06-c3', 'listening', 'passe-compose-etre', L('Listen. avoir or être?', 'Nghe. avoir hay être?'), ['avoir', 'être'], 1, L('[sɔ̃.t‿a.ʁi.ve]: ils sont arrivés → être.', '[sɔ̃.t‿a.ʁi.ve]: ils sont arrivés → être.'), { audio: 'Ils sont arrivés en retard.' }),
         mcq('w14d06-c4', 'grammar', 'passe-compose-etre', L('Linh et Bastien sont …', 'Linh et Bastien sont …'), ['parties', 'partis', 'partie'], 1, L('Mixed group: masculine plural, partis.', 'Nhóm hỗn hợp: giống đực số nhiều, partis.')),
         text('w14d06-c5', 'grammar', 'travel', L('Complete with atterrir: L’avion ___ à 21 h.', 'Hoàn thành với atterrir: L’avion ___ à 21 h.'), ['a atterri'], L('atterrir: avoir.', 'atterrir: avoir.'), { frame: 'L’avion ___ à 21 h.' }),
-        mcq('w14d06-c6', 'grammar', 'biography', L('Antoine de Saint-Exupéry … né à Lyon.', 'Antoine de Saint-Exupéry … né à Lyon.'), ['est', 'a', 'était'], 0, L('naître: être.', 'naître: être.')),
+        mcq('w14d06-c6', 'grammar', 'biography', L('Antoine de Saint-Exupéry … né à Lyon.', 'Antoine de Saint-Exupéry … né à Lyon.'), ['est', 'a', 'es'], 0, L('naître: être.', 'naître: être.')),
         text('w14d06-c7', 'grammar', 'biography', L('Complete with devenir: Ma sœur ___ médecin.', 'Hoàn thành với devenir: Ma sœur ___ médecin.'), ['est devenue'], L('être + devenu + e.', 'être + devenu + e.'), { frame: 'Ma sœur ___ médecin.' }),
         mcq('w14d06-c8', 'vocabulary', 'sequencing', L('In a story in the past, “the next day” is…', 'Trong câu chuyện ở quá khứ, “ngày hôm sau” là…'), ['le lendemain', 'demain', 'la veille'], 0, L('le lendemain.', 'le lendemain.')),
         mcq('w14d06-c9', 'grammar', 'passe-compose-etre', L('Elles ont … une pizza.', 'Elles ont … une pizza.'), ['mangées', 'mangés', 'mangé'], 2, L('avoir: no agreement.', 'avoir: không hòa hợp.')),
-        text('w14d06-c10', 'grammar', 'trip-questions', L('Ask (informal, to a man): “How long did you stay?”', 'Hỏi (thân mật, với một người nam): “Bạn đã ở lại bao lâu?”'), ['Tu es resté combien de temps ?', 'Combien de temps es-tu resté ?', 'Combien de temps est-ce que tu es resté ?'], L('rester: être; tu es resté.', 'rester: être; tu es resté.')),
+        text('w14d06-c10', 'grammar', 'trip-questions', L('Ask (informal, to a man): “How long did you stay?”', 'Hỏi (thân mật, với một người nam): “Bạn đã ở lại bao lâu?”'), ['Tu es resté combien de temps ?', 'Combien de temps es-tu resté ?', 'Combien de temps est-ce que tu es resté ?', 'Combien de temps tu es resté ?', 'Tu es resté pendant combien de temps ?', 'Pendant combien de temps es-tu resté ?', 'Pendant combien de temps est-ce que tu es resté ?'], L('rester: être; tu es resté.', 'rester: être; tu es resté.')),
       ],
     },
   ],

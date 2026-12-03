@@ -19,7 +19,7 @@ const vocabulary = [
   { id: 'v-soeur', fr: 'sœur', pos: 'noun', gender: 'f', article: 'la', plural: 'sœurs', ipa: 'sœʁ', en: 'sister', vi: 'chị gái, em gái',
     ex: { fr: 'J’ai deux sœurs.', en: 'I have two sisters.', vi: 'Tôi có hai chị/em gái.' },
     note: L('œ is one letter: o and e joined together.', 'œ là một chữ: o và e viết dính liền.') },
-  { id: 'v-enfant', fr: 'enfant', pos: 'noun', gender: 'm', article: 'l’', plural: 'enfants', ipa: 'ɑ̃.fɑ̃', en: 'child', vi: 'con, đứa trẻ',
+  { id: 'v-enfant', fr: 'enfant', pos: 'noun', gender: 'mf', article: 'l’', plural: 'enfants', ipa: 'ɑ̃.fɑ̃', en: 'child (un enfant, une enfant)', vi: 'con, đứa trẻ (un enfant, une enfant)',
     ex: { fr: 'Ils ont trois enfants.', en: 'They have three children.', vi: 'Họ có ba người con.' },
     note: L('un enfant (boy) or une enfant (girl); the word doesn’t change.', 'un enfant (bé trai) hoặc une enfant (bé gái); từ không đổi.') },
   { id: 'v-chat', fr: 'chat', pos: 'noun', gender: 'm', article: 'le', plural: 'chats', ipa: 'ʃa', en: 'cat', vi: 'con mèo',
