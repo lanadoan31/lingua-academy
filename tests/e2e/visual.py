@@ -70,15 +70,20 @@ with sync_playwright() as p:
     styles = {}
     for r in ['today', 'journey', 'progress', 'reading', 'delf', 'preferences']:
         pg.goto(URL + '#' + r); pg.wait_for_timeout(60)
-        for s in pg.evaluate("""() => [...document.querySelectorAll('main *')].filter(e => [...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim()))
+        # Only text that really shows Vietnamese letters with stacked marks (ặ, ổ, ự…); numbers and French are not at risk.
+        for s in pg.evaluate("""() => [...document.querySelectorAll('main *')].filter(e => [...e.childNodes].some(n => n.nodeType === 3 && /[\u1EA0-\u1EF9]/.test(n.textContent)))
           .map(e => { const c = getComputedStyle(e); return [c.fontStyle, c.fontWeight, c.fontSize, c.fontFamily, c.lineHeight, c.textTransform]; })"""):
             styles[json.dumps(s)] = s
-    bad = pg.evaluate("""([styles, caps]) => { const cv = document.createElement('canvas').getContext('2d'); const out = [];
+    # Each font style is loaded before measuring: an unloaded weight would be measured in a fallback font
+    # (this happened on the GitHub Actions runner, 2026-12-03).
+    bad = pg.evaluate("""async ([styles, caps]) => { const cv = document.createElement('canvas').getContext('2d'); const out = [];
       for (const [st, wt, size, fam, lh, tt] of styles) { if (lh === 'normal') continue;
-        cv.font = `${st} ${wt} ${size} ${fam}`; const m = cv.measureText(tt === 'lowercase' ? caps.toLowerCase() : caps);
+        const f = `${st} ${wt} ${size} ${fam}`; await document.fonts.load(f, caps); cv.font = f;
+        const m = cv.measureText(tt === 'lowercase' ? caps.toLowerCase() : caps);
         const ink = m.actualBoundingBoxAscent + m.actualBoundingBoxDescent; const line = parseFloat(lh);
         if (ink > line + 1) out.push(`${wt} ${size} ${fam.split(',')[0]} line-height ${lh}: ink ${ink.toFixed(1)}px`); }
       return out; }""", [list(styles.values()), CAPS])
+    if not styles: problems.append('diacritics check found no Vietnamese text to measure')
     for x in bad: problems.append('diacritics overlap the next line: ' + x)
     pg.close()
 
