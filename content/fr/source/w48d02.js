@@ -43,7 +43,7 @@ const day = {
             ['il va [va]', 'il aille [aj]', L('yes', 'có')],
             ['il peut [pø]', 'il puisse [pɥis]', L('yes', 'có')],
             ['il parle [paʁl]', 'il parle [paʁl]', L('no: same sound', 'không: cùng âm')]] },
-          { t: 'p', text: L('Past forms: « il avait été » [a.vɛ] (plus-que-parfait: an earlier past) and « il aurait été » [o.ʁɛ] (conditionnel passé: imagined or unconfirmed) differ by their first syllable — listen for [a] or [o].', 'Các dạng quá khứ: « il avait été » [a.vɛ] (plus-que-parfait: quá khứ xảy ra trước) và « il aurait été » [o.ʁɛ] (conditionnel quá khứ: tưởng tượng hoặc chưa xác nhận) khác nhau ở âm tiết đầu — hãy nghe [a] hay [o].') },
+          { t: 'p', text: L('Past forms: « il avait été » [a.vɛ] (plus-que-parfait: an earlier past) and « il aurait été » [o.ʁɛ] (conditionnel passé: imagined or unconfirmed) sound different from the very start — listen for [a.vɛ] or [o.ʁɛ].', 'Các dạng quá khứ: « il avait été » [a.vɛ] (plus-que-parfait: quá khứ xảy ra trước) và « il aurait été » [o.ʁɛ] (conditionnel quá khứ: tưởng tượng hoặc chưa xác nhận) khác nhau ngay từ đầu — hãy nghe [a.vɛ] hay [o.ʁɛ].') },
         ]),
         mcq('w48d02-g-e1', 'grammar', 'subjonctif', L('Which pair sounds different?', 'Cặp nào có âm khác nhau?'), ['il chante / il chante (subjonctif)', 'il parle / il parle (subjonctif)', 'il fait / il fasse'], 2, L('[fɛ] / [fas].', '[fɛ] / [fas].')),
         mcq('w48d02-g-e2', 'grammar', 'conditionnel', L('« Selon Thomas, le spectacle … complet. » (unconfirmed, past)', '« Selon Thomas, le spectacle … complet. » (chưa xác nhận, quá khứ)'), ['avait été', 'aurait été', 'a été'], 1, L('Conditionnel passé of caution.', 'Conditionnel quá khứ thận trọng.')),

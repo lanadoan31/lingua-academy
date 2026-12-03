@@ -125,7 +125,7 @@ const day = {
         mcq('w45d03-c1', 'grammar', 'register', L('Which one is formal?', 'Câu nào trang trọng?'), ['Merci de pas oublier ta carte !', 'Veuillez vous munir de votre carte.', 'Prends ta carte, d’accord ?'], 1, L('veuillez + infinitive; se munir de = to bring (formal).', 'veuillez + nguyên mẫu; se munir de = mang theo (trang trọng).')),
         mcq('w45d03-c2', 'vocabulary', 'culture', L('In 1539, which king signed the ordinance of Villers-Cotterêts?', 'Năm 1539, vị vua nào đã ký sắc lệnh Villers-Cotterêts?'), ['Louis XIV', 'François Ier', 'Napoléon'], 1, L('François Ier, at Villers-Cotterêts.', 'François Ier, tại Villers-Cotterêts.')),
         mcq('w45d03-c3', 'grammar', 'nominalisation', L('Review (Monday): « Suite à votre … » (réussir)', 'Ôn (thứ hai): « Suite à votre … » (réussir)'), ['réussite', 'réussis', 'réussir'], 0, L('réussir → la réussite.', 'réussir → la réussite.')),
-        text('w45d03-c4', 'grammar', 'register', L('Complete: « À ___ du 6 septembre, les cours reprendront. »', 'Hoàn thành: « À ___ du 6 septembre, les cours reprendront. »'), ['compter'], L('à compter du = as from.', 'à compter du = kể từ.'), { frame: 'À ___ du 6 septembre, les cours reprendront.' }),
+        text('w45d03-c4', 'grammar', 'register', L('Complete: « À ___ du 6 septembre, les cours reprendront. »', 'Hoàn thành: « À ___ du 6 septembre, les cours reprendront. »'), ['compter', 'partir'], L('à compter du = as from (formal); à partir du is the everyday equivalent.', 'à compter du = kể từ (trang trọng); à partir du là cách nói thông thường.'), { frame: 'À ___ du 6 septembre, les cours reprendront.' }),
       ],
     },
   ],
