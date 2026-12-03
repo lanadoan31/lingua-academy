@@ -5,7 +5,7 @@ const vocabulary = [
   { id: 'v-calanque', fr: 'calanque', pos: 'noun', gender: 'f', article: 'la', plural: 'calanques', ipa: 'ka.lɑ̃k', en: 'calanque (a narrow rocky inlet of the Mediterranean)', vi: 'vịnh hẹp đá vôi (ven Địa Trung Hải)',
     ex: { fr: 'Entre Marseille et Cassis, les calanques sont un parc national depuis 2012.', en: 'Between Marseille and Cassis, the calanques have been a national park since 2012.', vi: 'Giữa Marseille và Cassis, các vịnh calanque là vườn quốc gia từ năm 2012.' }, note: null },
   { id: 'v-savon', fr: 'savon', pos: 'noun', gender: 'm', article: 'le', plural: 'savons', ipa: 'sa.vɔ̃', en: 'soap', vi: 'xà phòng',
-    ex: { fr: 'Le savon de Marseille est traditionnellement fait avec de l’huile d’olive.', en: 'Marseille soap is traditionally made with olive oil.', vi: 'Xà phòng Marseille được làm từ dầu ô liu.' }, note: null },
+    ex: { fr: 'Le savon de Marseille est traditionnellement fait avec de l’huile d’olive.', en: 'Marseille soap is traditionally made with olive oil.', vi: 'Theo truyền thống, xà phòng Marseille được làm từ dầu ô liu.' }, note: null },
   { id: 'v-lavande', fr: 'lavande', pos: 'noun', gender: 'f', article: 'la', plural: 'lavandes', ipa: 'la.vɑ̃d', en: 'lavender', vi: 'hoa oải hương',
     ex: { fr: 'En juillet, la Provence est violette de lavande.', en: 'In July, Provence is purple with lavender.', vi: 'Vào tháng bảy, Provence tím ngắt màu oải hương.' }, note: null },
   { id: 'v-champ', fr: 'champ', pos: 'noun', gender: 'm', article: 'le', plural: 'champs', ipa: 'ʃɑ̃', en: 'field', vi: 'cánh đồng',

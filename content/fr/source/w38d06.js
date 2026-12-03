@@ -32,7 +32,7 @@ const day = {
         text('w38d06-g-e3', 'grammar', 'conditionnel', L('Conditionnel of pouvoir: « On ___ ouvrir la terrasse plus tôt. »', 'Thức điều kiện của pouvoir: « On ___ ouvrir la terrasse plus tôt. »'), ['pourrait'], L('on peut → on pourrait: an open proposal.', 'on peut → on pourrait: một đề xuất cởi mở.'), { frame: 'On ___ ouvrir la terrasse plus tôt.' }),
         mcq('w38d06-g-e4', 'grammar', 'argument', L('« Une fontaine coûte peu. …, elle est utile tout l’été. »', '« Một vòi nước tốn ít tiền. …, nó có ích suốt mùa hè. »'), ['Pourtant', 'De plus', 'Pour conclure'], 1, L('Adding in the same direction: de plus.', 'Thêm ý cùng chiều: de plus.')),
         order('w38d06-g-e5', 'grammar', 'solutions', L('Put in order: “I suggest we plant trees in November.”', 'Sắp xếp: “Tôi đề nghị chúng ta trồng cây vào tháng mười một.”'),
-          ['Je', 'propose', 'qu’on', 'plante', 'des', 'arbres', 'en', 'novembre'], L('je propose qu’on + subjunctive (plante = ils plantent → plante).', 'je propose qu’on + giả định cách (plante = ils plantent → plante).'), ['arbres', 'novembre', 'Je', 'plante', 'en', 'qu’on', 'des', 'propose']),
+          ['Je', 'propose', 'qu’on', 'plante', 'des', 'arbres', 'en', 'novembre'], L('je propose qu’on + subjunctive (plante = ils plantent → plante).', 'je propose qu’on + giả định cách (plante = ils plantent → plante).'), ['arbres', 'novembre', 'Je', 'plante', 'en', 'qu’on', 'des', 'propose'], { alts: [['En', 'novembre', 'je', 'propose', 'qu’on', 'plante', 'des', 'arbres']] }),
       ],
     },
     {

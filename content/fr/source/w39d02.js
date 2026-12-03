@@ -63,7 +63,7 @@ const day = {
         order('w39d02-g-e3', 'grammar', 'presentations', L('Put in order: “First, I’ll present its history.”', 'Sắp xếp: “Trước tiên, tôi sẽ giới thiệu lịch sử của nó.”'),
           ['Dans', 'un', 'premier', 'temps,', 'je', 'vais', 'présenter', 'son', 'histoire'], L('dans un premier temps + futur proche.', 'dans un premier temps + tương lai gần.'), ['histoire', 'je', 'temps,', 'premier', 'vais', 'Dans', 'son', 'un', 'présenter']),
         mcq('w39d02-g-e4', 'grammar', 'presentations', L('Which signpost belongs at the very end?', 'Từ chỉ dẫn nào nằm ở cuối cùng?'), ['Dans un premier temps', 'Passons à', 'Merci de votre attention'], 2, L('Thank, then invite questions.', 'Cảm ơn, rồi mời đặt câu hỏi.')),
-        mcq('w39d02-g-e5', 'grammar', 'presentations', L('Dans un premier temps…, dans un … temps…', 'Dans un premier temps…, dans un … temps…'), ['deuxième', 'second', 'autre'], 1, L('The fixed pair: dans un premier temps / dans un second temps.', 'Cặp cố định: dans un premier temps / dans un second temps.')),
+        mcq('w39d02-g-e5', 'grammar', 'presentations', L('Dans un premier temps…, dans un … temps…', 'Dans un premier temps…, dans un … temps…'), ['seconde', 'second', 'autre'], 1, L('The usual pair: dans un premier temps / dans un second temps (dans un deuxième temps is also correct). temps is masculine: second, not seconde.', 'Cặp thường dùng: dans un premier temps / dans un second temps (dans un deuxième temps cũng đúng). temps là giống đực: second, không phải seconde.')),
       ],
     },
     {

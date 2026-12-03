@@ -22,7 +22,7 @@ const day = {
             ['en + -ant', 'Elle a préparé le phở en chantant.', L('same subject; nous-stem + -ant; en étant, en ayant, en sachant', 'cùng chủ ngữ; gốc nous + -ant; en étant, en ayant, en sachant')],
             ['alors que / tandis que', 'Il pleut à Lyon, alors qu’il fait 36 degrés à Hanoï.', L('+ indicative', '+ thức trình bày')],
             ['contrairement à / par rapport à', 'Contrairement à Lyon, Hanoï ne dort jamais.', L('+ noun or pronoun', '+ danh từ hoặc đại từ')],
-            ['en revanche', 'En revanche, en Espagne, on dîne tard.', L('starts a new sentence', 'mở đầu câu mới')],
+            ['en revanche', 'En revanche, en Espagne, on dîne tard.', L('usually at the start of a new sentence', 'thường đứng đầu câu mới')],
             [L('adjective before / after', 'tính từ trước / sau'), 'ma propre chambre / une chambre propre', L('ancien, cher, grand, propre, dernier, pauvre', 'ancien, cher, grand, propre, dernier, pauvre')]] },
         ]),
         mcq('w37d06-g-e1', 'grammar', 'gerondif', L('Elle a préparé le phở … (chanter)', 'Bà nấu phở… (chanter)'), ['en chantant', 'en chantent', 'en chanté'], 0, L('nous chantons → en chantant.', 'nous chantons → en chantant.')),
@@ -31,7 +31,7 @@ const day = {
         mcq('w37d06-g-e4', 'grammar', 'contrast', L('À Lyon, il est 13 h, … à Hanoï, il est 18 h.', 'Ở Lyon là 13 giờ, … ở Hà Nội là 18 giờ.'), ['contrairement à', 'par rapport à', 'alors qu’'], 2, L('+ a sentence → alors que.', '+ một mệnh đề → alors que.')),
         mcq('w37d06-g-e5', 'grammar', 'description', L('« C’est un homme grand. » He is…', '« C’est un homme grand. » Ông ấy…'), ['great', 'tall', 'old'], 1, L('grand after the noun = tall.', 'grand đứng sau danh từ = cao.'), { optionsVi: ['vĩ đại', 'cao', 'già'] }),
         order('w37d06-g-e6', 'grammar', 'gerondif', L('Put in order: “She learned French while cooking.”', 'Sắp xếp: “Bà học tiếng Pháp trong lúc nấu ăn.”'),
-          ['Elle', 'a', 'appris', 'le', 'français', 'en', 'cuisinant'], L('en + cuisinant: two actions at once.', 'en + cuisinant: hai việc cùng lúc.'), ['cuisinant', 'le', 'Elle', 'en', 'appris', 'français', 'a']),
+          ['Elle', 'a', 'appris', 'le', 'français', 'en', 'cuisinant'], L('en + cuisinant: two actions at once. En cuisinant, elle a appris le français is also correct.', 'en + cuisinant: hai việc cùng lúc. En cuisinant, elle a appris le français cũng đúng.'), ['cuisinant', 'le', 'Elle', 'en', 'appris', 'français', 'a'], { alts: [['En', 'cuisinant', 'elle', 'a', 'appris', 'le', 'français']] }),
       ],
     },
     {

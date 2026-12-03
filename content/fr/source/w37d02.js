@@ -60,7 +60,7 @@ const day = {
       id: 'w37d02-pron', type: 'pronunciation', skill: 'pronunciation', minutes: { 45: 8, 60: 10 }, outcomes: ['o-hear-gerondif'],
       title: L('Pronunciation: en‿attendant', 'Phát âm: en‿attendant'),
       steps: [
-        info('w37d02-p-i1', L('Two nasals, one liaison', 'Hai âm mũi, một nối âm'), [
+        info('w37d02-p-i1', L('Nasals and liaison', 'Âm mũi và nối âm'), [
           { t: 'p', text: L('en‿attendant [ɑ̃.na.tɑ̃.dɑ̃] — three nasal [ɑ̃]. en‿écoutant [ɑ̃.ne.ku.tɑ̃]. en traversant [ɑ̃.tʁa.vɛʁ.sɑ̃] — no liaison before a consonant. Keep the [ɑ̃] open and nasal; don’t add a [ŋ] at the end.', 'en‿attendant [ɑ̃.na.tɑ̃.dɑ̃] — ba âm mũi [ɑ̃]. en‿écoutant [ɑ̃.ne.ku.tɑ̃]. en traversant [ɑ̃.tʁa.vɛʁ.sɑ̃] — không nối âm trước phụ âm. Giữ [ɑ̃] mở và mũi; đừng thêm âm [ŋ] ở cuối.') },
         ]),
         mcq('w37d02-p-e1', 'pronunciation', 'gerondif', L('Listen. What do you hear?', 'Nghe. Bạn nghe thấy gì?'), ['ils arrivent', 'en arrivant'], 1, L('[ɑ̃.na.ʁi.vɑ̃] — en + final nasal.', '[ɑ̃.na.ʁi.vɑ̃] — en + âm mũi cuối.'), { audio: 'En arrivant à Hanoï, Linh a vu sa famille.' }),

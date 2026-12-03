@@ -36,7 +36,7 @@ const day = {
       steps: [
         match('w40d03-v-match', 'vocabulary', 'culture', L('Match each word with its meaning.', 'Nối mỗi từ với nghĩa của nó.'),
           [['la marinière', L('the striped top', 'áo sọc thủy thủ')], ['la rayure', L('stripe', 'sọc')], ['le marin', L('sailor', 'thủy thủ')], ['la mode', L('fashion', 'thời trang')],
-           ['l’auteur', L('author', 'tác giả')], ['l’idée reçue', L('misconception', 'định kiến')], ['la légende', L('legend', 'truyền thuyết')]],
+           ['l’auteur', L('author', 'tác giả')], ['l’idée reçue', L('misconception', 'quan niệm sai phổ biến')], ['la légende', L('legend', 'truyền thuyết')]],
           L('Review any pair you missed on its flashcard.', 'Hãy xem lại thẻ từ của những cặp bạn nối sai.')),
         mcq('w40d03-v-e1', 'vocabulary', 'culture', L('« Tous les Français mangent des escargots tous les jours. » This is…', '« Người Pháp nào cũng ăn ốc sên mỗi ngày. » Đây là…'), ['a fact', 'an idée reçue', 'a recipe'], 1, L('Something everyone repeats without checking: une idée reçue.', 'Điều ai cũng nhắc lại mà không kiểm tra: une idée reçue.'), { optionsVi: ['một sự thật', 'một quan niệm sai phổ biến', 'một công thức nấu ăn'] }),
       ],
