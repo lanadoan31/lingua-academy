@@ -28,8 +28,12 @@
     if (acc.some(a => stripAccents(a) === ga)) return 'accent';
     return 'incorrect';
   }
-  function gradeOrder(given, answer) {
-    return given.length === answer.length && given.every((t, i) => t === answer[i]) ? 'correct' : 'incorrect';
+  /** Order exercises: `alts` lists other word orders that are equally correct French (e.g. Tu t’appelles comment ?).
+   *  Tiles keep their capital letter wherever they are placed, so tokens are compared without case. */
+  function gradeOrder(given, answer, alts) {
+    const lc = t => String(t).toLowerCase();
+    const same = a => given.length === a.length && given.every((t, i) => lc(t) === lc(a[i]));
+    return same(answer) || (alts || []).some(same) ? 'correct' : 'incorrect';
   }
 
   // ---------- FSRS-4.5 (default parameters) ----------

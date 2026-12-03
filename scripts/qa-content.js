@@ -121,8 +121,8 @@ for (const day of days) {
   for (const v of day.vocabulary) {
     if (!hasLabel('pos', v.pos.split(' ')[0])) err(d, `${v.id}: part of speech “${v.pos}” has no en/vi label`);
     if (v.pos === 'noun') {
-      if (v.article === 'le' && v.gender !== 'm') err(d, `${v.id}: article le but gender ${v.gender}`);
-      if (v.article === 'la' && v.gender !== 'f') err(d, `${v.id}: article la but gender ${v.gender}`);
+      if (v.article === 'le' && v.gender !== 'm' && v.gender !== 'mf') err(d, `${v.id}: article le but gender ${v.gender}`);
+      if (v.article === 'la' && v.gender !== 'f' && v.gender !== 'mf') err(d, `${v.id}: article la but gender ${v.gender}`);
       if (v.article === 'l’' && !/^[aeiouyhàâäéèêëîïôöùûüœæ]/i.test(v.fr)) err(d, `${v.id}: l’ before a consonant`);
       if ((v.article === 'le' || v.article === 'la') && /^[aeiouyàâäéèêëîïôöùûüœæ]/i.test(v.fr)) err(d, `${v.id}: ${v.article} before a vowel should be l’ (keep gender in “gender”)`);
     }
@@ -155,7 +155,8 @@ for (const day of days) {
     }
     if (e.type === 'order') {
       if (e.tokens.join('|') === e.answer.join('|')) err(d, `${s.id}: tokens are already in the right order`);
-      if (!E.gradeOrder(e.answer, e.answer)) err(d, `${s.id}: answer not graded correct`);
+      if (E.gradeOrder(e.answer, e.answer) !== 'correct') err(d, `${s.id}: answer not graded correct`);
+      (e.alts || []).forEach(a => { if (a.map(x => x.toLowerCase()).sort().join('|') !== e.tokens.map(x => x.toLowerCase()).sort().join('|')) err(d, `${s.id}: alternative order “${a.join(' ')}” does not use exactly the tokens`); });
     }
     if (e.type === 'match' && e.pairs.length < 3) warn(d, `${s.id}: only ${e.pairs.length} pairs`);
   }

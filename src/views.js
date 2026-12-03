@@ -268,7 +268,7 @@
       .filter(r => !q || (r.v.fr + ' ' + r.v.en + ' ' + r.v.vi).toLowerCase().indexOf(q) !== -1);
     out += `<h2 class="section">${t('vocab.notebook')}</h2><label class="sr" for="vq">${t('vocab.search')}</label><input type="search" id="vq" data-keep data-q="vq" placeholder="${h(t('vocab.search'))}" value="${h(A.ui$.vq || '')}" style="max-width:340px;margin-bottom:.8rem">
       <div class="scroll-x"><table><thead><tr><th>${t('vocab.word')}</th><th>${t('vocab.meaning')}</th><th>${t('vocab.state')}</th><th>${t('vocab.next')}</th><th>${t('vocab.source')}</th></tr></thead><tbody>
-      ${rows.map(r => `<tr><td lang="fr" class="fr-cell">${r.v.article ? (r.v.article === 'l’' ? 'l’' : r.v.article + ' ') : ''}${frt(r.v.fr)}${r.v.gender ? ` <span class="small muted">(${r.v.gender})</span>` : ''}</td><td>${h(A.exLang() === 'vi' ? r.v.vi : r.v.en)}</td>
+      ${rows.map(r => `<tr><td lang="fr" class="fr-cell">${r.v.article ? (r.v.article === 'l’' ? 'l’' : r.v.article + ' ') : ''}${frt(r.v.fr)}${r.v.gender ? ` <span class="small muted">(${r.v.gender === 'mf' ? 'm/f' : r.v.gender})</span>` : ''}</td><td>${h(A.exLang() === 'vi' ? r.v.vi : r.v.en)}</td>
         <td>${t('vstate.' + E.cardState(r.c, n))}</td><td>${r.c.due <= n ? t('vocab.now') : A.fmtDate(r.c.due)}</td><td class="small muted">${r.k.startsWith('ann:') ? t('vocab.fromReading') : t('vocab.fromLesson')}</td></tr>`).join('')}</tbody></table></div>`;
     return out;
   }

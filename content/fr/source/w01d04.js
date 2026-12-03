@@ -4,7 +4,7 @@ const { L, mcq, text, order, match, info, dictation, meta } = require('./_lib');
 const vocabulary = [
   { id: 'v-etudiant', fr: 'étudiant', pos: 'noun', gender: 'm', article: 'l’', plural: 'étudiants', ipa: 'e.ty.djɑ̃', en: 'student (male, university or adult learner)', vi: 'sinh viên, học viên (nam)',
     ex: { fr: 'Je suis étudiant.', en: 'I am a student.', vi: 'Tôi là sinh viên.' },
-    note: L('After être, French uses no article for a job or status: je suis étudiant (not “un étudiant”).', 'Sau être, tiếng Pháp không dùng mạo từ trước nghề nghiệp hay tư cách: je suis étudiant (không nói “un étudiant”).') },
+    note: L('To say what someone is (job or status) with être, French uses no article: je suis étudiant, elle est étudiante. With an article, say c’est: c’est un étudiant.', 'Để nói ai đó là gì (nghề nghiệp, tư cách) với être, tiếng Pháp không dùng mạo từ: je suis étudiant, elle est étudiante. Nếu có mạo từ, nói c’est: c’est un étudiant.') },
   { id: 'v-etudiante', fr: 'étudiante', pos: 'noun', gender: 'f', article: 'l’', plural: 'étudiantes', ipa: 'e.ty.djɑ̃t', en: 'student (female)', vi: 'sinh viên, học viên (nữ)',
     ex: { fr: 'Linh est étudiante.', en: 'Linh is a student.', vi: 'Linh là sinh viên.' },
     note: L('The added -e makes the t pronounced: [e.ty.djɑ̃t].', 'Chữ -e thêm vào làm chữ t được đọc: [e.ty.djɑ̃t].') },
@@ -75,14 +75,14 @@ const day = {
             ['je (j’)', L('I', 'tôi')], ['tu', L('you, one person, informal', 'bạn, một người, thân mật')], ['il / elle', L('he / she (also “it” for things)', 'anh ấy / cô ấy (cũng là “nó” cho đồ vật)')],
             ['on', L('we (informal), people in general', 'chúng ta (thân mật), người ta')], ['nous', L('we', 'chúng tôi, chúng ta')],
             ['vous', L('you, polite or plural', 'ông/bà, các bạn')], ['ils', L('they (men, or a mixed group)', 'họ (nam, hoặc nhóm có cả nam và nữ)')], ['elles', L('they (only women)', 'họ (toàn nữ)')]] },
-          { t: 'tip', text: L('A group of nine women and one man is ils. Elles is only for a group with no men at all.', 'Một nhóm chín nữ và một nam vẫn là ils. Elles chỉ dùng cho nhóm không có nam nào.') },
+          { t: 'tip', text: L('A group of nine women and one man is ils. For people, elles is only for a group with no men at all. (Later you will also use elles for things whose nouns are all feminine.)', 'Một nhóm chín nữ và một nam vẫn là ils. Với người, elles chỉ dùng cho nhóm không có nam nào. (Sau này bạn cũng dùng elles cho những vật mà danh từ đều giống cái.)') },
           { t: 'compare', text: L('Vietnamese chooses pronouns by age and relationship (anh, chị, em…). French il and elle only show grammatical gender, never age or respect.', 'Tiếng Việt chọn đại từ theo tuổi và quan hệ (anh, chị, em…). Il và elle trong tiếng Pháp chỉ cho biết giống, không cho biết tuổi tác hay sự kính trọng.') },
         ]),
         info('w01d04-g-i2', L('Être: to be', 'Être: là, thì, ở'), [
           { t: 'p', text: L('Être is irregular: each form must be learned. It is the most frequent verb in French, so it pays to know it by heart.', 'Être là động từ bất quy tắc: phải học thuộc từng dạng. Đây là động từ thông dụng nhất trong tiếng Pháp, nên rất đáng học thuộc lòng.') },
           { t: 'conj', verb: 'être', rows: etreRows },
           { t: 'p', text: L('Il, elle and on share one form: est. Ils and elles share another: sont. The s of ils and elles is silent before sont: [il sɔ̃].', 'Il, elle và on dùng chung một dạng: est. Ils và elles dùng chung dạng khác: sont. Chữ s của ils và elles không đọc trước sont: [il sɔ̃].') },
-          { t: 'tip', text: L('Link the sounds: il‿est [ilɛ], elle‿est [ɛlɛ], vous‿êtes [vuzɛt]. French joins a final consonant to the next vowel.', 'Nối âm: il‿est [ilɛ], elle‿est [ɛlɛ], vous‿êtes [vuzɛt]. Tiếng Pháp nối phụ âm cuối với nguyên âm tiếp theo.') },
+          { t: 'tip', text: L('Link the sounds: il‿est [ilɛ], elle‿est [ɛlɛ] — the [l] you already say moves onto the next vowel (enchaînement). vous‿êtes [vuzɛt] — the s, normally silent, is said [z] before the vowel (liaison).', 'Nối âm: il‿est [ilɛ], elle‿est [ɛlɛ] — âm [l] vốn đã đọc được nối sang nguyên âm sau (enchaînement). vous‿êtes [vuzɛt] — chữ s vốn không đọc, nay đọc [z] trước nguyên âm (liaison).') },
         ]),
         info('w01d04-g-i3', L('What follows être', 'Những gì đi sau être'), [
           { t: 'examples', rows: [
@@ -91,7 +91,7 @@ const day = {
             ['Nous sommes à Paris.', L('We are in Paris. (être à + town)', 'Chúng tôi đang ở Paris. (être à + thành phố)')],
             ['Vous êtes ici ?', L('Are you here?', 'Ông/bà ở đây à?')]] },
           { t: 'mistakes', rows: [
-            ['Je suis un étudiant.', 'Je suis étudiant.', L('No article after être for a job or status.', 'Không dùng mạo từ sau être trước nghề nghiệp, tư cách.')],
+            ['Je suis un étudiant.', 'Je suis étudiant.', L('To state a job or status with je suis / il est / elle est, use no article. With un or une, French says c’est un étudiant. (An article comes back when you describe the person — une étudiante sérieuse — later.)', 'Để nói nghề nghiệp, tư cách với je suis / il est / elle est, không dùng mạo từ. Với un hoặc une, tiếng Pháp nói c’est un étudiant. (Mạo từ xuất hiện lại khi miêu tả người đó — une étudiante sérieuse — ở bài sau.)')],
             ['Je suis habite à Lyon.', 'J’habite à Lyon.', L('habite is already a verb; don’t add suis.', 'habite đã là động từ; không thêm suis.')],
             ['Nous sont étudiants.', 'Nous sommes étudiants.', L('nous → sommes.', 'nous → sommes.')],
             ['On sommes ici.', 'On est ici.', L('on takes the il/elle form: on est.', 'on chia như il/elle: on est.')]] },
@@ -114,8 +114,8 @@ const day = {
           ['Nous', 'sommes', 'de', 'Hué,', 'mais', 'nous', 'habitons', 'à', 'Paris.'],
           L('Nous sommes de Hué, mais nous habitons à Paris. (habitons: the nous form of habiter — you will see -er verbs in week 4.)', 'Nous sommes de Hué, mais nous habitons à Paris. (habitons: dạng nous của habiter — bạn sẽ học động từ -er ở tuần 4.)'),
           ['habitons', 'Hué,', 'Nous', 'à', 'mais', 'sommes', 'Paris.', 'nous', 'de']),
-        text('w01d04-g-e12', 'grammar', 'etre', L('Translate: “They are here.” (a group of women)', 'Dịch: “Họ ở đây.” (một nhóm toàn nữ)'), ['Elles sont ici.'],
-          L('Elles sont ici. — elles for women only.', 'Elles sont ici. — elles cho nhóm toàn nữ.')),
+        text('w01d04-g-e12', 'grammar', 'etre', L('Translate: “They are here.” (a group of women)', 'Dịch: “Họ ở đây.” (một nhóm toàn nữ)'), ['Elles sont ici.', 'Elles sont là.'],
+          L('Elles sont ici. — elles for women only. (Elles sont là is also right: in speech là often means here.)', 'Elles sont ici. — elles cho nhóm toàn nữ. (Elles sont là cũng đúng: trong khẩu ngữ là thường có nghĩa là ở đây.)')),
       ],
     },
     {
@@ -157,7 +157,7 @@ const day = {
           glossary: [['Vous êtes d’où ?', L('Where are you from? (literally: you are from where?)', 'Bạn đến từ đâu? (nghĩa đen: bạn là từ đâu?)')]] },
         mcq('w01d04-l-q1', 'listening', 'introductions', L('Where is Linh from?', 'Linh đến từ đâu?'), ['Ho Chi Minh City', 'Lyon', 'Hanoi'], 2,
           L('Je suis de Hanoï. Lyon is where she lives now.', 'Je suis de Hanoï. Lyon là nơi cô ấy đang sống.'), { optionsVi: ['TP. Hồ Chí Minh', 'Lyon', 'Hà Nội'] }),
-        dictation('w01d04-l-dict1', 'Nous sommes étudiants.', L('Nous sommes étudiants. — -s on étudiants because there are several.', 'Nous sommes étudiants. — có -s ở étudiants vì có nhiều người.')),
+        dictation('w01d04-l-dict1', 'Nous sommes étudiants.', L('Nous sommes étudiants. — -s on étudiants because there are several (men, or a mixed group). Several women would be étudiantes, with the [t] pronounced: [etydjɑ̃t].', 'Nous sommes étudiants. — có -s ở étudiants vì có nhiều người (nam, hoặc nhóm có cả nam lẫn nữ). Nhiều nữ sẽ là étudiantes, có đọc âm [t]: [etydjɑ̃t].')),
         dictation('w01d04-l-dict2', 'Vous êtes d’où ?', L('Vous êtes d’où ? — ê in êtes, ù in où, apostrophe in d’.', 'Vous êtes d’où ? — ê trong êtes, ù trong où, dấu nháy trong d’.')),
       ],
     },
@@ -193,7 +193,7 @@ const day = {
         mcq('w01d04-c2', 'grammar', 'presenting', L('Review from day 3: how do you ask “Who is that?”', 'Ôn ngày 3: hỏi “Đó là ai?” thế nào?'), ['Qui est-ce ?', 'C’est qui est ?', 'Qui sont ?'], 0,
           L('Qui est-ce ?', 'Qui est-ce ?')),
         text('w01d04-c3', 'grammar', 'etre', L('Translate: “He is a student and he lives here.” Use il est and il habite.', 'Dịch: “Anh ấy là sinh viên và anh ấy sống ở đây.” Dùng il est và il habite.'),
-          ['Il est étudiant et il habite ici.'], L('Il est étudiant et il habite ici. — no article before étudiant.', 'Il est étudiant et il habite ici. — không có mạo từ trước étudiant.')),
+          ['Il est étudiant et il habite ici.'], L('Il est étudiant et il habite ici. — no article before étudiant when you say what he is (with an article: c’est un étudiant).', 'Il est étudiant et il habite ici. — không có mạo từ trước étudiant khi nói anh ấy là gì (có mạo từ thì nói: c’est un étudiant).')),
       ],
     },
   ],

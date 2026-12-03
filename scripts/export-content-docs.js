@@ -21,7 +21,7 @@ function answerOf(ex) {
   switch (ex.type) {
     case 'mcq': return `**${ex.options[ex.answer]}** (option ${ex.answer + 1} of ${ex.options.length}: ${ex.options.join(' · ')})`;
     case 'text': return ex.accepted.map(a => `**${a}**`).join(' or ');
-    case 'order': return `**${ex.answer.join(' ')}**`;
+    case 'order': return [ex.answer, ...(ex.alts || [])].map(a => `**${a.join(' ')}**`).join(' or ');
     case 'match': return ex.pairs.map(p => `${p[0]} = ${en(p[1])}`).join('; ');
     default: return '';
   }
@@ -90,7 +90,7 @@ for (const [week, list] of Object.entries(byWeek)) {
     if (d.vocabulary.length) {
       md += `\n### Vocabulary\n\n| French | Gender | Plural | IPA | English | Vietnamese | Example |\n|---|---|---|---|---|---|---|\n`;
       d.vocabulary.forEach(v => {
-        md += `| ${esc((v.article && v.article !== 'les' ? (v.article === 'l’' ? 'l’' : v.article + ' ') : '') + v.fr)} | ${v.gender || '—'} | ${esc(v.plural || '—')} | [${esc(v.ipa)}] | ${esc(v.en)} | ${esc(v.vi)} | ${esc(v.ex.fr)} |\n`;
+        md += `| ${esc((v.article && v.article !== 'les' ? (v.article === 'l’' ? 'l’' : v.article + ' ') : '') + v.fr)} | ${v.gender === 'mf' ? 'm/f' : v.gender || '—'} | ${esc(v.plural || '—')} | [${esc(v.ipa)}] | ${esc(v.en)} | ${esc(v.vi)} | ${esc(v.ex.fr)} |\n`;
         vocabIndex.push({ fr: v.fr, article: v.article, gender: v.gender, en: v.en, vi: v.vi, where: `W${week} D${d.day}` });
       });
     }

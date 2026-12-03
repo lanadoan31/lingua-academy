@@ -19,8 +19,8 @@ const day = {
       steps: [
         info('w01d06-g-sum', L('Week 1 at a glance', 'Tuần 1 tóm tắt'), [
           { t: 'objective', text: L('Read the summary, then test yourself. Anything you get wrong goes to your mistake notebook.', 'Đọc phần tóm tắt, rồi tự kiểm tra. Câu nào sai sẽ vào sổ lỗi sai của bạn.') },
-          { t: 'conj', verb: 'être', rows: [['je suis', 'ʒə sɥi', L('I am', 'tôi là')], ['tu es', 'ty ɛ', L('you are', 'bạn là')], ['il / elle / on est', 'il ɛ', L('he / she / we are', 'anh ấy / cô ấy / chúng ta là')],
-            ['nous sommes', 'nu sɔm', L('we are', 'chúng tôi là')], ['vous êtes', 'vu.z‿ɛt', L('you are', 'ông/bà/các bạn là')], ['ils / elles sont', 'il sɔ̃', L('they are', 'họ là')]] },
+          { t: 'conj', verb: 'être', rows: [['je suis', 'ʒə sɥi', L('I am', 'tôi là')], ['tu es', 'ty ɛ', L('you are', 'bạn là')], ['il / elle / on est', 'i.l‿ɛ · ɛ.l‿ɛ · ɔ̃.n‿ɛ', L('he / she / we are', 'anh ấy / cô ấy / chúng ta là')],
+            ['nous sommes', 'nu sɔm', L('we are', 'chúng tôi là')], ['vous êtes', 'vu.z‿ɛt', L('you are', 'ông/bà/các bạn là')], ['ils / elles sont', 'il sɔ̃ · ɛl sɔ̃', L('they are', 'họ là')]] },
           { t: 'conj', verb: 's’appeler', rows: [['je m’appelle', 'ʒə ma.pɛl', L('my name is', 'tôi tên là')], ['tu t’appelles', 'ty ta.pɛl', L('your name is', 'bạn tên là')], ['vous vous appelez', 'vu vu.z‿a.ple', L('your name is', 'ông/bà tên là')]] },
           { t: 'list', items: [
             L('tu for one friend; vous for one person politely, or for several people.', 'tu cho một người bạn; vous cho một người một cách lịch sự, hoặc cho nhiều người.'),
@@ -124,7 +124,7 @@ const day = {
           { t: 'p', text: L('Eight quick questions on the whole week. Aim for at least six correct. This is a self-check for practice, not an official test: the result helps you decide what to revise before week 2.', 'Tám câu hỏi nhanh về cả tuần. Hãy cố gắng đúng ít nhất sáu câu. Đây là bài tự kiểm tra để luyện tập, không phải bài thi chính thức: kết quả giúp bạn quyết định cần ôn gì trước tuần 2.') },
         ]),
         mcq('w01d06-c1', 'vocabulary', 'greetings', L('You meet your neighbour, an older lady, at 9 a.m. What do you say?', 'Bạn gặp bà hàng xóm lớn tuổi lúc 9 giờ sáng. Bạn nói gì?'), ['Bonjour, madame !', 'Salut !', 'Bonsoir, madame !'], 0, L('Daytime and polite: Bonjour, madame !', 'Ban ngày và lịch sự: Bonjour, madame !')),
-        text('w01d06-c2', 'grammar', 's-appeler', L('Translate (polite): “What is your name?”', 'Dịch (lịch sự): “Ông/bà tên là gì?”'), ['Comment vous appelez-vous ?', 'Vous vous appelez comment ?'],
+        text('w01d06-c2', 'grammar', 's-appeler', L('Translate (polite): “What is your name?”', 'Dịch (lịch sự): “Ông/bà tên là gì?”'), ['Comment vous appelez-vous ?', 'Vous vous appelez comment ?', 'Comment est-ce que vous vous appelez ?', 'Comment vous vous appelez ?', 'Quel est votre nom ?', 'Comment vous nommez-vous ?'],
           L('Comment vous appelez-vous ? or, in everyday speech, Vous vous appelez comment ?', 'Comment vous appelez-vous ? hoặc, trong khẩu ngữ, Vous vous appelez comment ?')),
         text('w01d06-c3', 'grammar', 'etre', L('Complete: Nous ___ de Hué.', 'Hoàn thành: Nous ___ de Hué.'), ['sommes'], L('nous sommes', 'nous sommes'), { frame: 'Nous ___ de Hué.' }),
         mcq('w01d06-c4', 'pronunciation', 'alphabet', L('Someone spells: [ʒi]. Which letter is it?', 'Ai đó đánh vần: [ʒi]. Đó là chữ nào?'), ['G', 'J', 'I'], 1, L('J = [ʒi]; G = [ʒe].', 'J = [ʒi]; G = [ʒe].')),

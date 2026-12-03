@@ -826,3 +826,38 @@ Not lesson content, logged for traceability. `prog.officialNone` and `delf.intro
 
 Found by the NFC check of the Carnet de Paris typography work. The English title of `w29d05-pron` read « [jã] » (Latin a + combining tilde, also not NFC); the Vietnamese title and the rest of the course write « y en » as [jɑ̃] (back ɑ with tilde). English title corrected to « Pronunciation: [zi], [jɑ̃], and three little beats ». No ID changed.
 
+
+## External review by ChatGPT — Week 1 (2026-12-03)
+
+The owner ran the review pack (`docs/review/chatgpt-content/`) through ChatGPT and returned 30 rows for Week 1. Claude checked every row as a French teacher before changing anything: 23 accepted (some reworded), 7 rejected. Two app changes came out of it: order exercises can now accept other correct word orders (`alts`), and nouns can be marked masculine-or-feminine (`gender: 'mf'`, e.g. *collègue*). Conjugation tables whose rows group several pronouns now say that the IPA is for the first pronoun.
+
+| # | ID | Verdict | What changed / why rejected |
+|---|---|---|---|
+| 1 | w01d01 v-cava | Accepted | *Ça va ?* is everyday, mostly informal, also fine with vous. |
+| 2 | w01d01 g-i (formula) | Accepted | Formula now shows that s’appeler keeps its pronoun: *Comment tu t’appelles ?* |
+| 3 | w01d01 g-i5 | Accepted | *Salut* is informal (friends, family, a group of friends), not only « people you say tu to ». |
+| 4 | w01d01-g-e11 | Accepted | Also accepted: *Je suis Minh*, *Moi, c’est Minh*, *Mon nom est Minh*. |
+| 5 | w01d01-p-s2 | Accepted | Liaison is compulsory between vous and its verb (not « before any vowel »). |
+| 6 | w01d01-c4 | Accepted | *Tu t’appelles comment ?* accepted as an alternative order. |
+| 7 | w01d02 v-votre | Accepted | votre = with vous, one person politely or several people. |
+| 8–9 | w01d02 alphabet groups | Accepted | « ending in [a]/[i] » → « with the sound [a]/[i] » (H, X, Y do not end in that sound). |
+| 10 | w01d02 tréma | Accepted | The vowel is pronounced on its own, not as part of a letter group: Noël, maïs. |
+| 11 | w01d02-c2 | Accepted | *Ça s’écrit comment ?* accepted as an alternative order. |
+| 12 | w01d02-c3 | Rejected | *Je comprends pas* (dropped ne) and *je (ne) pige pas* are colloquial; the course teaches standard negation here. *Je ne saisis pas* is not a natural A1 equivalent. |
+| 13 | w01d03 v-collegue | Accepted | Gender now m/f. |
+| 14 | w01d03-g-e3 | Accepted (partly) | Also accepted: *C’est qui ?*, *Qui c’est ?* (« Qui est cette personne ? » means « who is this person », not required). |
+| 15 | w01d04 elles | Accepted | For people, elles = no men at all; later also for all-feminine nouns. |
+| 16 | w01d04 linking | Accepted | il‿est / elle‿est = enchaînement; vous‿êtes = liaison. |
+| 17 | w01d04-v-e1 | Rejected | *Linh est une étudiante* is not the idiomatic way to state a status; teachers correct it to *Linh est étudiante* or *C’est une étudiante*. Keeping it as a distractor is sound. |
+| 18 | w01d04 « What follows être » | Accepted (reworded) | Rule made precise: no article when saying what someone is; with un/une say *c’est*; an article returns with a description (*une étudiante sérieuse*). |
+| 19 | w01d04 mistakes row | Rejected as a correction, explanation refined | *Je suis un étudiant* stays in « Not this » (the suggested « Je suis un étudiante » is itself wrong); the explanation now gives *c’est un étudiant* and the descriptive exception. |
+| 20 | w01d04-g-e10 | Rejected | Same reasoning as 17. |
+| 21 | w01d04-g-e12 | Accepted | *Elles sont là.* accepted. |
+| 22 | w01d04-l-dict1 | Accepted | Explanation mentions mixed groups and *étudiantes* [etydjɑ̃t]. |
+| 23 | w01d04-c3 | Explanation refined; extra answer rejected | *Il est un étudiant* is not accepted (same reasoning as 17). |
+| 24 | w01d05-g-e4 | Accepted | Also accepted: *D’où tu es ?, D’où es-tu ?, D’où est-ce que tu es ?, Tu viens d’où ?, D’où tu viens ?, D’où viens-tu ?, D’où est-ce que tu viens ?* |
+| 25 | w01d05 stress tip | Accepted | *Lyon* [ljɔ̃] is one syllable; example now *bon-JOUR*. |
+| 26 | w01d05-s1 | Accepted | Prompt audio is now just *Salut !*; the model asks the name back. |
+| 27–28 | w01d06 être table IPA | Accepted | Row shows [i.l‿ɛ · ɛ.l‿ɛ · ɔ̃.n‿ɛ] and [il sɔ̃ · ɛl sɔ̃]. |
+| 29 | w01d06-g-e7 | Rejected | Same reasoning as 17. |
+| 30 | w01d06-c2 | Accepted | Also accepted: *Comment est-ce que vous vous appelez ?, Comment vous vous appelez ?, Quel est votre nom ?, Comment vous nommez-vous ?* (very formal, but correct). |

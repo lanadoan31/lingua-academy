@@ -4,8 +4,9 @@ const mcq = (id, competency, topic, prompt, options, answer, explanation, extra 
   ({ id, kind: 'ex', ex: { type: 'mcq', competency, topic, prompt, options, answer, explanation, ...extra } });
 const text = (id, competency, topic, prompt, accepted, explanation, extra = {}) =>
   ({ id, kind: 'ex', ex: { type: 'text', competency, topic, prompt, accepted, explanation, ...extra } });
-const order = (id, competency, topic, prompt, answer, explanation, shuffle) =>
-  ({ id, kind: 'ex', ex: { type: 'order', competency, topic, prompt, tokens: shuffle || [...answer].reverse(), answer, explanation } });
+// extra.alts: other word orders that are also correct French (graded correct too).
+const order = (id, competency, topic, prompt, answer, explanation, shuffle, extra = {}) =>
+  ({ id, kind: 'ex', ex: { type: 'order', competency, topic, prompt, tokens: shuffle || [...answer].reverse(), answer, explanation, ...extra } });
 const match = (id, competency, topic, prompt, pairs, explanation) =>
   ({ id, kind: 'ex', ex: { type: 'match', competency, topic, prompt, pairs, explanation } });
 const info = (id, heading, blocks) => ({ id, kind: 'info', heading, blocks });

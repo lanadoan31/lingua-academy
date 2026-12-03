@@ -23,6 +23,8 @@ test('normalisation keeps meaningful distinctions', () => {
 test('sentence ordering is exact', () => {
   assert.equal(E.gradeOrder(['Comment', 'tu', 't’appelles', '?'], ['Comment', 'tu', 't’appelles', '?']), 'correct');
   assert.equal(E.gradeOrder(['tu', 'Comment', 't’appelles', '?'], ['Comment', 'tu', 't’appelles', '?']), 'incorrect');
+  assert.equal(E.gradeOrder(['tu', 't’appelles', 'Comment', '?'], ['Comment', 'tu', 't’appelles', '?'], [['Tu', 't’appelles', 'comment', '?']]), 'correct', 'an alternative order is accepted');
+  assert.equal(E.gradeOrder(['t’appelles', 'Tu', 'comment', '?'], ['Comment', 'tu', 't’appelles', '?'], [['Tu', 't’appelles', 'comment', '?']]), 'incorrect');
 });
 
 test('FSRS: first review sets stability by rating and schedules', () => {

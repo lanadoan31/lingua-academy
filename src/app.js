@@ -305,7 +305,7 @@
     let res, shown;
     if (ex.type === 'mcq') { res = given === ex.answer ? 'correct' : 'incorrect'; shown = ex.options[given]; }
     else if (ex.type === 'text') { res = E.gradeText(given, ex.accepted); shown = given; }
-    else if (ex.type === 'order') { res = E.gradeOrder(given, ex.answer); shown = given.join(' '); }
+    else if (ex.type === 'order') { res = E.gradeOrder(given, ex.answer, ex.alts); shown = given.join(' '); }
     if (res === 'empty') return;
     P.ans[k] = Object.assign(P.ans[k] || {}, { given, res, final: true });
     // Placement answers are not lesson practice: they do not count as competency evidence or fill the Mistake Notebook.
