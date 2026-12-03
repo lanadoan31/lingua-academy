@@ -62,6 +62,8 @@ Rendering is string templates: each state change calls `render()`, which rebuild
 | `mocks` | DELF practice mock results (added 2026-12-02; default `[]`): `id`, `mock` (`mock1`/`mock2`, see `E.MOCKS`), `at`, `listening`/`reading` `{c, a, total, score}` (/25 from first answers), `writing`/`speaking` `null` until self-scored, then `{score, criteria, self: true, at}`. Totals from `E.mockTotals`; complete mocks feed `E.delfReadiness`. |
 | `placements` | Placement test results (added 2026-12-02; default `[]`): `id`, `at`, `bands` (`{level, c, a, total, passed}` per level taken), `level` (suggested start, a `LEVEL_START_WEEK` key). Placement answers are not recorded in `stats` or `mistakes`. The items come from `LINGUA_CONTENT.placement`, built from `content/fr/source/_placement.js`. |
 | `extensions` | Personal review weeks (added 2026-12-02; default `[]`): `id`, `from` (assessment result id), `week`, `at`, `sessions` (`{focus: {topic}|{comp}, ids, done}`), built by `makeExtension()` with `E.buildExtension` from the graded steps of `E.assessmentScope(week, tag)`. Optional study: not in the planner or the roadmap. |
+| `backup` | `{ lastAt, snoozedUntil, tipSeen }` (added 2026-12-03; default in `blank()`): last progress-file download, « Not now » snooze (14 days), iPhone Home Screen tip seen. `E.backupDue` decides the Today reminder. |
+| `prefs.name` | Optional name from onboarding step 3 or Preferences (≤ 40 characters), used only in the Today greeting. |
 | `events` | Last 1,500 events (attempts, reviews, completions) for analytics. |
 | `active` | The unfinished lesson, for resume. Not included in progress files. |
 

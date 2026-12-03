@@ -41,7 +41,7 @@ with sync_playwright() as p:
         pg = b.new_page(viewport={'width': 390, 'height': 844}, color_scheme=scheme)
         pg.on('pageerror', lambda e: errors.append(str(e)))
         pg.goto(URL); scan(pg, scheme + ' landing')
-        for i in range(8): pg.click('[data-act="onbNext"]'); scan(pg, f'{scheme} onboarding {i + 1}')
+        for i in range(9): pg.click('[data-act="onbNext"]'); scan(pg, f'{scheme} onboarding {i + 1}')
         pg.click('[data-act="onbFinish"]')
         pg.evaluate("""() => { const A = window.__LA;
           A.S.assessments.push({ id: 'r1', week: 4, dayId: 'fr-a1-w04-d06', at: Date.now(), c: 10, a: 20, total: 20, pct: 0.5, coverage: 1, complete: true, passed: false, skills: { grammar: { c: 5, a: 10, pct: 0.5 } }, weak: [{ topic: 'grammar', n: 3 }] });
@@ -78,7 +78,7 @@ with sync_playwright() as p:
     pg = b.new_page(viewport={'width': 1280, 'height': 900})
     pg.on('pageerror', lambda e: errors.append(str(e)))
     pg.goto(URL)
-    for i in range(8): tab_to(pg, '[data-act="onbNext"]'); pg.keyboard.press('Enter')
+    for i in range(9): tab_to(pg, '[data-act="onbNext"]'); pg.keyboard.press('Enter')
     tab_to(pg, '[data-act="onbFinish"]'); pg.keyboard.press('Enter')
     pg.reload(); pg.wait_for_selector('main')
     pg.keyboard.press('Tab'); assert pg.evaluate("document.activeElement.classList.contains('sr') && document.activeElement.getAttribute('href') === '#main'"), 'skip link is not the first stop'

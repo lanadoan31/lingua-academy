@@ -6,11 +6,24 @@
 - **Public site:** https://lanadoan31.github.io/lingua-academy/ (GitHub Pages from the `gh-pages` branch, refreshed automatically on every push that changes `dist/`).
 - **App:** complete and working; see `docs/FEATURES.md`. `dist/index.html` (663 KB) loads each week’s lessons on demand from `dist/content/`; `dist/lingua-academy-single.html` (6164 KB) is the self-contained version. Learners can download and restore their progress as a file.
 - **Content:** Weeks 1–52 authored and AI-reviewed — the whole course, 312 of 312 sessions (A1, A2, B1, B2 and the DELF B2 preparation); Weeks 1–34 also have additive « Coin culture » steps. Teacher-reviewed: 0. **From Week 35 the owner’s French-culture-first rule applies** (CLAUDE.md); Weeks 1–34 get additive « Coin culture » steps after Week 52 (TASKS.md).
-- **Tests (last run 2026-12-02, after the small quality items):** see the latest entry below.
+- **Tests (last run 2026-12-03, after device saving and the name step):** see the latest entry below.
 - **Continuing in a new session:** the automatic session chain hit its depth limit; the owner can start a new session with the message in `docs/CONTINUE.md`.
 - **Next:** all planned features that need no decision from the owner are done (2026-12-02): scored assessments, DELF mock exams, placement test, review (extension) weeks, offline/installable app, calendar reminders, Reading Library, accessibility audit, small quality items. What remains needs the owner or a person — see `TASKS.md`: teacher review, real-device and screen-reader tests, the replanning decision, sending problem reports, push reminders/accounts/servers, the stack port, the original specification.
 
 ## History (newest first)
+
+## 2026-12-03 — Progress kept on the device (no accounts yet) and an optional name
+
+The owner asked for sign-up / sign-in, then decided to let people try for free first. Accounts are postponed (plan recorded in `TASKS.md` §5); device-only saving was made safer instead:
+- The app asks the browser to protect its data from automatic clean-up (`navigator.storage.persist()`, after onboarding and on each start); Preferences → « Your data » says whether the browser agreed, and when the last copy file was downloaded.
+- Today suggests « Keep a copy of your progress » after 6 completed sessions or a week since the last copy (`E.backupDue`), with *Download my progress* and *Not now* (14 days).
+- iPhone/iPad Safari (not added to the Home Screen): a one-time tip on Today, and in Preferences, to add the app to the Home Screen, since Safari can clear site data after about a week without a visit.
+- New optional onboarding step 3, « What should we call you? » (Skip/Next), name editable in Preferences; Today greets « Bonjour, <name>. ». Onboarding now has 9 steps; all browser tests updated.
+- The onboarding note said reminders « will arrive with the installable app »; it now points to the calendar file in Preferences.
+- New `docs/PRIVACY.md`. New saved field `backup` (default in `blank()`, no migration needed); `prefs.name`.
+- Tests: 1 new unit test (`backupDue`); new `tests/e2e/device.py` (name, progress kept across a browser restart with a persistent profile, persistence request and status, reminder snooze and download, iPhone tip, en/vi, phone width).
+
+Tests actually run: `npm run build` (0 errors; QA 312 days, 0 errors, 1 explained warning; i18n OK, 737 keys), `npm test` (35 passed), `npm run test:e2e` with `CHROMIUM_PATH` (flow.py on both builds, week.py all 312 days with 0 wrong grades and 0 page errors, loading.py, data.py, assess.py, mock.py, placement.py, pwa.py, ics.py, reading.py, a11y.py with 0 axe violations, the new device.py) — all passed, exit code 0 (checked before committing).
 
 ## 2026-12-02 — Small quality items
 

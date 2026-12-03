@@ -57,7 +57,8 @@ From about Week 20 on, reading and listening texts get longer; keep each session
 ## 5. Larger options *(owner)*
 
 - [ ] Port to the original target stack: Next.js App Router + React + strict TypeScript + Tailwind + shadcn/ui + Zod + next-intl; Dexie/IndexedDB; Vitest, Testing Library, Playwright, axe; Vercel Hobby. Must keep the same UI and behaviour, all content IDs and progress data. Port `src/engine.js` and its tests first; content stays as JSON validated by Zod schemas.
-- [ ] Optional accounts and sync (Supabase with row-level security), with guest mode still working without credentials.
+- [ ] Optional accounts and sync — **postponed by the owner on 2026-12-03** (try-for-free first; progress is kept on the device, with a backup reminder). Plan when needed: Supabase free tier via plain `fetch` (no SDK), email + password with reset, offered on the first screen but skippable, session remembered on the device, cloud copy = the existing progress file (`E.exportState` / `E.readProgressFile`), upload on save, and a choice screen when device and account both changed. Needs the owner to create the Supabase project.
+- [x] Device saving made safer (2026-12-03): the browser is asked to keep the data (`navigator.storage.persist`), Preferences shows whether it agreed, Today suggests a copy file after 6 sessions or a week, iPhone Safari gets the Home Screen tip; optional name in onboarding.
 
 ## Done (for reference)
 

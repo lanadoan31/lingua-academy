@@ -14,7 +14,7 @@ def run(width, height, shots):
         pg.on('pageerror', lambda e: errors.append(str(e)))
         pg.on('console', lambda m: errors.append(m.text) if m.type == 'error' and 'fonts' not in m.text and 'ERR_' not in m.text else None)
         pg.goto(URL)
-        for _ in range(8):  # landing + steps 1-7
+        for _ in range(9):  # landing + steps 1-8
             pg.click('[data-act="onbNext"]')
         assert 'Your roadmap' in pg.inner_text('main')
         if shots: pg.screenshot(path=f'/tmp/shot-roadmap-{width}.png', full_page=True)

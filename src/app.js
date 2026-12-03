@@ -53,7 +53,7 @@
 
   // ---------------- State & persistence ----------------
   let storageOK = true;
-  function blank() { return { schema: 1, prefs: null, progress: {}, cards: {}, stats: {}, mistakes: {}, plans: {}, log: {}, completedDays: {}, writing: [], speaking: [], external: [], reports: [], events: [], assessments: [], mocks: [], placements: [], extensions: [], active: null }; }
+  function blank() { return { schema: 1, prefs: null, progress: {}, cards: {}, stats: {}, mistakes: {}, plans: {}, log: {}, completedDays: {}, writing: [], speaking: [], external: [], reports: [], events: [], assessments: [], mocks: [], placements: [], extensions: [], backup: { lastAt: null, snoozedUntil: null, tipSeen: false }, active: null }; }
   function load() { try { const r = localStorage.getItem(KEY); if (r) return Object.assign(blank(), JSON.parse(r)); } catch (e) { storageOK = false; } return blank(); }
   let S = load();
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); storageOK = true; } catch (e) { storageOK = false; } }
@@ -328,6 +328,22 @@
     return ensureWeeks(startupWeeks()).catch(() => { loadError = true; });
   }
 
+  // ---------------- Keeping progress on this device ----------------
+  // No account: progress lives in this browser. Ask it to exempt the site from automatic clean-up
+  // (granted silently by most browsers for engaged or installed sites). Safari on iPhone/iPad may still clear
+  // a website's data after about a week without a visit unless it is added to the Home Screen.
+  const storage = { persisted: null,
+    iosBrowser: (/iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1))
+      && !(window.matchMedia && matchMedia('(display-mode: standalone)').matches) && navigator.standalone !== true };
+  function askPersist() {
+    try {
+      if (!navigator.storage || !navigator.storage.persist) return;
+      navigator.storage.persisted().then(p => p || navigator.storage.persist())
+        .then(v => { storage.persisted = !!v; if (route === 'preferences' && !P) render(); }).catch(() => {});
+    } catch (e) { /* not supported */ }
+  }
+  if (S.prefs) askPersist();
+
   // ---------------- Offline / installable app ----------------
   // Only the split build served over http(s) registers the service worker (dist/sw.js). Opened from disk, or as the
   // single-file build, the app works as before: from file:// a manifest link or a service worker would only fail.
@@ -342,7 +358,7 @@
 
   // ---------------- Exports for the view module ----------------
   window.__LA = {
-    get loading() { return loading; }, get loadError() { return loadError; }, set loadError(v) { loadError = v; }, ready, ensureWeeks, LOADED, WEEKS, replaceState, pwa,
+    get loading() { return loading; }, get loadError() { return loadError; }, set loadError(v) { loadError = v; }, ready, ensureWeeks, LOADED, WEEKS, replaceState, pwa, storage, askPersist,
     get S() { return S; }, set S(v) { S = v; }, get P() { return P; }, set P(v) { P = v; }, get onb() { return onb; }, set onb(v) { onb = v; },
     get route() { return route; }, set route(v) { route = v; }, ui$, C, E, M, DAYS, STEP, ACT, VOCAB, LEVELS, LEVEL_LABEL, TOTAL_SESSIONS, AU, REC,
     get storageOK() { return storageOK; }, save, blank, uid, logEvent, t, tu, tx, h, frt, now, today, fmtMin, fmtDate, fmtDue, icon, audioBtns, audioRef, speak, pickVoice,

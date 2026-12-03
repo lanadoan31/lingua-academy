@@ -14,7 +14,7 @@ with sync_playwright() as p:
     pg.on('pageerror', lambda e: errors.append(str(e)))
     pg.on('console', lambda m: errors.append(m.text) if m.type == 'error' and 'fonts' not in m.text and 'ERR_' not in m.text else None)
     pg.goto(URL)
-    for _ in range(8):
+    for _ in range(9):
         if pg.locator('[data-act="onbLevel"][data-v="unsure"]').count():
             pg.click('[data-act="onbLevel"][data-v="unsure"]')
             assert 'short placement test' in pg.inner_text('main')

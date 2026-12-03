@@ -17,7 +17,10 @@
       const url = URL.createObjectURL(new Blob([json], { type: 'application/json' }));
       const link = document.createElement('a'); link.href = url; link.download = 'lingua-academy-progress-' + A.today() + '.json';
       document.body.appendChild(link); link.click(); link.remove(); setTimeout(() => URL.revokeObjectURL(url), 2000);
+      S().backup = Object.assign({}, S().backup, { lastAt: Date.now(), snoozedUntil: null }); A.save(); render();
     },
+    backupLater() { S().backup = Object.assign({}, S().backup, { snoozedUntil: Date.now() + 14 * 864e5 }); A.save(); render(); },
+    iosTipDone() { S().backup = Object.assign({}, S().backup, { tipSeen: true }); A.save(); render(); },
     downloadIcs() {
       const p = S().prefs, web = /^https?:$/.test(location.protocol) ? location.href.split('#')[0] : '';
       const ics = A.E.icsCalendar({ days: p.days, time: p.time, minutes: p.minutes, startDate: A.today(), examDate: p.examDate, now: Date.now(),
@@ -219,9 +222,9 @@
     onbFinish() {
       const o = A.onb;
       S().prefs = { ui: o.ui, expl: o.expl, startLevel: o.startLevel, placementRequested: o.notSure, goals: o.goals, target: o.target, minutes: o.minutes, days: o.days,
-        time: o.time, tz: o.tz, examDate: o.examDate, theme: 'system', font: 1, voice: null, createdAt: Date.now() };
+        time: o.time, tz: o.tz, examDate: o.examDate, name: (o.name || '').trim().slice(0, 40), theme: 'system', font: 1, voice: null, createdAt: Date.now() };
       A.logEvent('onboarded', { start: o.startLevel, target: o.target });
-      A.save(); A.onb = null; A.route = 'today'; location.hash = 'today'; render(); A.focusMain();
+      A.save(); A.onb = null; A.route = 'today'; location.hash = 'today'; render(); A.focusMain(); A.askPersist();
       const pos = A.position(); if (pos) A.ensureWeeks([pos.week]).catch(() => {});
     },
   };
@@ -249,7 +252,7 @@
     if (el.hasAttribute && el.hasAttribute('data-import')) { if (el.files && el.files[0]) readImport(el.files[0]); return; }
     if (el.dataset.pref) {
       const p = S().prefs, k = el.dataset.pref; let v = el.value;
-      if (k === 'minutes') v = +v; if (k === 'font') v = +v;
+      if (k === 'minutes') v = +v; if (k === 'font') v = +v; if (k === 'name') v = v.trim().slice(0, 40);
       p[k] = v;
       if (k === 'voice') A.pickVoice();
       if (k === 'minutes' || k === 'startLevel' || k === 'tz') A.getPlan(true);
@@ -258,6 +261,11 @@
   });
   document.addEventListener('input', e => {
     const el = e.target;
+    if (el.dataset.onb && A.onb && el.type === 'text') {
+      A.onb[el.dataset.onb] = el.value;
+      const nx = document.querySelector('[data-act="onbNext"]'); // « Skip » becomes « Next » as soon as a name is typed
+      if (nx && el.id === 'onb-name') nx.textContent = A.t(el.value.trim() ? 'player.next' : 'onb.skip');
+    }
     if (el.dataset.bind && A.P) {
       const a = A.P.ans[el.dataset.bind] || (A.P.ans[el.dataset.bind] = {});
       a.text = el.value; A.persistP();

@@ -55,8 +55,13 @@
     const plan = A.getPlan(), pos = plan.position;
     const fd = new Intl.DateTimeFormat('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: tz() }).format(new Date());
     const p = S().prefs;
-    let out = `<section class="hero"><p class="hero-date" lang="fr">${h(fd)}</p><h1 lang="fr">Bonjour.</h1>
+    let out = `<section class="hero"><p class="hero-date" lang="fr">${h(fd)}</p><h1 lang="fr">Bonjour${p.name ? ', ' + h(p.name) : ''}.</h1>
       <p class="muted">${t('today.sub', { level: LEVEL_LABEL[p.startLevel], target: LEVEL_LABEL[p.target], week: pos ? pos.week : '—' })}</p></section>`;
+    const bk = S().backup || {};
+    if (!S().active && E.backupDue({ completed: Object.values(S().completedDays), lastAt: bk.lastAt, snoozedUntil: bk.snoozedUntil, now: Date.now() }))
+      out += `<div class="card" style="margin-top:1.4rem"><div class="label">${t('backup.label')}</div><h3 style="margin:.2rem 0">${t('backup.title')}</h3><p class="small muted">${t('backup.body')}</p>
+        <div class="row"><button class="btn primary" data-act="exportProgress">${t('pref.export')}</button><button class="btn" data-act="backupLater">${t('backup.later')}</button></div></div>`;
+    if (A.storage.iosBrowser && !bk.tipSeen) out += `<div class="notice" style="margin-top:1.4rem">${t('storage.ios')} <button class="btn small" data-act="iosTipDone">${t('backup.gotIt')}</button></div>`;
     if (p.placementRequested && !S().placements.length && !S().active) out += `<div class="card" style="margin-top:1.4rem;border-color:var(--gold)"><div class="label">${t('place.label')}</div><h3 style="margin:.2rem 0">${t('place.title')}</h3><p class="small muted">${t('place.body')}</p><button class="btn primary" data-act="startPlacement">${t('place.start')}</button></div>`;
     if (S().active) {
       const act = S().active, item = act.queue[act.qi];
@@ -429,6 +434,7 @@
     const p = S().prefs;
     let out = pageHead(t('nav.preferences'), t('pref.intro'));
     out += `<div class="grid g2"><div class="card">
+      <label class="field"><span>${t('pref.name')}</span><input type="text" id="pf-name" data-pref="name" maxlength="40" autocomplete="given-name" value="${h(p.name || '')}"></label>
       <label class="field"><span>${t('pref.ui')}</span>${sel('ui', p.ui, [['en', 'English'], ['vi', 'Tiếng Việt']])}</label>
       <label class="field"><span>${t('pref.expl')}</span>${sel('expl', p.expl, [['en', 'English'], ['vi', 'Tiếng Việt']])}</label>
       <label class="field"><span>${t('pref.theme')}</span>${sel('theme', p.theme, [['system', t('pref.system')], ['light', t('pref.light')], ['dark', t('pref.dark')]])}</label>
@@ -448,6 +454,8 @@
       <button class="btn" data-act="downloadIcs" ${p.days.length ? '' : 'disabled'}>${t('pref.icsDownload')}</button><p class="small muted">${t('pref.icsNote')}</p></div>`;
     out += `<div class="card section"><h3>${t('pwa.title')}</h3><p class="muted">${A.pwa.ready ? t('pwa.ready') : A.pwa.supported ? t('pwa.pending') : t('pwa.file')}</p></div>`;
     out += `<div class="card section"><h3>${t('pref.data')}</h3><p class="muted">${A.storageOK ? t('pref.dataBody') : t('storage.off')}</p>
+      <p class="small">${A.storage.persisted ? t('storage.persisted') : A.storage.iosBrowser ? t('storage.ios') : t('storage.notPersisted')}</p>
+      <p class="small muted">${(S().backup || {}).lastAt ? t('backup.last', { date: A.fmtDate(S().backup.lastAt, { year: 'numeric' }) }) : t('backup.never')}</p>
       <p class="small muted">${t('pref.reports', { n: S().reports.length })}</p>
       <button class="btn" data-act="exportProgress">${t('pref.export')}</button><p class="small muted">${t('pref.exportBody')}</p>
       ${importBlock(t)}<hr style="border:0;border-top:1px solid var(--line);margin:1rem 0">
@@ -475,7 +483,7 @@
   // ---------------- Onboarding ----------------
   function newOnb() {
     let zone = 'UTC'; try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC'; } catch (e) { /* default */ }
-    return { step: 0, ui: 'en', expl: 'en', startLevel: 'pre-a1', notSure: false, goals: ['everyday', 'delf'], target: 'b2', minutes: 60, days: [1, 2, 3, 4, 5, 6], time: '19:00', tz: zone, examDate: '' };
+    return { step: 0, ui: 'en', expl: 'en', name: '', startLevel: 'pre-a1', notSure: false, goals: ['everyday', 'delf'], target: 'b2', minutes: 60, days: [1, 2, 3, 4, 5, 6], time: '19:00', tz: zone, examDate: '' };
   }
   const choice = (act, val, on, label, sub) => `<button class="choice" data-act="${act}" data-v="${h(val)}" aria-pressed="${on}"><span><span style="font-weight:600">${h(label)}</span>${sub ? `<br><span class="small muted">${h(sub)}</span>` : ''}</span></button>`;
   function onboardingView() {
@@ -488,24 +496,25 @@
         <button class="btn primary" data-act="onbNext" style="margin-top:1rem">Begin · Bắt đầu</button>
         <details class="small" style="margin-top:1.6rem;max-width:58ch" ${A.ui$.importing || A.ui$.importMsg ? 'open' : ''}><summary>${tb('onb.restore')}</summary>${importBlock(tb)}</details></main>`;
     }
-    const total = 8;
+    const total = 9;
     let body = '';
     switch (o.step) {
       case 1: body = `<h1>${t('onb.ui')}</h1><div class="choices">${choice('onbSet-ui', 'en', o.ui === 'en', 'English')}${choice('onbSet-ui', 'vi', o.ui === 'vi', 'Tiếng Việt')}</div>`; break;
       case 2: body = `<h1>${t('onb.expl')}</h1><p class="muted">${t('onb.explNote')}</p><div class="choices">${choice('onbSet-expl', 'en', o.expl === 'en', 'English')}${choice('onbSet-expl', 'vi', o.expl === 'vi', 'Tiếng Việt')}</div>`; break;
-      case 3: body = `<h1>${t('onb.level')}</h1><div class="choices">${['pre-a1', 'a1', 'a2', 'b1', 'b2'].map(l => choice('onbLevel', l, !o.notSure && o.startLevel === l, l === 'pre-a1' ? t('onb.lvl.beginner') : LEVEL_LABEL[l], t('onb.lvlsub.' + l))).join('')}${choice('onbLevel', 'unsure', o.notSure, t('onb.lvl.unsure'), t('onb.lvlsub.unsure'))}</div>
+      case 3: body = `<h1>${t('onb.name')}</h1><p class="muted">${t('onb.nameNote')}</p><label class="field"><span>${t('pref.name')}</span><input type="text" id="onb-name" data-onb="name" maxlength="40" autocomplete="given-name" value="${h(o.name || '')}"></label>`; break;
+      case 4: body = `<h1>${t('onb.level')}</h1><div class="choices">${['pre-a1', 'a1', 'a2', 'b1', 'b2'].map(l => choice('onbLevel', l, !o.notSure && o.startLevel === l, l === 'pre-a1' ? t('onb.lvl.beginner') : LEVEL_LABEL[l], t('onb.lvlsub.' + l))).join('')}${choice('onbLevel', 'unsure', o.notSure, t('onb.lvl.unsure'), t('onb.lvlsub.unsure'))}</div>
         ${o.notSure ? `<p class="notice" style="margin-top:1rem">${t('onb.placementNote')}</p>` : ''}${o.startLevel !== 'pre-a1' && !o.notSure ? `<p class="notice" style="margin-top:1rem">${t('onb.levelNote')}</p>` : ''}`; break;
-      case 4: body = `<h1>${t('onb.goals')}</h1><p class="muted">${t('onb.multi')}</p><div class="choices">${['everyday', 'travel', 'abroad', 'work', 'academic', 'delf'].map(g => choice('onbGoal', g, o.goals.indexOf(g) !== -1, t('goal.' + g))).join('')}</div>`; break;
-      case 5: body = `<h1>${t('onb.target')}</h1><div class="choices cols">${['a1', 'a2', 'b1', 'b2'].map(l => choice('onbSet-target', l, o.target === l, LEVEL_LABEL[l], l === 'b2' ? t('onb.targetB2') : '')).join('')}</div>
+      case 5: body = `<h1>${t('onb.goals')}</h1><p class="muted">${t('onb.multi')}</p><div class="choices">${['everyday', 'travel', 'abroad', 'work', 'academic', 'delf'].map(g => choice('onbGoal', g, o.goals.indexOf(g) !== -1, t('goal.' + g))).join('')}</div>`; break;
+      case 6: body = `<h1>${t('onb.target')}</h1><div class="choices cols">${['a1', 'a2', 'b1', 'b2'].map(l => choice('onbSet-target', l, o.target === l, LEVEL_LABEL[l], l === 'b2' ? t('onb.targetB2') : '')).join('')}</div>
         ${LEVELS.indexOf(o.target) < LEVELS.indexOf(o.startLevel) ? `<p class="notice" style="margin-top:1rem">${t('onb.targetBelow')}</p>` : ''}`; break;
-      case 6: body = `<h1>${t('onb.schedule')}</h1><h3>${t('pref.minutes')}</h3><div class="choices cols">${[60, 45].map(m => choice('onbSet-minutes', m, o.minutes === m, t('fmt.min', { n: m }), m === 60 ? t('onb.recommended') : '')).join('')}</div>
+      case 7: body = `<h1>${t('onb.schedule')}</h1><h3>${t('pref.minutes')}</h3><div class="choices cols">${[60, 45].map(m => choice('onbSet-minutes', m, o.minutes === m, t('fmt.min', { n: m }), m === 60 ? t('onb.recommended') : '')).join('')}</div>
         <h3 style="margin-top:1.4rem">${t('pref.days')}</h3><div class="daypick">${DOW.map(d => `<button class="choice" data-act="onbDay" data-d="${d}" aria-pressed="${o.days.indexOf(d) !== -1}">${h(dayName(d))}</button>`).join('')}</div>
         <p class="small muted">${t('onb.daysNote')}</p>
         <div class="grid g2" style="margin-top:1rem"><label class="field"><span>${t('pref.time')}</span><input type="time" data-onb="time" value="${h(o.time)}"></label>
         <label class="field"><span>${t('pref.tz')}</span><select data-onb="tz">${tzOptions(o.tz).map(([v]) => `<option ${v === o.tz ? 'selected' : ''}>${h(v)}</option>`).join('')}</select></label></div>
         <p class="notice small">${t('onb.remindersNote')}</p>`; break;
-      case 7: body = `<h1>${t('onb.exam')}</h1><p class="muted">${t('onb.examNote')}</p><label class="field"><span>${t('pref.exam')}</span><input type="date" data-onb="examDate" value="${h(o.examDate)}"></label>`; break;
-      case 8: {
+      case 8: body = `<h1>${t('onb.exam')}</h1><p class="muted">${t('onb.examNote')}</p><label class="field"><span>${t('pref.exam')}</span><input type="date" data-onb="examDate" value="${h(o.examDate)}"></label>`; break;
+      case 9: {
         const hours = Math.round(52 * o.days.length * o.minutes / 60);
         const sw = E.LEVEL_START_WEEK[o.startLevel];
         body = `<h1>${t('onb.roadmap')}</h1><p>${t('onb.roadmapStart', { w: sw, level: o.startLevel === 'pre-a1' ? 'Pre-A1' : LEVEL_LABEL[o.startLevel] })}</p>
@@ -515,11 +524,11 @@
       }
     }
     const last = o.step === total;
-    const canNext = o.step !== 6 || o.days.length > 0;
+    const canNext = o.step !== 7 || o.days.length > 0;
     return `<main id="main" class="onb" tabindex="-1"><div class="steps" role="progressbar" aria-label="${h(t('onb.progress'))}" aria-valuemin="1" aria-valuemax="${total}" aria-valuenow="${o.step}">${Array.from({ length: total }, (_, i) => `<i class="${i < o.step ? 'on' : ''}"></i>`).join('')}</div>
       <p class="small muted">${t('onb.stepOf', { a: o.step, b: total })}</p>${body}
       <div class="row" style="margin-top:2rem;justify-content:space-between"><button class="btn" data-act="onbBack">${t('player.prev')}</button>
-      <button class="btn primary" data-act="${last ? 'onbFinish' : 'onbNext'}" ${canNext ? '' : 'disabled'}>${last ? t('onb.finish') : o.step === 7 && !o.examDate ? t('onb.skip') : t('player.next')}</button></div></main>`;
+      <button class="btn primary" data-act="${last ? 'onbFinish' : 'onbNext'}" ${canNext ? '' : 'disabled'}>${last ? t('onb.finish') : (o.step === 8 && !o.examDate) || (o.step === 3 && !(o.name || '').trim()) ? t('onb.skip') : t('player.next')}</button></div></main>`;
   }
 
   // ---------------- Render ----------------

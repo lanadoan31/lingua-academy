@@ -293,3 +293,14 @@ test('text of the day: same all day, varies across days, null when empty', () =>
   assert.ok(new Set(days).size >= 15, 'too little variety: ' + new Set(days).size);
   assert.equal(E.textOfDay([], '2026-12-02'), null);
 });
+test('backup reminder: after 6 sessions or a week since the last copy, never while snoozed', () => {
+  const DAY = 864e5, now = Date.UTC(2026, 11, 3);
+  const days = (n, ago) => Array.from({ length: n }, (_, i) => now - ago * DAY + i);
+  assert.equal(E.backupDue({ completed: [], lastAt: null, now }), false);                 // new learner
+  assert.equal(E.backupDue({ completed: days(5, 1), lastAt: null, now }), false);         // 5 recent sessions
+  assert.equal(E.backupDue({ completed: days(6, 1), lastAt: null, now }), true);          // 6 sessions
+  assert.equal(E.backupDue({ completed: days(2, 8), lastAt: null, now }), true);          // first session a week ago
+  assert.equal(E.backupDue({ completed: days(6, 3), lastAt: now - DAY, now }), false);    // all before the last copy
+  assert.equal(E.backupDue({ completed: days(6, 1), lastAt: null, snoozedUntil: now + DAY, now }), false); // « Not now »
+  assert.equal(E.backupDue({ completed: days(6, 1), lastAt: null, snoozedUntil: now - 1, now }), true);    // snooze over
+});

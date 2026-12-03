@@ -209,6 +209,16 @@
   }
 
   // ---------- DELF B2 readiness (internal targets, not official requirements) ----------
+  // ---------- Backup reminder (no account: progress lives on the device) ----------
+  /** True when a copy of the progress file is worth suggesting: 6 sessions completed since the last copy, or the
+   *  oldest of those is a week old. Never while snoozed. o: { completed:[ms], lastAt, snoozedUntil, now }. */
+  function backupDue(o) {
+    if (o.snoozedUntil && o.now < o.snoozedUntil) return false;
+    const since = (o.completed || []).filter(t => typeof t === 'number' && t > (o.lastAt || 0));
+    if (!since.length) return false;
+    return since.length >= 6 || o.now - Math.min.apply(null, since) >= 7 * DAY;
+  }
+
   // ---------- Reading Library: text of the day ----------
   /** The same text all day, a different one most days: candidates [{actId, week}] (sorted by the caller), date 'YYYY-MM-DD'. */
   function textOfDay(candidates, dateKey) {
@@ -363,7 +373,7 @@
 
   // ---------- Progress files (export / import) ----------
   const PROGRESS_FORMAT = 'lingua-academy-fr-progress', STATE_SCHEMA = 1;
-  const OBJECT_FIELDS = ['progress', 'cards', 'stats', 'mistakes', 'plans', 'log', 'completedDays'];
+  const OBJECT_FIELDS = ['progress', 'cards', 'stats', 'mistakes', 'plans', 'log', 'completedDays', 'backup'];
   const LIST_FIELDS = ['writing', 'speaking', 'external', 'reports', 'events', 'assessments', 'mocks', 'placements', 'extensions'];
   const isObj = x => !!x && typeof x === 'object' && !Array.isArray(x);
   /** The whole saved state as a downloadable file. An unfinished lesson (active) is left out. */
@@ -396,7 +406,7 @@
 
   const api = { normalize, stripAccents, gradeText, gradeOrder, fsrsReview, previewIntervals, cardState, retention, intervalDays,
     localDateKey, LEVEL_START_WEEK, currentPosition, dayComplete, buildPlan, mergePlan, THRESHOLDS, competencySummary, DELF_TARGET, delfReadiness, DAY,
-    textOfDay, icsCalendar, assessmentScope, buildExtension, placementBand, placementResult, GRADED, MOCKS, MOCK_CRITERIA, DELF_RULE, mockPart, mockSelf, mockTotals,
+    backupDue, textOfDay, icsCalendar, assessmentScope, buildExtension, placementBand, placementResult, GRADED, MOCKS, MOCK_CRITERIA, DELF_RULE, mockPart, mockSelf, mockTotals,
     ASSESS_PASS, assessmentWeeks, gradedItems, scoreAssessment, assessmentSummary,
     PROGRESS_FORMAT, exportState, readProgressFile };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.LinguaEngine = api;
