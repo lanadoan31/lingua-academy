@@ -415,6 +415,8 @@ h3 { font-size: 1.12rem; }
 p { margin: 0 0 .9em; }
 a { color: var(--primary); text-underline-offset: 3px; }
 img, svg { max-width: 100%; }
+/* Line icons default to text size; places that want another size set it (nav, tab bar, module list). */
+.ico { width: 1.25em; height: 1.25em; flex: none; }
 button, input, select, textarea { font: inherit; color: inherit; }
 :focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; border-radius: 6px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
@@ -784,6 +786,24 @@ td, th { overflow-wrap: anywhere; }
 @media(max-width: 340px) { .hero::after { width: 75px; height: 75px; } .hero > .hero-date, .hero > h1, .hero > p { padding-right: 84px; } .hero h1 { font-size: 1.8rem; } .main > h1::after { flex-basis: 62px; height: 62px; } }
 @media(forced-colors: active) { .landing .tagline::after, .hero::after, .main > h1::after, .side::after, .flash::before, .flash::after { display: none; } .hero > .hero-date, .hero > h1, .hero > p { padding-right: 0; } }
 
+/* Module list (Practice and Profile): compact rows, small icon tile, chevron; one column on phones. */
+.hub { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); list-style: none; margin: 0; padding: 0; }
+@media (min-width: 720px) { .hub { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }
+@media (min-width: 1100px) { .hub { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.hub-sec { font-family: var(--sans); font-size: .78rem; font-weight: 600; line-height: 1.3; letter-spacing: .08em; text-transform: uppercase; color: var(--gold-ink); margin: 1.4rem 0 .6rem; }
+.hub > li { display: flex; min-width: 0; }
+a.hub-card { flex: 1; display: grid; grid-template-columns: 44px minmax(0, 1fr) 20px; align-items: center; gap: 14px; min-height: 72px; padding: 14px 14px 14px 16px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); color: inherit; text-decoration: none; }
+a.hub-card:hover { border-color: var(--rule); }
+a.hub-card:active { background: var(--sage); }
+.hub-ico { width: 44px; height: 44px; border-radius: 10px; display: grid; place-items: center; background: var(--sage); color: var(--ink); border: 1px solid color-mix(in srgb, var(--rule) 45%, transparent); }
+.hub-ico .ico { width: 22px; height: 22px; stroke-width: 1.9; }
+.hub-card.alert .hub-ico { background: var(--err-bg); color: var(--primary); }
+.hub-txt h3 { margin: 0; font-size: 1.05rem; line-height: 1.3; }
+.hub-txt p { margin: .15rem 0 0; font-size: .86rem; line-height: 1.45; color: var(--muted); }
+.hub-go { display: grid; place-items: center; color: var(--gold); }
+.hub-go .ico { width: 20px; height: 20px; stroke-width: 2; }
+
 /* ---------- V3.1 typography: Vietnamese-safe spacing (font tokens are in :root above) ---------- */
 .landing .tagline, .hero-date, .objective { letter-spacing: normal; line-height: 1.65; }
 /* Vietnamese interface: stacked marks (Ặ, Ỗ, Ự) need taller lines than the English headings and labels
@@ -802,7 +822,7 @@ window.LINGUA_I18N = {
   en: {
     'brand.edition': 'French Edition', 'nav.label': 'Main navigation', 'nav.skip': 'Skip to content',
     'load.content': 'Loading your course…', 'load.lesson': 'Loading the lesson…', 'load.failed': 'This lesson could not be loaded. If you opened the app from a file, keep the content folder next to index.html, then try again.', 'load.dismiss': 'Close',
-    'navg.learn': 'Learn', 'navg.practice': 'Practise', 'navg.review': 'Review', 'navg.exam': 'Exam', 'navg.account': 'You',
+    'navg.learn': 'Learn', 'navg.practice': 'Practise', 'navg.review': 'Review', 'practice.skills': 'Skills', 'navg.exam': 'Exam', 'navg.account': 'You',
     'nav.today': 'Overview', 'nav.journey': 'My Journey', 'nav.study': 'Daily Study', 'nav.practice': 'Practice', 'nav.grammar': 'Grammar', 'nav.vocabulary': 'Vocabulary',
     'nav.pronunciation': 'Pronunciation', 'nav.reading': 'Reading', 'nav.listening': 'Listening', 'nav.writing': 'Writing', 'nav.speaking': 'Speaking',
     'place.label': 'Placement', 'place.title': 'Find your starting point', 'place.start': 'Take the placement test', 'place.again': 'Take it again',
@@ -1020,7 +1040,7 @@ window.LINGUA_I18N = {
   vi: {
     'brand.edition': 'Phiên bản tiếng Pháp', 'nav.label': 'Điều hướng chính', 'nav.skip': 'Chuyển đến nội dung',
     'load.content': 'Đang tải khóa học…', 'load.lesson': 'Đang tải bài học…', 'load.failed': 'Không tải được bài học này. Nếu bạn mở ứng dụng từ tệp trên máy, hãy để thư mục content cạnh tệp index.html, rồi thử lại.', 'load.dismiss': 'Đóng',
-    'navg.learn': 'Học', 'navg.practice': 'Luyện tập', 'navg.review': 'Ôn tập', 'navg.exam': 'Kỳ thi', 'navg.account': 'Cá nhân',
+    'navg.learn': 'Học', 'navg.practice': 'Luyện tập', 'navg.review': 'Ôn tập', 'practice.skills': 'Kỹ năng', 'navg.exam': 'Kỳ thi', 'navg.account': 'Cá nhân',
     'nav.today': 'Tổng quan', 'nav.journey': 'Lộ trình của tôi', 'nav.study': 'Bài học hôm nay', 'nav.practice': 'Luyện tập', 'nav.grammar': 'Ngữ pháp', 'nav.vocabulary': 'Từ vựng',
     'nav.pronunciation': 'Phát âm', 'nav.reading': 'Đọc', 'nav.listening': 'Nghe', 'nav.writing': 'Viết', 'nav.speaking': 'Nói',
     'place.label': 'Xếp lớp', 'place.title': 'Tìm điểm bắt đầu của bạn', 'place.start': 'Làm bài kiểm tra xếp lớp', 'place.again': 'Làm lại',
@@ -1761,9 +1781,9 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
     reading: 'M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zm20 0h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z', listening: 'M3 14v-2a9 9 0 0 1 18 0v2M3 14h3v6H3zm15 0h3v6h-3z',
     writing: 'M4 20h4L19 9l-4-4L4 16zm9-13 4 4', speaking: 'M4 5h16v11H9l-5 4z', mistakes: 'M12 3 2 20h20zM12 10v4m0 3v.01',
     delf: 'M12 3 4 7v5c0 5 3.5 8 8 9 4.5-1 8-4 8-9V7zm-3 9 2 2 4-4', progress: 'M4 20V10m6 10V4m6 16v-7m4 7H2', preferences: 'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM3 12h2m14 0h2M12 3v2m0 14v2',
-    profile: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm-8 9a8 8 0 0 1 16 0', play: 'M8 5v14l11-7z', slow: 'M8 5v14l11-7zM4 5v14', mic: 'M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0',
+    profile: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm-8 9a8 8 0 0 1 16 0', play: 'M8 5v14l11-7z', next: 'M9 6l6 6-6 6', slow: 'M8 5v14l11-7zM4 5v14', mic: 'M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0',
   };
-  const icon = (n, label) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" ${label ? `role="img" aria-label="${h(label)}"` : 'aria-hidden="true"'}><path d="${ICON[n]}"/></svg>`;
+  const icon = (n, label) => `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" ${label ? `role="img" aria-label="${h(label)}"` : 'aria-hidden="true"'}><path d="${ICON[n]}"/></svg>`;
 
   // ---------------- Audio (Web Speech API) ----------------
   const AU = { ok: 'speechSynthesis' in window, voices: [], voice: null, checked: false };
@@ -2561,7 +2581,11 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
   function actsOf(type) { return Object.values(ACT).filter(x => x.act.type === type); }
   function viewPractice() {
     const mods = ['grammar', 'vocabulary', 'pronunciation', 'reading', 'listening', 'writing', 'speaking', 'mistakes'];
-    return pageHead(t('nav.practice'), t('practice.intro')) + `<div class="grid g3">${mods.map(m => `<a class="card" href="#${m}" style="text-decoration:none;color:inherit"><div class="row">${icon(m)}<h3 style="margin:0">${t('nav.' + m)}</h3></div><p class="small muted" style="margin:.5rem 0 0">${t('mod.' + m)}</p></a>`).join('')}</div>`;
+    return pageHead(t('nav.practice'), t('practice.intro')) + `<h2 class="hub-sec">${t('practice.skills')}</h2>${hubList(mods.slice(0, 7))}<h2 class="hub-sec">${t('navg.review')}</h2>${hubList(mods.slice(7))}`;
+  }
+  // Compact module list (Practice and Profile): small icon tile, name and description, chevron; the whole row is the link.
+  function hubList(mods) {
+    return `<ul class="hub">${mods.map(m => `<li><a class="hub-card${m === 'mistakes' ? ' alert' : ''}" href="#${m}"><span class="hub-ico">${icon(m)}</span><span class="hub-txt"><h3>${t('nav.' + m)}</h3><p>${t('mod.' + m)}</p></span><span class="hub-go">${icon('next')}</span></a></li>`).join('')}</ul>`;
   }
   function actList(type, extraBtn) {
     const list = actsOf(type);
@@ -2839,7 +2863,7 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
   const tl = (lang, k, v) => { const T = window.LINGUA_I18N; let s = (T[lang] && T[lang][k]) || T.en[k] || k; if (v) for (const x in v) s = s.split('{' + x + '}').join(v[x]); return s; };
   const tb = (k, v) => `${tl('en', k, v)}<br><span lang="vi">${tl('vi', k, v)}</span>`;
   function viewProfile() {
-    return pageHead(t('nav.profile'), '') + `<div class="grid g2">${['delf', 'mistakes', 'preferences', 'study'].map(m => `<a class="card" href="#${m}" style="text-decoration:none;color:inherit"><div class="row">${icon(m)}<h3 style="margin:0">${t('nav.' + m)}</h3></div><p class="small muted" style="margin:.5rem 0 0">${t('mod.' + m)}</p></a>`).join('')}</div>`;
+    return pageHead(t('nav.profile'), '') + hubList(['delf', 'mistakes', 'preferences', 'study']);
   }
 
   // ---------------- Onboarding ----------------

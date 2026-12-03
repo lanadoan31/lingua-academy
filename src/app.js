@@ -88,9 +88,9 @@
     reading: 'M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zm20 0h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z', listening: 'M3 14v-2a9 9 0 0 1 18 0v2M3 14h3v6H3zm15 0h3v6h-3z',
     writing: 'M4 20h4L19 9l-4-4L4 16zm9-13 4 4', speaking: 'M4 5h16v11H9l-5 4z', mistakes: 'M12 3 2 20h20zM12 10v4m0 3v.01',
     delf: 'M12 3 4 7v5c0 5 3.5 8 8 9 4.5-1 8-4 8-9V7zm-3 9 2 2 4-4', progress: 'M4 20V10m6 10V4m6 16v-7m4 7H2', preferences: 'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM3 12h2m14 0h2M12 3v2m0 14v2',
-    profile: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm-8 9a8 8 0 0 1 16 0', play: 'M8 5v14l11-7z', slow: 'M8 5v14l11-7zM4 5v14', mic: 'M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0',
+    profile: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm-8 9a8 8 0 0 1 16 0', play: 'M8 5v14l11-7z', next: 'M9 6l6 6-6 6', slow: 'M8 5v14l11-7zM4 5v14', mic: 'M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0',
   };
-  const icon = (n, label) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" ${label ? `role="img" aria-label="${h(label)}"` : 'aria-hidden="true"'}><path d="${ICON[n]}"/></svg>`;
+  const icon = (n, label) => `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" ${label ? `role="img" aria-label="${h(label)}"` : 'aria-hidden="true"'}><path d="${ICON[n]}"/></svg>`;
 
   // ---------------- Audio (Web Speech API) ----------------
   const AU = { ok: 'speechSynthesis' in window, voices: [], voice: null, checked: false };

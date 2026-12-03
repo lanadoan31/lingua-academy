@@ -198,7 +198,11 @@
   function actsOf(type) { return Object.values(ACT).filter(x => x.act.type === type); }
   function viewPractice() {
     const mods = ['grammar', 'vocabulary', 'pronunciation', 'reading', 'listening', 'writing', 'speaking', 'mistakes'];
-    return pageHead(t('nav.practice'), t('practice.intro')) + `<div class="grid g3">${mods.map(m => `<a class="card" href="#${m}" style="text-decoration:none;color:inherit"><div class="row">${icon(m)}<h3 style="margin:0">${t('nav.' + m)}</h3></div><p class="small muted" style="margin:.5rem 0 0">${t('mod.' + m)}</p></a>`).join('')}</div>`;
+    return pageHead(t('nav.practice'), t('practice.intro')) + `<h2 class="hub-sec">${t('practice.skills')}</h2>${hubList(mods.slice(0, 7))}<h2 class="hub-sec">${t('navg.review')}</h2>${hubList(mods.slice(7))}`;
+  }
+  // Compact module list (Practice and Profile): small icon tile, name and description, chevron; the whole row is the link.
+  function hubList(mods) {
+    return `<ul class="hub">${mods.map(m => `<li><a class="hub-card${m === 'mistakes' ? ' alert' : ''}" href="#${m}"><span class="hub-ico">${icon(m)}</span><span class="hub-txt"><h3>${t('nav.' + m)}</h3><p>${t('mod.' + m)}</p></span><span class="hub-go">${icon('next')}</span></a></li>`).join('')}</ul>`;
   }
   function actList(type, extraBtn) {
     const list = actsOf(type);
@@ -476,7 +480,7 @@
   const tl = (lang, k, v) => { const T = window.LINGUA_I18N; let s = (T[lang] && T[lang][k]) || T.en[k] || k; if (v) for (const x in v) s = s.split('{' + x + '}').join(v[x]); return s; };
   const tb = (k, v) => `${tl('en', k, v)}<br><span lang="vi">${tl('vi', k, v)}</span>`;
   function viewProfile() {
-    return pageHead(t('nav.profile'), '') + `<div class="grid g2">${['delf', 'mistakes', 'preferences', 'study'].map(m => `<a class="card" href="#${m}" style="text-decoration:none;color:inherit"><div class="row">${icon(m)}<h3 style="margin:0">${t('nav.' + m)}</h3></div><p class="small muted" style="margin:.5rem 0 0">${t('mod.' + m)}</p></a>`).join('')}</div>`;
+    return pageHead(t('nav.profile'), '') + hubList(['delf', 'mistakes', 'preferences', 'study']);
   }
 
   // ---------------- Onboarding ----------------

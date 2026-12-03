@@ -5,6 +5,7 @@
 - Stacked Vietnamese diacritics fit inside the line box of every text style used on the main screens.
 - No sideways scrolling at 320, 360, 390 and 1280 px on every page, onboarding and the lesson player, in English and
   Vietnamese, light and dark; reading text at 90 % and 130 %.
+- Line icons never larger than 48 px (the Practice and Profile icons once stretched to the full card width).
 - Touch targets >= 44 px (buttons, choices, navigation), forced colours (artwork hidden, no overflow), reduced motion.
 """
 import sys, os, pathlib, json
@@ -12,7 +13,7 @@ from playwright.sync_api import sync_playwright
 from helpers import CUR, answer
 URL = (pathlib.Path(__file__).resolve().parents[2] / 'dist' / os.environ.get('LA_HTML', 'index.html')).as_uri()
 LAUNCH = {'executable_path': os.environ['CHROMIUM_PATH']} if os.environ.get('CHROMIUM_PATH') else {}
-ROUTES = ['today', 'journey', 'study', 'practice', 'grammar', 'vocabulary', 'pronunciation', 'reading', 'listening', 'writing', 'speaking', 'mistakes', 'assess', 'delf', 'progress', 'preferences']
+ROUTES = ['today', 'journey', 'study', 'practice', 'grammar', 'vocabulary', 'pronunciation', 'reading', 'listening', 'writing', 'speaking', 'mistakes', 'assess', 'delf', 'progress', 'preferences', 'profile']
 VI = 'Từ tiếng bonjour đầu tiên đến tiếng Pháp tự tin.'
 CAPS = 'Ắ Ằ Ẳ Ẵ Ặ — Ấ Ầ Ẩ Ẫ Ậ — Ế Ề Ể Ễ Ệ — Ố Ồ Ổ Ỗ Ộ — Ớ Ờ Ở Ỡ Ợ — Ứ Ừ Ử Ữ Ự'
 FR = '« Bonjour ! Ça va ? J’aime apprendre le français. »'
@@ -32,6 +33,8 @@ def onboard(pg, ui='en'):
 def overflow(pg, where):
     w = pg.evaluate('document.documentElement.scrollWidth'); vw = pg.evaluate('innerWidth')
     if w > vw: problems.append(f'{where}: page {w}px wide at {vw}px')
+    big = pg.evaluate("[...document.querySelectorAll('svg')].map(s => s.getBoundingClientRect()).filter(r => r.width > 48 || r.height > 48).length")
+    if big: problems.append(f'{where}: {big} icon(s) larger than 48 px')
 
 def fonts_used(pg, cdp, selector):
     doc = cdp.send('DOM.getDocument', {'depth': -1})

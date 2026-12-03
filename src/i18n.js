@@ -2,7 +2,7 @@ window.LINGUA_I18N = {
   en: {
     'brand.edition': 'French Edition', 'nav.label': 'Main navigation', 'nav.skip': 'Skip to content',
     'load.content': 'Loading your course…', 'load.lesson': 'Loading the lesson…', 'load.failed': 'This lesson could not be loaded. If you opened the app from a file, keep the content folder next to index.html, then try again.', 'load.dismiss': 'Close',
-    'navg.learn': 'Learn', 'navg.practice': 'Practise', 'navg.review': 'Review', 'navg.exam': 'Exam', 'navg.account': 'You',
+    'navg.learn': 'Learn', 'navg.practice': 'Practise', 'navg.review': 'Review', 'practice.skills': 'Skills', 'navg.exam': 'Exam', 'navg.account': 'You',
     'nav.today': 'Overview', 'nav.journey': 'My Journey', 'nav.study': 'Daily Study', 'nav.practice': 'Practice', 'nav.grammar': 'Grammar', 'nav.vocabulary': 'Vocabulary',
     'nav.pronunciation': 'Pronunciation', 'nav.reading': 'Reading', 'nav.listening': 'Listening', 'nav.writing': 'Writing', 'nav.speaking': 'Speaking',
     'place.label': 'Placement', 'place.title': 'Find your starting point', 'place.start': 'Take the placement test', 'place.again': 'Take it again',
@@ -220,7 +220,7 @@ window.LINGUA_I18N = {
   vi: {
     'brand.edition': 'Phiên bản tiếng Pháp', 'nav.label': 'Điều hướng chính', 'nav.skip': 'Chuyển đến nội dung',
     'load.content': 'Đang tải khóa học…', 'load.lesson': 'Đang tải bài học…', 'load.failed': 'Không tải được bài học này. Nếu bạn mở ứng dụng từ tệp trên máy, hãy để thư mục content cạnh tệp index.html, rồi thử lại.', 'load.dismiss': 'Đóng',
-    'navg.learn': 'Học', 'navg.practice': 'Luyện tập', 'navg.review': 'Ôn tập', 'navg.exam': 'Kỳ thi', 'navg.account': 'Cá nhân',
+    'navg.learn': 'Học', 'navg.practice': 'Luyện tập', 'navg.review': 'Ôn tập', 'practice.skills': 'Kỹ năng', 'navg.exam': 'Kỳ thi', 'navg.account': 'Cá nhân',
     'nav.today': 'Tổng quan', 'nav.journey': 'Lộ trình của tôi', 'nav.study': 'Bài học hôm nay', 'nav.practice': 'Luyện tập', 'nav.grammar': 'Ngữ pháp', 'nav.vocabulary': 'Từ vựng',
     'nav.pronunciation': 'Phát âm', 'nav.reading': 'Đọc', 'nav.listening': 'Nghe', 'nav.writing': 'Viết', 'nav.speaking': 'Nói',
     'place.label': 'Xếp lớp', 'place.title': 'Tìm điểm bắt đầu của bạn', 'place.start': 'Làm bài kiểm tra xếp lớp', 'place.again': 'Làm lại',
