@@ -12,9 +12,9 @@
 
 ## History (newest first)
 
-## 2026-12-03 — « Carnet de Paris V3.1 » design implemented (review branch, not published)
+## 2026-12-03 — « Carnet de Paris V3.1 » design implemented, approved and published
 
-On branch `claude/carnet-de-paris` (not published by the Pages workflow), awaiting the owner's approval. Full report, problems fixed and remaining limits: `docs/design/carnet-de-paris/REPORT.md`; before/after: `docs/design/carnet-de-paris/compare.html`.
+Built and tested on the review branch `claude/carnet-de-paris`; the owner approved it on 2026-12-03 and it was merged into `claude/stoic-sagan-ffbqb6` (published) with no further app change. Full report, problems fixed and remaining limits: `docs/design/carnet-de-paris/REPORT.md`; before/after: `docs/design/carnet-de-paris/compare.html`.
 - New `src/styles.css` from the approved package (tidied: superseded layers removed, verified by a computed-style comparison of 372 screen states); self-hosted fonts in `src/fonts/` (Noto Serif, Be Vietnam Pro, an IPA subset) inlined and precached; Google Fonts removed; icons and theme colour recoloured.
 - Fixes found while testing: answered options keep the paper look; Journey day rows; Vietnamese line heights for stacked marks; 44 px button minimum width; IPA tilde placement; keyboard focus kept across re-renders; Week 29 Day 5 IPA title [jɑ̃]; NFC everywhere.
 - New `tests/e2e/visual.py`; `pwa.py` checks fonts offline.

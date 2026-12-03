@@ -1,6 +1,6 @@
 # « Carnet de Paris V3.1 » — implementation report
 
-Date: 3 December 2026. Branch: **`claude/carnet-de-paris`** (review branch, not published). The live site is unchanged until the owner approves and the branch is merged into `claude/stoic-sagan-ffbqb6`.
+Date: 3 December 2026. Built on the review branch `claude/carnet-de-paris`; **approved by the owner and published on 3 December 2026** (merged into `claude/stoic-sagan-ffbqb6`, unchanged from the tested build).
 
 ## Summary
 
@@ -40,7 +40,6 @@ The approved design is implemented across the whole app (landing, onboarding, al
 
 ## Remaining issues and limits
 
-- **Not deployed.** Merge into `claude/stoic-sagan-ffbqb6` after approval (that publishes the site).
 - **Single-file build** (`lingua-academy-single.html`) has no fonts folder: it uses the font stacks' fallbacks (Noto Serif / Noto Sans if installed, otherwise Georgia / the system sans). Inlining the fonts would add about 1.2 MB if wanted.
 - **Study-day buttons** in Preferences are 43 × 46 px on a 390 px phone (seven in a row); WCAG 2.2 AA asks for 24 px, the design's 44 px goal is missed by 1 px.
 - **Real devices:** tested in Chromium only (desktop and phone emulation, including iPhone emulation). Safari/Firefox rendering, iOS and Android, and screen readers still need a check on real devices.
