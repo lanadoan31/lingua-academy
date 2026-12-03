@@ -661,7 +661,7 @@ Some y / en sentences froze long ago into little tools. Don’t analyse them eac
   - Answer: **J’en ai assez !** (option 1 of 3: J’en ai assez ! · Allez-y ! · Ça y est ?)
   - Explanation: Enough of it! — j’en ai assez.
 
-### Pronunciation: [zi], [jã], and three little beats (pronunciation; 7 min / 9 min)
+### Pronunciation: [zi], [jɑ̃], and three little beats (pronunciation; 7 min / 9 min)
 
 #### The sounds of the five phrases
 

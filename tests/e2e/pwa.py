@@ -28,12 +28,16 @@ with sync_playwright() as p:
     pg.wait_for_function("navigator.serviceWorker.ready.then(() => true)", timeout=60000)
     pg.wait_for_function("window.__LA.pwa.ready", timeout=60000)
     n = pg.evaluate("caches.keys().then(ks => caches.open(ks.find(k => k.startsWith('lingua-fr-') && k !== 'lingua-fr-fonts'))).then(c => c.keys()).then(r => r.length)")
-    assert n >= 52 + 6, f'only {n} files precached'
+    assert n >= 52 + 6 + 33, f'only {n} files precached (52 weeks, shell and icons, 33 font files expected)'
     pg.goto(URL + '#preferences'); assert 'The whole course is saved on this device' in pg.inner_text('main')
 
     ctx.set_offline(True)
     pg.reload(); pg.wait_for_selector('main')
     assert 'Bonjour.' in pg.inner_text('main') or 'Preferences' in pg.inner_text('main'), pg.inner_text('body')[:300]
+    # The self-hosted fonts come from the cache: Vietnamese and French text still render in Be Vietnam Pro / Noto Serif.
+    ok = pg.evaluate("""Promise.all(['600 16px \"Be Vietnam Pro\"', '400 16px \"Be Vietnam Pro\"', '600 24px \"Noto Serif\"', 'italic 400 16px \"Noto Serif\"']
+      .map(f => document.fonts.load(f, 'Ặ ự « ç »').then(r => r.length > 0)))""")
+    assert all(ok), f'fonts not available offline: {ok}'
     pg.evaluate("window.__LA.startPlayer('practice', window.__LA.views.lessonQueue('fr-b1-w30-d01'))")
     pg.wait_for_function("window.__LA.P && window.__LA.P.steps && window.__LA.P.steps.length > 0", timeout=20000)
     assert pg.evaluate("window.__LA.LOADED.has(30)"), 'Week 30 did not load offline'

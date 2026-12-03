@@ -35,6 +35,10 @@ Rendering is string templates: each state change calls `render()`, which rebuild
 - `startPlayer()` loads any other week it needs before starting, showing “Loading the lesson…”; if a file is missing it shows an error notice and does not start.
 - Week files are plain scripts (`content/week-NN.js` calling `LINGUA_WEEK`) added with a `<script>` tag, so loading works from `file://`. In the single-file build all weeks are registered before the app starts and nothing is requested.
 
+## Visual design and fonts
+
+`src/styles.css` is the « Carnet de Paris V3.1 » stylesheet (owner-approved 2026-12-03; spec, mock-ups and SVG originals in `docs/design/carnet-de-paris-v3.1/`): theme tokens, base layout and components, the Carnet de Paris layer, the notebook artwork (SVG data URIs, light and dark) and V3.1 typography. Fonts are self-hosted in `src/fonts/` (Noto Serif normal 400–700 and italic 400–600, Be Vietnam Pro 400–700; latin, latin-ext and vietnamese subsets; SIL OFL, from Fontsource): `scripts/build-app.js` inlines `src/fonts/fonts.css` into the split build, copies the woff2 files to `dist/fonts/` and adds them to the service-worker precache. The single-file build has no fonts folder and uses the fallbacks in the font stacks. No third-party requests remain. `tests/e2e/visual.py` checks the fonts actually rendered, Vietnamese line heights, overflow at 320–1280 px, touch targets, forced colours and reduced motion.
+
 ## Offline and installable app (PWA)
 
 `scripts/build-app.js` copies `src/pwa/manifest.webmanifest` and the icons (`src/pwa/icon-*.png`, drawn by `src/pwa/make-icons.py`) into `dist/`, and writes `dist/sw.js` from `src/pwa/sw.template.js` with a version hash of everything it precaches (the shell, the manifest, the icons and all week files). Each build therefore installs a fresh cache and deletes the old one. Same-origin requests are served cache first; Google Fonts are cached when seen and fall back to system fonts.

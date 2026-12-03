@@ -43,7 +43,7 @@ From about Week 20 on, reading and listening texts get longer; keep each session
 - [ ] Screen-reader pass with real assistive technology (NVDA, VoiceOver, TalkBack) and 200–400 % zoom checks — needs a person *(with the real-device tests)*.
 - [ ] **Real-device test** of speech synthesis voices and microphone recording on iOS Safari, Android Chrome, desktop Chrome/Firefox/Safari.
 
-- [ ] **Visual redesign** *(owner, 2026-12-03)*: retro Parisian bistro & café, poster red + mustard yellow + navy on cream, premium. Brief and screenshot pack ready in `docs/design/redesign/` (and `docs/design/redesign-pack.zip`) for an outside design assistant. When its proposal comes back: implement it as tokens + CSS on the existing classes (re-skin only), update CLAUDE.md rule 1 (owner-approved visual refresh), re-run `a11y.py` in both themes and re-shoot `scripts/design-screenshots.py`.
+- [~] **Visual redesign « Carnet de Paris V3.1 »** (owner-approved design, implemented 2026-12-03 on the review branch `claude/carnet-de-paris`; **awaiting the owner's approval before merging into the published branch**). Report: `docs/design/carnet-de-paris/REPORT.md`.
 
 ## 4. Quality and review
 

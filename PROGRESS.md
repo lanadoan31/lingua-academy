@@ -12,6 +12,15 @@
 
 ## History (newest first)
 
+## 2026-12-03 — « Carnet de Paris V3.1 » design implemented (review branch, not published)
+
+On branch `claude/carnet-de-paris` (not published by the Pages workflow), awaiting the owner's approval. Full report, problems fixed and remaining limits: `docs/design/carnet-de-paris/REPORT.md`; before/after: `docs/design/carnet-de-paris/compare.html`.
+- New `src/styles.css` from the approved package (tidied: superseded layers removed, verified by a computed-style comparison of 372 screen states); self-hosted fonts in `src/fonts/` (Noto Serif, Be Vietnam Pro, an IPA subset) inlined and precached; Google Fonts removed; icons and theme colour recoloured.
+- Fixes found while testing: answered options keep the paper look; Journey day rows; Vietnamese line heights for stacked marks; 44 px button minimum width; IPA tilde placement; keyboard focus kept across re-renders; Week 29 Day 5 IPA title [jɑ̃]; NFC everywhere.
+- New `tests/e2e/visual.py`; `pwa.py` checks fonts offline.
+
+Tests actually run: `npm run build` (0 errors; QA 312 days, 0 errors, 1 explained warning), `npm test` (35 passed), `npm run test:e2e` with `CHROMIUM_PATH` (all 16 scripts incl. week.py 312 days with 0 wrong grades, a11y.py 0 axe violations, the new visual.py 0 problems) — exit code 0, checked before committing.
+
 ## 2026-12-03 — Redesign brief and screenshot pack
 
 The owner wants a more beautiful, premium, retro French look (Parisian bistro & café; poster red + mustard yellow + navy on cream) and will ask Claude or ChatGPT for a design system.

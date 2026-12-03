@@ -1,10 +1,10 @@
-"""Draws the app icons (run once; the PNGs are committed): forest green square, ivory serif « L », champagne gold rule.
+"""Draws the app icons (run once; the PNGs are committed): navy square, cream serif « L », saffron rule (Carnet de Paris palette).
 Content stays inside the central 60 % so the same image works as a maskable icon."""
 import pathlib
 from PIL import Image, ImageDraw, ImageFont
 HERE = pathlib.Path(__file__).parent
 FONT = '/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf'
-GREEN, IVORY, GOLD = (24, 58, 50), (248, 247, 243), (182, 154, 107)
+GREEN, IVORY, GOLD = (25, 43, 67), (248, 240, 225), (229, 182, 80)  # Carnet de Paris: navy, cream, saffron
 for size in (180, 192, 512):
     im = Image.new('RGB', (size, size), GREEN); d = ImageDraw.Draw(im)
     f = ImageFont.truetype(FONT, int(size * 0.46))

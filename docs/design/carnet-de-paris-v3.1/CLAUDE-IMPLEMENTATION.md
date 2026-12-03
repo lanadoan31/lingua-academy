@@ -1,0 +1,13 @@
+# Implementation task
+Implement the approved Carnet de Paris V3.1 visual redesign in the existing Lingua Academy French Edition app. Read START-HERE.md and all referenced design files before editing.
+
+1. Inspect the current repository, stylesheet, routes, font loading, service worker, and existing test commands. Record a baseline and preserve unrelated user changes.
+2. Use styles.css as the authoritative visual CSS, adapting/merging any new functional selectors in the current code. Remove superseded V1/V2/V3 decoration and font declarations. Do not layer redundant CSS patches over the complete stylesheet. Use mockups.html only as reference.
+3. Preserve navigation, screens, curriculum, lesson logic, preferences, stored progress, scoring and PWA behavior. Preserve the existing layout and class names; use decorative pseudo-elements and embedded SVGs. No paid services or frameworks.
+4. Use Noto Serif for headings and reading, genuine Noto Serif Italic for italic copy, and Be Vietnam Pro for interface text, with Noto Sans/system fallbacks. Ensure Vietnamese and French glyph coverage for every used weight/style, self-host licensed font resources if possible, and update offline caches safely. Validate UTF-8, NFC for static text and correct language tags; avoid unnecessary tracking in Vietnamese prose. Do not modify saved user content.
+5. Preserve warm paper, navy, poster red, saffron and distinct semantic states. Apply notebook illustrations to landing, Today, Journey, Progress and flashcards as specified, with restrained lesson/exam decoration. Keep the same light/dark behavior.
+6. Test every existing screen in both themes, at 390px mobile and desktop widths; include narrower screens, reading scales 90–130%, English and Vietnamese UI, French content, focus, keyboard, touch targets, reduced motion, forced colors and offline behavior. Run existing build/regression tests and axe-core where available. Confirm no sideways overflow or overlapping diacritics. Test actual loaded fonts (not just CSS family names).
+7. Use the following regression sample: “Từ tiếng bonjour đầu tiên đến tiếng Pháp tự tin.” Also test “Ắ Ằ Ẳ Ẵ Ặ — Ấ Ầ Ẩ Ẫ Ậ — Ế Ề Ể Ễ Ệ — Ố Ồ Ổ Ỗ Ộ — Ớ Ờ Ở Ỡ Ợ — Ứ Ừ Ử Ữ Ự” and “« Bonjour ! Ça va ? J’aime apprendre le français. »”.
+8. Fix defects discovered during implementation, then produce before/after screenshots and a summary of changed files, tests actually run, failures and remaining limitations.
+
+Proceed autonomously through routine implementation and testing within existing granted permissions. Do not bypass permission controls, deploy to production, delete user data, or change product functionality. Ask only when a material decision or permission is necessary.

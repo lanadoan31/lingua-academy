@@ -52,7 +52,7 @@ const day = {
     },
     {
       id: 'w29d05-pron', type: 'pronunciation', skill: 'pronunciation', minutes: { 45: 7, 60: 9 }, outcomes: ['o-little-phrases'],
-      title: L('Pronunciation: [zi], [jã], and three little beats', 'Phát âm: [zi], [jɑ̃], và ba nhịp nhỏ'),
+      title: L('Pronunciation: [zi], [jɑ̃], and three little beats', 'Phát âm: [zi], [jɑ̃], và ba nhịp nhỏ'),
       steps: [
         info('w29d05-p-i1', L('The sounds of the five phrases', 'Âm thanh của năm cụm từ'), [
           { t: 'p', text: L('Vas-y [va.zi] and allez-y [a.le.zi]: the liaison z is obligatory. On y va [ɔ̃.ni.va]: the n jumps. Ça y est [sa.i.ɛ]: three beats, no stop. Il y en a [i.li.jɑ̃.na]: one wave — say it five times, faster each time.', 'Vas-y [va.zi] và allez-y [a.le.zi]: âm z nối là bắt buộc. On y va [ɔ̃.ni.va]: âm n nhảy. Ça y est [sa.i.ɛ]: ba nhịp, không nghỉ. Il y en a [i.li.jɑ̃.na]: một làn sóng — đọc năm lần, mỗi lần nhanh hơn.') },

@@ -7,7 +7,8 @@ from playwright.sync_api import sync_playwright
 from helpers import CUR, answer
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 URL = (ROOT / 'dist' / 'index.html').as_uri()
-OUT = ROOT / 'docs' / 'design' / 'redesign' / 'screenshots'
+OUT = pathlib.Path(os.environ['LA_SHOTS']) if os.environ.get('LA_SHOTS') else ROOT / 'docs' / 'design' / 'redesign' / 'screenshots'
+OUT.mkdir(parents=True, exist_ok=True)
 LAUNCH = {'executable_path': os.environ['CHROMIUM_PATH']} if os.environ.get('CHROMIUM_PATH') else {}
 
 SEED = """async () => {

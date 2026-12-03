@@ -34,6 +34,7 @@ State as of 2026-11-29 (MVP Alpha, Weeks 1–3 content). “Partial” means it 
 | Calendar reminders | `.ics` file of the study schedule (and exam date) from Preferences. | `engine.icsCalendar` |
 | Reading Library | Text of the day and all reading texts by level. | `views.readingLibrary` |
 | Saving on the device | No account: progress saved automatically in the browser; the browser is asked to keep the data; Preferences shows the storage status and last copy; Today suggests a copy file after 6 sessions or a week; iPhone Home Screen tip; optional name greeting. See `docs/PRIVACY.md`. | `app.askPersist`, `engine.backupDue` |
+| Visual design | « Carnet de Paris V3.1 »: warm paper, navy, poster red, saffron, brass; notebook artwork; Noto Serif + Be Vietnam Pro self-hosted (Vietnamese-safe); light and dark. | `src/styles.css`, `src/fonts/` |
 | Accessibility | axe-core WCAG 2.2 AA + best practice and a keyboard pass in the test suite, 0 violations; see `docs/ACCESSIBILITY.md`. | `tests/e2e/a11y.py` |
 
 ## Partial

@@ -10,7 +10,7 @@ Current state: MVP Alpha. The app is complete and working, built from `src/` int
 
 ## Ground rules
 
-1. **Do not redesign the app.** Keep the existing UI, visual design (forest green / ivory / sage / champagne gold, Lora + Inter, light and dark), screens, navigation and behaviour. Fix bugs and add planned features in the same style. Porting to another stack is a planned option in `TASKS.md` that needs the owner’s explicit go-ahead.
+1. **Do not redesign the app.** Keep the existing UI, screens, navigation and behaviour, and the visual design « Carnet de Paris V3.1 » (owner-approved 2026-12-03: warm paper, navy, poster red, saffron and brass, navy enamel sidebar, notebook artwork; Noto Serif + Be Vietnam Pro, self-hosted; light and dark; spec in `docs/design/carnet-de-paris-v3.1/`). Fix bugs and add planned features in the same style; run `tests/e2e/visual.py` and `a11y.py` after any style change. Porting to another stack is a planned option in `TASKS.md` that needs the owner’s explicit go-ahead.
 2. **Never discard or rewrite completed lessons** except to fix a verified error. Log every content correction in `docs/REVIEW_LOG.md`. Keep all IDs stable: learner progress, flashcards and mistakes are keyed by them.
 3. **Keep application logic and learning content separate.** `src/` holds no lesson content; `content/` holds no application code. The bridge is generated: `src/content.bundle.js` (roadmap and day outlines) and `src/content-weeks/week-NN.js` (full lessons).
 4. **Honesty rules (non-negotiable, from the product spec):**

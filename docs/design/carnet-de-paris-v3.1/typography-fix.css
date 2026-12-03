@@ -1,0 +1,8 @@
+/* V3.1 — Vietnamese-safe typography. Append after V3 styles.css. */
+:root {
+  --display: 'Noto Serif', Georgia, 'Times New Roman', serif;
+  --serif: 'Noto Serif', Georgia, 'Times New Roman', serif;
+  --sans: 'Be Vietnam Pro', 'Noto Sans', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+}
+.landing .tagline, .hero-date, .objective { letter-spacing: normal; line-height: 1.65; }
+:lang(vi) { font-variant-ligatures: normal; }

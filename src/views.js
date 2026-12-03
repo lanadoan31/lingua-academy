@@ -553,6 +553,7 @@
     document.querySelectorAll('[data-keep]').forEach(el => { if (el.id) keep[el.id] = el.value; });
     const ae = document.activeElement;
     if (ae && ae.id && ae.hasAttribute('data-keep')) { fid = ae.id; try { ss = ae.selectionStart; se = ae.selectionEnd; } catch (e) { /* not text */ } }
+    const fk = !fid && ae && ae !== document.body && app.contains(ae) ? focusKey(ae) : null;
     applyTheme();
     A.audioRef.clear();
     let html;
@@ -563,8 +564,19 @@
     app.innerHTML = html;
     for (const id in keep) { const el = document.getElementById(id); if (el && !el.readOnly && el.tagName !== 'TEXTAREA' && el.type !== 'search') el.value = keep[id]; }
     if (fid) { const el = document.getElementById(fid); if (el) { el.focus(); try { if (ss != null) el.setSelectionRange(ss, se); } catch (e) { /* ignore */ } } }
+    else if (fk) { let el = null; try { el = document.querySelector(fk); } catch (e) { /* no match */ } if (el) el.focus({ preventScroll: true }); }
     document.title = 'Lingua Academy — ' + (A.P ? t('player.lesson') : !S().prefs ? 'French Edition' : t('nav.' + A.route));
     a11yPass(app);
+  }
+  // A re-render (e.g. when a lesson file finishes loading) replaces the DOM; keyboard focus returns to the same link or
+  // button when it still exists, instead of falling back to the page (found by the a11y keyboard test, 2026-12-03).
+  function focusKey(el) {
+    const q = v => '"' + String(v).replace(/["\\]/g, '\\$&') + '"';
+    if (el.id) return '#' + (window.CSS && CSS.escape ? CSS.escape(el.id) : el.id);
+    const zone = el.closest('.tabbar') ? '.tabbar ' : el.closest('.side') ? '.side ' : el.closest('main') ? 'main ' : '';
+    if (el.matches('a[href]')) return `${zone}a[href=${q(el.getAttribute('href'))}]`;
+    if (el.dataset && el.dataset.act) return zone + Object.keys(el.dataset).map(k => `[data-${k.replace(/[A-Z]/g, c => '-' + c.toLowerCase())}=${q(el.dataset[k])}]`).join('');
+    return null;
   }
   // Accessibility touches after each render (accessibility audit 2026-12-02, axe-core):
   //  - a table box that scrolls sideways becomes a labelled, focusable region, so keyboard users can scroll it (WCAG 2.1.1);
