@@ -78,8 +78,10 @@ with sync_playwright() as p:
     pg = b.new_page(viewport={'width': 1280, 'height': 900})
     pg.on('pageerror', lambda e: errors.append(str(e)))
     pg.goto(URL)
-    for i in range(9): tab_to(pg, '[data-act="onbNext"]'); pg.keyboard.press('Enter')
-    tab_to(pg, '[data-act="onbFinish"]'); pg.keyboard.press('Enter')
+    # After each step the app moves focus to the main area one frame later; wait for it, as with lesson steps
+    # (on a slow machine the next Enter could otherwise land in between and be lost).
+    for i in range(9): tab_to(pg, '[data-act="onbNext"]'); pg.keyboard.press('Enter'); settle(pg)
+    tab_to(pg, '[data-act="onbFinish"]'); pg.keyboard.press('Enter'); settle(pg)
     pg.reload(); pg.wait_for_selector('main')
     pg.keyboard.press('Tab'); assert pg.evaluate("document.activeElement.classList.contains('sr') && document.activeElement.getAttribute('href') === '#main'"), 'skip link is not the first stop'
     box = pg.evaluate("(() => { const r = document.activeElement.getBoundingClientRect(); return [r.width, r.height]; })()")

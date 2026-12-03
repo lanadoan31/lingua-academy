@@ -19,7 +19,7 @@ The owner asked how to keep using and changing the app without depending on Clau
 - `.github/workflows/pages.yml` rewritten: on pushes to `main` (app or content changes) and on demand, GitHub Actions installs the tools, runs `npm run build`, `npm test` and the full `npm run test:e2e`, and publishes the freshly built `dist/` only if everything passes. `claude/stoic-sagan-ffbqb6` no longer publishes.
 - CLAUDE.md: new publishing rules and « Owner, step by step » (using the app, changing it with Claude, with a developer, on github.com, undoing a change). ARCHITECTURE and TASKS updated.
 
-Tests actually run: see the line below this entry once the first Actions run has finished.
+First Actions run (47127137079, dc59c93): build, content QA, unit tests and every browser script up to a11y.py passed on GitHub (week.py: 312 days, 0 wrong grades); **a11y.py failed** — its keyboard pass lost one onboarding « Next » on the slower runner (a key pressed in the frame before the app moved focus to the main area). Nothing was published; the site stayed as it was. Fixed in the test (wait for the focus to settle after each onboarding step, as for lesson steps); a11y.py then passed 3 runs out of 3 locally. Second run: see below.
 
 ## 2026-12-03 — Updates reach every visitor (service worker fix)
 
