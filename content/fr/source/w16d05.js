@@ -66,10 +66,10 @@ const day = {
       title: L('Pronunciation: tout à coup, tout de suite', 'Phát âm: tout à coup, tout de suite'),
       steps: [
         info('w16d05-p-i1', L('Little words, said as one', 'Những từ nhỏ, đọc liền thành một'), [
-          { t: 'p', text: L('tout à coup is said with a liaison: [tu.ta.ku], like one word. tout de suite loses the e of de: [tud.sɥit] — two syllables. quelqu’un ends in the nasal [œ̃] of un.', 'tout à coup đọc nối âm: [tu.ta.ku], như một từ. tout de suite mất âm e của de: [tud.sɥit] — hai âm tiết. quelqu’un kết thúc bằng âm mũi [œ̃] của un.') },
+          { t: 'p', text: L('tout à coup is said with a liaison: [tu.ta.ku], like one word. tout de suite loses the e of de, and the d then sounds like [t]: [tut.sɥit] — two syllables. quelqu’un ends in the nasal [œ̃] of un.', 'tout à coup đọc nối âm: [tu.ta.ku], như một từ. tout de suite mất âm e của de, và d khi đó đọc thành [t]: [tut.sɥit] — hai âm tiết. quelqu’un kết thúc bằng âm mũi [œ̃] của un.') },
           { t: 'tip', text: L('Say the story skeleton aloud, fast: Tout à coup… tout de suite… quelqu’un a crié ! The rhythm carries the anecdote.', 'Hãy đọc to, nhanh bộ khung câu chuyện: Tout à coup… tout de suite… quelqu’un a crié ! Nhịp điệu dẫn dắt giai thoại.') },
         ]),
-        mcq('w16d05-p-e1', 'pronunciation', 'anecdotes', L('Listen. Which do you hear?', 'Nghe. Bạn nghe thấy cụm nào?'), ['tout à coup', 'tout de suite'], 1, L('[tud.sɥit]: the [ɥi] of suite.', '[tud.sɥit]: âm [ɥi] của suite.'), { audio: 'Il est arrivé tout de suite.' }),
+        mcq('w16d05-p-e1', 'pronunciation', 'anecdotes', L('Listen. Which do you hear?', 'Nghe. Bạn nghe thấy cụm nào?'), ['tout à coup', 'tout de suite'], 1, L('[tut.sɥit]: the [ɥi] of suite.', '[tut.sɥit]: âm [ɥi] của suite.'), { audio: 'Il est arrivé tout de suite.' }),
         mcq('w16d05-p-e2', 'pronunciation', 'anecdotes', L('Listen. Which do you hear?', 'Nghe. Bạn nghe thấy cụm nào?'), ['tout à coup', 'tout de suite'], 0, L('[tu.ta.ku]: the liaison t + a.', '[tu.ta.ku]: nối âm t + a.'), { audio: 'Tout à coup, quelqu’un a crié.' }),
         mcq('w16d05-p-e3', 'pronunciation', 'liaison', L('How many syllables in « tout à coup » ?', '« tout à coup » có mấy âm tiết?'), ['two', 'three', 'four'], 1, L('[tu] [ta] [ku]: three, thanks to the liaison.', '[tu] [ta] [ku]: ba, nhờ nối âm.'), { optionsVi: ['hai', 'ba', 'bốn'] }),
         dictation('w16d05-p-dict1', 'Tout à coup, quelqu’un a ouvert la porte.', L('tout à coup: three words. quelqu’un has an apostrophe.', 'tout à coup: ba từ. quelqu’un có dấu lược.')),

@@ -56,7 +56,7 @@ const day = {
         ]),
         mcq('w24d03-g-e1', 'grammar', 'conversation', L('A letter to the language school ends with:', 'Thư gửi trường ngoại ngữ kết thúc bằng:'), ['Bises !', 'Cordialement,', 'À plus !'], 1, L('Formal → Cordialement.', 'Trang trọng → Cordialement.')),
         mcq('w24d03-g-e2', 'grammar', 'conversation', L('« Chère Madame, … » — the letter continues with:', '« Chère Madame, … » — lá thư tiếp tục với:'), ['tu', 'vous', 'on'], 1, L('Formal opening → vous throughout.', 'Mở đầu trang trọng → vous xuyên suốt.')),
-        text('w24d03-g-e3', 'grammar', 'conversation', L('Complete the friendly closing: ___ — Sofia.', 'Hoàn thành câu kết thân mật: ___ — Sofia.'), ['Amitiés'], L('Amitiés = best wishes.', 'Amitiés = thân mến.'), { frame: '___ — Sofia.' }),
+        text('w24d03-g-e3', 'grammar', 'conversation', L('Complete the friendly closing: ___ — Sofia.', 'Hoàn thành câu kết thân mật: ___ — Sofia.'), ['Amitiés', 'Bises', 'Bisous', 'Grosses bises', 'Je t’embrasse'], L('Amitiés = best wishes (Bises and Je t’embrasse are friendly too).', 'Amitiés = thân mến (Bises và Je t’embrasse cũng thân mật).'), { frame: '___ — Sofia.' }),
         order('w24d03-g-e4', 'grammar', 'conversation', L('Put the email in order.', 'Sắp xếp email theo thứ tự.'),
           ['Objet : merci !', 'Chère Léa,', 'Merci pour samedi — c’était génial.', 'Bises,', 'Linh'], L('Subject → opening → body → closing → signature.', 'Tiêu đề → mở đầu → nội dung → kết thư → chữ ký.'), ['Bises,', 'Chère Léa,', 'Linh', 'Objet : merci !', 'Merci pour samedi — c’était génial.']),
         mcq('w24d03-g-e5', 'grammar', 'conversation', L('Which opening is wrong for a message to your teacher?', 'Mở đầu nào KHÔNG hợp khi nhắn cho giáo viên của bạn?'), ['Bonjour Madame,', 'Chère Madame Dubois,', 'Salut ! Quoi de neuf ?'], 2, L('Salut + Quoi de neuf ? is for friends.', 'Salut + Quoi de neuf ? dành cho bạn bè.')),
@@ -92,7 +92,7 @@ const day = {
             'Cordialement,',
             'L’École des Langues de Lyon'],
           annotations: {
-            'a-avoir-lieu': { fr: 'avoir lieu', en: 'to take place', vi: 'diễn ra', note: L('lieu — this week’s cousin from week 23.', 'lieu — họ hàng của từ lieu ở tuần 23.') } } },
+            'a-avoir-lieu': { fr: 'avoir lieu', en: 'to take place', vi: 'diễn ra', note: L('lieu (place) — you met it in week 23.', 'lieu (nơi chốn) — bạn đã gặp ở tuần 23.') } } },
         mcq('w24d03-r-q5', 'reading', 'conversation', L('When is the written exam?', 'Bài thi viết diễn ra khi nào?'), ['Monday 21 June', 'Wednesday 16 June at 6:30 p.m.', 'Tuesday 1 June'], 1, L('le mercredi 16 juin à 18 h 30, salle 15.', 'le mercredi 16 juin à 18 h 30, salle 15.'), { optionsVi: ['Thứ hai 21 tháng sáu', 'Thứ tư 16 tháng sáu lúc 18 giờ 30', 'Thứ ba 1 tháng sáu'] }),
         mcq('w24d03-r-q6', 'reading', 'conversation', L('What happens in the week of 21 June?', 'Tuần ngày 21 tháng sáu có gì?'), ['A ten-minute conversation with Mme Dubois', 'A second written test', 'A class party'], 0, L('une petite conversation de dix minutes avec Mme Dubois.', 'une petite conversation de dix minutes avec Mme Dubois.'), { optionsVi: ['Cuộc trò chuyện mười phút với cô Dubois', 'Một bài viết thứ hai', 'Một bữa tiệc của lớp'] }),
         mcq('w24d03-r-q7', 'reading', 'relatives', L('« La liste qui sera à l’entrée » — qui replaces…', '« La liste qui sera à l’entrée » — qui thay thế…'), ['the students', 'the list', 'the entrance'], 1, L('The list will be at the entrance → qui = la liste (subject).', 'Danh sách sẽ ở lối vào → qui = la liste (chủ ngữ).'), { optionsVi: ['các học viên', 'danh sách', 'lối vào'] }),
@@ -118,7 +118,7 @@ const day = {
       title: L('Consolidation and review', 'Củng cố và ôn tập'),
       steps: [
         mcq('w24d03-c1', 'grammar', 'conversation', L('Bises, Amitiés ou Cordialement ? Une lettre à ta cousine finit avec :', 'Bises, Amitiés hay Cordialement? Thư gửi chị họ kết thúc bằng:'), ['Cordialement,', 'Bises !', 'Madame,'], 1, L('Family → Bises (or Je t’embrasse).', 'Gia đình → Bises (hoặc Je t’embrasse).')),
-        text('w24d03-c2', 'grammar', 'future', L('Review from week 22: Si tu ne peux pas venir, tu ___ à l’école avant le 1er juin. (écrire)', 'Ôn tuần 22: Si tu ne peux pas venir, tu ___ à l’école avant le 1er juin. (écrire)'), ['écriras'], L('si + present → the result in the future: tu écriras.', 'si + hiện tại → kết quả ở tương lai: tu écriras.'), { frame: 'Si tu ne peux pas venir, tu ___ à l’école avant le 1er juin.' }),
+        text('w24d03-c2', 'grammar', 'future', L('Review from week 22: Si tu ne peux pas venir, tu ___ à l’école avant le 1er juin. (écrire, futur simple)', 'Ôn tuần 22: Si tu ne peux pas venir, tu ___ à l’école avant le 1er juin. (écrire, futur simple)'), ['écriras'], L('si + present → the result in the future: tu écriras.', 'si + hiện tại → kết quả ở tương lai: tu écriras.'), { frame: 'Si tu ne peux pas venir, tu ___ à l’école avant le 1er juin.' }),
         mcq('w24d03-c3', 'grammar', 'relatives', L('Review from week 23: La salle … l’examen aura lieu est au deuxième étage.', 'Ôn tuần 23: La salle … l’examen aura lieu est au deuxième étage.'), ['que', 'qui', 'où'], 2, L('The exam takes place THERE → où.', 'Kỳ thi diễn ra Ở ĐÓ → où.')),
       ],
     },

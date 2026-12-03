@@ -61,7 +61,7 @@ const day = {
         ]),
         mcq('w16d03-g-e1', 'grammar', 'pc-imparfait', L('In a fait divers, « il était 8 h et le bus était plein » is…', 'Trong một mẩu tin vắn, « il était 8 h et le bus était plein » là…'), ['the scene', 'an event', 'the ending'], 0, L('Time and description: the scene, in the imparfait.', 'Thời gian và miêu tả: khung cảnh, ở imparfait.'), { optionsVi: ['khung cảnh', 'một sự việc', 'kết thúc'] }),
         text('w16d03-g-e2', 'grammar', 'pc-imparfait', L('Complete with ouvrir in the passé composé: Kenji ___ le placard de la cuisine.', 'Hoàn thành với ouvrir ở passé composé: Kenji ___ le placard de la cuisine.'), ['a ouvert'], L('One event in the story: a ouvert.', 'Một sự việc trong câu chuyện: a ouvert.'), { frame: 'Kenji ___ le placard de la cuisine.' }),
-        mcq('w16d03-g-e3', 'grammar', 'pc-imparfait', L('Le chien … calme et il … la porte.', 'Le chien … calme et il … la porte.'), ['a été / a regardé', 'était / regardait', 'était / a regardé'], 1, L('Both describe the scene: imparfait twice.', 'Cả hai đều miêu tả khung cảnh: imparfait hai lần.')),
+        mcq('w16d03-g-e3', 'grammar', 'pc-imparfait', L('The scene (description): Le chien … calme et il … la porte.', 'Khung cảnh (miêu tả): Le chien … calme et il … la porte.'), ['a été / a regardé', 'était / regardait', 'était / a regardé'], 1, L('Both describe the scene: imparfait twice.', 'Cả hai đều miêu tả khung cảnh: imparfait hai lần.')),
         text('w16d03-g-e4', 'grammar', 'pc-imparfait', L('Complete with chercher in the passé composé: Nous ___ partout.', 'Hoàn thành với chercher ở passé composé: Nous ___ partout.'), ['avons cherché'], L('An event: nous avons cherché.', 'Một sự việc: nous avons cherché.'), { frame: 'Nous ___ partout.' }),
       ],
     },
@@ -117,7 +117,7 @@ const day = {
       steps: [
         text('w16d03-c1', 'grammar', 'pc-imparfait', L('Complete with dormir in the imparfait: Le chat ___ dans une boîte.', 'Hoàn thành với dormir ở imparfait: Le chat ___ dans une boîte.'), ['dormait'], L('The scene Kenji discovered: imparfait.', 'Cảnh Kenji nhìn thấy: imparfait.'), { frame: 'Le chat ___ dans une boîte.' }),
         mcq('w16d03-c2', 'vocabulary', 'narration', L('« J’ai cherché mes clés … dans la maison, mais rien ! »', '« J’ai cherché mes clés … dans la maison, mais rien ! »'), ['partout', 'parfois', 'pendant'], 0, L('partout = everywhere.', 'partout = khắp nơi.')),
-        mcq('w16d03-c3', 'grammar', 'passe-compose-etre', L('Review from week 14: Le chien … descendu trois stations après.', 'Ôn tuần 14: Le chien … descendu trois stations après.'), ['a', 'est', 'était'], 1, L('descendre takes être: il est descendu.', 'descendre đi với être: il est descendu.')),
+        mcq('w16d03-c3', 'grammar', 'passe-compose-etre', L('Review from week 14: Le chien … descendu trois stations après.', 'Ôn tuần 14: Le chien … descendu trois stations après.'), ['a', 'est', 'es'], 1, L('descendre takes être: il est descendu.', 'descendre đi với être: il est descendu.')),
       ],
     },
   ],

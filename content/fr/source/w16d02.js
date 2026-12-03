@@ -98,7 +98,7 @@ const day = {
       title: L('Hearing practice: parlait or a parlé?', 'Luyện nghe: parlait hay a parlé?'),
       steps: [
         info('w16d02-p-i1', L('Listen for the auxiliary', 'Lắng nghe trợ động từ'), [
-          { t: 'p', text: L('il parlait [il paʁ.lɛ] and il a parlé [il a paʁ.le] sound close. The safest clue is the extra [a] (or [ɛ] of j’ai, [ɔ̃] of ont, [ɛst] of est) before the verb.', 'il parlait [il paʁ.lɛ] và il a parlé [il a paʁ.le] nghe khá giống nhau. Manh mối chắc nhất là âm [a] thêm vào (hoặc [ɛ] của j’ai, [ɔ̃] của ont, [ɛst] của est) trước động từ.') },
+          { t: 'p', text: L('il parlait [il paʁ.lɛ] and il a parlé [il a paʁ.le] sound close. The safest clue is the extra [a] (or [e] of j’ai, [ɔ̃] of ont, [ɛ] of est) before the verb.', 'il parlait [il paʁ.lɛ] và il a parlé [il a paʁ.le] nghe khá giống nhau. Manh mối chắc nhất là âm [a] thêm vào (hoặc [e] của j’ai, [ɔ̃] của ont, [ɛ] của est) trước động từ.') },
           { t: 'tip', text: L('Say the pairs aloud: je travaillais / j’ai travaillé · il attendait / il a attendu · ils jouaient / ils ont joué.', 'Hãy đọc to các cặp: je travaillais / j’ai travaillé · il attendait / il a attendu · ils jouaient / ils ont joué.') },
         ]),
         mcq('w16d02-p-e1', 'listening', 'pc-imparfait', L('Listen. Which do you hear?', 'Nghe. Bạn nghe thấy câu nào?'), ['Elle travaillait.', 'Elle a travaillé.'], 1, L('The [a] of elle a: passé composé.', 'Âm [a] của elle a: passé composé.'), { audio: 'Elle a travaillé.' }),

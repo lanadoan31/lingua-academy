@@ -5,7 +5,7 @@ const vocabulary = [
   { id: 'v-serrer', fr: 'serrer (la main)', pos: 'verb', ipa: 'se.ʁe', en: 'to shake (hands); to squeeze', vi: 'bắt (tay); siết',
     ex: { fr: 'Au travail, on serre la main ; entre amis, on fait la bise.', en: 'At work you shake hands; between friends you kiss cheeks.', vi: 'Ở nơi làm việc, người ta bắt tay; giữa bạn bè thì hôn má chào.' }, note: null },
   { id: 'v-respect', fr: 'respect', pos: 'noun', gender: 'm', article: 'le', plural: 'respects', ipa: 'ʁɛs.pɛ', en: 'respect', vi: 'sự tôn trọng',
-    ex: { fr: 'Le vous n’est pas froid — c’est une forme de respect.', en: 'Vous is not cold — it is a form of respect.', vi: 'Vous không lạnh lùng — đó là một hình thức tôn trọng.' }, note: L('The noun of respecter (week 25). The final ct is silent: [ʁɛs.pɛ].', 'Danh từ của respecter (tuần 25). Hai chữ ct cuối câm: [ʁɛs.pɛ].') },
+    ex: { fr: 'Le vous n’est pas froid — c’est une forme de respect.', en: 'Vous is not cold — it is a form of respect.', vi: 'Vous không lạnh lùng — đó là một hình thức tôn trọng.' }, note: L('The noun of respecter (week 25). The final c and t are silent: [ʁɛs.pɛ].', 'Danh từ của respecter (tuần 25). Hai chữ c và t cuối đều câm: [ʁɛs.pɛ].') },
 ];
 
 const day = {

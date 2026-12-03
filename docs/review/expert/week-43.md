@@ -1,0 +1,27 @@
+# Week 43 — expert review (2026-12-03)
+Summary: 9 changes (0 critical, 4 major, 5 minor); about 15 items checked and left unchanged on purpose.
+
+The conditionnel passé, the three si patterns, mixed si clauses, the conditionnel of caution and hypothesis without si are presented accurately. Facts checked: Pascal's Cleopatra's nose (Pensées); La Guerre des boutons (Yves Robert, 1962); the tarte Tatin legend (Lamotte-Beuvron, told as « on raconte »); Louis XIV and the court at Versailles in 1682; the Hameau de la Reine (1780s), Rose Bertin « ministre des Modes »; the « brioche » sentence in Rousseau's *Confessions* (« une grande princesse »); 5–6 October 1789; Cancale oysters and the months with an r; Genêts and guided crossings; Diderot's *Paradoxe sur le comédien* (« au bas de l'escalier »); Dior's New Look (February 1947, the name attributed to an American journalist, reported with the conditionnel); YSL's smoking (1966); Renouvier's *Uchronie* (1876); Eiffel's twenty-year permit to 1909 and wireless telegraphy; Waterloo 18 June 1815; Napoleon emperor 1804; Notre-Dame fire 15 April 2019, reopened December 2024, Viollet-le-Duc's spire.
+
+| # | ID | Where | Before | After | Why | Severity |
+|---|---|---|---|---|---|---|
+| 1 | w43d01-g-i1 | culture paragraph (en + vi) | little Gibus says « Si j'avais su, j'aurais pas venu ! » — a child's mistake (correct: « je ne serais pas venu ») | « Si j'aurais su, j'aurais pas venu ! » — two children's mistakes in one line (correct: « Si j'avais su, je ne serais pas venu ») | The famous line of the 1962 film is « Si j'aurais su, j'aurais pas v'nu ! »: the course misquoted it (a quotation must be exact). The real line also illustrates the lesson's « Si j'aurais su » mistake. | major |
+| 2 | w43d01-l-d1 | Karim's line + Linh's correction (fr, en, vi) | « Si j'avais su, j'aurais pas venu ! » — Linh: « on dit : je ne serais pas venu » | « Si j'aurais su, j'aurais pas venu ! » — Linh: « on dit : Si j'avais su, je ne serais pas venu » | Same misquotation in the dialogue; Linh now corrects both mistakes. English gloss « If I'd have known, I wouldn't have came! » mirrors the double error. | major |
+| 3 | w43d01-l-q2 | prompt, explanation, option 1 (en + vi) | « What is « Si j'avais su, j'aurais pas venu » ? » · « with a mistake » · « Correct French: je ne serais pas venu » | « Si j'aurais su, j'aurais pas venu » · « with mistakes » · « Correct French: si j'avais su, je ne serais pas venu » | Follows rows 1–2. | major |
+| 4 | w43d03-c1 | key option + explanation (en + vi) | « En cas de brouillard, le bateau … pas. » key **ne partirait** (« here the case is presented as unlikely ») | key **ne partira** (« en cas de + noun usually announces a real possibility → futur; ne partirait only if presented as unlikely ») | The day's own (corrected) rule says *en cas de* usually takes the futur; nothing in the sentence presents the case as unlikely, and the Vietnamese prompt already translated a future. The item taught the exception as the norm. | major |
+| 5 | w43d02-l-q7 | prompt (en + vi) | Karim: « si vous aviez vécu à Versailles, vous auriez choisi… ? » | « si tu avais vécu…, tu aurais choisi… ? » | The dialogue (corrected in the AI review) has Karim say *tu* to his friend Mei; the question still quoted *vous*. | minor |
+| 6 | w43d01-l-d1 | Hugo's English gloss | « the Tatin sisters had made a mistake: they had put the apples… » | « the Tatin sisters made a mistake: they put the apples… » | The French was changed to the passé composé in the AI review; the gloss still showed a pluperfect. | minor |
+| 7 | w43d01-p-i1 | IPA cell of « je serais » | « [ʒə.sʁɛ] ou [ʃsə.ʁɛ] » | « [ʒə.sʁɛ] / [ʃsə.ʁɛ] » | A French « ou » in the English (and Vietnamese) table. | minor |
+| 8 | w43d02-c3 | prompt (en + vi) | « Review (Monday) » / « Ôn (thứ hai) » | « Review from day 1 » / « Ôn ngày 1 » | Sessions by number, not weekday (the curriculum advances with completed activities). | minor |
+| 9 | w43d04-c5 | prompt (en + vi) | « Review (Monday) » / « Ôn (thứ hai) » | « Review from day 1 » / « Ôn ngày 1 » | Same reason. | minor |
+
+## Considered but not changed
+
+- `docs/CHARACTERS.md` (not one of my files) still quotes Karim as « Si j'avais su, j'aurais pas venu ! » (Week 43 line of Karim's row), and the day's `provenance.aiReview.notes` keeps the old wording as history. The coordinator should update CHARACTERS.md to « Si j'aurais su, j'aurais pas venu ! ».
+- w43d01-p-i1 « one of the two e's may fall, never both » for *je serais*: [ʃsʁɛ] is heard in very fast colloquial speech, but the simplification is fine for learners.
+- w43d03 « Imaginons que + indicative in speech; supposons que + subjunctive »: both verbs also accept the other mood in some uses; the guidance is sound at this level.
+- w43d05 Thu « Si l'avion n'avait pas eu de retard, je serais déjà dans le ciel » (delay still going on): *n'avait pas de retard* would also work; the mixed pattern is acceptable.
+- w43d02-g-e3 « plus de deux mille fenêtres » (Versailles has about 2,150): correct, and given with the conditionnel.
+- w43d05 vocabulary *impératrice* = « hoàng hậu »: covers the consort sense (Joséphine); *nữ hoàng* would be a reigning empress; acceptable.
+- w43d03 « la pointe de Cancale » (generic headland, lower case): the Mont is indeed visible across the bay on clear days.
+- Model word counts: w43d03-w1 67 (60–90), w43d04-w1 152 (150–190), w43d06-w1 107 (100–130): within range.
