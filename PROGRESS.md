@@ -12,6 +12,17 @@
 
 ## History (newest first)
 
+## 2026-12-03 — Updates reach every visitor (service worker fix)
+
+The owner noticed that returning visitors still saw the old design after publishing. Causes found and fixed in `src/pwa/sw.template.js` and `scripts/build-app.js`:
+- The worker answered from its cache first, so an open page stayed on the cached old version until a later visit. Now network first, with the cache only as the offline fallback.
+- The build replaced the first « __VERSION__ » — which was in a comment — so every build since the offline feature shared one cache name; a new version could not tell it was replacing an old one. Now the code's value is replaced, and the build fails if a placeholder is left.
+- GitHub Pages lets browsers reuse files for 10 minutes, so even network-first could get the old page from the HTTP cache, and a new precache could store old files. Requests now revalidate (`cache: 'no-cache'`) and the precache uses `cache: 'reload'`.
+- When a new version replaces an older cache, the worker reloads the app's open pages once (after activation; doing it inside activation deadlocked every navigation in testing). Visitors who still have the old published worker get the new one on their next visit and are switched to the new design automatically.
+- New `tests/e2e/update.py` reproduces it end to end with the previously published build (9fd5b8f) and Pages' cache header: the stuck page moves to the new version by itself with progress kept, the next deploy shows on a plain reload, offline still works.
+
+Tests actually run: `npm run build` (0 errors), `npm test` (35 passed), `npm run test:e2e` with `CHROMIUM_PATH` (all 17 scripts incl. week.py 312 days with 0 wrong grades, a11y.py 0 violations, visual.py 0 problems, pwa.py, the new update.py) — exit code 0, checked before committing.
+
 ## 2026-12-03 — « Carnet de Paris V3.1 » design implemented, approved and published
 
 Built and tested on the review branch `claude/carnet-de-paris`; the owner approved it on 2026-12-03 and it was merged into `claude/stoic-sagan-ffbqb6` (published) with no further app change. Full report, problems fixed and remaining limits: `docs/design/carnet-de-paris/REPORT.md`; before/after: `docs/design/carnet-de-paris/compare.html`.

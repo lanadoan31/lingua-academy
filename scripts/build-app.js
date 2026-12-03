@@ -42,6 +42,9 @@ fontFiles.forEach(f => fs.copyFileSync(path.join(root, 'src/fonts', f), path.joi
 const precache = ['./', 'index.html'].concat(pwaFiles, fontFiles.map(f => 'fonts/' + f), weekFiles.map(w => 'content/' + w));
 const hash = require('crypto').createHash('sha256');
 hash.update(shell); weekFiles.forEach(w => hash.update(r('src/content-weeks/' + w))); pwaFiles.forEach(f => hash.update(fs.readFileSync(path.join(root, 'src/pwa', f)))); fontFiles.forEach(f => hash.update(fs.readFileSync(path.join(root, 'src/fonts', f))));
-fs.writeFileSync(path.join(dist, 'sw.js'), r('src/pwa/sw.template.js').replace('__VERSION__', hash.digest('hex').slice(0, 12)).replace('__PRECACHE__', JSON.stringify(precache)));
+// (Until 2026-12-03 the first « __VERSION__ » replaced was in a comment, so every build shared one cache name.)
+const swOut = path.join(dist, 'sw.js');
+fs.writeFileSync(swOut, r('src/pwa/sw.template.js').replace("const VERSION = '__VERSION__';", `const VERSION = '${hash.digest('hex').slice(0, 12)}';`).replace('const PRECACHE = __PRECACHE__;', `const PRECACHE = ${JSON.stringify(precache)};`));
+if (/__VERSION__|__PRECACHE__/.test(fs.readFileSync(swOut, 'utf8'))) throw new Error('sw.js: placeholder left unreplaced');
 const kb = n => (n / 1024).toFixed(0) + ' KB';
 console.log(`built ${main} ${kb(shell.length)} + ${weekFiles.length} week files in content/ (${kb(weekBytes)}); single file lingua-academy-single.html ${kb(single.length)}`);
