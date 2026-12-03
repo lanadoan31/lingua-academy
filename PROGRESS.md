@@ -12,6 +12,15 @@
 
 ## History (newest first)
 
+## 2026-12-03 — `main` is the live branch; GitHub builds, tests and publishes
+
+The owner asked how to keep using and changing the app without depending on Claude, and chose: `main` as the live branch, and an automatic build on GitHub.
+- `main` brought up to date (it was 62 commits behind; its only own commit was an empty pull-request merge).
+- `.github/workflows/pages.yml` rewritten: on pushes to `main` (app or content changes) and on demand, GitHub Actions installs the tools, runs `npm run build`, `npm test` and the full `npm run test:e2e`, and publishes the freshly built `dist/` only if everything passes. `claude/stoic-sagan-ffbqb6` no longer publishes.
+- CLAUDE.md: new publishing rules and « Owner, step by step » (using the app, changing it with Claude, with a developer, on github.com, undoing a change). ARCHITECTURE and TASKS updated.
+
+Tests actually run: see the line below this entry once the first Actions run has finished.
+
 ## 2026-12-03 — Updates reach every visitor (service worker fix)
 
 The owner noticed that returning visitors still saw the old design after publishing. Causes found and fixed in `src/pwa/sw.template.js` and `scripts/build-app.js`:

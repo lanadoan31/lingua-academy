@@ -45,6 +45,8 @@ From about Week 20 on, reading and listening texts get longer; keep each session
 
 - [x] **Visual redesign « Carnet de Paris V3.1 »** — implemented 2026-12-03 on `claude/carnet-de-paris`, **approved by the owner and published on 2026-12-03**. Report: `docs/design/carnet-de-paris/REPORT.md`.
 
+- [x] **Publishing from `main` with an automatic build** (owner, 2026-12-03): GitHub Actions builds, tests and publishes from `main`; edits made on github.com go live after the checks pass. Owner's step-by-step notes in CLAUDE.md (« Owner, step by step »).
+
 ## 4. Quality and review
 
 - [ ] **Human teacher review** of Weeks 1–15 (and each later batch). Give the reviewer `docs/content/week-NN.md`; record sign-off in each day’s `provenance.humanReview` (name, date, scope) — only from a real reviewer. Add a “Teacher-reviewed” column to the coverage report (it already exists, at 0).

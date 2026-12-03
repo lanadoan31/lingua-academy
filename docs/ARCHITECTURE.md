@@ -122,4 +122,4 @@ Consolidation activities automatically include up to 6 of the learner’s open m
 
 ## Published version
 
-Until 2026-11-29 the single-file `dist/index.html` was published as a claude.ai artifact; publish `dist/lingua-academy-single.html` the same way, or publish `dist/index.html` with the `content/` files as a multi-file page. Published artifacts allow scripts only from a few CDNs and Google Fonts; this app needs none except the fonts, which fall back to system fonts.
+The site https://lanadoan31.github.io/lingua-academy/ is the `gh-pages` branch, written by `.github/workflows/pages.yml` (since 2026-12-03): on every push to `main` that changes `content/`, `src/`, `scripts/`, `tests/` or `package.json`, and on demand, GitHub Actions installs Node 20, Python 3.12, the Hunspell dictionaries and Playwright's Chromium, runs `npm run build`, `npm test` and `npm run test:e2e`, and only if all pass copies the freshly built `dist/` to `gh-pages`. Failed runs keep their screenshots as an artefact. Work branches never publish. The committed `dist/` is kept for the single-file download and for working from disk.

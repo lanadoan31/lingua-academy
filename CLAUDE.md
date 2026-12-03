@@ -34,7 +34,15 @@ Current state: MVP Alpha. The app is complete and working, built from `src/` int
 | `npm run test:e2e` | Playwright: the full Day 1 flow (both viewports, split and single-file builds), every authored day played with its own answer key, and per-week loading (on demand, preload, missing file). 0 wrong answers and 0 page errors required. Needs the Python `playwright` package; set `CHROMIUM_PATH` to use an existing Chromium. |
 | `npm run serve` | Serves `dist/` on port 8080. |
 
-**Publishing:** the public site https://lanadoan31.github.io/lingua-academy/ is the committed `dist/`, copied to the `gh-pages` branch by `.github/workflows/pages.yml` on every push to `main` or `claude/stoic-sagan-ffbqb6` that changes `dist/`. So always commit a fresh, tested build. If content moves to a new branch, add it to the workflow’s branch list.
+**Publishing:** the public site https://lanadoan31.github.io/lingua-academy/ is built, tested and published by GitHub Actions (`.github/workflows/pages.yml`) from **`main` only**, on every push that changes `content/`, `src/`, `scripts/`, `tests/` or `package.json` (and on demand: Actions → Publish site → Run workflow). The workflow runs `npm run build`, `npm test` and `npm run test:e2e`; if anything fails, nothing is published. Sessions work on their own branch (e.g. `claude/…`), which never publishes, and publish by merging into `main` once the tests pass — or the owner merges a pull request. Still commit a fresh `dist/` (the downloadable single file and working from disk rely on it), but the site itself is always built fresh by Actions.
+
+### Owner, step by step (changing the app later)
+
+- **Using the app** needs no account of any kind: learners open the link. The site is free GitHub Pages hosting in the owner's GitHub account; it keeps running without Claude.
+- **With Claude Code:** claude.ai/code → new session on `lanadoan31/lingua-academy` → describe the change. For visible or large changes say « work on a review branch and show me screenshots before publishing ». Claude publishes by merging into `main`.
+- **With a developer or another tool:** clone the repository; edit `content/fr/source/` (lessons), `src/i18n.js` (interface text), `src/styles.css` (design); run `npm run build`, `npm test`, `npm run test:e2e`; push to `main` (or open a pull request into `main`).
+- **A small fix on github.com:** open the file on github.com, click the pencil, edit, « Commit changes » to `main`. GitHub Actions builds, checks and publishes it in about 30–60 minutes; a red cross in the Actions tab means a check failed and the site was not changed.
+- **Undoing a change:** on github.com open the commit → « Revert » (or ask Claude « go back to the previous version »); merging the revert into `main` republishes the earlier version.
 
 ## Definition of done
 
