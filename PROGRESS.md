@@ -20,7 +20,7 @@ The owner noticed that choosing Vietnamese as the « explanation language » mad
 - Flashcards and reading-text word notes show the meaning in the chosen language only.
 - Tests: 1 new unit test; new `tests/e2e/lang.py` (both languages through Today, lesson header, instructions, feedback, flashcards, reading notes; switching in Preferences; merging old mixed settings); all setup loops updated (update.py keeps 9 steps: it installs the previously published build).
 
-Tests actually run: see the line below this entry once the suite has finished.
+Tests actually run (local, before pushing to main): `npm run build` (0 errors), `npm test` (36 passed), `npm run test:e2e` with `CHROMIUM_PATH` (all 18 scripts incl. week.py 312 days with 0 wrong grades, a11y.py 0 violations, visual.py 0 problems with the corrected diacritics check, update.py, the new lang.py) — exit code 0. Second Actions run (0c71e84) had failed only on visual.py's diacritics check (fallback font measured on the runner); fixed in 21b232d. The GitHub run on this push decides publishing.
 
 ## 2026-12-03 — `main` is the live branch; GitHub builds, tests and publishes
 
