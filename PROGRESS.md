@@ -12,6 +12,13 @@
 
 ## History (newest first)
 
+## 2026-12-03 — Redesign brief and screenshot pack
+
+The owner wants a more beautiful, premium, retro French look (Parisian bistro & café; poster red + mustard yellow + navy on cream) and will ask Claude or ChatGPT for a design system.
+- `docs/design/redesign/BRIEF.md`: the prompt to paste — product, the current design (all tokens, fonts, shapes, layout, screens, class names), the new direction, hard constraints (re-skin only, light + dark, WCAG 2.2 AA, distinct status meanings, Vietnamese-capable free fonts, phone first, no gamification), and the four hand-backs (design system document, CSS tokens using the current variable names, HTML mock-ups, CSS rule changes).
+- `docs/design/redesign/README.md` (how to use it), `current-styles.css` (copy of `src/styles.css`), 24 screenshots (phone light and dark, desktop) made by the new `scripts/design-screenshots.py` with a sample learner, and `docs/design/redesign-pack.zip`.
+- No app change. Tests run: the screenshot script only (24 images checked by eye on a sample); `npm run build` / `npm test` / `npm run test:e2e` not needed (no app code changed).
+
 ## 2026-12-03 — Progress kept on the device (no accounts yet) and an optional name
 
 The owner asked for sign-up / sign-in, then decided to let people try for free first. Accounts are postponed (plan recorded in `TASKS.md` §5); device-only saving was made safer instead:
