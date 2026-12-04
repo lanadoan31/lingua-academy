@@ -12,6 +12,16 @@
 
 ## History (newest first)
 
+## 2026-12-04 — Motivation without pressure (weekly goal, daily steps, stamps, celebrations)
+
+Owner asked for gamification to bring learners back daily; chose « motivation, no pressure » (all product rules kept) with all four elements. Research basis in `docs/MOTIVATION.md`, rules in BUSINESS_RULES §8.
+- **Engine** (pure): `studyDays` (≥1 finished activity, ≥5 min active study or ≥10 reviews), `weekKeysOf`, `weekGoalOf`, `weekStatus`, `monthGrid`, `weeksAtGoal` (counted, never chained), `dailyQuests` (from today's plan), `STAMPS` (28) and `earnedStamps`; `rewards` exported/restored.
+- **App**: `S.rewards` (default in `blank()`), `checkRewards()` after each player step, quiet `rewardsBaseline()` for existing learners (one banner), `dismissCelebration`.
+- **Screens**: Today — « Today's three steps », weekly goal ring with the week's days, one celebration banner at a time; session-finished screen — « Nouveau tampon ! »; new `#carnet` (« My stamps », in Review nav, Profile) with an honesty note; Progress — month study calendar and stamps summary; Preferences — weekly goal (1–7). Stamp press animation off with reduced motion.
+- **Tests**: 9 new unit tests; new `tests/e2e/rewards.py` (fresh learner, Week 1 Day 1 with the answer key, reload, weekly goal, dismiss, both languages, 320/390/1280 px, reduced motion, existing learner baseline); `#carnet` added to visual.py and a11y.py; visual.py's icon check now targets line icons (`svg.ico`).
+
+Tests actually run (local): `npm run build` (0 errors; QA 0 errors, 1 warning; i18n 771 keys), `npm test` (43 passed), full `npm run test:e2e` — every script passed up to visual.py, which failed once on Vietnamese section headings of the new stamps page (diacritics); fixed (`.hub-sec` line-height in Vietnamese), then visual.py, a11y.py (0 violations), update.py, lang.py and rewards.py re-run on the final build — all exit 0.
+
 ## 2026-12-03 — Practice/Profile icons; external review of Week 1; expert review of the whole course
 
 - **Practice and Profile screens:** the module icons had no size and stretched to the full card width (324 px on a phone). Both screens now use compact rows (small icon tile, name, description, chevron), Practice grouped into Skills and Review; every line icon defaults to 1.25em; `visual.py` fails on any icon over 48 px and now covers #profile.
