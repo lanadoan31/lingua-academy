@@ -50,7 +50,7 @@ with sync_playwright() as p:
           A.S.extensions.push({ id: 'x1', from: 'r1', week: 4, at: Date.now(), sessions: [{ focus: { topic: 'grammar' }, ids: ['w04d01-g-e7', 'w04d01-g-e8', 'w03d01-g-e1'], done: null }] });
           A.save(); }""")
         pg.reload()
-        for r in ['today', 'journey', 'study', 'practice', 'grammar', 'vocabulary', 'pronunciation', 'reading', 'listening', 'writing', 'speaking', 'mistakes', 'assess', 'delf', 'progress', 'preferences']:
+        for r in ['today', 'journey', 'study', 'practice', 'grammar', 'vocabulary', 'pronunciation', 'reading', 'listening', 'writing', 'speaking', 'mistakes', 'assess', 'delf', 'progress', 'carnet', 'preferences']:
             pg.goto(URL + '#' + r); pg.wait_for_timeout(60); scan(pg, f'{scheme} #{r}')
         pg.evaluate("window.__LA.startPlayer('practice', window.__LA.views.lessonQueue('fr-a1-w01-d01'))")
         pg.wait_for_function('() => window.__LA.P && window.__LA.P.steps'); scan(pg, scheme + ' player')

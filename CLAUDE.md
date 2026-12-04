@@ -21,7 +21,7 @@ Current state: MVP Alpha. The app is complete and working, built from `src/` int
    - AI-authored content is labelled. Review status goes `published-unreviewed-ai` → `published-ai-reviewed` (after the AI review pass) → teacher-reviewed only when a qualified human signs off in `provenance.humanReview`. **Never set `humanReview` yourself.**
    - DELF facts must be checked against france-education-international.fr before being changed or extended; say they are unverified otherwise.
 5. **French only** in this product. No other course languages, no placeholder language switchers.
-6. **No mascots, virtual currency, hearts or lives, streak pressure or leaderboards.**
+6. **No mascots, virtual currency, hearts or lives, streak pressure or leaderboards.** Allowed (owner-approved 2026-12-04): a weekly study goal, three daily steps, a stamp notebook and one-time celebrations — they reward real work and nothing can be lost (`docs/BUSINESS_RULES.md` §8).
 7. **No mandatory paid services or API keys.** The app must work offline-capable, accountless and free.
 
 ## Commands

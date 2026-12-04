@@ -53,7 +53,7 @@
 
   // ---------------- State & persistence ----------------
   let storageOK = true;
-  function blank() { return { schema: 1, prefs: null, progress: {}, cards: {}, stats: {}, mistakes: {}, plans: {}, log: {}, completedDays: {}, writing: [], speaking: [], external: [], reports: [], events: [], assessments: [], mocks: [], placements: [], extensions: [], backup: { lastAt: null, snoozedUntil: null, tipSeen: false }, active: null }; }
+  function blank() { return { schema: 1, prefs: null, progress: {}, cards: {}, stats: {}, mistakes: {}, plans: {}, log: {}, completedDays: {}, writing: [], speaking: [], external: [], reports: [], events: [], assessments: [], mocks: [], placements: [], extensions: [], backup: { lastAt: null, snoozedUntil: null, tipSeen: false }, rewards: { stamps: {}, seen: {}, queue: [], baseline: false }, active: null }; }
   // Older saves had separate interface and explanation languages; E.unifyLanguage merges them (no other change).
   let langMerged = false;
   const withOneLanguage = st => { if (st.prefs && st.prefs.ui !== st.prefs.expl) langMerged = true; if (st.prefs) st.prefs = E.unifyLanguage(st.prefs); return st; };
@@ -88,7 +88,7 @@
     reading: 'M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zm20 0h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z', listening: 'M3 14v-2a9 9 0 0 1 18 0v2M3 14h3v6H3zm15 0h3v6h-3z',
     writing: 'M4 20h4L19 9l-4-4L4 16zm9-13 4 4', speaking: 'M4 5h16v11H9l-5 4z', mistakes: 'M12 3 2 20h20zM12 10v4m0 3v.01',
     delf: 'M12 3 4 7v5c0 5 3.5 8 8 9 4.5-1 8-4 8-9V7zm-3 9 2 2 4-4', progress: 'M4 20V10m6 10V4m6 16v-7m4 7H2', preferences: 'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM3 12h2m14 0h2M12 3v2m0 14v2',
-    profile: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm-8 9a8 8 0 0 1 16 0', play: 'M8 5v14l11-7z', next: 'M9 6l6 6-6 6', slow: 'M8 5v14l11-7zM4 5v14', mic: 'M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0',
+    profile: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm-8 9a8 8 0 0 1 16 0', play: 'M8 5v14l11-7z', next: 'M9 6l6 6-6 6', check: 'M5 12.5 10 17.5 19 7', calendar: 'M4 6h16v14H4zM4 10h16M8 3v5m8-5v5', carnet: 'M9 3h6v6l3 3v3H6v-3l3-3zM4 18h16v3H4z', slow: 'M8 5v14l11-7zM4 5v14', mic: 'M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0',
   };
   const icon = (n, label) => `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" ${label ? `role="img" aria-label="${h(label)}"` : 'aria-hidden="true"'}><path d="${ICON[n]}"/></svg>`;
 
@@ -236,6 +236,7 @@
         if (!P.steps.length) return nextStep();
       } else { P.finished = true; if (P.assess) saveAssessment(); if (P.mock) saveMock(); if (P.placement) savePlacement(); }
     }
+    checkRewards();
     persistP(); render(); focusMain();
   }
   // Scores a finished test from its first answers and stores the result. The missed items are already in the
@@ -326,11 +327,46 @@
     if (S.active && S.active.queue) w.push(...weeksForItems(S.active.queue));
     return w;
   }
-  const ready = ensureWeeks(startupWeeks()).catch(() => { loadError = true; });
+  const safeBaseline = () => { try { rewardsBaseline(); } catch (e) { /* motivation layer must never block learning */ } };
+  const ready = ensureWeeks(startupWeeks()).catch(() => { loadError = true; }).then(safeBaseline);
   // Replaces all saved progress (restore from file), then loads the weeks the new state needs.
+  // ---------------- Motivation without pressure (owner decision 2026-12-04) ----------------
+  // Stamps, weekly goal and daily quests are all derived from recorded work (E.studyDays, E.earnedStamps…).
+  // Celebrations are shown once (rewards.seen) and never block anything; nothing is ever taken away.
+  const PARTS = { w1: [1, 1], a1: [1, 12], a2: [13, 24], b1: [25, 40], b2: [41, 48], delf: [49, 52] };
+  const partIds = {}; Object.keys(PARTS).forEach(k => { const [a, b] = PARTS[k]; partIds[k] = Object.values(DAYS).filter(d => d.week >= a && d.week <= b).map(d => d.id); });
+  const rewardsOf = () => { const r = S.rewards || (S.rewards = {}); r.stamps = r.stamps || {}; r.seen = r.seen || {}; r.queue = r.queue || []; return r; };
+  const studyDaySet = () => E.studyDays(S, S.prefs && S.prefs.tz);
+  const weekGoal = () => E.weekGoalOf(S.prefs);
+  function rewardsCtx(days) { return { parts: partIds, total: TOTAL_SESSIONS, studyDays: days.size, weeksAtGoal: E.weeksAtGoal(days, weekGoal()) }; }
+  /** Records new stamps and queues celebrations. quiet: record without celebrating (first run for existing learners). */
+  function checkRewards(quiet) {
+    if (!S.prefs) return [];
+    const r = rewardsOf(), days = studyDaySet(), fresh = [];
+    E.earnedStamps(S, rewardsCtx(days)).forEach(id => { if (!r.stamps[id]) { r.stamps[id] = now(); fresh.push(id); } });
+    const events = [];
+    const wk = E.weekStatus(days, weekGoal(), today());
+    if (wk.met) events.push({ key: 'goal:' + wk.keys[0], kind: 'goal', n: wk.done });
+    const q = E.dailyQuests(getPlan(), S, today(), S.prefs.tz);
+    if (q.all) events.push({ key: 'quests:' + today(), kind: 'quests' });
+    M.weeks.forEach(w => { const ids = Object.values(DAYS).filter(d => d.week === w.week).map(d => d.id); if (ids.length && ids.every(id => S.completedDays[id])) events.push({ key: 'week:' + w.week, kind: 'week', w: w.week }); });
+    events.forEach(ev => { if (r.seen[ev.key] || r.queue.some(x => x.key === ev.key)) return; if (quiet) r.seen[ev.key] = now(); else r.queue.push(ev); });
+    if (r.queue.length > 6) r.queue = r.queue.slice(-6);
+    if (!quiet && P && fresh.length) P.stamps = (P.stamps || []).concat(fresh);
+    return fresh;
+  }
+  function rewardsBaseline() {
+    if (!S.prefs) return;
+    const r = rewardsOf(); if (r.baseline) return;
+    const had = checkRewards(true); r.baseline = true;
+    if (had.length) r.queue.push({ key: 'baseline', kind: 'baseline', n: had.length });
+    save();
+  }
+  function dismissCelebration(key) { const r = rewardsOf(); r.seen[key] = now(); r.queue = r.queue.filter(x => x.key !== key); save(); }
+
   function replaceState(state) {
     S = withOneLanguage(Object.assign(blank(), state)); P = null; onb = null; save();
-    return ensureWeeks(startupWeeks()).catch(() => { loadError = true; });
+    return ensureWeeks(startupWeeks()).catch(() => { loadError = true; }).then(safeBaseline);
   }
 
   // ---------------- Keeping progress on this device ----------------
@@ -367,7 +403,7 @@
     get S() { return S; }, set S(v) { S = v; }, get P() { return P; }, set P(v) { P = v; }, get onb() { return onb; }, set onb(v) { onb = v; },
     get route() { return route; }, set route(v) { route = v; }, ui$, C, E, M, DAYS, STEP, ACT, VOCAB, LEVELS, LEVEL_LABEL, TOTAL_SESSIONS, AU, REC,
     get storageOK() { return storageOK; }, save, blank, uid, logEvent, t, tu, tx, h, frt, now, today, fmtMin, fmtDate, fmtDue, icon, audioBtns, audioRef, speak, pickVoice,
-    recStart, recStop, recUI, startWeek, cardsDue, openMistakes, getPlan, position, taskTitle, dkey, buildSteps, startPlayer, persistP, curItem, makeExtension, extSession,
+    recStart, recStop, recUI, startWeek, checkRewards, rewardsBaseline, dismissCelebration, studyDaySet, weekGoal, rewardsCtx, rewardsOf, cardsDue, openMistakes, getPlan, position, taskTitle, dkey, buildSteps, startPlayer, persistP, curItem, makeExtension, extSession,
     nextStep, focusMain, recordAttempt, correctText, optText, submit, exLang, uiLang,
   };
   function render() { if (window.__LA.render) window.__LA.render(); }

@@ -66,5 +66,12 @@ Every rule the product follows, where it is enforced, and how it is tested. Sour
 - Free, no ads, no payments, no mandatory paid services or API keys; works without an account; data stays on the device.
 - Learners can download all their data as a file and restore it elsewhere. A restore is checked first (format, schema version, field types; a file from a newer version is refused), shows what the file contains, and replaces existing progress only after an explicit confirmation (`engine.readProgressFile`, Preferences). Nothing is uploaded.
 - French only. No mascots, virtual currency, hearts or lives, streak pressure or leaderboards.
+- **Motivation without pressure** (owner decision, 2026-12-04; research basis in `docs/MOTIVATION.md`): a weekly study goal, three daily steps, a stamp notebook and one-time celebrations. Rules:
+  - Everything is derived from recorded work (engine `studyDays`, `weekStatus`, `dailyQuests`, `earnedStamps`); nothing is bought, spent or lost. Missed days show nothing negative; weeks at goal are counted, never chained.
+  - A **study day** is a day with at least one finished lesson activity, 5 minutes of active study, or 10 flashcard reviews.
+  - The weekly goal defaults to the number of study days chosen at setup and can be changed in Preferences (1–7).
+  - The daily steps come from today's plan, so they never ask for more than the daily budget.
+  - Stamps reward work done, not level; the stamps page says so. They do not change the curriculum position.
+  - Celebrations never block anything and show once; existing learners get their stamps quietly with a single banner.
 - Accessible: target WCAG 2.2 AA (not yet audited), keyboard focus visible, reduced motion respected, light and dark themes.
 - Language: English or Vietnamese, **one setting** for everything — menus, lesson titles, instructions, explanations, feedback and meanings (owner decision, 2026-12-03; it used to be two settings, interface and explanations). Saved preferences with two different values become Vietnamese if either was Vietnamese (`E.unifyLanguage`). Flashcards and reading-text word notes show the meaning in the chosen language only. Lessons stay in French.

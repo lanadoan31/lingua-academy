@@ -1,0 +1,88 @@
+"""End-to-end: motivation without pressure (owner decision, 2026-12-04).
+- A fresh learner: weekly goal 0 of N, the lesson step not done, no celebration, no stamps.
+- Playing Week 1 Day 1 with its answer key: « Premier pas » and « Première séance » on the finish screen, recorded once;
+  the weekly ring shows 1 study day; the daily lesson step is ticked; reloading shows no stamp again.
+- An existing learner (an old save with 20 complete sessions and no rewards): stamps recorded quietly, one banner only,
+  dismissable for good. Preferences: the weekly goal changes the ring. #carnet in both languages, no raw keys,
+  no sideways scrolling at 320/390/1280 px, no running animation with reduced motion."""
+import sys, os, json, pathlib
+from playwright.sync_api import sync_playwright
+from helpers import STATE, play
+URL = (pathlib.Path(__file__).resolve().parents[2] / 'dist' / os.environ.get('LA_HTML', 'index.html')).as_uri()
+LAUNCH = {'executable_path': os.environ['CHROMIUM_PATH']} if os.environ.get('CHROMIUM_PATH') else {}
+errors = []
+
+def onboard(pg):
+    pg.goto(URL)
+    for _ in range(8): pg.click('[data-act="onbNext"]')
+    pg.click('[data-act="onbFinish"]'); pg.wait_for_selector('.goal')
+
+with sync_playwright() as p:
+    b = p.chromium.launch(**LAUNCH)
+    pg = b.new_page(viewport={'width': 390, 'height': 844}, reduced_motion='reduce')
+    pg.on('pageerror', lambda e: errors.append(str(e)))
+    onboard(pg)
+    s = pg.evaluate(STATE)
+    assert s['rewards']['baseline'] and s['rewards']['stamps'] == {} and s['rewards']['queue'] == [], s['rewards']
+    goal = len(s['prefs']['days'])
+    assert f'0 of {goal} study days' in pg.inner_text('.goal'), pg.inner_text('.goal')
+    assert not pg.locator('.celebrate').count() and pg.locator('.quests li').count() == 3
+    assert 'done' not in pg.locator('.quests li').first.get_attribute('class')
+
+    pg.click('[data-act="startPlan"]'); pg.wait_for_function('() => window.__LA.P && window.__LA.P.steps')
+    play(pg, True)
+    fin = pg.inner_text('main')
+    assert 'Nouveau tampon' in fin and 'Premier pas' in fin and 'Première séance' in fin, fin[:600]
+    assert pg.evaluate("document.getAnimations().length") == 0, 'animation running with reduced motion'
+    st = pg.evaluate(STATE)['rewards']['stamps']
+    assert {'first-step', 'first-session'} <= set(st), st
+    pg.click('[data-act="closePlayer"][data-to="today"]')
+    assert f'1 of {goal} study days' in pg.inner_text('.goal'), pg.inner_text('.goal')
+    assert 'done' in pg.locator('.quests li').first.get_attribute('class'), 'lesson step not ticked'
+    pg.reload(); pg.wait_for_selector('.goal')
+    assert pg.evaluate(STATE)['rewards']['stamps'] == st, 'stamps changed on reload'
+
+    # Weekly goal in Preferences: 1 day a week is met by today's study.
+    pg.goto(URL + '#preferences'); pg.select_option('#pf-weekGoal', '1')
+    assert pg.evaluate(STATE)['prefs']['weekGoal'] == 1
+    pg.goto(URL + '#today'); assert 'Weekly goal reached' in pg.inner_text('.goal')
+    q = [x['kind'] for x in pg.evaluate(STATE)['rewards']['queue']]
+    assert 'goal' in q and pg.locator('.celebrate').count() == 1, q  # one banner at a time, oldest first
+    while pg.locator('[data-act="dismissCel"]').count(): pg.click('[data-act="dismissCel"]')
+    pg.reload(); pg.wait_for_selector('.goal'); assert not pg.locator('.celebrate').count(), 'a dismissed celebration came back'
+
+    for lang in ['vi', 'en']:
+        pg.goto(URL + '#preferences'); pg.select_option('#pf-ui', lang)
+        for r in ['carnet', 'today', 'progress']:
+            pg.goto(URL + '#' + r); body = pg.inner_text('main')
+            raw = [w for w in body.split() if w.startswith(('stamp.', 'carnet.', 'goal.', 'quest.', 'cel.', 'cal.'))]
+            assert not raw, f'untranslated keys on {r} ({lang}): {raw[:5]}'
+    pg.goto(URL + '#carnet'); t = pg.inner_text('main')
+    assert '2 of 28' in t.replace('\n', ' ') or 'of 28 stamps' in t, t[:400]
+    assert pg.locator('.stamp:not(.locked)').count() >= 2 and 'not measure your level' in t
+    for w in [320, 390, 1280]:
+        pg.set_viewport_size({'width': w, 'height': 900})
+        for r in ['today', 'carnet', 'progress']:
+            pg.goto(URL + '#' + r); sw = pg.evaluate('document.documentElement.scrollWidth')
+            assert sw <= w, f'#{r} is {sw}px wide at {w}px'
+    pg.close()
+
+    # Existing learner: 20 complete sessions saved before this feature (no rewards field).
+    pg = b.new_page(viewport={'width': 390, 'height': 844}); pg.on('pageerror', lambda e: errors.append(str(e)))
+    onboard(pg)
+    pg.evaluate("""() => { const A = window.__LA; const s = JSON.parse(localStorage.getItem('lingua-academy-fr-v1')); delete s.rewards;
+      const days = Object.values(A.DAYS).filter(d => d.week <= 4).slice(0, 20); const t = Date.now() - 40 * 864e5;
+      days.forEach((d, i) => { s.progress[d.id] = { done: Object.fromEntries(d.activities.map(a => [a.id, t + i * 864e5])), started: t }; s.completedDays[d.id] = t + i * 864e5; });
+      localStorage.setItem('lingua-academy-fr-v1', JSON.stringify(s)); }""")
+    pg.reload(); pg.wait_for_selector('.goal')
+    r = pg.evaluate(STATE)['rewards']
+    assert r['baseline'] and {'first-step', 'first-session', 'sessions-10', 'week-1', 'days-7'} <= set(r['stamps']), r
+    assert [x['kind'] for x in r['queue']] == ['baseline'], r['queue']
+    assert pg.locator('.celebrate').count() == 1 and 'already have' in pg.inner_text('.celebrate')
+    pg.click('[data-act="dismissCel"]'); pg.reload(); pg.wait_for_selector('.goal')
+    assert not pg.locator('.celebrate').count()
+    assert len(pg.evaluate(STATE)['rewards']['queue']) == 0
+    pg.screenshot(path='/tmp/rewards.png', full_page=True)
+    b.close()
+print('errors:', errors)
+sys.exit(1 if errors else 0)

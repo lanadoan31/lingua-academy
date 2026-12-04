@@ -282,26 +282,27 @@
   }
   function finishedView() {
     const mins = A.fmtMin(A.S.log[A.today()] || 0);
+    const stamps = A.views.newStampsBlock(A.P && A.P.stamps);
     const pl = A.P && A.P.placement && A.S.placements.find(r => r.id === A.P.placement.resultId);
     if (pl) return `<div class="player"><main id="main" class="p-body" tabindex="-1" style="padding-top:2.5rem">
       <p class="hero-date">${t('assess.resultKicker')}</p><h1>${t('place.resultTitle')}</h1>${A.views.placementResultView(pl)}
       <p class="notice plain small">${t('place.honesty')}</p>
-      <div class="row" style="margin-top:1.2rem"><button class="btn" data-act="closePlayer" data-to="today">${t('fin.today')}</button></div>
+      ${stamps}<div class="row" style="margin-top:1.2rem"><button class="btn" data-act="closePlayer" data-to="today">${t('fin.today')}</button></div>
     </main></div>`;
     const mk = A.P && A.P.mock && A.S.mocks.find(r => r.id === A.P.mock.resultId);
     if (mk) return `<div class="player"><main id="main" class="p-body" tabindex="-1" style="padding-top:2.5rem">
       <p class="hero-date">${t('assess.resultKicker')}</p><h1>${t('assess.resultTitle')}</h1>${A.views.mockResultCard(mk)}
       <p class="notice plain small">${t('mock.honestyShort')}</p>
-      <div class="row" style="margin-top:1.2rem"><button class="btn primary" data-act="closePlayer" data-to="delf">${t('mock.openPage')}</button><button class="btn" data-act="closePlayer" data-to="today">${t('fin.today')}</button></div>
+      ${stamps}<div class="row" style="margin-top:1.2rem"><button class="btn primary" data-act="closePlayer" data-to="delf">${t('mock.openPage')}</button><button class="btn" data-act="closePlayer" data-to="today">${t('fin.today')}</button></div>
     </main></div>`;
     const res = A.P && A.P.assess && A.S.assessments.find(r => r.id === A.P.assess.resultId);
     if (res) return `<div class="player"><main id="main" class="p-body" tabindex="-1" style="padding-top:2.5rem">
       <p class="hero-date">${t('assess.resultKicker')}</p><h1>${t('assess.resultTitle')}</h1>${A.views.resultCard(res)}
       <p class="notice plain small">${t('assess.honestyShort')}</p>
-      <div class="row" style="margin-top:1.2rem"><button class="btn primary" data-act="closePlayer" data-to="assess">${t('assess.openPage')}</button><button class="btn" data-act="closePlayer" data-to="today">${t('fin.today')}</button></div>
+      ${stamps}<div class="row" style="margin-top:1.2rem"><button class="btn primary" data-act="closePlayer" data-to="assess">${t('assess.openPage')}</button><button class="btn" data-act="closePlayer" data-to="today">${t('fin.today')}</button></div>
     </main></div>`;
     return `<div class="player"><main id="main" class="p-body" tabindex="-1" style="text-align:center;padding-top:4rem">
-      <p class="hero-date">${t('fin.kicker')}</p><h1>${t('fin.title')}</h1><p class="muted">${t('fin.body', { m: mins })}</p>
+      <p class="hero-date">${t('fin.kicker')}</p><h1>${t('fin.title')}</h1><p class="muted">${t('fin.body', { m: mins })}</p>${stamps}
       <div class="row" style="justify-content:center;margin-top:1.5rem"><button class="btn primary" data-act="closePlayer" data-to="progress">${t('fin.progress')}</button><button class="btn" data-act="closePlayer" data-to="today">${t('fin.today')}</button></div>
     </main></div>`;
   }

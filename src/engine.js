@@ -387,7 +387,7 @@
 
   // ---------- Progress files (export / import) ----------
   const PROGRESS_FORMAT = 'lingua-academy-fr-progress', STATE_SCHEMA = 1;
-  const OBJECT_FIELDS = ['progress', 'cards', 'stats', 'mistakes', 'plans', 'log', 'completedDays', 'backup'];
+  const OBJECT_FIELDS = ['progress', 'cards', 'stats', 'mistakes', 'plans', 'log', 'completedDays', 'backup', 'rewards'];
   const LIST_FIELDS = ['writing', 'speaking', 'external', 'reports', 'events', 'assessments', 'mocks', 'placements', 'extensions'];
   const isObj = x => !!x && typeof x === 'object' && !Array.isArray(x);
   /** The whole saved state as a downloadable file. An unfinished lesson (active) is left out. */
@@ -418,10 +418,111 @@
       exportedAt: isNaN(t) ? null : t } };
   }
 
+
+  // ---------- Motivation without pressure (owner decision 2026-12-04) ----------
+  // Everything is derived from recorded activity: no points, no currency, no streak to lose.
+  // A study day: at least one completed lesson activity, or >= 5 min of active study, or >= 10 flashcard reviews.
+  const STUDY_MIN_MS = 5 * 60000, STUDY_MIN_REVIEWS = 10;
+  function studyDays(state, tz) {
+    const days = new Set(), reviews = {};
+    Object.values(state.progress || {}).forEach(p => Object.values((p && p.done) || {}).forEach(ts => { if (typeof ts === 'number') days.add(localDateKey(ts, tz)); }));
+    Object.entries(state.log || {}).forEach(([k, ms]) => { if (ms >= STUDY_MIN_MS) days.add(k); });
+    (state.events || []).forEach(e => { if (e && e.type === 'review') { const k = localDateKey(e.at, tz); reviews[k] = (reviews[k] || 0) + 1; } });
+    Object.entries(reviews).forEach(([k, n]) => { if (n >= STUDY_MIN_REVIEWS) days.add(k); });
+    return days;
+  }
+  // Date keys are YYYY-MM-DD; calendar arithmetic is done in UTC on the key itself, so time zones cannot shift it.
+  const keyToUTC = k => { const [y, m, d] = k.split('-').map(Number); return Date.UTC(y, m - 1, d); };
+  const utcToKey = ms => new Date(ms).toISOString().slice(0, 10);
+  /** Monday-to-Sunday keys of the week that contains dateKey. */
+  function weekKeysOf(dateKey) {
+    const ms = keyToUTC(dateKey), dow = (new Date(ms).getUTCDay() + 6) % 7;
+    return Array.from({ length: 7 }, (_, i) => utcToKey(ms + (i - dow) * DAY));
+  }
+  const clampGoal = g => Math.min(7, Math.max(1, Math.round(+g) || 5));
+  function weekGoalOf(prefs) { return clampGoal(prefs && prefs.weekGoal != null ? prefs.weekGoal : (prefs && Array.isArray(prefs.days) && prefs.days.length) || 5); }
+  function weekStatus(days, goal, todayKey) {
+    const keys = weekKeysOf(todayKey), g = clampGoal(goal);
+    const studied = keys.map(k => days.has(k)), done = studied.filter(Boolean).length;
+    return { keys, studied, done, goal: g, met: done >= g, today: keys.indexOf(todayKey) };
+  }
+  /** Month grid, Monday first: weeks of { key, day, inMonth, studied }. month is 1–12. */
+  function monthGrid(days, year, month) {
+    const first = Date.UTC(year, month - 1, 1), last = Date.UTC(year, month, 0);
+    const start = first - ((new Date(first).getUTCDay() + 6) % 7) * DAY;
+    const weeks = [];
+    for (let ms = start; ms <= last; ms += 7 * DAY) weeks.push(Array.from({ length: 7 }, (_, i) => { const t = ms + i * DAY, k = utcToKey(t); return { key: k, day: new Date(t).getUTCDate(), inMonth: t >= first && t <= last, studied: days.has(k) }; }));
+    return weeks;
+  }
+  /** Number of calendar weeks (Monday–Sunday) with at least `goal` study days. Counted, never chained. */
+  function weeksAtGoal(days, goal) {
+    const per = {}; days.forEach(k => { const w = weekKeysOf(k)[0]; per[w] = (per[w] || 0) + 1; });
+    return Object.values(per).filter(n => n >= clampGoal(goal)).length;
+  }
+  /** Three small daily quests built from today's plan (so they never ask for more than the daily budget). */
+  function dailyQuests(plan, state, todayKey, tz) {
+    const tasks = (plan && plan.tasks) || [];
+    const lessons = tasks.filter(x => x.kind === 'lesson' && !x.deferred);
+    const actToday = Object.values(state.progress || {}).some(p => Object.values((p && p.done) || {}).some(ts => typeof ts === 'number' && localDateKey(ts, tz) === todayKey));
+    // An activity finished from the Journey or Practice counts too, not only through « Start today's session ».
+    const actDone = x => x.done || !!(state.progress && state.progress[x.dayId] && state.progress[x.dayId].done && state.progress[x.dayId].done[x.actId]);
+    const lesson = { id: 'lesson', done: lessons.length ? lessons.every(actDone) : actToday };
+    const rev = tasks.find(x => x.kind === 'review');
+    const words = { id: 'words', done: rev ? !!rev.done : true, nothingDue: !rev };
+    const ms = Object.values(state.mistakes || {});
+    const fixedToday = ms.some(m => m && m.resolved && localDateKey(m.resolved, tz) === todayKey);
+    const openNow = ms.some(m => m && !m.resolved);
+    const reviewsToday = (state.events || []).filter(e => e && e.type === 'review' && localDateKey(e.at, tz) === todayKey).length;
+    const third = openNow || fixedToday || tasks.some(x => x.kind === 'mistakes')
+      ? { id: 'fix', done: fixedToday }
+      : { id: 'review10', done: reviewsToday >= STUDY_MIN_REVIEWS, count: Math.min(reviewsToday, STUDY_MIN_REVIEWS) };
+    const list = [lesson, words, third];
+    return { list, all: list.every(q => q.done) };
+  }
+  /** Stamps reward work done (not competency). ctx: { parts: { key: [dayIds] }, total, studyDays, weeksAtGoal }. */
+  const STAMPS = [
+    ['first-step', 'start', (s) => Object.values(s.progress || {}).some(p => p && p.done && Object.keys(p.done).length)],
+    ['first-session', 'start', (s, c) => c.sessions >= 1],
+    ['sessions-10', 'journey', (s, c) => c.sessions >= 10],
+    ['sessions-50', 'journey', (s, c) => c.sessions >= 50],
+    ['sessions-100', 'journey', (s, c) => c.sessions >= 100],
+    ['sessions-200', 'journey', (s, c) => c.sessions >= 200],
+    ['sessions-all', 'journey', (s, c) => c.total > 0 && c.sessions >= c.total],
+    ['week-1', 'levels', (s, c) => c.partDone('w1')],
+    ['part-a1', 'levels', (s, c) => c.partDone('a1')],
+    ['part-a2', 'levels', (s, c) => c.partDone('a2')],
+    ['part-b1', 'levels', (s, c) => c.partDone('b1')],
+    ['part-b2', 'levels', (s, c) => c.partDone('b2')],
+    ['part-delf', 'levels', (s, c) => c.partDone('delf')],
+    ['words-50', 'words', (s) => Object.keys(s.cards || {}).length >= 50],
+    ['words-250', 'words', (s) => Object.keys(s.cards || {}).length >= 250],
+    ['words-1000', 'words', (s) => Object.keys(s.cards || {}).length >= 1000],
+    ['fixed-10', 'mistakes', (s) => Object.values(s.mistakes || {}).filter(m => m && m.resolved).length >= 10],
+    ['fixed-100', 'mistakes', (s) => Object.values(s.mistakes || {}).filter(m => m && m.resolved).length >= 100],
+    ['test-target', 'exam', (s) => (s.assessments || []).some(r => r && r.passed)],
+    ['mock-done', 'exam', (s) => (s.mocks || []).length > 0],
+    ['first-writing', 'skills', (s) => (s.writing || []).length > 0],
+    ['first-speaking', 'skills', (s) => (s.speaking || []).length > 0],
+    ['days-7', 'habit', (s, c) => c.studyDays >= 7],
+    ['days-30', 'habit', (s, c) => c.studyDays >= 30],
+    ['days-100', 'habit', (s, c) => c.studyDays >= 100],
+    ['goal-1', 'habit', (s, c) => c.weeksAtGoal >= 1],
+    ['goal-4', 'habit', (s, c) => c.weeksAtGoal >= 4],
+    ['goal-12', 'habit', (s, c) => c.weeksAtGoal >= 12],
+  ].map(([id, group, test]) => ({ id, group, test }));
+  function earnedStamps(state, ctx) {
+    const done = state.completedDays || {};
+    const c = Object.assign({ total: 0, studyDays: 0, weeksAtGoal: 0, parts: {} }, ctx);
+    c.sessions = Object.keys(done).length;
+    c.partDone = k => { const ids = c.parts[k] || []; return ids.length > 0 && ids.every(id => done[id]); };
+    return STAMPS.filter(st => { try { return !!st.test(state, c); } catch (e) { return false; } }).map(st => st.id);
+  }
+
   const api = { normalize, stripAccents, gradeText, gradeOrder, fsrsReview, previewIntervals, cardState, retention, intervalDays,
     localDateKey, LEVEL_START_WEEK, currentPosition, dayComplete, buildPlan, mergePlan, THRESHOLDS, competencySummary, DELF_TARGET, delfReadiness, DAY,
     unifyLanguage, backupDue, textOfDay, icsCalendar, assessmentScope, buildExtension, placementBand, placementResult, GRADED, MOCKS, MOCK_CRITERIA, DELF_RULE, mockPart, mockSelf, mockTotals,
     ASSESS_PASS, assessmentWeeks, gradedItems, scoreAssessment, assessmentSummary,
-    PROGRESS_FORMAT, exportState, readProgressFile };
+    PROGRESS_FORMAT, exportState, readProgressFile,
+    studyDays, weekKeysOf, weekGoalOf, weekStatus, monthGrid, weeksAtGoal, dailyQuests, STAMPS, earnedStamps };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.LinguaEngine = api;
 })(this);

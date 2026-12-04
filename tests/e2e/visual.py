@@ -13,7 +13,7 @@ from playwright.sync_api import sync_playwright
 from helpers import CUR, answer
 URL = (pathlib.Path(__file__).resolve().parents[2] / 'dist' / os.environ.get('LA_HTML', 'index.html')).as_uri()
 LAUNCH = {'executable_path': os.environ['CHROMIUM_PATH']} if os.environ.get('CHROMIUM_PATH') else {}
-ROUTES = ['today', 'journey', 'study', 'practice', 'grammar', 'vocabulary', 'pronunciation', 'reading', 'listening', 'writing', 'speaking', 'mistakes', 'assess', 'delf', 'progress', 'preferences', 'profile']
+ROUTES = ['today', 'journey', 'study', 'practice', 'grammar', 'vocabulary', 'pronunciation', 'reading', 'listening', 'writing', 'speaking', 'mistakes', 'assess', 'delf', 'progress', 'carnet', 'preferences', 'profile']
 VI = 'Từ tiếng bonjour đầu tiên đến tiếng Pháp tự tin.'
 CAPS = 'Ắ Ằ Ẳ Ẵ Ặ — Ấ Ầ Ẩ Ẫ Ậ — Ế Ề Ể Ễ Ệ — Ố Ồ Ổ Ỗ Ộ — Ớ Ờ Ở Ỡ Ợ — Ứ Ừ Ử Ữ Ự'
 FR = '« Bonjour ! Ça va ? J’aime apprendre le français. »'
@@ -33,7 +33,7 @@ def onboard(pg, ui='en'):
 def overflow(pg, where):
     w = pg.evaluate('document.documentElement.scrollWidth'); vw = pg.evaluate('innerWidth')
     if w > vw: problems.append(f'{where}: page {w}px wide at {vw}px')
-    big = pg.evaluate("[...document.querySelectorAll('svg')].map(s => s.getBoundingClientRect()).filter(r => r.width > 48 || r.height > 48).length")
+    big = pg.evaluate("[...document.querySelectorAll('svg.ico')].map(s => s.getBoundingClientRect()).filter(r => r.width > 48 || r.height > 48).length")
     if big: problems.append(f'{where}: {big} icon(s) larger than 48 px')
 
 def fonts_used(pg, cdp, selector):
@@ -71,7 +71,7 @@ with sync_playwright() as p:
     # 2. Stacked diacritics fit inside the line box for every text style on the main screens (Vietnamese interface).
     pg = b.new_page(viewport={'width': 390, 'height': 844}); watch(pg); onboard(pg, 'vi')
     styles = {}
-    for r in ['today', 'journey', 'progress', 'reading', 'delf', 'preferences']:
+    for r in ['today', 'journey', 'progress', 'carnet', 'reading', 'delf', 'preferences']:
         pg.goto(URL + '#' + r); pg.wait_for_timeout(60)
         # Only text that really shows Vietnamese letters with stacked marks (ặ, ổ, ự…); numbers and French are not at risk.
         for s in pg.evaluate("""() => [...document.querySelectorAll('main *')].filter(e => [...e.childNodes].some(n => n.nodeType === 3 && /[\u1EA0-\u1EF9]/.test(n.textContent)))

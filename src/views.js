@@ -2,10 +2,10 @@
   'use strict';
   const A = window.__LA;
   const { t, tu, tx, h, frt, icon, E, M, DAYS, ACT, STEP, VOCAB, LEVELS, LEVEL_LABEL, TOTAL_SESSIONS } = A;
-  const ROUTES = ['today', 'journey', 'study', 'practice', 'grammar', 'vocabulary', 'pronunciation', 'reading', 'listening', 'writing', 'speaking', 'mistakes', 'assess', 'delf', 'progress', 'preferences', 'profile'];
-  const NAV = [['learn', ['today', 'journey', 'study']], ['practice', ['grammar', 'vocabulary', 'pronunciation', 'reading', 'listening', 'writing', 'speaking']], ['review', ['mistakes', 'assess', 'progress']], ['exam', ['delf']], ['account', ['preferences']]];
+  const ROUTES = ['today', 'journey', 'study', 'practice', 'grammar', 'vocabulary', 'pronunciation', 'reading', 'listening', 'writing', 'speaking', 'mistakes', 'assess', 'delf', 'progress', 'carnet', 'preferences', 'profile'];
+  const NAV = [['learn', ['today', 'journey', 'study']], ['practice', ['grammar', 'vocabulary', 'pronunciation', 'reading', 'listening', 'writing', 'speaking']], ['review', ['mistakes', 'assess', 'progress', 'carnet']], ['exam', ['delf']], ['account', ['preferences']]];
   const TABS = ['today', 'journey', 'practice', 'progress', 'profile'];
-  const TAB_OF = { study: 'today', grammar: 'practice', vocabulary: 'practice', pronunciation: 'practice', reading: 'practice', listening: 'practice', writing: 'practice', speaking: 'practice', mistakes: 'practice', assess: 'progress', delf: 'profile', preferences: 'profile' };
+  const TAB_OF = { study: 'today', grammar: 'practice', vocabulary: 'practice', pronunciation: 'practice', reading: 'practice', listening: 'practice', writing: 'practice', speaking: 'practice', mistakes: 'practice', assess: 'progress', carnet: 'progress', delf: 'profile', preferences: 'profile' };
   const DOW = [1, 2, 3, 4, 5, 6, 0];
   const S = () => A.S;
   const tz = () => (S().prefs && S().prefs.tz) || undefined;
@@ -57,6 +57,7 @@
     const p = S().prefs;
     let out = `<section class="hero"><p class="hero-date" lang="fr">${h(fd)}</p><h1 lang="fr">Bonjour${p.name ? ', ' + h(p.name) : ''}.</h1>
       <p class="muted">${t('today.sub', { level: LEVEL_LABEL[p.startLevel], target: LEVEL_LABEL[p.target], week: pos ? pos.week : '—' })}</p></section>`;
+    out += celebrationBanner();
     const bk = S().backup || {};
     if (!S().active && E.backupDue({ completed: Object.values(S().completedDays), lastAt: bk.lastAt, snoozedUntil: bk.snoozedUntil, now: Date.now() }))
       out += `<div class="card" style="margin-top:1.4rem"><div class="label">${t('backup.label')}</div><h3 style="margin:.2rem 0">${t('backup.title')}</h3><p class="small muted">${t('backup.body')}</p>
@@ -69,11 +70,12 @@
         <button class="btn primary" data-act="resume">${t('today.resume')}</button></div></div>`;
     }
     out += `<div class="grid g2 section"><div class="card">${planCard(plan, true)}</div><div class="grid" style="align-content:start">
+      ${questsCard(plan)}
+      ${goalCard()}
       ${statCard(t('today.due'), A.cardsDue().length, A.cardsDue().length ? `<button class="btn small" data-act="startReview">${t('vocab.reviewNow')}</button>` : `<span class="small muted">${Object.keys(S().cards).length ? t('today.noDue') : t('today.noCards')}</span>`)}
       ${statCard(t('today.time'), A.fmtMin(totalMs()), `<span class="small muted">${t('today.todayTime', { m: A.fmtMin(minutesOn(A.today())) })}</span>`)}
     </div></div>`;
     out += `<div class="grid g3 section">
-      <div class="card"><div class="label">${t('today.week')}</div>${weekBars()}</div>
       <div class="card"><div class="label">${t('today.journey')}</div><div class="kpi">${completedDays()} <span class="small muted">/ ${TOTAL_SESSIONS}</span></div>
         <div class="bar" style="margin:.6rem 0"><i style="width:${(completedDays() / TOTAL_SESSIONS * 100).toFixed(1)}%"></i></div><p class="small muted">${t('today.available', { n: availableDays() })}</p></div>
       <div class="card"><div class="label">${t('today.exam')}</div><h3 style="margin:.3rem 0">${t('ready.' + readiness())}</h3><p class="small muted">${t('today.examNote')}</p><a href="#delf" class="small">${t('today.openDelf')}</a></div>
@@ -325,12 +327,13 @@
   // ---------------- Progress ----------------
   function viewProgress() {
     const comps = ['vocabulary', 'grammar', 'listening', 'reading', 'pronunciation'];
-    const studied = Object.values(S().log).filter(v => v > 60000).length;
+    const studied = A.studyDaySet().size;
     let out = pageHead(t('nav.progress'), t('prog.intro'));
     out += `<div class="grid g3"><div class="card"><div class="label">${t('prog.time')}</div><div class="kpi">${A.fmtMin(totalMs())}</div></div>
       <div class="card"><div class="label">${t('prog.days')}</div><div class="kpi">${studied}</div></div>
       <div class="card"><div class="label">${t('prog.sessions')}</div><div class="kpi">${completedDays()} <span class="small muted">/ ${TOTAL_SESSIONS}</span></div><p class="small muted" style="margin:.3rem 0 0">${t('today.available', { n: availableDays() })}</p></div></div>`;
-    out += `<div class="grid g2 section"><div class="card"><h3>${t('prog.calendar')}</h3>${calendar()}</div><div class="card"><h3>${t('today.week')}</h3>${weekBars()}<p class="small muted" style="margin-top:.6rem">${t('prog.schedule', { days: S().prefs.days.map(d => dayName(d)).join(', '), time: S().prefs.time || '—' })}</p></div></div>`;
+    out += `<div class="grid g2 section"><div class="card"><h3>${t('prog.calendar')}</h3>${monthCalendar()}</div><div class="card"><h3>${t('today.week')}</h3>${weekBars()}<p class="small muted" style="margin-top:.6rem">${t('prog.schedule', { days: S().prefs.days.map(d => dayName(d)).join(', '), time: S().prefs.time || '—' })}</p></div></div>`;
+    out += stampsSummary();
     out += `<h2 class="section">${t('prog.layers')}</h2><div class="grid g2">
       <div class="card"><h3>${t('prog.completion')}</h3><p>${t('prog.completionBody', { n: Object.values(S().progress).reduce((a, p) => a + Object.keys(p.done || {}).length, 0) })}</p></div>
       <div class="card"><h3>${t('prog.selfAssessed')}</h3><p>${t('prog.selfBody', { w: S().writing.length, s: S().speaking.length })}</p></div>
@@ -346,14 +349,6 @@
     return out;
   }
   function dayName(d) { const base = new Date(Date.UTC(2026, 10, 1 + ((d + 7) % 7))); return new Intl.DateTimeFormat(A.uiLang() === 'vi' ? 'vi-VN' : 'en-GB', { weekday: 'short', timeZone: 'UTC' }).format(base); }
-  function calendar() {
-    const days = lastDays(28);
-    return `<div style="display:grid;grid-template-columns:repeat(7,1fr);gap:4px" role="img" aria-label="${h(t('prog.calAria'))}">${days.map(d => {
-      const m = minutesOn(d.key) / 60000, lvl = m === 0 ? 0 : m < 15 ? .3 : m < 40 ? .6 : 1;
-      return `<span title="${h(d.key)} · ${Math.round(m)} min" style="aspect-ratio:1;border-radius:4px;background:${lvl ? `color-mix(in srgb, var(--primary) ${lvl * 100}%, var(--sage))` : 'var(--sage)'}"></span>`;
-    }).join('')}</div><p class="small muted" style="margin-top:.5rem">${t('prog.calNote')}</p>`;
-  }
-
   // ---------------- DELF ----------------
   const DELF_LINKS = [['https://www.france-education-international.fr/en/diplome/delf-tout-public/niveau-b2', 'delf.link1'], ['https://www.france-education-international.fr/', 'delf.link2'], ['https://www.coe.int/en/web/common-european-framework-reference-languages', 'delf.link3']];
   function viewDelf() {
@@ -449,6 +444,7 @@
       <label class="field"><span>${t('pref.target')}</span>${sel('target', p.target, ['a1', 'a2', 'b1', 'b2'].map(l => [l, LEVEL_LABEL[l]]))}</label>
       <label class="field"><span>${t('pref.minutes')}</span>${sel('minutes', p.minutes, [[45, t('fmt.min', { n: 45 })], [60, t('fmt.min', { n: 60 })]])}</label>
       <fieldset class="field" style="border:0;padding:0;margin:0 0 1rem"><legend style="font-weight:500;margin-bottom:.35rem">${t('pref.days')}</legend><div class="daypick">${DOW.map(d => `<button class="choice" data-act="prefDay" data-d="${d}" aria-pressed="${p.days.indexOf(d) !== -1}">${h(dayName(d))}</button>`).join('')}</div></fieldset>
+      <label class="field"><span>${t('goal.pref')}</span>${sel('weekGoal', A.weekGoal(), [1, 2, 3, 4, 5, 6, 7].map(n => [n, t('goal.perWeek', { n })]))}<span class="small muted">${t('goal.prefNote')}</span></label>
       <label class="field"><span>${t('pref.time')}</span><input type="time" data-pref="time" value="${h(p.time || '')}"></label>
       <label class="field"><span>${t('pref.tz')}</span>${sel('tz', p.tz, tzOptions(p.tz))}</label>
       <label class="field"><span>${t('pref.exam')}</span><input type="date" data-pref="examDate" value="${h(p.examDate || '')}"></label>
@@ -480,7 +476,85 @@
   const tl = (lang, k, v) => { const T = window.LINGUA_I18N; let s = (T[lang] && T[lang][k]) || T.en[k] || k; if (v) for (const x in v) s = s.split('{' + x + '}').join(v[x]); return s; };
   const tb = (k, v) => `${tl('en', k, v)}<br><span lang="vi">${tl('vi', k, v)}</span>`;
   function viewProfile() {
-    return pageHead(t('nav.profile'), '') + hubList(['delf', 'mistakes', 'preferences', 'study']);
+    return pageHead(t('nav.profile'), '') + hubList(['delf', 'carnet', 'mistakes', 'preferences', 'study']);
+  }
+
+
+  // ---------------- Motivation without pressure: weekly goal, daily steps, stamps (2026-12-04) ----------------
+  // Derived from recorded work only (engine: studyDays, weekStatus, dailyQuests, earnedStamps). Missed days show
+  // nothing negative; stamps reward work done, not level (said on the stamps page).
+  const narrowDay = d => new Intl.DateTimeFormat(A.uiLang() === 'vi' ? 'vi-VN' : 'en-GB', { weekday: 'narrow', timeZone: 'UTC' }).format(new Date(Date.UTC(2026, 10, 1 + ((d + 7) % 7))));
+  function ring(done, goal) {
+    const r = 26, c = 2 * Math.PI * r, f = Math.min(1, done / goal);
+    return `<svg class="ring" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="${r}" class="ring-track"/><circle cx="32" cy="32" r="${r}" class="ring-fill${f >= 1 ? ' met' : ''}" stroke-dasharray="${(c * f).toFixed(1)} ${c.toFixed(1)}" transform="rotate(-90 32 32)"/><text x="32" y="37" text-anchor="middle">${done}/${goal}</text></svg>`;
+  }
+  function goalCard() {
+    const w = E.weekStatus(A.studyDaySet(), A.weekGoal(), A.today());
+    return `<div class="card goal"><div class="label">${t('goal.label')}</div>
+      <div class="goal-row">${ring(w.done, w.goal)}<div><p class="goal-count">${t('goal.count', { n: w.done, g: w.goal })}</p>
+      <p class="small ${w.met ? 'ok-ink' : 'muted'}" style="margin:.15rem 0 0">${w.met ? t('goal.met') : t('goal.left', { n: w.goal - w.done })}</p></div></div>
+      <ol class="week-dots" aria-label="${h(t('goal.label'))}">${w.keys.map((k, i) => `<li class="${w.studied[i] ? 'on' : ''}${i === w.today ? ' today' : ''}"><span aria-hidden="true">${h(narrowDay(DOW[i]))}</span><span class="sr">${h(dayName(DOW[i]))}: ${w.studied[i] ? t('goal.studied') : t('goal.notYet')}</span></li>`).join('')}</ol>
+      <p class="small muted" style="margin:.6rem 0 0">${t('goal.note')} <a href="#preferences">${t('goal.change')}</a></p></div>`;
+  }
+  function questsCard(plan) {
+    const q = E.dailyQuests(plan, S(), A.today(), tz());
+    const label = x => x.id === 'words' && x.nothingDue ? t('quest.wordsNone') : x.id === 'review10' ? t('quest.review10', { n: x.count || 0 }) : t('quest.' + x.id);
+    return `<div class="card quests${q.all ? ' all' : ''}"><div class="label">${t('quest.title')}</div>
+      <ul>${q.list.map(x => `<li class="${x.done ? 'done' : ''}"><span class="tick" aria-hidden="true">${x.done ? A.icon('check') : ''}</span><span>${h(label(x))}</span><span class="sr">${x.done ? t('quest.doneSr') : t('quest.todoSr')}</span></li>`).join('')}</ul>
+      ${q.all ? `<p class="quests-all" lang="fr">${t('quest.all')}</p>` : ''}</div>`;
+  }
+  function celebrationBanner() {
+    const r = S().rewards; const ev = r && r.queue && r.queue[0];
+    if (!ev) return '';
+    const msg = ev.kind === 'goal' ? t('cel.goal', { n: ev.n }) : ev.kind === 'quests' ? t('cel.quests') : ev.kind === 'week' ? t('cel.week', { w: ev.w }) : t('cel.baseline', { n: ev.n });
+    return `<div class="celebrate" role="status"><span class="celebrate-mark" aria-hidden="true">${A.icon('carnet')}</span><p>${msg}</p>
+      <div class="row"><a class="btn small" href="#carnet">${t('cel.open')}</a><button class="btn small" data-act="dismissCel" data-k="${h(ev.key)}">${t('cel.dismiss')}</button></div></div>`;
+  }
+  function monthCalendar() {
+    const now = A.today(), y = +now.slice(0, 4), m = +now.slice(5, 7), days = A.studyDaySet();
+    const grid = E.monthGrid(days, y, m);
+    const title = new Intl.DateTimeFormat(A.uiLang() === 'vi' ? 'vi-VN' : 'en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(Date.UTC(y, m - 1, 1)));
+    const n = grid.flat().filter(c => c.inMonth && c.studied).length;
+    return `<p class="small muted" style="margin:-.3rem 0 .6rem">${h(title)} · ${t('cal.count', { n })}</p>
+      <table class="cal"><thead><tr>${DOW.map(d => `<th scope="col"><span aria-hidden="true">${h(narrowDay(d))}</span><span class="sr">${h(dayName(d))}</span></th>`).join('')}</tr></thead>
+      <tbody>${grid.map(wk => `<tr>${wk.map(c => `<td class="${c.inMonth ? '' : 'out'}${c.inMonth && c.studied ? ' on' : ''}${c.key === now ? ' today' : ''}">${c.inMonth ? `<span class="d">${c.day}</span>${c.studied ? `<span class="sr"> ${t('goal.studied')}</span>` : ''}` : ''}</td>`).join('')}</tr>`).join('')}</tbody></table>
+      <p class="small muted" style="margin-top:.5rem">${t('goal.note')}</p>`;
+  }
+  // Rubber stamp drawn in SVG: double ring, « LINGUA ACADEMY » around, the theme icon in the middle.
+  const STAMP_ICON = { start: 'study', journey: 'journey', levels: 'assess', words: 'vocabulary', mistakes: 'check', exam: 'delf', skills: 'writing', habit: 'calendar' };
+  function stampSvg(st, earned) {
+    const id = 'sp-' + st.id;
+    return `<svg class="stamp-art" viewBox="0 0 100 100" aria-hidden="true"><defs><path id="${id}" d="M50 50 m-35 0 a35 35 0 1 1 70 0 a35 35 0 1 1 -70 0"/></defs>
+      <circle cx="50" cy="50" r="46" class="s-outer"/><circle cx="50" cy="50" r="40" class="s-inner"/>
+      <text class="s-text"><textPath href="#${id}" startOffset="0" textLength="214" lengthAdjust="spacing">LINGUA · ACADEMY · FRANÇAIS · PARIS ·</textPath></text>
+      <g transform="translate(35 35) scale(1.25)" class="s-icon">${earned ? A.icon(st.id === 'first-speaking' ? 'speaking' : st.id === 'words-50' || st.id === 'words-250' || st.id === 'words-1000' ? 'vocabulary' : STAMP_ICON[st.group]).replace(/<\/?svg[^>]*>/g, '') : '<path d="M12 7v6M12 16v.01" stroke-width="2"/>'}</g></svg>`;
+  }
+  function stampTile(st, at, fresh) {
+    return `<li class="stamp g-${st.group}${at ? '' : ' locked'}${fresh ? ' fresh' : ''}">${stampSvg(st, !!at)}
+      <span class="stamp-name" lang="fr">${h(t('stamp.' + st.id))}</span>
+      <span class="small muted">${h(t('stamp.' + st.id + '.d'))}</span>
+      <span class="small ${at ? 'gold-ink' : 'muted'}">${at ? t('carnet.earned', { date: A.fmtDate(at) }) : t('carnet.locked')}</span></li>`;
+  }
+  function stampsSummary() {
+    const got = (S().rewards && S().rewards.stamps) || {};
+    const ids = Object.keys(got).sort((a, b) => got[b] - got[a]).slice(0, 3);
+    const byId = Object.fromEntries(E.STAMPS.map(s => [s.id, s]));
+    return `<div class="card section stamps-sum"><div class="spread"><h3 style="margin:0">${t('nav.carnet')}</h3><span class="tag gold">${t('carnet.count', { n: Object.keys(got).length, total: E.STAMPS.length })}</span></div>
+      ${ids.length ? `<ul class="stamps mini">${ids.map(id => stampTile(byId[id], got[id])).join('')}</ul>` : `<p class="small muted">${t('carnet.none')}</p>`}
+      <a href="#carnet" class="small">${t('carnet.open')}</a></div>`;
+  }
+  function viewCarnet() {
+    const got = (S().rewards && S().rewards.stamps) || {};
+    const groups = []; E.STAMPS.forEach(s => { let g = groups.find(x => x.g === s.group); if (!g) groups.push(g = { g: s.group, list: [] }); g.list.push(s); });
+    return pageHead(t('nav.carnet'), t('carnet.intro')) + `<p class="notice plain small">${t('carnet.honest')}</p>
+      <p><span class="tag gold">${t('carnet.count', { n: Object.keys(got).length, total: E.STAMPS.length })}</span></p>` +
+      groups.map(g => `<h2 class="hub-sec">${t('carnet.g.' + g.g)}</h2><ul class="stamps">${g.list.map(s => stampTile(s, got[s.id])).join('')}</ul>`).join('');
+  }
+  function newStampsBlock(ids) {
+    if (!ids || !ids.length) return '';
+    const byId = Object.fromEntries(E.STAMPS.map(s => [s.id, s]));
+    return `<section class="new-stamps" aria-labelledby="ns-h"><h2 id="ns-h" lang="fr">${t('fin.stampsTitle')}</h2><p class="small muted">${t('fin.stampsNote')}</p>
+      <ul class="stamps">${[...new Set(ids)].filter(id => byId[id]).map(id => stampTile(byId[id], ((S().rewards || {}).stamps || {})[id], true)).join('')}</ul></section>`;
   }
 
   // ---------------- Onboarding ----------------
@@ -544,7 +618,7 @@
     switch (r) {
       case 'journey': return viewJourney(); case 'study': return viewStudy(); case 'practice': return viewPractice();
       case 'grammar': return viewGrammar(); case 'vocabulary': return viewVocabulary(); case 'mistakes': return viewMistakes();
-      case 'progress': return viewProgress(); case 'assess': return viewAssess(); case 'delf': return viewDelf(); case 'preferences': return viewPreferences(); case 'profile': return viewProfile();
+      case 'progress': return viewProgress(); case 'carnet': return viewCarnet(); case 'assess': return viewAssess(); case 'delf': return viewDelf(); case 'preferences': return viewPreferences(); case 'profile': return viewProfile();
       case 'pronunciation': case 'reading': case 'listening': case 'writing': case 'speaking': return viewModule(r);
       default: return viewToday();
     }
@@ -602,5 +676,5 @@
   let rsz = null;
   addEventListener('resize', () => { clearTimeout(rsz); rsz = setTimeout(() => { const app = document.getElementById('app'); if (app) a11yPass(app); }, 150); });
   A.render = render;
-  A.views = { ROUTES, lessonQueue, newOnb, dayName, DOW, resultCard, assessOpen, mockResultCard, dayOfAct, mockOpen, placementResultView };
+  A.views = { ROUTES, newStampsBlock, lessonQueue, newOnb, dayName, DOW, resultCard, assessOpen, mockResultCard, dayOfAct, mockOpen, placementResultView };
 })();

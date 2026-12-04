@@ -219,11 +219,13 @@
     onbLevel(el) { const v = el.dataset.v; if (v === 'unsure') { A.onb.notSure = true; A.onb.startLevel = 'pre-a1'; } else { A.onb.notSure = false; A.onb.startLevel = v; } render(); },
     onbGoal(el) { const g = A.onb.goals, i = g.indexOf(el.dataset.v); if (i === -1) g.push(el.dataset.v); else g.splice(i, 1); render(); },
     onbDay(el) { const d = +el.dataset.d, days = A.onb.days, i = days.indexOf(d); if (i === -1) days.push(d); else days.splice(i, 1); render(); },
+    dismissCel(el) { A.dismissCelebration(el.dataset.k); render(); },
     onbFinish() {
       const o = A.onb;
       S().prefs = { ui: o.ui, expl: o.ui, startLevel: o.startLevel, placementRequested: o.notSure, goals: o.goals, target: o.target, minutes: o.minutes, days: o.days,
         time: o.time, tz: o.tz, examDate: o.examDate, name: (o.name || '').trim().slice(0, 40), theme: 'system', font: 1, voice: null, createdAt: Date.now() };
       A.logEvent('onboarded', { start: o.startLevel, target: o.target });
+      try { A.rewardsBaseline(); } catch (e) { /* never blocks setup */ }
       A.save(); A.onb = null; A.route = 'today'; location.hash = 'today'; render(); A.focusMain(); A.askPersist();
       const pos = A.position(); if (pos) A.ensureWeeks([pos.week]).catch(() => {});
     },
@@ -253,10 +255,11 @@
     if (el.dataset.pref) {
       const p = S().prefs, k = el.dataset.pref; let v = el.value;
       if (k === 'ui') p.expl = v; // one language setting
-      if (k === 'minutes') v = +v; if (k === 'font') v = +v; if (k === 'name') v = v.trim().slice(0, 40);
+      if (k === 'minutes') v = +v; if (k === 'font') v = +v; if (k === 'weekGoal') v = E.weekGoalOf({ weekGoal: v }); if (k === 'name') v = v.trim().slice(0, 40);
       p[k] = v;
       if (k === 'voice') A.pickVoice();
       if (k === 'minutes' || k === 'startLevel' || k === 'tz') A.getPlan(true);
+      if (k === 'weekGoal') A.checkRewards();
       A.save(); render();
     } else if (el.dataset.onb) { A.onb[el.dataset.onb] = el.value; }
   });

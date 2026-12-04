@@ -313,3 +313,64 @@ test('one language setting: old interface/explanation pairs merge, Vietnamese if
   assert.deepEqual(E.unifyLanguage({ ui: 'en' }), { ui: 'en', expl: 'en' });
   assert.equal(E.unifyLanguage(null), null);
 });
+
+// ---------- Motivation without pressure (2026-12-04) ----------
+test('study days come from real activity only', () => {
+  const t = Date.UTC(2026, 11, 3, 10);
+  const st = { progress: { d1: { done: { a: t } } }, log: { '2026-12-01': 6 * 60000, '2026-12-02': 4 * 60000 },
+    events: Array.from({ length: 10 }, () => ({ type: 'review', at: Date.UTC(2026, 11, 4, 9) })).concat([{ type: 'review', at: Date.UTC(2026, 11, 5, 9) }]) };
+  const d = E.studyDays(st, 'UTC');
+  assert.deepEqual([...d].sort(), ['2026-12-01', '2026-12-03', '2026-12-04']);
+  // Time zone: 23:30 UTC on 3 Dec is 4 Dec in Hanoi.
+  assert.ok(E.studyDays({ progress: { d: { done: { a: Date.UTC(2026, 11, 3, 23, 30) } } } }, 'Asia/Ho_Chi_Minh').has('2026-12-04'));
+});
+test('weekly goal: Monday–Sunday, default from study days, never negative', () => {
+  assert.deepEqual(E.weekKeysOf('2026-12-03'), ['2026-11-30', '2026-12-01', '2026-12-02', '2026-12-03', '2026-12-04', '2026-12-05', '2026-12-06']);
+  assert.equal(E.weekKeysOf('2026-12-06')[0], '2026-11-30');
+  assert.equal(E.weekGoalOf({ days: [1, 2, 3] }), 3);
+  assert.equal(E.weekGoalOf({ days: [1, 2, 3], weekGoal: 6 }), 6);
+  assert.equal(E.weekGoalOf({ weekGoal: 12 }), 7);
+  assert.equal(E.weekGoalOf(null), 5);
+  const days = new Set(['2026-11-30', '2026-12-02', '2026-11-29']);
+  const w = E.weekStatus(days, 2, '2026-12-03');
+  assert.equal(w.done, 2); assert.ok(w.met); assert.equal(w.today, 3); assert.deepEqual(w.studied, [true, false, true, false, false, false, false]);
+  assert.ok(!E.weekStatus(days, 3, '2026-12-03').met);
+});
+test('month grid crosses months and weeks at goal are counted, not chained', () => {
+  const g = E.monthGrid(new Set(['2026-12-01']), 2026, 12);
+  assert.equal(g[0][0].key, '2026-11-30'); assert.ok(!g[0][0].inMonth); assert.ok(g[0][1].studied && g[0][1].inMonth);
+  assert.equal(g[g.length - 1].find(c => c.key === '2026-12-31').day, 31);
+  const days = new Set(['2026-11-02', '2026-11-03', '2026-11-16', '2026-11-17', '2026-11-18', '2026-11-25']);
+  assert.equal(E.weeksAtGoal(days, 2), 2); // weeks of 2 and 16 Nov; the empty week between breaks nothing
+  assert.equal(E.weeksAtGoal(days, 3), 1);
+});
+test('daily quests follow the plan and never invent work', () => {
+  const k = '2026-12-03', at = Date.UTC(2026, 11, 3, 9);
+  const plan = { tasks: [{ key: 'review', kind: 'review', done: true }, { key: 'lesson:a', kind: 'lesson', done: true }, { key: 'lesson:b', kind: 'lesson', deferred: true }] };
+  let q = E.dailyQuests(plan, { mistakes: {}, events: Array.from({ length: 10 }, () => ({ type: 'review', at })) }, k, 'UTC');
+  assert.deepEqual(q.list.map(x => [x.id, x.done]), [['lesson', true], ['words', true], ['review10', true]]); assert.ok(q.all);
+  q = E.dailyQuests({ tasks: [{ key: 'lesson:a', kind: 'lesson' }] }, { mistakes: { m: { resolved: null } }, events: [] }, k, 'UTC');
+  assert.deepEqual(q.list.map(x => [x.id, x.done]), [['lesson', false], ['words', true], ['fix', false]]);
+  assert.ok(q.list[1].nothingDue); assert.ok(!q.all);
+  q = E.dailyQuests({ tasks: [] }, { mistakes: { m: { resolved: at } }, events: [] }, k, 'UTC');
+  assert.equal(q.list[2].id, 'fix'); assert.ok(q.list[2].done);
+});
+test('stamps are earned from recorded work and parts need every day', () => {
+  const st = { progress: { d1: { done: { a: 1 } } }, completedDays: { d1: 1, d2: 1 }, cards: Object.fromEntries(Array.from({ length: 50 }, (_, i) => ['c' + i, {}])),
+    mistakes: {}, assessments: [{ passed: false }], mocks: [], writing: [{}], speaking: [] };
+  const ids = E.earnedStamps(st, { total: 312, parts: { w1: ['d1', 'd2'], a1: ['d1', 'd2', 'd3'] }, studyDays: 7, weeksAtGoal: 1 });
+  assert.deepEqual(ids, ['first-step', 'first-session', 'week-1', 'words-50', 'first-writing', 'days-7', 'goal-1']);
+  assert.deepEqual(E.earnedStamps({}, {}), []);
+  assert.equal(new Set(E.STAMPS.map(s => s.id)).size, E.STAMPS.length);
+});
+test('rewards survive export and import', () => {
+  const st = { schema: 1, prefs: { ui: 'en', minutes: 60 }, rewards: { stamps: { 'first-step': 5 }, seen: {}, baseline: true } };
+  const back = E.readProgressFile(JSON.parse(JSON.stringify(E.exportState(st, Date.UTC(2026, 11, 4)))));
+  assert.ok(back.ok, JSON.stringify(back)); assert.deepEqual(back.state.rewards, st.rewards);
+  assert.ok(!E.readProgressFile(JSON.parse(JSON.stringify(E.exportState(Object.assign({}, st, { rewards: [] }), 0)))).ok);
+});
+test('daily lesson step also counts activities finished outside the plan', () => {
+  const plan = { tasks: [{ key: 'lesson:a', kind: 'lesson', dayId: 'd1', actId: 'a' }] };
+  const q = E.dailyQuests(plan, { progress: { d1: { done: { a: Date.UTC(2026, 11, 3, 9) } } }, mistakes: {}, events: [] }, '2026-12-03', 'UTC');
+  assert.ok(q.list[0].done);
+});
