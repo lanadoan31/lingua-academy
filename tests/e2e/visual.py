@@ -73,8 +73,9 @@ with sync_playwright() as p:
     styles = {}
     for r in ['today', 'journey', 'progress', 'carnet', 'reading', 'delf', 'preferences']:
         pg.goto(URL + '#' + r); pg.wait_for_timeout(60)
-        # Only text that really shows Vietnamese letters with stacked marks (ặ, ổ, ự…); numbers and French are not at risk.
-        for s in pg.evaluate("""() => [...document.querySelectorAll('main *')].filter(e => [...e.childNodes].some(n => n.nodeType === 3 && /[\u1EA0-\u1EF9]/.test(n.textContent)))
+        # Only visible text that really shows Vietnamese letters with stacked marks (ặ, ổ, ự…); numbers and French are not at risk,
+        # and screen-reader-only text (.sr) is never drawn.
+        for s in pg.evaluate("""() => [...document.querySelectorAll('main *')].filter(e => !e.closest('.sr') && [...e.childNodes].some(n => n.nodeType === 3 && /[\u1EA0-\u1EF9]/.test(n.textContent)))
           .map(e => { const c = getComputedStyle(e); return [c.fontStyle, c.fontWeight, c.fontSize, c.fontFamily, c.lineHeight, c.textTransform]; })"""):
             styles[json.dumps(s)] = s
     # Each font style is loaded before measuring: an unloaded weight would be measured in a fallback font
