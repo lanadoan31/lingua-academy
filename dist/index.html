@@ -804,6 +804,63 @@ a.hub-card:active { background: var(--sage); }
 .hub-go { display: grid; place-items: center; color: var(--gold); }
 .hub-go .ico { width: 20px; height: 20px; stroke-width: 2; }
 
+/* Motivation without pressure (2026-12-04): weekly goal ring, daily steps, celebration banner, study calendar, rubber stamps. */
+.goal-row { display: flex; align-items: center; gap: 14px; margin-top: .4rem; }
+.ring { width: 64px; height: 64px; flex: none; }
+.ring-track { fill: none; stroke: var(--track); stroke-width: 7; }
+.ring-fill { fill: none; stroke: var(--primary); stroke-width: 7; stroke-linecap: round; transition: stroke-dasharray .6s ease; }
+.ring-fill.met { stroke: var(--ok); }
+.ring text { font: 600 15px var(--sans); fill: var(--ink); }
+.goal-count { margin: 0; font-family: var(--serif, inherit); font-size: 1.15rem; font-weight: 600; }
+.ok-ink { color: var(--ok); } .gold-ink { color: var(--gold-ink); }
+.week-dots { list-style: none; display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin: .8rem 0 0; padding: 0; }
+.week-dots li { display: grid; place-items: center; aspect-ratio: 1; max-width: 40px; border-radius: 50%; border: 1.5px dashed var(--line); font-size: .78rem; color: var(--muted); }
+.week-dots li.on { border: 0; background: var(--primary); color: var(--on-primary); font-weight: 600; }
+.week-dots li.today { outline: 2px solid var(--gold); outline-offset: 2px; }
+.quests ul { list-style: none; margin: .5rem 0 0; padding: 0; display: grid; gap: 8px; }
+.quests li { display: flex; align-items: center; gap: 10px; min-height: 32px; }
+.quests .tick { width: 26px; height: 26px; flex: none; display: grid; place-items: center; border-radius: 50%; border: 1.5px solid var(--control); color: var(--on-primary); }
+.quests .tick .ico { width: 16px; height: 16px; stroke-width: 2.6; }
+.quests li.done .tick { background: var(--ok); border-color: var(--ok); }
+.quests li.done > span:nth-child(2) { color: var(--muted); text-decoration: line-through; text-decoration-color: color-mix(in srgb, var(--muted) 60%, transparent); }
+.quests-all { margin: .7rem 0 0; font-family: var(--serif, inherit); font-weight: 600; color: var(--ok); }
+.celebrate { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 4px 14px; align-items: center; margin-top: 1.4rem; padding: 14px 16px;
+  background: var(--warn-bg); border: 1px solid var(--rule); border-radius: var(--radius); }
+.celebrate p { margin: 0; font-weight: 500; }
+.celebrate .row { grid-column: 2; }
+.celebrate-mark { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--primary); color: var(--on-primary); transform: rotate(-8deg); }
+.celebrate-mark .ico { width: 22px; height: 22px; }
+.cal { width: 100%; border-collapse: separate; border-spacing: 4px; table-layout: fixed; }
+.cal th, .cal td { background: none; border: 0; padding: 0; text-align: center; }
+.cal th { font-size: .75rem; font-weight: 600; color: var(--muted); }
+.cal td { height: 38px; font-size: .85rem; color: var(--muted); }
+.cal .d { display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; }
+.cal td.on .d { background: var(--primary); color: var(--on-primary); font-weight: 600; }
+.cal td.today .d { outline: 2px solid var(--gold); outline-offset: 1px; }
+.stamps { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr)); }
+.stamps.mini { grid-template-columns: repeat(3, minmax(0, 1fr)); margin: .6rem 0; }
+.stamps.mini .small { display: none; }
+.stamp { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; padding: 12px 8px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+.stamp-art { width: 88px; height: 88px; color: var(--primary); transform: rotate(var(--rot, -6deg)); }
+.stamp:nth-child(3n+2) .stamp-art { --rot: 5deg; } .stamp:nth-child(3n) .stamp-art { --rot: -2deg; }
+.stamp-art .s-outer { fill: none; stroke: currentColor; stroke-width: 3.5; }
+.stamp-art .s-inner { fill: color-mix(in srgb, currentColor 7%, transparent); stroke: currentColor; stroke-width: 1.2; }
+.stamp-art .s-text { font: 700 8.4px var(--sans); letter-spacing: .14em; fill: currentColor; }
+.stamp-art .s-icon { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.stamp.g-journey .stamp-art, .stamp.g-mistakes .stamp-art, .stamp.g-skills .stamp-art { color: var(--ink); }
+.stamp.g-levels .stamp-art, .stamp.g-habit .stamp-art { color: var(--gold-ink); }
+.stamp.locked .stamp-art { color: var(--line); opacity: .9; }
+.stamp.locked .s-outer { stroke-dasharray: 4 4; }
+.stamp-name { font-family: var(--serif, inherit); font-weight: 600; line-height: 1.3; }
+.stamp.fresh .stamp-art { animation: stamp-press .5s cubic-bezier(.2, 1.4, .4, 1) both; }
+@keyframes stamp-press { from { transform: scale(1.6) rotate(-20deg); opacity: 0; } to { transform: scale(1) rotate(var(--rot, -6deg)); opacity: 1; } }
+.new-stamps { margin: 1.6rem auto 0; max-width: 560px; text-align: center; }
+.new-stamps h2 { margin-bottom: .2rem; }
+.new-stamps .stamps { justify-content: center; grid-template-columns: repeat(auto-fit, minmax(min(100%, 128px), 170px)); gap: 10px; margin-top: .8rem; }
+.new-stamps .stamp > .small { display: none; }
+.new-stamps .stamp-art { width: 76px; height: 76px; }
+@media (forced-colors: active) { .week-dots li.on, .cal td.on .d, .quests li.done .tick { forced-color-adjust: none; background: Highlight; color: HighlightText; } }
+
 /* ---------- V3.1 typography: Vietnamese-safe spacing (font tokens are in :root above) ---------- */
 .landing .tagline, .hero-date, .objective { letter-spacing: normal; line-height: 1.65; }
 /* Vietnamese interface: stacked marks (Ặ, Ỗ, Ự) need taller lines than the English headings and labels
@@ -925,7 +982,7 @@ window.LINGUA_I18N = {
     'mist.count': '{n}×', 'mist.resolved': 'Resolved', 'mist.yours': 'Your answer', 'mist.correct': 'Correct',
 
     'prog.intro': 'Lesson completion, demonstrated skill, self-assessment, independent assessment and official certification are shown separately, because they mean different things.',
-    'prog.time': 'Study time', 'prog.days': 'Days studied', 'prog.sessions': 'Complete sessions', 'prog.calendar': 'Study calendar (4 weeks)', 'prog.calAria': 'Study minutes per day for the last 28 days',
+    'prog.time': 'Study time', 'prog.days': 'Days studied', 'prog.sessions': 'Complete sessions', 'prog.calendar': 'Study calendar', 'prog.calAria': 'Study minutes per day for the last 28 days',
     'prog.calNote': 'Darker squares mean more minutes that day.', 'prog.schedule': 'Your study days: {days}. Preferred time: {time}.',
     'prog.layers': 'What your progress means', 'prog.completion': 'Lesson completion', 'prog.completionBody': '{n} activities completed.',
     'prog.selfAssessed': 'Self-assessed', 'prog.selfBody': '{w} writing tasks and {s} speaking tasks, judged by you.',
@@ -1005,7 +1062,109 @@ window.LINGUA_I18N = {
     'player.disclaimer': 'AI-authored practice, not yet reviewed by a qualified teacher.',
     'report.open': 'Report a problem', 'report.label': 'What looks wrong?', 'report.save': 'Send report',
     'info.tip': 'Good to know', 'info.compare': 'Compare', 'info.form': 'Form', 'info.ipa': 'Pronunciation', 'info.meaning': 'Meaning', 'info.pattern': 'Pattern', 'info.register': 'When', 'info.wrong': 'Incorrect', 'info.right': 'Correct', 'info.why': 'Why',
-    'flash.new': 'New word', 'flash.review': 'Review', 'flash.missing': 'This card is no longer available.', 'flash.masc': 'masculine', 'flash.fem': 'feminine', 'flash.mf': 'masculine or feminine (same form)', 'info.ipaFirst': 'Where a row lists several pronouns, the pronunciation shown is with the first one (elle, elles [ɛl]; on [ɔ̃]).', 'flash.show': 'Show the meaning',
+    'flash.new': 'New word', 'flash.review': 'Review', 'flash.missing': 'This card is no longer available.', 'flash.masc': 'masculine', 'flash.fem': 'feminine',
+    "nav.carnet": "My stamps",
+    "mod.carnet": "Stamps for the work you have done",
+    "goal.label": "This week",
+    "goal.count": "{n} of {g} study days",
+    "goal.met": "Weekly goal reached. Bravo !",
+    "goal.left": "{n} more to reach your goal — any day this week.",
+    "goal.note": "A study day: one finished activity, 5 minutes of study or 10 word reviews. Days you miss cost nothing.",
+    "goal.change": "Change your goal",
+    "goal.studied": "studied",
+    "goal.notYet": "not yet",
+    "goal.pref": "Weekly goal",
+    "goal.perWeek": "{n} day(s) a week",
+    "goal.prefNote": "How many days a week you want to study. Missed days are never counted against you, and nothing is ever lost.",
+    "quest.title": "Today’s three steps",
+    "quest.lesson": "Do today’s lesson",
+    "quest.words": "Review your due words",
+    "quest.wordsNone": "Words: nothing due today",
+    "quest.fix": "Fix one mistake",
+    "quest.review10": "Review 10 words ({n}/10)",
+    "quest.all": "Journée complète ! Bravo.",
+    "quest.doneSr": "(done)",
+    "quest.todoSr": "(to do)",
+    "cel.goal": "Weekly goal reached: {n} study days this week. Bravo !",
+    "cel.quests": "Journée complète ! You did all three steps today.",
+    "cel.week": "Week {w} of the course complete — all six sessions.",
+    "cel.baseline": "New: your stamp notebook. You already have {n} stamp(s) for the work you have done.",
+    "cel.open": "See my stamps",
+    "cel.dismiss": "Close",
+    "cal.count": "{n} study day(s) this month",
+    "carnet.intro": "A stamp for each step of your French journey. Collect them at your own pace.",
+    "carnet.honest": "Stamps reward work done in the app (sessions, reviews, corrections, study days). They do not measure your level and are not a certificate.",
+    "carnet.count": "{n} of {total} stamps",
+    "carnet.earned": "Earned {date}",
+    "carnet.locked": "Not yet",
+    "carnet.none": "Your first stamp comes with your first finished activity.",
+    "carnet.open": "Open my stamp notebook",
+    "carnet.g.start": "First steps",
+    "carnet.g.journey": "Sessions",
+    "carnet.g.levels": "Parts of the course",
+    "carnet.g.words": "Words",
+    "carnet.g.mistakes": "Corrections",
+    "carnet.g.exam": "Tests",
+    "carnet.g.skills": "Writing and speaking",
+    "carnet.g.habit": "Regular study",
+    "fin.stampsTitle": "Nouveau tampon !",
+    "fin.stampsNote": "Added to your stamp notebook.",
+    "stamp.first-step": "Premier pas",
+    "stamp.first-step.d": "Finish your first activity.",
+    "stamp.first-session": "Première séance",
+    "stamp.first-session.d": "Complete a whole study session.",
+    "stamp.sessions-10": "Dix séances",
+    "stamp.sessions-10.d": "Complete 10 sessions.",
+    "stamp.sessions-50": "Cinquante séances",
+    "stamp.sessions-50.d": "Complete 50 sessions.",
+    "stamp.sessions-100": "Cent séances",
+    "stamp.sessions-100.d": "Complete 100 sessions.",
+    "stamp.sessions-200": "Deux cents séances",
+    "stamp.sessions-200.d": "Complete 200 sessions.",
+    "stamp.sessions-all": "Le parcours complet",
+    "stamp.sessions-all.d": "Complete all 312 sessions.",
+    "stamp.week-1": "Première semaine",
+    "stamp.week-1.d": "Complete Week 1.",
+    "stamp.part-a1": "Niveau A1 parcouru",
+    "stamp.part-a1.d": "Complete every session of Weeks 1–12 (A1).",
+    "stamp.part-a2": "Niveau A2 parcouru",
+    "stamp.part-a2.d": "Complete every session of Weeks 13–24 (A2).",
+    "stamp.part-b1": "Niveau B1 parcouru",
+    "stamp.part-b1.d": "Complete every session of Weeks 25–40 (B1).",
+    "stamp.part-b2": "Niveau B2 parcouru",
+    "stamp.part-b2.d": "Complete every session of Weeks 41–48 (B2).",
+    "stamp.part-delf": "Préparation DELF parcourue",
+    "stamp.part-delf.d": "Complete every session of Weeks 49–52 (DELF preparation).",
+    "stamp.words-50": "Cinquante mots",
+    "stamp.words-50.d": "Have 50 words in your flashcards.",
+    "stamp.words-250": "Deux cent cinquante mots",
+    "stamp.words-250.d": "Have 250 words in your flashcards.",
+    "stamp.words-1000": "Mille mots",
+    "stamp.words-1000.d": "Have 1,000 words in your flashcards.",
+    "stamp.fixed-10": "Dix erreurs corrigées",
+    "stamp.fixed-10.d": "Fix 10 mistakes by redoing them.",
+    "stamp.fixed-100": "Cent erreurs corrigées",
+    "stamp.fixed-100.d": "Fix 100 mistakes by redoing them.",
+    "stamp.test-target": "Objectif atteint",
+    "stamp.test-target.d": "Reach the target in a scored course test.",
+    "stamp.mock-done": "Examen blanc",
+    "stamp.mock-done.d": "Take a DELF practice mock exam.",
+    "stamp.first-writing": "Première plume",
+    "stamp.first-writing.d": "Save your first writing task.",
+    "stamp.first-speaking": "Première prise de parole",
+    "stamp.first-speaking.d": "Rate your first speaking task.",
+    "stamp.days-7": "Sept jours d’étude",
+    "stamp.days-7.d": "Study on 7 different days.",
+    "stamp.days-30": "Trente jours d’étude",
+    "stamp.days-30.d": "Study on 30 different days.",
+    "stamp.days-100": "Cent jours d’étude",
+    "stamp.days-100.d": "Study on 100 different days.",
+    "stamp.goal-1": "Semaine réussie",
+    "stamp.goal-1.d": "Reach your weekly goal once.",
+    "stamp.goal-4": "Quatre semaines réussies",
+    "stamp.goal-4.d": "Reach your weekly goal in 4 weeks (any 4).",
+    "stamp.goal-12": "Douze semaines réussies",
+    "stamp.goal-12.d": "Reach your weekly goal in 12 weeks (any 12).", 'flash.mf': 'masculine or feminine (same form)', 'info.ipaFirst': 'Where a row lists several pronouns, the pronunciation shown is with the first one (elle, elles [ɛl]; on [ɔ̃]).', 'flash.show': 'Show the meaning',
     'flash.plural': 'Plural', 'flash.how': 'How well did you know it?', 'flash.rated': 'Saved.',
     'rate.1': 'Again', 'rate.2': 'Hard', 'rate.3': 'Good', 'rate.4': 'Easy',
     'pos.interjection': 'interjection', 'pos.expression': 'expression', 'pos.adverb': 'adverb', 'pos.adjective': 'adjective', 'pos.noun': 'noun', 'pos.title': 'title (form of address)',
@@ -1143,7 +1302,7 @@ window.LINGUA_I18N = {
     'mist.count': '{n} lần', 'mist.resolved': 'Đã khắc phục', 'mist.yours': 'Câu trả lời của bạn', 'mist.correct': 'Đáp án đúng',
 
     'prog.intro': 'Hoàn thành bài học, kỹ năng đã chứng minh, tự đánh giá, đánh giá độc lập và chứng chỉ chính thức được hiển thị riêng, vì chúng có ý nghĩa khác nhau.',
-    'prog.time': 'Thời gian học', 'prog.days': 'Số ngày đã học', 'prog.sessions': 'Buổi học hoàn chỉnh', 'prog.calendar': 'Lịch học (4 tuần)', 'prog.calAria': 'Số phút học mỗi ngày trong 28 ngày qua',
+    'prog.time': 'Thời gian học', 'prog.days': 'Số ngày đã học', 'prog.sessions': 'Buổi học hoàn chỉnh', 'prog.calendar': 'Lịch học', 'prog.calAria': 'Số phút học mỗi ngày trong 28 ngày qua',
     'prog.calNote': 'Ô càng đậm nghĩa là học càng nhiều phút trong ngày đó.', 'prog.schedule': 'Ngày học: {days}. Giờ học mong muốn: {time}.',
     'prog.layers': 'Ý nghĩa của tiến độ', 'prog.completion': 'Hoàn thành bài học', 'prog.completionBody': 'Đã hoàn thành {n} hoạt động.',
     'prog.selfAssessed': 'Tự đánh giá', 'prog.selfBody': '{w} bài viết và {s} bài nói, do bạn tự đánh giá.',
@@ -1223,7 +1382,109 @@ window.LINGUA_I18N = {
     'player.disclaimer': 'Bài luyện tập do AI biên soạn, chưa được giáo viên có chuyên môn duyệt.',
     'report.open': 'Báo lỗi', 'report.label': 'Điều gì có vẻ sai?', 'report.save': 'Gửi báo lỗi',
     'info.tip': 'Cần biết', 'info.compare': 'So sánh', 'info.form': 'Dạng', 'info.ipa': 'Phát âm', 'info.meaning': 'Nghĩa', 'info.pattern': 'Cấu trúc', 'info.register': 'Khi nào dùng', 'info.wrong': 'Sai', 'info.right': 'Đúng', 'info.why': 'Vì sao',
-    'flash.new': 'Từ mới', 'flash.review': 'Ôn tập', 'flash.missing': 'Thẻ này không còn nữa.', 'flash.masc': 'giống đực', 'flash.fem': 'giống cái', 'flash.mf': 'giống đực hoặc giống cái (cùng một dạng)', 'info.ipaFirst': 'Khi một dòng ghi nhiều đại từ, cách đọc ghi theo đại từ đầu tiên (elle, elles [ɛl]; on [ɔ̃]).', 'flash.show': 'Xem nghĩa',
+    'flash.new': 'Từ mới', 'flash.review': 'Ôn tập', 'flash.missing': 'Thẻ này không còn nữa.', 'flash.masc': 'giống đực', 'flash.fem': 'giống cái',
+    "nav.carnet": "Sổ tem của tôi",
+    "mod.carnet": "Tem ghi nhận những gì bạn đã học",
+    "goal.label": "Tuần này",
+    "goal.count": "{n} / {g} ngày học",
+    "goal.met": "Đã đạt mục tiêu tuần. Bravo !",
+    "goal.left": "Còn {n} ngày nữa để đạt mục tiêu — ngày nào trong tuần cũng được.",
+    "goal.note": "Một ngày học: hoàn thành một hoạt động, học 5 phút hoặc ôn 10 từ. Ngày bỏ lỡ không bị trừ gì cả.",
+    "goal.change": "Đổi mục tiêu",
+    "goal.studied": "đã học",
+    "goal.notYet": "chưa học",
+    "goal.pref": "Mục tiêu mỗi tuần",
+    "goal.perWeek": "{n} ngày mỗi tuần",
+    "goal.prefNote": "Bạn muốn học bao nhiêu ngày mỗi tuần. Ngày bỏ lỡ không bao giờ bị tính là lỗi, và bạn không bao giờ mất gì.",
+    "quest.title": "Ba bước hôm nay",
+    "quest.lesson": "Học bài hôm nay",
+    "quest.words": "Ôn các từ đến hạn",
+    "quest.wordsNone": "Từ vựng: hôm nay không có từ đến hạn",
+    "quest.fix": "Sửa một lỗi sai",
+    "quest.review10": "Ôn 10 từ ({n}/10)",
+    "quest.all": "Journée complète ! Bravo.",
+    "quest.doneSr": "(đã xong)",
+    "quest.todoSr": "(chưa làm)",
+    "cel.goal": "Đã đạt mục tiêu tuần: {n} ngày học trong tuần này. Bravo !",
+    "cel.quests": "Journée complète ! Hôm nay bạn đã làm cả ba bước.",
+    "cel.week": "Đã hoàn thành tuần {w} của khóa học — đủ sáu buổi.",
+    "cel.baseline": "Mới: sổ tem của bạn. Bạn đã có {n} tem nhờ những gì đã học.",
+    "cel.open": "Xem sổ tem",
+    "cel.dismiss": "Đóng",
+    "cal.count": "{n} ngày học trong tháng này",
+    "carnet.intro": "Mỗi chặng đường học tiếng Pháp có một con tem. Hãy sưu tầm theo nhịp của riêng bạn.",
+    "carnet.honest": "Tem ghi nhận việc bạn đã làm trong ứng dụng (buổi học, ôn từ, sửa lỗi, ngày học). Tem không đo trình độ của bạn và không phải là chứng chỉ.",
+    "carnet.count": "{n} / {total} tem",
+    "carnet.earned": "Nhận ngày {date}",
+    "carnet.locked": "Chưa có",
+    "carnet.none": "Con tem đầu tiên đến khi bạn hoàn thành hoạt động đầu tiên.",
+    "carnet.open": "Mở sổ tem",
+    "carnet.g.start": "Những bước đầu",
+    "carnet.g.journey": "Buổi học",
+    "carnet.g.levels": "Các phần của khóa học",
+    "carnet.g.words": "Từ vựng",
+    "carnet.g.mistakes": "Sửa lỗi",
+    "carnet.g.exam": "Bài kiểm tra",
+    "carnet.g.skills": "Viết và nói",
+    "carnet.g.habit": "Học đều đặn",
+    "fin.stampsTitle": "Nouveau tampon !",
+    "fin.stampsNote": "Đã thêm vào sổ tem của bạn.",
+    "stamp.first-step": "Premier pas",
+    "stamp.first-step.d": "Hoàn thành hoạt động đầu tiên.",
+    "stamp.first-session": "Première séance",
+    "stamp.first-session.d": "Hoàn thành trọn một buổi học.",
+    "stamp.sessions-10": "Dix séances",
+    "stamp.sessions-10.d": "Hoàn thành 10 buổi học.",
+    "stamp.sessions-50": "Cinquante séances",
+    "stamp.sessions-50.d": "Hoàn thành 50 buổi học.",
+    "stamp.sessions-100": "Cent séances",
+    "stamp.sessions-100.d": "Hoàn thành 100 buổi học.",
+    "stamp.sessions-200": "Deux cents séances",
+    "stamp.sessions-200.d": "Hoàn thành 200 buổi học.",
+    "stamp.sessions-all": "Le parcours complet",
+    "stamp.sessions-all.d": "Hoàn thành cả 312 buổi học.",
+    "stamp.week-1": "Première semaine",
+    "stamp.week-1.d": "Hoàn thành tuần 1.",
+    "stamp.part-a1": "Niveau A1 parcouru",
+    "stamp.part-a1.d": "Hoàn thành mọi buổi của tuần 1–12 (A1).",
+    "stamp.part-a2": "Niveau A2 parcouru",
+    "stamp.part-a2.d": "Hoàn thành mọi buổi của tuần 13–24 (A2).",
+    "stamp.part-b1": "Niveau B1 parcouru",
+    "stamp.part-b1.d": "Hoàn thành mọi buổi của tuần 25–40 (B1).",
+    "stamp.part-b2": "Niveau B2 parcouru",
+    "stamp.part-b2.d": "Hoàn thành mọi buổi của tuần 41–48 (B2).",
+    "stamp.part-delf": "Préparation DELF parcourue",
+    "stamp.part-delf.d": "Hoàn thành mọi buổi của tuần 49–52 (luyện thi DELF).",
+    "stamp.words-50": "Cinquante mots",
+    "stamp.words-50.d": "Có 50 từ trong thẻ ghi nhớ.",
+    "stamp.words-250": "Deux cent cinquante mots",
+    "stamp.words-250.d": "Có 250 từ trong thẻ ghi nhớ.",
+    "stamp.words-1000": "Mille mots",
+    "stamp.words-1000.d": "Có 1.000 từ trong thẻ ghi nhớ.",
+    "stamp.fixed-10": "Dix erreurs corrigées",
+    "stamp.fixed-10.d": "Sửa 10 lỗi bằng cách làm lại.",
+    "stamp.fixed-100": "Cent erreurs corrigées",
+    "stamp.fixed-100.d": "Sửa 100 lỗi bằng cách làm lại.",
+    "stamp.test-target": "Objectif atteint",
+    "stamp.test-target.d": "Đạt mục tiêu trong một bài kiểm tra có chấm điểm của khóa học.",
+    "stamp.mock-done": "Examen blanc",
+    "stamp.mock-done.d": "Làm một bài thi thử DELF.",
+    "stamp.first-writing": "Première plume",
+    "stamp.first-writing.d": "Lưu bài viết đầu tiên.",
+    "stamp.first-speaking": "Première prise de parole",
+    "stamp.first-speaking.d": "Tự đánh giá bài nói đầu tiên.",
+    "stamp.days-7": "Sept jours d’étude",
+    "stamp.days-7.d": "Học vào 7 ngày khác nhau.",
+    "stamp.days-30": "Trente jours d’étude",
+    "stamp.days-30.d": "Học vào 30 ngày khác nhau.",
+    "stamp.days-100": "Cent jours d’étude",
+    "stamp.days-100.d": "Học vào 100 ngày khác nhau.",
+    "stamp.goal-1": "Semaine réussie",
+    "stamp.goal-1.d": "Đạt mục tiêu tuần một lần.",
+    "stamp.goal-4": "Quatre semaines réussies",
+    "stamp.goal-4.d": "Đạt mục tiêu tuần trong 4 tuần (bất kỳ).",
+    "stamp.goal-12": "Douze semaines réussies",
+    "stamp.goal-12.d": "Đạt mục tiêu tuần trong 12 tuần (bất kỳ).", 'flash.mf': 'giống đực hoặc giống cái (cùng một dạng)', 'info.ipaFirst': 'Khi một dòng ghi nhiều đại từ, cách đọc ghi theo đại từ đầu tiên (elle, elles [ɛl]; on [ɔ̃]).', 'flash.show': 'Xem nghĩa',
     'flash.plural': 'Số nhiều', 'flash.how': 'Bạn nhớ từ này đến mức nào?', 'flash.rated': 'Đã lưu.',
     'rate.1': 'Quên', 'rate.2': 'Khó', 'rate.3': 'Nhớ', 'rate.4': 'Dễ',
     'pos.interjection': 'thán từ', 'pos.expression': 'thành ngữ, cách nói', 'pos.adverb': 'trạng từ', 'pos.adjective': 'tính từ', 'pos.noun': 'danh từ', 'pos.title': 'danh xưng',
@@ -1656,7 +1917,7 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
 
   // ---------- Progress files (export / import) ----------
   const PROGRESS_FORMAT = 'lingua-academy-fr-progress', STATE_SCHEMA = 1;
-  const OBJECT_FIELDS = ['progress', 'cards', 'stats', 'mistakes', 'plans', 'log', 'completedDays', 'backup'];
+  const OBJECT_FIELDS = ['progress', 'cards', 'stats', 'mistakes', 'plans', 'log', 'completedDays', 'backup', 'rewards'];
   const LIST_FIELDS = ['writing', 'speaking', 'external', 'reports', 'events', 'assessments', 'mocks', 'placements', 'extensions'];
   const isObj = x => !!x && typeof x === 'object' && !Array.isArray(x);
   /** The whole saved state as a downloadable file. An unfinished lesson (active) is left out. */
@@ -1687,11 +1948,112 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
       exportedAt: isNaN(t) ? null : t } };
   }
 
+
+  // ---------- Motivation without pressure (owner decision 2026-12-04) ----------
+  // Everything is derived from recorded activity: no points, no currency, no streak to lose.
+  // A study day: at least one completed lesson activity, or >= 5 min of active study, or >= 10 flashcard reviews.
+  const STUDY_MIN_MS = 5 * 60000, STUDY_MIN_REVIEWS = 10;
+  function studyDays(state, tz) {
+    const days = new Set(), reviews = {};
+    Object.values(state.progress || {}).forEach(p => Object.values((p && p.done) || {}).forEach(ts => { if (typeof ts === 'number') days.add(localDateKey(ts, tz)); }));
+    Object.entries(state.log || {}).forEach(([k, ms]) => { if (ms >= STUDY_MIN_MS) days.add(k); });
+    (state.events || []).forEach(e => { if (e && e.type === 'review') { const k = localDateKey(e.at, tz); reviews[k] = (reviews[k] || 0) + 1; } });
+    Object.entries(reviews).forEach(([k, n]) => { if (n >= STUDY_MIN_REVIEWS) days.add(k); });
+    return days;
+  }
+  // Date keys are YYYY-MM-DD; calendar arithmetic is done in UTC on the key itself, so time zones cannot shift it.
+  const keyToUTC = k => { const [y, m, d] = k.split('-').map(Number); return Date.UTC(y, m - 1, d); };
+  const utcToKey = ms => new Date(ms).toISOString().slice(0, 10);
+  /** Monday-to-Sunday keys of the week that contains dateKey. */
+  function weekKeysOf(dateKey) {
+    const ms = keyToUTC(dateKey), dow = (new Date(ms).getUTCDay() + 6) % 7;
+    return Array.from({ length: 7 }, (_, i) => utcToKey(ms + (i - dow) * DAY));
+  }
+  const clampGoal = g => Math.min(7, Math.max(1, Math.round(+g) || 5));
+  function weekGoalOf(prefs) { return clampGoal(prefs && prefs.weekGoal != null ? prefs.weekGoal : (prefs && Array.isArray(prefs.days) && prefs.days.length) || 5); }
+  function weekStatus(days, goal, todayKey) {
+    const keys = weekKeysOf(todayKey), g = clampGoal(goal);
+    const studied = keys.map(k => days.has(k)), done = studied.filter(Boolean).length;
+    return { keys, studied, done, goal: g, met: done >= g, today: keys.indexOf(todayKey) };
+  }
+  /** Month grid, Monday first: weeks of { key, day, inMonth, studied }. month is 1–12. */
+  function monthGrid(days, year, month) {
+    const first = Date.UTC(year, month - 1, 1), last = Date.UTC(year, month, 0);
+    const start = first - ((new Date(first).getUTCDay() + 6) % 7) * DAY;
+    const weeks = [];
+    for (let ms = start; ms <= last; ms += 7 * DAY) weeks.push(Array.from({ length: 7 }, (_, i) => { const t = ms + i * DAY, k = utcToKey(t); return { key: k, day: new Date(t).getUTCDate(), inMonth: t >= first && t <= last, studied: days.has(k) }; }));
+    return weeks;
+  }
+  /** Number of calendar weeks (Monday–Sunday) with at least `goal` study days. Counted, never chained. */
+  function weeksAtGoal(days, goal) {
+    const per = {}; days.forEach(k => { const w = weekKeysOf(k)[0]; per[w] = (per[w] || 0) + 1; });
+    return Object.values(per).filter(n => n >= clampGoal(goal)).length;
+  }
+  /** Three small daily quests built from today's plan (so they never ask for more than the daily budget). */
+  function dailyQuests(plan, state, todayKey, tz) {
+    const tasks = (plan && plan.tasks) || [];
+    const lessons = tasks.filter(x => x.kind === 'lesson' && !x.deferred);
+    const actToday = Object.values(state.progress || {}).some(p => Object.values((p && p.done) || {}).some(ts => typeof ts === 'number' && localDateKey(ts, tz) === todayKey));
+    // An activity finished from the Journey or Practice counts too, not only through « Start today's session ».
+    const actDone = x => x.done || !!(state.progress && state.progress[x.dayId] && state.progress[x.dayId].done && state.progress[x.dayId].done[x.actId]);
+    const lesson = { id: 'lesson', done: lessons.length ? lessons.every(actDone) : actToday };
+    const rev = tasks.find(x => x.kind === 'review');
+    const words = { id: 'words', done: rev ? !!rev.done : true, nothingDue: !rev };
+    const ms = Object.values(state.mistakes || {});
+    const fixedToday = ms.some(m => m && m.resolved && localDateKey(m.resolved, tz) === todayKey);
+    const openNow = ms.some(m => m && !m.resolved);
+    const reviewsToday = (state.events || []).filter(e => e && e.type === 'review' && localDateKey(e.at, tz) === todayKey).length;
+    const third = openNow || fixedToday || tasks.some(x => x.kind === 'mistakes')
+      ? { id: 'fix', done: fixedToday }
+      : { id: 'review10', done: reviewsToday >= STUDY_MIN_REVIEWS, count: Math.min(reviewsToday, STUDY_MIN_REVIEWS) };
+    const list = [lesson, words, third];
+    return { list, all: list.every(q => q.done) };
+  }
+  /** Stamps reward work done (not competency). ctx: { parts: { key: [dayIds] }, total, studyDays, weeksAtGoal }. */
+  const STAMPS = [
+    ['first-step', 'start', (s) => Object.values(s.progress || {}).some(p => p && p.done && Object.keys(p.done).length)],
+    ['first-session', 'start', (s, c) => c.sessions >= 1],
+    ['sessions-10', 'journey', (s, c) => c.sessions >= 10],
+    ['sessions-50', 'journey', (s, c) => c.sessions >= 50],
+    ['sessions-100', 'journey', (s, c) => c.sessions >= 100],
+    ['sessions-200', 'journey', (s, c) => c.sessions >= 200],
+    ['sessions-all', 'journey', (s, c) => c.total > 0 && c.sessions >= c.total],
+    ['week-1', 'levels', (s, c) => c.partDone('w1')],
+    ['part-a1', 'levels', (s, c) => c.partDone('a1')],
+    ['part-a2', 'levels', (s, c) => c.partDone('a2')],
+    ['part-b1', 'levels', (s, c) => c.partDone('b1')],
+    ['part-b2', 'levels', (s, c) => c.partDone('b2')],
+    ['part-delf', 'levels', (s, c) => c.partDone('delf')],
+    ['words-50', 'words', (s) => Object.keys(s.cards || {}).length >= 50],
+    ['words-250', 'words', (s) => Object.keys(s.cards || {}).length >= 250],
+    ['words-1000', 'words', (s) => Object.keys(s.cards || {}).length >= 1000],
+    ['fixed-10', 'mistakes', (s) => Object.values(s.mistakes || {}).filter(m => m && m.resolved).length >= 10],
+    ['fixed-100', 'mistakes', (s) => Object.values(s.mistakes || {}).filter(m => m && m.resolved).length >= 100],
+    ['test-target', 'exam', (s) => (s.assessments || []).some(r => r && r.passed)],
+    ['mock-done', 'exam', (s) => (s.mocks || []).length > 0],
+    ['first-writing', 'skills', (s) => (s.writing || []).length > 0],
+    ['first-speaking', 'skills', (s) => (s.speaking || []).length > 0],
+    ['days-7', 'habit', (s, c) => c.studyDays >= 7],
+    ['days-30', 'habit', (s, c) => c.studyDays >= 30],
+    ['days-100', 'habit', (s, c) => c.studyDays >= 100],
+    ['goal-1', 'habit', (s, c) => c.weeksAtGoal >= 1],
+    ['goal-4', 'habit', (s, c) => c.weeksAtGoal >= 4],
+    ['goal-12', 'habit', (s, c) => c.weeksAtGoal >= 12],
+  ].map(([id, group, test]) => ({ id, group, test }));
+  function earnedStamps(state, ctx) {
+    const done = state.completedDays || {};
+    const c = Object.assign({ total: 0, studyDays: 0, weeksAtGoal: 0, parts: {} }, ctx);
+    c.sessions = Object.keys(done).length;
+    c.partDone = k => { const ids = c.parts[k] || []; return ids.length > 0 && ids.every(id => done[id]); };
+    return STAMPS.filter(st => { try { return !!st.test(state, c); } catch (e) { return false; } }).map(st => st.id);
+  }
+
   const api = { normalize, stripAccents, gradeText, gradeOrder, fsrsReview, previewIntervals, cardState, retention, intervalDays,
     localDateKey, LEVEL_START_WEEK, currentPosition, dayComplete, buildPlan, mergePlan, THRESHOLDS, competencySummary, DELF_TARGET, delfReadiness, DAY,
     unifyLanguage, backupDue, textOfDay, icsCalendar, assessmentScope, buildExtension, placementBand, placementResult, GRADED, MOCKS, MOCK_CRITERIA, DELF_RULE, mockPart, mockSelf, mockTotals,
     ASSESS_PASS, assessmentWeeks, gradedItems, scoreAssessment, assessmentSummary,
-    PROGRESS_FORMAT, exportState, readProgressFile };
+    PROGRESS_FORMAT, exportState, readProgressFile,
+    studyDays, weekKeysOf, weekGoalOf, weekStatus, monthGrid, weeksAtGoal, dailyQuests, STAMPS, earnedStamps };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.LinguaEngine = api;
 })(this);
 
@@ -1752,7 +2114,7 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
 
   // ---------------- State & persistence ----------------
   let storageOK = true;
-  function blank() { return { schema: 1, prefs: null, progress: {}, cards: {}, stats: {}, mistakes: {}, plans: {}, log: {}, completedDays: {}, writing: [], speaking: [], external: [], reports: [], events: [], assessments: [], mocks: [], placements: [], extensions: [], backup: { lastAt: null, snoozedUntil: null, tipSeen: false }, active: null }; }
+  function blank() { return { schema: 1, prefs: null, progress: {}, cards: {}, stats: {}, mistakes: {}, plans: {}, log: {}, completedDays: {}, writing: [], speaking: [], external: [], reports: [], events: [], assessments: [], mocks: [], placements: [], extensions: [], backup: { lastAt: null, snoozedUntil: null, tipSeen: false }, rewards: { stamps: {}, seen: {}, queue: [], baseline: false }, active: null }; }
   // Older saves had separate interface and explanation languages; E.unifyLanguage merges them (no other change).
   let langMerged = false;
   const withOneLanguage = st => { if (st.prefs && st.prefs.ui !== st.prefs.expl) langMerged = true; if (st.prefs) st.prefs = E.unifyLanguage(st.prefs); return st; };
@@ -1787,7 +2149,7 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
     reading: 'M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zm20 0h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z', listening: 'M3 14v-2a9 9 0 0 1 18 0v2M3 14h3v6H3zm15 0h3v6h-3z',
     writing: 'M4 20h4L19 9l-4-4L4 16zm9-13 4 4', speaking: 'M4 5h16v11H9l-5 4z', mistakes: 'M12 3 2 20h20zM12 10v4m0 3v.01',
     delf: 'M12 3 4 7v5c0 5 3.5 8 8 9 4.5-1 8-4 8-9V7zm-3 9 2 2 4-4', progress: 'M4 20V10m6 10V4m6 16v-7m4 7H2', preferences: 'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM3 12h2m14 0h2M12 3v2m0 14v2',
-    profile: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm-8 9a8 8 0 0 1 16 0', play: 'M8 5v14l11-7z', next: 'M9 6l6 6-6 6', slow: 'M8 5v14l11-7zM4 5v14', mic: 'M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0',
+    profile: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm-8 9a8 8 0 0 1 16 0', play: 'M8 5v14l11-7z', next: 'M9 6l6 6-6 6', check: 'M5 12.5 10 17.5 19 7', calendar: 'M4 6h16v14H4zM4 10h16M8 3v5m8-5v5', carnet: 'M9 3h6v6l3 3v3H6v-3l3-3zM4 18h16v3H4z', slow: 'M8 5v14l11-7zM4 5v14', mic: 'M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0',
   };
   const icon = (n, label) => `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" ${label ? `role="img" aria-label="${h(label)}"` : 'aria-hidden="true"'}><path d="${ICON[n]}"/></svg>`;
 
@@ -1935,6 +2297,7 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
         if (!P.steps.length) return nextStep();
       } else { P.finished = true; if (P.assess) saveAssessment(); if (P.mock) saveMock(); if (P.placement) savePlacement(); }
     }
+    checkRewards();
     persistP(); render(); focusMain();
   }
   // Scores a finished test from its first answers and stores the result. The missed items are already in the
@@ -2025,11 +2388,46 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
     if (S.active && S.active.queue) w.push(...weeksForItems(S.active.queue));
     return w;
   }
-  const ready = ensureWeeks(startupWeeks()).catch(() => { loadError = true; });
+  const safeBaseline = () => { try { rewardsBaseline(); } catch (e) { /* motivation layer must never block learning */ } };
+  const ready = ensureWeeks(startupWeeks()).catch(() => { loadError = true; }).then(safeBaseline);
   // Replaces all saved progress (restore from file), then loads the weeks the new state needs.
+  // ---------------- Motivation without pressure (owner decision 2026-12-04) ----------------
+  // Stamps, weekly goal and daily quests are all derived from recorded work (E.studyDays, E.earnedStamps…).
+  // Celebrations are shown once (rewards.seen) and never block anything; nothing is ever taken away.
+  const PARTS = { w1: [1, 1], a1: [1, 12], a2: [13, 24], b1: [25, 40], b2: [41, 48], delf: [49, 52] };
+  const partIds = {}; Object.keys(PARTS).forEach(k => { const [a, b] = PARTS[k]; partIds[k] = Object.values(DAYS).filter(d => d.week >= a && d.week <= b).map(d => d.id); });
+  const rewardsOf = () => { const r = S.rewards || (S.rewards = {}); r.stamps = r.stamps || {}; r.seen = r.seen || {}; r.queue = r.queue || []; return r; };
+  const studyDaySet = () => E.studyDays(S, S.prefs && S.prefs.tz);
+  const weekGoal = () => E.weekGoalOf(S.prefs);
+  function rewardsCtx(days) { return { parts: partIds, total: TOTAL_SESSIONS, studyDays: days.size, weeksAtGoal: E.weeksAtGoal(days, weekGoal()) }; }
+  /** Records new stamps and queues celebrations. quiet: record without celebrating (first run for existing learners). */
+  function checkRewards(quiet) {
+    if (!S.prefs) return [];
+    const r = rewardsOf(), days = studyDaySet(), fresh = [];
+    E.earnedStamps(S, rewardsCtx(days)).forEach(id => { if (!r.stamps[id]) { r.stamps[id] = now(); fresh.push(id); } });
+    const events = [];
+    const wk = E.weekStatus(days, weekGoal(), today());
+    if (wk.met) events.push({ key: 'goal:' + wk.keys[0], kind: 'goal', n: wk.done });
+    const q = E.dailyQuests(getPlan(), S, today(), S.prefs.tz);
+    if (q.all) events.push({ key: 'quests:' + today(), kind: 'quests' });
+    M.weeks.forEach(w => { const ids = Object.values(DAYS).filter(d => d.week === w.week).map(d => d.id); if (ids.length && ids.every(id => S.completedDays[id])) events.push({ key: 'week:' + w.week, kind: 'week', w: w.week }); });
+    events.forEach(ev => { if (r.seen[ev.key] || r.queue.some(x => x.key === ev.key)) return; if (quiet) r.seen[ev.key] = now(); else r.queue.push(ev); });
+    if (r.queue.length > 6) r.queue = r.queue.slice(-6);
+    if (!quiet && P && fresh.length) P.stamps = (P.stamps || []).concat(fresh);
+    return fresh;
+  }
+  function rewardsBaseline() {
+    if (!S.prefs) return;
+    const r = rewardsOf(); if (r.baseline) return;
+    const had = checkRewards(true); r.baseline = true;
+    if (had.length) r.queue.push({ key: 'baseline', kind: 'baseline', n: had.length });
+    save();
+  }
+  function dismissCelebration(key) { const r = rewardsOf(); r.seen[key] = now(); r.queue = r.queue.filter(x => x.key !== key); save(); }
+
   function replaceState(state) {
     S = withOneLanguage(Object.assign(blank(), state)); P = null; onb = null; save();
-    return ensureWeeks(startupWeeks()).catch(() => { loadError = true; });
+    return ensureWeeks(startupWeeks()).catch(() => { loadError = true; }).then(safeBaseline);
   }
 
   // ---------------- Keeping progress on this device ----------------
@@ -2066,7 +2464,7 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
     get S() { return S; }, set S(v) { S = v; }, get P() { return P; }, set P(v) { P = v; }, get onb() { return onb; }, set onb(v) { onb = v; },
     get route() { return route; }, set route(v) { route = v; }, ui$, C, E, M, DAYS, STEP, ACT, VOCAB, LEVELS, LEVEL_LABEL, TOTAL_SESSIONS, AU, REC,
     get storageOK() { return storageOK; }, save, blank, uid, logEvent, t, tu, tx, h, frt, now, today, fmtMin, fmtDate, fmtDue, icon, audioBtns, audioRef, speak, pickVoice,
-    recStart, recStop, recUI, startWeek, cardsDue, openMistakes, getPlan, position, taskTitle, dkey, buildSteps, startPlayer, persistP, curItem, makeExtension, extSession,
+    recStart, recStop, recUI, startWeek, checkRewards, rewardsBaseline, dismissCelebration, studyDaySet, weekGoal, rewardsCtx, rewardsOf, cardsDue, openMistakes, getPlan, position, taskTitle, dkey, buildSteps, startPlayer, persistP, curItem, makeExtension, extSession,
     nextStep, focusMain, recordAttempt, correctText, optText, submit, exLang, uiLang,
   };
   function render() { if (window.__LA.render) window.__LA.render(); }
@@ -2358,26 +2756,27 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
   }
   function finishedView() {
     const mins = A.fmtMin(A.S.log[A.today()] || 0);
+    const stamps = A.views.newStampsBlock(A.P && A.P.stamps);
     const pl = A.P && A.P.placement && A.S.placements.find(r => r.id === A.P.placement.resultId);
     if (pl) return `<div class="player"><main id="main" class="p-body" tabindex="-1" style="padding-top:2.5rem">
       <p class="hero-date">${t('assess.resultKicker')}</p><h1>${t('place.resultTitle')}</h1>${A.views.placementResultView(pl)}
       <p class="notice plain small">${t('place.honesty')}</p>
-      <div class="row" style="margin-top:1.2rem"><button class="btn" data-act="closePlayer" data-to="today">${t('fin.today')}</button></div>
+      ${stamps}<div class="row" style="margin-top:1.2rem"><button class="btn" data-act="closePlayer" data-to="today">${t('fin.today')}</button></div>
     </main></div>`;
     const mk = A.P && A.P.mock && A.S.mocks.find(r => r.id === A.P.mock.resultId);
     if (mk) return `<div class="player"><main id="main" class="p-body" tabindex="-1" style="padding-top:2.5rem">
       <p class="hero-date">${t('assess.resultKicker')}</p><h1>${t('assess.resultTitle')}</h1>${A.views.mockResultCard(mk)}
       <p class="notice plain small">${t('mock.honestyShort')}</p>
-      <div class="row" style="margin-top:1.2rem"><button class="btn primary" data-act="closePlayer" data-to="delf">${t('mock.openPage')}</button><button class="btn" data-act="closePlayer" data-to="today">${t('fin.today')}</button></div>
+      ${stamps}<div class="row" style="margin-top:1.2rem"><button class="btn primary" data-act="closePlayer" data-to="delf">${t('mock.openPage')}</button><button class="btn" data-act="closePlayer" data-to="today">${t('fin.today')}</button></div>
     </main></div>`;
     const res = A.P && A.P.assess && A.S.assessments.find(r => r.id === A.P.assess.resultId);
     if (res) return `<div class="player"><main id="main" class="p-body" tabindex="-1" style="padding-top:2.5rem">
       <p class="hero-date">${t('assess.resultKicker')}</p><h1>${t('assess.resultTitle')}</h1>${A.views.resultCard(res)}
       <p class="notice plain small">${t('assess.honestyShort')}</p>
-      <div class="row" style="margin-top:1.2rem"><button class="btn primary" data-act="closePlayer" data-to="assess">${t('assess.openPage')}</button><button class="btn" data-act="closePlayer" data-to="today">${t('fin.today')}</button></div>
+      ${stamps}<div class="row" style="margin-top:1.2rem"><button class="btn primary" data-act="closePlayer" data-to="assess">${t('assess.openPage')}</button><button class="btn" data-act="closePlayer" data-to="today">${t('fin.today')}</button></div>
     </main></div>`;
     return `<div class="player"><main id="main" class="p-body" tabindex="-1" style="text-align:center;padding-top:4rem">
-      <p class="hero-date">${t('fin.kicker')}</p><h1>${t('fin.title')}</h1><p class="muted">${t('fin.body', { m: mins })}</p>
+      <p class="hero-date">${t('fin.kicker')}</p><h1>${t('fin.title')}</h1><p class="muted">${t('fin.body', { m: mins })}</p>${stamps}
       <div class="row" style="justify-content:center;margin-top:1.5rem"><button class="btn primary" data-act="closePlayer" data-to="progress">${t('fin.progress')}</button><button class="btn" data-act="closePlayer" data-to="today">${t('fin.today')}</button></div>
     </main></div>`;
   }
@@ -2391,10 +2790,10 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
   'use strict';
   const A = window.__LA;
   const { t, tu, tx, h, frt, icon, E, M, DAYS, ACT, STEP, VOCAB, LEVELS, LEVEL_LABEL, TOTAL_SESSIONS } = A;
-  const ROUTES = ['today', 'journey', 'study', 'practice', 'grammar', 'vocabulary', 'pronunciation', 'reading', 'listening', 'writing', 'speaking', 'mistakes', 'assess', 'delf', 'progress', 'preferences', 'profile'];
-  const NAV = [['learn', ['today', 'journey', 'study']], ['practice', ['grammar', 'vocabulary', 'pronunciation', 'reading', 'listening', 'writing', 'speaking']], ['review', ['mistakes', 'assess', 'progress']], ['exam', ['delf']], ['account', ['preferences']]];
+  const ROUTES = ['today', 'journey', 'study', 'practice', 'grammar', 'vocabulary', 'pronunciation', 'reading', 'listening', 'writing', 'speaking', 'mistakes', 'assess', 'delf', 'progress', 'carnet', 'preferences', 'profile'];
+  const NAV = [['learn', ['today', 'journey', 'study']], ['practice', ['grammar', 'vocabulary', 'pronunciation', 'reading', 'listening', 'writing', 'speaking']], ['review', ['mistakes', 'assess', 'progress', 'carnet']], ['exam', ['delf']], ['account', ['preferences']]];
   const TABS = ['today', 'journey', 'practice', 'progress', 'profile'];
-  const TAB_OF = { study: 'today', grammar: 'practice', vocabulary: 'practice', pronunciation: 'practice', reading: 'practice', listening: 'practice', writing: 'practice', speaking: 'practice', mistakes: 'practice', assess: 'progress', delf: 'profile', preferences: 'profile' };
+  const TAB_OF = { study: 'today', grammar: 'practice', vocabulary: 'practice', pronunciation: 'practice', reading: 'practice', listening: 'practice', writing: 'practice', speaking: 'practice', mistakes: 'practice', assess: 'progress', carnet: 'progress', delf: 'profile', preferences: 'profile' };
   const DOW = [1, 2, 3, 4, 5, 6, 0];
   const S = () => A.S;
   const tz = () => (S().prefs && S().prefs.tz) || undefined;
@@ -2446,6 +2845,7 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
     const p = S().prefs;
     let out = `<section class="hero"><p class="hero-date" lang="fr">${h(fd)}</p><h1 lang="fr">Bonjour${p.name ? ', ' + h(p.name) : ''}.</h1>
       <p class="muted">${t('today.sub', { level: LEVEL_LABEL[p.startLevel], target: LEVEL_LABEL[p.target], week: pos ? pos.week : '—' })}</p></section>`;
+    out += celebrationBanner();
     const bk = S().backup || {};
     if (!S().active && E.backupDue({ completed: Object.values(S().completedDays), lastAt: bk.lastAt, snoozedUntil: bk.snoozedUntil, now: Date.now() }))
       out += `<div class="card" style="margin-top:1.4rem"><div class="label">${t('backup.label')}</div><h3 style="margin:.2rem 0">${t('backup.title')}</h3><p class="small muted">${t('backup.body')}</p>
@@ -2458,11 +2858,12 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
         <button class="btn primary" data-act="resume">${t('today.resume')}</button></div></div>`;
     }
     out += `<div class="grid g2 section"><div class="card">${planCard(plan, true)}</div><div class="grid" style="align-content:start">
+      ${questsCard(plan)}
+      ${goalCard()}
       ${statCard(t('today.due'), A.cardsDue().length, A.cardsDue().length ? `<button class="btn small" data-act="startReview">${t('vocab.reviewNow')}</button>` : `<span class="small muted">${Object.keys(S().cards).length ? t('today.noDue') : t('today.noCards')}</span>`)}
       ${statCard(t('today.time'), A.fmtMin(totalMs()), `<span class="small muted">${t('today.todayTime', { m: A.fmtMin(minutesOn(A.today())) })}</span>`)}
     </div></div>`;
     out += `<div class="grid g3 section">
-      <div class="card"><div class="label">${t('today.week')}</div>${weekBars()}</div>
       <div class="card"><div class="label">${t('today.journey')}</div><div class="kpi">${completedDays()} <span class="small muted">/ ${TOTAL_SESSIONS}</span></div>
         <div class="bar" style="margin:.6rem 0"><i style="width:${(completedDays() / TOTAL_SESSIONS * 100).toFixed(1)}%"></i></div><p class="small muted">${t('today.available', { n: availableDays() })}</p></div>
       <div class="card"><div class="label">${t('today.exam')}</div><h3 style="margin:.3rem 0">${t('ready.' + readiness())}</h3><p class="small muted">${t('today.examNote')}</p><a href="#delf" class="small">${t('today.openDelf')}</a></div>
@@ -2714,12 +3115,13 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
   // ---------------- Progress ----------------
   function viewProgress() {
     const comps = ['vocabulary', 'grammar', 'listening', 'reading', 'pronunciation'];
-    const studied = Object.values(S().log).filter(v => v > 60000).length;
+    const studied = A.studyDaySet().size;
     let out = pageHead(t('nav.progress'), t('prog.intro'));
     out += `<div class="grid g3"><div class="card"><div class="label">${t('prog.time')}</div><div class="kpi">${A.fmtMin(totalMs())}</div></div>
       <div class="card"><div class="label">${t('prog.days')}</div><div class="kpi">${studied}</div></div>
       <div class="card"><div class="label">${t('prog.sessions')}</div><div class="kpi">${completedDays()} <span class="small muted">/ ${TOTAL_SESSIONS}</span></div><p class="small muted" style="margin:.3rem 0 0">${t('today.available', { n: availableDays() })}</p></div></div>`;
-    out += `<div class="grid g2 section"><div class="card"><h3>${t('prog.calendar')}</h3>${calendar()}</div><div class="card"><h3>${t('today.week')}</h3>${weekBars()}<p class="small muted" style="margin-top:.6rem">${t('prog.schedule', { days: S().prefs.days.map(d => dayName(d)).join(', '), time: S().prefs.time || '—' })}</p></div></div>`;
+    out += `<div class="grid g2 section"><div class="card"><h3>${t('prog.calendar')}</h3>${monthCalendar()}</div><div class="card"><h3>${t('today.week')}</h3>${weekBars()}<p class="small muted" style="margin-top:.6rem">${t('prog.schedule', { days: S().prefs.days.map(d => dayName(d)).join(', '), time: S().prefs.time || '—' })}</p></div></div>`;
+    out += stampsSummary();
     out += `<h2 class="section">${t('prog.layers')}</h2><div class="grid g2">
       <div class="card"><h3>${t('prog.completion')}</h3><p>${t('prog.completionBody', { n: Object.values(S().progress).reduce((a, p) => a + Object.keys(p.done || {}).length, 0) })}</p></div>
       <div class="card"><h3>${t('prog.selfAssessed')}</h3><p>${t('prog.selfBody', { w: S().writing.length, s: S().speaking.length })}</p></div>
@@ -2735,14 +3137,6 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
     return out;
   }
   function dayName(d) { const base = new Date(Date.UTC(2026, 10, 1 + ((d + 7) % 7))); return new Intl.DateTimeFormat(A.uiLang() === 'vi' ? 'vi-VN' : 'en-GB', { weekday: 'short', timeZone: 'UTC' }).format(base); }
-  function calendar() {
-    const days = lastDays(28);
-    return `<div style="display:grid;grid-template-columns:repeat(7,1fr);gap:4px" role="img" aria-label="${h(t('prog.calAria'))}">${days.map(d => {
-      const m = minutesOn(d.key) / 60000, lvl = m === 0 ? 0 : m < 15 ? .3 : m < 40 ? .6 : 1;
-      return `<span title="${h(d.key)} · ${Math.round(m)} min" style="aspect-ratio:1;border-radius:4px;background:${lvl ? `color-mix(in srgb, var(--primary) ${lvl * 100}%, var(--sage))` : 'var(--sage)'}"></span>`;
-    }).join('')}</div><p class="small muted" style="margin-top:.5rem">${t('prog.calNote')}</p>`;
-  }
-
   // ---------------- DELF ----------------
   const DELF_LINKS = [['https://www.france-education-international.fr/en/diplome/delf-tout-public/niveau-b2', 'delf.link1'], ['https://www.france-education-international.fr/', 'delf.link2'], ['https://www.coe.int/en/web/common-european-framework-reference-languages', 'delf.link3']];
   function viewDelf() {
@@ -2838,6 +3232,7 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
       <label class="field"><span>${t('pref.target')}</span>${sel('target', p.target, ['a1', 'a2', 'b1', 'b2'].map(l => [l, LEVEL_LABEL[l]]))}</label>
       <label class="field"><span>${t('pref.minutes')}</span>${sel('minutes', p.minutes, [[45, t('fmt.min', { n: 45 })], [60, t('fmt.min', { n: 60 })]])}</label>
       <fieldset class="field" style="border:0;padding:0;margin:0 0 1rem"><legend style="font-weight:500;margin-bottom:.35rem">${t('pref.days')}</legend><div class="daypick">${DOW.map(d => `<button class="choice" data-act="prefDay" data-d="${d}" aria-pressed="${p.days.indexOf(d) !== -1}">${h(dayName(d))}</button>`).join('')}</div></fieldset>
+      <label class="field"><span>${t('goal.pref')}</span>${sel('weekGoal', A.weekGoal(), [1, 2, 3, 4, 5, 6, 7].map(n => [n, t('goal.perWeek', { n })]))}<span class="small muted">${t('goal.prefNote')}</span></label>
       <label class="field"><span>${t('pref.time')}</span><input type="time" data-pref="time" value="${h(p.time || '')}"></label>
       <label class="field"><span>${t('pref.tz')}</span>${sel('tz', p.tz, tzOptions(p.tz))}</label>
       <label class="field"><span>${t('pref.exam')}</span><input type="date" data-pref="examDate" value="${h(p.examDate || '')}"></label>
@@ -2869,7 +3264,85 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
   const tl = (lang, k, v) => { const T = window.LINGUA_I18N; let s = (T[lang] && T[lang][k]) || T.en[k] || k; if (v) for (const x in v) s = s.split('{' + x + '}').join(v[x]); return s; };
   const tb = (k, v) => `${tl('en', k, v)}<br><span lang="vi">${tl('vi', k, v)}</span>`;
   function viewProfile() {
-    return pageHead(t('nav.profile'), '') + hubList(['delf', 'mistakes', 'preferences', 'study']);
+    return pageHead(t('nav.profile'), '') + hubList(['delf', 'carnet', 'mistakes', 'preferences', 'study']);
+  }
+
+
+  // ---------------- Motivation without pressure: weekly goal, daily steps, stamps (2026-12-04) ----------------
+  // Derived from recorded work only (engine: studyDays, weekStatus, dailyQuests, earnedStamps). Missed days show
+  // nothing negative; stamps reward work done, not level (said on the stamps page).
+  const narrowDay = d => new Intl.DateTimeFormat(A.uiLang() === 'vi' ? 'vi-VN' : 'en-GB', { weekday: 'narrow', timeZone: 'UTC' }).format(new Date(Date.UTC(2026, 10, 1 + ((d + 7) % 7))));
+  function ring(done, goal) {
+    const r = 26, c = 2 * Math.PI * r, f = Math.min(1, done / goal);
+    return `<svg class="ring" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="${r}" class="ring-track"/><circle cx="32" cy="32" r="${r}" class="ring-fill${f >= 1 ? ' met' : ''}" stroke-dasharray="${(c * f).toFixed(1)} ${c.toFixed(1)}" transform="rotate(-90 32 32)"/><text x="32" y="37" text-anchor="middle">${done}/${goal}</text></svg>`;
+  }
+  function goalCard() {
+    const w = E.weekStatus(A.studyDaySet(), A.weekGoal(), A.today());
+    return `<div class="card goal"><div class="label">${t('goal.label')}</div>
+      <div class="goal-row">${ring(w.done, w.goal)}<div><p class="goal-count">${t('goal.count', { n: w.done, g: w.goal })}</p>
+      <p class="small ${w.met ? 'ok-ink' : 'muted'}" style="margin:.15rem 0 0">${w.met ? t('goal.met') : t('goal.left', { n: w.goal - w.done })}</p></div></div>
+      <ol class="week-dots" aria-label="${h(t('goal.label'))}">${w.keys.map((k, i) => `<li class="${w.studied[i] ? 'on' : ''}${i === w.today ? ' today' : ''}"><span aria-hidden="true">${h(narrowDay(DOW[i]))}</span><span class="sr">${h(dayName(DOW[i]))}: ${w.studied[i] ? t('goal.studied') : t('goal.notYet')}</span></li>`).join('')}</ol>
+      <p class="small muted" style="margin:.6rem 0 0">${t('goal.note')} <a href="#preferences">${t('goal.change')}</a></p></div>`;
+  }
+  function questsCard(plan) {
+    const q = E.dailyQuests(plan, S(), A.today(), tz());
+    const label = x => x.id === 'words' && x.nothingDue ? t('quest.wordsNone') : x.id === 'review10' ? t('quest.review10', { n: x.count || 0 }) : t('quest.' + x.id);
+    return `<div class="card quests${q.all ? ' all' : ''}"><div class="label">${t('quest.title')}</div>
+      <ul>${q.list.map(x => `<li class="${x.done ? 'done' : ''}"><span class="tick" aria-hidden="true">${x.done ? A.icon('check') : ''}</span><span>${h(label(x))}</span><span class="sr">${x.done ? t('quest.doneSr') : t('quest.todoSr')}</span></li>`).join('')}</ul>
+      ${q.all ? `<p class="quests-all" lang="fr">${t('quest.all')}</p>` : ''}</div>`;
+  }
+  function celebrationBanner() {
+    const r = S().rewards; const ev = r && r.queue && r.queue[0];
+    if (!ev) return '';
+    const msg = ev.kind === 'goal' ? t('cel.goal', { n: ev.n }) : ev.kind === 'quests' ? t('cel.quests') : ev.kind === 'week' ? t('cel.week', { w: ev.w }) : t('cel.baseline', { n: ev.n });
+    return `<div class="celebrate" role="status"><span class="celebrate-mark" aria-hidden="true">${A.icon('carnet')}</span><p>${msg}</p>
+      <div class="row"><a class="btn small" href="#carnet">${t('cel.open')}</a><button class="btn small" data-act="dismissCel" data-k="${h(ev.key)}">${t('cel.dismiss')}</button></div></div>`;
+  }
+  function monthCalendar() {
+    const now = A.today(), y = +now.slice(0, 4), m = +now.slice(5, 7), days = A.studyDaySet();
+    const grid = E.monthGrid(days, y, m);
+    const title = new Intl.DateTimeFormat(A.uiLang() === 'vi' ? 'vi-VN' : 'en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(Date.UTC(y, m - 1, 1)));
+    const n = grid.flat().filter(c => c.inMonth && c.studied).length;
+    return `<p class="small muted" style="margin:-.3rem 0 .6rem">${h(title)} · ${t('cal.count', { n })}</p>
+      <table class="cal"><thead><tr>${DOW.map(d => `<th scope="col"><span aria-hidden="true">${h(narrowDay(d))}</span><span class="sr">${h(dayName(d))}</span></th>`).join('')}</tr></thead>
+      <tbody>${grid.map(wk => `<tr>${wk.map(c => `<td class="${c.inMonth ? '' : 'out'}${c.inMonth && c.studied ? ' on' : ''}${c.key === now ? ' today' : ''}">${c.inMonth ? `<span class="d">${c.day}</span>${c.studied ? `<span class="sr"> ${t('goal.studied')}</span>` : ''}` : ''}</td>`).join('')}</tr>`).join('')}</tbody></table>
+      <p class="small muted" style="margin-top:.5rem">${t('goal.note')}</p>`;
+  }
+  // Rubber stamp drawn in SVG: double ring, « LINGUA ACADEMY » around, the theme icon in the middle.
+  const STAMP_ICON = { start: 'study', journey: 'journey', levels: 'assess', words: 'vocabulary', mistakes: 'check', exam: 'delf', skills: 'writing', habit: 'calendar' };
+  function stampSvg(st, earned) {
+    const id = 'sp-' + st.id;
+    return `<svg class="stamp-art" viewBox="0 0 100 100" aria-hidden="true"><defs><path id="${id}" d="M50 50 m-35 0 a35 35 0 1 1 70 0 a35 35 0 1 1 -70 0"/></defs>
+      <circle cx="50" cy="50" r="46" class="s-outer"/><circle cx="50" cy="50" r="40" class="s-inner"/>
+      <text class="s-text"><textPath href="#${id}" startOffset="0" textLength="214" lengthAdjust="spacing">LINGUA · ACADEMY · FRANÇAIS · PARIS ·</textPath></text>
+      <g transform="translate(35 35) scale(1.25)" class="s-icon">${earned ? A.icon(st.id === 'first-speaking' ? 'speaking' : st.id === 'words-50' || st.id === 'words-250' || st.id === 'words-1000' ? 'vocabulary' : STAMP_ICON[st.group]).replace(/<\/?svg[^>]*>/g, '') : '<path d="M12 7v6M12 16v.01" stroke-width="2"/>'}</g></svg>`;
+  }
+  function stampTile(st, at, fresh) {
+    return `<li class="stamp g-${st.group}${at ? '' : ' locked'}${fresh ? ' fresh' : ''}">${stampSvg(st, !!at)}
+      <span class="stamp-name" lang="fr">${h(t('stamp.' + st.id))}</span>
+      <span class="small muted">${h(t('stamp.' + st.id + '.d'))}</span>
+      <span class="small ${at ? 'gold-ink' : 'muted'}">${at ? t('carnet.earned', { date: A.fmtDate(at) }) : t('carnet.locked')}</span></li>`;
+  }
+  function stampsSummary() {
+    const got = (S().rewards && S().rewards.stamps) || {};
+    const ids = Object.keys(got).sort((a, b) => got[b] - got[a]).slice(0, 3);
+    const byId = Object.fromEntries(E.STAMPS.map(s => [s.id, s]));
+    return `<div class="card section stamps-sum"><div class="spread"><h3 style="margin:0">${t('nav.carnet')}</h3><span class="tag gold">${t('carnet.count', { n: Object.keys(got).length, total: E.STAMPS.length })}</span></div>
+      ${ids.length ? `<ul class="stamps mini">${ids.map(id => stampTile(byId[id], got[id])).join('')}</ul>` : `<p class="small muted">${t('carnet.none')}</p>`}
+      <a href="#carnet" class="small">${t('carnet.open')}</a></div>`;
+  }
+  function viewCarnet() {
+    const got = (S().rewards && S().rewards.stamps) || {};
+    const groups = []; E.STAMPS.forEach(s => { let g = groups.find(x => x.g === s.group); if (!g) groups.push(g = { g: s.group, list: [] }); g.list.push(s); });
+    return pageHead(t('nav.carnet'), t('carnet.intro')) + `<p class="notice plain small">${t('carnet.honest')}</p>
+      <p><span class="tag gold">${t('carnet.count', { n: Object.keys(got).length, total: E.STAMPS.length })}</span></p>` +
+      groups.map(g => `<h2 class="hub-sec">${t('carnet.g.' + g.g)}</h2><ul class="stamps">${g.list.map(s => stampTile(s, got[s.id])).join('')}</ul>`).join('');
+  }
+  function newStampsBlock(ids) {
+    if (!ids || !ids.length) return '';
+    const byId = Object.fromEntries(E.STAMPS.map(s => [s.id, s]));
+    return `<section class="new-stamps" aria-labelledby="ns-h"><h2 id="ns-h" lang="fr">${t('fin.stampsTitle')}</h2><p class="small muted">${t('fin.stampsNote')}</p>
+      <ul class="stamps">${[...new Set(ids)].filter(id => byId[id]).map(id => stampTile(byId[id], ((S().rewards || {}).stamps || {})[id], true)).join('')}</ul></section>`;
   }
 
   // ---------------- Onboarding ----------------
@@ -2933,7 +3406,7 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
     switch (r) {
       case 'journey': return viewJourney(); case 'study': return viewStudy(); case 'practice': return viewPractice();
       case 'grammar': return viewGrammar(); case 'vocabulary': return viewVocabulary(); case 'mistakes': return viewMistakes();
-      case 'progress': return viewProgress(); case 'assess': return viewAssess(); case 'delf': return viewDelf(); case 'preferences': return viewPreferences(); case 'profile': return viewProfile();
+      case 'progress': return viewProgress(); case 'carnet': return viewCarnet(); case 'assess': return viewAssess(); case 'delf': return viewDelf(); case 'preferences': return viewPreferences(); case 'profile': return viewProfile();
       case 'pronunciation': case 'reading': case 'listening': case 'writing': case 'speaking': return viewModule(r);
       default: return viewToday();
     }
@@ -2991,7 +3464,7 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
   let rsz = null;
   addEventListener('resize', () => { clearTimeout(rsz); rsz = setTimeout(() => { const app = document.getElementById('app'); if (app) a11yPass(app); }, 150); });
   A.render = render;
-  A.views = { ROUTES, lessonQueue, newOnb, dayName, DOW, resultCard, assessOpen, mockResultCard, dayOfAct, mockOpen, placementResultView };
+  A.views = { ROUTES, newStampsBlock, lessonQueue, newOnb, dayName, DOW, resultCard, assessOpen, mockResultCard, dayOfAct, mockOpen, placementResultView };
 })();
 
 </script>
@@ -3217,11 +3690,13 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
     onbLevel(el) { const v = el.dataset.v; if (v === 'unsure') { A.onb.notSure = true; A.onb.startLevel = 'pre-a1'; } else { A.onb.notSure = false; A.onb.startLevel = v; } render(); },
     onbGoal(el) { const g = A.onb.goals, i = g.indexOf(el.dataset.v); if (i === -1) g.push(el.dataset.v); else g.splice(i, 1); render(); },
     onbDay(el) { const d = +el.dataset.d, days = A.onb.days, i = days.indexOf(d); if (i === -1) days.push(d); else days.splice(i, 1); render(); },
+    dismissCel(el) { A.dismissCelebration(el.dataset.k); render(); },
     onbFinish() {
       const o = A.onb;
       S().prefs = { ui: o.ui, expl: o.ui, startLevel: o.startLevel, placementRequested: o.notSure, goals: o.goals, target: o.target, minutes: o.minutes, days: o.days,
         time: o.time, tz: o.tz, examDate: o.examDate, name: (o.name || '').trim().slice(0, 40), theme: 'system', font: 1, voice: null, createdAt: Date.now() };
       A.logEvent('onboarded', { start: o.startLevel, target: o.target });
+      try { A.rewardsBaseline(); } catch (e) { /* never blocks setup */ }
       A.save(); A.onb = null; A.route = 'today'; location.hash = 'today'; render(); A.focusMain(); A.askPersist();
       const pos = A.position(); if (pos) A.ensureWeeks([pos.week]).catch(() => {});
     },
@@ -3251,10 +3726,11 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
     if (el.dataset.pref) {
       const p = S().prefs, k = el.dataset.pref; let v = el.value;
       if (k === 'ui') p.expl = v; // one language setting
-      if (k === 'minutes') v = +v; if (k === 'font') v = +v; if (k === 'name') v = v.trim().slice(0, 40);
+      if (k === 'minutes') v = +v; if (k === 'font') v = +v; if (k === 'weekGoal') v = E.weekGoalOf({ weekGoal: v }); if (k === 'name') v = v.trim().slice(0, 40);
       p[k] = v;
       if (k === 'voice') A.pickVoice();
       if (k === 'minutes' || k === 'startLevel' || k === 'tz') A.getPlan(true);
+      if (k === 'weekGoal') A.checkRewards();
       A.save(); render();
     } else if (el.dataset.onb) { A.onb[el.dataset.onb] = el.value; }
   });
