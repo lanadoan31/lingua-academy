@@ -83,6 +83,46 @@ with sync_playwright() as p:
     assert not pg.locator('.celebrate').count()
     assert len(pg.evaluate(STATE)['rewards']['queue']) == 0
     pg.screenshot(path='/tmp/rewards.png', full_page=True)
+
+    # « Le Carnet de France » (2026-12-04): a learner from before the cultural collection.
+    pg = b.new_page(viewport={'width': 390, 'height': 844}); pg.on('pageerror', lambda e: errors.append(str(e)))
+    onboard(pg)
+    T0 = 1790000000000
+    pg.evaluate("""(t0) => { const A = window.__LA; const s = JSON.parse(localStorage.getItem('lingua-academy-fr-v1'));
+      s.rewards = { stamps: { 'first-step': t0 }, seen: {}, queue: [], baseline: true };
+      const d = A.DAYS['fr-a1-w09-d01']; s.progress[d.id] = { done: Object.fromEntries(d.activities.map(a => [a.id, t0])), started: t0 }; s.completedDays[d.id] = t0;
+      localStorage.setItem('lingua-academy-fr-v1', JSON.stringify(s)); }""", T0)
+    pg.reload(); pg.wait_for_selector('.goal')
+    r = pg.evaluate(STATE)['rewards']
+    assert r['stamps']['first-step'] == T0, 'an earned achievement date changed'
+    assert list(r['culture']) == ['c-metropolitain'] and r['cultureBaseline'], r
+    assert [x['kind'] for x in r['queue']] == ['cultureBaseline'], r['queue']
+    first = r['culture']['c-metropolitain']
+    pg.evaluate("window.__LA.checkRewards(); window.__LA.save()"); pg.reload(); pg.wait_for_selector('.goal')
+    r = pg.evaluate(STATE)['rewards']
+    assert r['culture'] == {'c-metropolitain': first}, 'cultural stamp duplicated or re-dated'
+    pg.goto(URL + '#carnet'); pg.wait_for_selector('.seg')
+    ok = pg.evaluate("""() => { const ids = [...document.querySelectorAll('svg.stamp-art path[id]')].map(e => e.id);
+      const refs = [...document.querySelectorAll('svg.stamp-art textPath')].map(t => t.getAttribute('href').slice(1));
+      return ids.length > 20 && new Set(ids).size === ids.length && refs.length === ids.length && refs.every(h => document.getElementById(h)); }""")
+    assert ok, 'stamp textPath ids are not unique or do not resolve'
+    labels = pg.evaluate("""() => ['A1', 'A2', 'B1', 'B2', 'DELF', 'C2', '<b>'].map(l => { const d = document.createElement('div'); d.innerHTML = window.__LA.stampFrame('course', { label: l }); return d.querySelector('svg text').textContent; })""")
+    assert labels == ['A1', 'A2', 'B1', 'B2', 'DELF', '', ''], labels
+    pg.click('[data-act="carnetTab"][data-t="culture"]')
+    n_enabled = pg.evaluate("window.__LA.C.stamps.list.length")
+    t = pg.inner_text('main')
+    assert pg.locator('.stamps .stamp').count() == n_enabled and 'Le Macaron' not in t and f'1 of {n_enabled} cultural stamps' in t, t[:500]
+    assert pg.locator('.stamp.locked').count() == n_enabled - 1 and 'Earned by finishing' in t
+    pg.locator('details.stamp-note summary').first.click()
+    note = pg.inner_text('details.stamp-note[open]')
+    assert 'Hector Guimard' in note and 'AI-written' in note, note
+    pg.goto(URL + '#preferences'); pg.select_option('#pf-ui', 'vi'); pg.goto(URL + '#carnet')
+    pg.click('[data-act="carnetTab"][data-t="culture"]'); pg.locator('details.stamp-note summary').first.click()
+    assert 'Tàu điện ngầm Paris khai trương' in pg.inner_text('details.stamp-note[open]')
+    for w in [320, 1280]:
+        pg.set_viewport_size({'width': w, 'height': 900}); sw = pg.evaluate('document.documentElement.scrollWidth')
+        assert sw <= w, f'#carnet culture is {sw}px wide at {w}px'
+    pg.close()
     b.close()
 print('errors:', errors)
 sys.exit(1 if errors else 0)

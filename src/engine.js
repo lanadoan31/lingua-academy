@@ -510,6 +510,12 @@
     ['goal-4', 'habit', (s, c) => c.weeksAtGoal >= 4],
     ['goal-12', 'habit', (s, c) => c.weeksAtGoal >= 12],
   ].map(([id, group, test]) => ({ id, group, test }));
+  /** Cultural stamps (« Le Carnet de France »): ids whose mapped lesson days include at least one completed day.
+   *  defs come from the content bundle (enabled stamps only). Completion of a real day is the only trigger. */
+  function earnedCulture(state, defs) {
+    const done = (state && state.completedDays) || {};
+    return (defs || []).filter(d => d && Array.isArray(d.days) && d.days.some(id => done[id])).map(d => d.id);
+  }
   function earnedStamps(state, ctx) {
     const done = state.completedDays || {};
     const c = Object.assign({ total: 0, studyDays: 0, weeksAtGoal: 0, parts: {} }, ctx);
@@ -523,6 +529,6 @@
     unifyLanguage, backupDue, textOfDay, icsCalendar, assessmentScope, buildExtension, placementBand, placementResult, GRADED, MOCKS, MOCK_CRITERIA, DELF_RULE, mockPart, mockSelf, mockTotals,
     ASSESS_PASS, assessmentWeeks, gradedItems, scoreAssessment, assessmentSummary,
     PROGRESS_FORMAT, exportState, readProgressFile,
-    studyDays, weekKeysOf, weekGoalOf, weekStatus, monthGrid, weeksAtGoal, dailyQuests, STAMPS, earnedStamps };
+    studyDays, weekKeysOf, weekGoalOf, weekStatus, monthGrid, weeksAtGoal, dailyQuests, STAMPS, earnedStamps, earnedCulture };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.LinguaEngine = api;
 })(this);

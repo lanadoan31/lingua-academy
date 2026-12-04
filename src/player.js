@@ -282,7 +282,7 @@
   }
   function finishedView() {
     const mins = A.fmtMin(A.S.log[A.today()] || 0);
-    const stamps = A.views.newStampsBlock(A.P && A.P.stamps);
+    const stamps = A.views.newStampsBlock(A.P && A.P.stamps, A.P && A.P.cultureStamps);
     const pl = A.P && A.P.placement && A.S.placements.find(r => r.id === A.P.placement.resultId);
     if (pl) return `<div class="player"><main id="main" class="p-body" tabindex="-1" style="padding-top:2.5rem">
       <p class="hero-date">${t('assess.resultKicker')}</p><h1>${t('place.resultTitle')}</h1>${A.views.placementResultView(pl)}

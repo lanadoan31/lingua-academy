@@ -219,6 +219,7 @@
     onbLevel(el) { const v = el.dataset.v; if (v === 'unsure') { A.onb.notSure = true; A.onb.startLevel = 'pre-a1'; } else { A.onb.notSure = false; A.onb.startLevel = v; } render(); },
     onbGoal(el) { const g = A.onb.goals, i = g.indexOf(el.dataset.v); if (i === -1) g.push(el.dataset.v); else g.splice(i, 1); render(); },
     onbDay(el) { const d = +el.dataset.d, days = A.onb.days, i = days.indexOf(d); if (i === -1) days.push(d); else days.splice(i, 1); render(); },
+    carnetTab(el) { A.ui$.carnetTab = el.dataset.t; render(); },
     dismissCel(el) { A.dismissCelebration(el.dataset.k); render(); },
     onbFinish() {
       const o = A.onb;

@@ -506,7 +506,7 @@
   function celebrationBanner() {
     const r = S().rewards; const ev = r && r.queue && r.queue[0];
     if (!ev) return '';
-    const msg = ev.kind === 'goal' ? t('cel.goal', { n: ev.n }) : ev.kind === 'quests' ? t('cel.quests') : ev.kind === 'week' ? t('cel.week', { w: ev.w }) : t('cel.baseline', { n: ev.n });
+    const msg = ev.kind === 'goal' ? t('cel.goal', { n: ev.n }) : ev.kind === 'quests' ? t('cel.quests') : ev.kind === 'week' ? t('cel.week', { w: ev.w }) : ev.kind === 'cultureBaseline' ? t('cel.cultureBaseline', { n: ev.n }) : t('cel.baseline', { n: ev.n });
     return `<div class="celebrate" role="status"><span class="celebrate-mark" aria-hidden="true">${A.icon('carnet')}</span><p>${msg}</p>
       <div class="row"><a class="btn small" href="#carnet">${t('cel.open')}</a><button class="btn small" data-act="dismissCel" data-k="${h(ev.key)}">${t('cel.dismiss')}</button></div></div>`;
   }
@@ -520,17 +520,19 @@
       <tbody>${grid.map(wk => `<tr>${wk.map(c => `<td class="${c.inMonth ? '' : 'out'}${c.inMonth && c.studied ? ' on' : ''}${c.key === now ? ' today' : ''}">${c.inMonth ? `<span class="d">${c.day}</span>${c.studied ? `<span class="sr"> ${t('goal.studied')}</span>` : ''}` : ''}</td>`).join('')}</tr>`).join('')}</tbody></table>
       <p class="small muted" style="margin-top:.5rem">${t('goal.note')}</p>`;
   }
-  // Rubber stamp drawn in SVG: double ring, « LINGUA ACADEMY » around, the theme icon in the middle.
-  const STAMP_ICON = { start: 'study', journey: 'journey', levels: 'assess', words: 'vocabulary', mistakes: 'check', exam: 'delf', skills: 'writing', habit: 'calendar' };
-  function stampSvg(st, earned) {
-    const id = 'sp-' + st.id;
-    return `<svg class="stamp-art" viewBox="0 0 100 100" aria-hidden="true"><defs><path id="${id}" d="M50 50 m-35 0 a35 35 0 1 1 70 0 a35 35 0 1 1 -70 0"/></defs>
-      <circle cx="50" cy="50" r="46" class="s-outer"/><circle cx="50" cy="50" r="40" class="s-inner"/>
-      <text class="s-text"><textPath href="#${id}" startOffset="0" textLength="214" lengthAdjust="spacing">LINGUA · ACADEMY · FRANÇAIS · PARIS ·</textPath></text>
-      <g transform="translate(35 35) scale(1.25)" class="s-icon">${earned ? A.icon(st.id === 'first-speaking' ? 'speaking' : st.id === 'words-50' || st.id === 'words-250' || st.id === 'words-1000' ? 'vocabulary' : STAMP_ICON[st.group]).replace(/<\/?svg[^>]*>/g, '') : '<path d="M12 7v6M12 16v.01" stroke-width="2"/>'}</g></svg>`;
+  // « Le Carnet de France » artwork for the existing achievements: same IDs, rules and dates, new motifs (A.stampFrame).
+  const GROUP_ART = { start: ['first-steps', 'red'], journey: ['sessions', 'navy'], levels: ['course', 'brass'], words: ['words', 'navy'],
+    mistakes: ['corrections', 'red'], exam: ['tests', 'navy'], habit: ['regular-study', 'brass'] };
+  const LEVEL_LABEL_OF = { 'part-a1': 'A1', 'part-a2': 'A2', 'part-b1': 'B1', 'part-b2': 'B2', 'part-delf': 'DELF' };
+  function achArt(st) {
+    if (st.id === 'first-writing') return { art: 'writing', ink: 'brass' };
+    if (st.id === 'first-speaking') return { art: 'speaking', ink: 'red' };
+    const g = GROUP_ART[st.group] || ['master', 'navy'];
+    return { art: g[0], ink: g[1], label: LEVEL_LABEL_OF[st.id] };
   }
   function stampTile(st, at, fresh) {
-    return `<li class="stamp g-${st.group}${at ? '' : ' locked'}${fresh ? ' fresh' : ''}">${stampSvg(st, !!at)}
+    const a = achArt(st);
+    return `<li class="stamp ink-${a.ink}${at ? '' : ' locked'}${fresh ? ' fresh' : ''}">${A.stampFrame(a.art, { label: a.label, locked: !at })}
       <span class="stamp-name" lang="fr">${h(t('stamp.' + st.id))}</span>
       <span class="small muted">${h(t('stamp.' + st.id + '.d'))}</span>
       <span class="small ${at ? 'gold-ink' : 'muted'}">${at ? t('carnet.earned', { date: A.fmtDate(at) }) : t('carnet.locked')}</span></li>`;
@@ -543,19 +545,48 @@
       ${ids.length ? `<ul class="stamps mini">${ids.map(id => stampTile(byId[id], got[id])).join('')}</ul>` : `<p class="small muted">${t('carnet.none')}</p>`}
       <a href="#carnet" class="small">${t('carnet.open')}</a></div>`;
   }
+  // « Le Carnet de France »: two collections on one page — achievements (work done) and culture (lessons about France).
+  const CULTURE = () => (A.C.stamps && A.C.stamps.list) || [];
+  const dayRef = id => { const d = DAYS[id]; return d ? t('carnet.lesson', { w: d.week, d: d.day, title: tu(d.title) }) : id; };
+  function cultureTile(c, at, fresh) {
+    const name = `<span class="stamp-name" lang="fr">${h(c.title.fr)}</span>` + (tx(c.title) !== c.title.fr ? `<span class="small muted">${h(tx(c.title))}</span>` : '');
+    if (!at) return `<li class="stamp ink-${c.ink} locked">${A.stampFrame(c.art, { locked: true })}${name}
+      <span class="small muted">${t('carnet.howTo')}</span><ul class="stamp-req">${c.days.map(id => `<li class="small"><a href="#journey">${h(dayRef(id))}</a></li>`).join('')}</ul>
+      <span class="small muted">${t('carnet.locked')}</span></li>`;
+    return `<li class="stamp ink-${c.ink}${fresh ? ' fresh' : ''}">${A.stampFrame(c.art)}${name}
+      <span class="small gold-ink">${t('carnet.earned', { date: A.fmtDate(at) })}</span>
+      <details class="stamp-note"><summary>${t('carnet.readNote')}</summary>
+        <div class="stamp-note-body">${A.stampFrame(c.art, {}).replace('class="stamp-art"', 'class="stamp-art big"')}
+        <p lang="fr" class="fr">${frt(c.note.fr)}</p><p class="small muted">${h(tx(c.note))}</p>
+        <p class="label" style="margin:.6rem 0 .2rem">${t('carnet.vocab')}</p><ul class="stamp-vocab">${c.vocab.map(v => `<li><span lang="fr">${frt(v.fr)}</span> — <span class="small muted">${h(tx(v))}</span></li>`).join('')}</ul>
+        <p class="small muted" style="margin-top:.6rem">${t('carnet.noteHonest')}</p></div></details></li>`;
+  }
   function viewCarnet() {
-    const got = (S().rewards && S().rewards.stamps) || {};
+    const r = S().rewards || {}, got = r.stamps || {}, cult = r.culture || {};
+    const tab = A.ui$.carnetTab === 'culture' ? 'culture' : 'ach';
+    const list = CULTURE(), nCult = list.filter(c => cult[c.id]).length;
+    const tabs = `<div class="seg" role="group" aria-label="${h(t('nav.carnet'))}">
+      <button class="seg-btn" data-act="carnetTab" data-t="ach" aria-pressed="${tab === 'ach'}">${t('carnet.tabAch')} <span class="small">${Object.keys(got).length}/${E.STAMPS.length}</span></button>
+      <button class="seg-btn" data-act="carnetTab" data-t="culture" aria-pressed="${tab === 'culture'}">${t('carnet.tabCulture')} <span class="small">${nCult}/${list.length}</span></button></div>`;
+    const head = pageHead(t('nav.carnet'), t('carnet.intro')) + `<div class="carnet-emblem ink-red">${A.stampFrame('master')}<p lang="fr">Le Carnet de France</p></div>` + tabs;
+    if (tab === 'culture') {
+      return head + `<p class="notice plain small">${t('carnet.cultureHonest')}</p><p><span class="tag gold">${t('carnet.cultureCount', { n: nCult, total: list.length })}</span></p>` +
+        A.C.stamps.families.map(f => { const fl = list.filter(c => c.family === f); return fl.length ? `<h2 class="hub-sec">${t('carnet.fam.' + f)}</h2><ul class="stamps">${fl.map(c => cultureTile(c, cult[c.id])).join('')}</ul>` : ''; }).join('');
+    }
     const groups = []; E.STAMPS.forEach(s => { let g = groups.find(x => x.g === s.group); if (!g) groups.push(g = { g: s.group, list: [] }); g.list.push(s); });
-    return pageHead(t('nav.carnet'), t('carnet.intro')) + `<p class="notice plain small">${t('carnet.honest')}</p>
+    return head + `<p class="notice plain small">${t('carnet.honest')}</p>
       <p><span class="tag gold">${t('carnet.count', { n: Object.keys(got).length, total: E.STAMPS.length })}</span></p>` +
       groups.map(g => `<h2 class="hub-sec">${t('carnet.g.' + g.g)}</h2><ul class="stamps">${g.list.map(s => stampTile(s, got[s.id])).join('')}</ul>`).join('');
   }
-  function newStampsBlock(ids) {
-    if (!ids || !ids.length) return '';
-    const byId = Object.fromEntries(E.STAMPS.map(s => [s.id, s]));
+  function newStampsBlock(ids, cultureIds) {
+    const byId = Object.fromEntries(E.STAMPS.map(s => [s.id, s])), cById = Object.fromEntries(CULTURE().map(c => [c.id, c]));
+    const a = [...new Set(ids || [])].filter(id => byId[id]), c = [...new Set(cultureIds || [])].filter(id => cById[id]);
+    if (!a.length && !c.length) return '';
+    const r = S().rewards || {};
     return `<section class="new-stamps" aria-labelledby="ns-h"><h2 id="ns-h" lang="fr">${t('fin.stampsTitle')}</h2><p class="small muted">${t('fin.stampsNote')}</p>
-      <ul class="stamps">${[...new Set(ids)].filter(id => byId[id]).map(id => stampTile(byId[id], ((S().rewards || {}).stamps || {})[id], true)).join('')}</ul></section>`;
+      <ul class="stamps">${a.map(id => stampTile(byId[id], (r.stamps || {})[id], true)).join('')}${c.map(id => cultureTile(cById[id], (r.culture || {})[id], true)).join('')}</ul></section>`;
   }
+
 
   // ---------------- Onboarding ----------------
   function newOnb() {

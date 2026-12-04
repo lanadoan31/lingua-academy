@@ -102,6 +102,13 @@ Weeks 1–34 were written before the culture-first rule, so each of their days h
 
 To change a corner, edit its entry in `culture/wNN.js`; never renumber its step IDs. Facts must be well established, as everywhere else.
 
+## Cultural stamps (« Le Carnet de France »)
+
+To add a cultural stamp, no UI change is needed:
+1. **Art:** the motif must exist in `src/stamp-art.js` (25 designs are already there; a new one is symbol markup only, `currentColor`, viewBox 0 0 100 100, no scripts, links, images, filters or gradients — the unit tests check this).
+2. **Entry:** add or enable it in `content/fr/source/_stamps.js` with `status: 'enabled'`, a family, an ink (red, navy, brass), the title in fr/en/vi, a one- or two-sentence note of well-established facts in fr/en/vi, and 2–3 words.
+3. **Days:** list real day IDs where the motif is a genuine topic of the lesson. `npm run build` fails on an unknown day or art key. Then update `docs/design/carnet-de-france/CATALOG.md`.
+
 ## Placement test items
 
 `content/fr/source/_placement.js` lists the step IDs of the placement test (8 multiple-choice items per level; pass mark 6). The build copies those steps into the page bundle. If you edit or reword one of these steps in a lesson, re-check it as a stand-alone question: with no lesson around it, only one option may be correct. Never change the list's IDs without logging it in `docs/REVIEW_LOG.md`; `tests/engine.test.js` checks that each ID exists, is multiple choice and belongs to its level's weeks.

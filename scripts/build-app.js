@@ -8,7 +8,7 @@ const r = f => fs.readFileSync(path.join(root, f), 'utf8');
 const esc = s => s.replace(/<\/script/gi, '<\\/script');
 const weekDir = path.join(root, 'src/content-weeks');
 const weekFiles = fs.existsSync(weekDir) ? fs.readdirSync(weekDir).filter(f => /^week-\d{2}\.js$/.test(f)).sort() : [];
-const parts = { STYLES: 'src/styles.css', I18N: 'src/i18n.js', CONTENT: 'src/content.bundle.js', ENGINE: 'src/engine.js', APP: 'src/app.js', PLAYER: 'src/player.js', VIEWS: 'src/views.js', ACTIONS: 'src/actions.js' };
+const parts = { STYLES: 'src/styles.css', I18N: 'src/i18n.js', CONTENT: 'src/content.bundle.js', ENGINE: 'src/engine.js', STAMPART: 'src/stamp-art.js', APP: 'src/app.js', PLAYER: 'src/player.js', VIEWS: 'src/views.js', ACTIONS: 'src/actions.js' };
 
 function page(inlineWeeks) {
   let html = r('src/index.template.html');

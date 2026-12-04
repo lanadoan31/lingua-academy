@@ -374,3 +374,37 @@ test('daily lesson step also counts activities finished outside the plan', () =>
   const q = E.dailyQuests(plan, { progress: { d1: { done: { a: Date.UTC(2026, 11, 3, 9) } } }, mistakes: {}, events: [] }, '2026-12-03', 'UTC');
   assert.ok(q.list[0].done);
 });
+
+// ---------- « Le Carnet de France » (2026-12-04) ----------
+test('cultural stamps come only from completed mapped days, once', () => {
+  const defs = [{ id: 'c-a', days: ['d1', 'd2'] }, { id: 'c-b', days: ['d3'] }, { id: 'c-x' }, null];
+  assert.deepEqual(E.earnedCulture({ completedDays: { d2: 5 } }, defs), ['c-a']);
+  assert.deepEqual(E.earnedCulture({ completedDays: { d9: 5 } }, defs), []);
+  assert.deepEqual(E.earnedCulture({}, defs), []);
+  assert.deepEqual(E.earnedCulture({ completedDays: { d1: 1, d2: 2, d3: 3 } }, defs), ['c-a', 'c-b']);
+});
+test('stamp artwork is safe and complete; cultural catalogue maps to real days', () => {
+  global.window = global.window || {};
+  require('../src/stamp-art.js');
+  const art = window.LINGUA_STAMP_ART;
+  const core = ['master', 'first-steps', 'sessions', 'course', 'words', 'corrections', 'tests', 'writing', 'speaking', 'regular-study', 'locked'];
+  core.forEach(k => assert.ok(art[k], 'missing core art ' + k));
+  for (const [k, a] of Object.entries(art)) {
+    assert.ok(!/<script|\son\w+\s*=|href|<image|<foreignObject|filter|gradient|url\(/i.test(a.sym), 'unsafe markup in ' + k);
+    assert.equal((a.sym.match(/<g\b/g) || []).length, (a.sym.match(/<\/g>/g) || []).length, 'unbalanced groups in ' + k);
+  }
+  assert.ok(art.course.sym.includes('{{LABEL}}'), 'course ribbon label is a parameter');
+  const cat = require('../content/fr/source/_stamps.js');
+  const manifest = require('../content/fr/curriculum.json');
+  const days = new Set(manifest.weeks.flatMap(w => w.days.map(d => d.id)));
+  const ids = new Set();
+  cat.stamps.forEach(s => {
+    assert.ok(!ids.has(s.id), 'duplicate ' + s.id); ids.add(s.id);
+    assert.ok(art[s.art], s.id + ' art');
+    if (s.status === 'enabled') {
+      assert.ok(s.days.length && s.days.every(d => days.has(d)), s.id + ' days');
+      ['fr', 'en', 'vi'].forEach(l => assert.ok(s.note[l] && s.title[l], s.id + ' ' + l));
+      assert.equal(s.reviewStatus, 'published-unreviewed-ai');
+    } else assert.equal(s.days.length, 0, s.id + ' draft must not be earnable');
+  });
+});

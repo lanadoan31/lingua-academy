@@ -53,7 +53,7 @@
 
   // ---------------- State & persistence ----------------
   let storageOK = true;
-  function blank() { return { schema: 1, prefs: null, progress: {}, cards: {}, stats: {}, mistakes: {}, plans: {}, log: {}, completedDays: {}, writing: [], speaking: [], external: [], reports: [], events: [], assessments: [], mocks: [], placements: [], extensions: [], backup: { lastAt: null, snoozedUntil: null, tipSeen: false }, rewards: { stamps: {}, seen: {}, queue: [], baseline: false }, active: null }; }
+  function blank() { return { schema: 1, prefs: null, progress: {}, cards: {}, stats: {}, mistakes: {}, plans: {}, log: {}, completedDays: {}, writing: [], speaking: [], external: [], reports: [], events: [], assessments: [], mocks: [], placements: [], extensions: [], backup: { lastAt: null, snoozedUntil: null, tipSeen: false }, rewards: { stamps: {}, culture: {}, seen: {}, queue: [], baseline: false, cultureBaseline: false }, active: null }; }
   // Older saves had separate interface and explanation languages; E.unifyLanguage merges them (no other change).
   let langMerged = false;
   const withOneLanguage = st => { if (st.prefs && st.prefs.ui !== st.prefs.expl) langMerged = true; if (st.prefs) st.prefs = E.unifyLanguage(st.prefs); return st; };
@@ -330,12 +330,35 @@
   const safeBaseline = () => { try { rewardsBaseline(); } catch (e) { /* motivation layer must never block learning */ } };
   const ready = ensureWeeks(startupWeeks()).catch(() => { loadError = true; }).then(safeBaseline);
   // Replaces all saved progress (restore from file), then loads the weeks the new state needs.
+  // ---------------- « Le Carnet de France » stamp frame (design handoff 2026-12-04) ----------------
+  // One frame for every stamp: double ring, inner guide ring, -8° tilt, « LINGUA · ACADEMY · FRANÇAIS · PARIS · »
+  // on a radius-35 path, the motif from LINGUA_STAMP_ART in the middle. Each call gets its own path id, so the same
+  // stamp can appear twice on a page. The level ribbon takes only allowlisted labels. Decorative: the card text names it.
+  const ART = window.LINGUA_STAMP_ART || {};
+  const STAMP_LABELS = ['A1', 'A2', 'B1', 'B2', 'DELF'];
+  let stampSeq = 0;
+  function stampFrame(key, opts) {
+    opts = opts || {};
+    const locked = !!opts.locked, a = ART[locked ? 'locked' : key] || ART.locked;
+    if (!a) return '';
+    const id = 'ld-' + (++stampSeq), dash = locked ? ' stroke-dasharray="2 3"' : '';
+    const label = STAMP_LABELS.indexOf(opts.label) !== -1 ? opts.label : '';
+    let sym = a.sym.replace('{{LABEL}}', label);
+    if (label === 'DELF') sym = sym.replace('font-size="7" font-weight="700">DELF', 'font-size="5.6" font-weight="700" letter-spacing=".2">DELF');
+    return `<svg class="stamp-art${locked ? ' is-locked' : ''}" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><defs><path id="${id}" d="M50 85a35 35 0 1 1 0-70a35 35 0 1 1 0 70z"/></defs>
+      <g transform="rotate(-8 50 50)"${locked ? ' opacity="0.55"' : ''}><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="50" cy="50" r="47" stroke-width="2.2"${dash}/><circle cx="50" cy="50" r="43.5" stroke-width="1.5"${dash}/><circle cx="50" cy="50" r="32" stroke-width="1.5"${dash}/>
+      <g stroke-width="${a.sw || 1.75}">${sym}</g></g>
+      <text fill="currentColor" font-size="7" font-weight="600" class="s-ring"><textPath href="#${id}" startOffset="0.8%" textLength="215" lengthAdjust="spacing">LINGUA · ACADEMY · FRANÇAIS · PARIS ·</textPath></text></g></svg>`;
+  }
+
   // ---------------- Motivation without pressure (owner decision 2026-12-04) ----------------
   // Stamps, weekly goal and daily quests are all derived from recorded work (E.studyDays, E.earnedStamps…).
   // Celebrations are shown once (rewards.seen) and never block anything; nothing is ever taken away.
   const PARTS = { w1: [1, 1], a1: [1, 12], a2: [13, 24], b1: [25, 40], b2: [41, 48], delf: [49, 52] };
   const partIds = {}; Object.keys(PARTS).forEach(k => { const [a, b] = PARTS[k]; partIds[k] = Object.values(DAYS).filter(d => d.week >= a && d.week <= b).map(d => d.id); });
-  const rewardsOf = () => { const r = S.rewards || (S.rewards = {}); r.stamps = r.stamps || {}; r.seen = r.seen || {}; r.queue = r.queue || []; return r; };
+  const rewardsOf = () => { const r = S.rewards || (S.rewards = {}); r.stamps = r.stamps || {}; r.culture = r.culture || {}; r.seen = r.seen || {}; r.queue = r.queue || []; return r; };
+  const CULTURE = (C.stamps && C.stamps.list) || [];
   const studyDaySet = () => E.studyDays(S, S.prefs && S.prefs.tz);
   const weekGoal = () => E.weekGoalOf(S.prefs);
   function rewardsCtx(days) { return { parts: partIds, total: TOTAL_SESSIONS, studyDays: days.size, weeksAtGoal: E.weeksAtGoal(days, weekGoal()) }; }
@@ -344,6 +367,10 @@
     if (!S.prefs) return [];
     const r = rewardsOf(), days = studyDaySet(), fresh = [];
     E.earnedStamps(S, rewardsCtx(days)).forEach(id => { if (!r.stamps[id]) { r.stamps[id] = now(); fresh.push(id); } });
+    // Cultural stamps: kept apart from achievements (own record and count); the first date is never overwritten.
+    const freshCulture = [];
+    E.earnedCulture(S, CULTURE).forEach(id => { if (!r.culture[id]) { r.culture[id] = now(); freshCulture.push(id); } });
+    if (!quiet && P && freshCulture.length) P.cultureStamps = (P.cultureStamps || []).concat(freshCulture);
     const events = [];
     const wk = E.weekStatus(days, weekGoal(), today());
     if (wk.met) events.push({ key: 'goal:' + wk.keys[0], kind: 'goal', n: wk.done });
@@ -357,9 +384,17 @@
   }
   function rewardsBaseline() {
     if (!S.prefs) return;
-    const r = rewardsOf(); if (r.baseline) return;
-    const had = checkRewards(true); r.baseline = true;
-    if (had.length) r.queue.push({ key: 'baseline', kind: 'baseline', n: had.length });
+    const r = rewardsOf();
+    if (r.baseline && r.cultureBaseline) return;
+    if (!r.baseline) {
+      const had = checkRewards(true); r.baseline = true; r.cultureBaseline = true;
+      if (had.length) r.queue.push({ key: 'baseline', kind: 'baseline', n: had.length });
+    } else {
+      // Learners from before « Le Carnet de France »: lessons they already completed give their cultural stamps, quietly.
+      const before = Object.keys(r.culture).length; checkRewards(true); r.cultureBaseline = true;
+      const n = Object.keys(r.culture).length - before;
+      if (n) r.queue.push({ key: 'culture-baseline', kind: 'cultureBaseline', n });
+    }
     save();
   }
   function dismissCelebration(key) { const r = rewardsOf(); r.seen[key] = now(); r.queue = r.queue.filter(x => x.key !== key); save(); }
@@ -403,7 +438,7 @@
     get S() { return S; }, set S(v) { S = v; }, get P() { return P; }, set P(v) { P = v; }, get onb() { return onb; }, set onb(v) { onb = v; },
     get route() { return route; }, set route(v) { route = v; }, ui$, C, E, M, DAYS, STEP, ACT, VOCAB, LEVELS, LEVEL_LABEL, TOTAL_SESSIONS, AU, REC,
     get storageOK() { return storageOK; }, save, blank, uid, logEvent, t, tu, tx, h, frt, now, today, fmtMin, fmtDate, fmtDue, icon, audioBtns, audioRef, speak, pickVoice,
-    recStart, recStop, recUI, startWeek, checkRewards, rewardsBaseline, dismissCelebration, studyDaySet, weekGoal, rewardsCtx, rewardsOf, cardsDue, openMistakes, getPlan, position, taskTitle, dkey, buildSteps, startPlayer, persistP, curItem, makeExtension, extSession,
+    recStart, recStop, recUI, startWeek, stampFrame, ART, checkRewards, rewardsBaseline, dismissCelebration, studyDaySet, weekGoal, rewardsCtx, rewardsOf, cardsDue, openMistakes, getPlan, position, taskTitle, dkey, buildSteps, startPlayer, persistP, curItem, makeExtension, extSession,
     nextStep, focusMain, recordAttempt, correctText, optText, submit, exLang, uiLang,
   };
   function render() { if (window.__LA.render) window.__LA.render(); }

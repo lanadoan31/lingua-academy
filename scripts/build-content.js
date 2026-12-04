@@ -128,7 +128,24 @@ const placement = { passMark: placementSrc.passMark, bands: placementSrc.bands.m
   return x;
 }) })) };
 if (placement.bands.some(b => b.items.length < placement.passMark)) throw new Error('placement: a level has fewer items than the pass mark');
-const bundle = { manifest: titled, days: Object.fromEntries(packages.map(p => [p.id, outline(p)])), weeks, vocabWeek, weekData: {}, placement };
+// « Le Carnet de France » cultural stamps (content/fr/source/_stamps.js): every enabled stamp needs real day IDs and known art.
+const stampSrc = require('../content/fr/source/_stamps.js');
+const stampArt = (() => { const w = {}; new Function('window', fs.readFileSync(path.join(root, 'src/stamp-art.js'), 'utf8'))(w); return w.LINGUA_STAMP_ART || {}; })();
+const stampIds = new Set();
+stampSrc.stamps.forEach(s => {
+  if (stampIds.has(s.id)) throw new Error(`stamps: duplicate id ${s.id}`); stampIds.add(s.id);
+  if (!stampArt[s.art]) throw new Error(`stamps: ${s.id} uses unknown art ${s.art}`);
+  if (stampSrc.families.indexOf(s.family) === -1) throw new Error(`stamps: ${s.id} has unknown family ${s.family}`);
+  if (['enabled', 'draft'].indexOf(s.status) === -1) throw new Error(`stamps: ${s.id} has bad status`);
+  if (s.status === 'enabled') {
+    if (!s.days.length) throw new Error(`stamps: enabled ${s.id} has no days`);
+    s.days.forEach(d => { if (!byId[d]) throw new Error(`stamps: ${s.id} maps to unknown day ${d}`); });
+    if (!s.note || !s.note.fr || !s.note.en || !s.note.vi || !(s.vocab || []).length) throw new Error(`stamps: ${s.id} needs a note in fr/en/vi and vocabulary`);
+  }
+});
+// Only enabled stamps reach the app: drafts are designs waiting for a lesson (docs/design/carnet-de-france/CATALOG.md).
+const stamps = { families: stampSrc.families, list: stampSrc.stamps.filter(s => s.status === 'enabled') };
+const bundle = { manifest: titled, days: Object.fromEntries(packages.map(p => [p.id, outline(p)])), weeks, vocabWeek, weekData: {}, placement, stamps };
 const labels = require('../content/fr/source/_labels.js');
 const extraStrings = { en: {}, vi: {} };
 for (const [group, map] of Object.entries(labels)) for (const [k, v] of Object.entries(map)) { extraStrings.en[group + '.' + k] = v.en; extraStrings.vi[group + '.' + k] = v.vi; }
