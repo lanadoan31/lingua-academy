@@ -19,7 +19,7 @@ From the owner's design handoff (received: `preview-all.html` with all 36 design
 - Achievements: same 28 IDs, rules and earned dates; new motifs and inks (see CATALOG.md); the Eiffel Tower is the collection emblem.
 - Cultural collection: `content/fr/source/_stamps.js`, validated by the build, bundled as `C.stamps`; 16 stamps mapped to real lesson days, 9 drafts hidden. `E.earnedCulture`; `rewards.culture` with a quiet baseline (`cultureBaseline`) and one banner for existing learners. « My stamps » has two tabs with separate counts; earned cultural stamps open a note (fr + translation + words, labelled AI-written).
 
-Tests actually run (local, final build): `npm run build` (0 errors; QA 0 errors, 1 warning; i18n 781 keys), `npm test` (45 passed, incl. earnedCulture, artwork safety and catalogue checks), full `npm run test:e2e` with `CHROMIUM_PATH` — exit code 0 (week.py 0 wrong answers, a11y.py 0 violations, visual.py 0 problems, rewards.py with the new Carnet checks).
+Tests actually run (local, final build): `npm run build` (0 errors; QA 0 errors, 1 warning; i18n 781 keys), `npm test` (45 passed, incl. earnedCulture, artwork safety and catalogue checks), full `npm run test:e2e` with `CHROMIUM_PATH` — exit code 0 (week.py 0 wrong answers, a11y.py 0 violations, visual.py 0 problems, rewards.py with the new Carnet checks). Published: GitHub Actions run on main @ d60aeba passed and published the site.
 
 ## 2026-12-04 — Motivation without pressure (weekly goal, daily steps, stamps, celebrations)
 
