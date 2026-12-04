@@ -12,6 +12,15 @@
 
 ## History (newest first)
 
+## 2026-12-04 — « Le Carnet de France »: new stamp artwork and a cultural collection
+
+From the owner's design handoff (received: `preview-all.html` with all 36 designs and the brief `CLAUDE_CODE_PROMPT.md`, both kept in `docs/design/carnet-de-france/`; the brief's README, catalog.json, VALIDATION.md and reference images were not uploaded — `CATALOG.md` replaces catalog.json).
+- `src/stamp-art.js`: 36 motifs (symbol markup only, `currentColor`); `stampFrame()` in app.js draws the shared frame with a per-instance textPath id and an allowlisted level ribbon (A1/A2/B1/B2/DELF).
+- Achievements: same 28 IDs, rules and earned dates; new motifs and inks (see CATALOG.md); the Eiffel Tower is the collection emblem.
+- Cultural collection: `content/fr/source/_stamps.js`, validated by the build, bundled as `C.stamps`; 16 stamps mapped to real lesson days, 9 drafts hidden. `E.earnedCulture`; `rewards.culture` with a quiet baseline (`cultureBaseline`) and one banner for existing learners. « My stamps » has two tabs with separate counts; earned cultural stamps open a note (fr + translation + words, labelled AI-written).
+
+Tests actually run (local, final build): `npm run build` (0 errors; QA 0 errors, 1 warning; i18n 781 keys), `npm test` (45 passed, incl. earnedCulture, artwork safety and catalogue checks), full `npm run test:e2e` with `CHROMIUM_PATH` — exit code 0 (week.py 0 wrong answers, a11y.py 0 violations, visual.py 0 problems, rewards.py with the new Carnet checks).
+
 ## 2026-12-04 — Motivation without pressure (weekly goal, daily steps, stamps, celebrations)
 
 Owner asked for gamification to bring learners back daily; chose « motivation, no pressure » (all product rules kept) with all four elements. Research basis in `docs/MOTIVATION.md`, rules in BUSINESS_RULES §8.
