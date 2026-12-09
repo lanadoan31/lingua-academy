@@ -12,6 +12,14 @@
 
 ## History (newest first)
 
+## 2026-12-09 — Simpler flashcards; choose today's tasks in any order
+
+- Flashcards: the four ratings with intervals (Again/Hard/Good/Easy, « < 1 h · 4 d… ») are replaced by two answers, « Not yet » (FSRS Again: the card comes back in the session) and « I knew it » (FSRS Good). No engine or data change. `check-i18n` expects `rate.1`/`rate.3` only.
+- Today's plan: every task is a button (`runTask`, any order; a finished task can be redone); « Start from the plan » still runs the remaining tasks in order. `runTask` now passes the whole task (review, mistakes and review-week tasks work too).
+- Tests: flow.py checks the two flashcard labels and that « Not yet » re-queues the card; rewards.py checks that tapping the third task starts exactly that activity.
+
+Tests actually run (local, final build): `npm run build` (0 errors), `npm test` (45 passed), full `npm run test:e2e` with `CHROMIUM_PATH` — exit code 0 (week.py 0 wrong answers, a11y.py 0 violations, visual.py 0 problems).
+
 ## 2026-12-04 — « Le Carnet de France »: new stamp artwork and a cultural collection
 
 From the owner's design handoff (received: `preview-all.html` with all 36 designs and the brief `CLAUDE_CODE_PROMPT.md`, both kept in `docs/design/carnet-de-france/`; the brief's README, catalog.json, VALIDATION.md and reference images were not uploaded — `CATALOG.md` replaces catalog.json).
