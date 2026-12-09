@@ -29,6 +29,13 @@ with sync_playwright() as p:
     assert not pg.locator('.celebrate').count() and pg.locator('.quests li').count() == 3
     assert 'done' not in pg.locator('.quests li').first.get_attribute('class')
 
+    # Today's plan: every task is its own button, in any order (2026-12-09).
+    rows = pg.locator('.plan [data-act="runTask"]'); assert rows.count() >= 3, rows.count()
+    third = pg.evaluate("window.__LA.getPlan().tasks.filter(x => x.kind !== 'unavailable')[2]")
+    rows.nth(2).click(); pg.wait_for_function('() => window.__LA.P && window.__LA.P.steps')
+    q = pg.evaluate('window.__LA.P.queue')
+    assert len(q) == 1 and q[0]['actId'] == third['actId'] and q[0]['taskKey'] == third['key'], (q, third)
+    pg.click('[data-act="exitPlayer"]'); pg.wait_for_selector('.goal')
     pg.click('[data-act="startPlan"]'); pg.wait_for_function('() => window.__LA.P && window.__LA.P.steps')
     play(pg, True)
     fin = pg.inner_text('main')

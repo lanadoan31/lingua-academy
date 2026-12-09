@@ -148,9 +148,13 @@
       const p = unavailable.position;
       out += `<div class="notice" style="margin:.6rem 0">${p ? t('plan.unavailable', { w: p.week, d: p.day }) : t('plan.allDone')}</div>`;
     }
-    out += `<ol class="plan">${tasks.filter(x => x.kind !== 'unavailable').map((x, i) => `<li class="${x.done ? 'done' : ''}"><span class="n" aria-hidden="true">${x.done ? '✓' : i + 1}</span>
-      <div><div>${h(A.taskTitle(x))}</div><div class="small muted">${x.done ? t('plan.done') : x.deferred ? t('plan.deferred') : x.optional ? t('plan.optional') : t('plan.required')}</div></div>
-      <span class="small muted">${x.minutes ? t('fmt.min', { n: x.minutes }) : ''}</span>${!compact && x.deferred && !x.done ? `<span></span><span></span><button class="btn small" data-act="runTask" data-k="${h(x.key)}" style="grid-column:2">${t('plan.doAnyway')}</button>` : ''}</li>`).join('')}</ol>`;
+    // Every task is its own button (owner request 2026-12-09): learners choose what to do today, in any order.
+    // « Start from the plan » below still runs the remaining tasks in order.
+    const shown = tasks.filter(x => x.kind !== 'unavailable');
+    if (shown.length > 1) out += `<p class="small muted" style="margin:0 0 .2rem">${t('plan.pick')}</p>`;
+    out += `<ol class="plan">${shown.map((x, i) => `<li class="${x.done ? 'done' : ''}"><button class="plan-row" data-act="runTask" data-k="${h(x.key)}"><span class="n" aria-hidden="true">${x.done ? '✓' : i + 1}</span>
+      <span class="plan-txt"><span class="plan-title">${h(A.taskTitle(x))}</span><span class="small muted">${x.done ? t('plan.doneAgain') : x.deferred ? t('plan.deferred') : x.optional ? t('plan.optional') : t('plan.required')}</span></span>
+      <span class="small muted">${x.minutes ? t('fmt.min', { n: x.minutes }) : ''}</span><span class="plan-go" aria-hidden="true">${A.icon('next')}</span></button></li>`).join('')}</ol>`;
     out += `<p class="small muted">${t('plan.total', { n: plan.requiredMinutes, b: plan.budget })}</p>`;
     if (startable.length) out += `<button class="btn primary" data-act="startPlan">${S().active ? t('plan.restart') : t('plan.start')}</button>`;
     else if (!unavailable) out += `<p class="fb ok">${t('plan.complete')}</p>`;

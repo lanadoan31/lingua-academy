@@ -46,7 +46,8 @@
       const q = plan.tasks.filter(x => !x.done && !x.deferred && x.kind !== 'unavailable').map(x => ({ kind: x.kind, dayId: x.dayId, actId: x.actId, taskKey: x.key }));
       A.startPlayer('plan', q);
     },
-    runTask(el) { const tk = A.getPlan().tasks.find(x => x.key === el.dataset.k); if (tk) A.startPlayer('plan', [{ kind: tk.kind, dayId: tk.dayId, actId: tk.actId, taskKey: tk.key }]); },
+    // One task from today's plan, chosen by the learner (any order). The task keeps all its fields (review, mistakes, review weeks).
+    runTask(el) { const tk = A.getPlan().tasks.find(x => x.key === el.dataset.k); if (tk && tk.kind !== 'unavailable') A.startPlayer('plan', [Object.assign({}, tk, { taskKey: tk.key })]); },
     replan() { A.getPlan(true); render(); },
     openDay(el) { A.startPlayer('practice', A.views.lessonQueue(el.dataset.id)); },
     openAct(el) { const x = ACT[el.dataset.id]; A.startPlayer('practice', [{ kind: 'lesson', dayId: x.day.id, actId: x.act.id }]); },
