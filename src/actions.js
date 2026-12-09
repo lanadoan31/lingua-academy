@@ -106,7 +106,7 @@
 
     // ---------- Flashcards ----------
     // After the flip, focus goes to the ratings (it would otherwise fall back to the page, far from the card).
-    // Deferred: moved during the Enter keystroke, the focus would let the same keystroke press « Again ».
+    // Deferred: moved during the Enter keystroke, the focus would let the same keystroke press « Not yet ».
     flip() { ans(cur()).flipped = true; A.persistP(); render(); setTimeout(() => { const r = document.querySelector('[data-act="rate"]'); if (r && !r.contains(document.activeElement)) r.focus(); }, 0); },
     rate(el) {
       const d = cur(), g = +el.dataset.g, a = ans(d);

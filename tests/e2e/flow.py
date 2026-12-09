@@ -30,7 +30,14 @@ def run(width, height, shots):
             if pg.locator('[data-act="closePlayer"]').count():
                 break
             if pg.locator('[data-act="flip"]').count(): pg.click('[data-act="flip"]'); seen.add('flash')
-            if pg.locator('[data-act="rate"]').count(): pg.click('[data-act="rate"][data-g="3"]'); seen.add('rate'); continue
+            if pg.locator('[data-act="rate"]').count():
+                if 'rate' not in seen:  # two plain answers (2026-12-09); « Not yet » brings the card back in this session
+                    labels = [x.strip() for x in pg.locator('[data-act="rate"]').all_inner_texts()]
+                    assert labels in (['Not yet', 'I knew it'], ['Chưa nhớ', 'Đã nhớ']), labels
+                    n = pg.evaluate('window.__LA.P.steps.length'); pg.click('[data-act="rate"][data-g="1"]')
+                    assert pg.evaluate('window.__LA.P.steps.length') == n + 1, '« Not yet » did not bring the card back'
+                    seen.add('rate'); continue
+                pg.click('[data-act="rate"][data-g="3"]'); seen.add('rate'); continue
             if pg.locator('[data-act="mL"]').count() and not pg.locator('.fb').count():
                 seen.add('match')
                 n = pg.locator('[data-act="mL"]').count()

@@ -272,9 +272,8 @@ details.week > summary::-webkit-details-marker { display: none; }
 .flash .word { font-family: var(--serif); font-size: clamp(2rem, 6vw, 3rem); line-height: 1.15; }
 .flash .art { color: var(--gold-ink); }
 .gender { font-size: .8rem; }
-.rate { display: grid; grid-template-columns: repeat(4, 1fr); gap: .5rem; margin-top: 1.2rem; }
+.rate { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; margin-top: 1.2rem; max-width: 420px; }
 .rate .btn { flex-direction: column; gap: 0; line-height: 1.2; }
-.rate small { font-size: .72rem; color: var(--muted); font-weight: 400; }
 .prompt { font-size: 1.15rem; margin-bottom: 1rem; }
 .frame { font-family: var(--serif); font-size: 1.4rem; margin: .4rem 0 1rem; }
 .accents { display: flex; flex-wrap: wrap; gap: .3rem; margin: .5rem 0 .8rem; }
@@ -412,8 +411,6 @@ details.week > summary { grid-template-columns: 2.5rem minmax(0,1fr) auto; gap: 
 .flash { border: 1px solid var(--rule); outline: 1px solid var(--line); outline-offset: -5px; }
 .flash .word { font-family: var(--serif); font-weight: 500; }
 .rate .btn { min-width: 0; padding: .55rem .35rem; overflow-wrap: anywhere; }
-.rate .btn.primary small { color: var(--on-primary); }
-.rate .btn:disabled small { color: var(--disabled-ink); }
 /* After an answer the other options are disabled (aria-disabled) but keep the paper look of the approved mock-ups. */
 .opt[aria-disabled="true"] { background: var(--surface); color: var(--ink); border-color: var(--control); cursor: default; }
 .opt.correct, .opt.right, .opt.correct:hover:not(:disabled), .opt.right:hover:not(:disabled) { border: 2px solid var(--ok); background: var(--ok-bg); color: var(--ok); }
@@ -914,8 +911,8 @@ window.LINGUA_I18N = {
     "stamp.goal-4.d": "Reach your weekly goal in 4 weeks (any 4).",
     "stamp.goal-12": "Douze semaines réussies",
     "stamp.goal-12.d": "Reach your weekly goal in 12 weeks (any 12).", 'flash.mf': 'masculine or feminine (same form)', 'info.ipaFirst': 'Where a row lists several pronouns, the pronunciation shown is with the first one (elle, elles [ɛl]; on [ɔ̃]).', 'flash.show': 'Show the meaning',
-    'flash.plural': 'Plural', 'flash.how': 'How well did you know it?', 'flash.rated': 'Saved.',
-    'rate.1': 'Again', 'rate.2': 'Hard', 'rate.3': 'Good', 'rate.4': 'Easy',
+    'flash.plural': 'Plural', 'flash.how': 'Did you know this word?', 'flash.rateNote': 'Words you don’t know yet come back sooner.', 'flash.rated': 'Saved.',
+    'rate.1': 'Not yet', 'rate.3': 'I knew it',
     'pos.interjection': 'interjection', 'pos.expression': 'expression', 'pos.adverb': 'adverb', 'pos.adjective': 'adjective', 'pos.noun': 'noun', 'pos.title': 'title (form of address)',
     'ex.options': 'Answer options', 'ex.yourAnswer': 'Your answer', 'ex.accents': 'French characters', 'ex.insert': 'Insert {c}', 'ex.check': 'Check',
     'ex.orderHelp': 'Tap the words in the right order. Tap a word in your sentence to remove it.', 'ex.yourSentence': 'Your sentence', 'ex.tapWords': 'Tap words below…',
@@ -1248,8 +1245,8 @@ window.LINGUA_I18N = {
     "stamp.goal-4.d": "Đạt mục tiêu tuần trong 4 tuần (bất kỳ).",
     "stamp.goal-12": "Douze semaines réussies",
     "stamp.goal-12.d": "Đạt mục tiêu tuần trong 12 tuần (bất kỳ).", 'flash.mf': 'giống đực hoặc giống cái (cùng một dạng)', 'info.ipaFirst': 'Khi một dòng ghi nhiều đại từ, cách đọc ghi theo đại từ đầu tiên (elle, elles [ɛl]; on [ɔ̃]).', 'flash.show': 'Xem nghĩa',
-    'flash.plural': 'Số nhiều', 'flash.how': 'Bạn nhớ từ này đến mức nào?', 'flash.rated': 'Đã lưu.',
-    'rate.1': 'Quên', 'rate.2': 'Khó', 'rate.3': 'Nhớ', 'rate.4': 'Dễ',
+    'flash.plural': 'Số nhiều', 'flash.how': 'Bạn có nhớ từ này không?', 'flash.rateNote': 'Từ bạn chưa nhớ sẽ quay lại sớm hơn.', 'flash.rated': 'Đã lưu.',
+    'rate.1': 'Chưa nhớ', 'rate.3': 'Đã nhớ',
     'pos.interjection': 'thán từ', 'pos.expression': 'thành ngữ, cách nói', 'pos.adverb': 'trạng từ', 'pos.adjective': 'tính từ', 'pos.noun': 'danh từ', 'pos.title': 'danh xưng',
     'ex.options': 'Các lựa chọn', 'ex.yourAnswer': 'Câu trả lời của bạn', 'ex.accents': 'Ký tự tiếng Pháp', 'ex.insert': 'Chèn {c}', 'ex.check': 'Kiểm tra',
     'ex.orderHelp': 'Chạm vào các từ theo đúng thứ tự. Chạm vào một từ trong câu của bạn để bỏ nó ra.', 'ex.yourSentence': 'Câu của bạn', 'ex.tapWords': 'Chạm vào các từ bên dưới…',
@@ -2610,9 +2607,10 @@ window.LINGUA_STAMP_ART = {
     if (v.note) out += `<p class="small" style="margin-top:.6rem">${h(tx(v.note))}</p>`;
     out += `</div>`;
     if (a.rated) return out + `<p class="muted" style="margin-top:1rem" role="status">${t('flash.rated')}</p>`;
-    const iv = E.previewIntervals(card && card.reps ? card : null, A.now());
+    // Two plain answers (owner decision 2026-12-09): « Not yet » = FSRS Again (comes back soon), « I knew it » = Good.
     out += `<p style="margin-top:1.2rem;margin-bottom:.3rem">${t('flash.how')}</p><div class="rate">` +
-      [1, 2, 3, 4].map(g => `<button class="btn" data-act="rate" data-g="${g}">${t('rate.' + g)}<small>${A.fmtDue(iv[g - 1])}</small></button>`).join('') + `</div>`;
+      `<button class="btn" data-act="rate" data-g="1">${t('rate.1')}</button><button class="btn primary" data-act="rate" data-g="3">${t('rate.3')}</button></div>` +
+      `<p class="small muted" style="margin-top:.5rem">${t('flash.rateNote')}</p>`;
     return out;
   }
 
@@ -3620,7 +3618,7 @@ window.LINGUA_STAMP_ART = {
 
     // ---------- Flashcards ----------
     // After the flip, focus goes to the ratings (it would otherwise fall back to the page, far from the card).
-    // Deferred: moved during the Enter keystroke, the focus would let the same keystroke press « Again ».
+    // Deferred: moved during the Enter keystroke, the focus would let the same keystroke press « Not yet ».
     flip() { ans(cur()).flipped = true; A.persistP(); render(); setTimeout(() => { const r = document.querySelector('[data-act="rate"]'); if (r && !r.contains(document.activeElement)) r.focus(); }, 0); },
     rate(el) {
       const d = cur(), g = +el.dataset.g, a = ans(d);

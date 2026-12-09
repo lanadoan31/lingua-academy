@@ -262,9 +262,8 @@ details.week > summary::-webkit-details-marker { display: none; }
 .flash .word { font-family: var(--serif); font-size: clamp(2rem, 6vw, 3rem); line-height: 1.15; }
 .flash .art { color: var(--gold-ink); }
 .gender { font-size: .8rem; }
-.rate { display: grid; grid-template-columns: repeat(4, 1fr); gap: .5rem; margin-top: 1.2rem; }
+.rate { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; margin-top: 1.2rem; max-width: 420px; }
 .rate .btn { flex-direction: column; gap: 0; line-height: 1.2; }
-.rate small { font-size: .72rem; color: var(--muted); font-weight: 400; }
 .prompt { font-size: 1.15rem; margin-bottom: 1rem; }
 .frame { font-family: var(--serif); font-size: 1.4rem; margin: .4rem 0 1rem; }
 .accents { display: flex; flex-wrap: wrap; gap: .3rem; margin: .5rem 0 .8rem; }
@@ -402,8 +401,6 @@ details.week > summary { grid-template-columns: 2.5rem minmax(0,1fr) auto; gap: 
 .flash { border: 1px solid var(--rule); outline: 1px solid var(--line); outline-offset: -5px; }
 .flash .word { font-family: var(--serif); font-weight: 500; }
 .rate .btn { min-width: 0; padding: .55rem .35rem; overflow-wrap: anywhere; }
-.rate .btn.primary small { color: var(--on-primary); }
-.rate .btn:disabled small { color: var(--disabled-ink); }
 /* After an answer the other options are disabled (aria-disabled) but keep the paper look of the approved mock-ups. */
 .opt[aria-disabled="true"] { background: var(--surface); color: var(--ink); border-color: var(--control); cursor: default; }
 .opt.correct, .opt.right, .opt.correct:hover:not(:disabled), .opt.right:hover:not(:disabled) { border: 2px solid var(--ok); background: var(--ok-bg); color: var(--ok); }

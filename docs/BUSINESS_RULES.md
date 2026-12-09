@@ -44,7 +44,7 @@ Every rule the product follows, where it is enforced, and how it is tested. Sour
 
 ## 5. Spaced repetition
 
-- FSRS-4.5 with default parameters and 90% target retention; failed cards relearn after 5 minutes (`engine.fsrsReview`). Four ratings: Again, Hard, Good, Easy, each showing its next interval.
+- FSRS-4.5 with default parameters and 90% target retention; failed cards relearn after 5 minutes (`engine.fsrsReview`). The learner sees two answers (owner decision 2026-12-09): « Not yet » (FSRS Again, comes back in the same session) and « I knew it » (FSRS Good); Hard and Easy stay in the engine but are not shown.
 - New words enter the deck when their lesson’s vocabulary activity is studied; words saved from reading annotations join as well.
 
 ## 6. DELF B2 (internal targets; official facts unverified)

@@ -124,9 +124,10 @@
     if (v.note) out += `<p class="small" style="margin-top:.6rem">${h(tx(v.note))}</p>`;
     out += `</div>`;
     if (a.rated) return out + `<p class="muted" style="margin-top:1rem" role="status">${t('flash.rated')}</p>`;
-    const iv = E.previewIntervals(card && card.reps ? card : null, A.now());
+    // Two plain answers (owner decision 2026-12-09): « Not yet » = FSRS Again (comes back soon), « I knew it » = Good.
     out += `<p style="margin-top:1.2rem;margin-bottom:.3rem">${t('flash.how')}</p><div class="rate">` +
-      [1, 2, 3, 4].map(g => `<button class="btn" data-act="rate" data-g="${g}">${t('rate.' + g)}<small>${A.fmtDue(iv[g - 1])}</small></button>`).join('') + `</div>`;
+      `<button class="btn" data-act="rate" data-g="1">${t('rate.1')}</button><button class="btn primary" data-act="rate" data-g="3">${t('rate.3')}</button></div>` +
+      `<p class="small muted" style="margin-top:.5rem">${t('flash.rateNote')}</p>`;
     return out;
   }
 
