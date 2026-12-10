@@ -178,7 +178,7 @@ window.LINGUA_I18N = {
     'onb.honest': 'Available now: {avail} of {total} study sessions. The others are planned and will be added in validated batches.',
     'onb.finish': 'Start learning', 'onb.skip': 'Skip',
 
-    'player.part': 'Part {a} of {b}', 'player.step': 'Step {a} of {b}', 'player.saveExit': 'Save and exit', 'player.progress': 'Progress in this activity', 'player.nav': 'Lesson navigation',
+    'player.part': 'Part {a} of {b}', 'player.step': 'Step {a} of {b}', 'player.saveExit': 'Save and exit', 'player.prevExit': 'Back: leave the lesson (your progress is saved)', 'player.progress': 'Progress in this activity', 'player.nav': 'Lesson navigation',
     'player.prev': 'Back', 'player.next': 'Continue', 'player.finish': 'Finish', 'player.skip': 'Skip (optional)', 'player.objective': 'Goal', 'player.fromNotebook': 'From your mistake notebook', 'player.lesson': 'Lesson',
     'player.disclaimer': 'AI-authored practice, not yet reviewed by a qualified teacher.',
     'report.open': 'Report a problem', 'report.label': 'What looks wrong?', 'report.save': 'Send report',
@@ -512,7 +512,7 @@ window.LINGUA_I18N = {
     'onb.honest': 'Hiện có: {avail}/{total} buổi học. Các buổi khác đã được lên kế hoạch và sẽ được bổ sung theo từng đợt đã kiểm tra.',
     'onb.finish': 'Bắt đầu học', 'onb.skip': 'Bỏ qua',
 
-    'player.part': 'Phần {a}/{b}', 'player.step': 'Bước {a}/{b}', 'player.saveExit': 'Lưu và thoát', 'player.progress': 'Tiến độ hoạt động này', 'player.nav': 'Điều hướng bài học',
+    'player.part': 'Phần {a}/{b}', 'player.step': 'Bước {a}/{b}', 'player.saveExit': 'Lưu và thoát', 'player.prevExit': 'Quay lại: rời bài học (tiến độ đã được lưu)', 'player.progress': 'Tiến độ hoạt động này', 'player.nav': 'Điều hướng bài học',
     'player.prev': 'Quay lại', 'player.next': 'Tiếp tục', 'player.finish': 'Hoàn thành', 'player.skip': 'Bỏ qua (không bắt buộc)', 'player.objective': 'Mục tiêu', 'player.fromNotebook': 'Từ sổ lỗi sai của bạn', 'player.lesson': 'Bài học',
     'player.disclaimer': 'Bài luyện tập do AI biên soạn, chưa được giáo viên có chuyên môn duyệt.',
     'report.open': 'Báo lỗi', 'report.label': 'Điều gì có vẻ sai?', 'report.save': 'Gửi báo lỗi',

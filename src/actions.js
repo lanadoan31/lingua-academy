@@ -96,7 +96,16 @@
     startMistakes() { A.startPlayer('mistakes', [{ kind: 'mistakes', taskKey: 'mistakes' }]); },
     exitPlayer() { A.recStop(); if (window.speechSynthesis) speechSynthesis.cancel(); A.persistP(); A.P = null; render(); A.focusMain(); },
     closePlayer(el) { A.P = null; S().active = null; A.save(); location.hash = el.dataset.to; A.route = el.dataset.to; render(); A.focusMain(); },
-    prevStep() { if (A.P.si > 0) { A.P.si--; A.persistP(); render(); A.focusMain(); } },
+    // « Back » always works (owner request 2026-12-10): one step back; from the first step of an activity, to the last
+    // step of the previous activity in this session (answers kept, completion not undone); from the very first step,
+    // out of the lesson like « Save and exit » (progress saved, « Resume » on Today).
+    prevStep() {
+      const P = A.P;
+      if (P.si > 0) P.si--;
+      else if (P.qi > 0) { let q = P.qi - 1, st = A.buildSteps(P.queue[q]); while (!st.length && q > 0) { q--; st = A.buildSteps(P.queue[q]); } if (!st.length) return this.exitPlayer(); P.qi = q; P.steps = st; P.si = st.length - 1; }
+      else return this.exitPlayer();
+      A.persistP(); render(); A.focusMain();
+    },
     nextStep() { A.recStop(); if (window.speechSynthesis) speechSynthesis.cancel(); A.nextStep(); },
     skipStep() { ans(cur()).skipped = true; A.nextStep(); },
 

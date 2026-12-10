@@ -21,7 +21,7 @@
       </header>
       <main id="main" class="p-body" tabindex="-1">${audioNotice()}${P.si === 0 && item.kind === 'lesson' ? objectives(item) : ''}${stepView(desc)}</main>
       <nav class="p-nav" aria-label="${h(t('player.nav'))}"><div class="inner">
-        <button class="btn" data-act="prevStep" ${P.si === 0 ? 'disabled' : ''}>${t('player.prev')}</button>
+        <button class="btn" data-act="prevStep"${P.si === 0 && P.qi === 0 ? ` aria-label="${h(t('player.prevExit'))}"` : ''}>${t('player.prev')}</button>
         <span class="row">${skippable && !can ? `<button class="btn ghost" data-act="skipStep">${t('player.skip')}</button>` : ''}
         <button class="btn primary" data-act="nextStep" ${can ? '' : 'disabled'}>${last ? t('player.finish') : t('player.next')}</button></span>
       </div></nav>

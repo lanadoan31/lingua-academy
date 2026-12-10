@@ -1074,7 +1074,7 @@ window.LINGUA_I18N = {
     'onb.honest': 'Available now: {avail} of {total} study sessions. The others are planned and will be added in validated batches.',
     'onb.finish': 'Start learning', 'onb.skip': 'Skip',
 
-    'player.part': 'Part {a} of {b}', 'player.step': 'Step {a} of {b}', 'player.saveExit': 'Save and exit', 'player.progress': 'Progress in this activity', 'player.nav': 'Lesson navigation',
+    'player.part': 'Part {a} of {b}', 'player.step': 'Step {a} of {b}', 'player.saveExit': 'Save and exit', 'player.prevExit': 'Back: leave the lesson (your progress is saved)', 'player.progress': 'Progress in this activity', 'player.nav': 'Lesson navigation',
     'player.prev': 'Back', 'player.next': 'Continue', 'player.finish': 'Finish', 'player.skip': 'Skip (optional)', 'player.objective': 'Goal', 'player.fromNotebook': 'From your mistake notebook', 'player.lesson': 'Lesson',
     'player.disclaimer': 'AI-authored practice, not yet reviewed by a qualified teacher.',
     'report.open': 'Report a problem', 'report.label': 'What looks wrong?', 'report.save': 'Send report',
@@ -1408,7 +1408,7 @@ window.LINGUA_I18N = {
     'onb.honest': 'Hiện có: {avail}/{total} buổi học. Các buổi khác đã được lên kế hoạch và sẽ được bổ sung theo từng đợt đã kiểm tra.',
     'onb.finish': 'Bắt đầu học', 'onb.skip': 'Bỏ qua',
 
-    'player.part': 'Phần {a}/{b}', 'player.step': 'Bước {a}/{b}', 'player.saveExit': 'Lưu và thoát', 'player.progress': 'Tiến độ hoạt động này', 'player.nav': 'Điều hướng bài học',
+    'player.part': 'Phần {a}/{b}', 'player.step': 'Bước {a}/{b}', 'player.saveExit': 'Lưu và thoát', 'player.prevExit': 'Quay lại: rời bài học (tiến độ đã được lưu)', 'player.progress': 'Tiến độ hoạt động này', 'player.nav': 'Điều hướng bài học',
     'player.prev': 'Quay lại', 'player.next': 'Tiếp tục', 'player.finish': 'Hoàn thành', 'player.skip': 'Bỏ qua (không bắt buộc)', 'player.objective': 'Mục tiêu', 'player.fromNotebook': 'Từ sổ lỗi sai của bạn', 'player.lesson': 'Bài học',
     'player.disclaimer': 'Bài luyện tập do AI biên soạn, chưa được giáo viên có chuyên môn duyệt.',
     'report.open': 'Báo lỗi', 'report.label': 'Điều gì có vẻ sai?', 'report.save': 'Gửi báo lỗi',
@@ -2735,7 +2735,7 @@ window.LINGUA_STAMP_ART = {
       </header>
       <main id="main" class="p-body" tabindex="-1">${audioNotice()}${P.si === 0 && item.kind === 'lesson' ? objectives(item) : ''}${stepView(desc)}</main>
       <nav class="p-nav" aria-label="${h(t('player.nav'))}"><div class="inner">
-        <button class="btn" data-act="prevStep" ${P.si === 0 ? 'disabled' : ''}>${t('player.prev')}</button>
+        <button class="btn" data-act="prevStep"${P.si === 0 && P.qi === 0 ? ` aria-label="${h(t('player.prevExit'))}"` : ''}>${t('player.prev')}</button>
         <span class="row">${skippable && !can ? `<button class="btn ghost" data-act="skipStep">${t('player.skip')}</button>` : ''}
         <button class="btn primary" data-act="nextStep" ${can ? '' : 'disabled'}>${last ? t('player.finish') : t('player.next')}</button></span>
       </div></nav>
@@ -3843,7 +3843,16 @@ window.LINGUA_STAMP_ART = {
     startMistakes() { A.startPlayer('mistakes', [{ kind: 'mistakes', taskKey: 'mistakes' }]); },
     exitPlayer() { A.recStop(); if (window.speechSynthesis) speechSynthesis.cancel(); A.persistP(); A.P = null; render(); A.focusMain(); },
     closePlayer(el) { A.P = null; S().active = null; A.save(); location.hash = el.dataset.to; A.route = el.dataset.to; render(); A.focusMain(); },
-    prevStep() { if (A.P.si > 0) { A.P.si--; A.persistP(); render(); A.focusMain(); } },
+    // « Back » always works (owner request 2026-12-10): one step back; from the first step of an activity, to the last
+    // step of the previous activity in this session (answers kept, completion not undone); from the very first step,
+    // out of the lesson like « Save and exit » (progress saved, « Resume » on Today).
+    prevStep() {
+      const P = A.P;
+      if (P.si > 0) P.si--;
+      else if (P.qi > 0) { let q = P.qi - 1, st = A.buildSteps(P.queue[q]); while (!st.length && q > 0) { q--; st = A.buildSteps(P.queue[q]); } if (!st.length) return this.exitPlayer(); P.qi = q; P.steps = st; P.si = st.length - 1; }
+      else return this.exitPlayer();
+      A.persistP(); render(); A.focusMain();
+    },
     nextStep() { A.recStop(); if (window.speechSynthesis) speechSynthesis.cancel(); A.nextStep(); },
     skipStep() { ans(cur()).skipped = true; A.nextStep(); },
 

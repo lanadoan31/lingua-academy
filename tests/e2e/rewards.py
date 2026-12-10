@@ -35,6 +35,16 @@ with sync_playwright() as p:
     rows.nth(2).click(); pg.wait_for_function('() => window.__LA.P && window.__LA.P.steps')
     q = pg.evaluate('window.__LA.P.queue')
     assert len(q) == 1 and q[0]['actId'] == third['actId'] and q[0]['taskKey'] == third['key'], (q, third)
+    # « Back » on the very first step leaves the lesson, saved (2026-12-10).
+    assert not pg.locator('[data-act="prevStep"]').is_disabled(), 'Back is disabled on the first step'
+    pg.click('[data-act="prevStep"]'); pg.wait_for_selector('.goal')
+    assert pg.evaluate('window.__LA.S.active !== null') and pg.locator('[data-act="resume"]').count() == 1, 'not saved / no Resume'
+    # From the first step of the 2nd activity, « Back » goes to the last step of the 1st.
+    pg.evaluate("window.__LA.startPlayer('practice', window.__LA.views.lessonQueue('fr-a1-w01-d01'))"); pg.wait_for_function('() => window.__LA.P && window.__LA.P.steps')
+    pg.evaluate("() => { const A = window.__LA; A.P.qi = 1; A.P.si = 0; A.P.steps = A.buildSteps(A.P.queue[1]); A.render(); }")
+    n0 = pg.evaluate('window.__LA.buildSteps(window.__LA.P.queue[0]).length')
+    pg.click('[data-act="prevStep"]')
+    assert pg.evaluate('[window.__LA.P.qi, window.__LA.P.si]') == [0, n0 - 1], pg.evaluate('[window.__LA.P.qi, window.__LA.P.si]')
     pg.click('[data-act="exitPlayer"]'); pg.wait_for_selector('.goal')
     pg.click('[data-act="startPlan"]'); pg.wait_for_function('() => window.__LA.P && window.__LA.P.steps')
     play(pg, True)
