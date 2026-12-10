@@ -18,7 +18,7 @@
 - Flashcards: the owner found even two answers inconvenient. Now only « Show the meaning », then « Back » / « Continue »; continuing records the card as FSRS Good (`actions.flashDone`). Focus after the flip goes to « Continue ». Strings `flash.how`, `flash.rateNote`, `rate.*` and the `.rate` styles removed.
 - Tests updated: every script now continues after the flip; flow.py checks no rating buttons and that continuing records the card; rewards.py checks « Back » on the first step and across activities.
 
-Tests actually run (local, final build): `npm run build` (0 errors), `npm test` (45 passed), full `npm run test:e2e` with `CHROMIUM_PATH` — exit code 0 (week.py 0 wrong answers, a11y.py 0 violations, visual.py 0 problems).
+Tests actually run (local, final build): `npm run build` (0 errors), `npm test` (45 passed), full `npm run test:e2e` with `CHROMIUM_PATH` — exit code 0 (week.py 0 wrong answers, a11y.py 0 violations, visual.py 0 problems). Published: GitHub Actions run on main @ 00c1336 passed and published the site.
 
 ## 2026-12-09 — Simpler flashcards; choose today's tasks in any order
 
