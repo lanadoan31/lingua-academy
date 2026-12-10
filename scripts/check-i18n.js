@@ -12,7 +12,7 @@ const fam = {
   'cstat.': ['none','provisional','developing','mastered','selfOnly'], 'focus.': ['new','listening','reading','writing','speaking','review'],
   'goal.': ['everyday','travel','abroad','work','academic','delf'], 'mod.': ['grammar','vocabulary','pronunciation','reading','listening','writing','speaking','mistakes','delf','preferences','study'],
   'modintro.': ['pronunciation','reading','listening','writing','speaking'], 'pos.': ['interjection','expression','adverb','adjective','noun','title'],
-  'rate.': ['1','3'], 'ready.': ['1','2','3','4','5','6','7'], 'speak.': ['clear','practice'],
+  'ready.': ['1','2','3','4','5','6','7'], 'speak.': ['clear','practice'],
   'status.': ['notstarted','inprogress','completed','mastered','revision','unavailable','partial','available'], 'tag.': ['checkpoint','milestone'],
   'vstate.': ['new','due','learning','review','mastered'], 'onb.lvlsub.': ['pre-a1','a1','a2','b1','b2','unsure'], 'delf.link': ['1','2','3'],
   'pron.': ['alphabet','oral','nasal','r','yu','openclosed','silent','liaison','elision','enchainement','rhythm','intonation','connected'],

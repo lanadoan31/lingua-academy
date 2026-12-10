@@ -32,7 +32,7 @@ with sync_playwright() as p:
             c = pg.evaluate(CUR)
             ex = c['ex'] if c else None
             if c and c['t'] == 'flash':
-                pg.click('[data-act="flip"]'); pg.click('[data-act="rate"][data-g="3"]'); continue
+                pg.click('[data-act="flip"]'); pg.click('[data-act="nextStep"]'); continue
             elif ex and not (c['ans'] or {}).get('final'):
                 if ex['type'] == 'mcq': pg.click(f'[data-act="mcq"][data-i="{ex["answer"]}"]')
                 elif ex['type'] == 'text':

@@ -300,8 +300,8 @@ window.LINGUA_I18N = {
     "stamp.goal-4.d": "Reach your weekly goal in 4 weeks (any 4).",
     "stamp.goal-12": "Douze semaines réussies",
     "stamp.goal-12.d": "Reach your weekly goal in 12 weeks (any 12).", 'flash.mf': 'masculine or feminine (same form)', 'info.ipaFirst': 'Where a row lists several pronouns, the pronunciation shown is with the first one (elle, elles [ɛl]; on [ɔ̃]).', 'flash.show': 'Show the meaning',
-    'flash.plural': 'Plural', 'flash.how': 'Did you know this word?', 'flash.rateNote': 'Words you don’t know yet come back sooner.', 'flash.rated': 'Saved.',
-    'rate.1': 'Not yet', 'rate.3': 'I knew it',
+    'flash.plural': 'Plural', 'flash.rated': 'Saved.',
+   
     'pos.interjection': 'interjection', 'pos.expression': 'expression', 'pos.adverb': 'adverb', 'pos.adjective': 'adjective', 'pos.noun': 'noun', 'pos.title': 'title (form of address)',
     'ex.options': 'Answer options', 'ex.yourAnswer': 'Your answer', 'ex.accents': 'French characters', 'ex.insert': 'Insert {c}', 'ex.check': 'Check',
     'ex.orderHelp': 'Tap the words in the right order. Tap a word in your sentence to remove it.', 'ex.yourSentence': 'Your sentence', 'ex.tapWords': 'Tap words below…',
@@ -634,8 +634,8 @@ window.LINGUA_I18N = {
     "stamp.goal-4.d": "Đạt mục tiêu tuần trong 4 tuần (bất kỳ).",
     "stamp.goal-12": "Douze semaines réussies",
     "stamp.goal-12.d": "Đạt mục tiêu tuần trong 12 tuần (bất kỳ).", 'flash.mf': 'giống đực hoặc giống cái (cùng một dạng)', 'info.ipaFirst': 'Khi một dòng ghi nhiều đại từ, cách đọc ghi theo đại từ đầu tiên (elle, elles [ɛl]; on [ɔ̃]).', 'flash.show': 'Xem nghĩa',
-    'flash.plural': 'Số nhiều', 'flash.how': 'Bạn có nhớ từ này không?', 'flash.rateNote': 'Từ bạn chưa nhớ sẽ quay lại sớm hơn.', 'flash.rated': 'Đã lưu.',
-    'rate.1': 'Chưa nhớ', 'rate.3': 'Đã nhớ',
+    'flash.plural': 'Số nhiều', 'flash.rated': 'Đã lưu.',
+   
     'pos.interjection': 'thán từ', 'pos.expression': 'thành ngữ, cách nói', 'pos.adverb': 'trạng từ', 'pos.adjective': 'tính từ', 'pos.noun': 'danh từ', 'pos.title': 'danh xưng',
     'ex.options': 'Các lựa chọn', 'ex.yourAnswer': 'Câu trả lời của bạn', 'ex.accents': 'Ký tự tiếng Pháp', 'ex.insert': 'Chèn {c}', 'ex.check': 'Kiểm tra',
     'ex.orderHelp': 'Chạm vào các từ theo đúng thứ tự. Chạm vào một từ trong câu của bạn để bỏ nó ra.', 'ex.yourSentence': 'Câu của bạn', 'ex.tapWords': 'Chạm vào các từ bên dưới…',

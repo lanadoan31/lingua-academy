@@ -12,6 +12,12 @@
 
 ## History (newest first)
 
+## 2026-12-10 — « Back » always works; flashcards without self-rating
+
+- « Back » is never disabled: one step back; from the first step of an activity, the last step of the previous activity in the session; from the very first step, out of the lesson like « Save and exit » (saved, « Resume » on Today).
+- Flashcards: the owner found even two answers inconvenient. Now only « Show the meaning », then « Back » / « Continue »; continuing records the card as FSRS Good (`actions.flashDone`). Focus after the flip goes to « Continue ». Strings `flash.how`, `flash.rateNote`, `rate.*` and the `.rate` styles removed.
+- Tests updated: every script now continues after the flip; flow.py checks no rating buttons and that continuing records the card; rewards.py checks « Back » on the first step and across activities.
+
 ## 2026-12-09 — Simpler flashcards; choose today's tasks in any order
 
 - Flashcards: the four ratings with intervals (Again/Hard/Good/Easy, « < 1 h · 4 d… ») are replaced by two answers, « Not yet » (FSRS Again: the card comes back in the session) and « I knew it » (FSRS Good). No engine or data change. `check-i18n` expects `rate.1`/`rate.3` only.

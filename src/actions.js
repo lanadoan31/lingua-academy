@@ -106,7 +106,7 @@
       else return this.exitPlayer();
       A.persistP(); render(); A.focusMain();
     },
-    nextStep() { A.recStop(); if (window.speechSynthesis) speechSynthesis.cancel(); A.nextStep(); },
+    nextStep() { A.recStop(); if (window.speechSynthesis) speechSynthesis.cancel(); const d = cur(); if (d && d.t === 'flash') this.flashDone(d); A.nextStep(); },
     skipStep() { ans(cur()).skipped = true; A.nextStep(); },
 
     // ---------- Audio & recording ----------
@@ -115,23 +115,23 @@
     recStop() { A.recStop(); },
 
     // ---------- Flashcards ----------
-    // After the flip, focus goes to the ratings (it would otherwise fall back to the page, far from the card).
-    // Deferred: moved during the Enter keystroke, the focus would let the same keystroke press « Not yet ».
+    // After the flip, focus goes to « Continue » (it would otherwise fall back to the page, far from the card).
+    // Deferred: moved during the Enter keystroke, the focus would let the same keystroke press « Continue ».
     // One animation frame later as well: a step change queues focusMain() for the next frame, and on a slow device it
     // could otherwise run after this and take the focus back (seen on the GitHub Actions runner, 2026-12-10).
-    flip() { ans(cur()).flipped = true; A.persistP(); render(); requestAnimationFrame(() => setTimeout(() => { const r = document.querySelector('[data-act="rate"]'); if (r && !r.contains(document.activeElement)) r.focus(); }, 0)); },
-    rate(el) {
-      const d = cur(), g = +el.dataset.g, a = ans(d);
-      if (a.rated) return;
+    flip() { ans(cur()).flipped = true; A.persistP(); render(); requestAnimationFrame(() => setTimeout(() => { const r = document.querySelector('[data-act="nextStep"]'); if (r && !r.contains(document.activeElement)) r.focus(); }, 0)); },
+    // A flipped flashcard is recorded when the learner continues: FSRS « Good », no question asked (owner, 2026-12-10).
+    flashDone(d) {
+      const a = ans(d);
+      if (a.rated || !a.flipped) return;
       const prev = S().cards[d.card];
-      const next = E.fsrsReview(prev && prev.reps ? prev : null, g, Date.now());
+      const next = E.fsrsReview(prev && prev.reps ? prev : null, 3, Date.now());
       if (prev && prev.data) next.data = prev.data;
       S().cards[d.card] = next;
-      a.rated = g;
-      A.logEvent('review', { card: d.card, rating: g });
-      if (g === 1 && (d.n || 0) < 2) A.P.steps.push({ t: 'flash', card: d.card, learn: d.learn, n: (d.n || 0) + 1 });
-      A.nextStep();
+      a.rated = 3;
+      A.logEvent('review', { card: d.card, rating: 3 });
     },
+
 
     // ---------- Exercises ----------
     mcq(el) { const d = cur(); if (ans(d).final) return; A.submit(d, +el.dataset.i); },

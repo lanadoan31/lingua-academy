@@ -111,7 +111,7 @@ with sync_playwright() as p:
                     overflow(pg, f'{ui}/{scheme}/{w} player step {k}')
                     c = pg.evaluate(CUR)
                     if not c: break
-                    if c['t'] == 'flash': pg.click('[data-act="flip"]'); overflow(pg, f'{ui}/{scheme}/{w} flashcard back'); pg.click('[data-act="rate"][data-g="3"]'); continue
+                    if c['t'] == 'flash': pg.click('[data-act="flip"]'); overflow(pg, f'{ui}/{scheme}/{w} flashcard back'); pg.click('[data-act="nextStep"]'); continue
                     if c['ex'] and not (c['ans'] or {}).get('final'):
                         answer(pg, c['ex'], False); overflow(pg, f'{ui}/{scheme}/{w} feedback {k}')
                         if pg.locator('[data-act="nextStep"]').is_disabled(): answer(pg, c['ex'], True)
@@ -128,7 +128,7 @@ with sync_playwright() as p:
             if pg.locator('.reading').count(): overflow(pg, f'reading text at {int(scale * 100)} %'); break
             c = pg.evaluate(CUR)
             if not c: break
-            if c['t'] == 'flash': pg.click('[data-act="flip"]'); pg.click('[data-act="rate"][data-g="3"]'); continue
+            if c['t'] == 'flash': pg.click('[data-act="flip"]'); pg.click('[data-act="nextStep"]'); continue
             if c['ex'] and not (c['ans'] or {}).get('final'): answer(pg, c['ex'], True)
             pg.click('[data-act="nextStep"]')
         else: problems.append(f'no reading step found at scale {scale}')

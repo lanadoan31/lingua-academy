@@ -32,7 +32,7 @@ def lesson_texts(pg, day):
         if c['t'] == 'flash':
             pg.click('[data-act="flip"]')
             if 'flash' not in out: out['flash'] = pg.inner_text('.flash')
-            pg.click('[data-act="rate"][data-g="3"]'); continue
+            pg.click('[data-act="nextStep"]'); continue
         if c['kind'] == 'reading' and 'note' not in out:
             ann = pg.locator('.ann').first
             if ann.count(): ann.click(); out['note'] = pg.inner_text('.ann-panel')

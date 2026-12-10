@@ -46,7 +46,7 @@
   }
   function canAdvance(desc) {
     const a = A.P.ans[dkey(desc)] || {};
-    if (desc.t === 'flash') return !!a.rated;
+    if (desc.t === 'flash') return !!(a.flipped || a.rated);
     if (desc.t === 'summary') return true;
     const s = STEP[desc.id].step;
     if (s.kind === 'ex') return !!a.final;
@@ -123,11 +123,8 @@
     if (v.conj) out += `<p class="small muted" style="margin-top:.6rem">${h(tx(v.conj))}</p>`;
     if (v.note) out += `<p class="small" style="margin-top:.6rem">${h(tx(v.note))}</p>`;
     out += `</div>`;
-    if (a.rated) return out + `<p class="muted" style="margin-top:1rem" role="status">${t('flash.rated')}</p>`;
-    // Two plain answers (owner decision 2026-12-09): « Not yet » = FSRS Again (comes back soon), « I knew it » = Good.
-    out += `<p style="margin-top:1.2rem;margin-bottom:.3rem">${t('flash.how')}</p><div class="rate">` +
-      `<button class="btn" data-act="rate" data-g="1">${t('rate.1')}</button><button class="btn primary" data-act="rate" data-g="3">${t('rate.3')}</button></div>` +
-      `<p class="small muted" style="margin-top:.5rem">${t('flash.rateNote')}</p>`;
+    // No self-rating (owner decision 2026-12-10): after the meaning, « Continue » moves on and the card is scheduled
+    // as known (FSRS Good) — see actions.nextStep.
     return out;
   }
 

@@ -61,7 +61,7 @@ with sync_playwright() as p:
             if c['t'] == 'flash':
                 pg.click('[data-act="flip"]')
                 if 'flash' not in seen: scan(pg, scheme + ' flashcard back'); seen.add('flash')
-                pg.click('[data-act="rate"][data-g="3"]'); continue
+                pg.click('[data-act="nextStep"]'); continue
             ex = c['ex']
             if ex and not (c['ans'] or {}).get('final'):
                 answer(pg, ex, False)
@@ -95,8 +95,8 @@ with sync_playwright() as p:
           return { t: d.t, ex: ref && ref.step.ex ? ref.step.ex : null, final: !!(P.ans[A.dkey(d)] || {}).final }; }""")
         if c['t'] == 'flash':
             tab_to(pg, '[data-act="flip"]'); pg.keyboard.press('Enter')
-            pg.wait_for_function("document.activeElement && document.activeElement.dataset.act === 'rate'")  # the app moves focus to the ratings
-            tab_to(pg, '[data-act="rate"][data-g="3"]'); pg.keyboard.press('Space'); settle(pg); continue
+            pg.wait_for_function("document.activeElement && document.activeElement.dataset.act === 'nextStep'")  # the app moves focus to « Continue »
+            pg.keyboard.press('Space'); settle(pg); continue
         if c['ex'] and not c['final']:
             ex = c['ex']
             if ex['type'] == 'mcq': tab_to(pg, f'[data-act="mcq"][data-i="{ex["answer"]}"]'); pg.keyboard.press('Enter')

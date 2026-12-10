@@ -21,7 +21,7 @@ with sync_playwright() as p:
     for _ in range(8): a.click('[data-act="onbNext"]')
     a.click('[data-act="onbFinish"]'); a.click('[data-act="startPlan"]')
     a.wait_for_function('() => window.__LA.P && window.__LA.P.steps')
-    for _ in range(3): a.click('[data-act="flip"]'); a.click('[data-act="rate"][data-g="3"]')
+    for _ in range(3): a.click('[data-act="flip"]'); a.click('[data-act="nextStep"]')
     a.click('[data-act="exitPlayer"]')
     a.goto(URL + '#preferences')
     with a.expect_download() as dl: a.click('[data-act="exportProgress"]')

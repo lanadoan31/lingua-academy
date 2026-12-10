@@ -30,7 +30,7 @@ def play(pg, right):
         if pg.locator('[data-act="closePlayer"]').count(): return
         c = pg.evaluate(CUR); ex = c['ex'] if c else None
         if c and c['t'] == 'flash':
-            pg.click('[data-act="flip"]'); pg.click('[data-act="rate"][data-g="3"]'); continue
+            pg.click('[data-act="flip"]'); pg.click('[data-act="nextStep"]'); continue
         if ex and not (c['ans'] or {}).get('final'):
             answer(pg, ex, right(c['id']) if callable(right) else right)
             for _ in range(4):  # after a wrong first answer, finish the item the way a learner would
