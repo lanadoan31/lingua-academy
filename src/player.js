@@ -46,7 +46,7 @@
   }
   function canAdvance(desc) {
     const a = A.P.ans[dkey(desc)] || {};
-    if (desc.t === 'flash') return !!(a.flipped || a.rated);
+    if (desc.t === 'flash') return true; // « Continue » is always available (owner, 2026-12-10)
     if (desc.t === 'summary') return true;
     const s = STEP[desc.id].step;
     if (s.kind === 'ex') return !!a.final;
@@ -80,7 +80,9 @@
   function infoView(s) {
     return `<h1 style="font-size:1.8rem">${h(tx(s.heading))}</h1>` + s.blocks.map(block).join('');
   }
-  const cellFr = x => typeof x === 'string' ? `<span class="fr-cell" lang="fr">${frt(x)}</span>` : h(tx(x));
+  // Table cells: a plain string is French (with a listen button); an {en, vi} object is an explanation.
+  // Each cell is its own <td> (before 2026-12-10 the cells were not wrapped, so tables collapsed into one line).
+  const cellFr = x => typeof x === 'string' ? `<td lang="fr"><span class="fr-cell">${frt(x)}</span>${A.sayMini(x)}</td>` : `<td>${h(tx(x))}</td>`;
   function block(b) {
     switch (b.t) {
       case 'objective': return `<p class="objective">${h(tx(b.text))}</p>`;
@@ -92,7 +94,7 @@
       case 'conj': return `<h3 lang="fr" class="fr">${h(b.verb)}</h3><div class="scroll-x"><table class="conj"><thead><tr><th>${t('info.form')}</th><th>${t('info.ipa')}</th><th>${t('info.meaning')}</th><th><span class="sr">${t('audio.play')}</span></th></tr></thead><tbody>${b.rows.map(r => `<tr><td lang="fr">${frt(r[0])}</td><td class="ipa">[${h(r[1])}]</td><td>${h(tx(r[2]))}</td><td>${audioBtns(r[0], { noSlow: true, label: t('audio.listen') })}</td></tr>`).join('')}</tbody></table></div>${b.rows.some(r => / \/ /.test(r[0]) && !/·/.test(r[1])) ? `<p class="small muted">${t('info.ipaFirst')}</p>` : '<br>'}`;
       case 'patterns': return `<div class="scroll-x"><table><thead><tr><th>${t('info.pattern')}</th><th>${t('info.register')}</th><th>${t('info.meaning')}</th></tr></thead><tbody>${b.rows.map(r => `<tr><td lang="fr" class="fr-cell">${frt(r[0])}<br>${audioBtns(r[0], { noSlow: true, label: t('audio.listen') })}</td><td>${h(tx(r[1]))}</td><td>${h(tx(r[2]))}</td></tr>`).join('')}</tbody></table></div><br>`;
       case 'examples': return `<div class="scroll-x"><table><tbody>${b.rows.map(r => `<tr><td lang="fr" class="fr-cell">${frt(r[0])}</td><td>${h(tx(r[1]))}</td><td>${audioBtns(r[0], { noSlow: true, label: t('audio.listen') })}</td></tr>`).join('')}</tbody></table></div><br>`;
-      case 'mistakes': return `<div class="scroll-x"><table><thead><tr><th>${t('info.wrong')}</th><th>${t('info.right')}</th><th>${t('info.why')}</th></tr></thead><tbody>${b.rows.map(r => `<tr><td lang="fr"><span class="wrong">${frt(r[0])}</span></td><td lang="fr" class="right fr-cell">${frt(r[1])}</td><td>${h(tx(r[2]))}</td></tr>`).join('')}</tbody></table></div><br>`;
+      case 'mistakes': return `<div class="scroll-x"><table><thead><tr><th>${t('info.wrong')}</th><th>${t('info.right')}</th><th>${t('info.why')}</th></tr></thead><tbody>${b.rows.map(r => `<tr><td lang="fr"><span class="wrong">${frt(r[0])}</span></td><td lang="fr" class="right"><span class="fr-cell">${frt(r[1])}</span>${A.sayMini(r[1])}</td><td>${h(tx(r[2]))}</td></tr>`).join('')}</tbody></table></div><br>`;
       case 'say': return `<div>${b.items.map(i => `<div class="rep-item"><div><span class="fr" lang="fr">${frt(i[0])}</span> <span class="ipa">[${h(i[1])}]</span></div>${audioBtns(i[0])}</div>`).join('')}</div><br>`;
       case 'reveal': return b.rows.map(r => `<details class="card"><summary>${h(tx(r[0]))}</summary><p class="fr" lang="fr" style="margin:.6rem 0 0;font-size:1.2rem">${frt(r[1])}</p>${audioBtns(r[1])}</details>`).join('');
     }

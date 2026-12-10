@@ -605,6 +605,13 @@ a.hub-card:active { background: var(--sage); }
 :root:lang(vi) .small { line-height: 1.7; }
 :lang(vi) { font-variant-ligatures: normal; }
 
+/* Listen button beside French words and examples in grammar tables (2026-12-10). */
+.say-mini { min-width: 36px; min-height: 36px; padding: 0; margin-left: .4rem; vertical-align: middle; border-radius: 50%; }
+.say-mini .ico { width: 16px; height: 16px; }
+@media (pointer: coarse) { .say-mini { min-width: 44px; min-height: 44px; } }
+.p-body td { vertical-align: middle; }
+.p-body td .fr-cell + .say-mini { flex: none; }
+
 </style>
 </head>
 <body>
@@ -932,7 +939,7 @@ window.LINGUA_I18N = {
     'write.saved': 'Saved to your writing history (self-assessed).', 'write.history': 'Your writing', 'write.noHistory': 'Texts you write in lessons are kept here.',
     'speak.yourAnswer': 'Your answer', 'speak.reference': 'Show a reference answer', 'speak.self': 'How did it go?', 'speak.selfNote': 'This is your own judgement and is recorded as a self-assessment.',
     'speak.clear': 'I could say it clearly', 'speak.practice': 'I need more practice', 'speak.history': 'Your speaking practice', 'speak.noHistory': 'Speaking tasks you complete are listed here.',
-    'audio.off': 'Audio off', 'audio.play': 'Listen', 'audio.listen': 'Listen', 'audio.slow': 'Slowly', 'audio.playAll': 'Play the dialogue', 'audio.example': 'Listen to the example',
+    'audio.off': 'Audio off', 'audio.play': 'Listen', 'audio.listen': 'Listen', 'audio.listenTo': 'Listen: {w}', 'audio.slow': 'Slowly', 'audio.playAll': 'Play the dialogue', 'audio.example': 'Listen to the example',
     'audio.loading': 'Looking for a French voice on this device…', 'audio.noFrench': 'No French voice is installed on this device, so audio is off. Add a French voice in your system’s speech settings.',
     'audio.unsupported': 'Speech playback is not supported in this browser.', 'audio.synthetic': 'Audio uses your device’s synthetic French voice.',
     'audio.status': 'Audio on this device', 'audio.using': 'French voice: {name} ({lang}). This is a synthetic voice.',
@@ -1266,7 +1273,7 @@ window.LINGUA_I18N = {
     'write.saved': 'Đã lưu vào lịch sử bài viết (tự đánh giá).', 'write.history': 'Bài viết của bạn', 'write.noHistory': 'Bài viết trong các bài học sẽ được lưu ở đây.',
     'speak.yourAnswer': 'Câu trả lời của bạn', 'speak.reference': 'Xem câu trả lời tham khảo', 'speak.self': 'Bạn làm thế nào?', 'speak.selfNote': 'Đây là đánh giá của chính bạn và được ghi là tự đánh giá.',
     'speak.clear': 'Tôi nói được rõ ràng', 'speak.practice': 'Tôi cần luyện thêm', 'speak.history': 'Luyện nói của bạn', 'speak.noHistory': 'Các bài nói bạn hoàn thành sẽ được liệt kê ở đây.',
-    'audio.off': 'Không có âm thanh', 'audio.play': 'Nghe', 'audio.listen': 'Nghe', 'audio.slow': 'Chậm', 'audio.playAll': 'Phát hội thoại', 'audio.example': 'Nghe ví dụ',
+    'audio.off': 'Không có âm thanh', 'audio.play': 'Nghe', 'audio.listen': 'Nghe', 'audio.listenTo': 'Nghe: {w}', 'audio.slow': 'Chậm', 'audio.playAll': 'Phát hội thoại', 'audio.example': 'Nghe ví dụ',
     'audio.loading': 'Đang tìm giọng tiếng Pháp trên thiết bị…', 'audio.noFrench': 'Thiết bị chưa cài giọng tiếng Pháp nên âm thanh đang tắt. Hãy thêm giọng tiếng Pháp trong cài đặt giọng nói của hệ thống.',
     'audio.unsupported': 'Trình duyệt này không hỗ trợ phát giọng nói.', 'audio.synthetic': 'Âm thanh dùng giọng tiếng Pháp tổng hợp của thiết bị.',
     'audio.status': 'Âm thanh trên thiết bị', 'audio.using': 'Giọng tiếng Pháp: {name} ({lang}). Đây là giọng tổng hợp.',
@@ -2154,6 +2161,13 @@ window.LINGUA_STAMP_ART = {
       (opts.noSlow ? '' : `<button class="btn small ghost" data-act="say" data-a="${id}" data-slow="1">${t('audio.slow')}</button>`) + `</span>`;
   }
 
+  // Small « listen » button next to a French word or example in grammar tables (owner request 2026-12-10).
+  function sayMini(text) {
+    if (!AU.voice || !text) return '';
+    const id = 'a' + (++audioSeq); audioRef.set(id, text);
+    return `<button class="btn small say-mini" data-act="say" data-a="${id}" aria-label="${h(t('audio.listenTo', { w: text }))}" title="${h(t('audio.listen'))}">${icon('play')}</button>`;
+  }
+
   // ---------------- Recording (MediaRecorder) ----------------
   const REC = { ok: !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder), active: null, rec: null, urls: {}, error: null };
   async function recStart(key) {
@@ -2475,7 +2489,7 @@ window.LINGUA_STAMP_ART = {
     get S() { return S; }, set S(v) { S = v; }, get P() { return P; }, set P(v) { P = v; }, get onb() { return onb; }, set onb(v) { onb = v; },
     get route() { return route; }, set route(v) { route = v; }, ui$, C, E, M, DAYS, STEP, ACT, VOCAB, LEVELS, LEVEL_LABEL, TOTAL_SESSIONS, AU, REC,
     get storageOK() { return storageOK; }, save, blank, uid, logEvent, t, tu, tx, h, frt, now, today, fmtMin, fmtDate, fmtDue, icon, audioBtns, audioRef, speak, pickVoice,
-    recStart, recStop, recUI, startWeek, stampFrame, ART, checkRewards, rewardsBaseline, dismissCelebration, studyDaySet, weekGoal, rewardsCtx, rewardsOf, cardsDue, openMistakes, getPlan, position, taskTitle, dkey, buildSteps, startPlayer, persistP, curItem, makeExtension, extSession,
+    recStart, recStop, recUI, sayMini, startWeek, stampFrame, ART, checkRewards, rewardsBaseline, dismissCelebration, studyDaySet, weekGoal, rewardsCtx, rewardsOf, cardsDue, openMistakes, getPlan, position, taskTitle, dkey, buildSteps, startPlayer, persistP, curItem, makeExtension, extSession,
     nextStep, focusMain, recordAttempt, correctText, optText, submit, exLang, uiLang,
   };
   function render() { if (window.__LA.render) window.__LA.render(); }
@@ -2531,7 +2545,7 @@ window.LINGUA_STAMP_ART = {
   }
   function canAdvance(desc) {
     const a = A.P.ans[dkey(desc)] || {};
-    if (desc.t === 'flash') return !!(a.flipped || a.rated);
+    if (desc.t === 'flash') return true; // « Continue » is always available (owner, 2026-12-10)
     if (desc.t === 'summary') return true;
     const s = STEP[desc.id].step;
     if (s.kind === 'ex') return !!a.final;
@@ -2565,7 +2579,9 @@ window.LINGUA_STAMP_ART = {
   function infoView(s) {
     return `<h1 style="font-size:1.8rem">${h(tx(s.heading))}</h1>` + s.blocks.map(block).join('');
   }
-  const cellFr = x => typeof x === 'string' ? `<span class="fr-cell" lang="fr">${frt(x)}</span>` : h(tx(x));
+  // Table cells: a plain string is French (with a listen button); an {en, vi} object is an explanation.
+  // Each cell is its own <td> (before 2026-12-10 the cells were not wrapped, so tables collapsed into one line).
+  const cellFr = x => typeof x === 'string' ? `<td lang="fr"><span class="fr-cell">${frt(x)}</span>${A.sayMini(x)}</td>` : `<td>${h(tx(x))}</td>`;
   function block(b) {
     switch (b.t) {
       case 'objective': return `<p class="objective">${h(tx(b.text))}</p>`;
@@ -2577,7 +2593,7 @@ window.LINGUA_STAMP_ART = {
       case 'conj': return `<h3 lang="fr" class="fr">${h(b.verb)}</h3><div class="scroll-x"><table class="conj"><thead><tr><th>${t('info.form')}</th><th>${t('info.ipa')}</th><th>${t('info.meaning')}</th><th><span class="sr">${t('audio.play')}</span></th></tr></thead><tbody>${b.rows.map(r => `<tr><td lang="fr">${frt(r[0])}</td><td class="ipa">[${h(r[1])}]</td><td>${h(tx(r[2]))}</td><td>${audioBtns(r[0], { noSlow: true, label: t('audio.listen') })}</td></tr>`).join('')}</tbody></table></div>${b.rows.some(r => / \/ /.test(r[0]) && !/·/.test(r[1])) ? `<p class="small muted">${t('info.ipaFirst')}</p>` : '<br>'}`;
       case 'patterns': return `<div class="scroll-x"><table><thead><tr><th>${t('info.pattern')}</th><th>${t('info.register')}</th><th>${t('info.meaning')}</th></tr></thead><tbody>${b.rows.map(r => `<tr><td lang="fr" class="fr-cell">${frt(r[0])}<br>${audioBtns(r[0], { noSlow: true, label: t('audio.listen') })}</td><td>${h(tx(r[1]))}</td><td>${h(tx(r[2]))}</td></tr>`).join('')}</tbody></table></div><br>`;
       case 'examples': return `<div class="scroll-x"><table><tbody>${b.rows.map(r => `<tr><td lang="fr" class="fr-cell">${frt(r[0])}</td><td>${h(tx(r[1]))}</td><td>${audioBtns(r[0], { noSlow: true, label: t('audio.listen') })}</td></tr>`).join('')}</tbody></table></div><br>`;
-      case 'mistakes': return `<div class="scroll-x"><table><thead><tr><th>${t('info.wrong')}</th><th>${t('info.right')}</th><th>${t('info.why')}</th></tr></thead><tbody>${b.rows.map(r => `<tr><td lang="fr"><span class="wrong">${frt(r[0])}</span></td><td lang="fr" class="right fr-cell">${frt(r[1])}</td><td>${h(tx(r[2]))}</td></tr>`).join('')}</tbody></table></div><br>`;
+      case 'mistakes': return `<div class="scroll-x"><table><thead><tr><th>${t('info.wrong')}</th><th>${t('info.right')}</th><th>${t('info.why')}</th></tr></thead><tbody>${b.rows.map(r => `<tr><td lang="fr"><span class="wrong">${frt(r[0])}</span></td><td lang="fr" class="right"><span class="fr-cell">${frt(r[1])}</span>${A.sayMini(r[1])}</td><td>${h(tx(r[2]))}</td></tr>`).join('')}</tbody></table></div><br>`;
       case 'say': return `<div>${b.items.map(i => `<div class="rep-item"><div><span class="fr" lang="fr">${frt(i[0])}</span> <span class="ipa">[${h(i[1])}]</span></div>${audioBtns(i[0])}</div>`).join('')}</div><br>`;
       case 'reveal': return b.rows.map(r => `<details class="card"><summary>${h(tx(r[0]))}</summary><p class="fr" lang="fr" style="margin:.6rem 0 0;font-size:1.2rem">${frt(r[1])}</p>${audioBtns(r[1])}</details>`).join('');
     }
@@ -3635,16 +3651,18 @@ window.LINGUA_STAMP_ART = {
     // One animation frame later as well: a step change queues focusMain() for the next frame, and on a slow device it
     // could otherwise run after this and take the focus back (seen on the GitHub Actions runner, 2026-12-10).
     flip() { ans(cur()).flipped = true; A.persistP(); render(); requestAnimationFrame(() => setTimeout(() => { const r = document.querySelector('[data-act="nextStep"]'); if (r && !r.contains(document.activeElement)) r.focus(); }, 0)); },
-    // A flipped flashcard is recorded when the learner continues: FSRS « Good », no question asked (owner, 2026-12-10).
+    // A flashcard is recorded when the learner continues, no question asked (owner, 2026-12-10): meaning seen = FSRS
+    // « Good »; continued without looking = « Again », so the word comes back soon instead of being marked known.
     flashDone(d) {
       const a = ans(d);
-      if (a.rated || !a.flipped) return;
+      if (a.rated) return;
+      const g = a.flipped ? 3 : 1;
       const prev = S().cards[d.card];
-      const next = E.fsrsReview(prev && prev.reps ? prev : null, 3, Date.now());
+      const next = E.fsrsReview(prev && prev.reps ? prev : null, g, Date.now());
       if (prev && prev.data) next.data = prev.data;
       S().cards[d.card] = next;
-      a.rated = 3;
-      A.logEvent('review', { card: d.card, rating: 3 });
+      a.rated = g;
+      A.logEvent('review', { card: d.card, rating: g });
     },
 
 

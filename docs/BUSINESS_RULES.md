@@ -44,7 +44,7 @@ Every rule the product follows, where it is enforced, and how it is tested. Sour
 
 ## 5. Spaced repetition
 
-- FSRS-4.5 with default parameters and 90% target retention; failed cards relearn after 5 minutes (`engine.fsrsReview`). No self-rating (owner decision 2026-12-10): after « Show the meaning », only « Back » and « Continue »; continuing records the card as known (FSRS Good). Mistakes in exercises still go to the Mistake Notebook. Trade-off accepted by the owner: a word the learner did not know is not brought back sooner by the flashcard itself.
+- FSRS-4.5 with default parameters and 90% target retention; failed cards relearn after 5 minutes (`engine.fsrsReview`). No self-rating (owner decision 2026-12-10): only « Back » and « Continue », always available; « Show the meaning » is optional. Continuing after seeing the meaning records the card as known (FSRS Good); continuing without looking records « Again », so the word comes back soon. Mistakes in exercises still go to the Mistake Notebook. Trade-off accepted by the owner: a word the learner did not know is not brought back sooner by the flashcard itself.
 - New words enter the deck when their lesson’s vocabulary activity is studied; words saved from reading annotations join as well.
 
 ## 6. DELF B2 (internal targets; official facts unverified)

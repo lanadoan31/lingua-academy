@@ -594,3 +594,10 @@ a.hub-card:active { background: var(--sage); }
 /* Small text: stacked marks (Ệ, Ở…) render about 2 px taller on some Linux font rasterisers (GitHub Actions runner, 2026-12-03). */
 :root:lang(vi) .small { line-height: 1.7; }
 :lang(vi) { font-variant-ligatures: normal; }
+
+/* Listen button beside French words and examples in grammar tables (2026-12-10). */
+.say-mini { min-width: 36px; min-height: 36px; padding: 0; margin-left: .4rem; vertical-align: middle; border-radius: 50%; }
+.say-mini .ico { width: 16px; height: 16px; }
+@media (pointer: coarse) { .say-mini { min-width: 44px; min-height: 44px; } }
+.p-body td { vertical-align: middle; }
+.p-body td .fr-cell + .say-mini { flex: none; }

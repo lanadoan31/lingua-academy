@@ -117,6 +117,13 @@
       (opts.noSlow ? '' : `<button class="btn small ghost" data-act="say" data-a="${id}" data-slow="1">${t('audio.slow')}</button>`) + `</span>`;
   }
 
+  // Small « listen » button next to a French word or example in grammar tables (owner request 2026-12-10).
+  function sayMini(text) {
+    if (!AU.voice || !text) return '';
+    const id = 'a' + (++audioSeq); audioRef.set(id, text);
+    return `<button class="btn small say-mini" data-act="say" data-a="${id}" aria-label="${h(t('audio.listenTo', { w: text }))}" title="${h(t('audio.listen'))}">${icon('play')}</button>`;
+  }
+
   // ---------------- Recording (MediaRecorder) ----------------
   const REC = { ok: !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder), active: null, rec: null, urls: {}, error: null };
   async function recStart(key) {
@@ -438,7 +445,7 @@
     get S() { return S; }, set S(v) { S = v; }, get P() { return P; }, set P(v) { P = v; }, get onb() { return onb; }, set onb(v) { onb = v; },
     get route() { return route; }, set route(v) { route = v; }, ui$, C, E, M, DAYS, STEP, ACT, VOCAB, LEVELS, LEVEL_LABEL, TOTAL_SESSIONS, AU, REC,
     get storageOK() { return storageOK; }, save, blank, uid, logEvent, t, tu, tx, h, frt, now, today, fmtMin, fmtDate, fmtDue, icon, audioBtns, audioRef, speak, pickVoice,
-    recStart, recStop, recUI, startWeek, stampFrame, ART, checkRewards, rewardsBaseline, dismissCelebration, studyDaySet, weekGoal, rewardsCtx, rewardsOf, cardsDue, openMistakes, getPlan, position, taskTitle, dkey, buildSteps, startPlayer, persistP, curItem, makeExtension, extSession,
+    recStart, recStop, recUI, sayMini, startWeek, stampFrame, ART, checkRewards, rewardsBaseline, dismissCelebration, studyDaySet, weekGoal, rewardsCtx, rewardsOf, cardsDue, openMistakes, getPlan, position, taskTitle, dkey, buildSteps, startPlayer, persistP, curItem, makeExtension, extSession,
     nextStep, focusMain, recordAttempt, correctText, optText, submit, exLang, uiLang,
   };
   function render() { if (window.__LA.render) window.__LA.render(); }

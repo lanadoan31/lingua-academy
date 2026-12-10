@@ -12,6 +12,12 @@
 
 ## History (newest first)
 
+## 2026-12-10 — Flashcard « Continue » always available; grammar tables fixed, with listen buttons
+
+- Flashcards: « Continue » works before « Show the meaning »; continuing without looking records FSRS Again (comes back soon), after looking Good.
+- Bug fix: `table` blocks (333 in the course) rendered their cells without `<td>`, so every table collapsed into one line of text. Each cell is now a proper cell.
+- Listen buttons (owner request): every French cell in grammar tables and every « Say this » form in « Common mistakes » has a small listen button (device voice), like the examples, patterns and conjugation tables already had. Inline French words inside English sentences are not yet marked in the content, so they have no button (see TASKS).
+
 ## 2026-12-10 — « Back » always works; flashcards without self-rating
 
 - « Back » is never disabled: one step back; from the first step of an activity, the last step of the previous activity in the session; from the very first step, out of the lesson like « Save and exit » (saved, « Resume » on Today).

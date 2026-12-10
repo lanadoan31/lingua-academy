@@ -29,6 +29,14 @@ def run(width, height, shots):
             main = pg.locator('main')
             if pg.locator('[data-act="closePlayer"]').count():
                 break
+            if pg.locator('.flash').count() and 'skipflip' not in seen and pg.locator('[data-act="flip"]').count():
+                # « Continue » works before the meaning is shown; the word is recorded as not yet known (Again).
+                assert not pg.locator('[data-act="nextStep"]').is_disabled(), 'Continue disabled before the flip'
+                card = pg.evaluate("window.__LA.P.steps[window.__LA.P.si].card")
+                pg.click('[data-act="nextStep"]'); seen.add('skipflip')
+                c = pg.evaluate(f"window.__LA.S.cards['{card}']")
+                assert c and c['reps'] >= 1 and c['due'] - pg.evaluate('Date.now()') < 864e5, c
+                continue
             if pg.locator('[data-act="flip"]').count(): pg.click('[data-act="flip"]'); seen.add('flash')
             if pg.locator('.flash').count() and 'rate' not in seen and pg.evaluate("(() => { const P = window.__LA.P, d = P.steps[P.si]; return d.t === 'flash' && !!(P.ans[window.__LA.dkey(d)] || {}).flipped; })()"):
                 # No self-rating since 2026-12-10: only « Back » and « Continue »; continuing records the card.

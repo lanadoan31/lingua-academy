@@ -120,16 +120,18 @@
     // One animation frame later as well: a step change queues focusMain() for the next frame, and on a slow device it
     // could otherwise run after this and take the focus back (seen on the GitHub Actions runner, 2026-12-10).
     flip() { ans(cur()).flipped = true; A.persistP(); render(); requestAnimationFrame(() => setTimeout(() => { const r = document.querySelector('[data-act="nextStep"]'); if (r && !r.contains(document.activeElement)) r.focus(); }, 0)); },
-    // A flipped flashcard is recorded when the learner continues: FSRS « Good », no question asked (owner, 2026-12-10).
+    // A flashcard is recorded when the learner continues, no question asked (owner, 2026-12-10): meaning seen = FSRS
+    // « Good »; continued without looking = « Again », so the word comes back soon instead of being marked known.
     flashDone(d) {
       const a = ans(d);
-      if (a.rated || !a.flipped) return;
+      if (a.rated) return;
+      const g = a.flipped ? 3 : 1;
       const prev = S().cards[d.card];
-      const next = E.fsrsReview(prev && prev.reps ? prev : null, 3, Date.now());
+      const next = E.fsrsReview(prev && prev.reps ? prev : null, g, Date.now());
       if (prev && prev.data) next.data = prev.data;
       S().cards[d.card] = next;
-      a.rated = 3;
-      A.logEvent('review', { card: d.card, rating: 3 });
+      a.rated = g;
+      A.logEvent('review', { card: d.card, rating: g });
     },
 
 
