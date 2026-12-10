@@ -18,7 +18,7 @@
 - Bug fix: `table` blocks (333 in the course) rendered their cells without `<td>`, so every table collapsed into one line of text. Each cell is now a proper cell.
 - Listen buttons (owner request): every French cell in grammar tables and every « Say this » form in « Common mistakes » has a small listen button (device voice), like the examples, patterns and conjugation tables already had. Inline French words inside English sentences are not yet marked in the content, so they have no button (see TASKS).
 
-Tests actually run (local, final build): `npm run build` (0 errors), `npm test` (45 passed), full `npm run test:e2e` with `CHROMIUM_PATH` — exit code 0 (flow.py checks Continue before the flip records Again; week.py 0 wrong answers, a11y.py 0 violations, visual.py 0 problems).
+Tests actually run (local, final build): `npm run build` (0 errors), `npm test` (45 passed), full `npm run test:e2e` with `CHROMIUM_PATH` — exit code 0 (flow.py checks Continue before the flip records Again; week.py 0 wrong answers, a11y.py 0 violations, visual.py 0 problems). Published: GitHub Actions run on main @ 8c3bd73 passed and published the site.
 
 ## 2026-12-10 — « Back » always works; flashcards without self-rating
 
