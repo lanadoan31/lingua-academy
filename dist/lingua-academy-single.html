@@ -3630,7 +3630,9 @@ window.LINGUA_STAMP_ART = {
     // ---------- Flashcards ----------
     // After the flip, focus goes to the ratings (it would otherwise fall back to the page, far from the card).
     // Deferred: moved during the Enter keystroke, the focus would let the same keystroke press « Not yet ».
-    flip() { ans(cur()).flipped = true; A.persistP(); render(); setTimeout(() => { const r = document.querySelector('[data-act="rate"]'); if (r && !r.contains(document.activeElement)) r.focus(); }, 0); },
+    // One animation frame later as well: a step change queues focusMain() for the next frame, and on a slow device it
+    // could otherwise run after this and take the focus back (seen on the GitHub Actions runner, 2026-12-10).
+    flip() { ans(cur()).flipped = true; A.persistP(); render(); requestAnimationFrame(() => setTimeout(() => { const r = document.querySelector('[data-act="rate"]'); if (r && !r.contains(document.activeElement)) r.focus(); }, 0)); },
     rate(el) {
       const d = cur(), g = +el.dataset.g, a = ans(d);
       if (a.rated) return;
