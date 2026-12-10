@@ -18,7 +18,7 @@
 - Today's plan: every task is a button (`runTask`, any order; a finished task can be redone); « Start from the plan » still runs the remaining tasks in order. `runTask` now passes the whole task (review, mistakes and review-week tasks work too).
 - Tests: flow.py checks the two flashcard labels and that « Not yet » re-queues the card; rewards.py checks that tapping the third task starts exactly that activity.
 
-Tests actually run (local, final build): `npm run build` (0 errors), `npm test` (45 passed), full `npm run test:e2e` with `CHROMIUM_PATH` — exit code 0 (week.py 0 wrong answers, a11y.py 0 violations, visual.py 0 problems). First GitHub run (8b415b4) failed on a11y.py: on the slow runner the step-change focusMain() could take focus back after the flashcard flip; the flip now moves focus one animation frame later (a11y.py run 3× locally, plus device, visual, update, lang, rewards, flow — all exit 0).
+Tests actually run (local, final build): `npm run build` (0 errors), `npm test` (45 passed), full `npm run test:e2e` with `CHROMIUM_PATH` — exit code 0 (week.py 0 wrong answers, a11y.py 0 violations, visual.py 0 problems). First GitHub run (8b415b4) failed on a11y.py: on the slow runner the step-change focusMain() could take focus back after the flashcard flip; the flip now moves focus one animation frame later (a11y.py run 3× locally, plus device, visual, update, lang, rewards, flow — all exit 0). Published: GitHub Actions run on main @ a4e48ab passed and published the site.
 
 ## 2026-12-04 — « Le Carnet de France »: new stamp artwork and a cultural collection
 
