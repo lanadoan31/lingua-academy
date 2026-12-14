@@ -90,6 +90,7 @@ with sync_playwright() as p:
     pg.keyboard.press('Enter'); assert pg.evaluate("document.activeElement.id") == 'main', 'skip link does not reach main'
     pg.evaluate("window.__LA.startPlayer('practice', window.__LA.views.lessonQueue('fr-a1-w01-d01'))")
     pg.wait_for_function('() => window.__LA.P && window.__LA.P.steps')
+    settle(pg)  # startPlayer moves focus to main one frame later; on a slow runner that came after the first key presses (2026-12-14)
     for k in range(20):
         c = pg.evaluate("""() => { const A = window.__LA, P = A.P, d = P.steps[P.si], ref = d.id && A.STEP[d.id];
           return { t: d.t, ex: ref && ref.step.ex ? ref.step.ex : null, final: !!(P.ans[A.dkey(d)] || {}).final }; }""")
