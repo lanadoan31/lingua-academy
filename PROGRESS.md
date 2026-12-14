@@ -12,6 +12,15 @@
 
 ## History (newest first)
 
+## 2026-12-14 — « Your path to B2 »: clear level progress and estimates
+
+Owner asked for clearer progress: where the learner stands, how many words and grammar topics are left before the next level, and how long the next level and B2 will take at their pace. Owner's choices: Today card + Progress section; real pace with the plan as fallback; words « met » and « remembered »; one « what if » line.
+- **Engine** (pure): `levelPath` and `PATH` constants: the four stages from the manifest (A1 W1–12, A2 W13–24, B1 W25–40, B2 W41–52), sessions / grammar topics / words met / words remembered per stage, milestone test status, a stage complete only with its milestone at target, skipped stages before the start week, pace from the last 4 weeks (≥ 14 days of history and ≥ 3 sessions) or else the weekly study goal, cumulative estimated end dates, one what-if (≥ 2 weeks sooner). No saved-state change.
+- **Screens**: Today: « Your path to B2 » card (stage strip, sessions bar, what is left, estimated dates, pace basis, link to Progress). Progress: the full section, the what-if line, « met / remembered » explained, honesty note (estimates, not certification). en + vi strings (`path.*`), styles in the Carnet de Paris tokens (light/dark, Vietnamese line-heights, forced colours).
+- **Tests**: 6 new unit tests; new `tests/e2e/path.py` (fresh learner, mid-A2 with recent pace, Vietnamese, A2 start, 320/390/1280 px) added to `test:e2e`.
+
+Tests actually run (local): `npm run build` (0 errors; QA 0 errors, 1 known warning; i18n 811 keys), `npm test` (51 passed), `tests/e2e/path.py` alone (passed). Full `npm run test:e2e`: in progress; result to be added here. Not merged to `main`: waiting for the owner to review screenshots.
+
 ## 2026-12-10 — Flashcard « Continue » always available; grammar tables fixed, with listen buttons
 
 - Flashcards: « Continue » works before « Show the meaning »; continuing without looking records FSRS Again (comes back soon), after looking Good.

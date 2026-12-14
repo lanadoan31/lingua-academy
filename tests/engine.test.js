@@ -408,3 +408,61 @@ test('stamp artwork is safe and complete; cultural catalogue maps to real days',
     } else assert.equal(s.days.length, 0, s.id + ' draft must not be earnable');
   });
 });
+
+// ---------- Path to B2 (2026-12-14) ----------
+const PW = [];
+[['a1', 1, 4], ['a2', 5, 8]].forEach(([lv, a, b]) => { for (let w = a; w <= b; w++) PW.push({ week: w, level: lv, tag: w === b ? 'milestone' : null }); });
+const PD = PW.flatMap(w => [1, 2].map(d => ({ id: `w${w.week}d${d}`, week: w.week })));
+const PG = PD.map(d => ({ dayId: d.id, actId: d.id + '-g', week: d.week }));
+const PV = { a: 1, b: 2, c: 5, d: 8 };
+const pathIn = x => Object.assign({ weeks: PW, days: PD, grammarActs: PG, vocabWeek: PV, progress: {}, completedDays: {}, cards: {}, assessSummary: {}, startWeek: 1, weekGoal: 4, now: NOW }, x);
+
+test('path: a fresh learner has all of A1 ahead, estimated at the planned pace', () => {
+  const r = E.levelPath(pathIn());
+  assert.deepEqual(r.stages.map(s => [s.level, s.fromWeek, s.toWeek, s.milestoneWeek]), [['a1', 1, 4, 4], ['a2', 5, 8, 8]]);
+  assert.equal(r.current.level, 'a1');
+  assert.deepEqual(r.current.sessions, { done: 0, total: 8 });
+  assert.deepEqual(r.current.words, { met: 0, remembered: 0, total: 2 });
+  assert.equal(r.pace.basis, 'plan'); assert.equal(r.pace.perWeek, 4);
+  assert.equal(r.forecast.next.weeks, 2); assert.equal(r.forecast.b2.sessionsLeft, 16); assert.equal(r.forecast.b2.weeks, 4);
+  assert.equal(r.forecast.next.date, NOW + 14 * E.DAY);
+});
+test('path: a later start skips earlier stages and does not count them as work left', () => {
+  const r = E.levelPath(pathIn({ startWeek: 5 }));
+  assert.ok(r.stages[0].skipped); assert.equal(r.stages[0].sessions.total, 0);
+  assert.equal(r.current.level, 'a2'); assert.equal(r.forecast.b2.sessionsLeft, 8);
+});
+test('path: a stage is complete only when its milestone test is passed too', () => {
+  const cd = {}; PD.filter(d => d.week <= 4).forEach(d => { cd[d.id] = NOW - 40 * E.DAY; });
+  let r = E.levelPath(pathIn({ completedDays: cd }));
+  assert.equal(r.current.level, 'a1'); assert.ok(!r.stages[0].complete); assert.equal(r.current.eta.sessionsLeft, 0);
+  r = E.levelPath(pathIn({ completedDays: cd, assessSummary: { 4: { passed: true } } }));
+  assert.ok(r.stages[0].complete); assert.equal(r.current.level, 'a2');
+});
+test('path: recent pace needs 14 days of history and 3 sessions in the last 4 weeks', () => {
+  const cd = { w1d1: NOW - 10 * E.DAY, w1d2: NOW - 5 * E.DAY, w2d1: NOW - E.DAY };
+  assert.equal(E.levelPath(pathIn({ completedDays: cd })).pace.basis, 'plan');
+  cd.w2d2 = NOW - 20 * E.DAY; // first session 20 days ago, 4 sessions in that time
+  const r = E.levelPath(pathIn({ completedDays: cd }));
+  assert.equal(r.pace.basis, 'recent'); assert.equal(r.pace.perWeek, 1.4);
+  const old = { w1d1: NOW - 60 * E.DAY, w1d2: NOW - 50 * E.DAY, w2d1: NOW - 3 * E.DAY };
+  const o = E.levelPath(pathIn({ completedDays: old }));
+  assert.equal(o.pace.basis, 'plan'); assert.equal(o.pace.recentCount, 1);
+});
+test('path: words met and remembered, grammar done', () => {
+  const good = E.fsrsReview(null, 3, NOW - 30 * E.DAY);
+  const strong = Object.assign({}, good, { s: 12 });
+  const lapsed = Object.assign({}, strong, { history: strong.history.concat([{ rating: 1 }]) });
+  const r = E.levelPath(pathIn({ cards: { a: good, b: strong, c: lapsed, zz: strong }, progress: { w1d1: { done: { 'w1d1-g': 1 } } } }));
+  assert.deepEqual(r.stages[0].words, { met: 2, remembered: 1, total: 2 });
+  assert.deepEqual(r.stages[1].words, { met: 1, remembered: 0, total: 2 });
+  assert.deepEqual(r.stages[0].grammar, { done: 1, total: 8 });
+});
+test('path: the what-if line only when it brings B2 at least 2 weeks sooner; finished course', () => {
+  assert.equal(E.levelPath(pathIn({ weekGoal: 1 })).forecast.whatIf.perWeek, 3);
+  assert.ok(E.levelPath(pathIn({ weekGoal: 1 })).forecast.whatIf.weeksSooner >= 2);
+  assert.equal(E.levelPath(pathIn({ weekGoal: 7 })).forecast.whatIf, null);
+  const cd = {}; PD.forEach(d => { cd[d.id] = NOW - E.DAY; });
+  const r = E.levelPath(pathIn({ completedDays: cd, assessSummary: { 4: { passed: true }, 8: { passed: true } } }));
+  assert.equal(r.current, null); assert.equal(r.forecast.b2, null); assert.equal(r.forecast.whatIf, null);
+});

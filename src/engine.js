@@ -524,11 +524,75 @@
     return STAMPS.filter(st => { try { return !!st.test(state, c); } catch (e) { return false; } }).map(st => st.id);
   }
 
+  // ---------- Path to B2 (owner request 2026-12-14) ----------
+  // Where the learner stands in the course's four stages (A1 W1–12, A2 W13–24, B1 W25–40, B2 W41–52), what is left in
+  // each (sessions, new words, grammar topics, the milestone test) and estimated dates at the learner's pace. A stage is
+  // complete only when its sessions are done AND its milestone test is passed; even then it is not a certified level.
+  // Dates are estimates: the pace is the last 4 weeks of finished sessions when there is enough history, otherwise
+  // the planned study days a week (one session per study day). Nothing here moves the curriculum position.
+  const PATH = { rememberedDays: 7, paceWindowDays: 28, minHistoryDays: 14, minRecent: 3, whatIfMinWeeks: 2 };
+  const remembered = c => !!c && c.reps > 0 && c.s >= PATH.rememberedDays && !(c.history && c.history.length && c.history[c.history.length - 1].rating === 1);
+  /**
+   * o: { weeks (manifest weeks: {week, level, tag}), days: [{id, week}], grammarActs: [{dayId, actId, week}], vocabWeek: {wordId: week},
+   *      progress, completedDays, cards, assessSummary, startWeek, weekGoal, now }
+   */
+  function levelPath(o) {
+    const now = o.now, start = o.startWeek || 1, done = o.completedDays || {}, cards = o.cards || {}, prog = o.progress || {};
+    const sum = o.assessSummary || {};
+    const order = [];
+    (o.weeks || []).forEach(w => { let st = order.find(s => s.level === w.level); if (!st) order.push(st = { level: w.level, fromWeek: w.week, toWeek: w.week, milestoneWeek: null });
+      st.fromWeek = Math.min(st.fromWeek, w.week); st.toWeek = Math.max(st.toWeek, w.week); if (w.tag === 'milestone') st.milestoneWeek = w.week; });
+    const stages = order.map(st => {
+      const from = Math.max(st.fromWeek, start), skipped = st.toWeek < start;
+      const inR = wk => wk >= from && wk <= st.toWeek;
+      const ds = (o.days || []).filter(d => inR(d.week));
+      const gs = (o.grammarActs || []).filter(g => inR(g.week));
+      const ws = Object.keys(o.vocabWeek || {}).filter(id => inR(o.vocabWeek[id]));
+      const msNeeded = !skipped && st.milestoneWeek != null && st.milestoneWeek >= start;
+      const msPassed = msNeeded ? !!(sum[st.milestoneWeek] || {}).passed : false;
+      const sDone = ds.filter(d => done[d.id]).length;
+      return Object.assign({}, st, { countedFrom: from, skipped,
+        sessions: { done: skipped ? 0 : sDone, total: skipped ? 0 : ds.length },
+        words: { met: skipped ? 0 : ws.filter(id => cards[id] && cards[id].reps > 0).length, remembered: skipped ? 0 : ws.filter(id => remembered(cards[id])).length, total: skipped ? 0 : ws.length },
+        grammar: { done: skipped ? 0 : gs.filter(g => ((prog[g.dayId] || {}).done || {})[g.actId]).length, total: skipped ? 0 : gs.length },
+        milestoneNeeded: msNeeded, milestonePassed: msPassed,
+        complete: !skipped && sDone >= ds.length && (!msNeeded || msPassed) });
+    });
+    const current = stages.find(s => !s.skipped && !s.complete) || null;
+    // Pace: sessions finished per week over the last 4 weeks (or since the first one, if sooner).
+    const ts = Object.values(done).filter(x => typeof x === 'number' && x <= now);
+    const first = ts.length ? Math.min.apply(null, ts) : null;
+    const histDays = first == null ? 0 : (now - first) / DAY;
+    const winDays = Math.min(PATH.paceWindowDays, Math.max(histDays, 1));
+    const recentCount = ts.filter(x => now - x <= PATH.paceWindowDays * DAY).length;
+    const goal = clampGoal(o.weekGoal);
+    const recent = histDays >= PATH.minHistoryDays && recentCount >= PATH.minRecent;
+    const perWeek = recent ? Math.round(recentCount / (winDays / 7) * 10) / 10 : goal;
+    const pace = { perWeek, basis: recent ? 'recent' : 'plan', recentCount, planned: goal };
+    const left = s => s.skipped ? 0 : s.sessions.total - s.sessions.done;
+    const at = (n, pw) => { const weeks = n > 0 ? Math.ceil(n / pw) : 0; return { sessionsLeft: n, weeks, date: now + weeks * 7 * DAY }; };
+    // Cumulative estimate for every stage still open (the end of each stage at the current pace).
+    let acc = 0;
+    stages.forEach(s => { if (s.skipped || s.complete) { s.eta = null; return; } acc += left(s); s.eta = at(acc, perWeek); });
+    const total = stages.reduce((a, s) => a + left(s), 0);
+    const forecast = { next: current ? current.eta : null, b2: total || current ? at(total, perWeek) : null };
+    let whatIf = null;
+    if (total > 0) {
+      const alt = Math.min(7, Math.max(Math.round(perWeek) + 2, goal));
+      if (alt > perWeek) {
+        const a = at(total, alt), sooner = forecast.b2.weeks - a.weeks;
+        if (sooner >= PATH.whatIfMinWeeks) whatIf = { perWeek: alt, date: a.date, weeksSooner: sooner };
+      }
+    }
+    forecast.whatIf = whatIf;
+    return { stages, current, pace, forecast };
+  }
+
   const api = { normalize, stripAccents, gradeText, gradeOrder, fsrsReview, previewIntervals, cardState, retention, intervalDays,
     localDateKey, LEVEL_START_WEEK, currentPosition, dayComplete, buildPlan, mergePlan, THRESHOLDS, competencySummary, DELF_TARGET, delfReadiness, DAY,
     unifyLanguage, backupDue, textOfDay, icsCalendar, assessmentScope, buildExtension, placementBand, placementResult, GRADED, MOCKS, MOCK_CRITERIA, DELF_RULE, mockPart, mockSelf, mockTotals,
     ASSESS_PASS, assessmentWeeks, gradedItems, scoreAssessment, assessmentSummary,
     PROGRESS_FORMAT, exportState, readProgressFile,
-    studyDays, weekKeysOf, weekGoalOf, weekStatus, monthGrid, weeksAtGoal, dailyQuests, STAMPS, earnedStamps, earnedCulture };
+    studyDays, weekKeysOf, weekGoalOf, weekStatus, monthGrid, weeksAtGoal, dailyQuests, STAMPS, earnedStamps, earnedCulture, PATH, levelPath };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.LinguaEngine = api;
 })(this);

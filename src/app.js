@@ -368,6 +368,13 @@
   const CULTURE = (C.stamps && C.stamps.list) || [];
   const studyDaySet = () => E.studyDays(S, S.prefs && S.prefs.tz);
   const weekGoal = () => E.weekGoalOf(S.prefs);
+  // « Your path to B2 » (E.levelPath): built from day outlines only, so no week file needs to be loaded.
+  const PATH_DAYS = Object.values(DAYS).map(d => ({ id: d.id, week: d.week }));
+  const PATH_GRAMMAR = Object.values(DAYS).flatMap(d => d.activities.filter(a => a.grammarTopic).map(a => ({ dayId: d.id, actId: a.id, week: d.week })));
+  function levelPathNow() {
+    return E.levelPath({ weeks: M.weeks, days: PATH_DAYS, grammarActs: PATH_GRAMMAR, vocabWeek: C.vocabWeek || {}, progress: S.progress, completedDays: S.completedDays,
+      cards: S.cards, assessSummary: E.assessmentSummary(S.assessments), startWeek: startWeek(), weekGoal: weekGoal(), now: now() });
+  }
   function rewardsCtx(days) { return { parts: partIds, total: TOTAL_SESSIONS, studyDays: days.size, weeksAtGoal: E.weeksAtGoal(days, weekGoal()) }; }
   /** Records new stamps and queues celebrations. quiet: record without celebrating (first run for existing learners). */
   function checkRewards(quiet) {
@@ -445,7 +452,7 @@
     get S() { return S; }, set S(v) { S = v; }, get P() { return P; }, set P(v) { P = v; }, get onb() { return onb; }, set onb(v) { onb = v; },
     get route() { return route; }, set route(v) { route = v; }, ui$, C, E, M, DAYS, STEP, ACT, VOCAB, LEVELS, LEVEL_LABEL, TOTAL_SESSIONS, AU, REC,
     get storageOK() { return storageOK; }, save, blank, uid, logEvent, t, tu, tx, h, frt, now, today, fmtMin, fmtDate, fmtDue, icon, audioBtns, audioRef, speak, pickVoice,
-    recStart, recStop, recUI, sayMini, startWeek, stampFrame, ART, checkRewards, rewardsBaseline, dismissCelebration, studyDaySet, weekGoal, rewardsCtx, rewardsOf, cardsDue, openMistakes, getPlan, position, taskTitle, dkey, buildSteps, startPlayer, persistP, curItem, makeExtension, extSession,
+    recStart, recStop, recUI, sayMini, startWeek, stampFrame, ART, checkRewards, rewardsBaseline, dismissCelebration, studyDaySet, weekGoal, levelPathNow, rewardsCtx, rewardsOf, cardsDue, openMistakes, getPlan, position, taskTitle, dkey, buildSteps, startPlayer, persistP, curItem, makeExtension, extSession,
     nextStep, focusMain, recordAttempt, correctText, optText, submit, exLang, uiLang,
   };
   function render() { if (window.__LA.render) window.__LA.render(); }

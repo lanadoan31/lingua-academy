@@ -69,6 +69,7 @@
       out += `<div class="card" style="margin-top:1.4rem;border-color:var(--gold)"><div class="spread"><div><div class="label">${t('today.resumeLabel')}</div><h3 style="margin:.2rem 0 0">${h(A.taskTitle(item))}</h3><div class="small muted">${t('player.step', { a: act.si + 1, b: act.steps.length })}</div></div>
         <button class="btn primary" data-act="resume">${t('today.resume')}</button></div></div>`;
     }
+    out += pathCard();
     out += `<div class="grid g2 section"><div class="card">${planCard(plan, true)}</div><div class="grid" style="align-content:start">
       ${questsCard(plan)}
       ${goalCard()}
@@ -328,6 +329,70 @@
     }).join('');
   }
 
+
+  // ---------------- Your path to B2 (E.levelPath) ----------------
+  // Where the learner stands, what is left before the next stage and estimated dates. Estimates only, basis always stated.
+  const num = x => new Intl.NumberFormat(A.uiLang() === 'vi' ? 'vi-VN' : 'en-GB', { maximumFractionDigits: 1 }).format(x);
+  const ymd = ms => A.fmtDate(ms, { year: 'numeric' });
+  const pctW = (a, b) => (b ? Math.min(100, a / b * 100) : 0).toFixed(1);
+  const pathTag = (st, cur) => st.skipped ? `<span class="tag off">${t('path.tagSkipped')}</span>` : st.complete ? `<span class="tag ok">${t('path.tagDone')}</span>`
+    : st === cur ? `<span class="tag gold">${t('path.tagNow')}</span>` : `<span class="tag off">${t('path.tagNext')}</span>`;
+  function pathStrip(r) {
+    return `<ol class="path-strip" aria-label="${h(t('path.title'))}">${r.stages.map(st => {
+      const cls = st.skipped ? 'skip' : st.complete ? 'done' : st === r.current ? 'now' : '';
+      const state = st.skipped ? t('path.tagSkipped') : st.complete ? t('path.tagDone') : st === r.current ? t('path.tagNow') : t('path.tagNext');
+      return `<li class="${cls}"${st === r.current ? ' aria-current="step"' : ''}>${st.complete ? `<span aria-hidden="true">${A.icon('check')}</span>` : ''}<b>${LEVEL_LABEL[st.level]}</b><span class="sr"> · ${h(state)}</span></li>`; }).join('')}</ol>`;
+  }
+  function pathBasis(r) { return r.pace.basis === 'recent' ? t('path.basisRecent', { n: num(r.pace.perWeek) }) : t('path.basisPlan', { n: r.pace.perWeek }); }
+  function pathLeft(st) {
+    const L = LEVEL_LABEL[st.level], s = st.sessions.total - st.sessions.done;
+    if (!s) return `<p class="small" style="margin:.5rem 0 0">${t('path.onlyTest', { w: st.milestoneWeek, level: L })}</p>`;
+    const w = st.words.total - st.words.met, g = st.grammar.total - st.grammar.done;
+    const items = [s === 1 ? t('path.leftSessions1') : t('path.leftSessions', { n: s })];
+    if (w) items.push(w === 1 ? t('path.leftWords1') : t('path.leftWords', { n: w }));
+    if (g) items.push(g === 1 ? t('path.leftGrammar1') : t('path.leftGrammar', { n: g }));
+    if (st.milestoneNeeded && !st.milestonePassed) items.push(t('path.leftTest', { w: st.milestoneWeek }));
+    return `<p class="small" style="margin:.6rem 0 .2rem">${t('path.toGo', { level: L })}</p><ul class="path-left">${items.map(x => `<li>${h(x)}</li>`).join('')}</ul>`;
+  }
+  function pathEta(r) {
+    const cur = r.current, f = r.forecast, L = LEVEL_LABEL[cur.level];
+    let out = '';
+    if (f.next.weeks) out += `<p class="path-eta">${f.next.weeks === 1 ? t('path.etaNext1', { level: L, date: ymd(f.next.date) }) : t('path.etaNext', { n: f.next.weeks, level: L, date: ymd(f.next.date) })}</p>`;
+    if (f.b2.weeks && f.b2.weeks !== f.next.weeks) out += `<p class="path-eta">${t('path.etaB2', { n: f.b2.weeks, date: ymd(f.b2.date) })}</p>`;
+    return out + `<p class="small muted" style="margin:.3rem 0 0">${pathBasis(r)}</p>`;
+  }
+  function pathCard() {
+    const r = A.levelPathNow();
+    if (!r.current) return `<div class="card path-card section"><div class="label">${t('path.title')}</div>${pathStrip(r)}<p style="margin:.6rem 0 .3rem">${t('path.allDone')}</p><a href="#delf" class="small">${t('today.openDelf')}</a></div>`;
+    const st = r.current;
+    return `<div class="card path-card section"><div class="spread"><div class="label">${t('path.title')}</div>${pathStrip(r)}</div>
+      <h3 style="margin:.5rem 0 .2rem">${t('path.working', { level: LEVEL_LABEL[st.level] })}</h3>
+      <div class="bar" role="img" aria-label="${h(t('path.sessions', { d: st.sessions.done, n: st.sessions.total }))}" style="margin:.4rem 0 .2rem"><i style="width:${pctW(st.sessions.done, st.sessions.total)}%"></i></div>
+      <p class="small muted" style="margin:0">${t('path.sessions', { d: st.sessions.done, n: st.sessions.total })}</p>
+      ${pathLeft(st)}${pathEta(r)}
+      <a href="#progress" class="small">${t('path.more')}</a></div>`;
+  }
+  function pathSection() {
+    const r = A.levelPathNow();
+    const rows = r.stages.map(st => {
+      const L = LEVEL_LABEL[st.level];
+      const head = `<div class="spread"><h3 style="margin:0">${t('path.stage', { level: L, a: st.fromWeek, b: st.toWeek })}</h3>${pathTag(st, r.current)}</div>`;
+      if (st.skipped) return `<div class="card path-stage skip">${head}<p class="small muted" style="margin:.4rem 0 0">${t('path.skippedNote')}</p></div>`;
+      const bar = (label, a, b) => `<div class="path-meter"><span class="small">${h(label)}</span><div class="bar" role="img" aria-label="${h(label)}"><i style="width:${pctW(a, b)}%"></i></div></div>`;
+      const test = st.milestoneNeeded ? `<p class="small" style="margin:.4rem 0 0">${t('path.test', { w: st.milestoneWeek })}: <span class="tag ${st.milestonePassed ? 'ok' : 'off'}">${st.milestonePassed ? t('path.testPassed') : t('path.testNotYet')}</span> <a href="#assess">${t('assess.openPage')}</a></p>` : '';
+      return `<div class="card path-stage${st === r.current ? ' now' : ''}">${head}
+        ${bar(t('path.sessions', { d: st.sessions.done, n: st.sessions.total }), st.sessions.done, st.sessions.total)}
+        ${bar(t('path.grammar', { d: st.grammar.done, n: st.grammar.total }), st.grammar.done, st.grammar.total)}
+        ${bar(t('path.words', { met: st.words.met, rem: st.words.remembered, total: st.words.total }), st.words.met, st.words.total)}
+        ${test}${st.eta ? `<p class="small" style="margin:.4rem 0 0"><b>${t('path.eta', { date: ymd(st.eta.date) })}</b></p>` : ''}</div>`;
+    }).join('');
+    const f = r.forecast;
+    return `<h2 class="section">${t('path.title')}</h2>${pathStrip(r)}
+      ${r.current ? `${pathEta(r)}${f.whatIf ? `<p class="path-whatif">${t('path.whatIf', { n: f.whatIf.perWeek, w: f.whatIf.weeksSooner, date: ymd(f.whatIf.date) })}</p>` : ''}` : `<p>${t('path.allDone')}</p>`}
+      <div class="grid g2" style="margin-top:1rem">${rows}</div>
+      <p class="small muted" style="margin-top:.8rem;max-width:66ch">${t('path.wordsNote')}</p>
+      <p class="notice small" style="max-width:66ch">${t('path.honest')}</p>`;
+  }
   // ---------------- Progress ----------------
   function viewProgress() {
     const comps = ['vocabulary', 'grammar', 'listening', 'reading', 'pronunciation'];
@@ -336,6 +401,7 @@
     out += `<div class="grid g3"><div class="card"><div class="label">${t('prog.time')}</div><div class="kpi">${A.fmtMin(totalMs())}</div></div>
       <div class="card"><div class="label">${t('prog.days')}</div><div class="kpi">${studied}</div></div>
       <div class="card"><div class="label">${t('prog.sessions')}</div><div class="kpi">${completedDays()} <span class="small muted">/ ${TOTAL_SESSIONS}</span></div><p class="small muted" style="margin:.3rem 0 0">${t('today.available', { n: availableDays() })}</p></div></div>`;
+    out += pathSection();
     out += `<div class="grid g2 section"><div class="card"><h3>${t('prog.calendar')}</h3>${monthCalendar()}</div><div class="card"><h3>${t('today.week')}</h3>${weekBars()}<p class="small muted" style="margin-top:.6rem">${t('prog.schedule', { days: S().prefs.days.map(d => dayName(d)).join(', '), time: S().prefs.time || '—' })}</p></div></div>`;
     out += stampsSummary();
     out += `<h2 class="section">${t('prog.layers')}</h2><div class="grid g2">

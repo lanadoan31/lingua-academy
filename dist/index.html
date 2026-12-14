@@ -876,10 +876,26 @@ a.hub-card:active { background: var(--sage); }
 
 /* ---------- V3.1 typography: Vietnamese-safe spacing (font tokens are in :root above) ---------- */
 .landing .tagline, .hero-date, .objective { letter-spacing: normal; line-height: 1.65; }
+/* « Your path to B2 » (2026-12-14): stage strip, what is left, estimates. Same tokens as the goal card. */
+.path-strip { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: .3rem 0 0; padding: 0; }
+.path-strip li { display: inline-flex; align-items: center; gap: .25rem; min-width: 3rem; justify-content: center; padding: .2rem .55rem; border: 1.5px dashed var(--line); border-radius: var(--radius-sm); color: var(--muted); font-size: .9rem; }
+.path-strip li .ico { width: 1em; height: 1em; }
+.path-strip li.done { border: 1px solid var(--ok); background: var(--ok-bg); color: var(--ok); }
+.path-strip li.now { border: 1.5px solid var(--primary); background: var(--primary); color: var(--on-primary); }
+.path-strip li.skip { text-decoration: line-through; opacity: .8; }
+.path-left { margin: 0 0 .5rem; padding-left: 1.1rem; }
+.path-left li { margin: .1rem 0; }
+.path-eta { font-family: var(--serif); font-size: 1.05rem; margin: .5rem 0 0; }
+.path-whatif { border-left: 3px solid var(--gold); padding: .2rem 0 .2rem .8rem; margin: .8rem 0 0; max-width: 66ch; }
+.path-meter { margin-top: .6rem; }
+.path-meter .bar { margin-top: .25rem; }
+.path-stage.now { border-color: var(--gold); box-shadow: inset 3px 0 0 var(--gold); }
+.path-stage.skip { opacity: .85; }
+@media (forced-colors: active) { .path-strip li.now { forced-color-adjust: none; background: Highlight; color: HighlightText; } }
 /* Vietnamese interface: stacked marks (Ặ, Ỗ, Ự) need taller lines than the English headings and labels
    (checked by tests/e2e/visual.py; the English look is unchanged). */
 :root:lang(vi) h1, :root:lang(vi) h2, :root:lang(vi) h3 { line-height: 1.32; }
-:root:lang(vi) .tag, :root:lang(vi) .hub-sec { line-height: 1.75; }
+:root:lang(vi) .tag, :root:lang(vi) .hub-sec, :root:lang(vi) .path-strip li { line-height: 1.75; }
 /* Small text: stacked marks (Ệ, Ở…) render about 2 px taller on some Linux font rasterisers (GitHub Actions runner, 2026-12-03). */
 :root:lang(vi) .small { line-height: 1.7; }
 :lang(vi) { font-variant-ligatures: normal; }
@@ -1100,6 +1116,37 @@ window.LINGUA_I18N = {
     "nav.carnet": "My stamps",
     "mod.carnet": "Stamps for the work you have done",
     "goal.label": "This week",
+    "path.title": "Your path to B2",
+    "path.tagDone": "Done",
+    "path.tagNow": "Now",
+    "path.tagNext": "Ahead",
+    "path.tagSkipped": "Skipped (your starting level)",
+    "path.working": "Working towards the end of {level}",
+    "path.stage": "{level} · Weeks {a}–{b}",
+    "path.sessions": "Sessions: {d} of {n}",
+    "path.grammar": "Grammar topics: {d} of {n}",
+    "path.words": "Words: {met} met · {rem} remembered · {total} in all",
+    "path.toGo": "Still to do to complete {level}:",
+    "path.leftSessions": "{n} sessions", "path.leftSessions1": "1 session",
+    "path.leftWords": "{n} new words", "path.leftWords1": "1 new word",
+    "path.leftGrammar": "{n} grammar topics", "path.leftGrammar1": "1 grammar topic",
+    "path.leftTest": "the Week {w} milestone test",
+    "path.onlyTest": "Every {level} session is done: pass the Week {w} milestone test to complete the stage.",
+    "path.etaNext": "About {n} weeks to complete {level}, around {date}.",
+    "path.etaNext1": "About 1 week to complete {level}, around {date}.",
+    "path.etaB2": "End of the course (B2) in about {n} weeks, around {date}.",
+    "path.basisRecent": "Estimated at your pace: {n} sessions a week over the last 4 weeks.",
+    "path.basisPlan": "Estimated at your planned {n} study days a week, one session each. Once you have 2 weeks of history, your own pace is used.",
+    "path.whatIf": "At {n} sessions a week you would reach the end of B2 about {w} weeks sooner, around {date}.",
+    "path.more": "See your full path",
+    "path.allDone": "Every stage of the course is complete.",
+    "path.skippedNote": "You started after this stage, so it is not counted as work left.",
+    "path.test": "Milestone test (Week {w})",
+    "path.testPassed": "At target",
+    "path.testNotYet": "Not yet",
+    "path.eta": "Estimated end: {date}",
+    "path.wordsNote": "« Met » means studied in a lesson. « Remembered » means your flashcard reviews show you keep the word for a week or more.",
+    "path.honest": "These are estimates, not promises: they change with your pace. Completing a stage (its sessions and its milestone test) shows you are on track for that level in this course; only an official exam such as the DELF certifies a level.",
     "goal.count": "{n} of {g} study days",
     "goal.met": "Weekly goal reached. Bravo !",
     "goal.left": "{n} more to reach your goal — any day this week.",
@@ -1434,6 +1481,37 @@ window.LINGUA_I18N = {
     "nav.carnet": "Sổ tem của tôi",
     "mod.carnet": "Tem ghi nhận những gì bạn đã học",
     "goal.label": "Tuần này",
+    "path.title": "Lộ trình đến B2 của bạn",
+    "path.tagDone": "Đã xong",
+    "path.tagNow": "Đang học",
+    "path.tagNext": "Phía trước",
+    "path.tagSkipped": "Bỏ qua (trình độ bắt đầu của bạn)",
+    "path.working": "Đang hướng tới hoàn thành {level}",
+    "path.stage": "{level} · Tuần {a}–{b}",
+    "path.sessions": "Buổi học: {d} / {n}",
+    "path.grammar": "Chủ điểm ngữ pháp: {d} / {n}",
+    "path.words": "Từ vựng: đã gặp {met} · đã nhớ {rem} · tổng {total}",
+    "path.toGo": "Còn lại để hoàn thành {level}:",
+    "path.leftSessions": "{n} buổi học", "path.leftSessions1": "1 buổi học",
+    "path.leftWords": "{n} từ mới", "path.leftWords1": "1 từ mới",
+    "path.leftGrammar": "{n} chủ điểm ngữ pháp", "path.leftGrammar1": "1 chủ điểm ngữ pháp",
+    "path.leftTest": "bài kiểm tra cột mốc Tuần {w}",
+    "path.onlyTest": "Bạn đã học xong mọi buổi của {level}: hãy đạt bài kiểm tra cột mốc Tuần {w} để hoàn thành giai đoạn này.",
+    "path.etaNext": "Còn khoảng {n} tuần để hoàn thành {level}, vào khoảng {date}.",
+    "path.etaNext1": "Còn khoảng 1 tuần để hoàn thành {level}, vào khoảng {date}.",
+    "path.etaB2": "Hoàn thành khóa học (B2) sau khoảng {n} tuần, vào khoảng {date}.",
+    "path.basisRecent": "Ước tính theo nhịp học của bạn: {n} buổi mỗi tuần trong 4 tuần qua.",
+    "path.basisPlan": "Ước tính theo kế hoạch {n} ngày học mỗi tuần, mỗi ngày một buổi. Khi bạn có 2 tuần học, ước tính sẽ dùng nhịp học thực tế của bạn.",
+    "path.whatIf": "Nếu học {n} buổi mỗi tuần, bạn sẽ hoàn thành B2 sớm hơn khoảng {w} tuần, vào khoảng {date}.",
+    "path.more": "Xem toàn bộ lộ trình",
+    "path.allDone": "Bạn đã hoàn thành mọi giai đoạn của khóa học.",
+    "path.skippedNote": "Bạn bắt đầu sau giai đoạn này, nên nó không được tính vào phần còn lại.",
+    "path.test": "Bài kiểm tra cột mốc (Tuần {w})",
+    "path.testPassed": "Đạt mục tiêu",
+    "path.testNotYet": "Chưa đạt",
+    "path.eta": "Dự kiến hoàn thành: {date}",
+    "path.wordsNote": "« Đã gặp » nghĩa là đã học trong bài. « Đã nhớ » nghĩa là các lần ôn thẻ từ cho thấy bạn nhớ từ đó từ một tuần trở lên.",
+    "path.honest": "Đây là ước tính, không phải lời hứa: chúng thay đổi theo nhịp học của bạn. Hoàn thành một giai đoạn (các buổi học và bài kiểm tra cột mốc) cho thấy bạn đang đi đúng hướng tới trình độ đó trong khóa học này; chỉ kỳ thi chính thức như DELF mới chứng nhận trình độ.",
     "goal.count": "{n} / {g} ngày học",
     "goal.met": "Đã đạt mục tiêu tuần. Bravo !",
     "goal.left": "Còn {n} ngày nữa để đạt mục tiêu — ngày nào trong tuần cũng được.",
@@ -2102,12 +2180,76 @@ window.LINGUA_WEEK = function (n, days) { var C = window.LINGUA_CONTENT; C.weekD
     return STAMPS.filter(st => { try { return !!st.test(state, c); } catch (e) { return false; } }).map(st => st.id);
   }
 
+  // ---------- Path to B2 (owner request 2026-12-14) ----------
+  // Where the learner stands in the course's four stages (A1 W1–12, A2 W13–24, B1 W25–40, B2 W41–52), what is left in
+  // each (sessions, new words, grammar topics, the milestone test) and estimated dates at the learner's pace. A stage is
+  // complete only when its sessions are done AND its milestone test is passed; even then it is not a certified level.
+  // Dates are estimates: the pace is the last 4 weeks of finished sessions when there is enough history, otherwise
+  // the planned study days a week (one session per study day). Nothing here moves the curriculum position.
+  const PATH = { rememberedDays: 7, paceWindowDays: 28, minHistoryDays: 14, minRecent: 3, whatIfMinWeeks: 2 };
+  const remembered = c => !!c && c.reps > 0 && c.s >= PATH.rememberedDays && !(c.history && c.history.length && c.history[c.history.length - 1].rating === 1);
+  /**
+   * o: { weeks (manifest weeks: {week, level, tag}), days: [{id, week}], grammarActs: [{dayId, actId, week}], vocabWeek: {wordId: week},
+   *      progress, completedDays, cards, assessSummary, startWeek, weekGoal, now }
+   */
+  function levelPath(o) {
+    const now = o.now, start = o.startWeek || 1, done = o.completedDays || {}, cards = o.cards || {}, prog = o.progress || {};
+    const sum = o.assessSummary || {};
+    const order = [];
+    (o.weeks || []).forEach(w => { let st = order.find(s => s.level === w.level); if (!st) order.push(st = { level: w.level, fromWeek: w.week, toWeek: w.week, milestoneWeek: null });
+      st.fromWeek = Math.min(st.fromWeek, w.week); st.toWeek = Math.max(st.toWeek, w.week); if (w.tag === 'milestone') st.milestoneWeek = w.week; });
+    const stages = order.map(st => {
+      const from = Math.max(st.fromWeek, start), skipped = st.toWeek < start;
+      const inR = wk => wk >= from && wk <= st.toWeek;
+      const ds = (o.days || []).filter(d => inR(d.week));
+      const gs = (o.grammarActs || []).filter(g => inR(g.week));
+      const ws = Object.keys(o.vocabWeek || {}).filter(id => inR(o.vocabWeek[id]));
+      const msNeeded = !skipped && st.milestoneWeek != null && st.milestoneWeek >= start;
+      const msPassed = msNeeded ? !!(sum[st.milestoneWeek] || {}).passed : false;
+      const sDone = ds.filter(d => done[d.id]).length;
+      return Object.assign({}, st, { countedFrom: from, skipped,
+        sessions: { done: skipped ? 0 : sDone, total: skipped ? 0 : ds.length },
+        words: { met: skipped ? 0 : ws.filter(id => cards[id] && cards[id].reps > 0).length, remembered: skipped ? 0 : ws.filter(id => remembered(cards[id])).length, total: skipped ? 0 : ws.length },
+        grammar: { done: skipped ? 0 : gs.filter(g => ((prog[g.dayId] || {}).done || {})[g.actId]).length, total: skipped ? 0 : gs.length },
+        milestoneNeeded: msNeeded, milestonePassed: msPassed,
+        complete: !skipped && sDone >= ds.length && (!msNeeded || msPassed) });
+    });
+    const current = stages.find(s => !s.skipped && !s.complete) || null;
+    // Pace: sessions finished per week over the last 4 weeks (or since the first one, if sooner).
+    const ts = Object.values(done).filter(x => typeof x === 'number' && x <= now);
+    const first = ts.length ? Math.min.apply(null, ts) : null;
+    const histDays = first == null ? 0 : (now - first) / DAY;
+    const winDays = Math.min(PATH.paceWindowDays, Math.max(histDays, 1));
+    const recentCount = ts.filter(x => now - x <= PATH.paceWindowDays * DAY).length;
+    const goal = clampGoal(o.weekGoal);
+    const recent = histDays >= PATH.minHistoryDays && recentCount >= PATH.minRecent;
+    const perWeek = recent ? Math.round(recentCount / (winDays / 7) * 10) / 10 : goal;
+    const pace = { perWeek, basis: recent ? 'recent' : 'plan', recentCount, planned: goal };
+    const left = s => s.skipped ? 0 : s.sessions.total - s.sessions.done;
+    const at = (n, pw) => { const weeks = n > 0 ? Math.ceil(n / pw) : 0; return { sessionsLeft: n, weeks, date: now + weeks * 7 * DAY }; };
+    // Cumulative estimate for every stage still open (the end of each stage at the current pace).
+    let acc = 0;
+    stages.forEach(s => { if (s.skipped || s.complete) { s.eta = null; return; } acc += left(s); s.eta = at(acc, perWeek); });
+    const total = stages.reduce((a, s) => a + left(s), 0);
+    const forecast = { next: current ? current.eta : null, b2: total || current ? at(total, perWeek) : null };
+    let whatIf = null;
+    if (total > 0) {
+      const alt = Math.min(7, Math.max(Math.round(perWeek) + 2, goal));
+      if (alt > perWeek) {
+        const a = at(total, alt), sooner = forecast.b2.weeks - a.weeks;
+        if (sooner >= PATH.whatIfMinWeeks) whatIf = { perWeek: alt, date: a.date, weeksSooner: sooner };
+      }
+    }
+    forecast.whatIf = whatIf;
+    return { stages, current, pace, forecast };
+  }
+
   const api = { normalize, stripAccents, gradeText, gradeOrder, fsrsReview, previewIntervals, cardState, retention, intervalDays,
     localDateKey, LEVEL_START_WEEK, currentPosition, dayComplete, buildPlan, mergePlan, THRESHOLDS, competencySummary, DELF_TARGET, delfReadiness, DAY,
     unifyLanguage, backupDue, textOfDay, icsCalendar, assessmentScope, buildExtension, placementBand, placementResult, GRADED, MOCKS, MOCK_CRITERIA, DELF_RULE, mockPart, mockSelf, mockTotals,
     ASSESS_PASS, assessmentWeeks, gradedItems, scoreAssessment, assessmentSummary,
     PROGRESS_FORMAT, exportState, readProgressFile,
-    studyDays, weekKeysOf, weekGoalOf, weekStatus, monthGrid, weeksAtGoal, dailyQuests, STAMPS, earnedStamps, earnedCulture };
+    studyDays, weekKeysOf, weekGoalOf, weekStatus, monthGrid, weeksAtGoal, dailyQuests, STAMPS, earnedStamps, earnedCulture, PATH, levelPath };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.LinguaEngine = api;
 })(this);
 
@@ -2637,6 +2779,13 @@ window.LINGUA_STAMP_ART = {
   const CULTURE = (C.stamps && C.stamps.list) || [];
   const studyDaySet = () => E.studyDays(S, S.prefs && S.prefs.tz);
   const weekGoal = () => E.weekGoalOf(S.prefs);
+  // « Your path to B2 » (E.levelPath): built from day outlines only, so no week file needs to be loaded.
+  const PATH_DAYS = Object.values(DAYS).map(d => ({ id: d.id, week: d.week }));
+  const PATH_GRAMMAR = Object.values(DAYS).flatMap(d => d.activities.filter(a => a.grammarTopic).map(a => ({ dayId: d.id, actId: a.id, week: d.week })));
+  function levelPathNow() {
+    return E.levelPath({ weeks: M.weeks, days: PATH_DAYS, grammarActs: PATH_GRAMMAR, vocabWeek: C.vocabWeek || {}, progress: S.progress, completedDays: S.completedDays,
+      cards: S.cards, assessSummary: E.assessmentSummary(S.assessments), startWeek: startWeek(), weekGoal: weekGoal(), now: now() });
+  }
   function rewardsCtx(days) { return { parts: partIds, total: TOTAL_SESSIONS, studyDays: days.size, weeksAtGoal: E.weeksAtGoal(days, weekGoal()) }; }
   /** Records new stamps and queues celebrations. quiet: record without celebrating (first run for existing learners). */
   function checkRewards(quiet) {
@@ -2714,7 +2863,7 @@ window.LINGUA_STAMP_ART = {
     get S() { return S; }, set S(v) { S = v; }, get P() { return P; }, set P(v) { P = v; }, get onb() { return onb; }, set onb(v) { onb = v; },
     get route() { return route; }, set route(v) { route = v; }, ui$, C, E, M, DAYS, STEP, ACT, VOCAB, LEVELS, LEVEL_LABEL, TOTAL_SESSIONS, AU, REC,
     get storageOK() { return storageOK; }, save, blank, uid, logEvent, t, tu, tx, h, frt, now, today, fmtMin, fmtDate, fmtDue, icon, audioBtns, audioRef, speak, pickVoice,
-    recStart, recStop, recUI, sayMini, startWeek, stampFrame, ART, checkRewards, rewardsBaseline, dismissCelebration, studyDaySet, weekGoal, rewardsCtx, rewardsOf, cardsDue, openMistakes, getPlan, position, taskTitle, dkey, buildSteps, startPlayer, persistP, curItem, makeExtension, extSession,
+    recStart, recStop, recUI, sayMini, startWeek, stampFrame, ART, checkRewards, rewardsBaseline, dismissCelebration, studyDaySet, weekGoal, levelPathNow, rewardsCtx, rewardsOf, cardsDue, openMistakes, getPlan, position, taskTitle, dkey, buildSteps, startPlayer, persistP, curItem, makeExtension, extSession,
     nextStep, focusMain, recordAttempt, correctText, optText, submit, exLang, uiLang,
   };
   function render() { if (window.__LA.render) window.__LA.render(); }
@@ -3107,6 +3256,7 @@ window.LINGUA_STAMP_ART = {
       out += `<div class="card" style="margin-top:1.4rem;border-color:var(--gold)"><div class="spread"><div><div class="label">${t('today.resumeLabel')}</div><h3 style="margin:.2rem 0 0">${h(A.taskTitle(item))}</h3><div class="small muted">${t('player.step', { a: act.si + 1, b: act.steps.length })}</div></div>
         <button class="btn primary" data-act="resume">${t('today.resume')}</button></div></div>`;
     }
+    out += pathCard();
     out += `<div class="grid g2 section"><div class="card">${planCard(plan, true)}</div><div class="grid" style="align-content:start">
       ${questsCard(plan)}
       ${goalCard()}
@@ -3366,6 +3516,70 @@ window.LINGUA_STAMP_ART = {
     }).join('');
   }
 
+
+  // ---------------- Your path to B2 (E.levelPath) ----------------
+  // Where the learner stands, what is left before the next stage and estimated dates. Estimates only, basis always stated.
+  const num = x => new Intl.NumberFormat(A.uiLang() === 'vi' ? 'vi-VN' : 'en-GB', { maximumFractionDigits: 1 }).format(x);
+  const ymd = ms => A.fmtDate(ms, { year: 'numeric' });
+  const pctW = (a, b) => (b ? Math.min(100, a / b * 100) : 0).toFixed(1);
+  const pathTag = (st, cur) => st.skipped ? `<span class="tag off">${t('path.tagSkipped')}</span>` : st.complete ? `<span class="tag ok">${t('path.tagDone')}</span>`
+    : st === cur ? `<span class="tag gold">${t('path.tagNow')}</span>` : `<span class="tag off">${t('path.tagNext')}</span>`;
+  function pathStrip(r) {
+    return `<ol class="path-strip" aria-label="${h(t('path.title'))}">${r.stages.map(st => {
+      const cls = st.skipped ? 'skip' : st.complete ? 'done' : st === r.current ? 'now' : '';
+      const state = st.skipped ? t('path.tagSkipped') : st.complete ? t('path.tagDone') : st === r.current ? t('path.tagNow') : t('path.tagNext');
+      return `<li class="${cls}"${st === r.current ? ' aria-current="step"' : ''}>${st.complete ? `<span aria-hidden="true">${A.icon('check')}</span>` : ''}<b>${LEVEL_LABEL[st.level]}</b><span class="sr"> · ${h(state)}</span></li>`; }).join('')}</ol>`;
+  }
+  function pathBasis(r) { return r.pace.basis === 'recent' ? t('path.basisRecent', { n: num(r.pace.perWeek) }) : t('path.basisPlan', { n: r.pace.perWeek }); }
+  function pathLeft(st) {
+    const L = LEVEL_LABEL[st.level], s = st.sessions.total - st.sessions.done;
+    if (!s) return `<p class="small" style="margin:.5rem 0 0">${t('path.onlyTest', { w: st.milestoneWeek, level: L })}</p>`;
+    const w = st.words.total - st.words.met, g = st.grammar.total - st.grammar.done;
+    const items = [s === 1 ? t('path.leftSessions1') : t('path.leftSessions', { n: s })];
+    if (w) items.push(w === 1 ? t('path.leftWords1') : t('path.leftWords', { n: w }));
+    if (g) items.push(g === 1 ? t('path.leftGrammar1') : t('path.leftGrammar', { n: g }));
+    if (st.milestoneNeeded && !st.milestonePassed) items.push(t('path.leftTest', { w: st.milestoneWeek }));
+    return `<p class="small" style="margin:.6rem 0 .2rem">${t('path.toGo', { level: L })}</p><ul class="path-left">${items.map(x => `<li>${h(x)}</li>`).join('')}</ul>`;
+  }
+  function pathEta(r) {
+    const cur = r.current, f = r.forecast, L = LEVEL_LABEL[cur.level];
+    let out = '';
+    if (f.next.weeks) out += `<p class="path-eta">${f.next.weeks === 1 ? t('path.etaNext1', { level: L, date: ymd(f.next.date) }) : t('path.etaNext', { n: f.next.weeks, level: L, date: ymd(f.next.date) })}</p>`;
+    if (f.b2.weeks && f.b2.weeks !== f.next.weeks) out += `<p class="path-eta">${t('path.etaB2', { n: f.b2.weeks, date: ymd(f.b2.date) })}</p>`;
+    return out + `<p class="small muted" style="margin:.3rem 0 0">${pathBasis(r)}</p>`;
+  }
+  function pathCard() {
+    const r = A.levelPathNow();
+    if (!r.current) return `<div class="card path-card section"><div class="label">${t('path.title')}</div>${pathStrip(r)}<p style="margin:.6rem 0 .3rem">${t('path.allDone')}</p><a href="#delf" class="small">${t('today.openDelf')}</a></div>`;
+    const st = r.current;
+    return `<div class="card path-card section"><div class="spread"><div class="label">${t('path.title')}</div>${pathStrip(r)}</div>
+      <h3 style="margin:.5rem 0 .2rem">${t('path.working', { level: LEVEL_LABEL[st.level] })}</h3>
+      <div class="bar" role="img" aria-label="${h(t('path.sessions', { d: st.sessions.done, n: st.sessions.total }))}" style="margin:.4rem 0 .2rem"><i style="width:${pctW(st.sessions.done, st.sessions.total)}%"></i></div>
+      <p class="small muted" style="margin:0">${t('path.sessions', { d: st.sessions.done, n: st.sessions.total })}</p>
+      ${pathLeft(st)}${pathEta(r)}
+      <a href="#progress" class="small">${t('path.more')}</a></div>`;
+  }
+  function pathSection() {
+    const r = A.levelPathNow();
+    const rows = r.stages.map(st => {
+      const L = LEVEL_LABEL[st.level];
+      const head = `<div class="spread"><h3 style="margin:0">${t('path.stage', { level: L, a: st.fromWeek, b: st.toWeek })}</h3>${pathTag(st, r.current)}</div>`;
+      if (st.skipped) return `<div class="card path-stage skip">${head}<p class="small muted" style="margin:.4rem 0 0">${t('path.skippedNote')}</p></div>`;
+      const bar = (label, a, b) => `<div class="path-meter"><span class="small">${h(label)}</span><div class="bar" role="img" aria-label="${h(label)}"><i style="width:${pctW(a, b)}%"></i></div></div>`;
+      const test = st.milestoneNeeded ? `<p class="small" style="margin:.4rem 0 0">${t('path.test', { w: st.milestoneWeek })}: <span class="tag ${st.milestonePassed ? 'ok' : 'off'}">${st.milestonePassed ? t('path.testPassed') : t('path.testNotYet')}</span> <a href="#assess">${t('assess.openPage')}</a></p>` : '';
+      return `<div class="card path-stage${st === r.current ? ' now' : ''}">${head}
+        ${bar(t('path.sessions', { d: st.sessions.done, n: st.sessions.total }), st.sessions.done, st.sessions.total)}
+        ${bar(t('path.grammar', { d: st.grammar.done, n: st.grammar.total }), st.grammar.done, st.grammar.total)}
+        ${bar(t('path.words', { met: st.words.met, rem: st.words.remembered, total: st.words.total }), st.words.met, st.words.total)}
+        ${test}${st.eta ? `<p class="small" style="margin:.4rem 0 0"><b>${t('path.eta', { date: ymd(st.eta.date) })}</b></p>` : ''}</div>`;
+    }).join('');
+    const f = r.forecast;
+    return `<h2 class="section">${t('path.title')}</h2>${pathStrip(r)}
+      ${r.current ? `${pathEta(r)}${f.whatIf ? `<p class="path-whatif">${t('path.whatIf', { n: f.whatIf.perWeek, w: f.whatIf.weeksSooner, date: ymd(f.whatIf.date) })}</p>` : ''}` : `<p>${t('path.allDone')}</p>`}
+      <div class="grid g2" style="margin-top:1rem">${rows}</div>
+      <p class="small muted" style="margin-top:.8rem;max-width:66ch">${t('path.wordsNote')}</p>
+      <p class="notice small" style="max-width:66ch">${t('path.honest')}</p>`;
+  }
   // ---------------- Progress ----------------
   function viewProgress() {
     const comps = ['vocabulary', 'grammar', 'listening', 'reading', 'pronunciation'];
@@ -3374,6 +3588,7 @@ window.LINGUA_STAMP_ART = {
     out += `<div class="grid g3"><div class="card"><div class="label">${t('prog.time')}</div><div class="kpi">${A.fmtMin(totalMs())}</div></div>
       <div class="card"><div class="label">${t('prog.days')}</div><div class="kpi">${studied}</div></div>
       <div class="card"><div class="label">${t('prog.sessions')}</div><div class="kpi">${completedDays()} <span class="small muted">/ ${TOTAL_SESSIONS}</span></div><p class="small muted" style="margin:.3rem 0 0">${t('today.available', { n: availableDays() })}</p></div></div>`;
+    out += pathSection();
     out += `<div class="grid g2 section"><div class="card"><h3>${t('prog.calendar')}</h3>${monthCalendar()}</div><div class="card"><h3>${t('today.week')}</h3>${weekBars()}<p class="small muted" style="margin-top:.6rem">${t('prog.schedule', { days: S().prefs.days.map(d => dayName(d)).join(', '), time: S().prefs.time || '—' })}</p></div></div>`;
     out += stampsSummary();
     out += `<h2 class="section">${t('prog.layers')}</h2><div class="grid g2">
